@@ -14,6 +14,8 @@ O aplicativo adota o modelo **Offline-First com Sincronização via GitHub**: to
 - **Rede & Serialização:** OkHttp `4.12.0` + Kotlinx Serialization `1.7.3`
 - **Áudio & Voz:** Media3 ExoPlayer `1.4.1` (reprodução de `.mp3`/`.m4a`/`.opus` online ou offline com controle de velocidade) + fallback automático via Android `TextToSpeech` (`pt-BR`) lendo a transcrição da aula com acompanhamento por parágrafo
 - **Imagens:** Coil Compose `2.7.0` (suporte a imagens em flashcards)
+- **Otimização de APK:** R8 (`isMinifyEnabled = true`, `isShrinkResources = true`) com regras em `app/proguard-rules.pro`
+- **Atualizações In-App:** Verificação via GitHub Releases API (canal estável e canal beta opcional) com download e instalação nativa via `FileProvider`
 - **Persistência Local:** Armazenamento atômico por aula em `filesDir/offline_lessons/<lessonId>/` + progresso/SRS/preferências em `filesDir/user_progress.json`
 - **CI/CD:** GitHub Actions (`.github/workflows/build.yml` para testes unitários + APK/Releases e `.github/workflows/update-content-manifest.yml` para indexação automática de novas aulas)
 
@@ -28,20 +30,22 @@ app/src/main/java/com/mentoria/app/
 │   │   └── LessonAudioController.kt   # Player unificado: Media3 ExoPlayer + fallback automático Android TTS
 │   ├── local/
 │   │   ├── OfflineStorageManager.kt   # Download/leitura/remoção atômica de pacotes completos de aulas offline
-│   │   └── ProgressStore.kt           # Persistência atômica de progresso, respostas de questões, SRS e tema
+│   │   └── ProgressStore.kt           # Persistência atômica de progresso, respostas de questões, SRS, tema e canal beta
 │   ├── model/
 │   │   └── ContentModels.kt           # Modelos @Serializable do manifesto, aulas, mapas, flashcards, questões e estado
 │   ├── remote/
 │   │   └── GitHubContentClient.kt     # Cliente HTTP para GitHub Raw (manifesto, JSON/Markdown e stream de áudio)
-│   └── repository/
-│       └── StudyRepository.kt         # Fonte única da verdade (seed em assets + cache + GitHub + armazenamento offline)
+│   ├── repository/
+│   │   └── StudyRepository.kt         # Fonte única da verdade (seed em assets + cache + GitHub + armazenamento offline)
+│   └── update/
+│       └── AppUpdateManager.kt        # Verificação de releases (estável/beta), download de APK e instalação via FileProvider
 └── ui/
     ├── components/
     │   └── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, renderizador Markdown editorial
     ├── navigation/
     │   └── MentorIaNavHost.kt         # Grafo de navegação + transições animadas + barra inferior minimalista
     ├── screens/
-    │   ├── HomeScreen.kt              # Tela inicial: Continuar, busca, filtros de categoria e matérias
+    │   ├── HomeScreen.kt              # Tela inicial: Continuar, busca, filtros de categoria, matérias e atalho Configurações
     │   ├── SubjectDetailScreen.kt     # Lista de aulas da matéria com badges de recursos e download individual/lote
     │   ├── LessonHubScreen.kt         # Hub unificado da aula com 5 abas (Texto, Áudio, Mapa, Cards, Questões) e botão Offline
     │   ├── LessonTextTab.kt           # Leitura editorial com ajuste de fonte e bloco Pontos-chave
@@ -50,12 +54,13 @@ app/src/main/java/com/mentoria/app/
     │   ├── LessonFlashcardsTab.kt     # Flashcards com flip 3D animado, imagens e avaliação SRS (Difícil/Bom/Fácil)
     │   ├── LessonQuizTab.kt           # Questões comentadas com feedback imediato e resumo de desempenho
     │   ├── ReviewScreen.kt            # Central de revisão rápida (estatísticas, flashcards e questões)
-    │   └── OfflineScreen.kt           # Gerenciador de aulas baixadas e espaço ocupado no dispositivo
+    │   ├── OfflineScreen.kt           # Gerenciador de aulas baixadas e espaço ocupado no dispositivo
+    │   └── SettingsScreen.kt          # Configurações: tema AMOLED/Claro/Sistema, atualizações in-app, canal beta e sync
     ├── theme/
     │   ├── Theme.kt                   # Paletas Editorial Light e AMOLED Pure Black (#000000)
     │   └── Type.kt                    # Escala tipográfica editorial limpa
     └── viewmodel/
-        ├── MainViewModel.kt           # Estado global: catálogo, busca, filtros, tema, downloads e progresso
+        ├── MainViewModel.kt           # Estado global: catálogo, busca, filtros, tema, updates, downloads e progresso
         └── LessonViewModel.kt         # Estado da aula ativa: carregamento offline/remoto, áudio, quiz e flashcards
 ```
 
@@ -63,7 +68,9 @@ app/src/main/java/com/mentoria/app/
 1. Ao abrir o aplicativo, `StudyRepository` carrega instantaneamente o último `manifest.json` em cache (ou o `assets/seed_manifest.json` embutido) e dispara em paralelo uma sincronização silenciosa com o GitHub.
 2. Ao abrir uma aula em `LessonHubScreen`, o repositório verifica primeiro `OfflineStorageManager`: se a aula estiver baixada, abre 100% do disco local sem rede; caso contrário, busca os recursos sob demanda do GitHub.
 3. Ao tocar em **Baixar**, `StudyRepository.downloadLesson` baixa todos os recursos presentes na aula (`lesson.md`, `voice.md`, áudio, `mindmap.json`, `flashcards.json`, `questions.json`) exibindo progresso em tempo real e registrando a aula no índice offline local.
+4. `AppUpdateManager` consulta periodicamente a GitHub Releases API respeitando a preferência **Receber atualizações beta** (`receiveBetaUpdates`), baixa o APK para o cache local (`cache/updates/`) e dispara o instalador nativo do Android via `FileProvider`.
 
 ## Permissões Android
-- `android.permission.INTERNET` — sincronização do manifesto e download de aulas do GitHub.
+- `android.permission.INTERNET` — sincronização do manifesto, download de aulas e verificação de atualizações no GitHub.
 - `android.permission.ACCESS_NETWORK_STATE` — detecção de conectividade para modo offline transparente.
+- `android.permission.REQUEST_INSTALL_PACKAGES` — instalação de atualizações do APK baixadas diretamente pelo aplicativo via `FileProvider`.

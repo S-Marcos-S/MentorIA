@@ -28,6 +28,8 @@ class ProgressStore(
 
     suspend fun setThemeMode(mode: ThemeMode) = update { it.copy(themeMode = mode) }
 
+    suspend fun setReceiveBetaUpdates(enabled: Boolean) = update { it.copy(receiveBetaUpdates = enabled) }
+
     suspend fun setFontScale(scale: Float) = update {
         it.copy(fontScale = scale.coerceIn(0.85f, 1.4f))
     }

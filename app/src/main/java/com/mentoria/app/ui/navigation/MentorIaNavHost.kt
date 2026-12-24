@@ -53,6 +53,7 @@ import com.mentoria.app.ui.screens.HomeScreen
 import com.mentoria.app.ui.screens.LessonHubScreen
 import com.mentoria.app.ui.screens.OfflineScreen
 import com.mentoria.app.ui.screens.ReviewScreen
+import com.mentoria.app.ui.screens.SettingsScreen
 import com.mentoria.app.ui.screens.SubjectDetailScreen
 import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 import com.mentoria.app.ui.viewmodel.LessonViewModel
@@ -62,6 +63,7 @@ private object Routes {
     const val HOME = "home"
     const val REVIEW = "review"
     const val OFFLINE = "offline"
+    const val SETTINGS = "settings"
     const val SUBJECT = "subject/{subjectId}"
     const val LESSON = "lesson/{subjectId}/{lessonId}?tab={tab}"
 
@@ -158,7 +160,17 @@ fun MentorIaNavHost(
                     onOpenLesson = { subjectId, lessonId ->
                         navController.navigate(Routes.lesson(subjectId, lessonId))
                     },
+                    onOpenSettings = {
+                        navController.navigate(Routes.SETTINGS)
+                    },
                     modifier = Modifier.statusBarsPadding(),
+                )
+            }
+
+            composable(route = Routes.SETTINGS) {
+                SettingsScreen(
+                    viewModel = mainViewModel,
+                    onBack = { navController.popBackStack() },
                 )
             }
 

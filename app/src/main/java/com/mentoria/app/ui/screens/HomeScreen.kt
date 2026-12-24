@@ -33,7 +33,7 @@ import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.LightMode
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Search
-import androidx.compose.material.icons.rounded.Sync
+import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -55,6 +55,7 @@ import androidx.compose.ui.unit.dp
 import com.mentoria.app.data.model.DownloadState
 import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.SubjectItem
+import com.mentoria.app.data.update.UpdateUiState
 import com.mentoria.app.ui.components.EditorialCard
 import com.mentoria.app.ui.components.SingleLinePill
 import com.mentoria.app.ui.components.formatCompactCount
@@ -68,17 +69,19 @@ fun HomeScreen(
     isDarkTheme: Boolean,
     onOpenSubject: (String) -> Unit,
     onOpenLesson: (subjectId: String, lessonId: String) -> Unit,
+    onOpenSettings: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val manifest by viewModel.manifest.collectAsState()
-    val isSyncing by viewModel.isSyncing.collectAsState()
     val selectedCategory by viewModel.selectedCategory.collectAsState()
     val searchQuery by viewModel.searchQuery.collectAsState()
     val isSearchVisible by viewModel.isSearchVisible.collectAsState()
     val downloadStates by viewModel.downloadStates.collectAsState()
     val offlineIndex by viewModel.offlineIndex.collectAsState()
     val progress by viewModel.progress.collectAsState()
+    val updateState by viewModel.updateState.collectAsState()
     val extended = MentorIaThemeDefaults.extended
+    val hasUpdateAvailable = updateState is UpdateUiState.Available || updateState is UpdateUiState.ReadyToInstall
 
     val categories = remember(manifest.subjects) {
         val dynamic = manifest.subjects.map { it.category }.distinct()
@@ -158,21 +161,6 @@ fun HomeScreen(
                 }
 
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    IconButton(onClick = { viewModel.syncNow() }) {
-                        if (isSyncing) {
-                            CircularProgressIndicator(
-                                modifier = Modifier.size(18.dp),
-                                strokeWidth = 2.dp,
-                                color = MaterialTheme.colorScheme.primary,
-                            )
-                        } else {
-                            Icon(
-                                imageVector = Icons.Rounded.Sync,
-                                contentDescription = "Sincronizar",
-                                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                        }
-                    }
                     IconButton(onClick = { viewModel.toggleSearch() }) {
                         Icon(
                             imageVector = if (isSearchVisible) Icons.Rounded.Close else Icons.Rounded.Search,
@@ -186,6 +174,24 @@ fun HomeScreen(
                             contentDescription = "Alternar tema",
                             tint = MaterialTheme.colorScheme.onBackground,
                         )
+                    }
+                    IconButton(onClick = onOpenSettings) {
+                        Box {
+                            Icon(
+                                imageVector = Icons.Rounded.Settings,
+                                contentDescription = "Configurações",
+                                tint = MaterialTheme.colorScheme.onBackground,
+                            )
+                            if (hasUpdateAvailable) {
+                                Box(
+                                    modifier = Modifier
+                                        .align(Alignment.TopEnd)
+                                        .size(8.dp)
+                                        .clip(CircleShape)
+                                        .background(MaterialTheme.colorScheme.primary),
+                                )
+                            }
+                        }
                     }
                 }
             }

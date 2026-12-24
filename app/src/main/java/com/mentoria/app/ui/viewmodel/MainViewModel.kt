@@ -1,5 +1,6 @@
 package com.mentoria.app.ui.viewmodel
 
+import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
@@ -11,14 +12,17 @@ import com.mentoria.app.data.model.OfflineIndex
 import com.mentoria.app.data.model.SubjectItem
 import com.mentoria.app.data.model.ThemeMode
 import com.mentoria.app.data.model.UserProgress
+import com.mentoria.app.data.update.UpdateInfo
+import com.mentoria.app.data.update.UpdateUiState
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import java.io.File
 
 /**
  * Coordinates global catalog state, category filters, search, theme toggle,
- * GitHub manifest sync, and per-lesson or per-subject offline downloads.
+ * GitHub manifest sync, in-app APK updates (stable & beta), and offline downloads.
  */
 class MainViewModel(
     private val container: AppContainer,
@@ -30,6 +34,7 @@ class MainViewModel(
     val downloadStates: StateFlow<Map<String, DownloadState>> = container.studyRepository.downloadStates
     val offlineIndex: StateFlow<OfflineIndex> = container.studyRepository.offlineIndex
     val progress: StateFlow<UserProgress> = container.progressStore.progress
+    val updateState: StateFlow<UpdateUiState> = container.updateManager.state
 
     private val _selectedCategory = MutableStateFlow("Todas")
     val selectedCategory: StateFlow<String> = _selectedCategory.asStateFlow()
@@ -43,6 +48,11 @@ class MainViewModel(
     init {
         viewModelScope.launch {
             container.studyRepository.initialize()
+        }
+        viewModelScope.launch {
+            container.updateManager.checkForUpdates(
+                includeBeta = container.progressStore.progress.value.receiveBetaUpdates,
+            )
         }
     }
 
@@ -60,11 +70,42 @@ class MainViewModel(
         if (!next) _searchQuery.value = ""
     }
 
-    fun toggleDarkLightTheme(currentlyDark: Boolean) {
+    fun setThemeMode(mode: ThemeMode) {
         viewModelScope.launch {
-            val next = if (currentlyDark) ThemeMode.LIGHT else ThemeMode.DARK_AMOLED
-            container.progressStore.setThemeMode(next)
+            container.progressStore.setThemeMode(mode)
         }
+    }
+
+    fun toggleDarkLightTheme(currentlyDark: Boolean) {
+        setThemeMode(if (currentlyDark) ThemeMode.LIGHT else ThemeMode.DARK_AMOLED)
+    }
+
+    fun setReceiveBetaUpdates(enabled: Boolean) {
+        viewModelScope.launch {
+            container.progressStore.setReceiveBetaUpdates(enabled)
+            container.updateManager.checkForUpdates(includeBeta = enabled)
+        }
+    }
+
+    fun checkForAppUpdates() {
+        viewModelScope.launch {
+            container.updateManager.checkForUpdates(
+                includeBeta = progress.value.receiveBetaUpdates,
+            )
+        }
+    }
+
+    fun downloadUpdate(info: UpdateInfo, activityContext: Context) {
+        viewModelScope.launch {
+            val result = container.updateManager.downloadAndPrepareApk(info)
+            result.onSuccess { apkFile ->
+                container.updateManager.launchApkInstaller(activityContext, apkFile)
+            }
+        }
+    }
+
+    fun installDownloadedApk(activityContext: Context, apkFile: File) {
+        container.updateManager.launchApkInstaller(activityContext, apkFile)
     }
 
     fun syncNow() {

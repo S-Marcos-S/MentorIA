@@ -6,6 +6,7 @@ import com.mentoria.app.data.local.OfflineStorageManager
 import com.mentoria.app.data.local.ProgressStore
 import com.mentoria.app.data.remote.GitHubContentClient
 import com.mentoria.app.data.repository.StudyRepository
+import com.mentoria.app.data.update.AppUpdateManager
 import kotlinx.serialization.json.Json
 
 /**
@@ -28,6 +29,7 @@ class AppContainer(application: Application) {
         json = json,
     )
     val audioController = LessonAudioController(application)
+    val updateManager = AppUpdateManager(application, json)
 }
 
 class MentorIaApplication : Application() {

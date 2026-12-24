@@ -3,12 +3,17 @@ package com.mentoria.app
 import com.mentoria.app.data.model.ContentManifest
 import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.LessonProgress
+import com.mentoria.app.data.update.AppUpdateManager
+import com.mentoria.app.data.update.GitHubReleaseAssetDto
+import com.mentoria.app.data.update.GitHubReleaseDto
 import com.mentoria.app.ui.components.MarkdownBlock
 import com.mentoria.app.ui.components.formatByteSize
 import com.mentoria.app.ui.components.formatCompactCount
 import com.mentoria.app.ui.components.parseEditorialMarkdown
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -115,6 +120,45 @@ class ContentParsingTest {
             quizAnswers = emptyMap(),
         )
         assertEquals(0.5f, progress.completionRatio(lesson), 0.01f)
+    }
+
+    @Test
+    fun selectsStableOrBetaReleaseCorrectly() {
+        val apkAsset = GitHubReleaseAssetDto(
+            name = "mentoria-release.apk",
+            downloadUrl = "https://example.com/mentoria-release.apk",
+            size = 4_200_000L,
+        )
+        val releases = listOf(
+            GitHubReleaseDto(
+                tagName = "v0.2.1-beta",
+                prerelease = true,
+                body = "Beta features",
+                assets = listOf(apkAsset),
+            ),
+            GitHubReleaseDto(
+                tagName = "v0.2.0",
+                prerelease = false,
+                body = "Stable release",
+                assets = listOf(apkAsset),
+            ),
+        )
+
+        val stableOnly = AppUpdateManager.selectLatestUpdate(
+            releases = releases,
+            currentVersion = "0.2.0",
+            includeBeta = false,
+        )
+        assertNull(stableOnly)
+
+        val withBeta = AppUpdateManager.selectLatestUpdate(
+            releases = releases,
+            currentVersion = "0.2.0",
+            includeBeta = true,
+        )
+        assertNotNull(withBeta)
+        assertEquals("0.2.1", withBeta?.versionName)
+        assertTrue(withBeta?.isBeta == true)
     }
 
     @Test

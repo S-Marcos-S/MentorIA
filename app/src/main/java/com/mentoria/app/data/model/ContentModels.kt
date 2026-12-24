@@ -3,7 +3,7 @@ package com.mentoria.app.data.model
 import kotlinx.serialization.Serializable
 
 /**
- * Root catalog index generated from content/subjects/** and synced from GitHub.
+ * Root catalog index generated from the content/subjects directory and synced from GitHub.
  */
 @Serializable
 data class ContentManifest(
@@ -197,6 +197,7 @@ enum class CardRating {
 data class UserProgress(
     val themeMode: ThemeMode = ThemeMode.DARK_AMOLED,
     val fontScale: Float = 1.0f,
+    val receiveBetaUpdates: Boolean = false,
     val lastSubjectId: String? = null,
     val lastLessonId: String? = null,
     val lessons: Map<String, LessonProgress> = emptyMap(),
