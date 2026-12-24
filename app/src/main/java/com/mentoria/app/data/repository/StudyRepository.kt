@@ -48,12 +48,17 @@ class StudyRepository(
 
     private val memoryCache = mutableMapOf<String, LessonBundle>()
 
-    suspend fun initialize() {
+    suspend fun loadLocalCatalog(): ContentManifest? {
         val initial = loadLocalOrSeedManifest()
         if (initial != null) {
             _manifest.value = initial
         }
         rebuildDownloadStatesFromIndex()
+        return initial
+    }
+
+    suspend fun initialize() {
+        loadLocalCatalog()
         syncManifest()
     }
 

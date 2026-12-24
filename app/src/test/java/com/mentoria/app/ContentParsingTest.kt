@@ -192,4 +192,71 @@ class ContentParsingTest {
         assertEquals("https://img.youtube.com/vi/xkjOBXaBAhw/hqdefault.jpg", first.resolvedThumbnailUrl)
         assertEquals("https://www.youtube.com/watch?v=xkjOBXaBAhw", first.watchUrl)
     }
+
+    @Test
+    fun detectsNewLessonsAcrossMultiDayAbsence() {
+        val dayOneManifest = ContentManifest(
+            subjects = listOf(
+                com.mentoria.app.data.model.SubjectItem(
+                    id = "bio-1",
+                    name = "Biologia 1",
+                    lessons = listOf(
+                        LessonItem(id = "bio-l1", subjectId = "bio-1", title = "Água"),
+                    ),
+                ),
+            ),
+        )
+
+        // First launch captures baseline silently without spamming.
+        val baseline = com.mentoria.app.data.model.NewLessonsDetector.detect(
+            manifest = dayOneManifest,
+            previouslySeenIds = emptyList(),
+            initialized = false,
+        )
+        assertNull(baseline.notification)
+        assertEquals(listOf("bio-l1"), baseline.allKnownLessonIds)
+
+        // User returns two days later after 3 new lessons arrived across 2 subjects.
+        val dayThreeManifest = ContentManifest(
+            subjects = listOf(
+                com.mentoria.app.data.model.SubjectItem(
+                    id = "bio-1",
+                    name = "Biologia 1",
+                    lessons = listOf(
+                        LessonItem(id = "bio-l1", subjectId = "bio-1", title = "Água"),
+                        LessonItem(id = "bio-l2", subjectId = "bio-1", title = "Sais Minerais"),
+                        LessonItem(id = "bio-l3", subjectId = "bio-1", title = "Carboidratos"),
+                    ),
+                ),
+                com.mentoria.app.data.model.SubjectItem(
+                    id = "fis-1",
+                    name = "Física 1",
+                    lessons = listOf(
+                        LessonItem(id = "fis-l1", subjectId = "fis-1", title = "Cinemática"),
+                    ),
+                ),
+            ),
+        )
+
+        val delta = com.mentoria.app.data.model.NewLessonsDetector.detect(
+            manifest = dayThreeManifest,
+            previouslySeenIds = baseline.allKnownLessonIds,
+            initialized = true,
+            eventId = 42L,
+        )
+        assertNotNull(delta.notification)
+        assertEquals(3, delta.notification?.newLessonCount)
+        assertEquals(listOf("Biologia 1", "Física 1"), delta.notification?.affectedSubjectNames)
+        assertEquals("bio-1", delta.notification?.firstSubjectId)
+        assertEquals("bio-l2", delta.notification?.firstLessonId)
+        assertEquals(4, delta.allKnownLessonIds.size)
+
+        // Subsequent sync with the same catalog produces no duplicate notification.
+        val noDelta = com.mentoria.app.data.model.NewLessonsDetector.detect(
+            manifest = dayThreeManifest,
+            previouslySeenIds = delta.allKnownLessonIds,
+            initialized = true,
+        )
+        assertNull(noDelta.notification)
+    }
 }

@@ -226,4 +226,98 @@ data class UserProgress(
     val lastLessonId: String? = null,
     val lessons: Map<String, LessonProgress> = emptyMap(),
     val cardRatings: Map<String, CardRating> = emptyMap(),
+    val seenLessonIdsInitialized: Boolean = false,
+    val seenLessonIds: List<String> = emptyList(),
 )
+
+/**
+ * Transient in-app notification shown when new lessons arrive between visits.
+ */
+data class NewLessonsNotification(
+    val newLessonCount: Int,
+    val affectedSubjectNames: List<String> = emptyList(),
+    val firstSubjectId: String? = null,
+    val firstLessonId: String? = null,
+    val eventId: Long = System.currentTimeMillis(),
+)
+
+data class NewLessonsDetectionResult(
+    val notification: NewLessonsNotification?,
+    val allKnownLessonIds: List<String>,
+)
+
+/**
+ * Pure detector that computes how many unseen lessons entered the catalog since
+ * the user's previous sync, even across multi-day absences.
+ */
+object NewLessonsDetector {
+    fun detect(
+        manifest: ContentManifest,
+        previouslySeenIds: Collection<String>,
+        initialized: Boolean,
+        eventId: Long = System.currentTimeMillis(),
+    ): NewLessonsDetectionResult {
+        val allCurrentIds = manifest.subjects.flatMap { subject ->
+            subject.lessons.map { it.id }
+        }
+        if (allCurrentIds.isEmpty()) {
+            return NewLessonsDetectionResult(
+                notification = null,
+                allKnownLessonIds = previouslySeenIds.toList(),
+            )
+        }
+
+        val mergedIds = LinkedHashSet<String>(previouslySeenIds.size + allCurrentIds.size).apply {
+            addAll(previouslySeenIds)
+            addAll(allCurrentIds)
+        }.toList()
+
+        if (!initialized) {
+            // Silent baseline on first load so fresh installs are not flooded.
+            return NewLessonsDetectionResult(
+                notification = null,
+                allKnownLessonIds = mergedIds,
+            )
+        }
+
+        val seenSet = previouslySeenIds.toHashSet()
+        val affectedSubjectNames = mutableListOf<String>()
+        var newCount = 0
+        var firstSubjectId: String? = null
+        var firstLessonId: String? = null
+
+        for (subject in manifest.subjects) {
+            var subjectHasNew = false
+            for (lesson in subject.lessons) {
+                if (lesson.id !in seenSet) {
+                    newCount++
+                    subjectHasNew = true
+                    if (firstLessonId == null) {
+                        firstSubjectId = subject.id
+                        firstLessonId = lesson.id
+                    }
+                }
+            }
+            if (subjectHasNew) {
+                affectedSubjectNames.add(subject.name)
+            }
+        }
+
+        val notification = if (newCount > 0) {
+            NewLessonsNotification(
+                newLessonCount = newCount,
+                affectedSubjectNames = affectedSubjectNames,
+                firstSubjectId = firstSubjectId,
+                firstLessonId = firstLessonId,
+                eventId = eventId,
+            )
+        } else {
+            null
+        }
+
+        return NewLessonsDetectionResult(
+            notification = notification,
+            allKnownLessonIds = mergedIds,
+        )
+    }
+}

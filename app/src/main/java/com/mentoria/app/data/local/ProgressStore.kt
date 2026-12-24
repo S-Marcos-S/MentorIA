@@ -34,6 +34,17 @@ class ProgressStore(
         it.copy(fontScale = scale.coerceIn(0.85f, 1.4f))
     }
 
+    suspend fun markSeenLessons(lessonIds: Collection<String>) = update { current ->
+        val merged = LinkedHashSet<String>(current.seenLessonIds.size + lessonIds.size).apply {
+            addAll(current.seenLessonIds)
+            addAll(lessonIds)
+        }.toList()
+        current.copy(
+            seenLessonIdsInitialized = true,
+            seenLessonIds = merged,
+        )
+    }
+
     suspend fun recordLessonOpened(subjectId: String, lessonId: String) = update { current ->
         val existing = current.lessons[lessonId] ?: LessonProgress(lessonId = lessonId, subjectId = subjectId)
         val updatedLesson = existing.copy(lastStudiedAtMillis = System.currentTimeMillis())

@@ -8,6 +8,8 @@ import com.mentoria.app.AppContainer
 import com.mentoria.app.data.model.ContentManifest
 import com.mentoria.app.data.model.DownloadState
 import com.mentoria.app.data.model.LessonItem
+import com.mentoria.app.data.model.NewLessonsDetector
+import com.mentoria.app.data.model.NewLessonsNotification
 import com.mentoria.app.data.model.OfflineIndex
 import com.mentoria.app.data.model.SubjectItem
 import com.mentoria.app.data.model.ThemeMode
@@ -22,7 +24,7 @@ import java.io.File
 
 /**
  * Coordinates global catalog state, category filters, search, theme toggle,
- * GitHub manifest sync, in-app APK updates (stable & beta), and offline downloads.
+ * GitHub manifest sync, new-lesson notifications, in-app APK updates, and offline downloads.
  */
 class MainViewModel(
     private val container: AppContainer,
@@ -45,9 +47,28 @@ class MainViewModel(
     private val _isSearchVisible = MutableStateFlow(false)
     val isSearchVisible: StateFlow<Boolean> = _isSearchVisible.asStateFlow()
 
+    private val _newLessonsNotification = MutableStateFlow<NewLessonsNotification?>(null)
+    val newLessonsNotification: StateFlow<NewLessonsNotification?> = _newLessonsNotification.asStateFlow()
+
+    private var lastRemoteSyncAtMillis: Long = 0L
+    private var initialSyncAttempted: Boolean = false
+
     init {
         viewModelScope.launch {
-            container.studyRepository.initialize()
+            val localCatalog = container.studyRepository.loadLocalCatalog()
+            val currentProgress = container.progressStore.progress.value
+            if (!currentProgress.seenLessonIdsInitialized && localCatalog != null) {
+                val baseline = NewLessonsDetector.detect(
+                    manifest = localCatalog,
+                    previouslySeenIds = currentProgress.seenLessonIds,
+                    initialized = false,
+                )
+                if (baseline.allKnownLessonIds.isNotEmpty()) {
+                    container.progressStore.markSeenLessons(baseline.allKnownLessonIds)
+                }
+            }
+            syncAndNotifyNewLessons()
+            initialSyncAttempted = true
         }
         viewModelScope.launch {
             container.updateManager.checkForUpdates(
@@ -110,7 +131,41 @@ class MainViewModel(
 
     fun syncNow() {
         viewModelScope.launch {
-            container.studyRepository.syncManifest()
+            syncAndNotifyNewLessons()
+        }
+    }
+
+    fun syncIfStale(minIntervalMs: Long = 60_000L) {
+        if (!initialSyncAttempted) return
+        val now = System.currentTimeMillis()
+        if (lastRemoteSyncAtMillis != 0L && now - lastRemoteSyncAtMillis < minIntervalMs) return
+        viewModelScope.launch {
+            syncAndNotifyNewLessons()
+        }
+    }
+
+    fun dismissNewLessonsNotification() {
+        _newLessonsNotification.value = null
+    }
+
+    private suspend fun syncAndNotifyNewLessons() {
+        val result = container.studyRepository.syncManifest()
+        result.onSuccess { syncedManifest ->
+            lastRemoteSyncAtMillis = System.currentTimeMillis()
+            val currentProgress = container.progressStore.progress.value
+            val detection = NewLessonsDetector.detect(
+                manifest = syncedManifest,
+                previouslySeenIds = currentProgress.seenLessonIds,
+                initialized = currentProgress.seenLessonIdsInitialized,
+            )
+            if (detection.allKnownLessonIds.isNotEmpty() &&
+                (!currentProgress.seenLessonIdsInitialized || detection.notification != null)
+            ) {
+                container.progressStore.markSeenLessons(detection.allKnownLessonIds)
+            }
+            detection.notification?.let { note ->
+                _newLessonsNotification.value = note
+            }
         }
     }
 
