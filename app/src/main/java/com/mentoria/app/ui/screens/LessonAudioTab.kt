@@ -67,6 +67,7 @@ fun LessonAudioTab(
     onSelectParagraph: (Int) -> Unit,
 ) {
     val extended = MentorIaThemeDefaults.extended
+    val isPodcastDialogue = audioState.paragraphs.any { parsePodcastSpeaker(it).first != null }
     val fraction = if (audioState.durationMs > 0L) {
         (audioState.positionMs.toFloat() / audioState.durationMs.toFloat()).coerceIn(0f, 1f)
     } else if (audioState.paragraphs.isNotEmpty()) {
@@ -90,8 +91,13 @@ fun LessonAudioTab(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(14.dp),
                 ) {
+                    val headerBadge = when {
+                        audioState.mode == AudioEngineMode.MEDIA_FILE && isPodcastDialogue -> "Podcast da Aula"
+                        audioState.mode == AudioEngineMode.MEDIA_FILE -> "Aula em Áudio"
+                        else -> "Aula em Voz · TTS"
+                    }
                     Text(
-                        text = if (audioState.mode == AudioEngineMode.MEDIA_FILE) "Aula em Áudio" else "Aula em Voz · TTS",
+                        text = headerBadge,
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.primary,
                         maxLines = 1,
@@ -196,7 +202,11 @@ fun LessonAudioTab(
                             onClick = onCycleSpeed,
                         )
                         AudioChip(
-                            label = if (audioState.mode == AudioEngineMode.MEDIA_FILE) "Áudio HD" else "Voz TTS",
+                            label = when {
+                                audioState.mode == AudioEngineMode.MEDIA_FILE && isPodcastDialogue -> "Podcast HD"
+                                audioState.mode == AudioEngineMode.MEDIA_FILE -> "Áudio HD"
+                                else -> "Voz TTS"
+                            },
                             icon = Icons.Rounded.GraphicEq,
                             onClick = null,
                         )
@@ -221,7 +231,7 @@ fun LessonAudioTab(
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Text(
-                        text = "Transcrição",
+                        text = if (isPodcastDialogue) "Roteiro do Podcast" else "Transcrição",
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onBackground,
                         maxLines = 1,
@@ -239,6 +249,7 @@ fun LessonAudioTab(
 
             itemsIndexed(audioState.paragraphs, key = { idx, _ -> "p_$idx" }) { index, paragraph ->
                 val isActive = index == audioState.activeParagraphIndex
+                val (speaker, body) = parsePodcastSpeaker(paragraph)
                 val cardBg by animateColorAsState(
                     targetValue = if (isActive) MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f) else extended.cardBackground,
                     animationSpec = tween(220),
@@ -257,12 +268,27 @@ fun LessonAudioTab(
                     borderColor = border,
                     onClick = { onSelectParagraph(index) },
                 ) {
-                    Text(
-                        text = paragraph,
-                        style = MaterialTheme.typography.bodyLarge,
-                        color = if (isActive) MaterialTheme.colorScheme.onBackground else MaterialTheme.colorScheme.onSurfaceVariant,
+                    Column(
                         modifier = Modifier.padding(16.dp),
-                    )
+                        verticalArrangement = Arrangement.spacedBy(6.dp),
+                    ) {
+                        if (speaker != null) {
+                            val isLucas = speaker.equals("Lucas", ignoreCase = true)
+                            val speakerColor = if (isLucas) extended.success else MaterialTheme.colorScheme.primary
+                            Text(
+                                text = speaker,
+                                style = MaterialTheme.typography.labelMedium,
+                                color = speakerColor,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                        Text(
+                            text = body,
+                            style = MaterialTheme.typography.bodyLarge,
+                            color = if (isActive) MaterialTheme.colorScheme.onBackground else MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
                 }
             }
         }
@@ -357,4 +383,13 @@ private fun formatClockMs(ms: Long): String {
     val mins = totalSeconds / 60L
     val secs = totalSeconds % 60L
     return String.format("%02d:%02d", mins, secs)
+}
+
+private val PODCAST_SPEAKER_REGEX = Regex("^(Clara|Lucas)\\s*:\\s*(.+)$", RegexOption.IGNORE_CASE)
+
+private fun parsePodcastSpeaker(paragraph: String): Pair<String?, String> {
+    val match = PODCAST_SPEAKER_REGEX.matchEntire(paragraph.trim()) ?: return null to paragraph
+    val rawName = match.groupValues[1]
+    val normalized = rawName.replaceFirstChar { it.uppercase() }
+    return normalized to match.groupValues[2].trim()
 }

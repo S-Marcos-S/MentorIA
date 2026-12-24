@@ -1,5 +1,5 @@
-### MentorIA v0.1.5
+### MentorIA v0.1.6
 
-- Nova notificação interna flutuante ao entrar no aplicativo informando o total exato de novas aulas adicionadas desde a sua última visita (mesmo após dias sem abrir o app).
-- Aviso com fechamento automático suave, barra de contagem discreta e toque direto para abrir a matéria com as novidades.
-- Detecção automática também ao voltar para o aplicativo em segundo plano.
+- Novo formato de **Áudio em Podcast Humanizado** com dois apresentadores (Clara e Lucas) conversando sobre a aula de forma leve, natural e didática.
+- Transcrição sincronizada atualizada com identificação visual de cada apresentador durante o episódio.
+- Aula piloto de Biologia 1 (Água: Estrutura e Propriedades) já regravada no novo formato de Podcast.

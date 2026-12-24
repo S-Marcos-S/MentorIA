@@ -29,12 +29,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install neural TTS dependency
-        run: pip install -q edge-tts
+      - name: Install neural TTS and audio mixing dependencies
+        run: |
+          pip install -q edge-tts
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
 
-      - name: Synthesize and publish missing neural voice audio
+      - name: Synthesize and publish missing podcast voice audio
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/generate_audio_and_publish.py --batch-missing --repo-root . --repo "${{ github.repository }}" --max-per-run 25 --workers 4
 
       - name: Rebuild and validate manifest

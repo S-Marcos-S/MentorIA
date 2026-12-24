@@ -307,9 +307,10 @@ class LessonAudioController(
     }
 
     private fun speakSingleParagraph(index: Int) {
-        val text = _state.value.paragraphs.getOrNull(index) ?: return
+        val rawText = _state.value.paragraphs.getOrNull(index) ?: return
+        val spokenText = rawText.replace(Regex("^(Clara|Lucas)\\s*:\\s*", RegexOption.IGNORE_CASE), "")
         tts?.setSpeechRate(_state.value.speed)
-        tts?.speak(text, TextToSpeech.QUEUE_FLUSH, Bundle(), "p_$index")
+        tts?.speak(spokenText, TextToSpeech.QUEUE_FLUSH, Bundle(), "p_$index")
     }
 
     private fun pauseTts() {
@@ -346,7 +347,7 @@ class LessonAudioController(
         if (raw.isBlank()) return emptyList()
         return raw
             .replace(Regex("^#.*$", RegexOption.MULTILINE), "")
-            .replace(Regex("^-\\s*(Matéria|Tema|Duração|Status):.*$", setOf(RegexOption.MULTILINE, RegexOption.IGNORE_CASE)), "")
+            .replace(Regex("^-\\s*(Matéria|Tema|Duração|Status|Voz|Formato):.*$", setOf(RegexOption.MULTILINE, RegexOption.IGNORE_CASE)), "")
             .replace("**", "")
             .replace("*", "")
             .split(Regex("\\n\\s*\\n+"))
