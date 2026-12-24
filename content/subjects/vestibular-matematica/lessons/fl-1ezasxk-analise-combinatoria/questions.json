@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "PFC com restrições sobrepostas",
+    "question": "Considere os números pares de três algarismos distintos, maiores que 700. Um candidato calculou 3·8·5 = 120, atribuindo 3 opções à centena, 8 à dezena e 5 à unidade. Qual é o diagnóstico correto desse cálculo e o total de números?",
+    "options": [
+      "O cálculo falha porque o 8 pode estar na centena ou na unidade; separando conforme o número termine ou não em 8, há 112 números.",
+      "O cálculo falha porque o zero não pode ocupar a unidade de um número de três algarismos; excluindo o zero dessa posição, há 88 números.",
+      "O cálculo está correto, pois as escolhas da centena, da dezena e da unidade são independentes; há 120 números.",
+      "O cálculo falha porque um número maior que 700 não pode começar por 7; restringindo a centena a 8 ou 9, há 72 números."
+    ],
+    "answerIndex": 0,
+    "explanation": "Terminando em 8, há 2 opções para a centena (7 ou 9) e 8 para a dezena: 16 números. Não terminando em 8, há 4 opções para a unidade, 3 para a centena e 8 para a dezena: 96 números, totalizando 112. O 120 supõe sempre 5 unidades pares disponíveis, mas, se a centena for 8, restam apenas 4."
+  },
+  {
+    "id": "q-2",
+    "topic": "Combinação e caso complementar",
+    "question": "Em uma escola há 6 professores de matemática e 4 de física. Quantas comissões de 5 professores podem ser formadas com pelo menos um professor de física?",
+    "options": [
+      "60 comissões",
+      "252 comissões",
+      "246 comissões",
+      "126 comissões"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sem restrição há C(10,5) = 252 comissões; as formadas só por matemáticos são C(6,5) = 6, logo restam 252 − 6 = 246. O valor 126 contaria apenas as comissões com um físico previamente fixado, e não aquelas com qualquer um dos quatro físicos."
+  },
+  {
+    "id": "q-3",
+    "topic": "Combinação com repetição (pau-bola)",
+    "question": "Considere apenas quantos carrinhos ficam de cada cor. Situação I: 10 carrinhos serão pintados de verde, vermelho, azul e branco, com pelo menos 1 de cada cor. Situação II: 4 carrinhos já estão pintados, um de cada uma dessas cores, e os 6 restantes serão pintados com essas cores, sem obrigação de usar todas. Quais são, respectivamente, os números de distribuições possíveis?",
+    "options": [
+      "286 e 84",
+      "84 e 10",
+      "84 e 84",
+      "504 e 504"
+    ],
+    "answerIndex": 2,
+    "explanation": "Na situação I, reservar 1 carrinho de cada cor deixa 6 para distribuir entre as 4 cores; com 6 bolas e 3 barras, são 9!/(6!·3!) = 84 distribuições. Na situação II, distribuem-se diretamente os 6 restantes entre as 4 cores, o que leva à mesma conta e a 84. O par 286 e 84 é tentador, mas 286 ignora a exigência de pelo menos 1 de cada cor na situação I."
+  }
+]

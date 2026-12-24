@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Conjuntos: pertence e contido",
+    "question": "Considere A = {1, 2, {3}} e as afirmações: I. 1 ∈ A; II. {1} ∈ A; III. {3} ∈ A; IV. {{3}} ⊂ A. Assinale a sequência correta dos valores lógicos de I a IV, distinguindo pertinência de inclusão.",
+    "options": [
+      "V – F – F – V",
+      "V – F – V – V",
+      "V – V – F – V",
+      "V – V – V – V"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pertence exige elemento explicitamente listado: 1 e {3} pertencem a A, mas {1} não pertence. Já {{3}} está contido em A, pois a inclusão aceita subconjunto formado por elemento de A. A alternativa V–V–F–V inverte II e III, confundindo o elemento {3} com um subconjunto não listado, {1}."
+  },
+  {
+    "id": "q-2",
+    "topic": "Trapézio: base média, área e ângulos",
+    "question": "Um trapézio tem bases de 14 cm e 6 cm, altura de 5 cm e um ângulo interno de 115°. Quais são, respectivamente, sua base média, sua área e o ângulo consecutivo ao de 115°, situado do mesmo lado?",
+    "options": [
+      "10 cm; 50 cm²; 65°",
+      "10 cm; 100 cm²; 65°",
+      "20 cm; 50 cm²; 65°",
+      "10 cm; 50 cm²; 115°"
+    ],
+    "answerIndex": 0,
+    "explanation": "A base média é (14+6)/2 = 10 cm e a área é (14+6)·5/2 = 50 cm². No trapézio, ângulos consecutivos do mesmo lado são suplementares, logo o outro mede 180°−115° = 65°. A alternativa com 115° confunde essa propriedade com a congruência de ângulos opostos do paralelogramo."
+  },
+  {
+    "id": "q-3",
+    "topic": "Médias e desvio padrão",
+    "question": "Em uma avaliação, a nota 8 tem peso 2 e a nota 5 tem peso 3. A turma apresentou desvio padrão alto em relação à média. Considerando também a relação entre as médias dos dados, assinale a conclusão correta.",
+    "options": [
+      "Média ponderada de 6,2; amostra homogênea, próxima da média e regular; aritmética > geométrica > harmônica.",
+      "Média ponderada de 6,2; amostra heterogênea, afastada da média e irregular; harmônica > geométrica > aritmética.",
+      "Média ponderada de 6,2; amostra heterogênea, afastada da média e irregular; aritmética > geométrica > harmônica.",
+      "Média ponderada de 6,5; amostra heterogênea, afastada da média e irregular; aritmética > geométrica > harmônica."
+    ],
+    "answerIndex": 2,
+    "explanation": "A média ponderada é (8·2+5·3)/(2+3) = 31/5 = 6,2, e desvio padrão alto indica amostra heterogênea, afastada da média e irregular. Além disso, média aritmética > geométrica > harmônica. A alternativa com 6,5 é tentadora porque usa a média simples das notas, ignorando os pesos."
+  }
+]

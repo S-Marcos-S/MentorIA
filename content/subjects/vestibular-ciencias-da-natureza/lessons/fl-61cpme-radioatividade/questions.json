@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Estabilidade nuclear",
+    "question": "Quatro núcleos hipotéticos são descritos por seus números de prótons (p) e nêutrons (n): X (16p, 16n), Y (16p, 24n), Z (60p, 84n) e W (90p, 126n). Aplicando o critério da razão n/p apresentado na aula, atendem à condição de estabilidade apenas:",
+    "options": [
+      "Z e W.",
+      "X e Y.",
+      "Y e W.",
+      "X e Z."
+    ],
+    "answerIndex": 3,
+    "explanation": "X tem 16 prótons e razão 1, e Z tem 60 prótons e razão 84/60 = 1,4, dentro da faixa de 1 a 1,53 para núcleos de 21 a 83 prótons. Y é a armadilha de aplicar essa faixa a um núcleo de 16 prótons, que exige razão 1; W, com 90 prótons, não pode ser estável, mesmo com razão 1,4."
+  },
+  {
+    "id": "q-2",
+    "topic": "Decaimento beta e pósitron",
+    "question": "Um núcleo P emite partícula beta, um elétron oriundo do núcleo. Outro núcleo Q, com menos nêutrons que prótons, emite um pósitron (beta +), antipartícula do elétron. Comparando os números atômicos finais com os iniciais, é correto afirmar que:",
+    "options": [
+      "P diminui em 1 pela perda do elétron nuclear, enquanto Q aumenta em 1 pela emissão da partícula positiva.",
+      "P e Q aumentam em 1, pois beta e beta + correspondem ao mesmo tipo de emissão nuclear.",
+      "P aumenta em 1, enquanto Q diminui em 1, embora as duas emissões sejam denominadas beta.",
+      "P e Q diminuem em 1, pois ambos os núcleos perdem uma partícula durante o decaimento."
+    ],
+    "answerIndex": 2,
+    "explanation": "Na emissão beta, o número atômico aumenta em 1; no decaimento por pósitron (beta +), que ocorre com menos nêutrons que prótons, ele diminui em 1. A alternativa que inverte os dois resultados confunde o efeito nuclear com a simples perda intuitiva da carga da partícula emitida."
+  },
+  {
+    "id": "q-3",
+    "topic": "Enriquecimento e fusão nuclear",
+    "question": "Ao comparar o enriquecimento do urânio com a formação do hélio a partir de deutério (massa 2) e trítio (massa 3), a afirmação fiel ao conteúdo da aula é:",
+    "options": [
+      "O enriquecimento cria U-235 a partir do U-238, elevando seu percentual; deutério e trítio unem-se, com grande gasto de energia para superar a repulsão, formando hélio e um nêutron.",
+      "O enriquecimento retira U-238, elevando o percentual de U-235 sem criá-lo; deutério e trítio unem-se, com grande gasto de energia para superar a repulsão, formando hélio e um próton.",
+      "O enriquecimento retira U-238, elevando o percentual de U-235 sem criá-lo; deutério e trítio unem-se, com grande gasto de energia para superar a repulsão, formando hélio e um nêutron.",
+      "O enriquecimento retira U-238, elevando o percentual de U-235 sem criá-lo; deutério e trítio unem-se, com pequeno gasto de energia devido à repulsão, formando hélio e um nêutron."
+    ],
+    "answerIndex": 2,
+    "explanation": "Enriquecer é retirar U-238 para aumentar a proporção de U-235, sem criar U-235; na fusão, deutério e trítio unem-se formando hélio e um nêutron, exigindo muita energia contra a repulsão. A alternativa da criação de U-235 é tentadora porque 'enriquecer' sugere produzir mais material, mas a aula destaca justamente o contrário."
+  }
+]

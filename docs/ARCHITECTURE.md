@@ -1,0 +1,69 @@
+# Arquitetura do Aplicativo MentorIA
+
+## Visão Geral
+O **MentorIA** é um aplicativo Android nativo desenvolvido em **Kotlin** e **Jetpack Compose (Material 3)** com arquitetura orientada a recursos (*feature-first*) e padrão **MVVM + Unidirectional Data Flow (StateFlow)**.
+
+O aplicativo adota o modelo **Offline-First com Sincronização via GitHub**: todas as aulas (texto editorial, áudio/roteiro TTS, mapa mental interativo, flashcards e questões comentadas) são hospedadas em `content/` no repositório GitHub e indexadas por `content/manifest.json`. Cada aula pode ser baixada integralmente com um toque para acesso 100% offline.
+
+## Stack Tecnológica
+- **Linguagem:** Kotlin `2.0.20`
+- **UI & Animações:** Jetpack Compose (`BOM 2024.09.03`), Material 3, Navigation Compose (`2.8.2`) com transições animadas (`AnimatedContent` / `slideInHorizontally` + `fadeIn`)
+- **Tema Editorial Minimalista:**
+  - **Tema Escuro AMOLED:** fundo 100% preto puro (`#000000`), cartões `#0A0A0C` com bordas finas `#1F1F26`, acento índigo `#5C7CFA`
+  - **Tema Claro Editorial:** fundo papel `#F8F9FA`, cartões `#FFFFFF` com bordas `#E5E7EB`, acento índigo `#3B5BDB`
+- **Rede & Serialização:** OkHttp `4.12.0` + Kotlinx Serialization `1.7.3`
+- **Áudio & Voz:** Media3 ExoPlayer `1.4.1` (reprodução de `.mp3`/`.m4a`/`.opus` online ou offline com controle de velocidade) + fallback automático via Android `TextToSpeech` (`pt-BR`) lendo a transcrição da aula com acompanhamento por parágrafo
+- **Imagens:** Coil Compose `2.7.0` (suporte a imagens em flashcards)
+- **Persistência Local:** Armazenamento atômico por aula em `filesDir/offline_lessons/<lessonId>/` + progresso/SRS/preferências em `filesDir/user_progress.json`
+- **CI/CD:** GitHub Actions (`.github/workflows/build.yml` para testes unitários + APK/Releases e `.github/workflows/update-content-manifest.yml` para indexação automática de novas aulas)
+
+## Estrutura de Pacotes (`com.mentoria.app`)
+
+```text
+app/src/main/java/com/mentoria/app/
+├── MentorIaApplication.kt             # Inicialização do AppContainer (injeção de dependências leve)
+├── MainActivity.kt                    # Activity principal edge-to-edge + aplicação de tema dinâmico (AMOLED/Claro)
+├── data/
+│   ├── audio/
+│   │   └── LessonAudioController.kt   # Player unificado: Media3 ExoPlayer + fallback automático Android TTS
+│   ├── local/
+│   │   ├── OfflineStorageManager.kt   # Download/leitura/remoção atômica de pacotes completos de aulas offline
+│   │   └── ProgressStore.kt           # Persistência atômica de progresso, respostas de questões, SRS e tema
+│   ├── model/
+│   │   └── ContentModels.kt           # Modelos @Serializable do manifesto, aulas, mapas, flashcards, questões e estado
+│   ├── remote/
+│   │   └── GitHubContentClient.kt     # Cliente HTTP para GitHub Raw (manifesto, JSON/Markdown e stream de áudio)
+│   └── repository/
+│       └── StudyRepository.kt         # Fonte única da verdade (seed em assets + cache + GitHub + armazenamento offline)
+└── ui/
+    ├── components/
+    │   └── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, renderizador Markdown editorial
+    ├── navigation/
+    │   └── MentorIaNavHost.kt         # Grafo de navegação + transições animadas + barra inferior minimalista
+    ├── screens/
+    │   ├── HomeScreen.kt              # Tela inicial: Continuar, busca, filtros de categoria e matérias
+    │   ├── SubjectDetailScreen.kt     # Lista de aulas da matéria com badges de recursos e download individual/lote
+    │   ├── LessonHubScreen.kt         # Hub unificado da aula com 5 abas (Texto, Áudio, Mapa, Cards, Questões) e botão Offline
+    │   ├── LessonTextTab.kt           # Leitura editorial com ajuste de fonte e bloco Pontos-chave
+    │   ├── LessonAudioTab.kt          # Player minimalista, ondas animadas, velocidade e transcrição interativa
+    │   ├── LessonMindMapTab.kt        # Mapa mental interativo com pan/pinch-zoom e ramos expansíveis
+    │   ├── LessonFlashcardsTab.kt     # Flashcards com flip 3D animado, imagens e avaliação SRS (Difícil/Bom/Fácil)
+    │   ├── LessonQuizTab.kt           # Questões comentadas com feedback imediato e resumo de desempenho
+    │   ├── ReviewScreen.kt            # Central de revisão rápida (estatísticas, flashcards e questões)
+    │   └── OfflineScreen.kt           # Gerenciador de aulas baixadas e espaço ocupado no dispositivo
+    ├── theme/
+    │   ├── Theme.kt                   # Paletas Editorial Light e AMOLED Pure Black (#000000)
+    │   └── Type.kt                    # Escala tipográfica editorial limpa
+    └── viewmodel/
+        ├── MainViewModel.kt           # Estado global: catálogo, busca, filtros, tema, downloads e progresso
+        └── LessonViewModel.kt         # Estado da aula ativa: carregamento offline/remoto, áudio, quiz e flashcards
+```
+
+## Fluxo de Dados (Offline-First)
+1. Ao abrir o aplicativo, `StudyRepository` carrega instantaneamente o último `manifest.json` em cache (ou o `assets/seed_manifest.json` embutido) e dispara em paralelo uma sincronização silenciosa com o GitHub.
+2. Ao abrir uma aula em `LessonHubScreen`, o repositório verifica primeiro `OfflineStorageManager`: se a aula estiver baixada, abre 100% do disco local sem rede; caso contrário, busca os recursos sob demanda do GitHub.
+3. Ao tocar em **Baixar**, `StudyRepository.downloadLesson` baixa todos os recursos presentes na aula (`lesson.md`, `voice.md`, áudio, `mindmap.json`, `flashcards.json`, `questions.json`) exibindo progresso em tempo real e registrando a aula no índice offline local.
+
+## Permissões Android
+- `android.permission.INTERNET` — sincronização do manifesto e download de aulas do GitHub.
+- `android.permission.ACCESS_NETWORK_STATE` — detecção de conectividade para modo offline transparente.

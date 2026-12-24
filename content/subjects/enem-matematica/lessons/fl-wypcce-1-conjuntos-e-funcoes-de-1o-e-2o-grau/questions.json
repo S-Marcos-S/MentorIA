@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Conjuntos numéricos e subconjuntos",
+    "question": "Ao classificar números combinando os subconjuntos estudados, um estudante registrou quatro conclusões. Considerando naturais, inteiros e racionais, assinale a única classificação compatível com as definições da aula.",
+    "options": [
+      "3 pertence aos naturais primos e a Z*+, mas não pertence aos inteiros, por ser também um número racional.",
+      "0 pertence a Z*+ e aos naturais não nulos, mas não pertence a Z+ nem ao conjunto dos naturais.",
+      "0 pertence a Z+ e ao conjunto dos naturais, mas não pertence a Z*- nem aos naturais não nulos.",
+      "-1 pertence a Z*- e aos inteiros não positivos, mas não pertence aos racionais nem aos reais."
+    ],
+    "answerIndex": 2,
+    "explanation": "Os naturais incluem o zero e Z+ reúne os inteiros não negativos, enquanto Z*- contém apenas negativos, sem o zero, e os naturais não nulos começam em 1. A classificação que coloca 0 em Z*+ e nos naturais não nulos inverte justamente o papel do asterisco, que indica a exclusão do zero."
+  },
+  {
+    "id": "q-2",
+    "topic": "Função de 2º grau: b, c e Δ",
+    "question": "Uma função quadrática f(x) = ax² + bx + c tem b < 0 e discriminante Δ = b² - 4ac igual a zero. Combinando o papel de b, o papel de c e o efeito de Δ sobre as raízes, assinale a conclusão correta.",
+    "options": [
+      "A parábola intersecta o eixo y de forma crescente, no ponto indicado por b, e não possui raiz real.",
+      "A parábola intersecta o eixo y de forma decrescente, no ponto indicado por c, e possui uma única raiz real.",
+      "A parábola intersecta o eixo y de forma decrescente, no ponto indicado por b, e possui uma única raiz real.",
+      "A parábola intersecta o eixo y de forma crescente, no ponto indicado por c, e não possui raiz real."
+    ],
+    "answerIndex": 1,
+    "explanation": "Com b < 0, a intersecção com o eixo y é decrescente, mas é c — não b — que indica o ponto dessa intersecção. Além disso, Δ = 0 corresponde a uma única raiz real, ao contrário de Δ < 0, que indicaria nenhuma raiz real; por isso a opção decrescente com ponto indicado por b erra na troca de papéis."
+  },
+  {
+    "id": "q-3",
+    "topic": "Funções de 1º e 2º grau: coeficientes",
+    "question": "Comparando uma função afim decrescente f(x) = ax + b com uma função quadrática g(x) = ax² + bx + c cujo b é negativo — em cada fórmula, os coeficientes são os da respectiva função —, assinale a interpretação que distingue corretamente o papel dos coeficientes.",
+    "options": [
+      "Na afim, b é o coeficiente angular da reta decrescente; na quadrática, b indica o ponto de intersecção com o eixo y, e c indica se ela é crescente ou decrescente.",
+      "Na afim, b negativo garante o decrescimento da reta; na quadrática, a negativo indica intersecção decrescente com o eixo y, e c indica o ponto dessa intersecção.",
+      "Na afim, a negativo garante o decrescimento da reta; na quadrática, b negativo indica intersecção decrescente com o eixo y, e c indica o ponto dessa intersecção.",
+      "Na afim, a negativo garante o decrescimento da reta; na quadrática, c negativo indica intersecção decrescente com o eixo y, e b indica o ponto dessa intersecção."
+    ],
+    "answerIndex": 2,
+    "explanation": "Na função afim, quem define a inclinação e o decrescimento é o coeficiente angular a, negativo nesse caso. Na quadrática, b < 0 sinaliza intersecção decrescente com o eixo y e c marca o ponto dessa intersecção; a alternativa que troca b e c na quadrática mantém a parte da afim correta, mas inverte esses dois papéis."
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Conservação de energia e mola",
+    "question": "Um bloco é lançado por uma mola em superfície sem atrito, de modo que a energia potencial elástica kx²/2 se converte integralmente em energia cinética mv²/2. Mantida a massa do bloco, qual alteração eleva exatamente a quatro vezes sua velocidade final?",
+    "options": [
+      "Quadruplicar a deformação, mantendo a mesma mola, pois a velocidade final é proporcional à deformação.",
+      "Dobrar a constante elástica e dobrar a deformação, pois os dois efeitos se somam até quadruplicar a velocidade.",
+      "Quadruplicar a constante elástica, mantendo a deformação, pois a velocidade cresce na mesma proporção de k.",
+      "Dobrar a deformação, mantendo a mesma mola, pois a velocidade cresce na mesma proporção da energia armazenada."
+    ],
+    "answerIndex": 0,
+    "explanation": "Igualando mv²/2 a kx²/2, obtém-se que v é proporcional a x e à raiz quadrada de k; logo, quadruplicar x, sem trocar a mola, quadruplica v. Quadruplicar k é tentador, mas só dobra v, pois k entra sob raiz quadrada na relação."
+  },
+  {
+    "id": "q-2",
+    "topic": "Colisões",
+    "question": "Dois carrinhos colidem em um trilho, com forças externas desprezíveis, e passam a se mover juntos após o choque. Comparando os instantes imediatamente antes e depois da colisão, o que ocorre com a quantidade de movimento total e com a energia cinética total?",
+    "options": [
+      "A quantidade de movimento total diminui, mas a energia cinética total se conserva, pois parte do movimento é dissipada na deformação.",
+      "A quantidade de movimento total se conserva, mas a energia cinética total diminui, com perda máxima nesse tipo de colisão.",
+      "A quantidade de movimento total se conserva e a energia cinética total só diminui se houver força externa durante a colisão.",
+      "A quantidade de movimento total e a energia cinética total se conservam, pois a conservação de uma garante a conservação da outra."
+    ],
+    "answerIndex": 1,
+    "explanation": "Como as forças externas são desprezíveis e os corpos permanecem juntos, trata-se de colisão completamente inelástica: a quantidade de movimento total se conserva, mas a energia cinética sofre perda máxima por dissipação na deformação. Conservar a quantidade de movimento não implica conservar a energia cinética, erro de quem aplica as características da colisão elástica."
+  },
+  {
+    "id": "q-3",
+    "topic": "Potência e rendimento",
+    "question": "Um motor eleva água até um reservatório situado acima do rio. A potência útil, associada ao aumento da energia potencial gravitacional da água, deve ser de 800 W, e o rendimento do motor é de 0,80. Qual deve ser a potência total fornecida ao motor?",
+    "options": [
+      "1.000 W",
+      "640 W",
+      "800 W",
+      "960 W"
+    ],
+    "answerIndex": 0,
+    "explanation": "Como rendimento = Pútil/Ptotal, tem-se Ptotal = 800/0,80 = 1.000 W, dos quais 200 W correspondem à potência dissipada. Multiplicar 800 por 0,80, obtendo 640 W, inverte a relação e daria uma potência total menor que a útil."
+  }
+]

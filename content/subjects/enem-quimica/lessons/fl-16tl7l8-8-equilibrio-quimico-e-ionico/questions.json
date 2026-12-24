@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Equilíbrio heterogêneo e pressão",
+    "question": "Considere o sistema em equilíbrio X(s) ⇌ 2Y(g) + Z(s). Em intervenções separadas, aumenta-se a pressão e, depois, adiciona-se X(s). Qual alternativa reúne corretamente a expressão de Kc e os efeitos dessas intervenções?",
+    "options": [
+      "Kc = [X][Z]/[Y]^2; a pressão desloca para o 1º membro e adicionar X(s) não desloca o equilíbrio.",
+      "Kc = [Y]^2/([X][Z]); a pressão desloca para o 2º membro e adicionar X(s) desloca para o 2º membro.",
+      "Kc = [Y]^2; a pressão desloca para o 1º membro e adicionar X(s) não desloca o equilíbrio.",
+      "Kc = [Y]^2; a pressão desloca para o 2º membro e adicionar X(s) desloca para o 2º membro."
+    ],
+    "answerIndex": 2,
+    "explanation": "Sólidos não entram em Kc, restando [Y]^2 pelo coeficiente de Y; o aumento de pressão favorece o menor volume gasoso, o 1º membro, e adicionar X(s) não desloca o equilíbrio. A alternativa C é tentadora por acertar Kc, mas inverte o efeito da pressão e trata o sólido como se seu aumento deslocasse o sistema."
+  },
+  {
+    "id": "q-2",
+    "topic": "Deslocamento e constante de equilíbrio",
+    "question": "Um sistema reversível está em equilíbrio a temperatura constante. Adiciona-se uma substância do 2º membro e, em seguida, um catalisador, sem alterar a temperatura. O que ocorre com a posição do equilíbrio e com a constante de equilíbrio?",
+    "options": [
+      "Desloca-se para o 1º membro, a constante permanece inalterada e o catalisador não interfere no equilíbrio.",
+      "Não se desloca, pois o catalisador compensa a adição, e a constante permanece inalterada sem mudança de temperatura.",
+      "Desloca-se para o 2º membro, pois o aumento de concentração favorece produzir essa substância, e a constante aumenta.",
+      "Desloca-se para o 1º membro, mas a constante diminui, pois somente a temperatura e a concentração a alteram."
+    ],
+    "answerIndex": 0,
+    "explanation": "Aumentar a concentração de uma substância do 2º membro desloca o equilíbrio no sentido contrário ao de produzi-la, isto é, para o 1º membro. Como a temperatura não mudou, a constante não se altera — só ela a altera — e o catalisador não interfere; B erra ao supor que ele compensaria a adição."
+  },
+  {
+    "id": "q-3",
+    "topic": "Equilíbrio iônico, Ka e α",
+    "question": "Dois ácidos fracos, HA e HB, estão em soluções de mesma concentração inicial e temperatura, e o Ka de HA é maior que o de HB. Em seguida, a solução de HA é diluída. Qual conclusão é compatível com o equilíbrio iônico descrito na aula?",
+    "options": [
+      "HB é mais forte que HA, tem maior α e a diluição de HA reduz α, pois maior Ka indica menor força ácida.",
+      "HA é mais fraco que HB, tem menor α e sua diluição reduz ainda mais α, pois Ka e α são inversamente proporcionais.",
+      "HA é mais forte que HB, mas tem menor α e sua diluição reduz α, pois a ionização ácida é expressa por Kb.",
+      "HA é mais forte que HB, tem maior α e sua diluição aumenta α, pois Ka e α são diretamente proporcionais."
+    ],
+    "answerIndex": 3,
+    "explanation": "Maior Ka indica ácido mais forte e, pela aula, Ka e α são diretamente proporcionais, logo HA tem maior α que HB nas mesmas condições. Pela lei de Ostwald, diluir HA aumenta α; D é tentadora por acertar a força, mas inverte α e atribui Kb, constante das bases, a um ácido."
+  }
+]

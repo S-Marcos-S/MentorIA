@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Média: dados e total",
+    "question": "Um aluno monta duas médias: (I) a dose média de radiação por radiografia realizada, a partir das doses e das quantidades de radiografias; (II) a nova média de um motorista que fará x viagens adicionais com nota máxima para atingir 4,8. Pelos cuidados da aula, os denominadores corretos de I e II são, respectivamente:",
+    "options": [
+      "a soma das doses de radiação; o total anterior de viagens, sem acrescentar x.",
+      "a soma das doses de radiação; o total anterior de viagens acrescido de x.",
+      "a quantidade de radiografias realizadas; o total anterior de viagens acrescido de x.",
+      "a quantidade de radiografias realizadas; o total anterior de viagens, sem acrescentar x."
+    ],
+    "answerIndex": 2,
+    "explanation": "A correta divide a dose pela quantidade de radiografias, pois a unidade pedida é dose por radiografia, e soma x ao total de viagens do motorista. A alternativa mais tentadora acerta a primeira parte, mas mantém o total anterior do motorista, repetindo o erro de acrescentar x só no numerador."
+  },
+  {
+    "id": "q-2",
+    "topic": "Média e mediana em faixas",
+    "question": "Em dados contínuos apresentados em faixas salariais, a faixa de 1600 a 2000 reais é a faixa central para a mediana, devendo ser separada proporcionalmente em 5 e 3 para igualar os valores dos dois lados. Qual par de procedimentos está correto para média e mediana, respectivamente?",
+    "options": [
+      "Usar 1800 como valor representativo da faixa no cálculo da média; tomar também 1800 como mediana, por ser o meio da faixa central.",
+      "Usar 1800 como valor representativo da faixa no cálculo da média; calcular a mediana pela média dos dois termos centrais, sem a separação proporcional da faixa.",
+      "Usar 1800 como valor representativo da faixa no cálculo da média; aplicar regra de três à separação proporcional de 5 e 3 na faixa central para a mediana.",
+      "Aplicar regra de três à separação proporcional de 5 e 3 para a média; usar 1800 como valor representativo da faixa central para a mediana."
+    ],
+    "answerIndex": 2,
+    "explanation": "Na média em faixas, usa-se o meio da faixa, 1800 para 1600 a 2000; na mediana, separa-se proporcionalmente a faixa central em 5 e 3 e aplica-se regra de três. Tomar 1800 também como mediana confunde o meio aritmético da faixa com a posição central obtida pela proporção."
+  },
+  {
+    "id": "q-3",
+    "topic": "Desvio, variância e desvio padrão",
+    "question": "Em um conjunto de idades, um dado é 73 anos, a média é 70 anos e a variância calculada é 16 anos². Qual trio apresenta corretamente o desvio desse dado, o significado da variância e o desvio padrão?",
+    "options": [
+      "Desvio de 3 anos; variância como média dos quadrados dos desvios; desvio padrão de 4 anos.",
+      "Desvio de 3 anos; variância como média dos desvios sem elevar ao quadrado; desvio padrão de 4 anos.",
+      "Desvio de −3 anos; variância como média dos quadrados dos desvios; desvio padrão de 4 anos.",
+      "Desvio de 3 anos; variância como raiz quadrada da média dos quadrados dos desvios; desvio padrão de 16 anos²."
+    ],
+    "answerIndex": 0,
+    "explanation": "O desvio é dado menos média, ou seja, 73 − 70 = 3, e a variância é a média dos quadrados dos desvios, expressa em anos². Como o desvio padrão é a raiz quadrada da variância, ele vale 4 anos; tratá-lo como 16 anos² troca desvio padrão e variância."
+  }
+]

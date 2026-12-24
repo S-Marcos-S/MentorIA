@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Dilatação - lâmina bimetálica",
+    "question": "Uma lâmina bimetálica reta, formada pelos metais X e Y, tem coeficiente de dilatação linear de X maior que o de Y. Ela é primeiro aquecida e, depois, resfriada até temperatura inferior à inicial. O que ocorre nas duas etapas?",
+    "options": [
+      "No aquecimento, Y fica no lado de fora da curva; no resfriamento, Y permanece no lado de fora, pois o metal de menor coeficiente comanda a curvatura.",
+      "No aquecimento, Y fica no lado de fora da curva; no resfriamento, X fica no lado de fora, e a curvatura aumenta com a diferença entre os coeficientes.",
+      "No aquecimento, X fica no lado de fora da curva; no resfriamento, Y fica no lado de fora, e a curvatura aumenta com a diferença entre os coeficientes.",
+      "No aquecimento, X fica no lado de fora da curva; no resfriamento, X permanece no lado de fora, pois ele sempre dilata e contrai mais que Y."
+    ],
+    "answerIndex": 2,
+    "explanation": "No aquecimento, fica por fora o metal de maior coeficiente (X); no resfriamento, fica por fora o de menor coeficiente (Y), e maior diferença entre coeficientes gera maior curva. Manter X por fora nas duas etapas erra ao supor que dilatar e contrair mais implica sempre ocupar o lado externo."
+  },
+  {
+    "id": "q-2",
+    "topic": "Calorimetria - água e gelo",
+    "question": "Em um calorímetro, mistura-se gelo a 0 °C com água a temperatura superior a 0 °C. Calcula-se que, ao esfriar até 0 °C, a água liberaria 2.000 cal, enquanto a fusão completa do gelo, por Q = mL, exigiria 3.000 cal. Qual é o estado final previsto?",
+    "options": [
+      "Equilíbrio acima de 0 °C, pois, derretido todo o gelo, ainda sobra calor da água para aquecer a mistura, devendo-se isolar Tf em Qa + Qb = 0.",
+      "Equilíbrio a 0 °C, com fusão completa do gelo, pois o calor liberado pela água até 0 °C corresponde exatamente ao necessário para derretê-lo.",
+      "Equilíbrio abaixo de 0 °C, pois o gelo que não derrete continua retirando calor da água já resfriada até 0 °C e a faz passar desse valor.",
+      "Equilíbrio a 0 °C, com fusão apenas parcial do gelo, pois o calor liberado pela água até 0 °C é insuficiente para derretê-lo por completo."
+    ],
+    "answerIndex": 3,
+    "explanation": "Como 2.000 cal é menor que 3.000 cal, a água ao chegar a 0 °C não consegue derreter todo o gelo, restando equilíbrio a 0 °C com fusão parcial. A fusão completa a 0 °C exigiria igualdade entre esses calores, e temperatura final positiva exigiria sobra de calor."
+  },
+  {
+    "id": "q-3",
+    "topic": "Capacidade térmica e potência",
+    "question": "Dois corpos do mesmo material, A com 200 g e B com 400 g, são aquecidos separadamente pelo mesmo dispositivo de potência constante, para sofrer a mesma variação de temperatura. Sem perdas, qual comparação está correta?",
+    "options": [
+      "B leva o dobro do tempo de A: sua capacidade térmica é a mesma, mas seu calor específico é o dobro por ter o dobro da massa.",
+      "B leva o mesmo tempo de A: como o calor específico é o mesmo, a quantidade de calor para a mesma variação também é a mesma.",
+      "B leva o dobro do tempo de A: o calor específico é o mesmo, mas sua capacidade térmica é o dobro, exigindo o dobro de calor.",
+      "B leva a metade do tempo de A: sua capacidade térmica é o dobro, o que faz sua temperatura variar mais rapidamente sob a mesma potência."
+    ],
+    "answerIndex": 2,
+    "explanation": "O calor específico, definido por grama, é igual nos dois corpos, mas C = c·m dobra em B; por Q = m·c·ΔT, o calor necessário também dobra e, com a mesma potência, o tempo dobra. Dizer que o tempo é igual confunde igualdade de c com igualdade de Q, ignorando a massa."
+  }
+]

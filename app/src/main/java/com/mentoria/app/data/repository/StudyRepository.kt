@@ -1,0 +1,246 @@
+package com.mentoria.app.data.repository
+
+import android.content.Context
+import com.mentoria.app.data.local.OfflineStorageManager
+import com.mentoria.app.data.model.ContentManifest
+import com.mentoria.app.data.model.DownloadState
+import com.mentoria.app.data.model.FlashcardItem
+import com.mentoria.app.data.model.LessonBundle
+import com.mentoria.app.data.model.LessonItem
+import com.mentoria.app.data.model.MindMapData
+import com.mentoria.app.data.model.OfflineIndex
+import com.mentoria.app.data.model.QuestionItem
+import com.mentoria.app.data.remote.GitHubContentClient
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.Json
+import java.io.File
+
+/**
+ * Single source of truth for MentorIA study content.
+ * Loads instantly from local cache or bundled seed manifest, syncs new AI
+ * lessons from GitHub, and downloads complete per-lesson offline bundles.
+ */
+class StudyRepository(
+    private val context: Context,
+    private val remote: GitHubContentClient,
+    private val storage: OfflineStorageManager,
+    private val json: Json,
+) {
+    private val _manifest = MutableStateFlow(ContentManifest())
+    val manifest: StateFlow<ContentManifest> = _manifest.asStateFlow()
+
+    private val _isSyncing = MutableStateFlow(false)
+    val isSyncing: StateFlow<Boolean> = _isSyncing.asStateFlow()
+
+    private val _syncError = MutableStateFlow<String?>(null)
+    val syncError: StateFlow<String?> = _syncError.asStateFlow()
+
+    private val _downloadStates = MutableStateFlow<Map<String, DownloadState>>(emptyMap())
+    val downloadStates: StateFlow<Map<String, DownloadState>> = _downloadStates.asStateFlow()
+
+    val offlineIndex: StateFlow<OfflineIndex> = storage.index
+
+    private val memoryCache = mutableMapOf<String, LessonBundle>()
+
+    suspend fun initialize() {
+        val initial = loadLocalOrSeedManifest()
+        if (initial != null) {
+            _manifest.value = initial
+        }
+        rebuildDownloadStatesFromIndex()
+        syncManifest()
+    }
+
+    suspend fun syncManifest(): Result<ContentManifest> {
+        if (_isSyncing.value) return Result.success(_manifest.value)
+        _isSyncing.value = true
+        _syncError.value = null
+        return try {
+            val raw = remote.fetchText("content/manifest.json")
+            val parsed = json.decodeFromString<ContentManifest>(raw)
+            storage.saveCachedManifest(raw)
+            _manifest.value = parsed
+            Result.success(parsed)
+        } catch (e: Exception) {
+            _syncError.value = "Modo offline ativo"
+            Result.failure(e)
+        } finally {
+            _isSyncing.value = false
+        }
+    }
+
+    fun findLesson(lessonId: String): LessonItem? {
+        for (subject in _manifest.value.subjects) {
+            val found = subject.lessons.firstOrNull { it.id == lessonId }
+            if (found != null) return found
+        }
+        return null
+    }
+
+    fun findSubject(subjectId: String) = _manifest.value.subjects.firstOrNull { it.id == subjectId }
+
+    fun getDownloadState(lessonId: String): DownloadState {
+        return _downloadStates.value[lessonId] ?: run {
+            val rec = storage.getRecord(lessonId)
+            if (rec != null) DownloadState.Downloaded(rec.bytes, rec.downloadedAtMillis)
+            else DownloadState.NotDownloaded
+        }
+    }
+
+    suspend fun loadLessonBundle(lesson: LessonItem): Result<LessonBundle> = withContext(Dispatchers.IO) {
+        val isOffline = storage.isDownloaded(lesson.id)
+        if (!isOffline) {
+            memoryCache[lesson.id]?.let { return@withContext Result.success(it) }
+        }
+
+        return@withContext runCatching {
+            val textMd = loadTextAsset(lesson.id, "lesson.md", lesson.textFile, isOffline)
+            val voiceMd = loadTextAsset(lesson.id, "voice.md", lesson.voiceFile, isOffline)
+            val mindMapRaw = loadTextAsset(lesson.id, "mindmap.json", lesson.mindMapFile, isOffline)
+            val flashcardsRaw = loadTextAsset(lesson.id, "flashcards.json", lesson.flashcardsFile, isOffline)
+            val questionsRaw = loadTextAsset(lesson.id, "questions.json", lesson.questionsFile, isOffline)
+
+            val mindMap = mindMapRaw?.let {
+                runCatching { json.decodeFromString<MindMapData>(it) }.getOrNull()
+            }
+            val flashcards = flashcardsRaw?.let {
+                runCatching { json.decodeFromString<List<FlashcardItem>>(it) }.getOrDefault(emptyList())
+            } ?: emptyList()
+            val questions = questionsRaw?.let {
+                runCatching { json.decodeFromString<List<QuestionItem>>(it) }.getOrDefault(emptyList())
+            } ?: emptyList()
+
+            val localAudio = storage.getLocalAudioFile(lesson.id)?.absolutePath
+            val remoteAudio = lesson.audioUrl?.takeIf { it.isNotBlank() }
+                ?: lesson.audioFile?.takeIf { it.isNotBlank() }?.let { remote.buildRawUrl(it) }
+
+            val bundle = LessonBundle(
+                lesson = lesson,
+                writtenMarkdown = textMd,
+                voiceTranscript = voiceMd,
+                localAudioPath = localAudio,
+                remoteAudioUrl = remoteAudio,
+                mindMap = mindMap,
+                flashcards = flashcards,
+                questions = questions,
+                isOffline = isOffline,
+            )
+            memoryCache[lesson.id] = bundle
+            bundle
+        }
+    }
+
+    suspend fun downloadLesson(lesson: LessonItem): Result<Unit> = withContext(Dispatchers.IO) {
+        setDownloadState(lesson.id, DownloadState.Downloading(0.05f))
+        return@withContext try {
+            val textTasks = buildList<Pair<String, String>> {
+                lesson.textFile?.let { add("lesson.md" to it) }
+                lesson.voiceFile?.let { add("voice.md" to it) }
+                lesson.mindMapFile?.let { add("mindmap.json" to it) }
+                lesson.flashcardsFile?.let { add("flashcards.json" to it) }
+                lesson.questionsFile?.let { add("questions.json" to it) }
+            }
+            val audioSource = lesson.audioUrl?.takeIf { it.isNotBlank() } ?: lesson.audioFile?.takeIf { it.isNotBlank() }
+            val totalSteps = (textTasks.size + if (audioSource != null) 1 else 0).coerceAtLeast(1)
+            var completed = 0
+
+            for ((localName, remotePath) in textTasks) {
+                val content = remote.fetchText(remotePath)
+                storage.writeTextFile(lesson.id, localName, content)
+                completed++
+                setDownloadState(
+                    lesson.id,
+                    DownloadState.Downloading((completed.toFloat() / totalSteps.toFloat()).coerceIn(0.1f, 0.95f)),
+                )
+            }
+
+            var savedAudioName: String? = null
+            if (audioSource != null) {
+                val ext = audioSource.substringAfterLast('.', "mp3").substringBefore('?').take(6)
+                savedAudioName = "audio.$ext"
+                val targetAudio = File(storage.lessonDir(lesson.id), savedAudioName)
+                remote.downloadToFile(audioSource, targetAudio) { copied, total ->
+                    if (total > 0) {
+                        val stepFraction = copied.toFloat() / total.toFloat()
+                        val overall = (completed + stepFraction) / totalSteps.toFloat()
+                        setDownloadState(lesson.id, DownloadState.Downloading(overall.coerceIn(0.1f, 0.98f)))
+                    }
+                }
+            }
+
+            storage.markLessonDownloaded(
+                lessonId = lesson.id,
+                subjectId = lesson.subjectId,
+                audioFileName = savedAudioName,
+            )
+            memoryCache.remove(lesson.id)
+            val record = storage.getRecord(lesson.id)
+            setDownloadState(
+                lesson.id,
+                DownloadState.Downloaded(
+                    bytes = record?.bytes ?: lesson.totalBytes,
+                    downloadedAtMillis = record?.downloadedAtMillis ?: System.currentTimeMillis(),
+                ),
+            )
+            Result.success(Unit)
+        } catch (e: Exception) {
+            setDownloadState(lesson.id, DownloadState.Error("Falha ao baixar"))
+            Result.failure(e)
+        }
+    }
+
+    suspend fun removeOfflineLesson(lessonId: String) {
+        storage.deleteLesson(lessonId)
+        memoryCache.remove(lessonId)
+        setDownloadState(lessonId, DownloadState.NotDownloaded)
+    }
+
+    suspend fun removeAllDownloads() {
+        storage.deleteAllDownloads()
+        memoryCache.clear()
+        _downloadStates.value = emptyMap()
+    }
+
+    fun totalOfflineBytes(): Long = storage.totalOfflineBytes()
+
+    private suspend fun loadTextAsset(
+        lessonId: String,
+        localFileName: String,
+        remotePath: String?,
+        isOffline: Boolean,
+    ): String? {
+        if (remotePath.isNullOrBlank()) return null
+        if (isOffline) {
+            val local = storage.readTextFile(lessonId, localFileName)
+            if (local != null) return local
+        }
+        return remote.fetchText(remotePath)
+    }
+
+    private suspend fun loadLocalOrSeedManifest(): ContentManifest? = withContext(Dispatchers.IO) {
+        val cached = storage.readCachedManifest()
+        if (cached != null) {
+            runCatching { json.decodeFromString<ContentManifest>(cached) }.getOrNull()?.let { return@withContext it }
+        }
+        runCatching {
+            val seed = context.assets.open("seed_manifest.json").bufferedReader().use { it.readText() }
+            json.decodeFromString<ContentManifest>(seed)
+        }.getOrNull()
+    }
+
+    private fun rebuildDownloadStatesFromIndex() {
+        val states = storage.index.value.lessons.mapValues { (_, record) ->
+            DownloadState.Downloaded(record.bytes, record.downloadedAtMillis)
+        }
+        _downloadStates.value = states
+    }
+
+    private fun setDownloadState(lessonId: String, state: DownloadState) {
+        _downloadStates.update { it + (lessonId to state) }
+    }
+}

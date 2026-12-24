@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "6 - Logaritmos: produto e potenciação",
+    "question": "Sendo f(x) = log_a x, a expressão f(u^2 × v^3), reescrita por meio das propriedades do produto e da potenciação, é igual a:",
+    "options": [
+      "2 × f(u) + 3 × f(v)",
+      "2 × f(u) × 3 × f(v)",
+      "[f(u)]^2 + [f(v)]^3",
+      "3 × f(u) + 2 × f(v)"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pelo produto, f(u^2 × v^3) = log_a(u^2) + log_a(v^3); pela potenciação, cada expoente passa a multiplicar o logaritmo, gerando 2 × f(u) + 3 × f(v). Trocar os expoentes, como em 3 × f(u) + 2 × f(v), associa cada expoente ao fator errado."
+  },
+  {
+    "id": "q-2",
+    "topic": "6 - Logaritmos: mudança de base e quociente",
+    "question": "Um aluno precisa reescrever log_a(u/v) apenas com logaritmos na base b, combinando a mudança de base com a propriedade do quociente. A reescrita correta é:",
+    "options": [
+      "(log_b u − log_b v) − log_b a",
+      "(log_b u − log_b v) / log_a b",
+      "(log_b u − log_b v) / log_b a",
+      "(log_b u / log_b v) / log_b a"
+    ],
+    "answerIndex": 2,
+    "explanation": "A mudança de base dá log_a(u/v) = log_b(u/v) / log_b a, e o quociente no numerador vira log_b u − log_b v. Usar log_a b no denominador inverte a mudança de base, pois o denominador deve ser o logaritmo, na nova base b, da base antiga a."
+  },
+  {
+    "id": "q-3",
+    "topic": "6 - Logaritmos: potenciação e quociente",
+    "question": "Aplicando as propriedades no sentido inverso, a expressão v × log_a u − log_a w pode ser reescrita, em um único logaritmo na base a, como:",
+    "options": [
+      "log_a(u^v − w)",
+      "log_a(u^v / w)",
+      "log_a((u/w)^v)",
+      "log_a(u^v × w)"
+    ],
+    "answerIndex": 1,
+    "explanation": "No sentido inverso da potenciação, v × log_a u = log_a(u^v); a diferença entre os logaritmos corresponde, pela propriedade do quociente, a log_a(u^v / w). Escrever log_a(u^v − w) confunde a diferença fora dos logaritmos com uma diferença dentro do logaritmando, que a propriedade não autoriza."
+  }
+]

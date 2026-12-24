@@ -1,0 +1,135 @@
+package com.mentoria.app.data.local
+
+import android.content.Context
+import com.mentoria.app.data.model.CardRating
+import com.mentoria.app.data.model.LessonProgress
+import com.mentoria.app.data.model.ThemeMode
+import com.mentoria.app.data.model.UserProgress
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
+import java.io.File
+
+/**
+ * Persists user preferences (AMOLED dark/light theme, font scale), recent study
+ * position, lesson completion, quiz answers, and flashcard ratings locally.
+ */
+class ProgressStore(
+    context: Context,
+    private val json: Json,
+) {
+    private val file: File = File(context.filesDir, "user_progress.json")
+    private val _progress = MutableStateFlow(loadSync())
+    val progress: StateFlow<UserProgress> = _progress.asStateFlow()
+
+    suspend fun setThemeMode(mode: ThemeMode) = update { it.copy(themeMode = mode) }
+
+    suspend fun setFontScale(scale: Float) = update {
+        it.copy(fontScale = scale.coerceIn(0.85f, 1.4f))
+    }
+
+    suspend fun recordLessonOpened(subjectId: String, lessonId: String) = update { current ->
+        val existing = current.lessons[lessonId] ?: LessonProgress(lessonId = lessonId, subjectId = subjectId)
+        val updatedLesson = existing.copy(lastStudiedAtMillis = System.currentTimeMillis())
+        current.copy(
+            lastSubjectId = subjectId,
+            lastLessonId = lessonId,
+            lessons = current.lessons + (lessonId to updatedLesson),
+        )
+    }
+
+    suspend fun markTextRead(subjectId: String, lessonId: String) = updateLesson(subjectId, lessonId) {
+        it.copy(textRead = true, lastStudiedAtMillis = System.currentTimeMillis())
+    }
+
+    suspend fun markAudioCompleted(subjectId: String, lessonId: String) = updateLesson(subjectId, lessonId) {
+        it.copy(audioCompleted = true, lastStudiedAtMillis = System.currentTimeMillis())
+    }
+
+    suspend fun markMindMapViewed(subjectId: String, lessonId: String) = updateLesson(subjectId, lessonId) {
+        it.copy(mindMapViewed = true, lastStudiedAtMillis = System.currentTimeMillis())
+    }
+
+    suspend fun recordFlashcardRating(
+        subjectId: String,
+        lessonId: String,
+        cardId: String,
+        rating: CardRating,
+    ) = update { current ->
+        val existing = current.lessons[lessonId] ?: LessonProgress(lessonId = lessonId, subjectId = subjectId)
+        val updatedLesson = existing.copy(
+            flashcardsReviewed = existing.flashcardsReviewed + 1,
+            lastStudiedAtMillis = System.currentTimeMillis(),
+        )
+        current.copy(
+            lastSubjectId = subjectId,
+            lastLessonId = lessonId,
+            lessons = current.lessons + (lessonId to updatedLesson),
+            cardRatings = current.cardRatings + (cardId to rating),
+        )
+    }
+
+    suspend fun recordQuizAnswer(
+        subjectId: String,
+        lessonId: String,
+        questionId: String,
+        selectedIndex: Int,
+        isCorrect: Boolean,
+    ) = updateLesson(subjectId, lessonId) { existing ->
+        val answers = existing.quizAnswers + (questionId to selectedIndex)
+        val prevSelected = existing.quizAnswers[questionId]
+        val delta = when {
+            prevSelected == null && isCorrect -> 1
+            else -> 0
+        }
+        existing.copy(
+            quizAnswers = answers,
+            quizCorrectCount = (existing.quizCorrectCount + delta).coerceAtMost(answers.size),
+            lastStudiedAtMillis = System.currentTimeMillis(),
+        )
+    }
+
+    suspend fun resetQuiz(subjectId: String, lessonId: String) = updateLesson(subjectId, lessonId) { existing ->
+        existing.copy(
+            quizAnswers = emptyMap(),
+            quizCorrectCount = 0,
+            lastStudiedAtMillis = System.currentTimeMillis(),
+        )
+    }
+
+    private suspend fun updateLesson(
+        subjectId: String,
+        lessonId: String,
+        transform: (LessonProgress) -> LessonProgress,
+    ) = update { current ->
+        val existing = current.lessons[lessonId] ?: LessonProgress(lessonId = lessonId, subjectId = subjectId)
+        current.copy(
+            lastSubjectId = subjectId,
+            lastLessonId = lessonId,
+            lessons = current.lessons + (lessonId to transform(existing)),
+        )
+    }
+
+    private suspend fun update(transform: (UserProgress) -> UserProgress) = withContext(Dispatchers.IO) {
+        val next = transform(_progress.value)
+        val temp = File(file.parentFile, "${file.name}.tmp")
+        temp.writeText(json.encodeToString(next), Charsets.UTF_8)
+        if (file.exists()) file.delete()
+        if (!temp.renameTo(file)) {
+            temp.copyTo(file, overwrite = true)
+            temp.delete()
+        }
+        _progress.value = next
+    }
+
+    private fun loadSync(): UserProgress {
+        if (!file.isFile) return UserProgress()
+        return runCatching {
+            json.decodeFromString<UserProgress>(file.readText(Charsets.UTF_8))
+        }.getOrDefault(UserProgress())
+    }
+}

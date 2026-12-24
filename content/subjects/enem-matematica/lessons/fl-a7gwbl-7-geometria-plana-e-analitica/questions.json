@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "7 - Geometria analítica: retas",
+    "question": "No plano cartesiano, considere r: y = 2x + 3, s: y = -0,5x + 3 e t: y = 2x - 1. Na forma reduzida y = mx + n, analisando os coeficientes das três retas, qual é a classificação correta dos pares (r, s) e (r, t), respectivamente?",
+    "options": [
+      "Concorrentes não perpendiculares, pois os coeficientes angulares são diferentes; paralelas, pois os coeficientes angulares são iguais.",
+      "Perpendiculares, pois o produto dos coeficientes angulares é -1; paralelas, pois os coeficientes angulares são iguais.",
+      "Paralelas, pois r e s têm o mesmo coeficiente linear; concorrentes, pois r e t têm coeficientes lineares diferentes.",
+      "Perpendiculares, pois o produto dos coeficientes angulares é -1; concorrentes, pois os coeficientes lineares são diferentes."
+    ],
+    "answerIndex": 1,
+    "explanation": "Em y = mx + n, m é o coeficiente angular: 2 × (-0,5) = -1, condição para r e s serem perpendiculares, enquanto r e t têm o mesmo m = 2, condição para serem paralelas. Classificar r e s apenas como concorrentes não perpendiculares é tentador porque seus coeficientes angulares diferem, mas ignora que o produto deles é -1; o coeficiente linear n não decide o paralelismo."
+  },
+  {
+    "id": "q-2",
+    "topic": "7 - Círculo e circunferência",
+    "question": "Um círculo tem diâmetro de 10 cm. Considerando π = 3,14, o perímetro do círculo — comprimento da circunferência que o limita — e sua área são, respectivamente:",
+    "options": [
+      "62,8 cm e 78,5 cm²",
+      "31,4 cm e 78,5 cm²",
+      "78,5 cm e 31,4 cm²",
+      "62,8 cm e 314 cm²"
+    ],
+    "answerIndex": 1,
+    "explanation": "O diâmetro é o dobro do raio, logo r = 5 cm; assim, P = 2π.r = 2 × 3,14 × 5 = 31,4 cm e A = π.r² = 3,14 × 25 = 78,5 cm². Obter 62,8 cm para o perímetro é o erro de substituir r pelo diâmetro de 10 cm na fórmula P = 2π.r."
+  },
+  {
+    "id": "q-3",
+    "topic": "7 - Triângulos",
+    "question": "Analise as afirmações sobre triângulos: I. Um triângulo com ângulos internos de 100°, 40° e 40° é acutângulo, pois possui dois ângulos agudos. II. Em um triângulo retângulo, duas das três alturas coincidem com os lados e, conhecidos dois lados, o terceiro pode ser obtido pelo teorema de Pitágoras. III. A fórmula de Heron permite calcular a área a partir do semiperímetro e dos lados, sem exigir a altura. Estão corretas:",
+    "options": [
+      "Apenas I e III.",
+      "Apenas I e II.",
+      "Apenas II.",
+      "Apenas II e III."
+    ],
+    "answerIndex": 3,
+    "explanation": "A afirmação I é falsa porque o triângulo acutângulo tem os três ângulos menores que 90°; com um ângulo de 100°, o triângulo é obtusângulo, apesar dos dois ângulos agudos. Já II reúne duas propriedades do triângulo retângulo — alturas coincidentes com lados e uso de Pitágoras — e III descreve Heron, que usa semiperímetro e lados sem exigir altura."
+  }
+]

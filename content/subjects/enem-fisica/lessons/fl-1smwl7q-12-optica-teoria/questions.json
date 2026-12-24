@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Sombra e penumbra",
+    "question": "Considere um objeto opaco entre a fonte e um anteparo em três montagens: I, uma única fonte pontual; II, uma fonte extensa; III, duas fontes pontuais. Em quais montagens se forma penumbra, a região parcialmente iluminada ao redor da sombra?",
+    "options": [
+      "Em I, II e III, pois a propagação retilínea sempre produz penumbra ao redor da sombra de um objeto opaco.",
+      "Em I e II, pois a penumbra surge com uma fonte pontual ou extensa, mas desaparece com duas pontuais.",
+      "Apenas em II, pois só a fonte extensa produz penumbra, enquanto fontes pontuais produzem apenas sombra.",
+      "Em II e III, pois a penumbra surge com fonte extensa ou com duas pontuais, e I produz apenas sombra."
+    ],
+    "answerIndex": 3,
+    "explanation": "A penumbra, região parcialmente iluminada, exige fonte extensa ou duas fontes pontuais; uma única fonte pontual gera apenas sombra. A alternativa 'apenas em II' é tentadora por lembrar a fonte extensa, mas esquece a possibilidade das duas pontuais em III."
+  },
+  {
+    "id": "q-2",
+    "topic": "Lentes esféricas",
+    "question": "Uma lente A é côncavo-convexa e uma lente B é convexa-côncava. Embora ambas tenham uma face côncava e uma face convexa, pela classificação da aula, como elas se distinguem quanto à convergência?",
+    "options": [
+      "Ambas são divergentes, pois a presença de uma face côncava define a divergência, mesmo havendo face convexa.",
+      "A é convergente e aumenta objetos, e B é divergente, apesar de ambas reunirem uma face côncava e uma convexa.",
+      "Ambas são convergentes e aumentam objetos, pois a presença de uma face convexa define a convergência da lente.",
+      "A é divergente e B é convergente e aumenta objetos, pois a primeira face nomeada define o tipo de cada lente."
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela aula, a côncavo-convexa está entre as convergentes, que aumentam objetos, e a convexa-côncava está entre as divergentes ou côncavas. Inverter A e B é o erro de supor que a primeira face nomeada define o tipo da lente, quando a classificação apresentada é a contrária."
+  },
+  {
+    "id": "q-3",
+    "topic": "Refração e cores",
+    "question": "Luz vermelha e luz violeta propagam-se no mesmo meio. Combinando a ordem decrescente de velocidade das cores com a relação n = c/v, em que c é a velocidade da luz no vácuo e v, a velocidade no meio, assinale a comparação correta.",
+    "options": [
+      "A violeta é mais rápida que a vermelha e tem maior índice de refração nesse meio, pois maior v implica maior n.",
+      "A vermelha é mais rápida que a violeta e tem maior índice de refração nesse meio, pois maior v implica maior n.",
+      "A violeta é mais rápida que a vermelha e tem menor índice de refração nesse meio, pois maior v implica menor n.",
+      "A vermelha é mais rápida que a violeta e tem menor índice de refração nesse meio, pois maior v implica menor n."
+    ],
+    "answerIndex": 3,
+    "explanation": "Na ordem decrescente VAAVAAV, a vermelha é a mais rápida e a violeta, a mais lenta; como n = c/v, maior v corresponde a menor n. A alternativa que atribui maior n à vermelha acerta a ordem das cores, mas inverte a relação entre n e v."
+  }
+]

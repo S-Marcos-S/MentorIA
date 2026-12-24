@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "14 - Eletrodinâmica Teoria: resistência",
+    "question": "Mantida a resistividade de um fio, seu comprimento é duplicado e sua área também é duplicada. Com base nas proporcionalidades que regem a resistência elétrica, o que ocorre com R após as duas alterações simultâneas?",
+    "options": [
+      "R cai à metade, pois a duplicação da área produz redução que não é compensada pela duplicação do comprimento.",
+      "R quadruplica, pois as duplicações do comprimento e da área aumentam a resistência no mesmo sentido.",
+      "R dobra, pois a duplicação do comprimento produz aumento que não é compensado pela duplicação da área.",
+      "R permanece igual, pois o aumento devido ao comprimento é compensado pela redução devido à área."
+    ],
+    "answerIndex": 3,
+    "explanation": "R é diretamente proporcional ao comprimento e inversamente proporcional à área, de modo que duplicar ambos produz efeitos opostos que se cancelam. A alternativa que quadruplica R erra ao tratar a área como se também fosse diretamente proporcional à resistência."
+  },
+  {
+    "id": "q-2",
+    "topic": "14 - Eletrodinâmica Teoria: geradores",
+    "question": "Um gerador A tem força eletromotriz e = 20, resistência interna r = 2 e fornece corrente i = 3. Ele é substituído por um gerador B ideal, com a mesma força eletromotriz. Quais são a diferença de potencial lançada por A e o comportamento de B?",
+    "options": [
+      "A lança U = 14 no circuito; B lança U = 14 e não dissipa energia.",
+      "A lança U = 14 no circuito; B lança U = 20 e não dissipa energia.",
+      "A lança U = 26 no circuito; B lança U = 20 e não dissipa energia.",
+      "A lança U = 6 no circuito; B lança U = 20 e não dissipa energia."
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela equação U = e − ri, A lança U = 20 − 2·3 = 14, enquanto B, por ser ideal e ter resistência interna nula, lança U = e = 20 e não dissipa energia. A alternativa U = 26 para A é tentadora, mas soma a parcela ri em vez de subtraí-la da força eletromotriz."
+  },
+  {
+    "id": "q-3",
+    "topic": "14 - Eletrodinâmica Teoria: instrumentos",
+    "question": "Numa bancada, é preciso medir a intensidade da corrente, medir a diferença de potencial e determinar uma resistência desconhecida. Considerando os instrumentos ideais e a ponte de Wheatstone, assinale a combinação correta.",
+    "options": [
+      "Amperímetro em série, com resistência nula; voltímetro com resistência interna infinita; ponte em losango para medir a intensidade da corrente.",
+      "Amperímetro em paralelo, com resistência nula; voltímetro com resistência interna infinita; ponte em losango para a resistência desconhecida.",
+      "Amperímetro em série, com resistência nula; voltímetro com resistência interna infinita; ponte em losango para a resistência desconhecida.",
+      "Amperímetro em série, com resistência interna infinita; voltímetro com resistência nula; ponte em losango para a resistência desconhecida."
+    ],
+    "answerIndex": 2,
+    "explanation": "O amperímetro ideal é ligado em série e tem resistência nula, o voltímetro ideal tem resistência interna infinita e a ponte de Wheatstone, em formato de losango, determina uma resistência desconhecida. A alternativa mais tentadora troca as resistências ideais do amperímetro e do voltímetro, invertendo as características dos dois instrumentos."
+  }
+]

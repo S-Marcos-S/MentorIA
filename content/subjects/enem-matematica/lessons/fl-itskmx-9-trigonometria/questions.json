@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "9 - Trigonometria: sinais das funções",
+    "question": "Um arco x está no 3º quadrante. Sem calcular seu valor numérico, um aluno precisa prever os sinais de sen x, cos x e da tangente de x para conferir um gráfico. A previsão correta, nessa ordem, é:",
+    "options": [
+      "positivo, negativo e negativo",
+      "negativo, positivo e negativo",
+      "negativo, negativo e positivo",
+      "negativo, negativo e negativo"
+    ],
+    "answerIndex": 2,
+    "explanation": "No 3º quadrante, o seno é negativo (3º e 4º quadrantes) e o cosseno também é negativo (2º e 3º quadrantes), enquanto a tangente é positiva (1º e 3º quadrantes). A alternativa D atrai quem supõe que, sendo seno e cosseno negativos, a tangente também será negativa, mas o 3º quadrante está justamente entre os de tangente positiva."
+  },
+  {
+    "id": "q-2",
+    "topic": "9 - Trigonometria: valores notáveis",
+    "question": "Ao simplificar, sem calculadora, a expressão E = sen 60º − cos 30º + tangente de 45º, utilizando apenas os valores notáveis estudados, obtém-se:",
+    "options": [
+      "0",
+      "1 + √3",
+      "√3",
+      "1"
+    ],
+    "answerIndex": 3,
+    "explanation": "Como sen 60º = √3/2 e cos 30º = √3/2, a diferença entre eles é zero; somando a tangente de 45º, que vale 1, obtém-se E = 1. A alternativa C, 1 + √3, resulta de somar sen 60º e cos 30º em vez de subtraí-los, erro de quem reconhece os valores, mas não aplica o sinal da expressão."
+  },
+  {
+    "id": "q-3",
+    "topic": "9 - Trigonometria: leis e triângulo retângulo",
+    "question": "Um problema apresenta um triângulo obtusângulo, do qual se querem descobrir medidas de lados e ângulos, e um triângulo retângulo, no qual é preciso identificar seus lados. Assinale a afirmação correta.",
+    "options": [
+      "A lei dos senos pode ser aplicada ao triângulo obtusângulo, e, no retângulo, os catetos são os lados que formam o ângulo agudo.",
+      "A lei dos senos pode ser aplicada ao triângulo obtusângulo, e, no retângulo, os catetos são os lados que formam o ângulo reto.",
+      "A lei dos cossenos não pode ser aplicada ao triângulo obtusângulo, e, no retângulo, a hipotenusa é o lado oposto ao ângulo reto.",
+      "A lei dos cossenos pode ser aplicada apenas a triângulos acutângulos, e, no retângulo, a hipotenusa é o lado oposto ao ângulo agudo."
+    ],
+    "answerIndex": 1,
+    "explanation": "A lei dos senos é utilizada em triângulos acutângulos e obtusângulos para descobrir medidas de lados e ângulos, e os catetos são os lados que formam o ângulo reto no triângulo retângulo. A alternativa B é tentadora porque acerta a aplicação da lei dos senos, mas troca o ângulo reto pelo agudo na caracterização dos catetos."
+  }
+]

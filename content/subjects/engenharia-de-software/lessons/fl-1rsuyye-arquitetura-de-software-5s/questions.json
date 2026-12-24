@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Representações da arquitetura",
+    "question": "Em um comércio eletrônico, a equipe já mapeou banco de dados, servidor web, front-end e sistema externo de pagamento e também sabe o caminho percorrido pelos dados do pedido. A pendência é definir, na comunicação entre front-end e servidor web, quais métodos e parâmetros serão usados na troca de informações. Qual representação atende diretamente a essa pendência?",
+    "options": [
+      "O modelo de componentes, porque descreve os diferentes componentes do sistema e suas interações.",
+      "O fluxo de dados, porque mostra como os dados são processados e movimentados dentro do sistema.",
+      "A documentação de interfaces, porque descreve como os componentes se comunicam e define métodos e parâmetros da troca.",
+      "O diagrama de arquitetura, porque mostra a organização dos componentes do sistema e as relações entre eles."
+    ],
+    "answerIndex": 2,
+    "explanation": "A pendência é sobre a comunicação entre front-end e servidor web, com métodos e parâmetros, que é o objeto da documentação de interfaces. O modelo de componentes é o distrator mais tentador porque também trata de interações, mas descreve os componentes e suas interações, sem definir os métodos e parâmetros da troca."
+  },
+  {
+    "id": "q-2",
+    "topic": "Qualidade da documentação arquitetural",
+    "question": "Uma documentação usa linguagem acessível a desenvolvedores, gerentes e clientes e está ligada a requisitos, casos de uso, diagramas de sequência e planos de testes. Contudo, um diagrama contradiz o texto de outro documento e uma funcionalidade alterada não foi refletida nos registros. Quais princípios foram descumpridos, nessa ordem?",
+    "options": [
+      "Atualização e precisão; coerência e consistência.",
+      "Coerência e consistência; integração com outros artefatos.",
+      "Clareza e compreensibilidade; atualização e precisão.",
+      "Coerência e consistência; atualização e precisão."
+    ],
+    "answerIndex": 3,
+    "explanation": "A contradição entre diagrama e texto viola a coerência e a consistência, que exigem informações alinhadas e sem contradições. Não refletir a funcionalidade alterada viola a atualização e a precisão; a alternativa com os dois princípios invertidos erra a correspondência com cada problema, embora cite os princípios envolvidos."
+  },
+  {
+    "id": "q-3",
+    "topic": "Abordagem modular",
+    "question": "Em uma rede social, a equipe quer alterar apenas o sistema de busca, sem modificar perfil do usuário, feed de notícias e mensagens, e ainda manter clara a identificação de componentes, módulos e camadas. Qual fundamento da aula justifica diretamente essa possibilidade?",
+    "options": [
+      "A abordagem modular, que destaca as partes e suas interações e permite modificá-las independentemente umas das outras.",
+      "A atualização e a precisão, que refletem mudanças de requisitos, funcionalidades e componentes conforme o sistema evolui.",
+      "A clareza e a compreensibilidade, que evitam jargões complexos para envolvidos de diferentes níveis técnicos.",
+      "A integração com requisitos, casos de uso, diagramas de sequência e planos de testes, que proporciona visão completa do processo."
+    ],
+    "answerIndex": 0,
+    "explanation": "A abordagem modular identifica componentes, módulos e camadas e permite modificar cada parte independentemente, facilitando manutenção e evolução. A atualização é tentadora porque a busca será alterada, mas ela trata de refletir mudanças na documentação, não de tornar a modificação independente das demais partes."
+  }
+]

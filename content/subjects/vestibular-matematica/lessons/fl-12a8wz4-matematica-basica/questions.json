@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Divisibilidade",
+    "question": "Um número natural termina em 75 e a soma de seus algarismos é 18. Aplicando os critérios de divisibilidade, qual conclusão é necessariamente correta?",
+    "options": [
+      "Ele é divisível por 15 e por 25, mas não por 6 nem por 10, pois, embora seja divisível por 3 e por 5, não é divisível por 2.",
+      "Ele é divisível por 6 e por 15, pois a soma dos algarismos é divisível por 3 e o último algarismo é divisível por 5.",
+      "Ele é divisível por 9 e por 10, pois a soma dos algarismos é divisível por 9 e o último algarismo é divisível por 5.",
+      "Ele é divisível por 9 e por 6, mas não por 25, pois a divisibilidade por 25 dependeria dos três últimos algarismos."
+    ],
+    "answerIndex": 0,
+    "explanation": "A soma 18 garante divisibilidade por 3, o final 5 garante divisibilidade por 5 e os dois últimos algarismos, 75, garantem divisibilidade por 25; logo, o número é divisível por 15 = 3·5. A primeira alternativa é tentadora, mas 6 = 2·3 também exige divisibilidade por 2, ausente em um número terminado em 5, assim como ocorre com 10 = 2·5."
+  },
+  {
+    "id": "q-2",
+    "topic": "Escala e volume",
+    "question": "Uma escultura de 500 m³ será reproduzida em uma maquete na escala 1:10. Qual é, em litros, o volume da maquete?",
+    "options": [
+      "500 L",
+      "50.000 L",
+      "5.000 L",
+      "50 L"
+    ],
+    "answerIndex": 0,
+    "explanation": "Como se trata de volume, a escala deve ser elevada ao cubo: 500/10³ = 0,5 m³. Como 1 m³ = 1000 L, o volume é de 500 L; os 5.000 L resultariam de elevar a escala ao quadrado, procedimento próprio para área, não para volume."
+  },
+  {
+    "id": "q-3",
+    "topic": "MDC e postos",
+    "question": "Em trechos consecutivos de 910 m, 1040 m e 780 m, já existem 4 postos, que serão mantidos na distribuição final. Deseja-se a maior distância igual possível entre postos consecutivos. Quantos postos novos deverão ser construídos?",
+    "options": [
+      "17 postos",
+      "18 postos",
+      "21 postos",
+      "22 postos"
+    ],
+    "answerIndex": 1,
+    "explanation": "O MDC de 910, 1040 e 780 é 130, e o percurso total de 2730 m terá 2730/130 = 21 espaços, correspondentes a 22 postos no total. Como 4 postos já existem, deverão ser construídos 18 novos; responder 22 confunde o total final com a quantidade a construir."
+  }
+]

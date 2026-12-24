@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Análise combinatória — arranjo",
+    "question": "Seis finalistas disputam os três lugares de um pódio, sem empates, e cada finalista pode ocupar no máximo um lugar. Considerando que trocar dois finalistas de lugar no pódio gera uma classificação diferente, quantas classificações distintas são possíveis para os três primeiros lugares?",
+    "options": [
+      "20 classificações distintas.",
+      "216 classificações distintas.",
+      "120 classificações distintas.",
+      "720 classificações distintas."
+    ],
+    "answerIndex": 2,
+    "explanation": "Como a ordem dos três primeiros importa, trata-se de arranjo: A6,3 = 6!/(6-3)! = 6×5×4 = 120. As 20 classificações correspondem à combinação C6,3, que apenas escolhe os três finalistas e ignora a ordem entre eles no pódio."
+  },
+  {
+    "id": "q-2",
+    "topic": "Proporcionalidade — regra de três composta",
+    "question": "Trabalhando nas mesmas condições, 5 operários montam 240 computadores em 4 dias. Quantos computadores 4 operários montarão em 6 dias?",
+    "options": [
+      "200 computadores.",
+      "288 computadores.",
+      "128 computadores.",
+      "450 computadores."
+    ],
+    "answerIndex": 1,
+    "explanation": "A produção é diretamente proporcional ao número de operários e ao número de dias: 240×(4/5)×(6/4) = 288. Os 450 computadores resultam de inverter a razão dos operários, como se a redução de 5 para 4 operários aumentasse a produção."
+  },
+  {
+    "id": "q-3",
+    "topic": "Probabilidade condicional",
+    "question": "De um baralho de 52 cartas, retira-se uma carta e sabe-se que ela é de ouro. Qual é a probabilidade de ela ser um Ás, e por que esse valor difere da probabilidade de retirar, sem essa informação, justamente o Ás de ouro?",
+    "options": [
+      "13/52, pois basta considerar a probabilidade de sair uma carta de ouro.",
+      "1/52, pois a informação de ser ouro não altera o espaço amostral de 52 cartas.",
+      "12/13, pois restam 12 cartas de ouro que não são Ás entre as 13 de ouro.",
+      "1/13, pois, restrito às 13 cartas de ouro, há apenas 1 Ás entre elas."
+    ],
+    "answerIndex": 3,
+    "explanation": "Pela probabilidade condicional, P(Ás|ouro) = P(Ás e ouro)/P(ouro) = (1/52)/(13/52) = 1/13. O valor 1/52 é a probabilidade conjunta de sair o Ás de ouro sem condicionamento; saber que a carta é de ouro reduz o espaço considerado às 13 cartas desse naipe."
+  }
+]

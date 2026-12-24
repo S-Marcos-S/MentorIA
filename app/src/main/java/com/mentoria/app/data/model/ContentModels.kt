@@ -1,0 +1,204 @@
+package com.mentoria.app.data.model
+
+import kotlinx.serialization.Serializable
+
+/**
+ * Root catalog index generated from content/subjects/** and synced from GitHub.
+ */
+@Serializable
+data class ContentManifest(
+    val schemaVersion: Int = 1,
+    val generatedAt: String = "",
+    val stats: ManifestStats = ManifestStats(),
+    val subjects: List<SubjectItem> = emptyList(),
+)
+
+@Serializable
+data class ManifestStats(
+    val subjectCount: Int = 0,
+    val lessonCount: Int = 0,
+    val flashcardCount: Int = 0,
+    val questionCount: Int = 0,
+    val mindMapCount: Int = 0,
+    val voiceLessonCount: Int = 0,
+)
+
+@Serializable
+data class SubjectItem(
+    val id: String,
+    val name: String,
+    val category: String = "Geral",
+    val accentColor: String = "#5C7CFA",
+    val order: Int = 999,
+    val lessonCount: Int = 0,
+    val flashcardCount: Int = 0,
+    val questionCount: Int = 0,
+    val voiceLessonCount: Int = 0,
+    val lessons: List<LessonItem> = emptyList(),
+)
+
+@Serializable
+data class LessonItem(
+    val id: String,
+    val subjectId: String,
+    val title: String,
+    val summary: String = "",
+    val order: Int = 999,
+    val durationMinutes: Int = 5,
+    val audioDurationSeconds: Int? = null,
+    val tags: List<String> = emptyList(),
+    val textFile: String? = null,
+    val voiceFile: String? = null,
+    val audioFile: String? = null,
+    val audioUrl: String? = null,
+    val mindMapFile: String? = null,
+    val flashcardsFile: String? = null,
+    val questionsFile: String? = null,
+    val mindMapBranchCount: Int = 0,
+    val flashcardCount: Int = 0,
+    val questionCount: Int = 0,
+    val totalBytes: Long = 0L,
+) {
+    val hasText: Boolean get() = !textFile.isNullOrBlank()
+    val hasVoice: Boolean get() = !voiceFile.isNullOrBlank() || !audioFile.isNullOrBlank() || !audioUrl.isNullOrBlank() || hasText
+    val hasRealAudio: Boolean get() = !audioFile.isNullOrBlank() || !audioUrl.isNullOrBlank()
+    val hasMindMap: Boolean get() = !mindMapFile.isNullOrBlank()
+    val hasFlashcards: Boolean get() = !flashcardsFile.isNullOrBlank() && flashcardCount > 0
+    val hasQuestions: Boolean get() = !questionsFile.isNullOrBlank() && questionCount > 0
+}
+
+@Serializable
+data class MindMapData(
+    val center: String,
+    val branches: List<MindMapBranch> = emptyList(),
+)
+
+@Serializable
+data class MindMapBranch(
+    val title: String,
+    val points: List<String> = emptyList(),
+)
+
+@Serializable
+data class FlashcardItem(
+    val id: String,
+    val front: String,
+    val back: String,
+    val image: String? = null,
+    val imageBack: String? = null,
+    val tags: List<String> = emptyList(),
+)
+
+@Serializable
+data class QuestionItem(
+    val id: String,
+    val topic: String = "",
+    val question: String,
+    val options: List<String>,
+    val answerIndex: Int,
+    val explanation: String = "",
+)
+
+/**
+ * Full loaded lesson payload ready for offline or online study across all modes.
+ */
+data class LessonBundle(
+    val lesson: LessonItem,
+    val writtenMarkdown: String?,
+    val voiceTranscript: String?,
+    val localAudioPath: String?,
+    val remoteAudioUrl: String?,
+    val mindMap: MindMapData?,
+    val flashcards: List<FlashcardItem>,
+    val questions: List<QuestionItem>,
+    val isOffline: Boolean,
+)
+
+enum class LessonTab(val label: String) {
+    TEXT("Texto"),
+    AUDIO("Áudio"),
+    MIND_MAP("Mapa"),
+    FLASHCARDS("Cards"),
+    QUESTIONS("Questões"),
+}
+
+sealed interface DownloadState {
+    data object NotDownloaded : DownloadState
+    data class Downloading(val progress: Float) : DownloadState
+    data class Downloaded(val bytes: Long, val downloadedAtMillis: Long) : DownloadState
+    data class Error(val message: String) : DownloadState
+}
+
+@Serializable
+enum class ThemeMode {
+    DARK_AMOLED,
+    LIGHT,
+    SYSTEM,
+}
+
+@Serializable
+data class OfflineLessonRecord(
+    val lessonId: String,
+    val subjectId: String,
+    val bytes: Long,
+    val downloadedAtMillis: Long,
+    val audioFileName: String? = null,
+)
+
+@Serializable
+data class OfflineIndex(
+    val lessons: Map<String, OfflineLessonRecord> = emptyMap(),
+)
+
+@Serializable
+data class LessonProgress(
+    val lessonId: String,
+    val subjectId: String,
+    val textRead: Boolean = false,
+    val audioCompleted: Boolean = false,
+    val mindMapViewed: Boolean = false,
+    val flashcardsReviewed: Int = 0,
+    val quizAnswers: Map<String, Int> = emptyMap(),
+    val quizCorrectCount: Int = 0,
+    val lastStudiedAtMillis: Long = 0L,
+) {
+    fun completionRatio(lesson: LessonItem): Float {
+        var totalSteps = 0
+        var doneSteps = 0
+        if (lesson.hasText) {
+            totalSteps++
+            if (textRead) doneSteps++
+        }
+        if (lesson.hasMindMap) {
+            totalSteps++
+            if (mindMapViewed) doneSteps++
+        }
+        if (lesson.hasFlashcards) {
+            totalSteps++
+            if (flashcardsReviewed > 0) doneSteps++
+        }
+        if (lesson.hasQuestions) {
+            totalSteps++
+            if (quizAnswers.size >= lesson.questionCount && lesson.questionCount > 0) doneSteps++
+        }
+        if (totalSteps == 0) return if (textRead || audioCompleted) 1f else 0f
+        return (doneSteps.toFloat() / totalSteps.toFloat()).coerceIn(0f, 1f)
+    }
+}
+
+@Serializable
+enum class CardRating {
+    HARD,
+    GOOD,
+    EASY,
+}
+
+@Serializable
+data class UserProgress(
+    val themeMode: ThemeMode = ThemeMode.DARK_AMOLED,
+    val fontScale: Float = 1.0f,
+    val lastSubjectId: String? = null,
+    val lastLessonId: String? = null,
+    val lessons: Map<String, LessonProgress> = emptyMap(),
+    val cardRatings: Map<String, CardRating> = emptyMap(),
+)

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Efeito fotoelétrico",
+    "question": "Uma placa metálica é iluminada primeiro por luz vermelha de intensidade muito alta e, depois, por luz verde de intensidade baixa, nas condições descritas para o efeito fotoelétrico. Ao aumentar ainda mais a intensidade da luz vermelha, o que deve ocorrer?",
+    "options": [
+      "Ela passará a gerar corrente menor que a da luz verde, pois sua frequência aumenta quando a intensidade aumenta.",
+      "Ela passará a gerar corrente, pois o maior número de fótons compensará a menor energia de cada fóton vermelho.",
+      "Ela gerará corrente igual à da luz verde, pois a corrente depende apenas da quantidade total de fótons emitidos.",
+      "Ela continuará sem gerar corrente, pois a energia de cada fóton depende da frequência, e não da intensidade."
+    ],
+    "answerIndex": 3,
+    "explanation": "A luz vermelha, nas condições descritas, não gera corrente independentemente da intensidade, porque a energia de cada fóton varia com a frequência. A alternativa da compensação confunde quantidade de fótons, ligada à intensidade, com energia por fóton, que não aumenta ao intensificar a luz vermelha."
+  },
+  {
+    "id": "q-2",
+    "topic": "Intensidade e energia do fóton",
+    "question": "Uma luz verde já produz efeito fotoelétrico em um metal. Mantida sua frequência, dobra-se sua intensidade. O que ocorre com a energia de cada fóton, com a energia cinética dos elétrons arrancados e com a corrente?",
+    "options": [
+      "A energia de cada fóton dobra e a energia cinética aumenta, mas a corrente permanece a mesma pelo número de fótons.",
+      "A energia de cada fóton e a energia cinética dobram, e a corrente também aumenta pelo maior número de fótons emitidos.",
+      "A energia de cada fóton permanece a mesma e a energia cinética dobra, pois mais fótons atingem cada elétron arrancado.",
+      "A energia de cada fóton e a energia cinética permanecem as mesmas, mas a corrente aumenta pelo maior número de fótons."
+    ],
+    "answerIndex": 3,
+    "explanation": "Com a frequência mantida, E = h·f não muda; como a função trabalho do metal é a mesma, a energia cinética dos elétrons também não muda. A intensidade maior significa mais fótons emitidos e, portanto, corrente maior; a alternativa que dobra tudo confunde intensidade com energia de cada fóton."
+  },
+  {
+    "id": "q-3",
+    "topic": "Equação de Planck e função trabalho",
+    "question": "Em um metal cuja função trabalho vale 4 unidades de energia, incidem fótons A, de energia 3 unidades, e, separadamente, fótons B, cuja frequência é o dobro da de A. Considerando E = h·f, qual é o resultado para cada feixe?",
+    "options": [
+      "A arranca elétrons com energia cinética de 1 unidade, e B arranca elétrons com energia cinética de 2 unidades.",
+      "A não arranca elétrons, e B arranca elétrons com energia cinética de 2 unidades, diferença entre sua energia e a função trabalho.",
+      "A não arranca elétrons, e B também não arranca elétrons, pois sua energia permanece em 3 unidades, independente da frequência.",
+      "A não arranca elétrons, e B arranca elétrons com energia cinética de 10 unidades, soma de sua energia com a função trabalho."
+    ],
+    "answerIndex": 1,
+    "explanation": "Como E = h·f, dobrar a frequência eleva a energia de B para 6 unidades; com função trabalho de 4, sua energia cinética é 6 − 4 = 2, enquanto A, com 3, daria energia cinética negativa e não produz efeito. A alternativa que obtém 10 inverte o rearranjo de E do fóton = energia cinética + função trabalho, somando em vez de subtrair a função trabalho."
+  }
+]

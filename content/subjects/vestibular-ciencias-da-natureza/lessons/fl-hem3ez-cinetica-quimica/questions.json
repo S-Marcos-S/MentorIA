@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Temperatura e catalisadores",
+    "question": "Em laboratório, uma mesma reação reversível é acelerada, em ensaios separados, por aquecimento e pela adição de catalisador. Comparando os mecanismos das duas intervenções, é correto afirmar que:",
+    "options": [
+      "aquecimento e catalisador aumentam a energia cinética média, mas apenas o aquecimento reduz igualmente as Ea direta e inversa.",
+      "o aquecimento aumenta a energia cinética média sem alterar a Ea, enquanto o catalisador oferece caminho de menor Ea sem alterar o ΔH.",
+      "aquecimento e catalisador reduzem a energia de ativação, mas apenas o catalisador aumenta a energia cinética média das partículas reagentes.",
+      "o aquecimento só acelera a reação se ela for endotérmica, enquanto o catalisador acelera apenas a reação direta e altera a constante de equilíbrio."
+    ],
+    "answerIndex": 1,
+    "explanation": "O aquecimento eleva a energia cinética média e as colisões efetivas, sem mudar a Ea; o catalisador cria caminho de menor Ea, sem alterar o ΔH. A alternativa que atribui redução da Ea ao aquecimento inverte os mecanismos: quem reduz a barreira é o catalisador, não a temperatura."
+  },
+  {
+    "id": "q-2",
+    "topic": "Velocidade média e estequiometria",
+    "question": "Na reação 2NH₃ → N₂ + 3H₂, a velocidade média de consumo do NH₃, em certo intervalo, é 6·10⁻⁴ mol/L·min. Nesse mesmo intervalo, a velocidade média de formação do H₂ e a velocidade média da reação são, respectivamente:",
+    "options": [
+      "4·10⁻⁴ mol/L·min e 3·10⁻⁴ mol/L·min.",
+      "9·10⁻⁴ mol/L·min e 3·10⁻⁴ mol/L·min.",
+      "9·10⁻⁴ mol/L·min e 6·10⁻⁴ mol/L·min.",
+      "18·10⁻⁴ mol/L·min e 3·10⁻⁴ mol/L·min."
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela proporção 2:3, Vm(H₂) = (3/2)·6·10⁻⁴ = 9·10⁻⁴ mol/L·min; a velocidade da reação é Vm(NH₃)/2 = 3·10⁻⁴ mol/L·min. A alternativa com 9·10⁻⁴ e 6·10⁻⁴ acerta o H₂, mas erra ao igualar a velocidade da reação à do NH₃, sem dividir pelo coeficiente 2."
+  },
+  {
+    "id": "q-3",
+    "topic": "Etapa lenta e lei da velocidade",
+    "question": "Uma reação não elementar ocorre em duas etapas: a primeira, lenta e de maior Ea, envolve A(aq) e B(s); a segunda é rápida. Para montar a lei da velocidade dessa reação, deve-se considerar que:",
+    "options": [
+      "a etapa lenta determina a velocidade e B(s) tem ordem zero, de modo que apenas A(aq) influencia a lei.",
+      "a etapa lenta determina a velocidade, mas B(s) entra na lei com ordem igual ao seu coeficiente, pois participa dessa etapa.",
+      "as duas etapas determinam igualmente a velocidade, e A(aq) e B(s) entram na lei com ordens iguais aos seus coeficientes.",
+      "a etapa rápida determina a velocidade e B(s) tem ordem zero, de modo que apenas A(aq) influencia a lei."
+    ],
+    "answerIndex": 0,
+    "explanation": "Em reação não elementar, a etapa lenta, de maior Ea, determina a velocidade e a lei; como B é sólido, sua ordem é zero. A alternativa mais tentadora mantém a etapa lenta, mas atribui a B a ordem do coeficiente, ignorando a exceção para sólidos e líquidos."
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Decorebas — CNTP, Kelvin e Fahrenheit",
+    "question": "Duas amostras de um gás estão a 1 atm: a amostra A está nas CNTP e a amostra B, nas condições ambientes. Considerando a passagem da temperatura de A para a de B, qual é, respectivamente, a diferença de temperatura em kelvin e a variação correspondente em graus Fahrenheit?",
+    "options": [
+      "Diferença de 45 K e variação de 25 °F.",
+      "Diferença de 25 K e variação de 25 °F.",
+      "Diferença de 25 K e variação de 45 °F.",
+      "Diferença de 45 K e variação de 45 °F."
+    ],
+    "answerIndex": 2,
+    "explanation": "Nas CNTP a temperatura é 0 °C e, nas condições ambientes, 25 °C, gerando variação de 25 °C; como K = °C + 273, passa-se de 273 K para 298 K, com diferença de 25 K. A variação em Fahrenheit é 1,8 × 25 = 45 °F. A alternativa com 45 K e 25 °F inverte as conversões, aplicando o fator 1,8 ao kelvin e nenhum fator ao Fahrenheit."
+  },
+  {
+    "id": "q-2",
+    "topic": "Decorebas — carga elétrica e carga elementar",
+    "question": "Uma corrente elétrica constante de 2 A atravessa um condutor durante 30 minutos. Qual é a carga elétrica total transportada e a quantas cargas elementares, em módulo, ela equivale?",
+    "options": [
+      "7.200 C e 4,50 × 10^22 cargas elementares.",
+      "3.600 C e 2,25 × 10^22 cargas elementares.",
+      "60 C e 3,75 × 10^20 cargas elementares.",
+      "360 C e 2,25 × 10^21 cargas elementares."
+    ],
+    "answerIndex": 1,
+    "explanation": "Como 30 minutos correspondem a 0,5 h, Q = i·Δt = 2 × 0,5 = 1 Ah, e 1 Ah equivale a 3.600 C. Dividindo essa carga pela carga elementar, obtém-se 3.600/(1,6 × 10^-19) = 2,25 × 10^22. A alternativa de 60 C resulta do erro de multiplicar 2 A por 30 sem converter minutos para horas ou segundos."
+  },
+  {
+    "id": "q-3",
+    "topic": "Decorebas — primeira lei da termodinâmica",
+    "question": "Um gás se expande realizando trabalho de 300 J e, nesse processo, perde 100 J de calor para o meio. Segundo a primeira lei da termodinâmica, qual é a variação de sua energia interna e o que ocorre com sua temperatura?",
+    "options": [
+      "ΔU = -400 J, com redução da temperatura.",
+      "ΔU = +400 J, com aumento da temperatura.",
+      "ΔU = +200 J, com aumento da temperatura.",
+      "ΔU = -200 J, com redução da temperatura."
+    ],
+    "answerIndex": 0,
+    "explanation": "A perda de calor implica Q = -100 J, enquanto a expansão implica trabalho positivo, W = +300 J. Assim, ΔU = Q - W = -100 - 300 = -400 J, e o sinal negativo indica redução da temperatura. O valor +200 J seria obtido ao somar Q e W, contrariando a relação ΔU = Q - W."
+  }
+]

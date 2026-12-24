@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "10 - Radioatividade: cinética radioativa",
+    "question": "Uma amostra com n0 átomos emissores e intensidade inicial i0 é observada por um tempo t igual a três meias-vidas (t = 3T), sem alteração da constante radioativa C. Ao final desse intervalo, os valores de n (átomos restantes) e de i (intensidade) serão, respectivamente:",
+    "options": [
+      "n = n0/6 e i = i0/6, pois a redução de n é proporcional ao dobro do número de meias-vidas decorridas.",
+      "n = n0/8 e i = i0/8, pois n = n0/2^(t/T) e i = C·n, com a constante radioativa C inalterada.",
+      "n = n0/3 e i = i0/3, pois cada meia-vida elimina uma fração fixa de um terço dos átomos iniciais.",
+      "n = n0/8 e i = i0/2, pois n segue n = n0/2^(t/T), mas a intensidade depende apenas da constante C."
+    ],
+    "answerIndex": 1,
+    "explanation": "Com t/T = 3, tem-se n = n0/2^3 = n0/8; como i = C·n e C não muda, a intensidade também cai para i0/8. A alternativa com i = i0/2 é tentadora por associar a intensidade a uma única semidesintegração, mas ignora sua proporcionalidade direta com o número de átomos restantes."
+  },
+  {
+    "id": "q-2",
+    "topic": "10 - Radioatividade: radiações alfa, beta e gama",
+    "question": "Num ensaio de blindagem, a radiação da fonte X atravessa papel e placa de metal, sendo barrada apenas por placas de chumbo; a da fonte Y é barrada já por uma folha de papel. Considerando também a natureza de cada radiação, conclui-se que:",
+    "options": [
+      "X é gama, onda eletromagnética de carga e massa nulas e maior penetração, e Y é alfa, de carga +2 e massa 4.",
+      "X é alfa, de carga +2 e massa 4, e Y é beta, originada da desintegração de um nêutron.",
+      "X é gama, mas sua maior penetração decorre de sua carga +2, e Y é alfa, onda eletromagnética de massa nula.",
+      "X é beta, formada por elétrons de alta energia, e Y é gama, onda eletromagnética de carga e massa nulas."
+    ],
+    "answerIndex": 0,
+    "explanation": "A ordem de penetração é alfa (barrada por papel) menor que beta (não atravessa metal) menor que gama (barrada por chumbo ou concreto), logo X é gama e Y é alfa. Atribuir X à beta é tentador pela alta energia de seus elétrons, mas a aula estabelece que a beta não atravessa uma placa de metal."
+  },
+  {
+    "id": "q-3",
+    "topic": "10 - Radioatividade: reações nucleares",
+    "question": "Considere dois processos: no processo P, um núcleo se divide em dois núcleos menores, em reação em cadeia; no processo Q, dois núcleos de hidrogênio se unem, como ocorre no Sol. Sobre P e Q, é correto afirmar que:",
+    "options": [
+      "P é fissão e Q é fusão, ambos com absorção de energia; a massa crítica é a massa necessária para unir os núcleos em Q.",
+      "P é fissão e Q é fusão, com maior liberação de energia em Q; a massa crítica mantém autossustentada a reação em cadeia de P.",
+      "P é fissão e libera mais energia que Q, que é fusão; a massa crítica mantém autossustentada a reação em cadeia de Q.",
+      "P é fusão e libera mais energia que Q, que é fissão e depende da massa crítica para se manter autossustentada."
+    ],
+    "answerIndex": 1,
+    "explanation": "P descreve a fissão em cadeia, cuja manutenção autossustentada exige a massa crítica, enquanto Q descreve a fusão, que libera mais energia que a fissão. A alternativa que inverte essa comparação erra ao atribuir a maior liberação de energia à fissão e a massa crítica à fusão, trocando os dois conceitos vizinhos."
+  }
+]

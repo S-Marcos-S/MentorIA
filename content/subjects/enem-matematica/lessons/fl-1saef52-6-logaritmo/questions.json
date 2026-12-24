@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "6 - Logaritmo: cologaritmo e casos especiais",
+    "question": "Considere X o cologaritmo decimal de 10, Y o cologaritmo binário de 2 e Z o logaritmo decimal de 1. O valor de X + Y + Z é:",
+    "options": [
+      "0",
+      "-2",
+      "2",
+      "-1"
+    ],
+    "answerIndex": 1,
+    "explanation": "No cologaritmo decimal de 10 e no binário de 2, o logaritmando é igual à base, logo cada logaritmo vale 1 e cada cologaritmo, seu oposto, vale -1; já o logaritmo decimal de 1 vale 0, totalizando -2. A alternativa 2 é tentadora porque soma os logaritmos 1 + 1 + 0, mas ignora que o cologaritmo é o oposto do logaritmo."
+  },
+  {
+    "id": "q-2",
+    "topic": "6 - Logaritmo: produto e quociente",
+    "question": "Sejam a > 0, a ≠ 1 e m, n e p reais maiores que zero, com log_a m = 5, log_a n = 3 e log_a p = 2. O valor de log_a ((m × n) ÷ p) é:",
+    "options": [
+      "13",
+      "6",
+      "0",
+      "10"
+    ],
+    "answerIndex": 1,
+    "explanation": "O logaritmo do produto é a soma dos logaritmos e o do quociente é a diferença, portanto log_a ((m × n) ÷ p) = 5 + 3 - 2 = 6. A alternativa 10 resulta de tratar também o quociente como soma, fazendo 5 + 3 + 2 e invertendo a propriedade da divisão."
+  },
+  {
+    "id": "q-3",
+    "topic": "6 - Logaritmo: função logarítmica e exponencial",
+    "question": "Considere a base a = 1/2 para uma função logarítmica e para uma função exponencial. Assinale a análise correta sobre a base, o domínio, o contradomínio e o comportamento da exponencial.",
+    "options": [
+      "A base é válida, pois a > 0 e a ≠ 1; o domínio logarítmico é o conjunto dos reais, o contradomínio é o dos reais maiores que zero e a exponencial é decrescente.",
+      "A base é inválida, pois deveria ser maior que 1; o domínio logarítmico é o conjunto dos reais maiores que zero, o contradomínio é o dos reais e a exponencial é decrescente.",
+      "A base é válida, pois a > 0 e a ≠ 1; o domínio logarítmico é o conjunto dos reais maiores que zero, o contradomínio é o dos reais e a exponencial é crescente.",
+      "A base é válida, pois a > 0 e a ≠ 1; o domínio logarítmico é o conjunto dos reais maiores que zero, o contradomínio é o dos reais e a exponencial é decrescente."
+    ],
+    "answerIndex": 3,
+    "explanation": "Como a = 1/2 satisfaz a > 0 e a ≠ 1, a base é válida; o domínio logarítmico reúne os reais maiores que zero, o contradomínio é o conjunto dos reais e, para 0 < a < 1, a exponencial é decrescente. A alternativa que a declara crescente confunde esse caso com o de base maior que 1."
+  }
+]

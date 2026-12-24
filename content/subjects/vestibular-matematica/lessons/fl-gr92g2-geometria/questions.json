@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Polígonos: ângulos e diagonais",
+    "question": "Um polígono regular tem soma dos ângulos internos igual a 720°. Qual alternativa apresenta, respectivamente, o número de lados, o número de diagonais e a medida de cada ângulo externo?",
+    "options": [
+      "6 lados; 18 diagonais; 60°.",
+      "6 lados; 9 diagonais; 60°.",
+      "4 lados; 2 diagonais; 90°.",
+      "6 lados; 9 diagonais; 120°."
+    ],
+    "answerIndex": 1,
+    "explanation": "De (n - 2) · 180° = 720°, obtém-se n = 6; assim, D = 6 · 3 / 2 = 9 e cada ângulo externo mede 360° / 6 = 60°. A alternativa com 120° confunde o ângulo externo com o interno, que mede 720° / 6 = 120°."
+  },
+  {
+    "id": "q-2",
+    "topic": "Lei dos cossenos",
+    "question": "Em um triângulo, os lados b = 6 e c = 8 formam o ângulo Â, oposto ao lado procurado a, e cos Â = -1/2. Qual é a medida de a?",
+    "options": [
+      "2√37",
+      "10",
+      "2√13",
+      "2√7"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pela lei dos cossenos, a² = 6² + 8² - 2 · 6 · 8 · (-1/2) = 148, logo a = 2√37. O valor 10 só corresponderia ao terno 6-8-10 se 10 fosse a hipotenusa, e 2√13 resulta de errar o sinal associado ao cosseno negativo."
+  },
+  {
+    "id": "q-3",
+    "topic": "Circunferência: secantes",
+    "question": "De um ponto externo P, uma secante tem parte externa de 6 cm e trecho interno à circunferência de 6 cm. Outra secante, pelo mesmo P, tem parte externa de 4 cm. Qual é o trecho interno dessa segunda secante?",
+    "options": [
+      "18 cm",
+      "9 cm",
+      "14 cm",
+      "5 cm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Completando as secantes ponta a ponta, 6 · (6 + 6) = 4 · (4 + x), donde x = 14 cm. A alternativa 18 cm corresponde à segunda secante inteira, não ao seu trecho interno, enquanto 9 cm resulta de não completar as secantes na relação PA · PB = PC · PD."
+  }
+]

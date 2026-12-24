@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Simples troca e reatividade",
+    "question": "Considere as tentativas de reação de simples troca (deslocamento): I. F2 + KCl; II. Cl2 + NaF; III. Cu + HCl; IV. Zn + 2HCl. De acordo com a fila de reatividade, quais dessas reações ocorrem?",
+    "options": [
+      "II e IV, apenas.",
+      "I, III e IV, apenas.",
+      "I e IV, apenas.",
+      "I, II e IV, apenas."
+    ],
+    "answerIndex": 2,
+    "explanation": "O F é mais eletronegativo que o Cl e o desloca, mas o Cl não desloca o F; já o Zn é mais reativo que o hidrogênio e forma ZnCl2 + H2, enquanto o Cu, metal nobre e menos reativo que o hidrogênio, não reage. A alternativa I, II e IV é tentadora para quem supõe que qualquer halogênio desloca outro, ignorando a ordem F > Cl."
+  },
+  {
+    "id": "q-2",
+    "topic": "Balanceamento por oxirredução",
+    "question": "Ao balancear por oxirredução a reação Cu + HNO3 → Cu(NO3)2 + NO + H2O e, depois, conferir um balanceamento envolvendo íons, qual procedimento está correto?",
+    "options": [
+      "Começar pelos produtos, pois neles os elementos da oxirredução aparecem com maior frequência; aplicar o ΔNOX de quem oxidou a quem oxidou, multiplicando pelo índice, e conferir a igualdade das cargas.",
+      "Começar pelos reagentes, pois neles os elementos aparecem primeiro; aplicar o ΔNOX de quem oxidou a quem reduziu, multiplicando pelo índice, e conferir a igualdade das cargas.",
+      "Começar pelos produtos, pois neles os elementos da oxirredução aparecem com maior frequência; aplicar o ΔNOX de quem oxidou a quem reduziu, multiplicando pelo índice, e conferir a igualdade das cargas.",
+      "Começar pelos produtos, pois neles os elementos da oxirredução aparecem com maior frequência; aplicar o ΔNOX de quem oxidou a quem reduziu, sem multiplicar pelo índice, e conferir se as cargas se anulam."
+    ],
+    "answerIndex": 2,
+    "explanation": "Deve-se começar pelo lado em que os elementos que sofrem oxirredução aparecem com maior frequência — aqui, os produtos — e usar o ΔNOX de quem oxidou como coeficiente de quem reduziu, e vice-versa, multiplicando pelo índice quando houver. No balanceamento com íons, a conferência é a igualdade das cargas dos dois lados; começar pelos reagentes é o erro de quem ignora a regra da maior frequência."
+  },
+  {
+    "id": "q-3",
+    "topic": "Dupla troca e H2CO3",
+    "question": "Um aluno, lembrando que Zn + 2HCl → ZnCl2 + H2, prevê liberação de H2 ao misturar HCl com Na2CO3, mas observa efervescência de outro gás. Qual interpretação está correta?",
+    "options": [
+      "É dupla troca: forma NaCl e H2CO3 estável, cuja precipitação satisfaz um dos critérios para a reação ocorrer.",
+      "É dupla troca: forma NaCl e H2CO3 instável, que se decompõe em CO2 e H2, sendo o CO2 o gás liberado na reação.",
+      "É simples troca: forma NaCl e libera H2, como na reação de ácido com metal, sendo esse gás o critério para a reação ocorrer.",
+      "É dupla troca: forma NaCl e H2CO3 instável, que se decompõe em CO2 e H2O, sendo o CO2 o gás liberado na reação."
+    ],
+    "answerIndex": 3,
+    "explanation": "Entre duas substâncias compostas ocorre dupla troca, formando NaCl e H2CO3; como o H2CO3 é muito instável, decompõe-se em CO2 + H2O, e o CO2 é o gás da efervescência. A alternativa da simples troca é tentadora por confundir o carbonato com um metal reagindo com ácido, situação em que se formaria sal + H2."
+  }
+]

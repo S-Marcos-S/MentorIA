@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Matrizes especiais",
+    "question": "Considere uma matriz quadrada M cujos elementos fora da diagonal principal são todos nulos e cujos elementos da diagonal principal são 2 e 3. Um aluno a classificou como identidade apenas por ser quadrada e ter zeros fora da diagonal principal. A classificação correta de M, segundo as definições da aula, é:",
+    "options": [
+      "Matriz identidade, mas não diagonal: na diagonal principal há elementos diferentes de zero, mas fora dela os elementos deveriam ser iguais a 1.",
+      "Matriz diagonal, mas não identidade: fora da diagonal principal há zeros, mas nela os elementos deveriam ser iguais a 1 para ser identidade.",
+      "Matriz diagonal e identidade: sendo quadrada e tendo zeros fora da diagonal principal, os valores 2 e 3 nela não alteram a classificação.",
+      "Matriz nula, mas não diagonal: fora da diagonal principal há zeros, e isso bastaria para considerar todos os seus elementos como nulos."
+    ],
+    "answerIndex": 1,
+    "explanation": "M é diagonal porque é quadrada e tem zeros fora da diagonal principal, mas não é identidade porque os elementos dessa diagonal são 2 e 3, e não 1. A alternativa que também a classifica como identidade erra ao considerar apenas a forma quadrada e os zeros externos, ignorando o valor exigido na diagonal principal."
+  },
+  {
+    "id": "q-2",
+    "topic": "Operações com matrizes",
+    "question": "Sejam A e B matrizes, ambas com 2 linhas e 3 colunas. Um aluno afirma que pode somá-las e também multiplicá-las, pois ambas têm exatamente as mesmas dimensões. Avaliando separadamente as condições apresentadas na aula para cada operação, conclui-se que:",
+    "options": [
+      "Só a adição é possível, pois ela exige o mesmo número de linhas e colunas, enquanto a multiplicação exige linhas de uma iguais às colunas da outra.",
+      "Nenhuma é possível, pois ambas as operações exigiriam linhas de uma iguais às colunas da outra, e não apenas o mesmo número de linhas e colunas.",
+      "Ambas são possíveis, pois o mesmo número de linhas e colunas satisfaz tanto a condição exigida para a adição quanto a exigida para a multiplicação.",
+      "Só a multiplicação é possível, pois ela exige o mesmo número de linhas e colunas, enquanto a adição exige linhas de uma iguais às colunas da outra."
+    ],
+    "answerIndex": 0,
+    "explanation": "A e B têm o mesmo número de linhas e colunas, condição da adição entre elementos correspondentes, mas têm 2 linhas e 3 colunas, de modo que as linhas de uma não igualam as colunas da outra, condição da multiplicação. A alternativa que autoriza ambas as operações confunde as duas condições e trata a igualdade de dimensões como suficiente também para multiplicar."
+  },
+  {
+    "id": "q-3",
+    "topic": "Teorema de Laplace",
+    "question": "Ao aplicar o Teorema de Laplace, um aluno escolheu uma fila da matriz e precisa do cofator do elemento situado na linha 2 e na coluna 3, para multiplicá-lo pelo respectivo elemento na soma prevista pelo teorema. Esse cofator deve ser escrito como:",
+    "options": [
+      "A23 = (-1)^(2+3) · D23, com D23 obtido ao eliminar a linha 2 e a coluna 3 da matriz.",
+      "A23 = (-1)^(2·3) · D23, com D23 obtido ao eliminar a linha 2 e a coluna 3 da matriz.",
+      "A23 = (-1)^(2+3) · D32, com D32 obtido ao eliminar a linha 3 e a coluna 2 da matriz.",
+      "A23 = (-1)^(2+3) · D23, com D23 obtido ao manter a linha 2 e a coluna 3 e eliminar as demais."
+    ],
+    "answerIndex": 0,
+    "explanation": "Para o elemento da linha 2 e da coluna 3, i vale 2 e j vale 3, logo o cofator é (-1)^(2+3) · D23, com D23 obtido pela eliminação dessa linha e dessa coluna. A alternativa com D32 é tentadora por manter a soma dos índices, mas inverte linha e coluna e, portanto, elimina as filas erradas."
+  }
+]

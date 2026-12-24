@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Cilindro equilátero",
+    "question": "Um cilindro reto equilátero tem diâmetro da base igual a 10 cm. Usando π = 3,14, os valores do raio, da altura e da área lateral são, respectivamente:",
+    "options": [
+      "r = 10 cm; h = 10 cm; Al = 628,00 cm².",
+      "r = 5 cm; h = 10 cm; Al = 314,00 cm².",
+      "r = 5 cm; h = 5 cm; Al = 157,00 cm².",
+      "r = 10 cm; h = 5 cm; Al = 314,00 cm²."
+    ],
+    "answerIndex": 1,
+    "explanation": "No cilindro equilátero, o diâmetro da base equivale à geratriz; como a geratriz corresponde à altura, h = 10 cm e r = 5 cm, logo Al = 2πrh = 314,00 cm². A alternativa com r = 10 cm e h = 5 cm chega ao mesmo Al por compensação, mas troca o diâmetro pelo raio e reduz indevidamente a geratriz."
+  },
+  {
+    "id": "q-2",
+    "topic": "Cone: área lateral e volume",
+    "question": "Um cone reto tem raio r = 3 cm, altura h = 4 cm e geratriz g = 5 cm. Com π = 3,14, sua área lateral e seu volume são, respectivamente:",
+    "options": [
+      "Al = 47,10 cm²; V = 37,68 cm³.",
+      "Al = 94,20 cm²; V = 37,68 cm³.",
+      "Al = 47,10 cm²; V = 113,04 cm³.",
+      "Al = 37,68 cm²; V = 47,10 cm³."
+    ],
+    "answerIndex": 0,
+    "explanation": "A área lateral do cone usa a geratriz, Al = πrg = 3,14 · 3 · 5 = 47,10 cm², enquanto o volume usa a altura e o fator um terço, V = 1/3πr²h = 37,68 cm³. A alternativa com 37,68 cm² e 47,10 cm³ é tentadora, mas apenas inverte os papéis de g e h nas duas fórmulas."
+  },
+  {
+    "id": "q-3",
+    "topic": "Prisma regular e paralelepípedo",
+    "question": "Considere dois prismas: X tem base em polígono regular e arestas laterais perpendiculares ao plano da base; Y tem base em paralelogramo e faces laterais em paralelogramos não retangulares. A classificação correta de X e Y, respectivamente, é:",
+    "options": [
+      "X é prisma oblíquo, com faces laterais retangulares; Y é paralelepípedo reto.",
+      "X é prisma regular, com faces laterais em paralelogramos não retangulares; Y é paralelepípedo oblíquo.",
+      "X é prisma regular, com faces laterais retangulares; Y é paralelepípedo oblíquo.",
+      "X é prisma regular, com faces laterais retangulares; Y é paralelepípedo obtuso."
+    ],
+    "answerIndex": 2,
+    "explanation": "X reúne base em polígono regular e arestas laterais perpendiculares ao plano da base, que é a definição do prisma regular; por ser reto, suas faces laterais são retangulares. Y é paralelepípedo por ter base em paralelogramo e é oblíquo, não obtuso, pois suas faces laterais são paralelogramos não retangulares."
+  }
+]

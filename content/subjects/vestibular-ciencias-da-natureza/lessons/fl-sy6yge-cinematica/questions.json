@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "MRUV e encontro de móveis",
+    "question": "Um carro parte do repouso com aceleração constante de 2 m/s² no mesmo instante em que um ônibus, a 10 m/s constantes e no mesmo sentido, passa por ele. Desconsiderando o instante inicial, após quanto tempo o carro reencontra o ônibus e com que velocidade ele estará nesse instante?",
+    "options": [
+      "Após 5 s, com velocidade de 10 m/s, igual à do ônibus.",
+      "Após 10 s, com velocidade de 10 m/s, igual à do ônibus.",
+      "Após 20 s, com velocidade de 20 m/s, o dobro da do ônibus.",
+      "Após 10 s, com velocidade de 20 m/s, o dobro da do ônibus."
+    ],
+    "answerIndex": 3,
+    "explanation": "Igualando as posições, S do carro = 2t²/2 = t² e S do ônibus = 10t, logo o reencontro ocorre em t = 10 s. Nesse intervalo, a velocidade média do carro é 100/10 = 10 m/s e, por Vm = (Vo + V)/2, obtém-se V = 20 m/s. A alternativa com 10 m/s confunde ocupar a mesma posição do ônibus com ter a mesma velocidade dele."
+  },
+  {
+    "id": "q-2",
+    "topic": "Movimento circular - eixo solidário",
+    "question": "Dois discos A e B, de raios R e 3R respectivamente, estão fixos em um mesmo eixo solidário e giram juntos. Comparando o disco B com o disco A, é correto afirmar que:",
+    "options": [
+      "a velocidade angular é o triplo, a velocidade linear é o triplo e a aceleração centrípeta é o triplo.",
+      "a velocidade angular é igual, a velocidade linear é igual e a aceleração centrípeta é igual.",
+      "a velocidade angular é igual, a velocidade linear é o triplo e a aceleração centrípeta é nove vezes maior.",
+      "a velocidade angular é igual, a velocidade linear é o triplo e a aceleração centrípeta é o triplo."
+    ],
+    "answerIndex": 3,
+    "explanation": "Em eixo solidário, T, f e ω são iguais, mas V = ωR e Ac = ω²R são proporcionais ao raio, portanto ambas triplicam no disco B. A alternativa com aceleração centrípeta nove vezes maior usa Ac = V²/R esquecendo que R também triplica. Velocidade linear igual seria o caso de acoplamento por contato ou correia, não de eixo solidário."
+  },
+  {
+    "id": "q-3",
+    "topic": "Lançamento horizontal",
+    "question": "Um projétil é lançado horizontalmente de certa altura. Repetindo-se o lançamento da mesma altura, mas com o dobro da velocidade horizontal inicial, o que ocorre com o tempo de queda, com o alcance horizontal e com a velocidade ao tocar o solo?",
+    "options": [
+      "O tempo cai à metade, o alcance permanece o mesmo e a velocidade final é apenas a componente vertical.",
+      "O tempo dobra, o alcance quadruplica e a velocidade final é a resultante vetorial das componentes vertical e horizontal.",
+      "O tempo permanece o mesmo, o alcance dobra e a velocidade final é a soma escalar das componentes vertical e horizontal.",
+      "O tempo permanece o mesmo, o alcance dobra e a velocidade final é a resultante vetorial das componentes vertical e horizontal."
+    ],
+    "answerIndex": 3,
+    "explanation": "Pelo princípio da independência de Galileu, dobrar a velocidade horizontal não altera o movimento vertical, portanto o tempo de queda permanece o mesmo. Como o movimento horizontal é MRU, com o mesmo tempo e o dobro da velocidade, o alcance dobra. A velocidade ao tocar o solo é a resultante vetorial das componentes, e não a sua soma escalar, como sugere a alternativa mais tentadora."
+  }
+]

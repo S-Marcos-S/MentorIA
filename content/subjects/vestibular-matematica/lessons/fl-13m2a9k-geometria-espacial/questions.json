@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Geometria Espacial – semelhança de cones",
+    "question": "Um cone é seccionado por um plano paralelo à base, gerando um cone menor semelhante ao original, cuja altura corresponde à metade da altura total. Mantidas as demais proporções lineares nessa mesma razão, quais são, respectivamente, as razões entre a área do cone menor e a do cone original e entre os seus volumes?",
+    "options": [
+      "1/2 para a área e 1/2 para o volume, pois ambas acompanham a razão linear.",
+      "1/4 para a área e 1/4 para o volume, pois ambas acompanham o quadrado da razão.",
+      "1/8 para a área e 1/4 para o volume, pois os expoentes são, respectivamente, 3 e 2.",
+      "1/4 para a área e 1/8 para o volume, pois os expoentes são, respectivamente, 2 e 3."
+    ],
+    "answerIndex": 3,
+    "explanation": "A razão linear é k = 1/2, logo a razão de áreas é k² = 1/4 e a de volumes é k³ = 1/8. A alternativa que traz 1/8 para a área e 1/4 para o volume inverte os expoentes 2 e 3, erro típico de quem memoriza as potências sem associá-las à grandeza."
+  },
+  {
+    "id": "q-2",
+    "topic": "Geometria Espacial – cilindros em galpão",
+    "question": "Um galpão retangular mede 12 m de comprimento, 6 m de largura e 6 m de altura. Nele serão armazenadas, em pé e em camadas alinhadas, caixas cilíndricas de 1 m de raio e 2 m de altura. Considerando o espaço inevitavelmente perdido entre os cilindros, qual é o número de caixas armazenáveis?",
+    "options": [
+      "108 caixas, correspondentes a 36 por camada, em 3 camadas de 2 m.",
+      "68 caixas, correspondentes à divisão do volume do galpão pelo volume de cada caixa.",
+      "54 caixas, correspondentes a 18 por camada, em 3 camadas de 2 m.",
+      "18 caixas, correspondentes apenas às que ocupam a área do piso do galpão."
+    ],
+    "answerIndex": 2,
+    "explanation": "Cada caixa ocupa 2 m de diâmetro no piso, cabendo 6 × 3 = 18 por camada, e a altura permite 6 ÷ 2 = 3 camadas, totalizando 54 caixas. Dividir apenas os volumes levaria a cerca de 68 caixas, mas ignora o espaço perdido entre os cilindros, que não pode ser aproveitado."
+  },
+  {
+    "id": "q-3",
+    "topic": "Geometria Espacial – arestas e Euler",
+    "question": "Um poliedro tem 8 faces triangulares e 6 faces quadrangulares, totalizando 14 faces. Aplicando a contagem de arestas pelas faces e, em seguida, a relação de Euler, quantas arestas e quantos vértices ele possui, respectivamente?",
+    "options": [
+      "24 arestas e 10 vértices.",
+      "48 arestas e 36 vértices.",
+      "25 arestas e 13 vértices.",
+      "24 arestas e 12 vértices."
+    ],
+    "answerIndex": 3,
+    "explanation": "Pela contagem das faces, A = (8 × 3 + 6 × 4) ÷ 2 = 24, e, por Euler, V = A + 2 − F = 24 + 2 − 14 = 12. Obter 48 arestas e 36 vértices decorre de esquecer a divisão por dois na contagem das arestas."
+  }
+]

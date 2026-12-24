@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Transformações gasosas",
+    "question": "Uma mesma amostra de gás ideal, sem vazamento, passa por duas etapas: primeiro é aquecida a volume constante até sua temperatura absoluta dobrar; depois, mantida a pressão atingida, expande-se até seu volume dobrar em relação ao inicial. Ao final, em comparação com o estado inicial, a amostra terá",
+    "options": [
+      "pressão igual ao quádruplo, volume igual ao dobro e temperatura absoluta igual ao quádruplo.",
+      "pressão igual à inicial, volume igual ao dobro e temperatura absoluta igual ao dobro.",
+      "pressão igual ao dobro, volume igual ao dobro e temperatura absoluta igual ao quádruplo.",
+      "pressão igual ao dobro, volume igual ao dobro e temperatura absoluta igual ao dobro."
+    ],
+    "answerIndex": 2,
+    "explanation": "Na etapa isovolumétrica, pela Lei de Charles (P/T = k), dobrar a temperatura absoluta dobra a pressão. Na etapa isobárica, pela Lei de Gay-Lussac (V/T = k), dobrar o volume dobra novamente a temperatura, mantendo a pressão já dobrada; a alternativa B esquece esse segundo aumento de temperatura."
+  },
+  {
+    "id": "q-2",
+    "topic": "Pressão e colisões",
+    "question": "Um gás ideal é comprimido, com a temperatura mantida constante, até ocupar metade do volume inicial. De acordo com a interpretação microscópica apresentada na aula, o aumento da pressão nesse processo decorre de",
+    "options": [
+      "aumento da frequência das colisões com as paredes, mantidas a força média das colisões e a energia cinética das partículas.",
+      "aumento da energia cinética das partículas, acompanhado de manutenção da frequência e da força média das colisões com as paredes.",
+      "aumento da frequência e da força média das colisões com as paredes, acompanhado de aumento da energia cinética das partículas.",
+      "aumento da força média das colisões com as paredes, mantidas a frequência das colisões e a energia cinética das partículas."
+    ],
+    "answerIndex": 0,
+    "explanation": "A pressão é consequência das colisões com as paredes: ao reduzir o volume a temperatura constante, aumenta a frequência das colisões. A força média e a energia cinética não aumentam, pois dependem da temperatura — a energia cinética, exclusivamente dela —, ao contrário do que afirma a alternativa C."
+  },
+  {
+    "id": "q-3",
+    "topic": "Avogadro e Boyle",
+    "question": "Dois recipientes fechados e de mesmo volume contêm gases ideais diferentes, sob mesma pressão e mesma temperatura. Depois, apenas o primeiro é comprimido isotermicamente até metade de seu volume, sem vazamento, enquanto o segundo permanece inalterado. Em relação ao segundo, o primeiro passará a apresentar",
+    "options": [
+      "o mesmo número de mols e a mesma pressão.",
+      "o mesmo número de mols e o dobro da pressão.",
+      "metade do número de mols e a mesma pressão.",
+      "metade do número de mols e o dobro da pressão."
+    ],
+    "answerIndex": 1,
+    "explanation": "Inicialmente, pela hipótese de Avogadro, gases diferentes em mesmo volume, pressão e temperatura têm o mesmo número de mols, e a compressão sem vazamento não altera esse número. Pela Lei de Boyle (P·V = k), reduzir o volume à metade dobra a pressão; a alternativa C erra ao supor que os mols acompanham apenas a redução do volume."
+  }
+]

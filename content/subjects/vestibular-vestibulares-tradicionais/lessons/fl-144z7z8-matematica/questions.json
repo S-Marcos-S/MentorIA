@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Trigonometria: seno da soma, diferença e arco duplo",
+    "question": "Um aluno registrou três cálculos: I. sen 75 = sen 30 · cos 45 + sen 45 · cos 30; II. sen(45 − 30) = sen 45 · cos 30 + sen 30 · cos 45; III. sen(2a) = 2 · sen a · cos a. Considerando as fórmulas da aula, quais registros estão corretos?",
+    "options": [
+      "Apenas I e III estão corretos.",
+      "Apenas I e II estão corretos.",
+      "I, II e III estão corretos.",
+      "Apenas II e III estão corretos."
+    ],
+    "answerIndex": 0,
+    "explanation": "I está correto porque sen 75 é tratado como sen(30 + 45), com soma dos dois produtos, e III reproduz sen(2a) = 2 · sen a · cos a. II é o erro mais tentador: na diferença, o segundo produto é subtraído — sen 45 · cos 30 − sen 30 · cos 45 —, e não somado como na fórmula de sen(a + b)."
+  },
+  {
+    "id": "q-2",
+    "topic": "Polígonos: nomes e exceção",
+    "question": "Segundo a nomenclatura apresentada na aula, uma sequência de polígonos com 11, 12, 15 e 18 lados, nessa ordem, deve ser nomeada como:",
+    "options": [
+      "undecágono, dodecágono, pentadecágono e octadecágono.",
+      "undecágono, dodecágono, icoságono e polígono de 18 lados.",
+      "undecágono, dodecágono, pentadecágono e polígono de 18 lados.",
+      "dodecágono, undecágono, pentadecágono e polígono de 18 lados."
+    ],
+    "answerIndex": 2,
+    "explanation": "Na aula, 11 lados é undecágono, 12 é dodecágono e 15 é pentadecágono. Como 18 está entre os números sem tradução do grego para o latim, diz-se polígono de 18 lados; a alternativa C é tentadora por inventar um nome por analogia, ignorando essa exceção."
+  },
+  {
+    "id": "q-3",
+    "topic": "Gráficos de funções: transformações",
+    "question": "Considere h(x) = f(x) − 3, p(x) = f(x − 3) e q(x) = −f(x). Em relação ao gráfico de f, o que ocorre, respectivamente, com h, p e q?",
+    "options": [
+      "h desce no eixo y; p desloca-se para a direita no eixo x; q gira em torno do próprio eixo.",
+      "h desce no eixo y; p desloca-se para a direita no eixo x; q desloca-se para baixo no eixo y.",
+      "h sobe no eixo y; p desloca-se para a direita no eixo x; q gira em torno do próprio eixo.",
+      "h desce no eixo y; p desloca-se para a esquerda no eixo x; q gira em torno do próprio eixo."
+    ],
+    "answerIndex": 0,
+    "explanation": "Em h(x) = f(x) − 3, o termo externo negativo faz o gráfico descer no eixo y; em p(x) = f(x − 3), o k interno é negativo e o deslocamento é para a direita no eixo x, enquanto −f(x) gira em torno do próprio eixo. A alternativa B é a mais tentadora porque interpreta o −3 interno como deslocamento para a esquerda, invertendo a regra de f(x + k)."
+  }
+]

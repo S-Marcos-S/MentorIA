@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Calor latente e unidades",
+    "question": "Uma amostra de 50 g sofre liquefação completa. Dado L = -80 cal/g para esse processo, qual descrição corresponde ao calor trocado, expresso no SI, e ao comportamento da temperatura durante a mudança de estado?",
+    "options": [
+      "-16.720 J, calor liberado em processo exotérmico, com temperatura constante durante a liquefação.",
+      "-16.720 J, calor liberado em processo exotérmico, com diminuição da temperatura durante a liquefação.",
+      "+16.720 J, calor absorvido em processo endotérmico, com temperatura constante durante a liquefação.",
+      "-4.000 J, calor liberado em processo exotérmico, com temperatura constante durante a liquefação."
+    ],
+    "answerIndex": 0,
+    "explanation": "Por Q = m.L, tem-se Q = 50 × (-80) = -4.000 cal, que correspondem a -16.720 J, pois 1 cal = 4,18 J; a liquefação é exotérmica, com L negativo, e a temperatura não se altera na mudança de estado. A alternativa de -4.000 J é tentadora, mas trata caloria como se fosse joule."
+  },
+  {
+    "id": "q-2",
+    "topic": "Leis de Boyle-Mariotte e Charles",
+    "question": "Considere duas amostras de gás ideal. Na primeira, mantida a temperatura, o volume é reduzido à metade. Na segunda, mantido o volume, a temperatura em kelvin é duplicada. O efeito sobre a pressão e a lei aplicável em cada caso são, respectivamente:",
+    "options": [
+      "Pressão cai à metade, por Boyle-Mariotte (isotérmica); pressão dobra, por Charles (isocórica).",
+      "Pressão dobra, por Boyle-Mariotte (isotérmica); pressão cai à metade, por Charles (isocórica).",
+      "Pressão dobra, por Gay-Lussac (isobárica); pressão dobra, por Boyle-Mariotte (isotérmica).",
+      "Pressão dobra, por Boyle-Mariotte (isotérmica); pressão dobra, por Charles (isocórica)."
+    ],
+    "answerIndex": 3,
+    "explanation": "Na isotérmica, P = K/V, logo reduzir V à metade dobra P, conforme Boyle-Mariotte; na isocórica, Charles estabelece P e T diretamente proporcionais, logo duplicar T dobra P. A alternativa que cita Gay-Lussac e Boyle-Mariotte acerta os efeitos, mas troca as leis: Gay-Lussac é isobárica e Boyle-Mariotte não se aplica ao segundo caso, de volume constante."
+  },
+  {
+    "id": "q-3",
+    "topic": "Capacidade térmica e calor específico",
+    "question": "Sob a mesma insolação, a areia da praia aquece bem mais depressa que a água do mar. Na cozinha, com massas iguais e a mesma fonte de calor, a água demora mais a ferver que o leite. A explicação coerente com a aula é:",
+    "options": [
+      "A areia tem baixa capacidade térmica e a água do mar, alta; a água tem calor específico maior que o leite, exigindo mais calor para elevar sua temperatura.",
+      "A areia tem baixa capacidade térmica e a água do mar, alta; a água tem calor específico menor que o leite, por isso sua temperatura sobe mais lentamente.",
+      "A areia tem baixa capacidade térmica e a água do mar, alta; a água demora porque, ao ferver, seu calor latente é negativo e o processo é exotérmico.",
+      "A areia tem alta capacidade térmica e a água do mar, baixa; a água tem calor específico maior que o leite, exigindo mais calor para elevar sua temperatura."
+    ],
+    "answerIndex": 0,
+    "explanation": "A aula atribui baixa capacidade térmica à areia e alta à água dos mares, e explica a fervura mais lenta da água por seu calor específico maior que o do leite. A alternativa do calor latente negativo confunde os processos: a vaporização é endotérmica, enquanto o latente negativo caracteriza solidificação e liquefação."
+  }
+]

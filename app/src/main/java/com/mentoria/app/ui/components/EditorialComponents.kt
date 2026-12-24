@@ -1,0 +1,474 @@
+package com.mentoria.app.ui.components
+
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Download
+import androidx.compose.material.icons.rounded.Lightbulb
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.mentoria.app.data.model.DownloadState
+import com.mentoria.app.ui.theme.MentorIaThemeDefaults
+
+/**
+ * Hairline bordered surface matching MentorIA's editorial minimalist aesthetic
+ * in both Pure Black AMOLED and Light themes.
+ */
+@Composable
+fun EditorialCard(
+    modifier: Modifier = Modifier,
+    cornerRadius: Dp = 16.dp,
+    borderColor: Color = MentorIaThemeDefaults.extended.cardBorder,
+    containerColor: Color = MentorIaThemeDefaults.extended.cardBackground,
+    onClick: (() -> Unit)? = null,
+    content: @Composable () -> Unit,
+) {
+    val shape = RoundedCornerShape(cornerRadius)
+    Surface(
+        modifier = modifier
+            .clip(shape)
+            .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
+        shape = shape,
+        color = containerColor,
+        border = BorderStroke(1.dp, borderColor),
+        tonalElevation = 0.dp,
+        shadowElevation = 0.dp,
+    ) {
+        content()
+    }
+}
+
+/**
+ * Single-line non-wrapping pill used for filter chips, lesson mode tabs, and
+ * compact action buttons. Never wraps text onto two lines.
+ */
+@Composable
+fun SingleLinePill(
+    label: String,
+    selected: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    icon: ImageVector? = null,
+    paddingValues: PaddingValues = PaddingValues(horizontal = 14.dp, vertical = 9.dp),
+) {
+    val extended = MentorIaThemeDefaults.extended
+    val bgColor by animateColorAsState(
+        targetValue = if (selected) MaterialTheme.colorScheme.primary else extended.cardBackground,
+        animationSpec = tween(180),
+        label = "pillBg",
+    )
+    val contentColor by animateColorAsState(
+        targetValue = if (selected) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface,
+        animationSpec = tween(180),
+        label = "pillFg",
+    )
+    val borderColor by animateColorAsState(
+        targetValue = if (selected) MaterialTheme.colorScheme.primary else extended.cardBorder,
+        animationSpec = tween(180),
+        label = "pillBorder",
+    )
+
+    Surface(
+        modifier = modifier
+            .clip(CircleShape)
+            .clickable(onClick = onClick),
+        shape = CircleShape,
+        color = bgColor,
+        border = BorderStroke(1.dp, borderColor),
+    ) {
+        Row(
+            modifier = Modifier.padding(paddingValues),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            if (icon != null) {
+                Icon(
+                    imageVector = icon,
+                    contentDescription = null,
+                    tint = contentColor,
+                    modifier = Modifier.size(16.dp),
+                )
+            }
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelLarge,
+                color = contentColor,
+                maxLines = 1,
+                softWrap = false,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
+    }
+}
+
+/**
+ * Compact non-wrapping offline download pill button with live circular progress.
+ */
+@Composable
+fun OfflineActionPill(
+    state: DownloadState,
+    onDownload: () -> Unit,
+    onRemove: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val extended = MentorIaThemeDefaults.extended
+    val isDownloaded = state is DownloadState.Downloaded
+    val isDownloading = state is DownloadState.Downloading
+
+    val bgColor = when {
+        isDownloaded -> extended.successContainer
+        else -> extended.cardBackground
+    }
+    val borderColor = when {
+        isDownloaded -> extended.success.copy(alpha = 0.45f)
+        else -> extended.cardBorder
+    }
+    val tint = when {
+        isDownloaded -> extended.success
+        else -> MaterialTheme.colorScheme.onSurface
+    }
+
+    Surface(
+        modifier = modifier
+            .clip(CircleShape)
+            .clickable(enabled = !isDownloading) {
+                if (isDownloaded) onRemove() else onDownload()
+            },
+        shape = CircleShape,
+        color = bgColor,
+        border = BorderStroke(1.dp, borderColor),
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            when (state) {
+                is DownloadState.Downloading -> {
+                    CircularProgressIndicator(
+                        progress = { state.progress },
+                        modifier = Modifier.size(15.dp),
+                        strokeWidth = 2.dp,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                    Text(
+                        text = "${(state.progress * 100).toInt()}%",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.primary,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
+                }
+
+                is DownloadState.Downloaded -> {
+                    Icon(
+                        imageVector = Icons.Rounded.CheckCircle,
+                        contentDescription = null,
+                        tint = tint,
+                        modifier = Modifier.size(15.dp),
+                    )
+                    Text(
+                        text = "Offline",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = tint,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
+                }
+
+                else -> {
+                    Icon(
+                        imageVector = Icons.Rounded.Download,
+                        contentDescription = null,
+                        tint = tint,
+                        modifier = Modifier.size(15.dp),
+                    )
+                    Text(
+                        text = "Baixar",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = tint,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
+                }
+            }
+        }
+    }
+}
+
+fun parseHexColor(hex: String, fallback: Color = Color(0xFF5C7CFA)): Color {
+    return runCatching {
+        Color(android.graphics.Color.parseColor(hex))
+    }.getOrDefault(fallback)
+}
+
+fun formatByteSize(bytes: Long): String {
+    if (bytes <= 0L) return "0 KB"
+    val kb = bytes / 1024.0
+    if (kb < 1024.0) return "${kb.toInt().coerceAtLeast(1)} KB"
+    val mb = kb / 1024.0
+    return String.format("%.1f MB", mb)
+}
+
+fun formatCompactCount(count: Int): String {
+    return when {
+        count >= 1000 -> String.format("%.1fk", count / 1000.0)
+        else -> count.toString()
+    }
+}
+
+sealed interface MarkdownBlock {
+    data class Heading(val level: Int, val text: String) : MarkdownBlock
+    data class Paragraph(val text: String) : MarkdownBlock
+    data class Bullet(val text: String) : MarkdownBlock
+    data class KeyPointsBox(val title: String, val bullets: List<String>) : MarkdownBlock
+}
+
+/**
+ * Parses clean editorial lesson markdown into structured visual blocks,
+ * automatically elevating '## Pontos-chave' sections into highlighted callouts.
+ */
+fun parseEditorialMarkdown(raw: String): List<MarkdownBlock> {
+    val lines = raw.lines()
+    val blocks = mutableListOf<MarkdownBlock>()
+    var inKeyPoints = false
+    val keyPointBullets = mutableListOf<String>()
+
+    fun flushKeyPoints() {
+        if (keyPointBullets.isNotEmpty()) {
+            blocks.add(MarkdownBlock.KeyPointsBox("Pontos-chave", keyPointBullets.toList()))
+            keyPointBullets.clear()
+        }
+        inKeyPoints = false
+    }
+
+    for (rawLine in lines) {
+        val line = rawLine.trim()
+        if (line.isEmpty()) continue
+
+        // Skip metadata bullet lines in voice scripts when rendered as text
+        if (line.startsWith("- Status:") || line.startsWith("- Matéria:") || line.startsWith("- Tema:") || line.startsWith("- Duração")) {
+            continue
+        }
+
+        if (line.startsWith("### ")) {
+            if (inKeyPoints) flushKeyPoints()
+            blocks.add(MarkdownBlock.Heading(3, line.removePrefix("### ").trim()))
+        } else if (line.startsWith("## ")) {
+            val title = line.removePrefix("## ").trim()
+            if (title.equals("Pontos-chave", ignoreCase = true) || title.equals("Pontos chave", ignoreCase = true)) {
+                inKeyPoints = true
+            } else {
+                if (inKeyPoints) flushKeyPoints()
+                blocks.add(MarkdownBlock.Heading(2, title))
+            }
+        } else if (line.startsWith("# ")) {
+            if (inKeyPoints) flushKeyPoints()
+            blocks.add(MarkdownBlock.Heading(1, line.removePrefix("# ").trim()))
+        } else if (line.startsWith("- ") || line.startsWith("* ")) {
+            val content = line.substring(2).trim()
+            if (inKeyPoints) {
+                keyPointBullets.add(content)
+            } else {
+                blocks.add(MarkdownBlock.Bullet(content))
+            }
+        } else {
+            if (inKeyPoints) {
+                keyPointBullets.add(line)
+            } else {
+                blocks.add(MarkdownBlock.Paragraph(line))
+            }
+        }
+    }
+    if (inKeyPoints) flushKeyPoints()
+    return blocks
+}
+
+fun buildInlineFormattedText(raw: String, boldColor: Color): AnnotatedString {
+    return buildAnnotatedString {
+        var idx = 0
+        while (idx < raw.length) {
+            val startBold = raw.indexOf("**", idx)
+            if (startBold == -1) {
+                append(raw.substring(idx))
+                break
+            }
+            if (startBold > idx) {
+                append(raw.substring(idx, startBold))
+            }
+            val endBold = raw.indexOf("**", startBold + 2)
+            if (endBold == -1) {
+                append(raw.substring(startBold + 2))
+                break
+            }
+            withStyle(SpanStyle(fontWeight = FontWeight.SemiBold, color = boldColor)) {
+                append(raw.substring(startBold + 2, endBold))
+            }
+            idx = endBold + 2
+        }
+    }
+}
+
+@Composable
+fun MarkdownEditorialContent(
+    blocks: List<MarkdownBlock>,
+    fontScale: Float,
+    modifier: Modifier = Modifier,
+) {
+    val extended = MentorIaThemeDefaults.extended
+    val primaryText = MaterialTheme.colorScheme.onBackground
+    val secondaryText = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.88f)
+    val accent = MaterialTheme.colorScheme.primary
+
+    Column(
+        modifier = modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        blocks.forEach { block ->
+            when (block) {
+                is MarkdownBlock.Heading -> {
+                    val topSpace = if (block.level <= 2) 10.dp else 6.dp
+                    Spacer(modifier = Modifier.height(topSpace))
+                    Text(
+                        text = block.text,
+                        style = when (block.level) {
+                            1 -> MaterialTheme.typography.headlineMedium.copy(fontSize = (24f * fontScale).sp)
+                            2 -> MaterialTheme.typography.titleLarge.copy(fontSize = (19f * fontScale).sp)
+                            else -> MaterialTheme.typography.titleMedium.copy(fontSize = (16f * fontScale).sp)
+                        },
+                        color = primaryText,
+                    )
+                }
+
+                is MarkdownBlock.Paragraph -> {
+                    Text(
+                        text = buildInlineFormattedText(block.text, primaryText),
+                        style = MaterialTheme.typography.bodyLarge.copy(
+                            fontSize = (16f * fontScale).sp,
+                            lineHeight = (26f * fontScale).sp,
+                        ),
+                        color = secondaryText,
+                    )
+                }
+
+                is MarkdownBlock.Bullet -> {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.Top,
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .padding(top = 10.dp)
+                                .size(6.dp)
+                                .clip(CircleShape)
+                                .background(accent),
+                        )
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Text(
+                            text = buildInlineFormattedText(block.text, primaryText),
+                            style = MaterialTheme.typography.bodyLarge.copy(
+                                fontSize = (15.5f * fontScale).sp,
+                                lineHeight = (24.5f * fontScale).sp,
+                            ),
+                            color = secondaryText,
+                            modifier = Modifier.weight(1f),
+                        )
+                    }
+                }
+
+                is MarkdownBlock.KeyPointsBox -> {
+                    Spacer(modifier = Modifier.height(6.dp))
+                    EditorialCard(
+                        modifier = Modifier.fillMaxWidth(),
+                        borderColor = accent.copy(alpha = 0.35f),
+                        containerColor = extended.cardBackground,
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(IntrinsicSize.Min),
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .width(4.dp)
+                                    .fillMaxHeight()
+                                    .background(accent),
+                            )
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(16.dp),
+                                verticalArrangement = Arrangement.spacedBy(10.dp),
+                            ) {
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.Lightbulb,
+                                        contentDescription = null,
+                                        tint = accent,
+                                        modifier = Modifier.size(18.dp),
+                                    )
+                                    Text(
+                                        text = block.title,
+                                        style = MaterialTheme.typography.titleMedium,
+                                        color = primaryText,
+                                    )
+                                }
+                                block.bullets.forEach { bullet ->
+                                    Text(
+                                        text = buildInlineFormattedText("• $bullet", primaryText),
+                                        style = MaterialTheme.typography.bodyMedium.copy(
+                                            fontSize = (14.5f * fontScale).sp,
+                                            lineHeight = (22f * fontScale).sp,
+                                        ),
+                                        color = secondaryText,
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

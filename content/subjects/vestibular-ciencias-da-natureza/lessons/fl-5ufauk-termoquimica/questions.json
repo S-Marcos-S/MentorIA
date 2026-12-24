@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Combustão e poder calorífico",
+    "question": "Dois combustíveis hipotéticos têm combustão completa: X libera 2.000 kJ por mol e possui massa molar de 100 g/mol; Y libera 1.200 kJ por mol e possui massa molar de 40 g/mol. Na comparação da eficácia como combustível, é correto afirmar que:",
+    "options": [
+      "Y é mais eficaz, pois libera 30 kJ/g, mais que os 20 kJ/g de X, mas sua combustão tem ΔH > 0 por liberar menos por mol.",
+      "X é mais eficaz, pois libera mais energia por mol que Y, critério que define o poder calorífico, e sua combustão tem ΔH < 0.",
+      "X é mais eficaz, pois seu poder calorífico é de 0,05 kJ/g, superior ao de Y, de aproximadamente 0,033 kJ/g, com ΔH < 0.",
+      "Y é mais eficaz, pois libera 30 kJ/g, mais que os 20 kJ/g de X, critério do poder calorífico, e sua combustão tem ΔH < 0."
+    ],
+    "answerIndex": 3,
+    "explanation": "O poder calorífico compara kJ liberados por grama: X fornece 2.000/100 = 20 kJ/g e Y, 1.200/40 = 30 kJ/g, sendo a combustão sempre exotérmica (ΔH < 0). A alternativa que escolhe X confunde eficácia com liberação por mol, comparação rejeitada porque a massa molar altera o resultado."
+  },
+  {
+    "id": "q-2",
+    "topic": "Estabilidade e energia de ligação",
+    "question": "Considere dois compostos, A e B, sendo o ΔH de formação de A menor que o de B. Considere ainda duas ligações, em C e em D, sendo a energia de ligação em C maior que a energia de ligação em D. A conclusão compatível com a aula é:",
+    "options": [
+      "A é mais estável e menos reativo que B, enquanto a ligação em C é menos estável que a ligação em D, pois libera mais energia ao ser formada.",
+      "A é menos estável e mais reativo que B, enquanto a ligação em C é mais estável que a ligação em D, pois exige mais energia para ser rompida.",
+      "A é menos estável e mais reativo que B, enquanto a ligação em C é menos estável que a ligação em D, pois sua maior energia facilita o rompimento.",
+      "A é mais estável e menos reativo que B, enquanto a ligação em C é mais estável que a ligação em D, pois exige mais energia para ser rompida."
+    ],
+    "answerIndex": 3,
+    "explanation": "Em reações químicas, menor ΔH indica maior estabilidade e menor reatividade; já maior energia de ligação indica ligação mais estável, porque demanda mais energia para rompê-la. A alternativa tentadora aplica a lógica do ΔH à ligação e conclui, incorretamente, que a ligação em C seria menos estável."
+  },
+  {
+    "id": "q-3",
+    "topic": "Lei de Hess",
+    "question": "Para obter a reação A → C pela Lei de Hess, dispõe-se de: (I) A → B, ΔH = −100 kJ; (II) C → B, ΔH = −40 kJ. Ao montar o ciclo, o ΔH de A → C é:",
+    "options": [
+      "+60 kJ, pois a equação I deve ser invertida para B → A, passando seu ΔH a +100 kJ, que se soma aos −40 kJ de II.",
+      "−60 kJ, pois a equação II deve ser invertida para B → C, passando seu ΔH a +40 kJ, que se soma aos −100 kJ de I.",
+      "+140 kJ, pois as equações I e II devem ser invertidas, passando seus ΔH a +100 kJ e +40 kJ, respectivamente, antes da soma.",
+      "−140 kJ, pois a equação II deve ser invertida para B → C, mantendo seu ΔH em −40 kJ, que se soma aos −100 kJ de I."
+    ],
+    "answerIndex": 1,
+    "explanation": "Inverter II gera B → C e troca o sinal de seu ΔH para +40 kJ; somando a I, obtém-se −100 + 40 = −60 kJ para A → C. A alternativa de −140 kJ acerta a inversão da equação, mas comete o erro de não inverter também o sinal do ΔH."
+  }
+]

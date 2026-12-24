@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Força dos oxiácidos pelo Δ",
+    "question": "Classificando apenas pela faixa de força indicada por Δ = O − H ionizáveis, sem desempate por eletronegatividade, qual ordenação de H3PO4, H2SO4, HNO3 e HClO4 está correta?",
+    "options": [
+      "HNO3 = HClO4 < H2SO4 < H3PO4, pois a faixa de força aumenta com o número de hidrogênios da fórmula.",
+      "HNO3 < H3PO4 = H2SO4 = HClO4, pois a faixa de força aumenta apenas com o número de oxigênios da fórmula.",
+      "HClO4 < H2SO4 = HNO3 < H3PO4, pois quanto maior o valor de Δ, menor é a faixa de força do oxiácido.",
+      "H3PO4 < H2SO4 = HNO3 < HClO4, pois Δ vale, respectivamente, 1, 2, 2 e 3 para esses ácidos."
+    ],
+    "answerIndex": 3,
+    "explanation": "Os valores são H3PO4: 4 − 3 = 1, moderado; H2SO4: 4 − 2 = 2 e HNO3: 3 − 1 = 2, fortes; HClO4: 4 − 1 = 3, muito forte. Contar apenas os hidrogênios é o erro tentador, pois o H3PO4 tem mais H ionizáveis, mas apresenta o menor Δ do conjunto."
+  },
+  {
+    "id": "q-2",
+    "topic": "Eletronegatividade e força dos ácidos",
+    "question": "Considere dois pares de ácidos do mesmo grupo. No par de hidrácidos, o ametal do ácido A é mais eletronegativo que o do ácido B; no par de oxiácidos, com o mesmo Δ, o ametal do ácido C é mais eletronegativo que o do ácido D. Qual comparação está correta?",
+    "options": [
+      "A é mais fraco que B, e C é mais fraco que D, pois maior eletronegatividade sempre dificulta a liberação do H+.",
+      "A é mais forte que B, mas C é mais fraco que D, pois a relação se inverte entre hidrácidos e oxiácidos de mesmo Δ.",
+      "A é mais fraco que B, mas C é mais forte que D, pois a relação se inverte entre hidrácidos e oxiácidos de mesmo Δ.",
+      "A é mais forte que B, e C é mais forte que D, pois maior eletronegatividade sempre aumenta a força do ácido."
+    ],
+    "answerIndex": 2,
+    "explanation": "Nos hidrácidos do mesmo grupo, eletronegatividade e força são inversamente proporcionais, logo A é mais fraco que B. Entre oxiácidos de mesmo Δ, maior eletronegatividade indica maior força, logo C é mais forte que D; a alternativa que troca esses sentidos inverte as duas regras."
+  },
+  {
+    "id": "q-3",
+    "topic": "Volatilidade e diluição segura",
+    "question": "Em uma bancada há HCl, HF, HNO3 e H2SO4 concentrado, que será diluído. Aplicando as exceções de volatilidade e a regra de segurança da aula, qual classificação e conduta estão corretas?",
+    "options": [
+      "HCl e HNO3 são voláteis, HF e H2SO4 não são voláteis, e a água deve ser adicionada ao H2SO4.",
+      "HCl e HNO3 são voláteis, HF e H2SO4 não são voláteis, e o H2SO4 deve ser adicionado à água.",
+      "HCl e HF são voláteis, HNO3 e H2SO4 não são voláteis, e o H2SO4 deve ser adicionado à água.",
+      "HCl e HF são voláteis, HNO3 e H2SO4 não são voláteis, e a água deve ser adicionada ao H2SO4."
+    ],
+    "answerIndex": 1,
+    "explanation": "HCl, como hidrácido, e HNO3 são voláteis, enquanto HF é a exceção entre os hidrácidos e H2SO4, oxiácido, é fixo. Na diluição, adiciona-se o ácido à água, pois a ionização é extremamente exotérmica; generalizar 'hidrácido volátil e oxiácido fixo' ignora justamente HF e HNO3."
+  }
+]

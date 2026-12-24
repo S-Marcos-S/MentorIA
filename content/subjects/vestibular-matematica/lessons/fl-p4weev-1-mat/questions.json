@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Equivalência entre litro, dm³ e cm³",
+    "question": "Um reservatório tem capacidade de 2,75 L. Ao expressar essa mesma capacidade em decímetros cúbicos e em centímetros cúbicos, respectivamente, obtém-se:",
+    "options": [
+      "0,275 dm³ e 27 500 cm³",
+      "27,5 dm³ e 2 750 cm³",
+      "2,75 dm³ e 2 750 cm³",
+      "2,75 dm³ e 275 cm³"
+    ],
+    "answerIndex": 2,
+    "explanation": "Como 1 L = 1 dm³, o valor numérico não muda: 2,75 dm³. Como 1 L = 1 000 cm³, multiplica-se 2,75 por 1 000, obtendo 2 750 cm³; a alternativa com 275 cm³ é tentadora, mas aplica indevidamente o fator 100 em vez de 1 000."
+  },
+  {
+    "id": "q-2",
+    "topic": "Equivalência entre litro, dm³ e cm³",
+    "question": "Considere três volumes: A = 4 dm³, B = 3 500 cm³ e C = 3,8 L. A ordem crescente correta desses volumes é:",
+    "options": [
+      "A < C < B",
+      "B < C < A",
+      "C < B < A",
+      "B < A < C"
+    ],
+    "answerIndex": 1,
+    "explanation": "Convertendo para litros, A = 4 L, pois 1 dm³ = 1 L, e B = 3,5 L, pois 1 000 cm³ = 1 L; logo, 3,5 L < 3,8 L < 4 L. A alternativa B < A < C é tentadora para quem trata 4 dm³ como menor que 3,8 L, ignorando que dm³ e litro têm o mesmo valor numérico."
+  },
+  {
+    "id": "q-3",
+    "topic": "Equivalência entre litro, dm³ e cm³",
+    "question": "Um recipiente A contém 1,2 L e um recipiente B contém 900 cm³. Reunindo os dois conteúdos, o volume total, expresso em dm³, é de:",
+    "options": [
+      "12,9 dm³",
+      "2,1 dm³",
+      "10,2 dm³",
+      "1,29 dm³"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tem-se 1,2 L = 1,2 dm³ e 900 cm³ = 0,9 dm³, pois 1 dm³ = 1 000 cm³; portanto, o total é 1,2 + 0,9 = 2,1 dm³. A alternativa 10,2 dm³ é tentadora, mas resulta de dividir 900 por 100, obtendo 9 dm³ em vez de 0,9 dm³."
+  }
+]

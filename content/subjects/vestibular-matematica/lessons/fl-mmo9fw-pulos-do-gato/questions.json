@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Pulos do Gato – área e proporção",
+    "question": "Uma palavra “eco” está escrita em fonte de tamanho 192, formada por quadrados de lado x e círculos de raio x/3. Mantida a forma da palavra, deseja-se reduzir sua área a 1/16 da área original. Qual deverá ser o novo tamanho da fonte?",
+    "options": [
+      "Tamanho 12",
+      "Tamanho 48",
+      "Tamanho 96",
+      "Tamanho 64"
+    ],
+    "answerIndex": 1,
+    "explanation": "Como a área varia com o quadrado da medida linear, a razão linear é a raiz quadrada de 1/16, ou seja, 1/4; logo, o tamanho passa a 192/4 = 48. Dividir 192 diretamente por 16, obtendo 12, trata a área como se variasse linearmente, e o raio x/3 é uma informação desnecessária."
+  },
+  {
+    "id": "q-2",
+    "topic": "Pulos do Gato – porcentagem",
+    "question": "Uma empresa tem 1.200 funcionários, dos quais 10 são pessoas com deficiência, e precisa que 5% de seu quadro seja formado por pessoas com deficiência. Contratando apenas funcionários com deficiência, qual equação determina corretamente x, o número de contratações necessárias?",
+    "options": [
+      "0,05 × (1.200 + x) = 10 + x",
+      "0,05 × (1.200 + x) = 10",
+      "0,05 × 1.200 = 10 + x",
+      "0,05 × (1.200 + x) = x"
+    ],
+    "answerIndex": 0,
+    "explanation": "Cada contratação aumenta simultaneamente o total de funcionários e o número de funcionários com deficiência, por isso x aparece nos dois lados da equação correta. A alternativa mais tentadora mantém o total fixo em 1.200 e leva a 50 contratações, mas ignora que os 5% passam a incidir sobre um quadro maior."
+  },
+  {
+    "id": "q-3",
+    "topic": "Pulos do Gato – espessura e volume",
+    "question": "Um objeto cúbico de 20 cm de aresta será guardado, sem folga, em uma caixa cúbica cuja espessura é de 1 cm em todas as faces. Qual é o volume externo dessa caixa?",
+    "options": [
+      "9.261 cm³",
+      "8.000 cm³",
+      "10.648 cm³",
+      "13.824 cm³"
+    ],
+    "answerIndex": 2,
+    "explanation": "A espessura está presente nos dois lados de cada dimensão, de modo que a aresta externa mede 20 + 1 + 1 = 22 cm e o volume externo é 22³ = 10.648 cm³. A alternativa de 9.261 cm³ resulta de somar a espessura uma única vez, usando aresta de 21 cm."
+  }
+]

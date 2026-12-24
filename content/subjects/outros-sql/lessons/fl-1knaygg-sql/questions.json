@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Expansão de SQL",
+    "question": "Durante uma revisão, um estudante precisa apresentar a expansão completa de SQL cumprindo simultaneamente duas exigências: empregar a palavra correspondente a cada letra e manter a ordem S–Q–L. Qual apresentação atende às duas exigências?",
+    "options": [
+      "Structured Question Language",
+      "Structured Query Language",
+      "Standard Query Language",
+      "Structured Query Logic"
+    ],
+    "answerIndex": 1,
+    "explanation": "A expansão da aula é Structured Query Language, com as palavras dispostas exatamente na ordem das letras S, Q e L. A alternativa Structured Question Language é tentadora pela proximidade de sentido, mas a aula fixa Q como Query, e não como Question."
+  },
+  {
+    "id": "q-2",
+    "topic": "Ordem das palavras em SQL",
+    "question": "Um candidato escreveu “Query Structured Language” e justificou que, como a leitura em português é “linguagem de consulta estruturada”, a forma inglesa poderia começar pela palavra correspondente à consulta. Conforme a aula, qual é o diagnóstico adequado dessa resposta?",
+    "options": [
+      "A justificativa falha: a forma inglesa segue S–Q–L, com Structured antes de Query e Language por último.",
+      "O erro está só em Language, que deveria vir primeiro, mantendo Query antes de Structured.",
+      "A expansão está correta, pois a leitura em português autoriza inverter Structured e Query na forma inglesa.",
+      "O erro está só em Query, que deveria ser substituída por Question, mantendo a ordem apresentada."
+    ],
+    "answerIndex": 0,
+    "explanation": "A ordem inglesa acompanha exatamente S–Q–L: Structured, Query e Language. A alternativa que aceita a inversão confunde a compreensão em português, “linguagem de consulta estruturada”, com a sequência das palavras que formam a sigla."
+  },
+  {
+    "id": "q-3",
+    "topic": "Correspondência letra-palavra",
+    "question": "Ao criar um mnemônico, um aluno lê de trás para frente as três palavras da expansão de SQL e afirma que a sequência resultante ainda representa a mesma sigla. Qual sequência ele obtém e por que a afirmação dele está errada?",
+    "options": [
+      "Query–Language–Structured, pois a leitura invertida não preserva a ordem S–Q–L da expansão.",
+      "Structured–Language–Query, pois a leitura invertida não preserva a ordem S–Q–L da expansão.",
+      "Language–Query–Structured, pois a leitura invertida não preserva a ordem S–Q–L da expansão.",
+      "Language–Structured–Query, pois a leitura invertida não preserva a ordem S–Q–L da expansão."
+    ],
+    "answerIndex": 2,
+    "explanation": "A expansão é Structured–Query–Language; lida de trás para frente, ela se torna Language–Query–Structured. Essa sequência não representa SQL porque a ordem das palavras deve acompanhar S–Q–L, enquanto Query–Language–Structured nem corresponde à inversão completa."
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "15 - Eletromagnetismo Teoria – Solenoide",
+    "question": "Em um solenoide, mantida a permeabilidade magnética do meio, o número de espiras e a intensidade da corrente são duplicados, enquanto o comprimento é quadruplicado. Em relação ao valor inicial, a intensidade do campo magnético no interior do solenoide:",
+    "options": [
+      "dobrará, pois o aumento conjunto de espiras e corrente supera o aumento do comprimento.",
+      "cairá à metade, pois o aumento do comprimento supera os aumentos de espiras e de corrente.",
+      "permanecerá a mesma, pois os aumentos de espiras e corrente são compensados pelo do comprimento.",
+      "quadruplicará, pois espiras e corrente duplicadas produzem efeito quatro vezes maior no campo."
+    ],
+    "answerIndex": 2,
+    "explanation": "Por B = μNi/L, duplicar N e i multiplica o numerador por quatro, mas quadruplicar L também multiplica o denominador por quatro, mantendo B. A alternativa de quadruplicar é tentadora porque considera apenas o numerador e ignora a variação do comprimento."
+  },
+  {
+    "id": "q-2",
+    "topic": "15 - Eletromagnetismo Teoria – Indução",
+    "question": "Dois circuitos fechados sofrem a mesma variação de fluxo magnético, no mesmo sentido, mas o segundo a sofre em metade do tempo gasto pelo primeiro. No segundo circuito, em comparação com o primeiro:",
+    "options": [
+      "a força eletromotriz induzida dobrará, e a corrente terá sentido oposto ao da variação do fluxo.",
+      "a força eletromotriz induzida dobrará, e a corrente terá o mesmo sentido da variação do fluxo.",
+      "a força eletromotriz induzida manterá a intensidade, e a corrente terá sentido oposto ao da variação do fluxo.",
+      "a força eletromotriz induzida cairá à metade, e a corrente terá sentido oposto ao da variação do fluxo."
+    ],
+    "answerIndex": 0,
+    "explanation": "Por e = -ΔΦ/Δt, mantido ΔΦ e reduzido Δt à metade, a intensidade da força eletromotriz induzida dobra. A última alternativa acerta esse cálculo, mas inverte a lei de Lenz: o sentido da corrente é oposto ao da variação que a originou."
+  },
+  {
+    "id": "q-3",
+    "topic": "15 - Eletromagnetismo Teoria – Transformador",
+    "question": "Um técnico monta um transformador para diminuir a tensão de um circuito alimentado em corrente alternada. Ele usa núcleo ferromagnético, bobinas independentes e bobina primária com número de espiras maior que o da secundária. Nessa montagem, a tensão na bobina secundária:",
+    "options": [
+      "será maior que a da primária, mantidos a corrente alternada e o núcleo ferromagnético.",
+      "será menor que a da primária, mantidos a corrente alternada e o núcleo ferromagnético.",
+      "será menor que a da primária, desde que o núcleo ferromagnético seja trocado por material diamagnético.",
+      "será menor que a da primária, desde que a alimentação passe a ser em corrente contínua."
+    ],
+    "answerIndex": 1,
+    "explanation": "Quando a bobina primária tem mais espiras que a secundária, a tensão é diminuída; o transformador funciona em corrente alternada e possui núcleo ferromagnético. A segunda alternativa é tentadora por associar maior número de espiras na primária a maior tensão, invertendo a relação apresentada na aula."
+  }
+]

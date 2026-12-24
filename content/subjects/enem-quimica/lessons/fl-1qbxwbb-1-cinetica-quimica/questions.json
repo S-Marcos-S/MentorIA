@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "1 - Cinética química",
+    "question": "Em uma reação, a entalpia dos reagentes é 20, a entalpia dos produtos é 50 e a energia do complexo ativado é 80, todas na mesma unidade. Aplicando as fórmulas da aula, quais são, respectivamente, ΔH e EAT?",
+    "options": [
+      "ΔH = 30 e EAT = 30.",
+      "ΔH = 60 e EAT = 30.",
+      "ΔH = 30 e EAT = 60.",
+      "ΔH = -30 e EAT = 60."
+    ],
+    "answerIndex": 2,
+    "explanation": "ΔH = H produto – H reagente = 50 – 20 = 30, e EAT = ECA – HR = 80 – 20 = 60. A alternativa ΔH = 30 e EAT = 30 é tentadora porque usa os produtos como subtraendo da energia de ativação (80 – 50), quando a fórmula subtrai HR, a entalpia dos reagentes."
+  },
+  {
+    "id": "q-2",
+    "topic": "1 - Cinética química",
+    "question": "Um aluno conhece HR = 15, EAT = 45 e ΔH = -10, na mesma unidade, mas não conhece ECA nem a entalpia dos produtos. Rearranjando as duas fórmulas da aula, ele deve obter, respectivamente, ECA e a entalpia dos produtos iguais a:",
+    "options": [
+      "60 e 25.",
+      "30 e 5.",
+      "60 e 5.",
+      "30 e 25."
+    ],
+    "answerIndex": 2,
+    "explanation": "De EAT = ECA – HR, obtém-se ECA = 45 + 15 = 60; de ΔH = H produto – HR, obtém-se H produto = -10 + 15 = 5. A alternativa 60 e 25 erra ao inverter a segunda relação, como se a entalpia dos produtos fosse HR – ΔH, em vez de isolar H produto a partir de ΔH = H produto – HR."
+  },
+  {
+    "id": "q-3",
+    "topic": "1 - Cinética química",
+    "question": "Mantendo ECA constante, suponha que HR e a entalpia dos produtos aumentem exatamente na mesma quantidade. Em relação aos valores iniciais, o que ocorre, respectivamente, com ΔH e com EAT?",
+    "options": [
+      "ΔH aumenta e EAT diminui.",
+      "ΔH permanece inalterado e EAT diminui.",
+      "ΔH permanece inalterado e EAT aumenta.",
+      "ΔH permanece inalterado e EAT também permanece inalterado."
+    ],
+    "answerIndex": 1,
+    "explanation": "Em ΔH = H produto – HR, os dois aumentos iguais se cancelam; em EAT = ECA – HR, apenas HR aumenta, com ECA constante, logo EAT diminui. A alternativa em que ambos permanecem inalterados é tentadora porque supõe cancelamento também em EAT, mas a entalpia dos produtos não entra nessa fórmula."
+  }
+]

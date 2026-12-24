@@ -1,0 +1,61 @@
+# 5 - Sociedade Brasileira e Movimentos Sociais
+
+- Matéria/grupo: ENEM · Filosofia e Sociologia
+- Tema: 5 - Sociedade Brasileira e Movimentos Sociais
+- Duração estimada: 12 min
+- Flashcards cobertos: 41
+- Gerada em: 2026-12-16
+
+A sociedade brasileira formou-se pela **miscigenação**, principalmente de **africanos, índios e portugueses**. Diante das **injustiças sociais**, os movimentos sociais buscam **promover melhorias sociais** e **alterar estruturas que favorecem elites**.
+
+## Movimentos sociais: conceito e tipos
+São um **ato combativo de agentes de classes sociais**, com relação normalmente **conflituosa com o Estado**. Muitas vezes reivindicam **direitos já garantidos por lei** e tiveram destaque no Brasil na **década de 1960**.
+- Tipos: **reivindicatórios, políticos e de classe**
+- Reivindicatórios: questões **imediatas**, por **pressão pública**
+
+## Trajetória e efetividade
+Todos os movimentos passam inicialmente por **emergência** e **consolidação**. Depois, podem seguir três caminhos: **acolhimento, repressão ou normalização**.
+Sua efetividade depende de três fatores:
+- **Projeto**
+- **Ideologia**
+- **Disposição hierárquica**, que pode ser **centralizada ou não**
+
+## Principais movimentos no Brasil e o MST
+Os cinco principais são:
+- **Movimento dos Trabalhadores Rurais Sem Terra (MST)**
+- **Movimento indígena**
+- **Movimento étnico-racial**
+- **Movimento LGBTQI+**
+- **Movimento feminista**
+O **MST surgiu em 1984** e atua na **maioria dos estados**. Sua luta é assegurada pela **Constituição de 1988**, que prevê a desapropriação de terras que não cumprem sua **função social**.
+Seus objetivos centrais são **reforma agrária**, **produção de alimentos ecológicos** e **melhorar as condições de vida no campo**.
+
+## Movimento feminista: primeira onda
+Seu objetivo central é conquistar a **igualdade de direitos entre homens e mulheres**, sob influência da **Revolução Francesa**. A **primeira onda** defendeu direitos **políticos** e ganhou força no **Reino Unido** e nos **Estados Unidos**.
+O **movimento sufragista**, formado principalmente por mulheres **inglesas**, lutou pela participação feminina nas eleições. Suas principais representantes foram **Emmeline Pankhurst** e **Mary Wollstonecraft**; no Brasil, o direito ao voto foi garantido em **1932**.
+
+## Ondas seguintes e Lei Maria da Penha
+A **segunda onda feminista** ocorreu entre as décadas de **1960 e 1990**. A **terceira onda**, a partir da década de **1990**, percebe as opressões como resultados de **construções sociais**.
+A **Lei Maria da Penha** foi criada para combater a **violência doméstica e familiar contra mulheres**. Ela engloba cinco tipos de violência:
+- **Física**
+- **Psicológica**
+- **Sexual**
+- **Moral**
+- **Patrimonial**
+
+## Movimentos étnico-raciais
+No Brasil, seus dois principais campos de atuação são o **social** e o **jurídico**, com **ações afirmativas** para promover a **equidade**. Nos Estados Unidos, dividem-se em **reformistas** e **revolucionários**.
+- **Panteras Negras**: grupo conhecido por confrontar a ordem social predominantemente branca
+- **Martin Luther King**: o movimento por ele liderado adotou a **desobediência civil não violenta**, postura integracionista e pacifista
+
+## Apartheid
+O **apartheid** vigorou na **África do Sul** entre **1948 e 1981**. Nesse regime, a **maioria negra** não possuía os mesmos direitos da **minoria branca**.
+O fator responsável pela queda do regime foi o **isolamento diplomático** da África do Sul.
+
+## Pontos-chave
+
+- Sociedade brasileira: **miscigenação** de africanos, índios e portugueses. Movimentos sociais combatem **injustiças**, conflitam com o Estado e passam por emergência e consolidação.
+- O **MST (1984)** atua na maioria dos estados; defende reforma agrária, alimentos ecológicos e melhores condições no campo, apoiado na **Constituição de 1988** e na função social da terra.
+- Feminismo busca **igualdade de direitos**: primeira onda política, voto no Brasil em **1932**, segunda onda entre 1960 e 1990 e terceira a partir de 1990.
+- A **Lei Maria da Penha** combate violência doméstica e familiar: física, psicológica, sexual, moral e patrimonial.
+- Movimentos étnico-raciais defendem **ações afirmativas**; o **apartheid** na África do Sul (1948-1981) caiu pelo isolamento diplomático.

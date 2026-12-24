@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Trabalho elétrico e MRU",
+    "question": "Uma carga q = -2,0 μC é levada, por um operador externo que a mantém em MRU, do ponto A (Va = 80 V) ao ponto B (Vb = 20 V), seguindo uma trajetória curva e longa. Qual é o trabalho realizado pelo operador externo nesse deslocamento?",
+    "options": [
+      "+120 μJ, pois o operador realiza trabalho contrário ao da força elétrica, independentemente da trajetória.",
+      "-120 μJ, pois, em MRU, o trabalho do operador coincide com o trabalho da força elétrica.",
+      "+200 μJ, pois o operador compensa, com sinal contrário, o valor de q·(Va + Vb).",
+      "0, pois, em MRU, a ausência de variação da energia cinética implica trabalho nulo de cada agente."
+    ],
+    "answerIndex": 0,
+    "explanation": "O trabalho da força elétrica é W = q·(Va − Vb) = (-2,0)·(80 − 20) = -120 μJ, sem depender da trajetória; para manter o MRU, o operador realiza o trabalho contrário, +120 μJ. A alternativa de -120 μJ é tentadora porque calcula corretamente o trabalho elétrico, mas esquece a inversão exigida para o operador externo."
+  },
+  {
+    "id": "q-2",
+    "topic": "Contato e potencial em condutor",
+    "question": "A esfera condutora A, de raio R, tem carga de 8 mC; a esfera condutora B, de raio 2R, tem carga de 1 mC. Após o contato entre elas e o posterior afastamento, considerando B em equilíbrio eletrostático, qual descrição está correta?",
+    "options": [
+      "A fica com 6 mC e B, com 3 mC; no interior de B, V é constante e igual a K·(3 mC)/(2R), com ddp nula.",
+      "A fica com 3 mC e B, com 6 mC; no interior de B, V é constante e igual a K·(6 mC)/(2R), com ddp nula.",
+      "A e B ficam com 4,5 mC cada uma; no interior de B, V é constante e igual a K·(4,5 mC)/(2R), com ddp nula.",
+      "A fica com 3 mC e B, com 6 mC; no interior de B, V varia como K·(6 mC)/d, com ddp não nula conforme a posição."
+    ],
+    "answerIndex": 1,
+    "explanation": "A carga total é 9 mC e, entre esferas diferentes, ela se divide proporcionalmente ao raio: A recebe 3 mC e B, de raio dobrado, 6 mC; no interior de B em equilíbrio, V é constante, vale K·Q/(2R) e a ddp é nula. A média de 4,5 mC é tentadora, mas só vale para esferas condutoras iguais."
+  },
+  {
+    "id": "q-3",
+    "topic": "Calor isovolumétrico",
+    "question": "Um gás com n = 2,0 mol, Cv = 12,5 J/(mol·K) e Cp = 20,5 J/(mol·K) é aquecido em transformação isovolumétrica, com ΔT = 50 K. Quais são, respectivamente, o trabalho W, o calor Q e a variação da energia interna ΔU?",
+    "options": [
+      "W = 1 250 J; Q = 1 250 J; ΔU = 0.",
+      "W = 0; Q = 2 050 J; ΔU = 2 050 J.",
+      "W = 0; Q = 1 250 J; ΔU = 1 250 J.",
+      "W = 0; Q = 1 250 J; ΔU = 0."
+    ],
+    "answerIndex": 2,
+    "explanation": "Na transformação isovolumétrica, W = 0 e ΔU = Q = n·Cv·ΔT = 2,0·12,5·50 = 1 250 J. A alternativa com 2 050 J é tentadora porque usa Cp, mas Cp corresponde ao aquecimento isobárico, não ao isovolumétrico."
+  }
+]

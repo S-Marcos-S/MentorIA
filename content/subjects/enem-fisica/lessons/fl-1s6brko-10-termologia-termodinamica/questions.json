@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "10 - Termologia - Termodinâmica",
+    "question": "Um gás confinado recebe 500 J de calor e, ao se expandir, realiza trabalho de 200 J. Aplicando a primeira lei da termodinâmica, ΔU = Q − W, e a relação entre o sinal de ΔU e o aquecimento do gás, conclui-se que:",
+    "options": [
+      "ΔU = 300 J, pois o trabalho de expansão deve ser subtraído do calor recebido, e o gás esquenta.",
+      "ΔU = 700 J, pois o trabalho de expansão deve ser somado ao calor recebido, e o gás esquenta.",
+      "ΔU = −300 J, pois o calor recebido deve ser subtraído do trabalho de expansão, e o gás esfria.",
+      "ΔU = 300 J, pois o trabalho de expansão deve ser subtraído do calor recebido, e o gás esfria."
+    ],
+    "answerIndex": 0,
+    "explanation": "Como ΔU = Q − W, tem-se ΔU = 500 − 200 = 300 J; sendo positivo, o gás esquenta. A alternativa de 700 J é tentadora para quem soma calor e trabalho, mas o trabalho de expansão, embora positivo, entra subtraído na primeira lei."
+  },
+  {
+    "id": "q-2",
+    "topic": "10 - Termologia - Termodinâmica",
+    "question": "Dois corpos com temperaturas diferentes são postos em contato, sem intervenção externa, e observa-se o deslocamento espontâneo de energia térmica entre eles. De acordo com a segunda lei da termodinâmica e com o caráter dos processos de deslocamento de energia térmica, esse processo ocorre:",
+    "options": [
+      "do corpo mais quente para o mais frio e é reversível, podendo retornar espontaneamente ao estado inicial.",
+      "do corpo mais frio para o mais quente e é irreversível, não retornando espontaneamente ao estado inicial.",
+      "do corpo mais frio para o mais quente e é reversível, podendo retornar espontaneamente ao estado inicial.",
+      "do corpo mais quente para o mais frio e é irreversível, não retornando espontaneamente ao estado inicial."
+    ],
+    "answerIndex": 3,
+    "explanation": "A segunda lei indica deslocamento do corpo mais quente para o mais frio, e os processos de deslocamento de energia térmica são irreversíveis. A alternativa que acerta o sentido, mas classifica o processo como reversível, erra ao ignorar essa irreversibilidade."
+  },
+  {
+    "id": "q-3",
+    "topic": "10 - Termologia - Termodinâmica",
+    "question": "Um inventor afirma ter construído uma máquina operando segundo o ciclo de Carnot e capaz de transformar toda a energia recebida em trabalho. Considerando a composição desse ciclo e a segunda lei da termodinâmica, a avaliação correta dessa afirmação é:",
+    "options": [
+      "O ciclo deve ter duas transformações isotérmicas e duas adiabáticas, e a conversão total da energia em trabalho é possível nesse ciclo.",
+      "O ciclo deve ter uma transformação isotérmica e três adiabáticas, e a conversão total da energia em trabalho é possível nesse ciclo.",
+      "O ciclo deve ter duas transformações isotérmicas e duas adiabáticas, mas a conversão total da energia em trabalho é impossível.",
+      "O ciclo deve ter três transformações isotérmicas e uma adiabática, mas a conversão total da energia em trabalho é impossível."
+    ],
+    "answerIndex": 2,
+    "explanation": "O ciclo de Carnot é composto por duas transformações isotérmicas e duas adiabáticas. Mesmo com essa composição, a segunda lei torna impossível uma máquina transformar toda a energia recebida em trabalho; por isso, a alternativa que admite conversão total nesse ciclo está errada."
+  }
+]

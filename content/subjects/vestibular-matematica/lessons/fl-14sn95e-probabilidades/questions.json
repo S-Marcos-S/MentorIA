@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Etapas consecutivas",
+    "question": "Considere duas retiradas sem reposição. I: de uma urna com 10 bolas, 5 pretas, saem duas pretas consecutivas. II: entre os números de 1 a 50, o 13 sai somente na segunda jogada. Qual é o par (I, II) de probabilidades?",
+    "options": [
+      "I = 1/5 e II = 1/50.",
+      "I = 2/9 e II = 1/50.",
+      "I = 1/4 e II = 1/49.",
+      "I = 2/9 e II = 49/2500."
+    ],
+    "answerIndex": 1,
+    "explanation": "Na urna, após uma preta restam 4 pretas em 9 bolas, logo 5/10 · 4/9 = 2/9; para o 13 sair só na segunda, é preciso não sair na primeira e sair na segunda: 49/50 · 1/49 = 1/50. O par com 49/2500 é tentador porque acerta a urna, mas mantém 50 no denominador da segunda jogada, ignorando o número já retirado."
+  },
+  {
+    "id": "q-2",
+    "topic": "Cenários complementares",
+    "question": "Em determinado dia, a probabilidade de chover é de 30%. Uma pessoa tem probabilidade 1/2 de se atrasar se chover e 1/4 de se atrasar se não chover. Qual é a probabilidade de ela se atrasar nesse dia?",
+    "options": [
+      "3/20, obtido por 30% · 1/2, considerando o cenário de chuva.",
+      "13/40, obtido por 30% · 1/2 + 70% · 1/4, reunindo os dois cenários.",
+      "7/40, obtido por 70% · 1/4, considerando o cenário sem chuva.",
+      "3/8, obtido por (1/2 + 1/4)/2, reunindo os dois cenários."
+    ],
+    "answerIndex": 1,
+    "explanation": "O atraso pode ocorrer com chuva ou sem chuva, por isso somam-se os cenários ponderados: 30% · 1/2 + 70% · 1/4 = 13/40. O valor 3/20 é tentador, mas conta apenas o cenário de chuva e esquece os 70% de não chover; já 3/8 usa média simples e ignora esses pesos."
+  },
+  {
+    "id": "q-3",
+    "topic": "Permutação das ordens",
+    "question": "Suponha que, em cada nascimento, de forma independente, menino e menina tenham probabilidade 1/2. Para um casal com 5 filhos, qual é a probabilidade de nascerem exatamente 2 meninos e 3 meninas, em qualquer ordem?",
+    "options": [
+      "5/16, pois há 10 ordens possíveis, cada uma com probabilidade 1/32.",
+      "5/32, pois há 5 ordens possíveis, cada uma com probabilidade 1/32.",
+      "1/32, pois basta a ordem HHMMM, com probabilidade 1/32.",
+      "3/8, pois há 12 ordens possíveis, cada uma com probabilidade 1/32."
+    ],
+    "answerIndex": 0,
+    "explanation": "Uma sequência específica, como HHMMM, tem probabilidade (1/2)^5 = 1/32, e há 10 ordens com 2 meninos e 3 meninas, totalizando 10/32 = 5/16. O valor 1/32 é tentador porque calcula uma única ordem e ignora as demais, como HMHMM e MMMHH."
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Taxas nominais e equivalentes",
+    "question": "Um banco divulga uma taxa de 18% ao ano, mas realiza a capitalização dos juros mensalmente. Um cliente afirma que se trata de taxa efetiva porque o percentual anual já expressa o rendimento do período. A análise correta é:",
+    "options": [
+      "É uma taxa equivalente, pois taxas equivalentes são aquelas cujo prazo de referência difere da capitalização.",
+      "É uma taxa efetiva, pois a capitalização mensal apenas fraciona o rendimento anual anunciado.",
+      "É uma taxa nominal, pois o prazo de referência da taxa difere do período de capitalização.",
+      "É uma taxa nominal, pois taxas nominais são as que produzem o mesmo montante sobre o mesmo capital inicial."
+    ],
+    "answerIndex": 2,
+    "explanation": "É nominal porque a referência é anual e a capitalização é mensal, ou seja, os prazos são diferentes, como no caso de 10% ao mês com capitalização diária. A alternativa que também a chama de nominal, mas a define por produzir o mesmo montante sobre o mesmo capital, troca sua definição pela de taxas equivalentes."
+  },
+  {
+    "id": "q-2",
+    "topic": "Juros simples e compostos",
+    "question": "Duas aplicações partem do mesmo capital e da mesma taxa mensal: na primeira, os juros de cada mês são calculados sempre sobre o valor inicial; na segunda, o juro de cada mês é incorporado ao montante. Quanto à evolução dos saldos, é correto afirmar que:",
+    "options": [
+      "a primeira evolui em progressão aritmética e a segunda em progressão geométrica, pois apenas a segunda calcula juros sempre sobre o valor inicial.",
+      "a primeira evolui em progressão geométrica e a segunda em progressão aritmética, pois apenas a segunda incorpora o juro ao montante.",
+      "a primeira evolui em progressão aritmética e a segunda também em progressão aritmética, pois ambas partem da mesma taxa mensal.",
+      "a primeira evolui em progressão aritmética e a segunda em progressão geométrica, pois apenas a segunda incorpora o juro ao montante."
+    ],
+    "answerIndex": 3,
+    "explanation": "Nos juros simples, calculados sobre o valor inicial, o saldo cresce em progressão aritmética; nos compostos, o juro incorporado ao montante gera progressão geométrica. A alternativa tentadora com as mesmas progressões erra ao atribuir aos compostos o cálculo sempre sobre o valor inicial, característica dos juros simples."
+  },
+  {
+    "id": "q-3",
+    "topic": "Porcentagem e taxa de crescimento",
+    "question": "Um produto custava R$ 600 e, após um aumento, passou a custar R$ 816. Se, em seguida, o preço retornar de R$ 816 para R$ 600, a taxa de crescimento percentual nessa segunda variação será de aproximadamente:",
+    "options": [
+      "-26,47%, pois a diferença de R$ 216 deve ser dividida pelo preço vigente antes da queda.",
+      "-73,53%, pois o valor final corresponde a essa proporção do valor anterior à queda.",
+      "+26,47%, pois a diferença de R$ 216 deve ser dividida pelo maior preço envolvido.",
+      "-36,00%, pois a queda desfaz exatamente o aumento percentual anterior."
+    ],
+    "answerIndex": 0,
+    "explanation": "Na queda, o valor velho é R$ 816, logo t = (600/816 - 1) · 100 ≈ -26,47%. Não é -36% porque o aumento anterior foi calculado sobre R$ 600, base menor que a utilizada na redução."
+  }
+]

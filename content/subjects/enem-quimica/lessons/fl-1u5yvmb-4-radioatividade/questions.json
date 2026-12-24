@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "4 - Radioatividade — constante radioativa e vida média",
+    "question": "Uma amostra radioativa apresenta vida média Vm = 5,0 e número final de mol de átomos n = 0,40 mol. Usando as relações da aula, quais são a constante radioativa C e a variação do número de mol de átomos desintegrados Δn?",
+    "options": [
+      "C = 5,0 e Δn = 0,08 mol",
+      "C = 5,0 e Δn = 2,0 mol",
+      "C = 0,20 e Δn = 2,0 mol",
+      "C = 0,20 e Δn = 0,08 mol"
+    ],
+    "answerIndex": 3,
+    "explanation": "Como Vm = 1/C, tem-se C = 1/5,0 = 0,20; de C = Δn/n, obtém-se Δn = C·n = 0,20·0,40 = 0,08 mol. A alternativa com C = 0,20 e Δn = 2,0 mol acerta C, mas inverte o rearranjo ao calcular Δn = n/C."
+  },
+  {
+    "id": "q-2",
+    "topic": "4 - Radioatividade — meia-vida e velocidade de desintegração",
+    "question": "Um material sofreu x = 4 meias-vidas em t = 20 unidades de tempo. No mesmo intervalo, Δt = 20 unidades de tempo e a variação da quantidade de átomos foi Δn = 50 átomos. Quais são a meia-vida P e a velocidade de desintegração v?",
+    "options": [
+      "P = 5,0 unidades de tempo e v = 2,5 átomos por unidade de tempo",
+      "P = 5,0 unidades de tempo e v = 0,40 átomo por unidade de tempo",
+      "P = 0,20 unidade de tempo e v = 2,5 átomos por unidade de tempo",
+      "P = 0,20 unidade de tempo e v = 0,40 átomo por unidade de tempo"
+    ],
+    "answerIndex": 0,
+    "explanation": "A meia-vida é P = t/x = 20/4 = 5,0 unidades de tempo, e a velocidade é v = Δn/Δt = 50/20 = 2,5 átomos por unidade de tempo. A alternativa com P correto e v = 0,40 inverte a segunda razão, calculando Δt/Δn em vez de Δn/Δt."
+  },
+  {
+    "id": "q-3",
+    "topic": "4 - Radioatividade — relações entre P, C e Vm",
+    "question": "Considere duas alterações independentes: (i) mantido o tempo t, a quantidade de meias-vidas sofridas x dobra; (ii) mantido o número final de mol de átomos n, a variação Δn dobra. Segundo as relações da aula, o que ocorre, respectivamente, com P, C e Vm?",
+    "options": [
+      "P dobra, C dobra e Vm cai à metade",
+      "P cai à metade, C dobra e Vm dobra",
+      "P cai à metade, C dobra e Vm cai à metade",
+      "P cai à metade, C cai à metade e Vm dobra"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com t fixo, dobrar x reduz P = t/x à metade; com n fixo, dobrar Δn dobra C = Δn/n. Como Vm = 1/C, o dobro de C reduz Vm à metade, e não o dobra como na alternativa em que P e C estão corretos, mas Vm dobra."
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Teorema de Stevin e vasos comunicantes",
+    "question": "Dois vasos comunicantes abertos, de formas e larguras bem diferentes, são preenchidos com água em equilíbrio. Considerando um ponto em cada vaso, ambos situados no mesmo nível horizontal, assinale a alternativa correta.",
+    "options": [
+      "As colunas ficarão em alturas iguais, mas o ponto do recipiente mais largo sofrerá maior pressão por sustentar maior volume de água.",
+      "A coluna do recipiente mais estreito ficará mais alta, e o ponto nela situado, no mesmo nível do outro, sofrerá maior pressão.",
+      "As colunas ficarão em alturas iguais, e os pontos situados no mesmo nível sofrerão a mesma pressão, apesar das formas distintas.",
+      "A coluna do recipiente mais largo ficará mais alta, embora os pontos situados no mesmo nível sofram a mesma pressão."
+    ],
+    "answerIndex": 2,
+    "explanation": "Pelo teorema de Stevin, a pressão depende somente da altura da coluna, não da forma do recipiente, e pontos no mesmo nível são isóbaros. Em vasos comunicantes abertos com água, as colunas são iguais; a alternativa que atribui maior pressão ao vaso mais largo confunde volume de água com altura da coluna."
+  },
+  {
+    "id": "q-2",
+    "topic": "Princípio de Pascal",
+    "question": "Em um freio hidráulico com líquido ideal, o êmbolo de saída tem área duas vezes maior que a do êmbolo de entrada, no qual se aplica uma força. Desprezadas as perdas, o que ocorre com a pressão transmitida e com a força de saída?",
+    "options": [
+      "A pressão transmitida permanece a mesma, e a força de saída dobra em relação à força aplicada no êmbolo de entrada.",
+      "A pressão transmitida dobra ao atingir o êmbolo maior, e a força de saída também dobra em relação à força aplicada.",
+      "A pressão transmitida permanece a mesma, e a força de saída permanece igual à força aplicada no êmbolo de entrada.",
+      "A pressão transmitida cai pela metade no êmbolo maior, e a força de saída permanece igual à força aplicada na entrada."
+    ],
+    "answerIndex": 0,
+    "explanation": "Pelo princípio de Pascal, a pressão no líquido ideal é transmitida integralmente, de modo que F1/A1 = F2/A2. Se A2 é o dobro de A1, F2 é o dobro de F1; a alternativa que mantém a força igual confunde transmissão integral da pressão com transmissão integral da força."
+  },
+  {
+    "id": "q-3",
+    "topic": "Teorema de Arquimedes e empuxo",
+    "question": "Um corpo é empurrado em um mesmo líquido, passando de uma imersão parcial para uma posição em que o volume de líquido deslocado dobra. Mantidas as demais condições, o que ocorre com o empuxo e com o peso do corpo?",
+    "options": [
+      "O empuxo vertical, de baixo para cima, dobra de intensidade, e o peso do corpo não se altera com a imersão.",
+      "O empuxo vertical, de baixo para cima, dobra de intensidade, e o peso do corpo diminui na mesma proporção.",
+      "O empuxo vertical, de baixo para cima, cai pela metade, pois o maior volume deslocado reduz a força resultante.",
+      "O empuxo vertical, de baixo para cima, mantém a intensidade, pois depende apenas da densidade do líquido."
+    ],
+    "answerIndex": 0,
+    "explanation": "Como E = df·Vf·g e a densidade do líquido e g permanecem os mesmos, dobrar o volume deslocado dobra o empuxo, que é vertical e de baixo para cima. O peso do corpo, porém, não se altera ao ser submerso; a alternativa tentadora confunde a ação do empuxo com uma diminuição real desse peso."
+  }
+]

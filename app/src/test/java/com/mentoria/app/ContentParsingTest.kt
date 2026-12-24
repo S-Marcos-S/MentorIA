@@ -1,0 +1,127 @@
+package com.mentoria.app
+
+import com.mentoria.app.data.model.ContentManifest
+import com.mentoria.app.data.model.LessonItem
+import com.mentoria.app.data.model.LessonProgress
+import com.mentoria.app.ui.components.MarkdownBlock
+import com.mentoria.app.ui.components.formatByteSize
+import com.mentoria.app.ui.components.formatCompactCount
+import com.mentoria.app.ui.components.parseEditorialMarkdown
+import kotlinx.serialization.json.Json
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ContentParsingTest {
+    private val json = Json {
+        ignoreUnknownKeys = true
+        isLenient = true
+    }
+
+    @Test
+    fun parsesManifestJsonSuccessfully() {
+        val raw = """
+            {
+              "schemaVersion": 1,
+              "generatedAt": "2026-12-24T12:00:00Z",
+              "stats": {
+                "subjectCount": 1,
+                "lessonCount": 1,
+                "flashcardCount": 12,
+                "questionCount": 5,
+                "mindMapCount": 1,
+                "voiceLessonCount": 1
+              },
+              "subjects": [
+                {
+                  "id": "enem-biologia",
+                  "name": "Biologia",
+                  "category": "ENEM",
+                  "accentColor": "#3B5BDB",
+                  "order": 1,
+                  "lessonCount": 1,
+                  "flashcardCount": 12,
+                  "questionCount": 5,
+                  "voiceLessonCount": 1,
+                  "lessons": [
+                    {
+                      "id": "fl-103zal9",
+                      "subjectId": "enem-biologia",
+                      "title": "01 - Origem da Vida",
+                      "order": 1,
+                      "durationMinutes": 8,
+                      "textFile": "content/subjects/enem-biologia/lessons/fl-103zal9/lesson.md",
+                      "mindMapFile": "content/subjects/enem-biologia/lessons/fl-103zal9/mindmap.json",
+                      "flashcardsFile": "content/subjects/enem-biologia/lessons/fl-103zal9/flashcards.json",
+                      "questionsFile": "content/subjects/enem-biologia/lessons/fl-103zal9/questions.json",
+                      "mindMapBranchCount": 4,
+                      "flashcardCount": 12,
+                      "questionCount": 5,
+                      "totalBytes": 24576
+                    }
+                  ]
+                }
+              ]
+            }
+        """.trimIndent()
+
+        val manifest = json.decodeFromString<ContentManifest>(raw)
+        assertEquals(1, manifest.subjects.size)
+        val lesson = manifest.subjects.first().lessons.first()
+        assertTrue(lesson.hasText)
+        assertTrue(lesson.hasMindMap)
+        assertTrue(lesson.hasFlashcards)
+        assertTrue(lesson.hasQuestions)
+    }
+
+    @Test
+    fun parsesEditorialMarkdownWithKeyPointsBox() {
+        val md = """
+            ## Hipótese heterotrófica
+            - **Atmosfera primitiva**: sem oxigênio livre.
+
+            ## Pontos-chave
+            - Primeiro processo foi a **fermentação**.
+            - Autótrofos liberaram O2.
+        """.trimIndent()
+
+        val blocks = parseEditorialMarkdown(md)
+        assertEquals(3, blocks.size)
+        assertTrue(blocks[0] is MarkdownBlock.Heading)
+        assertTrue(blocks[1] is MarkdownBlock.Bullet)
+        val keyPoints = blocks[2] as MarkdownBlock.KeyPointsBox
+        assertEquals(2, keyPoints.bullets.size)
+    }
+
+    @Test
+    fun computesLessonCompletionRatioCorrectly() {
+        val lesson = LessonItem(
+            id = "l1",
+            subjectId = "s1",
+            title = "Test",
+            textFile = "lesson.md",
+            mindMapFile = "mindmap.json",
+            flashcardsFile = "flashcards.json",
+            questionsFile = "questions.json",
+            flashcardCount = 10,
+            questionCount = 2,
+        )
+        val progress = LessonProgress(
+            lessonId = "l1",
+            subjectId = "s1",
+            textRead = true,
+            mindMapViewed = true,
+            flashcardsReviewed = 0,
+            quizAnswers = emptyMap(),
+        )
+        assertEquals(0.5f, progress.completionRatio(lesson), 0.01f)
+    }
+
+    @Test
+    fun formatsCompactCountsAndByteSizes() {
+        assertEquals("1.8k", formatCompactCount(1817))
+        assertEquals("250", formatCompactCount(250))
+        assertEquals("24 KB", formatByteSize(24 * 1024L))
+        assertEquals("2.0 MB", formatByteSize(2L * 1024L * 1024L))
+    }
+}

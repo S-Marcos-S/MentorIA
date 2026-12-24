@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Progressão aritmética: termo geral e soma",
+    "question": "Em uma progressão aritmética, sabe-se que a5 = 14 e a17 = 50. Usando a relação entre dois termos quaisquer e a fórmula da soma dos termos, os valores de a10 e de S10 são, respectivamente:",
+    "options": [
+      "32 e 170.",
+      "29 e 310.",
+      "26 e 140.",
+      "29 e 155."
+    ],
+    "answerIndex": 3,
+    "explanation": "Entre a5 e a17 há 12 intervalos, logo r = (50 − 14)/12 = 3; assim, a10 = 14 + 5×3 = 29, a1 = 2 e S10 = (2 + 29)×10/2 = 155. O par 32 e 170 resulta de contar seis intervalos entre a5 e a10, quando a diferença de índices é 10 − 5 = 5."
+  },
+  {
+    "id": "q-2",
+    "topic": "Progressão geométrica: razão, termo geral e soma infinita",
+    "question": "Considere a PG (6, 3, 3/2, 3/4, ...). Determinando sua razão pela divisão de um termo pelo seu antecessor, o 5º termo e a soma de todos os seus infinitos termos são, respectivamente:",
+    "options": [
+      "3/8 e 93/8.",
+      "3/8 e 12.",
+      "3/16 e 12.",
+      "3/4 e 12."
+    ],
+    "answerIndex": 1,
+    "explanation": "A razão é q = 3/6 = 1/2, obtida dividindo um termo pelo antecessor; logo, a5 = 6×(1/2)^4 = 3/8 e a soma infinita é 6/(1 − 1/2) = 12. O valor 93/8 corresponde apenas à soma dos cinco primeiros termos, não à soma de todos os termos da PG."
+  },
+  {
+    "id": "q-3",
+    "topic": "Progressão aritmética de segunda ordem",
+    "question": "Um estudante examina uma sequência em que as diferenças entre termos consecutivos não são constantes e tenta tratá-la como uma PA comum, com uma única razão r obtida por subtração. Diante do conceito de PA de segunda ordem apresentado na aula, a correção adequada é:",
+    "options": [
+      "Não há uma razão única r para usar an = a1 + (n − 1)r; deve-se usar an = a1 (primeira ordem) + S_{n−1} (segunda ordem).",
+      "Não há uma razão única r para usar an = a1 + (n − 1)r; deve-se usar an = a1 (segunda ordem) + S_{n−1} (primeira ordem).",
+      "Há uma razão única r, obtida dividindo um termo pelo antecessor, e deve-se usar an = a1 × q^(n−1), como numa PG.",
+      "Há uma razão única r, obtida subtraindo o primeiro termo do segundo, ainda que as diferenças seguintes sejam diferentes dela."
+    ],
+    "answerIndex": 0,
+    "explanation": "Na PA de segunda ordem, as diferenças não são constantes, logo não existe um único r para a fórmula da PA comum; a aula expressa an = a1 (primeira ordem) + S_{n−1} (segunda ordem). A alternativa que inverte 'primeira' e 'segunda' ordens parece equivalente, mas troca justamente os papéis de a1 e de S_{n−1} previstos na fórmula."
+  }
+]
