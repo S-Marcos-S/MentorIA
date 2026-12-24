@@ -34,6 +34,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -43,6 +44,7 @@ import androidx.compose.ui.unit.dp
 import com.mentoria.app.data.model.DownloadState
 import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.ui.components.EditorialCard
+import com.mentoria.app.ui.components.NovaBadge
 import com.mentoria.app.ui.components.OfflineActionPill
 import com.mentoria.app.ui.components.formatByteSize
 import com.mentoria.app.ui.components.parseHexColor
@@ -61,6 +63,9 @@ fun SubjectDetailScreen(
     val offlineIndex by viewModel.offlineIndex.collectAsState()
     val progress by viewModel.progress.collectAsState()
     val extended = MentorIaThemeDefaults.extended
+    val unreadLessonIds = remember(progress.unreadNewLessonIds) {
+        progress.unreadNewLessonIds.toSet()
+    }
 
     val subject = manifest.subjects.firstOrNull { it.id == subjectId }
     if (subject == null) {
@@ -80,6 +85,9 @@ fun SubjectDetailScreen(
     }
 
     val accent = parseHexColor(subject.accentColor)
+    val hasNewLessons = remember(subject.lessons, unreadLessonIds) {
+        subject.lessons.any { it.id in unreadLessonIds }
+    }
 
     Column(
         modifier = Modifier
@@ -109,13 +117,22 @@ fun SubjectDetailScreen(
             )
             Spacer(modifier = Modifier.width(10.dp))
             Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = subject.name,
-                    style = MaterialTheme.typography.titleLarge,
-                    color = MaterialTheme.colorScheme.onBackground,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                )
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    Text(
+                        text = subject.name,
+                        style = MaterialTheme.typography.titleLarge,
+                        color = MaterialTheme.colorScheme.onBackground,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f, fill = false),
+                    )
+                    if (hasNewLessons) {
+                        NovaBadge()
+                    }
+                }
                 Text(
                     text = "${subject.lessonCount} aulas · ${subject.category}",
                     style = MaterialTheme.typography.bodySmall,
@@ -143,6 +160,7 @@ fun SubjectDetailScreen(
                     lesson = lesson,
                     downloadState = dlState,
                     isCompleted = completion >= 0.99f,
+                    isNew = lesson.id in unreadLessonIds,
                     onClick = { onOpenLesson(subject.id, lesson.id) },
                     onDownload = { viewModel.downloadLesson(lesson) },
                     onRemoveDownload = { viewModel.removeOfflineLesson(lesson.id) },
@@ -157,6 +175,7 @@ private fun LessonRowCard(
     lesson: LessonItem,
     downloadState: DownloadState,
     isCompleted: Boolean,
+    isNew: Boolean = false,
     onClick: () -> Unit,
     onDownload: () -> Unit,
     onRemoveDownload: () -> Unit,
@@ -197,7 +216,11 @@ private fun LessonRowCard(
                             color = MaterialTheme.colorScheme.onBackground,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f, fill = false),
                         )
+                        if (isNew) {
+                            NovaBadge()
+                        }
                     }
                     Spacer(modifier = Modifier.height(3.dp))
                     Text(

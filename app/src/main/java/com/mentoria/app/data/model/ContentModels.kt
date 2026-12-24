@@ -228,6 +228,7 @@ data class UserProgress(
     val cardRatings: Map<String, CardRating> = emptyMap(),
     val seenLessonIdsInitialized: Boolean = false,
     val seenLessonIds: List<String> = emptyList(),
+    val unreadNewLessonIds: List<String> = emptyList(),
 )
 
 /**
@@ -239,11 +240,15 @@ data class NewLessonsNotification(
     val firstSubjectId: String? = null,
     val firstLessonId: String? = null,
     val eventId: Long = System.currentTimeMillis(),
+    val newLessonIds: List<String> = emptyList(),
+    val newSubjectIds: List<String> = emptyList(),
 )
 
 data class NewLessonsDetectionResult(
     val notification: NewLessonsNotification?,
     val allKnownLessonIds: List<String>,
+    val newlyDetectedLessonIds: List<String> = emptyList(),
+    val newlyDetectedSubjectIds: List<String> = emptyList(),
 )
 
 /**
@@ -282,6 +287,8 @@ object NewLessonsDetector {
 
         val seenSet = previouslySeenIds.toHashSet()
         val affectedSubjectNames = mutableListOf<String>()
+        val newlyDetectedLessonIds = mutableListOf<String>()
+        val newlyDetectedSubjectIds = mutableListOf<String>()
         var newCount = 0
         var firstSubjectId: String? = null
         var firstLessonId: String? = null
@@ -292,6 +299,7 @@ object NewLessonsDetector {
                 if (lesson.id !in seenSet) {
                     newCount++
                     subjectHasNew = true
+                    newlyDetectedLessonIds.add(lesson.id)
                     if (firstLessonId == null) {
                         firstSubjectId = subject.id
                         firstLessonId = lesson.id
@@ -300,6 +308,7 @@ object NewLessonsDetector {
             }
             if (subjectHasNew) {
                 affectedSubjectNames.add(subject.name)
+                newlyDetectedSubjectIds.add(subject.id)
             }
         }
 
@@ -310,6 +319,8 @@ object NewLessonsDetector {
                 firstSubjectId = firstSubjectId,
                 firstLessonId = firstLessonId,
                 eventId = eventId,
+                newLessonIds = newlyDetectedLessonIds,
+                newSubjectIds = newlyDetectedSubjectIds,
             )
         } else {
             null
@@ -318,6 +329,8 @@ object NewLessonsDetector {
         return NewLessonsDetectionResult(
             notification = notification,
             allKnownLessonIds = mergedIds,
+            newlyDetectedLessonIds = newlyDetectedLessonIds,
+            newlyDetectedSubjectIds = newlyDetectedSubjectIds,
         )
     }
 }

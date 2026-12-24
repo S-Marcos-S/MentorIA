@@ -12,6 +12,7 @@ import com.mentoria.app.ui.components.formatCompactCount
 import com.mentoria.app.ui.components.parseEditorialMarkdown
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -249,6 +250,10 @@ class ContentParsingTest {
         assertEquals(listOf("Biologia 1", "Física 1"), delta.notification?.affectedSubjectNames)
         assertEquals("bio-1", delta.notification?.firstSubjectId)
         assertEquals("bio-l2", delta.notification?.firstLessonId)
+        assertEquals(listOf("bio-l2", "bio-l3", "fis-l1"), delta.notification?.newLessonIds)
+        assertEquals(listOf("bio-1", "fis-1"), delta.notification?.newSubjectIds)
+        assertEquals(listOf("bio-l2", "bio-l3", "fis-l1"), delta.newlyDetectedLessonIds)
+        assertEquals(listOf("bio-1", "fis-1"), delta.newlyDetectedSubjectIds)
         assertEquals(4, delta.allKnownLessonIds.size)
 
         // Subsequent sync with the same catalog produces no duplicate notification.
@@ -258,5 +263,55 @@ class ContentParsingTest {
             initialized = true,
         )
         assertNull(noDelta.notification)
+    }
+
+    @Test
+    fun verifiesNewBadgesTrackingAndDismissal() {
+        val initialProgress = com.mentoria.app.data.model.UserProgress(
+            seenLessonIdsInitialized = true,
+            seenLessonIds = listOf("bio-l1"),
+            unreadNewLessonIds = emptyList(),
+        )
+
+        val newLessonIds = listOf("bio-l2", "fis-l1")
+        val mergedUnread = LinkedHashSet<String>(initialProgress.unreadNewLessonIds.size + newLessonIds.size).apply {
+            addAll(initialProgress.unreadNewLessonIds)
+            addAll(newLessonIds)
+        }.toList()
+
+        val updatedProgress = initialProgress.copy(
+            seenLessonIds = initialProgress.seenLessonIds + newLessonIds,
+            unreadNewLessonIds = mergedUnread,
+        )
+
+        assertEquals(listOf("bio-l2", "fis-l1"), updatedProgress.unreadNewLessonIds)
+
+        // Opening bio-l2 removes it from unreadNewLessonIds
+        val openedProgress = updatedProgress.copy(
+            unreadNewLessonIds = updatedProgress.unreadNewLessonIds.filterNot { it == "bio-l2" },
+        )
+        assertEquals(listOf("fis-l1"), openedProgress.unreadNewLessonIds)
+
+        // Subject check
+        val subjectBio = com.mentoria.app.data.model.SubjectItem(
+            id = "bio-1",
+            name = "Biologia 1",
+            lessons = listOf(
+                LessonItem(id = "bio-l1", subjectId = "bio-1", title = "Água"),
+                LessonItem(id = "bio-l2", subjectId = "bio-1", title = "Sais"),
+            ),
+        )
+        val hasNewBio = subjectBio.lessons.any { it.id in openedProgress.unreadNewLessonIds }
+        assertFalse(hasNewBio)
+
+        val subjectFis = com.mentoria.app.data.model.SubjectItem(
+            id = "fis-1",
+            name = "Física 1",
+            lessons = listOf(
+                LessonItem(id = "fis-l1", subjectId = "fis-1", title = "Cinemática"),
+            ),
+        )
+        val hasNewFis = subjectFis.lessons.any { it.id in openedProgress.unreadNewLessonIds }
+        assertTrue(hasNewFis)
     }
 }

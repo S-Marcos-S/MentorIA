@@ -42,13 +42,13 @@ app/src/main/java/com/mentoria/app/
 │       └── AppUpdateManager.kt        # Verificação de releases (estável/beta), download de APK e instalação via FileProvider
 └── ui/
     ├── components/
-    │   ├── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, renderizador Markdown editorial
+    │   ├── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, selo visual 'Nova' e renderizador Markdown
     │   └── NewLessonsBanner.kt        # Notificação interna flutuante com auto-fechamento informando novas aulas desde a última visita
     ├── navigation/
     │   └── MentorIaNavHost.kt         # Grafo de navegação + transições animadas + barra inferior minimalista + overlay de notificações
     ├── screens/
-    │   ├── HomeScreen.kt              # Tela inicial: Continuar, busca, filtros de categoria, matérias e atalho Configurações
-    │   ├── SubjectDetailScreen.kt     # Lista de aulas da matéria com badges de recursos e download individual/lote
+    │   ├── HomeScreen.kt              # Tela inicial: Continuar, busca, filtros de categoria, matérias (com selo 'Nova') e Configurações
+    │   ├── SubjectDetailScreen.kt     # Lista de aulas da matéria com badges de recursos, selo 'Nova' e download individual/lote
     │   ├── LessonHubScreen.kt         # Hub unificado da aula com 6 abas (Texto, Áudio, Vídeos, Mapa, Cards, Questões) e botão Offline
     │   ├── LessonTextTab.kt           # Leitura editorial com ajuste de fonte, imagens didáticas e bloco Pontos-chave
     │   ├── LessonAudioTab.kt          # Player minimalista, ondas animadas, velocidade e transcrição interativa
@@ -68,7 +68,7 @@ app/src/main/java/com/mentoria/app/
 ```
 
 ## Fluxo de Dados (Offline-First)
-1. Ao abrir o aplicativo (ou retornar do segundo plano via `ON_RESUME`), `MainViewModel` carrega o manifesto local em cache/assets e sincroniza com o GitHub. `NewLessonsDetector` compara os IDs do catálogo atual com `seenLessonIds` salvos em `ProgressStore`: qualquer aula nova acumulada desde a última visita dispara `NewLessonsBanner`, exibindo a contagem total em uma notificação interna que some automaticamente após alguns segundos.
+1. Ao abrir o aplicativo (ou retornar do segundo plano via `ON_RESUME`), `MainViewModel` carrega o manifesto local em cache/assets e sincroniza com o GitHub. `NewLessonsDetector` compara os IDs do catálogo atual com `seenLessonIds` salvos em `ProgressStore`: qualquer aula nova acumulada desde a última visita dispara `NewLessonsBanner`, adiciona os IDs a `unreadNewLessonIds` e exibe o selo visual **"Nova"** nas matérias e aulas correspondentes. Assim que cada aula inédita é aberta ou estudada, o selo é removido automaticamente em tempo real.
 2. Ao abrir uma aula em `LessonHubScreen`, o repositório verifica primeiro `OfflineStorageManager`: se a aula estiver baixada, abre 100% do disco local sem rede (incluindo imagens didáticas, áudio e metadados de `videos.json`); caso contrário, busca os recursos sob demanda do GitHub.
 3. Ao tocar em **Baixar**, `StudyRepository.downloadLesson` baixa todos os recursos presentes na aula (`lesson.md`, `voice.md`, áudio, imagens em `images/`, `mindmap.json`, `flashcards.json`, `questions.json` e `videos.json`) exibindo progresso em tempo real e registrando a aula no índice offline local. Os vídeos do YouTube são reproduzidos sob demanda online via player oficial embutido.
 4. `AppUpdateManager` consulta periodicamente a GitHub Releases API respeitando a preferência **Receber atualizações beta** (`receiveBetaUpdates`), baixa o APK para o cache local (`cache/updates/`) e dispara o instalador nativo do Android via `FileProvider`.

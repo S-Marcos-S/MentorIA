@@ -34,15 +34,50 @@ class ProgressStore(
         it.copy(fontScale = scale.coerceIn(0.85f, 1.4f))
     }
 
-    suspend fun markSeenLessons(lessonIds: Collection<String>) = update { current ->
-        val merged = LinkedHashSet<String>(current.seenLessonIds.size + lessonIds.size).apply {
+    suspend fun markSeenLessons(
+        allKnownLessonIds: Collection<String>,
+        newUnreadLessonIds: Collection<String> = emptyList(),
+    ) = update { current ->
+        val mergedAll = LinkedHashSet<String>(current.seenLessonIds.size + allKnownLessonIds.size).apply {
             addAll(current.seenLessonIds)
-            addAll(lessonIds)
+            addAll(allKnownLessonIds)
         }.toList()
+
+        val mergedUnread = if (newUnreadLessonIds.isNotEmpty()) {
+            LinkedHashSet<String>(current.unreadNewLessonIds.size + newUnreadLessonIds.size).apply {
+                addAll(current.unreadNewLessonIds)
+                addAll(newUnreadLessonIds)
+            }.toList()
+        } else {
+            current.unreadNewLessonIds
+        }
+
         current.copy(
             seenLessonIdsInitialized = true,
-            seenLessonIds = merged,
+            seenLessonIds = mergedAll,
+            unreadNewLessonIds = mergedUnread,
         )
+    }
+
+    suspend fun markSeenLessons(lessonIds: Collection<String>) = markSeenLessons(
+        allKnownLessonIds = lessonIds,
+        newUnreadLessonIds = emptyList(),
+    )
+
+    suspend fun markLessonSeen(lessonId: String) = update { current ->
+        if (lessonId in current.unreadNewLessonIds) {
+            current.copy(unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId })
+        } else {
+            current
+        }
+    }
+
+    suspend fun clearAllUnreadNewLessons() = update { current ->
+        if (current.unreadNewLessonIds.isNotEmpty()) {
+            current.copy(unreadNewLessonIds = emptyList())
+        } else {
+            current
+        }
     }
 
     suspend fun recordLessonOpened(subjectId: String, lessonId: String) = update { current ->
@@ -52,6 +87,7 @@ class ProgressStore(
             lastSubjectId = subjectId,
             lastLessonId = lessonId,
             lessons = current.lessons + (lessonId to updatedLesson),
+            unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId },
         )
     }
 
@@ -124,6 +160,7 @@ class ProgressStore(
             lastSubjectId = subjectId,
             lastLessonId = lessonId,
             lessons = current.lessons + (lessonId to transform(existing)),
+            unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId },
         )
     }
 

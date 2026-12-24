@@ -1,5 +1,5 @@
-### MentorIA v0.1.6
+### MentorIA v0.1.7
 
-- Novo formato de **Áudio em Podcast Humanizado** com dois apresentadores (Clara e Lucas) conversando sobre a aula de forma leve, natural e didática.
-- Transcrição sincronizada atualizada com identificação visual de cada apresentador durante o episódio.
-- Aula piloto de Biologia 1 (Água: Estrutura e Propriedades) já regravada no novo formato de Podcast.
+- **Selo visual de novidade**: Matérias e aulas recém-chegadas ao catálogo agora contam com o selo visual "Nova", facilitando a identificação imediata dos conteúdos inéditos após as notificações.
+- Remoção inteligente e automática do selo assim que cada aula inédita é acessada para estudo.
+- Destaque refinado no tema escuro AMOLED e claro editorial sem quebra de linhas na interface.

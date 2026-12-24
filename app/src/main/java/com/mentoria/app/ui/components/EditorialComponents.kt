@@ -143,6 +143,59 @@ fun SingleLinePill(
 }
 
 /**
+ * Refined single-line visual badge indicating newly cataloged subjects and lessons.
+ * Respects AMOLED pure black and editorial light themes with zero line wrapping.
+ */
+@Composable
+fun NovaBadge(
+    modifier: Modifier = Modifier,
+    label: String = "Nova",
+) {
+    val extended = MentorIaThemeDefaults.extended
+    val bgColor = if (extended.isPureBlackDark) {
+        MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f)
+    } else {
+        MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.75f)
+    }
+    val borderColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.5f)
+    val contentColor = MaterialTheme.colorScheme.primary
+
+    Surface(
+        modifier = modifier.clip(RoundedCornerShape(6.dp)),
+        shape = RoundedCornerShape(6.dp),
+        color = bgColor,
+        border = BorderStroke(1.dp, borderColor),
+        tonalElevation = 0.dp,
+        shadowElevation = 0.dp,
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(4.dp),
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(5.dp)
+                    .clip(CircleShape)
+                    .background(contentColor),
+            )
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelSmall.copy(
+                    fontSize = 10.sp,
+                    lineHeight = 12.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    letterSpacing = 0.3.sp,
+                ),
+                color = contentColor,
+                maxLines = 1,
+                softWrap = false,
+            )
+        }
+    }
+}
+
+/**
  * Compact non-wrapping offline download pill button with live circular progress.
  */
 @Composable

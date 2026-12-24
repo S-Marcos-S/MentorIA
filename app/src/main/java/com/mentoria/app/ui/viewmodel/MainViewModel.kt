@@ -148,6 +148,18 @@ class MainViewModel(
         _newLessonsNotification.value = null
     }
 
+    fun markLessonSeen(lessonId: String) {
+        viewModelScope.launch {
+            container.progressStore.markLessonSeen(lessonId)
+        }
+    }
+
+    fun clearAllUnreadNewLessons() {
+        viewModelScope.launch {
+            container.progressStore.clearAllUnreadNewLessons()
+        }
+    }
+
     private suspend fun syncAndNotifyNewLessons() {
         val result = container.studyRepository.syncManifest()
         result.onSuccess { syncedManifest ->
@@ -161,7 +173,10 @@ class MainViewModel(
             if (detection.allKnownLessonIds.isNotEmpty() &&
                 (!currentProgress.seenLessonIdsInitialized || detection.notification != null)
             ) {
-                container.progressStore.markSeenLessons(detection.allKnownLessonIds)
+                container.progressStore.markSeenLessons(
+                    allKnownLessonIds = detection.allKnownLessonIds,
+                    newUnreadLessonIds = detection.newlyDetectedLessonIds,
+                )
             }
             detection.notification?.let { note ->
                 _newLessonsNotification.value = note

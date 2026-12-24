@@ -57,6 +57,7 @@ import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.SubjectItem
 import com.mentoria.app.data.update.UpdateUiState
 import com.mentoria.app.ui.components.EditorialCard
+import com.mentoria.app.ui.components.NovaBadge
 import com.mentoria.app.ui.components.SingleLinePill
 import com.mentoria.app.ui.components.formatCompactCount
 import com.mentoria.app.ui.components.parseHexColor
@@ -82,6 +83,9 @@ fun HomeScreen(
     val updateState by viewModel.updateState.collectAsState()
     val extended = MentorIaThemeDefaults.extended
     val hasUpdateAvailable = updateState is UpdateUiState.Available || updateState is UpdateUiState.ReadyToInstall
+    val unreadLessonIds = remember(progress.unreadNewLessonIds) {
+        progress.unreadNewLessonIds.toSet()
+    }
 
     val categories = remember(manifest.subjects) {
         val dynamic = manifest.subjects.map { it.category }.distinct()
@@ -251,13 +255,22 @@ fun HomeScreen(
                                 softWrap = false,
                             )
                             Spacer(modifier = Modifier.height(6.dp))
-                            Text(
-                                text = "${subj.name} · ${lesson.title}",
-                                style = MaterialTheme.typography.titleMedium,
-                                color = MaterialTheme.colorScheme.onBackground,
-                                maxLines = 2,
-                                overflow = TextOverflow.Ellipsis,
-                            )
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                Text(
+                                    text = "${subj.name} · ${lesson.title}",
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = MaterialTheme.colorScheme.onBackground,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis,
+                                    modifier = Modifier.weight(1f, fill = false),
+                                )
+                                if (lesson.id in unreadLessonIds) {
+                                    NovaBadge()
+                                }
+                            }
                             Spacer(modifier = Modifier.height(12.dp))
                             Row(
                                 verticalAlignment = Alignment.CenterVertically,
@@ -346,13 +359,22 @@ fun HomeScreen(
                         )
                         Spacer(modifier = Modifier.width(12.dp))
                         Column(modifier = Modifier.weight(1f)) {
-                            Text(
-                                text = lesson.title,
-                                style = MaterialTheme.typography.titleSmall,
-                                color = MaterialTheme.colorScheme.onBackground,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
-                            )
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                Text(
+                                    text = lesson.title,
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = MaterialTheme.colorScheme.onBackground,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis,
+                                    modifier = Modifier.weight(1f, fill = false),
+                                )
+                                if (lesson.id in unreadLessonIds) {
+                                    NovaBadge()
+                                }
+                            }
                             Text(
                                 text = subject.name,
                                 style = MaterialTheme.typography.bodySmall,
@@ -426,13 +448,25 @@ fun HomeScreen(
                         )
                         Spacer(modifier = Modifier.width(14.dp))
                         Column(modifier = Modifier.weight(1f)) {
-                            Text(
-                                text = subject.name,
-                                style = MaterialTheme.typography.titleMedium,
-                                color = MaterialTheme.colorScheme.onBackground,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
-                            )
+                            val hasNew = remember(subject.lessons, unreadLessonIds) {
+                                subject.lessons.any { it.id in unreadLessonIds }
+                            }
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                Text(
+                                    text = subject.name,
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = MaterialTheme.colorScheme.onBackground,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis,
+                                    modifier = Modifier.weight(1f, fill = false),
+                                )
+                                if (hasNew) {
+                                    NovaBadge()
+                                }
+                            }
                             Spacer(modifier = Modifier.height(3.dp))
                             Text(
                                 text = statsLine,
