@@ -15,9 +15,10 @@ content/
         └── lessons/
             └── <lesson-slug>/
                 ├── meta.json        # Obrigatório
-                ├── lesson.md        # Opcional: aula escrita em Markdown + "## Pontos-chave"
-                ├── voice.md         # Opcional: roteiro/transcrição para leitura TTS ou legenda
-                ├── audio.mp3        # Opcional: arquivo de áudio real (.mp3, .m4a, .opus, .ogg)
+                ├── lesson.md        # Opcional: aula escrita em Markdown + "## Pontos-chave" + "![legenda](images/...)"
+                ├── voice.md         # Opcional: roteiro/transcrição para áudio neural ou legenda sincronizada
+                ├── audio.mp3        # Opcional: áudio local ou campo audioUrl em meta.json (ex.: release media-audio-v1)
+                ├── images/          # Opcional: fórmulas (.png) e diagramas didáticos referenciados em lesson.md
                 ├── mindmap.json     # Opcional: mapa mental estruturado
                 ├── flashcards.json  # Opcional: baralho de flashcards do tema
                 └── questions.json   # Opcional: banco de questões comentadas

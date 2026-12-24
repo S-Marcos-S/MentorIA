@@ -136,6 +136,7 @@ fun LessonTextTab(
                 MarkdownEditorialContent(
                     blocks = blocks,
                     fontScale = fontScale,
+                    imageModels = bundle.imageModels,
                 )
             }
         }

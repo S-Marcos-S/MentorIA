@@ -144,6 +144,14 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                         total_bytes += questions_path.stat().st_size
                         total_questions += question_count
 
+                image_files: list[str] = []
+                images_dir = lesson_dir / "images"
+                if images_dir.is_dir():
+                    for img in sorted(images_dir.iterdir()):
+                        if img.is_file() and img.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp"):
+                            image_files.append(f"{rel_base}/images/{img.name}")
+                            total_bytes += img.stat().st_size
+
                 lesson_entry = {
                     "id": meta["id"],
                     "subjectId": subject_meta["id"],
@@ -160,6 +168,7 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                     "mindMapFile": mindmap_file,
                     "flashcardsFile": flashcards_file,
                     "questionsFile": questions_file,
+                    "imageFiles": image_files,
                     "mindMapBranchCount": mindmap_branches,
                     "flashcardCount": flashcard_count,
                     "questionCount": question_count,

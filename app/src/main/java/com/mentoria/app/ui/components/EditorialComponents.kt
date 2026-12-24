@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -36,6 +37,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
@@ -45,6 +47,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import coil.compose.AsyncImage
 import com.mentoria.app.data.model.DownloadState
 import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 
@@ -259,12 +262,15 @@ sealed interface MarkdownBlock {
     data class Heading(val level: Int, val text: String) : MarkdownBlock
     data class Paragraph(val text: String) : MarkdownBlock
     data class Bullet(val text: String) : MarkdownBlock
+    data class ImageBlock(val caption: String, val path: String) : MarkdownBlock
     data class KeyPointsBox(val title: String, val bullets: List<String>) : MarkdownBlock
 }
 
+private val IMAGE_MD_REGEX = Regex("""^!\[(.*?)]\((.+?)\)$""")
+
 /**
  * Parses clean editorial lesson markdown into structured visual blocks,
- * automatically elevating '## Pontos-chave' sections into highlighted callouts.
+ * elevating '## Pontos-chave' sections into callouts and rendering inline images.
  */
 fun parseEditorialMarkdown(raw: String): List<MarkdownBlock> {
     val lines = raw.lines()
@@ -286,6 +292,18 @@ fun parseEditorialMarkdown(raw: String): List<MarkdownBlock> {
 
         // Skip metadata bullet lines in voice scripts when rendered as text
         if (line.startsWith("- Status:") || line.startsWith("- Matéria:") || line.startsWith("- Tema:") || line.startsWith("- Duração")) {
+            continue
+        }
+
+        val imageMatch = IMAGE_MD_REGEX.matchEntire(line)
+        if (imageMatch != null) {
+            if (inKeyPoints) flushKeyPoints()
+            blocks.add(
+                MarkdownBlock.ImageBlock(
+                    caption = imageMatch.groupValues[1].trim(),
+                    path = imageMatch.groupValues[2].trim(),
+                ),
+            )
             continue
         }
 
@@ -351,6 +369,7 @@ fun buildInlineFormattedText(raw: String, boldColor: Color): AnnotatedString {
 fun MarkdownEditorialContent(
     blocks: List<MarkdownBlock>,
     fontScale: Float,
+    imageModels: Map<String, Any> = emptyMap(),
     modifier: Modifier = Modifier,
 ) {
     val extended = MentorIaThemeDefaults.extended
@@ -411,6 +430,41 @@ fun MarkdownEditorialContent(
                             color = secondaryText,
                             modifier = Modifier.weight(1f),
                         )
+                    }
+                }
+
+                is MarkdownBlock.ImageBlock -> {
+                    val model = imageModels[block.path]
+                        ?: imageModels[block.path.substringAfterLast('/')]
+                        ?: block.path
+                    EditorialCard(
+                        modifier = Modifier.fillMaxWidth(),
+                        cornerRadius = 14.dp,
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(10.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            AsyncImage(
+                                model = model,
+                                contentDescription = block.caption,
+                                contentScale = ContentScale.FillWidth,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .heightIn(min = 120.dp, max = 320.dp)
+                                    .clip(RoundedCornerShape(10.dp)),
+                            )
+                            if (block.caption.isNotBlank()) {
+                                Text(
+                                    text = block.caption,
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.padding(horizontal = 4.dp),
+                                )
+                            }
+                        }
                     }
                 }
 

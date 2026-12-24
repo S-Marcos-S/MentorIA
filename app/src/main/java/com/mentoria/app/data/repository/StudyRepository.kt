@@ -119,6 +119,22 @@ class StudyRepository(
             val remoteAudio = lesson.audioUrl?.takeIf { it.isNotBlank() }
                 ?: lesson.audioFile?.takeIf { it.isNotBlank() }?.let { remote.buildRawUrl(it) }
 
+            val imageModels = buildMap<String, Any> {
+                val lessonLocalDir = storage.lessonDir(lesson.id)
+                for (remoteImgPath in lesson.imageFiles) {
+                    val fileName = remoteImgPath.substringAfterLast('/')
+                    val relativeKey = "images/$fileName"
+                    val localImg = File(lessonLocalDir, relativeKey)
+                    val resolved: Any = if (isOffline && localImg.isFile) {
+                        localImg
+                    } else {
+                        remote.buildRawUrl(remoteImgPath)
+                    }
+                    put(relativeKey, resolved)
+                    put(fileName, resolved)
+                }
+            }
+
             val bundle = LessonBundle(
                 lesson = lesson,
                 writtenMarkdown = textMd,
@@ -128,6 +144,7 @@ class StudyRepository(
                 mindMap = mindMap,
                 flashcards = flashcards,
                 questions = questions,
+                imageModels = imageModels,
                 isOffline = isOffline,
             )
             memoryCache[lesson.id] = bundle
@@ -146,12 +163,23 @@ class StudyRepository(
                 lesson.questionsFile?.let { add("questions.json" to it) }
             }
             val audioSource = lesson.audioUrl?.takeIf { it.isNotBlank() } ?: lesson.audioFile?.takeIf { it.isNotBlank() }
-            val totalSteps = (textTasks.size + if (audioSource != null) 1 else 0).coerceAtLeast(1)
+            val totalSteps = (textTasks.size + lesson.imageFiles.size + if (audioSource != null) 1 else 0).coerceAtLeast(1)
             var completed = 0
 
             for ((localName, remotePath) in textTasks) {
                 val content = remote.fetchText(remotePath)
                 storage.writeTextFile(lesson.id, localName, content)
+                completed++
+                setDownloadState(
+                    lesson.id,
+                    DownloadState.Downloading((completed.toFloat() / totalSteps.toFloat()).coerceIn(0.1f, 0.95f)),
+                )
+            }
+
+            for (remoteImgPath in lesson.imageFiles) {
+                val fileName = remoteImgPath.substringAfterLast('/')
+                val targetImg = File(storage.lessonDir(lesson.id), "images/$fileName")
+                remote.downloadToFile(remoteImgPath, targetImg)
                 completed++
                 setDownloadState(
                     lesson.id,

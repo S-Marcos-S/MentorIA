@@ -66,9 +66,10 @@ app/src/main/java/com/mentoria/app/
 
 ## Fluxo de Dados (Offline-First)
 1. Ao abrir o aplicativo, `StudyRepository` carrega instantaneamente o último `manifest.json` em cache (ou o `assets/seed_manifest.json` embutido) e dispara em paralelo uma sincronização silenciosa com o GitHub.
-2. Ao abrir uma aula em `LessonHubScreen`, o repositório verifica primeiro `OfflineStorageManager`: se a aula estiver baixada, abre 100% do disco local sem rede; caso contrário, busca os recursos sob demanda do GitHub.
-3. Ao tocar em **Baixar**, `StudyRepository.downloadLesson` baixa todos os recursos presentes na aula (`lesson.md`, `voice.md`, áudio, `mindmap.json`, `flashcards.json`, `questions.json`) exibindo progresso em tempo real e registrando a aula no índice offline local.
+2. Ao abrir uma aula em `LessonHubScreen`, o repositório verifica primeiro `OfflineStorageManager`: se a aula estiver baixada, abre 100% do disco local sem rede (incluindo imagens didáticas e áudio); caso contrário, busca os recursos sob demanda do GitHub.
+3. Ao tocar em **Baixar**, `StudyRepository.downloadLesson` baixa todos os recursos presentes na aula (`lesson.md`, `voice.md`, áudio, imagens em `images/`, `mindmap.json`, `flashcards.json`, `questions.json`) exibindo progresso em tempo real e registrando a aula no índice offline local.
 4. `AppUpdateManager` consulta periodicamente a GitHub Releases API respeitando a preferência **Receber atualizações beta** (`receiveBetaUpdates`), baixa o APK para o cache local (`cache/updates/`) e dispara o instalador nativo do Android via `FileProvider`.
+5. O cronograma ENEM completo fica versionado em `content/curriculum/cronograma_enem.json` e `content/curriculum/progress.json`, alimentando a geração recorrente de aulas completas (texto progressivo, áudio neural em `media-audio-v1`, imagens científicas/fórmulas, mapa mental, flashcards e questões).
 
 ## Permissões Android
 - `android.permission.INTERNET` — sincronização do manifesto, download de aulas e verificação de atualizações no GitHub.

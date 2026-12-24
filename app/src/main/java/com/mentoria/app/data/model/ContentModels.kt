@@ -54,6 +54,7 @@ data class LessonItem(
     val mindMapFile: String? = null,
     val flashcardsFile: String? = null,
     val questionsFile: String? = null,
+    val imageFiles: List<String> = emptyList(),
     val mindMapBranchCount: Int = 0,
     val flashcardCount: Int = 0,
     val questionCount: Int = 0,
@@ -111,6 +112,7 @@ data class LessonBundle(
     val mindMap: MindMapData?,
     val flashcards: List<FlashcardItem>,
     val questions: List<QuestionItem>,
+    val imageModels: Map<String, Any> = emptyMap(),
     val isOffline: Boolean,
 )
 

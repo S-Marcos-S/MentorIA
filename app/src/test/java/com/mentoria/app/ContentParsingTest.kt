@@ -84,6 +84,7 @@ class ContentParsingTest {
         val md = """
             ## Hipótese heterotrófica
             - **Atmosfera primitiva**: sem oxigênio livre.
+            ![Estrutura polar da molécula de água](images/agua_polaridade.png)
 
             ## Pontos-chave
             - Primeiro processo foi a **fermentação**.
@@ -91,10 +92,12 @@ class ContentParsingTest {
         """.trimIndent()
 
         val blocks = parseEditorialMarkdown(md)
-        assertEquals(3, blocks.size)
+        assertEquals(4, blocks.size)
         assertTrue(blocks[0] is MarkdownBlock.Heading)
         assertTrue(blocks[1] is MarkdownBlock.Bullet)
-        val keyPoints = blocks[2] as MarkdownBlock.KeyPointsBox
+        val img = blocks[2] as MarkdownBlock.ImageBlock
+        assertEquals("images/agua_polaridade.png", img.path)
+        val keyPoints = blocks[3] as MarkdownBlock.KeyPointsBox
         assertEquals(2, keyPoints.bullets.size)
     }
 
