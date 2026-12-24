@@ -35,7 +35,7 @@ jobs:
       - name: Synthesize and publish missing neural voice audio
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/generate_audio_and_publish.py --batch-missing --repo-root . --repo "${{ github.repository }}" --max-per-run 10
+        run: python3 scripts/generate_audio_and_publish.py --batch-missing --repo-root . --repo "${{ github.repository }}" --max-per-run 25 --workers 4
 
       - name: Rebuild and validate manifest
         run: python3 scripts/build_manifest.py --repo-root . --sync-assets

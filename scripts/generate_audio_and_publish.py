@@ -1,27 +1,30 @@
 #!/usr/bin/env python3
 """
 Synthesizes human-like Brazilian Portuguese neural audio (.mp3) from lesson
-voice.md scripts using edge-tts, uploads assets to the dedicated GitHub media
-release (media-audio-v1), and updates lesson meta.json files with permanent
-audioUrl and durationSeconds metadata.
+voice.md scripts using edge-tts, uploads assets to auto-rotating GitHub media
+releases (media-audio-v1, media-audio-v2, ... at 900 assets per release), and
+updates lesson meta.json files with permanent audioUrl and durationSeconds.
 
-Supports both single-lesson mode and --batch-missing mode for GitHub Actions.
+Runs concurrently (4 workers) for fast GitHub Actions batch publishing.
 """
 
 from __future__ import annotations
 
 import argparse
 import asyncio
+import concurrent.futures
 import json
 import re
 import subprocess
 import sys
+import threading
 from pathlib import Path
 
 import edge_tts
 
 FEMALE_VOICE = "pt-BR-FranciscaNeural"
 MALE_VOICE = "pt-BR-AntonioNeural"
+MAX_ASSETS_PER_RELEASE = 900
 
 FEMALE_SUBJECT_PREFIXES = (
     "enem-biologia",
@@ -32,6 +35,8 @@ FEMALE_SUBJECT_PREFIXES = (
     "enem-ingles",
     "enem-sociologia",
 )
+
+UPLOAD_LOCK = threading.Lock()
 
 
 def pick_voice(subject_id: str, override: str | None = None) -> str:
@@ -75,32 +80,48 @@ def estimate_mp3_duration_seconds(mp3_path: Path, text: str) -> int:
     return max(15, round(words / 2.5))
 
 
-def ensure_media_release(repo: str, tag: str) -> None:
-    check = subprocess.run(
-        ["gh", "release", "view", tag, "-R", repo],
-        stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
+def get_release_asset_count(repo: str, tag: str) -> int | None:
+    proc = subprocess.run(
+        ["gh", "release", "view", tag, "-R", repo, "--json", "assets", "--jq", ".assets | length"],
+        capture_output=True,
+        text=True,
     )
-    if check.returncode != 0:
-        subprocess.run(
-            [
-                "gh", "release", "create", tag,
-                "-R", repo,
-                "--title", "MentorIA Media Assets (Voice Lessons)",
-                "--notes", "Automated audio storage for MentorIA neural voice lessons.",
-                "--prerelease",
-            ],
-            check=True,
-        )
+    if proc.returncode != 0:
+        return None
+    try:
+        return int(proc.stdout.strip())
+    except ValueError:
+        return 0
+
+
+def select_active_media_tag(repo: str, base_prefix: str = "media-audio-v") -> str:
+    for version in range(1, 20):
+        tag = f"{base_prefix}{version}"
+        count = get_release_asset_count(repo, tag)
+        if count is None:
+            subprocess.run(
+                [
+                    "gh", "release", "create", tag,
+                    "-R", repo,
+                    "--title", f"MentorIA Media Assets (Voice Lessons v{version})",
+                    "--notes", "Automated audio storage for MentorIA neural voice lessons.",
+                    "--prerelease",
+                ],
+                check=True,
+            )
+            return tag
+        if count < MAX_ASSETS_PER_RELEASE:
+            return tag
+    return f"{base_prefix}20"
 
 
 def upload_asset(repo: str, tag: str, mp3_path: Path) -> str:
-    ensure_media_release(repo, tag)
-    subprocess.run(
-        ["gh", "release", "upload", tag, str(mp3_path), "-R", repo, "--clobber"],
-        check=True,
-        stdout=subprocess.DEVNULL,
-    )
+    with UPLOAD_LOCK:
+        subprocess.run(
+            ["gh", "release", "upload", tag, str(mp3_path), "-R", repo, "--clobber"],
+            check=True,
+            stdout=subprocess.DEVNULL,
+        )
     return f"https://github.com/{repo}/releases/download/{tag}/{mp3_path.name}"
 
 
@@ -155,32 +176,60 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Synthesize and publish MentorIA voice lesson audio.")
     parser.add_argument("--batch-missing", action="store_true", help="Process all lessons with voice.md missing audioUrl.")
     parser.add_argument("--repo-root", default=".", help="Repository root for --batch-missing.")
-    parser.add_argument("--max-per-run", type=int, default=12, help="Max audio files to synthesize per batch run.")
+    parser.add_argument("--max-per-run", type=int, default=25, help="Max audio files to synthesize per batch run.")
+    parser.add_argument("--workers", type=int, default=4, help="Parallel TTS worker threads.")
     parser.add_argument("--repo", default="S-Marcos-S/MentorIA", help="GitHub owner/repo.")
-    parser.add_argument("--release-tag", default="media-audio-v1", help="GitHub release tag for media assets.")
+    parser.add_argument("--release-tag", default=None, help="Optional explicit release tag (otherwise auto-rotates).")
     parser.add_argument("--lesson-dir", default=None, help="Single lesson directory to process.")
     parser.add_argument("--subject-id", default=None, help="Subject ID for single lesson mode.")
     parser.add_argument("--voice", default=None, help="Optional explicit edge-tts voice name.")
     args = parser.parse_args()
 
+    active_tag = args.release_tag or select_active_media_tag(args.repo)
+    print(f"Using media release tag: {active_tag}", flush=True)
+
     if args.batch_missing:
         subjects_dir = Path(args.repo_root).resolve() / "content" / "subjects"
-        processed = []
+        candidates: list[tuple[Path, str]] = []
         if subjects_dir.is_dir():
             for subject_dir in sorted(p for p in subjects_dir.iterdir() if p.is_dir()):
                 lessons_dir = subject_dir / "lessons"
                 if not lessons_dir.is_dir():
                     continue
                 for lesson_dir in sorted(p for p in lessons_dir.iterdir() if p.is_dir()):
-                    if len(processed) >= args.max_per_run:
-                        break
+                    meta_path = lesson_dir / "meta.json"
+                    voice_path = lesson_dir / "voice.md"
+                    if not meta_path.is_file() or not voice_path.is_file():
+                        continue
+                    meta = json.loads(meta_path.read_text(encoding="utf-8"))
+                    if not meta.get("audioUrl"):
+                        candidates.append((lesson_dir, subject_dir.name))
+                        if len(candidates) >= args.max_per_run:
+                            break
+                if len(candidates) >= args.max_per_run:
+                    break
+
+        processed = []
+        if candidates:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+                futures = {
+                    pool.submit(process_lesson, ldir, sid, args.repo, active_tag): ldir.name
+                    for ldir, sid in candidates
+                }
+                for fut in concurrent.futures.as_completed(futures):
+                    lname = futures[fut]
                     try:
-                        res = process_lesson(lesson_dir, subject_dir.name, args.repo, args.release_tag)
+                        res = fut.result()
                         if res:
                             processed.append(res)
-                            print(f"Published neural audio for {res['lessonId']} ({res['voice']}, {res['audioDurationSeconds']}s)")
+                            print(
+                                f"Published neural audio for {res['lessonId']} "
+                                f"({res['voice']}, {res['audioDurationSeconds']}s)",
+                                flush=True,
+                            )
                     except Exception as exc:
-                        print(f"[WARN] Audio synthesis failed for {lesson_dir.name}: {exc}", file=sys.stderr)
+                        print(f"[WARN] Audio synthesis failed for {lname}: {exc}", file=sys.stderr)
+
         print(f"Batch audio synthesis complete: {len(processed)} lesson(s) updated.")
         return 0
 
@@ -188,7 +237,7 @@ def main() -> int:
         print("Provide either --batch-missing or both --lesson-dir and --subject-id.", file=sys.stderr)
         return 1
 
-    res = process_lesson(Path(args.lesson_dir), args.subject_id, args.repo, args.release_tag, args.voice)
+    res = process_lesson(Path(args.lesson_dir), args.subject_id, args.repo, active_tag, args.voice)
     print(json.dumps(res or {}, ensure_ascii=False))
     return 0
 
