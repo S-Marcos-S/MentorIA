@@ -1,0 +1,86 @@
+[
+  {
+    "id": "voz-inf-1-q-1",
+    "topic": "Sistema operacional e kernel",
+    "question": "A respeito dos sistemas operacionais modernos e seus componentes, assinale a alternativa correta:",
+    "options": [
+      "O sistema operacional é um aplicativo de escritório que depende do editor de textos para gerenciar a memória.",
+      "O kernel é o núcleo do sistema operacional encarregado de tarefas essenciais, como repartir o processador e a memória entre os programas.",
+      "Sistemas multitarefa permitem somente uma conta de usuário, enquanto sistemas multiusuário executam apenas um programa por vez.",
+      "A interface de linha de comando deixou de existir nos sistemas operacionais atuais, substituída exclusivamente pela interface gráfica.",
+      "O Explorador de Arquivos do Windows é um navegador de internet voltado à abertura de páginas web."
+    ],
+    "answerIndex": 1,
+    "explanation": "O kernel constitui o núcleo do sistema operacional e coordena recursos críticos como processador e memória. O sistema operacional é software básico (não aplicativo de escritório), sistemas atuais combinam multitarefa e multiusuário, mantêm interface gráfica e linha de comando, e o Explorador de Arquivos é o gerenciador de pastas e arquivos."
+  },
+  {
+    "id": "voz-inf-1-q-2",
+    "topic": "Arquivos e extensões",
+    "question": "Um usuário renomeia o arquivo \"relatorio_foto.jpg\" para \"relatorio_foto.pdf\" diretamente no gerenciador de arquivos do sistema. Como consequência dessa ação:",
+    "options": [
+      "a imagem é automaticamente convertida em documento portátil editável.",
+      "o arquivo é compactado e passa a ocupar metade do espaço original na unidade.",
+      "apenas o nome do arquivo é alterado, sem converter seu conteúdo interno, o que pode impedir a abertura correta.",
+      "o arquivo passa a ter garantia de segurança contra códigos maliciosos por usar extensão conhecida.",
+      "o sistema cria automaticamente uma cópia de segurança do arquivo original no formato de imagem."
+    ],
+    "answerIndex": 2,
+    "explanation": "A extensão sugere o tipo do arquivo ao sistema operacional, mas alterar apenas o texto após o ponto não converte o conteúdo interno do arquivo e pode impedir que o programa associado consiga abri-lo. Além disso, a extensão nunca garante segurança."
+  },
+  {
+    "id": "voz-inf-1-q-3",
+    "topic": "Operações de arquivo e atalhos",
+    "question": "Considere duas ações no Windows: (I) selecionar um documento, acionar Ctrl+X, abrir outra pasta e acionar Ctrl+V; (II) excluir um atalho localizado na Área de Trabalho. Sobre essas ações, é correto afirmar que:",
+    "options": [
+      "em I, o documento é movido para a nova pasta, deixando de permanecer na pasta de origem; em II, apenas o apontador é excluído, mantendo-se o item original.",
+      "em I, cria-se uma cópia preservando o documento original na pasta inicial; em II, o programa original é desinstalado.",
+      "em I, o documento é excluído permanentemente; em II, o arquivo original é transferido para a lixeira.",
+      "em I, todos os arquivos da pasta são selecionados; em II, o diretório de origem é formatado.",
+      "em I, desfaz-se a última operação de renomeação; em II, mover o original nunca interfere no funcionamento do atalho."
+    ],
+    "answerIndex": 0,
+    "explanation": "Ctrl+X (recortar) seguido de Ctrl+V (colar) move o arquivo de uma pasta para outra, ao passo que copiar (Ctrl+C) mantém o original. Já o atalho é apenas um apontador: excluí-lo não exclui o arquivo ou programa original."
+  },
+  {
+    "id": "voz-inf-1-q-4",
+    "topic": "Lixeira e exclusão de arquivos",
+    "question": "Quanto à exclusão e restauração de arquivos armazenados no disco interno de um computador, assinale a alternativa correta:",
+    "options": [
+      "Enviar um arquivo para a lixeira libera imediatamente o espaço de armazenamento ocupado por ele.",
+      "Arquivos excluídos com a combinação Shift+Delete permanecem na lixeira até que o usuário a esvazie manualmente.",
+      "Ao restaurar um item da lixeira, o sistema sempre o envia para uma nova pasta vazia na área de trabalho.",
+      "Enquanto está na lixeira, o arquivo continua ocupando espaço e pode ser restaurado ao local de origem; já Shift+Delete exclui sem passar pela lixeira.",
+      "Arquivos removidos de dispositivos removíveis passam obrigatoriamente pela lixeira antes da exclusão definitiva."
+    ],
+    "answerIndex": 3,
+    "explanation": "Arquivos enviados à lixeira do armazenamento interno continuam ocupando espaço até que ela seja esvaziada e podem ser restaurados para a pasta de origem. A combinação Shift+Delete exclui sem passar pela lixeira, assim como pode ocorrer com dispositivos removíveis."
+  },
+  {
+    "id": "voz-inf-1-q-5",
+    "topic": "Unidades de medida, compactação e backup",
+    "question": "Em relação a tamanho de arquivos, compactação e cópia de segurança (backup), assinale a afirmação correta:",
+    "options": [
+      "Na contagem tradicional cobrada em provas, 1 megabyte equivale a 100 quilobytes.",
+      "Compactar fotos e vídeos em formato .zip sempre reduz drasticamente o tamanho ocupado, pois esses formatos não possuem compressão prévia.",
+      "Sincronizar uma pasta com a nuvem substitui integralmente o backup, porque exclusões nunca são sincronizadas.",
+      "Um computador não permite dois arquivos com o mesmo nome, mesmo quando salvos em pastas diferentes.",
+      "Na contagem tradicional de provas, 1 quilobyte vale 1024 bytes e 1 megabyte vale 1024 quilobytes; e o backup guarda cópia em local diferente para recuperação."
+    ],
+    "answerIndex": 4,
+    "explanation": "Na contagem tradicional de concursos, cada múltiplo avança em potências de 1024 (1 KB = 1024 B; 1 MB = 1024 KB). Backup consiste em manter cópia de segurança em local distinto, enquanto a sincronização em nuvem pode replicar exclusões; fotos e vídeos já são compactados e reduzem pouco em .zip; e pastas distintas comportam arquivos com o mesmo nome."
+  },
+  {
+    "id": "voz-inf-1-q-6",
+    "topic": "Sistemas de arquivos, formatação e contas",
+    "question": "A respeito de sistemas de arquivos, formatação de unidades e contas de usuário, assinale a opção correta:",
+    "options": [
+      "NTFS é muito usado no Windows, FAT32 é comum em dispositivos removíveis e ext4 é empregado em muitas instalações Linux; formatar uma unidade prepara essa estrutura e apaga o acesso comum aos dados anteriores.",
+      "O sistema ext4 é o padrão exclusivo do Windows, enquanto o NTFS é voltado apenas a dispositivos móveis.",
+      "Formatar um disco reorganiza as pastas sem apagar o acesso comum aos dados previamente gravados.",
+      "A conta padrão oferece mais poderes administrativos sobre o sistema do que a conta de administrador.",
+      "O sistema de arquivos define apenas a aparência dos ícones na área de trabalho, sem controlar gravação ou acesso aos dados."
+    ],
+    "answerIndex": 0,
+    "explanation": "O sistema de arquivos define regras para gravar, localizar e controlar acesso aos dados, destacando-se NTFS (Windows), FAT32 (removíveis) e ext4 (Linux). Formatar prepara essa estrutura e apaga o acesso comum aos dados anteriores, e a conta de administrador tem mais privilégios do que a conta padrão."
+  }
+]

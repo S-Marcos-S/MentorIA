@@ -37,5 +37,83 @@
     ],
     "answerIndex": 2,
     "explanation": "Sinais contrários se atraem — o produto das cargas é negativo — e, pela lei de Coulomb, a intensidade é inversamente proporcional a d², de modo que duplicar d a reduz a um quarto. A alternativa da metade é tentadora para quem trata a dependência da distância como linear, ignorando o quadrado no denominador."
+  },
+  {
+    "id": "q-1-fl-1cg",
+    "topic": "Campo e potencial elétrico",
+    "question": "Ana associa campo elétrico à possibilidade de força elétrica e potencial elétrico à possibilidade de ƐPEL. Bruno faz as associações inversas: campo à ƐPEL e potencial à força elétrica. Conforme a aula, qual avaliação está correta?",
+    "options": [
+      "Bruno está integralmente correto, e Ana inverteu as duas associações apresentadas.",
+      "Bruno está correto apenas quanto ao potencial, mas inverteu a associação do campo.",
+      "Ana está integralmente correta, e Bruno inverteu as duas associações apresentadas.",
+      "Ana está correta apenas quanto ao campo, mas inverteu a associação do potencial."
+    ],
+    "answerIndex": 2,
+    "explanation": "Ana reproduz as duas definições da aula: campo elétrico é a região do espaço em que há possibilidade de força elétrica, e potencial elétrico, a de possibilidade de ƐPEL. A alternativa que declara Bruno integralmente correto é tentadora para quem troca força elétrica e ƐPEL, mas ela inverte ambas as associações."
+  },
+  {
+    "id": "q-2-fl-1cg",
+    "topic": "Eletrização por atrito e campo elétrico",
+    "question": "Em uma atividade, dois corpos feitos do mesmo material são atritados, e um aluno espera obter eletrização por atrito entre eles. Considerando também a definição de campo elétrico apresentada na aula, qual conclusão está correta?",
+    "options": [
+      "A expectativa se sustenta, pois essa eletrização ocorre entre corpos de mesmo material; campo elétrico é a região do espaço em que há possibilidade de força elétrica.",
+      "A expectativa não se sustenta, pois essa eletrização não ocorre entre corpos de mesmo material; campo elétrico é a região do espaço em que há possibilidade de ƐPEL.",
+      "A expectativa se sustenta, pois essa eletrização ocorre entre corpos de mesmo material; campo elétrico é a região do espaço em que há possibilidade de ƐPEL.",
+      "A expectativa não se sustenta, pois essa eletrização não ocorre entre corpos de mesmo material; campo elétrico é a região do espaço em que há possibilidade de força elétrica."
+    ],
+    "answerIndex": 3,
+    "explanation": "A aula estabelece que a eletrização por atrito não ocorre entre corpos de mesmo material e define campo elétrico pela possibilidade de força elétrica. A alternativa que mantém a definição do campo, mas afirma que a eletrização ocorre nesse caso, erra ao ignorar justamente a restrição do mesmo material."
+  },
+  {
+    "id": "q-3-fl-1cg",
+    "topic": "Fórmulas e eletrização por atrito",
+    "question": "Um aluno monta um roteiro de revisão somente com itens explicitamente indicados na aula. Qual roteiro apresenta exatamente as fórmulas listadas para memorizar e mantém correta a restrição referente à eletrização por atrito?",
+    "options": [
+      "Campo elétrico, potencial elétrico, ƐPEL e lei de Coulomb; a eletrização por atrito ocorre entre corpos de mesmo material.",
+      "Campo elétrico, potencial elétrico, ƐPEL e lei de Coulomb; a eletrização por atrito não ocorre entre corpos de mesmo material.",
+      "Campo elétrico, potencial elétrico, ƐPEL e eletrização por atrito; a eletrização por atrito não ocorre entre corpos de mesmo material.",
+      "Campo elétrico, potencial elétrico, força elétrica e lei de Coulomb; a eletrização por atrito não ocorre entre corpos de mesmo material."
+    ],
+    "answerIndex": 1,
+    "explanation": "As fórmulas listadas para memorizar são as do campo elétrico, do potencial elétrico, da ƐPEL e da lei de Coulomb, e a eletrização por atrito não ocorre entre corpos de mesmo material. A alternativa com a lista correta, mas que afirma que essa eletrização ocorre entre corpos de mesmo material, é tentadora e falha ao inverter a restrição."
+  },
+  {
+    "id": "q-1-fl-pds",
+    "topic": "Eletrostática — indução e aterramento",
+    "question": "Dois procedimentos são realizados com um bastão eletrizado positivamente. I: ele é aproximado de três esferas condutoras em contato, sem aterramento, que depois são separadas. II: ele é aproximado de uma esfera condutora neutra aterrada e o fio terra é cortado ainda com o bastão próximo. O resultado correto é:",
+    "options": [
+      "Em I, a esfera do meio fica neutra e as extremas ficam com cargas opostas; em II, a esfera termina eletrizada negativamente, com carga contrária à do bastão positivo.",
+      "Em I, a esfera do meio fica neutra e as extremas ficam com cargas opostas; em II, a esfera termina neutra, pois o fio terra sempre neutraliza o corpo a ele ligado.",
+      "Em I, a esfera do meio fica com carga contrária à do bastão e as extremas ficam neutras; em II, a esfera termina eletrizada positivamente, com o mesmo sinal do bastão.",
+      "Em I, as esferas extremas ficam com cargas de mesmo sinal e a do meio fica neutra; em II, a esfera termina eletrizada negativamente, com carga contrária à do bastão."
+    ],
+    "answerIndex": 0,
+    "explanation": "Sem aterramento e com três esferas, a do meio permanece neutra e as extremas ficam com cargas opostas; com aterramento, ao cortar o fio com o bastão positivo ainda próximo, a esfera retém elétrons e fica negativa, contrária ao bastão. A alternativa que prevê neutralidade em II confunde a indução com aterramento com a simples neutralização pelo fio terra."
+  },
+  {
+    "id": "q-2-fl-pds",
+    "topic": "Eletrostática — pontas, rigidez e blindagem",
+    "question": "Durante uma tempestade, ficar sob uma árvore isolada é perigoso, enquanto o interior de um carro fechado é o local mais seguro. A explicação que combina corretamente poder das pontas, rigidez dielétrica e blindagem eletrostática é:",
+    "options": [
+      "As pontas da árvore concentram cargas, pois a densidade superficial é maior onde o raio é menor, favorecendo atingir a rigidez dielétrica do ar; o carro, como gaiola de Faraday, anula o campo externo em seu interior.",
+      "As pontas da árvore concentram cargas, pois a densidade superficial é maior onde o raio é menor; a rigidez dielétrica é o menor campo que mantém o ar isolante, e o carro, como gaiola de Faraday, anula o campo externo interior.",
+      "As pontas da árvore concentram cargas, pois a densidade superficial é maior onde o raio é maior, favorecendo atingir a rigidez dielétrica do ar; o carro, como gaiola de Faraday, anula o campo externo em seu interior.",
+      "As pontas da árvore concentram cargas, pois a densidade superficial é maior onde o raio é menor, favorecendo atingir a rigidez dielétrica do ar; o carro protege porque concentra o campo externo em seu interior, sem anulá-lo."
+    ],
+    "answerIndex": 0,
+    "explanation": "Pelo poder das pontas, a densidade superficial de carga é inversamente proporcional ao raio, logo é maior nas pontas, favorecendo atingir a rigidez dielétrica, menor campo que faz o ar deixar de ser isolante e permite o raio. A alternativa tentadora inverte essa relação ao associar maior densidade ao maior raio; no carro, a blindagem anula o campo externo no interior."
+  },
+  {
+    "id": "q-3-fl-pds",
+    "topic": "Eletrostática — linhas de força e potencial",
+    "question": "Considere cargas pontuais +2q e −q, suas linhas de força e superfícies equipotenciais. Assinale a descrição correta do sentido das linhas, de sua quantidade, da variação do potencial e do deslocamento espontâneo de cargas de prova:",
+    "options": [
+      "As linhas saem de −q e entram em +2q, em igual número nas duas cargas; o potencial reduz no sentido das linhas, e cargas positivas vão espontaneamente do maior para o menor potencial, e as negativas, do menor para o maior.",
+      "As linhas saem de +2q e entram em −q, com metade das linhas em +2q em relação a −q; o potencial reduz no sentido das linhas, e cargas positivas vão espontaneamente do maior para o menor potencial, e as negativas, do menor para o maior.",
+      "As linhas saem de +2q e entram em −q, com o dobro de linhas em +2q em relação a −q; o potencial reduz no sentido das linhas, e cargas positivas vão espontaneamente do maior para o menor potencial, e as negativas, do menor para o maior.",
+      "As linhas saem de +2q e entram em −q, com o dobro de linhas em +2q; o potencial aumenta no sentido das linhas, e cargas positivas vão espontaneamente do menor para o maior potencial, e as negativas, do maior para o menor."
+    ],
+    "answerIndex": 2,
+    "explanation": "As linhas saem da carga positiva e entram na negativa, em quantidade proporcional à carga — 2q tem o dobro de linhas de q — e o potencial das equipotenciais reduz na direção das linhas de força. A alternativa com metade das linhas em +2q inverte essa proporcionalidade, embora acerte o sentido das linhas e os deslocamentos espontâneos."
   }
 ]

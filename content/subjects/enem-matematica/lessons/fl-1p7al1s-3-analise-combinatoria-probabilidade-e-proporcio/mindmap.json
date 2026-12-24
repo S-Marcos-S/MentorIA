@@ -20,6 +20,42 @@
         "Permutação com repetição: Pnabc = n!/a!b!c! Onde: n - nº total de elementos; \"a, b e c\" - ",
         "V ou F? Nos arranjos os agrupamentos dos elementos são dependentes da ordem e da natureza "
       ]
+    },
+    {
+      "title": "Separar em partes",
+      "points": [
+        "Erro comum: esquecer etapa, cenário ou ordem",
+        "Calcule cada probabilidade separadamente",
+        "Combine por multiplicação, complementar ou permutação"
+      ]
+    },
+    {
+      "title": "Etapas consecutivas",
+      "points": [
+        "Atualize o que restou e multiplique",
+        "Duas pretas em 10: 5/10 · 4/9",
+        "Após a primeira: restam 4 pretas em 9",
+        "13 só na segunda: 49/50 · 1/49 = 1/50",
+        "Primeiro: qualquer número exceto o 13"
+      ]
+    },
+    {
+      "title": "Caso complementar",
+      "points": [
+        "Pelo menos um = 1 − nenhum",
+        "3 alunos, 30% falam inglês cada",
+        "Nenhum fala: 7/10 · 7/10 · 7/10",
+        "Resultado: 1 − (7/10)³ = 657/1000"
+      ]
+    },
+    {
+      "title": "Atraso: chuva ou não",
+      "points": [
+        "Chuva: 30% · 1/2",
+        "Não chover: 70% · 1/4",
+        "Some os dois cenários: 13/40",
+        "Nunca esqueça a probabilidade de não chover"
+      ]
     }
   ]
 }

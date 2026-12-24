@@ -1,0 +1,86 @@
+[
+  {
+    "id": "voz-lg-1-q-1",
+    "topic": "Conceito de proposição",
+    "question": "Analise as frases a seguir: (I) \"Dois mais dois é igual a cinco.\"; (II) \"Feche a porta imediatamente!\"; (III) \"Qual é o seu nome?\"; (IV) \"Um certo número somado a dois resulta em cinco.\" Segundo os fundamentos da lógica proposicional, constitui proposição:",
+    "options": [
+      "apenas a frase I, pois é uma frase declarativa que admite valor lógico definido (falso).",
+      "apenas a frase II, pois expressa um comando claro e verificável.",
+      "apenas as frases I e IV, pois ambas envolvem operações matemáticas.",
+      "nenhuma das frases, pois afirmações falsas não podem ser classificadas como proposições.",
+      "todas as frases, pois qualquer enunciado em língua portuguesa recebe valor verdadeiro ou falso."
+    ],
+    "answerIndex": 0,
+    "explanation": "Proposição é uma frase declarativa que pode ser julgada verdadeira ou falsa; uma afirmação falsa como \"2 + 2 = 5\" continua sendo proposição. Ordens (II), perguntas (III) e sentenças abertas sem valor definido para a variável (IV) não são proposições."
+  },
+  {
+    "id": "voz-lg-1-q-2",
+    "topic": "Princípios da lógica proposicional",
+    "question": "Na lógica proposicional clássica, o princípio segundo o qual uma proposição não pode ser verdadeira e falsa ao mesmo tempo e o princípio segundo o qual não existe uma terceira possibilidade além de verdadeiro ou falso denominam-se, respectivamente:",
+    "options": [
+      "princípio da identidade e princípio da não contradição.",
+      "princípio do terceiro excluído e princípio da identidade.",
+      "princípio da não contradição e princípio do terceiro excluído.",
+      "princípio da dupla negação e princípio da equivalência.",
+      "princípio da suficiência e princípio da necessidade."
+    ],
+    "answerIndex": 2,
+    "explanation": "O princípio da não contradição estabelece que uma proposição não pode ser verdadeira e falsa simultaneamente, enquanto o princípio do terceiro excluído determina que não existe uma terceira opção: ou a proposição é verdadeira, ou é falsa."
+  },
+  {
+    "id": "voz-lg-1-q-3",
+    "topic": "Conjunção e disjunção inclusiva",
+    "question": "Considere que a proposição P = \"O livro está sobre a mesa\" é VERDADEIRA e a proposição Q = \"A caneta está sobre a mesa\" é FALSA. Avaliando as proposições compostas (1) \"O livro está sobre a mesa, mas a caneta está sobre a mesa\" e (2) \"O livro está sobre a mesa ou a caneta está sobre a mesa\" (disjunção inclusiva), seus valores lógicos são, respectivamente:",
+    "options": [
+      "Verdadeiro e Falso.",
+      "Falso e Verdadeiro.",
+      "Verdadeiro e Verdadeiro.",
+      "Falso e Falso.",
+      "Indeterminado e Verdadeiro."
+    ],
+    "answerIndex": 1,
+    "explanation": "Em lógica, o conectivo \"mas\" equivale à conjunção (\"e\"), que exige ambas as partes verdadeiras; como Q é falsa, a frase (1) é falsa. Já a disjunção inclusiva (\"ou\") exige pelo menos uma parte verdadeira; como P é verdadeira, a frase (2) é verdadeira."
+  },
+  {
+    "id": "voz-lg-1-q-4",
+    "topic": "Tabela-verdade do condicional",
+    "question": "Considere a proposição condicional: \"Se chover, então a rua ficará molhada.\" Sabe-se que, em certo dia, não choveu, mas a rua ficou molhada por outro motivo. Nessa situação, o valor lógico do condicional é:",
+    "options": [
+      "Falso, porque o antecedente não aconteceu e anulou a proposição.",
+      "Falso, porque a rua só poderia ficar molhada em decorrência da chuva.",
+      "Indeterminado, porque a causa de a rua estar molhada não foi prevista na frase.",
+      "Verdadeiro, porque o condicional só é falso quando o antecedente é verdadeiro e o consequente é falso.",
+      "Falso, porque o condicional somente é verdadeiro quando antecedente e consequente são verdadeiros."
+    ],
+    "answerIndex": 3,
+    "explanation": "O condicional só falha (resulta falso) quando o antecedente é verdadeiro e o consequente é falso. Com antecedente falso (não choveu) e consequente verdadeiro (rua molhada), o condicional permanece verdadeiro."
+  },
+  {
+    "id": "voz-lg-1-q-5",
+    "topic": "Condição suficiente, necessária e contrapositiva",
+    "question": "Considere verdadeira a proposição: \"Se um número é divisível por 4, então esse número é par.\" Com base nas propriedades do condicional, assinale a alternativa correta:",
+    "options": [
+      "Ser par é condição suficiente para que um número seja divisível por 4.",
+      "A inversão \"Se um número é par, então é divisível por 4\" conserva obrigatoriamente o mesmo valor lógico.",
+      "A frase \"Uma pessoa só entra se apresentar documento\" equivale logicamente a \"Se apresentou documento, então entrou\".",
+      "Ser divisível por 4 é condição necessária, mas não suficiente, para que um número seja par.",
+      "Ser divisível por 4 é condição suficiente para ser par, e a contrapositiva \"Se o número não é par, então ele não é divisível por 4\" mantém o mesmo valor lógico."
+    ],
+    "answerIndex": 4,
+    "explanation": "No condicional, o antecedente (ser divisível por 4) é condição suficiente e o consequente (ser par) é condição necessária. Inverter a frase altera o sentido (6 é par e não é divisível por 4), mas a contrapositiva (\"se não é par, então não é divisível por 4\") mantém o mesmo valor lógico."
+  },
+  {
+    "id": "voz-lg-1-q-6",
+    "topic": "Bicondicional e disjunção exclusiva",
+    "question": "Compare o bicondicional (\"P se e somente se Q\") com a disjunção exclusiva (\"ou P, ou Q, mas não ambos\"). Sabendo que P é FALSA e Q também é FALSA, os valores lógicos do bicondicional e da disjunção exclusiva são, respectivamente:",
+    "options": [
+      "Falso e Verdadeiro.",
+      "Verdadeiro e Falso.",
+      "Verdadeiro e Verdadeiro.",
+      "Falso e Falso.",
+      "Falso e Indeterminado."
+    ],
+    "answerIndex": 1,
+    "explanation": "O bicondicional é verdadeiro quando as duas partes têm o mesmo valor lógico (ambas verdadeiras ou ambas falsas), logo resulta verdadeiro. A disjunção exclusiva exige exatamente uma parte verdadeira; quando ambas são falsas, ela é falsa."
+  }
+]

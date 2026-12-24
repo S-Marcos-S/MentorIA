@@ -37,5 +37,44 @@
     ],
     "answerIndex": 2,
     "explanation": "O amperímetro ideal é ligado em série e tem resistência nula, o voltímetro ideal tem resistência interna infinita e a ponte de Wheatstone, em formato de losango, determina uma resistência desconhecida. A alternativa mais tentadora troca as resistências ideais do amperímetro e do voltímetro, invertendo as características dos dois instrumentos."
+  },
+  {
+    "id": "q-1-fl-2d1",
+    "topic": "Capacitores em série e paralelo",
+    "question": "Dois capacitores idênticos são associados primeiro em série e, depois, em paralelo, sempre à mesma fonte. Comparando as duas associações, é correto afirmar que:",
+    "options": [
+      "em série, a ddp é igual nos dois e a capacitância equivalente é a soma; em paralelo, as cargas são iguais e a equivalente é menor que cada capacitor.",
+      "em série, a ddp é igual nos dois, mas a equivalente segue os resistores em paralelo; em paralelo, as cargas são iguais, mas as capacitâncias se somam.",
+      "em série, as cargas se somam e a capacitância equivalente é a soma; em paralelo, a ddp se divide entre eles e a equivalente segue os resistores em paralelo.",
+      "em série, as cargas são iguais e a capacitância equivalente segue a regra dos resistores em paralelo; em paralelo, a ddp é igual e as capacitâncias se somam."
+    ],
+    "answerIndex": 3,
+    "explanation": "Em série, a carga é a mesma em todos os capacitores, a ddp da fonte se reparte e a capacitância equivalente é calculada como a resistência equivalente em paralelo. Em paralelo, a ddp é a mesma, as cargas se somam e as capacitâncias se somam; a alternativa mais tentadora inverte essas regras ao confundi-las com as dos resistores."
+  },
+  {
+    "id": "q-2-fl-2d1",
+    "topic": "Geradores: rendimento e potências",
+    "question": "Um gerador de força eletromotriz E = 12 V e resistência interna r = 2 Ω alimenta um circuito percorrido por corrente de 1 A. Nessas condições, a tensão útil, o rendimento e a potência dissipada internamente valem, respectivamente:",
+    "options": [
+      "2 V; cerca de 17%; 10 W.",
+      "10 V; cerca de 83%; 10 W.",
+      "10 V; cerca de 83%; 2 W.",
+      "10 V; cerca de 17%; 2 W."
+    ],
+    "answerIndex": 2,
+    "explanation": "Pela equação do gerador, Vab = E - r.i = 12 - 2.1 = 10 V, logo o rendimento é Vab/E = 10/12, cerca de 83%, e a potência dissipada é r.i² = 2 W. A alternativa mais tentadora troca a potência dissipada pela potência útil, Vab.i = 10 W."
+  },
+  {
+    "id": "q-3-fl-2d1",
+    "topic": "Voltímetro e circuito aberto",
+    "question": "Um voltímetro ideal é ligado, por engano, em série com um resistor e com uma bateria de força eletromotriz E e resistência interna r. Ao fechar o circuito, o que se espera observar?",
+    "options": [
+      "Corrente igual à do circuito sem o voltímetro, e sua leitura corresponderá apenas à queda de potencial no resistor.",
+      "Corrente máxima, pois o voltímetro em série funciona como um curto-circuito, e sua leitura será nula.",
+      "Corrente praticamente nula, pois sua resistência tende ao infinito, e sua leitura será aproximadamente E.",
+      "Corrente praticamente nula, pois sua resistência tende ao infinito, e sua leitura será nula, pois sem corrente não há ddp a medir."
+    ],
+    "answerIndex": 2,
+    "explanation": "O voltímetro tem resistência tendendo ao infinito e deve ser ligado em paralelo; em série, ele praticamente abre o circuito, fazendo i ≈ 0. Assim, por Vab = E - r.i, a leitura é aproximadamente E, e a alternativa mais tentadora erra ao confundir ausência de corrente com ausência de ddp."
   }
 ]

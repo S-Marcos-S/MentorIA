@@ -1,0 +1,50 @@
+{
+  "center": "Proposições e Conectivos Lógicos",
+  "branches": [
+    {
+      "title": "Conceito e Princípios",
+      "points": [
+        "Frase declarativa que admite único valor lógico: verdadeiro ou falso",
+        "Perguntas, ordens, exclamações e sentenças abertas não são proposições",
+        "Identidade (V é V, F é F) e Não contradição (não é V e F ao mesmo tempo)",
+        "Terceiro excluído: só há duas possibilidades (V ou F)"
+      ]
+    },
+    {
+      "title": "Negação e Conjunção",
+      "points": [
+        "Negação (não / é falso que): inverte o valor lógico",
+        "Dupla negação retorna ao valor lógico original",
+        "Conjunção (e): verdadeira somente se ambas as partes forem verdadeiras",
+        "Mas, porém e entretanto funcionam como 'e'; 'nem' equivale a 'e não'"
+      ]
+    },
+    {
+      "title": "Disjunção (Inclusiva e Exclusiva)",
+      "points": [
+        "Inclusiva (ou padrão): verdadeira se pelo menos uma parte for verdadeira",
+        "Inclusiva só é falsa quando ambas as partes são falsas",
+        "Exclusiva (ou... ou..., não ambas): verdadeira com exatamente uma verdade",
+        "Exclusiva é falsa quando as duas são verdadeiras ou as duas são falsas"
+      ]
+    },
+    {
+      "title": "Condicional (Se... então...)",
+      "points": [
+        "Antecedente (condição suficiente) e consequente (condição necessária)",
+        "Só é falso quando antecedente é verdadeiro e consequente é falso",
+        "Se o antecedente for falso, o condicional é sempre verdadeiro",
+        "Inverter muda o sentido; a contrapositiva (~Q -> ~P) mantém o valor"
+      ]
+    },
+    {
+      "title": "Bicondicional e Pegadinhas",
+      "points": [
+        "Bicondicional (se e somente se): verdadeiro quando os valores são iguais",
+        "Falso quando uma parte é verdadeira e a outra é falsa",
+        "Frase declarativa falsa continua sendo proposição",
+        "'Só entra se apresentar documento' equivale a 'se entrou, apresentou'"
+      ]
+    }
+  ]
+}

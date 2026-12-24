@@ -37,5 +37,83 @@
     ],
     "answerIndex": 1,
     "explanation": "A lei dos senos é utilizada em triângulos acutângulos e obtusângulos para descobrir medidas de lados e ângulos, e os catetos são os lados que formam o ângulo reto no triângulo retângulo. A alternativa B é tentadora porque acerta a aplicação da lei dos senos, mas troca o ângulo reto pelo agudo na caracterização dos catetos."
+  },
+  {
+    "id": "q-1-fl-oe8",
+    "topic": "10 - Trigonometria — razões trigonométricas",
+    "question": "Em relação a um ângulo agudo, o cateto oposto mede 5, o cateto adjacente mede 12 e a hipotenusa mede 13. Um aluno calculou seno, cosseno e tangente desse ângulo, mas hesitou na ordem das divisões. Qual conjunto de resultados está correto?",
+    "options": [
+      "Sen = 5/13, Cos = 12/13 e Tan = 5/12",
+      "Sen = 5/12, Cos = 12/13 e Tan = 5/13",
+      "Sen = 5/13, Cos = 12/13 e Tan = 12/5",
+      "Sen = 12/13, Cos = 5/13 e Tan = 12/5"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sen = cateto oposto/hipotenusa = 5/13 e Cos = cateto adjacente/hipotenusa = 12/13, enquanto Tan = cateto oposto/cateto adjacente = 5/12. A alternativa com Tan = 12/5 é tentadora porque acerta seno e cosseno, mas inverte a tangente, trocando cateto oposto e cateto adjacente."
+  },
+  {
+    "id": "q-2-fl-oe8",
+    "topic": "10 - Trigonometria — Lei dos Senos",
+    "question": "Em um triângulo, são conhecidos sinA = 0,4, a = 10, b = 15, c = 20 e sinC = 0,8. Para determinar sinB pela Lei dos Senos, qual das igualdades abaixo deve ser montada?",
+    "options": [
+      "0,8/15 = sinB/20",
+      "0,4/15 = sinB/10",
+      "0,4/10 = sinB/15",
+      "0,4/10 = 15/sinB"
+    ],
+    "answerIndex": 2,
+    "explanation": "Na Lei dos Senos, cada seno é dividido pelo lado correspondente: sinA/a = sinB/b, logo 0,4/10 = sinB/15. A igualdade 0,4/15 = sinB/10 usa os mesmos números, mas troca os lados correspondentes a A e B. Os dados de C só formariam a razão sinC/c, sem misturar c com sinB."
+  },
+  {
+    "id": "q-3-fl-oe8",
+    "topic": "10 - Trigonometria — Lei dos Cossenos",
+    "question": "Pelo Teorema de Carnot, também chamado de Lei dos Cossenos, um aluno conhece b = 4, c = 7 e cosA = 0,5 e pretende obter a². Qual valor resulta da substituição correta desses dados na fórmula?",
+    "options": [
+      "a² = 9",
+      "a² = 93",
+      "a² = 37",
+      "a² = 51"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pelo Teorema de Carnot, a² = b² + c² − 2bc cosA = 4² + 7² − 2·4·7·0,5 = 65 − 28 = 37. O valor 93 é tentador, mas resulta de trocar o sinal do termo −2bc cosA por positivo ao substituir os dados."
+  },
+  {
+    "id": "q-1-fl-10s",
+    "topic": "Parâmetros da função seno",
+    "question": "Considere f(x) = 5 + 3·sen(2x − π/4), escrita na forma f(x) = V + A·sen(mx + H). Qual análise dos parâmetros está correta?",
+    "options": [
+      "V = 3 é o deslocamento vertical, A = 5 é a amplitude, o período é π e o deslocamento horizontal é para a direita.",
+      "V = 5 é o deslocamento vertical, A = 3 é a amplitude, o período é π e o deslocamento horizontal é para a esquerda.",
+      "V = 5 é o deslocamento vertical, A = 3 é a amplitude, o período é π e o deslocamento horizontal é para a direita.",
+      "V = 5 é o deslocamento vertical, A = 3 é a amplitude, o período é 4π e o deslocamento horizontal é para a direita."
+    ],
+    "answerIndex": 2,
+    "explanation": "Na forma dada, V = 5, A = 3 e o período é 2π/m = 2π/2 = π. Como H = −π/4, o deslocamento horizontal é para a direita, comportamento contraintuitivo; a alternativa que indica a esquerda inverte essa regra, e outra confunde V com a amplitude ao trocá-los."
+  },
+  {
+    "id": "q-2-fl-10s",
+    "topic": "Máximo e mínimo trigonométricos",
+    "question": "Para g(t) = 8 − 4·cos(2t + π), quais são o valor máximo, o valor mínimo e uma condição do argumento para cada um deles?",
+    "options": [
+      "Máximo 12, com cos(2t + π) = −1 (por exemplo, 2t + π = π); mínimo 4, com cos(2t + π) = 1 (por exemplo, 2t + π = 0).",
+      "Máximo 12, com cos(2t + π) = −1 (por exemplo, 2t + π = 3π/2); mínimo 4, com cos(2t + π) = 1 (por exemplo, 2t + π = π/2).",
+      "Máximo 4, com cos(2t + π) = −1 (por exemplo, 2t + π = π); mínimo 12, com cos(2t + π) = 1 (por exemplo, 2t + π = 0).",
+      "Máximo 12, com cos(2t + π) = 1 (por exemplo, 2t + π = 0); mínimo 4, com cos(2t + π) = −1 (por exemplo, 2t + π = π)."
+    ],
+    "answerIndex": 0,
+    "explanation": "O sinal de menos inverte a escolha: o máximo ocorre com cosseno igual a −1, pois 8 − 4·(−1) = 12, e o mínimo com cosseno igual a 1, pois 8 − 4·1 = 4. A alternativa mais tentadora atribui o máximo ao cosseno 1, como se o coeficiente fosse positivo; já 3π/2 e π/2 são os marcos do seno, não do cosseno."
+  },
+  {
+    "id": "q-3-fl-10s",
+    "topic": "Seno, cosseno e tangente",
+    "question": "Num triângulo retângulo de hipotenusa 5, o cateto oposto ao ângulo α mede 3 e o cateto adjacente a α mede 4; β é o ângulo complementar de α. Qual é a terna (sen α, cos β, tg α)?",
+    "options": [
+      "(3/5, 4/5, 3/4)",
+      "(4/5, 4/5, 4/3)",
+      "(3/5, 3/5, 3/4)",
+      "(3/5, 3/5, 4/3)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tem-se sen α = cateto oposto/hipotenusa = 3/5 e, pelo ângulo complementar, cos β = sen α = 3/5; além disso, tg α = cateto oposto/cateto adjacente = 3/4. A terna (3/5, 4/5, 3/4) é tentadora porque usa cos α = 4/5 no lugar de cos β, ignorando a troca imposta pelo complemento."
   }
 ]

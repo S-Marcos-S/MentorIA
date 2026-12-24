@@ -37,5 +37,161 @@
     ],
     "answerIndex": 2,
     "explanation": "O calor de formação refere-se à formação de 1 mol de substância a partir de seus elementos constituintes, enquanto a combustão total de 1 mol define o calor de combustão. Como substâncias alotrópicas apresentam entalpias diferentes e o estado alotrópico influencia a troca de calor, a alternativa que considera suas entalpias iguais está errada."
+  },
+  {
+    "id": "q-1-fl-1j8",
+    "topic": "Catalisadores e energia de ativação",
+    "question": "Uma mesma reação é realizada primeiro sem catalisador e depois com catalisador. De acordo com os conceitos da aula, o que muda no segundo sistema em relação ao primeiro?",
+    "options": [
+      "A energia necessária para o rompimento das ligações dos reagentes torna-se maior.",
+      "A energia necessária para o rompimento das ligações dos reagentes torna-se menor.",
+      "A energia de ativação é eliminada e as ligações dos reagentes não se rompem.",
+      "O catalisador passa a ser a estrutura intermediária entre reagentes e produtos."
+    ],
+    "answerIndex": 1,
+    "explanation": "Os catalisadores diminuem a energia de ativação, definida como a energia necessária para romper as ligações dos reagentes; logo, ela fica menor, não maior. A alternativa da eliminação exagera esse efeito: diminuir a energia de ativação não significa dispensar o rompimento das ligações."
+  },
+  {
+    "id": "q-2-fl-1j8",
+    "topic": "Ordem global da reação",
+    "question": "Uma reação elementar é representada por 2X + 3Y → 4Z. Aplicando as definições da aula, qual é sua ordem global e por quê?",
+    "options": [
+      "1, pois a reação elementar ocorre em uma única etapa de reação.",
+      "5, pois somam-se apenas os coeficientes dos reagentes da equação.",
+      "9, pois somam-se os coeficientes dos reagentes e também o do produto.",
+      "6, pois multiplicam-se os coeficientes dos reagentes entre si na equação."
+    ],
+    "answerIndex": 1,
+    "explanation": "A ordem global é a soma dos coeficientes dos reagentes, ou seja, 2 + 3 = 5, sem incluir o coeficiente 4 do produto. A alternativa 1 confunde ordem global com reação elementar: etapa única descreve como a reação ocorre, não o valor dessa soma."
+  },
+  {
+    "id": "q-3-fl-1j8",
+    "topic": "Complexo ativado e reação elementar",
+    "question": "Num relatório, descreve-se uma reação que ocorre em etapa única, passa por uma estrutura intermediária entre reagentes e produtos e tem, com catalisador, redução da energia necessária para romper as ligações dos reagentes. A leitura correta desse relatório é:",
+    "options": [
+      "É uma reação elementar, a estrutura é a energia de ativação e a energia reduzida é o complexo ativado.",
+      "Não é uma reação elementar, a estrutura é o complexo ativado e a energia reduzida é a energia de ativação.",
+      "É uma reação elementar, a estrutura é o complexo ativado e a energia reduzida é a energia de ativação.",
+      "É uma reação elementar, a estrutura é o catalisador e a energia reduzida é a energia de ativação."
+    ],
+    "answerIndex": 2,
+    "explanation": "Etapa única caracteriza a reação elementar, a estrutura intermediária é o complexo ativado e o catalisador reduz a energia de ativação. A alternativa que troca os dois últimos termos confunde complexo ativado, que é uma estrutura, com energia de ativação, que é a energia para romper as ligações dos reagentes."
+  },
+  {
+    "id": "q-1-fl-1qb",
+    "topic": "1 - Cinética química",
+    "question": "Em uma reação, a entalpia dos reagentes é 20, a entalpia dos produtos é 50 e a energia do complexo ativado é 80, todas na mesma unidade. Aplicando as fórmulas da aula, quais são, respectivamente, ΔH e EAT?",
+    "options": [
+      "ΔH = 30 e EAT = 30.",
+      "ΔH = 60 e EAT = 30.",
+      "ΔH = 30 e EAT = 60.",
+      "ΔH = -30 e EAT = 60."
+    ],
+    "answerIndex": 2,
+    "explanation": "ΔH = H produto – H reagente = 50 – 20 = 30, e EAT = ECA – HR = 80 – 20 = 60. A alternativa ΔH = 30 e EAT = 30 é tentadora porque usa os produtos como subtraendo da energia de ativação (80 – 50), quando a fórmula subtrai HR, a entalpia dos reagentes."
+  },
+  {
+    "id": "q-2-fl-1qb",
+    "topic": "1 - Cinética química",
+    "question": "Um aluno conhece HR = 15, EAT = 45 e ΔH = -10, na mesma unidade, mas não conhece ECA nem a entalpia dos produtos. Rearranjando as duas fórmulas da aula, ele deve obter, respectivamente, ECA e a entalpia dos produtos iguais a:",
+    "options": [
+      "60 e 25.",
+      "30 e 5.",
+      "60 e 5.",
+      "30 e 25."
+    ],
+    "answerIndex": 2,
+    "explanation": "De EAT = ECA – HR, obtém-se ECA = 45 + 15 = 60; de ΔH = H produto – HR, obtém-se H produto = -10 + 15 = 5. A alternativa 60 e 25 erra ao inverter a segunda relação, como se a entalpia dos produtos fosse HR – ΔH, em vez de isolar H produto a partir de ΔH = H produto – HR."
+  },
+  {
+    "id": "q-3-fl-1qb",
+    "topic": "1 - Cinética química",
+    "question": "Mantendo ECA constante, suponha que HR e a entalpia dos produtos aumentem exatamente na mesma quantidade. Em relação aos valores iniciais, o que ocorre, respectivamente, com ΔH e com EAT?",
+    "options": [
+      "ΔH aumenta e EAT diminui.",
+      "ΔH permanece inalterado e EAT diminui.",
+      "ΔH permanece inalterado e EAT aumenta.",
+      "ΔH permanece inalterado e EAT também permanece inalterado."
+    ],
+    "answerIndex": 1,
+    "explanation": "Em ΔH = H produto – HR, os dois aumentos iguais se cancelam; em EAT = ECA – HR, apenas HR aumenta, com ECA constante, logo EAT diminui. A alternativa em que ambos permanecem inalterados é tentadora porque supõe cancelamento também em EAT, mas a entalpia dos produtos não entra nessa fórmula."
+  },
+  {
+    "id": "q-1-fl-hem",
+    "topic": "Temperatura e catalisadores",
+    "question": "Em laboratório, uma mesma reação reversível é acelerada, em ensaios separados, por aquecimento e pela adição de catalisador. Comparando os mecanismos das duas intervenções, é correto afirmar que:",
+    "options": [
+      "aquecimento e catalisador aumentam a energia cinética média, mas apenas o aquecimento reduz igualmente as Ea direta e inversa.",
+      "o aquecimento aumenta a energia cinética média sem alterar a Ea, enquanto o catalisador oferece caminho de menor Ea sem alterar o ΔH.",
+      "aquecimento e catalisador reduzem a energia de ativação, mas apenas o catalisador aumenta a energia cinética média das partículas reagentes.",
+      "o aquecimento só acelera a reação se ela for endotérmica, enquanto o catalisador acelera apenas a reação direta e altera a constante de equilíbrio."
+    ],
+    "answerIndex": 1,
+    "explanation": "O aquecimento eleva a energia cinética média e as colisões efetivas, sem mudar a Ea; o catalisador cria caminho de menor Ea, sem alterar o ΔH. A alternativa que atribui redução da Ea ao aquecimento inverte os mecanismos: quem reduz a barreira é o catalisador, não a temperatura."
+  },
+  {
+    "id": "q-2-fl-hem",
+    "topic": "Velocidade média e estequiometria",
+    "question": "Na reação 2NH₃ → N₂ + 3H₂, a velocidade média de consumo do NH₃, em certo intervalo, é 6·10⁻⁴ mol/L·min. Nesse mesmo intervalo, a velocidade média de formação do H₂ e a velocidade média da reação são, respectivamente:",
+    "options": [
+      "4·10⁻⁴ mol/L·min e 3·10⁻⁴ mol/L·min.",
+      "9·10⁻⁴ mol/L·min e 3·10⁻⁴ mol/L·min.",
+      "9·10⁻⁴ mol/L·min e 6·10⁻⁴ mol/L·min.",
+      "18·10⁻⁴ mol/L·min e 3·10⁻⁴ mol/L·min."
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela proporção 2:3, Vm(H₂) = (3/2)·6·10⁻⁴ = 9·10⁻⁴ mol/L·min; a velocidade da reação é Vm(NH₃)/2 = 3·10⁻⁴ mol/L·min. A alternativa com 9·10⁻⁴ e 6·10⁻⁴ acerta o H₂, mas erra ao igualar a velocidade da reação à do NH₃, sem dividir pelo coeficiente 2."
+  },
+  {
+    "id": "q-3-fl-hem",
+    "topic": "Etapa lenta e lei da velocidade",
+    "question": "Uma reação não elementar ocorre em duas etapas: a primeira, lenta e de maior Ea, envolve A(aq) e B(s); a segunda é rápida. Para montar a lei da velocidade dessa reação, deve-se considerar que:",
+    "options": [
+      "a etapa lenta determina a velocidade e B(s) tem ordem zero, de modo que apenas A(aq) influencia a lei.",
+      "a etapa lenta determina a velocidade, mas B(s) entra na lei com ordem igual ao seu coeficiente, pois participa dessa etapa.",
+      "as duas etapas determinam igualmente a velocidade, e A(aq) e B(s) entram na lei com ordens iguais aos seus coeficientes.",
+      "a etapa rápida determina a velocidade e B(s) tem ordem zero, de modo que apenas A(aq) influencia a lei."
+    ],
+    "answerIndex": 0,
+    "explanation": "Em reação não elementar, a etapa lenta, de maior Ea, determina a velocidade e a lei; como B é sólido, sua ordem é zero. A alternativa mais tentadora mantém a etapa lenta, mas atribui a B a ordem do coeficiente, ignorando a exceção para sólidos e líquidos."
+  },
+  {
+    "id": "q-1-fl-5uf",
+    "topic": "Combustão e poder calorífico",
+    "question": "Dois combustíveis hipotéticos têm combustão completa: X libera 2.000 kJ por mol e possui massa molar de 100 g/mol; Y libera 1.200 kJ por mol e possui massa molar de 40 g/mol. Na comparação da eficácia como combustível, é correto afirmar que:",
+    "options": [
+      "Y é mais eficaz, pois libera 30 kJ/g, mais que os 20 kJ/g de X, mas sua combustão tem ΔH > 0 por liberar menos por mol.",
+      "X é mais eficaz, pois libera mais energia por mol que Y, critério que define o poder calorífico, e sua combustão tem ΔH < 0.",
+      "X é mais eficaz, pois seu poder calorífico é de 0,05 kJ/g, superior ao de Y, de aproximadamente 0,033 kJ/g, com ΔH < 0.",
+      "Y é mais eficaz, pois libera 30 kJ/g, mais que os 20 kJ/g de X, critério do poder calorífico, e sua combustão tem ΔH < 0."
+    ],
+    "answerIndex": 3,
+    "explanation": "O poder calorífico compara kJ liberados por grama: X fornece 2.000/100 = 20 kJ/g e Y, 1.200/40 = 30 kJ/g, sendo a combustão sempre exotérmica (ΔH < 0). A alternativa que escolhe X confunde eficácia com liberação por mol, comparação rejeitada porque a massa molar altera o resultado."
+  },
+  {
+    "id": "q-2-fl-5uf",
+    "topic": "Estabilidade e energia de ligação",
+    "question": "Considere dois compostos, A e B, sendo o ΔH de formação de A menor que o de B. Considere ainda duas ligações, em C e em D, sendo a energia de ligação em C maior que a energia de ligação em D. A conclusão compatível com a aula é:",
+    "options": [
+      "A é mais estável e menos reativo que B, enquanto a ligação em C é menos estável que a ligação em D, pois libera mais energia ao ser formada.",
+      "A é menos estável e mais reativo que B, enquanto a ligação em C é mais estável que a ligação em D, pois exige mais energia para ser rompida.",
+      "A é menos estável e mais reativo que B, enquanto a ligação em C é menos estável que a ligação em D, pois sua maior energia facilita o rompimento.",
+      "A é mais estável e menos reativo que B, enquanto a ligação em C é mais estável que a ligação em D, pois exige mais energia para ser rompida."
+    ],
+    "answerIndex": 3,
+    "explanation": "Em reações químicas, menor ΔH indica maior estabilidade e menor reatividade; já maior energia de ligação indica ligação mais estável, porque demanda mais energia para rompê-la. A alternativa tentadora aplica a lógica do ΔH à ligação e conclui, incorretamente, que a ligação em C seria menos estável."
+  },
+  {
+    "id": "q-3-fl-5uf",
+    "topic": "Lei de Hess",
+    "question": "Para obter a reação A → C pela Lei de Hess, dispõe-se de: (I) A → B, ΔH = −100 kJ; (II) C → B, ΔH = −40 kJ. Ao montar o ciclo, o ΔH de A → C é:",
+    "options": [
+      "+60 kJ, pois a equação I deve ser invertida para B → A, passando seu ΔH a +100 kJ, que se soma aos −40 kJ de II.",
+      "−60 kJ, pois a equação II deve ser invertida para B → C, passando seu ΔH a +40 kJ, que se soma aos −100 kJ de I.",
+      "+140 kJ, pois as equações I e II devem ser invertidas, passando seus ΔH a +100 kJ e +40 kJ, respectivamente, antes da soma.",
+      "−140 kJ, pois a equação II deve ser invertida para B → C, mantendo seu ΔH em −40 kJ, que se soma aos −100 kJ de I."
+    ],
+    "answerIndex": 1,
+    "explanation": "Inverter II gera B → C e troca o sinal de seu ΔH para +40 kJ; somando a I, obtém-se −100 + 40 = −60 kJ para A → C. A alternativa de −140 kJ acerta a inversão da equação, mas comete o erro de não inverter também o sinal do ΔH."
   }
 ]

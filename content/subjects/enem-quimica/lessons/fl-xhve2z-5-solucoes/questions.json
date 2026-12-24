@@ -37,5 +37,44 @@
     ],
     "answerIndex": 0,
     "explanation": "A nova normalidade é (eg/2)/(V/4) = 2 × (eg/V) = 2N, ou seja, o dobro da inicial. A alternativa de um oitavo resulta de multiplicar 1/2 por 1/4, erro de tratar V como se estivesse no numerador, quando sua redução no denominador eleva N."
+  },
+  {
+    "id": "q-1-fl-1o0",
+    "topic": "Soluções: alíquota e diluição",
+    "question": "Um frasco contém 100 mL de HCl(aq) 0,2 mol/L. Retira-se uma alíquota de 10 mL e, em seguida, acrescenta-se solvente a essa alíquota até o volume final de 100 mL. Qual é a concentração final da solução obtida?",
+    "options": [
+      "0,020 mol/L; a alíquota mantém 0,2 mol/L e contém 0,002 mol de HCl, quantidade conservada na diluição até 100 mL.",
+      "0,002 mol/L; a alíquota contém 0,002 mol de HCl e, ao ser diluída até 100 mL, essa passa a ser sua concentração final.",
+      "0,20 mol/L; a alíquota conserva a concentração inicial e a diluição também conserva a concentração, alterando apenas a quantidade de HCl.",
+      "2,0 mol/L; ao passar de 100 mL para uma alíquota de 10 mL, a concentração aumenta dez vezes e se mantém na diluição posterior."
+    ],
+    "answerIndex": 0,
+    "explanation": "A alíquota de 10 mL mantém 0,2 mol/L, mas contém apenas 0,002 mol; na diluição, essa quantidade se conserva e, em 0,100 L, resulta em 0,020 mol/L. A alternativa de 0,20 mol/L confunde a conservação da quantidade de soluto na diluição com conservação da concentração, que diminui ao acrescentar solvente."
+  },
+  {
+    "id": "q-2-fl-1o0",
+    "topic": "Soluções: saturação e precipitado",
+    "question": "À temperatura em que o coeficiente de solubilidade do NaCl é 36 g/100 g de água, adicionam-se 50 g de NaCl a 100 g de água e observa-se a formação de precipitado. Como se classifica a solução formada e quanto NaCl permanece dissolvido?",
+    "options": [
+      "Supersaturada, com 36 g dissolvidos e 14 g precipitados, pois a quantidade total adicionada supera o coeficiente de solubilidade.",
+      "Saturada, com 50 g dissolvidos, pois o precipitado indica saturação, mas não reduz a quantidade de NaCl presente na solução.",
+      "Supersaturada, com 50 g dissolvidos, pois a quantidade total adicionada supera o coeficiente, mesmo havendo precipitado no sistema.",
+      "Saturada, com 36 g dissolvidos, pois, atingido o coeficiente, o excesso de 14 g não dissolve e forma o precipitado observado."
+    ],
+    "answerIndex": 3,
+    "explanation": "Com precipitado, a parte dissolvida atingiu o coeficiente de 36 g/100 g de água, de modo que 14 g ficam sem dissolver e a solução é saturada. A alternativa supersaturada com 36 g dissolvidos erra ao classificar pelo total adicionado, e não pela quantidade efetivamente dissolvida."
+  },
+  {
+    "id": "q-3-fl-1o0",
+    "topic": "Soluções: titulação",
+    "question": "Na titulação representada por H2SO4 + 2 NaOH -> Na2SO4 + 2 H2O, um estudante hesita sobre qual relação entre as quantidades de matéria usar antes de substituir n por C·V. Qual relação está correta, e por quê?",
+    "options": [
+      "2nNaOH = 2nH2SO4, pois o coeficiente 2 deve ser aplicado aos dois lados da igualdade para que as quantidades possam ser substituídas por C·V.",
+      "nNaOH = 2nH2SO4, pois é uma igualdade: multiplica-se por 2 a quantidade do ácido para igualá-la aos 2 mol de base antes de usar C·V.",
+      "nNaOH = nH2SO4, pois a neutralização completa exige quantidades iguais de ácido e de base, independentemente dos coeficientes da equação.",
+      "2nNaOH = nH2SO4, pois o coeficiente 2 do NaOH deve multiplicar a quantidade da base para reproduzir diretamente a proporção da equação."
+    ],
+    "answerIndex": 1,
+    "explanation": "A proporção exige o dobro de NaOH em relação ao H2SO4, logo nNaOH deve ser o dobro de nH2SO4 para formar a igualdade substituível por C·V. A relação invertida, 2nNaOH = nH2SO4, transfere o coeficiente para o lado que já tem maior quantidade e inverte o sentido da proporção."
   }
 ]

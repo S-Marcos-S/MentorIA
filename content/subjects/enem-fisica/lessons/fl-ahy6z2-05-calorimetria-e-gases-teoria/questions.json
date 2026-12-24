@@ -37,5 +37,83 @@
     ],
     "answerIndex": 0,
     "explanation": "A aula atribui baixa capacidade térmica à areia e alta à água dos mares, e explica a fervura mais lenta da água por seu calor específico maior que o do leite. A alternativa do calor latente negativo confunde os processos: a vaporização é endotérmica, enquanto o latente negativo caracteriza solidificação e liquefação."
+  },
+  {
+    "id": "q-1-fl-s17",
+    "topic": "Placas bimetálicas",
+    "question": "Uma placa bimetálica formada pelos metais X e Y é resfriada e encurva-se com X no lado externo e Y no lado interno. Em seguida, a mesma placa é aquecida acima de sua temperatura inicial. A partir dessa observação, é correto concluir que:",
+    "options": [
+      "X tem menor coeficiente de dilatação linear que Y e, no aquecimento, Y passará a ficar no lado externo.",
+      "X tem menor coeficiente de dilatação linear que Y e, no aquecimento, X continuará no lado externo.",
+      "X tem maior coeficiente de dilatação linear que Y e, no aquecimento, X voltará a ficar no lado externo.",
+      "X tem maior coeficiente de dilatação linear que Y e, no aquecimento, Y passará a ficar no lado externo."
+    ],
+    "answerIndex": 0,
+    "explanation": "No resfriamento, fica para fora o metal de menor coeficiente; como X ficou fora, X tem coeficiente menor que Y. No aquecimento, fica para fora o de maior coeficiente, portanto Y. A alternativa que mantém X fora também no aquecimento acerta a comparação, mas ignora a inversão da regra entre resfriamento e aquecimento."
+  },
+  {
+    "id": "q-2-fl-s17",
+    "topic": "Conversão de Celsius",
+    "question": "Numa conversão a partir de Celsius, o segmento de referência vai de 15 a 35 em Celsius e o segmento correspondente vai de 10 a 50 na outra escala. Para comparar as escalas pela razão entre o tamanho do segmento da outra escala e o tamanho do segmento em Celsius, deve-se montar:",
+    "options": [
+      "50 / 35",
+      "(35 − 15) / (50 − 10)",
+      "(50 − 10) / (35 − 15)",
+      "10 / 15"
+    ],
+    "answerIndex": 2,
+    "explanation": "Os tamanhos são 50 − 10 = 40 na outra escala e 35 − 15 = 20 em Celsius, logo a razão pedida é (50 − 10) / (35 − 15). A razão invertida usa os tamanhos certos, mas troca numerador e denominador; já 50 / 35 compararia valores isolados, não os tamanhos dos segmentos."
+  },
+  {
+    "id": "q-3-fl-s17",
+    "topic": "Termologia + Calorimetria",
+    "question": "Considere duas situações: I — uma conversão cujo segmento em Celsius vai de 15 a 35; II — uma placa bimetálica formada por P, de maior coeficiente de dilatação linear, e Q, de menor coeficiente, submetida a resfriamento. A conduta correta nas duas situações é:",
+    "options": [
+      "Usar 50 como tamanho do segmento em I e prever P no lado externo em II.",
+      "Usar 20 como tamanho do segmento em I e prever P no lado externo em II.",
+      "Usar 20 como tamanho do segmento em I e prever Q no lado externo em II.",
+      "Usar 35 como tamanho do segmento em I e prever Q no lado externo em II."
+    ],
+    "answerIndex": 2,
+    "explanation": "Em I, o tamanho do segmento é 35 − 15 = 20, e não um extremo isolado nem a soma dos extremos. Em II, no resfriamento fica para fora o menor coeficiente, ou seja, Q; prever P no lado externo seria aplicar ao resfriamento a regra do aquecimento."
+  },
+  {
+    "id": "q-1-fl-5ck",
+    "topic": "Tipos de sistema",
+    "question": "Considere dois sistemas: X não troca massa com o meio, mas troca calor; Y não troca calor com o meio, mas troca massa. Aplicando apenas as definições da aula, a classificação correta é:",
+    "options": [
+      "X é fechado e termicamente isolado; Y é fechado, mas não termicamente isolado.",
+      "X é termicamente isolado, mas não fechado; Y é fechado, mas não termicamente isolado.",
+      "X é fechado, mas não termicamente isolado; Y é termicamente isolado, mas não fechado.",
+      "X é fechado, mas não termicamente isolado; Y é fechado e termicamente isolado."
+    ],
+    "answerIndex": 2,
+    "explanation": "Fechado associa-se à ausência de troca de massa, e termicamente isolado, à ausência de troca de calor; logo, X só é fechado e Y só é termicamente isolado. A alternativa que inverte X e Y é tentadora para quem troca os pares massa–fechado e calor–isolado, mas ela contradiz as duas trocas descritas."
+  },
+  {
+    "id": "q-2-fl-5ck",
+    "topic": "Vácuo, irradiação e metais",
+    "question": "Uma peça metálica recebe, através do vácuo, calor proveniente de outra região. Um aluno atribui essa transferência ao fato de o metal ser bom condutor. A análise correta, segundo a aula, é:",
+    "options": [
+      "A transferência ocorre por condução no vácuo, porque os e- livres tornam o metal bom condutor de calor.",
+      "A transferência ocorre por convecção no vácuo, porque os e- livres tornam o metal bom condutor de calor.",
+      "A transferência ocorre por irradiação no vácuo, embora os e- livres tornem o metal bom condutor de calor.",
+      "A transferência ocorre por irradiação e por condução no vácuo, porque os e- livres tornam o metal bom condutor."
+    ],
+    "answerIndex": 2,
+    "explanation": "No vácuo, há transferência de calor por irradiação, mas não por condução nem por convecção. A alternativa da condução é tentadora porque os metais realmente são bons condutores em função dos e- livres, mas essa propriedade não anula a regra de que a condução não ocorre no vácuo."
+  },
+  {
+    "id": "q-3-fl-5ck",
+    "topic": "Condução, convecção e sistemas",
+    "question": "Ao comparar um processo de condução com um de convecção e classificar o sistema em que eles ocorrem, um aluno mistura os critérios de matéria, massa e calor. A combinação correta, segundo a aula, é:",
+    "options": [
+      "Convecção e condução diferem pelo transporte de matéria; sistema fechado não troca massa com o meio.",
+      "Convecção e condução diferem pela troca de massa com o meio; sistema fechado não troca calor com o meio.",
+      "Convecção e condução diferem pela troca de calor com o meio; sistema termicamente isolado não troca massa com o meio.",
+      "Convecção e condução diferem pelo transporte de matéria; sistema fechado não troca calor com o meio."
+    ],
+    "answerIndex": 0,
+    "explanation": "O critério que separa convecção de condução é o transporte de matéria, enquanto sistema fechado é definido pela ausência de troca de massa com o meio. A alternativa que mantém o transporte de matéria, mas atribui ao sistema fechado a ausência de troca de calor, é tentadora por ser parcialmente correta; essa ausência, porém, define o sistema termicamente isolado."
   }
 ]

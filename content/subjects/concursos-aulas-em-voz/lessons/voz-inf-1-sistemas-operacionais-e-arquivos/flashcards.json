@@ -1,0 +1,74 @@
+[
+  {
+    "id": "voz-inf-1-fc-01",
+    "front": "O que é o sistema operacional e qual é sua classificação quanto ao tipo de software?",
+    "back": "É o conjunto de programas que coordena hardware, aplicativos, arquivos, contas e permissões. É classificado como software básico, e não como aplicativo de escritório.",
+    "tags": ["Sistema Operacional", "Conceito"]
+  },
+  {
+    "id": "voz-inf-1-fc-02",
+    "front": "O que significa dizer que um sistema operacional é multitarefa e multiusuário?",
+    "back": "Multitarefa: mantém vários programas em execução simultânea. Multiusuário: permite contas separadas, cada uma com seus próprios arquivos e permissões.",
+    "tags": ["Sistema Operacional", "Características"]
+  },
+  {
+    "id": "voz-inf-1-fc-03",
+    "front": "Qual é a função do kernel em um sistema operacional?",
+    "back": "É o núcleo do sistema operacional que coordena tarefas essenciais, como repartir o uso do processador e da memória entre os programas.",
+    "tags": ["Kernel", "Sistema Operacional"]
+  },
+  {
+    "id": "voz-inf-1-fc-04",
+    "front": "Para que serve a extensão de um arquivo? Renomear `.jpg` para `.pdf` converte o arquivo?",
+    "back": "A extensão sugere o tipo de conteúdo e ajuda o sistema a escolher o programa adequado para abri-lo, mas não garante segurança. Renomear apenas muda o nome e NÃO converte o formato interno.",
+    "tags": ["Arquivos", "Extensões"]
+  },
+  {
+    "id": "voz-inf-1-fc-05",
+    "front": "Como as pastas organizam arquivos e o que é o caminho de um arquivo?",
+    "back": "As pastas (diretórios) organizam arquivos em uma estrutura em árvore. O caminho é o endereço completo com a sequência de pastas até o arquivo. Dois arquivos podem ter o mesmo nome em pastas diferentes.",
+    "tags": ["Pastas", "Caminho"]
+  },
+  {
+    "id": "voz-inf-1-fc-06",
+    "front": "Qual é a diferença entre Copiar (Ctrl+C) e Recortar (Ctrl+X) seguidos de Colar (Ctrl+V)?",
+    "back": "Copiar e colar cria uma duplicata no destino mantendo o original na origem. Recortar e colar move o item para o destino, removendo-o do local de origem.",
+    "tags": ["Atalhos", "Operações"]
+  },
+  {
+    "id": "voz-inf-1-fc-07",
+    "front": "Para que servem os atalhos de teclado Ctrl+A e Ctrl+Z no gerenciador de arquivos?",
+    "back": "Ctrl+A seleciona todos os itens do local atual; Ctrl+Z desfaz a última ação realizada, quando isso ainda é possível.",
+    "tags": ["Atalhos", "Windows"]
+  },
+  {
+    "id": "voz-inf-1-fc-08",
+    "front": "O que acontece com o espaço em disco ao enviar um arquivo para a Lixeira e qual o efeito de Shift+Delete?",
+    "back": "Enquanto está na Lixeira, o arquivo continua ocupando espaço e pode ser restaurado ao local de origem. Shift+Delete exclui o arquivo sem passar pela Lixeira.",
+    "tags": ["Lixeira", "Exclusão"]
+  },
+  {
+    "id": "voz-inf-1-fc-09",
+    "front": "Apagar um atalho da área de trabalho apaga o arquivo ou programa original?",
+    "back": "Não. O atalho é apenas um apontador para o item original; porém, mover ou renomear o original pode fazer o atalho deixar de funcionar.",
+    "tags": ["Atalho", "Pegadinhas"]
+  },
+  {
+    "id": "voz-inf-1-fc-10",
+    "front": "Qual é a relação tradicional entre bytes, quilobytes e megabytes cobrada em provas?",
+    "back": "1 quilobyte (KB) = 1.024 bytes; 1 megabyte (MB) = 1.024 quilobytes (seguindo o mesmo fator para GB e TB).",
+    "tags": ["Unidades de Medida", "Armazenamento"]
+  },
+  {
+    "id": "voz-inf-1-fc-11",
+    "front": "Por que sincronizar arquivos com a nuvem nem sempre equivale a fazer backup?",
+    "back": "Porque o backup guarda uma cópia independente em local diferente para recuperação em caso de perda, enquanto na sincronização em nuvem uma exclusão acidental também pode ser replicada.",
+    "tags": ["Backup", "Nuvem"]
+  },
+  {
+    "id": "voz-inf-1-fc-12",
+    "front": "Cite três sistemas de arquivos clássicos e o efeito de formatar uma unidade.",
+    "back": "NTFS (muito usado no Windows), FAT32 (comum em dispositivos removíveis) e ext4 (comum no Linux). Formatar prepara a estrutura do sistema de arquivos e apaga o acesso comum aos dados anteriores.",
+    "tags": ["Sistemas de Arquivos", "Formatação"]
+  }
+]

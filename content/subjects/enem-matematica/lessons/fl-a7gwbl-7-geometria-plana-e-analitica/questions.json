@@ -37,5 +37,122 @@
     ],
     "answerIndex": 3,
     "explanation": "A afirmação I é falsa porque o triângulo acutângulo tem os três ângulos menores que 90°; com um ângulo de 100°, o triângulo é obtusângulo, apesar dos dois ângulos agudos. Já II reúne duas propriedades do triângulo retângulo — alturas coincidentes com lados e uso de Pitágoras — e III descreve Heron, que usa semiperímetro e lados sem exigir altura."
+  },
+  {
+    "id": "q-1-fl-16u",
+    "topic": "8 - Geometria Analítica",
+    "question": "Uma circunferência tem centro no ponto médio de A(2, -2) e B(8, 6) e raio igual à distância entre A e B. Qual é a equação reduzida dessa circunferência?",
+    "options": [
+      "(x + 5)² + (y + 2)² = 100",
+      "(x - 5)² + (y - 2)² = 100",
+      "(x - 2)² + (y - 5)² = 100",
+      "(x - 5)² + (y - 2)² = 10"
+    ],
+    "answerIndex": 1,
+    "explanation": "O ponto médio de A e B é ((2+8)/2, (-2+6)/2) = (5, 2) e a distância entre eles é √[(8-2)² + (6-(-2))²] = 10, logo a equação é (x-5)² + (y-2)² = 10² = 100. A alternativa com (x+5)² + (y+2)² inverte os sinais do centro, pois a forma reduzida usa (x-a)² + (y-b)², com a = 5 e b = 2."
+  },
+  {
+    "id": "q-2-fl-16u",
+    "topic": "8 - Geometria Analítica",
+    "question": "M(4, 1) é o ponto médio de A(-2, 5) e B. Quais são as coordenadas de B e a distância d entre A e B?",
+    "options": [
+      "B = (10, -3) e d = 2√13",
+      "B = (10, -3) e d = 208",
+      "B = (6, -4) e d = √145",
+      "B = (10, -3) e d = 4√13"
+    ],
+    "answerIndex": 3,
+    "explanation": "Das fórmulas do ponto médio, (-2+Xb)/2 = 4 e (5+Yb)/2 = 1, donde B = (10, -3); assim, d = √[(10-(-2))² + (-3-5)²] = √208 = 4√13. O valor 2√13 é tentador por corresponder à metade dessa distância, mas a pergunta pede a distância entre A e B, não entre A e o ponto médio."
+  },
+  {
+    "id": "q-3-fl-16u",
+    "topic": "8 - Geometria Analítica",
+    "question": "Considere I: y = -3x + 4 e II: (x - 4)² + (y + 3)² = 9. Assinale a análise correta das duas equações.",
+    "options": [
+      "I é reta reduzida, com m = -3 e n = 4; II é circunferência de centro (4, -3) e raio 9.",
+      "I é reta reduzida, com m = -3 e n = 4; II é circunferência de centro (4, -3) e raio 3.",
+      "I é reta reduzida, com m = -3 e n = 4; II é circunferência de centro (-4, 3) e raio 3.",
+      "I é reta reduzida, com m = 4 e n = -3; II é circunferência de centro (4, -3) e raio 3."
+    ],
+    "answerIndex": 1,
+    "explanation": "Em I, a comparação com y = mx + n dá m = -3 e n = 4; em II, a comparação com (x-a)² + (y-b)² = r² dá a = 4, b = -3, pois y+3 = y-(-3), e r = 3, pois r² = 9. A alternativa com centro (-4, 3) inverte os sinais de a e b, erro de quem lê diretamente os números dentro dos parênteses sem considerar a subtração da forma reduzida."
+  },
+  {
+    "id": "q-1-fl-osi",
+    "topic": "Retas perpendiculares",
+    "question": "Uma reta r passa pelos pontos (0, 1) e (3, 7). Uma reta s é perpendicular a r. Qual é o coeficiente angular de s?",
+    "options": [
+      "m' = 1/2",
+      "m' = -2",
+      "m' = -1/2",
+      "m' = 2"
+    ],
+    "answerIndex": 2,
+    "explanation": "O coeficiente de r é m = (7 - 1)/(3 - 0) = 2. Para a perpendicular, a aula indica m' = -1/m, logo m' = -1/2; o valor -2 é tentador, mas apenas troca o sinal, sem inverter a fração."
+  },
+  {
+    "id": "q-2-fl-osi",
+    "topic": "Circunferência",
+    "question": "Ao completar os quadrados na equação x² + y² - 8x + 14y + 1 = 0 para obter a forma reduzida da circunferência, quais são o centro e o raio?",
+    "options": [
+      "centro (4, -7) e raio 64",
+      "centro (4, -7) e raio 8",
+      "centro (8, -14) e raio 8",
+      "centro (-4, 7) e raio 8"
+    ],
+    "answerIndex": 1,
+    "explanation": "Completando os quadrados, obtém-se (x - 4)² + (y + 7)² = 64, isto é, (x - 4)² + (y - (-7))² = 8². Assim, o centro é (4, -7) e o raio é 8; (-4, 7) inverte indevidamente os sinais lidos na forma reduzida."
+  },
+  {
+    "id": "q-3-fl-osi",
+    "topic": "Área de polígono",
+    "question": "Para o quadrilátero A(2, 0), B(3, 1), C(1, 4) e D(0, 2), nessa ordem, monta-se o determinante dos vértices repetindo A ao final. Qual é a área obtida corretamente?",
+    "options": [
+      "11/2 unidades de área",
+      "15/2 unidades de área",
+      "11 unidades de área",
+      "21/2 unidades de área"
+    ],
+    "answerIndex": 0,
+    "explanation": "Na ordem A-B-C-D-A, os produtos em um sentido somam 16 e, no outro, somam 5, com diferença igual a 11. A área é metade desse valor, ou seja, 11/2; responder 11 corresponde a esquecer o fator 1/2 do método."
+  },
+  {
+    "id": "q-1-fl-1it",
+    "topic": "7 - Geometria Plana: quadrado",
+    "question": "Um quadrado tem diagonal d = 6√2. Aplicando as relações da aula para a diagonal, o perímetro e a área desse quadrado, obtêm-se, respectivamente, P e A iguais a:",
+    "options": [
+      "P = 24 e A = 36.",
+      "P = 36 e A = 24.",
+      "P = 24√2 e A = 72.",
+      "P = 12√2 e A = 18."
+    ],
+    "answerIndex": 0,
+    "explanation": "Como d = L√2 e d = 6√2, tem-se L = 6; logo, P = 4L = 24 e A = L² = 36. A alternativa P = 24√2 e A = 72 é tentadora porque trata a diagonal como se fosse o lado, substituindo L por 6√2 nas fórmulas de perímetro e área."
+  },
+  {
+    "id": "q-2-fl-1it",
+    "topic": "7 - Geometria Plana: trapézio e losango",
+    "question": "Um trapézio tem bases B = 10 e b = 6 e altura h = 4; um losango tem diagonais D = 10 e d = 6. Comparando as áreas calculadas pelas fórmulas da aula, conclui-se que:",
+    "options": [
+      "a área do trapézio é 64 e a do losango é 60, com diferença de 4 entre elas.",
+      "a área do trapézio é 30 e a do losango é 32, com diferença de 2 entre elas.",
+      "a área do trapézio é 32 e a do losango é 30, com diferença de 2 entre elas.",
+      "a área do trapézio é 32 e a do losango é 32, sem diferença entre elas."
+    ],
+    "answerIndex": 2,
+    "explanation": "No trapézio, A = (B + b)h/2 = (10 + 6)·4/2 = 32; no losango, A = D·d/2 = 10·6/2 = 30, donde a diferença é 2. A alternativa que indica 30 para o trapézio e 32 para o losango inverte os procedimentos, usando o produto das bases em um e a soma com a altura no outro."
+  },
+  {
+    "id": "q-3-fl-1it",
+    "topic": "7 - Geometria Plana: fórmula de Heron",
+    "question": "Um triângulo tem lados a = 6, b = 8 e c = 10. Pela fórmula de Heron apresentada na aula, os valores de p e da área S desse triângulo são, respectivamente:",
+    "options": [
+      "p = 12 e S = 48.",
+      "p = 12 e S = 576.",
+      "p = 24 e S = 24.",
+      "p = 12 e S = 24."
+    ],
+    "answerIndex": 3,
+    "explanation": "Pela aula, p = (a + b + c)/2 = (6 + 8 + 10)/2 = 12 e S = √[12(12 − 6)(12 − 8)(12 − 10)] = √576 = 24. A alternativa p = 24 confunde p com o perímetro, que é a soma total dos lados, quando p é apenas metade dessa soma."
   }
 ]
