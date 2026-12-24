@@ -27,6 +27,7 @@ import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.AccountTree
 import androidx.compose.material.icons.rounded.Description
 import androidx.compose.material.icons.rounded.Headphones
+import androidx.compose.material.icons.rounded.PlayCircle
 import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.Style
 import androidx.compose.material3.CircularProgressIndicator
@@ -205,6 +206,13 @@ fun LessonHubScreen(
                             onSelectParagraph = { viewModel.jumpToAudioParagraph(it) },
                         )
 
+                        LessonTab.VIDEOS -> LessonVideosTab(
+                            subjectName = uiState.subjectName,
+                            lessonTitle = bundle.lesson.title,
+                            videos = bundle.videos,
+                            onStartVideoPlayback = { viewModel.pauseAudioIfPlaying() },
+                        )
+
                         LessonTab.MIND_MAP -> LessonMindMapTab(
                             mindMap = bundle.mindMap,
                         )
@@ -240,6 +248,7 @@ fun LessonHubScreen(
 private fun tabIcon(tab: LessonTab): ImageVector = when (tab) {
     LessonTab.TEXT -> Icons.Rounded.Description
     LessonTab.AUDIO -> Icons.Rounded.Headphones
+    LessonTab.VIDEOS -> Icons.Rounded.PlayCircle
     LessonTab.MIND_MAP -> Icons.Rounded.AccountTree
     LessonTab.FLASHCARDS -> Icons.Rounded.Style
     LessonTab.QUESTIONS -> Icons.Rounded.Quiz

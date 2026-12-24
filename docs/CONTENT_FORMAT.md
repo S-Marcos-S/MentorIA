@@ -21,7 +21,8 @@ content/
                 ├── images/          # Opcional: fórmulas (.png) e diagramas didáticos referenciados em lesson.md
                 ├── mindmap.json     # Opcional: mapa mental estruturado
                 ├── flashcards.json  # Opcional: baralho de flashcards do tema
-                └── questions.json   # Opcional: banco de questões comentadas
+                ├── questions.json   # Opcional: banco de questões comentadas
+                └── videos.json      # Opcional: videoaulas do YouTube verificadas via oEmbed
 ```
 
 ## Schemas dos Arquivos
@@ -100,6 +101,20 @@ content/
   }
 ]
 ```
+
+### 6. `videos.json`
+```json
+[
+  {
+    "videoId": "xkjOBXaBAhw",
+    "title": "A Importância da Água para os Seres Vivos",
+    "channel": "Biologia com Samuel Cunha",
+    "summary": "Explica a estrutura polar da molécula de água, pontes de hidrogênio e o papel biológico da água nas células.",
+    "thumbnailUrl": "https://img.youtube.com/vi/xkjOBXaBAhw/hqdefault.jpg"
+  }
+]
+```
+*Validação obrigatória: sempre verifique cada `videoId` com `python3 scripts/verify_youtube_videos.py <url_ou_id...>` para garantir que o vídeo existe e pode ser incorporado pelo YouTube IFrame Player oficial.*
 
 ## Regenerando o Manifesto Localmente (Opcional)
 

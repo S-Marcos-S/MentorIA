@@ -10,6 +10,7 @@ import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.MindMapData
 import com.mentoria.app.data.model.OfflineIndex
 import com.mentoria.app.data.model.QuestionItem
+import com.mentoria.app.data.model.VideoItem
 import com.mentoria.app.data.remote.GitHubContentClient
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -104,6 +105,7 @@ class StudyRepository(
             val mindMapRaw = loadTextAsset(lesson.id, "mindmap.json", lesson.mindMapFile, isOffline)
             val flashcardsRaw = loadTextAsset(lesson.id, "flashcards.json", lesson.flashcardsFile, isOffline)
             val questionsRaw = loadTextAsset(lesson.id, "questions.json", lesson.questionsFile, isOffline)
+            val videosRaw = loadTextAsset(lesson.id, "videos.json", lesson.videosFile, isOffline)
 
             val mindMap = mindMapRaw?.let {
                 runCatching { json.decodeFromString<MindMapData>(it) }.getOrNull()
@@ -113,6 +115,9 @@ class StudyRepository(
             } ?: emptyList()
             val questions = questionsRaw?.let {
                 runCatching { json.decodeFromString<List<QuestionItem>>(it) }.getOrDefault(emptyList())
+            } ?: emptyList()
+            val videos = videosRaw?.let {
+                runCatching { json.decodeFromString<List<VideoItem>>(it) }.getOrDefault(emptyList())
             } ?: emptyList()
 
             val localAudio = storage.getLocalAudioFile(lesson.id)?.absolutePath
@@ -144,6 +149,7 @@ class StudyRepository(
                 mindMap = mindMap,
                 flashcards = flashcards,
                 questions = questions,
+                videos = videos,
                 imageModels = imageModels,
                 isOffline = isOffline,
             )
@@ -161,6 +167,7 @@ class StudyRepository(
                 lesson.mindMapFile?.let { add("mindmap.json" to it) }
                 lesson.flashcardsFile?.let { add("flashcards.json" to it) }
                 lesson.questionsFile?.let { add("questions.json" to it) }
+                lesson.videosFile?.let { add("videos.json" to it) }
             }
             val audioSource = lesson.audioUrl?.takeIf { it.isNotBlank() } ?: lesson.audioFile?.takeIf { it.isNotBlank() }
             val totalSteps = (textTasks.size + lesson.imageFiles.size + if (audioSource != null) 1 else 0).coerceAtLeast(1)

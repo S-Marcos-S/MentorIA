@@ -24,6 +24,7 @@ import androidx.compose.material.icons.rounded.AccountTree
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Description
 import androidx.compose.material.icons.rounded.Headphones
+import androidx.compose.material.icons.rounded.PlayCircle
 import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.Style
 import androidx.compose.material3.Icon
@@ -222,6 +223,9 @@ private fun LessonRowCard(
                 }
                 if (lesson.hasVoice) {
                     item(key = "aud") { ResourceMicroBadge(Icons.Rounded.Headphones, "Áudio") }
+                }
+                if (lesson.hasVideos) {
+                    item(key = "vid") { ResourceMicroBadge(Icons.Rounded.PlayCircle, "${lesson.videoCount}") }
                 }
                 if (lesson.hasMindMap) {
                     item(key = "map") { ResourceMicroBadge(Icons.Rounded.AccountTree, "Mapa") }

@@ -13,7 +13,8 @@ O aplicativo adota o modelo **Offline-First com Sincronização via GitHub**: to
   - **Tema Claro Editorial:** fundo papel `#F8F9FA`, cartões `#FFFFFF` com bordas `#E5E7EB`, acento índigo `#3B5BDB`
 - **Rede & Serialização:** OkHttp `4.12.0` + Kotlinx Serialization `1.7.3`
 - **Áudio & Voz:** Media3 ExoPlayer `1.4.1` (reprodução de `.mp3`/`.m4a`/`.opus` online ou offline com controle de velocidade) + fallback automático via Android `TextToSpeech` (`pt-BR`) lendo a transcrição da aula com acompanhamento por parágrafo
-- **Imagens:** Coil Compose `2.7.0` (suporte a imagens em flashcards)
+- **Videoaulas Integradas:** Reprodutor oficial **YouTube IFrame Player** (`youtube-nocookie.com/embed`) via `WebView` sob demanda (sem bloqueio de anúncios, respeitando os Termos do YouTube e os criadores), com miniatura prévia via Coil, lista de videoaulas verificadas (`videos.json`), atalho para abrir no app do YouTube e busca automática como alternativa
+- **Imagens:** Coil Compose `2.7.0` (suporte a imagens didáticas/fórmulas nas aulas e em flashcards, com cache offline)
 - **Otimização de APK:** R8 (`isMinifyEnabled = true`, `isShrinkResources = true`) com regras em `app/proguard-rules.pro`
 - **Atualizações In-App:** Verificação via GitHub Releases API (canal estável e canal beta opcional) com download e instalação nativa via `FileProvider`
 - **Persistência Local:** Armazenamento atômico por aula em `filesDir/offline_lessons/<lessonId>/` + progresso/SRS/preferências em `filesDir/user_progress.json`
@@ -32,7 +33,7 @@ app/src/main/java/com/mentoria/app/
 │   │   ├── OfflineStorageManager.kt   # Download/leitura/remoção atômica de pacotes completos de aulas offline
 │   │   └── ProgressStore.kt           # Persistência atômica de progresso, respostas de questões, SRS, tema e canal beta
 │   ├── model/
-│   │   └── ContentModels.kt           # Modelos @Serializable do manifesto, aulas, mapas, flashcards, questões e estado
+│   │   └── ContentModels.kt           # Modelos @Serializable do manifesto, aulas, vídeos, mapas, flashcards, questões e estado
 │   ├── remote/
 │   │   └── GitHubContentClient.kt     # Cliente HTTP para GitHub Raw (manifesto, JSON/Markdown e stream de áudio)
 │   ├── repository/
@@ -47,9 +48,10 @@ app/src/main/java/com/mentoria/app/
     ├── screens/
     │   ├── HomeScreen.kt              # Tela inicial: Continuar, busca, filtros de categoria, matérias e atalho Configurações
     │   ├── SubjectDetailScreen.kt     # Lista de aulas da matéria com badges de recursos e download individual/lote
-    │   ├── LessonHubScreen.kt         # Hub unificado da aula com 5 abas (Texto, Áudio, Mapa, Cards, Questões) e botão Offline
-    │   ├── LessonTextTab.kt           # Leitura editorial com ajuste de fonte e bloco Pontos-chave
+    │   ├── LessonHubScreen.kt         # Hub unificado da aula com 6 abas (Texto, Áudio, Vídeos, Mapa, Cards, Questões) e botão Offline
+    │   ├── LessonTextTab.kt           # Leitura editorial com ajuste de fonte, imagens didáticas e bloco Pontos-chave
     │   ├── LessonAudioTab.kt          # Player minimalista, ondas animadas, velocidade e transcrição interativa
+    │   ├── LessonVideosTab.kt         # Aba de videoaulas do YouTube com player oficial embutido, playlist verificada e busca fallback
     │   ├── LessonMindMapTab.kt        # Mapa mental interativo com pan/pinch-zoom e ramos expansíveis
     │   ├── LessonFlashcardsTab.kt     # Flashcards com flip 3D animado, imagens e avaliação SRS (Difícil/Bom/Fácil)
     │   ├── LessonQuizTab.kt           # Questões comentadas com feedback imediato e resumo de desempenho
@@ -61,17 +63,17 @@ app/src/main/java/com/mentoria/app/
     │   └── Type.kt                    # Escala tipográfica editorial limpa
     └── viewmodel/
         ├── MainViewModel.kt           # Estado global: catálogo, busca, filtros, tema, updates, downloads e progresso
-        └── LessonViewModel.kt         # Estado da aula ativa: carregamento offline/remoto, áudio, quiz e flashcards
+        └── LessonViewModel.kt         # Estado da aula ativa: carregamento offline/remoto, áudio, vídeos, quiz e flashcards
 ```
 
 ## Fluxo de Dados (Offline-First)
 1. Ao abrir o aplicativo, `StudyRepository` carrega instantaneamente o último `manifest.json` em cache (ou o `assets/seed_manifest.json` embutido) e dispara em paralelo uma sincronização silenciosa com o GitHub.
-2. Ao abrir uma aula em `LessonHubScreen`, o repositório verifica primeiro `OfflineStorageManager`: se a aula estiver baixada, abre 100% do disco local sem rede (incluindo imagens didáticas e áudio); caso contrário, busca os recursos sob demanda do GitHub.
-3. Ao tocar em **Baixar**, `StudyRepository.downloadLesson` baixa todos os recursos presentes na aula (`lesson.md`, `voice.md`, áudio, imagens em `images/`, `mindmap.json`, `flashcards.json`, `questions.json`) exibindo progresso em tempo real e registrando a aula no índice offline local.
+2. Ao abrir uma aula em `LessonHubScreen`, o repositório verifica primeiro `OfflineStorageManager`: se a aula estiver baixada, abre 100% do disco local sem rede (incluindo imagens didáticas, áudio e metadados de `videos.json`); caso contrário, busca os recursos sob demanda do GitHub.
+3. Ao tocar em **Baixar**, `StudyRepository.downloadLesson` baixa todos os recursos presentes na aula (`lesson.md`, `voice.md`, áudio, imagens em `images/`, `mindmap.json`, `flashcards.json`, `questions.json` e `videos.json`) exibindo progresso em tempo real e registrando a aula no índice offline local. Os vídeos do YouTube são reproduzidos sob demanda online via player oficial embutido.
 4. `AppUpdateManager` consulta periodicamente a GitHub Releases API respeitando a preferência **Receber atualizações beta** (`receiveBetaUpdates`), baixa o APK para o cache local (`cache/updates/`) e dispara o instalador nativo do Android via `FileProvider`.
-5. O cronograma ENEM completo fica versionado em `content/curriculum/cronograma_enem.json` e `content/curriculum/progress.json`, alimentando a geração recorrente de aulas completas (texto progressivo, áudio neural em `media-audio-v1`, imagens científicas/fórmulas, mapa mental, flashcards e questões).
+5. O cronograma ENEM completo fica versionado em `content/curriculum/cronograma_enem.json` e `content/curriculum/progress.json`, alimentando a geração recorrente de aulas completas (texto progressivo, áudio neural em `media-audio-v1`, imagens científicas/fórmulas, videoaulas verificadas do YouTube, mapa mental, flashcards e questões).
 
 ## Permissões Android
-- `android.permission.INTERNET` — sincronização do manifesto, download de aulas e verificação de atualizações no GitHub.
-- `android.permission.ACCESS_NETWORK_STATE` — detecção de conectividade para modo offline transparente.
+- `android.permission.INTERNET` — sincronização do manifesto, download de aulas, reprodução de videoaulas do YouTube e verificação de atualizações no GitHub.
+- `android.permission.ACCESS_NETWORK_STATE` — detecção de conectividade para modo offline transparente e aviso na aba de vídeos.
 - `android.permission.REQUEST_INSTALL_PACKAGES` — instalação de atualizações do APK baixadas diretamente pelo aplicativo via `FileProvider`.

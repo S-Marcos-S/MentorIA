@@ -21,6 +21,7 @@ data class ManifestStats(
     val questionCount: Int = 0,
     val mindMapCount: Int = 0,
     val voiceLessonCount: Int = 0,
+    val videoCount: Int = 0,
 )
 
 @Serializable
@@ -54,10 +55,12 @@ data class LessonItem(
     val mindMapFile: String? = null,
     val flashcardsFile: String? = null,
     val questionsFile: String? = null,
+    val videosFile: String? = null,
     val imageFiles: List<String> = emptyList(),
     val mindMapBranchCount: Int = 0,
     val flashcardCount: Int = 0,
     val questionCount: Int = 0,
+    val videoCount: Int = 0,
     val totalBytes: Long = 0L,
 ) {
     val hasText: Boolean get() = !textFile.isNullOrBlank()
@@ -66,6 +69,23 @@ data class LessonItem(
     val hasMindMap: Boolean get() = !mindMapFile.isNullOrBlank()
     val hasFlashcards: Boolean get() = !flashcardsFile.isNullOrBlank() && flashcardCount > 0
     val hasQuestions: Boolean get() = !questionsFile.isNullOrBlank() && questionCount > 0
+    val hasVideos: Boolean get() = !videosFile.isNullOrBlank() && videoCount > 0
+}
+
+@Serializable
+data class VideoItem(
+    val videoId: String,
+    val title: String,
+    val channel: String = "",
+    val duration: String = "",
+    val summary: String = "",
+    val thumbnailUrl: String = "",
+) {
+    val resolvedThumbnailUrl: String
+        get() = thumbnailUrl.ifBlank { "https://img.youtube.com/vi/$videoId/hqdefault.jpg" }
+
+    val watchUrl: String
+        get() = "https://www.youtube.com/watch?v=$videoId"
 }
 
 @Serializable
@@ -112,6 +132,7 @@ data class LessonBundle(
     val mindMap: MindMapData?,
     val flashcards: List<FlashcardItem>,
     val questions: List<QuestionItem>,
+    val videos: List<VideoItem> = emptyList(),
     val imageModels: Map<String, Any> = emptyMap(),
     val isOffline: Boolean,
 )
@@ -119,6 +140,7 @@ data class LessonBundle(
 enum class LessonTab(val label: String) {
     TEXT("Texto"),
     AUDIO("Áudio"),
+    VIDEOS("Vídeos"),
     MIND_MAP("Mapa"),
     FLASHCARDS("Cards"),
     QUESTIONS("Questões"),

@@ -152,6 +152,17 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                             image_files.append(f"{rel_base}/images/{img.name}")
                             total_bytes += img.stat().st_size
 
+                videos_path = lesson_dir / "videos.json"
+                videos_file = None
+                video_count = 0
+                if videos_path.is_file():
+                    v_data = json.loads(videos_path.read_text(encoding="utf-8"))
+                    vids = v_data if isinstance(v_data, list) else v_data.get("videos", [])
+                    video_count = len(vids)
+                    if video_count > 0:
+                        videos_file = f"{rel_base}/videos.json"
+                        total_bytes += videos_path.stat().st_size
+
                 lesson_entry = {
                     "id": meta["id"],
                     "subjectId": subject_meta["id"],
@@ -168,10 +179,12 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                     "mindMapFile": mindmap_file,
                     "flashcardsFile": flashcards_file,
                     "questionsFile": questions_file,
+                    "videosFile": videos_file,
                     "imageFiles": image_files,
                     "mindMapBranchCount": mindmap_branches,
                     "flashcardCount": flashcard_count,
                     "questionCount": question_count,
+                    "videoCount": video_count,
                     "totalBytes": total_bytes,
                 }
                 lessons_out.append(lesson_entry)
@@ -197,6 +210,7 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
         })
 
     subjects_out.sort(key=lambda item: (item["order"], item["name"].lower()))
+    total_videos = sum(l["videoCount"] for s in subjects_out for l in s["lessons"])
 
     return {
         "schemaVersion": 1,
@@ -208,6 +222,7 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
             "questionCount": total_questions,
             "mindMapCount": total_mindmaps,
             "voiceLessonCount": total_voice_lessons,
+            "videoCount": total_videos,
         },
         "subjects": subjects_out,
     }

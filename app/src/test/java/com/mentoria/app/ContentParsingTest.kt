@@ -171,4 +171,25 @@ class ContentParsingTest {
         assertEquals("24 KB", formatByteSize(24 * 1024L))
         assertEquals("2.0 MB", formatByteSize(2L * 1024L * 1024L))
     }
+
+    @Test
+    fun parsesCuratedVideoItemsSuccessfully() {
+        val raw = """
+            [
+              {
+                "videoId": "xkjOBXaBAhw",
+                "title": "A Importância da Água para os Seres Vivos",
+                "channel": "Biologia com Samuel Cunha",
+                "summary": "Estrutura polar da água e pontes de hidrogênio."
+              }
+            ]
+        """.trimIndent()
+
+        val items = json.decodeFromString<List<com.mentoria.app.data.model.VideoItem>>(raw)
+        assertEquals(1, items.size)
+        val first = items.first()
+        assertEquals("xkjOBXaBAhw", first.videoId)
+        assertEquals("https://img.youtube.com/vi/xkjOBXaBAhw/hqdefault.jpg", first.resolvedThumbnailUrl)
+        assertEquals("https://www.youtube.com/watch?v=xkjOBXaBAhw", first.watchUrl)
+    }
 }

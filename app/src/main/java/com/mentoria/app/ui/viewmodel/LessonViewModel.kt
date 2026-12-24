@@ -153,6 +153,11 @@ class LessonViewModel(
 
     // Audio controls
     fun toggleAudioPlayPause() = container.audioController.togglePlayPause()
+    fun pauseAudioIfPlaying() {
+        if (audioState.value.isPlaying) {
+            container.audioController.togglePlayPause()
+        }
+    }
     fun seekAudioBy(deltaMs: Long) = container.audioController.seekBy(deltaMs)
     fun seekAudioToFraction(fraction: Float) = container.audioController.seekToFraction(fraction)
     fun jumpToAudioParagraph(index: Int) = container.audioController.jumpToParagraph(index)
@@ -248,6 +253,7 @@ class LessonViewModel(
             ) {
                 add(LessonTab.AUDIO)
             }
+            add(LessonTab.VIDEOS)
             if (bundle.mindMap != null) add(LessonTab.MIND_MAP)
             if (bundle.flashcards.isNotEmpty()) add(LessonTab.FLASHCARDS)
             if (bundle.questions.isNotEmpty()) add(LessonTab.QUESTIONS)
