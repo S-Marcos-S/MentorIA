@@ -39,6 +39,7 @@ import androidx.compose.ui.unit.dp
 import com.mentoria.app.data.model.ConceptWikiEntry
 import com.mentoria.app.data.model.LessonBundle
 import com.mentoria.app.ui.components.ConceptWikiBottomSheet
+import com.mentoria.app.ui.components.MarkdownBlock
 import com.mentoria.app.ui.components.MarkdownEditorialContent
 import com.mentoria.app.ui.components.SingleLinePill
 import com.mentoria.app.ui.components.parseEditorialMarkdown
@@ -61,6 +62,17 @@ fun LessonTextTab(
     val extended = MentorIaThemeDefaults.extended
     val blocks = remember(bundle.writtenMarkdown) {
         parseEditorialMarkdown(bundle.writtenMarkdown.orEmpty())
+    }
+    val displayTitle = remember(bundle.lesson.title, blocks) {
+        val markdownH1 = blocks.filterIsInstance<MarkdownBlock.Heading>().firstOrNull { it.level == 1 }?.text
+        if (!markdownH1.isNullOrBlank() && (markdownH1.contains(bundle.lesson.title, ignoreCase = true) || markdownH1.length >= bundle.lesson.title.length)) {
+            markdownH1
+        } else {
+            bundle.lesson.title
+        }
+    }
+    val contentBlocks = remember(blocks) {
+        blocks.filterNot { it is MarkdownBlock.Heading && it.level == 1 }
     }
     val scrollState = rememberScrollState()
     var activeConcept by remember { mutableStateOf<ConceptWikiEntry?>(null) }
@@ -128,14 +140,14 @@ fun LessonTextTab(
             }
 
             Text(
-                text = bundle.lesson.title,
+                text = displayTitle,
                 style = MaterialTheme.typography.displaySmall,
                 color = MaterialTheme.colorScheme.onBackground,
             )
 
             Spacer(modifier = Modifier.height(2.dp))
 
-            if (blocks.isEmpty()) {
+            if (contentBlocks.isEmpty()) {
                 Text(
                     text = "Conteúdo escrito ainda não disponível para esta aula.",
                     style = MaterialTheme.typography.bodyMedium,
@@ -143,7 +155,7 @@ fun LessonTextTab(
                 )
             } else {
                 MarkdownEditorialContent(
-                    blocks = blocks,
+                    blocks = contentBlocks,
                     fontScale = fontScale,
                     imageModels = bundle.imageModels,
                     isConceptWithLesson = onHasConceptLesson,

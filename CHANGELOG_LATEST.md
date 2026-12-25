@@ -1,4 +1,4 @@
-### MentorIA v0.1.10
-- **Resolução Estrita de Conceitos Científicos**: Eliminação definitiva de colisões parciais de texto (ex: "coesão" não é mais confundido com "São"). A busca de conceitos agora utiliza correspondência exata, flexões gramaticais (plural/singular) e limites estritos de palavras inteiras.
-- **Novas Definições Científicas Instantâneas no BottomSheet**: Inclusão de termos fundamentais da biologia, química e física (como Coesão, Adesão, Capilaridade, Tensão Superficial, Soluto, Solvente, Solução, Eletronegatividade, Calor Específico, Calor Latente e Pressão Osmótica).
-- **Limpeza Profunda do Índice de Conceitos**: Remoção de termos genéricos, verbos comuns e sufixos residuais da base de busca, garantindo links 100% relevantes nas leituras editoriais.
+### MentorIA v0.1.11
+- **Eliminação de Títulos Duplicados no Leitor**: Correção na renderização da aba de leitura (`LessonTextTab`), integrando o título principal do documento e suprimindo o cabeçalho H1 interno do markdown, evitando que o título da aula apareça empilhado duas vezes no topo da tela.
+- **Filtro Avançado de Metadados Editoriais**: O parser markdown agora ignora automaticamente linhas de cabeçalho administrativo (como `- Matéria:`, `- Tema:`, `- Duração:`, `- Status:`, `- Flashcards:`), impedindo que tópicos e títulos reapareçam como marcadores de texto.
+- **Deduplicação do Catálogo de Biologia**: Remoção de pasta redundante de aula avançada de enzimas/proteínas (`bio1-03-p3-proteinas-enzimas-enem-avancado`), unificando o catálogo e eliminando aulas com títulos e numerações idênticas na listagem da matéria.

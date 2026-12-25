@@ -347,9 +347,24 @@ fun parseEditorialMarkdown(raw: String): List<MarkdownBlock> {
         val line = rawLine.trim()
         if (line.isEmpty()) continue
 
-        // Skip metadata bullet lines in voice scripts when rendered as text
-        if (line.startsWith("- Status:") || line.startsWith("- Matéria:") || line.startsWith("- Tema:") || line.startsWith("- Duração")) {
-            continue
+        // Skip metadata header/bullet lines commonly generated at the top of lessons
+        val cleanBullet = when {
+            line.startsWith("- ") -> line.removePrefix("- ").trim()
+            line.startsWith("* ") -> line.removePrefix("* ").trim()
+            else -> null
+        }
+        if (cleanBullet != null) {
+            val isMetadata = cleanBullet.startsWith("Matéria", ignoreCase = true) ||
+                cleanBullet.startsWith("Tema", ignoreCase = true) ||
+                cleanBullet.startsWith("Duração", ignoreCase = true) ||
+                cleanBullet.startsWith("Flashcards", ignoreCase = true) ||
+                cleanBullet.startsWith("Revisão", ignoreCase = true) ||
+                cleanBullet.startsWith("Trilha", ignoreCase = true) ||
+                cleanBullet.startsWith("Gerada em", ignoreCase = true) ||
+                cleanBullet.startsWith("Status", ignoreCase = true) ||
+                cleanBullet.startsWith("Data", ignoreCase = true) ||
+                cleanBullet.startsWith("Nível", ignoreCase = true)
+            if (isMetadata) continue
         }
 
         val imageMatch = IMAGE_MD_REGEX.matchEntire(line)

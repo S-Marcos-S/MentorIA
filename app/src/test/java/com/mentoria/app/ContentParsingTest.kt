@@ -427,4 +427,55 @@ class ContentParsingTest {
         val dispersaoMatch = lookup("dispersão")
         assertNull(dispersaoMatch)
     }
+
+    @Test
+    fun skipsEditorialMetadataAndFiltersLevel1HeadingsToPreventDuplicateTitles() {
+        val md = """
+            # 10 - Genética Mendeliana: 1ª e 2ª Leis
+            - Matéria/grupo: Biologia 1
+            - Tema: 10 - Genética Mendeliana
+            - Duração estimada: 15 min
+            - Flashcards: 20
+            - Revisão: 1
+            - Trilha: ENEM
+            - Gerada em: 2026-12-25
+            - Status: Revisado
+            * Nível: Avançado
+            * Data: 2026-12-25
+
+            A genética mendeliana estuda os padrões de herança biológica.
+
+            ## Primeira Lei de Mendel
+            - Cada caráter é determinado por um par de fatores.
+            - Os fatores se segregam na formação dos gametas.
+
+            ## Pontos-chave
+            - Segregação independente na meiose I.
+            - Proporção fenotípica clássica 3:1 na F2.
+        """.trimIndent()
+
+        val blocks = parseEditorialMarkdown(md)
+
+        // Metadata lines must not be parsed into bullets
+        val bullets = blocks.filterIsInstance<MarkdownBlock.Bullet>()
+        assertEquals(2, bullets.size)
+        assertTrue(bullets.all { !it.text.startsWith("Matéria") && !it.text.startsWith("Tema") && !it.text.startsWith("Duração") })
+
+        // Check H1 deduplication logic matching LessonTextTab
+        val lessonTitle = "10 - Genética Mendeliana"
+        val markdownH1 = blocks.filterIsInstance<MarkdownBlock.Heading>().firstOrNull { it.level == 1 }?.text
+        val displayTitle = if (!markdownH1.isNullOrBlank() && (markdownH1.contains(lessonTitle, ignoreCase = true) || markdownH1.length >= lessonTitle.length)) {
+            markdownH1
+        } else {
+            lessonTitle
+        }
+        val contentBlocks = blocks.filterNot { it is MarkdownBlock.Heading && it.level == 1 }
+
+        assertEquals("10 - Genética Mendeliana: 1ª e 2ª Leis", displayTitle)
+        // contentBlocks must not contain level 1 headings, preventing duplicate title rendering
+        assertTrue(contentBlocks.none { it is MarkdownBlock.Heading && it.level == 1 })
+        assertEquals(1, contentBlocks.filterIsInstance<MarkdownBlock.Heading>().size)
+        assertEquals("Primeira Lei de Mendel", (contentBlocks.first { it is MarkdownBlock.Heading } as MarkdownBlock.Heading).text)
+    }
 }
+
