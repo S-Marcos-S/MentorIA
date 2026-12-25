@@ -56,6 +56,10 @@ class LessonViewModel(
         return container.studyRepository.resolveConcept(term, subjectId, lessonId)
     }
 
+    fun hasConceptEntry(term: String): Boolean {
+        return container.studyRepository.hasConceptEntry(term)
+    }
+
     fun hasConceptLesson(term: String): Boolean {
         return container.studyRepository.hasConceptLesson(term)
     }
