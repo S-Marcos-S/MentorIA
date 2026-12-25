@@ -2,40 +2,183 @@
   {
     "id": "q-1",
     "topic": "Fermentação e respiração anaeróbia",
-    "question": "Dois cultivos são mantidos sem oxigênio. No cultivo I, há decomposição incompleta de moléculas orgânicas, compostos orgânicos atuam como aceptores finais de hidrogênios e o saldo é de 2 ATP. No cultivo II, uma molécula inorgânica atua como aceptora final de elétrons. Qual análise está correta?",
+    "question": "Dois cultivos celulares bacterianos são mantidos em meio completamente anóxico (sem oxigênio). No cultivo I, observa-se a decomposição incompleta de glicose com formação de compostos orgânicos que atuam como aceptores finais de hidrogênios, gerando saldo líquido de 2 ATP. No cultivo II, os elétrons fluem por uma cadeia transportadora na membrana plasmática até um aceptor final inorgânico que não é o oxigênio (como o íon nitrato). Qual análise diferencia corretamente os dois processos?",
     "options": [
-      "O cultivo I realiza quimiossíntese, por usar compostos orgânicos sem luz, e o II, fermentação, por usar molécula inorgânica como aceptora final.",
-      "Os dois cultivos realizam fermentação, pois a ausência de oxigênio define o processo e o aceptor apenas distingue os tipos determinados pelas enzimas presentes.",
-      "O cultivo I realiza fermentação e o II, respiração anaeróbia; apesar da ausência de oxigênio, são processos distintos, diferenciados pelo aceptor final.",
-      "O cultivo I realiza respiração anaeróbia e o II, fermentação; a troca do aceptor final não altera a decomposição incompleta nem o saldo de 2 ATP."
+      "O cultivo I realiza quimiossíntese por metabolizar compostos orgânicos no escuro, e o cultivo II realiza fermentação estrita por depender de aceptor inorgânico.",
+      "Os dois cultivos realizam modalidades de fermentação, pois a ausência de oxigênio é o único critério que define o processo metabólico anaeróbio.",
+      "O cultivo I realiza fermentação e o II, respiração anaeróbia; apesar de ocorrerem na ausência de oxigênio, distinguem-se pela natureza do aceptor final e pela presença de cadeia transportadora.",
+      "O cultivo I realiza respiração anaeróbia e o II, fermentação; a troca do aceptor final não interfere no balanço energético nem na completude da oxidação dos compostos.",
+      "O cultivo I realiza respiração aeróbia facultativa e o cultivo II realiza quimiossíntese autotrófica dependente de oxidação de minerais de enxofre."
     ],
     "answerIndex": 2,
-    "explanation": "O cultivo I reúne decomposição incompleta, aceptor orgânico e saldo de 2 ATP, características da fermentação; o II, com aceptor final inorgânico de elétrons, corresponde à respiração anaeróbia. A alternativa A é tentadora porque ambos ocorrem sem oxigênio, mas fermentação e respiração anaeróbia não são o mesmo processo, e as enzimas determinam o tipo de fermentação, não essa equivalência."
+    "explanation": "O cultivo I reúne decomposição incompleta de matéria orgânica no citosol, aceptor final orgânico e saldo de 2 ATP, características da fermentação. O cultivo II, dotado de cadeia transportadora de elétrons e aceptor final inorgânico diferente do O2, corresponde à respiração anaeróbia."
   },
   {
     "id": "q-2",
     "topic": "Ciclo de Krebs e cadeia respiratória",
-    "question": "Mitocôndrias expostas ao cianeto têm inibida uma etapa da respiração celular. Considerando também os produtos do ciclo de Krebs — 6 NADH, 2 FADH2, 2 ATP e 4 CO2 —, qual interpretação é correta?",
+    "question": "Em uma preparação experimental de mitocôndrias isoladas tratadas com cianeto, observa-se o bloqueio da fosforilação oxidativa. Considerando a compartimentalização celular e os produtos gerados por molécula de glicose no ciclo de Krebs (6 NADH, 2 FADH2, 2 ATP e 4 CO2), qual interpretação explica corretamente a dinâmica energética afetada?",
     "options": [
-      "O cianeto inibe a cadeia respiratória nas cristas mitocondriais, mas o impacto energético é secundário, pois a maior produção de energia ocorre no ciclo de Krebs.",
-      "O cianeto inibe a cadeia respiratória na matriz mitocondrial, etapa anaeróbia de maior produção de energia, enquanto o ciclo de Krebs ocorre nas cristas mitocondriais.",
-      "O cianeto inibe o ciclo de Krebs na matriz mitocondrial, etapa anaeróbia responsável pela maior produção de energia, apesar de gerar 2 ATP entre seus produtos.",
-      "O cianeto inibe a cadeia respiratória nas cristas mitocondriais, etapa aeróbia de maior produção de energia, em cujo final a formação de água evita a acidose celular."
+      "O cianeto inibe a cadeia respiratória nas cristas mitocondriais, mas o impacto no ATP é secundário, pois a maior parte da energia provém diretamente do ciclo de Krebs.",
+      "O cianeto inibe a cadeia respiratória na matriz mitocondrial, etapa anaeróbia de síntese massiva de ATP, enquanto o ciclo de Krebs desenvolve-se exclusivamente nas cristas.",
+      "O cianeto inibe o ciclo de Krebs na matriz mitocondrial, impedindo a síntese de 2 ATP diretos, enquanto a cadeia respiratória prossegue normalmente nas cristas.",
+      "O cianeto inibe a citocromo oxidase nas cristas mitocondriais, bloqueando o transporte de elétrons gerados no ciclo de Krebs e a formação de água, que evita a acidose celular.",
+      "O cianeto atua como desacoplador lipídico da membrana externa mitocondrial, impedindo a absorção de oxigênio sem intervir no fluxo de prótons da ATP Sintase."
     ],
     "answerIndex": 3,
-    "explanation": "O cianeto inibe a cadeia respiratória, localizada nas cristas mitocondriais, processo aeróbio ao qual a aula atribui a maior produção de energia e cuja formação final de água evita a acidose celular. A alternativa B acerta o alvo e o local, mas erra ao transferir a maior produção energética para o ciclo de Krebs, cujos produtos listados não alteram essa relação."
+    "explanation": "O cianeto inibe a cadeia respiratória localizada nas cristas mitocondriais ao ligar-se à citocromo c oxidase (Complexo IV), paralisando o transporte de elétrons provenientes dos carreadores NADH e FADH2 formados no ciclo de Krebs e impedindo a formação de água com o O2, que evita a acidose celular."
   },
   {
     "id": "q-3",
     "topic": "Fotossíntese e quimiossíntese",
-    "question": "A cultura A, exposta à luz, produz carboidratos a partir de gás carbônico e água, libera oxigênio e apresenta fase clara fotoquímica e fase escura enzimática no estroma. A cultura B, mantida sem luz, obtém energia pela oxidação de compostos inorgânicos. Qual classificação está correta?",
+    "question": "Um pesquisador isolou dois microrganismos autótrofos. O organismo A, cultivado na presença de luz, sintetiza carboidratos consumindo CO2 e água, com liberação de O2 e reações enzimáticas no estroma. O organismo B vive em fontes hidrotermais abissais privadas de luz e obtém energia química pela oxidação de compostos inorgânicos sulfurados para fixar o carbono. Qual classificação correlaciona com exatidão as estratégias bioenergéticas de A e B?",
     "options": [
-      "Ambas realizam quimiossíntese, pois A utiliza gás carbônico e água, compostos inorgânicos, e B também se baseia na oxidação de compostos inorgânicos.",
-      "Ambas realizam fotossíntese, pois B corresponderia apenas à fase escura enzimática, que ocorre no estroma, e não a um processo distinto sem luz.",
-      "A realiza quimiossíntese e B, fotossíntese, pois a fase escura enzimática de A dispensa luz e a oxidação inorgânica de B substitui a fase clara fotoquímica.",
-      "A realiza fotossíntese e B, quimiossíntese, pois somente A depende da luz para produzir carboidratos, enquanto B oxida compostos inorgânicos sem captá-la."
+      "Ambos realizam quimiossíntese autotrófica, pois utilizam gás carbônico e substratos inorgânicos do ambiente para produzir matéria orgânica.",
+      "Ambos realizam fotossíntese, uma vez que o organismo B substitui a radiação solar pelo calor geotérmico na ativação dos fotossistemas.",
+      "O organismo A realiza quimiossíntese fotossensível e o B realiza fotossíntese anoxigênica por dispensar o oxigênio na produção de carboidratos.",
+      "O organismo A realiza fermentação fotoautotrófica e o B realiza respiração anaeróbia por consumir sulfeto de hidrogênio no meio abissal.",
+      "O organismo A realiza fotossíntese (fase fotoquímica no tilacoide e enzimática no estroma) e o organismo B realiza quimiossíntese, oxidando compostos inorgânicos sem energia luminosa."
+    ],
+    "answerIndex": 4,
+    "explanation": "O organismo A produz carboidratos a partir de CO2, água e luz com liberação de O2, caracterizando a fotossíntese clorofiliana (fases nos tilacoides e no estroma). O organismo B oxida compostos inorgânicos sem necessidade de luz para sintetizar matéria orgânica, realizando quimiossíntese."
+  },
+  {
+    "id": "q-4",
+    "topic": "Aceptor final de elétrons e origem dos gases",
+    "question": "Em uma aula experimental de fisiologia celular, os alunos marcaram isotopicamente átomos de oxigênio e carbono em duas situações: no experimento 1, forneceram oxigênio gasoso contendo o isótopo 18O (18O2) para uma cobaia; no experimento 2, forneceram glicose marcada com carbono 14 (14C6H12O6). Em quais produtos finais serão detectados preponderantemente esses isótopos?",
+    "options": [
+      "O isótopo 18O será encontrado nas moléculas de água (H218O), e o carbono 14C será detectado no gás carbônico exalado (14CO2).",
+      "O isótopo 18O será encontrado no gás carbônico (C18O2), e o carbono 14C será incorporado exclusivamente na molécula de água (H2O).",
+      "Ambos os isótopos serão eliminados conjuntamente na molécula de gás carbônico expirado (14C18O2) decorrente do ciclo de Krebs.",
+      "O isótopo 18O será detectado no piruvato citoplasmático da glicólise, e o carbono 14C será incorporado ao oxalacetato mitocondrial.",
+      "O isótopo 18O formará o ATP sintetizado pela ATP Sintase, enquanto o carbono 14C será excretado na urina como ureia inalterada."
+    ],
+    "answerIndex": 0,
+    "explanation": "No final da cadeia respiratória nas cristas mitocondriais, o O2 inalado atua como aceptor final de elétrons e prótons H+, sendo reduzido exclusivamente a água (H2O). Já os átomos de carbono da glicose são sucessivamente oxidados e liberados como CO2 nas descarboxilações da transição para Acetil-CoA e no ciclo de Krebs."
+  },
+  {
+    "id": "q-5",
+    "topic": "Fermentação lática e fisiologia muscular",
+    "question": "Durante uma corrida de curta distância de 100 metros rasos, os músculos esqueléticos de um atleta de elite demandam energia em velocidade superior à capacidade máxima de oxigenação circulatória. Nessa condição fisiológica de esforço explosivo, as fibras musculares:",
+    "options": [
+      "Paralisam a glicólise citosólica por ausência de oxigênio, passando a queimar ácidos graxos de reserva por beta-oxidação acelerada.",
+      "Realizam fermentação lática, reduzindo o piruvato a lactato para reoxidar NADH em NAD+, cuja dissociação de prótons H+ contribui para a fadiga muscular.",
+      "Desviam o piruvato para fermentação alcoólica no interior do sarcoplasma, liberando gás carbônico que dilata os capilares musculares.",
+      "Ativam a respiração anaeróbia mitocondrial, utilizando sulfato sanguíneo como aceptor final de elétrons para manter a ATP Sintase girando.",
+      "Criam ATP exclusivamente a partir da oxidação de corpos cetônicos no fígado, sem gerar metabólitos ácidos nas miofibrilas."
+    ],
+    "answerIndex": 1,
+    "explanation": "Sob hipóxia muscular transitória em exercícios de alta intensidade, as fibras musculares esqueléticas recorrem à fermentação lática para regenerar o NAD+, permitindo a continuidade da glicólise. O acúmulo de lactato e a acidose por íons H+ interferem no mecanismo contrátil, desencadeando a fadiga muscular temporária até a depuração hepática (ciclo de Cori)."
+  },
+  {
+    "id": "q-6",
+    "topic": "Fermentação alcoólica e biotecnologia",
+    "question": "Tanto a fabricação artesanal de pães quanto a produção industrial de bioetanol a partir da cana-de-açúcar utilizam o fungo unicelular Saccharomyces cerevisiae. No entanto, enquanto a indústria de combustíveis visa à coleta de um líquido inflamável, a panificação busca a textura fofa da massa assada. Bioquimicamente, esses efeitos resultam:",
+    "options": [
+      "De duas rotas metabólicas antagônicas: respiração aeróbia na massa do pão e fermentação acética nos reatores da usina de cana.",
+      "Da fermentação lática na panificação gerando lactato que coagula o glúten, e da fermentação alcoólica na usina para produzir etanol combustível.",
+      "Da mesma rota de fermentação alcoólica, na qual o CO2 liberado faz a massa expandir e o etanol evapora no cozimento, enquanto na usina o etanol líquido é o produto recolhido.",
+      "Da quebra enzimática do glúten pelo oxigênio na panificação e da fixação quimiossintética de carbono nas dornas de destilação de etanol.",
+      "Da decomposição oxidativa de sacarose com liberação de metano no forno e da produção de ésteres alcoólicos voláteis nos tanques industriais."
+    ],
+    "answerIndex": 2,
+    "explanation": "Ambos os processos dependem da fermentação alcoólica por leveduras (Saccharomyces cerevisiae). Na panificação, o gás carbônico (CO2) retido na malha de glúten expande a massa e o etanol volatiliza no forno. Na indústria de bioetanol, a produção ocorre em tanques anaeróbios vedados para concentração e destilação do etanol líquido."
+  },
+  {
+    "id": "q-7",
+    "topic": "Balanço energético de ATP e rendimento termodinâmico",
+    "question": "Comparando-se a oxidação completa de um mol de glicose na respiração aeróbia (rendimento de ~30 a 32 moles de ATP) com a fermentação lática ou alcoólica (rendimento de 2 moles de ATP), constata-se uma marcante discrepância energética. A principal razão bioquímica para esse rendimento tão superior na via aeróbia reside no fato de que:",
+    "options": [
+      "A respiração aeróbia promove a oxidação total da matéria orgânica até resíduos inorgânicos desprovidos de energia (CO2 e H2O), enquanto os produtos da fermentação retêm a maior parte da energia química em suas ligações.",
+      "A fermentação consome a maior parte do ATP sintetizado para regenerar a coenzima NAD+ no citosol, reduzindo o saldo final a apenas duas unidades.",
+      "A respiração celular utiliza enzimas com menor energia de ativação, que geram calor capaz de sintetizar ATP diretamente no citoplasma sem gasto de glicose.",
+      "O oxigênio gasoso atua como substrato direto do ciclo de Krebs, fornecendo grupos fosfato inorgânicos de alta energia para a fosforilação de ADP.",
+      "A glicólise é completamente dispensada na respiração aeróbia, permitindo que a mitocôndria oxide a glicose diretamente sem investir moléculas de ATP."
+    ],
+    "answerIndex": 0,
+    "explanation": "Na respiração aeróbia, a molécula de glicose é integralmente oxidada a compostos inorgânicos de baixíssima energia livre (CO2 e H2O), liberando quase toda a energia potencial de suas ligações químicas para alimentar a fosforilação oxidativa. Na fermentação, os produtos finais (como etanol e lactato) são moléculas orgânicas que ainda retêm em sua estrutura a vasta maioria da energia química original."
+  },
+  {
+    "id": "q-8",
+    "topic": "Glicólise e fosforilação a nível de substrato",
+    "question": "A glicólise é considerada uma das rotas metabólicas mais antigas da evolução biológica. Sobre as particularidades bioquímicas e energéticas dessa via citoplasmática, assinale a afirmação correta:",
+    "options": [
+      "A glicólise consome quatro moléculas de ATP em sua fase preparatória e produz duas na fase de compensação, gerando um saldo negativo temporário.",
+      "A fase de investimento consome 2 ATPs e a fase de rendimento sintetiza 4 ATPs por fosforilação a nível de substrato, resultando em saldo líquido positivo de 2 ATPs e 2 NADHs.",
+      "Por ocorrer no citosol, a glicólise necessita de oxigênio molecular dissolvido no hialoplasma para que ocorra a quebra da frutose-1,6-bisfosfato.",
+      "O piruvato formado ao final da via possui quatro átomos de carbono e ingressa espontaneamente na matriz mitocondrial sem gasto de carreadores proteicos.",
+      "A coenzima FAD atua como a principal aceptora de elétrons e hidrogênios na glicólise citoplasmática, oxidando o gliceraldeído-3-fosfato."
+    ],
+    "answerIndex": 1,
+    "explanation": "A glicólise inicia-se com o investimento de 2 ATP para fosforilar os intermediários de hexose e culmina na formação de 4 ATP por fosforilação a nível de substrato e 2 NADH, conferindo saldo líquido de +2 ATP e 2 piruvatos por molécula de glicose sem requerer oxigênio molecular."
+  },
+  {
+    "id": "q-9",
+    "topic": "Desacopladores mitocondriais e termogênese",
+    "question": "Mamíferos recém-nascidos e animais em hibernação possuem um tecido adiposo especializado chamado gordura marrom, rico em mitocôndrias dotadas da proteína de membrana termogenina (UCP-1). Essa proteína atua criando um poro permeável aos íons H+ na membrana interna mitocondrial. Como consequência direta da ação da termogenina, observa-se:",
+    "options": [
+      "A aceleração drástica da síntese de ATP pela ATP Sintase, gerando excesso de energia mecânica nas células adiposas.",
+      "O bloqueio do consumo de oxigênio celular e a interrupção imediata das reações de oxidação do ciclo de Krebs.",
+      "A conversão do tecido adiposo marrom em fibras musculares esqueléticas com acúmulo patológico de ácido lático.",
+      "A inibição alostérica da glicólise citosólica por excesso de NADH livre na matriz mitocondrial.",
+      "A dissipação do gradiente eletroquímico de prótons na forma exclusiva de calor, mantendo o consumo de oxigênio e nutrientes sem aumentar a síntese de ATP."
+    ],
+    "answerIndex": 4,
+    "explanation": "A termogenina desacopla a cadeia respiratória da síntese de ATP ao permitir que os prótons H+ retornem à matriz mitocondrial sem passar pela ATP Sintase. A força próton-motriz dissipa-se como calor (termogênese sem tremor), aquecendo o organismo enquanto a célula continua oxidando nutrientes e consumindo oxigênio avidamente."
+  },
+  {
+    "id": "q-10",
+    "topic": "Teoria Quimiosmótica e ATP Sintase",
+    "question": "A síntese da maior parte do ATP durante a respiração celular é explicada pela Teoria Quimiosmótica formulada por Peter Mitchell. Segundo essa teoria, a síntese de ATP pela fosforilação oxidativa ocorre porque:",
+    "options": [
+      "O transporte de elétrons pelos complexos respiratórios bombeia prótons H+ para o espaço intermembranas, e o retorno desses prótons à matriz através da ATP Sintase impulsiona a produção de ATP.",
+      "O oxigênio gasoso penetra ativamente na ATP Sintase, quebrando as ligações de água para transferir fosfatos inorgânicos diretamente às moléculas de AMP.",
+      "Os elétrons do NADH são bombeados para fora da mitocôndria, criando uma corrente elétrica na membrana plasmática que fosforila o ADP extracelular.",
+      "A matriz mitocondrial acumula alta concentração de prótons H+, fazendo com que eles sejam expelidos para o citoplasma por difusão facilitada através de aquaporinas.",
+      "As moléculas de piruvato reagem diretamente com os citocromos das cristas, gerando ATP sem dependência de gradientes eletroquímicos de prótons."
+    ],
+    "answerIndex": 0,
+    "explanation": "A energia liberada no fluxo de elétrons pela cadeia respiratória impulsiona o bombeamento de prótons H+ da matriz para o espaço intermembranas. O gradiente eletroquímico resultante (força próton-motriz) faz com que os prótons retornem à matriz via canal da ATP Sintase, acionando a rotação de suas subunidades catalíticas e promovendo a fosforilação de ADP em ATP."
+  },
+  {
+    "id": "q-11",
+    "topic": "Toxicologia celular e venenos respiratórios",
+    "question": "A exposição acidental ao monóxido de carbono (CO) ou ao gás cianeto (HCN) em incêndios ou ambientes confinados leva a um quadro grave de hipóxia celular e falência de órgãos vitais. No nível molecular mitocondrial, a toxicidade letal dessas duas substâncias decorre fundamentalmente de sua capacidade de:",
+    "options": [
+      "Destruir a membrana mitocondrial externa, permitindo o vazamento do DNA mitocondrial para o núcleo celular.",
+      "Ligar-se irreversivelmente ao centro metálico da enzima citocromo c oxidase (Complexo IV), paralisando o transporte de elétrons e a síntese aeróbia de ATP.",
+      "Inibir a enzima hexocinase na glicólise citoplasmática, impedindo o investimento inicial de ATP nas células nervosas.",
+      "Substituir o gás carbônico nas reações do ciclo de Krebs, acelerando a produção descontrolada de ácido cítrico tóxico na matriz.",
+      "Estimular o funcionamento desordenado da ATP Sintase, esgotando todas as reservas de fosfato inorgânico da célula em segundos."
+    ],
+    "answerIndex": 1,
+    "explanation": "Tanto o cianeto quanto o monóxido de carbono ligam-se ao ferro hêmico da citocromo c oxidase (Complexo IV) nas cristas mitocondriais, bloqueando o repasse final de elétrons ao oxigênio molecular. Isso colapsa o transporte de elétrons, anula o gradiente de prótons e extingue a produção de ATP pela via oxidativa, provocando asfixia bioquímica."
+  },
+  {
+    "id": "q-12",
+    "topic": "Fermentação acética e oxidação incompleta",
+    "question": "O vinagre utilizado na culinária é produzido tradicionalmente a partir da fermentação de bebidas alcoólicas, como o vinho ou a sidra. Sob a ótica da bioquímica microbiana, a chamada 'fermentação acética' conduzida por bactérias do gênero Acetobacter diferencia-se das fermentações lática e alcoólica por ser:",
+    "options": [
+      "Um processo estritamente anaeróbio que reduz o ácido pirúvico a lactato antes de gerar ácido acético no interior da mitocôndria.",
+      "Uma via autotrófica quimiossintética na qual bactérias utilizam luz infravermelha para transformar etanol em gás metano e água.",
+      "Uma oxidação aeróbia incompleta que requer a presença de oxigênio molecular para oxidar o etanol em ácido acético e água.",
+      "Uma modalidade de respiração anaeróbia que utiliza obrigatoriamente íons nitrato como aceptor final de elétrons no lugar do oxigênio.",
+      "Um processo endergônico exclusivo de fungos unicelulares que hidrolisa sacarose sem liberação de energia livre utilizável."
+    ],
+    "answerIndex": 2,
+    "explanation": "Diferente das fermentações verdadeiras (que são anaeróbias e dispensam O2), a fermentação acética é uma oxidação aeróbia incompleta realizada por bactérias acéticas (Acetobacter). Na presença de oxigênio molecular (O2), essas bactérias oxidam o etanol a ácido acético (CH3COOH) e água."
+  },
+  {
+    "id": "q-13",
+    "topic": "Ciclo de Krebs e convergência de macronutrientes",
+    "question": "O Ciclo de Krebs (ou Ciclo do Ácido Cítrico) é comumente apresentado no contexto da degradação da glicose, mas funciona na verdade como a encruzilhada metabólica de quase todos os nutrientes da dieta humana. Sobre a integração de carboidratos, lipídios e proteínas nessa via mitocondrial, é correto afirmar que:",
+    "options": [
+      "Apenas carboidratos podem entrar no ciclo de Krebs, sendo as gorduras e proteínas excretadas sem participar da síntese de ATP.",
+      "Os ácidos graxos são convertidos em piruvato no citoplasma pela glicólise antes de ingressarem no ciclo de Krebs mitocondrial.",
+      "Os aminoácidos precisam ser previamente transformados em glicose no fígado para que qualquer célula possa oxidá-los na mitocôndria.",
+      "Ácidos graxos sofrem beta-oxidação mitocondrial e aminoácidos desaminados são transformados em intermediários como Acetil-CoA, convergindo no ciclo de Krebs.",
+      "O ciclo de Krebs ocorre no interior dos lisossomos celulares para que as enzimas digestivas quebrem proteínas e lipídios em ATP direto."
     ],
     "answerIndex": 3,
-    "explanation": "A cultura A produz carboidratos de gás carbônico, água e luz e libera oxigênio, com fase clara fotoquímica e fase escura enzimática no estroma, o que caracteriza a fotossíntese; B, sem luz e por oxidação de compostos inorgânicos, realiza quimiossíntese. A alternativa C confunde a fase escura, que é uma etapa da fotossíntese, com o processo distinto descrito em B."
+    "explanation": "O Ciclo de Krebs é o ponto focal do metabolismo energético: a glicose origina piruvato e Acetil-CoA; os ácidos graxos sofrem beta-oxidação gerando sucessivas moléculas de Acetil-CoA; e esqueletos de carbono de aminoácidos desaminados ingressam como Acetil-CoA ou intermediários do próprio ciclo (como alfa-cetoglutarato e oxalacetato)."
   }
 ]

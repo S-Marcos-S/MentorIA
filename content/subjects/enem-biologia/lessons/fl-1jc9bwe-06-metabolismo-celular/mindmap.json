@@ -2,38 +2,57 @@
   "center": "Metabolismo Celular",
   "branches": [
     {
-      "title": "Fermentação",
+      "title": "Conceitos e ATP",
       "points": [
-        "Anaeróbia, ocorre no citosol",
-        "Decomposição incompleta",
-        "Lática: produz lactato",
-        "Alcoólica: produz etanol + CO2"
+        "Anabolismo (síntese/endergônico) vs Catabolismo (quebra/exergônico)",
+        "ATP como moeda energética universal com ligações de alta energia",
+        "Hidrólise do ATP em ADP + Pi libera ~7,3 kcal/mol",
+        "Substratos energéticos: glicose (preferencial), ácidos graxos e aminoácidos"
       ]
     },
     {
-      "title": "Respiração Celular",
+      "title": "Glicólise",
       "points": [
-        "Glicólise anaeróbia no citoplasma",
-        "Ciclo de Krebs aeróbio",
-        "Krebs: 6 NADH, 2 FADH2, 2 ATP",
-        "Krebs libera 4 CO2",
-        "Maior energia na cadeia respiratória"
+        "Etapa anaeróbia citoplasmática ancestral em todos os seres vivos",
+        "Investimento inicial de 2 ATP para fosforilar a glicose",
+        "Fosforilação a nível de substrato rende 4 ATP (saldo líquido de +2 ATP)",
+        "Oxidação gera 2 NADH e divide a glicose em 2 piruvatos"
       ]
     },
     {
-      "title": "Fotossíntese",
+      "title": "Ciclo de Krebs",
       "points": [
-        "Ocorre nos plastos",
-        "Libera oxigênio, produz carboidratos",
-        "Fase clara é fotoquímica",
-        "Clorofila no tilacoide"
+        "Ocorre na matriz mitocondrial na presença de oxigênio",
+        "Piruvato oxidado a Acetil-CoA liberta as primeiras 2 moléculas de CO2",
+        "Condensação de Acetil-CoA com oxalacetato forma ácido cítrico",
+        "Por glicose (2 voltas): gera 4 CO2, 6 NADH, 2 FADH2 e 2 ATP"
       ]
     },
     {
-      "title": "Quimiossíntese",
+      "title": "Cadeia Respiratória e Fosforilação",
       "points": [
-        "Ocorre sem luz",
-        "Oxidação de inorgânicos"
+        "Localizada nas cristas mitocondriais com complexos I a IV",
+        "Bombeamento de prótons H+ cria força próton-motriz quimiosmótica",
+        "ATP Sintase sintetiza a maior fatia de energia (~26 a 28 ATP)",
+        "O2 é o aceptor final de elétrons e prótons, formando água metabólica"
+      ]
+    },
+    {
+      "title": "Fermentações e Biotecnologia",
+      "points": [
+        "Processos anaeróbios no citosol para regeneração essencial de NAD+",
+        "Fermentação lática: piruvato reduzido a lactato (iogurtes e fadiga muscular)",
+        "Fermentação alcoólica: leveduras geram etanol + CO2 (pães, cerveja, bioetanol)",
+        "Fermentação acética: oxidação bacteriana aeróbia incompleta de álcool em vinagre"
+      ]
+    },
+    {
+      "title": "Pegadinhas ENEM",
+      "points": [
+        "O oxigênio respirado forma H2O nas cristas e NUNCA CO2",
+        "CO2 expirado decorre de descarboxilações em Krebs e fase preparatória",
+        "Cianeto e CO bloqueiam o Complexo IV, cessando fluxo de elétrons e ATP",
+        "Termogenina e DNP desacoplam prótons dissipando energia como calor"
       ]
     }
   ]
