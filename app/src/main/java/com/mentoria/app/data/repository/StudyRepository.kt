@@ -130,7 +130,7 @@ class StudyRepository(
         return ConceptWikiEntry(
             term = rawTerm.trim(),
             subjectId = currentSubjectId ?: "geral",
-            subjectName = subject?.title ?: "Conceito ENEM",
+            subjectName = subject?.name ?: "Conceito ENEM",
             accentColor = subject?.accentColor ?: "#748FFC",
             lessonId = "",
             lessonTitle = "Aula em Planejamento",

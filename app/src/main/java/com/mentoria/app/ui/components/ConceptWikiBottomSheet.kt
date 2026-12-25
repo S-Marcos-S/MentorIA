@@ -298,11 +298,3 @@ fun ConceptWikiBottomSheet(
         }
     }
 }
-
-private fun parseHexColor(hex: String, fallback: Color): Color {
-    return runCatching {
-        val clean = hex.removePrefix("#")
-        val longVal = clean.toLong(16)
-        if (clean.length == 6) Color(0xFF000000 or longVal) else Color(longVal)
-    }.getOrDefault(fallback)
-}
