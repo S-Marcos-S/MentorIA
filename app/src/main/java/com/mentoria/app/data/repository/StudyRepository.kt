@@ -2,6 +2,8 @@ package com.mentoria.app.data.repository
 
 import android.content.Context
 import com.mentoria.app.data.local.OfflineStorageManager
+import com.mentoria.app.data.model.ConceptWikiEntry
+import com.mentoria.app.data.model.ConceptWikiNormalizer
 import com.mentoria.app.data.model.ContentManifest
 import com.mentoria.app.data.model.DownloadState
 import com.mentoria.app.data.model.FlashcardItem
@@ -10,6 +12,7 @@ import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.MindMapData
 import com.mentoria.app.data.model.OfflineIndex
 import com.mentoria.app.data.model.QuestionItem
+import com.mentoria.app.data.model.SubjectItem
 import com.mentoria.app.data.model.VideoItem
 import com.mentoria.app.data.remote.GitHubContentClient
 import kotlinx.coroutines.Dispatchers
@@ -20,6 +23,7 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
 import java.io.File
+import java.util.Locale
 
 /**
  * Single source of truth for MentorIA study content.
@@ -47,6 +51,7 @@ class StudyRepository(
     val offlineIndex: StateFlow<OfflineIndex> = storage.index
 
     private val memoryCache = mutableMapOf<String, LessonBundle>()
+    private var conceptIndex: Map<String, ConceptWikiEntry> = emptyMap()
 
     suspend fun loadLocalCatalog(): ContentManifest? {
         val initial = loadLocalOrSeedManifest()
@@ -54,6 +59,7 @@ class StudyRepository(
             _manifest.value = initial
         }
         rebuildDownloadStatesFromIndex()
+        loadConceptIndex()
         return initial
     }
 
@@ -89,6 +95,50 @@ class StudyRepository(
     }
 
     fun findSubject(subjectId: String) = _manifest.value.subjects.firstOrNull { it.id == subjectId }
+
+    suspend fun loadConceptIndex(): Map<String, ConceptWikiEntry> = withContext(Dispatchers.IO) {
+        if (conceptIndex.isNotEmpty()) return@withContext conceptIndex
+        val loaded = runCatching {
+            val jsonText = context.assets.open("seed_concept_wiki_index.json").bufferedReader().use { it.readText() }
+            json.decodeFromString<Map<String, ConceptWikiEntry>>(jsonText)
+        }.getOrNull() ?: emptyMap()
+        conceptIndex = loaded
+        loaded
+    }
+
+    fun resolveConcept(
+        rawTerm: String,
+        currentSubjectId: String? = null,
+        currentLessonId: String? = null,
+    ): ConceptWikiEntry {
+        val norm = ConceptWikiNormalizer.normalize(rawTerm)
+        val match = conceptIndex[norm]
+        if (match != null) {
+            return match
+        }
+
+        if (norm.length >= 4) {
+            val partial = conceptIndex.entries.firstOrNull { (k, _) ->
+                k.contains(norm) || norm.contains(k)
+            }?.value
+            if (partial != null) {
+                return partial
+            }
+        }
+
+        val subject = _manifest.value.subjects.firstOrNull { it.id == currentSubjectId }
+        return ConceptWikiEntry(
+            term = rawTerm.trim(),
+            subjectId = currentSubjectId ?: "geral",
+            subjectName = subject?.title ?: "Conceito ENEM",
+            accentColor = subject?.accentColor ?: "#748FFC",
+            lessonId = "",
+            lessonTitle = "Aula em Planejamento",
+            lessonSummary = "O conceito \"${rawTerm.trim()}\" está mapeado na fila do cronograma editorial do MentorIA.",
+            durationMinutes = 0,
+            hasLesson = false,
+        )
+    }
 
     fun getDownloadState(lessonId: String): DownloadState {
         return _downloadStates.value[lessonId] ?: run {

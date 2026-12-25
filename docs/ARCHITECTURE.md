@@ -33,16 +33,18 @@ app/src/main/java/com/mentoria/app/
 │   │   ├── OfflineStorageManager.kt   # Download/leitura/remoção atômica de pacotes completos de aulas offline
 │   │   └── ProgressStore.kt           # Persistência atômica de progresso, respostas de questões, SRS, tema e canal beta
 │   ├── model/
+│   │   ├── ConceptWikiModels.kt       # Modelos @Serializable de conceitos enciclopédicos e normalizador fonético
 │   │   └── ContentModels.kt           # Modelos @Serializable do manifesto, aulas, vídeos, mapas, flashcards, questões e estado
 │   ├── remote/
 │   │   └── GitHubContentClient.kt     # Cliente HTTP para GitHub Raw (manifesto, JSON/Markdown e stream de áudio)
 │   ├── repository/
-│   │   └── StudyRepository.kt         # Fonte única da verdade (seed em assets + cache + GitHub + armazenamento offline)
+│   │   └── StudyRepository.kt         # Fonte única da verdade (seed em assets + cache + GitHub + índice wiki de conceitos)
 │   └── update/
 │       └── AppUpdateManager.kt        # Verificação de releases (estável/beta), download de APK e instalação via FileProvider
 └── ui/
     ├── components/
-    │   ├── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, selo visual 'Nova' e renderizador Markdown
+    │   ├── ConceptWikiBottomSheet.kt  # ModalBottomSheet AMOLED com resumo de conceito enciclopédico e atalho para aula
+    │   ├── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, links wiki via LinkAnnotation e Markdown
     │   └── NewLessonsBanner.kt        # Notificação interna flutuante com auto-fechamento informando novas aulas desde a última visita
     ├── navigation/
     │   └── MentorIaNavHost.kt         # Grafo de navegação + transições animadas + barra inferior minimalista + overlay de notificações
@@ -73,6 +75,7 @@ app/src/main/java/com/mentoria/app/
 3. Ao tocar em **Baixar**, `StudyRepository.downloadLesson` baixa todos os recursos presentes na aula (`lesson.md`, `voice.md`, áudio, imagens em `images/`, `mindmap.json`, `flashcards.json`, `questions.json` e `videos.json`) exibindo progresso em tempo real e registrando a aula no índice offline local. Os vídeos do YouTube são reproduzidos sob demanda online via player oficial embutido.
 4. `AppUpdateManager` consulta periodicamente a GitHub Releases API respeitando a preferência **Receber atualizações beta** (`receiveBetaUpdates`), baixa o APK para o cache local (`cache/updates/`) e dispara o instalador nativo do Android via `FileProvider`.
 5. O cronograma ENEM completo fica versionado em `content/curriculum/cronograma_enem.json` e `content/curriculum/progress.json`, alimentando a geração recorrente de aulas completas (texto progressivo, áudio neural em `media-audio-v1`, imagens científicas/fórmulas, videoaulas verificadas do YouTube, mapa mental, flashcards e questões).
+6. **Navegação Conceitual Estilo Wikipédia (Interconexão Enciclopédica):** Na aba de texto das aulas (`LessonTextTab`), termos fundamentais destacados em negrito (`**termo**`) recebem anotações interativas `LinkAnnotation.Clickable`. Ao tocar na palavra-chave, `ConceptWikiBottomSheet` consulta o índice enciclopédico offline (`seed_concept_wiki_index.json`), exibindo a definição, matéria e um botão de ação imediata que navega diretamente para a aula dedicada correspondente (ou indica o status do conceito na fila do cronograma).
 
 ## Permissões Android
 - `android.permission.INTERNET` — sincronização do manifesto, download de aulas, reprodução de videoaulas do YouTube e verificação de atualizações no GitHub.

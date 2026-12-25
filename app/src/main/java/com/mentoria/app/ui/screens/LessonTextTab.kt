@@ -27,13 +27,18 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.mentoria.app.data.model.ConceptWikiEntry
 import com.mentoria.app.data.model.LessonBundle
+import com.mentoria.app.ui.components.ConceptWikiBottomSheet
 import com.mentoria.app.ui.components.MarkdownEditorialContent
 import com.mentoria.app.ui.components.SingleLinePill
 import com.mentoria.app.ui.components.parseEditorialMarkdown
@@ -49,12 +54,15 @@ fun LessonTextTab(
     onGoAudio: () -> Unit,
     onGoQuestions: () -> Unit,
     onMarkRead: () -> Unit,
+    onOpenLesson: (subjectId: String, lessonId: String) -> Unit = { _, _ -> },
+    onResolveConcept: ((String) -> ConceptWikiEntry)? = null,
 ) {
     val extended = MentorIaThemeDefaults.extended
     val blocks = remember(bundle.writtenMarkdown) {
         parseEditorialMarkdown(bundle.writtenMarkdown.orEmpty())
     }
     val scrollState = rememberScrollState()
+    var activeConcept by remember { mutableStateOf<ConceptWikiEntry?>(null) }
 
     LaunchedEffect(scrollState.value, scrollState.maxValue) {
         if (scrollState.maxValue > 0 && scrollState.value >= (scrollState.maxValue * 0.75f).toInt()) {
@@ -137,6 +145,9 @@ fun LessonTextTab(
                     blocks = blocks,
                     fontScale = fontScale,
                     imageModels = bundle.imageModels,
+                    onConceptClick = { term ->
+                        activeConcept = onResolveConcept?.invoke(term)
+                    },
                 )
             }
         }
@@ -176,6 +187,17 @@ fun LessonTextTab(
                     }
                 }
             }
+        }
+
+        activeConcept?.let { concept ->
+            ConceptWikiBottomSheet(
+                concept = concept,
+                onDismiss = { activeConcept = null },
+                onOpenLesson = { subjectId, lessonId ->
+                    activeConcept = null
+                    onOpenLesson(subjectId, lessonId)
+                },
+            )
         }
     }
 }

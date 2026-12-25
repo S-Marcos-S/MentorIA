@@ -1,5 +1,7 @@
 package com.mentoria.app
 
+import com.mentoria.app.data.model.ConceptWikiEntry
+import com.mentoria.app.data.model.ConceptWikiNormalizer
 import com.mentoria.app.data.model.ContentManifest
 import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.LessonProgress
@@ -313,5 +315,40 @@ class ContentParsingTest {
         )
         val hasNewFis = subjectFis.lessons.any { it.id in openedProgress.unreadNewLessonIds }
         assertTrue(hasNewFis)
+    }
+
+    @Test
+    fun normalizesConceptWikiTermsCorrectly() {
+        assertEquals("ciclo celular", ConceptWikiNormalizer.normalize("O Ciclo Celular"))
+        assertEquals("agua", ConceptWikiNormalizer.normalize("A Água"))
+        assertEquals("fermentacao", ConceptWikiNormalizer.normalize("fermentação"))
+        assertEquals("eua", ConceptWikiNormalizer.normalize("EUA"))
+        assertEquals("dna recombinante", ConceptWikiNormalizer.normalize("DNA Recombinante!"))
+        assertEquals("respiracao celular", ConceptWikiNormalizer.normalize("uma respiração celular"))
+    }
+
+    @Test
+    fun parsesConceptWikiEntryJsonSuccessfully() {
+        val raw = """
+            {
+              "term": "Ciclo Celular",
+              "subjectId": "enem-biologia",
+              "subjectName": "Biologia",
+              "accentColor": "#0CA678",
+              "lessonId": "fl-5d046f-07-ciclo-celular",
+              "lessonTitle": "07 - Ciclo Celular, Mitose e Meiose",
+              "lessonSummary": "Fases da interfase (G1, S, G2), mitose e meiose.",
+              "durationMinutes": 12,
+              "score": 90,
+              "mentionCount": 5
+            }
+        """.trimIndent()
+
+        val entry = json.decodeFromString<ConceptWikiEntry>(raw)
+        assertEquals("Ciclo Celular", entry.term)
+        assertEquals("enem-biologia", entry.subjectId)
+        assertEquals("fl-5d046f-07-ciclo-celular", entry.lessonId)
+        assertEquals(12, entry.durationMinutes)
+        assertTrue(entry.hasLesson)
     }
 }

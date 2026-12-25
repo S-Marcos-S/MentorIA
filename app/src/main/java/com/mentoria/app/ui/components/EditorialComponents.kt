@@ -39,10 +39,14 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withLink
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -393,7 +397,12 @@ fun parseEditorialMarkdown(raw: String): List<MarkdownBlock> {
     return blocks
 }
 
-fun buildInlineFormattedText(raw: String, boldColor: Color): AnnotatedString {
+fun buildInlineFormattedText(
+    raw: String,
+    boldColor: Color,
+    linkColor: Color? = null,
+    onConceptClick: ((String) -> Unit)? = null,
+): AnnotatedString {
     return buildAnnotatedString {
         var idx = 0
         while (idx < raw.length) {
@@ -410,8 +419,28 @@ fun buildInlineFormattedText(raw: String, boldColor: Color): AnnotatedString {
                 append(raw.substring(startBold + 2))
                 break
             }
-            withStyle(SpanStyle(fontWeight = FontWeight.SemiBold, color = boldColor)) {
-                append(raw.substring(startBold + 2, endBold))
+            val boldContent = raw.substring(startBold + 2, endBold)
+            if (onConceptClick != null) {
+                val link = LinkAnnotation.Clickable(
+                    tag = "CONCEPT_WIKI",
+                    styles = TextLinkStyles(
+                        style = SpanStyle(
+                            color = linkColor ?: boldColor,
+                            fontWeight = FontWeight.Bold,
+                            textDecoration = TextDecoration.Underline,
+                        ),
+                    ),
+                    linkInteractionListener = {
+                        onConceptClick(boldContent)
+                    },
+                )
+                withLink(link) {
+                    append(boldContent)
+                }
+            } else {
+                withStyle(SpanStyle(fontWeight = FontWeight.SemiBold, color = boldColor)) {
+                    append(boldContent)
+                }
             }
             idx = endBold + 2
         }
@@ -423,12 +452,14 @@ fun MarkdownEditorialContent(
     blocks: List<MarkdownBlock>,
     fontScale: Float,
     imageModels: Map<String, Any> = emptyMap(),
+    onConceptClick: ((String) -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val extended = MentorIaThemeDefaults.extended
     val primaryText = MaterialTheme.colorScheme.onBackground
     val secondaryText = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.88f)
     val accent = MaterialTheme.colorScheme.primary
+    val conceptLinkColor = if (extended.isPureBlackDark) Color(0xFF748FFC) else Color(0xFF3B5BDB)
 
     Column(
         modifier = modifier.fillMaxWidth(),
@@ -452,7 +483,12 @@ fun MarkdownEditorialContent(
 
                 is MarkdownBlock.Paragraph -> {
                     Text(
-                        text = buildInlineFormattedText(block.text, primaryText),
+                        text = buildInlineFormattedText(
+                            raw = block.text,
+                            boldColor = primaryText,
+                            linkColor = conceptLinkColor,
+                            onConceptClick = onConceptClick,
+                        ),
                         style = MaterialTheme.typography.bodyLarge.copy(
                             fontSize = (16f * fontScale).sp,
                             lineHeight = (26f * fontScale).sp,
@@ -475,7 +511,12 @@ fun MarkdownEditorialContent(
                         )
                         Spacer(modifier = Modifier.width(12.dp))
                         Text(
-                            text = buildInlineFormattedText(block.text, primaryText),
+                            text = buildInlineFormattedText(
+                                raw = block.text,
+                                boldColor = primaryText,
+                                linkColor = conceptLinkColor,
+                                onConceptClick = onConceptClick,
+                            ),
                             style = MaterialTheme.typography.bodyLarge.copy(
                                 fontSize = (15.5f * fontScale).sp,
                                 lineHeight = (24.5f * fontScale).sp,
@@ -563,7 +604,12 @@ fun MarkdownEditorialContent(
                                 }
                                 block.bullets.forEach { bullet ->
                                     Text(
-                                        text = buildInlineFormattedText("• $bullet", primaryText),
+                                        text = buildInlineFormattedText(
+                                            raw = "• $bullet",
+                                            boldColor = primaryText,
+                                            linkColor = conceptLinkColor,
+                                            onConceptClick = onConceptClick,
+                                        ),
                                         style = MaterialTheme.typography.bodyMedium.copy(
                                             fontSize = (14.5f * fontScale).sp,
                                             lineHeight = (22f * fontScale).sp,

@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.mentoria.app.AppContainer
 import com.mentoria.app.data.audio.AudioPlaybackState
 import com.mentoria.app.data.model.CardRating
+import com.mentoria.app.data.model.ConceptWikiEntry
 import com.mentoria.app.data.model.DownloadState
 import com.mentoria.app.data.model.LessonBundle
 import com.mentoria.app.data.model.LessonItem
@@ -49,6 +50,10 @@ class LessonViewModel(
 
     init {
         loadLesson()
+    }
+
+    fun resolveConcept(term: String): ConceptWikiEntry {
+        return container.studyRepository.resolveConcept(term, subjectId, lessonId)
     }
 
     fun loadLesson() {

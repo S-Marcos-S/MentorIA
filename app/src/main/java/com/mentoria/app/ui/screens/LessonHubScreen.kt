@@ -56,6 +56,7 @@ import com.mentoria.app.ui.viewmodel.LessonViewModel
 fun LessonHubScreen(
     viewModel: LessonViewModel,
     onBack: () -> Unit,
+    onOpenLesson: (subjectId: String, lessonId: String) -> Unit = { _, _ -> },
 ) {
     val uiState by viewModel.uiState.collectAsState()
     val audioState by viewModel.audioState.collectAsState()
@@ -193,6 +194,8 @@ fun LessonHubScreen(
                             onGoAudio = { viewModel.selectTab(LessonTab.AUDIO) },
                             onGoQuestions = { viewModel.selectTab(LessonTab.QUESTIONS) },
                             onMarkRead = { viewModel.markTextCompleted() },
+                            onOpenLesson = onOpenLesson,
+                            onResolveConcept = { viewModel.resolveConcept(it) },
                         )
 
                         LessonTab.AUDIO -> LessonAudioTab(

@@ -267,6 +267,9 @@ fun MentorIaNavHost(
                 LessonHubScreen(
                     viewModel = lessonViewModel,
                     onBack = { navController.popBackStack() },
+                    onOpenLesson = { sId, lId ->
+                        navController.navigate(Routes.lesson(sId, lId))
+                    },
                 )
             }
         }
