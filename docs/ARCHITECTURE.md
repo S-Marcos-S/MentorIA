@@ -7,10 +7,10 @@ O aplicativo adota o modelo **Offline-First com Sincronização via GitHub**: to
 
 ## Stack Tecnológica
 - **Linguagem:** Kotlin `2.0.20`
-- **UI & Animações:** Jetpack Compose (`BOM 2024.09.03`), Material 3, Navigation Compose (`2.8.2`) com transições animadas (`AnimatedContent` / `slideInHorizontally` + `fadeIn`)
+- **UI & Animações:** Jetpack Compose (`BOM 2024.09.03`), Material 3, Navigation Compose (`2.8.2`) com transições de tela animadas bidirecionais (saída e entrada simultâneas via `slideIntoContainer` / `slideOutOfContainer` + `fadeIn` / `fadeOut`), navegação fluida por deslize horizontal entre abas principais (`HorizontalPager`) e gesto de puxar para atualizar (`PullToRefreshBox`)
 - **Tema Editorial Minimalista:**
-  - **Tema Escuro AMOLED:** fundo 100% preto puro (`#000000`), cartões `#0A0A0C` com bordas finas `#1F1F26`, acento índigo `#5C7CFA`
-  - **Tema Claro Editorial:** fundo papel `#F8F9FA`, cartões `#FFFFFF` com bordas `#E5E7EB`, acento índigo `#3B5BDB`
+  - **Tema Escuro AMOLED:** fundo 100% preto puro (`#000000`), cartões `#0A0A0C` com bordas estilizadas por cor tema de matéria (`borderColor`, `borderWidth`), acento índigo `#5C7CFA`
+  - **Tema Claro Editorial:** fundo papel `#F8F9FA`, cartões `#FFFFFF` com bordas acentuadas por matéria, acento índigo `#3B5BDB`
 - **Rede & Serialização:** OkHttp `4.12.0` + Kotlinx Serialization `1.7.3`
 - **Áudio & Podcast Humanizado:** Media3 ExoPlayer `1.4.1` reproduzindo episódios em formato **Podcast de 2 apresentadores (Clara & Lucas)** sintetizados pelo motor híbrido no GitHub Actions (**Google Gemini Flash TTS Multi-Speaker** quando `GEMINI_API_KEY` está configurada, com fallback automático gratuito e ilimitado para **`edge-tts` 2 vozes — `pt-BR-ThalitaMultilingualNeural` + `pt-BR-AntonioNeural`** mixados via `ffmpeg` com pausas naturais e normalização `-16 LUFS`), além de fallback offline via Android `TextToSpeech` (`pt-BR`) e identificação visual dos falantes na transcrição sincronizada
 - **Videoaulas Integradas:** Reprodutor oficial **YouTube IFrame Player** (`youtube-nocookie.com/embed`) via `WebView` sob demanda (sem bloqueio de anúncios, respeitando os Termos do YouTube e os criadores), com miniatura prévia via Coil, lista de videoaulas verificadas (`videos.json`), atalho para abrir no app do YouTube e busca automática como alternativa
@@ -47,10 +47,10 @@ app/src/main/java/com/mentoria/app/
     │   ├── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, links wiki via LinkAnnotation e Markdown
     │   └── NewLessonsBanner.kt        # Notificação interna flutuante com auto-fechamento informando novas aulas desde a última visita
     ├── navigation/
-    │   └── MentorIaNavHost.kt         # Grafo de navegação + transições animadas + barra inferior minimalista + overlay de notificações
+    │   └── MentorIaNavHost.kt         # Grafo de navegação + HorizontalPager entre abas + transições animadas de entrada/saída + barra inferior
     ├── screens/
-    │   ├── HomeScreen.kt              # Tela inicial: Continuar, busca, filtros de categoria, matérias (com selo 'Nova') e Configurações
-    │   ├── SubjectDetailScreen.kt     # Lista de aulas da matéria com badges de recursos, selo 'Nova' e download individual/lote
+    │   ├── HomeScreen.kt              # Tela inicial: Continuar, busca, filtros de categoria, matérias com bordas coloridas e pull-to-refresh
+    │   ├── SubjectDetailScreen.kt     # Lista de aulas com botão de download da matéria no cabeçalho superior e pull-to-refresh
     │   ├── LessonHubScreen.kt         # Hub unificado da aula com 6 abas (Texto, Áudio, Vídeos, Mapa, Cards, Questões) e botão Offline
     │   ├── LessonTextTab.kt           # Leitura editorial com ajuste de fonte, imagens didáticas e bloco Pontos-chave
     │   ├── LessonAudioTab.kt          # Player minimalista, ondas animadas, velocidade e transcrição interativa

@@ -1,5 +1,6 @@
 package com.mentoria.app
 
+import androidx.compose.ui.graphics.Color
 import com.mentoria.app.data.model.ConceptWikiEntry
 import com.mentoria.app.data.model.ConceptWikiNormalizer
 import com.mentoria.app.data.model.ContentManifest
@@ -12,6 +13,7 @@ import com.mentoria.app.ui.components.MarkdownBlock
 import com.mentoria.app.ui.components.formatByteSize
 import com.mentoria.app.ui.components.formatCompactCount
 import com.mentoria.app.ui.components.parseEditorialMarkdown
+import com.mentoria.app.ui.components.parseHexColor
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -476,6 +478,29 @@ class ContentParsingTest {
         assertTrue(contentBlocks.none { it is MarkdownBlock.Heading && it.level == 1 })
         assertEquals(1, contentBlocks.filterIsInstance<MarkdownBlock.Heading>().size)
         assertEquals("Primeira Lei de Mendel", (contentBlocks.first { it is MarkdownBlock.Heading } as MarkdownBlock.Heading).text)
+    }
+
+    @Test
+    fun parseHexColorParsesValidColorsAndFallbacks() {
+        val fallback = Color(0xFF112233)
+        val c1 = parseHexColor("#3B5BDB", fallback)
+        assertEquals(Color(0xFF3B5BDB), c1)
+
+        val c2 = parseHexColor("#80FF0000", fallback)
+        assertEquals(Color(0x80FF0000), c2)
+
+        val c3 = parseHexColor("invalid", fallback)
+        assertEquals(fallback, c3)
+
+        val c4 = parseHexColor("", fallback)
+        assertEquals(fallback, c4)
+    }
+
+    @Test
+    fun subjectCardBorderColorDerivedCorrectly() {
+        val subjectAccentHex = "#2B8A3E"
+        val borderColor = parseHexColor(subjectAccentHex)
+        assertEquals(Color(0xFF2B8A3E), borderColor)
     }
 }
 

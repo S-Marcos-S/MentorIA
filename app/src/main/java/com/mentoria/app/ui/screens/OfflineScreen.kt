@@ -17,10 +17,14 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.CloudOff
 import androidx.compose.material.icons.rounded.DeleteOutline
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.pulltorefresh.PullToRefreshBox
+import androidx.compose.material3.pulltorefresh.PullToRefreshDefaults
+import androidx.compose.material3.pulltorefresh.rememberPullToRefreshState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -35,6 +39,7 @@ import com.mentoria.app.ui.components.formatByteSize
 import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 import com.mentoria.app.ui.viewmodel.MainViewModel
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun OfflineScreen(
     viewModel: MainViewModel,
@@ -43,6 +48,8 @@ fun OfflineScreen(
 ) {
     val manifest by viewModel.manifest.collectAsState()
     val offlineIndex by viewModel.offlineIndex.collectAsState()
+    val isSyncing by viewModel.isSyncing.collectAsState()
+    val pullToRefreshState = rememberPullToRefreshState()
     val extended = MentorIaThemeDefaults.extended
 
     val downloadedItems = remember(manifest, offlineIndex) {
@@ -59,13 +66,28 @@ fun OfflineScreen(
         offlineIndex.lessons.values.sumOf { it.bytes }
     }
 
-    LazyColumn(
+    PullToRefreshBox(
+        isRefreshing = isSyncing,
+        onRefresh = { viewModel.syncNow() },
         modifier = modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background),
-        contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 28.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+        state = pullToRefreshState,
+        indicator = {
+            PullToRefreshDefaults.Indicator(
+                state = pullToRefreshState,
+                isRefreshing = isSyncing,
+                modifier = Modifier.align(Alignment.TopCenter),
+                containerColor = extended.cardBackground,
+                color = MaterialTheme.colorScheme.primary,
+            )
+        },
     ) {
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 28.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
         item(key = "hdr") {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -178,4 +200,5 @@ fun OfflineScreen(
             }
         }
     }
+}
 }

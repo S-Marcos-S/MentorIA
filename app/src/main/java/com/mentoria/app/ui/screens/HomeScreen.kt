@@ -26,15 +26,13 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoStories
-import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.DarkMode
-import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.LightMode
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.Settings
-import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
@@ -42,6 +40,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
+import androidx.compose.material3.pulltorefresh.PullToRefreshBox
+import androidx.compose.material3.pulltorefresh.PullToRefreshDefaults
+import androidx.compose.material3.pulltorefresh.rememberPullToRefreshState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -52,7 +53,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.mentoria.app.data.model.DownloadState
 import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.SubjectItem
 import com.mentoria.app.data.update.UpdateUiState
@@ -64,6 +64,7 @@ import com.mentoria.app.ui.components.parseHexColor
 import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 import com.mentoria.app.ui.viewmodel.MainViewModel
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(
     viewModel: MainViewModel,
@@ -77,10 +78,11 @@ fun HomeScreen(
     val selectedCategory by viewModel.selectedCategory.collectAsState()
     val searchQuery by viewModel.searchQuery.collectAsState()
     val isSearchVisible by viewModel.isSearchVisible.collectAsState()
-    val downloadStates by viewModel.downloadStates.collectAsState()
     val offlineIndex by viewModel.offlineIndex.collectAsState()
     val progress by viewModel.progress.collectAsState()
     val updateState by viewModel.updateState.collectAsState()
+    val isSyncing by viewModel.isSyncing.collectAsState()
+    val pullToRefreshState = rememberPullToRefreshState()
     val extended = MentorIaThemeDefaults.extended
     val hasUpdateAvailable = updateState is UpdateUiState.Available || updateState is UpdateUiState.ReadyToInstall
     val unreadLessonIds = remember(progress.unreadNewLessonIds) {
@@ -131,13 +133,28 @@ fun HomeScreen(
         }.take(20)
     }
 
-    LazyColumn(
+    PullToRefreshBox(
+        isRefreshing = isSyncing,
+        onRefresh = { viewModel.syncNow() },
         modifier = modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background),
-        contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 24.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp),
+        state = pullToRefreshState,
+        indicator = {
+            PullToRefreshDefaults.Indicator(
+                state = pullToRefreshState,
+                isRefreshing = isSyncing,
+                modifier = Modifier.align(Alignment.TopCenter),
+                containerColor = extended.cardBackground,
+                color = MaterialTheme.colorScheme.primary,
+            )
+        },
     ) {
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
         // Minimal editorial top header
         item(key = "header") {
             Row(
@@ -341,8 +358,11 @@ fun HomeScreen(
                 )
             }
             items(matchingLessons, key = { "res_${it.second.id}" }) { (subject, lesson) ->
+                val subjectAccent = parseHexColor(subject.accentColor)
                 EditorialCard(
                     modifier = Modifier.fillMaxWidth(),
+                    borderColor = subjectAccent,
+                    borderWidth = 1.5.dp,
                     onClick = { onOpenLesson(subject.id, lesson.id) },
                 ) {
                     Row(
@@ -351,13 +371,6 @@ fun HomeScreen(
                             .padding(horizontal = 16.dp, vertical = 14.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Box(
-                            modifier = Modifier
-                                .size(8.dp)
-                                .clip(CircleShape)
-                                .background(parseHexColor(subject.accentColor)),
-                        )
-                        Spacer(modifier = Modifier.width(12.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             Row(
                                 verticalAlignment = Alignment.CenterVertically,
@@ -418,9 +431,7 @@ fun HomeScreen(
             }
         } else {
             items(filteredSubjects, key = { it.id }) { subject ->
-                val offlineCount = subject.lessons.count { offlineIndex.lessons.containsKey(it.id) }
-                val anyDownloading = subject.lessons.any { downloadStates[it.id] is DownloadState.Downloading }
-                val allDownloaded = subject.lessons.isNotEmpty() && offlineCount == subject.lessons.size
+                val subjectAccent = parseHexColor(subject.accentColor)
                 val statsLine = buildString {
                     append("${subject.lessonCount} aulas")
                     if (subject.flashcardCount > 0) {
@@ -432,6 +443,8 @@ fun HomeScreen(
 
                 EditorialCard(
                     modifier = Modifier.fillMaxWidth(),
+                    borderColor = subjectAccent,
+                    borderWidth = 1.5.dp,
                     onClick = { onOpenSubject(subject.id) },
                 ) {
                     Row(
@@ -440,13 +453,6 @@ fun HomeScreen(
                             .padding(horizontal = 18.dp, vertical = 16.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Box(
-                            modifier = Modifier
-                                .size(10.dp)
-                                .clip(CircleShape)
-                                .background(parseHexColor(subject.accentColor)),
-                        )
-                        Spacer(modifier = Modifier.width(14.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             val hasNew = remember(subject.lessons, unreadLessonIds) {
                                 subject.lessons.any { it.id in unreadLessonIds }
@@ -476,41 +482,10 @@ fun HomeScreen(
                                 overflow = TextOverflow.Ellipsis,
                             )
                         }
-                        Spacer(modifier = Modifier.width(10.dp))
-                        Box(
-                            modifier = Modifier
-                                .size(36.dp)
-                                .clip(CircleShape)
-                                .clickable(enabled = !anyDownloading && !allDownloaded) {
-                                    viewModel.downloadSubject(subject)
-                                },
-                            contentAlignment = Alignment.Center,
-                        ) {
-                            when {
-                                anyDownloading -> CircularProgressIndicator(
-                                    modifier = Modifier.size(18.dp),
-                                    strokeWidth = 2.dp,
-                                    color = MaterialTheme.colorScheme.primary,
-                                )
-
-                                allDownloaded -> Icon(
-                                    imageVector = Icons.Rounded.CheckCircle,
-                                    contentDescription = "Matéria offline",
-                                    tint = extended.success,
-                                    modifier = Modifier.size(20.dp),
-                                )
-
-                                else -> Icon(
-                                    imageVector = Icons.Rounded.Download,
-                                    contentDescription = "Baixar matéria",
-                                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                                    modifier = Modifier.size(20.dp),
-                                )
-                            }
-                        }
                     }
                 }
             }
         }
     }
+}
 }

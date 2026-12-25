@@ -64,6 +64,7 @@ fun EditorialCard(
     modifier: Modifier = Modifier,
     cornerRadius: Dp = 16.dp,
     borderColor: Color = MentorIaThemeDefaults.extended.cardBorder,
+    borderWidth: Dp = 1.dp,
     containerColor: Color = MentorIaThemeDefaults.extended.cardBackground,
     onClick: (() -> Unit)? = null,
     content: @Composable () -> Unit,
@@ -75,7 +76,7 @@ fun EditorialCard(
             .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
         shape = shape,
         color = containerColor,
-        border = BorderStroke(1.dp, borderColor),
+        border = BorderStroke(borderWidth, borderColor),
         tonalElevation = 0.dp,
         shadowElevation = 0.dp,
     ) {
@@ -296,7 +297,14 @@ fun OfflineActionPill(
 
 fun parseHexColor(hex: String, fallback: Color = Color(0xFF5C7CFA)): Color {
     return runCatching {
-        Color(android.graphics.Color.parseColor(hex))
+        val clean = hex.trim().removePrefix("#")
+        val longVal = clean.toLong(16)
+        val argb = when (clean.length) {
+            6 -> 0xFF000000 or longVal
+            8 -> longVal
+            else -> return fallback
+        }
+        Color(argb)
     }.getOrDefault(fallback)
 }
 
