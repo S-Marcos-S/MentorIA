@@ -1,58 +1,54 @@
-# Variações linguísticas
+# 36 - Variações linguísticas
 
-- Matéria/grupo: Português · Gramática
-- Tema: Variações linguísticas
-- Duração estimada: 10 min
-- Flashcards cobertos: 7
-- Gerada em: 2026-12-20
+## 1. Intuição e Cenário Real
 
-As **variações linguísticas** aparecem no som, na grafia e nas palavras que usamos para nos expressar. Os três tipos principais são a **variação fônica**, a **variação morfológica** e a **variação léxica**.
+Imagine uma feira em três cidades do Brasil. Em uma, a pessoa pede "mandioca"; em outra, "aipim"; em outra, "macaxeira". O produto é o mesmo, a língua é a mesma, mas a palavra muda. Agora imagine a mesma pessoa, no mesmo dia: de manhã, escreve um e-mail formal ao chefe, começando com "Prezado senhor"; à tarde, manda mensagem ao amigo: "e aí, beleza?"; à noite, lê um documento do século XIX e estranha palavras como "pharmacia" e formas de tratamento que já não se usam. Nada disso é erro: é a língua funcionando.
 
-## Variação fônica
-É a variação quanto ao **som** de uma palavra. Observe os casos mais frequentes:
-- **Supressão do R** final dos verbos: falar → falá; vender → vendê.
-- **Inclusão de letras** indevidas: voar → avoar; lembrar → alembrar.
-- **Abreviações indevidas**: você → ocê; está → tá.
-- **Inversão de letras**: lagartixa → largatixa; estupro → estrupo.
+A ideia central desta aula é simples e muda tudo o que vem depois: **nenhuma língua viva é uma só**. O português falado por mais de duzentos milhões de pessoas varia conforme o lugar, o grupo social, a situação de comunicação e a época. Quem estuda essa variação é a **sociolinguística**, e o ENEM cobra o tema praticamente todo ano, porque ele testa uma competência maior do que decorar regras: reconhecer que falar diferente não é falar errado, e que a pergunta certa diante de qualquer uso da língua é se ele é **adequado** à situação.
 
-## Variação morfológica
-É a variação quanto à **grafia** de uma palavra, com atenção à concordância nominal e verbal.
-- Para peso, use o numeral no masculino: **duzentos gramas** de presunto, não duzentas gramas.
-- Certo: **os amigos**; errado: os amigo.
-- Certo: **três pães franceses**; errado: três pão francês.
+Isso não significa que "vale tudo". Significa que existem várias normas convivendo, cada uma com seu espaço, e que dominar a língua é saber transitar entre elas: usar a variedade informal com os amigos, a formal numa entrevista de emprego e a norma-padrão na redação. Quem entende isso para de enxergar a fala alheia como defeito e passa a enxergá-la como identidade, história e contexto.
 
-## Variação léxica
-Refere-se ao **conjunto de palavras** que usamos para nos expressar.
-- **Arcaísmo**: palavra em desuso, como reclame (comercial) e broto (alguém bonito).
-- **Neologismo**: palavra recém-criada, como escanear e deletar.
-- **Estrangeirismo**: palavra de outro idioma, como feeling (sensação) e feedback (posicionamento).
-- **Jargão**: palavra de determinados grupos, principalmente profissionais, desconhecida pela maioria.
+## 2. Fundamentos Básicos
 
-## Tipos de variantes
-Além dos três tipos, a variação pode ser classificada conforme o tempo, o lugar, o meio e a situação.
-- **Histórica**: muda na fala e na escrita ao longo dos anos; anoua (1500) corresponde a notícia hoje.
-- **Geográfica**: muda entre regiões; filão é pão no interior de São Paulo.
-- **Social**: ligada ao meio do indivíduo, como no contraste entre periferia e região central.
-- **De situação**: ocorre dependendo do local.
+A **variação linguística** é a existência de formas diferentes para dizer a mesma coisa dentro de uma mesma língua. Cada forma possível é uma **variante**, e o conjunto de variantes usado por um grupo ou numa situação forma uma **variedade linguística**. A variação aparece em todos os níveis da língua: no som, como em "falá" por "falar"; na palavra, como em "aipim" e "macaxeira"; na construção da frase, como em "os menino" e "os meninos"; e até no sentido, quando uma mesma palavra muda de significado de região para região.
 
-## Incorreções ortográficas
-Fique atento à acentuação, à troca de letras e à junção ou separação de expressões.
-- **Acentuação**: certo **hifens, itens, gratuito**; errado hífens, ítens, gratuíto.
-- **Troca de letras**: certo **tigela, laje, ansioso, chuchu**; errado tijela, lage, ancioso, xuxu.
-- **Junção/separação**: certo **por isso, com certeza, a gente**; errado porisso, concerteza, agente.
+Quatro fatores explicam a maior parte da variação, e cada um tem nome técnico que vale memorizar. A **variação diatópica** é a geográfica: muda conforme o lugar, e produz os sotaques e os regionalismos. A **variação diastrática** é a social: muda conforme o grupo, a idade, a escolaridade e a profissão de quem fala. A **variação diafásica** é a situacional: a mesma pessoa ajusta o registro conforme a situação e o interlocutor, do formal ao informal. A **variação diacrônica** é a histórica: muda com o passar do tempo, gerando palavras novas e aposentando outras.
 
-## Incorreções sintáticas, morfológicas e léxicas
-Esses erros envolvem regência, pronomes, conjugação e flexão das palavras.
-- **Regência**: prefiro maçã **a** uva, não do que uva.
-- **Pronomes**: entregou o anel para **eu** vender, não para mim vender.
-- **Conjugação verbal**: a autoridade **interveio**, não interviu.
-- **Palavra invariável** (advérbio): levou **muito** pouca roupa, não muita pouca.
-- **Palavra variável**: **obrigada**, disse a moça, com a flexão adequada.
+Ao lado desses fatores, é preciso distinguir três noções que costumam ser confundidas. A **norma-padrão** é o modelo idealizado registrado nas gramáticas e nos dicionários, referência para a escrita formal, as leis, os documentos e as provas; ninguém fala exatamente assim o tempo todo. A **norma culta** é o uso real das pessoas com maior escolaridade em situações formais, próximo do modelo, mas não idêntico a ele. As **variedades populares** são as formas de falar da maioria da população, com regras próprias e regulares, ainda que diferentes das do modelo. Por fim, o **registro** é o grau de formalidade escolhido numa situação concreta, e a **adequação** é o critério que avalia se esse registro combina com o contexto, o interlocutor e o objetivo da comunicação.
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+![Diagrama das variações linguísticas](images/variacoes_linguisticas_diagrama.webp)
+
+Comecemos pela variação diatópica. Ela nasce do fato de que comunidades separadas pelo espaço desenvolvem hábitos próprios de pronúncia e vocabulário. O pão pequeno do café da manhã é "pão francês" em boa parte do país, "cacetinho" no Rio Grande do Sul e "pão de sal" em Minas Gerais. A fruta chamada "mexerica" em São Paulo é "bergamota" no Sul e "tangerina" em outras regiões. Também é diatópico o uso do "tu" no Sul e em partes do Norte e do Nordeste, onde convive com o "você" predominante no restante do país, e a pronúncia aberta ou fechada das vogais que marca os sotaques regionais. Nenhuma dessas formas é mais correta que a outra: são soluções locais para a mesma necessidade de nomear o mundo.
+
+A variação diastrática, por sua vez, reflete a posição social de quem fala. Idade, escolaridade, profissão e grupo de convivência deixam marcas claras: adolescentes criam gírias que os adultos mal entendem; médicos falam em "cefaleia" onde o paciente diz "dor de cabeça"; advogados, programadores e jornalistas têm jargões próprios, úteis dentro do grupo e opacos fora dele. É também diastrática a diferença entre variedades mais próximas da norma culta, típicas de quem teve maior acesso à escolarização, e variedades populares, em que são frequentes formas como "nós vai", "os livro" e "pra mim fazer". Repare que essas formas seguem regras: em "os livro", o plural é marcado uma única vez, no artigo, de modo sistemático. Não é ausência de gramática; é outra gramática, aprendida na convivência, não na escola.
+
+A variação diafásica mostra que ninguém fala de um jeito só. A mesma pessoa que diz "e aí, beleza?" ao amigo escreve "Prezado professor, solicito a revisão da minha prova" no e-mail e capricha na concordância durante a entrevista de emprego. Esse ajuste é o domínio do registro, e ele inclui a diferença entre fala e escrita: na conversa espontânea, frases incompletas, repetições e marcadores como "né" e "tipo assim" são naturais; no texto escrito formal, espera-se planejamento, coesão e norma-padrão. Ser competente linguisticamente é, em grande parte, saber fazer esse ajuste sem esforço. Formalidade excessiva também pode ser inadequada: responder a um convite descontraído com linguagem de documento oficial soa estranho e pode até parecer ironia.
+
+A variação diacrônica lembra que a língua de hoje é resultado de séculos de mudança. "Vossa mercê" virou "vosmecê", depois "você" e, na fala rápida, "cê". "Pharmacia" perdeu o "ph" e virou "farmácia". Palavras caem em desuso e viram arcaísmos, como "reclame" no sentido de comercial; outras nascem para nomear realidades novas, como "deletar" e "escanear", os neologismos; e termos de outras línguas entram e se adaptam, os estrangeirismos, como "feedback". A mudança não é decadência: é o destino de toda língua viva, e a forma hoje considerada padrão já foi, um dia, a novidade criticada pelos puristas da época.
+
+Resta o ponto mais importante do aprofundamento: a relação entre norma-padrão e uso. A norma-padrão não é a língua "verdadeira" da qual as outras seriam desvios; é uma variedade entre outras, que ganhou prestígio social e foi codificada por escrito. Ela cumpre funções reais: unifica a escrita num país continental, serve de referência para leis, contratos, ciência e ensino. Por isso a escola a ensina e a redação do ENEM a exige. Mas reconhecer seu valor não autoriza desprezar as demais variedades. Quando alguém julga a inteligência, o caráter ou a competência de uma pessoa pelo jeito que ela fala, comete **preconceito linguístico**, conceito difundido no Brasil pelo linguista Marcos Bagno. O alvo do preconceito não é a forma linguística, e sim quem a usa: quase sempre, pessoas pobres, de regiões estigmatizadas ou com pouca escolaridade. A sociolinguística mostra que não existe variedade superior em lógica ou expressividade; existe variedade com mais ou menos prestígio, e prestígio é fato social, não linguístico.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra variação linguística quase sempre a partir de um texto real: letra de música, tirinha, poema, anúncio, postagem ou trecho de obra literária que usa uma variedade fora da norma-padrão. A pergunta típica não é "qual é o erro?", e sim "que efeito essa escolha produz?": caracterizar uma personagem, criar humor, aproximar o texto do leitor, valorizar uma identidade regional ou social, reproduzir a fala cotidiana. Quem responde procurando defeito gramatical erra a questão, porque a banca parte do princípio de que a variedade usada é legítima e tem função no texto.
+
+As pegadinhas mais comuns são quatro. Primeira: tratar forma popular como erro ou ignorância, quando a alternativa correta reconhece regra e adequação. Segunda: confundir os tipos de variação, chamando de regional o que é situacional, por exemplo; o antídoto é perguntar o que mudou: o lugar, o grupo, a situação ou o tempo. Terceira: afirmar que a norma-padrão deve ser usada em toda e qualquer situação, ignorando que formalidade fora de hora também é inadequação. Quarta: concluir que, se toda variedade é legítima, a norma-padrão não precisa ser aprendida; o ENEM valoriza a diversidade e, ao mesmo tempo, exige a norma-padrão na redação, porque ela é a variedade adequada àquele gênero.
+
+Também aparecem questões sobre preconceito linguístico, em que alguém é ridicularizado ou discriminado pela fala, e sobre patrimônio linguístico, como o reconhecimento de línguas e variedades de comunidades específicas. Em todas, a chave é a mesma: diferença não é deficiência, e o critério de avaliação é a adequação ao contexto comunicativo.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere esta situação, no estilo das questões do exame. Numa tirinha, um personagem do interior chega à capital e diz ao atendente: "Moço, ocê sabe onde fica a rodoviária? Tô precisando pegá o ônibus das seis." O atendente responde rindo: "Aprende a falar direito primeiro." A questão pergunta o que a cena evidencia.
+
+Passo um: identificar as marcas de variação. "Ocê" e "tô" são reduções típicas da fala espontânea, e "pegá", com queda do "r" final, é traço comum de variedades populares e regionais. Passo dois: classificar. Há variação diatópica e diastrática na fala do personagem, combinadas ao registro informal da conversa, ou seja, variação diafásica. Passo três: interpretar a reação do atendente. Ele não teve dificuldade de entender; mesmo assim, desqualificou o personagem pelo modo de falar, o que caracteriza preconceito linguístico. Passo quatro: eliminar alternativas. Qualquer opção que diga que o personagem "não sabe português" ou que sua fala "impede a comunicação" está errada, porque a comunicação aconteceu e a fala segue regras da variedade dele. A alternativa correta afirma que a cena expõe o preconceito contra variedades de menor prestígio e que a fala do personagem é adequada à situação informal de pedir uma informação.
+
+Note o movimento completo: descrever a variação, classificá-la, julgar a adequação e só então concluir. É esse percurso, e não a caça ao erro, que o ENEM recompensa.
 
 ## Pontos-chave
 
-- Três tipos: **fônica** (som), **morfológica** (grafia) e **léxica** (conjunto de palavras).
-- Na variação fônica: falá, avoar, ocê/tá e largatixa mostram supressão, inclusão, abreviação e inversão.
-- Na variação léxica: **arcaísmo, neologismo, estrangeirismo e jargão**.
-- Variantes: **histórica, geográfica, social e de situação**.
-- Evite erros como hífens, tijela e porisso; prefira maçã **a** uva, para **eu** vender e **interveio**.
+- A língua varia por lugar (**diatópica**), grupo social (**diastrática**), situação (**diafásica**) e tempo (**diacrônica**); diante de um exemplo, pergunte o que mudou.
+- **Norma-padrão** é o modelo das gramáticas, **norma culta** é o uso real dos escolarizados e **variedades populares** têm regras próprias; nenhuma variedade é linguisticamente superior.
+- O critério de avaliação é a **adequação** ao contexto: informalidade com amigos e norma-padrão na redação são, ambas, usos corretos no seu lugar.
+- **Preconceito linguístico** é julgar a pessoa pelo modo de falar; no ENEM, a variação em textos serve para caracterizar, aproximar, criar humor e valorizar identidades, nunca é mero erro.

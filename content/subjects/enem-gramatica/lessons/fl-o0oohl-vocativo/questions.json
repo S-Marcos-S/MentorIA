@@ -1,41 +1,170 @@
 [
   {
-    "id": "q-1",
-    "topic": "Vocativo e sujeito",
-    "question": "Na frase “Alunos, prestem atenção à explicação”, um estudante afirmou que “Alunos” é o sujeito de “prestem”, pois indica quem deve prestar atenção. Essa análise está incorreta porque “Alunos”:",
+    "id": "q1",
+    "topic": "Vírgula e sentido do vocativo",
+    "question": "Um cartaz de refeitório escolar trazia a frase “Vamos comer crianças!” e foi corrigido para “Vamos comer, crianças!”. A inserção da vírgula altera o sentido porque, na versão corrigida, “crianças” passa a ser:",
     "options": [
-      "é vocativo, pois chama os ouvintes e não pertence ao sujeito nem ao predicado.",
-      "integra o predicado, pois completa sintaticamente o sentido de “prestem atenção”.",
-      "é sujeito deslocado, pois se relaciona sintaticamente com “prestem”, embora chame os ouvintes.",
-      "é aposto do sujeito, pois explica e identifica quem deve prestar atenção."
+      "objeto direto de “comer”, pois a vírgula apenas marca uma pausa enfática antes do complemento.",
+      "aposto de “vamos”, pois explica quem são as pessoas que vão comer.",
+      "vocativo, pois chama os interlocutores para a refeição, em vez de indicar o que será comido.",
+      "sujeito de “vamos”, pois a vírgula desloca o sujeito para o fim da frase.",
+      "adjunto adverbial, pois indica a circunstância em que a refeição acontecerá."
+    ],
+    "answerIndex": 2,
+    "explanation": "Sem vírgula, “crianças” é objeto direto de “comer”: seria o alimento. Com a vírgula, o termo é isolado como vocativo, o chamamento dirigido aos interlocutores, sem relação sintática com o verbo. Não é sujeito, pois o sujeito de “vamos” é “nós” (desinencial); não é aposto, pois não explica termo algum; e não é adjunto, pois não indica circunstância da ação."
+  },
+  {
+    "id": "q2",
+    "topic": "Vocativo e sujeito",
+    "question": "Na frase “Mãe, preciso da sua ajuda para terminar o trabalho”, a análise sintática correta é:",
+    "options": [
+      "“Mãe” é vocativo e o sujeito de “preciso” é o pronome oculto “eu”.",
+      "“Mãe” é o sujeito de “preciso”, pois é a pessoa a quem o pedido se dirige.",
+      "“Mãe” é aposto do sujeito oculto, pois identifica quem precisa de ajuda.",
+      "“Mãe” é objeto indireto de “preciso”, pois completa o sentido do verbo.",
+      "“Mãe” é adjunto adnominal de “ajuda”, pois especifica de quem é a ajuda."
     ],
     "answerIndex": 0,
-    "explanation": "“Alunos” chama os ouvintes, função do vocativo, que não possui relação sintática com outro termo e não integra sujeito nem predicado. A alternativa do aposto é tentadora pela vírgula e pela identificação dos destinatários, mas o aposto explica ou identifica outro termo da oração, sem realizar o chamamento."
+    "explanation": "Quem precisa sou eu: o sujeito é o pronome oculto “eu”, indicado pela terminação de “preciso”. “Mãe” apenas chama a interlocutora, função do vocativo, termo independente isolado por vírgula. Não é aposto, pois não explica o sujeito; não é objeto, pois “preciso” já se completa com “da sua ajuda”; e o possuidor da ajuda é indicado por “sua”, não por “mãe”."
   },
   {
-    "id": "q-2",
+    "id": "q3",
     "topic": "Vocativo e aposto",
-    "question": "Considere: I. “O diretor, responsável pela escola, convocou a reunião.” II. “Diretor, a reunião já foi convocada.” Os termos “responsável pela escola”, em I, e “Diretor”, em II, são, respectivamente:",
+    "question": "Considere: I. “Pedro, meu vizinho, trouxe o pacote.” II. “Pedro, traga o pacote.” Os termos “meu vizinho”, em I, e “Pedro”, em II, são, respectivamente:",
     "options": [
-      "vocativo e aposto, pois o primeiro invoca o diretor e o segundo identifica o responsável pela convocação.",
-      "vocativo e vocativo, pois ambos estão isolados por vírgula e se dirigem a uma pessoa.",
+      "vocativo e aposto, pois o primeiro chama o vizinho e o segundo identifica quem trouxe o pacote.",
+      "vocativo e vocativo, pois ambos estão isolados por vírgula e se referem a uma pessoa.",
       "aposto e aposto, pois ambos identificam um termo da oração e estão isolados por vírgula.",
-      "aposto e vocativo, pois o primeiro explica um termo da oração e o segundo chama o ouvinte."
+      "sujeito e vocativo, pois “meu vizinho” pratica a ação de trazer e “Pedro” é chamado.",
+      "aposto e vocativo, pois o primeiro explica quem é Pedro e o segundo chama o interlocutor."
     ],
-    "answerIndex": 3,
-    "explanation": "Em I, “responsável pela escola” explica e identifica “o diretor”, sendo aposto; em II, “Diretor” chama o ouvinte, sendo vocativo. Classificar ambos como vocativos é tentador porque os dois estão isolados por vírgula, mas a vírgula não define a função: o aposto explica um termo, enquanto o vocativo chama alguém."
+    "answerIndex": 4,
+    "explanation": "Em I, “meu vizinho” explica e identifica “Pedro”, sujeito da oração: é aposto. Em II, “Pedro” é a pessoa chamada para executar o pedido: é vocativo. A vírgula aparece nos dois casos, mas não define a função; quem decide é o papel do termo — explicar outro nome (aposto) ou chamar o interlocutor (vocativo). Em I, o sujeito é “Pedro”, não “meu vizinho”."
   },
   {
-    "id": "q-3",
+    "id": "q4",
     "topic": "Pontuação do vocativo",
-    "question": "Em uma revisão, quer-se manter no meio da frase o chamamento ao prefeito em “As vítimas só querem justiça”. A pontuação que isola corretamente esse vocativo, sem deslocá-lo, é:",
+    "question": "Em uma revisão, quer-se manter no meio da frase o chamamento ao prefeito na frase “As vítimas só querem justiça”. A pontuação que isola corretamente esse vocativo, sem deslocá-lo de posição, é:",
     "options": [
-      "As vítimas só querem justiça, sr. prefeito.",
-      "As vítimas, sr. prefeito só querem justiça.",
-      "As vítimas sr. prefeito, só querem justiça.",
-      "As vítimas, sr. prefeito, só querem justiça."
+      "As vítimas só querem justiça, senhor prefeito.",
+      "As vítimas, senhor prefeito, só querem justiça.",
+      "As vítimas, senhor prefeito só querem justiça.",
+      "As vítimas senhor prefeito, só querem justiça.",
+      "As vítimas, senhor prefeito, só querem, justiça."
+    ],
+    "answerIndex": 1,
+    "explanation": "No meio da frase, o vocativo fica entre duas vírgulas, uma antes e outra depois: “As vítimas, senhor prefeito, só querem justiça”. A primeira alternativa também isola o chamamento, mas o desloca para o fim, contrariando a revisão pedida. As demais deixam um dos lados do vocativo sem vírgula ou acrescentam uma vírgula indevida entre o verbo e seu objeto."
+  },
+  {
+    "id": "q5",
+    "topic": "Função apelativa e interlocutor",
+    "question": "Uma campanha de trânsito veicula a frase: “Motorista, a pressa não vale uma vida.” O emprego do vocativo nesse texto produz, principalmente, o efeito de:",
+    "options": [
+      "informar um fato sobre os motoristas, descrevendo seu comportamento no trânsito.",
+      "explicar quem é o sujeito da oração, identificando-o para o leitor.",
+      "suavizar a ordem, transformando a campanha em uma sugestão facultativa.",
+      "interpelar diretamente o destinatário, reforçando a função apelativa da mensagem.",
+      "criar ambiguidade sobre quem deve reduzir a velocidade nas vias."
     ],
     "answerIndex": 3,
-    "explanation": "No meio da frase, “sr. prefeito” só fica isolado se houver vírgula antes e depois dele, pois o vocativo sempre será isolado por vírgula. A primeira alternativa também isola o chamamento, mas o desloca para o fim, contrariando a revisão pedida; as demais deixam um dos lados do vocativo sem vírgula."
+    "explanation": "Ao chamar o motorista pelo vocativo, a campanha transforma um conselho genérico em interpelação pessoal: o leitor se reconhece como destinatário direto, o que caracteriza a função apelativa ou conativa. O vocativo não informa fato nem identifica o sujeito — o sujeito é “a pressa” — e tampouco suaviza ou torna ambígua a mensagem; ele a direciona e a intensifica."
+  },
+  {
+    "id": "q6",
+    "topic": "Identificação do vocativo",
+    "question": "Assinale a frase em que NÃO há vocativo.",
+    "options": [
+      "“Turma, abram o livro na página dez.”",
+      "“Não fale tão alto, Rita!”",
+      "“O professor Carlos explicou a matéria de novo.”",
+      "“Senhoras e senhores, boa noite.”",
+      "“Meu bem, você chegou cedo hoje.”"
+    ],
+    "answerIndex": 2,
+    "explanation": "Em “O professor Carlos explicou a matéria”, “Carlos” é aposto especificativo: identifica de qual professor se fala, sem vírgula e sem chamamento; o sujeito é “o professor Carlos”. Nas demais frases há chamamento isolado por vírgula — “turma”, “Rita”, “senhoras e senhores” e “meu bem” são vocativos dirigidos ao interlocutor."
+  },
+  {
+    "id": "q7",
+    "topic": "Vocativo em saudações",
+    "question": "Em mensagens de e-mail, é comum a omissão da vírgula do vocativo em saudações e agradecimentos. A frase pontuada de acordo com a norma-padrão é:",
+    "options": [
+      "“Bom dia professora, segue o trabalho em anexo.”",
+      "“Obrigado amigo, pela ajuda de ontem.”",
+      "“Parabéns você merece essa conquista!”",
+      "“Boa noite, turma, até amanhã.”",
+      "“Olá pessoal tudo bem com vocês?”"
+    ],
+    "answerIndex": 3,
+    "explanation": "Saudações e agradecimentos pedem a vírgula que isola o vocativo: “Boa noite, turma, até amanhã” traz o chamamento entre vírgulas, no meio do enunciado. As demais omitem a vírgula obrigatória — “Bom dia, professora”, “Obrigado, amigo”, “Parabéns, você merece!” e “Olá, pessoal” — fundindo o nome do interlocutor à saudação."
+  },
+  {
+    "id": "q8",
+    "topic": "Apóstrofe e vocativo poético",
+    "question": "No verso “Ó liberdade, quantos crimes se cometem em teu nome!”, o termo “liberdade” exerce a função de vocativo porque:",
+    "options": [
+      "é o sujeito de “se cometem”, concordando com o verbo no plural.",
+      "explica o termo “crimes”, funcionando como aposto explicativo.",
+      "completa o sentido de “cometem”, como objeto direto da oração.",
+      "indica a circunstância de causa dos crimes mencionados.",
+      "invoca um ser abstrato como interlocutor, recurso conhecido como apóstrofe."
+    ],
+    "answerIndex": 4,
+    "explanation": "“Liberdade” é invocada como se pudesse ouvir, acompanhada da interjeição de chamamento “ó”: é vocativo em uso poético, a apóstrofe, que cria um interlocutor abstrato. O sujeito de “se cometem” é “quantos crimes”; “liberdade” não explica termo algum, não completa o verbo e não indica circunstância, pois está fora da estrutura sintática da oração."
+  },
+  {
+    "id": "q9",
+    "topic": "Vocativo com imperativo",
+    "question": "Compare: I. “Alunos, prestem atenção à explicação.” II. “Alunos prestam atenção à explicação.” Sobre o termo “alunos” nas duas frases, é correto afirmar que:",
+    "options": [
+      "é vocativo nas duas, pois nas duas se refere às pessoas que prestam atenção.",
+      "é sujeito nas duas, pois nas duas indica quem presta atenção.",
+      "é vocativo em I e sujeito em II, pois a vírgula e o imperativo marcam o chamamento em I.",
+      "é aposto em I e vocativo em II, pois a vírgula de I o torna explicativo.",
+      "é objeto direto em I e sujeito em II, pois completa o verbo “prestem”."
+    ],
+    "answerIndex": 2,
+    "explanation": "Em I, a vírgula e o imperativo mostram chamamento: “alunos” é vocativo e o sujeito é desinencial (vocês). Em II, sem vírgula e com o verbo no presente do indicativo, afirma-se um fato sobre os alunos, que são o sujeito de “prestam”. Não há aposto, pois nada é explicado, nem objeto, pois o complemento de “prestar” é “atenção”."
+  },
+  {
+    "id": "q10",
+    "topic": "Termos entre vírgulas",
+    "question": "Na frase “A cidade, durante a festa, ficou cheia de visitantes”, o termo entre vírgulas NÃO é vocativo porque:",
+    "options": [
+      "explica quem é a cidade, funcionando como aposto explicativo.",
+      "indica a circunstância de tempo da ação, funcionando como adjunto adverbial.",
+      "chama os visitantes para a festa, funcionando como vocativo composto.",
+      "é o sujeito deslocado da oração, separado do verbo por vírgulas.",
+      "completa o sentido de “ficou”, funcionando como predicativo do sujeito."
+    ],
+    "answerIndex": 1,
+    "explanation": "“Durante a festa” indica quando a cidade ficou cheia: é adjunto adverbial de tempo deslocado, isolado por vírgulas, mas sem chamar interlocutor algum. Não é aposto, pois não explica “a cidade”; o sujeito é “a cidade” e o predicativo é “cheia de visitantes”. Nem todo termo entre vírgulas é vocativo: é preciso verificar a função."
+  },
+  {
+    "id": "q11",
+    "topic": "Vocativo e formalidade",
+    "question": "Um orador inicia o discurso com “Senhoras e senhores, é uma honra estar aqui”. Além de chamar o público, esse vocativo composto produz o efeito de:",
+    "options": [
+      "marcar formalidade e respeito na relação com os interlocutores.",
+      "identificar o sujeito da oração seguinte, dispensando o pronome.",
+      "explicar quem são as pessoas presentes, como um aposto enumerativo.",
+      "suavizar uma ordem dirigida ao público presente no auditório.",
+      "indicar que o discurso será informal e dirigido a pessoas íntimas."
+    ],
+    "answerIndex": 0,
+    "explanation": "“Senhoras e senhores” é vocativo composto que, além de chamar o público, sinaliza formalidade e respeito, adequados a um discurso solene. Não identifica sujeito algum — o sujeito de “é” é a oração “estar aqui” —, não explica termo anterior como faria um aposto, não contém ordem e produz efeito oposto ao da informalidade."
+  },
+  {
+    "id": "q12",
+    "topic": "Vocativo e sujeito com “você”",
+    "question": "Na frase de um anúncio educacional, “Estudante, você merece uma chance de verdade”, os termos “estudante” e “você” são, respectivamente:",
+    "options": [
+      "sujeito e vocativo, pois “estudante” pratica a ação e “você” apenas chama o leitor.",
+      "aposto e sujeito, pois “estudante” explica quem é “você” e “você” concorda com “merece”.",
+      "vocativo e aposto, pois “estudante” chama o leitor e “você” explica esse chamamento.",
+      "vocativo e vocativo, pois os dois termos se dirigem à mesma pessoa chamada.",
+      "vocativo e sujeito, pois “estudante” chama o interlocutor e “você” concorda com o verbo “merece”."
+    ],
+    "answerIndex": 4,
+    "explanation": "“Estudante”, isolado por vírgula no início, chama o interlocutor do anúncio: é vocativo. “Você” é o sujeito de “merece”, com o qual o verbo concorda. Embora os dois termos se refiram à mesma pessoa, suas funções são distintas; “estudante” não explica “você” como aposto, pois vem antes dele e realiza o chamamento, e “você” não é vocativo porque integra a estrutura da oração."
   }
 ]
