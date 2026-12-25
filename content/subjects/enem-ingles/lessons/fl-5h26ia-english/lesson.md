@@ -1,33 +1,47 @@
-# English
+# English: Modais no Passado, Enough e Concordância Curta
 
-- Matéria/grupo: Inglês
-- Tema: English
-- Duração estimada: 10 min
-- Flashcards cobertos: 34
-- Gerada em: 2026-12-21
+## 1. Intuição e Cenário Real
 
-Nesta aula de English, você revisa os fatos centrais do tópico um a um, no formato pergunta e resposta.
+Imagine uma conversa depois de um mal-entendido no trabalho. Você quer dizer que não devia ter criticado um colega na frente de todo mundo, que ele podia ter tentado entender o seu lado, que ninguém tinha ideia de que ele ficaria tão chateado e que, no fim, vocês já discutiram o assunto por duas horas. Em português, essas frases saem quase sozinhas. Em inglês, elas dependem de três engrenagens que aparecem o tempo todo em séries, notícias e textos do ENEM: os **modais no passado** (*should have*, *could have*, *couldn't have*), a posição de **enough** (“suficiente”) e as **respostas curtas de concordância** (*so do I*, *neither am I*, *I don't either*).
 
-- **Aparentemente, minha gata se esconde debaixo da minha mala quando não está se sentindo bem. Pelo menos é o que o veterinário diz** — Apparently, my cat hides under my bed when she isn't feeling well. At least that's what the vet says.
-- **O júri a considerou inocente, o que foi uma grande surpresa** — The jury found her innocent, which was a big surprise
-- **contanto que você seja cuidadoso** — as long as you're careful
-- **Nós já discutimos isso por duas horas** — We've discussed it for two hours already
-- **Eu não devia te-lô criticado na frente de todo mundo** — I shouldn't have criticized him in front of everyone
+Esta aula nasceu de frases reais de estudo: em vez de decorar regras isoladas, você vai enxergar o padrão por trás de *I shouldn't have criticized him in front of everyone*, *There isn't enough room in Peter's bag* e *I don't want trouble here. — I don't either*. Quem domina esses padrões reconhece de imediato se o falante se arrepende, avalia uma possibilidade perdida, mede se algo é suficiente ou apenas concorda.
 
-- **Eu tinha a impressão de que poderia voltar à academia amanhã, mas o médico me disse para esperar até a semana que vem** — I was under the impression that I could go back to the gym tomorrow, but the doctor told me to wait till next week.
-- **Aprendi que é importante não se limitar** — I've learned it's important not to limit yourself.
-- **Não há espaço suficiente na bolsa de Peter** — There isn't enough room in Peter's bag
-- **Não tínhamos ideia de que ele ficaria tão chateado** — We had no clue that he would get so upset
-- **Parece que ele está cansado depois do longo voo** — It seems like he's tired after the long flight
+Há ainda um quarto fio: os marcadores de certeza, como **apparently** (“aparentemente”), **supposedly** (“supostamente”), **it seems like** (“parece que”), **to be aware of** (“estar ciente de”) e **to have no clue** (“não ter ideia”). No ENEM, eles revelam se uma afirmação é fato, suposição ou opinião atribuída a outra pessoa.
 
-O tópico tem 34 cartões no total; os demais fatos seguem o mesmo padrão dos itens acima e aparecem nas questões desta aula.
+## 2. Fundamentos Básicos
 
-Revise os itens acima até responder cada um sem olhar a resposta.
+O primeiro fundamento é a estrutura dos **modais perfeitos**, também chamados de modais no passado: **modal + have + particípio passado**. O modal não muda nunca — não existe *shoulded* nem *musted* — e quem joga a frase para o passado é o bloco *have* + particípio. Assim, *You should apologize* (“Você devia se desculpar”, conselho no presente) vira *You should have apologized* (“Você devia ter se desculpado”, arrependimento ou crítica sobre algo que não aconteceu). Na negativa, o *not* gruda no modal: *shouldn't have*, *couldn't have*. E atenção à escrita: na fala, *should have* soa como “should've”, mas escrever *should of* é erro, porque a palavra é o verbo *have*, e não a preposição *of*.
+
+Cada modal carrega uma atitude diferente. **Should have** expressa arrependimento ou crítica pelo que era certo fazer e não foi feito; **shouldn't have**, pelo que foi feito e era errado. **Could have** indica uma possibilidade que existia, mas não se realizou: *You could have tried to understand his position* (“Você podia ter tentado entender a posição dele”). Já **couldn't have** expressa impossibilidade no passado, quase uma certeza de que algo não podia acontecer ou não podia ser sabido: *You couldn't have known how she would feel* (“Você não poderia saber como ela se sentiria”). Repare que o português ajuda muito aqui: “devia ter” corresponde a *should have*, “podia ter” a *could have* e “não poderia ter” a *couldn't have*.
+
+O segundo fundamento é **enough**, que significa “suficiente” ou “o suficiente”, mas muda de lugar conforme a companhia. Antes de **substantivo**, ele vem na frente: *enough room* (“espaço suficiente”), *enough time* (“tempo suficiente”). Depois de **adjetivo** ou advérbio, ele vem atrás: *strong enough* (“forte o suficiente”), *smart enough* (“inteligente o suficiente”). É por isso que as frases da aula são *There isn't enough room in Peter's bag* e *Is grandma strong enough to leave the hospital?* (“A avó tem forças para sair do hospital?”). Trocar a posição — *room enough* nesse contexto ou *enough strong* — quebra a frase. Com *enough*, o complemento de finalidade usa *to* + verbo: *You're smart enough not to put your health at risk* (“Você é inteligente o suficiente para não colocar sua saúde em risco”).
+
+O terceiro fundamento é a **concordância curta**. O português resolve tudo com “eu também” e “eu também não”, mas o inglês neutro devolve um **auxiliar** que ecoa a frase anterior. Para concordar com uma afirmativa, usa-se **so + auxiliar + sujeito**: *I like working in my dad's shop. — And so does he* (“Eu gosto de trabalhar na loja do meu pai. — Ele também”). Para concordar com uma negativa, há duas formas equivalentes: **neither/nor + auxiliar + sujeito**, com o auxiliar na afirmativa, ou **sujeito + auxiliar negativo + either**: *I don't want trouble here. — I don't either* e *Sir, I don't wanna picture that. — Nor do I* (“Senhor, eu não quero imaginar isso. — Nem eu”). O auxiliar precisa combinar com o tempo e com o sujeito da resposta: se a frase usa *am*, a resposta é *Neither am I* (“Nem eu”), como em *And they're not your average brawlers. — Neither am I* (“E eles não são brigões comuns. — Nem eu”).
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+Vamos aprofundar cada engrenagem. Nos modais perfeitos, a leitura correta depende de perguntar: o fato aconteceu ou não? Com *should have*, o fato desejável **não** aconteceu: *He should have apologized* significa que ele não se desculpou — e a frase da aula completa o quadro: *Yes, he should have apologized, but I didn't apologize either* (“Sim, ele deveria ter se desculpado, mas eu também não me desculpei”). Com *shouldn't have*, o fato indesejável **aconteceu**: a crítica pública foi feita. Com *could have*, havia uma opção real que não foi escolhida. Com *couldn't have*, a impossibilidade é o ponto: não havia como saber, prever ou fazer. Essa lógica do “aconteceu ou não aconteceu” é o que o ENEM testa quando pergunta pela atitude do autor: arrependimento, crítica, possibilidade perdida e impossibilidade são quatro leituras distintas, e cada modal aponta para uma delas.
+
+![Diagrama dos três padrões da aula: modal + have + particípio, posição de enough e concordância curta](images/modais_enough_concordancia.webp)
+
+Na concordância curta, o mecanismo é o **eco do auxiliar**. Toda frase em inglês tem um auxiliar visível ou escondido: *am/is/are* no verbo *be*, *do/does/did* no presente e no passado simples, *have/has* no present perfect, e os próprios modais. A resposta curta reaproveita esse auxiliar, invertendo a ordem quando começa com *so*, *neither* ou *nor*: *So does he*, *Neither am I*, *Nor do I*. Quando a resposta começa pelo sujeito, a ordem é normal e o *either* fecha a frase negativa: *I don't either*, *I didn't apologize either*. O erro clássico do brasileiro é traduzir “eu também não” palavra por palavra ou usar *me too* depois de uma negativa; o informal correto seria *me neither*, e o neutro, *neither do I* ou *I don't either*.
+
+As expressões de atitude completam o sistema. **Apparently** e **supposedly** apresentam uma informação como relatada ou suposta, sem garantia de quem fala: *Apparently, my cat hides under my bed when she isn't feeling well* (“Aparentemente, minha gata se esconde debaixo da minha cama quando não está se sentindo bem”) e *Supposedly, honey is good for you* (“Supostamente, o mel é bom para você”). **It seems like** marca uma impressão: *It seems like he's tired after the long flight* (“Parece que ele está cansado depois do longo voo”). **To be aware of** é “estar ciente de”: *He wasn't aware of all the facts* (“Ele não estava ciente de todos os fatos”). E **to have no clue** é “não ter ideia”: *We had no clue that he would get so upset* (“Não tínhamos ideia de que ele ficaria tão chateado”). Somam-se estruturas frequentes: **as long as** (“contanto que”), **as well as** (“e também”: *It's a tip, as well as a warning*), **no matter how** (“não importa o quão”), o present perfect de duração com **for** (*We've discussed it for two hours already*), a voz passiva (*The prisoner was helped secretly by one of the staff*), a relativa com **which** (*The jury found her innocent, which was a big surprise*) e idiomatismos como **to wear many hats** (“desempenhar muitas funções”), **to get back together** (“reatar”) e **full-time hiring manager** (“gerente de contratação em tempo integral”).
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+Na prova de Linguagens, o inglês é cobrado sobretudo pela **interpretação**: o texto apresenta uma situação e as alternativas testam se você percebeu a atitude, o grau de certeza e as relações de sentido. Os modais perfeitos aparecem justamente para marcar arrependimento, crítica ou impossibilidade; se a alternativa transforma *shouldn't have criticized* em “ele não criticou”, ela inverteu o fato, porque a crítica aconteceu. Se transforma *couldn't have known* em “ele podia saber”, trocou impossibilidade por possibilidade. A pegadinha mais comum é a alternativa que traduz o modal isolado e ignora o bloco *have* + particípio, lendo passado como presente.
+
+Com **enough**, a pegadinha é a posição: alternativas com *enough strong* ou *room enough* no sentido de quantidade soam plausíveis para quem traduz do português, em que “suficiente” não muda de lugar. Com a concordância curta, a banca explora o auxiliar errado: responder *So do I* a uma frase com *am*, ou *Neither do I* a uma afirmativa. E com os marcadores de atitude, o truque é apagar a cautela: *supposedly* e *apparently* indicam que a informação é atribuída ou suposta; a alternativa que a apresenta como fato comprovado está errada. Por fim, desconfie de traduções literais de expressões idiomáticas: *wearing many hats* não fala de chapéus, e *get back together* não é “voltar juntos” no sentido físico, mas reatar um relacionamento.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere o mini-diálogo: *“I shouldn't have criticized him in front of everyone. He should have apologized too, but he didn't. — I didn't apologize either. Honestly, you couldn't have known how he would feel. Is there enough room in the car for everyone? — Yes, and it's big enough for the bags.”* Vamos destrinchar. **Passo 1:** *shouldn't have criticized* — modal *should* + *have* + particípio *criticized*, na negativa: arrependimento por algo que aconteceu, a crítica pública. **Passo 2:** *should have apologized, but he didn't* — o pedido de desculpas era o certo e não aconteceu; o próprio texto confirma com *but he didn't*. **Passo 3:** *I didn't apologize either* — concordância com negativa na forma sujeito + auxiliar negativo + *either*: “eu também não me desculpei”. **Passo 4:** *couldn't have known* — impossibilidade no passado: não havia como saber como ele se sentiria. **Passo 5:** *enough room* traz *enough* antes do substantivo *room* (quantidade de espaço), enquanto *big enough* traz *enough* depois do adjetivo *big* (grau de tamanho). Em cinco passos, os três padrões da aula aparecem trabalhando juntos — e é exatamente essa leitura em camadas que resolve as questões de interpretação.
 
 ## Pontos-chave
 
-- Aparentemente, minha gata se esconde debaixo da minha mala quando não está se sentindo bem. Pelo menos é o que o veterinário diz: Apparently, my cat hides under my bed when she isn't feeling well. At least that's what the vet says.
-- O júri a considerou inocente, o que foi uma grande surpresa: The jury found her innocent, which was a big surprise
-- contanto que você seja cuidadoso: as long as you're careful
-- Nós já discutimos isso por duas horas: We've discussed it for two hours already
-- Eu não devia te-lô criticado na frente de todo mundo: I shouldn't have criticized him in front of everyone
+- **Modal + have + particípio** olha para o passado: *should have* = devia ter (não fez); *shouldn't have* = não devia ter (fez); *could have* = podia ter (não fez); *couldn't have* = não poderia ter (impossível).
+- **Enough** vem antes do substantivo (*enough room*) e depois do adjetivo ou advérbio (*strong enough*, *smart enough*).
+- Concordância curta ecoa o auxiliar: afirmativa pede *so + auxiliar + sujeito*; negativa pede *neither/nor + auxiliar + sujeito* ou *sujeito + auxiliar negativo + either*.
+- Marcadores como *apparently*, *supposedly*, *it seems like*, *be aware of* e *have no clue* regulam o grau de certeza — no ENEM, eles decidem entre fato, suposição e opinião.
+- Expressões como *as long as*, *as well as*, *no matter how*, *wear many hats* e *get back together* devem ser lidas pelo sentido, nunca palavra por palavra.
