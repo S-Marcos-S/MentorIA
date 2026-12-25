@@ -1,32 +1,60 @@
-# Gramática
+# 21 - Gramática: Orações Coordenadas, Anáfora, Catáfora e o Pronome Relativo Qual
 
-- Matéria/grupo: Vestibular · Linguagens
-- Tema: Gramática
-- Duração estimada: 8 min
-- Flashcards cobertos: 4
-- Gerada em: 2026-12-20
+## 1. Intuição e Cenário Real
 
-Nesta aula, vamos revisar três pontos de gramática que costumam gerar dúvida: **orações coordenadas**, **anáfora e catáfora** e o uso do pronome relativo **"qual"**. A ideia é fixar a regra de cada um e reconhecer seus exemplos.
+Imagine três frases que você poderia ler numa prova ou escrever numa redação: "A biblioteca ampliou o horário, mas poucos estudantes souberam da mudança." "Só peço isto: leiam o edital até o fim." "Conversei com a mãe da aluna, a qual havia faltado à reunião." À primeira vista, são assuntos diferentes: uma conjunção, um pronome demonstrativo e um pronome relativo. No fundo, porém, os três tratam da mesma habilidade: **ligar ideias sem perder a referência**. Quem liga mal produz frases ambíguas; quem referencia mal faz o leitor perguntar "mas quem fez isso, afinal?".
 
-## Orações coordenadas
+Nas **orações coordenadas**, duas orações independentes se colocam lado a lado, cada uma com sentido completo, e a relação entre elas pode ser marcada por um conectivo ou apenas pela pontuação. Na **anáfora** e na **catáfora**, um termo aponta para outro dentro do texto: a anáfora olha para trás e retoma o que já foi dito; a catáfora olha para frente e anuncia o que ainda será dito. Já o pronome relativo **o qual** (e suas flexões **a qual**, **os quais**, **as quais**) retoma um nome anterior deixando claro, pelo gênero e pelo número, exatamente a quem ele se refere, algo que o relativo **que**, invariável, nem sempre consegue fazer.
 
-A **coordenada sindética** apresenta **conectivo** ligando as orações. Já a **coordenada assindética** não apresenta conectivo. Portanto, a presença ou a ausência do conectivo é o critério que diferencia as duas.
+Dominar esses três pontos rende em duas frentes do ENEM. Na prova de Linguagens, questões pedem o valor semântico de um conectivo, o referente de um pronome ou a reescrita que elimina uma ambiguidade. Na redação, conectivos, retomadas e relativos precisos sustentam a coesão e a clareza do argumento.
 
-Toda oração coordenada vem **separada por vírgula**. A única exceção ocorre quando a coordenada é ligada por **"e"** e tem **sujeitos iguais**; nesse caso, não se usa a vírgula.
+## 2. Fundamentos Básicos
 
-## Anáfora e catáfora
+Um **período composto por coordenação** reúne orações sintaticamente independentes: nenhuma funciona como termo da outra, e cada uma poderia, em princípio, formar uma frase sozinha. O critério que separa os dois grandes tipos é a presença do conectivo. A **coordenada sindética** apresenta **conjunção coordenativa** ligando as orações, como em "Estudei bastante, portanto farei a prova com calma". A **coordenada assindética** não apresenta conectivo: as orações se justapõem, separadas por vírgula, ponto e vírgula ou dois-pontos, como em "Chegou, cumprimentou todos, sentou-se em silêncio". Guarde a associação pelo nome: **sindética tem conectivo; assindética, não tem**. O prefixo grego de assindética indica justamente ausência.
 
-- **Anáfora:** retoma uma ideia anterior — pense no **AN** de **antes**. Ex.: "Trombone é um belo instrumento. Isso é o que diz João."
-- **Catáfora:** antecipa ou introduz uma ideia. Ex.: "Há algo de bonito nisto de aprender um novo instrumento."
+Conforme o sentido do conectivo, as sindéticas se dividem em cinco tipos. As **aditivas** somam ideias: **e**, **nem**, **mas também**, **bem como**. As **adversativas** opõem ou restringem: **mas**, **porém**, **contudo**, **todavia**, **entretanto**, **no entanto** ("Treinou o ano inteiro, contudo não foi convocado"). As **alternativas** apresentam escolha ou alternância: **ou**, **ora... ora**, **quer... quer**, **seja... seja**, **já... já**. As **conclusivas** apresentam uma conclusão: **logo**, **portanto**, **por isso**, **assim**, **consequentemente** e o **pois** depois do verbo. As **explicativas** justificam o que foi dito: **pois** antes do verbo, **porque**, **que** e **porquanto** ("Apresse-se, pois o ônibus já vai sair").
 
-## Pronome relativo "qual"
+Na **referenciação textual**, a **anáfora** retoma um elemento já apresentado, o **antecedente**: "Trombone é um belo instrumento. **Isso** é o que diz João." O pronome **isso** aponta para trás; pense no **AN** de **antes**. A **catáfora** faz o movimento contrário: antecipa um elemento que só aparece depois, como em "Há algo de bonito **nisto** de aprender um novo instrumento" e "Só penso **nisto**: aprender um novo instrumento". Anáfora e catáfora são **direções de referência**, não classes de palavras: o mesmo pronome pode exercer uma ou outra função, conforme a posição do referente.
 
-- Use **"qual"** quando o **"que"** gerar **ambiguidade**.
-- Use **"qual"** quando a **preposição antecedente** tiver **mais de uma sílaba**.
+O pronome relativo **qual** aparece sempre acompanhado de artigo definido: **o qual**, **a qual**, **os quais**, **as quais**. Ele retoma um nome anterior, o seu **antecedente**, e o artigo concorda com esse antecedente em gênero e número. Duas situações pedem o **qual** no lugar do **que**: quando o **que** geraria **ambiguidade**, isto é, quando há dois nomes possíveis como antecedente e só a flexão de gênero ou número resolve a dúvida; e quando a **preposição** que antecede o relativo é **longa, polissilábica**, como **segundo**, **perante**, **mediante**, **conforme** e **durante**. Diz-se "o relatório, **segundo o qual** os dados melhoraram", e nunca "segundo que". Com preposições curtas, as duas formas costumam ser possíveis: "o tema **de que** falei" ou "o tema **do qual** falei".
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+A vírgula nas coordenadas segue uma regra geral com exceções bem definidas. As coordenadas vêm **separadas por vírgula**, e isso vale sempre para as assindéticas ("Entrou, olhou em volta, escolheu uma cadeira") e para as adversativas, conclusivas e explicativas ("Queria viajar, mas o dinheiro não bastava"; "Estude, pois a prova é amanhã"). A exceção clássica é a aditiva ligada por **e** com **sujeitos iguais**: "Ana estudou **e** revisou o conteúdo" não leva vírgula. Se os **sujeitos são diferentes**, a vírgula volta: "Ana estudou, **e** Pedro revisou o conteúdo". Também há vírgula antes do **e** com valor adversativo, de quebra de expectativa: "Estudou o ano inteiro, **e** não foi aprovado". No **polissíndeto**, repetição enfática do conectivo, as vírgulas marcam o ritmo: "E chora, e ri, e canta". Nas alternativas com **ora... ora** ou **quer... quer**, a vírgula separa os termos da alternância, e o **portanto** deslocado vem entre vírgulas: "O resultado, portanto, será divulgado amanhã".
+
+![Mapa dos três blocos da aula: coordenadas sindéticas e assindéticas, anáfora e catáfora, e o pronome relativo o qual](images/coordenadas_anafora_qual.webp)
+
+Na referenciação, vários recursos fazem anáfora: pronomes pessoais e possessivos ("A diretora chegou; **ela** trouxe os documentos"), demonstrativos ("esse problema"), advérbios ("lá", "então") e sinônimos ou hiperônimos ("um trombone... **o instrumento**"). Os demonstrativos têm tendências úteis: **isto** costuma anunciar o que ainda será dito, em função catafórica ("**Isto** é o que importa: constância"), **isso** costuma retomar o que já foi dito, em função anafórica ("Constância é o que importa; **isso** ninguém contesta"), e **aquilo** remete a algo mais distante. São tendências, não leis: quem decide é a posição do referente. A catáfora também aparece com "o seguinte", "abaixo" e "a seguir", e até com pronome pessoal antes do nome: "Quando **ele** chegou, o professor já tinha a lista pronta".
+
+O **qual** exerce uma **função sintática** na oração subordinada adjetiva que introduz: sujeito ("O aluno, **o qual** chegou cedo, ajudou na organização"), objeto direto ("O livro, **o qual** li em uma semana, estava emprestado"), adjunto adverbial ("A cidade **na qual** moro é pequena") e até agente da passiva ("O relatório **pelo qual** fomos avaliados era sigiloso"). Note as contrações: **do qual**, **na qual**, **pelo qual** e **à qual**, com crase. A concordância é sempre com o antecedente: "as normas, **as quais**"; "o critério, **o qual**". É essa flexão que dissolve a ambiguidade: em "Encontrei o irmão da professora **que** estava doente", não se sabe quem estava doente; já "**o qual** estava doente" aponta para o irmão, e "**a qual** estava doente", para a professora. Não confunda com **cujo**, relativo de posse: "o autor **cujo** livro venceu o prêmio", sem artigo depois de **cujo**.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+A primeira pegadinha é classificar pelo conectivo sem olhar o sentido. O **e** nem sempre soma: em "Prometeu ajudar, e não apareceu", ele vale como **mas**, e a vírgula denuncia isso. O **mas** nem sempre opõe: em "Não só estudou, mas também ensinou os colegas", **mas também** é aditivo. O **pois** muda conforme a posição: antes do verbo, explica ("Não saia, pois está chovendo"); depois do verbo, conclui ("Está chovendo; não saia, pois"). O **ou** pode indicar exclusão ou equivalência ("O trombone, ou instrumento de sopro, exige fôlego"). O antídoto é parafrasear a relação entre as orações antes de olhar as alternativas.
+
+A segunda pegadinha envolve a vírgula e a pontuação em reescritas. As alternativas costumam propor retirar a vírgula antes de adversativa, colocar vírgula entre sujeito e verbo disfarçada de coordenação, ou suprimir a vírgula do **e** com sujeitos diferentes. Lembre o trio: assindética sempre com vírgula; adversativa, conclusiva e explicativa com vírgula; **e** aditivo de mesmo sujeito sem vírgula, mas com sujeitos diferentes ou valor adversativo, com vírgula.
+
+A terceira pegadinha é a referência pronominal. As alternativas oferecem referentes plausíveis, mas trocados: o nome mais próximo em vez do referente real, ou uma ideia que só aparece depois. Volte ao texto, localize o antecedente ou o elemento antecipado e teste a substituição do pronome pelo referente candidato. Se o pronome vem antes do referente, é catáfora, ainda que a alternativa a chame de retomada.
+
+A quarta pegadinha é o **qual** mal empregado: "segundo que", "perante que" e "mediante que" estão errados, porque preposição polissilábica exige **o qual**. Também aparecem concordâncias trocadas, como "as razões, o qual...", e **qual** sem artigo como relativo, que a norma padrão não aceita. Na redação, o erro simétrico é usar **o qual** em excesso: reserve-o para resolver ambiguidade, acompanhar preposição longa ou precisar uma retomada distante. Nos demais casos, o **que** simples é mais natural.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere o trecho: "A escola reformou a biblioteca e ampliou o acervo, mas os alunos ainda leem pouco. Isso preocupa os professores, segundo os quais falta tempo na rotina dos estudantes. Só há uma saída para esse quadro: transformar a leitura em hábito diário, o qual se constrói com poucos minutos por dia."
+
+**Passo 1: identifique as coordenadas e seus conectivos.** "A escola reformou a biblioteca **e** ampliou o acervo" é aditiva sindética sem vírgula, pois o sujeito é o mesmo, **a escola**. Já "**mas** os alunos ainda leem pouco" é adversativa sindética, com vírgula obrigatória, porque opõe o investimento da escola ao comportamento dos alunos.
+
+**Passo 2: localize a anáfora.** O pronome **Isso** retoma toda a situação anterior: o fato de os alunos lerem pouco apesar da reforma. É anáfora de ideia, não de uma palavra isolada, e a substituição por essa expressão confirma a leitura.
+
+**Passo 3: examine o relativo com preposição longa.** Em "**segundo os quais** falta tempo", a preposição **segundo**, polissilábica, exige o relativo **qual**, e o artigo **os** concorda com o antecedente **os professores**, masculino plural. A forma "segundo que" seria inaceitável, e "segundo o qual", no singular, quebraria a concordância.
+
+**Passo 4: reconheça a catáfora.** Em "Só há uma saída para esse quadro: transformar a leitura em hábito diário", a expressão **uma saída** antecipa a informação que os dois-pontos introduzem. O referente vem depois do termo que o anuncia: catáfora. Note ainda que **esse quadro** faz anáfora, retomando o problema descrito nas frases anteriores.
+
+**Passo 5: confira o último relativo.** Em "hábito diário, **o qual** se constrói com poucos minutos por dia", **o qual**, masculino singular, retoma **hábito** e é sujeito de **se constrói**. Se o antecedente fosse **leitura**, a forma seria **a qual**: a flexão deixa o referente inequívoco.
 
 ## Pontos-chave
 
-- Coordenada sindética tem conectivo; assindética, não.
-- Coordenada vem separada por vírgula, exceto com "e" e sujeitos iguais.
-- Anáfora retoma ideia anterior; catáfora antecipa ou introduz ideia.
-- Use "qual" se "que" gerar ambiguidade ou se a preposição antecedente tiver mais de uma sílaba.
+- **Sindética tem conectivo; assindética, não tem**: aditivas, adversativas, alternativas, conclusivas e explicativas se distinguem pelo sentido do conectivo, não só pela forma.
+- **Vírgula nas coordenadas**: regra geral de separação; sem vírgula apenas no **e** aditivo de sujeitos iguais, e com vírgula se os sujeitos diferem ou se o **e** vale como **mas**.
+- **Anáfora retoma** o que já foi dito e **catáfora antecipa** o que ainda será dito; **isso** tende a retomar, **isto** tende a anunciar.
+- Use **o qual** quando o **que** gerar ambiguidade ou após preposição polissilábica, como **segundo o qual** e **perante a qual**, concordando em gênero e número com o antecedente.

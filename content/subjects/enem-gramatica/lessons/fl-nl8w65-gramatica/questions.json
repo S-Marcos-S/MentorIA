@@ -1,41 +1,170 @@
 [
   {
     "id": "q-1",
-    "topic": "Orações coordenadas",
-    "question": "Considere os períodos: (1) Ana estudou e revisou o conteúdo. (2) Ana estudou, e Pedro revisou o conteúdo. (3) Ana estudou, revisou o conteúdo, descansou. Segundo as regras da aula sobre conectivo e vírgula, a análise correta é:",
+    "topic": "oracoes-coordenadas",
+    "question": "Considere os períodos: (1) Ana estudou e revisou o conteúdo. (2) Ana estudou, e Pedro revisou o conteúdo. (3) Ana estudou, revisou o conteúdo, descansou. Segundo as regras sobre conectivo e vírgula, a análise correta é:",
     "options": [
-      "(1) é sindética sem vírgula; (2) também deveria ficar sem vírgula, pois toda coordenada ligada por 'e' é exceção; (3) é assindética, separada por vírgulas.",
-      "(1) é assindética sem vírgula, pois há 'e' e sujeitos iguais; (2) é assindética com vírgula, pois os sujeitos diferem; (3) é sindética, separada por vírgulas.",
-      "(1) é sindética sem vírgula, pois há 'e' e sujeitos iguais; (2) é sindética com vírgula, pois os sujeitos diferem; (3) é assindética, separada por vírgulas.",
-      "(1) é sindética, mas deveria ter vírgula, pois a exceção exige sujeitos diferentes; (2) é sindética e deveria ficar sem vírgula; (3) é assindética, separada por vírgulas."
+      "(1) é sindética sem vírgula; (2) também deveria ficar sem vírgula, pois toda coordenada ligada por “e” é exceção à regra da vírgula; (3) é assindética, separada por vírgulas.",
+      "(1) é assindética sem vírgula, pois há “e” e sujeitos iguais; (2) é assindética com vírgula, pois os sujeitos diferem; (3) é sindética, separada por vírgulas.",
+      "(1) é sindética sem vírgula, pois há “e” e sujeitos iguais; (2) é sindética com vírgula, pois os sujeitos diferem; (3) é assindética, separada por vírgulas.",
+      "(1) é sindética, mas deveria ter vírgula, pois a exceção exige sujeitos diferentes; (2) é sindética e deveria ficar sem vírgula; (3) é assindética, separada por vírgulas.",
+      "(1) e (2) são assindéticas, pois o “e” não conta como conectivo; (3) é sindética, pois as vírgulas funcionam como conectivo."
     ],
     "answerIndex": 2,
-    "explanation": "A correta é a B: há conectivo em (1) e (2), logo são sindéticas, mas a dispensa da vírgula só ocorre em (1), em que 'e' liga orações de sujeitos iguais; em (3), sem conectivo, há assindéticas separadas por vírgulas. A alternativa A é tentadora por generalizar a exceção a todo 'e', esquecendo a condição cumulativa dos sujeitos iguais."
+    "explanation": "Há conectivo em (1) e (2), logo as duas são sindéticas; a dispensa da vírgula só ocorre em (1), em que o “e” aditivo liga orações de sujeitos iguais, enquanto em (2) os sujeitos diferentes exigem a vírgula. Em (3), sem conectivo, há assindéticas separadas por vírgulas. Generalizar a exceção a todo “e” ignora a condição dos sujeitos iguais, e tratar vírgula como conectivo ou negar que “e” seja conectivo inverte o critério que separa sindéticas de assindéticas."
   },
   {
     "id": "q-2",
-    "topic": "Anáfora e catáfora",
-    "question": "Analise os trechos: A) 'Só penso nisto: aprender um novo instrumento.' B) 'Aprender um novo instrumento é bonito. Isso é o que diz João.' Quanto à direção da referência de 'nisto' e de 'isso', respectivamente, ocorre:",
+    "topic": "anafora-catafora",
+    "question": "Analise os trechos: A) “Só penso nisto: aprender um novo instrumento.” B) “Aprender um novo instrumento é bonito. Isso é o que diz João.” Quanto à direção da referência de “nisto” e de “isso”, respectivamente, ocorre:",
     "options": [
-      "anáfora em A e em B, pois 'nisto' e 'isso' retomam, nos dois casos, uma ideia já apresentada.",
-      "catáfora em A e em B, pois 'nisto' e 'isso' introduzem, nos dois casos, uma ideia ainda não apresentada.",
-      "catáfora em A, pois 'nisto' antecipa a ideia que vem a seguir; anáfora em B, pois 'isso' retoma a ideia anterior.",
-      "anáfora em A, pois 'nisto' retoma uma ideia anterior; catáfora em B, pois 'isso' antecipa uma ideia seguinte."
+      "catáfora em A, pois “nisto” antecipa a ideia que vem a seguir; anáfora em B, pois “isso” retoma a ideia anterior.",
+      "anáfora em A e em B, pois “nisto” e “isso” retomam, nos dois casos, uma ideia já apresentada.",
+      "catáfora em A e em B, pois “nisto” e “isso” introduzem, nos dois casos, uma ideia ainda não apresentada.",
+      "anáfora em A, pois “nisto” retoma uma ideia anterior; catáfora em B, pois “isso” antecipa uma ideia seguinte.",
+      "nem anáfora nem catáfora, pois pronomes demonstrativos não exercem função de referenciação textual."
     ],
-    "answerIndex": 2,
-    "explanation": "A correta é a C: em A, 'nisto' vem antes de 'aprender um novo instrumento' e antecipa essa ideia, configurando catáfora; em B, 'isso' retoma a afirmação anterior, configurando anáfora. A alternativa A inverte os dois movimentos, erro de quem confunde retomar o que já foi dito com antecipar o que ainda será apresentado."
+    "answerIndex": 0,
+    "explanation": "Em A, “nisto” vem antes de “aprender um novo instrumento” e antecipa essa ideia, configurando catáfora; em B, “isso” retoma a afirmação anterior, configurando anáfora. As demais análises invertem um dos dois movimentos ou uniformizam os dois trechos, erro de quem confunde retomar o que já foi dito com antecipar o que ainda será apresentado. Demonstrativos são, justamente, um dos principais recursos de referenciação."
   },
   {
     "id": "q-3",
-    "topic": "Pronome relativo 'qual'",
-    "question": "Um redator avalia três situações para empregar o pronome relativo: (1) o 'que' geraria ambiguidade e a preposição antecedente tem uma sílaba; (2) o 'que' não geraria ambiguidade, mas a preposição antecedente tem mais de uma sílaba; (3) o 'que' não geraria ambiguidade e a preposição antecedente tem uma sílaba. Pelas regras da aula, o 'qual' deve ser usado:",
+    "topic": "pronome-relativo-qual",
+    "question": "Um redator avalia três situações para empregar o pronome relativo: (1) o “que” geraria ambiguidade e a preposição antecedente tem uma sílaba; (2) o “que” não geraria ambiguidade, mas a preposição antecedente tem mais de uma sílaba; (3) o “que” não geraria ambiguidade e a preposição antecedente tem uma sílaba. Pelas regras estudadas, o “qual” deve ser usado:",
     "options": [
-      "em (1) e em (2), pois cada condição, isoladamente, impõe o 'qual'; em (3), nenhuma das duas condições previstas está presente.",
-      "apenas em (2), pois a preposição antecedente com mais de uma sílaba é a condição que impõe o 'qual', mesmo sem ambiguidade.",
-      "apenas em (1), pois a ambiguidade do 'que' é a condição que impõe o 'qual', sendo a preposição apenas um reforço dessa escolha.",
-      "em nenhuma das três, pois o 'qual' só se impõe quando ambiguidade do 'que' e preposição com mais de uma sílaba ocorrem juntas."
+      "apenas em (2), pois a preposição antecedente com mais de uma sílaba é a condição que impõe o “qual”, mesmo sem ambiguidade.",
+      "apenas em (1), pois a ambiguidade do “que” é a condição que impõe o “qual”, sendo a preposição apenas um reforço dessa escolha.",
+      "em nenhuma das três, pois o “qual” só se impõe quando ambiguidade do “que” e preposição com mais de uma sílaba ocorrem juntas.",
+      "em (1) e em (2), pois cada condição, isoladamente, impõe o “qual”; em (3), nenhuma das duas condições previstas está presente.",
+      "nas três situações, pois o “qual” deve substituir o “que” sempre que houver preposição antes do pronome relativo."
+    ],
+    "answerIndex": 3,
+    "explanation": "As duas condições são alternativas: basta a ambiguidade em (1) ou a preposição polissilábica em (2) para empregar o “qual”, e nenhuma delas ocorre em (3), em que o “que” simples basta. Transformar esse “ou” em exigência simultânea das duas condições, ou eleger apenas uma delas como válida, desconsidera uma das regras. Também não é verdade que toda preposição imponha o “qual”: com preposição curta e sem ambiguidade, “de que” e “do qual” são ambos possíveis."
+  },
+  {
+    "id": "q-4",
+    "topic": "oracoes-coordenadas",
+    "question": "Compare: (1) “Não saia agora, pois está chovendo.” (2) “Está chovendo; não saia agora, pois.” O valor do “pois” em cada período é, respectivamente:",
+    "options": [
+      "conclusivo em (1) e explicativo em (2), pois a posição do “pois” não altera sua função, apenas a pontuação.",
+      "explicativo em (1), porque justifica a ordem de não sair; conclusivo em (2), porque apresenta a conclusão tirada da chuva.",
+      "adversativo em (1) e aditivo em (2), pois “pois” sempre opõe ou soma ideias conforme o contexto.",
+      "explicativo nos dois períodos, pois “pois” é conjunção explicativa em qualquer posição da oração.",
+      "conclusivo nos dois períodos, pois “pois” equivale a “portanto” em qualquer posição da oração."
+    ],
+    "answerIndex": 1,
+    "explanation": "O “pois” antes do verbo é explicativo: em (1), ele justifica por que não sair. O “pois” depois do verbo é conclusivo: em (2), ele marca a conclusão de que não se deve sair. Quem atribui um único valor ao “pois” em qualquer posição ignora justamente o critério posicional, e valores como adversativo ou aditivo não correspondem a nenhum dos dois usos."
+  },
+  {
+    "id": "q-5",
+    "topic": "oracoes-coordenadas",
+    "question": "Em “Não só estudou para a prova, mas também ensinou os colegas” e em “Prometeu ajudar na mudança, e não apareceu”, os conectivos destacados estabelecem, respectivamente, relações de:",
+    "options": [
+      "oposição e adição, pois “mas” sempre opõe e “e” sempre soma, independentemente do contexto.",
+      "adição e adição, pois nos dois casos a segunda oração apenas acrescenta uma informação à primeira.",
+      "oposição e oposição, pois nos dois casos há quebra de expectativa entre as orações.",
+      "conclusão e oposição, pois “mas também” conclui o raciocínio e o “e” opõe as ideias.",
+      "adição e oposição, pois “mas também” soma uma ação à outra, enquanto o “e” vale como “mas”, quebrando a expectativa criada pela promessa."
+    ],
+    "answerIndex": 4,
+    "explanation": "A locução “mas também”, reforçada pelo “não só”, é aditiva: ensinar os colegas soma-se a estudar. Já o “e” do segundo período tem valor adversativo, equivalente a “mas”, pois não aparecer contraria a promessa de ajudar, e a vírgula antes dele denuncia esse valor. Classificar pelo conectivo sem olhar o sentido leva a chamar de oposição o que é soma e de soma o que é quebra de expectativa."
+  },
+  {
+    "id": "q-6",
+    "topic": "anafora-catafora",
+    "question": "Leia: “Isto é o que realmente importa: constância nos estudos. Sem constância, nenhum método funciona, e isso ninguém contesta.” Sobre “isto” e “isso”, é correto afirmar que:",
+    "options": [
+      "“isto” retoma uma ideia anterior e “isso” antecipa a ideia seguinte, em anáfora e catáfora, respectivamente.",
+      "ambos retomam ideias anteriores, pois demonstrativos sempre exercem função anafórica.",
+      "“isto” anuncia a ideia que vem depois dos dois-pontos, em catáfora, e “isso” retoma a afirmação anterior, em anáfora.",
+      "ambos antecipam ideias seguintes, pois demonstrativos sempre exercem função catafórica.",
+      "“isto” e “isso” são intercambiáveis no trecho sem qualquer mudança de referência, pois apontam para o mesmo elemento."
+    ],
+    "answerIndex": 2,
+    "explanation": "“Isto” vem antes do referente “constância nos estudos”, anunciado pelos dois-pontos: catáfora, movimento típico desse demonstrativo. “Isso” vem depois da afirmação de que sem constância nenhum método funciona e a retoma: anáfora. Inverter os dois movimentos ou uniformizar os dois pronomes ignora a posição do referente, que é quem decide a direção da referência; e trocar um pelo outro mudaria justamente essa direção."
+  },
+  {
+    "id": "q-7",
+    "topic": "pronome-relativo-qual",
+    "question": "A frase “Encontrei o irmão da professora que estava doente” é ambígua. A reescrita que elimina a ambiguidade indicando que quem estava doente era a professora é:",
+    "options": [
+      "“Encontrei o irmão da professora, a qual estava doente.”",
+      "“Encontrei o irmão da professora, o qual estava doente.”",
+      "“Encontrei o irmão da professora, os quais estavam doentes.”",
+      "“Encontrei o irmão da professora, qual estava doente.”",
+      "“Encontrei o irmão da professora, cujo estava doente.”"
     ],
     "answerIndex": 0,
-    "explanation": "A correta é a D: as duas condições da aula são alternativas, de modo que basta a ambiguidade em (1) ou a preposição com mais de uma sílaba em (2) para empregar 'qual', e nenhuma delas ocorre em (3). A alternativa C é a mais tentadora porque transforma esse 'ou' em exigência simultânea das duas condições."
+    "explanation": "“A qual”, feminino singular, concorda com “professora” e deixa claro que ela estava doente, resolvendo a ambiguidade do “que” invariável. “O qual” apontaria para o irmão, “os quais” quebraria a concordância de número, “qual” sem artigo não funciona como relativo na norma padrão e “cujo”, relativo de posse, não cabe nessa construção."
+  },
+  {
+    "id": "q-8",
+    "topic": "pronome-relativo-qual",
+    "question": "Assinale a frase em que o pronome relativo está empregado de acordo com a norma padrão:",
+    "options": [
+      "“O relatório, segundo que os dados melhoraram, será divulgado amanhã.”",
+      "“A testemunha, perante que o réu foi ouvido, confirmou a versão dos fatos.”",
+      "“O acordo, mediante que as partes se reconciliaram, foi assinado ontem.”",
+      "“As normas, conforme o qual a escola funciona, estão no regimento.”",
+      "“O relatório, segundo o qual os dados melhoraram, será divulgado amanhã.”"
+    ],
+    "answerIndex": 4,
+    "explanation": "Preposição polissilábica exige o pronome qual: “segundo o qual”, com artigo concordando com “relatório”, masculino singular. As formas “segundo que”, “perante que” e “mediante que” violam essa regra, e “conforme o qual” depois de “as normas” quebra a concordância, pois o antecedente feminino plural pediria “as quais”."
+  },
+  {
+    "id": "q-9",
+    "topic": "pronome-relativo-qual",
+    "question": "Em “A cidade na qual moro fica a poucos quilômetros da capital”, a expressão “na qual” retoma “cidade” e exerce, na oração subordinada, a função de:",
+    "options": [
+      "sujeito, pois “na qual” pratica a ação de morar.",
+      "adjunto adverbial de lugar, pois indica onde o sujeito mora, com a preposição “em” contraída ao artigo “a”.",
+      "objeto direto, pois completa o sentido do verbo “morar” sem preposição.",
+      "agente da passiva, pois indica quem pratica a ação sofrida pelo sujeito.",
+      "predicativo do sujeito, pois caracteriza a cidade como lugar de moradia."
+    ],
+    "answerIndex": 1,
+    "explanation": "“Na qual” resulta de “em + a qual” e indica o lugar onde o sujeito mora, função de adjunto adverbial de lugar; o sujeito de “moro” é “eu”, oculto. Não há objeto direto, pois “morar” se constrói com a preposição “em”, nem agente da passiva ou predicativo, já que a expressão não pratica ação nem caracteriza o sujeito como atributo."
+  },
+  {
+    "id": "q-10",
+    "topic": "oracoes-coordenadas",
+    "question": "Assinale a frase pontuada de acordo com as regras da vírgula nas orações coordenadas:",
+    "options": [
+      "“A equipe treinou, intensamente e venceu o campeonato.”",
+      "“Queria viajar nas férias mas, o dinheiro não bastava.”",
+      "“O prazo terminou logo, as inscrições foram encerradas.”",
+      "“A equipe treinou intensamente, e o técnico comemorou o resultado.”",
+      "“Chegou cumprimentou todos, sentou-se em silêncio.”"
+    ],
+    "answerIndex": 3,
+    "explanation": "Na frase correta, o “e” liga orações de sujeitos diferentes, “a equipe” e “o técnico”, o que exige a vírgula. As demais violam as regras: separam sujeito e verbo ou deslocam a vírgula para depois do “mas”, suprimem a vírgula da conclusiva “logo” e deixam sem vírgula uma das assindéticas da sequência “chegou, cumprimentou todos, sentou-se”."
+  },
+  {
+    "id": "q-11",
+    "topic": "anafora-catafora",
+    "question": "Em “Quando ele finalmente chegou, o professor já tinha a lista de presença pronta”, o pronome “ele” exerce função de:",
+    "options": [
+      "anáfora, pois retoma um nome apresentado na frase anterior.",
+      "catáfora, pois antecipa o referente “o professor”, que só aparece depois dele.",
+      "anáfora, pois pronomes pessoais sempre retomam elementos já mencionados.",
+      "catáfora, pois todo pronome no início da frase anuncia o sujeito da oração principal.",
+      "nem anáfora nem catáfora, pois pronomes pessoais não participam da referenciação textual."
+    ],
+    "answerIndex": 1,
+    "explanation": "O pronome “ele” aparece antes do seu referente, “o professor”, e o antecipa: é catáfora, ainda que o recurso usado seja um pronome pessoal, mais comum na retomada anafórica. Não há nome anterior para retomar, e a direção da referência depende da posição do referente, não da classe do pronome nem de ele estar no início da frase."
+  },
+  {
+    "id": "q-12",
+    "topic": "pronome-relativo-qual",
+    "question": "Sobre o uso do relativo na escrita formal, assinale a afirmação correta:",
+    "options": [
+      "“Cujo” indica posse e não leva artigo depois dele, como em “o autor cujo livro venceu o prêmio”; já “o qual” retoma o antecedente sem ideia de posse e deve ser reservado para ambiguidade, preposição longa ou retomada distante.",
+      "“Cujo” e “o qual” são intercambiáveis em qualquer frase, pois ambos retomam o antecedente com o mesmo valor.",
+      "O “o qual” deve substituir o “que” em todas as orações adjetivas de um texto formal, para garantir elegância.",
+      "“Cujo” deve vir acompanhado de artigo, como em “o autor cujo o livro venceu o prêmio”, para concordar com o antecedente.",
+      "O “qual” sem artigo é a forma preferida na norma padrão quando o antecedente está distante."
+    ],
+    "answerIndex": 0,
+    "explanation": "“Cujo” é relativo de posse, dispensa artigo depois dele e concorda com o nome possuído; “o qual” apenas retoma o antecedente e rende melhor quando resolve ambiguidade, acompanha preposição polissilábica ou precisa uma retomada distante. Usá-lo em toda frase deixa o texto pesado, “cujo o” é erro consagrado, “qual” sem artigo não é relativo na norma padrão e os dois pronomes não são intercambiáveis, pois só “cujo” expressa posse."
   }
 ]
