@@ -1,0 +1,170 @@
+[
+  {
+    "id": "bio1-04-p2-q01",
+    "topic": "Dogma Central e Sentido de Síntese da Transcrição",
+    "question": "Durante a expressão gênica em uma célula eucariótica, a síntese de uma fita de RNA mensageiro a partir de um gene nuclear é mediada pela enzima RNA polimerase. Em relação à dinâmica espacial e enzimática da transcrição celular, é correto afirmar que:",
+    "options": [
+      "A RNA polimerase percorre a fita-molde do DNA no sentido 3' → 5', catalisando o alongamento do RNA mensageiro no sentido 5' → 3' sem necessidade de primer prévio.",
+      "A síntese do RNA ocorre no sentido 3' → 5', utilizando a fita complementar com polaridade idêntica à do RNA formado.",
+      "A enzima necessita obrigatoriamente de um iniciador sintetizado pela primase para fornecer a extremidade 3'-OH livre antes da polimerização.",
+      "Ambas as fitas da dupla hélice de DNA são transcritas simultaneamente pelo mesmo complexo enzimático para gerar fitas duplas de RNAm maduro.",
+      "Os desoxirribonucleotídeos livres no nucleoplasma são incorporados à fita nascente de RNA mediante clivagem de ligações peptídicas."
+    ],
+    "answerIndex": 0,
+    "explanation": "A RNA polimerase lê a fita-molde de DNA no sentido 3' -> 5' e polimeriza a nova cadeia de RNA no sentido 5' -> 3'. Diferentemente das DNA polimerases na replicação, a RNA polimerase é capaz de iniciar a síntese de novo, sem precisar de primer de RNA."
+  },
+  {
+    "id": "bio1-04-p2-q02",
+    "topic": "Processamento Pós-Transcricional e Splicing Alternativo",
+    "question": "O sequenciamento completo do genoma humano revelou a existência de aproximadamente 20.000 a 25.000 genes codificadores de proteínas. Contudo, o proteoma humano é muito mais complexo, estimando-se a existência de mais de 100.000 proteínas distintas. O mecanismo molecular que melhor explica essa discrepância entre o número de genes e a diversidade proteica é o:",
+    "options": [
+      "Crossing-over mitótico ocorrido durante a interfase das células somáticas normais.",
+      "Splicing alternativo do pré-RNA mensageiro, que recombina éxons de maneiras variadas para gerar múltiplas isoformas a partir de um único gene.",
+      "Acúmulo de mutações pontuais nos íntrons mantidos na cadeia madura que migra para o citoplasma.",
+      "Processamento pós-traducional promovido exclusivamente pelos lisossomos antes da tradução nos ribossomos.",
+      "Pareamento errôneo entre os códons de terminação e os aminoácidos carregados por RNAt inespecíficos."
+    ],
+    "answerIndex": 1,
+    "explanation": "O splicing alternativo permite que os éxons de um mesmo transcrito primário (pré-RNAm) sejam combinados em diferentes arranjos funcionais, gerando múltiplos tipos de RNAm maduros e, consequentemente, diversas proteínas (isoformas) a partir de uma única sequência gênica de DNA."
+  },
+  {
+    "id": "bio1-04-p2-q03",
+    "topic": "Matemática do Código Genético e Códons",
+    "question": "Considere uma sequência madura de RNA mensageiro eucariótico que possui exatamente 450 nucleotídeos entre o códon de iniciação AUG (inclusive) e o códon de parada UAA (inclusive). Desconsiderando quaisquer modificações pós-traducionais, o número máximo de aminoácidos presentes no polipeptídeo resultante da tradução completa dessa molécula será de:",
+    "options": [
+      "450 aminoácidos.",
+      "225 aminoácidos.",
+      "149 aminoácidos.",
+      "150 aminoácidos.",
+      "75 aminoácidos."
+    ],
+    "answerIndex": 2,
+    "explanation": "Como cada códon é composto por uma trinca de 3 nucleotídeos, 450 nucleotídeos contêm 450 / 3 = 150 códons no total. Desses 150 códons, o códon de iniciação (AUG) codifica a metionina (o 1º aminoácido), mas o último códon é um stop códon (UAA), que não codifica aminoácido algum. Portanto, a proteína final conterá exatamente 150 - 1 = 149 aminoácidos."
+  },
+  {
+    "id": "bio1-04-p2-q04",
+    "topic": "Propriedades do Código Genético - Degeneração e Ambiguidade",
+    "question": "Em testes laboratoriais de mutagênese, pesquisadores identificaram uma alteração em que a substituição de uma única base nitrogenada em um gene não alterou em nada a sequência primária nem a conformação tridimensional da enzima codificada. Essa estabilidade fenotípica diante de alterações nucleotídicas é viabilizada diretamente pelo fato de o código genético ser:",
+    "options": [
+      "Universal, permitindo a expressão de genes humanos em plasmídeos de bactérias.",
+      "Ambíguo, fazendo com que uma trinca determine mais de um aminoácido ao mesmo tempo.",
+      "Sobreposto, de modo que cada base nitrogenada pertença simultaneamente a dois códons adjacentes.",
+      "Degenerado ou redundante, no qual múltiplos códons sinônimos podem codificar o mesmo aminoácido.",
+      "Descontínuo, intercalando nucleotídeos não informativos entre as trincas durante a tradução."
+    ],
+    "answerIndex": 3,
+    "explanation": "O código genético é considerado degenerado (ou redundante) porque 61 códons codificam apenas 20 aminoácidos. Dessa forma, mutações pontuais que trocam uma base na 3ª posição do códon frequentemente geram códons sinônimos (mutação silenciosa), mantendo inalterado o aminoácido inserido."
+  },
+  {
+    "id": "bio1-04-p2-q05",
+    "topic": "Anatomia do Ribossomo e Sítios A, P, E",
+    "question": "O ribossomo é a complexa máquina ribonucleoproteica responsável pela síntese de cadeias polipeptídicas. Durante a fase de elongação da tradução gênica, a chegada do novo aminoacil-RNAt correspondente ao códon subsequente do RNAm ocorre preferencialmente em qual sítio catalítico da subunidade maior?",
+    "options": [
+      "No sítio E (exit), onde ocorre a dissociação inicial do complexo com a hidroxila 3'.",
+      "No sítio P (peptidil), onde exclusivamente todos os aminoacil-RNAt entram durante a elongação.",
+      "No promotor basal localizado no interior do RNA ribossômico 18S.",
+      "Na cauda poli-A que se ancora no lúmen do retículo endoplasmático liso.",
+      "No sítio A (aminoacil), que acomoda o RNAt entrante antes da transferência da cadeia peptídica pelo sítio P."
+    ],
+    "answerIndex": 4,
+    "explanation": "Durante a elongação da síntese proteica, o novo aminoacil-RNAt carregado liga-se ao sítio A (aminoacil) do ribossomo. Em seguida, a ligação peptídica é catalisada transferindo a cadeia peptídica do sítio P para o aminoácido do sítio A, e o ribossomo transloca, movendo o RNAt descarregado para o sítio E (saída) e o novo peptidil-RNAt para o sítio P."
+  },
+  {
+    "id": "bio1-04-p2-q06",
+    "topic": "Mutações de Ponto - Anemia Falciforme e Missense",
+    "question": "A anemia falciforme é uma doença hereditária clássica caracterizada pela deformação das hemácias em forma de foice sob baixa tensão de oxigênio. Na posição 6 da cadeia beta da hemoglobina humana, a substituição de uma adenina por timina no DNA (GAG para GTG) converte o códon do RNAm de GAG (ácido glutâmico) para GUG (valina). Esse tipo de alteração genética é classificada como uma mutação:",
+    "options": [
+      "De sentido trocado (missense), pois altera a identidade de um único aminoácido na cadeia polipeptídica.",
+      "Silenciosa, uma vez que o ácido glutâmico e a valina desempenham rigorosamente a mesma função eletrostática.",
+      "Sem sentido (nonsense), já que acarreta a terminação precoce da tradução da proteína.",
+      "Por inversão cromossômica pericêntrica, decorrente da perda do centrômero celular.",
+      "De deslocamento de matriz (frameshift), alterando todas as trincas de bases posteriores no gene."
+    ],
+    "answerIndex": 0,
+    "explanation": "A mutação de sentido trocado (ou missense) ocorre quando a troca de um único nucleotídeo altera o códon de forma a especificar um aminoácido diferente (troca do ácido glutâmico, polar e hidrofílico, por valina, apolar e hidrofóbica), gerando hemoglobina anômala (HbS) sem interromper a síntese da proteína."
+  },
+  {
+    "id": "bio1-04-p2-q07",
+    "topic": "Mutações Frameshift / Indels",
+    "question": "Um pesquisador introduziu, por meio da técnica de CRISPR-Cas9, a deleção de 2 pares de bases nitrogenadas no início da região codificante de um gene essencial de camundongo. A consequência fenotípica mais provável dessa intervenção sobre o produto proteico será:",
+    "options": [
+      "Nula, pois o código genético se reorganiza espontaneamente para ignorar deleções menores que 5 pares de bases.",
+      "A alteração completa da fase de leitura de todos os códons subsequentes (frameshift), gerando uma proteína disfuncional e frequentemente truncada por stop códon prematuro.",
+      "A exclusão de apenas um único aminoácido da cadeia polipeptídica, mantendo todos os demais aminoácidos inalterados.",
+      "A conversão do DNA de fita dupla em moléculas circulares de RNA transportador funcional.",
+      "A aceleração da velocidade de tradução devido à diminuição do tamanho dos íntrons remanescentes."
+    ],
+    "answerIndex": 1,
+    "explanation": "A deleção ou inserção de um número de nucleotídeos que não seja múltiplo de três causa o deslocamento da matriz de leitura (frameshift). Como o ribossomo lê o RNAm estritamente de três em três bases, todos os códons a partir do ponto de deleção passam a ser interpretados de maneira errônea, frequentemente encontrando um stop códon prematuro nas novas trincas."
+  },
+  {
+    "id": "bio1-04-p2-q08",
+    "topic": "Pareamento Códon-Anticódon e RNAt",
+    "question": "Se a fita-molde de um segmento de DNA transcrito por uma célula eucariótica possui a sequência 3'-TAC-CCT-GGA-ATT-5', a sequência correspondente de anticódons nos RNA transportadores que traduzirão os primeiros três aminoácidos codificados será, respectivamente, orientada no sentido 3' → 5':",
+    "options": [
+      "3'-AUG-5', 3'-CCU-5', 3'-GGA-5'.",
+      "3'-AUG-5', 3'-GGA-5', 3'-CCU-5'.",
+      "3'-UAC-5', 3'-CCU-5', 3'-GGA-5'.",
+      "3'-UAC-5', 3'-GGA-5', 3'-CCU-5'.",
+      "3'-CAU-5', 3'-CCU-5', 3'-GGU-5'."
+    ],
+    "answerIndex": 2,
+    "explanation": "A fita-molde de DNA 3'-TAC-CCT-GGA-ATT-5' é transcrita no RNAm 5'-AUG-GGA-CCU-UAA-3'. O 4º códon (UAA) é stop códon sem RNAt. Os primeiros três códons do RNAm (5'->3') são: 1º AUG, 2º GGA, 3º CCU. Seus anticódons complementares nos RNAt, lidos antiparalelamente no sentido 3'->5', são: 1º UAC (pareia com AUG), 2º CCU (pareia com GGA) e 3º GGA (pareia com CCU)."
+  },
+  {
+    "id": "bio1-04-p2-q09",
+    "topic": "Ação de Antibióticos e Ribossomos 70S vs 80S",
+    "question": "A tetraciclina é um antibiótico de amplo espectro frequentemente utilizado no tratamento de infecções bacterianas como cólera e clamídia. Seu mecanismo farmacológico baseia-se na ligação à subunidade menor dos ribossomos bacterianos, impedindo fisicamente o acoplamento do aminoacil-RNAt ao sítio A. Por que esse fármaco destrói as bactérias causadoras da infecção sem paralisar a síntese proteica das células dos tecidos humanos do paciente?",
+    "options": [
+      "Porque as células humanas não necessitam de ribossomos para produzir proteínas vitais.",
+      "Porque o antibiótico é prontamente convertido em glicose pelas enzimas do complexo golgiense humano.",
+      "Porque as bactérias possuem receptores celulares que transportam a tetraciclina diretamente para os íntrons nucleares.",
+      "Devido à toxicidade seletiva: as bactérias possuem ribossomos 70S com estrutura molecular distinta dos ribossomos 80S citoplasmáticos das células eucarióticas humanas.",
+      "Porque a tetraciclina afeta apenas a síntese de peptídeos que contenham exclusivamente desoxirribose em sua composição."
+    ],
+    "answerIndex": 3,
+    "explanation": "A toxicidade seletiva dos antibióticos baseia-se nas diferenças estruturais fundamentais entre os ribossomos: as bactérias possuem ribossomos 70S (formados por subunidades 30S e 50S), enquanto os ribossomos citoplasmáticos dos eucariontes (incluindo humanos) são 80S (subunidades 40S e 60S). A tetraciclina liga-se com alta afinidade à subunidade 30S bacteriana, bloqueando o sítio A e impedindo a tradução bacteriana sem inibir os ribossomos 80S humanos."
+  },
+  {
+    "id": "bio1-04-p2-q10",
+    "topic": "Transcrição Reversa e Exceções ao Dogma Central",
+    "question": "O Dogma Central da Biologia Molecular original, formulado por Francis Crick em 1958, previa o fluxo estritamente unidirecional da informação do DNA para o RNA e deste para as proteínas. No entanto, a descoberta dos retrovírus, como o vírus da imunodeficiência humana (HIV), impôs uma revisão a esse postulado inicial ao demonstrar a existência de:",
+    "options": [
+      "Tradução reversa direta de proteínas polipeptídicas de volta em fitas de RNA transportador.",
+      "Replicação autônoma de proteínas priônicas sem intermediação de moléculas de ácidos nucleicos.",
+      "Enzimas restritivas capazes de sintetizar lipídios a partir de trincas de códons nucleares.",
+      "Mecanismos de splicing que convertem éxons proteicos em fitas duplas de desoxirribonucleotídeos.",
+      "Transcrição reversa mediada pela transcriptase reversa, enzima que sintetiza moléculas de DNA a partir de um molde de RNA viral."
+    ],
+    "answerIndex": 4,
+    "explanation": "Os retrovírus possuem genoma de RNA e a enzima transcriptase reversa (uma DNA polimerase dependente de RNA), capaz de sintetizar uma fita de DNA a partir do molde de RNA viral. Essa via de fluxo reverso da informação (RNA -> DNA) representou uma das maiores atualizações e exceções ao fluxo linear original do dogma central."
+  },
+  {
+    "id": "bio1-04-p2-q11",
+    "topic": "Estrutura do Pré-RNAm: Cap 5' e Cauda Poli-A",
+    "question": "Em eucariontes, o transcrito primário (pré-RNAm) passa por modificações cotranscricionais e pós-transcricionais antes de ser exportado pelos poros nucleares para o citosol. Entre essas alterações, destacam-se a inserção da estrutura de Cap 5' (7-metilguanosina) e a adição da cauda poli-A na extremidade 3'. As funções primordiais dessas modificações são, respectivamente:",
+    "options": [
+      "Fornecer sítios de ligação para a RNA polimerase e catalisar a formação das pontes de hidrogênio entre as bases.",
+      "Proteger o transcrito contra a degradação por ribonucleases, facilitar a exportação nuclear e orientar o acoplamento do ribossomo durante a iniciação da tradução.",
+      "Converter todos os íntrons em éxons funcionais e duplicar a quantidade de bases púricas na fita madura.",
+      "Permitir que o RNAm se dobre espontaneamente no formato de trevo e atue como RNA transportador de reserva.",
+      "Impedir a ligação dos ribossomos celulares para que a fita seja degradada antes de causar toxicidade no citoplasma."
+    ],
+    "answerIndex": 1,
+    "explanation": "O Cap 5' (7-metilguanosina) e a cauda poli-A (polimerização de 150-250 resíduos de adenina no 3') protegem a molécula de RNAm contra o ataque enzimático de exonucleases citoplasmáticas, auxiliam na sinalização para exportação ativa pelo poro nuclear e são reconhecidos por fatores de iniciação para montagem do ribossomo no início da tradução."
+  },
+  {
+    "id": "bio1-04-p2-q12",
+    "topic": "Atividade de Peptidiltransferase como Ribozima",
+    "question": "Durante décadas acreditou-se que todas as reações catalíticas biológicas nas células vivas dependiam exclusivamente de enzimas proteicas. Essa premissa foi superada com a elucidação do papel do ribossomo na síntese proteica, na qual a ligação peptídica entre dois aminoácidos adjacentes é catalisada:",
+    "options": [
+      "Pelo aminoácido metionina ligado ao códon de terminação no interior do sítio E.",
+      "Por uma molécula de DNA helicase ancorada à extremidade 5' do transcrito primário.",
+      "Pela atividade de peptidiltransferase do próprio RNA ribossômico (RNAr) da subunidade maior, constituindo uma ribozima.",
+      "Pelo envelope nuclear que contrai seus poros para aproximar os RNA transportadores no retículo liso.",
+      "Por proteínas chaperonas lisossômicas que consomem trifosfato de adenosina (ATP) na matriz mitocondrial."
+    ],
+    "answerIndex": 2,
+    "explanation": "A reação de condensação que forma a ligação peptídica (transferência da cadeia em crescimento do RNAt no sítio P para o aminoácido do RNAt no sítio A) é catalisada pelo RNAr da subunidade maior do ribossomo (RNAr 28S em eucariontes e 23S em bactérias). Essa constatação comprovou que o ribossomo é essencialmente uma ribozima, evidência crucial da hipótese evolutiva do Mundo do RNA."
+  }
+]

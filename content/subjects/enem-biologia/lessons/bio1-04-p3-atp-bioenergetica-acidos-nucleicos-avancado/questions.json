@@ -1,0 +1,170 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Estrutura molecular do trifosfato de adenosina (ATP)",
+    "question": "O trifosfato de adenosina (ATP) é a principal moeda de troca energética dos seres vivos, atuando em quase todas as vias metabólicas celulares. Do ponto de vista químico-estrutural estrito, o ATP é classificado biologicamente como um:",
+    "options": [
+      "Ribonucleotídeo trifosfatado, formado pela base nitrogenada púrica adenina unida à pentose ribose e a três grupos fosfato sequenciais.",
+      "Desoxirribonucleotídeo monofosfatado que sofre polimerização cíclica espontânea no retículo endoplasmático liso.",
+      "Fosfolipídeo anfipático modificado que atua como segundo mensageiro ancorado às balsas lipídicas da membrana plasmática.",
+      "Polipeptídeo globular de baixo peso molecular cuja estrutura quaternária se desnatura reversivelmente ao doar fosfato.",
+      "Glicoproteína transmembrana carreadora que transporta elétrons livres entre os tilacoides e o estroma dos cloroplastos."
+    ],
+    "answerIndex": 0,
+    "explanation": "O ATP é quimicamente um ribonucleotídeo trifosfatado idêntico aos monômeros utilizados pela RNA polimerase na transcrição de RNA. Ele é constituído por uma base púrica (adenina) ligada ao carbono 1' de uma aldopentose (D-ribose), que por sua vez se conecta no carbono 5' a uma cadeia linear de três radicais fosfato (denominados alfa, beta e gama). A presença de ribose (com hidroxila no C-2'), e não desoxirribose, é um dado biológico crucial que apoia a hipótese do Mundo do RNA para a origem da vida."
+  },
+  {
+    "id": "q-2",
+    "topic": "Biofísica das ligações fosfoanidro e energia livre",
+    "question": "Frequentemente os livros didáticos utilizam a expressão 'ligações de alta energia' para se referir às ligações fosfoanidro do ATP. No entanto, sob o rigor da termodinâmica molecular, a elevada variação negativa de energia livre (Delta G < 0) observada na hidrólise do ATP em ADP e fosfato inorgânico (Pi) deve-se primariamente:",
+    "options": [
+      "À fissão nuclear dos átomos de fósforo quando a enzima ATPase cliva a ligação peptídica do substrato.",
+      "Ao alívio da mútua repulsão eletrostática entre as quatro cargas negativas vizinhas dos fosfatos ionizados e à maior estabilização por ressonância dos produtos.",
+      "À formação instantânea de pontes de dissulfeto entre a base adenina e as moléculas de água do citosol celular.",
+      "Ao consumo espontâneo de prótons do meio mitocondrial que eleva bruscamente o pH na matriz celular.",
+      "À conversão de calor metabólico acumulado em energia luminosa no interior das cristas mitocondriais."
+    ],
+    "answerIndex": 1,
+    "explanation": "Na molécula de ATP sob pH fisiológico (~7,4), os três grupos fosfato encontram-se quase completamente ionizados, totalizando quatro cargas elétricas negativas muito próximas. Essa proximidade espacial gera intensa repulsão eletrostática mútua. A hidrólise da ligação fosfoanidro terminal alivia essa tensão de repulsão. Além disso, os produtos gerados (ADP e o ânion fosfato inorgânico Pi) adquirem maior liberdade conformacional e muito maior estabilização por ressonância eletrônica e hidratação com a água circundante, tornando o Delta G da reação fortemente negativo (~ -7,3 kcal/mol em condições padrão)."
+  },
+  {
+    "id": "q-3",
+    "topic": "Princípio do acoplamento energético celular",
+    "question": "Na célula viva, diversas vias anabólicas vitais envolvem reações termodinamicamente desfavoráveis (endergônicas, com variação de energia livre positiva, Delta G > 0), como a condensação de aminoácidos para formar proteínas. Para viabilizar a ocorrência dessas transformações vitais em velocidade compativel com a vida, os sistemas biológicos recorrem ao mecanismo de:",
+    "options": [
+      "Congelamento temporário da entropia celular por meio da precipitação osmótica de sais biliares no vacúolo citoplasmático.",
+      "Neutralização estequiométrica da membrana celular mediante a abertura indiscriminada de canais de sódio e potássio.",
+      "Acoplamento energético com reações fortemente exergônicas, como a hidrólise do ATP, resultando em um somatório de energia livre global estritamente negativo (Delta G global < 0).",
+      "Isolamento térmico dos ribossomos para converter a energia mecânica de atrito molecular em ligações peptídicas covalentes.",
+      "Inversão do fluxo osmótico intracelular acionada pelo acúmulo de glicogênio desfosforilado no interior do núcleo."
+    ],
+    "answerIndex": 2,
+    "explanation": "O princípio do acoplamento energético consiste em associar uma reação termodinamicamente não espontânea (endergônica, Delta G1 > 0) a uma reação fortemente favorável e exergônica (como a hidrólise de ATP em ADP + Pi, cujo Delta G2 < 0). Quando as duas reações ocorrem acopladas pela mesma via catalítica, a variação global de energia livre é a soma algébrica das duas: Delta G_global = Delta G1 + Delta G2. Se o valor global resultar negativo, o processo global torna-se termodinamicamente espontâneo e realizável pela célula."
+  },
+  {
+    "id": "q-4",
+    "topic": "Mecanismo do intermediário fosforilado",
+    "question": "Em muitas reações biossintéticas acopladas à hidrólise do ATP, a quebra da molécula de ATP não ocorre de maneira isolada no solvente, mas sim mediante transferência de grupo fosfato mediada por enzimas quinases. Um exemplo clássico é a conversão de glutamato em glutamina. Nesse processo, a estratégia molecular empregada pela célula consiste em:",
+    "options": [
+      "Degradar o glutamato em ureia e amônia para posterior captação direta pelos peroxissomos hepáticos.",
+      "Fundir a base adenina do ATP ao anel aromático do glutamato para formar um ácido nucleico híbrido não traduzível.",
+      "Fosforilar a água citoplasmática para gerar peroxifosfato oxidante capaz de destruir inibidores enzimáticos alostéricos.",
+      "Transferir o grupo fosfato gama do ATP para o glutamato, gerando um intermediário fosforilado reativo e instável que é prontamente atacado pela amônia.",
+      "Bloquear a respiração mitocondrial para obrigar a glutamina sintetase a operar sob regime anaeróbio facultativo."
+    ],
+    "answerIndex": 3,
+    "explanation": "O acoplamento químico biológico ocorre predominantemente pela formação de intermediários fosforilados. Na síntese de glutamina a partir de glutamato e NH3, a enzima transfere o grupo fosfato terminal (gama) do ATP diretamente para o oxigênio carboxílico do glutamato, originando o intermediário glutamil-fosfato. Como o fosfato é um excelente grupo abandonador ('leaving group'), esse intermediário é altamente reativo (possui energia livre elevada); o grupo amônia (NH3) ataca nucleofilicamente o carbono carboxílico, deslocando o fosfato inorgânico livre (Pi) e formando a glutamina de modo exergônico e espontâneo."
+  },
+  {
+    "id": "q-5",
+    "topic": "Trabalho de transporte: Bomba de Sódio e Potássio (Na+/K+ ATPase)",
+    "question": "Cerca de 20% a 40% de todo o ATP consumido por um mamífero em repouso é destinado ao funcionamento da bomba de sódio e potássio (Na+/K+ ATPase) presente na membrana de quase todas as células corporais. O mecanismo de ação dessa bomba representa um exemplo típico de:",
+    "options": [
+      "Difusão simples passiva que equilibra as concentrações de íons entre o citosol e a matriz extracelular sem dissipação de calor.",
+      "Osmose reversa facilitada que transporta simultaneamente água pura contra o gradiente de pressão osmótica nos túbulos renais.",
+      "Transporte passivo facilitado por canais voltagem-dependentes que operam apenas durante a despolarização do potencial de ação.",
+      "Endocitose mediada por receptor na qual vesículas de clatrina englobam cristais de cloreto de sódio dissolvidos na linfa.",
+      "Trabalho de transporte ativo primário, em que a hidrólise de 1 ATP provoca a fosforilação conformacional da proteína, ejetando 3 Na+ e internalizando 2 K+ contra seus respectivos gradientes eletroquímicos."
+    ],
+    "answerIndex": 4,
+    "explanation": "A bomba de sódio e potássio realiza transporte ativo primário impulsionado diretamente pela clivagem do ATP. Ao hidrolisar 1 molécula de ATP, a enzima autofosforila um resíduo de aspartato específico. Essa adição de fosfato altera a conformação espacial da proteína (transição E1 para E2), reduzindo a afinidade por sódio e liberando 3 íons Na+ no meio extracelular. Em seguida, 2 íons K+ ligam-se na face externa, deflagrando a desfosforilação hidrolítica da bomba, que retorna à conformação inicial (E2 para E1) e descarrega os 2 íons K+ no citoplasma, mantendo o gradiente eletroquímico celular vital para excitabilidade nervosa e absorção de nutrientes."
+  },
+  {
+    "id": "q-6",
+    "topic": "Trabalho mecânico e contração muscular: miosina e actina",
+    "question": "Após a morte de um animal vertebrado, a interrupção da respiração celular cessa a síntese mitocondrial de ATP. Poucas horas depois, sobrevém o estado de rigidez cadavérica (rigor mortis), no qual a musculatura esquelética torna-se completamente enrijecida e inflexível. Esse fenômeno fisiopatológico decorre diretamente do fato de que o ATP é estritamente necessário para:",
+    "options": [
+      "Promover a dissociação da cabeça da miosina em relação ao filamento fino de actina, permitindo o relaxamento do sarcômero.",
+      "Ativar a coagulação do sangue no interior dos sarcômeros para evitar a perda de mioglobina tecidual.",
+      "Romper as ligações peptídicas da troponina para que ela se desintegre antes da invasão bacteriana putrefativa.",
+      "Manter a despolarização contínua dos túbulos T por meio da síntese acelerada de acetilcolina nos sarcoplasmas.",
+      "Estimular a polimerização reversa de glicogênio em sacarose nas junções neuromusculares esqueléticas."
+    ],
+    "answerIndex": 0,
+    "explanation": "No ciclo de pontes cruzadas da contração muscular, a ligação de uma nova molécula de ATP ao sítio ativo na cabeça globular da miosina é o evento molecular específico que enfraquece a ligação miosina-actina e provoca a separação física imediata da cabeça de miosina em relação ao filamento de actina. Com a morte, os níveis celulares de ATP caem a zero; as cabeças de miosina permanecem irremediavelmente acopladas aos filamentos de actina, travando os sarcômeros na conformação contraída (rigidez cadavérica) até que a autólise e proteólise enzimática pós-morte decomponham as miofibrilas."
+  },
+  {
+    "id": "q-7",
+    "topic": "Bioenergética e dinâmica de renovação (turnover) do ATP",
+    "question": "Um equívoco comum em avaliações de Bioquímica é imaginar que o ATP atua como o principal reservatório energético de longo prazo do corpo humano. Em contrapartida, as análises metabólicas revelam que o pool intracelular total de ATP em um adulto de 70 kg é de apenas cerca de 50 a 100 gramas. A razão biológica para esse volume reduzido reside no fato de que:",
+    "options": [
+      "O organismo humano excreta a totalidade de seus nucleotídeos na urina a cada ciclo de filtração glomerular renal.",
+      "O ATP possui um turnover dinâmico vertiginoso (meia-vida de segundos), sendo constantemente reciclado a partir de ADP + Pi ao longo do dia, totalizando uma massa sintetizada diária que se iguala ao próprio peso corporal do indivíduo.",
+      "O acúmulo de mais de 100 g de ATP provocaria a precipitação insolúvel de DNA e RNA na carioteca dos neutrófilos.",
+      "O ATP atua exclusivamente como hormônio circulante endócrino sintetizado na tireoide durante períodos de febre.",
+      "As mitocôndrias humanas só conseguem estocar energia na forma de cristais de urato de sódio nos discos intervertebrais."
+    ],
+    "answerIndex": 1,
+    "explanation": "O ATP não é uma molécula de estoque a longo prazo, mas sim uma moeda de trânsito ultrarrápido entre catabolismo e anabolismo. A reserva calórica de longo prazo dos animais é constituída por lipídeos (triglicerídeos no tecido adiposo) e polissacarídeos (glicogênio). O pool intracelular de ATP é diminuto (~50 a 100 g), porém cada molécula é reciclada milhares de vezes por dia através da fosforilação oxidativa e glicólise. Um ser humano em repouso recicla diariamente de 50 a 70 kg de ATP (massa equivalente ao seu peso corpóreo!), podendo superar 100 kg em atletas durante esforço extenuante."
+  },
+  {
+    "id": "q-8",
+    "topic": "Mecanismos de fosforilação: nível de substrato versus oxidativa",
+    "question": "A síntese de ATP nas células eucarióticas heterotróficas ocorre fundamentalmente por duas rotas distintas: fosforilação em nível de substrato e fosforilação oxidativa. A principal distinção mecanística entre esses dois processos reside no fato de que a fosforilação oxidativa:",
+    "options": [
+      "Ocorre exclusivamente no citosol celular durante a fermentação lática, sem necessidade de enzimas desidrogenases.",
+      "Consiste na quebra hidrolítica de triglicerídeos diretamente no lume estomacal sob ação do suco pancreático.",
+      "Acopla o fluxo exergônico de elétrons ao longo da cadeia respiratória mitocondrial ao bombeamento de prótons e retorno quimiosmótico via ATP sintase.",
+      "Depende da oxidação direta de glicose por moléculas de ozônio dissolvidas no estroma dos peroxissomos hepáticos.",
+      "Envolve a transferência direta de um fosfato de alta energia de uma molécula orgânica (como o 1,3-bisfosfoglicerato) para o ADP."
+    ],
+    "answerIndex": 2,
+    "explanation": "A fosforilação em nível de substrato caracteriza-se pela transferência direta e enzimática de um grupo fosfato de alta energia a partir de um intermediário orgânico fosforilado (como o fosfoenolpiruvato ou 1,3-bisfosfoglicerato na glicólise, ou succinil-CoA no ciclo de Krebs) para o ADP (ou GDP). Já a fosforilação oxidativa (proposta pela hipótese quimiosmótica de Peter Mitchell) ocorre na membrana mitocondrial interna: elétrons derivados da oxidação de nutrientes percorrem os complexos da cadeia respiratória até o oxigênio; a energia liberada bombeia prótons (H+) para o espaço intermembranas, e a força próton-motriz resultante aciona a rotação da ATP sintase para produzir ATP a partir de ADP e Pi."
+  },
+  {
+    "id": "q-9",
+    "topic": "Coenzimas carreadoras de elétrons derivadas de nucleotídeos",
+    "question": "O dinucleotídeo de nicotinamida e adenina (NAD+) e o dinucleotídeo de flavina e adenina (FAD) desempenham papéis centrais no metabolismo energético celular. Em relação à estrutura e função biológica dessas coenzimas, é correto afirmar que:",
+    "options": [
+      "São lipídeos derivados de colesterol que circulam livremente na corrente sanguínea como transportadores de glicose.",
+      "Consistem em proteínas fibrosas estruturais que sustentam a dupla camada lipídica das membranas plasmáticas.",
+      "Atuam como hormônios peptídicos liberados pela hipófise anterior para estimular a lipogênese nos adipócitos brancos.",
+      "São dinucleotídeos modificados que funcionam como carreadores universais de elétrons e prótons nas reações redox do catabolismo oxidativo.",
+      "São polímeros de desoxirribose que codificam genes mitocondriais responsáveis pela síntese de anticorpos humorais."
+    ],
+    "answerIndex": 3,
+    "explanation": "Tanto o NAD+ quanto o FAD são coenzimas de natureza nucleotídica (dinucleotídeos). O NAD+ é formado por um nucleotídeo de adenina ligado a um nucleotídeo contendo a nicotinamida (derivada da vitamina B3 ou niacina). O FAD é formado por um nucleotídeo de adenina ligado ao mononucleotídeo de flavina (derivado da vitamina B2 ou riboflavina). No catabolismo (glicólise, beta-oxidação, ciclo de Krebs), essas coenzimas atuam como aceptores de elétrons de alta energia e hidrogênios, convertendo-se em suas formas reduzidas (NADH e FADH2), que descarregam seus elétrons na cadeia respiratória mitocondrial para gerar ATP."
+  },
+  {
+    "id": "q-10",
+    "topic": "Divergência metabólica: NADPH versus NADH",
+    "question": "Apesar de possuírem estruturas moleculares muito semelhantes — diferenciando-se apenas pela presença de um grupo fosfato esterificado no carbono 2' da ribose do nucleotídeo de adenina —, as coenzimas NADH e NADPH desempenham funções metabólicas celulares estritamente segregadas. Essa compartimentação funcional garante que o NADPH seja empregado predominantemente:",
+    "options": [
+      "Na digestão ácida intralisossomal de bactérias fagocitadas por macrófagos alveolares.",
+      "Como neurotransmissor inibitório pós-sináptico em neurônios colinérgicos periféricos.",
+      "Na degradação hidrolítica de amido durante a germinação de sementes monocotiledôneas no solo escuro.",
+      "Na ativação proteolítica do pepsinogênio em pepsina no suco gástrico de carnívoros estritos.",
+      "Como fornecedor de poder redutor em vias biossintéticas anabólicas, tais como a síntese de ácidos graxos, colesterol e na fixação de CO2 na fase escura da fotossíntese."
+    ],
+    "answerIndex": 4,
+    "explanation": "A segregação entre as razões intracelulares [NAD+]/[NADH] (mantida alta, favorável à oxidação catabólica) e [NADP+]/[NADPH] (mantida baixa, ou seja, rica em NADPH redutor) é uma das mais elegantes adaptações bioquímicas. As desidrogenases do catabolismo respiratório reconhecem especificamente o NAD+, destinando seus elétrons à síntese mitocondrial de ATP. Por sua vez, o grupo fosfato extra do NADPH é reconhecido exclusivamente por enzimas anabólicas que exigem poder redutor (doação de elétrons), como na síntese redutora de lipídeos, na neutralização de radicais livres via glutationa redutase e no ciclo de Calvin-Benson da fotossíntese vegetal."
+  },
+  {
+    "id": "q-11",
+    "topic": "Bioenergética da síntese de ácidos nucleicos: clivagem de dNTPs",
+    "question": "Durante a replicação do DNA ou transcrição do RNA, milhares de nucleotídeos são polimerizados a cada minuto pela DNA e RNA polimerase. No entanto, essas enzimas polimerases não consomem moléculas isoladas de ATP citosólico para formar cada ligação fosfodiéster. A fonte imediata de energia livre que impulsiona a polimerização da nova cadeia polinucleotídica provém da:",
+    "options": [
+      "Quebra espontânea de moléculas de sacarose importadas ativamente através da membrana nuclear.",
+      "Clivagem da ligação fosfoanidro dos próprios precursores nucleotídicos trifosfatados (dNTPs ou NTPs), que libera pirofosfato inorgânico (PPi).",
+      "Fermentação alcoólica de piruvato que ocorre no interior dos cromossomos interfásicos condensados.",
+      "Absorção de fótons infravermelhos emitidos pelas reações catalíticas da enzima telomerase nos telômeros.",
+      "Desaminação oxidativa de bases pirimídicas que converte uracila diretamente em timina mitocondrial."
+    ],
+    "answerIndex": 1,
+    "explanation": "Os substratos utilizados pelas polimerases são nucleotídeos trifosfatados (dNTPs na replicação: dATP, dCTP, dGTP, dTTP; e NTPs na transcrição). O ataque nucleofílico da hidroxila 3'-OH da fita em crescimento sobre o fosfato alfa do nucleotídeo trifosfatado entrante cliva a ligação fosfoanidro entre os fosfatos alfa e beta, liberando uma molécula de pirofosfato inorgânico (PPi). Em seguida, a enzima pirofosfatase inorgânica hidrolisa imediatamente o PPi em 2 Pi (fosfatos inorgânicos), reação fortemente exergônica que torna a síntese do ácido nucleico termodinamicamente irreversível."
+  },
+  {
+    "id": "q-12",
+    "topic": "Termodinâmica de adenilatos e fosfoéster versus fosfoanidro",
+    "question": "A molécula de trifosfato de adenosina (ATP) possui três grupos fosfato ligados em sequência à pentose. Ao analisar a estrutura e a energética das clivagens sucessivas dos grupos fosfato do ATP (ATP -> ADP -> AMP -> adenosina), constata-se que:",
+    "options": [
+      "A quebra de AMP em adenosina libera a maior quantidade de calor de todas as reações celulares, superando a combustão da glicose.",
+      "O ADP não pode sofrer hidrólise biológica porque o segundo grupo fosfato encontra-se congelado por ligações metálicas insolúveis.",
+      "As clivagens de ATP em ADP e de ADP em AMP rompem ligações fosfoanidro com elevado Delta G (~ -7,3 kcal/mol), enquanto a quebra de AMP em adenosina rompe uma ligação fosfoéster com liberação de energia significativamente menor.",
+      "As três ligações fosfato liberam valores estritamente nulos de energia, visto que o fosfato atua apenas como catalisador inorgânico.",
+      "A hidrólise de AMP é a única reação celular que ocorre espontaneamente em temperaturas próximas de zero absoluto."
+    ],
+    "answerIndex": 2,
+    "explanation": "No ATP, as duas ligações que unem os fosfatos entre si (fosfato gama ao beta, e fosfato beta ao alfa) são ligações fosfoanidro (anidrido de ácido). A hidrólise de cada uma dessas ligações fosfoanidro libera aproximadamente -7,3 kcal/mol (-30,5 kJ/mol) em condições padrão. Já a ligação que conecta o fosfato alfa ao carbono 5' da ribose no AMP é uma ligação éster de ácido fosfórico (ligação fosfoéster). A hidrólise dessa ligação fosfoéster libera apenas cerca de -3,4 kcal/mol (-14 kJ/mol), valor semelhante ao da quebra de ésteres comuns de carboidratos, confirmando a distinção físico-química fundamental entre ligações anidro e éster."
+  }
+]
