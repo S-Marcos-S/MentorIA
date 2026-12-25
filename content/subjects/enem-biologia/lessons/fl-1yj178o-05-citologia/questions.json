@@ -1,80 +1,170 @@
 [
   {
     "id": "q-1",
-    "topic": "05 - Citologia — Transporte de membrana",
-    "question": "Considere três passagens pela membrana plasmática, todas do meio de maior concentração para o de menor e sem gasto de energia: I) um soluto atravessa pelos fosfolipídeos; II) um soluto atravessa por proteínas de membrana; III) ocorre transporte de solvente. A associação correta, respectivamente, é:",
+    "topic": "Transporte de membrana: passivo x ativo",
+    "question": "Considere três situações de transporte através da membrana plasmática, todas ocorrendo a favor do gradiente de concentração e sem consumo metabólico de ATP: I) pequenas moléculas apolares atravessam diretamente a bicamada de fosfolipídeos; II) íons e açúcares passam pelo interior de canais proteicos ou carreadores específicos; III) moléculas de água difundem-se através da membrana semipermeável. A classificação correta dessas três passagens e de sua natureza energética é:",
     "options": [
-      "I – difusão simples; II – transporte ativo; III – osmose, sendo apenas I e III formas de transporte passivo.",
-      "I – difusão facilitada; II – difusão simples; III – osmose, sendo as três formas de transporte passivo.",
-      "I – difusão simples; II – difusão facilitada; III – osmose, sendo as três formas de transporte passivo.",
-      "I – osmose; II – difusão facilitada; III – difusão simples, sendo as três formas de transporte passivo."
+      "I – difusão facilitada; II – difusão simples; III – osmose, sendo as três modalidades de transporte ativo secundário.",
+      "I – difusão simples; II – transporte ativo; III – osmose, sendo apenas I e III processos passivos.",
+      "I – difusão simples; II – difusão facilitada; III – osmose, sendo todos os três processos classificados como transporte passivo.",
+      "I – osmose; II – difusão facilitada; III – difusão simples, dependentes de hidrólise contínua de ATP pelas bombas de membrana.",
+      "I – difusão facilitada; II – osmose; III – endocitose, mediadas obrigatoriamente pelo sistema de vesículas do complexo de Golgi."
     ],
     "answerIndex": 2,
-    "explanation": "Na difusão simples o soluto passa pelos fosfolipídeos; na facilitada, por proteínas de membrana, e a osmose transporta solvente, sem gasto de energia. A alternativa que classifica II como transporte ativo é tentadora pela presença de proteínas, mas o transporte ativo ocorre contra o gradiente e com gasto de energia, ao contrário do descrito."
+    "explanation": "Na difusão simples, solutos apolares e pequenos atravessam diretamente a bicamada fosfolipídica; na difusão facilitada, solutos polares ou íons contam com o auxílio de proteínas carreadoras ou canais; na osmose, ocorre a difusão do solvente (água) através de membrana semipermeável. Como todos os três ocorrem a favor do gradiente e sem gasto de energia metabólica, são classificados como transportes passivos."
   },
   {
     "id": "q-2",
-    "topic": "05 - Citologia — Organelas e secreção",
-    "question": "Uma célula produz, no retículo endoplasmático rugoso, uma proteína destinada ao meio extracelular e também forma estruturas responsáveis pela digestão intracelular e pela autólise. Qual conjunto de afirmações é compatível com as funções descritas na aula?",
+    "topic": "Sistema de endomembranas e autofagia",
+    "question": "Uma célula epitelial de glândula salivar apresenta intensa atividade de síntese de enzimas digestivas para exportação, além de renovar continuamente suas próprias organelas senescentes por digestão intracelular. Assinale a alternativa que correlaciona corretamente as estruturas celulares envolvidas e suas respectivas funções metabólicas nesse contexto.",
     "options": [
-      "O complexo de Golgi forma os lisossomos para a digestão intracelular, mas as proteínas do retículo rugoso são enviadas ao meio intracelular.",
-      "O retículo liso é o que apresenta ribossomos aderidos, e o complexo de Golgi forma os lisossomos responsáveis pela digestão intracelular.",
-      "O complexo de Golgi atua na secreção e forma os lisossomos responsáveis pela autólise, enquanto a exocitose promove a saída de macromoléculas.",
-      "O complexo de Golgi atua na secreção e forma os ribossomos responsáveis pela autólise, enquanto a exocitose promove a saída de macromoléculas."
+      "O retículo endoplasmático liso sintetiza as enzimas proteicas e o complexo de Golgi realiza a síntese de ATP necessária para a exocitose.",
+      "O retículo endoplasmático rugoso sintetiza as enzimas, o complexo de Golgi as processa e secreta por exocitose, e os lisossomos realizam a autofagia celular.",
+      "Os peroxissomos empacotam o muco secretório e os ribossomos livres no citosol são os únicos responsáveis pela exocitose de proteínas.",
+      "Os lisossomos originados no retículo liso realizam a síntese de glicoproteínas e os centríolos coordenam a digestão autofágica.",
+      "O complexo de Golgi forma os ribossomos que degradam as bactérias invasoras e o retículo rugoso degrada o peróxido de hidrogênio gerado."
     ],
-    "answerIndex": 2,
-    "explanation": "O complexo de Golgi participa da secreção e da formação dos lisossomos, organelas da digestão intracelular e da autólise, e a exocitose é a saída de macromoléculas. A alternativa com ribossomos é tentadora pela semelhança dos nomes, mas a aula atribui a autólise aos lisossomos, não aos ribossomos."
+    "answerIndex": 1,
+    "explanation": "O retículo endoplasmático rugoso (RER) contém ribossomos aderidos especializados na síntese de proteínas de exportação e lisossomais. Essas proteínas são transportadas em vesículas até o complexo golgiense, onde sofrem glicosilação, empacotamento e são enviadas ao meio extracelular por exocitose. A reciclagem de organelas celulares senescentes (como mitocôndrias velhas) é realizada pelos lisossomos no processo de autofagia celular."
   },
   {
     "id": "q-3",
-    "topic": "05 - Citologia — Célula animal x vegetal",
-    "question": "Duas células eucarióticas foram comparadas: X apresenta plastos, vacúolo central e glioxissomos, mas não centríolos; Y apresenta centríolos, mas não plastos nem vacúolo central. Ambas têm ribossomos, complexo de Golgi, mitocôndrias e membrana plasmática. A conclusão correta é:",
+    "topic": "Diferenciação celular: animal x vegetal",
+    "question": "Durante uma aula prática de microscopia, um estudante analisou amostras de dois tipos celulares eucarióticos, denominados Célula A e Célula B. A análise ultraestrutural revelou que a Célula A possui parede celular celulósica, grandes vacúolos centrais e plastos funcionais, enquanto a Célula B é desprovida de parede e plastos, mas apresenta centríolos evidentes formando o áster celular. Com base nessas observações, conclui-se corretamente que:",
     "options": [
-      "X é vegetal e Y é animal, mas o complexo de Golgi e as mitocôndrias ocorrem somente em Y.",
-      "X é animal e Y é vegetal, e as estruturas presentes em ambas não servem para distingui-las.",
-      "X é vegetal e Y é animal, e as estruturas presentes em ambas não servem para distingui-las.",
-      "X é vegetal e Y é animal, mas os ribossomos e a membrana plasmática ocorrem somente em X."
+      "A Célula A é típica de tecidos vegetais e a Célula B é de origem animal, possuindo ambas mitocôndrias para a respiração aeróbica e membrana plasmática de modelo mosaico fluido.",
+      "A Célula A é vegetal e a Célula B é procarionte bacteriana, haja vista que a ausência de plastos é indicativo exclusivo de bactérias.",
+      "A Célula A é animal e a Célula B é vegetal, pois apenas as células animais necessitam de parede externa para resistir a pressões osmóticas.",
+      "Ambas as células são obrigatoriamente vegetais, diferenciando-se apenas pelo estágio de maturação meristemática e pelo acúmulo de amido.",
+      "A Célula B é vegetal devido à presença de centríolos indispensáveis para a divisão de gimnospermas e angiospermas produtoras de flores."
     ],
-    "answerIndex": 2,
-    "explanation": "Plastos, vacúolo central e glioxissomos caracterizam a célula vegetal X, enquanto centríolos, sem plastos e sem vacúolo central, caracterizam a animal Y. A alternativa que restringe Golgi e mitocôndrias a Y é tentadora, mas a aula indica essas estruturas nas células animal e vegetal."
+    "answerIndex": 0,
+    "explanation": "A presença de parede celular celulósica, plastos (como cloroplastos) e grande vacúolo central caracteriza a célula vegetal eucariótica (Célula A). Já a ausência dessas estruturas aliada à presença de centríolos funcionais caracteriza a célula animal típica (Célula B). Ambas são eucariontes e, portanto, compartilham mitocôndrias para a respiração celular aeróbica, ribossomos e membrana plasmática organizada no modelo do mosaico fluido."
   },
   {
-    "id": "q-1-fl-140",
-    "topic": "Retículo endoplasmático e Golgi",
-    "question": "Uma célula das vias respiratórias secreta mucopolissacarídeos e uma célula do fígado produz lipídeos e neutraliza substâncias tóxicas. Considerando a estrutura e as funções do retículo endoplasmático e do complexo de Golgi, assinale a alternativa correta.",
+    "id": "q-4",
+    "topic": "Retículo liso e peroxissomos no fígado",
+    "question": "No hepatócito humano, ocorrem simultaneamente a degradação de substâncias lipossolúveis tóxicas (como álcool e medicamentos), a síntese de lipídeos como fosfolipídeos e esteroides, e a neutralização contínua de radicais livres e peróxido de hidrogênio (H2O2). As organelas celulares diretamente responsáveis por essas funções no fígado são, respectivamente:",
     "options": [
-      "O muco proteico é sintetizado no retículo endoplasmático liso, sem ribossomos, e polimerizado com glicose citoplasmática pelo complexo de Golgi, conjunto de sáculos sem comunicação; no fígado, o retículo liso produz lipídeos e neutraliza substâncias tóxicas.",
-      "O muco proteico é sintetizado no retículo endoplasmático rugoso, com ribossomos, e polimerizado com glicose citoplasmática pelo retículo endoplasmático liso, conjunto de sáculos sem comunicação; no fígado, esse retículo produz lipídeos e neutraliza substâncias tóxicas.",
-      "O muco proteico é sintetizado no retículo endoplasmático rugoso, com ribossomos, e polimerizado com glicose citoplasmática pelo complexo de Golgi, conjunto de sáculos sem comunicação; no fígado, o retículo liso produz lipídeos e neutraliza substâncias tóxicas.",
-      "O muco proteico é sintetizado no retículo endoplasmático rugoso, com ribossomos, e polimerizado com glicose citoplasmática pelo complexo de Golgi, conjunto de lamelas comunicantes originado na carioteca; no fígado, o retículo liso produz lipídeos e neutraliza tóxicos."
-    ],
-    "answerIndex": 2,
-    "explanation": "A alternativa correta atribui a síntese do muco proteico ao retículo rugoso, com ribossomos, e sua polimerização com glicose citoplasmática ao Golgi, de sáculos sem comunicação, cabendo ao retículo liso do fígado produzir lipídeos e neutralizar tóxicos. A alternativa que troca o rugoso pelo liso na síntese do muco é tentadora, mas o retículo liso não possui ribossomos e não é o responsável pela síntese do muco proteico."
-  },
-  {
-    "id": "q-2-fl-140",
-    "topic": "Lisossomos: heterofagia e autólise",
-    "question": "Considere três situações: (I) digestão de uma bactéria fagocitada após a fusão do lisossomo com o fagossomo; (II) regressão da cauda do girino; (III) silicose, com digestão da própria célula. Assinale a associação correta, incluindo o comportamento das enzimas envolvidas.",
-    "options": [
-      "I é autofagia, II é heterofagia e III é autólise acidental; as enzimas lisossomais só atuam em meio ácido, o que protege o citoplasma em caso de vazamento.",
-      "I é heterofagia, II é autofagia de estruturas disfuncionais e III é apoptose programada; as enzimas lisossomais só atuam em meio ácido, o que protege o citoplasma em caso de vazamento.",
-      "I é heterofagia, II é autólise por apoptose programada e III é autólise acidental; as enzimas lisossomais atuam igualmente em meio ácido ou no citoplasma, sem que o pH exerça função protetora.",
-      "I é heterofagia, II é autólise por apoptose programada e III é autólise acidental; as enzimas lisossomais só atuam em meio ácido, o que protege o citoplasma em caso de vazamento."
+      "Complexo de Golgi, lisossomos e ribossomos livres citoplasmáticos.",
+      "Mitocôndrias, retículo endoplasmático rugoso e cloroplastos amiloplásticos.",
+      "Lisossomos secundários, centríolos asteriais e carioteca nuclear.",
+      "Retículo endoplasmático liso para lipídeos e detoxificação, e peroxissomos com a enzima catalase para neutralização do peróxido de hidrogênio.",
+      "Vacúolo de suco celular, microfilamentos de actina e acrossomo espermático."
     ],
     "answerIndex": 3,
-    "explanation": "A correta classifica a digestão do material fagocitado como heterofagia e tanto a regressão da cauda do girino quanto a silicose como autólise, programada no primeiro caso e acidental no segundo. A alternativa com as mesmas classificações, mas enzimas ativas também no citoplasma, erra porque as enzimas lisossomais só atuam em meio ácido, o que protege a célula se houver vazamento."
+    "explanation": "O retículo endoplasmático liso (REL ou agranular) é a organela especializada na síntese de lipídeos (fosfolipídeos, colesterol, hormônios esteroides) e na detoxificação celular através de enzimas como o citocromo P450, abundantes nos hepatócitos. Já os peroxissomos realizam a oxidação de ácidos graxos e possuem a enzima catalase, fundamental para decompor o tóxico peróxido de hidrogênio (H2O2) em água e oxigênio gasoso."
   },
   {
-    "id": "q-3-fl-140",
-    "topic": "Respiração celular: locais das etapas",
-    "question": "Ao comparar uma célula eucarionte com uma procarionte quanto aos locais da glicólise, da oxidação do piruvato, do ciclo de Krebs e da cadeia respiratória, assinale a alternativa correta.",
+    "id": "q-5",
+    "topic": "Teoria endossimbiótica de mitocôndrias e cloroplastos",
+    "question": "A teoria endossimbiótica, proposta pela bióloga Lynn Margulis, postula que certas organelas eucarióticas se originaram a partir de procariontes primitivos englobados por células hospedeiras ancestrais. Dentre as evidências bioquímicas e citológicas que sustentam essa teoria para mitocôndrias e cloroplastos, destaca-se o fato de que ambas as organelas:",
     "options": [
-      "Glicólise no citoplasma; oxidação do piruvato e ciclo de Krebs no citoplasma no eucarionte e na matriz mitocondrial no procarionte; cadeia respiratória entre a membrana plasmática e a parede celular no eucarionte e na crista mitocondrial no procarionte.",
-      "Glicólise no citoplasma; oxidação do piruvato e ciclo de Krebs na matriz mitocondrial no eucarionte e no citoplasma no procarionte; cadeia respiratória na crista mitocondrial no eucarionte e entre a membrana plasmática e a parede celular no procarionte.",
-      "Glicólise no citoplasma; oxidação do piruvato e ciclo de Krebs na crista mitocondrial no eucarionte e no citoplasma no procarionte; cadeia respiratória na matriz mitocondrial no eucarionte e entre a membrana plasmática e a parede celular no procarionte.",
-      "Glicólise na matriz mitocondrial; oxidação do piruvato e ciclo de Krebs no citoplasma no eucarionte e entre a membrana plasmática e a parede celular no procarionte; cadeia respiratória na crista mitocondrial no eucarionte e no citoplasma no procarionte."
+      "Apresentam parede celular rígida de peptidoglicano e utilizam histonas complexas na condensação de seus cromossomos lineares.",
+      "Dependem integralmente do complexo de Golgi para originar suas membranas e não sintetizam nenhuma de suas próprias proteínas.",
+      "São delimitadas por membrana única fosfolipídica e contêm ribossomos 80S idênticos aos do citosol eucariótico.",
+      "Podem ser geradas do zero (de novo) pelo núcleo celular sem necessidade de duplicação prévia por fissão binária.",
+      "Possuem dupla membrana envolvente, DNA próprio circular e desprovido de histonas, e ribossomos 70S semelhantes aos bacterianos, com capacidade de autoduplicação."
+    ],
+    "answerIndex": 4,
+    "explanation": "A teoria endossimbiótica se apoia em sólidas evidências: mitocôndrias e cloroplastos contêm genoma próprio em molécula circular de DNA não associada a histonas típicas, ribossomos do tipo 70S (típicos de procariontes), realizam autoduplicação por fissão binária independente e possuem dupla membrana (a interna correspondendo à membrana bacteriana original e a externa à vesícula de fagocitose do hospedeiro ancestral)."
+  },
+  {
+    "id": "q-6",
+    "topic": "Osmose: hemácia versus célula vegetal",
+    "question": "Um pesquisador colocou hemácias humanas e células epidérmicas de folha de elódea em recipientes contendo água destilada pura (meio hipotônico em relação ao citoplasma celular). Após alguns minutos de observação microscópica, verificou-se que:",
+    "options": [
+      "Ambas as células murcharam intensamente devido à perda maciça de água para o meio hipotônico externo.",
+      "As hemácias sofreram hemólise (estouraram) por excesso de influxo osmótico de água, enquanto as células vegetais ficaram túrgidas sem romper, contidas pela parede celular celulósica.",
+      "As células vegetais sofreram plasmólise acelerada e as hemácias mantiveram seu volume original inalterado graças ao glicocálix.",
+      "As hemácias absorveram água sem estourar devido à contração ativa dos centríolos, enquanto a parede vegetal se dissolveu completamente.",
+      "Tanto a hemácia quanto a célula vegetal romperam suas membranas devido à incapacidade biológica de conter a entrada de água sob baixíssima osmolaridade."
     ],
     "answerIndex": 1,
-    "explanation": "A correta mantém a glicólise no citoplasma, situa a oxidação do piruvato e o ciclo de Krebs na matriz mitocondrial do eucarionte e no citoplasma do procarionte, e a cadeia respiratória na crista mitocondrial do eucarionte e entre a membrana plasmática e a parede celular do procarionte. A alternativa que inverte matriz e crista no eucarionte é tentadora para quem confunde os locais mitocondriais, mas contraria o local de cada etapa."
+    "explanation": "Em solução hipotônica (água destilada), a água entra por osmose a favor do gradiente de potencial hídrico. A hemácia (célula animal desprovida de parede rígida) absorve água até o limite elástico da membrana plasmática, sofrendo lise osmótica (hemólise). Já a célula vegetal de elódea possui parede celular de celulose rígida e resistente, que suporta a elevada pressão de turgor interno gerada pelo grande vacúolo central, impedindo o rompimento da célula."
+  },
+  {
+    "id": "q-7",
+    "topic": "Transporte ativo: bomba de sódio e potássio",
+    "question": "A bomba de sódio e potássio (Na+/K+-ATPase) é uma proteína transmembrana presente nas células animais que mantém a distribuição assimétrica de íons entre os meios intra e extracelular. O mecanismo de ação dessa bomba e sua importância fisiológica caracterizam-se por:",
+    "options": [
+      "Bombear ativamente 3 íons Na+ para fora da célula e 2 íons K+ para dentro com consumo de 1 molécula de ATP, mantendo o potencial elétrico de membrana e a excitabilidade neuromuscular.",
+      "Promover a difusão facilitada de íons Na+ e K+ no mesmo sentido sem necessidade de fosforilação nem gasto de energia química.",
+      "Transportar 2 íons Na+ para dentro e 3 íons K+ para fora a favor de seus gradientes eletroquímicos, reduzindo a concentração interna de potássio.",
+      "Realizar endocitose de cátions mediada por clatrina para neutralizar a acidez do suco gástrico nas células parietais.",
+      "Eliminar potássio para diminuir a pressão osmótica intracelular, impedindo que a célula animal perca água para o meio hipertônico."
+    ],
+    "answerIndex": 0,
+    "explanation": "A Na+/K+-ATPase realiza transporte ativo primário contra os gradientes de concentração: a cada ciclo de hidrólise de uma molécula de ATP, ela expele 3 íons Na+ para o meio extracelular e transporta 2 íons K+ para o citoplasma. Como expele 3 cargas positivas e admite apenas 2, é uma bomba eletrogênica fundamental para manter o potencial de repouso da membrana plasmática, essencial para impulsos nervosos e contrações musculares."
+  },
+  {
+    "id": "q-8",
+    "topic": "Bioenergética celular: compartimentos organelares",
+    "question": "A respiração celular aeróbica e a fotossíntese são os dois eixos bioenergéticos fundamentais da biosfera. Quanto à localização ultraestrutural de suas respectivas etapas bioquímicas nas células eucarióticas, assinale a correlação rigorosamente correta:",
+    "options": [
+      "A glicólise ocorre no interior da crista mitocondrial e a etapa fotoquímica da fotossíntese acontece no estroma do cloroplasto.",
+      "O ciclo de Krebs ocorre no complexo de Golgi e a fase de fixação do carbono (Ciclo de Calvin) acontece no vacúolo de suco celular.",
+      "A glicólise ocorre no citosol, o ciclo de Krebs na matriz mitocondrial, a fosforilação oxidativa nas cristas mitocondriais, a fase clara nos tilacoides e o ciclo de Calvin no estroma do cloroplasto.",
+      "A cadeia transportadora de elétrons mitocondrial localiza-se na carioteca nuclear e a fotofosforilação ocorre nos grânulos do retículo rugoso.",
+      "Todas as etapas da respiração e da fotossíntese realizam-se exclusivamente no interior do citosol indiferenciado, sem participação de compartimentos organelares."
+    ],
+    "answerIndex": 2,
+    "explanation": "Na respiração celular de eucariontes: a glicólise é citoplasmática (no citosol); a oxidação do piruvato e o Ciclo de Krebs ocorrem na matriz mitocondrial; a cadeia respiratória e fosforilação oxidativa ocorrem nas cristas mitocondriais (membrana interna). No cloroplasto: a fase clara (fotoquímica) ocorre nas membranas dos tilacoides e a fase escura ou enzimática (Ciclo de Calvin) ocorre no estroma."
+  },
+  {
+    "id": "q-9",
+    "topic": "Citoesqueleto: microfilamentos e microtúbulos",
+    "question": "O citoesqueleto eucariótico é uma rede dinâmica e complexa de filamentos proteicos que desempenha funções estruturais e mecânicas cruciais. Sobre os componentes do citoesqueleto e suas atuações na célula, assinale a proposição correta:",
+    "options": [
+      "Os microfilamentos de tubulina formam os desmossomos de adesão intercelular e impedem a ciclose citoplasmática nas células vegetais.",
+      "Os filamentos intermediários são formados por fosfolipídeos que se contraem durante a emissão de pseudópodes e fagocitose.",
+      "Os microtúbulos são polímeros de queratina responsáveis exclusivamente por dar coloração verde aos cloroplastos das angiospermas.",
+      "O citoesqueleto é uma estrutura estática presente unicamente em células bacterianas procariotas para guiar a conjugação plasmideal.",
+      "Os microfilamentos de actina atuam na ciclose e na citocinese animal; os filamentos intermediários fornecem resistência mecânica; e os microtúbulos de tubulina estruturam os centríolos, o fuso mitótico, cílios e flagelos."
+    ],
+    "answerIndex": 4,
+    "explanation": "O citoesqueleto eucariótico é composto por: 1) microfilamentos de actina (envolvidos no fluxo citoplasmático ou ciclose, emissão de pseudópodes e formação do anel contrátil na citocinese animal); 2) filamentos intermediários (como as queratinas, que oferecem estabilidade mecânica e ancoram organelas); e 3) microtúbulos formados por dímeros de tubulina (que organizam o fuso mitótico na divisão celular, guiam vesículas e formam os centríolos e o arranjo axonemal 9+2 de cílios e flagelos)."
+  },
+  {
+    "id": "q-10",
+    "topic": "Lisossomos e patologia celular: silicose",
+    "question": "A silicose é uma doença pulmonar ocupacional grave que acomete trabalhadores de mineração e construção civil. Ocorre quando micropartículas inaladas de sílica são fagocitadas por macrófagos alveolares, acumulando-se no interior de vesículas digestivas. Como a sílica não é digerível, ela perfura a membrana dessas vesículas, derramando seu conteúdo no citoplasma e causando a morte celular inflamatória do macrófago. A vesícula celular rompida e o mecanismo lesivo envolvido nessa patologia correspondem a:",
+    "options": [
+      "Peroxissomos e perda súbita da capacidade celular de sintetizar hormônios esteroides.",
+      "Ribossomos e paralisação imediata da tradução de RNA mensageiro em histonas.",
+      "Mitocôndrias e interrupção do transporte ativo de glicose através da carioteca.",
+      "Lisossomos e liberação citoplasmática de enzimas hidrolíticas ácidas desencadeando autólise celular acidental.",
+      "Complexo de Golgi e colapso na fabricação de celulose para a parede dos macrófagos."
+    ],
+    "answerIndex": 3,
+    "explanation": "As partículas inorgânicas de sílica fagocitadas pelos macrófagos fundem-se aos lisossomos primários formando fagolisossomos. A sílica perfura fisicamente a membrana lisossomal, liberando as enzimas hidrolíticas ácidas (hidrolases lisossomais) no citoplasma do macrófago. Embora o pH neutro do citosol amorteça parte da atividade enzimática, o extravasamento maciço provoca necrose celular e autólise patológica (acidental), deflagrando inflamação crônica e fibrose pulmonar."
+  },
+  {
+    "id": "q-11",
+    "topic": "Origem de organelas: acrossomo e mitocôndrias espermáticas",
+    "question": "O espermatozoide maduro é uma célula animal altamente especializada para a fecundação. Na sua extremidade anterior encontra-se uma grande vesícula denominada acrossomo, enquanto a peça intermediária contém dezenas de mitocôndrias dispostas em hélice. A origem celular do acrossomo e a função primordial da conformação mitocondrial são, respectivamente:",
+    "options": [
+      "Derivação a partir de vesículas modificadas do complexo de Golgi (repletas de hialuronidase e proteases) e fornecimento de ATP para o batimento flagelar locomotor.",
+      "Formação a partir de invaginações do retículo liso para armazenar glicogênio e produção de oxigênio gasoso para sobrevivência anaeróbia.",
+      "Síntese exclusiva pelos centríolos apicais e absorção direta de luz solar para fotofosforilação cíclica no trato reprodutor feminino.",
+      "Brotamento direto da membrana celular para fagocitar a parede celulósica do ovócito e estocagem de cálcio para neutralizar o sêmen.",
+      "Fusão de peroxissomos ricos em catalase para acelerar a mutação cromossômica e fabricação de queratina para revestir o flagelo."
+    ],
+    "answerIndex": 0,
+    "explanation": "O acrossomo é uma vesícula derivada da modificação e fusão de sáculos do complexo de Golgi durante a espermiogênese. Contém enzimas hidrolíticas (como hialuronidase e acrosina) indispensáveis para digerir a corona radiata e a zona pelúcida do ovócito na fertilização. As mitocôndrias helicoidais da peça intermediária produzem o ATP exigido pelos motores moleculares de dineína nos microtúbulos do flagelo."
+  },
+  {
+    "id": "q-12",
+    "topic": "Especializações de membrana e junções celulares",
+    "question": "Ao comparar o envoltório celular e as vias de sinalização de organismos procariotos e eucariotos, um ponto decisivo para a evolução dos metazoários foi o desenvolvimento de junções celulares e especializações de membrana. Dentre essas especializações, os desmossomos, as microvilosidades e os plasmodesmos atuam, respectivamente, em:",
+    "options": [
+      "Aumento da motilidade celular em bactérias, replicação do nucleoide e secreção de toxinas extracelulares.",
+      "Síntese de parede celular secundária, digestão heterofágica e condução do impulso nervoso nas sinapses elétricas.",
+      "Osmorregulação em protozoários marinhos, armazenamento de amido em raízes e síntese de polipeptídeos ribossomais.",
+      "Isolamento elétrico da mielina, transporte ativo de glicose contra o gradiente e atração de polinizadores entomófilos.",
+      "Adesão mecânica intercelular em tecidos sujeitos a tração, ampliação da superfície absortiva (como no intestino delgado) e canais citoplasmáticos comunicantes entre células vegetais vizinhas."
+    ],
+    "answerIndex": 4,
+    "explanation": "Os desmossomos promovem forte adesão mecânica entre células animais adjacentes ancorados a filamentos intermediários; as microvilosidades são projeções digitiformes da membrana apical (repletas de filamentos de actina) que aumentam drasticamente a área de absorção de nutrientes no epitélio intestinal; e os plasmodesmos são pontes citoplasmáticas que atravessam as paredes celulósicas contíguas em plantas, permitindo a comunicação e transporte simplástico direto de substâncias."
   }
 ]
