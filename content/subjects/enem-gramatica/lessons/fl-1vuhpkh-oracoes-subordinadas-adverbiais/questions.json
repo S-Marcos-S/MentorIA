@@ -1,41 +1,170 @@
 [
   {
     "id": "q-1",
-    "topic": "Consecutiva e Final",
-    "question": "Considere os períodos: I. A equipe treinou tanto que venceu a disputa com facilidade. II. A equipe treinou intensamente para que vencesse a disputa. A classificação das orações subordinadas em I e II é, respectivamente:",
+    "topic": "Consecutiva e final",
+    "question": "Considere: I. A equipe treinou tanto que venceu a disputa com facilidade. II. A equipe treinou intensamente para que vencesse a disputa. As subordinadas em I e II são, respectivamente:",
     "options": [
-      "causal e condicional, pois em I o treino é a causa da vitória e em II a vitória é a condição da qual o treino depende.",
       "consecutiva e final, pois em I tanto... que introduz a consequência do treino e em II para que introduz sua finalidade.",
-      "consecutiva e causal, pois em I a vitória decorre do treino intenso e em II o treino é explicado pela vitória pretendida.",
-      "final e consecutiva, pois em I a vitória é o resultado esperado do treino e em II ela é a consequência efetiva dele."
+      "causal e condicional, pois em I o treino é a causa da vitória e em II a vitória é a condição do treino.",
+      "final e consecutiva, pois em I a vitória é o resultado esperado e em II ela é a consequência efetiva.",
+      "consecutiva e causal, pois em I a vitória decorre do treino e em II o treino é explicado pela vitória.",
+      "condicional e concessiva, pois em I a vitória depende do treino e em II ela é um obstáculo ao treino."
     ],
-    "answerIndex": 1,
-    "explanation": "A consecutiva indica a consequência do exposto na principal e usa que depois de tão, tanto ou tamanho, como em I; a final exprime a finalidade, o resultado esperado, com para que, como em II. A alternativa A inverte as relações: embora a vitória possa ser desejada nos dois casos, em I ela é apresentada como consequência, não como finalidade expressa."
+    "answerIndex": 0,
+    "explanation": "Em I, o intensificador 'tanto' anuncia a consecutiva, que apresenta o resultado realizado. Em II, 'para que' introduz a final, objetivo pretendido e ainda não realizado no momento do treino. Inverter as duas ignora que só a consecutiva traz fato efetivado como consequência, enquanto a final aponta para um fato desejado."
   },
   {
     "id": "q-2",
-    "topic": "Condicional e Concessiva",
-    "question": "Considere: I. Se chover, a cerimônia será cancelada. II. Mesmo que chova, a cerimônia será mantida. A diferença entre as subordinadas adverbiais é que:",
+    "topic": "Condicional e concessiva",
+    "question": "Considere: I. Se chover, a cerimônia será cancelada. II. Mesmo que chova, a cerimônia será mantida. A diferença entre as subordinadas é que:",
     "options": [
-      "em I há tempo, porque a chuva marca o momento do cancelamento, e em II há condição, porque a manutenção só ocorrerá se chover.",
+      "em I há tempo e em II há condição, pois a manutenção só ocorrerá se chover.",
+      "em I há concessão e em II há condição, pois a manutenção depende da chuva.",
       "em I há condição, porque o cancelamento depende de chover, e em II há concessão, porque a chuva contraria a expectativa sem impedir a manutenção.",
-      "em I há concessão, porque a chuva contraria o cancelamento sem desmenti-lo, e em II há condição, porque a manutenção depende da chuva.",
-      "em I há condição, porque o cancelamento depende de chover, e em II há causa, porque a chuva é apresentada como causa da manutenção."
+      "em I há condição e em II há causa, porque a chuva é apresentada como causa da manutenção.",
+      "em I há finalidade e em II há consequência, pois a manutenção é objetivo da chuva."
     ],
-    "answerIndex": 1,
-    "explanation": "Na condicional, introduzida por se, a oração principal depende da condição apresentada; na concessiva, introduzida por mesmo que, exprime-se algo contrário ao da principal, mas sem desmenti-la. A alternativa A é tentadora porque ambas tratam de uma chuva hipotética, porém inverte as relações: em II a manutenção não depende da chuva, pois ocorrerá apesar dela."
+    "answerIndex": 2,
+    "explanation": "Na condicional introduzida por 'se', o fato principal depende da condição. Na concessiva introduzida por 'mesmo que', o fato subordinado contraria a expectativa sem impedir o principal. As demais alternativas invertem as relações ou tratam a chuva como causa da manutenção, o que o texto não afirma."
   },
   {
     "id": "q-3",
-    "topic": "Proporcional, Comparativa e Conformativa",
-    "question": "Considere: I. Quanto mais lia sobre o tema, mais seguro ficava para argumentar. II. Ele conhece o tema tanto quanto a professora conhece. III. Ele apresentou o tema como havíamos combinado. As subordinadas em I, II e III são, respectivamente:",
+    "topic": "Proporcional, comparativa e conformativa",
+    "question": "Considere: I. Quanto mais lia sobre o tema, mais seguro ficava. II. Ele conhece o tema tanto quanto a professora. III. Ele apresentou o tema como havíamos combinado. As subordinadas são, respectivamente:",
     "options": [
-      "proporcional, comparativa e conformativa, pois há proporção simultânea, equivalência entre conhecimentos e acordo com o combinado.",
-      "comparativa, proporcional e conformativa, pois há comparação de leitura, proporção entre conhecimentos e acordo com o combinado.",
-      "temporal, comparativa e proporcional, pois há simultaneidade na leitura, equivalência entre conhecimentos e proporção com o combinado.",
-      "proporcional, conformativa e comparativa, pois há proporção simultânea, acordo entre conhecimentos e comparação com o combinado."
+      "comparativa, proporcional e conformativa.",
+      "proporcional, conformativa e comparativa.",
+      "temporal, comparativa e proporcional.",
+      "proporcional, comparativa e conformativa.",
+      "proporcional, comparativa e causal, pois o combinado é a causa da apresentação."
+    ],
+    "answerIndex": 3,
+    "explanation": "Em I há gradação simultânea (quanto mais... mais): proporcional. Em II há equivalência entre conhecimentos (tanto quanto): comparativa, com verbo elíptico. Em III, 'como' exprime acordo com o combinado: conformativa. Confundir I e II é comum porque ambas usam 'quanto', mas só II compara termos equivalentes."
+  },
+  {
+    "id": "q-4",
+    "topic": "Valores de como",
+    "question": "Em qual período a oração subordinada introduzida por 'como' é causal?",
+    "options": [
+      "Ele apresentou o trabalho como a professora havia pedido.",
+      "Como a estrada estava interditada, o ônibus fez outro trajeto.",
+      "Ele nada como um atleta profissional nada.",
+      "Faça a inscrição como determina o edital.",
+      "Ele correu como se estivesse atrasado para a prova."
+    ],
+    "answerIndex": 1,
+    "explanation": "No início do período, 'como' equivale a 'porque' e introduz causa: a interdição explica o desvio. Nas demais, 'como' exprime conformidade com um pedido, uma comparação ou uma determinação, e não a causa do fato principal."
+  },
+  {
+    "id": "q-5",
+    "topic": "Causal e consecutiva",
+    "question": "Assinale o período em que a subordinada é consecutiva:",
+    "options": [
+      "Ele faltou à reunião porque estava doente.",
+      "Ele estudou para que fosse aprovado no exame.",
+      "Embora estivesse cansado, ele terminou o relatório.",
+      "Ele treinou tanto para que vencesse a disputa.",
+      "A sala estava tão cheia que muitos assistiram de pé."
+    ],
+    "answerIndex": 4,
+    "explanation": "A presença de 'tão' na oração principal anunciando o resultado 'que muitos assistiram de pé' caracteriza a consecutiva. As outras trazem causa (porque), finalidade (para que) e concessão (embora), relações distintas da consequência efetivada."
+  },
+  {
+    "id": "q-6",
+    "topic": "Concessiva e adversativa",
+    "question": "A reescrita que transforma a adversativa 'Ele estudou, mas não foi aprovado' em concessiva, mantendo o sentido, é:",
+    "options": [
+      "Ele estudou porque não foi aprovado.",
+      "Se ele estudasse, não seria aprovado.",
+      "Ele estudou para que não fosse aprovado.",
+      "Embora tivesse estudado, não foi aprovado.",
+      "Ele estudou, portanto não foi aprovado."
+    ],
+    "answerIndex": 3,
+    "explanation": "A concessiva subordinada com 'embora' e verbo no subjuntivo preserva a oposição sem impedir o fato principal. As demais alteram a relação lógica para causa, condição ou finalidade, mudando o sentido original."
+  },
+  {
+    "id": "q-7",
+    "topic": "Desde que",
+    "question": "Em 'Você pode usar o laboratório desde que reserve o horário com antecedência', a subordinada é:",
+    "options": [
+      "condicional, pois o uso do laboratório depende da reserva prévia.",
+      "causal, pois a reserva é apresentada como fato já realizado.",
+      "temporal, pois indica o momento em que o laboratório será usado.",
+      "final, pois indica o objetivo de usar o laboratório.",
+      "proporcional, pois o uso cresce à medida que a reserva é feita."
     ],
     "answerIndex": 0,
-    "explanation": "Em I, quanto mais... mais relaciona dois fatos proporcionais e simultâneos; em II, tanto quanto compara conhecimentos equivalentes; em III, como exprime conformidade com o combinado. A alternativa B confunde I e II porque ambas usam quanto, mas só II estabelece equivalência comparativa, enquanto I apresenta gradação proporcional."
+    "explanation": "'Desde que' impõe uma exigência futura da qual o fato principal depende: valor condicional. Seria causal se o fato fosse dado como certo, como em 'desde que você já reservou, pode usar'. Não há marca de tempo nem de finalidade."
+  },
+  {
+    "id": "q-8",
+    "topic": "Comparativa com elipse",
+    "question": "Em 'A renda deste mês foi menor do que a anterior', a oração subordinada comparativa está:",
+    "options": [
+      "ausente, pois não há segundo verbo no período.",
+      "completa, pois 'anterior' funciona como verbo da subordinada.",
+      "com o verbo elíptico, pois se subentende 'foi' após 'a anterior'.",
+      "reduzida de particípio, pois 'menor' é forma nominal do verbo.",
+      "substantiva objetiva direta, pois completa o sentido de 'foi'."
+    ],
+    "answerIndex": 2,
+    "explanation": "Nas comparativas, o verbo da subordinada costuma ficar subentendido: 'menor do que a anterior foi'. Há, portanto, oração subordinada comparativa com elipse verbal. 'Menor' é adjetivo comparativo, não forma nominal."
+  },
+  {
+    "id": "q-9",
+    "topic": "Temporal e pontuação",
+    "question": "Assinale a frase pontuada conforme a norma culta:",
+    "options": [
+      "Quando o sino tocou os alunos entraram na sala.",
+      "Os alunos, quando o sino tocou entraram na sala.",
+      "Os alunos entraram, na sala quando o sino tocou.",
+      "Quando, o sino tocou os alunos entraram na sala.",
+      "Quando o sino tocou, os alunos entraram na sala."
+    ],
+    "answerIndex": 4,
+    "explanation": "Subordinada adverbial anteposta à principal separa-se por vírgula: 'Quando o sino tocou, os alunos entraram na sala.' As demais omitem a vírgula obrigatória ou a colocam separando termos que não devem ser separados, como verbo e complemento."
+  },
+  {
+    "id": "q-10",
+    "topic": "Final e causal",
+    "question": "Considere: I. Ele economizou porque queria viajar. II. Ele economizou para que pudesse viajar. É correto afirmar que:",
+    "options": [
+      "em I e II as subordinadas são finais, pois ambas indicam objetivo.",
+      "em I a subordinada é causal e em II é final, embora ambas se relacionem ao desejo de viajar.",
+      "em I a subordinada é final e em II é causal.",
+      "em I e II as subordinadas são causais, pois ambas explicam a economia.",
+      "em I a subordinada é consecutiva e em II é concessiva."
+    ],
+    "answerIndex": 1,
+    "explanation": "Em I, 'porque queria viajar' apresenta o motivo já existente da economia: causal. Em II, 'para que pudesse viajar' apresenta o objetivo pretendido: final. A proximidade de sentido não apaga a diferença estrutural entre causa e finalidade."
+  },
+  {
+    "id": "q-11",
+    "topic": "Conformativa",
+    "question": "Em 'Segundo determina a lei, o prazo é de trinta dias', a subordinada é conformativa porque:",
+    "options": [
+      "indica a causa do prazo estabelecido.",
+      "apresenta a condição para o prazo valer.",
+      "exprime conformidade com o que a lei determina.",
+      "compara o prazo com outro prazo anterior.",
+      "indica o tempo em que a lei foi determinada."
+    ],
+    "answerIndex": 2,
+    "explanation": "'Segundo' introduz conformidade, acordo com uma fonte ou norma, como 'conforme' e 'como' com valor conformativo. Não há causa, condição nem comparação entre prazos no período."
+  },
+  {
+    "id": "q-12",
+    "topic": "Análise de período longo",
+    "question": "Em 'Embora a equipe tivesse treinado tanto que todos esperavam a vitória, o técnico pediu calma para que os jogadores não se desconcentrassem', as subordinadas são, na ordem em que aparecem:",
+    "options": [
+      "condicional, causal e final.",
+      "concessiva, comparativa e causal.",
+      "temporal, consecutiva e condicional.",
+      "concessiva, final e consecutiva.",
+      "concessiva, consecutiva e final."
+    ],
+    "answerIndex": 4,
+    "explanation": "'Embora...' é concessiva; 'que todos esperavam a vitória', anunciada por 'tanto', é consecutiva; 'para que os jogadores não se desconcentrassem' é final. A oração principal é 'o técnico pediu calma'. As demais sequências trocam ao menos uma das relações."
   }
 ]

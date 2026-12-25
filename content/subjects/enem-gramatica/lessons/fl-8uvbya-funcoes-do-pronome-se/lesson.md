@@ -1,32 +1,57 @@
-# Funções do pronome SE
+# 26 - Funções do pronome SE
 
-- Matéria/grupo: Português · Gramática
-- Tema: Funções do pronome SE
-- Duração estimada: 10 min
-- Flashcards cobertos: 3
-- Gerada em: 2026-12-19
+## 1. Intuição e Cenário Real
 
-O pronome **SE** não tem uma única função: ele pode ser **partícula apassivadora**, **índice de indeterminação do sujeito** ou **pronome reflexivo**. Para identificá-lo, observe o sentido da oração e teste a passagem para a **voz passiva analítica**.
+Você passa em frente a uma loja e lê na vitrine: "Vendem-se casas". Ao lado, um cartaz de emprego anuncia: "Precisa-se de vendedores". As duas frases parecem gêmeas: verbo na terceira pessoa, a palavrinha **se** grudada nele e um nome logo depois. Mas, gramaticalmente, elas são opostas. Na primeira, as casas sofrem a ação de vender e o verbo concorda com elas no plural. Na segunda, ninguém sabe quem precisa, o verbo fica no singular e os vendedores não sofrem ação nenhuma: eles são aquilo de que se precisa, com a preposição **de** na frente.
 
-## Partícula apassivadora
+Essa é a armadilha clássica do **se**: uma palavra curtíssima que muda de função conforme o verbo que acompanha e o sentido da oração. Em "Carolina vestiu-se perfeitamente", o **se** indica que Carolina agiu sobre si mesma. Em "Os dois boxeadores feriram-se", cada um feriu o outro. Em "Ele se arrependeu da decisão", o **se** faz parte do próprio verbo arrepender-se e não pode ser retirado. Em "Se chover amanhã, a prova será adiada", o **se** nem pronome é: é uma conjunção que apresenta uma condição.
 
-Como **partícula apassivadora**, o **SE** indica que a frase está na **voz passiva sintética**. Para confirmar, passe-a para a **voz passiva analítica**: *Fazem-se unhas* → *Unhas são feitas*. Da mesma forma, *Alugam-se casas* → *Casas são alugadas*.
+Dominar essas distinções não é decorar uma lista. É aprender a fazer três perguntas diante de qualquer frase: quem é o sujeito, qual é a transitividade do verbo e o que acontece se eu tentar transformar a frase em outra estrutura. Com essas três perguntas, você resolve praticamente todas as questões de ENEM, Fuvest e concursos sobre o tema, inclusive as que cobram concordância verbal disfarçada de análise do **se**.
 
-## Índice de indeterminação do sujeito
+## 2. Fundamentos Básicos
 
-Como **índice de indeterminação do sujeito**, o **SE** mostra que o sujeito é **indeterminado**, em **voz ativa**, com **preposição** antes do nome. Em *Necessita-se de voluntários para o hospital*, a passiva analítica *Voluntários para o hospital são necessitados* perde o sentido. Logo, essa conversão não é possível.
+A primeira grande função é a de **partícula apassivadora**, também chamada de **pronome apassivador**. Ela aparece junto a **verbo transitivo direto** ou **transitivo direto e indireto** e forma a **voz passiva sintética**. Nessa construção, o termo que seria objeto direto na voz ativa vira **sujeito paciente**, isto é, sofre a ação, e o verbo concorda com ele em número. Em "Fazem-se unhas", o sujeito paciente é "unhas", no plural, por isso o verbo vai para o plural. Em "Alugam-se casas", o sujeito paciente é "casas". O teste decisivo é a conversão para a **voz passiva analítica**, formada pelo verbo **ser** mais o particípio: "Unhas são feitas" e "Casas são alugadas". Se a conversão mantém o sentido, o **se** é apassivador.
 
-## Pronome reflexivo
+A segunda função é a de **índice de indeterminação do sujeito**. Aqui o **se** acompanha verbo **intransitivo**, **transitivo indireto** ou **de ligação**, sempre na **terceira pessoa do singular**, e indica que o sujeito existe, mas não pode ser identificado. Em "Necessita-se de voluntários para o hospital", alguém necessita, mas não sabemos quem. Em "Vive-se bem nesta cidade", o verbo viver é intransitivo. Em "É-se feliz com pouco", o verbo ser é de ligação. Como não há objeto direto que possa virar sujeito paciente, a conversão para a passiva analítica é impossível ou destrói o sentido: "Voluntários são necessitados" não significa a mesma coisa. Repare ainda que, com verbo transitivo indireto, o complemento vem introduzido por preposição: precisa-se **de** ajuda, acredita-se **em** milagres, trata-se **de** um caso raro.
 
-O **SE** é **pronome reflexivo** quando a ação praticada pelo sujeito recai sobre si mesmo. Em *Carolina vestiu-se perfeitamente*, Carolina praticou sobre si mesma o ato de se vestir.
+A terceira função é a de **pronome reflexivo**: a ação praticada pelo sujeito recai sobre ele mesmo, e o **se** exerce função sintática de complemento. Ele é **reflexivo direto** quando funciona como objeto direto, sem preposição, como em "O menino se olhava no espelho", em que o menino olhava a si mesmo. É **reflexivo indireto** quando funciona como objeto indireto, com preposição exigida ou subentendida, como em "O aluno resolveu dar-se uma chance", em que o aluno deu uma chance a si mesmo. Quando o sujeito é plural ou composto e a ação é mútua, temos o **pronome recíproco**: "Os dois boxeadores feriram-se" significa que um feriu o outro, e "O garoto e a garota beijaram-se" indica ação trocada entre os dois. O teste é trocar o **se** por "a si mesmo", no reflexivo, ou por "um ao outro", no recíproco.
 
-- **Direto**: complemento sem preposição — *O menino se olhava no espelho*.
-- **Indireto**: complemento com preposição — *O aluno resolveu dar-se uma chance*.
-- **Recíproco**: remete a um sujeito composto ou plural — *Os dois boxeadores feriram-se*; *O garoto e a garota beijaram-se*.
+A quarta função é a de **parte integrante do verbo**, típica dos **verbos pronominais**, que não existem ou mudam de sentido sem o pronome: arrepender-se, queixar-se, suicidar-se, atrever-se, dignar-se. Em "Ele se queixou do atendimento", retirar o **se** gera uma frase agramatical ou com outro sentido, e o pronome não exerce função sintática própria. Por fim, o **se** pode ser **conjunção subordinativa condicional**, equivalente a "caso", como em "Se você estudar, será aprovado", e **conjunção integrante**, introduzindo oração subordinada substantiva que exprime dúvida, como em "Não sei se ele virá". Há ainda a **partícula expletiva** ou de realce, que apenas enfatiza e pode ser retirada, como em "Vão-se os anéis, ficam os dedos".
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+![Diagrama das funções do SE: apassivadora, indeterminação, reflexivo, parte integrante do verbo e conjunção](images/funcoes-do-se.webp)
+
+O mecanismo que separa a partícula apassivadora do índice de indeterminação é a **transitividade verbal** combinada com a concordância. Na passiva sintética, existe um sujeito paciente determinado e o verbo concorda com ele: "Vende-se esta casa", no singular, e "Vendem-se estas casas", no plural. Na indeterminação, não há sujeito determinado e o verbo permanece obrigatoriamente na terceira pessoa do singular, mesmo que o complemento esteja no plural: "Precisa-se de vendedores experientes" nunca vira "precisam-se de vendedores" na norma culta. Esse é o erro de concordância mais cobrado em provas: o candidato vê um nome no plural depois do verbo e flexiona o verbo, esquecendo de verificar se há preposição e qual é a transitividade.
+
+Existe um caso-limite importante: o verbo transitivo direto com **objeto direto preposicionado**. Em construções como "Necessita-se de voluntários", a análise tradicional é a de índice de indeterminação, porque o verbo necessitar, nesse uso, pede complemento com preposição. Já em frases como "Ama-se a Deus sobre todas as coisas", parte da gramática tradicional discute se o **se** indetermina o sujeito, porque o objeto direto vem preposicionado e não pode funcionar como sujeito paciente. Para o ENEM, a regra prática continua valendo: havendo preposição obrigatória antes do nome e impossibilidade de passiva analítica com o mesmo sentido, trate o **se** como índice de indeterminação e mantenha o verbo no singular.
+
+Outro mecanismo essencial é distinguir reflexivo de parte integrante do verbo. Nos dois casos há sujeito determinado e ação voltada ao sujeito, mas só no reflexivo o **se** é complemento e pode ser substituído por "a si mesmo" ou reforçado por "a si próprio": "Ele se feriu" equivale a "Ele feriu a si mesmo". Já "Ele se arrependeu" não admite "Ele arrependeu a si mesmo", porque arrepender-se é pronominal e o **se** não é objeto de nada. O mesmo vale para queixar-se, suicidar-se e atrever-se. Verbos como sentar-se, levantar-se e deitar-se ocupam uma zona intermediária: muitos gramáticos os tratam como pronominais de uso consagrado, com **se** como parte integrante, embora a ideia reflexiva esteja presente no sentido.
+
+Também é preciso separar o **se** conjunção do **se** pronome. Como conjunção condicional, ele introduz uma **oração subordinada adverbial condicional** e pode ser trocado por "caso" ou "contanto que", com ajuste do verbo: "Se chover, ficaremos em casa" equivale a "Caso chova, ficaremos em casa". Como conjunção integrante, ele introduz uma **oração subordinada substantiva**, geralmente objetiva direta, com ideia de dúvida ou pergunta indireta, e a oração inteira pode ser substituída por "isso": "Perguntei se ela viria" equivale a "Perguntei isso". Nos dois casos, o **se** não acompanha um verbo como pronome oblíquo: ele liga orações. Por fim, a partícula expletiva aparece com verbos intransitivos de movimento ou mudança, como ir-se e rir-se, apenas realçando a espontaneidade: "Ele se foi sem dizer adeus" mantém o sentido sem o **se**, apenas perde a ênfase.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM raramente pede a classificação isolada do **se**. Ele embute a função em questões de concordância, de voz verbal, de reescrita e de efeito de sentido em textos reais, como anúncios, notícias e crônicas. A pegadinha mais frequente é a frase com nome no plural depois de verbo transitivo indireto: "Precisam-se de funcionários" parece concordar com "funcionários", mas o correto é "Precisa-se de funcionários", porque o sujeito é indeterminado. A pegadinha inversa é "Vende-se casas", em que o candidato mantém o singular por hábito, quando a norma culta exige "Vendem-se casas", pois "casas" é sujeito paciente.
+
+Outra armadilha é o reflexivo disfarçado de passiva. Em "Os alunos se abraçaram na formatura", não há voz passiva: os alunos agiram uns sobre os outros, e o **se** é recíproco. Tentar a passiva analítica gera algo como "Os alunos foram abraçados", que muda o sentido, pois sugere que outra pessoa os abraçou. O teste da conversão precisa preservar o sentido, não apenas produzir uma frase gramatical. Do mesmo modo, "Carolina vestiu-se perfeitamente" não admite passiva sem mudar o agente: quem vestiu Carolina foi ela mesma.
+
+E há a pegadinha da parte integrante: em "Ele se suicidou", classificar o **se** como reflexivo direto é o erro esperado, porque suicidar-se é verbo pronominal e o pronome não é objeto direto. Guarde o roteiro de decisão: primeiro pergunte se o **se** liga orações; se não liga, verifique se o verbo é pronominal; depois, se há sujeito determinado que age sobre si ou sobre o outro; por fim, entre apassivadora e indeterminação, decida pela transitividade, pela preposição e pelo teste da passiva analítica.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere o anúncio completo de uma imobiliária: "Alugam-se apartamentos mobiliados. Precisa-se de fiador com renda comprovada. Se o interessado se arrepender, poderá desistir em sete dias." A tarefa é classificar os quatro usos do **se** e justificar cada um.
+
+Primeiro uso, em "Alugam-se apartamentos mobiliados": o verbo alugar é transitivo direto, o termo "apartamentos mobiliados" não vem com preposição e sofre a ação. O teste confirma: "Apartamentos mobiliados são alugados" mantém o sentido. Logo, o **se** é **partícula apassivadora**, forma voz passiva sintética e o verbo concorda no plural com o sujeito paciente.
+
+Segundo uso, em "Precisa-se de fiador com renda comprovada": o verbo precisar é transitivo indireto e exige a preposição **de**. Não sabemos quem precisa, e a conversão "Fiador é precisado" destrói o sentido. Logo, o **se** é **índice de indeterminação do sujeito**, a voz é ativa e o verbo fica na terceira pessoa do singular, mesmo se o complemento fosse plural, como em "Precisa-se de fiadores".
+
+Terceiro uso, em "Se o interessado se arrepender": o primeiro **se** introduz uma condição para a desistência e pode ser trocado por "caso", com o verbo no subjuntivo: "Caso o interessado se arrependa, poderá desistir". Logo, é **conjunção subordinativa condicional**. Quarto uso, o segundo **se** da mesma oração: arrepender-se é verbo pronominal, o pronome não pode ser retirado nem trocado por "a si mesmo". Logo, é **parte integrante do verbo**.
 
 ## Pontos-chave
 
-- **Partícula apassivadora**: o **SE** marca a **voz passiva sintética** e a frase pode ir para a analítica, como *Unhas são feitas*.
-- **Índice de indeterminação do sujeito**: sujeito **indeterminado**, **voz ativa** e passiva analítica impossível, pois perde o sentido.
-- **Pronome reflexivo**: a ação do sujeito recai sobre si mesmo, como em *Carolina vestiu-se perfeitamente*.
-- Reflexivo **direto** é sem preposição, **indireto** é com preposição e **recíproco** remete a sujeito composto ou plural.
+- **Partícula apassivadora**: verbo transitivo direto, sujeito paciente e passiva analítica possível com o mesmo sentido, como em "Vendem-se casas".
+- **Índice de indeterminação**: verbo intransitivo, transitivo indireto ou de ligação, sujeito desconhecido, verbo sempre na terceira pessoa do singular e passiva impossível.
+- **Reflexivo e recíproco**: o sujeito age sobre si mesmo, como objeto direto ou indireto, ou os sujeitos agem um sobre o outro.
+- **Parte integrante do verbo**: verbos pronominais como arrepender-se e queixar-se não existem sem o **se**, que não tem função sintática própria.
+- **Conjunção**: condicional, equivalente a "caso", ou integrante, introduzindo dúvida que pode ser substituída por "isso".

@@ -1,41 +1,170 @@
 [
   {
     "id": "q-1",
-    "topic": "Artigo definido e indefinido",
-    "question": "Um aluno compara as frases “Comprei a casa” e “Comprei uma casa” e conclui que a troca do artigo alterou apenas um aspecto da determinação do substantivo. Qual conclusão está correta?",
+    "topic": "Coesão referencial",
+    "question": "Uma biblioteca foi inaugurada no bairro. A biblioteca já recebeu centenas de leitores. A troca de “uma biblioteca” para “a biblioteca” indica que:",
     "options": [
-      "O gênero mudou de feminino para masculino, embora o singular tenha sido mantido.",
-      "A determinação permaneceu precisa, embora a forma do artigo tenha sido trocada.",
-      "A determinação mudou de precisa para vaga, embora feminino e singular se mantenham.",
-      "O número mudou de singular para plural, embora o feminino tenha sido mantido."
+      "a segunda biblioteca é diferente da primeira",
+      "o elemento, apresentado como novo, passa a ser retomado como conhecido",
+      "houve erro de concordância no texto",
+      "o artigo definido torna a biblioteca genérica",
+      "a biblioteca deixou de existir"
     ],
-    "answerIndex": 2,
-    "explanation": "“A” é artigo definido e determina “casa” de maneira precisa, enquanto “uma” é indefinido e a determina de maneira vaga; ambos indicam feminino e singular. A última alternativa é tentadora por notar a troca da forma, mas erra ao manter a determinação como precisa nas duas frases."
+    "answerIndex": 1,
+    "explanation": "Correta: o indefinido apresenta o elemento novo e o definido o retoma como identificável, marcando coesão referencial. A primeira opção falha porque é a mesma biblioteca. A terceira falha: não há erro. A quarta falha: o definido particulariza a retomada, não generaliza aqui. A quinta falha: nada indica desaparecimento."
   },
   {
     "id": "q-2",
-    "topic": "Artigo indefinido",
-    "question": "Na frase “Comprei umas casas”, um colega afirma que o artigo reúne três informações sobre o substantivo. Qual análise está correta?",
+    "topic": "Valor semântico",
+    "question": "Em “O cachorro é o melhor amigo do homem”, o artigo definido em “O cachorro” produz o efeito de:",
     "options": [
-      "Indica masculino e plural, determinando o substantivo de maneira vaga.",
-      "Indica feminino e singular, determinando o substantivo de maneira vaga.",
-      "Indica feminino e plural, determinando o substantivo de maneira vaga.",
-      "Indica feminino e plural, determinando o substantivo de maneira precisa."
+      "particularizar um animal específico da vizinhança",
+      "indicar posse do homem sobre o animal",
+      "generalizar, representando toda a espécie",
+      "indeterminar o substantivo",
+      "transformar cachorro em adjetivo"
     ],
     "answerIndex": 2,
-    "explanation": "“Umas” pertence aos artigos indefinidos, logo determina “casas” de maneira vaga, indicando feminino e plural. A segunda alternativa acerta gênero e número, mas inverte a função do artigo ao atribuir-lhe determinação precisa, própria de “as”."
+    "explanation": "Correta: o definido pode generalizar, representando a espécie inteira. A primeira falha: não há animal específico identificado. A segunda falha: posse seria marcada por possessivo ou preposição. A quarta falha: indeterminar é papel típico do indefinido. A quinta falha: cachorro continua substantivo."
   },
   {
     "id": "q-3",
-    "topic": "Artigo definido e indefinido",
-    "question": "Um aluno completa duas frases: I. “Comprei ___ casa”, com determinação vaga. II. “Comprei ___ casas”, com determinação precisa. Qual sequência preenche corretamente as lacunas, nessa ordem?",
+    "topic": "Artigo x pronome oblíquo",
+    "question": "Assinale a frase em que a palavra “a” é artigo definido:",
     "options": [
-      "a — umas",
-      "uma — as",
-      "umas — as",
-      "uma — a"
+      "Ela a entregou ao professor.",
+      "Eu a vi ontem na feira.",
+      "Vi a prova sobre a mesa.",
+      "Ele a chamou pelo nome.",
+      "Nós a conhecemos bem."
+    ],
+    "answerIndex": 2,
+    "explanation": "Correta: em “Vi a prova”, o a acompanha e determina o substantivo prova, logo é artigo. Nas demais, a substitui um substantivo e funciona como objeto do verbo (entregou, vi, chamou, conhecemos), sendo pronome oblíquo."
+  },
+  {
+    "id": "q-4",
+    "topic": "Um: artigo x numeral",
+    "question": "Em qual frase a palavra “um” é numeral cardinal?",
+    "options": [
+      "Chegou um homem procurando você.",
+      "Ele tem um jeito estranho de falar.",
+      "Um dia a gente se encontra.",
+      "Comprei um livro, e não dois.",
+      "Era uma vez um rei muito rico."
+    ],
+    "answerIndex": 3,
+    "explanation": "Correta: em “um livro, e não dois”, um indica quantidade exata em oposição a dois, logo é numeral. Nas demais, um/uma apenas indetermina o substantivo (um homem qualquer, um dia qualquer, um jeito, um rei), sendo artigo indefinido."
+  },
+  {
+    "id": "q-5",
+    "topic": "Contrações",
+    "question": "Na frase “Passamos pela ponte e chegamos à cidade”, as formas “pela” e “à” resultam, respectivamente, da contração de:",
+    "options": [
+      "por + a e a + a",
+      "para + a e a + a",
+      "por + a e há + a",
+      "per + a e a + há",
+      "por + ela e a + ela"
+    ],
+    "answerIndex": 0,
+    "explanation": "Correta: pela = por + a (preposição por + artigo a) e à = a + a (preposição a + artigo a, crase). As demais trocam a preposição por para/per, usam o verbo haver (há) ou o pronome ela, o que não corresponde às formas."
+  },
+  {
+    "id": "q-6",
+    "topic": "Substantivação",
+    "question": "Em “O não você já tem; agora busque o sim”, ocorre substantivação porque:",
+    "options": [
+      "não e sim viraram verbos",
+      "o artigo transformou advérbios em substantivos",
+      "não e sim são artigos definidos",
+      "o artigo foi omitido antes dos advérbios",
+      "não e sim funcionam como adjetivos"
     ],
     "answerIndex": 1,
-    "explanation": "“Uma” é indefinido, feminino e singular, adequado à determinação vaga de “casa”; “as” é definido, feminino e plural, adequado à determinação precisa de “casas”. A sequência “uma — a” é tentadora porque acerta a primeira lacuna e a precisão da segunda, mas “a” é singular e não acompanha “casas”."
+    "explanation": "Correta: o artigo o anteposto a não e sim (advérbios) os transforma em substantivos. A primeira falha: não viraram verbos. A terceira falha: artigos são o/a/os/as e um/uma/uns/umas. A quarta falha: o artigo está presente. A quinta falha: eles funcionam como nomes, não como qualidades."
+  },
+  {
+    "id": "q-7",
+    "topic": "Ausência do artigo",
+    "question": "A diferença de sentido entre “Não tenho tempo” e “Não tenho o tempo necessário” está em que:",
+    "options": [
+      "a primeira frase é gramaticalmente incorreta",
+      "na primeira, tempo é genérico; na segunda, é um tempo específico e delimitado",
+      "na segunda, tempo virou verbo",
+      "o artigo muda o gênero de tempo",
+      "as duas frases têm exatamente o mesmo sentido"
+    ],
+    "answerIndex": 1,
+    "explanation": "Correta: sem artigo, tempo é tomado em geral; com o artigo definido e o adjetivo necessário, trata-se de um tempo específico. A primeira falha: a frase é correta. A terceira e a quarta falham: tempo segue substantivo masculino. A quinta falha: há diferença de sentido."
+  },
+  {
+    "id": "q-8",
+    "topic": "Artigo com nomes próprios",
+    "question": "Assinale a frase em que o uso do artigo está de acordo com a norma formal:",
+    "options": [
+      "Moro no São Paulo há dez anos.",
+      "Viajou para a Lisboa no verão.",
+      "O Brasil sediará o evento e ele mora em São Paulo.",
+      "Chegou o Lisboa ontem à noite.",
+      "Ele nasceu na o Bahia."
+    ],
+    "answerIndex": 2,
+    "explanation": "Correta: usa-se artigo com o Brasil e sem artigo com a cidade São Paulo. As demais colocam artigo indevido antes de cidades (no São Paulo, a Lisboa, o Lisboa) ou forma impossível (na o Bahia)."
+  },
+  {
+    "id": "q-9",
+    "topic": "Todo x todo o",
+    "question": "Em “Todo aluno deve revisar o conteúdo”, a ausência de artigo após “todo” indica sentido de:",
+    "options": [
+      "totalidade de um grupo específico",
+      "aluno conhecido do leitor",
+      "aluno inteiro, completo",
+      "qualquer aluno, cada aluno",
+      "nenhum aluno"
+    ],
+    "answerIndex": 3,
+    "explanation": "Correta: todo sem artigo, no singular, significa qualquer/cada. Totalidade e ideia de inteiro aparecem com artigo (todo o conteúdo, todos os alunos). Conhecido do leitor seria efeito do definido, ausente aqui. Nenhum inverte o sentido."
+  },
+  {
+    "id": "q-10",
+    "topic": "Pronome demonstrativo",
+    "question": "Em “O que você disse é verdade”, a palavra “o” é:",
+    "options": [
+      "artigo definido que acompanha um substantivo oculto",
+      "pronome oblíquo objeto de disse",
+      "numeral",
+      "preposição",
+      "pronome demonstrativo, equivalente a aquilo"
+    ],
+    "answerIndex": 4,
+    "explanation": "Correta: o equivale a aquilo (Aquilo que você disse) e não acompanha substantivo, sendo pronome demonstrativo. Não é artigo porque não determina nome algum; não é oblíquo porque não é objeto de disse; não é preposição nem numeral."
+  },
+  {
+    "id": "q-11",
+    "topic": "Generalização com indefinido",
+    "question": "Em “Um professor precisa de paciência”, o artigo indefinido produz efeito de:",
+    "options": [
+      "identificar um professor já mencionado",
+      "substantivar o verbo precisar",
+      "indicar quantidade exata de professores",
+      "marcar posse",
+      "generalizar, valendo para qualquer professor"
+    ],
+    "answerIndex": 4,
+    "explanation": "Correta: a frase vale para qualquer professor, generalização feita com o indefinido. Não há professor já mencionado nem quantidade exata; não há posse nem substantivação de precisar."
+  },
+  {
+    "id": "q-12",
+    "topic": "Crase e artigo",
+    "question": "Em “Ele se referiu a alunas dedicadas”, não há crase porque:",
+    "options": [
+      "o a é apenas preposição, sem artigo definido depois dele",
+      "alunas é palavra masculina",
+      "dedicadas é verbo",
+      "a frase está no passado",
+      "alunas está no singular"
+    ],
+    "answerIndex": 0,
+    "explanation": "Correta: há só a preposição a, sem o artigo as; com artigo, seria às alunas da turma. Alunas é feminino e plural, dedicadas é adjetivo, e o tempo verbal não interfere na crase."
   }
 ]

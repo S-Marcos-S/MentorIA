@@ -1,42 +1,49 @@
-# Português
+# 23 - Português
 
-- Matéria/grupo: Vestibular · Linguagens
-- Tema: Português
-- Duração estimada: 10 min
-- Flashcards cobertos: 7
-- Gerada em: 2026-12-21
+## 1. Intuição e Cenário Real
 
-Nesta aula de Português, vamos organizar conceitos de gramática e de leitura que costumam ser confundidos. Veremos **complemento nominal**, **pronomes**, **modos verbais**, **período composto** e **discurso indireto livre**.
+Uma questão típica do ENEM apresenta um trecho literário curto e pergunta quem está falando, a quem um pronome se refere ou que efeito um modo verbal produz. Quem tenta responder só com a intuição de leitura costuma errar, porque o texto foi construído justamente para embaralhar as vozes. A boa notícia é que esses embaralhamentos deixam rastros gramaticais: um pronome aponta para alguém, um verbo no subjuntivo entrega uma hipótese, uma oração subordinada revela uma dependência. Esta aula é uma revisão integrada desses rastros. Vamos conectar seis blocos que parecem separados — **complemento nominal**, **pronomes**, **modos verbais**, **período composto**, **coordenação e subordinação** e **discurso indireto livre** — e mostrar como, juntos, eles viram uma ferramenta de leitura.
 
-## Complemento nominal
-O **complemento nominal** é um termo obrigatoriamente **preposicionado**. Ele acompanha nomes: **substantivo abstrato**, **adjetivo** e **advérbio**.
+Pense num trecho qualquer de romance: "Ele olhou a carta com medo de abri-la. Que bobagem, era só uma cobrança! Se fosse algo grave, já teriam telefonado." Para entender a cena, você precisa saber que "de abri-la" completa o substantivo "medo", que "ele" retoma a personagem, que "fosse" no subjuntivo marca uma hipótese descartada e que "Que bobagem" é pensamento da personagem, não opinião do narrador. Cada bloco desta aula resolve um pedaço desse quebra-cabeça.
 
-## Pronomes pessoais: reto e oblíquo
-O **pronome pessoal reto** substitui as pessoas do discurso: **eu, tu, ele, nós, vós, eles**. O **oblíquo** atua como **complemento** e pode vir com ou sem preposição. Com preposição, é **tônico** (mim, ti, ele); sem, é **átono** (me, te, se, lhe, nos).
+## 2. Fundamentos Básicos
 
-## Possessivo, indefinido e interrogativo
-- **Possessivo**: indica **posse**.
-- **Indefinido**: indica a **imprecisão do verbo**; pode **generalizar** ou **modalizar** (restringir).
-- **Interrogativo**: traduz uma **interrogação**.
+O **complemento nominal** é um termo **obrigatoriamente preposicionado** que completa o sentido de um nome: **substantivo abstrato** ("medo **de altura**", "necessidade **de ajuda**"), **adjetivo** ("capaz **de tudo**", "fiel **aos princípios**") ou **advérbio** ("longe **de casa**", "perto **da escola**"). Ele é termo integrante da oração: sem ele, o nome fica incompleto, porque esses nomes pedem um alvo ou um conteúdo. Não confunda com o **adjunto adnominal**, que apenas caracteriza um substantivo e pode vir sem preposição: em "o amor **da mãe**", a mãe é quem sente, valor ativo, e o termo é adjunto; em "o amor **à mãe**", a mãe é o alvo do sentimento, valor passivo, e o termo é complemento nominal. O teste do agente e do paciente resolve a maioria dos casos.
 
-## Modos verbais
-- **Indicativo**: indica **certeza**.
-- **Subjuntivo**: indica **possibilidade** e **incerteza**.
-- **Imperativo**: indica **ordem**, **pedido** etc.
+Os **pronomes** substituem ou acompanham nomes e são a cola da coesão textual. Os **pessoais do caso reto** (eu, tu, ele, ela, nós, vós, eles, elas) exercem a função de sujeito. Os **oblíquos** atuam como complemento: os **átonos** (me, te, se, o, a, lhe, nos, vos, os, as, lhes) vêm sem preposição, grudados ao verbo; os **tônicos** (mim, ti, ele, ela, si, nós, vós, eles, elas) vêm precedidos de preposição, como em "para **mim**", "entre **ti** e ele". Atenção: depois de preposição usa-se o tônico, mas se o pronome é sujeito de um infinitivo, volta o reto: "para **eu** fazer", e não "para mim fazer". Os **possessivos** (meu, teu, seu, nosso, vosso) indicam posse e concordam com a coisa possuída, não com o possuidor. Os **indefinidos** (alguém, ninguém, tudo, nada, algum, nenhum, cada, qualquer) referem-se à terceira pessoa de modo vago ou impreciso, podendo generalizar ("**Todos** merecem respeito") ou restringir ("**Alguns** alunos faltaram"). Os **interrogativos** (quem, que, qual, quanto) introduzem perguntas diretas ou indiretas: "**Quem** chegou?", "Não sei **qual** é o caminho".
 
-## Período composto
-O **período composto** apresenta **mais de um verbo**. Por isso, ele é formado por **mais de uma oração**.
+Os **modos verbais** expressam a atitude de quem fala diante do fato. O **indicativo** apresenta o fato como certo ou real, nos planos do passado, do presente e do futuro: "Ele **chegou**", "Ele **chega** amanhã". O **subjuntivo** apresenta o fato como possível, duvidoso, desejado ou hipotético, quase sempre em oração subordinada: "Espero que ele **chegue**", "Se ele **chegasse**, sairíamos". O **imperativo** expressa ordem, pedido, conselho ou súplica: "**Chegue** cedo", "Não **desista**". O mesmo verbo muda de efeito conforme o modo: "Você **vem**" afirma; "talvez você **venha**" duvida; "**venha**" ordena ou convida.
 
-## Coordenação e subordinação
-Na **coordenação**, há **independência gramatical** (verbo, sujeito etc.) e apenas **dependência semântica**. Na **subordinação**, a dependência é **semântica e gramatical**, como quando o **que** retoma **o lixo**.
+O **período composto** é o período com mais de uma oração, isto é, mais de um verbo ou locução verbal. Na **coordenação**, as orações são sintaticamente independentes, cada uma com sujeito e predicado próprios, ligadas apenas pelo sentido: "O lixo foi recolhido, **mas** a rua continuou suja". Na **subordinação**, uma oração depende gramaticalmente da outra e exerce uma função dentro dela: em "O lixo **que** estava na esquina foi recolhido", o "que" retoma "o lixo" e a oração subordinada caracteriza esse substantivo. A subordinação pode ser substantiva (a oração vale por um substantivo), adjetiva (vale por um adjetivo, introduzida por pronome relativo) ou adverbial (vale por um advérbio, indicando causa, tempo, condição etc.).
 
-## Discurso indireto livre
-Nele, o narrador traz a **voz do personagem mesclada à sua própria voz**, sem marca que indique essa mudança. Em “E a moléstia, e o médico?”, quem pergunta é o **personagem**, não o narrador; é preciso **interpretar**.
+## 3. Aprofundamento Técnico e Mecanismos
+
+![Diagrama de revisão integrada: complemento nominal, pronomes, modos verbais, período composto e discurso indireto livre](images/portugues-revisao.webp)
+
+O **discurso indireto livre** é o ponto em que todos os blocos se encontram. Para entendê-lo, compare as três formas de reproduzir a fala ou o pensamento de uma personagem. No **discurso direto**, a fala aparece literal, marcada por aspas ou travessão e verbo de elocução: Ele pensou: "Que bobagem, é só uma cobrança!". No **discurso indireto**, o narrador reconta com as próprias palavras, usando conjunção integrante e ajustando pessoa e tempo: Ele pensou **que** era só uma cobrança. No **discurso indireto livre**, a voz da personagem se mistura à do narrador sem nenhuma marca: sem aspas, sem travessão, sem "pensou que". O texto segue em terceira pessoa e no tempo da narração, mas carrega a emoção, a pergunta ou o julgamento da personagem: "Ele olhou a carta. Que bobagem, era só uma cobrança! E a moléstia, e o médico?" Em "E a moléstia, e o médico?", quem pergunta é a personagem, não o narrador, e só a interpretação, apoiada nas marcas gramaticais, revela isso.
+
+As marcas que denunciam o indireto livre são justamente os temas desta aula. Os pronomes permanecem na terceira pessoa, como na narração, mas os advérbios e expressões de tempo se ancoram no presente da personagem: "hoje", "agora", "amanhã" aparecem dentro de uma narração no passado. Os modos e tempos verbais também se misturam: o pretérito imperfeito e o futuro do pretérito do indicativo ("ela **ia** perder o ônibus") carregam a expectativa da personagem. Perguntas e exclamações sem verbo de elocução, interjeições e juízos de valor ("Que beleza!", dito com ironia) são sinais fortes de que a consciência da personagem invadiu a narração. O efeito é aproximar o leitor da interioridade da personagem sem interromper a narrativa, recurso central em autores como Machado de Assis, Graciliano Ramos e Clarice Lispector.
+
+Essa integração aparece também fora da literatura. Num texto argumentativo, o complemento nominal e os pronomes garantem precisão e coesão: trocar "a defesa **dos direitos**" (complemento, os direitos são o alvo) por uma forma vaga enfraquece o argumento, e um pronome possessivo ambíguo ("Ele entregou o livro ao irmão porque **seu** prazo venceu" — prazo de quem?) compromete a clareza. Os modos verbais regulam o grau de compromisso do autor: o indicativo afirma a tese, o subjuntivo apresenta hipóteses e concessões ("embora **haja** avanços..."), e o imperativo aparece nas propostas de intervenção da redação ("**Cabe** ao governo... ", "É preciso que se **invista**..."). E a escolha entre coordenação e subordinação organiza a hierarquia das ideias: coordenar coloca fatos lado a lado; subordinar mostra que um fato é causa, condição ou ressalva do outro.
+
+Um cuidado técnico final: pronome indefinido não indica "imprecisão do verbo", como às vezes se lê em resumos apressados. Ele indica referência vaga ou imprecisa a seres e quantidades, e seu efeito pode ser generalizar, restringir ou modalizar a afirmação. Da mesma forma, o subjuntivo não é apenas "incerteza": ele também expressa desejo, ordem indireta, hipótese e concessão, sempre marcando que o fato não é apresentado como realidade consumada. Precisão nesses conceitos é o que separa a alternativa correta das distratoras bem escritas.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+No ENEM, gramática aparece quase sempre a serviço da leitura. Os padrões mais comuns são: identificar a quem um pronome se refere; reconhecer o efeito de um modo verbal (certeza, hipótese, ordem); perceber a relação entre orações coordenadas ou subordinadas; e distinguir a voz do narrador da voz da personagem em trechos com discurso indireto livre. A estratégia é sempre voltar ao texto e procurar a marca gramatical que sustenta cada alternativa, eliminando as que exigem uma marca inexistente.
+
+As pegadinhas clássicas são cinco. Primeira: confundir complemento nominal com adjunto adnominal quando ambos vêm com "de"; use o teste do agente e do paciente e lembre que complemento só acompanha substantivo abstrato, adjetivo ou advérbio. Segunda: tratar "mim" como sujeito em "para mim fazer"; antes de infinitivo com sujeito próprio, o correto é "para eu fazer". Terceira: achar que todo verbo no subjuntivo indica dúvida, ignorando desejo e concessão. Quarta: classificar como coordenação um período em que o "que" é pronome relativo retomando um substantivo, o que caracteriza subordinação adjetiva. Quinta: atribuir ao narrador uma pergunta ou exclamação que, no indireto livre, pertence à personagem; se não há verbo de elocução nem aspas, desconfie e pergunte quem teria motivo para pensar aquilo naquele instante.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Leia o trecho: "Marina relia a mensagem com uma esperança teimosa de que ele respondesse. Bobagem esperar! Se quisesse falar, já teria falado. Amanhã ela apagaria tudo, sem falta."
+
+Primeiro passo: o complemento nominal. Em "esperança **de que ele respondesse**", o termo preposicionado completa o substantivo abstrato "esperança", indicando seu conteúdo; é complemento nominal, e dentro dele há uma oração subordinada com o subjuntivo "respondesse", que marca o fato como desejado, não realizado. Segundo passo: os pronomes. "Ele" retoma o interlocutor esperado, e "ela", na última frase, retoma Marina; os possessivos não aparecem, mas o indefinido "tudo" generaliza o que será apagado. Terceiro passo: os modos. "Relia" está no indicativo, fato narrado como real; "quisesse" e "teria falado" constroem uma hipótese contrária aos fatos, reforçando que ele não quer falar. Quarto passo: as vozes. "Bobagem esperar!" não tem aspas nem verbo de elocução, e "Amanhã ela apagaria tudo" mistura o "amanhã" da personagem com a terceira pessoa e o futuro do pretérito da narração. Conclusão: esses dois trechos são discurso indireto livre, e o efeito é mostrar a decisão de Marina por dentro, com a irritação dela tingindo a voz do narrador. Uma questão que perguntasse "quem considera bobagem esperar?" teria como resposta Marina, e não o narrador.
 
 ## Pontos-chave
 
-- Complemento nominal: termo obrigatoriamente preposicionado que acompanha substantivo abstrato, adjetivo e advérbio.
-- Pronomes: reto substitui pessoas do discurso; oblíquo complementa (tônico com preposição, átono sem); possessivo indica posse, indefinido imprecisão e interrogativo interrogação.
-- Modos verbais: indicativo indica certeza; subjuntivo, possibilidade e incerteza; imperativo, ordem e pedido.
-- Período composto tem mais de um verbo e mais de uma oração; coordenação tem independência gramatical, subordinação tem dependência gramatical e semântica.
-- Discurso indireto livre: a voz do personagem aparece mesclada à do narrador, sem marca dessa mudança.
+- Complemento nominal é termo obrigatoriamente preposicionado que completa substantivo abstrato, adjetivo ou advérbio, com valor de alvo ou conteúdo; adjunto adnominal apenas caracteriza o substantivo e pode indicar o agente.
+- Pronome reto é sujeito, oblíquo é complemento (átono sem preposição, tônico com preposição); possessivo indica posse, indefinido refere de modo vago generalizando ou restringindo, interrogativo introduz pergunta direta ou indireta.
+- Indicativo apresenta o fato como certo, subjuntivo como possível, desejado ou hipotético, e imperativo como ordem, pedido ou conselho.
+- Período composto tem mais de uma oração: na coordenação elas são independentes e ligadas pelo sentido; na subordinação uma depende gramaticalmente da outra, como quando o "que" relativo retoma um substantivo.
+- No discurso indireto livre, a voz da personagem se mistura à do narrador sem aspas nem verbo de elocução; perguntas, exclamações, advérbios como "hoje" e "amanhã" e juízos de valor denunciam quem realmente pensa ou fala.
