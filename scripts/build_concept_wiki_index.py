@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
 """
-Scans all MentorIA lesson markdown texts (lesson.md), extracts bold concept terms,
-matches them against existing lessons (Tier 2 full lessons) and core concept definitions (Tier 1 quick glossaries):
-  1. content/concept_wiki_index.json (offline lookup map for instant navigation)
-  2. app/src/main/assets/seed_concept_wiki_index.json (bundled with Android app)
-  3. content/curriculum/concept_queue.json (curated queue of concepts pending micro-lessons)
-"""
+build_concept_wiki_index.py
 
-from __future__ import annotations
+Scans all ENEM lessons for key concepts (**bold terms** and official curriculum topics).
+Maps concepts to:
+1. Tier 1: Direct definition bottom sheet (e.g. "massa", "coesão", "adesão", "densidade", "pH")
+2. Tier 2: Dedicated complete lessons (e.g. "Ciclo Celular", "Mitose", "Origem da Vida")
+
+Ensures strict stopword filtering (no generic verbs like "são", "como", "para")
+and outputs:
+- app/src/main/assets/seed_concept_wiki_index.json (bundled directly in APK)
+- content/curriculum/concept_queue.json (pending concept lessons queue)
+"""
 
 import json
 import re
-import shutil
 import sys
 import unicodedata
 from collections import Counter
@@ -25,10 +28,122 @@ STOPWORDS = {
     "importante", "dica", "passo 1", "passo 2", "passo 3", "primeiro", "segundo",
     "conclusão", "resumo", "observação", "detalhe", "questão", "gabarito", "resposta",
     "alternativa a", "alternativa b", "alternativa c", "alternativa d", "alternativa e",
+    # Common verbs, auxiliaries and forms
+    "sao", "e", "foi", "eram", "sera", "serao", "tem", "temos", "têm", "ha", "havia",
+    "fazer", "feito", "pode", "podem", "deve", "devem", "esta", "estao", "ficam",
+    "torna", "tornam", "serve", "possuem", "diz", "dizem", "veja", "vemos",
+    # Prepositions, conjunctions, pronouns
+    "para", "por", "mas", "com", "sem", "sob", "sobre", "entre", "contra", "ate", "desde", "apos",
+    "como", "cada", "nos", "vos", "lhes", "meu", "seu", "teu", "nosso", "vosso", "este", "esta", "estes", "estas",
+    "esse", "essa", "esses", "essas", "aquele", "aquela", "aqueles", "aquelas", "isto", "isso", "aquilo",
+    "onde", "quando", "quanto", "quantos", "quanta", "quantas", "qual", "quais", "quem", "cujo", "cuja",
+    "muito", "muitos", "pouco", "poucos", "todo", "toda", "todos", "todas", "outro", "outra", "outros", "outras",
+    "algum", "alguma", "alguns", "algumas", "nenhum", "nenhuma", "mesmo", "mesma", "mesmos", "mesmas",
+    "proprio", "propria", "tal", "tais", "assim", "logo", "portanto", "pois", "alem", "alias", "contudo",
+    "todavia", "entretanto", "no entanto", "entao", "ora",
+    # Editorial and generic markers
+    "caso", "fato", "forma", "modo", "parte", "tipo", "tipos", "lado", "vez", "vezes", "grau", "meio",
+    "item", "itens", "dicas", "obs", "passo", "passos", "fase", "fases", "etapa", "etapas", "ponto",
+    "pontos", "valor", "valores", "nivel", "niveis", "dia", "dias", "ano", "anos", "mes", "meses",
+    "hora", "horas", "minuto", "minutos", "segundo", "segundos", "padrao", "regra", "regras",
+    "nome", "nomes", "grupo", "grupos", "classe", "classes", "sistema", "sistemas",
+    # Affixes and fragments
+    "oso", "ico", "cao", "acao", "ste", "ras", "cia", "ato", "eto", "ito", "2 4", "- o", "o -",
 }
 
 # Rich high-yield definitions for terms that do NOT require a full lesson, but need an instant bottom-sheet meaning!
 CORE_CONCEPT_DEFINITIONS = {
+    "coesao": {
+        "term": "Coesão",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia / Química",
+        "accentColor": "#0CA678",
+        "definition": "Propriedade das moléculas de uma substância se manterem unidas entre si por forças atrativas intermoleculares (na água, geradas por pontes de hidrogênio, causando alta tensão superficial). Na Redação do ENEM (Competência 4), refere-se à ligação lógica e gramatical entre orações e parágrafos por meio de conectivos e pronomes.",
+    },
+    "adesao": {
+        "term": "Adesão",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia / Química",
+        "accentColor": "#0CA678",
+        "definition": "Capacidade das moléculas de água de se ligarem a outras superfícies polares ou carregadas eletricamente. Em conjunto com a coesão, viabiliza o fenômeno da capilaridade e o transporte ascendente de seiva bruta no xilema das plantas (Teoria de Dixon).",
+    },
+    "capilaridade": {
+        "term": "Capilaridade",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia / Física",
+        "accentColor": "#0CA678",
+        "definition": "Fenômeno físico em que líquidos sobem ou descem espontaneamente por tubos finos (capilares) devido à ação combinada das forças de adesão (líquido com as paredes do tubo) e de coesão (moléculas do líquido entre si).",
+    },
+    "tensao superficial": {
+        "term": "Tensão Superficial",
+        "subjectId": "enem-fisica",
+        "subjectName": "Física / Biologia",
+        "accentColor": "#FD7E14",
+        "definition": "Força atrativa coesiva entre as moléculas da superfície de um líquido que cria uma película elástica resistente. Permite que pequenos insetos caminhem sobre a água e exige surfactantes nos alvéolos pulmonares humanos para evitar o colapso respiratório.",
+    },
+    "soluto": {
+        "term": "Soluto",
+        "subjectId": "enem-quimica",
+        "subjectName": "Química",
+        "accentColor": "#E64980",
+        "definition": "Substância que se dispersa ou se dissolve em um solvente para formar uma solução homogênea. Exemplo: cloreto de sódio ($NaCl$) ou glicose dissolvidos em água.",
+    },
+    "solvente": {
+        "term": "Solvente",
+        "subjectId": "enem-quimica",
+        "subjectName": "Química",
+        "accentColor": "#E64980",
+        "definition": "Meio dispersante que dissolve o soluto em uma solução homogênea. A água é denominada 'solvente universal' por sua capacidade de dissolver ampla gama de substâncias polares e iônicas.",
+    },
+    "solucao": {
+        "term": "Solução",
+        "subjectId": "enem-quimica",
+        "subjectName": "Química",
+        "accentColor": "#E64980",
+        "definition": "Mistura homogênea formada por duas ou mais substâncias (soluto e solvente) com composição e propriedades uniformes em toda a sua extensão.",
+    },
+    "eletronegatividade": {
+        "term": "Eletronegatividade",
+        "subjectId": "enem-quimica",
+        "subjectName": "Química",
+        "accentColor": "#E64980",
+        "definition": "Tendência que o núcleo de um átomo possui de atrair pares de elétrons compartilhados em uma ligação química covalente (escala decrescente: F > O > N > Cl > Br > I > S > C > P > H).",
+    },
+    "calor especifico": {
+        "term": "Calor Específico",
+        "subjectId": "enem-fisica",
+        "subjectName": "Física / Biologia",
+        "accentColor": "#FD7E14",
+        "definition": "Quantidade de calor necessária para variar em 1°C a temperatura de 1 grama de uma substância. O alto calor específico da água ($1\\text{ cal/g}^\\circ\\text{C}$) atua como moderador térmico essencial para a homeostase dos seres vivos e para o clima terrestre.",
+    },
+    "calor latente": {
+        "term": "Calor Latente",
+        "subjectId": "enem-fisica",
+        "subjectName": "Física",
+        "accentColor": "#FD7E14",
+        "definition": "Quantidade de energia térmica trocada por unidade de massa durante uma mudança de estado de agregação da matéria, ocorrendo a temperatura constante ($Q = m \\cdot L$).",
+    },
+    "pressao osmotica": {
+        "term": "Pressão Osmótica",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia / Química",
+        "accentColor": "#0CA678",
+        "definition": "Pressão hidrostática externa que deve ser aplicada sobre uma solução para impedir a passagem espontânea de solvente por osmose através de uma membrana semipermeável.",
+    },
+    "difusao": {
+        "term": "Difusão",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia",
+        "accentColor": "#0CA678",
+        "definition": "Transporte passivo de partículas (soluto) do meio de maior concentração para o de menor concentração (a favor do gradiente de concentração), sem gasto de energia metabólica (ATP).",
+    },
+    "transporte ativo": {
+        "term": "Transporte Ativo",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia",
+        "accentColor": "#0CA678",
+        "definition": "Movimento de solutos através da membrana plasmática contra o gradiente de concentração, mediado por proteínas transmembranares com consumo direto de energia metabólica celular (hidrólise de ATP), como na bomba de $Na^+/K^+$.",
+    },
     "massa": {
         "term": "Massa",
         "subjectId": "enem-fisica",
@@ -98,20 +213,6 @@ CORE_CONCEPT_DEFINITIONS = {
         "subjectName": "Química",
         "accentColor": "#E64980",
         "definition": "Potencial hidrogeniônico. Escala logarítmica de 0 a 14 que indica a concentração de íons $H^+$ (ou $H_3O^+$) em uma solução aquosa ($pH = -\\log[H^+]$). Valores abaixo de 7 indicam acidez; 7 é neutro; acima de 7, basicidade.",
-    },
-    "soluto": {
-        "term": "Soluto",
-        "subjectId": "enem-quimica",
-        "subjectName": "Química",
-        "accentColor": "#E64980",
-        "definition": "Componente de uma solução que é dissolvido pelo solvente, encontrando-se em menor quantidade e disperso em nível atômico ou molecular (ex: sal na água).",
-    },
-    "solvente": {
-        "term": "Solvente",
-        "subjectId": "enem-quimica",
-        "subjectName": "Química",
-        "accentColor": "#E64980",
-        "definition": "Componente que dissolve o soluto em uma solução, presente em maior quantidade. A água é conhecida como o solvente universal devido à sua alta constante dielétrica e polaridade.",
     },
     "catalisador": {
         "term": "Catalisador",
@@ -190,6 +291,48 @@ CORE_CONCEPT_DEFINITIONS = {
         "accentColor": "#E64980",
         "definition": "Distribuição assimétrica de cargas elétricas em uma molécula devido à diferença de eletronegatividade entre os átomos e sua geometria espacial, originando polos positivo e negativo.",
     },
+    "mitocondria": {
+        "term": "Mitocôndria",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia",
+        "accentColor": "#0CA678",
+        "definition": "Organela citoplasmática responsável pela respiração celular aeróbica e síntese da maior parte do ATP celular. Possui DNA próprio circular, ribossomos 70S e dupla membrana (Teoria Endossimbiótica).",
+    },
+    "cloroplasto": {
+        "term": "Cloroplasto",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia",
+        "accentColor": "#0CA678",
+        "definition": "Organela vegetal fotossintetizante que contém clorofila nos tilacoides e estroma. Assim como a mitocôndria, possui DNA próprio e origem endossimbiótica.",
+    },
+    "ribossomo": {
+        "term": "Ribossomo",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia",
+        "accentColor": "#0CA678",
+        "definition": "Complexo ribonucleoproteico sem membrana responsável pela síntese de proteínas (tradução do RNA mensageiro), presente em células procarióticas e eucarióticas.",
+    },
+    "homeostase": {
+        "term": "Homeostase",
+        "subjectId": "enem-biologia",
+        "subjectName": "Biologia",
+        "accentColor": "#0CA678",
+        "definition": "Capacidade de um organismo vivo regular e manter a estabilidade de seu meio interno (temperatura, pH, glicemia, osmolaridade) diante das oscilações do meio externo.",
+    },
+    "energia cinetica": {
+        "term": "Energia Cinética",
+        "subjectId": "enem-fisica",
+        "subjectName": "Física",
+        "accentColor": "#FD7E14",
+        "definition": "Energia associada ao estado de movimento de um corpo, sendo diretamente proporcional à sua massa e ao quadrado de sua velocidade ($E_c = \\frac{1}{2}m v^2$).",
+    },
+    "energia potencial gravitacional": {
+        "term": "Energia Potencial Gravitacional",
+        "subjectId": "enem-fisica",
+        "subjectName": "Física",
+        "accentColor": "#FD7E14",
+        "definition": "Energia armazenada por um corpo devido à sua posição em um campo gravitacional em relação a um referencial de altura ($E_p = m \\cdot g \\cdot h$).",
+    },
 }
 
 BOLD_RE = re.compile(r'\*\*([^*]+)\*\*')
@@ -206,22 +349,30 @@ def normalize(text: str) -> str:
 
 
 def score_match(norm_term: str, norm_title: str, tags: list[str]) -> int:
-    """Strict score match based only on title and official tags."""
+    """Strict score match based on whole words in title and official tags."""
     if norm_title == norm_term:
         return 100
-    if norm_title.startswith(norm_term) or norm_title.endswith(norm_term):
+
+    words_title = norm_title.split()
+    term_words = norm_term.split()
+
+    # Exact standalone word match in title
+    if len(term_words) == 1 and norm_term in words_title:
         return 85
-    if f" {norm_term} " in f" {norm_title} ":
-        return 75
-    if norm_term in norm_title and len(norm_term) >= 5:
-        return 70
+
+    # Multi-word phrase exact match in title
+    if len(term_words) > 1 and f" {norm_term} " in f" {norm_title} ":
+        return 80
 
     for tag in tags:
         norm_tag = normalize(tag)
         if norm_tag == norm_term:
             return 80
-        if norm_term in norm_tag and len(norm_term) >= 5:
-            return 65
+        tag_words = norm_tag.split()
+        if len(term_words) == 1 and norm_term in tag_words:
+            return 75
+        if len(term_words) > 1 and f" {norm_term} " in f" {norm_tag} ":
+            return 70
 
     return 0
 
@@ -268,7 +419,16 @@ def main() -> int:
         for match in BOLD_RE.findall(txt):
             clean = match.strip().rstrip(".,;:!?")
             norm = normalize(clean)
-            if 3 <= len(clean) <= 45 and norm not in STOPWORDS and not clean.isdigit() and len(norm) >= 3:
+            if (
+                3 <= len(clean) <= 45
+                and norm not in STOPWORDS
+                and not clean.isdigit()
+                and len(norm) >= 3
+                and not clean.startswith("-")
+                and not clean.endswith("-")
+                and not clean.startswith("/")
+                and not any(c.isdigit() for c in clean)
+            ):
                 term_counts[clean] += 1
                 term_sources.setdefault(clean, []).append(rel)
                 term_subject[clean] = subject_id
@@ -308,7 +468,7 @@ def main() -> int:
                 best = entry
 
         # If it has a genuine full lesson, map it with hasLesson = True
-        if best and best_s >= 60:
+        if best and best_s >= 75:
             matched_index[norm_t] = {
                 "term": term,
                 "subjectId": best["subjectId"],
@@ -329,43 +489,33 @@ def main() -> int:
                 "term": term,
                 "normalized": norm_t,
                 "subjectId": term_subject.get(term, "enem-geral"),
-                "mentionCount": count,
-                "status": "pending",
-                "lessonId": "",
-                "lessonType": "concept_micro_lesson",
-                "notes": "Micro-aula direta: texto aprofundado, podcast 2 vozes, 3-5 flashcards, 2-3 questões pontuais.",
-                "sourceLessons": term_sources.get(term, [])[:3],
+                "occurrences": count,
+                "sourceFiles": term_sources.get(term, [])[:5],
+                "recommendedFormat": "micro_lesson" if count >= 3 else "quick_definition",
             })
 
-    # Save content/concept_wiki_index.json
-    out_index_path = repo_root / "content" / "concept_wiki_index.json"
-    out_index_path.write_text(json.dumps(matched_index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Generated {out_index_path} with {len(matched_index)} total concepts (full lessons + quick definitions).")
-
-    # Copy to app/src/main/assets/seed_concept_wiki_index.json
+    # Write output to app assets and curriculum directory
     assets_dir = repo_root / "app" / "src" / "main" / "assets"
-    if assets_dir.is_dir():
-        assets_dest = assets_dir / "seed_concept_wiki_index.json"
-        shutil.copyfile(out_index_path, assets_dest)
-        print(f"Synced to bundled asset: {assets_dest}")
+    assets_dir.mkdir(parents=True, exist_ok=True)
+    out_assets = assets_dir / "seed_concept_wiki_index.json"
+    out_assets.write_text(json.dumps(matched_index, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Save content/curriculum/concept_queue.json
-    queue_path = repo_root / "content" / "curriculum" / "concept_queue.json"
-    queue_path.parent.mkdir(parents=True, exist_ok=True)
-    queue_data = {
-        "description": "Fila de conceitos e termos selecionados para criação gradual de aulas em cada sincronização.",
+    curriculum_dir = repo_root / "content" / "curriculum"
+    curriculum_dir.mkdir(parents=True, exist_ok=True)
+    out_queue = curriculum_dir / "concept_queue.json"
+    out_queue.write_text(json.dumps({
+        "generatedAt": "2026-12-25T15:00:00Z",
+        "totalTermsInCatalog": len(term_counts),
         "totalMappedConcepts": len(matched_index),
-        "totalFullLessons": sum(1 for it in matched_index.values() if it.get("hasLesson")),
-        "totalQuickDefinitions": sum(1 for it in matched_index.values() if not it.get("hasLesson")),
-        "totalInQueue": len(pending_queue),
-        "pendingCount": sum(1 for it in pending_queue if it["status"] == "pending"),
-        "items": pending_queue[:300],
-    }
-    queue_path.write_text(json.dumps(queue_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Saved concept queue to {queue_path} with {len(pending_queue)} items.")
+        "totalPendingInQueue": len(pending_queue),
+        "queue": pending_queue[:1500],
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    print(f"SUCCESS: Indexed {len(matched_index)} concepts.")
+    print(f" - Seed file: {out_assets} ({out_assets.stat().st_size} bytes)")
+    print(f" - Concept queue: {out_queue} ({len(pending_queue)} candidate terms)")
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    sys.exit(main())

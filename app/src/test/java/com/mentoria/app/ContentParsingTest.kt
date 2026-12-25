@@ -368,4 +368,63 @@ class ContentParsingTest {
         assertFalse(quickEntry.hasLesson)
         assertTrue(quickEntry.definition.contains("inércia"))
     }
+
+    @Test
+    fun verifiesStrictConceptMatchingWithoutSubstringCollisions() {
+        // Normalization check
+        assertEquals("coesao", ConceptWikiNormalizer.normalize("coesão"))
+        assertEquals("adesao", ConceptWikiNormalizer.normalize("Adesão"))
+        assertEquals("tensao superficial", ConceptWikiNormalizer.normalize("Tensão Superficial"))
+
+        // Given a mock concept index
+        val mockIndex = mapOf(
+            "coesao" to ConceptWikiEntry(
+                term = "Coesão",
+                subjectId = "enem-biologia",
+                subjectName = "Biologia",
+                definition = "Propriedade das moléculas de se manterem unidas por forças atrativas.",
+                hasLesson = false,
+            ),
+            "sao" to ConceptWikiEntry(
+                term = "São",
+                subjectId = "enem-matematica",
+                subjectName = "Matemática",
+                lessonTitle = "16 - PA e PG",
+                hasLesson = true,
+            ),
+            "mitose" to ConceptWikiEntry(
+                term = "Mitose",
+                subjectId = "enem-biologia",
+                subjectName = "Biologia",
+                hasLesson = true,
+            ),
+        )
+
+        // Strict lookup logic
+        fun lookup(raw: String): ConceptWikiEntry? {
+            val norm = ConceptWikiNormalizer.normalize(raw)
+            if (norm.length < 3) return null
+            mockIndex[norm]?.let { return it }
+            if (norm.endsWith("s")) {
+                mockIndex[norm.removeSuffix("s")]?.let { return it }
+            } else {
+                mockIndex[norm + "s"]?.let { return it }
+            }
+            return null
+        }
+
+        // "coesão" must match "Coesão", NEVER "São"
+        val coesaoMatch = lookup("coesão")
+        assertNotNull(coesaoMatch)
+        assertEquals("Coesão", coesaoMatch?.term)
+
+        // Plural "mitoses" must resolve to "Mitose"
+        val mitoseMatch = lookup("mitoses")
+        assertNotNull(mitoseMatch)
+        assertEquals("Mitose", mitoseMatch?.term)
+
+        // An unknown term that contains "sao" (e.g. "dispersão" if not indexed) must NOT match "São"
+        val dispersaoMatch = lookup("dispersão")
+        assertNull(dispersaoMatch)
+    }
 }

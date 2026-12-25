@@ -106,24 +106,60 @@ class StudyRepository(
         loaded
     }
 
+    fun findConceptEntry(rawTerm: String): ConceptWikiEntry? {
+        val norm = ConceptWikiNormalizer.normalize(rawTerm)
+        if (norm.length < 3) return null
+
+        // 1. Direct exact match
+        conceptIndex[norm]?.let { return it }
+
+        // 2. Portuguese inflections (plural / singular)
+        if (norm.endsWith("s")) {
+            val withoutS = norm.removeSuffix("s")
+            conceptIndex[withoutS]?.let { return it }
+            if (norm.endsWith("es")) {
+                conceptIndex[norm.removeSuffix("es")]?.let { return it }
+            }
+            if (norm.endsWith("coes")) {
+                conceptIndex[norm.removeSuffix("coes") + "cao"]?.let { return it }
+            }
+        } else {
+            conceptIndex[norm + "s"]?.let { return it }
+            if (norm.endsWith("cao")) {
+                conceptIndex[norm.removeSuffix("cao") + "coes"]?.let { return it }
+            }
+        }
+
+        // 3. Multi-word phrase matching with strict word boundaries (never partial substrings of words!)
+        val normWords = norm.split(" ").filter { it.isNotBlank() }
+        if (normWords.size >= 2) {
+            val paddedNorm = " $norm "
+            for ((k, entry) in conceptIndex) {
+                if (k.length >= 4) {
+                    val kWords = k.split(" ").filter { it.isNotBlank() }
+                    // If concept key is multi-word (e.g. "ciclo celular") and exists as an exact phrase inside the term
+                    if (kWords.size >= 2 && paddedNorm.contains(" $k ")) {
+                        return entry
+                    }
+                    // Or if a key is an exact standalone whole word in normWords (e.g. term = "força de atrito estático", k = "atrito")
+                    if (kWords.size == 1 && normWords.contains(k)) {
+                        return entry
+                    }
+                }
+            }
+        }
+
+        return null
+    }
+
     fun resolveConcept(
         rawTerm: String,
         currentSubjectId: String? = null,
         currentLessonId: String? = null,
     ): ConceptWikiEntry {
-        val norm = ConceptWikiNormalizer.normalize(rawTerm)
-        val match = conceptIndex[norm]
-        if (match != null) {
-            return match
-        }
-
-        if (norm.length >= 4) {
-            val partial = conceptIndex.entries.firstOrNull { (k, _) ->
-                k.contains(norm) || norm.contains(k)
-            }?.value
-            if (partial != null) {
-                return partial
-            }
+        val matched = findConceptEntry(rawTerm)
+        if (matched != null) {
+            return matched
         }
 
         val subject = _manifest.value.subjects.firstOrNull { it.id == currentSubjectId }
@@ -133,28 +169,19 @@ class StudyRepository(
             subjectName = subject?.name ?: "Conceito ENEM",
             accentColor = subject?.accentColor ?: "#748FFC",
             lessonId = "",
-            lessonTitle = "Aula em Planejamento",
-            lessonSummary = "O conceito \"${rawTerm.trim()}\" está mapeado na fila do cronograma editorial do MentorIA.",
+            lessonTitle = "Conceito em Catalogação",
+            lessonSummary = "O conceito \"${rawTerm.trim()}\" está sendo estruturado pelo cronograma editorial do MentorIA.",
+            definition = "Conceito em processo de catalogação para os estudos do ENEM.",
             durationMinutes = 0,
             hasLesson = false,
         )
     }
 
     fun hasConceptEntry(rawTerm: String): Boolean {
-        val norm = ConceptWikiNormalizer.normalize(rawTerm)
-        if (norm.length < 3) return false
-        val match = conceptIndex[norm]
-        if (match != null) {
-            return (match.hasLesson && match.lessonId.isNotBlank()) || match.definition.isNotBlank() || match.lessonSummary.isNotBlank()
-        }
-        if (norm.length >= 5) {
-            val partial = conceptIndex.entries.firstOrNull { (k, v) ->
-                (k == norm || k.contains(norm) || norm.contains(k)) &&
-                    ((v.hasLesson && v.lessonId.isNotBlank()) || v.definition.isNotBlank() || v.lessonSummary.isNotBlank())
-            }
-            if (partial != null) return true
-        }
-        return false
+        val entry = findConceptEntry(rawTerm) ?: return false
+        return (entry.hasLesson && entry.lessonId.isNotBlank()) ||
+            entry.definition.isNotBlank() ||
+            entry.lessonSummary.isNotBlank()
     }
 
     fun hasConceptLesson(rawTerm: String): Boolean = hasConceptEntry(rawTerm)

@@ -1,5 +1,4 @@
-### MentorIA v0.1.9
-- **Dois Níveis de Conceitos Interativos**: Diferenciação inteligente entre temas abrangentes que possuem aula própria e termos específicos de definição rápida.
-- **Janela de Significado Direto (BottomSheet)**: Palavras pontuais como "massa", "densidade" ou "pH" abrem uma janela de baixo para cima com o significado objetivo e aplicação no ENEM, permitindo aprendizado instantâneo com botão "Entendido" sem precisar sair da aula.
-- **Aulas Completas para Grandes Temas**: Conceitos que exigem aprofundamento continuam com botão de acesso direto à aula completa com podcast e questões.
-- **Filtro Inteligente de Negritos**: Palavras em negrito de mera ênfase visual ("Atenção", "Importante", "Exemplo") não viram links, mantendo a leitura limpa e focada.
+### MentorIA v0.1.10
+- **Resolução Estrita de Conceitos Científicos**: Eliminação definitiva de colisões parciais de texto (ex: "coesão" não é mais confundido com "São"). A busca de conceitos agora utiliza correspondência exata, flexões gramaticais (plural/singular) e limites estritos de palavras inteiras.
+- **Novas Definições Científicas Instantâneas no BottomSheet**: Inclusão de termos fundamentais da biologia, química e física (como Coesão, Adesão, Capilaridade, Tensão Superficial, Soluto, Solvente, Solução, Eletronegatividade, Calor Específico, Calor Latente e Pressão Osmótica).
+- **Limpeza Profunda do Índice de Conceitos**: Remoção de termos genéricos, verbos comuns e sufixos residuais da base de busca, garantindo links 100% relevantes nas leituras editoriais.
