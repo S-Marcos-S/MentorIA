@@ -196,6 +196,7 @@ fun LessonHubScreen(
                             onMarkRead = { viewModel.markTextCompleted() },
                             onOpenLesson = onOpenLesson,
                             onResolveConcept = { viewModel.resolveConcept(it) },
+                            onHasConceptLesson = { viewModel.hasConceptEntry(it) },
                         )
 
                         LessonTab.AUDIO -> LessonAudioTab(

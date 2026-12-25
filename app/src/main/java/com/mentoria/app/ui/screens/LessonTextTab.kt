@@ -56,6 +56,7 @@ fun LessonTextTab(
     onMarkRead: () -> Unit,
     onOpenLesson: (subjectId: String, lessonId: String) -> Unit = { _, _ -> },
     onResolveConcept: ((String) -> ConceptWikiEntry)? = null,
+    onHasConceptLesson: ((String) -> Boolean)? = null,
 ) {
     val extended = MentorIaThemeDefaults.extended
     val blocks = remember(bundle.writtenMarkdown) {
@@ -145,6 +146,7 @@ fun LessonTextTab(
                     blocks = blocks,
                     fontScale = fontScale,
                     imageModels = bundle.imageModels,
+                    isConceptWithLesson = onHasConceptLesson,
                     onConceptClick = { term ->
                         activeConcept = onResolveConcept?.invoke(term)
                     },

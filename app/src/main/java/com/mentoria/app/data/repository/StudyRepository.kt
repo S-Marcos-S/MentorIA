@@ -140,6 +140,25 @@ class StudyRepository(
         )
     }
 
+    fun hasConceptEntry(rawTerm: String): Boolean {
+        val norm = ConceptWikiNormalizer.normalize(rawTerm)
+        if (norm.length < 3) return false
+        val match = conceptIndex[norm]
+        if (match != null) {
+            return (match.hasLesson && match.lessonId.isNotBlank()) || match.definition.isNotBlank() || match.lessonSummary.isNotBlank()
+        }
+        if (norm.length >= 5) {
+            val partial = conceptIndex.entries.firstOrNull { (k, v) ->
+                (k == norm || k.contains(norm) || norm.contains(k)) &&
+                    ((v.hasLesson && v.lessonId.isNotBlank()) || v.definition.isNotBlank() || v.lessonSummary.isNotBlank())
+            }
+            if (partial != null) return true
+        }
+        return false
+    }
+
+    fun hasConceptLesson(rawTerm: String): Boolean = hasConceptEntry(rawTerm)
+
     fun getDownloadState(lessonId: String): DownloadState {
         return _downloadStates.value[lessonId] ?: run {
             val rec = storage.getRecord(lessonId)

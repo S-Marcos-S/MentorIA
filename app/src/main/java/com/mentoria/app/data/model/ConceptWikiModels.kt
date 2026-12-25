@@ -17,10 +17,11 @@ data class ConceptWikiEntry(
     val lessonId: String = "",
     val lessonTitle: String = "",
     val lessonSummary: String = "",
+    val definition: String = "",
     val durationMinutes: Int = 10,
     val score: Int = 0,
     val mentionCount: Int = 1,
-    val hasLesson: Boolean = true,
+    val hasLesson: Boolean = false,
 )
 
 object ConceptWikiNormalizer {

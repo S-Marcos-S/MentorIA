@@ -241,7 +241,7 @@ fun ConceptWikiBottomSheet(
                     )
                 }
             } else {
-                // Concept pending dedicated lesson in schedule queue
+                // Quick concept definition sheet (e.g. "massa", "densidade", "pH")
                 EditorialCard(
                     modifier = Modifier.fillMaxWidth(),
                     borderColor = extended.cardBorder,
@@ -252,31 +252,47 @@ fun ConceptWikiBottomSheet(
                         modifier = Modifier
                             .fillMaxWidth()
                             .padding(16.dp),
-                        verticalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(10.dp),
                     ) {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(8.dp),
                         ) {
                             Icon(
-                                imageVector = Icons.Rounded.HourglassEmpty,
+                                imageVector = Icons.Rounded.Lightbulb,
                                 contentDescription = null,
-                                tint = MaterialTheme.colorScheme.primary,
+                                tint = accentColor,
                                 modifier = Modifier.size(18.dp),
                             )
                             Text(
-                                text = "Aula em Expansão Editorial",
+                                text = "Significado do Conceito",
                                 style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.SemiBold),
-                                color = MaterialTheme.colorScheme.primary,
+                                color = accentColor,
                                 maxLines = 1,
                                 softWrap = false,
                             )
                         }
 
+                        val displayText = concept.definition.ifBlank {
+                            concept.lessonSummary.ifBlank {
+                                "Conceito fundamental de ${concept.subjectName.ifBlank { "ciências" }} para compreensão dos fenômenos do ENEM."
+                            }
+                        }
+
                         Text(
-                            text = "Este conceito está catalogado na fila de produção do MentorIA e receberá uma aula aprofundada com podcast, mapas e questões do ENEM em breve.",
-                            style = MaterialTheme.typography.bodySmall,
+                            text = displayText,
+                            style = MaterialTheme.typography.bodyMedium.copy(
+                                lineHeight = 22.sp,
+                            ),
+                            color = MaterialTheme.colorScheme.onBackground,
+                        )
+
+                        Text(
+                            text = "Definição direta · Não requer aula extensa",
+                            style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                            softWrap = false,
                         )
                     }
                 }
@@ -291,6 +307,7 @@ fun ConceptWikiBottomSheet(
                         label = "Entendido",
                         selected = true,
                         onClick = onDismiss,
+                        modifier = Modifier.fillMaxWidth(),
                         paddingValues = PaddingValues(horizontal = 24.dp, vertical = 12.dp),
                     )
                 }

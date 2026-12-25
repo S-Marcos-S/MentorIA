@@ -401,6 +401,7 @@ fun buildInlineFormattedText(
     raw: String,
     boldColor: Color,
     linkColor: Color? = null,
+    isConceptWithLesson: ((String) -> Boolean)? = null,
     onConceptClick: ((String) -> Unit)? = null,
 ): AnnotatedString {
     return buildAnnotatedString {
@@ -420,7 +421,8 @@ fun buildInlineFormattedText(
                 break
             }
             val boldContent = raw.substring(startBold + 2, endBold)
-            if (onConceptClick != null) {
+            val hasDedicatedLesson = isConceptWithLesson?.invoke(boldContent) == true
+            if (hasDedicatedLesson && onConceptClick != null) {
                 val link = LinkAnnotation.Clickable(
                     tag = "CONCEPT_WIKI",
                     styles = TextLinkStyles(
@@ -452,6 +454,7 @@ fun MarkdownEditorialContent(
     blocks: List<MarkdownBlock>,
     fontScale: Float,
     imageModels: Map<String, Any> = emptyMap(),
+    isConceptWithLesson: ((String) -> Boolean)? = null,
     onConceptClick: ((String) -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
@@ -487,6 +490,7 @@ fun MarkdownEditorialContent(
                             raw = block.text,
                             boldColor = primaryText,
                             linkColor = conceptLinkColor,
+                            isConceptWithLesson = isConceptWithLesson,
                             onConceptClick = onConceptClick,
                         ),
                         style = MaterialTheme.typography.bodyLarge.copy(
@@ -515,6 +519,7 @@ fun MarkdownEditorialContent(
                                 raw = block.text,
                                 boldColor = primaryText,
                                 linkColor = conceptLinkColor,
+                                isConceptWithLesson = isConceptWithLesson,
                                 onConceptClick = onConceptClick,
                             ),
                             style = MaterialTheme.typography.bodyLarge.copy(
@@ -608,6 +613,7 @@ fun MarkdownEditorialContent(
                                             raw = "• $bullet",
                                             boldColor = primaryText,
                                             linkColor = conceptLinkColor,
+                                            isConceptWithLesson = isConceptWithLesson,
                                             onConceptClick = onConceptClick,
                                         ),
                                         style = MaterialTheme.typography.bodyMedium.copy(

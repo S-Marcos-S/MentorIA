@@ -1,4 +1,5 @@
-### MentorIA v0.1.8
-- **Conceitos Interativos estilo Wikipédia**: Termos e conceitos centrais destacados em negrito no texto das aulas agora são links clicáveis interativos.
-- **Navegação Direta e Resumo Conceitual**: Ao clicar em uma palavra-chave, um painel inferior (BottomSheet) em AMOLED exibe o contexto imediato e permite entrar diretamente na aula aprofundada sobre aquele tema.
-- **Enciclopédia ENEM Offline**: Mais de 1.700 conceitos catalogados e indexados localmente para navegação hiperligada rápida e sem fricção.
+### MentorIA v0.1.9
+- **Dois Níveis de Conceitos Interativos**: Diferenciação inteligente entre temas abrangentes que possuem aula própria e termos específicos de definição rápida.
+- **Janela de Significado Direto (BottomSheet)**: Palavras pontuais como "massa", "densidade" ou "pH" abrem uma janela de baixo para cima com o significado objetivo e aplicação no ENEM, permitindo aprendizado instantâneo com botão "Entendido" sem precisar sair da aula.
+- **Aulas Completas para Grandes Temas**: Conceitos que exigem aprofundamento continuam com botão de acesso direto à aula completa com podcast e questões.
+- **Filtro Inteligente de Negritos**: Palavras em negrito de mera ênfase visual ("Atenção", "Importante", "Exemplo") não viram links, mantendo a leitura limpa e focada.

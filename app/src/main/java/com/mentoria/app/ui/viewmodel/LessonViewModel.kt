@@ -56,6 +56,10 @@ class LessonViewModel(
         return container.studyRepository.resolveConcept(term, subjectId, lessonId)
     }
 
+    fun hasConceptLesson(term: String): Boolean {
+        return container.studyRepository.hasConceptLesson(term)
+    }
+
     fun loadLesson() {
         viewModelScope.launch {
             _uiState.update { it.copy(isLoading = true, errorMessage = null) }

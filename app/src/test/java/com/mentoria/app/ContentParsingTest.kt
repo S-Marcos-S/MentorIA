@@ -329,7 +329,7 @@ class ContentParsingTest {
 
     @Test
     fun parsesConceptWikiEntryJsonSuccessfully() {
-        val raw = """
+        val rawFullLesson = """
             {
               "term": "Ciclo Celular",
               "subjectId": "enem-biologia",
@@ -340,15 +340,32 @@ class ContentParsingTest {
               "lessonSummary": "Fases da interfase (G1, S, G2), mitose e meiose.",
               "durationMinutes": 12,
               "score": 90,
-              "mentionCount": 5
+              "mentionCount": 5,
+              "hasLesson": true
             }
         """.trimIndent()
 
-        val entry = json.decodeFromString<ConceptWikiEntry>(raw)
-        assertEquals("Ciclo Celular", entry.term)
-        assertEquals("enem-biologia", entry.subjectId)
-        assertEquals("fl-5d046f-07-ciclo-celular", entry.lessonId)
-        assertEquals(12, entry.durationMinutes)
-        assertTrue(entry.hasLesson)
+        val fullEntry = json.decodeFromString<ConceptWikiEntry>(rawFullLesson)
+        assertEquals("Ciclo Celular", fullEntry.term)
+        assertEquals("enem-biologia", fullEntry.subjectId)
+        assertEquals("fl-5d046f-07-ciclo-celular", fullEntry.lessonId)
+        assertEquals(12, fullEntry.durationMinutes)
+        assertTrue(fullEntry.hasLesson)
+
+        val rawQuickConcept = """
+            {
+              "term": "Massa",
+              "subjectId": "enem-fisica",
+              "subjectName": "Física",
+              "accentColor": "#FD7E14",
+              "definition": "Medida da inércia de um corpo ou da quantidade de matéria contida nele.",
+              "hasLesson": false
+            }
+        """.trimIndent()
+
+        val quickEntry = json.decodeFromString<ConceptWikiEntry>(rawQuickConcept)
+        assertEquals("Massa", quickEntry.term)
+        assertFalse(quickEntry.hasLesson)
+        assertTrue(quickEntry.definition.contains("inércia"))
     }
 }
