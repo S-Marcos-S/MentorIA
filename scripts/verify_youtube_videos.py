@@ -31,7 +31,7 @@ def extract_video_id(raw: str) -> str | None:
     return None
 
 
-def verify_oembed(video_id: str) -> dict[str, Any] | None:
+def verify_oembed(video_id: str) -> tuple[str, dict[str, Any] | None]:
     watch_url = f"https://www.youtube.com/watch?v={video_id}"
     oembed_url = f"https://www.youtube.com/oembed?url={urllib.parse.quote(watch_url, safe='')}&format=json"
     req = urllib.request.Request(
@@ -41,20 +41,25 @@ def verify_oembed(video_id: str) -> dict[str, Any] | None:
     try:
         with urllib.request.urlopen(req, timeout=12) as resp:
             if resp.status != 200:
-                return None
+                return ("invalid", None)
             data = json.loads(resp.read().decode("utf-8"))
             title = (data.get("title") or "").strip()
             channel = (data.get("author_name") or "").strip()
             if not title:
-                return None
-            return {
-                "videoId": video_id,
-                "title": title,
-                "channel": channel,
-                "thumbnailUrl": f"https://img.youtube.com/vi/{video_id}/hqdefault.jpg",
-            }
-    except (urllib.error.URLError, TimeoutError, ValueError):
-        return None
+                return ("invalid", None)
+            return (
+                "ok",
+                {
+                    "videoId": video_id,
+                    "title": title,
+                    "channel": channel,
+                    "thumbnailUrl": f"https://img.youtube.com/vi/{video_id}/hqdefault.jpg",
+                },
+            )
+    except urllib.error.HTTPError:
+        return ("invalid", None)
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+        return ("network_blocked", None)
 
 
 def main() -> int:
@@ -65,14 +70,18 @@ def main() -> int:
 
     verified: list[dict[str, Any]] = []
     seen: set[str] = set()
+    network_blocked = False
     for raw in args.videos:
         vid = extract_video_id(raw)
         if not vid or vid in seen:
             continue
         seen.add(vid)
-        info = verify_oembed(vid)
-        if info:
+        status, info = verify_oembed(vid)
+        if status == "ok" and info:
             verified.append(info)
+        elif status == "network_blocked":
+            network_blocked = True
+            print(f"[NETWORK_BLOCKED] Could not reach youtube.com oEmbed for: {raw}", file=sys.stderr)
         else:
             print(f"[SKIP] Unavailable or non-embeddable video: {raw}", file=sys.stderr)
 
@@ -83,7 +92,9 @@ def main() -> int:
         print(f"Saved {len(verified)} verified video(s) to {args.out}")
     else:
         print(output)
-    return 0 if verified else 1
+    if verified:
+        return 0
+    return 2 if network_blocked else 1
 
 
 if __name__ == "__main__":
