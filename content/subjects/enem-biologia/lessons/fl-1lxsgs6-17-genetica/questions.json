@@ -2,118 +2,169 @@
   {
     "id": "q-1",
     "topic": "17 - Genética: herança recessiva",
-    "question": "Um casal em que ambos apresentam a mesma característica genética tem um filho com característica diferente da deles. Sabendo que um gene recessivo só se expressa fenotipicamente em homozigose, a interpretação correta é:",
+    "question": "Um casal em que ambos apresentam a mesma característica fenotípica tem um filho com característica diferente da deles. Sabendo que um gene recessivo só se expressa fenotipicamente em homozigose, a interpretação biológica correta é:",
     "options": [
-      "O fenótipo do filho é recessivo, ele é homozigoto e ambos os pais são heterozigotos.",
+      "O fenótipo do filho é recessivo, ele é homozigoto e ambos os pais são obrigatoriamente heterozigotos.",
       "O fenótipo do filho é recessivo, ele é heterozigoto e ambos os pais são homozigotos dominantes.",
       "O fenótipo do filho é dominante, ele é heterozigoto e ambos os pais são homozigotos recessivos.",
-      "O fenótipo do filho é dominante, ele é homozigoto e ambos os pais são heterozigotos."
+      "O fenótipo do filho é dominante, ele é homozigoto e ambos os pais são heterozigotos portadores.",
+      "O fenótipo do filho decorre de codominância, sendo o filho heterozigoto e os pais hemizigotos."
     ],
     "answerIndex": 0,
-    "explanation": "Quando pais de mesmo fenótipo geram um filho diferente, o fenótipo do filho é recessivo e os pais são heterozigotos. Como o gene recessivo só se expressa em homozigose, o filho deve ser homozigoto; a alternativa A é tentadora por acertar o caráter recessivo, mas erra ao classificá-lo como heterozigoto."
+    "explanation": "Quando pais de mesmo fenótipo geram um filho com fenótipo diferente, a característica do filho é necessariamente recessiva e os genitores são heterozigotos portadores (Aa x Aa). O filho herda um alelo recessivo de cada genitor, apresentando genótipo homozigoto recessivo (aa)."
   },
   {
     "id": "q-2",
     "topic": "17 - Genética: heredograma",
-    "question": "Em um heredograma, um quadrado e um círculo estão ligados por duas barras e, abaixo deles, os filhos são dispostos em sequência horizontal. A leitura correta dessa representação é:",
+    "question": "Em um heredograma clássico, um quadrado e um círculo estão unidos diretamente por duas barras horizontais paralelas e, abaixo deles, três filhos são dispostos em sequência horizontal. A leitura correta dessa representação genealógica é:",
     "options": [
-      "O quadrado é um homem, o círculo é uma mulher, a ligação não é consanguínea e o filho mais velho está à esquerda.",
-      "O quadrado é um homem, o círculo é uma mulher, a ligação é consanguínea e o filho mais velho está à esquerda.",
-      "O quadrado é um homem, o círculo é uma mulher, a ligação é consanguínea e o filho mais velho está à direita.",
-      "O quadrado é uma mulher, o círculo é um homem, a ligação é consanguínea e o filho mais velho está à esquerda."
+      "O quadrado é um homem, o círculo é uma mulher, a união não é consanguínea e o primogênito situa-se à esquerda.",
+      "O quadrado é um homem, o círculo é uma mulher, a união é consanguínea e o filho primogênito situa-se à esquerda.",
+      "O quadrado é um homem, o círculo é uma mulher, a união é consanguínea e o filho primogênito situa-se obrigatoriamente à direita.",
+      "O quadrado é uma mulher, o círculo é um homem, a ligação dupla representa parentesco próximo e a prole não segue ordem de nascimento.",
+      "Ambos os símbolos representam gêmeos univitelinos que geraram descendentes consanguíneos ordenados aleatoriamente."
     ],
     "answerIndex": 1,
-    "explanation": "No heredograma, o quadrado representa um homem, o círculo representa uma mulher e duas barras indicam cruzamento consanguíneo. Os filhos são ordenados da esquerda para a direita conforme a ordem de nascimento; por isso, a alternativa C erra ao colocar o filho mais velho à direita."
+    "explanation": "Na convenção internacional de heredogramas, quadrados representam indivíduos do sexo masculino e círculos representam indivíduos do sexo feminino. Linhas duplas entre os parceiros indicam casamento consanguíneo, e a prole é representada da esquerda para a direita em ordem cronológica de nascimento (primogênito à esquerda)."
   },
   {
     "id": "q-3",
     "topic": "17 - Genética: biotecnologia",
-    "question": "Considere a técnica de PCR, que multiplica a fita de DNA, e os processos naturais de clonagem de células e de genes. A associação correta entre técnica/processo e seu elemento é:",
+    "question": "Considere a reação em cadeia da polimerase (PCR), que amplifica sequências específicas de DNA in vitro, e os processos biológicos de multiplicação celular e gênica. A associação correta entre técnica/processo e seu mecanismo é:",
     "options": [
-      "PCR com DNA polimerase; clonagem de células por autoduplicação; clonagem de genes por mitose.",
-      "PCR com DNA polimerase; clonagem de células por mitose; clonagem de genes por autoduplicação.",
-      "PCR com DNA ligase; clonagem de células por mitose; clonagem de genes por autoduplicação.",
-      "PCR com DNA ligase; clonagem de células por autoduplicação; clonagem de genes por mitose."
+      "PCR utiliza DNA ligase; clonagem de células eucarióticas ocorre por meiose; clonagem gênica ocorre por tradução ribossômica.",
+      "PCR utiliza DNA polimerase termoestável; clonagem natural de células ocorre por mitose; clonagem de genes ocorre por replicação do DNA.",
+      "PCR utiliza RNA transcriptase reversa obrigatória; clonagem celular ocorre por mitose; clonagem gênica por permutação.",
+      "PCR utiliza endonucleases de restrição; clonagem celular por clivagem amitótica; clonagem de genes por transcrição.",
+      "PCR sintetiza fitas de RNA mensageiro; clonagem celular ocorre por meiose gamética; clonagem gênica por apoptose programada."
     ],
     "answerIndex": 1,
-    "explanation": "Na PCR, a enzima utilizada é a DNA polimerase, e não a DNA ligase. Além disso, as células são clonadas naturalmente por mitose, enquanto os genes o são por autoduplicação; a alternativa C é tentadora por acertar a enzima, mas inverte esses dois processos."
+    "explanation": "A PCR mimetiza a replicação do DNA in vitro utilizando primers específicos, desoxirribonucleotídeos e a enzima Taq DNA polimerase (resistente a altas temperaturas). A reprodução e clonagem celular natural ocorrem mitoticamente gerando células-filhas geneticamente idênticas, enquanto a replicação do DNA assegura a duplicação fiel dos genes."
   },
   {
     "id": "q-1-fl-gtj",
     "topic": "Interações entre genes",
-    "question": "Em uma linhagem, a presença de determinado gene impede que a característica associada a outro gene se manifeste. Em outra, a alteração de um único gene repercute simultaneamente sobre três características distintas do indivíduo. Esses fenômenos correspondem, respectivamente, a:",
+    "question": "Em uma linhagem animal, a presença de um alelo em determinado lócus impede completamente a manifestação fenotípica de outro par de alelos não homólogos. Em outra linhagem, a mutação em um único gene acarreta simultaneamente deformidades ósseas, deficiência auditiva e alterações na pigmentação da pele. Esses fenômenos correspondem, respectivamente, a:",
     "options": [
-      "epistasia e pleiotropia",
-      "epistasia e interação gênica",
-      "pleiotropia e interação gênica",
-      "interação gênica e epistasia"
+      "epistasia e pleiotropia.",
+      "epistasia dominante e herança poligênica quantitativa.",
+      "pleiotropia e interação gênica complementar.",
+      "penetrância gênica incompleta e expressividade variável.",
+      "ligação gênica com crossing-over e codominância."
     ],
     "answerIndex": 0,
-    "explanation": "No primeiro caso, um gene impede a manifestação de outro, definição de epistasia; no segundo, um único gene expressa mais de uma característica, o que caracteriza pleiotropia. A alternativa com interação gênica no primeiro caso é tentadora porque há dois genes envolvidos, mas nela os dois atuam em conjunto sobre uma mesma característica, sem que um impeça a manifestação do outro."
+    "explanation": "A epistasia ocorre quando um gene inibe ou mascara a expressão de outro gene em lócus distinto (não alélico). Já a pleiotropia é o fenômeno em que um único par de alelos influencia simultaneamente duas ou mais características fenotípicas independentes no mesmo organismo."
   },
   {
     "id": "q-2-fl-gtj",
     "topic": "Tipos sanguíneos e eritroblastose fetal",
-    "question": "Um laboratório registrou um indivíduo AB, um indivíduo O e uma gestação com mãe Rh negativo e feto Rh positivo. Assinale a associação compatível com esses registros.",
+    "question": "Um banco de sangue registrou um doador do grupo AB, um doador do grupo O e uma gestante em acompanhamento hematológico. Assinale a afirmativa fisiológica e geneticamente correta sobre esses casos:",
     "options": [
-      "AB não apresenta aglutininas, antígenos da membrana da hemácia; O não apresenta aglutinogênios, anticorpos do plasma; e a gestação corresponde à condição da eritroblastose fetal.",
-      "AB não apresenta aglutinogênios, anticorpos do plasma; O não apresenta aglutininas, antígenos da membrana da hemácia; e a gestação corresponde à condição da eritroblastose fetal.",
-      "AB não apresenta aglutininas, anticorpos do plasma; O não apresenta aglutinogênios, antígenos da membrana da hemácia; e a gestação corresponde à condição da eritroblastose fetal.",
-      "AB não apresenta aglutininas, anticorpos do plasma; O não apresenta aglutinogênios, antígenos da membrana da hemácia; e a gestação afasta a condição da eritroblastose fetal."
+      "O indivíduo AB possui aglutininas anti-A e anti-B no plasma; o indivíduo O não possui aglutinogênios nem aglutininas; e a gestação não apresenta risco imunológico.",
+      "O indivíduo AB possui aglutinogênios A e aglutinina anti-B; o tipo O é receptor universal de hemácias; e o feto Rh- ataca a mãe Rh+.",
+      "O indivíduo AB não possui aglutininas no plasma; o indivíduo O não apresenta aglutinogênios nas hemácias; e a gestação de mãe Rh negativo com feto Rh positivo gera risco de eritroblastose fetal.",
+      "O indivíduo AB é doador universal para transfusão de hemácias; o indivíduo O só pode receber sangue do grupo AB; e a eritroblastose se manifesta no primeiro feto.",
+      "Ambos os indivíduos AB e O expressam antígenos idênticos na membrana eritrocitária, diferenciando-se apenas pelo cariótipo dos leucócitos circulantes."
     ],
     "answerIndex": 2,
-    "explanation": "O tipo AB não apresenta aglutininas, anticorpos do plasma, enquanto o tipo O não apresenta aglutinogênios, antígenos da membrana da hemácia. A troca entre aglutininas e aglutinogênios é o erro mais tentador, pois os nomes são semelhantes, mas inverte as substâncias e suas localizações; além disso, mãe Rh negativo com feto Rh positivo é exatamente a condição da eritroblastose fetal."
+    "explanation": "Pessoas do grupo AB possuem aglutinogênios A e B na membrana das hemácias e nenhuma aglutinina no plasma, sendo receptoras universais de hemácias. Pessoas do tipo O não possuem aglutinogênios A ou B na membrana eritrocitária, mas apresentam aglutininas anti-A e anti-B plasmáticas. A eritroblastose fetal (DHRN) ocorre quando uma mãe sensibilizada Rh negativo gesta um feto Rh positivo."
   },
   {
     "id": "q-3-fl-gtj",
     "topic": "Herança sexual e cromossomo X",
-    "question": "Três padrões são descritos: I) genes exclusivos do cromossomo X; II) genes exclusivos do cromossomo Y; III) concentração de hormônios sexuais. Considerando também o corpúsculo de Barr, a combinação correta para I, II e III é:",
+    "question": "Três padrões genéticos são identificados na espécie humana: I) características determinadas por genes localizados na porção heteróloga do cromossomo X; II) características cujos genes situam-se exclusivamente na região não homóloga do cromossomo Y; III) fenótipos cujo padrão de dominância é condicionado pelo nível de hormônios sexuais circulantes. A classificação correta de I, II e III, juntamente com a natureza do corpúsculo de Barr, é:",
     "options": [
-      "restrita ao sexo (holândrica); ligada ao sexo; influenciada pelo sexo; corpúsculo de Barr é o cromossomo X inativo, inativado no período embrionário.",
-      "ligada ao sexo; restrita ao sexo (holândrica); influenciada pelo sexo; corpúsculo de Barr é o cromossomo X inativo, inativado após o período embrionário.",
-      "ligada ao sexo; influenciada pelo sexo; restrita ao sexo (holândrica); corpúsculo de Barr é o cromossomo X inativo, inativado no período embrionário.",
-      "ligada ao sexo; restrita ao sexo (holândrica); influenciada pelo sexo; corpúsculo de Barr é o cromossomo X inativo, inativado no período embrionário."
+      "restrita ao sexo (holândrica); ligada ao sexo; influenciada pelo sexo; corpúsculo de Barr é a cromatina sexual formada no homem pós-puberdade.",
+      "ligada ao sexo; influenciada pelo sexo; restrita ao sexo; corpúsculo de Barr é o cromossomo Y condensado durante a interfase.",
+      "influenciada pelo sexo; ligada ao sexo; restrita ao sexo; corpúsculo de Barr é a descondensação do nucléolo no cariótipo feminino.",
+      "ligada ao sexo; restrita ao sexo (holândrica); influenciada pelo sexo; corpúsculo de Barr é o cromossomo X inativado no período embrionário feminino.",
+      "herança mitocondrial materna; holândrica; ligada ao cromossomo Y; corpúsculo de Barr é um fragmento telomérico acumulado em aneuploidias."
     ],
     "answerIndex": 3,
-    "explanation": "Genes exclusivos do X definem a herança ligada ao sexo, genes exclusivos do Y definem a restrita ao sexo, ou holândrica, e a concentração de hormônios sexuais define a influenciada pelo sexo. A troca entre ligada e restrita é tentadora pela semelhança dos nomes, mas inverte os cromossomos; o corpúsculo de Barr é o X inativo, cuja inativação ocorre no período embrionário."
+    "explanation": "Genes exclusivos da porção não homóloga do X determinam herança ligada ao sexo (ex: daltonismo e hemofilia). Genes na porção não homóloga do Y determinam herança restrita ao sexo ou holândrica (transmitida de pai para todos os filhos homens). A herança influenciada pelo sexo situa-se em autossomos, mas varia conforme hormônios (ex: calvície). O corpúsculo de Barr é um dos cromossomos X femininos inativado ao acaso (hipótese de Lyon)."
   },
   {
     "id": "q-1-fl-r5e",
     "topic": "Genética — Linkage e recombinação",
-    "question": "Um indivíduo heterozigoto para dois genes ligados forma gametas parentais AB e ab e gametas recombinantes Ab e aB. Sabendo que os genes distam 16 unidades de recombinação (UR), qual é a frequência esperada de cada tipo de gameta?",
+    "question": "Um indivíduo di-híbrido com arranjo cis para dois genes ligados (AB/ab) é submetido a um cruzamento-teste com um indivíduo duplo-recessivo (ab/ab). Sabendo que a distância genética entre os dois locos é de 16 unidades de recombinação (centimorgans), quais são as porcentagens esperadas de gametas produzidos pelo indivíduo heterozigoto?",
     "options": [
-      "AB: 46%; ab: 46%; Ab: 4%; aB: 4%.",
+      "AB: 50%; ab: 50%; Ab: 0%; aB: 0%.",
       "AB: 34%; ab: 34%; Ab: 16%; aB: 16%.",
       "AB: 42%; ab: 42%; Ab: 8%; aB: 8%.",
-      "AB: 50%; ab: 50%; Ab: 0%; aB: 0%."
+      "AB: 46%; ab: 46%; Ab: 4%; aB: 4%.",
+      "AB: 25%; ab: 25%; Ab: 25%; aB: 25%."
     ],
     "answerIndex": 2,
-    "explanation": "Como a UR equivale à taxa de recombinação, os gametas recombinantes somam 16% — 8% para Ab e 8% para aB — e os parentais somam 84%, ou 42% cada. A distribuição 46%/4% erra ao tratar 16 UR como taxa de crossing over e reduzi-la novamente à metade; na verdade, a taxa de crossing over é o dobro, 32%."
+    "explanation": "A distância de 16 UR (centimorgans) indica uma frequência total de recombinação (gametas recombinantes) de 16%. Como o arranjo é cis (AB/ab), os recombinantes são Ab e aB, cabendo 8% para cada um. Os gametas parentais (AB e ab) somam os 84% restantes, totalizando 42% de AB e 42% de ab."
   },
   {
     "id": "q-2-fl-r5e",
     "topic": "Genética — Código genético",
-    "question": "Considere três observações: I) uma bactéria pode produzir uma proteína humana; II) UUU e UUC codificam fenilalanina, de modo que a troca entre eles pode constituir uma mutação silenciosa; III) cada códon especifica apenas um aminoácido. As propriedades do código genético ilustradas em I, II e III são, respectivamente:",
+    "question": "Considere três postulados da biologia molecular contemporânea: I) uma bactéria transgênica sintetiza insulina humana idêntica à de um indivíduo sadio; II) os códons UUU e UUC codificam o mesmo aminoácido (fenilalanina); III) cada trinca de nucleotídeos codifica apenas um aminoácido específico. As propriedades do código genético evidenciadas em I, II e III são, respectivamente:",
     "options": [
-      "universal, degenerado e não ambíguo.",
-      "não ambíguo, degenerado e universal.",
-      "degenerado, universal e não ambíguo.",
-      "universal, não ambíguo e degenerado."
+      "universalidade, degeneração (redundância) e não ambiguidade.",
+      "não ambiguidade, redundância e especificidade celular exclusiva.",
+      "degeneração, universalidade e redundância pós-traducional.",
+      "universalidade, sobreposição de bases e ambivalência tridimensional.",
+      "fidelidade transcricional, degeneração e ambiguidade seletiva."
     ],
     "answerIndex": 0,
-    "explanation": "A universalidade explica a produção da proteína humana pela bactéria, e a degeneração — mais de um códon para o mesmo aminoácido — explica UUU/UUC e a mutação silenciosa. Classificar II como não ambiguidade inverte a relação: não ambíguo significa que cada códon especifica somente um aminoácido, como em III."
+    "explanation": "A capacidade de uma bactéria traduzir genes humanos demonstra a universalidade do código genético. O fato de diferentes códons especificarem um mesmo aminoácido caracteriza a degeneração ou redundância do código. E o fato de um determinado códon especificar somente um aminoácido comprova que ele não é ambíguo."
   },
   {
     "id": "q-3-fl-r5e",
-    "topic": "Genética — Eritoblastose fetal",
-    "question": "Uma mulher Rh− teve um primeiro filho Rh+ e não recebeu, após o parto, o soro de anticorpos indicado para evitar sua sensibilização. Na segunda gestação, o feto também é Rh+. Segundo o mecanismo da eritoblastose fetal, o que se espera?",
+    "topic": "Genética — Eritroblastose fetal",
+    "question": "Uma mulher Rh negativo dá à luz seu primeiro filho Rh positivo e, por negligência hospitalar, não recebe a imunoglobulina anti-D nas primeiras 72 horas pós-parto. Anos depois, ela engravida de um segundo feto Rh positivo. De acordo com a fisiopatologia da eritroblastose fetal, qual é o prognóstico correto?",
     "options": [
-      "A mãe foi sensibilizada no primeiro parto e seus anticorpos anti-Rh podem atacar as hemácias do feto; ao nascer, ele pode receber transfusão de sangue Rh+.",
-      "A sensibilização ocorreu no primeiro parto, mas os anticorpos maternos só atacariam um terceiro filho Rh+; no segundo, o soro após o parto ainda o protegeria.",
-      "A mãe só será sensibilizada no segundo parto, de modo que o feto atual não corre risco; a prevenção deverá ser feita com soro após esse nascimento.",
-      "A mãe foi sensibilizada no primeiro parto e seus anticorpos anti-Rh podem atacar as hemácias do feto; ao nascer, ele pode receber transfusão de sangue Rh−."
+      "A mãe só produzirá anticorpos durante o segundo trabalho de parto, não havendo risco intrauterino para nenhum dos descendentes.",
+      "A barreira placentária impede totalmente a passagem de anticorpos IgG, garantindo que o segundo filho nasça sem qualquer grau de anemia.",
+      "A mãe produzirá antígenos anti-D no leite materno, devendo apenas suspender a amamentação para curar o recém-nascido.",
+      "A mãe foi sensibilizada no primeiro parto produzindo anticorpos IgG anti-Rh que atravessam a placenta, podendo causar lise eritrocitária no feto; se necessária transfusão intrauterina ou ao nascer, administra-se sangue Rh negativo.",
+      "O feto se defenderá produzindo anticorpos IgM maternos que aglutinam as hemácias da genitora sem afetar seu próprio sistema circulatório."
     ],
     "answerIndex": 3,
-    "explanation": "A sensibilização ocorre no parto do primeiro filho Rh+, quando células fetais passam à mãe; sem o soro, ela produz anti-Rh, que ataca as hemácias do segundo feto Rh+. A alternativa com transfusão Rh+ inverte o tipo indicado para o nascimento do segundo filho, que é sangue Rh−."
+    "explanation": "Durante o descolamento da placenta no primeiro parto de concepto Rh+, hemácias fetais entram na circulação da mãe Rh-, sensibilizando-a e gerando plasmócitos de memória e anticorpos anti-D da classe IgG. Numa segunda gestação com feto Rh+, esses anticorpos IgG atravessam a placenta e causam hemólise das hemácias fetais. Havendo indicação transfusional no recém-nascido, utiliza-se sangue Rh- para não ser destruído pelos anticorpos anti-Rh maternos ainda presentes."
+  },
+  {
+    "id": "q-10-mendel2",
+    "topic": "17 - Genética: Segunda Lei de Mendel e diibridismo",
+    "question": "No experimento de Gregor Mendel com ervilhas, plantas duplo-heterozigotas para cor e aspecto da semente (VvRr, amarelas e lisas) foram submetidas à autofecundação. Sabendo que os locos gênicos estão situados em pares de cromossomos homólogos distintos, qual é a proporção fenotípica na progênie F2 e a probabilidade teórica de se obter uma semente simultaneamente verde e rugosa (vvrr)?",
+    "options": [
+      "9:3:3:1 para as classes fenotípicas, sendo a probabilidade de semente verde e rugosa igual a 9/16.",
+      "1:2:1 para as classes fenotípicas, sendo a probabilidade de semente verde e rugosa igual a 1/4.",
+      "3:1 para as classes fenotípicas, sendo a probabilidade de semente verde e rugosa igual a 3/16.",
+      "9:3:3:1 para as classes fenotípicas, sendo a probabilidade de semente verde e rugosa igual a 3/8.",
+      "9:3:3:1 para as classes fenotípicas, sendo a probabilidade de semente verde e rugosa igual a 1/16."
+    ],
+    "answerIndex": 4,
+    "explanation": "Na Segunda Lei de Mendel (segregação independente), o diibridismo VvRr x VvRr gera 16 combinações no quadro de Punnett na proporção fenotípica 9 amarelas e lisas (V_R_) : 3 amarelas e rugosas (V_rr) : 3 verdes e lisas (vvR_) : 1 verde e rugosa (vvrr). Como os genes segregam independentemente, a probabilidade de nascer verde (vv) é 1/4 e a de rugosa (rr) é 1/4. Pela regra da multiplicação: 1/4 x 1/4 = 1/16 (6,25%)."
+  },
+  {
+    "id": "q-11-heranca-sexo",
+    "topic": "17 - Genética: daltonismo e herança ligada ao X",
+    "question": "O daltonismo é uma anomalia visual de caráter recessivo condicionada por alelo mutante no cromossomo X (Xd). Uma mulher fenotipicamente normal, cujo pai era daltônico, casa-se com um homem de visão perfeitamente normal. A probabilidade de esse casal conceber uma criança daltônica e a probabilidade de terem um descendente do sexo masculino daltônico são, respectivamente:",
+    "options": [
+      "50% para qualquer concepto e 100% entre os homens.",
+      "50% para qualquer concepto e 25% entre os homens.",
+      "25% para qualquer nascimento geral e 50% entre os filhos do sexo masculino (correspondendo a 25% do total da prole).",
+      "0% para qualquer concepto, pois a mãe normal anula a expressão do alelo mutante em todos os descendentes.",
+      "12,5% para qualquer nascimento e 75% entre os conceptos do sexo masculino."
+    ],
+    "answerIndex": 2,
+    "explanation": "A mulher normal é filha de pai daltônico (XdY), logo é heterozigota portadora obrigatória (XDXd). O homem possui visão normal (XDY). Os possíveis genótipos dos descendentes são: XDXD (menina normal, 25%), XDXd (menina normal portadora, 25%), XDY (menino normal, 25%) e XdY (menino daltônico, 25%). Logo, a chance de uma criança qualquer nascer daltônica é 25% (1/4), e entre os filhos homens a chance de daltonismo é de 50% (1/2)."
+  },
+  {
+    "id": "q-12-sistema-abo",
+    "topic": "17 - Genética: polialelia e probabilidade no Sistema ABO",
+    "question": "Um homem do grupo sanguíneo A, filho de genitor do grupo sanguíneo O, contrai matrimônio com uma mulher do grupo sanguíneo B, filha de mãe do grupo sanguíneo O. Esse casal pretende ter dois filhos. A probabilidade de o primeiro filho pertencer ao grupo O e de o segundo descender com sangue do grupo AB é de:",
+    "options": [
+      "1/4 (25%).",
+      "1/2 (50%).",
+      "1/8 (12,5%).",
+      "3/16 (18,75%).",
+      "1/16 (6,25%)."
+    ],
+    "answerIndex": 4,
+    "explanation": "O homem grupo A com genitor O possui genótipo IAi. A mulher grupo B com genitora O possui genótipo IBi. Do cruzamento IAi x IBi, os genótipos possíveis na prole são 1/4 IAIB (sangue AB), 1/4 IAi (sangue A), 1/4 IBi (sangue B) e 1/4 ii (sangue O). Como a gestação do primeiro filho é um evento geneticamente independente da do segundo, aplica-se a regra do produto: P(1º ser O e 2º ser AB) = 1/4 x 1/4 = 1/16 (6,25%)."
   }
 ]

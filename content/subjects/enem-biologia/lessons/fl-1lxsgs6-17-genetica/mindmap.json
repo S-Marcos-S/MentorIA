@@ -1,45 +1,58 @@
 {
-  "center": "Fundamentos da Genética",
+  "center": "Genética Clássica, Mendeliana e Molecular",
   "branches": [
     {
       "title": "Conceitos Básicos",
       "points": [
-        "Gene é unidade; lócus, seu local no cromossomo",
-        "Alelos: segmentos homólogos de DNA",
-        "Cariótipo: conjunto de cromossomos da espécie",
-        "Cromossomos sexuais: X e Y",
-        "Genótipo + meio = fenótipo"
+        "Gene como unidade funcional da hereditariedade e lócus como posição",
+        "Alelos homólogos dominantes (A) e recessivos (a)",
+        "Genótipo herdado associado ao ambiente determina o fenótipo",
+        "Homozigose (puro) vs. heterozigose (híbrido)"
       ]
     },
     {
       "title": "Leis de Mendel",
       "points": [
-        "Primeira lei: segregação dos fatores",
-        "Segunda lei: segregação independente",
-        "Diibridismo: dois pares de alelos"
+        "1ª Lei (Monoibridismo): segregação dos fatores na meiose gerando proporção 3:1",
+        "Quadro de Punnett com proporção genotípica 1 AA : 2 Aa : 1 aa",
+        "2ª Lei (Diibridismo): segregação independente com proporção 9:3:3:1",
+        "Cruzamento-teste com recessivo para desvendar dominância"
       ]
     },
     {
-      "title": "Herança Ligada ao Sexo",
+      "title": "Heredogramas e Probabilidade",
       "points": [
-        "Holândricos: genes localizados no Y",
-        "Hemofilia: ligada ao X",
-        "Daltonismo: ligado ao X"
+        "Quadrados (masculino) e círculos (feminino) com afetados preenchidos",
+        "Linha dupla indica união consanguínea de risco genético aumentado",
+        "Regra do E (multiplicação) para eventos independentes simultâneos",
+        "Regra do OU (adição) para probabilidades mutuamente exclusivas"
       ]
     },
     {
-      "title": "Grupos Sanguíneos",
+      "title": "Herança Sexual",
       "points": [
-        "Sangue AB: receptor universal",
-        "Eritroblastose fetal: mãe Rh-, pai Rh+"
+        "Herança ligada ao X: daltonismo e hemofilia mais frequentes em homens",
+        "Herança restrita ao sexo (holândrica): genes exclusivos no cromossomo Y",
+        "Corpúsculo de Barr: compensação de dose por inativação do X",
+        "Herança influenciada pelo sexo modulada por níveis hormonais"
       ]
     },
     {
-      "title": "Biotecnologia",
+      "title": "Sistema ABO e Fator Rh",
       "points": [
-        "PCR usa DNA polimerase",
-        "Clonagem natural ocorre por mitose",
-        "Dolly: primeiro animal clonado"
+        "Polialelia (IA, IB, i) com codominância entre IA e IB",
+        "Aglutinogênios na membrana vs. aglutininas no plasma",
+        "Tipo O receptor de hemácias restrito e tipo AB receptor universal",
+        "Eritroblastose fetal: mãe Rh- sensibilizada com profilaxia anti-D"
+      ]
+    },
+    {
+      "title": "Interações e Biotecnologia",
+      "points": [
+        "Pleiotropia: 1 gene manifestando múltiplos efeitos fenotípicos",
+        "Epistasia: alelos de um loco inibindo a expressão de outro loco",
+        "Linkage e frequência de recombinação (centimorgans)",
+        "PCR com Taq polimerase termoestável e clonagem celular/reprodutiva"
       ]
     }
   ]
