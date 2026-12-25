@@ -1,41 +1,170 @@
 [
   {
     "id": "q-1",
-    "topic": "07 - Ciclo celular: interfase",
-    "question": "Uma célula já passou pela duplicação do material genético e dos centríolos e, antes de entrar em mitose, está sintetizando proteínas para a divisão celular. Nessa descrição, a fase atual da interfase e a fase imediatamente anterior são, respectivamente:",
+    "topic": "Ciclo celular: interfase e fase G2",
+    "question": "Durante a análise do ciclo celular de fibroblastos cultivados in vitro, pesquisadores observaram que determinado grupo de células havia concluído a duplicação do seu genoma e dos centríolos, encontrando-se em intensa síntese de tubulinas e acúmulo de energia necessária para a montagem do fuso mitótico. Essas células encontram-se na fase:",
     "options": [
-      "fase S e fase G1.",
-      "fase G2 e fase G1.",
-      "fase G2 e fase S.",
-      "fase G1 e fase G2."
+      "G1 da interfase, caracterizada pela retomada do metabolismo basal e crescimento celular inicial.",
+      "S da interfase, momento de replicação semiconservativa do DNA celular.",
+      "G2 da interfase, antecedendo imediatamente o início da divisão mitótica.",
+      "M da divisão celular, especificamente durante a metáfase equatorial.",
+      "G0 de quiescência, onde as células cessam permanentemente as divisões."
     ],
     "answerIndex": 2,
-    "explanation": "A síntese de proteínas para a divisão caracteriza a fase G2, de preparação, que sucede a fase S, na qual ocorrem a duplicação do material genético e dos centríolos. A alternativa A é tentadora porque cita a duplicação, mas ela já ocorreu; portanto, S é a fase anterior, não a atual."
+    "explanation": "A fase G2 da interfase sucede a fase S (de síntese e duplicação do DNA e centríolos) e antecede a divisão mitótica, sendo marcada pela síntese de proteínas estruturais do fuso (como a tubulina) e estoques energéticos de ATP."
   },
   {
     "id": "q-2",
-    "topic": "07 - Ciclo celular: mitose e meiose",
-    "question": "Dois processos de divisão partem, cada um, de uma célula 2n, mas produzem resultados distintos quanto ao número de células formadas, à ploidia e à identidade genética. Assinale a comparação correta entre mitose e meiose.",
+    "topic": "Mitose versus Meiose: ploidia e recombinação",
+    "question": "Considere duas linhagens celulares humanas diploides (2n = 46 cromossomos). A linhagem A sofre proliferação por mitose na regeneração da epiderme, enquanto a linhagem B passa por meiose nas gônadas para gametogênese. Sobre o número de células formadas, a ploidia final e a variabilidade genética gerada em cada processo, é correto afirmar:",
     "options": [
-      "A mitose gera duas células n iguais; a meiose gera quatro células 2n diferentes.",
-      "A mitose gera quatro células n diferentes; a meiose gera duas células 2n iguais.",
-      "A mitose gera duas células 2n diferentes; a meiose gera quatro células n iguais.",
-      "A mitose gera duas células 2n iguais; a meiose gera quatro células n diferentes."
+      "A mitose gera 4 células haploides geneticamente idênticas; a meiose gera 2 células diploides com variabilidade.",
+      "A mitose gera 2 células haploides idênticas à célula-mãe; a meiose gera 4 células diploides geneticamente distintas.",
+      "A mitose gera 4 células diploides com crossing-over; a meiose gera 2 células haploides sem recombinação gênica.",
+      "A mitose gera 2 células diploides geneticamente idênticas; a meiose gera 4 células haploides com recombinação gênica.",
+      "A mitose gera 2 células diploides com permutação cromossômica; a meiose gera 4 células haploides clones entre si."
     ],
     "answerIndex": 3,
-    "explanation": "Na mitose, uma célula 2n origina duas células 2n geneticamente iguais; na meiose, uma célula 2n origina quatro células n diferentes entre si. A alternativa C é a mais tentadora porque acerta o número e a ploidia das células, mas inverte a identidade genética dos dois processos."
+    "explanation": "A mitose é uma divisão equacional que preserva a ploidia da linhagem, gerando duas células 2n clones da célula original. A meiose compreende uma etapa reducional e outra equacional, gerando quatro células haploides (n) com variabilidade proporcionada pelo crossing-over no paquíteno e pela segregação independente dos homólogos."
   },
   {
     "id": "q-3",
-    "topic": "07 - Ciclo celular: splicing e tradução",
-    "question": "Um pré-RNA mensageiro passa por splicing antes da tradução nos ribossomos. Considerando também os códons de iniciação e de parada, assinale a descrição correta desse percurso.",
+    "topic": "Proteína p53 e Checkpoint G1/S no câncer",
+    "question": "O gene TP53, conhecido como o 'guardião do genoma', codifica uma proteína que atua no ponto de checagem entre as fases G1 e S do ciclo celular. Quando ocorrem danos induzidos por radiação ultravioleta no DNA de queratinócitos da pele, a p53 ativada impede a progressão do ciclo celular até que as enzimas de reparo corrijam as lesões. Caso o gene TP53 sofra uma mutação que inative a sua proteína correspondente, a consequência biológica imediata será:",
     "options": [
-      "O splicing retira éxons não codificantes em eucariontes; o códon de iniciação origina metionina e os de parada não originam aminoácidos.",
-      "O splicing retira íntrons não codificantes em eucariontes; o códon de iniciação não origina aminoácidos e os de parada originam metionina.",
-      "O splicing retira íntrons não codificantes em procariontes; o códon de iniciação origina metionina e os de parada não originam aminoácidos.",
-      "O splicing retira íntrons não codificantes em eucariontes; o códon de iniciação origina metionina e os de parada não originam aminoácidos."
+      "a proliferação desordenada de células com mutações acumuladas no genoma, predispondo à formação de neoplasias.",
+      "a interrupção permanente de todas as divisões mitóticas, acelerando o envelhecimento celular precoce.",
+      "o aumento da eficácia do mecanismo de apoptose tecidual induzido por células natural killer.",
+      "a conversão imediata das células somáticas em células germinativas haploides por meiose atípica.",
+      "a incapacidade da célula de replicar o RNA ribossômico nos nucléolos durante a fase de diferenciação."
+    ],
+    "answerIndex": 0,
+    "explanation": "A proteína p53 é um supressor de tumor que atua como freio do ciclo celular quando detecta danos no DNA, direcionando a célula para o reparo ou para a apoptose. Na sua ausência funcional, células com mutações continuam a se duplicar descontroladamente, originando tumores malignos (câncer)."
+  },
+  {
+    "id": "q-4",
+    "topic": "Ação da Colchicina na Metáfase Mitótica",
+    "question": "A colchicina é um alcaloide vegetal muito utilizado em citogenética e estudos cromossômicos por sua capacidade de se ligar à tubulina, impedindo a polimerização dos microtúbulos que compõem o fuso mitótico. Ao ser adicionada a uma cultura de células animais em divisão, a colchicina interromperá o processo mitótico em qual fase e por qual motivo?",
+    "options": [
+      "Na prófase, porque impede a desintegração da carioteca pelos lisossomos.",
+      "Na metáfase, porque impede a tração das cromátides-irmãs para os polos opostos pela ausência do fuso funcional.",
+      "Na anáfase, porque impede a replicação do centrômero e a síntese de histonas.",
+      "Na telófase, porque bloqueia a citocinese centrípeta do anel de actina e miosina.",
+      "Na interfase, porque inibe a DNA polimerase durante a síntese semiconservativa na fase S."
+    ],
+    "answerIndex": 1,
+    "explanation": "A colchicina bloqueia a polimerização dos microtúbulos do fuso acromático. Sem as fibras do fuso ligadas aos cinetócoros, os cromossomos atingem seu grau máximo de espiralação e se acumulam na metáfase, impossibilitados de migrar para a anáfase, permitindo a confecção de cariótipos."
+  },
+  {
+    "id": "q-5",
+    "topic": "Curva de variação de DNA no Ciclo Celular",
+    "question": "Em um experimento laboratorial, a quantidade de DNA de uma célula somática 2n foi monitorada durante todo o ciclo celular. O valor basal de DNA na fase G1 foi definido como 2C. Ao longo das etapas seguintes, foram registradas as quantidades de DNA. Os valores observados nas fases S, metáfase mitótica e em cada célula-filha resultante da citocinese são, respectivamente:",
+    "options": [
+      "2C, 2C e C.",
+      "4C, 2C e 2C.",
+      "2C, 4C e 4C.",
+      "4C, 4C e C.",
+      "4C, 4C e 2C."
+    ],
+    "answerIndex": 4,
+    "explanation": "Na fase S ocorre a duplicação do DNA, elevando a massa de 2C para 4C. Em G2, prófase e metáfase mitótica, a quantidade permanece em 4C (cada cromossomo possui 2 cromátides-irmãs). Na anáfase ocorre a disjunção e na citocinese cada célula filha recebe metade do material, retornando ao nível basal 2C de DNA."
+  },
+  {
+    "id": "q-6",
+    "topic": "Citocinese Comparada: Animal vs. Vegetal",
+    "question": "Durante a etapa final da divisão celular em organismos multicelulares, a citocinese assegura a partição física do citoplasma entre as duas novas células formadas. Comparando a citocinese de uma célula da raiz de cebola (Alliaceae) com a de uma célula do epitélio bucal humano, observa-se que:",
+    "options": [
+      "na célula de cebola a citocinese é centrífuga, formada pelo fragmoplasto derivado do Golgi; na humana é centrípeta, por estrangulamento de actina e miosina.",
+      "na célula humana a citocinese é centrífuga por deposição de colágeno externo; na de cebola é centrípeta por digestão da parede celulósica.",
+      "ambas as células realizam citocinese centrípeta idêntica, mediada pelo colapso espontâneo da membrana plasmática hidrofóbica.",
+      "a presença de parede celular na cebola permite que ocorra o estrangulamento equatorial da membrana sem necessidade de vesículas de secreção.",
+      "a célula humana forma uma placa celular mediana enriquecida por glicocálix secretado pelas mitocôndrias vizinhas."
+    ],
+    "answerIndex": 0,
+    "explanation": "Células animais realizam citocinese centrípeta (de fora para dentro), através de um anel contrátil de microfilamentos de actina e miosina que estrangula a célula. Células vegetais, por possuírem parede celulósica rígida, fazem citocinese centrífuga (de dentro para fora), onde vesículas do complexo golgiense se fundem no equador celular formando o fragmoplasto e a nova parede."
+  },
+  {
+    "id": "q-7",
+    "topic": "Anáfase Mitótica e Segregação de Cromátides",
+    "question": "Durante a anáfase da mitose, o evento mecânico que assegura que cada célula-filha herde exatamente o mesmo patrimônio genético da célula-mãe é:",
+    "options": [
+      "o pareamento íntimo dos cromossomos homólogos formando tétrades com quiasmas visíveis.",
+      "a duplicação dos centríolos nas extremidades opostas do citoplasma com consumo de ATP.",
+      "a clivagem enzimática das coesinas no centrômero e a separação das cromátides-irmãs para os polos.",
+      "o rompimento da membrana nuclear seguido pela espiralação máxima dos filamentos de cromatina.",
+      "a troca física de segmentos de DNA entre cromossomos não-homólogos mediada por transposases."
+    ],
+    "answerIndex": 2,
+    "explanation": "A anáfase mitótica é caracterizada pela degradação das coesinas centroméricas, permitindo que as fibras do cinetócoro encurtem e tracionem as cromátides-irmãs (agora denominadas cromossomos-filhos) em direção aos polos opostos da célula."
+  },
+  {
+    "id": "q-8",
+    "topic": "Prófase I da Meiose e Crossing-Over",
+    "question": "A variabilidade genética gerada pela meiose é um dos principais motores da evolução por seleção natural nos organismos com reprodução sexuada. O fenômeno de recombinação gênica denominado permutação ou crossing-over ocorre em qual subfase da divisão meiótica?",
+    "options": [
+      "No leptóteno da prófase I, quando os cromossomos iniciam sua individualização como filamentos finos.",
+      "No paquíteno da prófase I, quando os cromossomos homólogos totalmente pareados trocam fragmentos entre cromátides não-irmãs.",
+      "No zigóteno da prófase II, quando as fibras do fuso se conectam diretamente aos ribossomos citosólicos.",
+      "Na anáfase II da meiose, quando os cromossomos homólogos duplicados migram para polos contrários.",
+      "Na metáfase I, no momento exato em que a membrana nuclear se recompõe ao redor dos lotes haploides."
+    ],
+    "answerIndex": 1,
+    "explanation": "O crossing-over (ou recombinação meiótica) ocorre na subfase paquíteno da Prófase I da meiose. Nela, os cromossomos homólogos emparelhados (bivalentes ou tétrades) sofrem quebras e trocas recíprocas de segmentos entre cromátides não-irmãs, cujos pontos de contato visualizados no diplóteno são os quiasmas."
+  },
+  {
+    "id": "q-9",
+    "topic": "Quiescência Celular (Fase G0) e Regeneração Tecidual",
+    "question": "Certos tecidos do corpo humano, como o tecido nervoso central (neurônios) e o tecido muscular estriado cardíaco adulto, exibem baixíssima ou nula capacidade de regeneração após lesões isquêmicas ou traumáticas. Do ponto de vista da regulação do ciclo celular, essa incapacidade proliferativa decorre do fato de suas células diferenciadas:",
+    "options": [
+      "permanecerem permanentemente bloqueadas na anáfase com fusos mitóticos hipertrofiados.",
+      "apresentarem excesso da proteína ciclina B, que induz apoptose espontânea contínua.",
+      "replicarem o DNA continuamente na fase S sem conseguir atingir a fase G2 de síntese de ATP.",
+      "terem perdido totalmente seus ribossomos e mitocôndrias durante o desenvolvimento embrionário.",
+      "terem saído do ciclo celular ativo, estacionando em uma fase de repouso proliferativo denominada G0."
+    ],
+    "answerIndex": 4,
+    "explanation": "Células adultas altamente diferenciadas e especializadas, como neurônios e cardiomiócitos, saem do ciclo celular em G1 e entram no estado de quiescência denominado G0. Nessas condições, elas mantêm suas atividades metabólicas ativas, mas não avançam para a fase S nem realizam mitose, limitando a regeneração desses tecidos."
+  },
+  {
+    "id": "q-10",
+    "topic": "Ponto de Checagem do Fuso (Spindle Checkpoint) na Metáfase",
+    "question": "No ponto de checagem da metáfase mitótica (checkpoint do fuso acromático), a transição para a anáfase só é autorizada pelo complexo promotor de anáfase (APC/C) quando um requisito biofísico crucial é verificado no interior da célula. Esse requisito corresponde a:",
+    "options": [
+      "descondensação total dos cromossomos e reaparecimento dos nucléolos em ambos os polos celulares.",
+      "síntese de um novo envoltório nuclear ao redor do fuso acromático para conter as enzimas citosólicas.",
+      "duplicação dos fosfolipídeos da membrana plasmática mediada pelo retículo endoplasmático rugoso.",
+      "ligação correta e sob tensão de todos os cinetócoros dos cromossomos às fibras de microtúbulos do fuso.",
+      "saída forçada de água do citoplasma para gerar um ambiente hipertônico favorável ao encurtamento proteico."
     ],
     "answerIndex": 3,
-    "explanation": "O splicing, que ocorre em eucariontes, retira as áreas não codificantes do pré-RNA mensageiro, os íntrons; na tradução, o códon de iniciação origina metionina e os códons de parada não originam aminoácidos. A alternativa B é tentadora, mas troca os nomes: as áreas codificantes são os éxons, não os íntrons."
+    "explanation": "O checkpoint da montagem do fuso (SAC - Spindle Assembly Checkpoint) monitora se todos os cinetócoros de cada par de cromátides estão devidamente ancorados aos microtúbulos oriundos de polos opostos. Qualquer cinetócoro desprovido de tensão mecânica emite sinais inibitórios que impedem a ativação da separase, prevenindo aneuploidias por não-disjunção."
+  },
+  {
+    "id": "q-11",
+    "topic": "Quimioterápicos Antimitóticos e Câncer no ENEM",
+    "question": "Fármacos como o paclitaxel (taxol) e alcaloides da vinca são largamente empregados no tratamento quimioterápico de tumores sólidos. O mecanismo de ação farmacológica dessas drogas baseia-se na interferência direta na dinâmica de montagem e desmontagem dos microtúbulos do citoesqueleto. Essa intervenção terapêutica combate o câncer porque:",
+    "options": [
+      "acelera a transição de G1 para a fase S, forçando a célula tumoral a gastar toda a sua glicose.",
+      "converte os cromossomos homólogos duplicados em moléculas lineares de RNA mensageiro.",
+      "paralisa a mitose na transição metáfase-anáfase por impedir a função do fuso, desencadeando apoptose da célula cancerosa.",
+      "estimula a produção excessiva de coesina, fundindo permanentemente as células tumorais entre si.",
+      "impede a transcrição de genes supressores de tumor, reduzindo a expressão de oncogenes no núcleo."
+    ],
+    "answerIndex": 2,
+    "explanation": "Drogas antimitóticas como o paclitaxel estabilizam ou despolimerizam os microtúbulos de tubulina, impedindo o funcionamento do fuso mitótico. Sem conseguir alinhar e segregar os cromossomos na anáfase, o checkpoint do fuso mantém o ciclo bloqueado e dispara os mecanismos intrínsecos de apoptose (morte celular programada) nas células tumorais em rápida proliferação."
+  },
+  {
+    "id": "q-12",
+    "topic": "Replicação Semiconservativa do DNA na Fase S",
+    "question": "O célebre experimento de Meselson e Stahl (1958), utilizando isótopos pesados de nitrogênio (15N e 14N) em culturas bacterianas, comprovou que a autoduplicação do DNA na fase S da interfase é do tipo semiconservativa. Isso significa que, após uma rodada de replicação, cada nova molécula de DNA formada é composta por:",
+    "options": [
+      "duas fitas inteiramente recém-sintetizadas, enquanto a molécula-mãe original permanece intacta em conformação helicoidal.",
+      "uma fita polinucleotídica original conservada da molécula-mãe e uma fita complementar recém-sintetizada.",
+      "fragmentos dispersos e intercalados aleatoriamente de bases antigas e novas em ambas as fitas de DNA.",
+      "fitas híbridas de RNA e DNA que precisam sofrer transcrição reversa para estabilizar a dupla-hélice.",
+      "uma fita única de desoxirribose sem bases nitrogenadas acoplada a um filamento de proteínas histonas."
+    ],
+    "answerIndex": 1,
+    "explanation": "A autoduplicação do DNA é semiconservativa porque a dupla fita original se abre e cada uma das fitas parentais serve de molde direto para a síntese de uma nova fita complementar (catalisada pela DNA polimerase). Dessa forma, cada molécula-filha preserva exatamente 50% do material parental original."
   }
 ]
