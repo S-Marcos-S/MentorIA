@@ -463,3 +463,49 @@ object NewLessonsDetector {
         )
     }
 }
+
+/** Index of official past ENEM exams served from content/exams/enem/index.json. */
+@Serializable
+data class ExamIndex(
+    val schemaVersion: Int = 1,
+    val source: String = "",
+    val exams: List<ExamEdition> = emptyList(),
+)
+
+@Serializable
+data class ExamEdition(
+    val year: Int,
+    val label: String,
+    val days: List<ExamDay> = emptyList(),
+)
+
+@Serializable
+data class ExamDay(
+    val day: Int,
+    val label: String,
+    val areas: String = "",
+    val questionCount: Int = 90,
+    val suggestedMinutes: Int = 300,
+    val file: String,
+    val essayFile: String? = null,
+)
+
+/** One official past-exam question, digitized from the INEP booklet. */
+@Serializable
+data class ExamQuestion(
+    val id: String,
+    val number: Int,
+    val area: String = "",
+    val language: String? = null,
+    val statement: String = "",
+    val options: List<String> = emptyList(),
+    val answerIndex: Int = -1,
+    val annulled: Boolean = false,
+    val image: String? = null,
+)
+
+@Serializable
+data class ExamEssay(
+    val theme: String = "",
+    val prompt: String = "",
+)

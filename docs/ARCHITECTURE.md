@@ -89,3 +89,9 @@ app/src/main/java/com/mentoria/app/
 - `android.permission.INTERNET` — sincronização do manifesto, download de aulas, reprodução de videoaulas do YouTube e verificação de atualizações no GitHub.
 - `android.permission.ACCESS_NETWORK_STATE` — detecção de conectividade para modo offline transparente e aviso na aba de vídeos.
 - `android.permission.REQUEST_INSTALL_PACKAGES` — instalação de atualizações do APK baixadas diretamente pelo aplicativo via `FileProvider`.
+
+## Provas anteriores do ENEM
+
+- `content/exams/enem/index.json` lista as edições oficiais disponíveis; cada ano vive em `content/exams/enem/<ano>/` com `dia-1.json`, `dia-2.json`, `redacao.json` e `images/` (recortes do caderno oficial para questões com imagem/fórmula).
+- O app baixa índice e questões pelo mesmo canal de conteúdo (R2 com fallback GitHub), então novos anos entram só como conteúdo, sem nova versão do app.
+- Na tela Praticar, o simulado do ENEM oferece "Provas anteriores" (ano + 1º/2º dia + língua estrangeira no 1º dia) e "Treino por dificuldade". Questões anuladas pelo INEP não contam contra o aluno; o resultado entra no Progresso identificado como prova anterior.

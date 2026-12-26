@@ -1,0 +1,29 @@
+{
+ "schemaVersion": 1,
+ "source": "INEP — Provas e Gabaritos do ENEM (gov.br/inep)",
+ "exams": [
+  {
+   "year": 2026,
+   "label": "ENEM 2026",
+   "days": [
+    {
+     "day": 1,
+     "label": "1º dia",
+     "areas": "Linguagens, Ciências Humanas e Redação",
+     "questionCount": 90,
+     "suggestedMinutes": 330,
+     "file": "content/exams/enem/2026/dia-1.json",
+     "essayFile": "content/exams/enem/2026/redacao.json"
+    },
+    {
+     "day": 2,
+     "label": "2º dia",
+     "areas": "Ciências da Natureza e Matemática",
+     "questionCount": 90,
+     "suggestedMinutes": 300,
+     "file": "content/exams/enem/2026/dia-2.json"
+    }
+   ]
+  }
+ ]
+}

@@ -6,6 +6,9 @@ import com.mentoria.app.data.model.ConceptWikiEntry
 import com.mentoria.app.data.model.ConceptWikiNormalizer
 import com.mentoria.app.data.model.ContentManifest
 import com.mentoria.app.data.model.DownloadState
+import com.mentoria.app.data.model.ExamEssay
+import com.mentoria.app.data.model.ExamIndex
+import com.mentoria.app.data.model.ExamQuestion
 import com.mentoria.app.data.model.FlashcardItem
 import com.mentoria.app.data.model.LessonBundle
 import com.mentoria.app.data.model.LessonItem
@@ -204,6 +207,26 @@ class StudyRepository(
             runCatching { json.decodeFromString<List<QuestionItem>>(it) }.getOrDefault(emptyList())
         } ?: emptyList()
     }
+
+    /** Official past ENEM exams index; new years arrive as content only. */
+    suspend fun loadExamIndex(): ExamIndex? = withContext(Dispatchers.IO) {
+        runCatching {
+            json.decodeFromString<ExamIndex>(remote.fetchText("content/exams/enem/index.json"))
+        }.getOrNull()
+    }
+
+    suspend fun loadExamQuestions(file: String): List<ExamQuestion> = withContext(Dispatchers.IO) {
+        runCatching {
+            json.decodeFromString<List<ExamQuestion>>(remote.fetchText(file))
+        }.getOrDefault(emptyList())
+    }
+
+    suspend fun loadExamEssay(file: String): ExamEssay? = withContext(Dispatchers.IO) {
+        runCatching { json.decodeFromString<ExamEssay>(remote.fetchText(file)) }.getOrNull()
+    }
+
+    fun examImageUrls(path: String): Pair<String, String?> =
+        remote.primaryUrlFor(path) to remote.fallbackUrlFor(path)
 
     suspend fun loadFlashcards(lesson: LessonItem): List<FlashcardItem> = withContext(Dispatchers.IO) {
         val isOffline = storage.isDownloaded(lesson.id)

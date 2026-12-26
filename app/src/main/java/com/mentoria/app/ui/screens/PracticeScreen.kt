@@ -71,6 +71,7 @@ private sealed interface PracticeMode {
     data object Home : PracticeMode
     data class Flashcards(val pathId: String?, val title: String) : PracticeMode
     data class Simulado(val pathId: String) : PracticeMode
+    data object PastExam : PracticeMode
     data class Quick(val subjectId: String?) : PracticeMode
     data class SubjectPicker(val pathId: String) : PracticeMode
 }
@@ -113,6 +114,10 @@ fun PracticeScreen(
                 viewModel = viewModel,
                 pathId = current.pathId,
                 title = current.title,
+                onExit = { mode = PracticeMode.Home },
+            )
+            PracticeMode.PastExam -> PastExamFlow(
+                viewModel = viewModel,
                 onExit = { mode = PracticeMode.Home },
             )
             is PracticeMode.Simulado -> SimuladoSession(
@@ -674,6 +679,105 @@ private fun QuestionOptions(
     }
 }
 
+
+/** ENEM simulado type: difficulty training or official past exams. */
+@Composable
+private fun ExamTypePicker(
+    onTraining: () -> Unit,
+    onPastExam: () -> Unit,
+    onExit: () -> Unit,
+) {
+    Column(modifier = Modifier.fillMaxSize()) {
+        SessionHeader(
+            title = "Simulado ENEM",
+            subtitle = "Escolha o tipo de prova",
+            onExit = onExit,
+        )
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(
+                start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
+            ),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            item(key = "past_exam") {
+                EditorialCard(
+                    modifier = Modifier.fillMaxWidth(),
+                    onClick = onPastExam,
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().padding(18.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Quiz,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(22.dp),
+                        )
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "Provas anteriores",
+                                style = MaterialTheme.typography.titleMedium,
+                                color = MaterialTheme.colorScheme.onBackground,
+                            )
+                            Text(
+                                text = "Prova oficial do INEP, 1º ou 2º dia",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                        Icon(
+                            imageVector = Icons.Rounded.PlayArrow,
+                            contentDescription = "Começar",
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(22.dp),
+                        )
+                    }
+                }
+            }
+            item(key = "training") {
+                EditorialCard(
+                    modifier = Modifier.fillMaxWidth(),
+                    onClick = onTraining,
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().padding(18.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Quiz,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(22.dp),
+                        )
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "Treino por dificuldade",
+                                style = MaterialTheme.typography.titleMedium,
+                                color = MaterialTheme.colorScheme.onBackground,
+                            )
+                            Text(
+                                text = "Questões das aulas, no nível que você escolher",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                        Icon(
+                            imageVector = Icons.Rounded.PlayArrow,
+                            contentDescription = "Começar",
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(22.dp),
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
 /** Difficulty choice shown before a simulado starts. */
 @Composable
 private fun DifficultyPicker(
@@ -752,6 +856,8 @@ private fun SimuladoSession(
     val manifest by viewModel.manifest.collectAsState()
     val path = studyPathById(pathId)
     var difficulty by remember { mutableStateOf<SimuladoDifficulty?>(null) }
+    var examTypeChosen by remember { mutableStateOf(pathId != "enem") }
+    var pastExam by remember { mutableStateOf(false) }
     var questions by remember { mutableStateOf<List<PracticeQuestion>?>(null) }
     var usedNeighborLevel by remember { mutableStateOf(false) }
     var index by remember { mutableIntStateOf(0) }
@@ -779,6 +885,12 @@ private fun SimuladoSession(
 
     val loaded = questions
     when {
+        pastExam -> PastExamFlow(viewModel = viewModel, onExit = onExit)
+        !examTypeChosen -> ExamTypePicker(
+            onTraining = { examTypeChosen = true },
+            onPastExam = { pastExam = true },
+            onExit = onExit,
+        )
         difficulty == null -> DifficultyPicker(
             title = "Simulado ${path?.title ?: ""}",
             questionCount = simuladoTarget(pathId),

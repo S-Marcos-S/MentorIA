@@ -1,5 +1,4 @@
-# Novidades da versão 0.1.28
+# Novidades da versão 0.1.30
 
-- O selo de aula nova agora fica sempre no canto direito do card, alinhado em toda a lista.
-- O progresso conta somente as aulas marcadas como concluídas, não as apenas abertas.
-- O aviso de aulas novas fica visível por 1 dia e depois some sozinho.
+- Simulado do ENEM agora tem provas anteriores oficiais do INEP: escolha o ano e o 1º ou 2º dia.
+- A prova anterior traz as 90 questões reais, gabarito oficial, proposta de redação e resultado por área.

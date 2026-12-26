@@ -7,6 +7,9 @@ import androidx.lifecycle.viewModelScope
 import com.mentoria.app.AppContainer
 import com.mentoria.app.data.model.ContentManifest
 import com.mentoria.app.data.model.DownloadState
+import com.mentoria.app.data.model.ExamEssay
+import com.mentoria.app.data.model.ExamIndex
+import com.mentoria.app.data.model.ExamQuestion
 import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.NewLessonsDetector
 import com.mentoria.app.data.model.NewLessonsNotification
@@ -221,6 +224,17 @@ class MainViewModel(
         }
         cards.shuffled().sortedBy { priority(it) }.take(limit)
     }
+
+    suspend fun loadExamIndex(): ExamIndex? = container.studyRepository.loadExamIndex()
+
+    suspend fun loadExamQuestions(file: String): List<ExamQuestion> =
+        container.studyRepository.loadExamQuestions(file)
+
+    suspend fun loadExamEssay(file: String): ExamEssay? =
+        container.studyRepository.loadExamEssay(file)
+
+    fun examImageUrls(path: String): Pair<String, String?> =
+        container.studyRepository.examImageUrls(path)
 
     fun recordSimulado(record: SimuladoRecord) {
         viewModelScope.launch { container.progressStore.recordSimulado(record) }
