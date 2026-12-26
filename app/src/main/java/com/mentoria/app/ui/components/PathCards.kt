@@ -80,10 +80,6 @@ fun plannedSubjectsForPath(pathId: String): List<String> = when (pathId) {
         "Matemática", "Português", "Biologia", "Física", "Química", "História",
         "Geografia", "Inglês", "Filosofia", "Sociologia", "Literatura", "Redação",
     )
-    "cnh" -> listOf(
-        "Legislação de Trânsito", "Direção Defensiva", "Primeiros Socorros",
-        "Meio Ambiente e Cidadania",
-    )
     else -> emptyList()
 }
 
@@ -96,7 +92,11 @@ fun gradesForPath(pathId: String): List<String> = when (pathId) {
 
 // Subjects with a realistic cover photo bundled in assets/subjects/<id>.webp.
 val SubjectImageIds: Set<String> = setOf(
+    "cnh-direcao-defensiva",
+    "cnh-legislacao-transito",
     "cnh-mecanica-basica",
+    "cnh-meio-ambiente-cidadania",
+    "cnh-primeiros-socorros",
     "concursos-aulas-em-voz",
     "concursos-ibge-censo",
     "enem-biologia",

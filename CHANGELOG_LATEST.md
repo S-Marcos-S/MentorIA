@@ -1,4 +1,4 @@
-# Novidades da versão 0.1.22
+# Novidades da versão 0.1.23
 
-- Aulas, imagens e áudios agora carregam primeiro pela Cloudflare, com o GitHub como reserva automática.
-- Downloads para estudar offline seguem funcionando normalmente.
+- Trilha CNH completa: Legislação de Trânsito, Direção Defensiva, Primeiros Socorros, Meio Ambiente e Cidadania e Mecânica Básica, com aulas, áudio, flashcards e questões.
+- Capas novas para as matérias da CNH.
