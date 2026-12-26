@@ -101,6 +101,19 @@ fun LessonHubScreen(
                 modifier = Modifier.weight(1f),
             )
             if (uiState.bundle != null) {
+                val manuallyCompleted =
+                    lessonId?.let { progress.lessons[it]?.manuallyCompleted } == true
+                SingleLinePill(
+                    label = if (manuallyCompleted) "Concluída" else "Concluir",
+                    selected = manuallyCompleted,
+                    icon = if (manuallyCompleted) {
+                        Icons.Rounded.CheckCircle
+                    } else {
+                        Icons.Rounded.RadioButtonUnchecked
+                    },
+                    onClick = { viewModel.setLessonCompleted(!manuallyCompleted) },
+                    paddingValues = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                )
                 OfflineActionPill(
                     state = downloadState,
                     onDownload = { viewModel.downloadCurrentLesson() },
@@ -245,26 +258,6 @@ fun LessonHubScreen(
                             onReset = { viewModel.resetQuiz() },
                         )
                     }
-                }
-
-                val manuallyCompleted = lessonProgress?.manuallyCompleted == true
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 20.dp, vertical = 10.dp),
-                    horizontalArrangement = Arrangement.Center,
-                ) {
-                    SingleLinePill(
-                        label = if (manuallyCompleted) "Aula concluída" else "Marcar como concluída",
-                        selected = manuallyCompleted,
-                        icon = if (manuallyCompleted) {
-                            Icons.Rounded.CheckCircle
-                        } else {
-                            Icons.Rounded.RadioButtonUnchecked
-                        },
-                        onClick = { viewModel.setLessonCompleted(!manuallyCompleted) },
-                        paddingValues = PaddingValues(horizontal = 18.dp, vertical = 11.dp),
-                    )
                 }
             }
         }

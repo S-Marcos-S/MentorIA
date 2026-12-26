@@ -1,4 +1,3 @@
-# Novidades da versão 0.1.25
+# Novidades da versão 0.1.26
 
-- Cards de aula mais limpos: os botões de baixar e de concluir saíram da lista de aulas.
-- Baixar a aula e marcar como concluída continuam disponíveis dentro da aula aberta.
+- O botão de marcar a aula como concluída saiu da barra fixa do rodapé e agora fica no cabeçalho da aula, ao lado do botão de baixar.
