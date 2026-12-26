@@ -51,7 +51,6 @@ import com.mentoria.app.data.model.DownloadState
 import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.ui.components.EditorialCard
 import com.mentoria.app.ui.components.NovaBadge
-import com.mentoria.app.ui.components.OfflineActionPill
 import com.mentoria.app.ui.components.formatByteSize
 import com.mentoria.app.ui.components.parseHexColor
 import com.mentoria.app.ui.theme.MentorIaThemeDefaults
@@ -198,21 +197,13 @@ fun SubjectDetailScreen(
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 items(subject.lessons, key = { it.id }) { lesson ->
-                    val dlState = downloadStates[lesson.id]
-                        ?: offlineIndex.lessons[lesson.id]?.let {
-                            DownloadState.Downloaded(it.bytes, it.downloadedAtMillis)
-                        }
-                        ?: DownloadState.NotDownloaded
                     val completion = progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f
 
                     LessonRowCard(
                         lesson = lesson,
-                        downloadState = dlState,
                         isCompleted = completion >= 0.99f,
                         isNew = lesson.id in unreadLessonIds,
                         onClick = { onOpenLesson(subject.id, lesson.id) },
-                        onDownload = { viewModel.downloadLesson(lesson) },
-                        onRemoveDownload = { viewModel.removeOfflineLesson(lesson.id) },
                     )
                 }
             }
@@ -223,12 +214,9 @@ fun SubjectDetailScreen(
 @Composable
 private fun LessonRowCard(
     lesson: LessonItem,
-    downloadState: DownloadState,
     isCompleted: Boolean,
     isNew: Boolean = false,
     onClick: () -> Unit,
-    onDownload: () -> Unit,
-    onRemoveDownload: () -> Unit,
 ) {
     val extended = MentorIaThemeDefaults.extended
 
@@ -281,12 +269,6 @@ private fun LessonRowCard(
                         softWrap = false,
                     )
                 }
-
-                OfflineActionPill(
-                    state = downloadState,
-                    onDownload = onDownload,
-                    onRemove = onRemoveDownload,
-                )
             }
 
             // Single-line compact resource capability badges

@@ -1,4 +1,4 @@
-# Novidades da versão 0.1.24
+# Novidades da versão 0.1.25
 
-- Correção: as matérias da trilha CNH não aparecem mais duplicadas.
-- Matérias que já têm aulas não são mais exibidas também como "Em breve" em nenhuma trilha.
+- Cards de aula mais limpos: os botões de baixar e de concluir saíram da lista de aulas.
+- Baixar a aula e marcar como concluída continuam disponíveis dentro da aula aberta.
