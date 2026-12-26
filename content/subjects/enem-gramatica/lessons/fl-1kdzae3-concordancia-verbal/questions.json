@@ -1,41 +1,170 @@
 [
   {
     "id": "q-1",
-    "topic": "Verbos impessoais e pronome se",
-    "question": "Analise as frases quanto à concordância verbal: I. Chega de reclamações, pois já passa das três horas e basta de mentiras. II. Haverão dias melhores, embora existirão dias difíceis. III. Faz anos que não o vejo e faz verões escaldantes no Nordeste. IV. Abriram-se as inscrições, mas precisam-se de vendedores. Estão corretas apenas:",
+    "topic": "Haver impessoal",
+    "question": "Assinale a frase correta:",
     "options": [
-      "I, II e III.",
-      "I, II, III e IV.",
-      "I e III.",
-      "I, III e IV."
+      "Hão de haver mudanças.",
+      "Haviam muitas pessoas na fila.",
+      "Havia muitas pessoas na fila.",
+      "Houveram dois acidentes ontem.",
+      "Devem haver vagas no curso."
     ],
     "answerIndex": 2,
-    "explanation": "Em I e III, os verbos impessoais permanecem no singular, apesar dos termos plurais que os acompanham. Em II, haver é impessoal e deveria ser “haverá”, ao contrário de existir, pessoal, que admite “existirão”. A alternativa B é tentadora porque “vendedores” atrai o verbo para o plural, mas, com preposição e “se”, o correto é “precisa-se de vendedores”, embora “abriram-se” concorde com “inscrições”."
+    "explanation": "Haver com sentido de existir é impessoal, sem sujeito, e fica na terceira do singular: havia muitas pessoas, houve dois acidentes. O auxiliar também fica no singular: deve haver vagas."
   },
   {
     "id": "q-2",
-    "topic": "Ou, que/quem e silepse",
-    "question": "Pretende-se afirmar que as duas frutas apetecem ao falante, que foi ele quem comprou os ingredientes e que ele se inclui entre os responsáveis da sala. Assinale a redação que expressa esse sentido com concordância adequada.",
+    "topic": "Fazer impessoal",
+    "question": "Assinale a frase correta:",
     "options": [
-      "Morango ou uva me apetecem no café da manhã; fui eu quem comprei os ingredientes e todos nesta sala somos responsáveis pela escolha.",
-      "Morango ou uva me apetece no café da manhã; fui eu quem comprei os ingredientes e todos nesta sala somos responsáveis pela escolha.",
-      "Morango ou uva me apetecem no café da manhã; fui eu que comprou os ingredientes e todos nesta sala somos responsáveis pela escolha.",
-      "Morango ou uva me apetecem no café da manhã; fui eu quem comprei os ingredientes e todos nesta sala são responsáveis pela escolha."
+      "Faz dois anos que não o vejo.",
+      "Fazem calor hoje.",
+      "Fizeram verões rigorosos na época.",
+      "Fazem meses que ele partiu.",
+      "Fazem dois anos que não o vejo."
     ],
     "answerIndex": 0,
-    "explanation": "O “ou” não excludente pede plural (“apetecem”), e a silepse justifica “somos”, pois o falante se inclui entre todos. “Quem comprei” concorda com o antecedente “eu” — com “quem”, também caberia a 3ª pessoa do singular. A alternativa B é tentadora, mas troca “quem” por “que”; com “que”, o verbo deve concordar com “eu”, portanto seria “que comprei”, não “que comprou”."
+    "explanation": "Fazer indicando tempo decorrido ou fenômeno da natureza é impessoal: faz dois anos, faz calor, faz meses. Fazem dois anos é desvio clássico da fala levado à escrita formal."
   },
   {
     "id": "q-3",
-    "topic": "Verbos derivados e mesmo",
-    "question": "Em uma revisão, foram apresentadas quatro redações sobre verbos derivados e o uso de “mesmo”. Assinale a integralmente correta, tanto nas formas verbais quanto nas justificativas.",
+    "topic": "Passiva sintética",
+    "question": "Assinale a frase correta:",
     "options": [
-      "Eles manteram a proposta, pois manter segue ter; ela mesma interviu na reunião, pois intervir segue vir; e eles reaveram os documentos, pois reaver segue haver.",
-      "Eles mantiveram a proposta, pois manter segue vir; ela mesma interveio na reunião, pois intervir segue haver; e eles reouveram os documentos, pois reaver segue ter.",
-      "Eles mantiveram a proposta, pois manter segue ter; ela mesmo interveio na reunião, pois intervir segue vir; e eles reouveram os documentos, pois reaver segue haver.",
-      "Eles mantiveram a proposta, pois manter segue ter; ela mesma interveio na reunião, pois intervir segue vir; e eles reouveram os documentos, pois reaver segue haver."
+      "Precisam-se de vendedores.",
+      "Tratam-se de assuntos sérios.",
+      "Vende-se casas no bairro.",
+      "Aluga-se apartamentos no centro.",
+      "Vendem-se casas no bairro."
+    ],
+    "answerIndex": 4,
+    "explanation": "Na passiva sintética, casas é sujeito e o verbo concorda no plural: vendem-se casas. Já precisa-se e trata-se trazem se indeterminador com verbo no singular, pois os verbos são transitivo indireto e intransitivo."
+  },
+  {
+    "id": "q-4",
+    "topic": "Se indeterminador",
+    "question": "Em \"Precisa-se de técnicos\", o verbo fica no singular porque:",
+    "options": [
+      "o se apassiva o verbo",
+      "o se indetermina o sujeito de verbo transitivo indireto",
+      "precisar é verbo impessoal de fenômeno natural",
+      "de técnicos é o sujeito",
+      "técnicos é o sujeito no singular"
+    ],
+    "answerIndex": 1,
+    "explanation": "Precisar é transitivo indireto; com o se, o sujeito fica indeterminado e o verbo permanece na terceira do singular: precisa-se de técnicos. Não há passiva possível, pois não existe objeto direto para virar sujeito."
+  },
+  {
+    "id": "q-5",
+    "topic": "Sujeito posposto",
+    "question": "Assinale a frase correta:",
+    "options": [
+      "Faltou os alunos à aula.",
+      "Chegou os documentos da comissão.",
+      "Faltou dois dias para a prova.",
+      "Chegaram os documentos da comissão.",
+      "Chegou os convidados à festa."
     ],
     "answerIndex": 3,
-    "explanation": "Manter segue ter (“mantiveram”), intervir segue vir (“interveio”) e reaver segue haver (“reouveram”). Em “ela mesma”, “mesmo” é adjetivo equivalente a “próprio” e varia em gênero e número. A alternativa D é tentadora porque acerta os verbos, mas usa “ela mesmo”; a invariabilidade só ocorre quando “mesmo” é advérbio, como em “trocou mesmo a lâmpada”."
+    "explanation": "O sujeito documentos, plural e posposto, exige verbo no plural: chegaram os documentos. A posição depois do verbo não altera a concordância, e o mesmo vale para faltaram dois dias."
+  },
+  {
+    "id": "q-6",
+    "topic": "Núcleo do sujeito",
+    "question": "Em \"A caixa de ferramentas caiu\", o verbo está no singular porque concorda com:",
+    "options": [
+      "o adjunto mais próximo",
+      "a ideia de conjunto",
+      "o objeto direto",
+      "ferramentas",
+      "caixa"
+    ],
+    "answerIndex": 4,
+    "explanation": "O núcleo do sujeito é caixa, singular; de ferramentas é adjunto que o especifica. O verbo concorda com o núcleo, não com a palavra mais próxima, armadilha frequente em sujeitos longos."
+  },
+  {
+    "id": "q-7",
+    "topic": "Sujeito composto e pessoas",
+    "question": "Assinale a frase correta:",
+    "options": [
+      "Eu, tu e ele partirão amanhã.",
+      "Eu, tu e ele partireis amanhã.",
+      "Eu, tu e ele partiremos amanhã.",
+      "Tu e ele partiremos amanhã.",
+      "Eu e ele partirão amanhã."
+    ],
+    "answerIndex": 2,
+    "explanation": "Com pessoas gramaticais diferentes, prevalece a hierarquia: a primeira pessoa vence as demais, e o verbo vai para a primeira do plural: partiremos. Partireis seria segunda do plural, sem a primeira pessoa no sujeito."
+  },
+  {
+    "id": "q-8",
+    "topic": "Verbo ser e horas",
+    "question": "Assinale a frase correta:",
+    "options": [
+      "São duas horas da tarde.",
+      "É três quilômetros até lá.",
+      "São um quilômetro até lá.",
+      "É duas horas da tarde.",
+      "São uma hora da tarde."
+    ],
+    "answerIndex": 0,
+    "explanation": "Ser indicando hora ou distância concorda com o numeral: é uma hora, são duas horas, são três quilômetros. O verbo acompanha o número expresso, e não fica fixo no singular."
+  },
+  {
+    "id": "q-9",
+    "topic": "Que e quem",
+    "question": "Assinale a frase correta:",
+    "options": [
+      "Fomos nós quem fiz a atividade.",
+      "Foi eu que fiz a atividade.",
+      "Fui eu que fez a atividade.",
+      "Fomos nós que fizemos a atividade.",
+      "Fui eu quem fizemos a atividade."
+    ],
+    "answerIndex": 3,
+    "explanation": "Com o relativo que, o verbo concorda com o antecedente: fomos nós que fizemos. Com quem, admitem-se fui eu quem fiz e fui eu quem fez. Que fez com antecedente eu quebra a concordância."
+  },
+  {
+    "id": "q-10",
+    "topic": "Silepse",
+    "question": "Em \"Todos nesta sala somos brasileiros\", a concordância do verbo somos é um caso de:",
+    "options": [
+      "erro de concordância",
+      "silepse, concordância pelo sentido",
+      "verbo impessoal",
+      "passiva sintética",
+      "sujeito composto posposto"
+    ],
+    "answerIndex": 1,
+    "explanation": "Somos concorda com o nós subentendido em todos nesta sala: é a silepse, concordância pelo sentido, recurso expressivo legítimo. Não é erro, pois o termo que comanda o verbo está implícito na frase."
+  },
+  {
+    "id": "q-11",
+    "topic": "Ou excludente",
+    "question": "Em \"João ou Maria viajará amanhã\", o verbo está no singular porque o ou é:",
+    "options": [
+      "explicativo",
+      "conclusivo",
+      "comparativo",
+      "aditivo",
+      "excludente, indicando que só um viajará"
+    ],
+    "answerIndex": 4,
+    "explanation": "Com ou excludente, apenas um dos sujeitos realiza a ação, e o verbo fica no singular: João ou Maria viajará. Se o ou não fosse excludente, o verbo iria para o plural."
+  },
+  {
+    "id": "q-12",
+    "topic": "Expressões impessoais",
+    "question": "Assinale a frase correta:",
+    "options": [
+      "Passa-se das três horas já.",
+      "Passam das três horas já.",
+      "Chega de reclamações por hoje.",
+      "Chegam de reclamações por hoje.",
+      "Bastam de desculpas."
+    ],
+    "answerIndex": 2,
+    "explanation": "Chegar de, passar de e bastar de formam expressões impessoais, sempre no singular: chega de reclamações, basta de desculpas, já passa das três. O plural nessas construções é desvio."
   }
 ]

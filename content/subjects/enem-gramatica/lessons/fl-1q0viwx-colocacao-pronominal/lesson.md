@@ -1,33 +1,55 @@
-# Colocação pronominal
+# 03 - Colocação pronominal
 
-- Matéria/grupo: Português · Gramática
-- Tema: Colocação pronominal
-- Duração estimada: 10 min
-- Flashcards cobertos: 11
-- Gerada em: 2026-12-18
+## 1. Intuição e Cenário Real
 
-Nesta aula de Colocação pronominal, você revisa os fatos centrais do tópico um a um, no formato pergunta e resposta.
+"Me empresta o livro?" é a frase que todo brasileiro diz em casa. "Empresta-me o livro" é a frase que a gramática normativa espera num texto formal. E "Não me empreste o livro" mostra uma terceira posição, antes do verbo, obrigatória depois do "não". A **colocação pronominal** é o estudo da posição dos pronomes oblíquos átonos em relação ao verbo, e ela vive exatamente nessa tensão entre o uso falado brasileiro, que prefere o pronome antes do verbo, e a norma culta escrita, que distribui o pronome por três posições conforme regras bem definidas.
 
-- **Colocação pronominal. Locuções verbais:** — Locuções verbais são formadas por um verbo auxiliar + infinitivo, gerúndio ou particípio.
-- **Colocação pronominal. Quando usar a próclise:** — Ocorre nos seguintes casos: Com palavras ou expressões negativas: não, nunca, jamais, nada, ninguém, nem, etc. Ex: - Nada me perturba. Com conjunções subordinativas: quando, se, porque, que, conforme, embora, logo, que, etc. Ex: - Quando se trata de comida, ele entende. Com advérbios. Ex: - Aqui se tem paz. Com pronomes relativos, demonstrativos e indefinidos. Ex: - Alguém me ligou? (indefinido) - A pessoa que me ligou era minha amiga. (relativo) - Isso me traz muita felicidade. (demonstrativo) Em frases interrogativas. Ex: - Quanto me cobrará pela tradução? Com verbo no gerúndio antecedido de preposição EM. Ex: - Em se tratando de beleza, ele é campeão.
-- **Colocação pronominal. Locuções verbais (AUX + Gerúndio ou INFINITIVO):** — Se não houver palavra atrativa, o pronome virá depois do verbo auxiliar ou do verbo principal: Ex: Infinitivo - Quero-lhe dizer o que aconteceu. - Quero dizer-lhe o que aconteceu. Gerúndio - Ia-lhe dizendo o que aconteceu. - Ia dizendo-lhe o que aconteceu. Se houver palavra atrativa, o pronome oblíquo virá antes do verbo auxiliar ou depois do verbo principal. Ex: Infinitivo - Não lhe quero dizer o que aconteceu. - Não quero dizer-lhe o que aconteceu. Gerúndio - Não lhe ia dizendo a verdade. - Não ia dizendo-lhe a verdade
-- **Colocação pronominal. Mesóclise:** — A mesóclise acontece quando o pronome é colocado NO MEIO do verbo. Usada quando o verbo estiver no futuro do presente (vai acontecer – amarei, amarás, ...) ou no futuro do pretérito (ia acontecer mas não aconteceu – amaria, amarias, ...). Ex: - Convidar-me-ão para a festa. - Convidar-me-iam para a festa.
-- **Expressividade da mensagem:** — A colocação nas palavras também pode influenciar na expressividade da mensagem, gerando mais ou menos ênfase em determinado termo. Alguns recursos para a ênfase são: Inversão: antepondo o adjetivo ao substantivo; Ex: O olhar dele representava uma triste amargura. O olhar dele representava uma amargura triste. Topicalização: trazendo para o inicio da frase a palavra que deve ser evidenciada; Ex: Não havia nada que chamasse mais atenção do que a montanha. A montanha, não havia nada que chamasse mais atenção. Focalização: colocar a carga expressiva sobre a palavra que desejamos destacar. Ex: José caçou o animal. Foi José que caçou o animal.
+O cenário real é a redação e a questão de reescrita. Na fala, "me disseram", "te amo" e "se vende" soam naturais em qualquer posição da frase. Na escrita formal, porém, pronome átono não inicia frase, palavra negativa atrai o pronome para antes do verbo e o futuro admite o pronome no meio da forma verbal, como em "dir-me-ão". Quem domina essas regras escreve com segurança em qualquer registro; quem as ignora tropeça justamente nos textos que mais importam, como a redação do ENEM e documentos oficiais.
 
-- **Colocação pronominal. Como usar a ênclise:** — Ênclise de verbo no futuro e particípio está sempre errada. Ex: - Tornarei-me. (errada) - Tinha entregado-nos. (errada) Ênclise de verbo no infinitivo está sempre certa. Ex: - Entregar-lhe (correta) - Não posso recebê-lo. (correta) Além disso, a ênclise ocorre também: Com o verbo no início da frase. Ex: - Entregaram-me as roupas. Com o verbo no imperativo afirmativo. Ex: - Alunos, comportem-se Com o verbo no gerúndio. Ex: - Saiu deixando-nos a sós. Com o verbo no infinitivo impessoal. Ex: - Convém contar-lhe tudo o que houve. OBS: se o gerúndio vier precedido de preposição ou de palavra atrativa, ocorrerá a próclise: Ex: - Em se tratando de cinema, prefiro a comédia. - Saiu do escritório, não nos revelando aonde ia.
-- **Colocação Pronominal. Ênclise:** — A ênclise acontece quando o pronome é colocado DEPOIS do verbo.
-- **Colocação pronominal. Próclise:** — A próclise acontece quando o pronome é colocado ANTES do verbo.
-- **Quais são os tipos de colocação pronominal** — PrócliseMesóclise Ênclise
-- **Princípio geral:** — As palavras devem ser colocadas de forma que produzam maior clareza e sonoridade ao enunciado. Atenção! → A inversão da posição de uma palavra pode mudar completamente o sentido da frase; → A posição das palavras pode gerar ambiguidade. Ex: O olhar dele representava uma triste amargura. O olhar dele representava uma amargura triste.
+A intuição que organiza tudo é a da **atração**: certas palavras funcionam como ímãs e puxam o pronome para antes do verbo. Quando há ímã, o pronome vai para antes. Quando não há, ele vai para depois, ou para o meio do verbo no futuro. Aprender colocação pronominal é, no fundo, aprender a reconhecer os ímãs.
 
-O tópico tem 11 cartões no total; os demais fatos seguem o mesmo padrão dos itens acima e aparecem nas questões desta aula.
+## 2. Fundamentos Básicos
 
-Revise os itens acima até responder cada um sem olhar a resposta.
+Os pronomes envolvidos são os **pronomes oblíquos átonos**: me, te, se, o, a, os, as, lhe, lhes, nos e vos. Eles são átonos porque não têm força própria na pronúncia e precisam se apoiar no verbo, como uma sílaba a mais dele. É por isso que a posição deles é regulada: um pronome sem força não pode abrir a frase nem ficar solto longe do verbo.
+
+São três as posições possíveis. Na **próclise**, o pronome vem antes do verbo: "Não me disseram a verdade". Na **ênclise**, vem depois, ligado por hífen: "Disseram-me a verdade". Na **mesóclise**, vem no meio da forma verbal, entre o radical e a terminação: "Dir-me-ão a verdade". A próclise é a posição do português falado no Brasil; a ênclise é a posição padrão da norma culta quando nada atrai o pronome; a mesóclise é a mais formal das três e só aparece nos futuros.
+
+Duas proibições valem sempre. Primeira: **pronome átono nunca inicia frase** na norma culta; "Me disseram" deve virar "Disseram-me" ou, com palavra atrativa, "Não me disseram". Segunda: pronome átono nunca vem depois de particípio; "tinha entregado-nos" é incorreto, e o certo é "tinha-nos entregado" ou "não nos tinha entregado". Guardadas essas duas proibições, o restante é decidir entre as três posições conforme o contexto.
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+A próclise é obrigatória quando há **palavra atrativa** antes do verbo. Os grupos de atratores são seis. Palavras e expressões **negativas**: "Não me disseram", "Nunca se sabe", "Ninguém lhe respondeu". **Conjunções subordinativas**: "Quando se trata de comida, ele entende", "Espero que me ouçam", "Embora nos custe caro, iremos". **Pronomes relativos, demonstrativos e indefinidos**: "A pessoa que me ligou era minha amiga", "Isso me traz alegria", "Alguém me chamou?". **Advérbios** sem pausa depois deles: "Aqui se tem paz", "Sempre me lembro dela", "Já lhe contei tudo"; se houver vírgula, a atração enfraquece e a ênclise volta a ser possível, como em "Aqui, tem-se paz". **Pronomes interrogativos**: "Quem me chamou?", "Quanto me cobrará pela tradução?". E a preposição **em** antes de gerúndio: "Em se tratando de beleza, ele é campeão".
+
+A mesóclise ocorre apenas com verbos no **futuro do presente** e no **futuro do pretérito**, e apenas quando **não há palavra atrativa**: "Convidar-me-ão para a festa", "Convidar-me-iam, se pudessem", "Dir-lhe-ei a verdade". Se surgir um atrator, a próclise vence e a mesóclise desaparece: "Não me convidarão", "Quando me convidarem, irei". Na prática brasileira, a mesóclise é rara fora de textos muito formais, e a ênclise ao infinitivo ou a reestruturação da frase costumam substituí-la, mas a prova continua cobrando o seu reconhecimento.
+
+![As três posições do pronome átono: próclise com palavra atrativa, ênclise como padrão e mesóclise nos futuros](images/colocacao-pronominal.webp)
+
+A ênclise é a colocação padrão quando nada atrai o pronome, e é obrigatória em alguns casos: com o **verbo iniciando a frase**, como em "Entregaram-me as roupas"; no **imperativo afirmativo**, como em "Alunos, comportem-se" e "Diga-me a verdade"; com o **gerúndio** sem preposição nem atrator, como em "Saiu deixando-nos a sós"; e com o **infinitivo impessoal**, como em "Convém contar-lhe tudo". No imperativo negativo, ao contrário, manda a próclise: "Não me diga isso", "Não se preocupe". E a ênclise é proibida com verbos no futuro, caso em que só cabem a mesóclise ou a próclise com atrator: "entregarei-lhe" é incorreto; o certo é "entregar-lhe-ei" ou "não lhe entregarei".
+
+Nas **locuções verbais**, formadas por verbo auxiliar mais infinitivo, gerúndio ou particípio, há mais liberdade. Sem palavra atrativa, com infinitivo ou gerúndio, o pronome pode vir depois do auxiliar ou depois do verbo principal: "Quero-lhe dizer" ou "Quero dizer-lhe"; "Ia-lhe dizendo" ou "Ia dizendo-lhe". Com palavra atrativa, o pronome vai para antes do auxiliar ou continua depois do principal, mas não fica depois do auxiliar: "Não lhe quero dizer" ou "Não quero dizer-lhe". Com particípio, o pronome fica junto do auxiliar, nunca depois do particípio: "Havia-lhe contado a verdade"; com atrator, "Não lhe havia contado a verdade".
+
+Por fim, as transformações gráficas: depois de verbo terminado em r, s ou z, os pronomes o, a, os e as viram **lo, la, los e las**, e o verbo perde a consoante final e ganha acento se necessário: "entregar mais o" vira "entregá-lo", "fiz mais o" vira "fi-lo". Depois de verbo terminado em som nasal, viram **no, na, nos e nas**: "viram mais o" vira "viram-no", "põe mais a" vira "põe-na". São detalhes de escrita que a prova cobra junto com a posição.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra colocação pronominal principalmente em questões de adequação à norma culta e de reescrita, em que a mesma frase aparece com o pronome em posições diferentes e só uma respeita a norma. Também aparece na análise de textos literários e de canções, em que a colocação ajuda a identificar o registro, formal ou coloquial, do enunciado. Na redação, o erro mais comum é iniciar frase com pronome átono, herança direta da fala.
+
+As pegadinhas são bem conhecidas. Primeira: a palavra atrativa escondida, como o "que" relativo ou a conjunção subordinativa no meio da frase, que exige próclise mesmo longe do início: "O livro que me emprestaram é ótimo". Segunda: o imperativo negativo disfarçado de afirmativo: "Não se esqueça" exige próclise, enquanto "Esqueça-se disso" exige ênclise. Terceira: o futuro com atrator, em que a mesóclise tentadora está errada: "Não dir-me-ão" não existe; o correto é "Não me dirão". Quarta: a locução com particípio, em que o pronome depois do particípio é sempre erro. Quinta: a frase que começa com pronome átono apresentada como correta por soar natural na fala.
+
+Há ainda os casos facultativos, em que a banca não pode cobrar uma única resposta: depois de sujeito expresso, "Ele me disse" e "Ele disse-me" são ambos aceitáveis na norma; com infinitivo precedido de preposição, "começou a me dizer" e "começou a dizer-me" também. Reconhecer o que é facultativo evita o erro oposto, o de corrigir o que já estava certo.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere a frase: "Não se preocupe: entregar-lhe-ei o relatório quando me chamarem, pois o chefe que nos orienta já se manifestou." Vamos analisar cada pronome.
+
+Primeiro, "Não se preocupe": há a palavra negativa "não" antes do verbo, atrator clássico, logo próclise obrigatória, mesmo sendo imperativo. Segundo, "entregar-lhe-ei": o verbo está no futuro do presente, "entregarei", e não há palavra atrativa antes dele, logo mesóclise, com o pronome entre o radical e a terminação. Terceiro, "quando me chamarem": a conjunção subordinativa "quando" atrai o pronome, próclise. Quarto, "que nos orienta": o pronome relativo "que" é atrator, próclise. Quinto, "já se manifestou": o advérbio "já", sem pausa, atrai o pronome, próclise.
+
+O método de análise é sempre o mesmo: localizar o pronome átono, olhar o que vem antes do verbo em busca de atrator e, se não houver atrator, verificar se o verbo está no futuro. Com atrator, próclise; sem atrator e com futuro, mesóclise; sem atrator e sem futuro, ênclise. Três perguntas resolvem praticamente todos os casos.
 
 ## Pontos-chave
 
-- Colocação pronominal. Locuções verbais:: Locuções verbais são formadas por um verbo auxiliar + infinitivo, gerúndio ou particípio.
-- Colocação pronominal. Quando usar a próclise:: Ocorre nos seguintes casos: Com palavras ou expressões negativas: não, nunca, jamais, nada, ninguém, nem, etc. Ex: - Nada me perturba. Com conjunções subordinativas: quando, se, porque, que, co
-- Colocação pronominal. Locuções verbais (AUX + Gerúndio ou INFINITIVO):: Se não houver palavra atrativa, o pronome virá depois do verbo auxiliar ou do verbo principal: Ex: Infinitivo - Quero-lhe dizer o que aconteceu. - Quero dizer-lhe o que
-- Colocação pronominal. Mesóclise:: A mesóclise acontece quando o pronome é colocado NO MEIO do verbo. Usada quando o verbo estiver no futuro do presente (vai acontecer – amarei, amarás, ...) ou no futuro do pretérito (ia acontecer mas não ac
-- Expressividade da mensagem:: A colocação nas palavras também pode influenciar na expressividade da mensagem, gerando mais ou menos ênfase em determinado termo. Alguns recursos para a ênfase são: Inversão: antepondo o adjetivo ao substantivo
+- Próclise é o pronome antes do verbo, ênclise é depois e mesóclise é no meio da forma verbal, só nos futuros e sem palavra atrativa.
+- Palavras atrativas exigem próclise: negativas, conjunções subordinativas, pronomes relativos, demonstrativos e indefinidos, advérbios sem pausa e interrogativos.
+- Pronome átono nunca inicia frase nem vem depois de particípio na norma culta.
+- Ênclise é obrigatória com verbo no início da frase e no imperativo afirmativo; no imperativo negativo, manda a próclise.
+- Nas locuções verbais, o pronome acompanha o auxiliar ou o verbo principal, e o, a, os, as viram lo, la, los, las depois de r, s e z.

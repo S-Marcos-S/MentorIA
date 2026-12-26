@@ -1,41 +1,170 @@
 [
   {
     "id": "q-1",
-    "topic": "Acentuação de hiatos",
-    "question": "Na revisão de um texto, foram analisadas as grafias saída, Suíça, Thaís e rainha à luz das condições para acentuar I e U em hiato. Assinale a análise correta.",
+    "topic": "Acordo Ortográfico",
+    "question": "Assinale a palavra grafada corretamente segundo a norma ortográfica atual:",
     "options": [
-      "Suíça é acentuada porque o I é a primeira vogal do hiato e não é seguido de NH.",
-      "Thaís deveria perder o acento, pois o I acentuado em hiato deve estar sozinho na sílaba, sem ser sucedido por S.",
-      "Saída é acentuada porque o I forma ditongo com a vogal anterior, condição exigida para o acento no hiato.",
-      "Rainha não é acentuada porque, embora o I seja a segunda vogal do hiato, ele é seguido de NH."
+      "idéia",
+      "vôo",
+      "herói",
+      "jibóia",
+      "assembléia"
     ],
-    "answerIndex": 3,
-    "explanation": "Em rainha, o I é a segunda vogal do hiato, mas a sequência NH impede o acento, conforme a condição apresentada. A alternativa de Thaís é tentadora porque supõe que o S bloqueia o acento; a regra, porém, permite I ou U sozinhos na sílaba ou sucedidos por S."
+    "answerIndex": 2,
+    "explanation": "Herói é oxítona terminada no ditongo aberto ói, por isso mantém o acento. Ideia, assembleia e jiboia perderam o acento do ditongo aberto das paroxítonas, e voo perdeu o circunflexo do hiato com vogais iguais."
   },
   {
     "id": "q-2",
-    "topic": "Verbos vir e derivados de ler",
-    "question": "Um revisor deve completar, na 3ª pessoa, as formas dos verbos indicados, sendo reler derivado de ler: Ele __ (vir); Eles __ (vir); Ele __ (reler); Eles __ (reler). A sequência correta é:",
+    "topic": "Oxítonas",
+    "question": "Está correta a acentuação em:",
     "options": [
-      "vêm – vêm – relê – releem",
-      "vem – vem – relê – releem",
-      "vem – vêm – relê – relêem",
-      "vem – vêm – relê – releem"
+      "O armazém ficou cheio de café.",
+      "O armazem ficou cheio de café.",
+      "O armazém ficou cheio de cafe.",
+      "O armazêm ficou cheio de café.",
+      "O armazem ficou cheio de cafê."
     ],
-    "answerIndex": 3,
-    "explanation": "Vir faz vem no singular, sem acento, e vêm no plural, com acento; reler, derivado de ler, segue a regra inversa: relê no singular e releem no plural. A forma relêem é tentadora por estender ao plural o acento do singular, mas o plural dessa regra não é acentuado."
+    "answerIndex": 0,
+    "explanation": "Armazém é oxítona terminada em em e café é oxítona terminada em e: ambas são acentuadas, com acento agudo. As demais omitem o acento ou trocam agudo por circunflexo."
   },
   {
     "id": "q-3",
-    "topic": "Paroxítonas e ditongos em oxítonas",
-    "question": "Considere sócio, herói, cruéis e álbum, exemplos associados às regras de paroxítonas e de ditongos em oxítonas. Assinale a análise que classifica e justifica corretamente dois desses casos.",
+    "topic": "Paroxítonas",
+    "question": "Assinale a frase com acentuação correta:",
     "options": [
-      "Sócio é paroxítona acentuada por terminar em ditongo, e herói é oxítona acentuada pelo ditongo ÓI.",
-      "Sócio é oxítona acentuada pelo ditongo ÓI, e herói é paroxítona acentuada por terminar em ditongo.",
-      "Cruéis é paroxítona acentuada pelo ditongo ÉI, e álbum é oxítona acentuada por terminar em UM.",
-      "Álbum é paroxítona acentuada por terminar em UM, e cruéis é oxítona acentuada pelo ditongo ÓI."
+      "O lapis e o album estavam na mesa.",
+      "A arvore do quintal é facil de subir.",
+      "O carater dele é facil de perceber.",
+      "O torax e o virus foram citados no texto.",
+      "O lápis, o álbum e o hífen estavam na mesa."
+    ],
+    "answerIndex": 4,
+    "explanation": "Lápis, álbum e hífen são paroxítonas terminadas em is, um e n, terminações que exigem acento. Nas demais frases faltam os acentos de lápis, álbum, árvore, fácil, caráter, tórax e vírus."
+  },
+  {
+    "id": "q-4",
+    "topic": "Hiato",
+    "question": "Assinale a frase com acentuação correta:",
+    "options": [
+      "A saude dele melhorou depois da saída do hospital.",
+      "A saúde dele melhorou e a rainha do baile foi coroada.",
+      "A saúde dele melhorou e a raínha do baile foi coroada.",
+      "A feiúra do quadro chamou a atenção de todos.",
+      "O bau e o pais foram citados no texto."
+    ],
+    "answerIndex": 1,
+    "explanation": "Saúde leva acento no u tônico do hiato, e rainha não leva acento porque o i tônico é seguido de nh. Feiura perdeu o acento após ditongo, e baú e país exigem acento no hiato."
+  },
+  {
+    "id": "q-5",
+    "topic": "Ditongo aberto",
+    "question": "Assinale a frase grafada conforme a norma atual:",
+    "options": [
+      "A idéia foi aprovada na assembléia.",
+      "O heróico gesto virou uma idéia.",
+      "A jibóia apareceu durante a assembléia.",
+      "A ideia foi aprovada na assembleia, e o gesto heroico foi elogiado.",
+      "A ideia foi aprovada na assembléia da escola."
+    ],
+    "answerIndex": 3,
+    "explanation": "Os ditongos abertos ei e oi das paroxítonas perderam o acento: ideia, assembleia e heroico. As demais mantêm grafias abolidas pelo Acordo Ortográfico."
+  },
+  {
+    "id": "q-6",
+    "topic": "Acento diferencial",
+    "question": "Complete corretamente: Ontem ele ___ sair mais cedo, mas hoje não ___.",
+    "options": [
+      "pode / pôde",
+      "pôde / pôde",
+      "pôde / pode",
+      "pode / pode",
+      "pôde / póde"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pôde, com acento circunflexo, é o passado de poder; pode, sem acento, é o presente. É um dos poucos acentos diferenciais mantidos pela norma atual."
+  },
+  {
+    "id": "q-7",
+    "topic": "Ter e vir",
+    "question": "Complete corretamente: Eles ___ razão, e ele também ___ razão.",
+    "options": [
+      "têm / tem",
+      "tem / têm",
+      "têm / têm",
+      "tem / tem",
+      "têem / tem"
     ],
     "answerIndex": 0,
-    "explanation": "Sócio consta como paroxítona terminada em ditongo, ao passo que herói é oxítona com o ditongo ÓI, um dos ditongos acentuados em oxítonas. A alternativa com álbum e cruéis é tentadora porque acerta álbum, terminado em UM, mas troca o ditongo de cruéis, que é ÉI, e não ÓI."
+    "explanation": "O verbo ter distingue singular e plural pelo acento: ele tem, eles têm. O mesmo ocorre com vir: ele vem, eles vêm. A forma têem não existe."
+  },
+  {
+    "id": "q-8",
+    "topic": "Monossílabos tônicos",
+    "question": "Assinale a frase com acentuação correta:",
+    "options": [
+      "Ele colocou o po de cafe na pa.",
+      "Ele colocou o pó de cafe na pá.",
+      "Ele colocou o po de café na pa.",
+      "O ceu estava limpo e o pe dele doeu.",
+      "O céu estava limpo, e o pé dele doeu."
+    ],
+    "answerIndex": 4,
+    "explanation": "Céu e pé são monossílabos tônicos, terminados em ditongo aberto éu e em e, por isso são acentuados. Nas demais faltam acentos obrigatórios em pó, café, pá, céu e pé."
+  },
+  {
+    "id": "q-9",
+    "topic": "Til",
+    "question": "Sobre a palavra pão, é correto afirmar que:",
+    "options": [
+      "o til é um acento agudo.",
+      "o til marca a nasalização da vogal, e não é acento.",
+      "pão é uma palavra proparoxítona.",
+      "o til indica a crase de duas vogais.",
+      "pão é paroxítona acentuada."
+    ],
+    "answerIndex": 1,
+    "explanation": "O til marca a nasalização da vogal, como em pão e irmã; quem marca tonicidade é o acento agudo ou o circunflexo. Pão é monossílabo tônico, e o acento grave é que indica a crase."
+  },
+  {
+    "id": "q-10",
+    "topic": "Acento e classe gramatical",
+    "question": "Em qual frase a palavra entre aspas é um substantivo?",
+    "options": [
+      "Ele quer que eu \"analise\" os dados hoje.",
+      "Ele \"duvida\" de tudo o que ouve.",
+      "Ela sempre \"critica\" os textos dos colegas.",
+      "A \"análise\" dos dados foi concluída ontem.",
+      "Ele \"analisa\" os dados todas as manhãs."
+    ],
+    "answerIndex": 3,
+    "explanation": "Análise, com acento, é substantivo e proparoxítona. Analise, duvida, critica e analisa, sem acento, são formas verbais paroxítonas."
+  },
+  {
+    "id": "q-11",
+    "topic": "Verbos crer, ler e ver",
+    "question": "Assinale a frase com acentuação correta:",
+    "options": [
+      "Eles vêem o filme e lêem o livro.",
+      "Eles veem o filme e lêem o livro.",
+      "Eles veem o filme e leem o livro, enquanto ele vê e lê também.",
+      "Eles vêm o filme e leem o livro.",
+      "Ele ve o filme e eles leem o livro."
+    ],
+    "answerIndex": 2,
+    "explanation": "Crer, ler e ver levam acento no singular (ele crê, lê, vê) e perdem no plural (eles creem, leem, veem). Vêm é forma do verbo vir, e ve sem acento está incorreto."
+  },
+  {
+    "id": "q-12",
+    "topic": "Classificação tônica",
+    "question": "Assinale a palavra paroxítona:",
+    "options": [
+      "rubrica",
+      "lâmpada",
+      "café",
+      "médico",
+      "também"
+    ],
+    "answerIndex": 0,
+    "explanation": "Rubrica tem a tônica na penúltima sílaba, ru-bri-ca, e é paroxítona sem acento. Lâmpada e médico são proparoxítonas, e café e também são oxítonas."
   }
 ]

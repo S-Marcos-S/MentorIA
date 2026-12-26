@@ -1,33 +1,59 @@
-# Termos associados ao verbo
+# 06 - Termos associados ao verbo
 
-- Matéria/grupo: Português · Gramática
-- Tema: Termos associados ao verbo
-- Duração estimada: 10 min
-- Flashcards cobertos: 16
-- Gerada em: 2026-12-20
+## 1. Intuição e Cenário Real
 
-Nesta aula de Termos associados ao verbo, você revisa os fatos centrais do tópico um a um, no formato pergunta e resposta.
+Imagine uma manchete de jornal: "Prefeitura entregou ontem as novas ambulâncias ao hospital municipal". Quase tudo nessa frase gira em torno do verbo entregou. Quem entregou? A prefeitura. Entregou o quê? As novas ambulâncias. Entregou a quem? Ao hospital municipal. Quando? Ontem. Cada resposta ocupa uma função diferente ao redor do verbo, e é esse conjunto de funções que chamamos de **termos associados ao verbo**. Eles são as peças que completam, situam ou recebem a ação verbal dentro da oração.
 
-- **O que é voz ativa** — Sujeito agente, ou seja, que pratica uma ação. Sendo assim, quando tivermos uma oração na voz ativa, teremos um sujeito agente, um verbo na voz ativa e um objeto paciente, já que esse objeto estará sofrendo uma ação executada pelo sujeito agente.
-- **O que é voz ativo e voz passiva** — Voz ativa Sujeito agente, ou seja, que pratica uma ação. Sendo assim, quando tivermos uma oração na voz ativa, teremos um sujeito agente, um verbo na voz ativa e um objeto paciente, já que esse objeto estará sofrendo uma ação executada pelo sujeito agente. Voz passiva Sujeito paciente, ou seja, que sofre uma ação. Logo, quando tivermos uma oração na voz passiva, teremos um sujeito paciente, uma locução verbal na voz passiva e um objeto agente, que será denominado “agente da passiva”, pois executa uma ação sobre o sujeito paciente. Exemplo 1: O sol derreteu a neve (sol = sujeito agente) (derreteu = verbo na voz ativa) (neve = objeto paciente) Exemplo 2: A neve foi derretida pelo sol (neve = sujeito paciente) (foi derretida = locução verbal na voz passiva) (sol = agente da voz passiva)
-- **Em gramática de valências, o que significa "monovalente"** — Possuem uma casa ao redor deles. No caso, um sujeito. Entretanto, não possuem complemento. Já têm sentido completo. Também podem ser associados, na gramática tradicional, aos verbos intransitivos. Ex: O pássaro voa.Temos aqui o sujeito "pássaro" e o verbo "voar", que não precisa de complemento, pois se encerra em si mesmo.
-- **Em gramática de valências, o que significa "avalente"** — Quado não possuem nenhuma casa ao seu redor. Ex: Fenômenos da natureza: Choveu. Trovejou.Podem ser associados, na grámatica tradicional, aos verbos intransitivos, pois não precisam de complemento para obter sentido.
-- **O que é voz passiva** — Sujeito paciente, ou seja, que sofre uma ação. Logo, quando tivermos uma oração na voz passiva, teremos um sujeito paciente, uma locução verbal na voz passiva e um objeto agente, que será denominado “agente da passiva”, pois executa uma ação sobre o sujeito paciente.
+O cenário real em que isso decide uma questão é o da leitura precisa. Numa notícia, num contrato ou numa questão de interpretação, confundir quem recebe a ação com a circunstância em que ela ocorre muda o sentido inteiro. "O aluno entregou o trabalho ao professor com atraso" traz três informações distintas: o que foi entregue, a quem foi entregue e em que condição. Quem sabe separar objeto direto, objeto indireto e adjunto adverbial lê a frase sem tropeçar; quem mistura tudo perde o fio do texto e erra a alternativa que parecia óbvia.
 
-- **O que é complemento verbal** — Termo ligado ao verbo para completar o seu sentido. Ex: Os cães feriram o adestrador."O adestrador" está completando o sentido do verbo "ferir". Sem esse complemento a frase perde o sentido e fica vaga. Quando o verbo pede um complemento, ele é chamado de TRANSITIVO.
-- **Como fazer uma transformação da voz ativa para a passiva** — 1. O sujeito agente vira agente da passiva; 2. O objeto paciente vira sujeito paciente; 3. O verbo na voz ativa vira uma locução verbal na voz passiva.
-- **Como descobrir se o pronome tem função de objeto? E se tem função de objeto direto ou indireto** — O pronome oblíquo já tem função de complemento verbal, ou seja, ele pode atuar como objeto direto ou indireto. Visto que o pronome é a palavra que substitui o nome, para descobrirmos se esse pronome tem função de objeto, vamos substituí-lo por um nome. Se após a substituição a frase continuar com o mesmo sentido, eis que teremos um pronome com função de objeto. Exemplo: Eu a vi estudando no saguão. Eu vi a menina estudando no saguão. Agora, para descobrir se a função é de objeto direto ou indireto: O verbo “ver” está ligado diretamente ao complemento “menina”. Sendo assim, sabemos que se trata de um verbo transitivo direto (sem auxilio de preposição) e, logo, “menina” será objeto direto. Portanto, se “menina” é objeto direto, o pronome obliquo “a” que o substitui, terá função de objeto direto também.
-- **O que é verbo transitivo e suas subdivisões** — É aquele que necessita de um complemento para adquirir sentido completo. Ou seja, ele transita para um complemento. Subdivide-se em: Transitivo direto Transitivo indireto Transitivo direto e indireto
-- **O que é verbo transitivo indireto** — Quando o verbo é ligado ao complemento indiretamente, necessitando de preposição. Ex: Eu concordei com tudo.Percebemos que o verbo "concordar" necessitou da preposição "com" para se ligar ao complemento "tudo". O complemento do verbo transitivo indireto recebe o nome de objeto indireto.
+Há ainda um segundo cenário: o da voz passiva. "As ambulâncias foram entregues pela prefeitura" diz o mesmo fato, mas reorganiza os papéis. O que era objeto vira sujeito, e quem praticava a ação passa a ser o **agente da passiva**. Reconhecer essa reorganização é essencial para reescrever frases sem alterar o sentido, tarefa frequente em provas e na redação.
 
-O tópico tem 16 cartões no total; os demais fatos seguem o mesmo padrão dos itens acima e aparecem nas questões desta aula.
+## 2. Fundamentos Básicos
 
-Revise os itens acima até responder cada um sem olhar a resposta.
+O ponto de partida é a **transitividade verbal**, isto é, a necessidade que o verbo tem, ou não, de um complemento. O verbo **intransitivo** tem sentido completo sozinho: "A criança dormiu", "O trem chegou". O verbo **transitivo direto** exige complemento sem preposição obrigatória: "Ela leu o relatório". O verbo **transitivo indireto** exige complemento com preposição: "Ele gosta de música", "Obedeceu às normas". E o verbo **bitransitivo**, também chamado de transitivo direto e indireto, exige os dois complementos: "Entregou o relatório à diretora".
+
+O complemento sem preposição é o **objeto direto**. Ele responde às perguntas "o quê?" ou "quem?" feitas ao verbo: leu o quê? O relatório. O complemento com preposição obrigatória é o **objeto indireto**. Ele responde a perguntas como "a quem?", "de quê?", "em quê?" ou "com quem?", conforme o verbo: gosta de quê? De música. Obedeceu a quem? Às normas. Repare que a preposição do objeto indireto não é opcional nem intercambiável: ela faz parte da construção exigida pelo verbo, tema que a regência verbal detalha.
+
+Diferente dos objetos, o **adjunto adverbial** não completa o verbo: ele acrescenta uma **circunstância** à ação, como tempo, lugar, modo, causa, finalidade, instrumento ou intensidade. "Estudou ontem", "mora em Recife", "falou calmamente", "saiu por causa da chuva". Como é um termo acessório, o adjunto adverbial pode ser retirado sem que a oração fique gramaticalmente incompleta, embora perca informação. Já retirar o objeto de um verbo transitivo deixa a frase manca: "Ela leu" pede imediatamente a pergunta "leu o quê?".
+
+O quarto termo é o **agente da passiva**, presente apenas na voz passiva analítica, formada por verbo ser mais particípio. Ele indica quem pratica a ação sofrida pelo sujeito e vem introduzido pela preposição por, às vezes de: "O relatório foi entregue pela aluna", "Era respeitado de todos". Na voz ativa correspondente, esse agente era o sujeito: "A aluna entregou o relatório".
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+O mecanismo central é o teste das perguntas combinado ao teste da retirada. Diante de um termo ligado ao verbo, pergunte primeiro se ele é exigido pelo sentido verbal. Se o verbo fica incompleto sem ele, trata-se de objeto; se a oração sobrevive sem ele, trata-se de adjunto adverbial. Depois, verifique a preposição: objeto sem preposição obrigatória é direto; com preposição exigida, é indireto. Esse roteiro resolve a maioria dos casos, inclusive os que a intuição confunde.
+
+![Diagrama dos termos associados ao verbo: objeto direto sem preposição, objeto indireto com preposição obrigatória, adjunto adverbial de circunstância e agente da passiva na voz passiva](images/termos-associados-ao-verbo.webp)
+
+Um caso que exige atenção é o **objeto direto preposicionado**, em que a preposição aparece sem ser exigida pelo verbo, geralmente para dar ênfase, evitar ambiguidade ou com pronomes e nomes próprios: "Amava a Deus sobre todas as coisas", "Não vi a ninguém na sala", "Pegou do livro e saiu". A prova de que é objeto direto está na substituição por pronome oblíquo o, a, os, as: "Amava-o". Se o complemento virasse lhe, seria objeto indireto. Esse teste do pronome é um dos diagnósticos mais confiáveis: objeto direto vira o, a, os, as; objeto indireto com a ou para vira lhe, lhes.
+
+Outro mecanismo importante envolve os pronomes oblíquos. Em "Entregou-lhe o relatório", o lhe é objeto indireto; em "Entregou-o à diretora", o o é objeto direto. Pronomes como me, te, se, nos e vos podem exercer as duas funções, e só o contexto decide: "Ele me viu" traz me como objeto direto, pois ver alguém dispensa preposição; "Ele me entregou o livro" traz me como objeto indireto, equivalente a entregou a mim.
+
+A voz passiva merece um olhar técnico. Só verbos transitivos diretos admitem passiva analítica, porque é o objeto direto que se torna sujeito paciente: "A equipe construiu a ponte" vira "A ponte foi construída pela equipe". Verbos intransitivos e transitivos indiretos não formam essa passiva na norma culta. Existe ainda a **passiva sintética**, com o pronome se apassivador: "Vendem-se casas", em que casas é sujeito e o verbo concorda com ele no plural.
+
+Por fim, o adjunto adverbial pode se ligar também a adjetivo e a advérbio, intensificando-os: "muito cansado", "bem depressa". E pode vir deslocado para o início da frase, separado por vírgula: "Ontem, a prefeitura entregou as ambulâncias". Reconhecer o deslocamento evita confundir circunstância com sujeito.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM raramente pede a classificação seca de um termo. Ele cobra o efeito de sentido: quem pratica a ação, quem a recebe, em que circunstância ela ocorre e o que muda quando a frase é reescrita na voz passiva ou com o adjunto deslocado. Questões de interpretação de notícia, propaganda e texto literário exploram exatamente essa arquitetura ao redor do verbo.
+
+As pegadinhas clássicas são quatro. A primeira é o objeto direto preposicionado disfarçado de objeto indireto: a presença da preposição a não basta, é preciso verificar se o verbo a exige. A segunda é o adjunto adverbial com preposição confundido com objeto indireto: "Mora em Recife" e "viajou para o interior" indicam lugar e destino, circunstâncias, e não complementos exigidos. A terceira é o agente da passiva confundido com adjunto adverbial de causa ou instrumento: em "foi derrubada pelo vento", pelo vento é agente; em "foi derrubada com um machado", com um machado é instrumento. A quarta é a passiva sintética com concordância errada nas alternativas: "Vende-se casas" desrespeita a norma, pois o sujeito casas exige vendem-se.
+
+Outra armadilha fina envolve verbos que mudam de transitividade conforme o sentido. "Ele assistiu ao jogo" tem objeto indireto; "o médico assistiu o paciente" tem objeto direto. A classificação do termo depende do sentido em uso, nunca do verbo isolado no dicionário. Quem classifica pela memória, sem ler a frase, cai na alternativa preparada para isso.
+
+A defesa é metódica: localize o verbo, faça as perguntas o quê, a quem e quando ou onde, teste a retirada do termo e, havendo dúvida entre direto e indireto, substitua pelo pronome o ou lhe. Quatro gestos rápidos que desmontam quase todas as alternativas.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere a frase: "Ontem, a bibliotecária entregou os livros novos aos alunos com um sorriso". Vamos analisar termo a termo.
+
+Primeiro, localize o verbo: entregou. Quem entregou? A bibliotecária, sujeito. Segundo, pergunte "entregou o quê?": os livros novos. Não há preposição obrigatória, logo é **objeto direto**, e a prova é a substituição: entregou-os aos alunos. Terceiro, pergunte "entregou a quem?": aos alunos, com a preposição a exigida pela construção entregar algo a alguém. É **objeto indireto**, substituível por lhes: entregou-lhes os livros novos. Quarto, examine o que sobrou: ontem indica tempo e com um sorriso indica modo. Retirando os dois, a oração continua completa; são **adjuntos adverbiais**.
+
+Agora reescreva na voz passiva: "Os livros novos foram entregues aos alunos pela bibliotecária ontem". O objeto direto virou sujeito paciente, o verbo assumiu a forma foram entregues, concordando com livros, e a antiga sujeito virou **agente da passiva**, introduzida por por. O objeto indireto aos alunos permaneceu intacto, porque a passiva só reorganiza sujeito e objeto direto. Quem domina esse passo a passo resolve tanto a classificação quanto a reescrita.
 
 ## Pontos-chave
 
-- O que é voz ativa: Sujeito agente, ou seja, que pratica uma ação. Sendo assim, quando tivermos uma oração na voz ativa, teremos um sujeito agente, um verbo na voz ativa e um objeto paciente, já que esse objeto estará sofrendo uma ação execu
-- O que é voz ativo e voz passiva: Voz ativa Sujeito agente, ou seja, que pratica uma ação. Sendo assim, quando tivermos uma oração na voz ativa, teremos um sujeito agente, um verbo na voz ativa e um objeto paciente, já que esse objeto estará
-- Em gramática de valências, o que significa "monovalente": Possuem uma casa ao redor deles. No caso, um sujeito. Entretanto, não possuem complemento. Já têm sentido completo. Também podem ser associados, na gramática tradicional, aos verbos 
-- Em gramática de valências, o que significa "avalente": Quado não possuem nenhuma casa ao seu redor. Ex: Fenômenos da natureza: Choveu. Trovejou.Podem ser associados, na grámatica tradicional, aos verbos intransitivos, pois não precisam de c
-- O que é voz passiva: Sujeito paciente, ou seja, que sofre uma ação. Logo, quando tivermos uma oração na voz passiva, teremos um sujeito paciente, uma locução verbal na voz passiva e um objeto agente, que será denominado “agente da passiva”,
+- Objeto direto completa o verbo sem preposição obrigatória e vira o, a, os, as; objeto indireto exige preposição e, com a ou para, vira lhe, lhes.
+- Adjunto adverbial indica circunstância e pode ser retirado sem incompletar a oração; objeto não pode.
+- Agente da passiva só existe na voz passiva analítica e corresponde ao sujeito da voz ativa.
+- Só verbo transitivo direto forma passiva analítica; na passiva sintética, o verbo concorda com o sujeito, como em vendem-se casas.
+- A classificação depende do sentido do verbo na frase, e o teste do pronome resolve a dúvida entre direto e indireto.
