@@ -11,6 +11,11 @@ manifest audio as audio/<file>.mp3. Local audio files are read from
 ~/Downloads/audioAulas when present; missing files are downloaded from the
 audioUrl recorded in the manifest (the GitHub media release).
 
+The manifest uploads last, only when every other upload succeeded, so it
+never points at missing objects. On Cloudflare HTTP 429 rate limits the
+script waits with growing pauses (and a rerun resumes where it stopped,
+skipping objects already current); lowering --concurrency also helps.
+
 Authentication never reads a raw secret from this repository. In the Muse
 environment it uses the registered custom.cloudflare credential through the
 dynamic credential surrogate. Outside that environment, set
@@ -88,7 +93,15 @@ def list_existing() -> dict[str, dict]:
         query = {"per_page": "1000"}
         if cursor:
             query["cursor"] = cursor
-        status, body = api_request("GET", "/objects?" + urllib.parse.urlencode(query))
+        # Cloudflare rate-limits (HTTP 429, code 971) after bulk uploads;
+        # wait it out with growing pauses instead of failing the whole sync.
+        for attempt in range(10):
+            status, body = api_request("GET", "/objects?" + urllib.parse.urlencode(query))
+            if status != 429 and status < 500:
+                break
+            wait = min(30 * (attempt + 1), 180)
+            print(f"listing rate-limited (HTTP {status}), waiting {wait}s", flush=True)
+            time.sleep(wait)
         if status >= 400 or not body.get("success", False):
             raise RuntimeError(f"listing bucket failed: HTTP {status} {body.get('errors')}")
         result = body.get("result") or []
@@ -139,7 +152,7 @@ def upload_one(job: tuple[str, Path]) -> tuple[str, int, str]:
         content_type = "audio/mpeg"
     data = path.read_bytes()
     last_error = ""
-    for attempt in range(4):
+    for attempt in range(8):
         try:
             status, body = api_request(
                 "PUT", f"/objects/{quoted_key}", data=data, content_type=content_type
@@ -151,7 +164,11 @@ def upload_one(job: tuple[str, Path]) -> tuple[str, int, str]:
         if status < 400 and body.get("success", True):
             return key, path.stat().st_size, "uploaded"
         last_error = f"HTTP {status} {body.get('errors')}"
-        if status == 429 or status >= 500:
+        if status == 429:
+            # Rate limit window is minutes long; short retries just extend it.
+            time.sleep(min(30 * (attempt + 1), 180))
+            continue
+        if status >= 500:
             time.sleep(2 ** attempt * 2)
             continue
         break
