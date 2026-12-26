@@ -15,6 +15,8 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -50,9 +52,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import coil.compose.AsyncImage
 import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.SubjectItem
 import com.mentoria.app.data.update.UpdateUiState
@@ -63,6 +69,35 @@ import com.mentoria.app.ui.components.formatCompactCount
 import com.mentoria.app.ui.components.parseHexColor
 import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 import com.mentoria.app.ui.viewmodel.MainViewModel
+
+// Subjects with a realistic cover photo bundled in assets/subjects/<id>.webp.
+private val SubjectImageIds = setOf(
+    "concursos-aulas-em-voz",
+    "concursos-ibge-censo",
+    "enem-biologia",
+    "enem-filosofia",
+    "enem-fisica",
+    "enem-geografia",
+    "enem-gramatica",
+    "enem-historia-brasil",
+    "enem-historia-geral",
+    "enem-ingles",
+    "enem-interpretacao-redacao",
+    "enem-literatura",
+    "enem-matematica",
+    "enem-quimica",
+    "enem-sociologia",
+    "engenharia-de-software",
+    "outros-acronyms",
+    "outros-cyber-security",
+    "outros-math",
+    "outros-receitas",
+    "outros-sql",
+    "portugues-questoes",
+    "vestibular-erros-de-simulados",
+    "vestibular-fcmmg",
+    "vestibular-vestibulares-tradicionais",
+)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -450,10 +485,14 @@ fun HomeScreen(
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 18.dp, vertical = 16.dp),
+                            .height(IntrinsicSize.Min),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Column(modifier = Modifier.weight(1f)) {
+                        Column(
+                            modifier = Modifier
+                                .weight(1f)
+                                .padding(start = 18.dp, top = 16.dp, bottom = 16.dp, end = 14.dp),
+                        ) {
                             val hasNew = remember(subject.lessons, unreadLessonIds) {
                                 subject.lessons.any { it.id in unreadLessonIds }
                             }
@@ -481,6 +520,33 @@ fun HomeScreen(
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis,
                             )
+                        }
+                        if (subject.id in SubjectImageIds) {
+                            Box(
+                                modifier = Modifier
+                                    .width(88.dp)
+                                    .fillMaxHeight(),
+                            ) {
+                                AsyncImage(
+                                    model = "file:///android_asset/subjects/${subject.id}.webp",
+                                    contentDescription = null,
+                                    contentScale = ContentScale.Crop,
+                                    modifier = Modifier.fillMaxSize(),
+                                )
+                                // Fade the photo into the card background on its left edge.
+                                Box(
+                                    modifier = Modifier
+                                        .fillMaxSize()
+                                        .background(
+                                            Brush.horizontalGradient(
+                                                colorStops = arrayOf(
+                                                    0f to extended.cardBackground,
+                                                    0.55f to Color.Transparent,
+                                                ),
+                                            ),
+                                        ),
+                                )
+                            }
                         }
                     }
                 }
