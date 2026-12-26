@@ -51,6 +51,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.mentoria.app.data.model.CardRating
+import com.mentoria.app.data.model.SimuladoDifficulty
 import com.mentoria.app.data.model.SimuladoRecord
 import com.mentoria.app.data.model.SubjectItem
 import com.mentoria.app.data.model.SubjectScore
@@ -673,6 +674,75 @@ private fun QuestionOptions(
     }
 }
 
+/** Difficulty choice shown before a simulado starts. */
+@Composable
+private fun DifficultyPicker(
+    title: String,
+    questionCount: Int,
+    onPick: (SimuladoDifficulty) -> Unit,
+    onExit: () -> Unit,
+) {
+    val options = listOf(
+        SimuladoDifficulty.EASY to "Fundamentos e questões diretas",
+        SimuladoDifficulty.MEDIUM to "Aprofundamento e interpretação",
+        SimuladoDifficulty.HARD to "Avançado, cálculo e texto-base",
+        SimuladoDifficulty.MIXED to "Todos os níveis misturados",
+    )
+    Column(modifier = Modifier.fillMaxSize()) {
+        SessionHeader(
+            title = title,
+            subtitle = "$questionCount questões",
+            onExit = onExit,
+        )
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(
+                start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
+            ),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            item(key = "difficulty_title") { SectionTitle("Dificuldade") }
+            items(options, key = { it.first.name }) { (difficulty, description) ->
+                EditorialCard(
+                    modifier = Modifier.fillMaxWidth(),
+                    onClick = { onPick(difficulty) },
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().padding(18.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Quiz,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(22.dp),
+                        )
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = difficulty.label,
+                                style = MaterialTheme.typography.titleMedium,
+                                color = MaterialTheme.colorScheme.onBackground,
+                            )
+                            Text(
+                                text = description,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                        Icon(
+                            imageVector = Icons.Rounded.PlayArrow,
+                            contentDescription = "Começar",
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(22.dp),
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
 @Composable
 private fun SimuladoSession(
     viewModel: MainViewModel,
@@ -681,18 +751,24 @@ private fun SimuladoSession(
 ) {
     val manifest by viewModel.manifest.collectAsState()
     val path = studyPathById(pathId)
+    var difficulty by remember { mutableStateOf<SimuladoDifficulty?>(null) }
     var questions by remember { mutableStateOf<List<PracticeQuestion>?>(null) }
+    var usedNeighborLevel by remember { mutableStateOf(false) }
     var index by remember { mutableIntStateOf(0) }
     val answers = remember { mutableStateMapOf<Int, Int>() }
     var finished by remember { mutableStateOf(false) }
     var recorded by remember { mutableStateOf(false) }
     var elapsedSeconds by remember { mutableLongStateOf(0L) }
 
-    LaunchedEffect(pathId) {
-        questions = viewModel.loadPracticeQuestions(
+    LaunchedEffect(pathId, difficulty) {
+        val chosen = difficulty ?: return@LaunchedEffect
+        val draw = viewModel.loadSimuladoQuestions(
             subjectsForPath(manifest, pathId),
             limit = simuladoTarget(pathId),
+            difficulty = chosen,
         )
+        questions = draw.questions
+        usedNeighborLevel = draw.usedNeighborLevel
     }
     LaunchedEffect(questions, finished) {
         while (questions != null && !finished) {
@@ -703,6 +779,12 @@ private fun SimuladoSession(
 
     val loaded = questions
     when {
+        difficulty == null -> DifficultyPicker(
+            title = "Simulado ${path?.title ?: ""}",
+            questionCount = simuladoTarget(pathId),
+            onPick = { difficulty = it },
+            onExit = onExit,
+        )
         loaded == null -> LoadingBox("Montando seu simulado…")
         loaded.isEmpty() -> EmptySession(
             title = "Simulado ${path?.title ?: ""}",
@@ -735,6 +817,7 @@ private fun SimuladoSession(
                             correctCount = correct,
                             durationSeconds = elapsedSeconds.toInt(),
                             subjectScores = subjectScores,
+                            difficulty = difficulty?.label ?: SimuladoDifficulty.MIXED.label,
                         ),
                     )
                 }
@@ -742,7 +825,7 @@ private fun SimuladoSession(
             Column(modifier = Modifier.fillMaxSize()) {
                 SessionHeader(
                     title = "Resultado",
-                    subtitle = "Simulado ${path?.title ?: ""}",
+                    subtitle = "Simulado ${path?.title ?: ""} · ${difficulty?.label ?: ""}",
                     onExit = onExit,
                 )
                 LazyColumn(
@@ -836,6 +919,15 @@ private fun SimuladoSession(
                         trackColor = MentorIaThemeDefaults.extended.cardBorder,
                         strokeCap = StrokeCap.Round,
                     )
+                    if (usedNeighborLevel && index == 0) {
+                        Spacer(modifier = Modifier.height(8.dp))
+                        Text(
+                            text = "Poucas questões neste nível: a prova foi completada " +
+                                "com o nível mais próximo.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
                     Column(
                         modifier = Modifier
                             .weight(1f)

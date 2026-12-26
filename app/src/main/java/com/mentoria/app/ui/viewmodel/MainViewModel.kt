@@ -13,7 +13,9 @@ import com.mentoria.app.data.model.NewLessonsNotification
 import com.mentoria.app.data.model.OfflineIndex
 import com.mentoria.app.data.model.CardRating
 import com.mentoria.app.data.model.FlashcardItem
+import com.mentoria.app.data.model.QuestionDifficultyClassifier
 import com.mentoria.app.data.model.QuestionItem
+import com.mentoria.app.data.model.SimuladoDifficulty
 import com.mentoria.app.data.model.SimuladoRecord
 import com.mentoria.app.data.model.StudyPathChoice
 import com.mentoria.app.data.model.SubjectItem
@@ -125,19 +127,50 @@ class MainViewModel(
     suspend fun loadPracticeQuestions(
         subjects: List<SubjectItem>,
         limit: Int,
-    ): List<PracticeQuestion> = coroutineScope {
+    ): List<PracticeQuestion> =
+        loadSimuladoQuestions(subjects, limit, SimuladoDifficulty.MIXED).questions
+
+    /**
+     * Same balanced draw as [loadPracticeQuestions], filtered by the chosen
+     * difficulty. Each subject pool is ordered by distance from the chosen
+     * level (exact level first, then the neighboring level), so when a
+     * subject runs out of questions at that level the draw completes with
+     * the closest level instead of shrinking the exam. [PracticeDraw]
+     * reports whether that completion happened, for a discreet notice.
+     */
+    suspend fun loadSimuladoQuestions(
+        subjects: List<SubjectItem>,
+        limit: Int,
+        difficulty: SimuladoDifficulty,
+    ): PracticeDraw = coroutineScope {
         val usable = subjects.filter { subject -> subject.lessons.any { it.hasQuestions } }
-        if (usable.isEmpty() || limit <= 0) return@coroutineScope emptyList()
+        if (usable.isEmpty() || limit <= 0) {
+            return@coroutineScope PracticeDraw(emptyList(), usedNeighborLevel = false)
+        }
+        val targetLevel = difficulty.level
         val pools = usable.map { subject ->
             async {
+                // Filtered draws look at more lessons so the chosen level
+                // has enough candidates in every subject.
                 val lessons = subject.lessons.filter { it.hasQuestions }.shuffled()
-                    .take(4)
+                    .take(if (targetLevel == null) 4 else 8)
                 val questions = lessons.flatMap { lesson ->
                     container.studyRepository.loadQuestions(lesson)
                         .filter { it.options.size >= 2 }
                         .map { PracticeQuestion(subject, lesson, it) }
                 }.shuffled()
-                ArrayDeque(questions)
+                val ordered = if (targetLevel == null) {
+                    questions
+                } else {
+                    questions.sortedBy { candidate ->
+                        kotlin.math.abs(
+                            QuestionDifficultyClassifier
+                                .classify(candidate.question, candidate.lesson).ordinal -
+                                targetLevel.ordinal,
+                        )
+                    }
+                }
+                ArrayDeque(ordered)
             }
         }.awaitAll()
         val picked = mutableListOf<PracticeQuestion>()
@@ -156,7 +189,10 @@ class MainViewModel(
                 }
             }
         }
-        picked.shuffled()
+        val usedNeighbor = targetLevel != null && picked.any { candidate ->
+            QuestionDifficultyClassifier.classify(candidate.question, candidate.lesson) != targetLevel
+        }
+        PracticeDraw(picked.shuffled(), usedNeighborLevel = usedNeighbor)
     }
 
     /**
@@ -354,6 +390,12 @@ data class PracticeQuestion(
     val subject: SubjectItem,
     val lesson: LessonItem,
     val question: QuestionItem,
+)
+
+/** Result of a simulado draw; [usedNeighborLevel] flags level completion. */
+data class PracticeDraw(
+    val questions: List<PracticeQuestion>,
+    val usedNeighborLevel: Boolean,
 )
 
 data class PracticeCard(

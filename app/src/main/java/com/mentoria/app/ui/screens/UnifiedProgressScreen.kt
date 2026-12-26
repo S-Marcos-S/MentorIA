@@ -414,7 +414,8 @@ private fun SimuladoHistoryRow(record: SimuladoRecord, previousPercent: Int?) {
                     softWrap = false,
                 )
                 Text(
-                    text = "${record.correctCount} de ${record.totalQuestions} questões",
+                    text = "${record.correctCount} de ${record.totalQuestions} questões" +
+                        " · ${record.difficulty}",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,

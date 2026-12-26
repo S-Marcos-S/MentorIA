@@ -118,7 +118,74 @@ data class QuestionItem(
     val options: List<String>,
     val answerIndex: Int,
     val explanation: String = "",
+    /**
+     * Difficulty declared at generation time: "facil", "medio" or "dificil".
+     * Null on legacy questions, which are classified retroactively by
+     * [QuestionDifficultyClassifier] instead of rewriting published content.
+     */
+    val difficulty: String? = null,
 )
+
+/** Difficulty level of a single question, used to build simulados. */
+enum class QuestionDifficulty(val label: String) {
+    EASY("Fácil"),
+    MEDIUM("Médio"),
+    HARD("Difícil"),
+}
+
+/** Difficulty the student picks before a simulado; MIXED draws every level. */
+enum class SimuladoDifficulty(val label: String, val level: QuestionDifficulty?) {
+    EASY("Fácil", QuestionDifficulty.EASY),
+    MEDIUM("Médio", QuestionDifficulty.MEDIUM),
+    HARD("Difícil", QuestionDifficulty.HARD),
+    MIXED("Misto", null),
+}
+
+/**
+ * Retroactive difficulty classification for questions published before the
+ * `difficulty` field existed. Transparent, deterministic criterion:
+ *
+ * 1. An explicit `difficulty` in questions.json always wins.
+ * 2. Base level comes from the lesson depth, read from its title/id:
+ *    "fundamentos"/"básico"/"introdução" = fácil, "aprofundamento" (or no
+ *    depth marker) = médio, "avançado" = difícil.
+ * 3. A question with a long statement (over 450 chars, i.e. texto-base) or
+ *    that asks for a calculation / uses "exceto" moves one level up.
+ *
+ * Calibrated on the 2026-12-26 catalog (5,108 questions): roughly
+ * 16% fácil, 69% médio, 14% difícil.
+ */
+object QuestionDifficultyClassifier {
+    private val calculationMarkers = Regex("""\d\s*[%x×÷/+=]|\bcalcule\b|\bdetermine\b|\bexceto\b""")
+
+    fun classify(question: QuestionItem, lesson: LessonItem): QuestionDifficulty {
+        when (normalize(question.difficulty.orEmpty())) {
+            "facil", "easy" -> return QuestionDifficulty.EASY
+            "medio", "medium" -> return QuestionDifficulty.MEDIUM
+            "dificil", "hard" -> return QuestionDifficulty.HARD
+        }
+        val lessonKey = normalize("${lesson.title} ${lesson.id}")
+        var score = when {
+            "avancado" in lessonKey -> 2
+            "aprofundamento" in lessonKey -> 1
+            "fundamento" in lessonKey || "basico" in lessonKey || "introducao" in lessonKey -> 0
+            else -> 1
+        }
+        val statement = normalize(question.question)
+        if (question.question.length > 450 || calculationMarkers.containsMatchIn(statement)) {
+            score++
+        }
+        return when (score.coerceIn(0, 2)) {
+            0 -> QuestionDifficulty.EASY
+            2 -> QuestionDifficulty.HARD
+            else -> QuestionDifficulty.MEDIUM
+        }
+    }
+
+    private fun normalize(value: String): String =
+        java.text.Normalizer.normalize(value.lowercase(), java.text.Normalizer.Form.NFD)
+            .replace(Regex("\\p{Mn}+"), "")
+}
 
 /**
  * Full loaded lesson payload ready for offline or online study across all modes.
@@ -261,6 +328,8 @@ data class SimuladoRecord(
     val correctCount: Int,
     val durationSeconds: Int = 0,
     val subjectScores: List<SubjectScore> = emptyList(),
+    /** Chosen difficulty label ("Fácil"/"Médio"/"Difícil"/"Misto"). */
+    val difficulty: String = SimuladoDifficulty.MIXED.label,
 ) {
     val percent: Int get() = if (totalQuestions > 0) correctCount * 100 / totalQuestions else 0
 }
