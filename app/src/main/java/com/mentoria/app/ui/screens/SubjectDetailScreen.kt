@@ -132,7 +132,7 @@ fun SubjectDetailScreen(
                         color = MaterialTheme.colorScheme.onBackground,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
-                        modifier = Modifier.weight(1f, fill = false),
+                        modifier = Modifier.weight(1f),
                     )
                     if (hasNewLessons) {
                         NovaBadge()
@@ -252,7 +252,7 @@ private fun LessonRowCard(
                             color = MaterialTheme.colorScheme.onBackground,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.weight(1f, fill = false),
+                            modifier = Modifier.weight(1f),
                         )
                         if (isNew) {
                             NovaBadge()

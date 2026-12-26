@@ -309,7 +309,7 @@ fun HomeScreen(
                                     color = MaterialTheme.colorScheme.onBackground,
                                     maxLines = 2,
                                     overflow = TextOverflow.Ellipsis,
-                                    modifier = Modifier.weight(1f, fill = false),
+                                    modifier = Modifier.weight(1f),
                                 )
                                 if (lesson.id in unreadLessonIds) {
                                     NovaBadge()
@@ -409,7 +409,7 @@ fun HomeScreen(
                                     color = MaterialTheme.colorScheme.onBackground,
                                     maxLines = 1,
                                     overflow = TextOverflow.Ellipsis,
-                                    modifier = Modifier.weight(1f, fill = false),
+                                    modifier = Modifier.weight(1f),
                                 )
                                 if (lesson.id in unreadLessonIds) {
                                     NovaBadge()
@@ -498,7 +498,7 @@ fun HomeScreen(
                                     color = MaterialTheme.colorScheme.onBackground,
                                     maxLines = 1,
                                     overflow = TextOverflow.Ellipsis,
-                                    modifier = Modifier.weight(1f, fill = false),
+                                    modifier = Modifier.weight(1f),
                                 )
                                 if (hasNew) {
                                     NovaBadge()
