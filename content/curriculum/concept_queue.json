@@ -1,9 +1,23 @@
 {
   "generatedAt": "2026-12-25T15:00:00Z",
-  "totalTermsInCatalog": 12034,
-  "totalMappedConcepts": 783,
-  "totalPendingInQueue": 11137,
+  "totalTermsInCatalog": 12306,
+  "totalMappedConcepts": 804,
+  "totalPendingInQueue": 11384,
   "queue": [
+    {
+      "term": "gravíssima",
+      "normalized": "gravissima",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 15,
+      "sourceFiles": [
+        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-03-placas-regulamentacao-i/lesson.md",
+        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-09-semaforos-gestos/lesson.md",
+        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-11-velocidade/lesson.md",
+        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-12-ultrapassagem/lesson.md",
+        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-13-estacionamento-parada/lesson.md"
+      ],
+      "recommendedFormat": "micro_lesson"
+    },
     {
       "term": "causal",
       "normalized": "causal",
@@ -15,20 +29,6 @@
         "content/subjects/enem-gramatica/lessons/fl-a06x5w-funcoes-da-palavra-que/lesson.md",
         "content/subjects/enem-gramatica/lessons/fl-euzd7j-conectivos/lesson.md",
         "content/subjects/enem-gramatica/lessons/adv2-30-p1-subordinadas-adverbiais-ii-fundamentos/lesson.md"
-      ],
-      "recommendedFormat": "micro_lesson"
-    },
-    {
-      "term": "gravíssima",
-      "normalized": "gravissima",
-      "subjectId": "cnh-legislacao-transito",
-      "occurrences": 14,
-      "sourceFiles": [
-        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-03-placas-regulamentacao-i/lesson.md",
-        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-09-semaforos-gestos/lesson.md",
-        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-11-velocidade/lesson.md",
-        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-12-ultrapassagem/lesson.md",
-        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-13-estacionamento-parada/lesson.md"
       ],
       "recommendedFormat": "micro_lesson"
     },
@@ -57,20 +57,6 @@
         "content/subjects/enem-gramatica/lessons/crase-24-p2-crase-aprofundamento/lesson.md",
         "content/subjects/enem-interpretacao-redacao/lessons/fl-usvhrl-2-intertextualidade-e-figuras-de-linguagem/lesson.md",
         "content/subjects/enem-interpretacao-redacao/lessons/fl-usvhrl-2-intertextualidade-e-figuras-de-linguagem/lesson.md"
-      ],
-      "recommendedFormat": "micro_lesson"
-    },
-    {
-      "term": "Cena",
-      "normalized": "cena",
-      "subjectId": "cnh-direcao-defensiva",
-      "occurrences": 12,
-      "sourceFiles": [
-        "content/subjects/cnh-direcao-defensiva/lessons/cnh-def-01-conceito-elementos/lesson.md",
-        "content/subjects/cnh-direcao-defensiva/lessons/cnh-def-02-condicoes-condutor/lesson.md",
-        "content/subjects/cnh-direcao-defensiva/lessons/cnh-def-03-alcool-drogas/lesson.md",
-        "content/subjects/cnh-direcao-defensiva/lessons/cnh-def-04-via-tempo-aquaplanagem/lesson.md",
-        "content/subjects/cnh-direcao-defensiva/lessons/cnh-def-05-veiculo-luz/lesson.md"
       ],
       "recommendedFormat": "micro_lesson"
     },
@@ -355,6 +341,20 @@
       "recommendedFormat": "micro_lesson"
     },
     {
+      "term": "não",
+      "normalized": "nao",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 8,
+      "sourceFiles": [
+        "content/subjects/concursos-ibge-censo/lessons/es-1-01-o-ibge-e-o-12o-censo-agropecuario/lesson.md",
+        "content/subjects/concursos-ibge-censo/lessons/es-2-02-estrutura-censitaria-e-hierarquia/lesson.md",
+        "content/subjects/concursos-ibge-censo/lessons/es-3-03-instrumentos-de-trabalho-e-setor-cens/lesson.md",
+        "content/subjects/enem-biologia/lessons/bio1-02-p1-carboidratos-fundamentos/lesson.md",
+        "content/subjects/enem-gramatica/lessons/fl-1qk6vcm-adverbio/lesson.md"
+      ],
+      "recommendedFormat": "micro_lesson"
+    },
+    {
       "term": "Aristóteles",
       "normalized": "aristoteles",
       "subjectId": "enem-sociologia",
@@ -509,20 +509,6 @@
       "recommendedFormat": "micro_lesson"
     },
     {
-      "term": "não",
-      "normalized": "nao",
-      "subjectId": "portugues-questoes",
-      "occurrences": 7,
-      "sourceFiles": [
-        "content/subjects/concursos-ibge-censo/lessons/es-1-01-o-ibge-e-o-12o-censo-agropecuario/lesson.md",
-        "content/subjects/concursos-ibge-censo/lessons/es-2-02-estrutura-censitaria-e-hierarquia/lesson.md",
-        "content/subjects/concursos-ibge-censo/lessons/es-3-03-instrumentos-de-trabalho-e-setor-cens/lesson.md",
-        "content/subjects/enem-biologia/lessons/bio1-02-p1-carboidratos-fundamentos/lesson.md",
-        "content/subjects/enem-gramatica/lessons/fl-1qk6vcm-adverbio/lesson.md"
-      ],
-      "recommendedFormat": "micro_lesson"
-    },
-    {
       "term": "ACS",
       "normalized": "acs",
       "subjectId": "concursos-ibge-censo",
@@ -617,6 +603,20 @@
         "content/subjects/enem-gramatica/lessons/fl-a06x5w-funcoes-da-palavra-que/lesson.md",
         "content/subjects/enem-gramatica/lessons/fl-nl8w65-gramatica/lesson.md",
         "content/subjects/enem-gramatica/lessons/fl-nl8w65-gramatica/lesson.md"
+      ],
+      "recommendedFormat": "micro_lesson"
+    },
+    {
+      "term": "antes",
+      "normalized": "antes",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 7,
+      "sourceFiles": [
+        "content/subjects/enem-gramatica/lessons/fl-1somoal-concordancia-nominal/lesson.md",
+        "content/subjects/enem-gramatica/lessons/fl-nl8w65-gramatica/lesson.md",
+        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-02-sinalizacao-prevalencia/lesson.md",
+        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-05-placas-advertencia-i/lesson.md",
+        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-05-placas-advertencia-i/lesson.md"
       ],
       "recommendedFormat": "micro_lesson"
     },
@@ -1681,20 +1681,6 @@
         "content/subjects/enem-interpretacao-redacao/lessons/orie-16-p3-orientacoes-dissertacao-avancado/lesson.md",
         "content/subjects/portugues-questoes/lessons/fl-10oo88c-02-3-ortografia/lesson.md",
         "content/subjects/portugues-questoes/lessons/fl-10oo88c-02-3-ortografia/lesson.md"
-      ],
-      "recommendedFormat": "micro_lesson"
-    },
-    {
-      "term": "antes",
-      "normalized": "antes",
-      "subjectId": "cnh-legislacao-transito",
-      "occurrences": 5,
-      "sourceFiles": [
-        "content/subjects/enem-gramatica/lessons/fl-1somoal-concordancia-nominal/lesson.md",
-        "content/subjects/enem-gramatica/lessons/fl-nl8w65-gramatica/lesson.md",
-        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-02-sinalizacao-prevalencia/lesson.md",
-        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-05-placas-advertencia-i/lesson.md",
-        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-05-placas-advertencia-i/lesson.md"
       ],
       "recommendedFormat": "micro_lesson"
     },
@@ -2920,6 +2906,19 @@
         "content/subjects/enem-filosofia/lessons/fl-zoi3jj-5-iluminismo/lesson.md",
         "content/subjects/enem-historia-geral/lessons/fl-lfqxag-05-iluminismo-e-independencia-dos-eua/lesson.md",
         "content/subjects/enem-historia-geral/lessons/fl-zbxjnj-revolucao-industrial/lesson.md"
+      ],
+      "recommendedFormat": "micro_lesson"
+    },
+    {
+      "term": "contínua",
+      "normalized": "continua",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 4,
+      "sourceFiles": [
+        "content/subjects/enem-fisica/lessons/fl-1c2vtry-14-eletrodinamica-teoria/lesson.md",
+        "content/subjects/enem-fisica/lessons/fl-1c2vtry-14-eletrodinamica-teoria/lesson.md",
+        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-08-sinalizacao-horizontal/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-04-hemorragia-choque/lesson.md"
       ],
       "recommendedFormat": "micro_lesson"
     },
@@ -6075,18 +6074,6 @@
       "recommendedFormat": "micro_lesson"
     },
     {
-      "term": "contínua",
-      "normalized": "continua",
-      "subjectId": "cnh-legislacao-transito",
-      "occurrences": 3,
-      "sourceFiles": [
-        "content/subjects/enem-fisica/lessons/fl-1c2vtry-14-eletrodinamica-teoria/lesson.md",
-        "content/subjects/enem-fisica/lessons/fl-1c2vtry-14-eletrodinamica-teoria/lesson.md",
-        "content/subjects/cnh-legislacao-transito/lessons/cnh-leg-08-sinalizacao-horizontal/lesson.md"
-      ],
-      "recommendedFormat": "micro_lesson"
-    },
-    {
       "term": "comprimento",
       "normalized": "comprimento",
       "subjectId": "cnh-legislacao-transito",
@@ -6227,6 +6214,18 @@
         "content/subjects/enem-fisica/lessons/fl-1vfl5tt-03-hidrostatica-teoria/lesson.md",
         "content/subjects/enem-fisica/lessons/fl-nnnu4p-11-eletrostatica-teoria/lesson.md",
         "content/subjects/vestibular-vestibulares-tradicionais/lessons/fl-882wnh-fisica/lesson.md"
+      ],
+      "recommendedFormat": "micro_lesson"
+    },
+    {
+      "term": "Posição",
+      "normalized": "posicao",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 3,
+      "sourceFiles": [
+        "content/subjects/enem-fisica/lessons/fl-sy6yge-cinematica/lesson.md",
+        "content/subjects/enem-fisica/lessons/fl-sy6yge-cinematica/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-03-parada-rcp/lesson.md"
       ],
       "recommendedFormat": "micro_lesson"
     },
@@ -8151,6 +8150,18 @@
       "recommendedFormat": "micro_lesson"
     },
     {
+      "term": "extensão",
+      "normalized": "extensao",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 3,
+      "sourceFiles": [
+        "content/subjects/enem-interpretacao-redacao/lessons/titulo-27-p2-titulo-aprofundamento/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-06-queimaduras-ferimentos/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-06-queimaduras-ferimentos/lesson.md"
+      ],
+      "recommendedFormat": "micro_lesson"
+    },
+    {
       "term": "subentendido",
       "normalized": "subentendido",
       "subjectId": "enem-interpretacao-redacao",
@@ -8751,6 +8762,18 @@
       "recommendedFormat": "micro_lesson"
     },
     {
+      "term": "pisca-alerta",
+      "normalized": "pisca-alerta",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 3,
+      "sourceFiles": [
+        "content/subjects/cnh-mecanica-basica/lessons/cnh-mec-05-pneus-rodas/lesson.md",
+        "content/subjects/cnh-direcao-defensiva/lessons/cnh-def-04-via-tempo-aquaplanagem/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-01-seguranca-cena-acionamento/lesson.md"
+      ],
+      "recommendedFormat": "micro_lesson"
+    },
+    {
       "term": "motor de partida",
       "normalized": "motor de partida",
       "subjectId": "cnh-mecanica-basica",
@@ -8975,6 +8998,30 @@
         "content/subjects/cnh-direcao-defensiva/lessons/cnh-def-01-conceito-elementos/lesson.md",
         "content/subjects/cnh-direcao-defensiva/lessons/cnh-def-01-conceito-elementos/lesson.md",
         "content/subjects/cnh-direcao-defensiva/lessons/cnh-def-03-alcool-drogas/lesson.md"
+      ],
+      "recommendedFormat": "micro_lesson"
+    },
+    {
+      "term": "torniquete",
+      "normalized": "torniquete",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 3,
+      "sourceFiles": [
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-04-hemorragia-choque/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-04-hemorragia-choque/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-04-hemorragia-choque/lesson.md"
+      ],
+      "recommendedFormat": "micro_lesson"
+    },
+    {
+      "term": "olho",
+      "normalized": "olho",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 3,
+      "sourceFiles": [
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-04-hemorragia-choque/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-06-queimaduras-ferimentos/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-06-queimaduras-ferimentos/lesson.md"
       ],
       "recommendedFormat": "micro_lesson"
     },
@@ -12884,6 +12931,28 @@
       "recommendedFormat": "quick_definition"
     },
     {
+      "term": "primeiro grau",
+      "normalized": "primeiro grau",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 2,
+      "sourceFiles": [
+        "content/subjects/enem-fisica/lessons/fl-1axwkx9-trabalho-potencia-e-energia/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-06-queimaduras-ferimentos/lesson.md"
+      ],
+      "recommendedFormat": "quick_definition"
+    },
+    {
+      "term": "segundo grau",
+      "normalized": "segundo grau",
+      "subjectId": "cnh-primeiros-socorros",
+      "occurrences": 2,
+      "sourceFiles": [
+        "content/subjects/enem-fisica/lessons/fl-1axwkx9-trabalho-potencia-e-energia/lesson.md",
+        "content/subjects/cnh-primeiros-socorros/lessons/cnh-soc-06-queimaduras-ferimentos/lesson.md"
+      ],
+      "recommendedFormat": "quick_definition"
+    },
+    {
       "term": "quantidade de movimento",
       "normalized": "quantidade de movimento",
       "subjectId": "enem-fisica",
@@ -13441,17 +13510,6 @@
       "sourceFiles": [
         "content/subjects/enem-fisica/lessons/fl-rw3mrg-04-termometria-teoria/lesson.md",
         "content/subjects/enem-fisica/lessons/fl-rw3mrg-04-termometria-teoria/lesson.md"
-      ],
-      "recommendedFormat": "quick_definition"
-    },
-    {
-      "term": "Posição",
-      "normalized": "posicao",
-      "subjectId": "enem-fisica",
-      "occurrences": 2,
-      "sourceFiles": [
-        "content/subjects/enem-fisica/lessons/fl-sy6yge-cinematica/lesson.md",
-        "content/subjects/enem-fisica/lessons/fl-sy6yge-cinematica/lesson.md"
       ],
       "recommendedFormat": "quick_definition"
     },
@@ -17643,61 +17701,6 @@
       "sourceFiles": [
         "content/subjects/enem-historia-geral/lessons/fl-zbxjnj-revolucao-industrial/lesson.md",
         "content/subjects/enem-sociologia/lessons/fl-npoue1-1-teoria-sociologica/lesson.md"
-      ],
-      "recommendedFormat": "quick_definition"
-    },
-    {
-      "term": "Karl Marx",
-      "normalized": "karl marx",
-      "subjectId": "enem-sociologia",
-      "occurrences": 2,
-      "sourceFiles": [
-        "content/subjects/enem-historia-geral/lessons/fl-zbxjnj-revolucao-industrial/lesson.md",
-        "content/subjects/enem-sociologia/lessons/fl-npoue1-1-teoria-sociologica/lesson.md"
-      ],
-      "recommendedFormat": "quick_definition"
-    },
-    {
-      "term": "actual/current",
-      "normalized": "actual current",
-      "subjectId": "enem-ingles",
-      "occurrences": 2,
-      "sourceFiles": [
-        "content/subjects/enem-ingles/lessons/fl-1gv0u3-eng-falsos-cognatos-frases/lesson.md",
-        "content/subjects/enem-ingles/lessons/fl-1gv0u3-eng-falsos-cognatos-frases/lesson.md"
-      ],
-      "recommendedFormat": "quick_definition"
-    },
-    {
-      "term": "music",
-      "normalized": "music",
-      "subjectId": "enem-ingles",
-      "occurrences": 2,
-      "sourceFiles": [
-        "content/subjects/enem-ingles/lessons/fl-1gv0u3-eng-falsos-cognatos-frases/lesson.md",
-        "content/subjects/enem-ingles/lessons/fl-1gv0u3-eng-falsos-cognatos-frases/lesson.md"
-      ],
-      "recommendedFormat": "quick_definition"
-    },
-    {
-      "term": "bookstore",
-      "normalized": "bookstore",
-      "subjectId": "enem-ingles",
-      "occurrences": 2,
-      "sourceFiles": [
-        "content/subjects/enem-ingles/lessons/fl-1gv0u3-eng-falsos-cognatos-frases/lesson.md",
-        "content/subjects/enem-ingles/lessons/fl-1gv0u3-eng-falsos-cognatos-frases/lesson.md"
-      ],
-      "recommendedFormat": "quick_definition"
-    },
-    {
-      "term": "She intends to go to college",
-      "normalized": "she intends to go to college",
-      "subjectId": "enem-ingles",
-      "occurrences": 2,
-      "sourceFiles": [
-        "content/subjects/enem-ingles/lessons/fl-1gv0u3-eng-falsos-cognatos-frases/lesson.md",
-        "content/subjects/enem-ingles/lessons/fl-1gv0u3-eng-falsos-cognatos-frases/lesson.md"
       ],
       "recommendedFormat": "quick_definition"
     }
