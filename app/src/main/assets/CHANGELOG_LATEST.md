@@ -1,5 +1,5 @@
-# Novidades da versão 0.1.20
+# Novidades da versão 0.1.21
 
-- Tela de início personalizada: quem já escolheu trilhas vê somente as suas, com progresso e próxima aula sugerida.
-- Botão **Personalizar** no topo do início para adicionar ou remover trilhas, pedindo o nível apenas das trilhas novas.
-- Quem pulou a escolha inicial continua vendo todas as trilhas disponíveis.
+- Novo ícone do MentorIA: livro aberto em camadas de azul.
+- Cada aula ganhou o botão **Marcar como concluída**, com o estado salvo e refletido nas listas e no progresso.
+- Toque novamente em **Aula concluída** para desmarcar.

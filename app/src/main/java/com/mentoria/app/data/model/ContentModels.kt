@@ -186,8 +186,11 @@ data class LessonProgress(
     val quizCorrectCount: Int = 0,
     val lastStudiedAtMillis: Long = 0L,
     val firstOpenedAtMillis: Long = 0L,
+    val manuallyCompleted: Boolean = false,
+    val completedAtMillis: Long = 0L,
 ) {
     fun completionRatio(lesson: LessonItem): Float {
+        if (manuallyCompleted) return 1f
         var totalSteps = 0
         var doneSteps = 0
         if (lesson.hasText) {

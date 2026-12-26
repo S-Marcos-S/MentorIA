@@ -131,6 +131,12 @@ class LessonViewModel(
         }
     }
 
+    fun setLessonCompleted(completed: Boolean) {
+        viewModelScope.launch {
+            container.progressStore.setLessonCompleted(subjectId, lessonId, completed)
+        }
+    }
+
     fun downloadCurrentLesson() {
         val lesson: LessonItem = _uiState.value.bundle?.lesson
             ?: container.studyRepository.findLesson(lessonId)

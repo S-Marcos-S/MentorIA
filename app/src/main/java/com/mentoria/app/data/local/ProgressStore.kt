@@ -118,6 +118,17 @@ class ProgressStore(
         it.copy(audioCompleted = true, lastStudiedAtMillis = System.currentTimeMillis())
     }
 
+    suspend fun setLessonCompleted(subjectId: String, lessonId: String, completed: Boolean) =
+        updateLesson(subjectId, lessonId) {
+            val now = System.currentTimeMillis()
+            it.copy(
+                manuallyCompleted = completed,
+                completedAtMillis = if (completed) now else 0L,
+                lastStudiedAtMillis = now,
+                firstOpenedAtMillis = if (it.firstOpenedAtMillis == 0L) now else it.firstOpenedAtMillis,
+            )
+        }
+
     suspend fun markMindMapViewed(subjectId: String, lessonId: String) = updateLesson(subjectId, lessonId) {
         it.copy(mindMapViewed = true, lastStudiedAtMillis = System.currentTimeMillis())
     }

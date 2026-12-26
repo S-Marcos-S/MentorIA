@@ -25,10 +25,12 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.AccountTree
+import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Description
 import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.PlayCircle
 import androidx.compose.material.icons.rounded.Quiz
+import androidx.compose.material.icons.rounded.RadioButtonUnchecked
 import androidx.compose.material.icons.rounded.Style
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.HorizontalDivider
@@ -174,7 +176,7 @@ fun LessonHubScreen(
 
                 AnimatedContent(
                     targetState = uiState.activeTab,
-                    modifier = Modifier.fillMaxSize(),
+                    modifier = Modifier.weight(1f),
                     transitionSpec = {
                         val forward = targetState.ordinal >= initialState.ordinal
                         val enterOffset = if (forward) { w: Int -> w / 8 } else { w: Int -> -w / 8 }
@@ -243,6 +245,26 @@ fun LessonHubScreen(
                             onReset = { viewModel.resetQuiz() },
                         )
                     }
+                }
+
+                val manuallyCompleted = lessonProgress?.manuallyCompleted == true
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 20.dp, vertical = 10.dp),
+                    horizontalArrangement = Arrangement.Center,
+                ) {
+                    SingleLinePill(
+                        label = if (manuallyCompleted) "Aula concluída" else "Marcar como concluída",
+                        selected = manuallyCompleted,
+                        icon = if (manuallyCompleted) {
+                            Icons.Rounded.CheckCircle
+                        } else {
+                            Icons.Rounded.RadioButtonUnchecked
+                        },
+                        onClick = { viewModel.setLessonCompleted(!manuallyCompleted) },
+                        paddingValues = PaddingValues(horizontal = 18.dp, vertical = 11.dp),
+                    )
                 }
             }
         }
