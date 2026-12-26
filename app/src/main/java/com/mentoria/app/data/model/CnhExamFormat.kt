@@ -42,7 +42,7 @@ object CnhExamFormat {
      */
     fun <T> selectByQuota(
         pools: Map<String, List<T>>,
-        quotas: Map<String, Int> = this.quotas,
+        quotas: Map<String, Int>,
         keyOf: (T) -> String,
     ): List<T> {
         val seen = mutableSetOf<String>()

@@ -50,7 +50,7 @@ class CnhExamFormatTest {
 
     @Test
     fun drawRespectsExactDistributionWithoutRepeats() {
-        val picked = CnhExamFormat.selectByQuota(pools()) {
+        val picked = CnhExamFormat.selectByQuota(pools(), CnhExamFormat.quotas) {
             "${it.lessonId}/${it.questionId}"
         }
         assertEquals(30, picked.size)
@@ -68,7 +68,7 @@ class CnhExamFormatTest {
     fun drawKeepsPoolOrderSoExactDifficultyComesFirst() {
         // Pools arrive ordered by difficulty distance; the quota must be
         // filled from the front of each pool.
-        val picked = CnhExamFormat.selectByQuota(pools()) {
+        val picked = CnhExamFormat.selectByQuota(pools(), CnhExamFormat.quotas) {
             "${it.lessonId}/${it.questionId}"
         }
         val legislacao = picked.filter { it.subjectId == "cnh-legislacao-transito" }
@@ -80,7 +80,7 @@ class CnhExamFormatTest {
 
     @Test
     fun shortPoolContributesWhatItHas() {
-        val picked = CnhExamFormat.selectByQuota(pools(lessonsPerSubject = 1)) {
+        val picked = CnhExamFormat.selectByQuota(pools(lessonsPerSubject = 1), CnhExamFormat.quotas) {
             "${it.lessonId}/${it.questionId}"
         }
         // One lesson per discipline still covers every quota (12 questions

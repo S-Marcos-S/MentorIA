@@ -191,7 +191,7 @@ class MainViewModel(
         fun uniqueKey(candidate: PracticeQuestion) =
             "${candidate.lesson.id}/${candidate.question.id}"
         val picked = if (quotas != null) {
-            CnhExamFormat.selectByQuota(poolsBySubject, quotas, ::uniqueKey)
+            CnhExamFormat.selectByQuota(poolsBySubject, quotas) { uniqueKey(it) }
         } else {
             val pools = poolsBySubject.values.map { ArrayDeque(it) }
             val balanced = mutableListOf<PracticeQuestion>()
