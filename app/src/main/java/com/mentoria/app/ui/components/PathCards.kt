@@ -58,20 +58,47 @@ fun studyPathById(pathId: String): StudyPath? = StudyPaths.firstOrNull { it.id =
 /**
  * Subjects that already have content for a path. School tracks have no
  * lessons yet, so they return empty and the UI shows the planned subjects
- * in a coming-soon state instead of invented content. CNH already has
- * Mecânica Básica; its remaining disciplines stay planned below.
+ * in a coming-soon state instead of invented content. Deduplicated by id
+ * so a subject never appears twice in a track list.
  */
 fun subjectsForPath(manifest: ContentManifest, pathId: String): List<SubjectItem> =
     when (pathId) {
         "enem" -> manifest.subjects.filter { it.category.equals("ENEM", ignoreCase = true) }
         "cnh" -> manifest.subjects.filter { it.category.equals("CNH", ignoreCase = true) }
         "concursos" -> manifest.subjects.filter { it.category.equals("Concursos", ignoreCase = true) }
+        "fundamental" -> manifest.subjects.filter {
+            it.category.equals("Ensino Fundamental", ignoreCase = true) ||
+                it.category.equals("Fundamental", ignoreCase = true)
+        }
+        "medio" -> manifest.subjects.filter {
+            it.category.equals("Ensino Médio", ignoreCase = true) ||
+                it.category.equals("Médio", ignoreCase = true) ||
+                it.category.equals("Medio", ignoreCase = true)
+        }
         "materias" -> manifest.subjects
         else -> emptyList()
-    }
+    }.distinctBy { it.id }
 
-/** Planned subjects for tracks whose content does not exist yet. */
-fun plannedSubjectsForPath(pathId: String): List<String> = when (pathId) {
+/**
+ * Planned subjects for tracks whose content does not exist yet. Content
+ * reaches the app through the remote manifest before an app update, so a
+ * planned subject that already exists as a real subject in the manifest
+ * is dropped here — otherwise the track would list it twice, once with
+ * lessons and once as "Em breve" (this happened with the CNH track).
+ */
+fun plannedSubjectsForPath(manifest: ContentManifest, pathId: String): List<String> {
+    val realNames = subjectsForPath(manifest, pathId)
+        .map { normalizeSubjectName(it.name) }
+        .toSet()
+    return plannedSubjectNames(pathId)
+        .filter { normalizeSubjectName(it) !in realNames }
+}
+
+private fun normalizeSubjectName(name: String): String =
+    java.text.Normalizer.normalize(name.trim().lowercase(), java.text.Normalizer.Form.NFD)
+        .replace(Regex("\\p{Mn}+"), "")
+
+private fun plannedSubjectNames(pathId: String): List<String> = when (pathId) {
     "fundamental" -> listOf(
         "Português", "Matemática", "Ciências", "História",
         "Geografia", "Inglês", "Arte", "Educação Física",

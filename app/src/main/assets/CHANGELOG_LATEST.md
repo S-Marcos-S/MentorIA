@@ -1,4 +1,4 @@
-# Novidades da versão 0.1.23
+# Novidades da versão 0.1.24
 
-- Trilha CNH completa: Legislação de Trânsito, Direção Defensiva, Primeiros Socorros, Meio Ambiente e Cidadania e Mecânica Básica, com aulas, áudio, flashcards e questões.
-- Capas novas para as matérias da CNH.
+- Correção: as matérias da trilha CNH não aparecem mais duplicadas.
+- Matérias que já têm aulas não são mais exibidas também como "Em breve" em nenhuma trilha.

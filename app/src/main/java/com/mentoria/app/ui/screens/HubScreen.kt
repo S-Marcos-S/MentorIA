@@ -323,7 +323,7 @@ fun HubScreen(
 /**
  * One study track. Paths with content list their real subjects; school
  * tracks get the by-subject / by-grade toggle with planned subjects in a
- * coming-soon state; CNH lists its five exam disciplines, also coming soon.
+ * coming-soon state until their lessons arrive in the manifest.
  */
 @Composable
 fun TrackScreen(
@@ -337,7 +337,7 @@ fun TrackScreen(
     val progress by viewModel.progress.collectAsState()
     val path = studyPathById(pathId)
     val subjects = remember(manifest, pathId) { subjectsForPath(manifest, pathId) }
-    val planned = remember(pathId) { plannedSubjectsForPath(pathId) }
+    val planned = remember(manifest, pathId) { plannedSubjectsForPath(manifest, pathId) }
     val grades = remember(pathId) { gradesForPath(pathId) }
     val isSchoolTrack = grades.isNotEmpty()
     var byGrade by remember(pathId) { mutableStateOf(false) }
@@ -435,8 +435,9 @@ fun TrackScreen(
                     }
                 }
                 // Disciplines of this track that do not have lessons yet
-                // (for example the remaining CNH subjects) stay visible in
-                // a coming-soon state below the real subjects.
+                // stay visible in a coming-soon state below the real
+                // subjects; ones already in the manifest are filtered out
+                // by plannedSubjectsForPath so nothing is listed twice.
                 if (!isSchoolTrack && planned.isNotEmpty()) {
                     items(planned, key = { "planned-$it" }) { subjectName ->
                         PhotoPathCard(

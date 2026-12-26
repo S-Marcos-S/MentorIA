@@ -299,7 +299,7 @@ fun OnboardingScreen(
                     val realSubjects = remember(manifest, path.id) {
                         subjectsForPath(manifest, path.id)
                     }
-                    val planned = remember(path.id) { plannedSubjectsForPath(path.id) }
+                    val planned = remember(manifest, path.id) { plannedSubjectsForPath(manifest, path.id) }
                     val known = remember(path.id) {
                         mutableStateMapOf<String, Boolean>().apply {
                             choices[path.id]?.knownSubjectIds?.forEach { put(it, true) }

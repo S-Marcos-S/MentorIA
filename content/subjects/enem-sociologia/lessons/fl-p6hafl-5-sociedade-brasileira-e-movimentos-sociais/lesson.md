@@ -1,61 +1,59 @@
-# 5 - Sociedade Brasileira e Movimentos Sociais
+# 04 - Sociedade Brasileira e Movimentos Sociais
 
-- Matéria/grupo: ENEM · Filosofia e Sociologia
-- Tema: 5 - Sociedade Brasileira e Movimentos Sociais
-- Duração estimada: 12 min
-- Flashcards cobertos: 41
-- Gerada em: 2026-12-16
+## 1. Intuição e Cenário Real
 
-A sociedade brasileira formou-se pela **miscigenação**, principalmente de **africanos, índios e portugueses**. Diante das **injustiças sociais**, os movimentos sociais buscam **promover melhorias sociais** e **alterar estruturas que favorecem elites**.
+Imagine três cenas. No campo, famílias ocupam uma fazenda improdutiva e exigem sua função social. Na cidade, mulheres marcham contra a violência doméstica. Jovens negros, indígenas e pessoas LGBTQI+ ocupam uma avenida contra a discriminação. As pautas diferem, mas a lógica é a mesma: grupos que percebem uma injustiça comum se organizam e pressionam Estado e sociedade para mudar regras, valores ou a distribuição de recursos. Isso é um **movimento social**.
 
-## Movimentos sociais: conceito e tipos
-São um **ato combativo de agentes de classes sociais**, com relação normalmente **conflituosa com o Estado**. Muitas vezes reivindicam **direitos já garantidos por lei** e tiveram destaque no Brasil na **década de 1960**.
-- Tipos: **reivindicatórios, políticos e de classe**
-- Reivindicatórios: questões **imediatas**, por **pressão pública**
+O Brasil combina diversidade cultural com desigualdade profunda. Sua população resultou do encontro — muitas vezes violento — entre **povos indígenas**, **africanos escravizados** e **colonizadores europeus**, sobretudo portugueses, somados a imigrantes de várias origens. Chamar isso de **miscigenação** não pode romantizá-lo: houve extermínio de povos originários, tráfico transatlântico, quase quatro séculos de escravidão e hierarquias raciais que sobreviveram à Abolição de 1888, com efeitos até hoje em renda, escolaridade, moradia e representação política.
 
-## Trajetória e efetividade
-Todos os movimentos passam inicialmente por **emergência** e **consolidação**. Depois, podem seguir três caminhos: **acolhimento, repressão ou normalização**.
-Sua efetividade depende de três fatores:
-- **Projeto**
-- **Ideologia**
-- **Disposição hierárquica**, que pode ser **centralizada ou não**
+É da tensão entre direitos prometidos e direitos negados que nascem os movimentos brasileiros. A Constituição de 1988 afirma igualdade e função social da propriedade; a vida cotidiana mostra concentração de terra, racismo, machismo e déficit de moradia. Ao transformar essa contradição em ação organizada, os grupos ampliam a **cidadania**: fazem o Estado reconhecer demandas, criam leis e mudam costumes.
 
-## Principais movimentos no Brasil e o MST
-Os cinco principais são:
-- **Movimento dos Trabalhadores Rurais Sem Terra (MST)**
-- **Movimento indígena**
-- **Movimento étnico-racial**
-- **Movimento LGBTQI+**
-- **Movimento feminista**
-O **MST surgiu em 1984** e atua na **maioria dos estados**. Sua luta é assegurada pela **Constituição de 1988**, que prevê a desapropriação de terras que não cumprem sua **função social**.
-Seus objetivos centrais são **reforma agrária**, **produção de alimentos ecológicos** e **melhorar as condições de vida no campo**.
+## 2. Fundamentos Básicos
 
-## Movimento feminista: primeira onda
-Seu objetivo central é conquistar a **igualdade de direitos entre homens e mulheres**, sob influência da **Revolução Francesa**. A **primeira onda** defendeu direitos **políticos** e ganhou força no **Reino Unido** e nos **Estados Unidos**.
-O **movimento sufragista**, formado principalmente por mulheres **inglesas**, lutou pela participação feminina nas eleições. Suas principais representantes foram **Emmeline Pankhurst** e **Mary Wollstonecraft**; no Brasil, o direito ao voto foi garantido em **1932**.
+Um **movimento social** é uma ação coletiva organizada, com continuidade, identidade compartilhada e objetivo de promover ou impedir mudanças sociais. Difere de uma multidão passageira, sem projeto, e de um partido político, cuja finalidade é disputar eleições. Sindicatos, associações e coletivos podem participar dele, mas o movimento é mais amplo: é a rede mobilizada em torno de uma causa.
 
-## Ondas seguintes e Lei Maria da Penha
-A **segunda onda feminista** ocorreu entre as décadas de **1960 e 1990**. A **terceira onda**, a partir da década de **1990**, percebe as opressões como resultados de **construções sociais**.
-A **Lei Maria da Penha** foi criada para combater a **violência doméstica e familiar contra mulheres**. Ela engloba cinco tipos de violência:
-- **Física**
-- **Psicológica**
-- **Sexual**
-- **Moral**
-- **Patrimonial**
+Três perguntas ajudam a identificar qualquer movimento. Quem luta, isto é, qual é sua **identidade**? Contra o quê ou contra quem ele se opõe, qual é seu **adversário** ou problema? E em nome de qual projeto de sociedade ele age, sua **totalidade**? O MST, por exemplo, reúne trabalhadores rurais sem terra, opõe-se à concentração fundiária e ao latifúndio improdutivo e defende reforma agrária e vida digna no campo. O movimento feminista reúne mulheres em sua diversidade, opõe-se ao patriarcado e defende igualdade de direitos e autonomia.
 
-## Movimentos étnico-raciais
-No Brasil, seus dois principais campos de atuação são o **social** e o **jurídico**, com **ações afirmativas** para promover a **equidade**. Nos Estados Unidos, dividem-se em **reformistas** e **revolucionários**.
-- **Panteras Negras**: grupo conhecido por confrontar a ordem social predominantemente branca
-- **Martin Luther King**: o movimento por ele liderado adotou a **desobediência civil não violenta**, postura integracionista e pacifista
+A relação com o **Estado** é tensa, embora nem sempre de confronto: ele é alvo da pressão, árbitro dos conflitos e, às vezes, aliado que transforma reivindicações em políticas públicas. A **sociedade civil** é o espaço das organizações fora do aparelho estatal — associações, sindicatos, coletivos, imprensa e movimentos —, onde as demandas são formuladas antes de chegar ao Congresso ou aos tribunais.
 
-## Apartheid
-O **apartheid** vigorou na **África do Sul** entre **1948 e 1981**. Nesse regime, a **maioria negra** não possuía os mesmos direitos da **minoria branca**.
-O fator responsável pela queda do regime foi o **isolamento diplomático** da África do Sul.
+Os movimentos usam um **repertório de ação coletiva**: marchas, greves, ocupações, abaixo-assinados, campanhas nas redes, boicotes e ações judiciais. Muitas vezes reivindicam direitos já escritos na lei, mas não cumpridos — moradia, terra, igualdade. Outras vezes, pedem direitos novos, ainda não reconhecidos.
+
+A trajetória começa na **emergência**, quando o problema ganha nome, e segue à **consolidação**, com lideranças, símbolos e base estável. Depois há três caminhos: **acolhimento**, quando a demanda vira lei ou política; **repressão**, quando o movimento é perseguido ou criminalizado; e **normalização**, quando perde força contestatória e vira rotina. A efetividade depende de **projeto**, **ideologia**, organização — centralizada ou em rede — e alianças.
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+A Sociologia distingue movimentos **clássicos** e **novos movimentos sociais**, sem que um tipo elimine o outro. Os clássicos, típicos dos séculos XIX e XX, organizavam-se em torno da **classe social** e de conflitos materiais: operários contra patrões, camponeses contra latifundiários, sindicatos por salário e jornada. Os novos movimentos, fortalecidos a partir dos anos 1960, colocam no centro **identidade**, reconhecimento e qualidade de vida: feminismo, movimento negro, movimento indígena, LGBTQI+, ambientalismo e defesa de pessoas com deficiência. Na prática brasileira, classe e identidade se cruzam: uma trabalhadora negra sem teto enfrenta, ao mesmo tempo, pobreza, racismo e machismo — fenômeno chamado de **interseccionalidade**.
+
+![Diagrama dos movimentos sociais no Brasil: formação desigual, tipos clássicos e novos, trajetória de emergência à consolidação e caminhos de acolhimento, repressão ou normalização, com exemplos como MST, feminismo, movimento negro, indígena, LGBTQI+ e sem-teto](images/movimentos-sociais-brasil.webp)
+
+O **Movimento dos Trabalhadores Rurais Sem Terra (MST)**, fundado em **1984**, atua na maioria dos estados e defende reforma agrária, produção de alimentos saudáveis e melhores condições de vida no campo. Sua base jurídica está na Constituição de 1988: o artigo 184 prevê a desapropriação, para fins de reforma agrária, do imóvel rural que não cumpre sua **função social**, definida no artigo 186 por aproveitamento racional, respeito ao meio ambiente, observância das relações de trabalho e bem-estar de proprietários e trabalhadores. A ocupação de terras improdutivas é, para o movimento, instrumento de pressão para que a lei saia do papel; para críticos e setores do Judiciário e da mídia, é frequentemente tratada como invasão e crime, o que ilustra a **criminalização** dos movimentos sociais.
+
+Nas cidades, movimentos de **sem-teto**, como o MTST, aplicam lógica semelhante: imóveis vazios em áreas com infraestrutura descumprem a função social da cidade. Movimentos de transporte, saúde e educação completam os movimentos urbanos, que cobram o **direito à cidade**.
+
+O **movimento feminista** busca igualdade de direitos entre homens e mulheres e costuma ser narrado em ondas. A **primeira onda**, entre o fim do século XIX e o início do XX, concentrou-se em direitos políticos, sobretudo o voto: as **sufragistas** inglesas, lideradas por nomes como Emmeline Pankhurst, e as norte-americanas pressionaram seus governos, enquanto Mary Wollstonecraft, ainda no século XVIII, já defendia a educação e os direitos das mulheres. No Brasil, o voto feminino foi reconhecido pelo Código Eleitoral de **1932** e incorporado à Constituição de **1934**, após campanha de mulheres como Bertha Lutz. A **segunda onda**, dos anos 1960 aos anos 1980, ampliou a pauta para trabalho, sexualidade, corpo, violência e divisão das tarefas domésticas, com o lema de que o pessoal é político. A **terceira onda**, a partir dos anos 1990, criticou a ideia de uma mulher universal e destacou diferenças de raça, classe e orientação sexual, entendendo as opressões como **construções sociais**. Fala-se hoje em uma quarta onda, marcada pelo ativismo digital. No Brasil, uma conquista central foi a **Lei Maria da Penha (2006)**, que combate a violência doméstica e familiar contra a mulher e reconhece cinco formas de violência: **física, psicológica, sexual, patrimonial e moral**.
+
+Os **movimentos étnico-raciais** combatem o racismo e defendem equidade. No Brasil, atuam nos campos social e jurídico e conquistaram **ações afirmativas**, como cotas raciais em universidades e concursos, o Estatuto da Igualdade Racial e o ensino de história e cultura afro-brasileira e indígena nas escolas. Eles contestam o mito da **democracia racial**, ideia segundo a qual a miscigenação teria produzido harmonia entre raças no Brasil. Sociólogos como **Florestan Fernandes** mostraram que a Abolição sem integração do negro à sociedade de classes manteve a desigualdade racial como estrutura, não como resíduo. Nos Estados Unidos, o movimento negro dividiu-se entre estratégias reformistas e revolucionárias: Martin Luther King Jr. liderou a **desobediência civil não violenta** pela integração e pelos direitos civis, enquanto os **Panteras Negras** confrontaram de forma mais radical a ordem racista e a violência policial. O exemplo extremo de racismo institucional foi o **apartheid** sul-africano, regime de segregação legal vigente de **1948 a 1994**, em que a maioria negra era privada dos direitos da minoria branca; sua queda resultou da resistência interna combinada ao isolamento diplomático e às sanções internacionais, culminando nas eleições multirraciais de 1994.
+
+Os **movimentos indígenas** defendem demarcação de terras e preservação de línguas e culturas, direitos da Constituição de 1988. O **movimento LGBTQI+** luta contra discriminação e por reconhecimento jurídico, como o casamento entre pessoas do mesmo sexo e a criminalização da homofobia pelo STF. **Mídia e redes sociais** têm papel duplo: ampliam visibilidade e convocação, mas espalham desinformação e expõem ativistas.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM liga conceito e caso concreto: o texto-base descreve uma marcha ou ocupação, e a pergunta pede o conceito que explica a cena — ação coletiva, cidadania, sociedade civil, criminalização ou novos movimentos sociais. Também caem função social da terra, ações afirmativas, ondas feministas e democracia racial, além de redações sobre violência contra a mulher, racismo e moradia.
+
+As pegadinhas mais comuns são quatro. Primeira: tratar movimento social como sinônimo de partido, sindicato ou multidão, ignorando organização, continuidade e projeto. Segunda: romantizar a miscigenação como prova de igualdade racial, quando a Sociologia a lê junto com escravidão, violência colonial e desigualdade estrutural. Terceira: afirmar que novos movimentos sociais abandonaram questões materiais; na verdade, identidade e classe se combinam, como mostram mulheres negras e trabalhadores sem teto. Quarta: trocar datas e marcos — voto feminino em 1932 e 1934, MST em 1984, Lei Maria da Penha em 2006, apartheid de 1948 a 1994 — ou confundir acolhimento com normalização: acolher é incorporar a demanda em lei ou política; normalizar é a perda de força contestatória quando a prática vira rotina.
+
+Outra armadilha é a leitura moral do protesto. Analisar um movimento é compreender causas, estratégias e efeitos, não aprovar ou condenar cada ação. Alternativas que os reduzem a baderna ou manipulação costumam estar erradas, assim como as que dizem que o Estado é sempre inimigo: a relação inclui conflito, negociação, acolhimento e repressão.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Famílias sem moradia ocupam um prédio público abandonado, organizam assembleias, elegem porta-vozes e exigem habitação popular, invocando a função social da propriedade. A imprensa chama o grupo de invasores e a Justiça determina a reintegração de posse, mas, após negociação, parte das famílias entra em programa habitacional.
+
+Passo um, identificar os elementos: há ação coletiva organizada e contínua, identidade compartilhada de famílias sem teto, adversário definido — o déficit habitacional e o imóvel ocioso — e projeto de moradia digna. Logo, é um movimento social urbano, e não uma multidão espontânea. Passo dois, reconhecer o repertório: ocupação, assembleias e negociação são formas clássicas de pressão pública. Passo três, relacionar com o direito: a reivindicação apoia-se na função social da propriedade e no direito à moradia, ou seja, pede o cumprimento de normas já existentes. Passo quatro, analisar a trajetória: a ordem de reintegração e o rótulo de invasores expressam repressão e criminalização; a inclusão no programa habitacional expressa acolhimento parcial da demanda. Conclusão: o caso combina conflito e negociação com o Estado, típico da relação entre movimentos sociais e poder público, e mostra como a cidadania se amplia quando uma demanda coletiva vira política pública.
 
 ## Pontos-chave
 
-- Sociedade brasileira: **miscigenação** de africanos, índios e portugueses. Movimentos sociais combatem **injustiças**, conflitam com o Estado e passam por emergência e consolidação.
-- O **MST (1984)** atua na maioria dos estados; defende reforma agrária, alimentos ecológicos e melhores condições no campo, apoiado na **Constituição de 1988** e na função social da terra.
-- Feminismo busca **igualdade de direitos**: primeira onda política, voto no Brasil em **1932**, segunda onda entre 1960 e 1990 e terceira a partir de 1990.
-- A **Lei Maria da Penha** combate violência doméstica e familiar: física, psicológica, sexual, moral e patrimonial.
-- Movimentos étnico-raciais defendem **ações afirmativas**; o **apartheid** na África do Sul (1948-1981) caiu pelo isolamento diplomático.
+- **Movimento social** é ação coletiva organizada e contínua, com identidade, adversário e projeto; atua na sociedade civil, pressiona o Estado por repertórios como marchas, greves e ocupações, e amplia a cidadania ao transformar demandas em direitos.
+- A **miscigenação** brasileira ocorreu sob violência colonial e escravidão; o mito da **democracia racial** esconde desigualdade estrutural, denunciada por Florestan Fernandes e combatida com ações afirmativas.
+- A trajetória vai de **emergência** e **consolidação** a **acolhimento**, **repressão** ou **normalização**; movimentos clássicos centram-se na classe, e os novos, na identidade, sem que classe e identidade se excluam.
+- **MST (1984)** e movimentos sem-teto invocam a **função social** da propriedade (CF/1988, artigos 184 e 186); feminismo conquistou o voto em **1932/1934** e a **Lei Maria da Penha (2006)**, com cinco formas de violência.
+- Movimentos étnico-raciais, indígenas e LGBTQI+ lutam por reconhecimento e direitos; o **apartheid** sul-africano durou de **1948 a 1994**, e mídia e redes ao mesmo tempo fortalecem e expõem os movimentos.
