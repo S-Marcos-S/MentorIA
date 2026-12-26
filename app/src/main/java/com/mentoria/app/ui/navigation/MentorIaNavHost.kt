@@ -64,6 +64,7 @@ import kotlinx.coroutines.launch
 private object Routes {
     const val HOME = "home"
     const val ONBOARDING = "onboarding"
+    const val PERSONALIZE = "personalize"
     const val TRACK = "track/{pathId}"
     const val REVIEW = "review"
     const val OFFLINE = "offline"
@@ -213,6 +214,9 @@ fun MentorIaNavHost(
                                 onOpenLesson = { subjectId, lessonId ->
                                     navController.navigate(Routes.lesson(subjectId, lessonId))
                                 },
+                                onPersonalize = {
+                                    navController.navigate(Routes.PERSONALIZE)
+                                },
                                 modifier = Modifier.statusBarsPadding(),
                             )
                             1 -> PracticeScreen(
@@ -239,6 +243,15 @@ fun MentorIaNavHost(
                             )
                         }
                     }
+                }
+
+                composable(route = Routes.PERSONALIZE) {
+                    OnboardingScreen(
+                        viewModel = mainViewModel,
+                        onFinish = { navController.popBackStack() },
+                        modifier = Modifier.statusBarsPadding(),
+                        personalize = true,
+                    )
                 }
 
                 composable(

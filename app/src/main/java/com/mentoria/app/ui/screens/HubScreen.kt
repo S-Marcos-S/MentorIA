@@ -17,13 +17,14 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.AutoStories
-import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Tune
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.getValue
@@ -49,44 +50,66 @@ import com.mentoria.app.ui.components.studyPathById
 import com.mentoria.app.ui.components.subjectsForPath
 import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 import com.mentoria.app.ui.viewmodel.MainViewModel
+import java.time.LocalTime
 
 /** Bottom space so list content can scroll behind the floating glass bar. */
 val GlassBarBottomPadding = 116.dp
 
 /**
- * Home hub: the student picks what to study. Chosen paths from onboarding
- * come first; every path card has the same size, with no highlight.
+ * Home hub. Students who already chose study paths see only those paths,
+ * with real progress and the next suggested lesson. Students who skipped
+ * onboarding see the full catalog. Personalization lives only in the
+ * top-right button.
  */
 @Composable
 fun HubScreen(
     viewModel: MainViewModel,
     onOpenPath: (String) -> Unit,
     onOpenLesson: (subjectId: String, lessonId: String) -> Unit,
+    onPersonalize: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val manifest by viewModel.manifest.collectAsState()
     val progress by viewModel.progress.collectAsState()
     val extended = MentorIaThemeDefaults.extended
 
-    val chosenPathIds = remember(progress.studyPaths) {
-        progress.studyPaths.map { it.pathId }
+    val chosenPaths = remember(progress.studyPaths) {
+        progress.studyPaths
+            .mapNotNull { choice -> studyPathById(choice.pathId) }
+            .distinctBy { it.id }
     }
-    val orderedPaths = remember(chosenPathIds) {
-        val chosen = StudyPaths.filter { it.id in chosenPathIds }
-        val rest = StudyPaths.filterNot { it.id in chosenPathIds }
-        chosen + rest
+    val hasChosenPaths = chosenPaths.isNotEmpty()
+    val visiblePaths = if (hasChosenPaths) chosenPaths else StudyPaths
+    val greeting = remember {
+        when (LocalTime.now().hour) {
+            in 5..11 -> "Bom dia"
+            in 12..17 -> "Boa tarde"
+            else -> "Boa noite"
+        }
     }
 
     val continuePair: Pair<SubjectItem, LessonItem>? =
         remember(manifest, progress.lastLessonId, progress.studyPaths) {
+            val chosenSubjectIds = if (progress.studyPaths.isEmpty()) {
+                null
+            } else {
+                progress.studyPaths
+                    .flatMap { choice -> subjectsForPath(manifest, choice.pathId) }
+                    .map { it.id }
+                    .toSet()
+            }
             val lastId = progress.lastLessonId
             if (lastId != null) {
                 for (subject in manifest.subjects) {
+                    if (chosenSubjectIds != null && subject.id !in chosenSubjectIds) {
+                        continue
+                    }
                     val found = subject.lessons.firstOrNull { it.id == lastId }
                     if (found != null) return@remember subject to found
                 }
             }
-            // No progress yet: first lesson of the first chosen path with content.
+            // No usable progress yet: first lesson of the first chosen path
+            // with content, skipping subjects the student already knows.
             for (choice in progress.studyPaths) {
                 val subjects = subjectsForPath(manifest, choice.pathId)
                     .filterNot { it.id in choice.knownSubjectIds }
@@ -107,6 +130,7 @@ fun HubScreen(
     ) {
         item(key = "header") {
             Row(
+                modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
@@ -123,12 +147,34 @@ fun HubScreen(
                     maxLines = 1,
                     softWrap = false,
                 )
+                Spacer(modifier = Modifier.weight(1f))
+                TextButton(onClick = onPersonalize) {
+                    Icon(
+                        imageVector = Icons.Rounded.Tune,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.size(18.dp),
+                    )
+                    Spacer(modifier = Modifier.size(6.dp))
+                    Text(
+                        text = "Personalizar",
+                        color = MaterialTheme.colorScheme.primary,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
+                }
             }
             Spacer(modifier = Modifier.height(18.dp))
             Text(
-                text = "O que você quer estudar hoje?",
+                text = if (hasChosenPaths) {
+                    greeting
+                } else {
+                    "O que você quer estudar hoje?"
+                },
                 style = MaterialTheme.typography.headlineSmall,
                 color = MaterialTheme.colorScheme.onBackground,
+                maxLines = 1,
+                softWrap = false,
             )
         }
 
@@ -207,26 +253,69 @@ fun HubScreen(
             }
         }
 
-        items(orderedPaths, key = { it.id }) { path ->
-            val isChosen = path.id in chosenPathIds
-            PhotoPathCard(
-                title = path.title,
-                subtitle = path.subtitle,
-                imageId = path.imageId,
-                trailingBadge = if (isChosen) {
-                    {
-                        Icon(
-                            imageVector = Icons.Rounded.Check,
-                            contentDescription = "Caminho escolhido",
-                            tint = MaterialTheme.colorScheme.primary,
-                            modifier = Modifier.size(18.dp),
-                        )
-                    }
-                } else {
-                    null
-                },
-                onClick = { onOpenPath(path.id) },
-            )
+        if (hasChosenPaths) {
+            item(key = "chosen_paths_title") {
+                Text(
+                    text = "Suas trilhas",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onBackground,
+                    maxLines = 1,
+                    softWrap = false,
+                )
+            }
+        }
+
+        items(visiblePaths, key = { it.id }) { path ->
+            if (!hasChosenPaths) {
+                PhotoPathCard(
+                    title = path.title,
+                    subtitle = path.subtitle,
+                    imageId = path.imageId,
+                    onClick = { onOpenPath(path.id) },
+                )
+            } else {
+                val choice = progress.studyPaths.firstOrNull { it.pathId == path.id }
+                val subjects = subjectsForPath(manifest, path.id)
+                val lessons = subjects.flatMap { subject ->
+                    subject.lessons.map { lesson -> subject to lesson }
+                }
+                val totalLessons = lessons.size
+                val seenLessons = lessons.count { (_, lesson) ->
+                    lesson.id in progress.lessons
+                }
+                val nextPair = subjects
+                    .filterNot { it.id in (choice?.knownSubjectIds ?: emptyList()) }
+                    .firstNotNullOfOrNull { subject ->
+                        subject.lessons.firstOrNull { lesson ->
+                            (progress.lessons[lesson.id]
+                                ?.completionRatio(lesson) ?: 0f) < 1f
+                        }?.let { lesson -> subject to lesson }
+                    } ?: lessons.firstOrNull { (_, lesson) ->
+                    (progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f) < 1f
+                }
+                PhotoPathCard(
+                    title = path.title,
+                    subtitle = path.subtitle,
+                    imageId = path.imageId,
+                    progressFraction = if (totalLessons > 0) {
+                        seenLessons.toFloat() / totalLessons
+                    } else {
+                        0f
+                    },
+                    progressLabel = if (totalLessons > 0) {
+                        "$seenLessons de $totalLessons aulas vistas"
+                    } else {
+                        "Em breve"
+                    },
+                    nextLessonLabel = when {
+                        nextPair != null ->
+                            "Próxima: ${nextPair.first.name} · ${nextPair.second.title}"
+                        totalLessons > 0 -> "Trilha concluída · revise quando quiser"
+                        else -> "Aulas em preparação"
+                    },
+                    onClick = { onOpenPath(path.id) },
+                )
+            }
         }
     }
 }

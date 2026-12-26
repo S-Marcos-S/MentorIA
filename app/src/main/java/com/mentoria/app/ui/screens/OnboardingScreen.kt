@@ -66,25 +66,53 @@ private enum class OnboardingStep {
 }
 
 /**
- * First-run onboarding: pick study paths, then for each one choose a starting
- * level (beginner, mark what you already know, or a short placement test
- * built from real lesson questions). Skipping anywhere lands on the hub.
+ * First-run onboarding and path personalization: pick study paths, then for
+ * each new one choose a starting level (beginner, mark what you already
+ * know, or a short placement test built from real lesson questions).
+ * Personalization starts from the saved choices, preserves the level of
+ * paths that stay selected, and requires at least one path.
  */
 @Composable
 fun OnboardingScreen(
     viewModel: MainViewModel,
     onFinish: () -> Unit,
     modifier: Modifier = Modifier,
+    personalize: Boolean = false,
 ) {
     val manifest by viewModel.manifest.collectAsState()
+    val progress by viewModel.progress.collectAsState()
     var step by remember { mutableStateOf(OnboardingStep.WELCOME) }
-    val selectedPathIds = remember { mutableStateMapOf<String, Boolean>() }
+    val existingChoices = remember {
+        if (personalize) {
+            progress.studyPaths
+                .filter { choice -> StudyPaths.any { it.id == choice.pathId } }
+                .associateBy { it.pathId }
+        } else {
+            emptyMap()
+        }
+    }
+    val selectedPathIds = remember {
+        mutableStateMapOf<String, Boolean>().apply {
+            existingChoices.keys.forEach { put(it, true) }
+        }
+    }
     var pathIndex by remember { mutableStateOf(0) }
-    val choices = remember { mutableStateMapOf<String, StudyPathChoice>() }
+    val choices = remember {
+        mutableStateMapOf<String, StudyPathChoice>().apply {
+            putAll(existingChoices)
+        }
+    }
 
     val selectedPaths: List<StudyPath> =
         StudyPaths.filter { selectedPathIds[it.id] == true }
-    val currentPath: StudyPath? = selectedPaths.getOrNull(pathIndex)
+    // In personalization, only newly added paths need a level; retained
+    // paths keep their saved choice untouched.
+    val pathsToConfigure: List<StudyPath> = if (personalize) {
+        selectedPaths.filterNot { it.id in existingChoices }
+    } else {
+        selectedPaths
+    }
+    val currentPath: StudyPath? = pathsToConfigure.getOrNull(pathIndex)
 
     fun finish() {
         val finalChoices = selectedPaths.map { path ->
@@ -95,7 +123,7 @@ fun OnboardingScreen(
     }
 
     fun advancePath() {
-        if (pathIndex + 1 < selectedPaths.size) {
+        if (pathIndex + 1 < pathsToConfigure.size) {
             pathIndex += 1
             step = OnboardingStep.LEVEL
         } else {
@@ -103,15 +131,22 @@ fun OnboardingScreen(
         }
     }
 
-    BackHandler(enabled = step != OnboardingStep.WELCOME) {
+    BackHandler(enabled = personalize || step != OnboardingStep.WELCOME) {
         when (step) {
+            OnboardingStep.WELCOME -> if (personalize) onFinish()
             OnboardingStep.LEVEL -> {
                 if (pathIndex > 0) pathIndex -= 1 else step = OnboardingStep.WELCOME
             }
             OnboardingStep.ADVANCED, OnboardingStep.PLACEMENT ->
                 step = OnboardingStep.LEVEL
-            OnboardingStep.SUMMARY -> step = OnboardingStep.LEVEL
-            OnboardingStep.WELCOME -> Unit
+            OnboardingStep.SUMMARY -> {
+                step = if (pathsToConfigure.isEmpty()) {
+                    OnboardingStep.WELCOME
+                } else {
+                    pathIndex = pathsToConfigure.lastIndex
+                    OnboardingStep.LEVEL
+                }
+            }
         }
     }
 
@@ -124,8 +159,17 @@ fun OnboardingScreen(
         when (step) {
             OnboardingStep.WELCOME -> {
                 OnboardingHeader(
-                    title = "O que você quer aprender?",
-                    subtitle = "Escolha um ou mais caminhos. Dá para mudar depois.",
+                    title = if (personalize) {
+                        "Personalizar trilhas"
+                    } else {
+                        "O que você quer aprender?"
+                    },
+                    subtitle = if (personalize) {
+                        "Escolha ao menos uma trilha para mostrar no início."
+                    } else {
+                        "Escolha um ou mais caminhos. Dá para mudar depois."
+                    },
+                    onBack = if (personalize) onFinish else null,
                 )
                 LazyColumn(
                     modifier = Modifier.weight(1f),
@@ -160,11 +204,15 @@ fun OnboardingScreen(
                     primaryEnabled = selectedPaths.isNotEmpty(),
                     onPrimary = {
                         pathIndex = 0
-                        step = OnboardingStep.LEVEL
+                        step = if (pathsToConfigure.isEmpty()) {
+                            OnboardingStep.SUMMARY
+                        } else {
+                            OnboardingStep.LEVEL
+                        }
                     },
-                    secondaryLabel = "Pular por agora",
+                    secondaryLabel = if (personalize) "Cancelar" else "Pular por agora",
                     onSecondary = {
-                        viewModel.skipOnboarding()
+                        if (!personalize) viewModel.skipOnboarding()
                         onFinish()
                     },
                 )
@@ -182,8 +230,8 @@ fun OnboardingScreen(
                     }
                     OnboardingHeader(
                         title = "Qual é o seu nível em ${path.title}?",
-                        subtitle = "${pathIndex + 1} de ${selectedPaths.size}",
-                        progress = (pathIndex + 1).toFloat() / selectedPaths.size,
+                        subtitle = "${pathIndex + 1} de ${pathsToConfigure.size}",
+                        progress = (pathIndex + 1).toFloat() / pathsToConfigure.size,
                         onBack = {
                             if (pathIndex > 0) pathIndex -= 1
                             else step = OnboardingStep.WELCOME
@@ -356,8 +404,16 @@ fun OnboardingScreen(
 
             OnboardingStep.SUMMARY -> {
                 OnboardingHeader(
-                    title = "Sua trilha está pronta",
-                    subtitle = "Você pode ajustar tudo depois no Perfil.",
+                    title = if (personalize) {
+                        "Confira suas trilhas"
+                    } else {
+                        "Sua trilha está pronta"
+                    },
+                    subtitle = if (personalize) {
+                        "Só estas trilhas vão aparecer na tela de início."
+                    } else {
+                        "Você pode ajustar tudo depois no Perfil."
+                    },
                 )
                 LazyColumn(
                     modifier = Modifier.weight(1f),
@@ -398,11 +454,15 @@ fun OnboardingScreen(
                     }
                 }
                 OnboardingFooter(
-                    primaryLabel = "Começar a estudar",
-                    primaryEnabled = true,
+                    primaryLabel = if (personalize) {
+                        "Salvar trilhas"
+                    } else {
+                        "Começar a estudar"
+                    },
+                    primaryEnabled = selectedPaths.isNotEmpty(),
                     onPrimary = { finish() },
-                    secondaryLabel = null,
-                    onSecondary = null,
+                    secondaryLabel = if (personalize) "Cancelar" else null,
+                    onSecondary = if (personalize) onFinish else null,
                 )
             }
         }

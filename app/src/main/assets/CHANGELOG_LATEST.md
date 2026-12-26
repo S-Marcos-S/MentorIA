@@ -1,7 +1,5 @@
-# Novidades da versão 0.1.19
+# Novidades da versão 0.1.20
 
-- Nova aba **Praticar** no lugar de Aulas: flashcards separados por trilha, simulados e questões avulsas.
-- Simulados por trilha com cronômetro e resultado com acertos por matéria.
-- Treino rápido de questões com explicação imediata, misturado ou por matéria.
-- Tela **Progresso** unificada: aulas vistas com gráfico de evolução, flashcards e simulados juntos.
-- Nos simulados: gráfico de evolução da nota, matérias em que você mais erra e histórico completo.
+- Tela de início personalizada: quem já escolheu trilhas vê somente as suas, com progresso e próxima aula sugerida.
+- Botão **Personalizar** no topo do início para adicionar ou remover trilhas, pedindo o nível apenas das trilhas novas.
+- Quem pulou a escolha inicial continua vendo todas as trilhas disponíveis.

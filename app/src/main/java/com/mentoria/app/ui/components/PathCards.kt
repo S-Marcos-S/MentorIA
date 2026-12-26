@@ -13,13 +13,17 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -124,6 +128,9 @@ fun PhotoPathCard(
     modifier: Modifier = Modifier,
     selected: Boolean = false,
     trailingBadge: @Composable (() -> Unit)? = null,
+    progressFraction: Float? = null,
+    progressLabel: String? = null,
+    nextLessonLabel: String? = null,
     onClick: (() -> Unit)? = null,
 ) {
     val extended = MentorIaThemeDefaults.extended
@@ -166,6 +173,43 @@ fun PhotoPathCard(
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
+                if (progressFraction != null || progressLabel != null ||
+                    nextLessonLabel != null
+                ) {
+                    Spacer(modifier = Modifier.height(10.dp))
+                    if (progressLabel != null) {
+                        Text(
+                            text = progressLabel,
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.primary,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                        Spacer(modifier = Modifier.height(6.dp))
+                    }
+                    if (progressFraction != null) {
+                        LinearProgressIndicator(
+                            progress = { progressFraction.coerceIn(0f, 1f) },
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(4.dp)
+                                .clip(CircleShape),
+                            color = MaterialTheme.colorScheme.primary,
+                            trackColor = extended.cardBorder,
+                            strokeCap = StrokeCap.Round,
+                        )
+                    }
+                    if (nextLessonLabel != null) {
+                        Spacer(modifier = Modifier.height(8.dp))
+                        Text(
+                            text = nextLessonLabel,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
+                }
             }
             if (imageId != null) {
                 Box(

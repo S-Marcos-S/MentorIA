@@ -49,10 +49,10 @@ app/src/main/java/com/mentoria/app/
     │   ├── PathCards.kt               # Caminhos de estudo (ENEM, Fundamental, Médio, CNH, Concursos, Matérias) e cards com foto à direita
     │   └── SoftGlassBottomBar.kt      # Menu inferior flutuante soft glass (blur de backdrop API 31+, cápsula com spring)
     ├── navigation/
-    │   └── MentorIaNavHost.kt         # Grafo de navegação + HorizontalPager (Início/Aulas/Progresso/Perfil) + menu soft glass + onboarding de primeira entrada
+    │   └── MentorIaNavHost.kt         # Grafo de navegação + HorizontalPager (Início/Praticar/Progresso/Perfil) + menu soft glass + onboarding e personalização de trilhas
     ├── screens/
-    │   ├── HubScreen.kt               # Hub inicial (caminhos de estudo + continuar) e tela de trilha (Por matéria/Por série; CNH e escola em breve)
-    │   ├── OnboardingScreen.kt        # Primeira entrada: escolha de caminhos, nível, matérias já sabidas, provinha de nivelamento e resumo
+    │   ├── HubScreen.kt               # Início personalizado (somente trilhas escolhidas, progresso, próxima aula e Personalizar no topo; catálogo completo sem escolha) e tela de trilha
+    │   ├── OnboardingScreen.kt        # Primeira entrada e personalização: escolha de caminhos, nível das trilhas novas, matérias já sabidas, provinha de nivelamento e resumo
     │   ├── ProgressProfileScreen.kt   # Aba Progresso (estatísticas reais + Revisar/Offline) e aba Perfil (trilhas + configurações)
     │   ├── HomeScreen.kt              # Aba Aulas: Continuar, busca, filtros de categoria, matérias com fotos e pull-to-refresh
     │   ├── SubjectDetailScreen.kt     # Lista de aulas com botão de download da matéria no cabeçalho superior e pull-to-refresh
