@@ -1,4 +1,4 @@
-# Novidades da versão 0.1.30
+# Novidades da versão 0.1.31
 
-- Simulado do ENEM agora tem provas anteriores oficiais do INEP: escolha o ano e o 1º ou 2º dia.
-- A prova anterior traz as 90 questões reais, gabarito oficial, proposta de redação e resultado por área.
+- Simulado da CNH agora segue o formato da prova teórica real: 30 questões, com 12 de Legislação de Trânsito, 10 de Direção Defensiva, 3 de Primeiros Socorros, 3 de Meio Ambiente e Cidadania e 2 de Mecânica Básica.
+- A tela inicial mostra a estrutura da prova (60 minutos) e o resultado diz se você foi aprovado, com o critério real de 20 acertos e os acertos por disciplina.

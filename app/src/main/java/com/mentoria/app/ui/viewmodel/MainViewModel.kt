@@ -15,6 +15,7 @@ import com.mentoria.app.data.model.NewLessonsDetector
 import com.mentoria.app.data.model.NewLessonsNotification
 import com.mentoria.app.data.model.OfflineIndex
 import com.mentoria.app.data.model.CardRating
+import com.mentoria.app.data.model.CnhExamFormat
 import com.mentoria.app.data.model.FlashcardItem
 import com.mentoria.app.data.model.QuestionDifficultyClassifier
 import com.mentoria.app.data.model.QuestionItem
@@ -140,18 +141,27 @@ class MainViewModel(
      * subject runs out of questions at that level the draw completes with
      * the closest level instead of shrinking the exam. [PracticeDraw]
      * reports whether that completion happened, for a discreet notice.
+     *
+     * With [quotas] (the CNH exam format, see [CnhExamFormat]) the draw
+     * takes exactly that many questions from each listed subject instead
+     * of balancing round-robin; difficulty ordering still applies inside
+     * each discipline.
      */
     suspend fun loadSimuladoQuestions(
         subjects: List<SubjectItem>,
         limit: Int,
         difficulty: SimuladoDifficulty,
+        quotas: Map<String, Int>? = null,
     ): PracticeDraw = coroutineScope {
-        val usable = subjects.filter { subject -> subject.lessons.any { it.hasQuestions } }
+        val usable = subjects.filter { subject ->
+            subject.lessons.any { it.hasQuestions } &&
+                (quotas == null || subject.id in quotas)
+        }
         if (usable.isEmpty() || limit <= 0) {
             return@coroutineScope PracticeDraw(emptyList(), usedNeighborLevel = false)
         }
         val targetLevel = difficulty.level
-        val pools = usable.map { subject ->
+        val poolsBySubject = usable.map { subject ->
             async {
                 // Filtered draws look at more lessons so the chosen level
                 // has enough candidates in every subject.
@@ -173,24 +183,36 @@ class MainViewModel(
                         )
                     }
                 }
-                ArrayDeque(ordered)
+                subject.id to ordered
             }
-        }.awaitAll()
-        val picked = mutableListOf<PracticeQuestion>()
-        val seen = mutableSetOf<String>()
-        var progressed = true
-        while (picked.size < limit && progressed) {
-            progressed = false
-            for (pool in pools) {
-                if (picked.size >= limit) break
-                while (pool.isNotEmpty() && pool.first().question.id in seen) pool.removeFirst()
-                if (pool.isNotEmpty()) {
-                    val next = pool.removeFirst()
-                    seen.add(next.question.id)
-                    picked.add(next)
-                    progressed = true
+        }.awaitAll().toMap()
+        // Question ids repeat across lessons ("q-1" in every lesson), so
+        // uniqueness is per lesson + question, never the id alone.
+        fun uniqueKey(candidate: PracticeQuestion) =
+            "${candidate.lesson.id}/${candidate.question.id}"
+        val picked = if (quotas != null) {
+            CnhExamFormat.selectByQuota(poolsBySubject, quotas, ::uniqueKey)
+        } else {
+            val pools = poolsBySubject.values.map { ArrayDeque(it) }
+            val balanced = mutableListOf<PracticeQuestion>()
+            val seen = mutableSetOf<String>()
+            var progressed = true
+            while (balanced.size < limit && progressed) {
+                progressed = false
+                for (pool in pools) {
+                    if (balanced.size >= limit) break
+                    while (pool.isNotEmpty() && uniqueKey(pool.first()) in seen) {
+                        pool.removeFirst()
+                    }
+                    if (pool.isNotEmpty()) {
+                        val next = pool.removeFirst()
+                        seen.add(uniqueKey(next))
+                        balanced.add(next)
+                        progressed = true
+                    }
                 }
             }
+            balanced
         }
         val usedNeighbor = targetLevel != null && picked.any { candidate ->
             QuestionDifficultyClassifier.classify(candidate.question, candidate.lesson) != targetLevel

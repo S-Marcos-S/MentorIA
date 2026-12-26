@@ -22,6 +22,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.CheckCircleOutline
+import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.Style
@@ -51,6 +52,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.mentoria.app.data.model.CardRating
+import com.mentoria.app.data.model.CnhExamFormat
 import com.mentoria.app.data.model.SimuladoDifficulty
 import com.mentoria.app.data.model.SimuladoRecord
 import com.mentoria.app.data.model.SubjectItem
@@ -79,7 +81,7 @@ private sealed interface PracticeMode {
 /** Target question count per track; the real draw may be smaller. */
 private fun simuladoTarget(pathId: String): Int = when (pathId) {
     "enem" -> 45
-    "cnh" -> 30
+    "cnh" -> CnhExamFormat.TOTAL_QUESTIONS
     else -> 20
 }
 
@@ -785,6 +787,7 @@ private fun DifficultyPicker(
     questionCount: Int,
     onPick: (SimuladoDifficulty) -> Unit,
     onExit: () -> Unit,
+    isCnh: Boolean = false,
 ) {
     val options = listOf(
         SimuladoDifficulty.EASY to "Fundamentos e questões diretas",
@@ -795,7 +798,13 @@ private fun DifficultyPicker(
     Column(modifier = Modifier.fillMaxSize()) {
         SessionHeader(
             title = title,
-            subtitle = "$questionCount questões",
+            subtitle = if (isCnh) {
+                "${CnhExamFormat.TOTAL_QUESTIONS} questões · " +
+                    "${CnhExamFormat.DURATION_MINUTES} minutos · " +
+                    "aprovação com ${CnhExamFormat.PASSING_CORRECT} acertos"
+            } else {
+                "$questionCount questões"
+            },
             onExit = onExit,
         )
         LazyColumn(
@@ -805,6 +814,9 @@ private fun DifficultyPicker(
             ),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            if (isCnh) {
+                item(key = "cnh_structure") { CnhExamStructureCard() }
+            }
             item(key = "difficulty_title") { SectionTitle("Dificuldade") }
             items(options, key = { it.first.name }) { (difficulty, description) ->
                 EditorialCard(
@@ -847,6 +859,41 @@ private fun DifficultyPicker(
     }
 }
 
+/** Real CNH exam structure: questions per discipline (see CnhExamFormat). */
+@Composable
+private fun CnhExamStructureCard() {
+    EditorialCard(modifier = Modifier.fillMaxWidth()) {
+        Column(
+            modifier = Modifier.fillMaxWidth().padding(18.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            CnhExamFormat.disciplines.forEach { discipline ->
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        text = discipline.label,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onBackground,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f),
+                    )
+                    Text(
+                        text = "${discipline.questions} questões",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.primary,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
+                }
+            }
+        }
+    }
+}
+
 @Composable
 private fun SimuladoSession(
     viewModel: MainViewModel,
@@ -872,6 +919,7 @@ private fun SimuladoSession(
             subjectsForPath(manifest, pathId),
             limit = simuladoTarget(pathId),
             difficulty = chosen,
+            quotas = if (pathId == "cnh") CnhExamFormat.quotas else null,
         )
         questions = draw.questions
         usedNeighborLevel = draw.usedNeighborLevel
@@ -896,6 +944,7 @@ private fun SimuladoSession(
             questionCount = simuladoTarget(pathId),
             onPick = { difficulty = it },
             onExit = onExit,
+            isCnh = pathId == "cnh",
         )
         loaded == null -> LoadingBox("Montando seu simulado…")
         loaded.isEmpty() -> EmptySession(
@@ -915,7 +964,16 @@ private fun SimuladoSession(
                         correct = indices.count { answers[it] == loaded[it].question.answerIndex },
                     )
                 }
-                .sortedBy { if (it.total > 0) it.correct.toFloat() / it.total else 0f }
+                .let { scores ->
+                    if (pathId == "cnh") {
+                        val order = CnhExamFormat.disciplines.map { it.subjectId }
+                        scores.sortedBy { order.indexOf(it.subjectId) }
+                    } else {
+                        scores.sortedBy {
+                            if (it.total > 0) it.correct.toFloat() / it.total else 0f
+                        }
+                    }
+                }
             LaunchedEffect(Unit) {
                 if (!recorded) {
                     recorded = true
@@ -963,12 +1021,64 @@ private fun SimuladoSession(
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 )
+                                if (pathId == "cnh") {
+                                    val approved = CnhExamFormat.isApproved(correct)
+                                    Spacer(modifier = Modifier.height(14.dp))
+                                    Row(
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                    ) {
+                                        Icon(
+                                            imageVector = if (approved) {
+                                                Icons.Rounded.CheckCircle
+                                            } else {
+                                                Icons.Rounded.Close
+                                            },
+                                            contentDescription = null,
+                                            tint = if (approved) {
+                                                MentorIaThemeDefaults.extended.success
+                                            } else {
+                                                MentorIaThemeDefaults.extended.danger
+                                            },
+                                            modifier = Modifier.size(24.dp),
+                                        )
+                                        Text(
+                                            text = if (approved) "Aprovado" else "Reprovado",
+                                            style = MaterialTheme.typography.titleLarge,
+                                            color = if (approved) {
+                                                MentorIaThemeDefaults.extended.success
+                                            } else {
+                                                MentorIaThemeDefaults.extended.danger
+                                            },
+                                        )
+                                    }
+                                    Spacer(modifier = Modifier.height(4.dp))
+                                    Text(
+                                        text = if (approved) {
+                                            "Você atingiu os ${CnhExamFormat.PASSING_CORRECT} " +
+                                                "acertos da aprovação."
+                                        } else {
+                                            val missing =
+                                                CnhExamFormat.PASSING_CORRECT - correct
+                                            "Faltaram $missing " +
+                                                (if (missing == 1) "acerto" else "acertos") +
+                                                " para os ${CnhExamFormat.PASSING_CORRECT} " +
+                                                "da aprovação."
+                                        },
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    )
+                                }
                             }
                         }
                     }
-                    item(key = "by_subject_header") { SectionTitle("Acertos por matéria") }
+                    item(key = "by_subject_header") {
+                        SectionTitle(
+                            if (pathId == "cnh") "Acertos por disciplina" else "Acertos por matéria",
+                        )
+                    }
                     items(subjectScores, key = { it.subjectId }) { score ->
-                        SubjectScoreRow(score)
+                        SubjectScoreRow(score, compactScore = pathId == "cnh")
                     }
                     item(key = "back") {
                         Button(onClick = onExit, modifier = Modifier.fillMaxWidth()) {
@@ -1090,7 +1200,7 @@ private fun SimuladoSession(
 }
 
 @Composable
-private fun SubjectScoreRow(score: SubjectScore) {
+private fun SubjectScoreRow(score: SubjectScore, compactScore: Boolean = false) {
     val ratio = if (score.total > 0) score.correct.toFloat() / score.total else 0f
     EditorialCard(modifier = Modifier.fillMaxWidth()) {
         Column(modifier = Modifier.fillMaxWidth().padding(16.dp)) {
@@ -1108,7 +1218,11 @@ private fun SubjectScoreRow(score: SubjectScore) {
                     modifier = Modifier.weight(1f),
                 )
                 Text(
-                    text = "${score.correct} de ${score.total} · ${(ratio * 100).toInt()}%",
+                    text = if (compactScore) {
+                        "${score.correct}/${score.total} · ${(ratio * 100).toInt()}%"
+                    } else {
+                        "${score.correct} de ${score.total} · ${(ratio * 100).toInt()}%"
+                    },
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
