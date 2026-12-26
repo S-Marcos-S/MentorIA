@@ -1,72 +1,52 @@
-# Modernismo
+# 05 - Modernismo
 
-- Matéria/grupo: Vestibular · Linguagens
-- Tema: Modernismo
-- Duração estimada: 12 min
-- Flashcards cobertos: 17
-- Gerada em: 2026-12-20
+## 1. Intuição e Cenário Real
 
-O **Modernismo** brasileiro busca **romper os padrões vigentes** e inovar a linguagem artística e literária. Seu princípio central é a **liberdade de criação**, que atravessa suas três fases com mudanças de tom e de temas.
+Em fevereiro de 1922, no Teatro Municipal de São Paulo, poetas declamaram versos sem rima nem métrica, um músico apresentou composições estranhas e pintores expuseram quadros de cores fortes. Parte do público vaiou. Era a **Semana de Arte Moderna**, o evento que inaugurou o **Modernismo** brasileiro e declarou guerra à arte acadêmica, ao Parnasianismo dos sonetos perfeitos e à linguagem empolada que dominava a cultura oficial.
 
-## Primeira fase: identidade e linguagem
+O Modernismo busca **romper os padrões vigentes** e inovar a linguagem artística e literária. Seu princípio central é a **liberdade de criação**, que atravessa suas **três fases** com mudanças de tom e de temas: primeiro a ruptura escandalosa, depois a consolidação engajada e, por fim, a experimentação madura. É, provavelmente, o período mais cobrado pelo ENEM, porque dialoga com identidade nacional, linguagem e sociedade.
 
-O projeto ideológico é o **nacionalismo crítico**: repensar a história do Brasil e reconstruir a **identidade nacional**. Para isso, parodia a história oficial e textos românticos e do quinhentismo: 'Minha terra tem palmeiras' vira 'Minhas terras tem palmares'.
+![Diagrama das três fases do Modernismo](images/modernismo.webp)
 
-Na linguagem, há forte oposição ao **parnasianismo**, evidenciando a liberdade de criação:
-- **Versos livres** e poemas concisos (curtos)
-- **Coloquialismo**, oralidade e temas do cotidiano
-- **Confluência de gêneros**, como um poema chamado 'A Crônica'
+## 2. Fundamentos Básicos
 
-## Movimentos da primeira fase
+O Modernismo brasileiro recebe o impulso das **vanguardas europeias**, como Futurismo, Cubismo e Expressionismo, mas não as copia: adapta-as a um projeto próprio de repensar o Brasil. Antes de 1922, já havia sinais de renovação, como a exposição de **Anita Malfatti** em 1917, atacada por Monteiro Lobato, e a obra dos autores pré-modernistas. São Paulo, cidade industrial enriquecida pelo café, era o palco natural dessa modernidade.
 
-No **Pau-Brasil**, de **Oswald de Andrade**, o Brasil, exportador desde os primórdios, deveria exportar poesia e parar de importar cultura europeia. Busca-se uma poesia **100% brasileira**, com diversidade étnica, cultural e linguística, incluindo a linguagem cotidiana.
+A **primeira fase** (1922–1930), chamada de **fase heroica** ou de destruição, tem como projeto ideológico o **nacionalismo crítico**: repensar a história do Brasil e reconstruir a **identidade nacional**, sem o ufanismo romântico. Para isso, **parodia** a história oficial e os textos românticos, valoriza o cotidiano, o humor e a **linguagem coloquial**, e adota o **verso livre**, contra a métrica parnasiana. A confluência de gêneros, misturando poema, crônica e manifesto, também é típica.
 
-O **Movimento Antropofágico**, de Oswald, **Tarsila do Amaral**, **Mário de Andrade** e **Raul Bopp**, tem como símbolo o **Abaporu**. Propõe devorar simbolicamente culturas variadas, transformá-las e assimilá-las numa **estética brasileira**: 'Tupy or not Tupy, that is the question'.
+Dois movimentos organizam essa fase. O **Pau-Brasil** (1924), de **Oswald de Andrade**, propõe que o Brasil, historicamente exportador de matéria-prima, passe a exportar poesia, com uma arte primitivista e genuinamente brasileira. A **Antropofagia** (1928), também de Oswald, propõe **devorar** simbolicamente a cultura europeia e transformá-la em algo próprio; seu símbolo é o quadro **Abaporu** (1928), de **Tarsila do Amaral**. Em oposição, o **Verde-Amarelismo** defendia um nacionalismo ufanista e conservador.
 
-Na arquitetura, **Oscar Niemeyer** valoriza as **curvas**, como na Igreja da Pampulha, e uma arquitetura simplista, sem rebuscamento, como em Brasília.
+## 3. Aprofundamento Técnico e Mecanismos
 
-## Segunda fase (1930–1945): amadurecimento
+Os autores centrais da primeira fase são **Mário de Andrade**, com **Pauliceia Desvairada** (1922) e **Macunaíma** (1928), o herói sem nenhum caráter que sintetiza criticamente a identidade brasileira; **Oswald de Andrade**, com **Memórias Sentimentais de João Miramar** (1924); **Manuel Bandeira**, com **Libertinagem** (1930); e **Alcântara Machado**, com os contos urbanos de **Brás, Bexiga e Barra Funda** (1927).
 
-O contexto é a **Segunda Guerra Mundial** no mundo e a **Era Vargas** no Brasil. Há **amadurecimento artístico**, em contraste com a grande rebeldia da primeira fase.
+A **segunda fase** (1930–1945) é a da **consolidação**: passado o escândalo, o Modernismo amadurece e se volta para os problemas sociais do país, no contexto da **Era Vargas** e da Segunda Guerra Mundial. Na prosa, domina o **romance de 30**, regionalista e de denúncia, também chamado de neorrealismo: **O Quinze** (1930), de **Rachel de Queiroz**; **Vidas Secas** (1938) e **São Bernardo** (1934), de **Graciliano Ramos**; os romances do ciclo da cana-de-açúcar de **José Lins do Rego**; e **Capitães da Areia** (1937), de **Jorge Amado**. A seca nordestina, a miséria e a exploração são os temas centrais. Na poesia, destacam-se **Carlos Drummond de Andrade**, com temas sociais e existenciais, e **Cecília Meireles**, com poesia intimista e musical, além de Vinicius de Moraes, Murilo Mendes e Jorge de Lima.
 
-Preservam-se a **liberdade da forma** e a temática vindas da primeira fase. Ao mesmo tempo, retornam o **realismo** e o **naturalismo** na prosa e o **simbolismo** nos poemas.
+A **terceira fase** (1945–1960), ou **geração de 45**, desenvolve-se após o fim do Estado Novo e da Segunda Guerra Mundial, no início da Guerra Fria. Na prosa, predominam a **introspecção** e a ruptura com a narrativa linear: **Guimarães Rosa** reinventa a linguagem do sertão mineiro em **Sagarana** (1946) e **Grande Sertão: Veredas** (1956), fazendo um **regionalismo universal**; **Clarice Lispector** explora o fluxo de consciência e as epifanias em **Perto do Coração Selvagem** (1943) e **A Paixão Segundo G.H.** (1964). Na poesia, **João Cabral de Melo Neto**, o engenheiro das palavras, constrói versos secos e rigorosos, como em **Morte e Vida Severina** (1955), e surge a **poesia concreta**. Nas outras artes, **Oscar Niemeyer** valoriza as curvas na arquitetura da Pampulha e de Brasília, em contraste com a rigidez acadêmica.
 
-O **Romance de 30**, ou **neorrealismo**, é sobretudo regionalista e engajado: nordestinos contam a seca, a miséria e a exploração do Nordeste. Retoma verossimilhança, crítica social e **determinismo** — as pessoas como produtos do meio.
+Antes mesmo da Semana de 22, o Modernismo já dava sinais. A exposição de pinturas de **Anita Malfatti** em 1917, com telas de cores fortes e formas deformadas, foi atacada por Monteiro Lobato em um artigo famoso, e o escândalo uniu os jovens artistas em defesa da nova arte. Em 1922, logo depois da Semana, surge a revista **Klaxon**, primeira publicação modernista, com visual inovador e textos de divulgação do movimento. Na prosa da primeira fase, **Alcântara Machado** retrata a São Paulo dos imigrantes italianos em contos de linguagem enxuta e cinematográfica, e **Raul Bopp** publica **Cobra Norato** (1931), poema de inspiração amazônica e folclórica. O **Verde-Amarelismo**, de Menotti del Picchia e Plínio Salgado, representava a ala conservadora do movimento, com um nacionalismo ufanista e xenófobo, oposto ao nacionalismo crítico de Mário e Oswald: o Modernismo nunca foi um bloco único, e suas disputas internas também são matéria de prova.
 
-## Romance de 30: autores e obras
+Na segunda fase, além dos romances nordestinos, o Sul ganha voz com **Érico Veríssimo**, autor de **O Tempo e o Vento**, saga da formação do Rio Grande do Sul, e Jorge Amado amplia o romance social para a Bahia dos trabalhadores e dos marginalizados. Na terceira fase, a **poesia concreta** de 1956, com os irmãos Campos e Décio Pignatari, radicaliza a experimentação visual da palavra, e **Ferreira Gullar** atravessa o período até a poesia engajada dos anos 1960, mostrando que o Modernismo deságua na literatura contemporânea.
 
-São escritores da **geração de 30**:
-- **José Américo de Almeida** — *A bagaceira* (1928): violência, determinismo e seca.
-- **Raquel de Queiroz** — *O quinze*: seca e êxodo dos retirantes nordestinos.
-- **Graciliano Ramos** — *Vidas Secas*: seca e determinismo, em linguagem seca, sem rebuscamento.
-- **José Lins do Rego** — *O menino do Engenho* e *Fogo Morto*: do auge dos engenhos à decadência pela industrialização.
+## 4. Como o ENEM Cobra e Pegadinhas
 
-## Poesia de 30
+O ENEM cobra o Modernismo relacionando texto, fase e contexto: um poema coloquial e paródico pede a primeira fase; um trecho sobre a seca pede a segunda; uma prosa introspectiva ou um sertão reinventado pede a terceira. Também são frequentes questões sobre a Semana de 22, a Antropofagia e a construção da identidade nacional, além de comparações com o Romantismo e o Parnasianismo.
 
-**Cecília Meireles** faz poesia **intimista**, em primeira pessoa e com musicalidade, marcada por religiosidade oriental e misticismo. Sua poesia mais famosa é *Romanceiro da Inconfidência*.
+As pegadinhas mais comuns são trocar as fases e seus autores: o romance de 30 não é da primeira fase, e Guimarães Rosa e Clarice não são da segunda. Outra confusão é tratar o nacionalismo modernista como ufanismo: o da primeira fase é **crítico** e paródico, diferente do verde-amarelista e do romântico. Cuidado também com a Antropofagia: ela não recusa a cultura europeia, mas a devora e transforma. Por fim, lembre que a liberdade formal conquistada em 1922 não desaparece nas fases seguintes; ela amadurece.
 
-**Carlos Drummond de Andrade** retrata **Itabira**, sua cidade natal, com subjetividade. Sua obra também apresenta uma **poesia engajada**.
+## 5. Exemplo Resolvido Passo a Passo
 
-## Terceira fase (1945–1960): reflexão existencial
+Considere um trecho em que uma família nordestina foge da seca, com linguagem seca e personagens que mal conseguem expressar o que sentem. A que fase modernista o texto pertence?
 
-Com o fim do **Estado Novo**, o pós-**Segunda Guerra Mundial** e a **Guerra Fria**, predominam tensão e descrença na humanidade. A literatura passa a refletir constantemente sobre a **existência**.
+Primeiro passo: identifique o tema. Seca, miséria e denúncia social no Nordeste são o coração do **romance de 30**. Segundo passo: confira o tom. Não há humor paródico da fase heroica nem introspecção da terceira fase; há crítica social direta. Terceiro passo: conclua. É a **segunda fase** (1930–1945), a de Graciliano Ramos e Rachel de Queiroz. Se a alternativa falar em Semana de Arte Moderna ou em geração de 45, descarte: são a primeira e a terceira fases.
 
-A prosa é **introspectiva**, rompe a narrativa linear e tem enredo **fragmentado**. Predominam abordagem psicológica, conflitos internos e **fluxo de consciência**.
+O ENEM adora cobrar o Modernismo pelo viés da **identidade nacional** e da linguagem. Questões frequentes apresentam um poema coloquial da primeira fase e perguntam o que ele revela sobre a busca de uma fala brasileira, ou comparam a paródia modernista da Canção do Exílio com o ufanismo romântico original. Também aparecem obras de arte, como o **Abaporu**, de Tarsila, e a arquitetura de Niemeyer, em questões interdisciplinares sobre a liberdade de criação.
 
-Surge a **prosa poética**, em que a narrativa adota a função poética, com preocupação com a forma.
-
-## Autores da terceira fase
-
-**Guimarães Rosa**, na prosa poética, une regionalismo do interior de Minas Gerais ao **universalismo** das questões existenciais. Usa linguagem própria, estrangeirismos e neologismos — fizeram até um dicionário de suas palavras.
-
-**Clarice Lispector**, também na prosa poética, retrata o espaço urbano cotidiano. Mostra a dificuldade das relações humanas e critica as condições sociais.
-
-**João Cabral de Melo Neto**, o **engenheiro das palavras**, constrói poemas palavra por palavra, como um prédio com tijolos. Não faz prosa introspectiva: em *Vida Severina*, une seca nordestina e universalismo existencial.
+As pegadinhas de fase são as mais comuns: **Macunaíma** é da primeira fase, e não da segunda; **Vidas Secas**, da segunda, e não da primeira; **Grande Sertão: Veredas** e Clarice, da terceira. Outra confusão é tratar todo nacionalismo modernista como ufanista, quando o projeto de Mário e Oswald era crítico e paródico, e o ufanismo era a marca do grupo verde-amarelista. Por fim, lembre que o verso livre e o coloquialismo, conquistas de 1922, permanecem nas fases seguintes: o que muda é o tom, não a liberdade.
 
 ## Pontos-chave
 
-- 1ª fase: liberdade de criação, nacionalismo crítico, paródia, Pau-Brasil, Antropofagia, versos livres e coloquialismo.
-- 2ª fase (1930–1945): amadurecimento; Romance de 30 regionalista, com seca e determinismo, e Poesia de 30 de Cecília e Drummond.
-- 3ª fase (1945–1960): pós-guerra e Guerra Fria; prosa introspectiva, fragmentada, com fluxo de consciência e prosa poética.
-- Rosa e João Cabral unem regionalismo e universalismo; Clarice retrata o cotidiano urbano e a dificuldade das relações humanas.
-- Oscar Niemeyer valoriza as curvas e uma arquitetura simplista, sem rebuscamento.
+- Primeira fase (1922–1930): Semana de Arte Moderna, nacionalismo crítico, paródia, verso livre, Pau-Brasil e Antropofagia; Mário e Oswald de Andrade, Bandeira, Tarsila.
+- Segunda fase (1930–1945): consolidação, romance de 30 regionalista e de denúncia social; Graciliano, Rachel, Jorge Amado, Drummond e Cecília Meireles.
+- Terceira fase (1945–1960): prosa introspectiva e experimentação; Guimarães Rosa, Clarice Lispector e João Cabral de Melo Neto.
+- O fio condutor das três fases é a liberdade de criação, que muda de tom sem desaparecer.
