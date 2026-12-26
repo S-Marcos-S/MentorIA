@@ -71,6 +71,7 @@ import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 import com.mentoria.app.ui.viewmodel.MainViewModel
 
 // Subjects with a realistic cover photo bundled in assets/subjects/<id>.webp.
+// Only ENEM and Concursos subjects have photos; others keep the plain card.
 private val SubjectImageIds = setOf(
     "concursos-aulas-em-voz",
     "concursos-ibge-censo",
@@ -87,16 +88,7 @@ private val SubjectImageIds = setOf(
     "enem-matematica",
     "enem-quimica",
     "enem-sociologia",
-    "engenharia-de-software",
-    "outros-acronyms",
-    "outros-cyber-security",
-    "outros-math",
-    "outros-receitas",
-    "outros-sql",
     "portugues-questoes",
-    "vestibular-erros-de-simulados",
-    "vestibular-fcmmg",
-    "vestibular-vestibulares-tradicionais",
 )
 
 @OptIn(ExperimentalMaterial3Api::class)
