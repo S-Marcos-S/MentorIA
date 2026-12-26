@@ -1,92 +1,49 @@
-# 3 - Globalização e Geopolítica
+# 15 - Globalização e Geopolítica
 
-- Matéria/grupo: ENEM · Geografia
-- Tema: 3 - Globalização e Geopolítica
-- Duração estimada: 15 min
-- Flashcards cobertos: 76
-- Gerada em: 2026-12-11
+## 1. Intuição e Cenário Real
 
-A **globalização** é o processo de aproximação das relações econômicas, sociais, culturais e políticas entre povos de todo o mundo. Sua expansão está ligada à expansão do **capitalismo**. Foram marcos desse processo a **queda do Muro de Berlim** e o **fim da URSS**, após a Guerra Fria dividir o mundo entre capitalista e socialista.
+Você acorda, olha um celular projetado nos Estados Unidos, montado na Ásia com componentes de vários países, usando um aplicativo de uma empresa californiana, enquanto o preço do café da manhã depende da cotação da soja em Chicago e de uma guerra do outro lado do oceano. À tarde, uma notícia sobre juros americanos faz o dólar subir e encarece o combustível no Brasil. Nada disso é coincidência: é a **globalização**, o processo de aproximação e interdependência das relações econômicas, sociais, culturais e políticas entre os povos do mundo.
 
-## Comércio mundial: GATT e OMC
+A intuição central é que globalização não significa mundo sem fronteiras nem igualdade entre países. Ela intensifica fluxos de mercadorias, capital, pessoas, informações e cultura, mas esses fluxos são comandados de forma desigual: empresas transnacionais, países centrais e instituições internacionais têm muito mais poder de definir regras do que países periféricos. A **geopolítica** estuda exatamente essa disputa por poder, território, recursos e influência num mundo interligado. Entender as duas juntas é entender por que uma crise financeira, um bloqueio comercial ou uma guerra regional vira problema global em poucos dias.
 
-O **GATT** foi uma série de acordos de comércio internacional para reduzir obstáculos comerciais entre nações. Na **Rodada Uruguai**, agricultura e indústria têxtil entraram em suas regras, tarifas industriais foram reduzidas e políticas comerciais passaram a ser monitoradas.
+## 2. Fundamentos Básicos
 
-Conferências ministeriais da **OMC (Organização Mundial do Comércio)**:
-- Cingapura (1996) e Genebra (1998)
-- Seattle – Rodada do Milênio (1999) e Doha (2001)
-- Cancún (2003) e Hong Kong (2005)
+A expansão da globalização está ligada à expansão do **capitalismo**. Suas raízes remontam à expansão marítima e comercial dos séculos XV e XVI, passaram pelo imperialismo do século XIX e ganharam a forma atual após a Segunda Guerra Mundial, com transportes, telecomunicações e informática. Durante a **Guerra Fria**, o mundo se dividiu entre o bloco capitalista, liderado pelos Estados Unidos, e o socialista, liderado pela União Soviética. Marcos decisivos da fase atual foram a **queda do Muro de Berlim**, em 1989, e o **fim da URSS**, em 1991, que abriram mercados e difundiram a chamada Nova Ordem Mundial, influenciada pelo **neoliberalismo**: abertura comercial, privatizações, flexibilização trabalhista e influência mínima do Estado na economia, ao menos no discurso.
 
-Em **Cancún**, foi criado o **G-20**. O Brasil encabeçou uma plataforma alternativa em oposição aos subsídios praticados por países centrais.
+As regras do comércio mundial foram construídas em camadas. O **GATT**, acordo geral de tarifas e comércio, foi uma série de acordos para reduzir obstáculos comerciais entre nações. Na **Rodada Uruguai**, agricultura e indústria têxtil entraram nas regras, tarifas industriais foram reduzidas e políticas comerciais passaram a ser monitoradas. Desse processo nasceu, em 1995, a **OMC**, a Organização Mundial do Comércio. Suas conferências ministeriais incluíram Cingapura em 1996, Genebra em 1998, Seattle em 1999, conhecida como Rodada do Milênio, Doha em 2001, Cancún em 2003 e Hong Kong em 2005. Em Cancún foi criado o **G-20 comercial**, grupo de países em desenvolvimento em que o Brasil encabeçou uma plataforma alternativa em oposição aos subsídios agrícolas dos países centrais. Não confunda esse G-20 com o G20 financeiro das maiores economias.
 
-## Blocos econômicos e BRICS
+Os **blocos econômicos** são organizações entre países para reduzir ou eliminar barreiras comerciais, em níveis crescentes de integração. Na **zona de livre comércio**, caem as taxas alfandegárias entre os membros. A **união aduaneira** soma uma **tarifa externa comum** para produtos de fora. O **mercado comum** permite também livre circulação de pessoas, capitais e serviços. A **união econômica e monetária** acrescenta moeda única e banco central comum. Na América destacam-se o **USMCA**, antigo Nafta, entre Estados Unidos, México e Canadá, o **Mercosul**, a Comunidade Andina, antigo Pacto Andino, e a Caricom, no Caribe. Na África, a SADC; na Ásia, a Asean. A **União Europeia**, originada da Comunidade Econômica Europeia, é o caso mais avançado: uma união política e monetária, e não apenas aduaneira. O **Mercosul** é classificado como união aduaneira, ainda que imperfeita na prática, com divergências sobre a tarifa externa comum.
 
-Na América, destacam-se:
-- **Nafta**
-- **Mercosul** — uma **união aduaneira**
-- **Pacto Andino**
-- **Caricom**
+## 3. Aprofundamento Técnico e Mecanismos
 
-A **União Europeia**, originada da Comunidade Econômica Europeia, não é apenas uma união aduaneira: é uma **união política e monetária**.
+![Diagrama da globalização, dos blocos econômicos e das instituições mundiais](images/globalizacao-geopolitica.webp)
 
-Os **BRICS** reúnem Brasil, Rússia, Índia, China e África do Sul. Seus objetivos são criar um banco de reservas emergenciais, fortalecer as economias e estabelecer cooperação técnica, científica, cultural e acadêmica.
+A arquitetura institucional do pós-guerra inclui a **ONU**, voltada à paz, aos direitos humanos, ao desenvolvimento socioeconômico e à autodeterminação dos povos, com Conselho de Segurança em que Estados Unidos, Rússia, China, França e Reino Unido têm poder de veto. O Brasil é membro fundador da ONU e também do **FMI**, o Fundo Monetário Internacional, cujo objetivo é promover a estabilidade do sistema monetário internacional, emprestando a países em crise cambial, geralmente com exigências de ajuste. O **BIRD**, Banco Internacional para Reconstrução e Desenvolvimento, é atrelado ao **Banco Mundial** e financia projetos de desenvolvimento; a participação brasileira em seu capital é pequena, da ordem de um a dois por cento, e não de 25 por cento, como sugere uma pegadinha clássica. FMI e Banco Mundial nasceram em Bretton Woods, em 1944, para regular as finanças e a reconstrução do pós-guerra, sob liderança americana.
 
-## ONU, FMI e Banco Mundial
+Os agentes econômicos centrais são as empresas **transnacionais**, beneficiadas pela abertura de mercados, mão de obra e recursos em vários países. A **megafusão**, união de gigantescos impérios empresariais, busca menores custos, maior mercado consumidor, combinação de tecnologias e competitividade. Suas consequências incluem menores opções para o consumidor, aumento do desemprego e formação de **oligopólios**. Estruturas como **holdings**, que controlam outras empresas, e **trustes**, fusões de empresas do mesmo setor, concentram poder de mercado. A nova divisão internacional do trabalho fez países em desenvolvimento receberem indústrias e investimentos, com a **China e outros países asiáticos** entre os principais receptores, enquanto pesquisa científica, marcas e finanças tendem a ficar nos países centrais. Ao mesmo tempo, ocorre a **emigração de cérebros**, a saída de trabalhadores capacitados de países pobres para ricos, e a valorização do conhecimento como fator produtivo.
 
-O Brasil é membro fundador da **ONU** e do **FMI**. Objetivos da ONU:
-- Defender os direitos humanos e manter a paz internacional
-- Promover o desenvolvimento socioeconômico
-- Incentivar a autonomia de etnias
+Os efeitos sociais são ambíguos. Entre os positivos estão acesso a tecnologias e medicamentos, melhoria da comunicação e entrada de capital em países pobres. Entre os negativos, aumento do desemprego e da informalidade, redução de direitos trabalhistas e crises que se espalham rápido. A **crise financeira de 2008** nasceu do crédito imobiliário de alto risco nos Estados Unidos, o subprime, com falta de regulação e quebra de instituições financeiras, e atingiu países ricos e pobres. A crise alimentícia do mesmo ano foi fomentada por alta do petróleo, subsídios, especulação e **restrições comerciais** às exportações de alimentos, com efeitos graves na África, onde desertificação, cultivos de exportação em detrimento da subsistência, conflitos e corrupção agravam a fome.
 
-O **BIRD (Banco Internacional para Reconstrução e Desenvolvimento)** é atrelado ao **Banco Mundial**. O Brasil detém **1,67%** de seu capital — não 25%.
+Energia é geopolítica pura. Os **Estados Unidos** figuram entre os maiores consumidores mundiais de petróleo, e a produção atual não atende a todas as necessidades de consumo sem impactos e custos crescentes. Os preços do petróleo baseiam-se em expectativas de alta ou queda, oferta da **OPEP**, guerras e sanções. A crise do petróleo dos anos 1970 aumentou custos de distribuição e de produção alimentícia, e o **etanol** surgiu como alternativa à escassez, embora o plantio de cana possa substituir cultivos alimentares. No campo militar, a **guerra ao terror** foi a campanha dos Estados Unidos após os atentados de 11 de setembro de 2001; o governo americano chamou Iraque, Irã e Coreia do Norte de **eixo do mal**, e no governo Obama houve redução das tropas no Iraque, seguida de retorno parcial diante do Estado Islâmico. Fragmentações como a da Iugoslávia, após o fim da URSS, disputas como a dos curdos, povo sem Estado entre Turquia, Irã, Iraque e Síria, e guerras como a da Ucrânia, ligada à aproximação com OTAN e União Europeia e ao controle de rotas de energia, mostram que a globalização convive com nacionalismos e conflitos regionais.
 
-No **neoliberalismo**, a influência do Estado é **mínima**. Já a crise financeira teve como fatores a falta de regulação e a quebra de instituições financeiras.
+Como contrapeso, os **BRICS**, originalmente Brasil, Rússia, Índia, China e África do Sul, e hoje expandidos com novos membros, buscam criar arranjos financeiros próprios, como banco de desenvolvimento e reservas emergenciais, fortalecer suas economias e estabelecer cooperação técnica, científica, cultural e acadêmica, defendendo maior peso dos países emergentes nas instituições globais.
 
-## Megafusões, tecnologia e fluxos
+## 4. Como o ENEM Cobra e Pegadinhas
 
-**Megafusão** é a união de gigantescos impérios empresariais. Causas:
-- Busca por menores custos e maior mercado consumidor
-- Combinação de tecnologias
-- Aumento da competitividade
+O ENEM cobra globalização por seus mecanismos e contradições, com mapas de blocos, gráficos de comércio, textos sobre crises, migrações, cultura e meio ambiente. A questão típica apresenta um fenômeno, como uma fábrica que muda de país ou uma crise que se espalha, e pede a explicação estrutural, não o detalhe decorado.
 
-Consequências:
-- Menores opções para o consumidor
-- Aumento do desemprego
-- Formação de oligopólios
+Pegadinhas clássicas: classificar o Mercosul como zona de livre comércio ou união monetária, quando ele é união aduaneira; reduzir a União Europeia a união aduaneira, quando ela é união política e monetária; dizer que no neoliberalismo a influência do Estado é máxima, quando o discurso é de influência mínima; afirmar que os países europeus são os principais receptores de investimentos, quando China e outros asiáticos se destacam; atribuir ao Brasil 25 por cento do capital do BIRD; confundir o G-20 comercial de Cancún com o G20 financeiro; e tratar globalização como processo apenas econômico, esquecendo cultura, comunicação e política. Também cai a sequência GATT, Rodada Uruguai e OMC, e a diferença entre zona de livre comércio, união aduaneira, mercado comum e união monetária.
 
-Entre os efeitos positivos da globalização estão acesso a tecnologias e medicamentos, melhoria da comunicação e introdução de capital em países pobres. O desenvolvimento competitivo é caracterizado por indústrias de **pesquisa científica**.
+## 5. Exemplo Resolvido Passo a Passo
 
-A **emigração de cérebros** é a saída de trabalhadores capacitados. Os principais receptores de investimentos financeiros são a **China e outros países asiáticos**, não os europeus.
+Considere um enunciado que compara Mercosul e União Europeia e pede a classificação correta de cada bloco, incluindo o significado de união aduaneira.
 
-## Petróleo, energia e alimentos
-
-Os **Estados Unidos** são o maior consumidor mundial de petróleo, e a produção atual **não atende** a todas as necessidades de consumo. Os preços do mercado petrolífero baseiam-se nas expectativas de alta ou de queda.
-
-Durante a crise do petróleo, **aumentou** o custo de distribuição e de produção alimentícia. A produção de **etanol** surgiu como alternativa à escassez de petróleo.
-
-A crise alimentícia de **2008** foi fomentada por **restrições comerciais**.
-
-## Geopolítica e poder
-
-Para os Estados Unidos, o chamado **“eixo do mal”** é composto por:
-- Iraque
-- Irã
-- Coreia do Norte
-
-No governo **Obama**, houve **redução** das tropas militares dos Estados Unidos no Iraque.
-
-## Para não confundir
-
-- **Mercosul**: união aduaneira; **União Europeia**: união política e monetária.
-- **Neoliberalismo**: influência estatal mínima.
-- **BIRD**: ligado ao Banco Mundial; participação brasileira de 1,67%.
-- **Investimentos**: China e outros países asiáticos são os principais receptores.
-- **Petróleo**: a produção atual não atende a todas as necessidades de consumo.
+Passo um: recupere a escala de integração. Zona de livre comércio elimina taxas internas; união aduaneira acrescenta tarifa externa comum; mercado comum libera pessoas, capitais e serviços; união econômica e monetária acrescenta moeda única. Passo dois: localize o Mercosul. Ele é uma união aduaneira, área de livre comércio com tarifa externa comum, ainda que com exceções na prática. Passo três: localize a União Europeia. Ela avançou além disso, com mercado comum, moeda única para a maioria e instituições políticas comuns: é união política e monetária. Passo quatro: elimine alternativas que invertam os dois blocos ou reduzam ambos a união aduaneira. A resposta correta classifica Mercosul como união aduaneira e União Europeia como união política e monetária.
 
 ## Pontos-chave
 
-- Globalização aproxima relações econômicas, sociais, culturais e políticas; marcos: queda do Muro de Berlim e fim da URSS.
-- GATT buscava reduzir obstáculos comerciais; em Cancún (2003) foi criado o G-20, e o Brasil se opôs aos subsídios dos países centrais.
-- Mercosul é união aduaneira; União Europeia é união política e monetária; BRICS reúne Brasil, Rússia, Índia, China e África do Sul.
-- Brasil é fundador da ONU e do FMI; o BIRD é ligado ao Banco Mundial e a participação brasileira é de 1,67%.
-- Megafusões buscam menores custos e competitividade, mas geram oligopólios e desemprego; os EUA são o maior consumidor de petróleo.
+- Globalização aproxima e interliga economia, sociedade, cultura e política, sob expansão do capitalismo; marcos: queda do Muro de Berlim e fim da URSS.
+- GATT reduziu obstáculos comerciais; a Rodada Uruguai levou à OMC, e em Cancún, em 2003, o Brasil liderou oposição aos subsídios dos países centrais no G-20 comercial.
+- Mercosul é união aduaneira, com tarifa externa comum; União Europeia é união política e monetária; BRICS busca maior peso dos emergentes.
+- Brasil é fundador da ONU e do FMI; o BIRD é ligado ao Banco Mundial, com participação brasileira pequena, longe de 25 por cento.
+- Transnacionais e megafusões concentram mercados; crises de 2008, petróleo e alimentos mostram como choques locais viram globais.

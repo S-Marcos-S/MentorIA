@@ -1,33 +1,45 @@
-# 04 - Revolução Inglesa
+# 02 - Revolução Inglesa
 
-- Matéria/grupo: ENEM · História
-- Tema: 04 - Revolução Inglesa
-- Duração estimada: 10 min
-- Flashcards cobertos: 62
-- Gerada em: 2026-12-11
+## 1. Intuição e Cenário Real
 
-Nesta aula de 04 - Revolução Inglesa, você revisa os fatos centrais do tópico um a um, no formato pergunta e resposta.
+Imagine um rei que afirma governar por direito divino, cobra impostos sem consultar ninguém e fecha o Parlamento por onze anos. Imagine, do outro lado, comerciantes e proprietários de terra que pagam esses impostos, querem proteger seus bens e professam uma fé diferente da oficial. Esse choque, na Inglaterra do século XVII, derrubou um rei, executou outro, criou uma república, restaurou a monarquia e terminou com um rei obrigado a assinar uma declaração de direitos para poder reinar. É a **Revolução Inglesa**, processo que transformou uma monarquia absolutista numa **monarquia parlamentar**, modelo em que, na fórmula famosa, **o rei reina, mas não governa**.
 
-- **V ou F? Jaime II tentou restaurar a implementação do catolicismo na Inglaterra** — Verdadeiro.
-- **A Revolução Puritana foi um efeito do processo de reforma _______ (protestante/católica)** — Protestante.
-- **Revolução gloriosa Em que ano ocorreu** — 1688.
-- **Declaração dos direitos O que garantia** — Soberania do parlamento e veto a ascensão de católicos ao trono.
-- **Revolução Puritana Ocorreu em que período** — Entre 1642 e 1649.
+A intuição central é que não houve uma revolução única, e sim um século de idas e vindas em quatro fases: a **Revolução Puritana** e a Guerra Civil, a **República de Cromwell**, a **Restauração** dos Stuarts e a **Revolução Gloriosa**. Em todas, a disputa era a mesma: quem manda no país, o rei ou o Parlamento, e qual religião o Estado impõe. Entender essa pergunta organiza todos os nomes e datas.
 
-- **Revolução gloriosa Recebeu esse nome devido** — Pacifismo.
-- **O Parlamento inglês era de maioria _________ (católica/protestante)** — Protestante.
-- **Dinastia Tudor Características** — Estabilidade política e avanço econômico. (Fonte: https://tudorbrasil.com/monarcas-tudor/)
-- **V ou F? Os gastos da família real britânica eram controlados pelo parlamento** — Verdadeiro.
-- **A revolução gloriosa é também conhecida como** — Revolução sem sangue.
+## 2. Fundamentos Básicos
 
-O tópico tem 62 cartões no total; os demais fatos seguem o mesmo padrão dos itens acima e aparecem nas questões desta aula.
+A Inglaterra vinha da dinastia **Tudor**, marcada por estabilidade política e avanço econômico, com a formação da Igreja Anglicana após a Reforma Protestante. Em 1603 assumiu a dinastia **Stuart**, com **Jaime I**, que defendia o **direito divino dos reis**, a ideia de que o monarca é autoridade absoluta por vontade de Deus e não deve contas a ninguém. Os Stuarts foram marcados por instabilidade política e econômica, justamente pelo choque com o Parlamento. Este se dividia em **Câmara dos Lordes**, da aristocracia, e **Câmara dos Comuns**, da burguesia e dos proprietários, e era de maioria **protestante**, com forte presença **puritana**, protestantes que queriam purificar a Igreja Anglicana de resquícios católicos.
 
-Revise os itens acima até responder cada um sem olhar a resposta.
+O conflito tinha três frentes. A política: o rei queria governar sem o Parlamento, que controlava a aprovação de impostos e, com o tempo, os gastos da família real. A econômica: a burguesia comercial e os proprietários de terra queriam liberdade para negócios, proteção da propriedade e fim de monopólios e taxações arbitrárias. A religiosa: puritanos e presbiterianos enfrentavam a Igreja Anglicana oficial, enquanto o medo do catolicismo rondava a corte, com rainhas e herdeiros católicos. Antecedentes antigos eram lembrados pelos parlamentares: a **Magna Carta de 1215** já impusera limites ao rei João e virou símbolo da ideia de que nem o rei está acima da lei, raiz distante do parlamentarismo inglês.
+
+Com **Carlos I**, filho de Jaime I, a crise explodiu. O Parlamento apresentou a **Petição de Direito** em 1628, contra impostos sem aprovação e prisões arbitrárias. Carlos respondeu governando onze anos sem Parlamento e tentando impor o **anglicanismo** à Escócia presbiteriana, o que provocou revolta escocesa e obrigou o rei a reconvocar os parlamentares para pedir dinheiro. O Parlamento, liderado pela Câmara dos Comuns, apresentou exigências, e a ruptura virou guerra.
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+![Diagrama da Revolução Inglesa: Stuarts, Guerra Civil, República de Cromwell, Restauração, Revolução Gloriosa e Bill of Rights](images/revolucao-inglesa.webp)
+
+A **Revolução Puritana**, entre **1642 e 1649**, foi também uma **guerra civil** entre os **cavaleiros**, partidários do rei, e os **cabeças redondas**, burgueses puritanos de cabelo curto, que recusavam as perucas da nobreza. Suas motivações eram políticas, o conflito entre rei e Parlamento, e religiosas, o crescimento do puritanismo. O exército parlamentar, reorganizado por **Oliver Cromwell**, venceu as batalhas. Carlos I foi preso, julgado, condenado à morte e **decapitado** em 1649, fato chocante numa Europa de monarquias absolutistas: um rei executado em nome da lei e do Parlamento. Inglaterra, Escócia e Irlanda foram os países envolvidos no processo.
+
+Seguiu-se a **República de Cromwell**, experiência republicana de moldes autoritários, quase ditatoriais. Cromwell encerrou o Parlamento quando este o contrariou, dominou militarmente Irlanda e Escócia, confiscou terras e promoveu a expansão da navegação com os **Atos de Navegação**, que reservavam o comércio inglês a navios ingleses e enfraqueceram o frete marítimo dos **holandeses**. Cromwell defendia ideais burgueses, não os dos grupos populares que surgiram no processo: os **Niveladores**, que pediam reformas políticas democráticas, e os **Cavadores**, que defendiam reformas radicais e populares, inclusive sobre a terra. Ambos foram reprimidos. A experiência republicana ficou marcada negativamente na memória inglesa, a ponto de, após a Restauração, o corpo de Cromwell ser desenterrado e decapitado simbolicamente.
+
+Com a morte de Cromwell, em 1660 ocorreu a **Restauração** da monarquia, com **Carlos II**, da dinastia Stuart. Nesse período surgiram as vertentes políticas **whigs**, ligados ao Parlamento, aos protestantes e à limitação do rei, e **tories**, mais fiéis à Coroa e à Igreja Anglicana. Carlos II buscou retomar práticas absolutistas e aliou-se aos tories contra os whigs, mas os conflitos políticos e religiosos não cessaram, e o Parlamento continuou contra a tolerância ao catolicismo. O **Habeas Corpus**, de 1679, protegeu contra prisões arbitrárias. Quando **Jaime II**, irmão católico de Carlos II, assumiu e tentou **restaurar o catolicismo** na Inglaterra, nomeando católicos para cargos e desafiando as leis, os whigs, que já eram contrários à sua permanência na linha de sucessão, articularam com setores tories um acordo secreto com **Guilherme de Orange**, príncipe da Holanda, casado com Maria, filha protestante de Jaime II.
+
+A **Revolução Gloriosa**, em **1688**, recebeu esse nome pelo **pacifismo**, sendo também chamada de revolução sem sangue: Jaime II fugiu, Guilherme e Maria assumiram o trono como Guilherme III e Maria II, e sua resistência posterior foi derrotada na **Batalha de Boyne**, em 1690, na Irlanda. Como condição para reinar, Guilherme reconheceu a **Declaração de Direitos**, o **Bill of Rights**, assinado em **1689**. O documento garantia a **soberania do Parlamento**, o veto à ascensão de católicos ao trono, o direito parlamentar de estabelecer impostos, o controle sobre questões militares e do tesouro e a eliminação da censura política. O **Ato de Tolerância**, também de 1689, deu liberdade religiosa aos cristãos protestantes dissidentes, mas excluiu os católicos. Consolidou-se a Igreja Anglicana, afastaram-se os católicos da vida pública e chegou ao fim o absolutismo monárquico inglês.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra a Revolução Inglesa como nascimento do parlamentarismo e do liberalismo político. **John Locke**, contemporâneo da Gloriosa, defendeu o direito de propriedade privada, o poder do Parlamento e a tolerância religiosa, ideias que inspirariam o Iluminismo e as revoluções seguintes. A prova também liga o processo ao capitalismo: Atos de Navegação, expansão marítima e burguesia fortalecida prepararam a Inglaterra para liderar o comércio mundial e, depois, a Revolução Industrial.
+
+As pegadinhas trocam os pares clássicos. Cavaleiros são do rei, cabeças redondas do Parlamento. Lordes são aristocracia, Comuns são burguesia. Whigs limitam o rei e barram o católico Jaime; tories apoiam a Coroa. Carlos I tentou impor anglicanismo à Escócia, não presbiterianismo. Jaime II tentou restaurar o catolicismo, não o protestantismo. A Gloriosa é 1688 e pacífica; o Bill of Rights é 1689. Cromwell reprimiu Niveladores e Cavadores, não governou para eles. E a Magna Carta, de 1215, é antecedente simbólico, não o início pleno do parlamentarismo, que se consolida no século XVII.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Uma questão descreve um monarca que, para assumir o trono, aceita um documento que submete impostos e exército ao Parlamento e proíbe católicos na sucessão. Pede-se o contexto. Primeiro, o documento é o **Bill of Rights**, de 1689. Depois, o monarca é Guilherme de Orange, que assumiu com Maria após a fuga de Jaime II na **Revolução Gloriosa**, de 1688. Por fim, o significado: fim do absolutismo e início consolidado da **monarquia parlamentar**, em que o rei reina, mas não governa. Alternativas que situam o episódio na Guerra Civil de 1642, na República de Cromwell ou na Restauração de Carlos II erram a fase: na Guerra Civil o rei foi executado, na República não havia rei, e na Restauração o rei voltou sem assinar declaração de direitos. Identificar o documento ancora toda a resposta.
 
 ## Pontos-chave
 
-- V ou F? Jaime II tentou restaurar a implementação do catolicismo na Inglaterra: Verdadeiro.
-- A Revolução Puritana foi um efeito do processo de reforma _______ (protestante/católica): Protestante.
-- Revolução gloriosa Em que ano ocorreu: 1688.
-- Declaração dos direitos O que garantia: Soberania do parlamento e veto a ascensão de católicos ao trono.
-- Revolução Puritana Ocorreu em que período: Entre 1642 e 1649.
+- Stuarts defenderam o direito divino contra um Parlamento de maioria protestante: conflito político, econômico e religioso.
+- Revolução Puritana e Guerra Civil, 1642 a 1649: cabeças redondas venceram os cavaleiros e Carlos I foi decapitado.
+- República de Cromwell: Atos de Navegação, domínio da Irlanda e da Escócia e repressão a Niveladores e Cavadores.
+- Restauração de Carlos II trouxe whigs e tories; Jaime II tentou restaurar o catolicismo e provocou a crise final.
+- Revolução Gloriosa de 1688 e Bill of Rights de 1689: soberania do Parlamento, veto a católicos no trono e monarquia parlamentar.

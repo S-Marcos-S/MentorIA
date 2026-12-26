@@ -1,41 +1,170 @@
 [
   {
     "id": "q-1",
-    "topic": "Orientação pelo Sol",
-    "question": "Pela manhã, uma maçã está em posição abaixo do zênite. Combinando a posição do Sol nesse período com a regra de projeção em relação ao zênite, a sombra da maçã apontará para o",
+    "topic": "Rotação e fusos",
+    "question": "Um lugar situado 45 graus a leste de Greenwich está em qual fuso e com que relação de horário?",
     "options": [
-      "noroeste.",
-      "sudeste.",
-      "nordeste.",
-      "sudoeste."
+      "UTC+3, três horas adiantado em relação a Greenwich.",
+      "UTC-3, três horas atrasado em relação a Greenwich.",
+      "UTC+3, três horas atrasado em relação a Greenwich.",
+      "UTC+45, quarenta e cinco horas adiantado.",
+      "UTC-15, quinze horas atrasado em relação a Greenwich."
     ],
-    "answerIndex": 3,
-    "explanation": "De manhã, o Sol está no leste e a sombra se projeta para o oeste; abaixo do zênite, a projeção é para o sul, formando o sudoeste. O nordeste é tentador por ser o exemplo da aula, mas ele combinava tarde e projeção para o norte, condições opostas às do enunciado."
+    "answerIndex": 0,
+    "explanation": "Cada 15 graus valem uma hora: 45 dividido por 15 é igual a 3. A leste, a hora é adiantada, logo UTC+3."
   },
   {
     "id": "q-2",
-    "topic": "Duração do dia",
-    "question": "Comparando São Paulo, nos trópicos, e Macapá, na linha do equador, um estudante conclui que São Paulo terá sempre o dia mais longo. A avaliação correta dessa conclusão é:",
+    "topic": "Fusos do Brasil",
+    "question": "Quando são 15 horas em Brasília, que horas são em Rio Branco, no Acre?",
     "options": [
-      "Está correta, pois Macapá só alcança 12 horas no inverno, enquanto São Paulo mantém dias longos durante todo o ano.",
-      "Está incorreta, pois São Paulo supera Macapá no verão, mas tem dias curtos no inverno, enquanto Macapá mantém 12 horas.",
-      "Está incorreta, pois Macapá supera São Paulo no verão, mas tem dias curtos no inverno, enquanto São Paulo mantém 12 horas.",
-      "Está correta, pois São Paulo mantém dias longos no verão e no inverno, acima das 12 horas uniformes de Macapá."
+      "17 horas, pois o Acre está duas horas à frente.",
+      "13 horas, pois o Acre está no UTC-5, duas horas atrás de Brasília.",
+      "14 horas, pois a diferença é de apenas uma hora.",
+      "15 horas, pois todo o Brasil usa o mesmo fuso.",
+      "12 horas, pois o Acre está três horas atrás."
     ],
     "answerIndex": 1,
-    "explanation": "Macapá, no equador, mantém 12 horas de dia, enquanto São Paulo, nos trópicos, tem dias longos no verão e curtos no inverno, de modo que a comparação depende da estação. A alternativa que generaliza os dias longos paulistanos para o inverno confunde uma característica do verão com uma regra permanente."
+    "explanation": "Brasília é UTC-3 e o Acre é UTC-5: diferença de duas horas a menos no Acre."
   },
   {
     "id": "q-3",
-    "topic": "Antípoda",
-    "question": "Um ponto está localizado a 20° de latitude sul e 30° de longitude oeste. Aplicando a regra da antípoda apresentada na aula, as coordenadas desse ponto antípoda são:",
+    "topic": "Orientação",
+    "question": "Ao amanhecer, a sombra de um prédio projeta-se para oeste. Isso ocorre porque o Sol nasce aproximadamente no:",
     "options": [
-      "20° norte e 150° oeste.",
-      "20° norte e 30° leste.",
-      "20° norte e 150° leste.",
-      "20° sul e 150° leste."
+      "Oeste, e a sombra acompanha o Sol.",
+      "Norte, por causa da inclinação do eixo.",
+      "Leste, e a sombra fica do lado oposto ao Sol.",
+      "Sul, por causa da translação terrestre.",
+      "Zênite, com raios perpendiculares à superfície."
     ],
     "answerIndex": 2,
-    "explanation": "A latitude apenas inverte o sentido, de sul para norte, e a longitude exige 180 − 30 = 150, também com inversão de oeste para leste. Manter 150° oeste é o erro de quem faz a subtração, mas esquece de inverter o sentido da longitude."
+    "explanation": "A sombra aponta para o lado contrário ao Sol: Sol no leste de manhã, sombra para oeste."
+  },
+  {
+    "id": "q-4",
+    "topic": "Duração do dia",
+    "question": "Macapá, cortada pelo Equador, e São Paulo, nos trópicos, são comparadas em dezembro. A afirmação correta é:",
+    "options": [
+      "Macapá tem o dia mais longo, pois recebe Sol a pino o ano todo.",
+      "Os dias são iguais, pois ambas estão no mesmo fuso.",
+      "São Paulo tem o dia mais curto, pois dezembro é inverno no sul.",
+      "São Paulo tem o dia mais longo, pois dezembro é verão no hemisfério sul.",
+      "Macapá tem noite de 18 horas por estar no Equador."
+    ],
+    "answerIndex": 3,
+    "explanation": "No Equador o dia dura cerca de 12 horas sempre; em dezembro, verão austral, São Paulo passa disso."
+  },
+  {
+    "id": "q-5",
+    "topic": "Solstícios",
+    "question": "O solstício de junho corresponde, simultaneamente, a:",
+    "options": [
+      "Verão nos dois hemisférios, com dias longos em ambos.",
+      "Inverno nos dois hemisférios, com dias curtos em ambos.",
+      "Equinócio, com dia e noite iguais em todo o planeta.",
+      "Dia mais longo no sul e mais curto no norte.",
+      "Verão e dia mais longo no hemisfério norte; inverno e dia mais curto no sul."
+    ],
+    "answerIndex": 4,
+    "explanation": "Os solstícios são opostos entre os hemisférios por causa da inclinação do eixo."
+  },
+  {
+    "id": "q-6",
+    "topic": "Projeções",
+    "question": "Um mapa que preserva as áreas reais dos continentes, mas deforma seus contornos, é uma projeção:",
+    "options": [
+      "Equivalente, como a de Peters.",
+      "Conforme, como a de Mercator.",
+      "Azimutal polar, sem nenhuma deformação.",
+      "Cilíndrica de Mercator, ideal para áreas.",
+      "Equidistante, que preserva todas as distâncias."
+    ],
+    "answerIndex": 0,
+    "explanation": "Equivalente preserva áreas e deforma formas; conforme faz o inverso."
+  },
+  {
+    "id": "q-7",
+    "topic": "Projeções",
+    "question": "A projeção de Mercator tornou-se clássica na navegação porque:",
+    "options": [
+      "Preserva as áreas de todos os continentes.",
+      "Mantém ângulos e rumos constantes, com paralelos e meridianos perpendiculares.",
+      "Elimina qualquer deformação nas regiões polares.",
+      "Representa os polos como pontos centrais do mapa.",
+      "Mostra a África maior que a Groenlândia."
+    ],
+    "answerIndex": 1,
+    "explanation": "Mercator é conforme: ângulos fiéis para traçar rotas, ao custo de inflar áreas polares."
+  },
+  {
+    "id": "q-8",
+    "topic": "Antípoda",
+    "question": "A antípoda de um ponto a 20 graus sul e 60 graus oeste é:",
+    "options": [
+      "20 graus norte e 60 graus leste.",
+      "20 graus sul e 120 graus leste.",
+      "20 graus norte e 120 graus leste.",
+      "70 graus norte e 120 graus oeste.",
+      "20 graus norte e 120 graus oeste."
+    ],
+    "answerIndex": 2,
+    "explanation": "Inverte-se a latitude para norte e faz-se 180 menos 60, igual a 120, invertendo o sentido para leste."
+  },
+  {
+    "id": "q-9",
+    "topic": "Horário de verão",
+    "question": "Sobre o antigo horário de verão brasileiro, extinto em 2019, é correto afirmar que ele:",
+    "options": [
+      "Atrasava o relógio em uma hora no inverno.",
+      "Mudava o fuso oficial de Brasília para UTC-2 o ano todo.",
+      "Era aplicado apenas nos estados do Norte.",
+      "Adiantava o relógio em uma hora para aproveitar a luz do fim do dia.",
+      "Reduzia a duração real do dia em uma hora."
+    ],
+    "answerIndex": 3,
+    "explanation": "Adiantava-se o relógio: 5 horas viravam 6, deslocando atividades para o período de luz."
+  },
+  {
+    "id": "q-10",
+    "topic": "Conta de voo",
+    "question": "Um voo sai de Brasília, UTC-3, às 20 horas, rumo a Lima, UTC-5, e dura 5 horas. A chegada, no horário local, é às:",
+    "options": [
+      "1 hora do dia seguinte.",
+      "3 horas do dia seguinte.",
+      "21 horas do mesmo dia.",
+      "18 horas do mesmo dia.",
+      "23 horas do mesmo dia."
+    ],
+    "answerIndex": 4,
+    "explanation": "Lima está duas horas atrás: 20 menos 2 é igual a 18; somando 5 horas de voo, chega-se às 23 horas."
+  },
+  {
+    "id": "q-11",
+    "topic": "Vocabulário",
+    "question": "Num texto de prova, a expressão América setentrional refere-se à porção:",
+    "options": [
+      "Sul do continente.",
+      "Norte do continente.",
+      "Leste do continente.",
+      "Oeste do continente.",
+      "Central e equatorial do continente."
+    ],
+    "answerIndex": 1,
+    "explanation": "Setentrional é sinônimo de norte; meridional, de sul."
+  },
+  {
+    "id": "q-12",
+    "topic": "Estações",
+    "question": "As estações do ano são causadas principalmente:",
+    "options": [
+      "Pela maior proximidade da Terra ao Sol no verão.",
+      "Pela rotação diária de oeste para leste.",
+      "Pela inclinação do eixo terrestre combinada com a translação.",
+      "Pela variação dos fusos horários ao longo do ano.",
+      "Pelo movimento das marés e das correntes oceânicas."
+    ],
+    "answerIndex": 2,
+    "explanation": "É a inclinação do eixo que faz cada hemisfério receber radiação desigual ao longo da órbita."
   }
 ]

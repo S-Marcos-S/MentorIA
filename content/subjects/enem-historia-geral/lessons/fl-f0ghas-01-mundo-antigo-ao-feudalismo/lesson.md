@@ -1,61 +1,45 @@
 # 01 - Mundo Antigo ao Feudalismo
 
-- Matéria/grupo: ENEM · História
-- Tema: 01 - Mundo Antigo ao Feudalismo
-- Duração estimada: 15 min
-- Flashcards cobertos: 106
-- Gerada em: 2026-12-11
+## 1. Intuição e Cenário Real
 
-Do **Mundo Antigo** ao **feudalismo**, esta aula percorre sociedades organizadas de formas muito diferentes. Veremos pólis gregas, conflitos e leis em Roma e, depois, uma ordem feudal de poder descentralizado. O fio condutor é quem manda, quem trabalha e quais direitos cada grupo possui.
+Entre uma pirâmide egípcia, uma assembleia ateniense, um senador romano e um servo trabalhando na terra do senhor feudal, há um fio condutor que o ENEM adora explorar: em cada sociedade, **quem manda, quem trabalha e quem tem direitos**. As respostas mudam radicalmente. No Egito, um faraó considerado deus comanda camponeses. Em Atenas, cidadãos votam diretamente, mas mulheres, escravos e estrangeiros ficam de fora. Em Roma, plebeus lutam séculos por leis escritas. Na Europa feudal, o rei quase não manda e cada senhor cobra tributos dos servos de sua terra.
 
-## Mundo Antigo: Oriente, Grécia e Roma
+Esta aula percorre esse arco, do **Mundo Antigo** ao **feudalismo**, sem decorar listas soltas: cada povo entra com sua forma de poder, sua economia e sua herança. Mesopotâmia, Egito e fenícios abrem o Oriente Antigo; Grécia e Roma formam a Antiguidade Clássica; bárbaros, bizantinos e árabes fazem a transição; e a sociedade feudal organiza a Europa medieval até sua crise abrir caminho para o mundo moderno.
 
-- **Mesopotâmia** significa “terra entre rios”: o **Tigre** e o **Eufrates**.
-- Sua sociedade reunia, nesta ordem, **rei, sacerdotes, chefes militares, comerciantes, servos, camponeses e escravos**.
-- O **Código de Hamurabi**, criado pelos **babilônios**, corresponde à expressão “olho por olho, dente por dente”.
-- Os **babilônios**, com **Nabucodonosor II** — não os assírios — foram responsáveis pela primeira **diáspora**, com a escravização de judeus.
-- Os **fenícios** ficavam no atual **Líbano** e em parte da **Síria**.
-- Os **egípcios** eram **politeístas**; a **mumificação** foi inventada e aprimorada por questões religiosas.
-- A sociedade egípcia entrou em decadência após sucessivas guerras contra **persas, macedônios e romanos**.
+## 2. Fundamentos Básicos
 
-- Os povos gregos eram **indo-europeus**: **aqueus, eólios, jônios e dóricos**.
-- As **pólis** eram **cidades-Estado** independentes, com governo próprio e autônomo; as principais foram **Esparta, Atenas e Tebas**.
-- No período **Clássico**, ocorreu o auge de **Atenas** como pólis.
-- **Atenas** era **democrática, cosmopolita, comercial e filosófica**.
-- Na democracia ateniense, **mulheres, escravos e estrangeiros não possuíam direitos políticos**.
-- A **Lei de Sólon** estabeleceu o **fim da escravidão por dívidas**.
-- **Esparta** era **militar, xenófoba, agrária e oligárquica**.
+A **Mesopotâmia**, terra entre rios, o **Tigre** e o **Eufrates**, no atual Iraque, foi ocupada por sumérios, acádios, assírios, babilônios e persas. Sua sociedade hierarquizada reunia rei, sacerdotes, chefes militares, comerciantes, servos, camponeses e escravos, com economia baseada no chamado **modo de produção asiático**, de forte controle estatal sobre a irrigação. Os **babilônios** criaram o **Código de Hamurabi**, leis escritas resumidas na expressão olho por olho, dente por dente, a lei de talião. Com **Nabucodonosor II**, os babilônios, e não os assírios, promoveram a primeira diáspora judaica, com a escravização de judeus. Os mesopotâmicos eram **politeístas** e deixaram heranças como o sistema sexagesimal, que ainda usamos nas horas e nos ângulos, e os jardins suspensos da Babilônia.
 
-- Na **monarquia**, a liderança cabia ao **rei e aos patrícios (senado)**.
-- O período **republicano** foi marcado por intensos confrontos entre **plebeus e patrícios**.
-- A **Lei das Doze Tábuas** estabeleceu **leis escritas**; a **Lei da Canuléia** permitiu o casamento entre plebeus e patrícios.
-- O **primeiro triunvirato** reuniu **Pompeu, Crasso e Júlio César**, sua principal figura.
-- **Júlio César** foi morto por senadores, a punhaladas, no interior do senado.
-- Os senadores deram a **Otávio** o título de **Augusto (deus)**, o que repercutiu negativamente entre os cristãos.
-- O **Jus Gentium** eram os direitos destinados aos **estrangeiros estabelecidos em Roma**.
-- O **Corpus Juris Civilis** eram os direitos destinados aos **cidadãos romanos**.
+O **Egito Antigo**, às margens do rio Nilo, tinha economia de agropecuária, comércio e transportes, sociedade comandada pelo faraó e religião **politeísta**, com deuses como Amon-Rá. A crença na vida após a morte explica a **mumificação**, inventada e aprimorada por motivos religiosos, e as pirâmides de Quéops, Quéfren e Miquerinos. A escrita era o **hieróglifo**, decifrado com ajuda da **Pedra de Roseta**, encontrada na época de Napoleão. O faraó **Amenófis IV** tentou impor o monoteísmo do deus Aton, exceção famosa. A decadência egípcia veio após sucessivas guerras e dominações de persas, macedônios e romanos. Os **fenícios**, no atual Líbano e parte da Síria, eram grandes comerciantes e navegadores, politeístas, e deixaram a maior herança cultural do Oriente: o **alfabeto fonético**, base dos alfabetos ocidentais.
 
-## Idade Média: transição e feudalismo
+Na **Grécia**, povos indo-europeus, aqueus, eólios, jônios e dóricos, organizaram-se em **pólis**, cidades-Estado independentes, com governo próprio e autônomo, como **Atenas**, **Esparta** e Tebas, no sul da península Balcânica, entre os mares Jônico e Egeu. A história grega divide-se em períodos Pré-Homérico, Homérico, Arcaico, Clássico e Helenístico. No Arcaico surgem as pólis e legisladores como **Drácon**, das primeiras leis escritas e severas, e **Sólon**, que pôs fim à escravidão por dívidas em Atenas. No **Clássico**, Atenas atinge o auge: democrática, cosmopolita, comercial e filosófica, com **democracia direta**, isonomia e isegoria, mas restrita aos cidadãos, homens livres nascidos na cidade e maiores de idade; **mulheres, escravos e estrangeiros não possuíam direitos políticos**. **Esparta**, ao contrário, era militar, xenófoba, agrária e oligárquica, sustentada pelo trabalho dos hilotas. As **Guerras Médicas** contra os persas uniram temporariamente os gregos e geraram a Liga de Delos; a **Guerra do Peloponeso**, entre Esparta e Atenas, enfraqueceu as pólis e abriu caminho para Alexandre, o Grande, no período Helenístico, quando Aristóteles foi seu professor e a cultura grega se espalhou pelo Oriente.
 
-- As principais tribos **bárbaras** eram **visigodos, vândalos, anglos e saxões, hérulos, vikings e francos**.
-- Os bárbaros entraram no território romano por **migrações**, como soldados e colonos, e por **invasões**, expulsando romanos de suas terras.
-- O **Império Bizantino** conquistou a **Península Itálica**, parte do **norte da África** e parte da **Península Ibérica**.
-- Entre os **árabes**, a principal figura foi **Maomé**, profeta e unificador do povo.
-- A **Idade Média** divide-se em **Alta** e **Baixa**; a Alta ocorreu entre os séculos **V e X**.
-- Grande parte das terras da Igreja teve origem bárbara e foi doada por **Pepino, o Breve**.
+## 3. Aprofundamento Técnico e Mecanismos
 
-- No **feudalismo**, o poder do rei era **descentralizado**: ele não controlava toda a sociedade.
-- A **Igreja Católica**, instituição centralizada, teve **grande influência** na organização da sociedade feudal.
-- O papel da **nobreza** era defender a **sociedade estamental**.
-- Os senhores feudais cobravam **banalidade, talha e corveia**.
-- Pelo **direito de mão morta**, as terras cultiváveis revertiam ao senhor feudal quando o servo morria sem deixar descendentes.
-- Os **servos** protagonizaram muitas revoltas, motivadas principalmente pela **fome**, devido à intensa cobrança de tributos.
-- Para a queda do feudalismo contribuíram o aparecimento da **classe burguesa**, a **Guerra dos Cem Anos** e as **Cruzadas**.
+![Diagrama do Mundo Antigo ao feudalismo: Oriente Antigo, Grécia, Roma, transição, feudalismo e crise](images/mundo-antigo-ao-feudalismo.webp)
+
+**Roma** passou por monarquia, república e império. Na **monarquia**, lideravam o rei e os patrícios do senado, numa sociedade de patrícios, clientes, plebeus e escravos. A **República** foi marcada por intensos confrontos entre **plebeus e patrícios**, que conquistaram direitos passo a passo: o **Tribunato da Plebe**, com poder de veto; a **Lei das Doze Tábuas**, que estabeleceu leis escritas; e a **Lei da Canuléia**, que permitiu o casamento entre plebeus e patrícios. Os irmãos Graco tentaram reformas sociais, como a lei agrária contra os latifúndios. A expansão romana e as disputas entre generais geraram os **triunviratos**: o primeiro, de Pompeu, Crasso e **Júlio César**, sua principal figura, assassinado a punhaladas por senadores; o segundo, de Otávio, Lépido e Marco Antônio, vencido por **Otávio**, que recebeu o título de **Augusto** e inaugurou o Império, com a **Pax Romana**. No direito, o **Jus Gentium** regulava relações com estrangeiros estabelecidos em Roma, e o **Corpus Juris Civilis**, compilado sob Justiniano já no Império Bizantino, sistematizou o direito romano. Em 395, Teodósio dividiu o império entre Ocidente e Oriente; em 476, Rômulo Augusto foi destronado e caiu o Império Romano do **Ocidente**.
+
+A transição medieval envolve vários atores. Os povos chamados **bárbaros**, visigodos, vândalos, anglos e saxões, hérulos, vikings e francos, entraram no território romano por **migrações**, como soldados e colonos, e por **invasões**, expulsando romanos de suas terras. O **Império Bizantino**, o Oriente romano com capital em Constantinopla, teve em **Justiniano** seu principal imperador, reconquistou a Península Itálica, parte do norte da África e parte da Península Ibérica, e ergueu a Igreja de Santa Sofia. Entre os **árabes**, **Maomé** foi profeta e unificador, com religião monoteísta registrada no Alcorão; dinastias como omíadas e abássidas expandiram o islã, e os árabes difundiram na Europa papel, bússola e pólvora, além de avanços em álgebra, medicina e astronomia. A batalha de **Poitiers**, vencida por Carlos Martel, conteve o avanço árabe na Europa ocidental, e grande parte das terras da Igreja teve origem em doações como a de **Pepino, o Breve**; seu filho **Carlos Magno** foi coroado imperador pelo papa Leão III em 800, restaurando simbolicamente o Império do Ocidente.
+
+A **Idade Média** divide-se em **Alta**, séculos V a X, de formação do feudalismo, e **Baixa**, séculos XI a XV, de sua crise e transformação. No **feudalismo**, o poder político era **descentralizado**: o rei não controlava toda a sociedade e cada senhor feudal tinha autonomia sobre sua propriedade, ligada por relações de **suserania e vassalagem**, em que o suserano concedia terras e o vassalo devia apoio militar e financeiro. A sociedade era **estamental**, dividida em clero, que orava e formava ideologicamente a sociedade; nobreza, que lutava e defendia a ordem; e servos, que trabalhavam e produziam a riqueza, com pouquíssima mobilidade social. A **Igreja Católica**, instituição centralizada e monoteísta, teve grande influência, monopolizando o saber e justificando a ordem feudal. A economia do feudo, palavra germânica para terras recebidas em recompensa, era agrária e de subsistência, com direito consuetudinário, baseado nos costumes locais.
+
+Os servos pagavam tributos pesados: a **talha**, porcentagem da produção a cada colheita; a **corveia**, trabalho gratuito nas terras do senhor, com produção integralmente dele; a **banalidade**, taxa pelo uso de fornos, moinhos e celeiros do senhor; além de regras como o **direito de mão morta**, que revertia as terras ao senhor quando o servo morria sem descendentes, e a proibição de casar sem autorização senhorial, segundo o costume. A principal motivação das revoltas servis foi a **fome**, gerada pela intensa cobrança. A queda do feudalismo foi preparada pelo renascimento comercial e urbano, com burgos, corporações de ofício e guildas, pelo aparecimento da **burguesia**, pelas **Cruzadas**, expedições militares e religiosas para tomar a Terra Santa que reabriram rotas comerciais, e pela crise do século XIV, com grande fome, **Peste Negra**, **Guerra dos Cem Anos** e crise metálica, que enfraqueceu senhores e fortaleceu reis, caminho para os Estados nacionais centralizados.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra a Antiguidade por comparação de modelos políticos e por heranças culturais. Atenas democrática contra Esparta militar, mas lembrando que a democracia ateniense excluía a maioria da população. Roma republicana contra o Império, com os direitos conquistados pelos plebeus. Oriente politeísta e teocrático contra o monoteísmo hebreu e, depois, cristão e islâmico. As trocas de nomes são a pegadinha favorita: Hamurabi é babilônio, diáspora é babilônia e não assíria, jardins suspensos são babilônios e não persas, Sólon acaba com a escravidão por dívidas e Drácon escreve as primeiras leis.
+
+Na Idade Média, a prova desmonta o senso comum de idade das trevas homogênea: houve ciência árabe, direito romano preservado em Bizâncio, universidades e renascimento urbano na Baixa Idade Média. Também troca os tributos feudais entre si, talha, corveia e banalidade, e testa a descentralização do poder contra a centralização da Igreja. E atenção à cronologia: Alta Idade Média é séculos V a X, Baixa é XI a XV; quem inverte os nomes perde a questão antes de ler as alternativas.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Uma questão apresenta dois textos: um descreve cidadãos votando diretamente na assembleia, outro descreve jovens treinados desde a infância para a guerra, numa sociedade fechada a estrangeiros. Pede-se identificar as pólis e uma característica comum. Primeiro, assembleia e voto direto indicam **Atenas**, democrática, comercial e filosófica. Depois, treinamento militar e xenofobia indicam **Esparta**, oligárquica e agrária. Por fim, a característica comum não é o regime, oposto nas duas, e sim a organização em **pólis**, cidades-Estado independentes e autônomas, sustentadas por trabalho escravo ou servil e com cidadania restrita. A alternativa que chama Esparta de democrática ou Atenas de igualitária para mulheres e escravos está errada nos dois sentidos. O método é esse: identificar pelo traço mais específico e só então buscar o elemento comum.
 
 ## Pontos-chave
 
-- **Mesopotâmia** era a terra entre o Tigre e o Eufrates; os **babilônios** criaram o Código de Hamurabi, e os egípcios eram politeístas.
-- As **pólis** gregas eram cidades-Estado independentes: **Atenas**, democrática e comercial, excluía mulheres, escravos e estrangeiros dos direitos políticos; **Esparta** era militar e oligárquica.
-- Em Roma, plebeus e patrícios se confrontaram na República; a **Lei das Doze Tábuas** estabeleceu leis escritas e a da **Canuléia** permitiu casamentos entre os dois grupos.
-- Os **bárbaros** entraram no território romano por migrações e invasões; a **Alta Idade Média** vai dos séculos V ao X.
-- No **feudalismo**, poder real descentralizado, Igreja centralizada e influente e tributos intensos sobre servos; burguesia, Guerra dos Cem Anos e Cruzadas ajudaram em sua queda.
+- Mesopotâmia entre Tigre e Eufrates: Hamurabi babilônio, diáspora babilônia; Egito politeísta do Nilo; fenícios criaram o alfabeto fonético.
+- Pólis gregas independentes: Atenas democrática e excludente, Esparta militar e oligárquica; Sólon pôs fim à escravidão por dívidas.
+- Roma: plebeus conquistaram leis escritas e direitos; César e os triunviratos levaram ao Império de Augusto.
+- Bárbaros entraram por migração e invasão; Bizâncio de Justiniano e árabes de Maomé marcaram a transição medieval.
+- Feudalismo: poder descentralizado, Igreja centralizada e influente, servos pagando talha, corveia e banalidade; crise com burguesia, Cruzadas e Peste Negra.
