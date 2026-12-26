@@ -16,19 +16,21 @@ private val AmoledSurfaceHigh = Color(0xFF121216)
 private val AmoledBorder = Color(0xFF1F1F26)
 private val AmoledTextPrimary = Color(0xFFF5F5F7)
 private val AmoledTextMuted = Color(0xFF8E8E98)
-private val AmoledIndigo = Color(0xFF5C7CFA)
-private val AmoledIndigoContainer = Color(0xFF182040)
+// Brand blue accent, shared by both themes (lighter step on black for contrast).
+private val AmoledBlue = Color(0xFF6EA8FF)
+private val AmoledBlueContainer = Color(0xFF12294D)
 private val AmoledTeal = Color(0xFF2DD4BF)
 
-// Editorial minimalist light palette inspired by MentorIA Stitch designs.
-private val PaperBackground = Color(0xFFF8F9FA)
+// Editorial minimalist light palette: grayish-white background so the white
+// cards and options stand out from it instead of blending into the same tone.
+private val PaperBackground = Color(0xFFE9ECF1)
 private val PaperCard = Color(0xFFFFFFFF)
-private val PaperSurfaceHigh = Color(0xFFF1F3F6)
-private val PaperBorder = Color(0xFFE5E7EB)
+private val PaperSurfaceHigh = Color(0xFFDEE3EA)
+private val PaperBorder = Color(0xFFD2D8E2)
 private val PaperInk = Color(0xFF111318)
-private val PaperMuted = Color(0xFF646B78)
-private val EditorialIndigo = Color(0xFF3B5BDB)
-private val EditorialIndigoContainer = Color(0xFFE8EDFF)
+private val PaperMuted = Color(0xFF5B6472)
+private val EditorialBlue = Color(0xFF2563EB)
+private val EditorialBlueContainer = Color(0xFFDCE7FD)
 private val EditorialTeal = Color(0xFF0F766E)
 
 @Immutable
@@ -74,10 +76,10 @@ private val LightExtendedColors = MentorIaExtendedColors(
 val LocalMentorIaColors = staticCompositionLocalOf { DarkExtendedColors }
 
 private val PureBlackDarkColorScheme = darkColorScheme(
-    primary = AmoledIndigo,
-    onPrimary = Color.White,
-    primaryContainer = AmoledIndigoContainer,
-    onPrimaryContainer = Color(0xFFD6E0FF),
+    primary = AmoledBlue,
+    onPrimary = Color(0xFF06142E),
+    primaryContainer = AmoledBlueContainer,
+    onPrimaryContainer = Color(0xFFCFE1FF),
     secondary = AmoledTeal,
     onSecondary = AmoledBlack,
     background = AmoledBlack,
@@ -96,10 +98,10 @@ private val PureBlackDarkColorScheme = darkColorScheme(
 )
 
 private val EditorialLightColorScheme = lightColorScheme(
-    primary = EditorialIndigo,
+    primary = EditorialBlue,
     onPrimary = Color.White,
-    primaryContainer = EditorialIndigoContainer,
-    onPrimaryContainer = Color(0xFF1E328A),
+    primaryContainer = EditorialBlueContainer,
+    onPrimaryContainer = Color(0xFF173A8A),
     secondary = EditorialTeal,
     onSecondary = Color.White,
     background = PaperBackground,
@@ -112,7 +114,7 @@ private val EditorialLightColorScheme = lightColorScheme(
     surfaceContainerLow = PaperBackground,
     surfaceContainerHigh = PaperSurfaceHigh,
     outline = PaperBorder,
-    outlineVariant = Color(0xFFEDF0F4),
+    outlineVariant = Color(0xFFDDE3EC),
     error = Color(0xFFDC2626),
     onError = Color.White,
 )

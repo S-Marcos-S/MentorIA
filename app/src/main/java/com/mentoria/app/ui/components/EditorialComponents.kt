@@ -83,6 +83,7 @@ fun EditorialCard(
     onClick: (() -> Unit)? = null,
     content: @Composable () -> Unit,
 ) {
+    val extended = MentorIaThemeDefaults.extended
     val shape = RoundedCornerShape(cornerRadius)
     Surface(
         modifier = modifier
@@ -92,7 +93,9 @@ fun EditorialCard(
         color = containerColor,
         border = BorderStroke(borderWidth, borderColor),
         tonalElevation = 0.dp,
-        shadowElevation = 0.dp,
+        // Soft shadow in the light theme lifts white cards off the grayish
+        // background; the AMOLED theme stays flat on pure black.
+        shadowElevation = if (extended.isPureBlackDark) 0.dp else 2.dp,
     ) {
         content()
     }
@@ -309,7 +312,7 @@ fun OfflineActionPill(
     }
 }
 
-fun parseHexColor(hex: String, fallback: Color = Color(0xFF5C7CFA)): Color {
+fun parseHexColor(hex: String, fallback: Color = Color(0xFF2563EB)): Color {
     return runCatching {
         val clean = hex.trim().removePrefix("#")
         val longVal = clean.toLong(16)
@@ -499,7 +502,7 @@ fun MarkdownEditorialContent(
     val primaryText = MaterialTheme.colorScheme.onBackground
     val secondaryText = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.88f)
     val accent = MaterialTheme.colorScheme.primary
-    val conceptLinkColor = if (extended.isPureBlackDark) Color(0xFF748FFC) else Color(0xFF3B5BDB)
+    val conceptLinkColor = MaterialTheme.colorScheme.primary
     var zoomedImage by remember { mutableStateOf<Pair<Any, String>?>(null) }
 
     Column(

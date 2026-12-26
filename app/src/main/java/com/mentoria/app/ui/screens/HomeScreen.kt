@@ -202,7 +202,7 @@ fun HomeScreen(
                     Text(
                         text = "MentorIA",
                         style = MaterialTheme.typography.headlineMedium,
-                        color = MaterialTheme.colorScheme.onBackground,
+                        color = MaterialTheme.colorScheme.primary,
                         maxLines = 1,
                         softWrap = false,
                     )

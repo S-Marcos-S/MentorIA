@@ -239,7 +239,7 @@ data class StudyPathChoice(
 
 @Serializable
 data class UserProgress(
-    val themeMode: ThemeMode = ThemeMode.DARK_AMOLED,
+    val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val fontScale: Float = 1.0f,
     val receiveBetaUpdates: Boolean = false,
     val lastSubjectId: String? = null,

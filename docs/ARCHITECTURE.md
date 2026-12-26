@@ -9,8 +9,8 @@ O aplicativo adota o modelo **Offline-First com Sincronização via GitHub**: to
 - **Linguagem:** Kotlin `2.0.20`
 - **UI & Animações:** Jetpack Compose (`BOM 2024.09.03`), Material 3, Navigation Compose (`2.8.2`) com transições de tela animadas bidirecionais (saída e entrada simultâneas via `slideIntoContainer` / `slideOutOfContainer` + `fadeIn` / `fadeOut`), navegação fluida por deslize horizontal entre abas principais (`HorizontalPager`) e gesto de puxar para atualizar (`PullToRefreshBox`)
 - **Tema Editorial Minimalista:**
-  - **Tema Escuro AMOLED:** fundo 100% preto puro (`#000000`), cartões `#0A0A0C` com bordas estilizadas por cor tema de matéria (`borderColor`, `borderWidth`), acento índigo `#5C7CFA`
-  - **Tema Claro Editorial:** fundo papel `#F8F9FA`, cartões `#FFFFFF` com bordas acentuadas por matéria, acento índigo `#3B5BDB`
+  - **Tema Escuro AMOLED:** fundo 100% preto puro (`#000000`), cartões `#0A0A0C` com bordas estilizadas por cor tema de matéria (`borderColor`, `borderWidth`), acento azul `#6EA8FF`
+  - **Tema Claro Editorial:** fundo branco acinzentado `#E9ECF1` para os cartões brancos `#FFFFFF` se destacarem, com sombra suave e acento azul `#2563EB`; padrão Sistema em novas instalações, seletor Sistema/Claro/Escuro no Perfil
 - **Rede & Serialização:** OkHttp `4.12.0` + Kotlinx Serialization `1.7.3`
 - **Áudio & Podcast Humanizado:** Media3 ExoPlayer `1.4.1` reproduzindo episódios em formato **Podcast de 2 apresentadores (Clara & Lucas)** sintetizados pelo motor híbrido no GitHub Actions (**Google Gemini Flash TTS Multi-Speaker** quando `GEMINI_API_KEY` está configurada, com fallback automático gratuito e ilimitado para **`edge-tts` 2 vozes — `pt-BR-ThalitaMultilingualNeural` + `pt-BR-AntonioNeural`** mixados via `ffmpeg` com pausas naturais e normalização `-16 LUFS`), além de fallback offline via Android `TextToSpeech` (`pt-BR`) e identificação visual dos falantes na transcrição sincronizada (destaque ponderado pelo tempo de fala de cada parágrafo, com rolagem automática durante a reprodução)
 - **Videoaulas Integradas:** Reprodutor oficial **YouTube IFrame Player** (`youtube-nocookie.com/embed`) via `WebView` sob demanda (sem bloqueio de anúncios, respeitando os Termos do YouTube e os criadores), com miniatura prévia via Coil, lista de videoaulas verificadas (`videos.json`), tela cheia horizontal via `WebChromeClient.onShowCustomView` (paisagem, barras do sistema ocultas, voltar restaura), atalho para abrir no app do YouTube e busca automática como alternativa
@@ -65,7 +65,7 @@ app/src/main/java/com/mentoria/app/
     │   ├── LessonQuizTab.kt           # Questões comentadas com feedback imediato e resumo de desempenho
     │   ├── ReviewScreen.kt            # Central de revisão rápida (estatísticas, flashcards e questões)
     │   ├── OfflineScreen.kt           # Gerenciador de aulas baixadas e espaço ocupado no dispositivo
-    │   └── SettingsScreen.kt          # Configurações: tema AMOLED/Claro/Sistema, atualizações in-app, canal beta e sync
+    │   └── SettingsScreen.kt          # Configurações: tema Sistema/Claro/Escuro, atualizações in-app, canal beta e sync
     ├── theme/
     │   ├── Theme.kt                   # Paletas Editorial Light e AMOLED Pure Black (#000000)
     │   └── Type.kt                    # Escala tipográfica editorial limpa

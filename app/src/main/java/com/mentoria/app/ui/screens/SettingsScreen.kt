@@ -125,9 +125,9 @@ fun SettingsScreen(
                             horizontalArrangement = Arrangement.spacedBy(8.dp),
                         ) {
                             SingleLinePill(
-                                label = "AMOLED",
-                                selected = progress.themeMode == ThemeMode.DARK_AMOLED,
-                                onClick = { viewModel.setThemeMode(ThemeMode.DARK_AMOLED) },
+                                label = "Sistema",
+                                selected = progress.themeMode == ThemeMode.SYSTEM,
+                                onClick = { viewModel.setThemeMode(ThemeMode.SYSTEM) },
                                 modifier = Modifier.weight(1f),
                             )
                             SingleLinePill(
@@ -137,9 +137,9 @@ fun SettingsScreen(
                                 modifier = Modifier.weight(1f),
                             )
                             SingleLinePill(
-                                label = "Sistema",
-                                selected = progress.themeMode == ThemeMode.SYSTEM,
-                                onClick = { viewModel.setThemeMode(ThemeMode.SYSTEM) },
+                                label = "Escuro",
+                                selected = progress.themeMode == ThemeMode.DARK_AMOLED,
+                                onClick = { viewModel.setThemeMode(ThemeMode.DARK_AMOLED) },
                                 modifier = Modifier.weight(1f),
                             )
                         }

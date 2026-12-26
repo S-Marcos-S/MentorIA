@@ -98,8 +98,9 @@ fun SoftGlassBottomBar(
     else Color.White.copy(alpha = 0.55f)
     val borderColor = if (isDark) Color.White.copy(alpha = 0.16f)
     else Color.Black.copy(alpha = 0.08f)
-    val capsuleColor = if (isDark) Color.White.copy(alpha = 0.14f)
-    else Color.Black.copy(alpha = 0.07f)
+    val capsuleColor = MaterialTheme.colorScheme.primary.copy(
+        alpha = if (isDark) 0.24f else 0.14f,
+    )
 
     Box(
         modifier = modifier
@@ -193,7 +194,7 @@ fun SoftGlassBottomBar(
                         label = "glassItemScale",
                     )
                     val tint = if (selected) {
-                        MaterialTheme.colorScheme.onBackground
+                        MaterialTheme.colorScheme.primary
                     } else {
                         MaterialTheme.colorScheme.onSurfaceVariant
                     }
