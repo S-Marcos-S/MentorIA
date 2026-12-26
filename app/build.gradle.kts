@@ -30,8 +30,8 @@ android {
         applicationId = "com.mentoria.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 21
-        versionName = "0.1.21"
+        versionCode = 22
+        versionName = "0.1.22"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -40,6 +40,7 @@ android {
 
         buildConfigField("String", "GITHUB_REPO", "\"S-Marcos-S/MentorIA\"")
         buildConfigField("String", "CONTENT_BRANCH", "\"$contentBranch\"")
+        buildConfigField("String", "R2_CONTENT_BASE_URL", "\"https://pub-28bcf44565a04f1ab414587bd1333486.r2.dev\"")
     }
 
     signingConfigs {

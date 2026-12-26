@@ -494,6 +494,7 @@ fun MarkdownEditorialContent(
     blocks: List<MarkdownBlock>,
     fontScale: Float,
     imageModels: Map<String, Any> = emptyMap(),
+    imageFallbackModels: Map<String, Any> = emptyMap(),
     isConceptWithLesson: ((String) -> Boolean)? = null,
     onConceptClick: ((String) -> Unit)? = null,
     modifier: Modifier = Modifier,
@@ -574,9 +575,14 @@ fun MarkdownEditorialContent(
                 }
 
                 is MarkdownBlock.ImageBlock -> {
-                    val model = imageModels[block.path]
+                    val primaryModel = imageModels[block.path]
                         ?: imageModels[block.path.substringAfterLast('/')]
                         ?: block.path
+                    val fallbackModel = imageFallbackModels[block.path]
+                        ?: imageFallbackModels[block.path.substringAfterLast('/')]
+                    var model by remember(primaryModel, fallbackModel) {
+                        mutableStateOf(primaryModel)
+                    }
                     EditorialCard(
                         modifier = Modifier.fillMaxWidth(),
                         cornerRadius = 14.dp,
@@ -589,6 +595,12 @@ fun MarkdownEditorialContent(
                         ) {
                             AsyncImage(
                                 model = model,
+                                onError = {
+                                    // Primary R2 image failed: retry from GitHub.
+                                    if (fallbackModel != null && model != fallbackModel) {
+                                        model = fallbackModel
+                                    }
+                                },
                                 contentDescription = block.caption,
                                 contentScale = ContentScale.FillWidth,
                                 modifier = Modifier

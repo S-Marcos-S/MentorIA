@@ -6,6 +6,7 @@ import android.os.Bundle
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import androidx.media3.common.MediaItem
+import androidx.media3.common.PlaybackException
 import androidx.media3.common.PlaybackParameters
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
@@ -60,11 +61,14 @@ class LessonAudioController(
     private var currentLessonId: String? = null
     private var paragraphStartFractions: List<Double> = emptyList()
     private var onLessonCompleted: (() -> Unit)? = null
+    private var fallbackAudioUrl: String? = null
+    private var fallbackTried = false
 
     fun loadLessonAudio(
         lessonId: String,
         localAudioPath: String?,
         remoteAudioUrl: String?,
+        remoteAudioFallbackUrl: String? = null,
         transcriptText: String?,
         fallbackMarkdown: String?,
         onCompleted: () -> Unit = {},
@@ -73,6 +77,8 @@ class LessonAudioController(
         stopAll()
         currentLessonId = lessonId
         onLessonCompleted = onCompleted
+        fallbackAudioUrl = remoteAudioFallbackUrl?.takeIf { it.isNotBlank() && it != remoteAudioUrl }
+        fallbackTried = false
 
         val rawScript = transcriptText?.takeIf { it.isNotBlank() } ?: fallbackMarkdown.orEmpty()
         val paragraphs = extractCleanParagraphs(rawScript)
@@ -193,6 +199,20 @@ class LessonAudioController(
             setMediaItem(MediaItem.fromUri(uri))
             playbackParameters = PlaybackParameters(_state.value.speed)
             addListener(object : Player.Listener {
+                override fun onPlayerError(error: PlaybackException) {
+                    val fallback = fallbackAudioUrl
+                    if (!fallbackTried && !fallback.isNullOrBlank()) {
+                        // Primary R2 source failed: retry once from GitHub.
+                        fallbackTried = true
+                        val position = currentPosition.coerceAtLeast(0L)
+                        val shouldPlay = playWhenReady
+                        setMediaItem(MediaItem.fromUri(fallback))
+                        prepare()
+                        if (position > 0L) seekTo(position)
+                        playWhenReady = shouldPlay
+                    }
+                }
+
                 override fun onIsPlayingChanged(isPlaying: Boolean) {
                     _state.update { it.copy(isPlaying = isPlaying) }
                 }

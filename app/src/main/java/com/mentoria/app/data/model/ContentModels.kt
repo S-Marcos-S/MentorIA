@@ -129,11 +129,13 @@ data class LessonBundle(
     val voiceTranscript: String?,
     val localAudioPath: String?,
     val remoteAudioUrl: String?,
+    val remoteAudioFallbackUrl: String? = null,
     val mindMap: MindMapData?,
     val flashcards: List<FlashcardItem>,
     val questions: List<QuestionItem>,
     val videos: List<VideoItem> = emptyList(),
     val imageModels: Map<String, Any> = emptyMap(),
+    val imageFallbackModels: Map<String, Any> = emptyMap(),
     val isOffline: Boolean,
 )
 

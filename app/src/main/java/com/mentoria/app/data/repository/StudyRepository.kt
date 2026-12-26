@@ -28,7 +28,7 @@ import java.util.Locale
 /**
  * Single source of truth for MentorIA study content.
  * Loads instantly from local cache or bundled seed manifest, syncs new AI
- * lessons from GitHub, and downloads complete per-lesson offline bundles.
+ * lessons from Cloudflare R2 with GitHub fallback, and downloads complete per-lesson offline bundles.
  */
 class StudyRepository(
     private val context: Context,
@@ -241,22 +241,29 @@ class StudyRepository(
             } ?: emptyList()
 
             val localAudio = storage.getLocalAudioFile(lesson.id)?.absolutePath
-            val remoteAudio = lesson.audioUrl?.takeIf { it.isNotBlank() }
-                ?: lesson.audioFile?.takeIf { it.isNotBlank() }?.let { remote.buildRawUrl(it) }
+            val audioSource = lesson.audioUrl?.takeIf { it.isNotBlank() }
+                ?: lesson.audioFile?.takeIf { it.isNotBlank() }
+            val remoteAudio = audioSource?.let { remote.primaryUrlFor(it) }
+            val remoteAudioFallback = audioSource?.let { remote.fallbackUrlFor(it) }
 
-            val imageModels = buildMap<String, Any> {
-                val lessonLocalDir = storage.lessonDir(lesson.id)
-                for (remoteImgPath in lesson.imageFiles) {
-                    val fileName = remoteImgPath.substringAfterLast('/')
-                    val relativeKey = "images/$fileName"
-                    val localImg = File(lessonLocalDir, relativeKey)
-                    val resolved: Any = if (isOffline && localImg.isFile) {
-                        localImg
-                    } else {
-                        remote.buildRawUrl(remoteImgPath)
-                    }
-                    put(relativeKey, resolved)
-                    put(fileName, resolved)
+            val imageModels = mutableMapOf<String, Any>()
+            val imageFallbackModels = mutableMapOf<String, Any>()
+            val lessonLocalDir = storage.lessonDir(lesson.id)
+            for (remoteImgPath in lesson.imageFiles) {
+                val fileName = remoteImgPath.substringAfterLast('/')
+                val relativeKey = "images/$fileName"
+                val localImg = File(lessonLocalDir, relativeKey)
+                val resolved: Any = if (isOffline && localImg.isFile) {
+                    localImg
+                } else {
+                    remote.buildContentUrl(remoteImgPath)
+                }
+                imageModels[relativeKey] = resolved
+                imageModels[fileName] = resolved
+                if (!(isOffline && localImg.isFile)) {
+                    val fallback = remote.buildRawUrl(remoteImgPath)
+                    imageFallbackModels[relativeKey] = fallback
+                    imageFallbackModels[fileName] = fallback
                 }
             }
 
@@ -266,11 +273,13 @@ class StudyRepository(
                 voiceTranscript = voiceMd,
                 localAudioPath = localAudio,
                 remoteAudioUrl = remoteAudio,
+                remoteAudioFallbackUrl = remoteAudioFallback,
                 mindMap = mindMap,
                 flashcards = flashcards,
                 questions = questions,
                 videos = videos,
                 imageModels = imageModels,
+                imageFallbackModels = imageFallbackModels,
                 isOffline = isOffline,
             )
             memoryCache[lesson.id] = bundle

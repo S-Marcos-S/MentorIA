@@ -3,7 +3,7 @@
 ## Visão Geral
 O **MentorIA** é um aplicativo Android nativo desenvolvido em **Kotlin** e **Jetpack Compose (Material 3)** com arquitetura orientada a recursos (*feature-first*) e padrão **MVVM + Unidirectional Data Flow (StateFlow)**.
 
-O aplicativo adota o modelo **Offline-First com Sincronização via GitHub**: todas as aulas (texto editorial, áudio/roteiro TTS, mapa mental interativo, flashcards e questões comentadas) são hospedadas em `content/` no repositório GitHub e indexadas por `content/manifest.json`. Cada aula pode ser baixada integralmente com um toque para acesso 100% offline.
+O aplicativo adota o modelo **Offline-First com conteúdo no Cloudflare R2 e reserva no GitHub**: todas as aulas (texto editorial, áudio/roteiro TTS, mapa mental interativo, flashcards e questões comentadas) são versionadas em `content/` no repositório GitHub, sincronizadas para o bucket público Cloudflare R2 `mentoria-content` por `scripts/sync_content_to_r2.py` e indexadas por `content/manifest.json`; o aplicativo baixa primeiro do R2 e cai automaticamente para o GitHub (branch configurada, depois `main`, e a release de áudios) se o R2 falhar. Cada aula pode ser baixada integralmente com um toque para acesso 100% offline.
 
 ## Stack Tecnológica
 - **Linguagem:** Kotlin `2.0.20`
@@ -36,9 +36,9 @@ app/src/main/java/com/mentoria/app/
 │   │   ├── ConceptWikiModels.kt       # Modelos @Serializable de conceitos enciclopédicos e normalizador fonético
 │   │   └── ContentModels.kt           # Modelos @Serializable do manifesto, aulas, vídeos, mapas, flashcards, questões e estado
 │   ├── remote/
-│   │   └── GitHubContentClient.kt     # Cliente HTTP para GitHub Raw (manifesto, JSON/Markdown e stream de áudio)
+│   │   └── GitHubContentClient.kt     # Cliente HTTP de conteúdo: R2 primário, GitHub Raw/release como fallback
 │   ├── repository/
-│   │   └── StudyRepository.kt         # Fonte única da verdade (seed em assets + cache + GitHub + índice wiki de conceitos)
+│   │   └── StudyRepository.kt         # Fonte única da verdade (seed em assets + cache + R2/GitHub + índice wiki de conceitos)
 │   └── update/
 │       └── AppUpdateManager.kt        # Verificação de releases (estável/beta), download de APK e instalação via FileProvider
 └── ui/
@@ -75,8 +75,8 @@ app/src/main/java/com/mentoria/app/
 ```
 
 ## Fluxo de Dados (Offline-First)
-1. Ao abrir o aplicativo (ou retornar do segundo plano via `ON_RESUME`), `MainViewModel` carrega o manifesto local em cache/assets e sincroniza com o GitHub. `NewLessonsDetector` compara os IDs do catálogo atual com `seenLessonIds` salvos em `ProgressStore`: qualquer aula nova acumulada desde a última visita dispara `NewLessonsBanner`, adiciona os IDs a `unreadNewLessonIds` e exibe o selo visual **"Nova"** nas matérias e aulas correspondentes. Assim que cada aula inédita é aberta ou estudada, o selo é removido automaticamente em tempo real.
-2. Ao abrir uma aula em `LessonHubScreen`, o repositório verifica primeiro `OfflineStorageManager`: se a aula estiver baixada, abre 100% do disco local sem rede (incluindo imagens didáticas, áudio e metadados de `videos.json`); caso contrário, busca os recursos sob demanda do GitHub.
+1. Ao abrir o aplicativo (ou retornar do segundo plano via `ON_RESUME`), `MainViewModel` carrega o manifesto local em cache/assets e sincroniza com o R2 (fallback GitHub). `NewLessonsDetector` compara os IDs do catálogo atual com `seenLessonIds` salvos em `ProgressStore`: qualquer aula nova acumulada desde a última visita dispara `NewLessonsBanner`, adiciona os IDs a `unreadNewLessonIds` e exibe o selo visual **"Nova"** nas matérias e aulas correspondentes. Assim que cada aula inédita é aberta ou estudada, o selo é removido automaticamente em tempo real.
+2. Ao abrir uma aula em `LessonHubScreen`, o repositório verifica primeiro `OfflineStorageManager`: se a aula estiver baixada, abre 100% do disco local sem rede (incluindo imagens didáticas, áudio e metadados de `videos.json`); caso contrário, busca os recursos sob demanda do R2, com fallback automático para o GitHub.
 3. Ao tocar em **Baixar**, `StudyRepository.downloadLesson` baixa todos os recursos presentes na aula (`lesson.md`, `voice.md`, áudio, imagens em `images/`, `mindmap.json`, `flashcards.json`, `questions.json` e `videos.json`) exibindo progresso em tempo real e registrando a aula no índice offline local. Os vídeos do YouTube são reproduzidos sob demanda online via player oficial embutido.
 4. `AppUpdateManager` consulta periodicamente a GitHub Releases API respeitando a preferência **Receber atualizações beta** (`receiveBetaUpdates`), baixa o APK para o cache local (`cache/updates/`) e dispara o instalador nativo do Android via `FileProvider`.
 5. O cronograma ENEM completo fica versionado em `content/curriculum/cronograma_enem.json` e `content/curriculum/progress.json`, alimentando a geração recorrente de aulas completas (texto progressivo, áudio neural em `media-audio-v1`, imagens científicas/fórmulas, videoaulas verificadas do YouTube, mapa mental, flashcards e questões).

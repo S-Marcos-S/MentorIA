@@ -158,6 +158,7 @@ fun LessonTextTab(
                     blocks = contentBlocks,
                     fontScale = fontScale,
                     imageModels = bundle.imageModels,
+                    imageFallbackModels = bundle.imageFallbackModels,
                     isConceptWithLesson = onHasConceptLesson,
                     onConceptClick = { term ->
                         activeConcept = onResolveConcept?.invoke(term)

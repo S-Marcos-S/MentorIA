@@ -254,6 +254,7 @@ class LessonViewModel(
             lessonId = bundle.lesson.id,
             localAudioPath = bundle.localAudioPath,
             remoteAudioUrl = bundle.remoteAudioUrl,
+            remoteAudioFallbackUrl = bundle.remoteAudioFallbackUrl,
             transcriptText = bundle.voiceTranscript,
             fallbackMarkdown = bundle.writtenMarkdown,
             onCompleted = {

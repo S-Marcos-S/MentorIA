@@ -10,12 +10,14 @@ import java.io.IOException
 import java.util.concurrent.TimeUnit
 
 /**
- * Fetches MentorIA content files directly from GitHub Raw with automatic
- * fallback from the configured branch to main.
+ * Fetches MentorIA content from the Cloudflare R2 public bucket first, with
+ * automatic fallback to GitHub Raw (configured branch, then main) and to the
+ * original GitHub media release URL for lesson audio.
  */
 class GitHubContentClient(
     private val repoSlug: String = BuildConfig.GITHUB_REPO,
     private val primaryBranch: String = BuildConfig.CONTENT_BRANCH,
+    private val r2BaseUrl: String = BuildConfig.R2_CONTENT_BASE_URL,
 ) {
     private val httpClient: OkHttpClient = OkHttpClient.Builder()
         .connectTimeout(15, TimeUnit.SECONDS)
@@ -27,6 +29,20 @@ class GitHubContentClient(
         val cleanPath = relativePath.trimStart('/')
         return "https://raw.githubusercontent.com/$repoSlug/$branch/$cleanPath"
     }
+
+    /** Primary public R2 URL for a repository-relative content path. */
+    fun buildContentUrl(relativePath: String): String {
+        val cleanPath = relativePath.trimStart('/')
+        return "${r2BaseUrl.trimEnd('/')}/$cleanPath"
+    }
+
+    /** Primary R2 URL for a relative path or a known GitHub content/audio URL. */
+    fun primaryUrlFor(urlOrRelativePath: String): String =
+        buildCandidateUrls(urlOrRelativePath).first()
+
+    /** GitHub fallback URL for a relative path or a known GitHub URL, if any. */
+    fun fallbackUrlFor(urlOrRelativePath: String): String? =
+        buildCandidateUrls(urlOrRelativePath).getOrNull(1)
 
     suspend fun fetchText(relativePath: String): String = withContext(Dispatchers.IO) {
         val urls = buildCandidateUrls(relativePath)
@@ -57,11 +73,7 @@ class GitHubContentClient(
         targetFile: File,
         onProgress: (Long, Long) -> Unit = { _, _ -> },
     ) = withContext(Dispatchers.IO) {
-        val urls = if (urlOrRelativePath.startsWith("http://") || urlOrRelativePath.startsWith("https://")) {
-            listOf(urlOrRelativePath)
-        } else {
-            buildCandidateUrls(urlOrRelativePath)
-        }
+        val urls = buildCandidateUrls(urlOrRelativePath)
 
         var lastError: IOException? = null
         for (url in urls) {
@@ -105,12 +117,26 @@ class GitHubContentClient(
         throw lastError ?: IOException("Failed to download $urlOrRelativePath")
     }
 
-    private fun buildCandidateUrls(relativePath: String): List<String> {
-        val primary = buildRawUrl(relativePath, primaryBranch)
-        return if (primaryBranch != "main") {
-            listOf(primary, buildRawUrl(relativePath, "main"))
-        } else {
-            listOf(primary)
+    private fun buildCandidateUrls(urlOrRelativePath: String): List<String> {
+        val value = urlOrRelativePath.trim()
+        if (value.startsWith("http://") || value.startsWith("https://")) {
+            // Lesson audio lives in the bucket as audio/<file>, mirroring the
+            // GitHub media release asset name recorded in the manifest.
+            val releaseMarker = "/releases/download/"
+            if (value.contains(releaseMarker) && value.substringBefore('?').endsWith(".mp3")) {
+                val fileName = value.substringBefore('?').substringAfterLast('/')
+                return listOf(buildContentUrl("audio/$fileName"), value)
+            }
+            val rawPrefix = "https://raw.githubusercontent.com/$repoSlug/"
+            if (value.startsWith(rawPrefix)) {
+                val afterRepo = value.removePrefix(rawPrefix)
+                val relativePath = afterRepo.substringAfter('/', "")
+                if (relativePath.isNotBlank()) return buildCandidateUrls(relativePath)
+            }
+            return listOf(value)
         }
+        val candidates = mutableListOf(buildContentUrl(value), buildRawUrl(value, primaryBranch))
+        if (primaryBranch != "main") candidates += buildRawUrl(value, "main")
+        return candidates.distinct()
     }
 }

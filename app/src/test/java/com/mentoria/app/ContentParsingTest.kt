@@ -6,6 +6,7 @@ import com.mentoria.app.data.model.ConceptWikiNormalizer
 import com.mentoria.app.data.model.ContentManifest
 import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.LessonProgress
+import com.mentoria.app.data.remote.GitHubContentClient
 import com.mentoria.app.data.update.AppUpdateManager
 import com.mentoria.app.data.update.GitHubReleaseAssetDto
 import com.mentoria.app.data.update.GitHubReleaseDto
@@ -502,5 +503,25 @@ class ContentParsingTest {
         val borderColor = parseHexColor(subjectAccentHex)
         assertEquals(Color(0xFF2B8A3E), borderColor)
     }
-}
 
+    @Test
+    fun contentUrlsPreferR2WithGitHubFallback() {
+        val client = GitHubContentClient(
+            repoSlug = "S-Marcos-S/MentorIA",
+            primaryBranch = "test",
+            r2BaseUrl = "https://example.r2.dev",
+        )
+        assertEquals(
+            "https://example.r2.dev/content/manifest.json",
+            client.primaryUrlFor("content/manifest.json"),
+        )
+        assertEquals(
+            "https://raw.githubusercontent.com/S-Marcos-S/MentorIA/test/content/manifest.json",
+            client.fallbackUrlFor("content/manifest.json"),
+        )
+        val releaseAudio =
+            "https://github.com/S-Marcos-S/MentorIA/releases/download/media-audio-v1/lesson-1.mp3"
+        assertEquals("https://example.r2.dev/audio/lesson-1.mp3", client.primaryUrlFor(releaseAudio))
+        assertEquals(releaseAudio, client.fallbackUrlFor(releaseAudio))
+    }
+}
