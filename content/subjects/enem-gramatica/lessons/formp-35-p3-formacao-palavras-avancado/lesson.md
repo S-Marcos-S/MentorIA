@@ -1,0 +1,51 @@
+# 35.3 - Estrutura e Formação das Palavras (Avançado)
+
+## 1. Intuição e Cenário Real
+
+Derivação e composição explicam a maior parte do vocabulário, mas não tudo. De onde vem **automóvel**, que mistura grego e latim? E **tique-taque**, que imita o relógio? E **foto**, **ENEM**, **show** e **viralizar**? Cada uma dessas palavras nasceu por um caminho diferente, e reconhecer o caminho ajuda a entender o sentido, o registro e o efeito que a palavra produz num texto. É esse mapa completo da criação vocabular que fecha o estudo da formação das palavras.
+
+Nesta parte avançada, vamos estudar os **outros processos de formação**: hibridismo, onomatopeia, abreviação, siglas e acrônimos, estrangeirismo e neologismo. Depois, vamos montar o repertório de **prefixos e sufixos gregos e latinos** mais produtivos, aqueles que permitem deduzir o sentido de termos técnicos e de palavras raras, habilidade que o ENEM cobra em textos de ciências, de tecnologia e de literatura.
+
+## 2. Fundamentos Básicos
+
+O **hibridismo** forma palavras com elementos de línguas diferentes: **automóvel** junta auto, do grego, com móvel, do latim; **televisão** junta tele, do grego, com visão, do latim; **burocracia** junta buro, do francês, com cracia, do grego; **sociologia** junta socio, do latim, com logia, do grego. É processo comum no vocabulário técnico e científico, criado à medida que novas realidades precisavam de nome. A **onomatopeia** cria palavras pela imitação de sons: **tique-taque**, **miau**, **cocoricó**, **zumbido**, **pum**, **au-au**. Dela derivam verbos e substantivos como miar e zumbir, e seu efeito típico em textos literários e publicitários é sonoro e expressivo.
+
+A **abreviação**, ou redução, encurta uma palavra existente mantendo o sentido: **foto** de fotografia, **moto** de motocicleta, **cine** de cinema, **pneu** de pneumático. Não confunda com abreviatura gráfica, como pág. ou dr., que é apenas escrita resumida e se lê por extenso. As **siglas** formam-se das letras iniciais de um nome: **ENEM**, **IBGE**, **ONU**. Quando a sigla se pronuncia como palavra comum, é **acrônimo**, como **radar** e **laser**, hoje escritos em minúsculas de tão incorporados ao vocabulário. O **estrangeirismo** é o empréstimo de palavra de outra língua: **show** e **futebol** vieram do inglês, **abajur** do francês, **xampu** também do inglês. Alguns empréstimos se aportuguesam na grafia e na pronúncia; outros mantêm a forma estrangeira e marcam registro ou prestígio no texto.
+
+O **neologismo** é a palavra nova ou o sentido novo de palavra antiga. O neologismo **formal** cria uma forma nova, por derivação, composição ou empréstimo: **viralizar**, **deletar**, **tuiteiro**. O neologismo **semântico** atribui sentido novo a forma conhecida: **navegar** passou a significar percorrer a internet, **vírus** passou a nomear programa malicioso, **curtir** passou a indicar aprovação em rede social. Seu oposto é o **arcaísmo**, palavra ou sentido antigo, caído em desuso, como **vossa mercê**, que o tempo reduziu até virar **você**, exemplo de como os processos se combinam na história da língua.
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+O repertório grego e latino é a ferramenta avançada de leitura. Prefixos gregos frequentes: **anti-**, contra, em antibiótico; **auto-**, por si mesmo, em automóvel; **bio-**, vida, em biologia; **cron-**, tempo, em cronômetro; **geo-**, terra, em geografia; **hidro-**, água, em hidrelétrica; **micro-**, pequeno, e **macro-**, grande; **poli-**, muitos, em poliglota; **tele-**, longe, em telefone e televisão; **termo-**, calor, em termômetro. Sufixos gregos: **-logia**, estudo, em sociologia; **-grafia**, escrita ou descrição, em geografia; **-metro**, medida, em cronômetro; **-cracia**, governo ou poder, em democracia e burocracia; **-fobia**, medo ou aversão, em claustrofobia; **-filia**, afinidade, em bibliofilia.
+
+![Diagrama dos outros processos de formação: hibridismo, onomatopeia, abreviação, siglas, estrangeirismo e neologismo](images/outros_processos.webp)
+
+Do latim vêm prefixos como **ante-**, antes, em anteontem; **inter-**, entre, em internacional; **intra-**, dentro, em intramuros; **multi-**, muitos, em multimídia; **retro-**, para trás, em retrovisor; **semi-**, metade, em semicírculo; **sub-**, abaixo, em subsolo; **super-** e **supra-**, acima, em supermercado e supranacional; **trans-**, através, em transatlântico; **ultra-**, além, em ultrassom. E sufixos latinos produtivos: **-ção**, ação ou resultado, em produção; **-dade**, qualidade, em lealdade; **-eiro**, profissão ou relação, em pedreiro; **-mento**, ação ou instrumento, em nascimento; **-oso**, cheio de, em carinhoso; **-ável** e **-ível**, possibilidade, em amável e visível; **-izar**, tornar ou fazer, em viralizar e digitalizar.
+
+O mecanismo de uso é a dedução controlada: diante de palavra desconhecida, separe os elementos reconhecíveis, monte uma hipótese de sentido e confirme pelo contexto da frase. **Hidrelétrica** se lê como hidro, água, mais elétrica: eletricidade gerada pela água. **Poliglota** se lê como poli, muitos, mais glota, línguas: quem fala muitas línguas. A hipótese morfológica não substitui o contexto, mas reduz drasticamente o número de sentidos possíveis, e é exatamente essa redução que as questões de vocabulário do ENEM recompensam.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+No ENEM, os outros processos aparecem sobretudo em leitura de texto: um anúncio usa onomatopeia para criar efeito sonoro, uma crônica inventa um neologismo bem-humorado, um texto científico emprega termos gregos que podem ser deduzidos pelas partes. A banca também explora o estrangeirismo como marca de registro, de época ou de crítica ao consumismo, e o neologismo semântico como prova de que a língua muda com a tecnologia e com os costumes.
+
+As pegadinhas do nível avançado são de fronteira. A primeira é chamar de derivação o que é hibridismo: automóvel não deriva de uma base única portuguesa, mistura elementos de línguas diferentes. A segunda é confundir abreviação com abreviatura: foto é palavra nova, pronunciada como está escrita; pág. é só escrita resumida de página. A terceira é tratar toda palavra nova como neologismo formal, esquecendo o semântico: navegar na internet não criou forma nova, criou sentido novo. A quarta é supor que estrangeirismo é erro de português: empréstimo é processo normal de todas as línguas, e a questão costuma cobrar o efeito do uso, não uma condenação. A quinta é decorar prefixos sem conferir o contexto, pois um mesmo elemento pode ter valores diferentes, como in- de negação em infeliz e in- de movimento para dentro em incluir.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Vamos analisar um pequeno anúncio inventado: **O novo XPhone é ultrarrápido: você clica, ele zumbe de alegria e suas fotos viralizam num tique-taque.** Primeira palavra, **ultrarrápido**: prefixo latino ultra-, além, sobre rápido, derivação prefixal com valor de intensidade extrema, típico da publicidade. Segunda, **zumbe**: forma do verbo zumbir, derivado da onomatopeia zum, que imita o som de inseto ou de motor, aqui usada metaforicamente para a vibração do aparelho. Terceira, **fotos**: abreviação de fotografias, marca de linguagem cotidiana e informal do anúncio.
+
+Quarta, **viralizam**: neologismo formal criado com o sufixo -izar sobre viral, palavra que por sua vez ganhou sentido novo, o neologismo semântico ligado à propagação rápida em rede. Quinta, **tique-taque**: onomatopeia do relógio, usada para indicar rapidez, num piscar de olhos. Em uma única frase publicitária, convivem derivação, onomatopeia, abreviação e neologismo formal e semântico, e cada processo contribui para o tom jovem, rápido e informal que o anúncio quer produzir. É assim que a banca lê a formação das palavras: não como etiqueta decorada, mas como efeito de sentido no texto.
+
+Com isso, o ciclo se fecha: estrutura das peças, processos principais e processos secundários formam um único sistema de criação vocabular. Quem domina esse sistema lê palavras novas sem medo, porque sabe desmontá-las, reconhecer a origem das peças e confirmar o sentido pelo contexto.
+
+Um olhar histórico ajuda a entender por que o vocabulário português tem tantas camadas. A base é latina, herdada do latim falado na Península Ibérica, mas sobre ela se depositaram empréstimos de muitas épocas: do árabe vieram **azeite**, **açúcar** e **oxalá**; do tupi, **pipoca**, **mandioca** e **jacaré**; das línguas africanas, **quitanda**, **cafuné** e **moleque**; do francês, **abajur** e **batom**; do inglês, a camada mais recente, **futebol**, **show** e o vocabulário da informática. Cada camada registra um contato histórico, e reconhecer a origem de uma palavra é também ler a história dos falantes que a trouxeram. Nas questões de variação linguística e de interpretação, essa leitura histórica costuma ser o pano de fundo: a banca apresenta palavras de origens diferentes para testar se o candidato percebe época, registro e identidade cultural no vocabulário do texto.
+
+Também vale notar que neologismo não é fenômeno só da internet. Toda época cria palavras para suas novidades: **trem** já foi novidade, **telefone** foi criado com elementos gregos para nomear o aparelho novo, e **saudade** ganhou fama mundial como palavra difícil de traduzir. O que a era digital mudou foi a velocidade: uma forma criada hoje pode estar em milhões de telas amanhã, e o dicionário, que antes registrava o uso consolidado de décadas, agora acompanha criações de poucos anos. Para a prova, a lição é estável: palavra nova não é palavra errada, e o caminho para entendê-la continua sendo desmontar as peças, reconhecer o processo e confirmar o sentido pelo contexto.
+
+## Pontos-chave
+
+- Hibridismo mistura elementos de línguas diferentes: automóvel, televisão, burocracia.
+- Onomatopeia imita sons; abreviação encurta a palavra e vira vocábulo novo, como foto e moto.
+- Siglas nascem das iniciais; acrônimos como radar e laser já se pronunciam como palavras comuns.
+- Neologismo formal cria forma nova; neologismo semântico cria sentido novo, como navegar e vírus.
+- Prefixos e sufixos gregos e latinos permitem deduzir sentidos, sempre confirmados pelo contexto.

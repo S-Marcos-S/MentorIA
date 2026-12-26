@@ -1,47 +1,46 @@
-# 10 - Estrutura Terrestre - Atmosfera
+# 05 - Estrutura Terrestre - Atmosfera
 
-- Matéria/grupo: ENEM · Geografia
-- Tema: 10 - Estrutura Terrestre - Atmosfera
-- Duração estimada: 12 min
-- Flashcards cobertos: 101
-- Gerada em: 2026-12-11
+## 1. Intuição e Cenário Real
 
-A **atmosfera** se organiza em camadas com características próprias, ligadas aos fenômenos do tempo e ao clima urbano. Veremos também o **efeito estufa**, a **poluição atmosférica** e as principais **fontes energéticas**. O foco final será o **petróleo** e suas crises.
+Você respira na camada mais fina e agitada da atmosfera, aquela onde nascem nuvens, frentes frias e tempestades. Acima dela, uma camada com ozônio filtra a radiação ultravioleta; mais acima, meteoros queimam; ainda mais acima, auroras colorem o céu polar e satélites orbitam num ar quase inexistente. A atmosfera é um prédio de andares com temperaturas que sobem e descem alternadamente, e cada andar tem uma função que o ENEM cobra.
 
-## Camadas da atmosfera
+Esta aula junta três assuntos que os cartões originais misturavam: a **estrutura em camadas** da atmosfera; os **problemas atmosféricos**, efeito estufa agravado, camada de ozônio, chuva ácida, ilhas de calor e inversão térmica; e as **fontes de energia** ligadas à poluição, com petróleo, gás natural, carvão, álcool, xisto e as crises do petróleo. O fio condutor é simples: queimar combustível fóssil altera a composição do ar, e o ar alterado volta sobre o clima, a saúde e a economia.
 
-- **Camadas:** **troposfera**, **estratosfera**, **mesosfera**, **termosfera** e **exosfera**.
-- **Troposfera:** camada mais **baixa**; nela se limitam os **fenômenos meteorológicos** e é a única que possibilita a **respiração normal**.
-- **Tropopausa:** limite entre troposfera e estratosfera, a distância **variável** da Terra, com **pequenas variações climáticas**.
-- **Estratosfera:** pouca quantidade de **vapor d'água e nuvens**; o ar se movimenta **horizontalmente** e nela voam **aviões supersônicos**.
-- **Mesosfera:** concentra grandes quantidades de átomos de **ferro**; a **mesopausa** fica entre ela e a termosfera.
-- **Termosfera:** principais componentes são **hélio, nitrogênio e oxigênio**; nela acontecem as **auroras**.
+## 2. Fundamentos Básicos
 
-## Efeito estufa, poluição e clima urbano
+A atmosfera é mantida ao redor da Terra pela **gravidade** e compõe-se, no ar seco, de cerca de **78 por cento de nitrogênio**, **21 por cento de oxigênio** e 1 por cento de argônio e gases traço, entre eles o gás carbônico e o vapor de água, variáveis e decisivos para o clima. Cartões antigos listavam a composição da troposfera sem o nitrogênio, o gás majoritário; corrija esse ponto. As camadas são definidas pela variação da temperatura com a altitude. A **troposfera**, da superfície a cerca de 12 quilômetros, mais espessa nos trópicos e mais fina nos polos, concentra a maior parte da massa do ar e quase todo o vapor de água: nela ocorrem os **fenômenos meteorológicos** e é a única camada que possibilita a respiração normal. Nela a temperatura cai em média cerca de **6,5 graus a cada mil metros**, e não dois graus, como dizia um cartão legado. Seu limite superior é a **tropopausa**, de altura variável.
 
-- **Efeito estufa:** **retenção da irradiação solar**; é **essencial** à vida, e o problema é seu **agravamento**.
-- **Gases do agravamento:** **gás carbônico, metano e óxido nitroso**; a digestão de **gado e ruminantes** emite metano.
-- **Origens:** o **CO₂** vem principalmente da queima de **carvão mineral, gás natural e óleos combustíveis**; a **poluição atmosférica**, da queima de **combustíveis fósseis**.
-- **Consequências:** **degelo das calotas polares**, **aumento do nível dos oceanos** e **alteração de ecossistemas**.
-- **Ilhas de calor:** em cidades de **alto grau de urbanização**, são regiões de **baixa pressão**, causadas por mais **concreto** e **automóveis**, **verticalização**, menos **áreas verdes** e **vidros espelhados**.
-- **Inversão térmica:** **ar frio** em baixas altitudes e **ar quente** nas camadas elevadas.
+A **estratosfera**, até cerca de 50 quilômetros, tem pouco vapor de água e poucas nuvens, ar que se movimenta sobretudo na horizontal e temperatura que sobe com a altitude, porque nela fica a **camada de ozônio**, que absorve a radiação ultravioleta. Aviões comerciais voam perto do seu limite inferior e os antigos supersônicos voavam dentro dela. A **mesosfera**, até cerca de 80 quilômetros, é a camada mais fria: nela a temperatura volta a cair e a maioria dos **meteoros** se desintegra pelo atrito, as chamadas estrelas cadentes. A **termosfera** tem temperatura altíssima em termos de energia das partículas, mas o ar é tão rarefeito que esse calor quase não se sente; nela ocorrem as **auroras** e orbitam estações espaciais e muitos satélites. A **exosfera** é a camada mais externa, de hidrogênio e hélio muito dispersos, transição para o espaço sideral. Os limites entre camadas chamam-se pausas: tropopausa, estratopausa, mesopausa e termopausa.
 
-## Fontes energéticas e crises do petróleo
+## 3. Aprofundamento Técnico e Mecanismos
 
-- **Principais fontes:** **petróleo, álcool, termoelétrica, gás natural, carvão mineral e xisto**.
-- **Petróleo:** fonte **não renovável**. **Álcool:** fonte **renovável** e **menos poluente** que o petróleo.
-- **Gás natural:** energia **finita**, **incolor e inodoro**, pode promover **incêndios e asfixia** e é apontado como solução para possível **crise petrolífera**.
-- **Xisto:** o Brasil é o **segundo maior produtor mundial**; a **Petrobras** tem tecnologia de ponta para sua exploração e processamento, com unidade em **São Mateus do Sul**.
-- **OPEP:** **Organização dos Países Exportadores de Petróleo**.
-- **Primeira crise do petróleo:** em **1973**, países árabes produtores aumentaram o **preço do barril**.
-- **Segunda crise:** a **revolução xiita** desorganizou o setor produtivo **iraniano**.
+![Diagrama das camadas da atmosfera e dos problemas atmosféricos](images/atmosfera.webp)
 
-Para memorizar, ligue cada camada ao seu traço mais marcante e não confunda o **efeito estufa essencial** com seu **agravamento**. Revise também as causas das **ilhas de calor**, a posição do ar na **inversão térmica** e as motivações das duas **crises do petróleo**.
+O **efeito estufa** é natural e **essencial** à vida: gases como vapor de água, **gás carbônico**, **metano** e **óxido nitroso** absorvem parte da radiação infravermelha que a superfície terrestre emite e a reemitem em todas as direções, mantendo a temperatura média do planeta em torno de 15 graus, e não menos 18, como seria sem ele. Corrija a definição legada: não é retenção direta da irradiação solar, e sim do calor infravermelho emitido pela Terra. O problema é o **agravamento**: a queima de carvão mineral, petróleo e gás natural, o desmatamento e a digestão de gado e outros ruminantes, que emite metano, aumentam a concentração desses gases e intensificam o aquecimento global, com degelo de calotas, elevação do nível dos oceanos e alteração de ecossistemas e regimes de chuva.
+
+Problema distinto é a destruição da **camada de ozônio** estratosférica pelos **clorofluorcarbonos**, os CFCs antes usados em refrigeração e aerossóis: o cloro liberado destrói moléculas de ozônio em cadeia e aumenta a radiação ultravioleta que chega à superfície. O **Protocolo de Montreal**, de 1987, baniu os CFCs e a camada vem se recuperando lentamente. Não confunda os dois fenômenos: efeito estufa agravado é excesso de gases que retêm calor na baixa atmosfera; buraco na camada de ozônio é falta de ozônio na estratosfera. A **chuva ácida**, por sua vez, nasce da queima de combustíveis fósseis que libera óxidos de enxofre e de nitrogênio, formadores de **ácido sulfúrico** e **ácido nítrico**; ela acidifica águas e solos, corrói metais e construções e danifica a vegetação. Chuvas são naturalmente levemente ácidas pelo gás carbônico dissolvido; a poluição intensifica essa acidez.
+
+Nas cidades, dois fenômenos urbanos se somam. As **ilhas de calor** são o aquecimento das áreas centrais em relação ao entorno, causado por concreto e asfalto que absorvem calor, verticalização, vidros espelhados, muitos automóveis e poucas áreas verdes; o ar quente central tende a subir, configurando uma zona local de **baixa pressão**. A **inversão térmica** é a situação em que uma camada de ar quente fica sobre o ar frio junto ao solo, invertendo o gradiente normal e impedindo a dispersão vertical dos poluentes, que se concentram perto da superfície e agravam problemas respiratórios; é fenômeno temporário, típico de madrugadas frias e estáveis de inverno.
+
+As fontes de energia explicam boa parte das emissões. **Petróleo**, **carvão mineral**, **gás natural** e **xisto** são fósseis e **não renováveis**; o petróleo forma-se em bacias sedimentares porosas e seu refino gera gasolina, diesel, querosene e GLP. O gás natural, mistura de hidrocarbonetos leves com predomínio de metano, é incolor e praticamente inodoro na origem, mais leve que o ar, emite menos gás carbônico que carvão e petróleo por energia gerada, mas continua fóssil e finito, com riscos de incêndio e asfixia em vazamentos. O **álcool** combustível, o etanol de cana-de-açúcar impulsionado pelo programa **Proálcool** após as crises do petróleo, é **renovável** e emite menos poluentes locais, embora sua produção envolva uso de terra, água e queimadas em parte da cadeia. O xisto betuminoso brasileiro, explorado pela Petrobras em São Mateus do Sul, no Paraná, libera óleo ao ser aquecido; afirmações legadas de que o Brasil seria o segundo maior produtor mundial de xisto não se sustentam como produção e devem ser tratadas com cautela. A **OPEP** é a Organização dos Países Exportadores de Petróleo. Na **primeira crise do petróleo**, em 1973, países árabes produtores elevaram fortemente o preço do barril; na **segunda**, em 1979, a revolução iraniana desorganizou a produção do Irã e novo choque de preços atingiu os importadores, estimulando busca por alternativas como o etanol brasileiro.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra camadas por função: fenômeno meteorológico pede troposfera; ozônio e ultravioleta pedem estratosfera; meteoro pede mesosfera; aurora pede termosfera. Cobra problemas atmosféricos por causa e consequência: CFC pede ozônio e Montreal; gás carbônico e metano pedem efeito estufa agravado; óxidos de enxofre e nitrogênio pedem chuva ácida; centro urbano quente pede ilha de calor; poluente preso junto ao solo pede inversão térmica. E cobra energia por renovabilidade e impacto: fóssil é finito e emissor; etanol é renovável, mas não é impacto zero.
+
+As pegadinhas clássicas são dizer que o efeito estufa é prejudicial em si, quando o problema é seu agravamento; confundir buraco na camada de ozônio com aquecimento global; afirmar que a temperatura da troposfera cai dois graus a cada mil metros, quando a média é cerca de seis e meio; esquecer o nitrogênio como gás majoritário do ar; dizer que gás natural é mais pesado que o ar ou energia infinita; tratar álcool como não renovável; e trocar as crises do petróleo, 1973 com a alta árabe do barril e 1979 com a revolução iraniana. Também cai a ideia de que ilha de calor é zona de alta pressão: o centro quente tende à baixa pressão local.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere o enunciado: numa madrugada fria e sem vento de inverno, uma metrópole amanhece com névoa de poluentes junto ao solo e hospitais registram alta de crises respiratórias, embora o centro da cidade esteja mais quente que a periferia arborizada. A questão pede os dois fenômenos envolvidos.
+
+Passo um: identifique o centro mais quente que o entorno. Concreto, asfalto, verticalização e poucos parques configuram ilha de calor. Passo dois: identifique o poluente preso. Ar frio junto ao solo sob uma camada de ar quente impede a dispersão vertical: inversão térmica, temporária e típica de condições estáveis. Passo três: diferencie de efeito estufa e camada de ozônio, que são fenômenos globais e de outras camadas. A resposta combina ilha de calor, que aquece o centro, com inversão térmica, que aprisiona os poluentes na altura da respiração.
 
 ## Pontos-chave
 
-- Camadas: troposfera, estratosfera, mesosfera, termosfera e exosfera; a troposfera é a mais baixa e concentra os fenômenos meteorológicos.
-- Efeito estufa é essencial; seu agravamento envolve gás carbônico, metano e óxido nitroso e pode elevar o nível dos oceanos.
-- Ilhas de calor: alta urbanização e baixa pressão; inversão térmica: ar frio em baixas altitudes e ar quente nas camadas elevadas.
-- Petróleo é não renovável; álcool é renovável e menos poluente; gás natural é finito e apontado como solução para crise petrolífera.
-- Primeira crise do petróleo: 1973, alta do barril pelos países árabes produtores; segunda: revolução xiita desorganizou o setor produtivo iraniano.
+- Camadas: troposfera do tempo, estratosfera do ozônio, mesosfera dos meteoros, termosfera das auroras e exosfera externa.
+- Ar seco: cerca de 78 por cento de nitrogênio e 21 por cento de oxigênio; na troposfera a temperatura cai cerca de 6,5 graus por mil metros.
+- Efeito estufa é essencial; seu agravamento por gás carbônico, metano e óxido nitroso aquece o planeta.
+- CFC destrói o ozônio estratosférico; o Protocolo de Montreal baniu os CFCs.
+- Chuva ácida vem de óxidos de enxofre e nitrogênio; ilha de calor aquece o centro e inversão térmica prende poluentes.
+- Petróleo, carvão, gás natural e xisto são fósseis finitos; etanol é renovável; crises do petróleo em 1973 e 1979.

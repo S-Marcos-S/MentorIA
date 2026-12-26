@@ -1,77 +1,43 @@
-# 11 - Problemas Ambientais
+# 10 - Problemas Ambientais
 
-- Matéria/grupo: ENEM · Geografia
-- Tema: 11 - Problemas Ambientais
-- Duração estimada: 12 min
-- Flashcards cobertos: 73
-- Gerada em: 2026-12-11
+## 1. Intuição e Cenário Real
 
-Os **problemas ambientais** mobilizaram governos e sociedade em conferências internacionais e em práticas cotidianas de redução de impactos. A **consciência ambiental** surgiu a partir do **Clube de Roma**. Vamos organizar datas, acordos, metas e soluções cobradas com frequência.
+Secas mais longas, enchentes mais fortes, florestas em chamas e oceanos aquecendo: os **problemas ambientais** deixaram de ser tema de especialistas e passaram a mobilizar governos, empresas e a sociedade em conferências internacionais e em práticas cotidianas, como separar o lixo ou economizar energia. A intuição central desta aula é que a questão ambiental é, ao mesmo tempo, natural e política. Natural, porque envolve clima, biodiversidade, água e resíduos. Política, porque os países que mais poluíram historicamente nem sempre são os que mais sofrem os impactos, e decidir quem reduz emissões, quem paga a conta e em que prazo é uma negociação permanente.
 
-## Estocolmo (1972): desenvolvimento em debate
+A **consciência ambiental** moderna ganhou força a partir do **Clube de Roma**, grupo de cientistas e empresários criado em 1968 que alertou, no relatório Os Limites do Crescimento, de 1972, para o esgotamento dos recursos se o crescimento econômico e populacional seguisse sem freios. A partir daí, uma sequência de conferências organizou o debate mundial. Guardar essa linha do tempo, associando cada encontro ao seu resultado principal, é a chave para responder às questões do tema sem confundir datas, cidades e documentos.
 
-A **Conferência das Nações Unidas sobre o Meio Ambiente Humano**, em **1972**, ficou conhecida como **Conferência de Estocolmo**. Ela foi marcada por embates entre o **desenvolvimento zero** e o **desenvolvimento a qualquer custo**.
+## 2. Fundamentos Básicos
 
-- Países mais ricos defendiam o **desenvolvimento zero**: congelamento do desenvolvimento econômico.
-- Países mais pobres defendiam o **desenvolvimento a qualquer custo**.
-- As **maiores potências** eram responsáveis pela maior parte da poluição.
+A **Conferência das Nações Unidas sobre o Meio Ambiente Humano**, realizada em **1972**, ficou conhecida como **Conferência de Estocolmo**, por ter ocorrido na capital da Suécia. Foi o primeiro grande encontro mundial dedicado ao meio ambiente e resultou na criação do **PNUMA**, o Programa das Nações Unidas para o Meio Ambiente. O debate foi marcado pelo embate entre duas posições extremas. De um lado, países mais ricos defendiam o **desenvolvimento zero**, o congelamento do crescimento econômico para conter a poluição. De outro, países mais pobres defendiam o **desenvolvimento a qualquer custo**, argumentando que precisavam crescer para sair da pobreza e que as **maiores potências** eram responsáveis pela maior parte da poluição já emitida. Esse conflito entre quem poluiu e quem precisa se desenvolver atravessa todas as negociações seguintes.
 
-## Rio 92, Agenda 21 e convenções
+Nos anos 1980, o Relatório Brundtland consagrou o conceito de **desenvolvimento sustentável**: usar os recursos naturais de forma consciente, sem esgotá-los, garantindo seu uso pelas **gerações futuras**. Em 1992, a **Conferência das Nações Unidas sobre Meio Ambiente e Desenvolvimento**, a **Rio 92** ou **Cúpula da Terra**, reuniu chefes de Estado no **Rio de Janeiro**, e não em Paris, como às vezes aparece nas alternativas erradas. Seu plano de ação foi a **Agenda 21**, documento que orientava países, cidades e comunidades a obter recursos e executar políticas ambientais e de desenvolvimento sustentável ao longo do século XXI.
 
-A **Conferência das Nações Unidas sobre Meio Ambiente e Desenvolvimento**, a **Rio 92** ou **Cúpula da Terra**, ocorreu no **Rio de Janeiro**, não em Paris. Seu plano de ação foi a **Agenda 21**, baseada na obtenção de recursos para políticas ambientais.
+Da Rio 92 saíram também duas convenções fundamentais. A **Convenção sobre Diversidade Biológica**, voltada à proteção das espécies e dos ecossistemas, entrou em vigor em **1993**. A **Convenção sobre Mudanças Climáticas**, que reconheceu o aquecimento global como problema comum e criou as conferências anuais das partes, as COPs, entrou em vigor em **1994**. Um princípio firmado ali é cobrado até hoje: o das **responsabilidades comuns, porém diferenciadas**, segundo o qual todos devem agir, mas os países desenvolvidos, que mais emitiram historicamente, têm obrigações maiores.
 
-- **Convenção da Diversidade Biológica**: entrou em vigor em **1993**.
-- **Convenção sobre Mudanças Climáticas**: entrou em vigor em **1994**.
+## 3. Aprofundamento Técnico e Mecanismos
 
-## Kyoto e Paris: metas de redução
+![Diagrama dos problemas ambientais: Estocolmo, Rio 92, Kyoto e Paris, Rio+20, resíduos e biogás, energias e impactos](images/problemas-ambientais.webp)
 
-Na **Conferência de Kyoto**, constatou-se que os países que mais poluíam não respeitavam os princípios da Rio 92. O documento principal foi o **Protocolo de Kyoto**.
+O primeiro acordo com metas obrigatórias de redução foi o **Protocolo de Kyoto**, adotado em 1997, no Japão, dentro da Convenção do Clima. Na conferência, constatou-se que os países que mais poluíam não respeitavam os princípios da Rio 92. A meta inicial era reduzir, em média, cerca de **5%** das emissões de gases de efeito estufa dos países desenvolvidos em relação aos níveis de 1990, no período de 2008 a 2012. Negociações posteriores, como a reformulação de **agosto de 2001**, enfraqueceram as exigências, com mecanismos de flexibilização que reduziram o esforço real para cerca de **2%**. A maior parte das grandes potências resistiu ao acordo, e os **Estados Unidos**, então o maior emissor, assinaram mas não ratificaram o protocolo, alegando danos ao seu crescimento econômico e a ausência de metas para países em desenvolvimento. Kyoto ensinou que metas impostas a poucos, sem os maiores emissores, têm efeito limitado sobre o clima global.
 
-- Meta inicial: reduzir **5%** da emissão de poluentes.
-- Reformulação em **agosto de 2001**: taxa a reduzir passou a **2%**.
-- A maior parte das grandes potências não assinou; os **EUA** alegaram danos ao seu crescimento.
-- **21ª Conferência das Partes (2015, Paris)**: criou o **Protocolo de Paris**, em vigor em **2020**, para reduzir a temperatura global em **2 °C até 2100**.
+Vinte anos depois da Rio 92, a **Rio+20**, realizada no **Rio de Janeiro** em **2012**, avaliou os avanços e produziu o documento **O futuro que queremos**, que lançou o processo de criação dos Objetivos de Desenvolvimento Sustentável. Em 2015, a **21ª Conferência das Partes**, a COP 21, em Paris, adotou o **Acordo de Paris**, em vigor desde 2016, com horizonte até o fim do século. Diferente de Kyoto, Paris envolve todos os países: cada um apresenta sua própria meta de redução, e o objetivo comum é manter o aquecimento global bem abaixo de **2 °C** em relação aos níveis pré-industriais, buscando limitá-lo a 1,5 °C até **2100**. O desenvolvimento sustentável, para sair do papel, exige regras claras dos países, financiamento e fiscalização, e conta com a pressão da sociedade civil, incluindo ONGs como **Greenpeace**, **WWF** e **SOS Mata Atlântica**.
 
-## Rio+20, sustentabilidade e ONGs
+No cotidiano, a gestão de resíduos traduz o mesmo princípio em escala local. Separar e reciclar reduz impactos, economiza matéria-prima e energia e permite reaproveitar materiais; na reciclagem de pilhas e baterias, por exemplo, recuperam-se **manganês, aço, zinco e carbono**. A **coleta seletiva** usa um código de cores: **marrom** para resíduos orgânicos, **amarela** para metal, **vermelha** para plástico, azul para papel e papelão e verde para vidro. O que não pode ser reciclado deve ir para o **aterro sanitário**, área impermeabilizada com drenagem do chorume e coleta dos gases da decomposição: a drenagem de gases captura o **biogás**, cujos constituintes principais são **metano, gás carbônico e vapor d'água**, e que pode ser queimado ou aproveitado para gerar energia, em vez de escapar para a atmosfera. Por fim, cada fonte de energia tem condições e impactos próprios: a **eólica** depende do diâmetro das hélices, do tamanho do gerador, da quantidade de vento disponível e do rendimento total do sistema; a **solar** usa coletores classificados como **concentradores** e **planos**; e a **nuclear**, embora não emita gás carbônico na geração, tem como principais desvantagens a produção de **resíduos radioativos** e a possibilidade de **acidentes** graves.
 
-A **Rio+20** ocorreu no **Rio de Janeiro**, em **2012**, e criou o documento **O futuro que queremos**. O **desenvolvimento sustentável** exige regras claras dos países.
+## 4. Como o ENEM Cobra e Pegadinhas
 
-- Usar os recursos naturais de forma consciente.
-- Nunca esgotá-los.
-- Garantir seu uso pelas gerações futuras.
-- Principais ONGs ambientais: **Greenpeace**, **WWF** e **S.O.S Mata Atlântica**.
+A prova cobra a sequência histórica com trocas de cidade, ano e documento. Estocolmo é 1972 e não criou metas de emissão; Rio 92 é no Rio de Janeiro e gerou a Agenda 21; Kyoto é 1997, com metas só para desenvolvidos e sem ratificação dos Estados Unidos; Rio+20 é 2012, com O futuro que queremos; Paris é 2015, com metas de todos os países e o limite de bem abaixo de 2 °C. Chamar o Acordo de Paris de protocolo, ou atribuir a ele metas impostas apenas aos ricos, inverte a lógica dos dois acordos.
 
-## Resíduos, coleta seletiva e biogás
+Outra pegadinha é tratar desenvolvimento zero e desenvolvimento a qualquer custo como posições atuais dos governos: eram os polos do debate de Estocolmo, superados pela ideia de desenvolvimento sustentável. Nas questões de resíduos, trocam-se as cores da coleta seletiva e confunde-se aterro sanitário, com impermeabilização e drenagem de gases e chorume, com lixão a céu aberto. E, nas de energia, afirma-se que fonte renovável não tem impacto ou que a nuclear é renovável: ela é de baixo carbono na geração, mas usa urânio, recurso não renovável, e gera resíduos radioativos. Associe cada conferência ao seu verbo: Estocolmo alertou, a Rio 92 organizou, Kyoto obrigou poucos, Paris comprometeu todos.
 
-Separar e reciclar reduz impactos e permite reaproveitar materiais. Na reciclagem de baterias, recuperam-se **manganês, aço, zinco e carbono**.
+## 5. Exemplo Resolvido Passo a Passo
 
-- **Marrom**: resíduos orgânicos — não perigosos.
-- **Amarela**: metal.
-- **Vermelha**: plástico.
-- No **aterro sanitário**, a drenagem de gases coleta o **biogás**.
-- Constituintes do biogás: **metano, gás carbônico e vapor d'água**.
-
-## Energias eólica, solar e nuclear
-
-Cada fonte tem condições de produção e impactos próprios. Na **energia nuclear**, as principais desvantagens são a produção de **resíduos radioativos** e a possibilidade de **acidentes**.
-
-- **Eólica**: depende do diâmetro das hélices, do tamanho do gerador, da quantidade de vento disponível e do rendimento total do sistema.
-- **Solar**: coletores classificados como **concentradores** e **planos**.
-
-## Revisão rápida
-
-Guarde a sequência e associe cada conferência ao seu resultado principal:
-
-- **1972 — Estocolmo**: zero versus desenvolvimento a qualquer custo.
-- **1992 — Rio 92**: Agenda 21 e convenções de biodiversidade e clima.
-- **Kyoto**: de **5%** para **2%** após 2001.
-- **2012 — Rio+20**: **O futuro que queremos**.
-- **2015 — Paris**: meta de **2 °C até 2100**, vigor em **2020**.
+Uma questão afirma que, no Acordo de Paris, apenas os países desenvolvidos assumiram metas obrigatórias de redução de emissões, como ocorria no Protocolo de Kyoto. A afirmação está correta? Primeiro, lembramos Kyoto: metas obrigatórias só para desenvolvidos, e os Estados Unidos nem ratificaram. Depois, lembramos a mudança de Paris: todos os países apresentam suas próprias metas, com o objetivo comum de limitar o aquecimento a bem abaixo de 2 °C. Logo, a afirmação transfere para Paris a regra de Kyoto e está errada. O passo decisivo é identificar a arquitetura de cada acordo: quem tem meta, quem impõe a meta e qual é o limite de temperatura. Com esses três elementos, qualquer alternativa sobre conferências pode ser julgada sem decorar o texto inteiro dos tratados.
 
 ## Pontos-chave
 
-- Estocolmo (1972): ricos defendiam desenvolvimento zero; pobres, desenvolvimento a qualquer custo; maiores potências poluíam mais.
-- Rio 92 (Rio de Janeiro): Agenda 21; biodiversidade em vigor em 1993 e mudanças climáticas em 1994.
-- Kyoto: redução inicial de 5%, reformulada em 2001 para 2%; EUA e maior parte das grandes potências não assinaram.
-- Paris (COP 21, 2015): Protocolo de Paris, em vigor em 2020, meta de 2 °C até 2100; Rio+20 (2012) gerou O futuro que queremos.
-- Coleta seletiva: marrom = orgânicos, amarela = metal, vermelha = plástico; biogás contém metano, gás carbônico e vapor d'água.
+- Estocolmo, 1972: países ricos defendiam desenvolvimento zero; países pobres, desenvolvimento a qualquer custo; as maiores potências poluíam mais, e nasceu o PNUMA.
+- Rio 92, no Rio de Janeiro: Agenda 21, Convenção da Diversidade Biológica em vigor em 1993 e Convenção do Clima em vigor em 1994.
+- Kyoto, 1997: redução inicial de cerca de 5% só para desenvolvidos, enfraquecida após 2001; os Estados Unidos não ratificaram o protocolo.
+- Rio+20, 2012, gerou O futuro que queremos; o Acordo de Paris, de 2015, compromete todos os países a limitar o aquecimento a bem abaixo de 2 °C até 2100.
+- Coleta seletiva: marrom é orgânico, amarela é metal e vermelha é plástico; o biogás do aterro sanitário contém metano, gás carbônico e vapor d'água.
