@@ -1,48 +1,51 @@
-# Revolução Industrial
+# 07 - Revolução Industrial
 
-- Matéria/grupo: Vestibular · Ciências Humanas
-- Tema: Revolução Industrial
-- Duração estimada: 10 min
-- Flashcards cobertos: 8
-- Gerada em: 2026-12-15
+## 1. Intuição e Cenário Real
 
-A **Revolução Industrial** transformou a produção, o trabalho e a sociedade, tendo a Inglaterra como pioneira. Vamos ver por que ela começou ali, como se dividiu em duas fases e como os trabalhadores reagiram.
+Imagine uma tecelã que, durante séculos, trabalhou em casa, no seu ritmo, com um tear manual, vendendo o tecido que ela mesma produzia. Agora imagine essa mesma mulher, ou sua filha, acordando antes do amanhecer ao som de um sino, entrando numa fábrica escura e barulhenta, repetindo um único gesto por catorze horas diante de uma máquina a vapor, sob o olhar de um capataz, por um salário que mal paga o aluguel de um quarto num bairro sem esgoto. Entre essas duas cenas está a **Revolução Industrial**: a transformação que trocou a produção artesanal pela fabril, criou a classe operária e as grandes cidades modernas e mudou para sempre a relação entre ser humano, trabalho e natureza.
 
-## Pioneirismo inglês e cercamentos
+Iniciada na **Inglaterra** na segunda metade do século XVIII, ela é considerada, ao lado da Revolução Francesa, uma das duas grandes revoluções que fundam o mundo contemporâneo. O ENEM a cobra menos pelas invenções isoladas e mais por suas causas, pelo novo mundo do trabalho e pelas respostas sociais que gerou: **ludismo**, **cartismo**, sindicatos, socialismo e as primeiras leis trabalhistas. É também a chave para entender urbanização, poluição, capitalismo industrial e, no Brasil, uma industrialização tardia e dependente.
 
-- **Políticos:** após a **Revolução Inglesa**, a burguesia estava no Parlamento; houve os **Atos de Navegação** e os cercamentos.
-- **Econômicos:** matérias-primas como **ferro e carvão**, bancos e acumulação de capital com pirataria, práticas mercantilistas e o **Tratado de Panos e Vinhos** (Portugal x Inglaterra).
-- **Sociais:** presença da burguesia e liberação de mão de obra pelos cercamentos, com **êxodo rural**.
-- **Cercamentos:** expulsão dos camponeses das **terras comunais** para atividades lucrativas, como criar ovelhas para lã, na Idade Moderna (século XIX); os deslocados formaram a **força de trabalho** industrial.
+## 2. Fundamentos Básicos
 
-## Primeira e segunda fases
+Por que a Inglaterra foi pioneira? A resposta combina vários fatores. No campo, os **cercamentos** (enclosures) privatizaram terras comunais, expulsaram camponeses e aumentaram a produtividade agrícola, liberando mão de obra para as cidades e alimentos para sustentá-las. No comércio, séculos de acumulação de capital — incluindo lucros do comércio colonial e do tráfico de escravizados — financiaram fábricas e máquinas. Havia **carvão** e **ferro** abundantes, rios navegáveis e depois canais, um mercado interno unificado e um Estado controlado pela burguesia desde o século XVII, com leis favoráveis aos negócios e proteção à propriedade. As colônias forneciam matéria-prima, como o algodão, e mercado consumidor para os produtos ingleses.
 
-- **1ª fase (1790-1850):** Inglaterra, França, Bélgica e EUA; foco no **setor têxtil** e na **energia a vapor** (máquinas térmicas).
-- Nessa fase, havia **péssimas condições de trabalho** e movimentos operários primitivos.
-- **2ª fase (1850-1950):** ascensão de Itália, Alemanha, Japão e Rússia; foco em **transportes**, **eletricidade** e **petróleo**.
-- Nessa fase, houve **legislações trabalhistas** e formação de associações sindicais.
+A primeira fase, da segunda metade do século XVIII a meados do XIX, teve como motores a **indústria têxtil** e a **máquina a vapor**. Invenções como a lançadeira volante, a **spinning jenny** de Hargreaves, o tear mecânico de Cartwright e a máquina a vapor aperfeiçoada por **James Watt** mecanizaram a fiação e a tecelagem do algodão. A produção saiu das oficinas domésticas — o sistema de manufatura dispersa — e concentrou-se nas **fábricas**, onde máquinas movidas a vapor reuniam centenas de trabalhadores sob um mesmo teto e um mesmo relógio. Nascia o **sistema fabril** e, com ele, a divisão do trabalho em tarefas simples e repetitivas.
 
-## Movimentos operários, direitos e impactos
+A segunda fase, da segunda metade do século XIX ao início do XX, espalhou a industrialização por França, Alemanha, Estados Unidos e Japão e trocou as bases técnicas: **aço**, **eletricidade**, **petróleo**, indústria química, motor a combustão, telefone e, depois, a linha de montagem de **Henry Ford**. É a era do capitalismo financeiro e monopolista, dos grandes bancos e empresas, e também do **imperialismo**, a corrida das potências industriais por colônias na África e na Ásia em busca de matérias-primas e mercados.
 
-- **Ludistas (1811):** quebravam máquinas ao contestar a sociedade industrial, o **desemprego** causado pelas novas tecnologias e a **superexploração**, com longas jornadas.
-- Exigiam **melhores salários** e **garantia de emprego**; não criticavam as condições precárias.
-- **Cartistas (1838):** na **Carta do Povo**, defendiam participação política, **voto universal**, salários para deputados e fim do critério de renda para eleição.
-- **Direitos:** alguns direitos trabalhistas foram concedidos pela atuação de trabalhadores e sindicatos, com os movimentos ludista e cartista.
+Socialmente, a Revolução Industrial criou duas classes novas e opostas: a **burguesia industrial**, dona das fábricas e das máquinas, e o **proletariado**, trabalhadores que, sem meios de produção, vendiam sua **força de trabalho** por salário. As cidades cresceram de forma explosiva e desordenada, com bairros operários superlotados, moradias precárias, água contaminada, epidemias de cólera e fumaça de carvão sobre tudo — o cenário descrito por **Friedrich Engels** em "A situação da classe trabalhadora na Inglaterra" (1845).
 
-**Impactos:**
-- **Urbanização** e péssimas moradias
-- Aumento da produção agrícola
-- Maior separação entre **trabalho e capital**
-- Maior **divisão do trabalho**
-- **Hegemonia inglesa** até o início do século XX
-- Formação de uma **sociedade consumista**
-- Novas ideologias: **anarquismo e socialismo**
-- **Movimentos operários**
+## 3. Aprofundamento Técnico e Mecanismos
+
+![Diagrama das causas, fases e consequências da Revolução Industrial](images/revolucao-industrial.webp)
+
+O mecanismo central da nova economia é a separação entre trabalhador e meios de produção. O artesão medieval possuía suas ferramentas e controlava o processo inteiro; o operário fabril não possui nada além da própria capacidade de trabalhar, que vende por horas. Quem compra essa força de trabalho organiza a produção para extrair o máximo dela: jornadas longas, ritmo ditado pela máquina, trabalho de mulheres e **crianças** — mais baratos e considerados mais dóceis —, multas por atraso e nenhuma proteção contra acidentes ou doença. O relógio, e não o sol ou as estações, passa a governar a vida: é a disciplina do tempo industrial, que ainda estrutura nossa rotina.
+
+As primeiras reações operárias foram defensivas. Os **luditas**, entre 1811 e 1816, quebraram máquinas que consideravam responsáveis pelo desemprego e pela queda dos salários — não eram contra a tecnologia em si, mas contra o uso que dela faziam os patrões. Décadas depois, o **cartismo** (1838–1848) organizou petições gigantescas exigindo voto universal masculino, voto secreto e pagamento aos parlamentares, ligando a luta operária à democracia política. Paralelamente, nasceram os **sindicatos** (trade unions) e as greves como instrumentos de negociação coletiva.
+
+No campo das ideias, o sofrimento operário gerou críticas ao capitalismo. Os **socialistas utópicos**, como Robert Owen, propuseram comunidades cooperativas. **Karl Marx** e **Engels**, no "Manifesto Comunista" (1848) e em "O Capital", formularam o **socialismo científico**: a história seria movida pela luta de classes, e o proletariado deveria tomar os meios de produção, abolindo a propriedade privada deles. Do outro lado, o liberalismo de **Adam Smith** e de seus seguidores defendia o livre mercado e a não intervenção do Estado, o chamado **laissez-faire**, que justificava a ausência de leis trabalhistas nas primeiras décadas.
+
+A pressão operária e o medo das elites acabaram produzindo reformas: leis que limitaram o trabalho infantil e a jornada, como as Factory Acts inglesas a partir de 1833, inspeção de fábricas, legalização gradual dos sindicatos e ampliação do voto. Ao mesmo tempo, a industrialização transformou o planeta: ferrovias e navios a vapor encurtaram distâncias e integraram mercados; a demanda por algodão reforçou a escravidão no sul dos Estados Unidos e no Brasil; e a queima de carvão iniciou a era das emissões que hoje chamamos de crise climática. Progresso técnico e custo humano caminharam juntos — e reconhecer essa dupla face é o que a prova espera.
+
+No Brasil, a industrialização foi tardia: durante o século XIX, o país permaneceu agroexportador e escravista, com manufaturas proibidas ou desestimuladas por tratados com a Inglaterra. Só no fim do século, com o café, a imigração e a abolição, surgiram as primeiras fábricas relevantes em São Paulo e no Rio de Janeiro, e a industrialização pesada só viria a partir dos anos 1930, com Getúlio Vargas. Comparar o pioneirismo inglês com a trajetória brasileira é uma cobrança recorrente.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra a Revolução Industrial por textos de época sobre condições de trabalho, charges de fábricas e cidades, gráficos de urbanização e questões que ligam industrialização a imperialismo, meio ambiente e direitos trabalhistas. Também compara fases da industrialização e relaciona o tema com a formação da classe operária brasileira.
+
+As pegadinhas clássicas são quatro. Primeira: atribuir a Revolução Industrial a uma única invenção, como a máquina a vapor, esquecendo cercamentos, capital acumulado, carvão, colônias e Estado burguês. Segunda: tratar os luditas como simplesmente contrários ao progresso, sem perceber que protestavam contra desemprego e salários. Terceira: confundir as fases — vapor, carvão e têxtil são da primeira; eletricidade, petróleo, aço e Ford são da segunda. Quarta: afirmar que a industrialização melhorou de imediato a vida de todos: no curto prazo, piorou a vida dos operários, e os direitos vieram de luta organizada, não de concessão espontânea dos patrões.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere um enunciado típico: um texto do século XIX descreve crianças trabalhando catorze horas em fábricas têxteis inglesas, com multas por atraso e acidentes frequentes, e a questão pergunta qual processo histórico e qual relação de trabalho o texto evidencia.
+
+Passo um: identifique os elementos — fábrica têxtil, jornada longa, trabalho infantil, disciplina rígida e salário. Passo dois: relacione com o contexto — Inglaterra da primeira fase da Revolução Industrial, com sistema fabril movido a vapor. Passo três: nomeie o processo e a relação — **Revolução Industrial** e **trabalho assalariado** do proletariado, separado dos meios de produção. Passo quatro: elimine distratores — não é trabalho servil feudal, pois não há vínculo com a terra nem obrigações pessoais ao senhor; não é escravidão, pois o operário é juridicamente livre, embora explorado; não é artesanato, pois o trabalhador não controla ferramentas nem ritmo. A resposta correta aponta a exploração do trabalho assalariado no sistema fabril.
 
 ## Pontos-chave
 
-- Pioneirismo inglês: fatores políticos, econômicos e sociais, incluindo burguesia no Parlamento, ferro e carvão, bancos, acumulação de capital e cercamentos.
-- Cercamentos expulsaram camponeses das terras comunais para criar ovelhas para lã e liberaram mão de obra para a indústria.
-- 1ª fase (1790-1850): setor têxtil e vapor; 2ª fase (1850-1950): transportes, eletricidade e petróleo, com legislações trabalhistas e sindicatos.
-- Ludistas (1811) quebravam máquinas contra desemprego e superexploração; cartistas (1838) defendiam voto universal e participação política.
-- Impactos: urbanização, péssimas moradias, hegemonia inglesa até o início do século XX, sociedade consumista, anarquismo/socialismo e movimentos operários.
+- Pioneirismo inglês: cercamentos, capital acumulado, carvão e ferro, colônias e Estado burguês.
+- Primeira fase: têxtil e máquina a vapor; segunda fase: aço, eletricidade, petróleo e Ford.
+- Novas classes: burguesia industrial e proletariado assalariado, com cidades superlotadas e insalubres.
+- Reações: ludismo, cartismo, sindicatos, socialismo utópico e científico, primeiras leis trabalhistas.
+- No Brasil, industrialização tardia, só ganhando força no fim do século XIX e a partir de 1930.

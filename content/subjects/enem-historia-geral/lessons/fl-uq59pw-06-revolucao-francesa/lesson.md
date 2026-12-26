@@ -1,81 +1,44 @@
-# 06 - Revolução Francesa
+# 08 - Revolução Francesa e Século XVIII
 
-- Matéria/grupo: ENEM · História
-- Tema: 06 - Revolução Francesa
-- Duração estimada: 12 min
-- Flashcards cobertos: 61
-- Gerada em: 2026-12-11
+## 1. Intuição e Cenário Real
 
-A **Revolução Francesa**, em **1789**, foi influenciada diretamente pelo **iluminismo**. Seu lema era **liberdade, igualdade e fraternidade**. A trajetória vai dos conflitos internos ao expansionismo napoleônico e à reorganização da Europa.
+Imagine um país em que quem mais trabalha é quem mais paga imposto, enquanto os mais ricos são dispensados de pagar por nascimento. Era a França do **Antigo Regime** no fim do século XVIII: uma monarquia absolutista, uma sociedade dividida em ordens privilegiadas e um Estado endividado por guerras e pela corte de Versalhes. A **Revolução Francesa**, iniciada em 1789, é a intuição de que essa ordem não era natural nem eterna: podia ser derrubada em nome da razão, da igualdade jurídica e da soberania da nação.
+Para o ENEM, ela não é só um episódio francês. É a matriz da política contemporânea: constituições, direitos do cidadão, separação de poderes, laicidade, nacionalismo e também o medo das elites diante da mobilização popular. Seu lema consagrado, **liberdade, igualdade e fraternidade**, resume um projeto que foi ao mesmo tempo emancipador e excludente, pois mulheres, pobres e escravizados das colônias tiveram de lutar para serem incluídos nele.
 
-## Origens e crise
+## 2. Fundamentos Básicos
 
-Os **Estados Gerais** eram um órgão de auxílio ao rei e representavam **nobreza, clero e burguesia**, não o campesinato. Para amenizar a revolta, **Luís XVI** propôs tributar a aristocracia.
+A sociedade francesa dividia-se em três **Estados**: o **clero** (primeiro), a **nobreza** (segundo) e o **Terceiro Estado**, que reunia burgueses, camponeses, artesãos e trabalhadores urbanos, cerca de 98 por cento da população. Clero e nobreza detinham privilégios fiscais e cargos; o Terceiro Estado sustentava o reino com impostos. A **burguesia**, enriquecida pelo comércio e pelas profissões liberais, tinha poder econômico, mas não poder político proporcional. Os camponeses sofriam com tributos senhoriais, dízimo e alta do preço do pão.
+O **Iluminismo** forneceu a linguagem da crítica: **Montesquieu** defendeu a separação dos poderes, **Voltaire** atacou a intolerância religiosa e **Rousseau** formulou a soberania popular e a vontade geral. Some a isso a crise financeira: guerras caras, como o apoio à independência dos Estados Unidos, esvaziaram o tesouro. Sem conseguir tributar os privilegiados, **Luís XVI** convocou os **Estados Gerais** em 1789, assembleia que não se reunia desde 1614. O Terceiro Estado exigiu votação por cabeça, e não por ordem, proclamou-se **Assembleia Nacional** e jurou não se dissolver antes de dar uma Constituição à França.
+Em 14 de julho de 1789, a multidão parisiense tomou a **Bastilha**, prisão símbolo do absolutismo, em busca de armas. No campo, o Grande Medo levou camponeses a atacar castelos e queimar registros de obrigações feudais. Em agosto, a Assembleia aboliu privilégios e aprovou a **Declaração dos Direitos do Homem e do Cidadão**, que afirmou liberdade, igualdade perante a lei, propriedade e resistência à opressão. Atenção: a Declaração foi obra da Assembleia Nacional Constituinte, e não de um partido posterior como os girondinos.
 
-Principais causas:
-- Impopularidade do governo dos **Bourbons**
-- Aumento do número de guerras
-- Busca da **burguesia** por poder político
+## 3. Aprofundamento Técnico e Mecanismos
 
-A **Constituição Civil do Clero** eliminou o **dízimo**. Capturado pela **Guarda Nacional**, Luís XVI foi posteriormente morto na **guilhotina**.
+![Linha do tempo da Revolução Francesa e da era napoleônica](images/revolucao-francesa.webp)
 
-## Girondinos e jacobinos
+A primeira fase, da **monarquia constitucional** (1789-1792), tentou limitar o rei por uma Constituição, a de 1791, com voto censitário que excluía os pobres e as mulheres. A **Constituição Civil do Clero** (1790) nacionalizou bens da Igreja, extinguiu o dízimo e subordinou padres ao Estado, dividindo os franceses entre padres juramentados e refratários. Luís XVI tentou fugir em 1791, foi capturado em Varennes e perdeu a confiança dos revolucionários. A guerra contra Áustria e Prússia, que queriam restaurar o absolutismo, radicalizou Paris: em agosto de 1792 a monarquia caiu e proclamou-se a **República**.
+Na **Convenção Nacional** (1792-1795), disputaram poder **girondinos** e **jacobinos**. Os girondinos, ligados à alta burguesia comercial, defendiam propriedade privada, fim dos privilégios e uma revolução contida, sem protagonismo popular. Os jacobinos, apoiados pela pequena e média burguesia e pelos **sans-culottes**, trabalhadores pobres de Paris, defendiam medidas sociais, tabelamento de preços pela **Lei do Máximo** e punição severa aos inimigos da República. Luís XVI foi julgado e executado na guilhotina em janeiro de 1793. Sob **Robespierre** e o Comitê de Salvação Pública, o **Terror** (1793-1794) prendeu e executou milhares de suspeitos, ao mesmo tempo em que aboliu a escravidão nas colônias francesas em 1794 e tentou substituir o catolicismo pelo culto à Razão e ao Ser Supremo.
+O excesso do Terror gerou a **Reação Termidoriana** de julho de 1794, que derrubou Robespierre. Seguiu-se o **Diretório** (1795-1799): executivo de cinco diretores, retorno da alta burguesia ao poder, instabilidade, corrupção, inflação e golpes sucessivos. Para sobreviver, o regime dependia do Exército e de um general vitorioso nas campanhas da Itália e do Egito: **Napoleão Bonaparte**. Em 9 de novembro de 1799, o golpe do **18 Brumário** encerrou o Diretório e abriu o **Consulado** (1799-1804), com Napoleão como primeiro-cônsul.
+Napoleão estabilizou a França sem restaurar o Antigo Regime. Promoveu anistia a emigrados, assinou a Concordata de 1801 com a Igreja Católica, criou o **Banco da França** e o **franco**, investiu em obras públicas e promulgou o **Código Civil** de 1804, que garantiu igualdade jurídica e propriedade privada, mas subordinou mulheres aos maridos e proibiu organizações operárias. Coroado imperador em 1804, lançou-se ao **expansionismo**: venceu em Austerlitz, criou a **Confederação do Reno** com estados alemães e, incapaz de derrotar a Inglaterra no mar após **Trafalgar** (1805), decretou o **Bloqueio Continental** em 1806, proibindo o comércio europeu com os britânicos.
+O Bloqueio exigia fiscalizar toda a Europa e empurrou Napoleão a novas guerras: invadiu Portugal em 1807, o que provocou a transferência da corte portuguesa para o Brasil, e destronou o rei da Espanha em 1808, descumprindo o Tratado de Fontainebleau. A campanha da **Rússia** em 1812 foi o desastre decisivo: frio, distâncias imensas, resistência nacionalista e a tática da terra arrasada destruíram a Grande Armée. Derrotado, Napoleão abdicou em 1814, voltou por **Cem Dias** em 1815 e foi vencido definitivamente em **Waterloo**. O **Congresso de Viena** (1814-1815) redesenhou a Europa pelos princípios da legitimidade dinástica, da restauração e do equilíbrio de forças, e a **Santa Aliança** de Áustria, Prússia e Rússia tentou conter liberalismo e nacionalismo. Mesmo assim, as ideias de 1789 já haviam atravessado o Atlântico e inspirado independências e revoltas, inclusive no Brasil.
 
-Os **girondinos** escreveram a primeira **Declaração dos Direitos do Homem e do Cidadão** e defendiam o direito de luta contra a tirania.
+Vale detalhar quem ficou de fora do projeto de 1789, porque o ENEM explora essa tensão. **Olympe de Gouges** escreveu em 1791 a Declaração dos Direitos da Mulher e da Cidadã, denunciando que a igualdade proclamada valia só para homens; foi guilhotinada em 1793. Nas colônias do Caribe, escravizados de **São Domingos** revoltaram-se em 1791 e, liderados por Toussaint Louverture, forçaram a abolição de 1794, que Napoleão tentou reverter em 1802, provocando a independência do Haiti em 1804. A Revolução, portanto, abriu uma linguagem de direitos que grupos excluídos voltaram contra os próprios revolucionários, padrão que se repetiria nos séculos seguintes.
 
-Defesas girondinas:
-- Direito à **propriedade privada**
-- Fim dos privilégios da aristocracia
-- Exclusão da camada camponesa
+Outro desdobramento decisivo foi a invenção da política moderna de massa: clubes como o dos jacobinos, jornais panfletários, festas cívicas, calendário revolucionário e exército de cidadãos convocado pela levée en masse em 1793. A guerra contra as monarquias europeias transformou defesa da pátria em nacionalismo armado, modelo que Napoleão exportaria com seus códigos e baionetas. Ao mesmo tempo, o medo da mobilização popular e do Terror fez a burguesia europeia oscilar, por todo o século XIX, entre liberalismo econômico e autoritarismo político, combinação visível no próprio bonapartismo e, depois, nos regimes que estudaremos nas próximas aulas.
 
-Os **jacobinos**, formados pela pequena e média burguesia, exerceram uma ditadura conhecida como **o Terror**. Nesse período, foi abolida a escravidão nas colônias francesas.
+## 4. Como o ENEM Cobra e Pegadinhas
 
-## O Diretório e o 18 Brumário
+O ENEM cobra a Revolução Francesa por conceitos e comparações: Antigo Regime contra direitos do cidadão, igualdade jurídica contra igualdade social, girondinos contra jacobinos, e o legado iluminista em textos, charges e pinturas como A Liberdade Guiando o Povo, de Delacroix, que retrata na verdade a revolução de 1830, e não a de 1789. Também relaciona o Bloqueio Continental à vinda da família real portuguesa ao Brasil em 1808.
+Pegadinhas frequentes: dizer que os Estados Gerais representavam nobreza e campesinato, quando representavam clero, nobreza e Terceiro Estado; atribuir a Declaração de 1789 aos girondinos; tratar o Terror como toda a Revolução; confundir 18 Brumário, golpe de Napoleão em 1799, com a Reação Termidoriana, queda de Robespierre em 1794; e afirmar que Napoleão restaurou os privilégios feudais, quando ele consolidou conquistas burguesas como igualdade jurídica e propriedade, ao preço do autoritarismo.
 
-Entre **1794 e 1799**, o **Diretório** governou com estrutura **descentralizada** e marcada por **instabilidade política**. O poder executivo era comandado por **cinco diretores**.
+## 5. Exemplo Resolvido Passo a Passo
 
-Foi **Bonaparte** quem realizou o golpe de Estado conhecido como **18 Brumário**.
-
-## Consulado napoleônico
-
-Napoleão promoveu a **anistia de presos políticos** e reatou os laços com a **Igreja Católica**. O **Código Civil napoleônico** defendia o direito à **propriedade privada**.
-
-Medidas econômicas do Consulado:
-- Criação do **Banco da França**
-- Criação de uma nova moeda
-- Criação de obras públicas
-- Criação de barreiras de proteção
-
-## Império e expansionismo
-
-O império napoleônico foi marcado pelo **expansionismo**. Na **Batalha de Trafalgar**, em **1805**, a **Inglaterra** venceu a França; em **21 de novembro de 1806**, ocorreu o **Bloqueio Continental**.
-
-A **Confederação do Reno** era formada por **dezesseis estados alemães**, reunidos por Napoleão. O **Tratado de Fontenebleau** dividia **Portugal** entre Espanha e França.
-
-Napoleão desrespeitou esse tratado: destronou o rei da Espanha e invadiu Portugal.
-
-## Campanha da Rússia e queda
-
-Iniciada em **1812**, a **Campanha da Rússia** terminou com a derrota dos **franceses**.
-
-Causas da derrota:
-- Frio
-- Extensão territorial
-- Resistência nacionalista
-- Tática da **terra arrasada**
-
-A última batalha da era napoleônica foi **Waterloo**. Após sucessivas derrotas, Napoleão **abdicou do poder**.
-
-## Congresso de Viena e Santa Aliança
-
-Entre **1814 e 1815**, o **Congresso de Viena** buscou a **reorganização do território europeu**. Seus princípios fundamentais foram **legitimidade** e **equilíbrio na Europa**.
-
-A **Santa Aliança** tinha como objetivo conter o avanço e a difusão dos ideais **liberal** e **nacionalista**, semeados por Napoleão Bonaparte.
+Considere um enunciado com um trecho da Declaração de 1789 afirmando que os homens nascem livres e iguais em direitos e que a soberania reside na nação, seguido da pergunta sobre o que esse texto rompia.
+Passo um: identifique a fonte e a data, 1789, início da Revolução. Passo dois: relacione soberania da nação com a crítica ao direito divino dos reis e aos privilégios de nascimento. Passo três: nomeie a ruptura, o fim jurídico do Antigo Regime e a afirmação da igualdade perante a lei. Passo quatro: elimine distratores, como a defesa da monarquia absoluta, a manutenção dos privilégios do clero ou a igualdade social completa, pois a Declaração protegia a propriedade e não garantia voto a mulheres e pobres. A resposta correta aponta a cidadania jurídica e a soberania nacional como legado iluminista.
 
 ## Pontos-chave
 
-- **1789**: Revolução influenciada pelo **iluminismo**, com lema **liberdade, igualdade e fraternidade**; a burguesia buscava poder político.
-- **Girondinos** defenderam propriedade privada e fim dos privilégios aristocráticos; **jacobinos** impuseram o **Terror** e aboliram a escravidão colonial.
-- **Diretório (1794-1799)**: cinco diretores, descentralização e instabilidade; Bonaparte realizou o golpe do **18 Brumário**.
-- Consulado: **Banco da França**, nova moeda, obras públicas e barreiras de proteção; império marcado pelo **expansionismo**.
-- Derrota na Rússia desde **1812**, **Waterloo** e abdicação; **Viena (1814-1815)** defendeu legitimidade e equilíbrio, e a **Santa Aliança** conteve ideais liberais e nacionalistas.
+- Antigo Regime: absolutismo, privilégios de clero e nobreza e crise fiscal levaram aos Estados Gerais de 1789.
+- 1789: Bastilha, fim dos privilégios e Declaração dos Direitos do Homem e do Cidadão pela Assembleia Nacional.
+- Girondinos contiveram a revolução; jacobinos, com sans-culottes, radicalizaram no Terror e aboliram a escravidão colonial.
+- Diretório instável terminou no 18 Brumário; Napoleão consolidou igualdade jurídica e propriedade com autoritarismo.
+- Bloqueio Continental, invasão de Portugal e derrota na Rússia ligam Napoleão ao Brasil e ao Congresso de Viena.

@@ -1,91 +1,44 @@
-# Século XIX
+# 09 - Século XIX
 
-- Matéria/grupo: Vestibular · Ciências Humanas
-- Tema: Século XIX
-- Duração estimada: 18 min
-- Flashcards cobertos: 31
-- Gerada em: 2026-12-15
+## 1. Intuição e Cenário Real
 
-O **século XIX** combinou reação conservadora, revoluções nacionalistas e independências nas Américas. Também foi tempo de expansão dos Estados Unidos, unificações europeias e disputa entre liberalismo, socialismos e anarquismo.
+O século XIX é o século em que o mapa político moderno foi desenhado à força de revoluções, guerras e ideias. A intuição central é uma disputa: de um lado, reis e aristocratas tentando restaurar a ordem anterior a 1789; de outro, burgueses liberais, povos nacionalistas e trabalhadores exigindo constituições, nações próprias e direitos sociais. Quase nenhuma fronteira de 1815 sobreviveu intacta a 1914.
+No cenário real, um jovem italiano de 1820 vivia sob domínio austríaco no norte e bourbônico no sul, sem existir um país chamado Itália. Um alemão vivia em dezenas de estados. Um criollo de Caracas tinha riqueza, mas não cargos de topo no império espanhol. Um operário parisiense trabalhava doze horas e não votava. Entender o século XIX é acompanhar como liberalismo, nacionalismo e socialismo responderam, de formas rivais, ao colapso do Antigo Regime e ao avanço do capitalismo industrial.
 
-## Napoleão
+## 2. Fundamentos Básicos
 
-Objetivos: **estabilizar a França** e garantir conquistas da Revolução. **Consulado (1799-1804)**, primeira fase: pacificação externa, incentivo à indústria, **Banco da França** e **franco** para estabilizar a economia.
+Após Napoleão, o **Congresso de Viena** (1814-1815) tentou congelar a Europa pelos princípios da **legitimidade** dinástica, da **restauração** de fronteiras e do **equilíbrio de forças**. A **Santa Aliança**, de Áustria, Prússia e Rússia, deveria reprimir novas revoluções, como fez na Espanha em 1820. O **liberalismo** era o adversário: defendia constituições, igualdade jurídica, liberdade de imprensa e resistência à tirania, heranças de 1789. O **nacionalismo** acrescentava que povos com língua e cultura comuns deveriam formar Estados próprios.
+As revoluções responderam em ondas. Em **1830**, Paris derrubou Carlos X, rei absolutista, e entronizou **Luís Filipe**, o rei burguês, cuja imagem de cartola e guarda-chuva simbolizava a monarquia liberal e censitária. Em **1848**, a **Primavera dos Povos** espalhou revoltas pela França, estados alemães, Áustria, Hungria e Itália, misturando bandeiras liberais, nacionais e sociais. Na França, caiu Luís Filipe, proclamou-se a **Segunda República** com sufrágio universal masculino e abolição da escravidão colonial; o medo burguês do socialismo, porém, elegeu **Luís Bonaparte**, que deu um golpe em 1851 e restaurou o Império como Napoleão III.
+Nas Américas, o século começou com independências. No **Haiti**, escravizados liderados por Toussaint Louverture e Dessalines derrotaram a França e fundaram em 1804 a primeira república negra, abolindo a escravidão; o exemplo inspirou no Brasil a Conjuração Baiana de 1798. Na **América espanhola**, os **criollos**, descendentes de espanhóis nascidos na América, tinham poder econômico, mas eram discriminados nos cargos políticos reservados aos peninsulares. Iluminismo, independência dos Estados Unidos, Revolução Francesa, apoio inglês em busca de mercados e a crise da Espanha invadida por Napoleão em 1808 abriram caminho às juntas autônomas e às guerras de independência de **Bolívar** e San Martín.
 
-**Código Civil Napoleônico** (pró-burguesia):
-- **Igualdade jurídica** e garantia da propriedade
-- Proteção aos patrões; sem greves/organizações operárias
-- Casamento civil/divórcio
-- Tutela do marido sobre esposa e filhos, sem igualdade de gênero
+## 3. Aprofundamento Técnico e Mecanismos
 
-No **Império**, conflitos externos abalaram o Antigo Regime e difundiram valores da Revolução: onde chegava, o absolutismo acabava. O **Bloqueio Continental (1806)** proibiu comércio europeu com a Inglaterra para enfraquecê-la e fortalecer a França; fracassou e iniciou guerras napoleônicas.
+![Linha do tempo do século XIX entre restauração, revoluções e unificações](images/seculo-xix.webp)
 
-Exilado após a Batalha das Nações, voltou por **100 dias**; **Waterloo** selou o exílio definitivo.
+O projeto de **Bolívar** de uma América espanhola integrada, defendido na Carta da Jamaica e no Congresso do Panamá, fracassou. Pesaram as antigas divisões administrativas coloniais, as distâncias, os interesses regionais e os **caudilhos**, chefes militares locais que dominaram as novas repúblicas. O resultado foi a fragmentação em muitos países, em contraste com a unidade territorial brasileira sob a monarquia. A independência trocou o poder de peninsulares por criollos, mantendo exclusão de indígenas, negros e mulheres e dependência econômica externa, agora sobretudo da Inglaterra.
+Os **Estados Unidos** expandiram-se para o Oeste comprando a Louisiana da França, negociando o Oregon e tomando territórios do México, movidos pela ideologia do **Destino Manifesto**, segundo a qual os norte-americanos teriam missão divina de ocupar o continente, à custa do extermínio e da remoção de povos indígenas. A imigração europeia forneceu mão de obra para indústrias e fazendas. Mas Norte industrial, protecionista e cada vez mais contrário à expansão da escravidão chocou-se com o Sul agrário, exportador de algodão, escravista e defensor de tarifas baixas. A eleição de **Abraham Lincoln** precipitou a secessão sulista e a **Guerra de Secessão** (1861-1865), vencida pela União, com abolição da escravidão e manutenção da unidade nacional.
+Na Europa, o nacionalismo venceu por cima, pelas mãos de Estados fortes. A **unificação italiana**, o Risorgimento, combinou a diplomacia de **Cavour**, ministro do Piemonte-Sardenha aliado à França de Napoleão III contra a Áustria, com a ação popular de **Garibaldi** e seus camisas vermelhas no sul, e com a ideia republicana de Mazzini. O Reino da Itália foi proclamado em 1861, com Vítor Emanuel II; Veneza veio em 1866 e Roma em 1870, gerando a **Questão Romana** com o papa, resolvida só em 1929. A **unificação alemã** foi conduzida pela Prússia de **Bismarck**, o chanceler de ferro, após a união aduaneira do **Zollverein** em 1834 e três guerras vitoriosas contra Dinamarca, Áustria e França. Em 1871, no Palácio de Versalhes, proclamou-se o Império Alemão, e a França perdeu a Alsácia-Lorena, alimentando o revanchismo que pesaria até 1914.
+Industrialização e urbanização criaram a questão social e novas ideologias. O **socialismo utópico** de Fourier e Saint-Simon propunha comunidades harmoniosas sem luta de classes. **Marx e Engels**, no Manifesto Comunista de 1848, defenderam que a história é luta de classes e que o proletariado deveria tomar o poder. Os **anarquistas**, como Bakunin, queriam abolir Estado, classes e propriedade privada. A Igreja respondeu com o **socialismo cristão** da encíclica **Rerum Novarum** (1891), defendendo harmonia entre patrões e empregados e condenando tanto o liberalismo selvagem quanto o socialismo revolucionário.
+O ensaio mais radical veio em 1871: derrotada pela Prússia, Paris recusou-se a entregar as armas e proclamou a **Comuna de Paris**, governo operário que por 72 dias decretou controle das fábricas pelos trabalhadores, igualdade de gênero, separação entre Igreja e Estado e ensino laico. Esmagada pelo governo francês com milhares de mortos, a Comuna virou referência para socialistas e anarquistas e, ao mesmo tempo, trauma para a burguesia europeia, que passou a temer mais os operários do que os reis.
 
-## Reação e revoluções europeias
+O século XIX também foi o da **Segunda Revolução Industrial** em gestação e das grandes migrações. Ferrovias, telégrafo e navios a vapor encurtaram distâncias, baratearam o transporte de grãos e pessoas e ligaram mercados antes isolados. Milhões de europeus, expulsos por crises agrícolas, perseguições e falta de terra, emigraram para Estados Unidos, Argentina e Brasil, onde substituíram em parte o trabalho escravizado em fazendas de café após a abolição. A imigração, portanto, não é detalhe demográfico: é peça do capitalismo mundial e da formação de sociedades americanas, cobrada pelo ENEM em gráficos e relatos de viagem.
 
-O **Congresso de Viena** reagiu à Revolução Francesa e a Napoleão: **legitimidade** das dinastias, **restauração** das fronteiras pré-Revolução e **equilíbrio de forças** para evitar conflitos.
+No campo das ideias, o século viu nascer também o **positivismo** de Auguste Comte, com seu lema ordem e progresso, que influenciaria militares e republicanos brasileiros, e o **darwinismo social**, que deformou Darwin para justificar hierarquias raciais e a dominação imperialista. Ciência e ideologia caminharam juntas: o mesmo século que mapeou espécies e micróbios produziu teorias racistas com pretensão científica. Reconhecer esse uso político da ciência é chave para questões sobre imperialismo, eugenia e políticas de branqueamento nas Américas.
 
-A **Santa Aliança**, exército multinacional, combatia novas revoluções, como na Espanha em 1820. Viena fracassou diante de revoluções e independências americanas.
+## 4. Como o ENEM Cobra e Pegadinhas
 
-Revoluções do século XIX foram **nacionalistas**: unificações, independências e símbolos patrióticos. O **liberalismo** defendia valores revolucionários: igualdade jurídica e resistência à tirania.
+O ENEM cobra o século XIX por comparações: liberalismo contra restauração, nacionalismo unificador contra nacionalismo separatista, independências americanas contra manutenção da escravidão, e ideologias em textos de época. Mapas de unificação e caricaturas de Luís Filipe e Bismarck são fontes frequentes, assim como a relação entre Primavera dos Povos e imigração europeia para o Brasil.
+Pegadinhas clássicas: atribuir a unificação italiana apenas a Garibaldi, esquecendo Cavour e o Piemonte; dizer que a Alemanha se unificou por votação popular, quando foi obra militar e diplomática da Prússia; confundir socialismo utópico, científico, anarquismo e socialismo cristão; tratar a Guerra de Secessão como disputa apenas tarifária, apagando a escravidão; e afirmar que Bolívar integrou a América espanhola, quando seu pan-americanismo fracassou diante de caudilhos e regionalismos.
 
-- **1830:** protestos em Paris derrubam Carlos X, absolutista; assume Luís Filipe, **Rei Cidadão/Burguês**, cujo quadro não é da Revolução Francesa.
-- **1848, Primavera dos Povos:** cai Luís Filipe; surge a **Segunda República**, Luís Bonaparte é eleito e restaura o Império em 1852.
+## 5. Exemplo Resolvido Passo a Passo
 
-## Independências na América Espanhola
-
-Externos: **Iluminismo**, independência dos EUA, Revolução Francesa; apoio inglês por novo mercado consumidor e dos EUA (**Doutrina Monroe**); instabilidade da Espanha após invasão napoleônica e revolução de 1820.
-
-Internos: **criollos** — descendentes de espanhóis na América — tinham poder econômico, mas discriminação política. Juntas administrativas autônomas durante a ocupação napoleônica catalisaram as independências.
-
-**Bolívar** defendeu o **pan-americanismo**, integração política hispano-americana, na Carta da Jamaica e no Congresso do Panamá. Fracassou pela fragmentação: extensão territorial, ausência de liderança agregadora, divisão administrativa colonial e **caudilhos**, lideranças regionais.
-
-A independência do **Haiti**, feita por escravos, inspirou a **Conjuração Baiana** no Brasil.
-
-## EUA: expansão para o Oeste e imigração
-
-A ocupação do Oeste foi guiada pelo **Destino Manifesto**: povo escolhido por Deus, com missão civilizatória — ideia representada em quadro. Houve ferrovias, incentivo a novos estados e à imigração e doação de terras após fixação por cinco anos; também destruição de fauna, flora e comunidades nativas.
-
-Territórios foram obtidos por compra, como **Louisiana**, da França; diplomacia, como **Oregon**, da Inglaterra; e guerras contra o México, conquistando Califórnia, Utah e Texas, entre outros. O Texas tornou-se independente e depois aliou-se aos EUA.
-
-Nos anos 1840, a **marcha para o Oeste** e a industrialização exigiram mão de obra. Os EUA foram o principal receptor de imigrantes europeus no século XIX, atraídos pelo lema **“fazer sucesso na América”**.
-
-## Guerra de Secessão
-
-Norte (**União**) contra Sul (**Confederados**):
-- Tarifas: Norte protecionista; Sul livre-cambista
-- Política: Norte republicano; Sul democrata
-- Modelo: Norte, manufatura e minifúndio; Sul, agricultura de exportação e latifúndio
-- Escravidão: Norte abolicionista; Sul escravista
-
-Em 1820, houve o **Acordo de Missouri**. O Norte venceu: manutenção da unidade territorial, **abolição da escravidão** e vitória de seu modelo econômico. Houve ainda grupos de perseguição a negros, leis de segregação racial e assassinato de **Abraham Lincoln**.
-
-Distinção: domínio na **Ásia/África** é **imperialismo do século XIX** (Inglaterra na Índia); nas **Américas**, **colonialismo do século XV**.
-
-## Unificações alemã e italiana
-
-**Alemanha:** monarquia constitucional para concorrer com potências europeias, a partir da **Zollverein**, liga aduaneira chefiada pela Prússia para integrar mercados.
-
-- **1864, Guerra dos Dois Ducados:** Prússia anexa dois ducados da Dinamarca
-- **1866, Guerra Austro-Prussiana:** anexa territórios da Áustria
-- **1870, Guerra Franco-Prussiana:** anexa Baviera, Alsácia-Lorena etc.
-- **1871:** formação do **II Reich**
-
-**Itália:** liderada pelo **Piemonte-Sardenha**, aliado à França de Napoleão III, aproveitou as guerras austro-prussiana e franco-prussiana para se unificar. Em 1870, anexou os Estados Pontifícios, gerando a **questão romana**, encerrada pelo Tratado de Latrão, com criação do Vaticano em 1929.
-
-## Socialismos, anarquismo e Comuna
-
-- **Socialismo utópico:** termo marxista para projetos inconsistentes contra males do capitalismo; falanstérios de Fourier, ateliers de Louis Blanc.
-- **Socialismo cristão:** **Rerum Novarum** inicia pensamento social da Igreja e defende harmonia entre patrões e empregados.
-- **Anarquistas:** mundo igualitário, sem Estado, classes ou propriedade privada; comunismo sem transição socialista; rejeição de poder religioso, político e econômico.
-
-A **Comuna de Paris**, consequência das unificações, foi regime socialista por **72 dias** na Guerra Franco-Prussiana. Promoveu controle operário das fábricas, igualdade de gênero, educação pública secular/compulsória, separação Igreja-Estado e abolição do trabalho escravo; foi reprimida por tropas francesas e prussianas.
+Considere um enunciado com dois textos: um defende constituição, igualdade jurídica e liberdade de imprensa; outro defende que operários controlem as fábricas e que não haja Estado nem propriedade privada. A pergunta pede as ideologias dos textos.
+Passo um: identifique o vocabulário do primeiro texto, direitos e limites ao poder, típico do liberalismo herdeiro de 1789. Passo dois: identifique o segundo, abolição do Estado e da propriedade, marca do anarquismo, e não do socialismo científico, que previa uma etapa de Estado proletário. Passo três: relacione com o contexto de restauração e industrialização. Passo quatro: elimine alternativas que troquem liberalismo por absolutismo ou anarquismo por socialismo cristão, que defendia harmonia de classes. A resposta correta combina liberalismo e anarquismo.
 
 ## Pontos-chave
 
-- **Napoleão:** Consulado cria o Código Civil; Bloqueio Continental (1806) tenta enfraquecer a Inglaterra; Waterloo encerra os Cem Dias com exílio definitivo.
-- **Viena:** legitimidade, restauração e equilíbrio de forças; a Santa Aliança combate revoluções, mas 1830 e 1848 mostram seu fracasso.
-- **América Espanhola:** criollos, ideias externas e crise espanhola impulsionam independências; o pan-americanismo de Bolívar fracassa e caudilhos fragmentam a região.
-- **EUA:** Destino Manifesto e imigração sustentam a expansão ao Oeste; na Secessão, o Norte unionista vence, preserva a unidade e abole a escravidão.
-- **Unificações:** II Reich em 1871 e questão romana na Itália. Ásia/África remetem ao imperialismo do século XIX; Américas, ao colonialismo do século XV.
+- Viena e Santa Aliança tentaram restaurar o Antigo Regime contra liberalismo e nacionalismo.
+- 1830 e 1848: revoluções liberais, Primavera dos Povos e entrada dos operários na política.
+- Independências americanas: criollos no poder, Haiti abolicionista e fragmentação caudilhista.
+- EUA: Destino Manifesto, expansão ao Oeste e Guerra de Secessão com fim da escravidão.
+- Unificações por cima: Cavour e Garibaldi na Itália; Bismarck e a Prússia na Alemanha.

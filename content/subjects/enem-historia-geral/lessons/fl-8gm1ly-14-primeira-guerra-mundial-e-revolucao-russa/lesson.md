@@ -1,33 +1,44 @@
-# 14 - Primeira Guerra Mundial e Revolução Russa
+# 11 - Primeira Guerra Mundial e Revolução Russa
 
-- Matéria/grupo: ENEM · História
-- Tema: 14 - Primeira Guerra Mundial e Revolução Russa
-- Duração estimada: 10 min
-- Flashcards cobertos: 71
-- Gerada em: 2026-12-11
+## 1. Intuição e Cenário Real
 
-Nesta aula de 14 - Primeira Guerra Mundial e Revolução Russa, você revisa os fatos centrais do tópico um a um, no formato pergunta e resposta.
+Em 1914, milhões de jovens europeus partiram para a guerra convencidos de que voltariam antes do Natal. Quatro anos depois, cerca de dez milhões de soldados estavam mortos, quatro impérios haviam desmoronado e um deles, o russo, dera lugar ao primeiro Estado socialista da história. A intuição desta aula é dupla: a **Primeira Guerra Mundial** foi o suicídio da Europa imperialista, e a **Revolução Russa** de 1917 foi sua filha mais radical.
+No cenário real, um soldado francês vivia meses numa trincheira enlameada, a poucos metros do inimigo, sob artilharia e gases tóxicos. Um operário de Petrogrado, capital russa, fazia fila por pão enquanto o czar mandava milhões de camponeses mal armados para o front. Guerra total e revolução se alimentaram: foi o desastre militar que derrubou o czarismo, e foi a saída russa da guerra que redesenhou o conflito.
 
-- **V ou F? As armas químicas durante a primeira guerra mundial foram a principal causa de morte** — Falso. As armas químicas durante a primeira guerra mundial não foram a principal causa de morte.
-- **No contexto da primeira guerra mundial as armas químicas ________ (não estavam/estavam) presentes** — Estavam.
-- **V ou F? Stalin assumiu o poder após a morte de Lênin** — Verdadeiro.
-- **Tríplice aliança Quando surgiu** — Ano de 1882.
-- **V ou F? O único país da América do Sul a entrar como combatente na primeira guerra mundial foi o Brasil** — Verdadeiro.
+## 2. Fundamentos Básicos
 
-- **O exército ________ (branco/vermelho) saiu vitorioso da guerra civil instalada na revolução russa** — Vermelho.
-- **Nova Política Econômica da Rússia Objetivo** — Estabilização da situação econômica e social.
-- **V ou F? Os bolcheviques defendiam a revolução pacífica para se chegar ao poder** — Falso. Os bolcheviques defendiam a luta armada para se chegar ao poder. (Bolcheviques liderados por Vladimir Lênin)
-- **Tríplice entente Por quem era formada** — 1. França; 2. Inglaterra; 3. Rússia.
-- **União das Repúblicas Socialistas Soviéticas Quando foi fundada** — Dezembro de 1921.
+As causas profundas combinam quatro fatores. O **imperialismo** opunha potências na disputa por colônias e mercados. O **nacionalismo** exaltava cada nação contra as vizinhas: revanchismo francês pela Alsácia-Lorena, pan-germanismo e pan-eslavismo nos Bálcãs. O **militarismo** e a corrida armamentista, sobretudo naval entre Inglaterra e Alemanha, encheram a Europa de exércitos e planos de mobilização automática. E o sistema de **alianças** dividiu o continente em dois blocos: a **Tríplice Aliança** (1882), de Alemanha, Áustria-Hungria e Itália, e a **Tríplice Entente** (1907), de França, Inglaterra e Rússia, formada em contestação ao expansionismo alemão.
+O estopim foi o assassinato do arquiduque **Francisco Ferdinando**, herdeiro austro-húngaro, e de sua esposa em **Sarajevo**, em 28 de junho de 1914, por um nacionalista sérvio. A Áustria-Hungria declarou guerra à Sérvia, a Rússia mobilizou-se em defesa dos eslavos, a Alemanha declarou guerra à Rússia e à França e invadiu a Bélgica neutra, trazendo a Inglaterra ao conflito. Em semanas, um atentado balcânico virou guerra mundial, estendida às colônias africanas e asiáticas e aos oceanos, com submarinos alemães afundando navios mercantes.
+A guerra teve fases. Em 1914, a **guerra de movimento** viu o avanço alemão ser detido no Marne. De 1915 a 1917, a frente ocidental cristalizou-se na **guerra de trincheiras**: linhas fortificadas separadas pela **terra de ninguém**, onde metralhadoras, arame farpado, canhões de longo alcance, tanques, aviões e **armas químicas** como o gás mostarda tornavam qualquer ofensiva um massacre, como em Verdun e no Somme. As armas químicas causaram sofrimento imenso, mas não foram a principal causa de mortes, papel da artilharia e das metralhadoras. A vida nas trincheiras era de lama, ratos, frio e doenças, e mulheres substituíram homens nas fábricas de munição.
 
-O tópico tem 71 cartões no total; os demais fatos seguem o mesmo padrão dos itens acima e aparecem nas questões desta aula.
+## 3. Aprofundamento Técnico e Mecanismos
 
-Revise os itens acima até responder cada um sem olhar a resposta.
+![Linha do tempo da Primeira Guerra Mundial e da Revolução Russa](images/primeira-guerra-revolucao-russa.webp)
+
+O ano de **1917** foi a virada. Os **Estados Unidos**, após ataques submarinos a seus navios e o telegrama Zimmermann, entraram ao lado da Entente com tropas e crédito decisivos. O **Brasil**, único país sul-americano combatente, declarou guerra à Alemanha em outubro de 1917 depois do afundamento de navios mercantes brasileiros, com apoio popular, enviando uma divisão naval e aviadores. A Itália, aliás, já trocara de lado em 1915, abandonando a Tríplice Aliança. Esgotada, a Alemanha pediu armistício em novembro de 1918, e o Kaiser abdicou.
+O **Tratado de Versalhes** (1919) impôs à Alemanha a cláusula de culpa pela guerra, reparações pesadas, perda de territórios e colônias, limitação do exército e desmilitarização da Renânia. Novos países nasceram dos impérios desfeitos, como Polônia, Tchecoslováquia e Iugoslávia, e criou-se a **Liga das Nações**, sem força para impedir novos conflitos. O mapa do Oriente Médio foi repartido em mandatos britânicos e franceses. A humilhação alemã e a frustração italiana com os ganhos de guerra alimentariam fascismo e nazismo.
+Na Rússia czarista, a maioria camponesa vivia na miséria, operários enfrentavam baixos salários, jornadas longas e trabalho infantil e feminino, e sindicatos eram reprimidos. Em 1905, o **Domingo Sangrento**, massacre de manifestantes pacíficos, e a derrota para o Japão ensaiaram a revolução e criaram os primeiros **sovietes**, conselhos de operários. O Partido Operário Social-Democrata dividiu-se entre **bolcheviques**, de **Lênin**, defensores da tomada revolucionária do poder, e **mencheviques**, de **Martov**, que pregavam caminho gradual e alianças com liberais. A guerra, com derrotas, fome e inflação, destruiu a autoridade do czar **Nicolau II**.
+Em fevereiro de 1917, greves por pão em Petrogrado e a adesão de soldados derrubaram o czar. Formou-se um duplo poder: o **Governo Provisório**, de liberais e socialistas moderados, que manteve a Rússia na guerra e adiou a reforma agrária, e os sovietes, que exigiam paz e terra. Lênin, voltando do exílio, lançou as Teses de Abril: todo o poder aos sovietes. Em outubro de 1917, os bolcheviques, com **Trótski** organizando a insurreição e comandando depois o **Exército Vermelho**, tomaram o Palácio de Inverno. O novo governo decretou paz, distribuição de terras e controle operário, assinou o **Tratado de Brest-Litovski** (1918) cedendo territórios à Alemanha para sair da guerra e renomeou o partido como comunista.
+Seguiu-se a **Guerra Civil** (1918-1921): o Exército Vermelho bolchevique contra o **Exército Branco**, de oficiais czaristas, burguesia e potências estrangeiras interventoras. Venceram os vermelhos, ao custo de milhões de mortos e de um comunismo de guerra que requisitava grãos e estatizava tudo. Para estabilizar economia e sociedade, Lênin lançou em 1921 a **Nova Política Econômica**, a **NEP**: um passo atrás para dar dois à frente, permitindo pequeno comércio e iniciativa privada sob controle do Estado. Em dezembro de **1922**, e não 1921, fundou-se a **URSS**, União das Repúblicas Socialistas Soviéticas. Com a morte de Lênin em 1924, **Stálin** venceu Trótski na disputa pelo poder e conduziu a industrialização acelerada e o terror dos anos seguintes.
+
+A guerra também transformou a vida civil de forma irreversível. Estados passaram a controlar produção, preços, racionamento e propaganda em escala inédita, inaugurando a **guerra total**, em que a retaguarda inteira vira alvo e recurso militar. Mulheres entraram em massa nas fábricas e nos serviços, e em vários países conquistaram o voto logo após o conflito, como na Inglaterra e na Alemanha. Soldados coloniais africanos e asiáticos lutaram pelos impérios que os dominavam e voltaram exigindo direitos. A gripe espanhola de 1918, espalhada pelos deslocamentos de tropas, matou dezenas de milhões e fechou a década como catástrofe sanitária global.
+
+Na Rússia, o caminho entre outubro de 1917 e a URSS de 1922 foi de violência extrema. O **comunismo de guerra** requisitou grãos à força, gerando revoltas camponesas e fome em 1921. A repressão da Tcheka, polícia política bolchevique, atingiu não só brancos, mas também socialistas rivais e marinheiros de Kronstadt que haviam apoiado a revolução. A NEP aliviou a economia, mas o partido único já estava consolidado. Compreender essa tensão entre promessa emancipadora de 1917 e autoritarismo crescente é essencial para não cair nem na propaganda soviética nem na caricatura anticomunista que as questões costumam oferecer como distratores.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra a Primeira Guerra por causas estruturais contra estopim, tecnologia e guerra total, propaganda, participação brasileira e consequências de Versalhes. Da Revolução Russa, cobra fevereiro contra outubro, bolcheviques contra mencheviques, e a relação entre guerra, fome e queda do czar, com cartazes, fotografias e textos de Lênin.
+Pegadinhas frequentes: dizer que Sarajevo foi a causa única da guerra; colocar a Itália lutando pela Aliança até o fim; afirmar que armas químicas foram a principal causa de mortes; confundir Governo Provisório com bolcheviques; datar a fundação da URSS em 1921 ou em 1917, quando é dezembro de 1922; e tratar a NEP como retorno pleno ao capitalismo, quando foi recuo tático controlado pelo Estado.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere um enunciado com um cartaz de 1917 em que operários e soldados exigem paz, terra e pão, e a pergunta sobre a qual momento da Revolução Russa ele se refere.
+Passo um: identifique as demandas, fim da guerra e reforma agrária, que o Governo Provisório adiava. Passo dois: relacione com o lema bolchevique e com os sovietes. Passo três: situe em outubro de 1917, tomada do poder por Lênin e Trótski. Passo quatro: elimine alternativas como fevereiro de 1917, que derrubou o czar mas manteve a guerra, ou a NEP de 1921, política econômica posterior. A resposta correta aponta a Revolução de Outubro.
 
 ## Pontos-chave
 
-- V ou F? As armas químicas durante a primeira guerra mundial foram a principal causa de morte: Falso. As armas químicas durante a primeira guerra mundial não foram a principal causa de morte.
-- No contexto da primeira guerra mundial as armas químicas ________ (não estavam/estavam) presentes: Estavam.
-- V ou F? Stalin assumiu o poder após a morte de Lênin: Verdadeiro.
-- Tríplice aliança Quando surgiu: Ano de 1882.
-- V ou F? O único país da América do Sul a entrar como combatente na primeira guerra mundial foi o Brasil: Verdadeiro.
+- Causas: imperialismo, nacionalismo, militarismo e alianças; estopim em Sarajevo, 1914.
+- Trincheiras, gases e metralhadoras fizeram da guerra um massacre industrial de 1914 a 1918.
+- 1917: EUA e Brasil entram; Rússia sai após revolução; Versalhes pune a Alemanha em 1919.
+- Fevereiro derrubou o czar; Outubro levou bolcheviques de Lênin ao poder com paz e terra.
+- Guerra Civil, NEP em 1921 e fundação da URSS em dezembro de 1922; Stálin sucede Lênin.
