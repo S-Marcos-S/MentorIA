@@ -1,46 +1,51 @@
-# 08 - Mineração e Movimentos Separatistas
+# 03 - Mineração e Movimentos Separatistas
 
-- Matéria/grupo: ENEM · História
-- Tema: 08 - Mineração e Movimentos Separatistas
-- Duração estimada: 12 min
-- Flashcards cobertos: 61
-- Gerada em: 2026-12-11
+## 1. Intuição e Cenário Real
 
-O **ciclo do ouro** reorganizou a colônia, aumentou a população e intensificou o controle e os impostos da Coroa portuguesa. Nesse cenário surgiram dois movimentos separatistas: a **Inconfidência Mineira (1789)** e a **Conjuração Baiana (1798)**.
+Imagine uma colônia pobre e esquecida que, de repente, encontra o metal mais desejado do mundo enterrado nos rios do interior. Em poucas décadas, multidões abandonam o litoral, cidades nascem no sertão, os preços disparam e a metrópole, que antes mal administrava o território, passa a vigiar cada grama de ouro. É essa a intuição central da **mineração no Brasil colonial**: o **ciclo do ouro**, ao longo do século XVIII, deslocou o eixo econômico e político da colônia do Nordeste açucareiro para o Centro-Sul minerador e, ao mesmo tempo, apertou o controle fiscal de Portugal a ponto de gerar revolta entre os próprios colonos ricos.
 
-## Ciclo do ouro: descoberta e controle
+O cenário real era contraditório. Nas vilas de Minas Gerais havia igrejas barrocas revestidas de talha dourada, música, poesia e uma sociedade urbana relativamente diversificada. Mas essa riqueza descansava sobre o trabalho de pessoas escravizadas, sobre impostos pesadíssimos e sobre um ouro que escoava quase todo para a Europa. Quando as jazidas começaram a se esgotar, na segunda metade do século, a Coroa manteve a cobrança como se o ouro ainda fosse abundante. Foi dessa tensão que nasceram os **movimentos separatistas**: a **Inconfidência Mineira**, em 1789, e a **Conjuração Baiana**, em 1798, as primeiras conspirações que defenderam romper com Portugal, ainda que com projetos sociais muito diferentes entre si.
 
-O ouro foi descoberto em **Minas Gerais, em 1690**, e a corrida pelo metal promoveu **aumento demográfico**, com **mão de obra escravista**. Após a **Guerra dos Emboabas (1707-1709)**, vencida pelos forasteiros contra os bandeirantes, a **Coroa portuguesa** assumiu o controle das minas.
+## 2. Fundamentos Básicos
 
-- Capitanias criadas: **Minas Gerais, Mato Grosso e Goiás**.
-- **Intendência das Minas:** administrava as minas, definia áreas de exploração e cobrava o **quinto**.
-- **Casas de fundição:** fundiam e “quintavam” o ouro explorado.
-- **Captação:** imposto dos senhores de lavras segundo o número de escravos por lote.
-- **Derrama:** cobrança forçada e violenta de impostos atrasados, cerca de **100 arrobas** de ouro.
-- **Inglaterra:** lucrou com o **tratado de panos e vinhos**, cujas dívidas foram pagas com ouro brasileiro.
-- Galeano: “**Buracos no Brasil, templos em Portugal e indústrias na Inglaterra**”.
-- Igrejas: predomínio do **barroco** (ex.: São Francisco de Assis, Ouro Preto).
-- Fim do ciclo: **final do século XVIII**, pelo **esgotamento das jazidas**.
+O ouro foi descoberto no fim do século XVII, por volta de 1693 a 1695, por bandeirantes paulistas na região que viria a ser **Minas Gerais**. Nas décadas seguintes, novas jazidas apareceram em **Goiás** e **Mato Grosso**, e os diamantes foram encontrados no **Arraial do Tijuco**, atual Diamantina, a partir de 1729. A notícia provocou uma corrida migratória: portugueses, colonos de outras capitanias e africanos escravizados foram levados em massa para o interior, num processo de **interiorização** e urbanização que mudou o mapa da colônia. A capital foi transferida de Salvador para o **Rio de Janeiro**, em 1763, justamente para ficar perto das minas e do porto de escoamento do ouro.
 
-## Inconfidência Mineira e Conjuração Baiana
+Para controlar a riqueza, a Coroa criou um aparato fiscal específico. A **Intendência das Minas**, criada em 1702, distribuía os lotes de exploração, as **datas**, e fiscalizava a produção. O principal imposto era o **quinto**, que retirava 20 por cento de todo o ouro extraído. Como o contrabando do ouro em pó era enorme, foram criadas as **Casas de Fundição**, a partir de 1720, onde o ouro era derretido em barras, quintado e marcado com o timbre real; circular com ouro em pó passou a ser crime. Houve ainda a **capitação**, imposto cobrado por pessoa escravizada empregada nas lavras, e o **quinto dos diamantes**, com distritos diamantinos fechados e policiados.
 
-Ambos sofreram forte influência do **Iluminismo** e buscavam independência **regional**, não nacional. A diferença central era social: a Inconfidência era **elitista** e a Conjuração, **popular**. Esta também foi influenciada pela **maçonaria**.
+A sociedade mineradora era mais urbana e diversificada que a açucareira. No topo estavam os **potentados**, grandes mineradores, fazendeiros e comerciantes. Abaixo, uma camada média de profissionais liberais, padres, artistas, artesãos e pequenos comerciantes. Na base, uma imensa população de pessoas escravizadas e libertas, maioria nas Minas do século XVIII, além de brancos pobres, os chamados **desclassificados**. Essa diversidade permitia alguma mobilidade social, inclusive a compra da alforria por escravizados que trabalhavam por conta própria pagando uma quantia ao senhor, mas não eliminava a violência da escravidão, que era a base de toda a extração.
 
-- **Inconfidência (1789):** **Cláudio Manuel da Costa, Tomás Antônio Gonzaga e Joaquim José da Silva Xavier (Tiradentes)**.
-- Maioria da camada **elitista colonial**; defendia sociedade liberal **excludente**. Tiradentes não foi o idealizador.
-- Fracassou por **delação** de um inconfidente; investigação e julgamento formaram a **Devassa**.
-- Só Tiradentes foi morto, enforcado e esquartejado em **21 de abril de 1792**.
-- **Conjuração Baiana (25 de agosto de 1798)**, ou **Revolta dos Alfaiates**.
-- Causas: **crise do sistema colonial, declínio da economia açucareira e exclusão das camadas mais pobres**.
-- Líderes: **João de Deus, Manoel Faustino, Lucas Dantas e Luís Gonzaga das Virgens**.
-- Fracassou pela **precariedade de organização** e pela ação de **delatores**.
+## 3. Aprofundamento Técnico e Mecanismos
 
-A imagem simbólica de **Tiradentes** foi construída no **Brasil República**, não no período colonial. A Inconfidência foi escolhida como símbolo de resistência, em detrimento da Conjuração, devido ao seu **caráter elitista**.
+![Linha do tempo do ciclo do ouro e dos movimentos separatistas](images/mineracao-e-movimentos-separatistas.webp)
+
+O mecanismo econômico central era o escoamento da riqueza. O ouro brasileiro pagava as importações portuguesas de manufaturados, sobretudo ingleses, no contexto do **Tratado de Methuen**, de 1703, conhecido como tratado dos panos e vinhos. Na prática, boa parte do metal atravessava Portugal e financiava a industrialização da Inglaterra. Dentro da colônia, o abastecimento das regiões mineradoras criou um mercado interno importante: gado e alimentos vinham do Sul e do sertão nordestino, e tropeiros ligavam as vilas mineiras ao litoral pelos **caminhos do ouro**, como o Caminho Novo e a Estrada Real. A mineração, portanto, integrou economicamente regiões que antes viviam isoladas.
+
+O controle fiscal gerou conflitos desde cedo. A **Guerra dos Emboabas**, entre 1707 e 1709, opôs bandeirantes paulistas, que se julgavam donos das descobertas, aos forasteiros, os emboabas, que chegavam em maior número; a Coroa aproveitou a disputa para impor sua autoridade e criar a capitania de São Paulo e Minas do Ouro. Em 1720, a **Revolta de Vila Rica**, liderada pelo tropeiro **Filipe dos Santos**, protestou contra a instalação das Casas de Fundição; o movimento foi esmagado e seu líder executado. Eram revoltas **nativistas**: contestavam medidas específicas da administração, sem defender a separação de Portugal.
+
+O quadro mudou na segunda metade do século XVIII. As jazidas de aluvião, o ouro de rio, fácil de extrair, foram se esgotando, e a produção caiu. Mesmo assim, desde 1750 a Coroa exigia uma cota anual de **100 arrobas** de ouro de quinto; quando a cota não era atingida, aplicava-se a **derrama**, a cobrança forçada e violenta de todos os impostos atrasados de uma só vez. Somaram-se a isso as reformas do **Marquês de Pombal**, que aumentaram a centralização e o rigor fiscal, e a circulação das ideias **iluministas** e do exemplo da **Independência dos Estados Unidos**, em 1776.
+
+Nesse contexto eclodiu a **Inconfidência Mineira**, também chamada de **Conjuração Mineira**, em 1788 e 1789. Seus participantes eram sobretudo membros da elite local: grandes proprietários endividados com a Coroa, militares, padres e intelectuais, como os poetas **Tomás Antônio Gonzaga** e **Cláudio Manuel da Costa**, além do alferes **Joaquim José da Silva Xavier**, o **Tiradentes**. O plano previa proclamar uma **república** em Minas Gerais, com capital em São João del-Rei, no dia da derrama, que o governador visconde de Barbacena ameaçava decretar. O movimento era elitista: não previa o fim da escravidão, e a participação popular era vista com desconfiança. Denunciada por **Joaquim Silvério dos Reis**, em troca do perdão de suas dívidas, a conspiração foi desmontada antes de começar. Tiradentes, o participante de menor posição social, foi enforcado e esquartejado em 1792, enquanto os demais foram degredados para a África. No século XIX e, depois, na República, Tiradentes foi transformado em herói nacional.
+
+Quase dez anos depois, a **Conjuração Baiana**, ou **Revolta dos Alfaiates**, de 1798, apresentou um projeto bem mais radical. Em Salvador, artesãos, alfaiates, soldados, negros livres e escravizados, influenciados pela **Revolução Francesa** e pela revolta de escravizados no **Haiti**, defenderam a independência da Bahia, a república, o fim da escravidão e a igualdade entre as pessoas. Panfletos manuscritos foram afixados em lugares públicos, o movimento foi denunciado e reprimido, e quatro líderes negros foram enforcados. A comparação entre os dois movimentos é um clássico das provas: Minas, elite e manutenção da escravidão; Bahia, base popular e abolicionismo.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra esse tema pelos mecanismos: como o ouro reorganizou o território, como a fiscalização gerou conflito e como os projetos separatistas diferiam socialmente. Textos de época, obras do barroco mineiro, mapas dos caminhos do ouro e comparações entre Inconfidência e Conjuração Baiana são os formatos mais comuns.
+
+As pegadinhas clássicas são quatro. Primeira: tratar a Inconfidência Mineira como movimento popular e abolicionista; era uma conspiração de elite que pretendia manter a escravidão. Segunda: confundir revoltas nativistas, como Emboabas e Vila Rica, que contestavam medidas pontuais, com movimentos separatistas, que queriam romper com Portugal. Terceira: imaginar que o ouro enriqueceu o Brasil; a maior parte escoou para a Europa e financiou importações, sem gerar industrialização na colônia. Quarta: atribuir a crise apenas ao esgotamento das minas, esquecendo que a manutenção da cota de 100 arrobas e a ameaça da derrama transformaram a crise econômica em crise política.
+
+Também cai a dimensão cultural: o **barroco mineiro**, com artistas como **Aleijadinho** e **Mestre Ataíde**, expressa uma sociedade urbana e mestiça, em que artistas negros e pardos produziram a arte oficial das igrejas de uma ordem escravista. Essa contradição é exatamente o tipo de leitura que a prova valoriza.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere um enunciado típico: um texto descreve panfletos afixados em Salvador, em 1798, defendendo que todos seriam iguais, que os escravizados seriam libertados e que a Bahia se separaria de Portugal. A questão pergunta o que diferencia esse movimento da Inconfidência Mineira.
+
+Passo um: identifique o movimento pelo lugar, pela data e pelos panfletos: é a **Conjuração Baiana**. Passo dois: recupere sua base social: artesãos, soldados e negros livres e escravizados, ou seja, camadas populares. Passo três: contraste com Minas: lá, a conspiração era de proprietários, militares e intelectuais endividados, sem proposta de abolir a escravidão. Passo quatro: elimine distratores: não é a diferença de religião, pois ambos ocorreram numa sociedade católica; não é o apoio da Coroa, pois ambos foram reprimidos; não é a defesa da monarquia, pois ambos defendiam a república. A resposta correta é a que aponta o caráter popular e abolicionista do projeto baiano, em oposição ao caráter elitista do mineiro.
 
 ## Pontos-chave
 
-- Ouro descoberto em Minas Gerais em 1690; a corrida gerou aumento demográfico, trabalho escravista e as capitanias de Minas Gerais, Mato Grosso e Goiás.
-- Intendência das Minas cobrava o quinto; casas de fundição quintavam o ouro; havia captação e derrama violenta, de cerca de 100 arrobas.
-- A Inglaterra lucrou com o tratado de panos e vinhos; o ciclo do ouro acabou no final do século XVIII pelo esgotamento das jazidas.
-- Inconfidência Mineira (1789): elitista e excludente; fracassou por delação, passou pela Devassa e só Tiradentes foi morto.
-- Conjuração Baiana (1798): popular, influenciada pela maçonaria e fracassada por organização precária e delatores; ambos buscavam independência regional.
+- O ciclo do ouro, no século XVIII, interiorizou e urbanizou a colônia e deslocou seu eixo para Minas Gerais, Goiás, Mato Grosso e Rio de Janeiro.
+- Quinto, Casas de Fundição, capitação e derrama formaram o aparato fiscal que gerou contrabando, revoltas nativistas e, depois, conspirações separatistas.
+- A sociedade mineradora era urbana e diversificada, mas sustentada pela escravidão, com maioria negra e mestiça nas Minas.
+- A Inconfidência Mineira, de 1789, foi um projeto republicano de elite, sem abolicionismo, desmontado por denúncia; Tiradentes foi executado em 1792.
+- A Conjuração Baiana, de 1798, teve base popular, defendeu o fim da escravidão e a igualdade, influenciada pela Revolução Francesa e pelo Haiti.

@@ -1,0 +1,49 @@
+# 18.3 - Métodos de Raciocínio: Indução e Dedução (Avançado)
+
+## 1. Intuição e Cenário Real
+
+Você já sabe deduzir a partir de princípios e induzir a partir de casos. A etapa avançada é outra: auditar o próprio raciocínio antes que o corretor o faça. Todo texto argumentativo pode ser desmontado em três perguntas simples. As premissas são verdadeiras e pertinentes? A conclusão decorre mesmo delas, ou existe um salto escondido no meio do parágrafo? E o alcance da conclusão corresponde ao tamanho das evidências apresentadas? Quem aprende a fazer essas três perguntas ao próprio rascunho elimina, de uma só vez, a maioria das falhas que derrubam a Competência 3.
+
+Pense em uma frase comum em redações: **“Como as redes sociais causam ansiedade nos jovens, elas devem ser proibidas para menores de idade”**. A frase parece forte, mas esconde problemas em cada camada. A premissa afirma uma causa única para um fenômeno complexo. A conclusão salta de um diagnóstico para uma proibição total, sem discutir alternativas nem proporcionalidade. E nenhum dado sustenta o tamanho da afirmação. Nesta parte final, você vai aprender a enxergar esses problemas com nome e sobrenome: validade, solidez, força indutiva, falácias e testes de revisão.
+
+## 2. Fundamentos Básicos
+
+O primeiro conceito avançado é a diferença entre **validade** e **solidez** na dedução. Um argumento dedutivo é válido quando a forma está correta: se as premissas fossem verdadeiras, a conclusão teria de ser verdadeira. Ele só é **sólido** quando, além de válido, as premissas são de fato verdadeiras. Considere: toda tecnologia nova destrói empregos; a inteligência artificial é uma tecnologia nova; logo, ela destruirá empregos. A forma é válida, mas a premissa maior é falsa ou, no mínimo, exagerada, porque tecnologias também criam ocupações. O argumento, portanto, não é sólido. Na redação, premissas gerais com todo, sempre e nunca são o sinal clássico desse problema.
+
+Na indução, o conceito correspondente é a **força indutiva**, que admite graus. Uma indução fica mais forte quando os casos são numerosos, variados, recentes e representativos do grupo sobre o qual se conclui. Fica mais fraca quando os casos são poucos, antigos, de um único lugar ou escolhidos a dedo para confirmar a opinião do autor, prática conhecida como **seleção tendenciosa de evidências**. Também enfraquece a indução ignorar o **contraexemplo**: se a conclusão afirma que determinado programa sempre fracassa, um único caso de sucesso bem documentado obriga a reformular a afirmação com termos proporcionais.
+
+O terceiro fundamento é a **falácia**, um erro de raciocínio que parece convincente, mas não sustenta a conclusão. Conhecer as principais protege a sua escrita e ajuda nas questões de interpretação, em que o ENEM apresenta discursos, propagandas e debates para serem analisados. As mais frequentes são a generalização apressada, a falsa causa, o apelo indevido à autoridade, o espantalho, a falsa dicotomia, a petição de princípio e o ataque à pessoa. Cada uma ataca um ponto diferente da ligação entre premissas e conclusão.
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+Vamos detalhar as falácias que mais aparecem. A **generalização apressada** já foi vista: poucos casos viram regra geral. A **falsa causa** confunde sequência ou correlação com causalidade: como o uso de celular aumentou no mesmo período em que caíram as notas, conclui-se que um causou o outro, sem descartar outros fatores. A **petição de princípio**, ou raciocínio circular, coloca a conclusão disfarçada dentro da premissa: a proibição é necessária porque é preciso proibir. O **apelo indevido à autoridade** cita alguém famoso fora da sua área de competência, ou usa a citação no lugar da análise. O **espantalho** distorce a posição contrária para atacá-la com facilidade. A **falsa dicotomia** apresenta apenas duas opções quando existem várias: ou se aceita a medida integralmente, ou se é contra o progresso. E o **ataque à pessoa**, conhecido pelo nome latino ad hominem, desqualifica quem fala em vez de responder ao argumento.
+
+![Diagrama de controle do raciocínio: premissa, ligação, alcance e revisão](images/falacias_e_controle.webp)
+
+O mecanismo central desta aula é o **teste em três camadas**, aplicável a cada parágrafo do rascunho. Primeira camada, a premissa: ela é verdadeira, atual e pertinente ao recorte do tema, ou é um exagero com todo e sempre? Segunda camada, a ligação: a conclusão decorre das premissas, ou houve salto, falsa causa ou circularidade? Terceira camada, o alcance: a conclusão promete apenas o que as evidências permitem, com quantificadores proporcionais como muitos, grande parte, frequentemente e tende a? Um parágrafo que passa nas três camadas está argumentativamente limpo, mesmo que o repertório seja simples.
+
+Outro mecanismo avançado é o uso deliberado do **contraexemplo e da concessão**. Reconhecer um limite do próprio argumento, com expressões como embora existam casos de sucesso ou ainda que a medida tenha custos, não enfraquece o texto: demonstra maturidade intelectual e blinda a conclusão contra a objeção mais óbvia. O movimento completo é conceder um ponto parcial, mostrar por que ele não derruba a tese e retomar a posição com uma conclusão proporcional. É a diferença entre afirmar mais e afirmar melhor.
+
+Vale ainda distinguir dois raciocínios vizinhos. A **abdução** é a inferência para a melhor explicação: diante de um fato, formula-se a hipótese que melhor o explica, como atribuir a queda de matrículas ao fechamento de uma linha de ônibus. Ela é útil para levantar causas no planejamento, mas precisa ser testada com evidências antes de virar afirmação. Já o método **dialético** confronta tese e antítese para chegar a uma síntese mais completa, movimento que aparece quando o texto pondera lados opostos antes de concluir. Nenhum dos dois substitui indução e dedução, mas ambos enriquecem o projeto de texto de quem já domina os dois métodos principais.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+Nas questões objetivas, o ENEM costuma apresentar um texto-base e perguntar qual conclusão pode ser tirada, qual estratégia foi usada ou qual alternativa extrapola as premissas. A pegadinha típica é a alternativa que generaliza além do texto, troca correlação por causa ou atribui ao autor uma afirmação mais forte do que a que ele fez. A defesa é literal: volte às premissas do texto e pergunte o que elas realmente autorizam concluir. Alternativas com todo, sempre, nunca e exclusivamente merecem desconfiança redobrada, porque raramente um texto sustenta absolutos.
+
+Na redação, a cobrança é silenciosa. O corretor não escreve o nome da falácia na margem, mas registra o efeito: argumento inconsistente, repertório improdutivo, conclusão desproporcional. Uma proposta de intervenção que nasce de uma falsa causa ataca o alvo errado. Uma tese sustentada por generalização apressada parece opinião sem fundamento. E um texto que ataca pessoas ou distorce o lado contrário perde a postura analítica que a banca espera. Controlar o raciocínio, portanto, não é preciosismo de lógica: é proteção direta das Competências 3 e 5.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Vamos auditar um parágrafo defeituoso sobre o tema hipotético da evasão escolar no Brasil. Versão original: **“Todos os jovens abandonam a escola porque preferem o celular aos estudos. Como um aluno da minha cidade largou o ensino médio para jogar, fica provado que a tecnologia é a única causa da evasão. Logo, o governo deve proibir celulares em todo o país”**. Aplique o teste em três camadas. Na premissa, todos os jovens e única causa são absolutos falsos: a evasão envolve renda, transporte, gravidez na adolescência, violência e defasagem de aprendizagem. Na ligação, um único caso sustenta uma regra nacional, generalização apressada, e a correlação entre celular e abandono vira causa sem prova, falsa causa. No alcance, a conclusão propõe uma proibição nacional desproporcional às evidências e desconectada das causas reais.
+
+Agora a versão revisada, com o mesmo tema e raciocínio controlado: **“Grande parte dos jovens que abandonam a escola o faz por necessidade de renda, como indicam pesquisas que relacionam evasão e trabalho precoce em diferentes regiões do país. Embora o uso excessivo de telas possa prejudicar a concentração, ele não explica sozinho um fenômeno ligado também ao transporte precário e à defasagem de aprendizagem. Por isso, políticas de permanência escolar tendem a ser mais eficazes quando combinam apoio financeiro às famílias e reforço pedagógico”**. Compare as duas versões. A segunda troca absolutos por quantificadores proporcionais, sustenta a afirmação com um padrão de pesquisas, concede um ponto ao lado contrário sem perder a tese e conclui dentro do alcance das evidências.
+
+Esse é o fechamento do ciclo iniciado na primeira parte. Deduzir e induzir são os movimentos; validade, força e falácias são o controle de qualidade; e o teste em três camadas é a ferramenta de revisão. Antes de passar o texto a limpo, reserve dois minutos para reler cada parágrafo perguntando: a premissa é verdadeira, a ligação se sustenta, o alcance está proporcional? Um texto que responde sim às três perguntas argumenta com a precisão que separa a redação mediana da redação de nota alta.
+
+## Pontos-chave
+
+- Dedução válida tem forma correta; dedução sólida tem forma correta e premissas verdadeiras.
+- A força da indução cresce com casos numerosos, variados, recentes e representativos, e cai com seleção tendenciosa.
+- Falácias como generalização apressada, falsa causa, circularidade e falsa dicotomia rompem a ligação entre premissas e conclusão.
+- O teste em três camadas revisa premissa, ligação e alcance de cada parágrafo antes da entrega.
+- Conceder um limite e usar quantificadores proporcionais fortalece o argumento em vez de enfraquecê-lo.

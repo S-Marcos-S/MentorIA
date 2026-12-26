@@ -1,47 +1,49 @@
-# VOCABULÁRIO
+# 15 - Vocabulário Histórico Essencial
 
-- Matéria/grupo: Vestibular · Ciências Humanas
-- Tema: VOCABULÁRIO
-- Duração estimada: 10 min
-- Flashcards cobertos: 19
-- Gerada em: 2026-12-15
+## 1. Intuição e Cenário Real
 
-Dominar **vocabulário** ajuda a interpretar textos sem travar em palavras pouco usuais. Vamos organizar os termos por sentido, ligando cada um a um sinônimo simples e, quando houver, a um exemplo.
+Você abre a prova de Ciências Humanas e o texto-base fala de uma sociedade "resignada" diante da "usurpação" do poder, de grupos "díspares" reunidos num "pleito" e de uma autoridade que tentava "aplacar" os ânimos "fomentando" o medo. Se cada palavra dessas trava a leitura, a questão inteira trava junto, mesmo que você conheça o conteúdo histórico. A intuição central desta aula é simples: no ENEM, vocabulário é conteúdo. Os textos são escritos em linguagem formal, com termos precisos que carregam o sentido da argumentação, e as alternativas corretas costumam parafrasear esses termos, enquanto os distratores exploram leituras apressadas.
 
-## Conflito, justiça e poder
+A boa notícia é que o vocabulário cobrado se repete. São famílias de palavras ligadas a poder, conflito, cultura e tempo histórico. Dominar um núcleo de algumas dezenas de termos, sabendo reconhecê-los em contexto e não apenas decorando definições, destrava questões de História, Geografia, Filosofia e Sociologia ao mesmo tempo. É isso que faremos: organizar os termos por campo de sentido, com exemplos históricos reais.
 
-- **Armistício**: trégua temporária entre países em guerra.
-- **Usurpação**: tomar, pegar para si.
-- **Ingerência**: intervenção.
-- **Pleito**: demanda, questão judicial ou ponto de vista.
-- **Litigioso**: conflituoso, em que há uma briga na justiça; ex.: Israel é uma área **litigiosa**.
-- **Preceitos**: normas, leis, mandamentos; ex.: não seguir os preceitos religiosos ou os preceitos da lei.
+## 2. Fundamentos Básicos
 
-## Oposição, mudança e ação
+Comecemos pelo campo do poder e do conflito. **Usurpação** é a tomada ilegítima do poder ou de um bem, sem direito reconhecido: um general que depõe o governante e assume o cargo usurpa o poder. **Subversão** é a ação de **subverter**, isto é, derrubar ou inverter a ordem estabelecida; regimes autoritários chamam de subversivos os opositores que contestam suas regras. **Ingerência** é a intromissão indevida de um poder em assuntos que não lhe cabem, como a ingerência de um país nos assuntos internos de outro. **Coerção** é a imposição pela força ou pela ameaça, e **legitimidade** é o reconhecimento social de que um poder tem direito de mandar: um governo pode ter força sem ter legitimidade.
 
-- **Subverter**: modificar.
-- **Subversão**: ir contra as regras, revoltar.
-- **Rechaçava**: oposição, resistência a algo.
-- **Iconoclasta**: destruir os símbolos; ex.: queimar a bandeira do Brasil ou uma caminhada LGBT com uma mulher pelada vestindo a roupa de Jesus Cristo.
-- **Exortação**: encorajar, estimular.
-- **Fomentar**: estimular, aumentar.
-- **Aplacado**: reduzir, diminuir, atenuar.
+Ainda nesse campo: **pleito** é uma disputa, eleição ou demanda levada a julgamento; **litigioso** é o que está em disputa judicial ou gera conflito; **armistício** é o acordo de suspensão das hostilidades numa guerra, sem que seja ainda o tratado de paz definitivo, como o de 1918, que encerrou os combates da Primeira Guerra antes de Versalhes. **Rechaçar** é repelir, recusar com firmeza; **exortação** é o apelo enfático para que alguém aja de certa forma; **fomentar** é estimular, alimentar um processo, para o bem ou para o mal, como fomentar a indústria ou fomentar o ódio. **Aplacado** é o que foi acalmado, apaziguado; **resignado** é quem aceita uma situação adversa sem reagir, por conformismo ou falta de alternativa.
 
-## Qualidades, diferenças e luz
+No campo da cultura e da sociedade, alguns conceitos são presença garantida. **Hegemonia** é a supremacia ou liderança exercida por um grupo ou país sobre outros, não só pela força, mas também pela cultura e pelo consenso, como formulou Gramsci. **Alienação**, em Marx, é o distanciamento do trabalhador em relação ao produto e ao processo do seu trabalho. **Etnocentrismo** é julgar outras culturas pelos valores da própria, tomada como superior; seu contraponto é o **relativismo cultural**, que compreende cada cultura em seu contexto. **Alteridade** é o reconhecimento do outro como diferente e legítimo. **Anomia**, em Durkheim, é a ausência ou enfraquecimento das normas que regulam a vida social. **Autóctone** é o originário do próprio lugar, termo usado para povos indígenas em relação ao território que habitam.
 
-- **Idílico**: pastoril, bucólico ou utópico.
-- **Resignado**: conformado.
-- **Díspares**: diversos ou diferentes; ex.: há referências culturais díspares no Nordeste brasileiro.
-- **Insólita**: inusitado.
-- **Ecumênico**: evento que junta pessoas de diferentes religiões.
-- **Eclipses**: ocorrem devido à **propagação retilínea dos raios** de luz.
+## 3. Aprofundamento Técnico e Mecanismos
 
-Repare nos pares próximos: **exortação** e **fomentar** envolvem estimular, enquanto **subverter** é modificar e **subversão** é ir contra as regras. Essa distinção evita trocar o sentido na leitura.
+![Mapa de famílias de vocabulário histórico essencial](images/vocabulario-historico.webp)
+
+O terceiro campo é o do tempo e do método histórico. **Fonte histórica** é todo vestígio do passado usado como evidência: documento, imagem, objeto, relato oral. **Historiografia** é a produção dos historiadores e o estudo de como a história foi escrita em cada época. **Anacronismo** é o erro de atribuir a uma época ideias ou instituições de outra, como imaginar eleições democráticas na Roma antiga ou celulares na Idade Média. **Permanência** é o que continua ao longo do tempo apesar das mudanças; **ruptura** é a quebra brusca de uma ordem. **Conjuntura** é a combinação de circunstâncias de um momento específico, enquanto **estrutura** são os elementos duradouros de uma sociedade, como o regime de propriedade da terra. Quem confunde conjuntura com estrutura atribui a um governo o que é de séculos, ou o contrário.
+
+Alguns termos descrevem regimes e práticas políticas. **Oligarquia** é o governo de poucos, geralmente os mais ricos. **Despotismo** é o governo arbitrário e absoluto de um só. **Demagogia** é a prática de conquistar apoio popular manipulando emoções e prometendo o que não se pretende cumprir. **Autoritarismo** é a concentração de poder com restrição das liberdades e da oposição, sem necessariamente o controle total da sociedade típico do totalitarismo. **Populismo** é o estilo político que opõe "o povo" puro a uma elite corrupta, com liderança carismática que se apresenta como voz direta da população. **Soberania** é o poder supremo de um Estado sobre seu território e suas decisões. **Cidadania** é o conjunto de direitos e deveres que ligam o indivíduo à comunidade política, historicamente ampliado e disputado.
+
+Restam os termos de registro formal que aparecem em qualquer texto. **Idílico** é o que evoca uma vida simples, pura e harmoniosa, muitas vezes idealizada, como a visão idílica do campo. **Insólito** é o incomum, o que foge ao habitual. **Díspares** são elementos diferentes entre si, sem semelhança, como interesses díspares reunidos numa aliança. **Ecumênico** é o que busca a unidade ou o diálogo entre diferentes crenças, especialmente igrejas cristãs. **Iconoclasta**, originalmente quem destruía imagens religiosas, passou a designar quem contesta símbolos, tradições e autoridades consagradas. **Preceitos** são normas, regras ou ensinamentos que orientam a conduta. **Transcendental** é o que ultrapassa os limites da experiência comum, termo frequente em textos de Filosofia.
+
+O mecanismo de prova é previsível: o texto usa o termo preciso, e a alternativa correta o traduz com outras palavras, enquanto os distratores trocam o sentido por um vizinho plausível. Quem sabe que armistício não é tratado de paz, que fomentar não é impedir e que resignado não é revoltado elimina alternativas sem precisar conhecer o episódio narrado. Além disso, quando uma palavra desconhecida aparecer, o próprio contexto costuma entregar pistas: contrastes, exemplos e explicações ao redor dela. Ler a frase inteira antes de desistir é técnica, não sorte.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra vocabulário de três maneiras. Na primeira, o termo é o próprio conceito da questão: o texto descreve uma prática e pergunta seu nome, como etnocentrismo, hegemonia ou anomia. Na segunda, o termo está no enunciado ou nas alternativas e muda o sentido da afirmação: "a medida fomentou a resistência" é o oposto de "a medida conteve a resistência". Na terceira, o vocabulário formal do texto-base precisa ser compreendido para interpretar a tese do autor, como ocorre com resignação, usurpação ou ingerência.
+
+As pegadinhas clássicas são pares de vizinhos. **Subversão** não é qualquer protesto pacífico, e sim a contestação que visa derrubar a ordem, palavra que regimes autoritários usam para criminalizar opositores. **Armistício** suspende os combates; quem encerra juridicamente a guerra é o tratado de paz. **Ecumênico** não significa apenas religioso, e sim voltado ao diálogo e à unidade entre crenças. **Iconoclasta** não é simplesmente ateu: é quem ataca símbolos e tradições consagradas. **Resignado** não é sinônimo de conformado por convicção: pode indicar aceitação forçada pela falta de alternativa. E **hegemonia** não se resume a força militar: inclui liderança cultural e consenso.
+
+Outra armadilha é o anacronismo nas alternativas: opções que atribuem a personagens do passado conceitos atuais, como direitos humanos universais a um rei medieval, costumam estar erradas justamente por isso. Desconfie também de alternativas com termos absolutos, como sempre, nunca e totalmente, que o vocabulário cuidadoso da prova raramente sustenta.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere um enunciado típico: um texto afirma que, após o armistício, a população, resignada com a derrota, aceitou sem protestos a usurpação do poder por um grupo de oficiais que prometia restaurar a ordem, enquanto jornais de oposição eram fechados sob acusação de subversão. A questão pergunta o que o trecho revela sobre aquele momento.
+
+Passo um: traduza os termos-chave — armistício indica suspensão recente dos combates; resignada indica aceitação sem reação; usurpação indica tomada ilegítima do poder; subversão é o rótulo usado contra opositores. Passo dois: monte a cena — um país derrotado e exausto, oficiais tomando o poder sem legitimidade e reprimindo a imprensa em nome da ordem. Passo três: relacione com o conceito — é um cenário de crise de legitimidade e de autoritarismo nascente, sustentado pelo cansaço social. Passo quatro: elimine distratores — não há restauração democrática, pois o poder foi usurpado; não há resistência popular ampla, pois a população está resignada; não há paz definitiva consolidada, pois houve apenas armistício. A resposta correta é a que descreve a tomada autoritária do poder facilitada pela resignação social.
 
 ## Pontos-chave
 
-- **Armistício** é trégua temporária entre países em guerra; **litigioso** é conflituoso, com briga na justiça; **pleito** é demanda ou questão judicial.
-- **Subverter** significa modificar; **subversão** é ir contra as regras; **rechaçava** indica oposição e **iconoclasta**, destruir símbolos.
-- **Exortação** e **fomentar** envolvem estimular — fomentar também é aumentar —, enquanto **aplacado** é reduzir ou atenuar.
-- **Idílico** é pastoril, bucólico ou utópico; **resignado**, conformado; **díspares**, diferentes; **insólita**, inusitado; **ecumênico** reúne diferentes religiões.
-- **Preceitos** são normas, leis e mandamentos; **usurpação** é tomar para si; **ingerência** é intervenção; eclipses decorrem da propagação retilínea da luz.
+- Vocabulário é conteúdo no ENEM: termos formais carregam o sentido do texto e das alternativas.
+- Poder e conflito: usurpação, subversão, ingerência, coerção, legitimidade, armistício, pleito, fomentar, rechaçar.
+- Cultura e sociedade: hegemonia, alienação, etnocentrismo, alteridade, anomia, autóctone, relativismo cultural.
+- Tempo e método: fonte histórica, historiografia, anacronismo, permanência, ruptura, conjuntura e estrutura.
+- Pares de pegadinha: armistício não é tratado de paz; resignado não é revoltado; hegemonia não é só força militar.

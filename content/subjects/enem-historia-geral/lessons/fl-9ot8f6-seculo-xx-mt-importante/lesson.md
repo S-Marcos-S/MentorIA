@@ -1,69 +1,51 @@
-# Século XX (MT IMPORTANTE)
+# 14 - Século XX — Conflitos e Geopolítica
 
-- Matéria/grupo: Vestibular · Ciências Humanas
-- Tema: Século XX (MT IMPORTANTE)
-- Duração estimada: 20 min
-- Flashcards cobertos: 49
-- Gerada em: 2026-12-15
+## 1. Intuição e Cenário Real
 
-O século XX foi marcado por **guerras mundiais**, crise econômica, regimes autoritários e disputa entre **capitalismo e socialismo**. Ao mesmo tempo, avançaram a **descolonização** e as lutas contra a segregação racial. A chave é perceber como um processo alimentou o seguinte.
+O historiador Eric Hobsbawm chamou o período entre 1914 e 1991 de **breve século XX**: ele começa com a Primeira Guerra Mundial e termina com o fim da União Soviética. A intuição que organiza esta aula é que quase tudo nesse século está conectado por uma cadeia de causas. A rivalidade imperialista gerou a Grande Guerra; a Grande Guerra gerou a Revolução Russa e uma paz punitiva; a crise de 1929 desmontou as democracias liberais e abriu caminho para o nazifascismo; a Segunda Guerra Mundial destruiu a ordem europeia e gerou a Guerra Fria; e a Guerra Fria emoldurou a descolonização, as ditaduras latino-americanas e os conflitos do Oriente Médio.
 
-## Primeira Guerra Mundial e Rússia
-- Guerra **esperada**: **paz armada**, imperialismo, revanchismo pela **Alsácia-Lorena**, **pan-eslavismo** e **pangermanismo**. Estopim: assassinato de **Francisco Ferdinando**.
-- **Tríplice Aliança**: Alemanha, Áustria-Hungria, Itália (trocou de lado); **Entente**: França, Inglaterra, Rússia. EUA: temor econômico e proximidade México-Alemanha.
-- Entente venceu; **Versalhes** culpou Alemanha: perda de colônias e Alsácia-Lorena, indenizações, exército reduzido, **corredor polonês**.
-- Impactos: **hegemonia dos EUA**, fim dos impérios austro-húngaro, turco-otomano e russo, descrença liberal-democrática, fim da **Belle Époque**.
-- Rússia agrária e absolutista, com capital estrangeiro na indústria e trabalho precário, viu difundir ideias de esquerda. **NEP** (1921-1928), após guerra civil: medidas capitalistas de acumulação.
+Quem estuda o século XX como lista de datas se perde. Quem o estuda como sistema — guerras mundiais, crise do capitalismo, ideologias em choque e fim dos impérios coloniais — reconhece a lógica de qualquer questão. É exatamente essa leitura de processo, e não a decoreba, que o ENEM premia.
 
-## Crise de 1929 e New Deal
-- **Superprodução** nos EUA: produzia-se mais do que se vendia, diante da produção periférica, como a brasileira, e da retomada europeia pós-guerra.
-- A **especulação na bolsa** adiou a crise e formou **bolha especulativa**, rompida na quebra de Nova York (outubro de 1929), com desemprego estrutural e endividamento.
-- Só a **URSS** escapou dos efeitos, virando propaganda socialista. A crise favoreceu autoritarismos; a Alemanha sofreu com repatriamento de capitais.
-- O **New Deal** foi intervenção estatal, não liberal, para elevar renda, consumo e emprego: Estado **keynesiano**, de bem-estar social e pleno emprego.
-- Medidas: jornada reduzida, fim do trabalho infantil e da Lei Seca, empréstimos a fazendeiros e empresários e repatriamento de capital. Só na Segunda Guerra os EUA superaram totalmente a crise.
+## 2. Fundamentos Básicos
 
-## Fascismo, nazismo e pré-guerra
-- **Fascismo**: extrema direita autoritária entre-guerras; nacionalismo extremo, **totalitarismo**, partido único, culto ao líder, expansionismo, **corporativismo**.
-- Cresceu da descrença democrática, insatisfação alemã e combate ao socialismo, com apoio de classe média, desempregados e empresários.
-- **Hitler** não deu golpe: convidado a chanceler, assumiu após morte do presidente e iniciou o **Terceiro Reich**.
-- **Leis de Nuremberg**: início da perseguição aos judeus. **Espaço vital**: dominar territórios de povos tidos como menos desenvolvidos que os arianos.
-- **Guernica**: bombardeio alemão pró-Falange contra republicanos; Franco implantou fascismo espanhol. Portugal: **salazarismo** (1932-1974).
-- Revolta contra Versalhes, **apaziguamento** franco-inglês e expansão nazista (Renânia, Áustria, Sudetos cedidos em **Munique**).
+A **Primeira Guerra Mundial** (1914–1918) nasceu da combinação de **imperialismo** (disputa por colônias e mercados), **nacionalismo** exacerbado, corrida armamentista — a chamada **paz armada** — e um sistema rígido de alianças: a **Tríplice Aliança** (Alemanha, Áustria-Hungria e Itália) contra a **Tríplice Entente** (França, Reino Unido e Rússia). O estopim foi o assassinato do arquiduque Francisco Ferdinando, herdeiro austro-húngaro, em Sarajevo, em junho de 1914. A guerra esperada como curta virou **guerra de trincheiras**, com milhões de mortos por avanços de poucos metros. Os Estados Unidos entraram em 1917, motivados pelos ataques de submarinos alemães a navios mercantes e pelo Telegrama Zimmermann, em que a Alemanha propunha aliança ao México contra os americanos. A Rússia, em revolução, saiu do conflito pelo Tratado de Brest-Litovski (1918).
 
-## Segunda Guerra Mundial
-- **Eixo**: Alemanha, Itália, Japão; **Aliados**: França, Inglaterra, URSS, EUA. Após pacto germano-soviético de não agressão, Alemanha invadiu corredor polonês.
-- Expansão nazista pela Europa e norte da França; fracassou **linha Maginot**, resistência francesa e **Vichy** colaboracionista no sul.
-- Alemanha invadiu URSS (**Operação Barbarossa**); Japão expandiu-se pela Ásia, com Coreia e ataque a **Pearl Harbor**.
-- Virada: URSS venceu em **Stalingrado**, nazistas recuaram, campos de concentração localizados, aliados desembarcaram na Normandia (**Dia D**).
-- Alemanha rendeu-se em 1945. **Hiroshima e Nagasaki** forçaram rendição japonesa e mostraram poder dos EUA à URSS.
-- Impactos: 60 milhões de mortos, criação da **ONU**, **Tribunal de Nuremberg** (julgamento nazista), descrença no fascismo, descolonização e **Guerra Fria**.
+A **Revolução Russa** de 1917 derrubou o czarismo em duas etapas: a Revolução de Fevereiro instalou um governo provisório liberal; a de Outubro levou os **bolcheviques** de **Lênin** ao poder, com as **Teses de Abril** prometendo paz, terra e poder aos sovietes. Os **mencheviques**, socialistas moderados, defendiam uma transição gradual; os bolcheviques, a tomada imediata do poder. Após a guerra civil, a **Nova Política Econômica (NEP)** reintroduziu elementos de mercado para recuperar o país, antes da planificação rígida de Stálin.
 
-## Guerra Fria e bipolarização
-- Tensão **EUA x URSS** sem guerra direta: armas nucleares gerariam **destruição mútua**; disputavam influência ideológica.
-- **Cortina de ferro**: Europa capitalista x socialista; Berlim Ocidental, ilha capitalista, e **Muro** contra fugas para o Ocidente.
-- **Doutrina Truman** (1947): conter socialismo. **Plano Marshall**: financiar Europa, conter URSS e favorecer vendas dos EUA.
-- **Kominform** integrou o Leste politicamente; **Comecon**, plano econômico soviético. **OTAN** (EUA) reagiu a projeto nuclear soviético e bloqueio de Berlim.
-- **Pacto de Varsóvia** reprimiu Hungria (1956), Tchecoslováquia (1968) e Polônia (1980), diferindo da OTAN pelo caráter repressivo.
-- **Khrushchev**, após Stalin (1953), denunciou atrocidades, encerrou totalitarismo mantendo autoritarismo, propôs **coexistência pacífica** e caiu após crise dos mísseis em Cuba.
+O **Tratado de Versalhes** (1919) impôs à Alemanha perda de territórios e colônias, limitação do exército, indenizações pesadas e a cláusula de culpa pela guerra. A paz punitiva alimentou o **revanchismo** alemão. Nos anos 1920, os Estados Unidos viveram euforia consumista financiada a crédito e especulação na Bolsa, enquanto a produção superava a capacidade de consumo: a **superprodução** preparou a **Crise de 1929**, quando a quebra da Bolsa de Nova York desencadeou falências bancárias, desemprego em massa e a **Grande Depressão** mundial. A resposta americana foi o **New Deal** de Franklin Roosevelt: intervenção estatal, obras públicas, regulação bancária e seguridade social, rompendo com o liberalismo de não intervenção.
 
-## Descolonização afro-asiática
-- Motivos: potências imperialistas enfraquecidas pós-Segunda Guerra, experiência de combate das colônias, interesses locais e saturação colônia-metrópole.
-- **ONU** defendeu **autodeterminação dos povos**; potências da Guerra Fria buscaram influência; **Conferência de Bandung** (1955) impulsionou o processo.
-- Na Índia, **Gandhi** liderou **desobediência civil** pacífica: boicote a produtos ingleses, queima de documentos e **Marcha do Sal** contra monopólio inglês.
-- Sua prisão gerou protestos populares. Independência em **1947**, com fragmentação por motivos religiosos.
-- **Salazarismo** terminou com **Revolução dos Cravos** (abril de 1974), de militares insatisfeitos com guerras de descolonização; Chico Buarque a evocou em “Tanto Mar”.
+Na Europa, a crise fortaleceu o **nazifascismo**: regimes de extrema-direita, ultranacionalistas, anticomunistas, com partido único, culto ao líder, propaganda e violência paramilitar. Mussolini chegou ao poder na Itália em 1922, com a Marcha sobre Roma. Hitler não tomou o poder por golpe — o golpe da cervejaria, em 1923, fracassou —, mas foi nomeado chanceler em 1933 após crescimento eleitoral do Partido Nazista, e então desmontou a democracia por dentro. O nazismo acrescentava ao fascismo o **racismo de Estado**: as **Leis de Nuremberg** (1935) retiraram a cidadania dos judeus, e a doutrina do **espaço vital** (Lebensraum) justificava a expansão para o leste.
 
-## Segregação e mundo pós-Guerra Fria
-- Nos EUA, **leis Jim Crow** segregavam negros; **Martin Luther King Jr.** foi pacifista (“I have a dream”), **Malcolm X** teve engajamento mais violento.
-- **Rosa Parks** recusou ceder lugar a um branco. **Black Power** e **Panteras Negras** expressaram resistência, com mãos erguidas no pódio olímpico.
-- Na África do Sul, o **apartheid** (1948) impôs segregação racial pela população branca europeia; Frederik Klerk e **Mandela** auxiliaram seu fim, e Mandela presidente buscou convivência pacífica.
-- **Gorbachev**: **Glasnost** (transparência) e **Perestroika** (reforma econômica aberta ao capital estrangeiro) contra crise soviética; bloco socialista caiu em 1989, URSS em 1991.
-- No pós-Guerra Fria, cerca de 1990, formaram-se **blocos econômicos**. **Doutrina Bush**: guerra ao terrorismo após 11 de setembro.
+## 3. Aprofundamento Técnico e Mecanismos
+
+![Linha do tempo do breve século XX, de 1914 a 1991](images/seculo-xx.webp)
+
+A **Segunda Guerra Mundial** (1939–1945) foi preparada pelo expansionismo do Eixo e pela **política de apaziguamento** de França e Reino Unido, que na **Conferência de Munique** (1938) entregaram os Sudetos tchecoslovacos a Hitler esperando evitar a guerra. Em agosto de 1939, o **Pacto Molotov-Ribbentrop**, de não agressão entre Alemanha e URSS, liberou Hitler para invadir a Polônia em 1º de setembro, estopim do conflito. O Eixo (Alemanha, Itália e Japão) avançou com a **Blitzkrieg**, a guerra-relâmpago; a virada veio com a invasão da URSS (1941), o ataque japonês a Pearl Harbor, que trouxe os Estados Unidos, a batalha de Stalingrado (1942–1943) e o Dia D (1944). O regime nazista executou o **Holocausto**, o extermínio sistemático de cerca de seis milhões de judeus, além de ciganos, pessoas com deficiência, homossexuais e opositores — crime que o quadro **Guernica**, de Picasso, já denunciava em outra guerra, a Civil Espanhola (1936–1939), ensaio geral do conflito mundial. A guerra terminou com a rendição alemã em maio de 1945 e as bombas atômicas sobre Hiroshima e Nagasaki em agosto.
+
+Do pós-guerra nasceu a **ordem bipolar**: Estados Unidos e URSS disputando influência sem confronto direto, com OTAN e Pacto de Varsóvia, corrida armamentista e espacial, e guerras por procuração na Coreia e no Vietnã. Dentro dos Estados Unidos, o **macartismo** perseguiu supostos comunistas. Na URSS, a morte de Stálin (1953) abriu a era de Khrushchev, marcada pela denúncia dos crimes stalinistas em 1956 e por maior tensão com a China. O fim do bloco veio com a **glasnost** e a **perestroika** de Gorbachev, a queda do Muro de Berlim (1989) e a dissolução soviética (1991).
+
+O século também foi o do fim dos impérios coloniais. A **descolonização afro-asiática** foi impulsionada pelo enfraquecimento europeu após 1945, pela pressão da ONU e pela organização dos movimentos nacionalistas. A Índia, sob a liderança de Gandhi e sua resistência não violenta, tornou-se independente em 1947, com a partilha entre Índia e Paquistão. A **Conferência de Bandung** (1955) articulou o não alinhamento. Na África do Sul, o **apartheid**, regime legal de segregação racial vigente de 1948 a 1994, foi derrotado pela resistência interna e pela pressão internacional, com a eleição de Nelson Mandela. Nos Estados Unidos, as **Leis Jim Crow** segregavam negros no Sul até o movimento pelos direitos civis de Martin Luther King e Rosa Parks derrubá-las nos anos 1960.
+
+Na América Latina, a **Revolução Mexicana** (1910) já mostrara, no início do século, a força das demandas por terra e democracia contra a ditadura de Porfírio Díaz. Depois de 1945, a região viveu a **Política da Boa Vizinhança** americana, de não intervenção formal e aproximação comercial, seguida, na Guerra Fria, pelo apoio de Washington a golpes e ditaduras anticomunistas. Nos anos 1990, a **Doutrina Bush** — na verdade consolidada após os atentados de 2001, já no século XXI — expressaria a disposição americana de agir preventivamente contra ameaças, fechando o arco de um século em que os Estados Unidos passaram de potência emergente a superpotência única. Na Europa, regimes autoritários longevos como o **salazarismo** português (1933–1974) caíram com a Revolução dos Cravos, que também liberou a independência de Angola e Moçambique.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra o século XX por conexões: Versalhes e crise de 1929 como antecedentes do nazismo; apaziguamento como fracasso diplomático; descolonização ligada ao enfraquecimento europeu e à Guerra Fria; apartheid e Jim Crow como racismo institucional; e a formação de blocos econômicos regionais como fenômeno típico do pós-Guerra Fria, com a globalização dos anos 1990.
+
+As pegadinhas clássicas são cinco. Primeira: afirmar que Hitler chegou ao poder por golpe — ele foi nomeado chanceler após avanço eleitoral, e o golpe de 1923 havia fracassado. Segunda: tratar a Primeira Guerra como totalmente inesperada — havia paz armada, alianças e rivalidade imperialista; inesperada foi sua duração e brutalidade. Terceira: confundir fascismo e nazismo como idênticos — o nazismo soma o racismo e o antissemitismo de Estado. Quarta: dizer que o New Deal era socialista — era intervenção estatal para salvar o capitalismo, não para aboli-lo. Quinta: atribuir a entrada americana na Primeira Guerra a ideais democráticos apenas — pesaram submarinos alemães, comércio com os Aliados e o Telegrama Zimmermann.
+
+Também é frequente a questão com obra de arte ou fotografia: Guernica denuncia o bombardeio de civis na Guerra Civil Espanhola; cartazes de propaganda revelam o inimigo construído por cada regime. Identifique autor, contexto e intenção antes de marcar.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere um enunciado típico: um texto afirma que, em 1938, líderes britânicos e franceses aceitaram a anexação alemã dos Sudetos, região da Tchecoslováquia, celebrando o acordo como garantia de "paz para o nosso tempo", mas meses depois Hitler ocupou o restante do país. A questão pergunta como essa política é conhecida e por que fracassou.
+
+Passo um: identifique a política — é o **apaziguamento**, sacrificar concessões territoriais para evitar a guerra. Passo dois: relacione com o contexto — o trauma da Primeira Guerra, o medo do comunismo e a ilusão de que as ambições de Hitler eram limitadas. Passo três: explique o fracasso — cada concessão era lida por Berlim como fraqueza e estimulava novas exigências, até a invasão da Polônia em 1939. Passo quatro: elimine distratores — não era contenção, que é a estratégia americana do pós-1947; não era neutralidade, pois houve negociação ativa; não era aliança com a Alemanha. A resposta correta aponta o apaziguamento e seu efeito de encorajar o expansionismo nazista.
 
 ## Pontos-chave
 
-- Primeira Guerra: paz armada e imperialismo culminam em Versalhes, que pune a Alemanha e alimenta insatisfação posterior.
-- Crise de 1929 nasce da superprodução e da bolha especulativa; o New Deal responde com intervenção estatal, não liberalismo.
-- Fascismo e nazismo crescem com descrença democrática e combate ao socialismo; Hitler chega a chanceler sem golpe.
-- Segunda Guerra: Eixo x Aliados, virada em Stalingrado e Dia D, Hiroshima e Nagasaki, ONU e início da Guerra Fria.
-- Guerra Fria: EUA x URSS, cortina de ferro, Truman/Marshall contra Kominform/Comecon; Glasnost e Perestroika precedem o fim da URSS em 1991.
+- Breve século XX (1914–1991): guerras mundiais, Revolução Russa, crise de 1929, nazifascismo, Guerra Fria e descolonização conectados em cadeia.
+- Primeira Guerra: imperialismo, nacionalismo, alianças e paz armada; Versalhes impôs culpa e reparações à Alemanha.
+- Crise de 1929: superprodução e especulação geraram a Grande Depressão; o New Deal respondeu com intervenção estatal.
+- Nazifascismo: ultranacionalismo, partido único e anticomunismo; o nazismo somou racismo de Estado, Leis de Nuremberg e espaço vital.
+- Pós-1945: bipolaridade, descolonização afro-asiática, fim do apartheid e das Leis Jim Crow, queda da URSS em 1991.
