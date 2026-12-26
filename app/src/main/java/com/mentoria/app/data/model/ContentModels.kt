@@ -185,6 +185,7 @@ data class LessonProgress(
     val quizAnswers: Map<String, Int> = emptyMap(),
     val quizCorrectCount: Int = 0,
     val lastStudiedAtMillis: Long = 0L,
+    val firstOpenedAtMillis: Long = 0L,
 ) {
     fun completionRatio(lesson: LessonItem): Float {
         var totalSteps = 0
@@ -238,6 +239,35 @@ data class StudyPathChoice(
 )
 
 @Serializable
+data class SubjectScore(
+    val subjectId: String,
+    val subjectName: String,
+    val total: Int = 0,
+    val correct: Int = 0,
+)
+
+@Serializable
+data class SimuladoRecord(
+    val id: String,
+    val pathId: String,
+    val pathTitle: String,
+    val takenAtMillis: Long,
+    val totalQuestions: Int,
+    val correctCount: Int,
+    val durationSeconds: Int = 0,
+    val subjectScores: List<SubjectScore> = emptyList(),
+) {
+    val percent: Int get() = if (totalQuestions > 0) correctCount * 100 / totalQuestions else 0
+}
+
+@Serializable
+data class DayActivity(
+    val lessonsOpened: Int = 0,
+    val cardsReviewed: Int = 0,
+    val questionsAnswered: Int = 0,
+)
+
+@Serializable
 data class UserProgress(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val fontScale: Float = 1.0f,
@@ -251,6 +281,8 @@ data class UserProgress(
     val unreadNewLessonIds: List<String> = emptyList(),
     val onboardingCompleted: Boolean = false,
     val studyPaths: List<StudyPathChoice> = emptyList(),
+    val simulados: List<SimuladoRecord> = emptyList(),
+    val activityDays: Map<String, DayActivity> = emptyMap(),
 )
 
 /**

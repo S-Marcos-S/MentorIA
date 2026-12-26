@@ -205,6 +205,14 @@ class StudyRepository(
         } ?: emptyList()
     }
 
+    suspend fun loadFlashcards(lesson: LessonItem): List<FlashcardItem> = withContext(Dispatchers.IO) {
+        val isOffline = storage.isDownloaded(lesson.id)
+        val raw = loadTextAsset(lesson.id, "flashcards.json", lesson.flashcardsFile, isOffline)
+        raw?.let {
+            runCatching { json.decodeFromString<List<FlashcardItem>>(it) }.getOrDefault(emptyList())
+        } ?: emptyList()
+    }
+
     suspend fun loadLessonBundle(lesson: LessonItem): Result<LessonBundle> = withContext(Dispatchers.IO) {
         val isOffline = storage.isDownloaded(lesson.id)
         if (!isOffline) {

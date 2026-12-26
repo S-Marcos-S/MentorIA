@@ -1,0 +1,1087 @@
+package com.mentoria.app.ui.screens
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.CheckCircleOutline
+import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Quiz
+import androidx.compose.material.icons.rounded.Style
+import androidx.compose.material.icons.rounded.Timer
+import androidx.compose.material3.Button
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.mentoria.app.data.model.CardRating
+import com.mentoria.app.data.model.SimuladoRecord
+import com.mentoria.app.data.model.SubjectItem
+import com.mentoria.app.data.model.SubjectScore
+import com.mentoria.app.ui.components.EditorialCard
+import com.mentoria.app.ui.components.PhotoPathCard
+import com.mentoria.app.ui.components.formatCompactCount
+import com.mentoria.app.ui.components.studyPathById
+import com.mentoria.app.ui.components.subjectsForPath
+import com.mentoria.app.ui.theme.MentorIaThemeDefaults
+import com.mentoria.app.ui.viewmodel.MainViewModel
+import com.mentoria.app.ui.viewmodel.PracticeCard
+import com.mentoria.app.ui.viewmodel.PracticeQuestion
+import kotlinx.coroutines.delay
+import java.util.UUID
+
+private sealed interface PracticeMode {
+    data object Home : PracticeMode
+    data class Flashcards(val pathId: String?, val title: String) : PracticeMode
+    data class Simulado(val pathId: String) : PracticeMode
+    data class Quick(val subjectId: String?) : PracticeMode
+    data class SubjectPicker(val pathId: String) : PracticeMode
+}
+
+/** Target question count per track; the real draw may be smaller. */
+private fun simuladoTarget(pathId: String): Int = when (pathId) {
+    "enem" -> 45
+    "cnh" -> 30
+    else -> 20
+}
+
+@Composable
+fun PracticeScreen(
+    viewModel: MainViewModel,
+    onOpenReview: () -> Unit,
+    onOpenOffline: () -> Unit,
+    onOpenAllSubjects: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    var mode by remember { mutableStateOf<PracticeMode>(PracticeMode.Home) }
+    BackHandler(enabled = mode != PracticeMode.Home) { mode = PracticeMode.Home }
+
+    Box(
+        modifier = modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background),
+    ) {
+        when (val current = mode) {
+            PracticeMode.Home -> PracticeHome(
+                viewModel = viewModel,
+                onFlashcards = { pathId, title -> mode = PracticeMode.Flashcards(pathId, title) },
+                onSimulado = { mode = PracticeMode.Simulado(it) },
+                onQuick = { mode = PracticeMode.Quick(null) },
+                onQuickBySubject = { mode = PracticeMode.SubjectPicker(it) },
+                onOpenReview = onOpenReview,
+                onOpenOffline = onOpenOffline,
+                onOpenAllSubjects = onOpenAllSubjects,
+            )
+            is PracticeMode.Flashcards -> FlashcardSession(
+                viewModel = viewModel,
+                pathId = current.pathId,
+                title = current.title,
+                onExit = { mode = PracticeMode.Home },
+            )
+            is PracticeMode.Simulado -> SimuladoSession(
+                viewModel = viewModel,
+                pathId = current.pathId,
+                onExit = { mode = PracticeMode.Home },
+            )
+            is PracticeMode.Quick -> QuickSession(
+                viewModel = viewModel,
+                subjectId = current.subjectId,
+                onExit = { mode = PracticeMode.Home },
+            )
+            is PracticeMode.SubjectPicker -> SubjectPicker(
+                viewModel = viewModel,
+                pathId = current.pathId,
+                onPick = { mode = PracticeMode.Quick(it) },
+                onExit = { mode = PracticeMode.Home },
+            )
+        }
+    }
+}
+
+@Composable
+private fun PracticeHome(
+    viewModel: MainViewModel,
+    onFlashcards: (pathId: String?, title: String) -> Unit,
+    onSimulado: (pathId: String) -> Unit,
+    onQuick: () -> Unit,
+    onQuickBySubject: (pathId: String) -> Unit,
+    onOpenReview: () -> Unit,
+    onOpenOffline: () -> Unit,
+    onOpenAllSubjects: () -> Unit,
+) {
+    val manifest by viewModel.manifest.collectAsState()
+    val progress by viewModel.progress.collectAsState()
+    val extended = MentorIaThemeDefaults.extended
+
+    val chosenPathIds = progress.studyPaths.map { it.pathId }
+        .filter { it != "materias" }
+    val pathIds = chosenPathIds.ifEmpty { listOf("enem", "cnh", "concursos") }
+    val paths = pathIds.mapNotNull { studyPathById(it) }
+
+    fun subjectsOf(pathId: String) = subjectsForPath(manifest, pathId)
+    fun totalCards(pathId: String) = subjectsOf(pathId).sumOf { it.flashcardCount }
+    fun reviewedCards(pathId: String): Int {
+        val lessonIds = subjectsOf(pathId).flatMap { s -> s.lessons.map { it.id } }.toSet()
+        return progress.lessons.values
+            .filter { it.lessonId in lessonIds }
+            .sumOf { it.flashcardsReviewed }
+    }
+    val totalToReview = paths.sumOf { totalCards(it.id) }
+
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(
+            start = 20.dp, end = 20.dp, top = 12.dp, bottom = GlassBarBottomPadding,
+        ),
+        verticalArrangement = Arrangement.spacedBy(14.dp),
+    ) {
+        item(key = "header") {
+            Text(
+                text = "Praticar",
+                style = MaterialTheme.typography.headlineMedium,
+                color = MaterialTheme.colorScheme.onBackground,
+                maxLines = 1,
+                softWrap = false,
+            )
+        }
+
+        item(key = "fc_header") { SectionTitle("Flashcards") }
+        item(key = "fc_all") {
+            EditorialCard(
+                modifier = Modifier.fillMaxWidth(),
+                onClick = { onFlashcards(null, "Revisar tudo") },
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(18.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .size(44.dp)
+                            .clip(CircleShape)
+                            .background(MaterialTheme.colorScheme.primary),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.PlayArrow,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.onPrimary,
+                        )
+                    }
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = "Revisar tudo",
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onBackground,
+                        )
+                        Text(
+                            text = "${formatCompactCount(totalToReview)} cards nas suas trilhas",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
+            }
+        }
+        items(paths, key = { "fc_${it.id}" }) { path ->
+            val total = totalCards(path.id)
+            val reviewed = reviewedCards(path.id)
+            val ratio = if (total > 0) (reviewed.toFloat() / total).coerceIn(0f, 1f) else 0f
+            EditorialCard(
+                modifier = Modifier.fillMaxWidth(),
+                onClick = if (total > 0) {
+                    { onFlashcards(path.id, path.title) }
+                } else {
+                    null
+                },
+            ) {
+                Column(modifier = Modifier.fillMaxWidth().padding(18.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Style,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.primary,
+                                modifier = Modifier.size(20.dp),
+                            )
+                            Text(
+                                text = path.title,
+                                style = MaterialTheme.typography.titleMedium,
+                                color = MaterialTheme.colorScheme.onBackground,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                            )
+                        }
+                        Text(
+                            text = if (total > 0) {
+                                "${formatCompactCount(reviewed)} de ${formatCompactCount(total)} revisados"
+                            } else {
+                                "Em breve"
+                            },
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                    }
+                    Spacer(modifier = Modifier.height(10.dp))
+                    LinearProgressIndicator(
+                        progress = { ratio },
+                        modifier = Modifier.fillMaxWidth().height(4.dp).clip(CircleShape),
+                        color = MaterialTheme.colorScheme.primary,
+                        trackColor = extended.cardBorder,
+                        strokeCap = StrokeCap.Round,
+                    )
+                }
+            }
+        }
+
+        item(key = "sim_header") { SectionTitle("Simulados") }
+        items(paths, key = { "sim_${it.id}" }) { path ->
+            val subjects = subjectsOf(path.id)
+            val available = subjects.sumOf { it.questionCount }
+            val target = simuladoTarget(path.id)
+            val realCount = minOf(target, available)
+            val done = progress.simulados.count { it.pathId == path.id }
+            PhotoPathCard(
+                title = "Simulado ${path.title}",
+                subtitle = when {
+                    available == 0 -> "Em breve"
+                    done > 0 -> "$realCount questões · $done já feito${if (done > 1) "s" else ""}"
+                    else -> "$realCount questões"
+                },
+                imageId = path.imageId,
+                onClick = if (available > 0) ({ onSimulado(path.id) }) else null,
+            )
+        }
+
+        item(key = "quick_header") { SectionTitle("Questões avulsas") }
+        item(key = "quick_mixed") {
+            ShortcutCard(
+                icon = Icons.Rounded.Quiz,
+                title = "Treino rápido",
+                subtitle = "10 questões misturadas das suas trilhas",
+                onClick = onQuick,
+            )
+        }
+        items(paths.filter { subjectsOf(it.id).isNotEmpty() }, key = { "quick_${it.id}" }) { path ->
+            ShortcutCard(
+                icon = Icons.Rounded.Quiz,
+                title = "Por matéria · ${path.title}",
+                subtitle = "10 questões da matéria que você escolher",
+                onClick = { onQuickBySubject(path.id) },
+            )
+        }
+
+        item(key = "more_header") { SectionTitle("Mais") }
+        item(key = "more") {
+            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                ShortcutCard(
+                    icon = Icons.Rounded.Style,
+                    title = "Revisar",
+                    subtitle = "Cards e questões para revisar",
+                    onClick = onOpenReview,
+                )
+                ShortcutCard(
+                    icon = Icons.Rounded.CheckCircleOutline,
+                    title = "Offline",
+                    subtitle = "Aulas baixadas neste aparelho",
+                    onClick = onOpenOffline,
+                )
+                ShortcutCard(
+                    icon = Icons.Rounded.Quiz,
+                    title = "Todas as matérias",
+                    subtitle = "Buscar e abrir qualquer matéria",
+                    onClick = onOpenAllSubjects,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun SectionTitle(text: String) {
+    Text(
+        text = text,
+        style = MaterialTheme.typography.titleMedium,
+        color = MaterialTheme.colorScheme.onBackground,
+        modifier = Modifier.padding(top = 6.dp),
+    )
+}
+
+@Composable
+private fun ShortcutCard(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    title: String,
+    subtitle: String,
+    onClick: () -> Unit,
+) {
+    EditorialCard(modifier = Modifier.fillMaxWidth(), onClick = onClick) {
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(18.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Icon(
+                imageVector = icon,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.primary,
+            )
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onBackground,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun SessionHeader(title: String, subtitle: String, onExit: () -> Unit) {
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(start = 8.dp, end = 20.dp, top = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        IconButton(onClick = onExit) {
+            Icon(
+                imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
+                contentDescription = "Voltar",
+                tint = MaterialTheme.colorScheme.onBackground,
+            )
+        }
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = title,
+                style = MaterialTheme.typography.titleLarge,
+                color = MaterialTheme.colorScheme.onBackground,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            if (subtitle.isNotBlank()) {
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    softWrap = false,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun LoadingBox(text: String) {
+    Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            CircularProgressIndicator(color = MaterialTheme.colorScheme.primary)
+            Spacer(modifier = Modifier.height(14.dp))
+            Text(
+                text = text,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+}
+
+@Composable
+private fun EmptySession(title: String, message: String, onExit: () -> Unit) {
+    Column(modifier = Modifier.fillMaxSize()) {
+        SessionHeader(title = title, subtitle = "", onExit = onExit)
+        Box(modifier = Modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
+            Text(
+                text = message,
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+}
+
+@Composable
+private fun FlashcardSession(
+    viewModel: MainViewModel,
+    pathId: String?,
+    title: String,
+    onExit: () -> Unit,
+) {
+    val manifest by viewModel.manifest.collectAsState()
+    val progress by viewModel.progress.collectAsState()
+    var cards by remember { mutableStateOf<List<PracticeCard>?>(null) }
+    var index by remember { mutableIntStateOf(0) }
+    var flipped by remember { mutableStateOf(false) }
+    var reviewedCount by remember { mutableIntStateOf(0) }
+
+    LaunchedEffect(pathId) {
+        val subjects = if (pathId == null) {
+            val chosen = progress.studyPaths.map { it.pathId }.filter { it != "materias" }
+                .ifEmpty { listOf("enem", "cnh", "concursos") }
+            chosen.flatMap { subjectsForPath(manifest, it) }.distinctBy { it.id }
+        } else {
+            subjectsForPath(manifest, pathId)
+        }
+        cards = viewModel.loadPracticeCards(subjects, limit = 20)
+    }
+
+    val loaded = cards
+    when {
+        loaded == null -> LoadingBox("Preparando seus cards…")
+        loaded.isEmpty() -> EmptySession(
+            title = title,
+            message = "Ainda não há flashcards nesta trilha.",
+            onExit = onExit,
+        )
+        index >= loaded.size -> Column(modifier = Modifier.fillMaxSize()) {
+            SessionHeader(title = title, subtitle = "Revisão concluída", onExit = onExit)
+            Box(
+                modifier = Modifier.fillMaxSize().padding(24.dp),
+                contentAlignment = Alignment.Center,
+            ) {
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Icon(
+                        imageVector = Icons.Rounded.CheckCircle,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.size(48.dp),
+                    )
+                    Spacer(modifier = Modifier.height(12.dp))
+                    Text(
+                        text = "$reviewedCount cards revisados",
+                        style = MaterialTheme.typography.titleLarge,
+                        color = MaterialTheme.colorScheme.onBackground,
+                    )
+                    Spacer(modifier = Modifier.height(18.dp))
+                    Button(onClick = onExit) { Text("Voltar") }
+                }
+            }
+        }
+        else -> {
+            val current = loaded[index]
+            Column(modifier = Modifier.fillMaxSize()) {
+                SessionHeader(
+                    title = title,
+                    subtitle = "Card ${index + 1} de ${loaded.size} · ${current.subject.name}",
+                    onExit = onExit,
+                )
+                Column(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(start = 20.dp, end = 20.dp, bottom = GlassBarBottomPadding),
+                ) {
+                    LinearProgressIndicator(
+                        progress = { (index + 1).toFloat() / loaded.size },
+                        modifier = Modifier.fillMaxWidth().height(4.dp).clip(CircleShape),
+                        color = MaterialTheme.colorScheme.primary,
+                        trackColor = MentorIaThemeDefaults.extended.cardBorder,
+                        strokeCap = StrokeCap.Round,
+                    )
+                    Spacer(modifier = Modifier.height(16.dp))
+                    EditorialCard(
+                        modifier = Modifier.fillMaxWidth().weight(1f),
+                        onClick = { flipped = !flipped },
+                    ) {
+                        Box(
+                            modifier = Modifier.fillMaxSize().padding(24.dp),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Column(
+                                modifier = Modifier.verticalScroll(rememberScrollState()),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                            ) {
+                                Text(
+                                    text = if (flipped) current.card.back else current.card.front,
+                                    style = MaterialTheme.typography.titleLarge,
+                                    color = MaterialTheme.colorScheme.onBackground,
+                                )
+                                Spacer(modifier = Modifier.height(16.dp))
+                                Text(
+                                    text = if (flipped) "Toque para ver a frente" else "Toque para virar",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                        }
+                    }
+                    Spacer(modifier = Modifier.height(16.dp))
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        listOf(
+                            CardRating.HARD to "Difícil",
+                            CardRating.GOOD to "Bom",
+                            CardRating.EASY to "Fácil",
+                        ).forEach { (rating, label) ->
+                            OutlinedButton(
+                                onClick = {
+                                    viewModel.recordCardRating(
+                                        current.subject.id,
+                                        current.lesson.id,
+                                        current.card.id,
+                                        rating,
+                                    )
+                                    reviewedCount++
+                                    flipped = false
+                                    index++
+                                },
+                                modifier = Modifier.weight(1f),
+                            ) { Text(label, maxLines = 1, softWrap = false) }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SubjectPicker(
+    viewModel: MainViewModel,
+    pathId: String,
+    onPick: (String) -> Unit,
+    onExit: () -> Unit,
+) {
+    val manifest by viewModel.manifest.collectAsState()
+    val path = studyPathById(pathId)
+    val subjects = subjectsForPath(manifest, pathId).filter { it.questionCount > 0 }
+    Column(modifier = Modifier.fillMaxSize()) {
+        SessionHeader(
+            title = "Por matéria",
+            subtitle = path?.title ?: "",
+            onExit = onExit,
+        )
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(
+                start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
+            ),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            items(subjects, key = { it.id }) { subject ->
+                PhotoPathCard(
+                    title = subject.name,
+                    subtitle = "${subject.questionCount} questões",
+                    imageId = subject.id.takeIf {
+                        it in com.mentoria.app.ui.components.SubjectImageIds
+                    },
+                    onClick = { onPick(subject.id) },
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun QuestionOptions(
+    practice: PracticeQuestion,
+    selected: Int?,
+    reveal: Boolean,
+    onSelect: (Int) -> Unit,
+) {
+    val extended = MentorIaThemeDefaults.extended
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        practice.question.options.forEachIndexed { optionIndex, option ->
+            val isSelected = selected == optionIndex
+            val isAnswer = practice.question.answerIndex == optionIndex
+            val border = when {
+                reveal && isAnswer -> extended.success
+                reveal && isSelected -> extended.danger
+                isSelected -> MaterialTheme.colorScheme.primary
+                else -> extended.cardBorder
+            }
+            EditorialCard(
+                modifier = Modifier.fillMaxWidth(),
+                borderColor = border,
+                borderWidth = if (isSelected || (reveal && isAnswer)) 1.5.dp else 1.dp,
+                onClick = if (reveal) null else ({ onSelect(optionIndex) }),
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                ) {
+                    Text(
+                        text = ('A' + optionIndex).toString(),
+                        style = MaterialTheme.typography.titleSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                    Text(
+                        text = option,
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = MaterialTheme.colorScheme.onBackground,
+                        modifier = Modifier.weight(1f),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SimuladoSession(
+    viewModel: MainViewModel,
+    pathId: String,
+    onExit: () -> Unit,
+) {
+    val manifest by viewModel.manifest.collectAsState()
+    val path = studyPathById(pathId)
+    var questions by remember { mutableStateOf<List<PracticeQuestion>?>(null) }
+    var index by remember { mutableIntStateOf(0) }
+    val answers = remember { mutableStateMapOf<Int, Int>() }
+    var finished by remember { mutableStateOf(false) }
+    var recorded by remember { mutableStateOf(false) }
+    var elapsedSeconds by remember { mutableLongStateOf(0L) }
+
+    LaunchedEffect(pathId) {
+        questions = viewModel.loadPracticeQuestions(
+            subjectsForPath(manifest, pathId),
+            limit = simuladoTarget(pathId),
+        )
+    }
+    LaunchedEffect(questions, finished) {
+        while (questions != null && !finished) {
+            delay(1000)
+            elapsedSeconds++
+        }
+    }
+
+    val loaded = questions
+    when {
+        loaded == null -> LoadingBox("Montando seu simulado…")
+        loaded.isEmpty() -> EmptySession(
+            title = "Simulado ${path?.title ?: ""}",
+            message = "Ainda não há questões nesta trilha.",
+            onExit = onExit,
+        )
+        finished -> {
+            val correct = loaded.indices.count { answers[it] == loaded[it].question.answerIndex }
+            val subjectScores = loaded.indices
+                .groupBy { loaded[it].subject }
+                .map { (subject, indices) ->
+                    SubjectScore(
+                        subjectId = subject.id,
+                        subjectName = subject.name,
+                        total = indices.size,
+                        correct = indices.count { answers[it] == loaded[it].question.answerIndex },
+                    )
+                }
+                .sortedBy { if (it.total > 0) it.correct.toFloat() / it.total else 0f }
+            LaunchedEffect(Unit) {
+                if (!recorded) {
+                    recorded = true
+                    viewModel.recordSimulado(
+                        SimuladoRecord(
+                            id = UUID.randomUUID().toString(),
+                            pathId = pathId,
+                            pathTitle = path?.title ?: pathId,
+                            takenAtMillis = System.currentTimeMillis(),
+                            totalQuestions = loaded.size,
+                            correctCount = correct,
+                            durationSeconds = elapsedSeconds.toInt(),
+                            subjectScores = subjectScores,
+                        ),
+                    )
+                }
+            }
+            Column(modifier = Modifier.fillMaxSize()) {
+                SessionHeader(
+                    title = "Resultado",
+                    subtitle = "Simulado ${path?.title ?: ""}",
+                    onExit = onExit,
+                )
+                LazyColumn(
+                    modifier = Modifier.fillMaxSize(),
+                    contentPadding = PaddingValues(
+                        start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
+                    ),
+                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    item(key = "score") {
+                        EditorialCard(modifier = Modifier.fillMaxWidth()) {
+                            Column(
+                                modifier = Modifier.fillMaxWidth().padding(22.dp),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                            ) {
+                                Text(
+                                    text = "${if (loaded.isNotEmpty()) correct * 100 / loaded.size else 0}%",
+                                    style = MaterialTheme.typography.displayMedium,
+                                    color = MaterialTheme.colorScheme.primary,
+                                )
+                                Text(
+                                    text = "$correct de ${loaded.size} questões · ${formatDuration(elapsedSeconds)}",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                        }
+                    }
+                    item(key = "by_subject_header") { SectionTitle("Acertos por matéria") }
+                    items(subjectScores, key = { it.subjectId }) { score ->
+                        SubjectScoreRow(score)
+                    }
+                    item(key = "back") {
+                        Button(onClick = onExit, modifier = Modifier.fillMaxWidth()) {
+                            Text("Voltar")
+                        }
+                    }
+                }
+            }
+        }
+        else -> {
+            val current = loaded[index]
+            Column(modifier = Modifier.fillMaxSize()) {
+                SessionHeader(
+                    title = "Simulado ${path?.title ?: ""}",
+                    subtitle = "Questão ${index + 1} de ${loaded.size}",
+                    onExit = onExit,
+                )
+                Column(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(start = 20.dp, end = 20.dp, bottom = GlassBarBottomPadding),
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            text = current.subject.name,
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f),
+                        )
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Timer,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.primary,
+                                modifier = Modifier.size(16.dp),
+                            )
+                            Text(
+                                text = formatDuration(elapsedSeconds),
+                                style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.onBackground,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                    }
+                    Spacer(modifier = Modifier.height(8.dp))
+                    LinearProgressIndicator(
+                        progress = { (index + 1).toFloat() / loaded.size },
+                        modifier = Modifier.fillMaxWidth().height(4.dp).clip(CircleShape),
+                        color = MaterialTheme.colorScheme.primary,
+                        trackColor = MentorIaThemeDefaults.extended.cardBorder,
+                        strokeCap = StrokeCap.Round,
+                    )
+                    Column(
+                        modifier = Modifier
+                            .weight(1f)
+                            .verticalScroll(rememberScrollState())
+                            .padding(vertical = 16.dp),
+                    ) {
+                        Text(
+                            text = current.question.question,
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onBackground,
+                        )
+                        Spacer(modifier = Modifier.height(16.dp))
+                        QuestionOptions(
+                            practice = current,
+                            selected = answers[index],
+                            reveal = false,
+                            onSelect = { answers[index] = it },
+                        )
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        if (index > 0) {
+                            OutlinedButton(
+                                onClick = { index-- },
+                                modifier = Modifier.weight(1f),
+                            ) { Text("Anterior", maxLines = 1, softWrap = false) }
+                        }
+                        Button(
+                            onClick = {
+                                if (index < loaded.size - 1) index++ else finished = true
+                            },
+                            enabled = answers[index] != null,
+                            modifier = Modifier.weight(1f),
+                        ) {
+                            Text(
+                                if (index < loaded.size - 1) "Próxima" else "Finalizar",
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SubjectScoreRow(score: SubjectScore) {
+    val ratio = if (score.total > 0) score.correct.toFloat() / score.total else 0f
+    EditorialCard(modifier = Modifier.fillMaxWidth()) {
+        Column(modifier = Modifier.fillMaxWidth().padding(16.dp)) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    text = score.subjectName,
+                    style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onBackground,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f),
+                )
+                Text(
+                    text = "${score.correct} de ${score.total} · ${(ratio * 100).toInt()}%",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    softWrap = false,
+                )
+            }
+            Spacer(modifier = Modifier.height(8.dp))
+            LinearProgressIndicator(
+                progress = { ratio },
+                modifier = Modifier.fillMaxWidth().height(4.dp).clip(CircleShape),
+                color = if (ratio < 0.5f) {
+                    MentorIaThemeDefaults.extended.danger
+                } else {
+                    MaterialTheme.colorScheme.primary
+                },
+                trackColor = MentorIaThemeDefaults.extended.cardBorder,
+                strokeCap = StrokeCap.Round,
+            )
+        }
+    }
+}
+
+@Composable
+private fun QuickSession(
+    viewModel: MainViewModel,
+    subjectId: String?,
+    onExit: () -> Unit,
+) {
+    val manifest by viewModel.manifest.collectAsState()
+    val progress by viewModel.progress.collectAsState()
+    var questions by remember { mutableStateOf<List<PracticeQuestion>?>(null) }
+    var index by remember { mutableIntStateOf(0) }
+    var selected by remember { mutableStateOf<Int?>(null) }
+    var correctCount by remember { mutableIntStateOf(0) }
+    var reloadKey by remember { mutableIntStateOf(0) }
+
+    LaunchedEffect(subjectId, reloadKey) {
+        questions = null
+        index = 0
+        selected = null
+        correctCount = 0
+        val subjects: List<SubjectItem> = if (subjectId != null) {
+            manifest.subjects.filter { it.id == subjectId }
+        } else {
+            val chosen = progress.studyPaths.map { it.pathId }.filter { it != "materias" }
+                .ifEmpty { listOf("enem", "cnh", "concursos") }
+            chosen.flatMap { subjectsForPath(manifest, it) }.distinctBy { it.id }
+        }
+        questions = viewModel.loadPracticeQuestions(subjects, limit = 10)
+    }
+
+    val loaded = questions
+    val subjectName = subjectId?.let { id -> manifest.subjects.firstOrNull { it.id == id }?.name }
+    when {
+        loaded == null -> LoadingBox("Preparando as questões…")
+        loaded.isEmpty() -> EmptySession(
+            title = "Treino rápido",
+            message = "Ainda não há questões disponíveis.",
+            onExit = onExit,
+        )
+        index >= loaded.size -> Column(modifier = Modifier.fillMaxSize()) {
+            SessionHeader(title = "Treino rápido", subtitle = "Concluído", onExit = onExit)
+            Box(
+                modifier = Modifier.fillMaxSize().padding(24.dp),
+                contentAlignment = Alignment.Center,
+            ) {
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text(
+                        text = "$correctCount de ${loaded.size} certas",
+                        style = MaterialTheme.typography.headlineMedium,
+                        color = MaterialTheme.colorScheme.onBackground,
+                    )
+                    Spacer(modifier = Modifier.height(18.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        OutlinedButton(onClick = { reloadKey++ }) {
+                            Text("Treinar de novo", maxLines = 1, softWrap = false)
+                        }
+                        Button(onClick = onExit) { Text("Voltar") }
+                    }
+                }
+            }
+        }
+        else -> {
+            val current = loaded[index]
+            val reveal = selected != null
+            Column(modifier = Modifier.fillMaxSize()) {
+                SessionHeader(
+                    title = subjectName ?: "Treino rápido",
+                    subtitle = "Questão ${index + 1} de ${loaded.size} · ${current.subject.name}",
+                    onExit = onExit,
+                )
+                Column(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(start = 20.dp, end = 20.dp, bottom = GlassBarBottomPadding),
+                ) {
+                    LinearProgressIndicator(
+                        progress = { (index + 1).toFloat() / loaded.size },
+                        modifier = Modifier.fillMaxWidth().height(4.dp).clip(CircleShape),
+                        color = MaterialTheme.colorScheme.primary,
+                        trackColor = MentorIaThemeDefaults.extended.cardBorder,
+                        strokeCap = StrokeCap.Round,
+                    )
+                    Column(
+                        modifier = Modifier
+                            .weight(1f)
+                            .verticalScroll(rememberScrollState())
+                            .padding(vertical = 16.dp),
+                    ) {
+                        Text(
+                            text = current.question.question,
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onBackground,
+                        )
+                        Spacer(modifier = Modifier.height(16.dp))
+                        QuestionOptions(
+                            practice = current,
+                            selected = selected,
+                            reveal = reveal,
+                            onSelect = { option ->
+                                selected = option
+                                if (option == current.question.answerIndex) correctCount++
+                            },
+                        )
+                        if (reveal && current.question.explanation.isNotBlank()) {
+                            Spacer(modifier = Modifier.height(16.dp))
+                            EditorialCard(modifier = Modifier.fillMaxWidth()) {
+                                Column(modifier = Modifier.padding(16.dp)) {
+                                    Text(
+                                        text = if (selected == current.question.answerIndex) {
+                                            "Você acertou"
+                                        } else {
+                                            "Não foi dessa vez"
+                                        },
+                                        style = MaterialTheme.typography.titleSmall,
+                                        color = if (selected == current.question.answerIndex) {
+                                            MentorIaThemeDefaults.extended.success
+                                        } else {
+                                            MentorIaThemeDefaults.extended.danger
+                                        },
+                                    )
+                                    Spacer(modifier = Modifier.height(6.dp))
+                                    Text(
+                                        text = current.question.explanation,
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = MaterialTheme.colorScheme.onBackground,
+                                    )
+                                }
+                            }
+                        }
+                    }
+                    Button(
+                        onClick = {
+                            selected = null
+                            index++
+                        },
+                        enabled = reveal,
+                        modifier = Modifier.fillMaxWidth(),
+                    ) {
+                        Text(
+                            if (index < loaded.size - 1) "Próxima" else "Ver resultado",
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+private fun formatDuration(totalSeconds: Long): String {
+    val minutes = totalSeconds / 60
+    val seconds = totalSeconds % 60
+    return if (minutes >= 60) {
+        "%d:%02d:%02d".format(minutes / 60, minutes % 60, seconds)
+    } else {
+        "%d:%02d".format(minutes, seconds)
+    }
+}

@@ -14,7 +14,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.AutoStories
+import androidx.compose.material.icons.rounded.FitnessCenter
 import androidx.compose.material.icons.rounded.BarChart
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Person
@@ -48,6 +48,7 @@ import com.mentoria.app.ui.components.recordBackdrop
 import com.mentoria.app.ui.screens.HomeScreen
 import com.mentoria.app.ui.screens.HubScreen
 import com.mentoria.app.ui.screens.OnboardingScreen
+import com.mentoria.app.ui.screens.PracticeScreen
 import com.mentoria.app.ui.screens.ProfileScreen
 import com.mentoria.app.ui.screens.ProgressScreen
 import com.mentoria.app.ui.screens.TrackScreen
@@ -67,6 +68,7 @@ private object Routes {
     const val REVIEW = "review"
     const val OFFLINE = "offline"
     const val SETTINGS = "settings"
+    const val ALL_SUBJECTS = "all_subjects"
 
     fun track(pathId: String) = "track/${Uri.encode(pathId)}"
     const val SUBJECT = "subject/{subjectId}"
@@ -81,7 +83,7 @@ private object Routes {
 
 private val TopLevelDestinations = listOf(
     GlassNavDestination("Início", Icons.Rounded.Home),
-    GlassNavDestination("Aulas", Icons.Rounded.AutoStories),
+    GlassNavDestination("Praticar", Icons.Rounded.FitnessCenter),
     GlassNavDestination("Progresso", Icons.Rounded.BarChart),
     GlassNavDestination("Perfil", Icons.Rounded.Person),
 )
@@ -98,7 +100,8 @@ fun MentorIaNavHost(
     val showGlassBar = currentRoute == Routes.HOME ||
         currentRoute == Routes.TRACK ||
         currentRoute == Routes.REVIEW ||
-        currentRoute == Routes.OFFLINE
+        currentRoute == Routes.OFFLINE ||
+        currentRoute == Routes.ALL_SUBJECTS
     val newLessonsNotification by mainViewModel.newLessonsNotification.collectAsState()
     val lifecycleOwner = LocalLifecycleOwner.current
     val backdropLayer = rememberGraphicsLayer()
@@ -212,17 +215,12 @@ fun MentorIaNavHost(
                                 },
                                 modifier = Modifier.statusBarsPadding(),
                             )
-                            1 -> HomeScreen(
+                            1 -> PracticeScreen(
                                 viewModel = mainViewModel,
-                                isDarkTheme = isDarkTheme,
-                                onOpenSubject = { subjectId ->
-                                    navController.navigate(Routes.subject(subjectId))
-                                },
-                                onOpenLesson = { subjectId, lessonId ->
-                                    navController.navigate(Routes.lesson(subjectId, lessonId))
-                                },
-                                onOpenSettings = {
-                                    navController.navigate(Routes.SETTINGS)
+                                onOpenReview = { navController.navigate(Routes.REVIEW) },
+                                onOpenOffline = { navController.navigate(Routes.OFFLINE) },
+                                onOpenAllSubjects = {
+                                    navController.navigate(Routes.ALL_SUBJECTS)
                                 },
                                 modifier = Modifier.statusBarsPadding(),
                             )
@@ -274,6 +272,23 @@ fun MentorIaNavHost(
                         viewModel = mainViewModel,
                         onOpenLesson = { subjectId, lessonId ->
                             navController.navigate(Routes.lesson(subjectId, lessonId))
+                        },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
+                composable(route = Routes.ALL_SUBJECTS) {
+                    HomeScreen(
+                        viewModel = mainViewModel,
+                        isDarkTheme = isDarkTheme,
+                        onOpenSubject = { subjectId ->
+                            navController.navigate(Routes.subject(subjectId))
+                        },
+                        onOpenLesson = { subjectId, lessonId ->
+                            navController.navigate(Routes.lesson(subjectId, lessonId))
+                        },
+                        onOpenSettings = {
+                            navController.navigate(Routes.SETTINGS)
                         },
                         modifier = Modifier.statusBarsPadding(),
                     )
@@ -343,6 +358,7 @@ fun MentorIaNavHost(
                 selectedIndex = when (currentRoute) {
                     Routes.TRACK -> 0
                     Routes.REVIEW, Routes.OFFLINE -> 2
+                    Routes.ALL_SUBJECTS -> 1
                     else -> pagerState.currentPage
                 },
                 onSelect = { pageIndex ->

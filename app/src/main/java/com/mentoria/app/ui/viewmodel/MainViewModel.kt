@@ -11,7 +11,10 @@ import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.NewLessonsDetector
 import com.mentoria.app.data.model.NewLessonsNotification
 import com.mentoria.app.data.model.OfflineIndex
+import com.mentoria.app.data.model.CardRating
+import com.mentoria.app.data.model.FlashcardItem
 import com.mentoria.app.data.model.QuestionItem
+import com.mentoria.app.data.model.SimuladoRecord
 import com.mentoria.app.data.model.StudyPathChoice
 import com.mentoria.app.data.model.SubjectItem
 import com.mentoria.app.data.model.ThemeMode
@@ -21,6 +24,9 @@ import com.mentoria.app.data.update.UpdateUiState
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
 import java.io.File
 
@@ -108,6 +114,85 @@ class MainViewModel(
             picked.add(subject to question)
         }
         return picked
+    }
+
+    /**
+     * Draws real questions balanced across subjects (round-robin), without
+     * repeating a question inside the same draw. Returns fewer than [limit]
+     * when the track does not have that many questions available.
+     */
+    suspend fun loadPracticeQuestions(
+        subjects: List<SubjectItem>,
+        limit: Int,
+    ): List<PracticeQuestion> = coroutineScope {
+        val usable = subjects.filter { subject -> subject.lessons.any { it.hasQuestions } }
+        if (usable.isEmpty() || limit <= 0) return@coroutineScope emptyList()
+        val pools = usable.map { subject ->
+            async {
+                val lessons = subject.lessons.filter { it.hasQuestions }.shuffled()
+                    .take(4)
+                val questions = lessons.flatMap { lesson ->
+                    container.studyRepository.loadQuestions(lesson)
+                        .filter { it.options.size >= 2 }
+                        .map { PracticeQuestion(subject, lesson, it) }
+                }.shuffled()
+                ArrayDeque(questions)
+            }
+        }.awaitAll()
+        val picked = mutableListOf<PracticeQuestion>()
+        val seen = mutableSetOf<String>()
+        var progressed = true
+        while (picked.size < limit && progressed) {
+            progressed = false
+            for (pool in pools) {
+                if (picked.size >= limit) break
+                while (pool.isNotEmpty() && pool.first().question.id in seen) pool.removeFirst()
+                if (pool.isNotEmpty()) {
+                    val next = pool.removeFirst()
+                    seen.add(next.question.id)
+                    picked.add(next)
+                    progressed = true
+                }
+            }
+        }
+        picked.shuffled()
+    }
+
+    /**
+     * Loads flashcards for a review session, preferring cards rated HARD,
+     * then never rated, then GOOD. EASY cards only fill leftover slots.
+     */
+    suspend fun loadPracticeCards(
+        subjects: List<SubjectItem>,
+        limit: Int = 20,
+    ): List<PracticeCard> = coroutineScope {
+        val ratings = progress.value.cardRatings
+        val lessons = subjects.flatMap { subject ->
+            subject.lessons.filter { it.hasFlashcards }.map { subject to it }
+        }.shuffled().take(14)
+        val cards = lessons.map { (subject, lesson) ->
+            async {
+                container.studyRepository.loadFlashcards(lesson)
+                    .map { PracticeCard(subject, lesson, it) }
+            }
+        }.awaitAll().flatten().distinctBy { it.card.id }
+        fun priority(card: PracticeCard): Int = when (ratings[card.card.id]) {
+            CardRating.HARD -> 0
+            null -> 1
+            CardRating.GOOD -> 2
+            CardRating.EASY -> 3
+        }
+        cards.shuffled().sortedBy { priority(it) }.take(limit)
+    }
+
+    fun recordSimulado(record: SimuladoRecord) {
+        viewModelScope.launch { container.progressStore.recordSimulado(record) }
+    }
+
+    fun recordCardRating(subjectId: String, lessonId: String, cardId: String, rating: CardRating) {
+        viewModelScope.launch {
+            container.progressStore.recordFlashcardRating(subjectId, lessonId, cardId, rating)
+        }
     }
 
     fun selectCategory(category: String) {
@@ -262,3 +347,16 @@ class MainViewModel(
             }
     }
 }
+
+
+data class PracticeQuestion(
+    val subject: SubjectItem,
+    val lesson: LessonItem,
+    val question: QuestionItem,
+)
+
+data class PracticeCard(
+    val subject: SubjectItem,
+    val lesson: LessonItem,
+    val card: FlashcardItem,
+)

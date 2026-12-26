@@ -2,6 +2,8 @@ package com.mentoria.app.data.local
 
 import android.content.Context
 import com.mentoria.app.data.model.CardRating
+import com.mentoria.app.data.model.DayActivity
+import com.mentoria.app.data.model.SimuladoRecord
 import com.mentoria.app.data.model.LessonProgress
 import com.mentoria.app.data.model.StudyPathChoice
 import com.mentoria.app.data.model.ThemeMode
@@ -14,6 +16,9 @@ import kotlinx.coroutines.withContext
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import java.io.File
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 /**
  * Persists user preferences (AMOLED dark/light theme, font scale), recent study
@@ -91,13 +96,18 @@ class ProgressStore(
 
     suspend fun recordLessonOpened(subjectId: String, lessonId: String) = update { current ->
         val existing = current.lessons[lessonId] ?: LessonProgress(lessonId = lessonId, subjectId = subjectId)
-        val updatedLesson = existing.copy(lastStudiedAtMillis = System.currentTimeMillis())
+        val isFirstOpen = existing.firstOpenedAtMillis == 0L && existing.lastStudiedAtMillis == 0L
+        val now = System.currentTimeMillis()
+        val updatedLesson = existing.copy(
+            lastStudiedAtMillis = now,
+            firstOpenedAtMillis = if (existing.firstOpenedAtMillis == 0L) now else existing.firstOpenedAtMillis,
+        )
         current.copy(
             lastSubjectId = subjectId,
             lastLessonId = lessonId,
             lessons = current.lessons + (lessonId to updatedLesson),
             unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId },
-        )
+        ).let { if (isFirstOpen) it.withActivity(lessonsOpened = 1) else it }
     }
 
     suspend fun markTextRead(subjectId: String, lessonId: String) = updateLesson(subjectId, lessonId) {
@@ -128,7 +138,7 @@ class ProgressStore(
             lastLessonId = lessonId,
             lessons = current.lessons + (lessonId to updatedLesson),
             cardRatings = current.cardRatings + (cardId to rating),
-        )
+        ).withActivity(cardsReviewed = 1)
     }
 
     suspend fun recordQuizAnswer(
@@ -148,6 +158,11 @@ class ProgressStore(
             quizAnswers = answers,
             quizCorrectCount = (existing.quizCorrectCount + delta).coerceAtMost(answers.size),
             lastStudiedAtMillis = System.currentTimeMillis(),
+            firstOpenedAtMillis = if (existing.firstOpenedAtMillis == 0L) {
+                System.currentTimeMillis()
+            } else {
+                existing.firstOpenedAtMillis
+            },
         )
     }
 
@@ -156,6 +171,26 @@ class ProgressStore(
             quizAnswers = emptyMap(),
             quizCorrectCount = 0,
             lastStudiedAtMillis = System.currentTimeMillis(),
+        )
+    }
+
+    suspend fun recordSimulado(record: SimuladoRecord) = update { current ->
+        current.copy(simulados = current.simulados + record)
+    }
+
+    private fun UserProgress.withActivity(
+        lessonsOpened: Int = 0,
+        cardsReviewed: Int = 0,
+        questionsAnswered: Int = 0,
+    ): UserProgress {
+        val day = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
+        val existing = activityDays[day] ?: DayActivity()
+        return copy(
+            activityDays = activityDays + (day to existing.copy(
+                lessonsOpened = existing.lessonsOpened + lessonsOpened,
+                cardsReviewed = existing.cardsReviewed + cardsReviewed,
+                questionsAnswered = existing.questionsAnswered + questionsAnswered,
+            )),
         )
     }
 
