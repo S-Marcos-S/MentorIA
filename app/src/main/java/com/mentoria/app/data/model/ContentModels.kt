@@ -284,6 +284,7 @@ data class UserProgress(
     val seenLessonIdsInitialized: Boolean = false,
     val seenLessonIds: List<String> = emptyList(),
     val unreadNewLessonIds: List<String> = emptyList(),
+    val unreadNewLessonDetectedAt: Map<String, Long> = emptyMap(),
     val onboardingCompleted: Boolean = false,
     val studyPaths: List<StudyPathChoice> = emptyList(),
     val simulados: List<SimuladoRecord> = emptyList(),

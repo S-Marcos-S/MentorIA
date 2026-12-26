@@ -280,8 +280,8 @@ fun HubScreen(
                     subject.lessons.map { lesson -> subject to lesson }
                 }
                 val totalLessons = lessons.size
-                val seenLessons = lessons.count { (_, lesson) ->
-                    lesson.id in progress.lessons
+                val completedLessons = lessons.count { (_, lesson) ->
+                    progress.lessons[lesson.id]?.manuallyCompleted == true
                 }
                 val nextPair = subjects
                     .filterNot { it.id in (choice?.knownSubjectIds ?: emptyList()) }
@@ -298,12 +298,12 @@ fun HubScreen(
                     subtitle = path.subtitle,
                     imageId = path.imageId,
                     progressFraction = if (totalLessons > 0) {
-                        seenLessons.toFloat() / totalLessons
+                        completedLessons.toFloat() / totalLessons
                     } else {
                         0f
                     },
                     progressLabel = if (totalLessons > 0) {
-                        "$seenLessons de $totalLessons aulas vistas"
+                        "$completedLessons de $totalLessons aulas concluídas"
                     } else {
                         "Em breve"
                     },

@@ -56,7 +56,7 @@ import java.util.Locale
 import kotlin.math.max
 
 /**
- * Unified progress: summary, lessons seen over time, flashcards, and
+ * Unified progress: summary, lessons completed over time, flashcards, and
  * simulados (score evolution, weakest subjects, history) in one screen.
  * Every number comes from real recorded progress; empty states explain
  * what will appear instead of inventing data.
@@ -76,11 +76,10 @@ fun ProgressScreen(
         manifest.subjects.flatMap { it.lessons }.associateBy { it.id }
     }
     val totalLessons = lessonById.size
-    val seenLessons = progress.lessons.size
+    // Progress counts only lessons marked as completed, never merely opened.
     val completedLessons = remember(progress.lessons, lessonById) {
         progress.lessons.values.count { lp ->
-            val lesson = lessonById[lp.lessonId]
-            lesson != null && lp.completionRatio(lesson) >= 1f
+            lp.manuallyCompleted && lp.lessonId in lessonById
         }
     }
     val cardsReviewed = progress.lessons.values.sumOf { it.flashcardsReviewed }
@@ -99,14 +98,15 @@ fun ProgressScreen(
     var selectedPathId by remember(pathIds) { mutableStateOf(pathIds.first()) }
     val pathSimulados = simulados.filter { it.pathId == selectedPathId }
 
-    // Cumulative lessons seen, one point per day with a first open.
+    // Cumulative lessons completed, one point per day with a completion.
     val lessonEvolution = remember(progress.lessons) {
-        val firstOpens = progress.lessons.values
-            .map { if (it.firstOpenedAtMillis > 0) it.firstOpenedAtMillis else it.lastStudiedAtMillis }
+        val completions = progress.lessons.values
+            .filter { it.manuallyCompleted }
+            .map { it.completedAtMillis }
             .filter { it > 0 }
             .sorted()
         val dayFormat = SimpleDateFormat("yyyy-MM-dd", Locale.US)
-        val byDay = firstOpens.groupBy { dayFormat.format(Date(it)) }
+        val byDay = completions.groupBy { dayFormat.format(Date(it)) }
         var cumulative = 0
         byDay.keys.sorted().map { day ->
             cumulative += byDay[day]?.size ?: 0
@@ -139,8 +139,7 @@ fun ProgressScreen(
                     modifier = Modifier.fillMaxWidth().padding(18.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
-                    SummaryRow("Aulas vistas", "$seenLessons de $totalLessons")
-                    SummaryRow("Aulas concluídas", completedLessons.toString())
+                    SummaryRow("Aulas concluídas", "$completedLessons de $totalLessons")
                     SummaryRow("Cards dominados", cardsDominated.toString())
                     SummaryRow("Simulados feitos", simulados.size.toString())
                     SummaryRow(
@@ -156,7 +155,7 @@ fun ProgressScreen(
             EditorialCard(modifier = Modifier.fillMaxWidth()) {
                 Column(modifier = Modifier.fillMaxWidth().padding(18.dp)) {
                     Text(
-                        text = "Evolução das aulas vistas",
+                        text = "Evolução das aulas concluídas",
                         style = MaterialTheme.typography.titleSmall,
                         color = MaterialTheme.colorScheme.onBackground,
                     )
@@ -170,16 +169,16 @@ fun ProgressScreen(
                         )
                         Spacer(modifier = Modifier.height(8.dp))
                         Text(
-                            text = "$seenLessons aulas vistas até hoje",
+                            text = "$completedLessons aulas concluídas até hoje",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                     } else {
                         EmptyNote(
-                            if (seenLessons == 0) {
-                                "Abra sua primeira aula e a evolução aparece aqui."
+                            if (completedLessons == 0) {
+                                "Marque sua primeira aula como concluída e a evolução aparece aqui."
                             } else {
-                                "Continue estudando: o gráfico aparece a partir do segundo dia de estudo."
+                                "Continue estudando: o gráfico aparece a partir do segundo dia com aulas concluídas."
                             },
                         )
                     }
@@ -190,13 +189,12 @@ fun ProgressScreen(
             val subjects = subjectsForPath(manifest, pathId)
             val total = subjects.sumOf { it.lessons.size }
             val done = subjects.flatMap { it.lessons }.count { lesson ->
-                (progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f) >= 1f
+                progress.lessons[lesson.id]?.manuallyCompleted == true
             }
-            val seen = subjects.flatMap { it.lessons }.count { it.id in progress.lessons }
             PathProgressCard(
                 title = studyPathById(pathId)?.title ?: pathId,
-                valueText = if (total > 0) "$seen de $total vistas · $done concluídas" else "Em breve",
-                ratio = if (total > 0) seen.toFloat() / total else 0f,
+                valueText = if (total > 0) "$done de $total concluídas" else "Em breve",
+                ratio = if (total > 0) done.toFloat() / total else 0f,
             )
         }
 

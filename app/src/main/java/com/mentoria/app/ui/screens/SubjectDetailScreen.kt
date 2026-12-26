@@ -197,11 +197,9 @@ fun SubjectDetailScreen(
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 items(subject.lessons, key = { it.id }) { lesson ->
-                    val completion = progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f
-
                     LessonRowCard(
                         lesson = lesson,
-                        isCompleted = completion >= 0.99f,
+                        isCompleted = progress.lessons[lesson.id]?.manuallyCompleted == true,
                         isNew = lesson.id in unreadLessonIds,
                         onClick = { onOpenLesson(subject.id, lesson.id) },
                     )

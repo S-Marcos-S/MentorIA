@@ -1,3 +1,4 @@
-# Novidades da versão 0.1.26
+# Novidades da versão 0.1.27
 
-- O botão de marcar a aula como concluída saiu da barra fixa do rodapé e agora fica no cabeçalho da aula, ao lado do botão de baixar.
+- O progresso agora conta somente as aulas marcadas como concluídas, não as apenas abertas.
+- O aviso de aulas novas fica visível por 1 dia e depois some sozinho.

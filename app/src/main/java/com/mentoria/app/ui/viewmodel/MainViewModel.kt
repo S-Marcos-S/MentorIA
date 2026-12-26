@@ -75,6 +75,7 @@ class MainViewModel(
                     container.progressStore.markSeenLessons(baseline.allKnownLessonIds)
                 }
             }
+            container.progressStore.pruneExpiredUnreadNewLessons()
             syncAndNotifyNewLessons()
             initialSyncAttempted = true
         }

@@ -24,6 +24,8 @@ import java.util.Locale
  * Persists user preferences (AMOLED dark/light theme, font scale), recent study
  * position, lesson completion, quiz answers, and flashcard ratings locally.
  */
+private const val NEW_LESSON_NOTICE_TTL_MILLIS = 24L * 60L * 60L * 1000L
+
 class ProgressStore(
     context: Context,
     private val json: Json,
@@ -66,10 +68,17 @@ class ProgressStore(
             current.unreadNewLessonIds
         }
 
+        val now = System.currentTimeMillis()
+        val detectedAt = current.unreadNewLessonDetectedAt.toMutableMap()
+        mergedUnread.forEach { id -> if (id !in detectedAt) detectedAt[id] = now }
+        val freshUnread = mergedUnread.filter { id ->
+            now - (detectedAt[id] ?: now) <= NEW_LESSON_NOTICE_TTL_MILLIS
+        }
         current.copy(
             seenLessonIdsInitialized = true,
             seenLessonIds = mergedAll,
-            unreadNewLessonIds = mergedUnread,
+            unreadNewLessonIds = freshUnread,
+            unreadNewLessonDetectedAt = detectedAt.filterKeys { it in freshUnread },
         )
     }
 
@@ -80,15 +89,42 @@ class ProgressStore(
 
     suspend fun markLessonSeen(lessonId: String) = update { current ->
         if (lessonId in current.unreadNewLessonIds) {
-            current.copy(unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId })
+            current.copy(
+                unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId },
+                unreadNewLessonDetectedAt = current.unreadNewLessonDetectedAt - lessonId,
+            )
         } else {
             current
         }
     }
 
+    /**
+     * New-lesson notices expire one day after detection, even if the lesson
+     * was never opened. Notices saved before timestamps existed are stamped
+     * now and expire one day after this first run.
+     */
+    suspend fun pruneExpiredUnreadNewLessons() = update { current ->
+        if (current.unreadNewLessonIds.isEmpty()) {
+            current
+        } else {
+            val now = System.currentTimeMillis()
+            val detectedAt = current.unreadNewLessonDetectedAt.toMutableMap()
+            current.unreadNewLessonIds.forEach { id ->
+                if (id !in detectedAt) detectedAt[id] = now
+            }
+            val freshUnread = current.unreadNewLessonIds.filter { id ->
+                now - (detectedAt[id] ?: now) <= NEW_LESSON_NOTICE_TTL_MILLIS
+            }
+            current.copy(
+                unreadNewLessonIds = freshUnread,
+                unreadNewLessonDetectedAt = detectedAt.filterKeys { it in freshUnread },
+            )
+        }
+    }
+
     suspend fun clearAllUnreadNewLessons() = update { current ->
         if (current.unreadNewLessonIds.isNotEmpty()) {
-            current.copy(unreadNewLessonIds = emptyList())
+            current.copy(unreadNewLessonIds = emptyList(), unreadNewLessonDetectedAt = emptyMap())
         } else {
             current
         }
@@ -107,6 +143,7 @@ class ProgressStore(
             lastLessonId = lessonId,
             lessons = current.lessons + (lessonId to updatedLesson),
             unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId },
+            unreadNewLessonDetectedAt = current.unreadNewLessonDetectedAt - lessonId,
         ).let { if (isFirstOpen) it.withActivity(lessonsOpened = 1) else it }
     }
 
@@ -216,6 +253,7 @@ class ProgressStore(
             lastLessonId = lessonId,
             lessons = current.lessons + (lessonId to transform(existing)),
             unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId },
+            unreadNewLessonDetectedAt = current.unreadNewLessonDetectedAt - lessonId,
         )
     }
 
