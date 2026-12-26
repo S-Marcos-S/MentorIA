@@ -1,0 +1,648 @@
+package com.mentoria.app.ui.screens
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.mentoria.app.data.model.QuestionItem
+import com.mentoria.app.data.model.StudyPathChoice
+import com.mentoria.app.data.model.StudyPathLevel
+import com.mentoria.app.data.model.SubjectItem
+import com.mentoria.app.ui.components.PhotoPathCard
+import com.mentoria.app.ui.components.StudyPath
+import com.mentoria.app.ui.components.StudyPaths
+import com.mentoria.app.ui.components.plannedSubjectsForPath
+import com.mentoria.app.ui.components.subjectsForPath
+import com.mentoria.app.ui.theme.MentorIaThemeDefaults
+import com.mentoria.app.ui.viewmodel.MainViewModel
+
+private enum class OnboardingStep {
+    WELCOME,
+    LEVEL,
+    ADVANCED,
+    PLACEMENT,
+    SUMMARY,
+}
+
+/**
+ * First-run onboarding: pick study paths, then for each one choose a starting
+ * level (beginner, mark what you already know, or a short placement test
+ * built from real lesson questions). Skipping anywhere lands on the hub.
+ */
+@Composable
+fun OnboardingScreen(
+    viewModel: MainViewModel,
+    onFinish: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val manifest by viewModel.manifest.collectAsState()
+    var step by remember { mutableStateOf(OnboardingStep.WELCOME) }
+    val selectedPathIds = remember { mutableStateMapOf<String, Boolean>() }
+    var pathIndex by remember { mutableStateOf(0) }
+    val choices = remember { mutableStateMapOf<String, StudyPathChoice>() }
+
+    val selectedPaths: List<StudyPath> =
+        StudyPaths.filter { selectedPathIds[it.id] == true }
+    val currentPath: StudyPath? = selectedPaths.getOrNull(pathIndex)
+
+    fun finish() {
+        val finalChoices = selectedPaths.map { path ->
+            choices[path.id] ?: StudyPathChoice(pathId = path.id)
+        }
+        viewModel.saveOnboarding(finalChoices)
+        onFinish()
+    }
+
+    fun advancePath() {
+        if (pathIndex + 1 < selectedPaths.size) {
+            pathIndex += 1
+            step = OnboardingStep.LEVEL
+        } else {
+            step = OnboardingStep.SUMMARY
+        }
+    }
+
+    BackHandler(enabled = step != OnboardingStep.WELCOME) {
+        when (step) {
+            OnboardingStep.LEVEL -> {
+                if (pathIndex > 0) pathIndex -= 1 else step = OnboardingStep.WELCOME
+            }
+            OnboardingStep.ADVANCED, OnboardingStep.PLACEMENT ->
+                step = OnboardingStep.LEVEL
+            OnboardingStep.SUMMARY -> step = OnboardingStep.LEVEL
+            OnboardingStep.WELCOME -> Unit
+        }
+    }
+
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background)
+            .navigationBarsPadding(),
+    ) {
+        when (step) {
+            OnboardingStep.WELCOME -> {
+                OnboardingHeader(
+                    title = "O que você quer aprender?",
+                    subtitle = "Escolha um ou mais caminhos. Dá para mudar depois.",
+                )
+                LazyColumn(
+                    modifier = Modifier.weight(1f),
+                    contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                ) {
+                    items(StudyPaths, key = { it.id }) { path ->
+                        val selected = selectedPathIds[path.id] == true
+                        PhotoPathCard(
+                            title = path.title,
+                            subtitle = path.subtitle,
+                            imageId = path.imageId,
+                            selected = selected,
+                            trailingBadge = if (selected) {
+                                {
+                                    Icon(
+                                        imageVector = Icons.Rounded.CheckCircle,
+                                        contentDescription = "Selecionado",
+                                        tint = MaterialTheme.colorScheme.primary,
+                                        modifier = Modifier.size(22.dp),
+                                    )
+                                }
+                            } else {
+                                null
+                            },
+                            onClick = { selectedPathIds[path.id] = !selected },
+                        )
+                    }
+                }
+                OnboardingFooter(
+                    primaryLabel = "Continuar",
+                    primaryEnabled = selectedPaths.isNotEmpty(),
+                    onPrimary = {
+                        pathIndex = 0
+                        step = OnboardingStep.LEVEL
+                    },
+                    secondaryLabel = "Pular por agora",
+                    onSecondary = {
+                        viewModel.skipOnboarding()
+                        onFinish()
+                    },
+                )
+            }
+
+            OnboardingStep.LEVEL -> {
+                val path = currentPath
+                if (path == null) {
+                    step = OnboardingStep.SUMMARY
+                } else {
+                    var level by remember(path.id) {
+                        mutableStateOf(
+                            choices[path.id]?.level ?: StudyPathLevel.BEGINNER,
+                        )
+                    }
+                    OnboardingHeader(
+                        title = "Qual é o seu nível em ${path.title}?",
+                        subtitle = "${pathIndex + 1} de ${selectedPaths.size}",
+                        progress = (pathIndex + 1).toFloat() / selectedPaths.size,
+                        onBack = {
+                            if (pathIndex > 0) pathIndex -= 1
+                            else step = OnboardingStep.WELCOME
+                        },
+                    )
+                    LazyColumn(
+                        modifier = Modifier.weight(1f),
+                        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp),
+                    ) {
+                        item(key = "beginner") {
+                            LevelOptionCard(
+                                title = "Iniciante",
+                                subtitle = "Começa do zero",
+                                selected = level == StudyPathLevel.BEGINNER,
+                                onClick = { level = StudyPathLevel.BEGINNER },
+                            )
+                        }
+                        item(key = "advanced") {
+                            LevelOptionCard(
+                                title = "Avançado",
+                                subtitle = "Marque o que você já sabe",
+                                selected = level == StudyPathLevel.ADVANCED,
+                                onClick = { level = StudyPathLevel.ADVANCED },
+                            )
+                        }
+                        item(key = "placement") {
+                            LevelOptionCard(
+                                title = "Testar conhecimentos",
+                                subtitle = "Provinha rápida para montar sua trilha",
+                                selected = level == StudyPathLevel.PLACEMENT_TEST,
+                                onClick = { level = StudyPathLevel.PLACEMENT_TEST },
+                            )
+                        }
+                    }
+                    OnboardingFooter(
+                        primaryLabel = "Continuar",
+                        primaryEnabled = true,
+                        onPrimary = {
+                            choices[path.id] = StudyPathChoice(
+                                pathId = path.id,
+                                level = level,
+                                knownSubjectIds = choices[path.id]?.knownSubjectIds
+                                    ?: emptyList(),
+                            )
+                            when (level) {
+                                StudyPathLevel.BEGINNER,
+                                StudyPathLevel.UNDECIDED -> advancePath()
+                                StudyPathLevel.ADVANCED -> step = OnboardingStep.ADVANCED
+                                StudyPathLevel.PLACEMENT_TEST ->
+                                    step = OnboardingStep.PLACEMENT
+                            }
+                        },
+                        secondaryLabel = "Deixar para depois",
+                        onSecondary = { step = OnboardingStep.SUMMARY },
+                    )
+                }
+            }
+
+            OnboardingStep.ADVANCED -> {
+                val path = currentPath
+                if (path == null) {
+                    step = OnboardingStep.SUMMARY
+                } else {
+                    val realSubjects = remember(manifest, path.id) {
+                        subjectsForPath(manifest, path.id)
+                    }
+                    val planned = remember(path.id) { plannedSubjectsForPath(path.id) }
+                    val known = remember(path.id) {
+                        mutableStateMapOf<String, Boolean>().apply {
+                            choices[path.id]?.knownSubjectIds?.forEach { put(it, true) }
+                        }
+                    }
+                    OnboardingHeader(
+                        title = "O que você já sabe?",
+                        subtitle = "${path.title} · marque as matérias que já domina",
+                        onBack = { step = OnboardingStep.LEVEL },
+                    )
+                    LazyColumn(
+                        modifier = Modifier.weight(1f),
+                        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp),
+                    ) {
+                        if (realSubjects.isNotEmpty()) {
+                            items(realSubjects, key = { it.id }) { subject ->
+                                val checked = known[subject.id] == true
+                                PhotoPathCard(
+                                    title = subject.name,
+                                    subtitle = "${subject.lessonCount} aulas",
+                                    imageId = null,
+                                    selected = checked,
+                                    trailingBadge = if (checked) {
+                                        {
+                                            Icon(
+                                                imageVector = Icons.Rounded.Check,
+                                                contentDescription = "Já sei",
+                                                tint = MaterialTheme.colorScheme.primary,
+                                                modifier = Modifier.size(20.dp),
+                                            )
+                                        }
+                                    } else {
+                                        null
+                                    },
+                                    onClick = { known[subject.id] = !checked },
+                                )
+                            }
+                        } else {
+                            items(planned, key = { it }) { subjectName ->
+                                val checked = known[subjectName] == true
+                                PhotoPathCard(
+                                    title = subjectName,
+                                    subtitle = "Em breve",
+                                    imageId = null,
+                                    selected = checked,
+                                    trailingBadge = if (checked) {
+                                        {
+                                            Icon(
+                                                imageVector = Icons.Rounded.Check,
+                                                contentDescription = "Já sei",
+                                                tint = MaterialTheme.colorScheme.primary,
+                                                modifier = Modifier.size(20.dp),
+                                            )
+                                        }
+                                    } else {
+                                        null
+                                    },
+                                    onClick = { known[subjectName] = !checked },
+                                )
+                            }
+                        }
+                    }
+                    OnboardingFooter(
+                        primaryLabel = "Continuar",
+                        primaryEnabled = true,
+                        onPrimary = {
+                            choices[path.id] = StudyPathChoice(
+                                pathId = path.id,
+                                level = StudyPathLevel.ADVANCED,
+                                knownSubjectIds = known.filterValues { it }.keys.toList(),
+                            )
+                            advancePath()
+                        },
+                        secondaryLabel = "Pular",
+                        onSecondary = { advancePath() },
+                    )
+                }
+            }
+
+            OnboardingStep.PLACEMENT -> {
+                val path = currentPath
+                if (path == null) {
+                    step = OnboardingStep.SUMMARY
+                } else {
+                    PlacementTestStep(
+                        path = path,
+                        viewModel = viewModel,
+                        onBack = { step = OnboardingStep.LEVEL },
+                        onDone = { knownSubjectIds ->
+                            choices[path.id] = StudyPathChoice(
+                                pathId = path.id,
+                                level = StudyPathLevel.PLACEMENT_TEST,
+                                knownSubjectIds = knownSubjectIds,
+                            )
+                            advancePath()
+                        },
+                        onSkip = { advancePath() },
+                    )
+                }
+            }
+
+            OnboardingStep.SUMMARY -> {
+                OnboardingHeader(
+                    title = "Sua trilha está pronta",
+                    subtitle = "Você pode ajustar tudo depois no Perfil.",
+                )
+                LazyColumn(
+                    modifier = Modifier.weight(1f),
+                    contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                ) {
+                    item(key = "check") {
+                        Box(
+                            modifier = Modifier.fillMaxWidth(),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.CheckCircle,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.primary,
+                                modifier = Modifier.size(56.dp),
+                            )
+                        }
+                    }
+                    items(selectedPaths, key = { it.id }) { path ->
+                        val choice = choices[path.id]
+                        val subjects = subjectsForPath(manifest, path.id)
+                            .filterNot { it.id in (choice?.knownSubjectIds ?: emptyList()) }
+                        val startSubject = subjects.firstOrNull { it.lessons.isNotEmpty() }
+                        val subtitle = when {
+                            startSubject != null ->
+                                "Começa em ${startSubject.name} · " +
+                                    startSubject.lessons.first().title
+                            choice?.level == StudyPathLevel.BEGINNER ||
+                                choice == null -> "Começa do zero · ${path.subtitle}"
+                            else -> path.subtitle
+                        }
+                        PhotoPathCard(
+                            title = path.title,
+                            subtitle = subtitle,
+                            imageId = path.imageId,
+                        )
+                    }
+                }
+                OnboardingFooter(
+                    primaryLabel = "Começar a estudar",
+                    primaryEnabled = true,
+                    onPrimary = { finish() },
+                    secondaryLabel = null,
+                    onSecondary = null,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun ColumnScope.PlacementTestStep(
+    path: StudyPath,
+    viewModel: MainViewModel,
+    onBack: () -> Unit,
+    onDone: (knownSubjectIds: List<String>) -> Unit,
+    onSkip: () -> Unit,
+) {
+    val manifest by viewModel.manifest.collectAsState()
+    var questions by remember(path.id) {
+        mutableStateOf<List<Pair<SubjectItem, QuestionItem>>?>(null)
+    }
+    var questionIndex by remember(path.id) { mutableStateOf(0) }
+    var selectedOption by remember(path.id) { mutableStateOf<Int?>(null) }
+    val knownSubjectIds = remember(path.id) { mutableListOf<String>() }
+
+    LaunchedEffect(path.id, manifest.subjects.size) {
+        if (questions == null && manifest.subjects.isNotEmpty()) {
+            questions = viewModel.loadPlacementQuestions(
+                subjectsForPath(manifest, path.id),
+            )
+        }
+    }
+
+    val loaded = questions
+    when {
+        loaded == null -> {
+            OnboardingHeader(
+                title = "${path.title} · Testar conhecimentos",
+                subtitle = "Preparando a provinha...",
+                onBack = onBack,
+            )
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f),
+                contentAlignment = Alignment.Center,
+            ) {
+                CircularProgressIndicator(color = MaterialTheme.colorScheme.primary)
+            }
+        }
+        loaded.isEmpty() -> {
+            OnboardingHeader(
+                title = "${path.title} · Testar conhecimentos",
+                subtitle = "As aulas desta trilha ainda estão sendo preparadas.",
+                onBack = onBack,
+            )
+            Spacer(modifier = Modifier.weight(1f))
+            OnboardingFooter(
+                primaryLabel = "Continuar",
+                primaryEnabled = true,
+                onPrimary = { onDone(emptyList()) },
+                secondaryLabel = "Pular",
+                onSecondary = onSkip,
+            )
+        }
+        else -> {
+            val (subject, question) = loaded[questionIndex]
+            OnboardingHeader(
+                title = "${path.title} · Testar conhecimentos",
+                subtitle = "Questão ${questionIndex + 1} de ${loaded.size} · ${subject.name}",
+                progress = (questionIndex + 1).toFloat() / loaded.size,
+                onBack = onBack,
+            )
+            LazyColumn(
+                modifier = Modifier.weight(1f),
+                contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                item(key = "question") {
+                    Text(
+                        text = question.question,
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.onBackground,
+                    )
+                    Spacer(modifier = Modifier.height(6.dp))
+                }
+                items(question.options.indices.toList(), key = { it }) { optionIndex ->
+                    val letter = ('A' + optionIndex).toString()
+                    PhotoPathCard(
+                        title = "$letter) ${question.options[optionIndex]}",
+                        subtitle = "",
+                        imageId = null,
+                        selected = selectedOption == optionIndex,
+                        onClick = { selectedOption = optionIndex },
+                    )
+                }
+            }
+            OnboardingFooter(
+                primaryLabel = if (questionIndex + 1 < loaded.size) {
+                    "Continuar"
+                } else {
+                    "Ver minha trilha"
+                },
+                primaryEnabled = selectedOption != null,
+                onPrimary = {
+                    if (selectedOption == question.answerIndex) {
+                        knownSubjectIds.add(subject.id)
+                    }
+                    selectedOption = null
+                    if (questionIndex + 1 < loaded.size) {
+                        questionIndex += 1
+                    } else {
+                        onDone(knownSubjectIds.toList())
+                    }
+                },
+                secondaryLabel = "Pular provinha",
+                onSecondary = onSkip,
+            )
+        }
+    }
+}
+
+@Composable
+private fun LevelOptionCard(
+    title: String,
+    subtitle: String,
+    selected: Boolean,
+    onClick: () -> Unit,
+) {
+    PhotoPathCard(
+        title = title,
+        subtitle = subtitle,
+        imageId = null,
+        selected = selected,
+        trailingBadge = if (selected) {
+            {
+                Icon(
+                    imageVector = Icons.Rounded.CheckCircle,
+                    contentDescription = "Selecionado",
+                    tint = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.size(22.dp),
+                )
+            }
+        } else {
+            null
+        },
+        onClick = onClick,
+    )
+}
+
+@Composable
+private fun OnboardingHeader(
+    title: String,
+    subtitle: String,
+    progress: Float? = null,
+    onBack: (() -> Unit)? = null,
+) {
+    val extended = MentorIaThemeDefaults.extended
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 8.dp),
+    ) {
+        if (onBack != null) {
+            IconButton(onClick = onBack) {
+                Icon(
+                    imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
+                    contentDescription = "Voltar",
+                    tint = MaterialTheme.colorScheme.onBackground,
+                )
+            }
+        }
+        Text(
+            text = title,
+            style = MaterialTheme.typography.headlineSmall,
+            color = MaterialTheme.colorScheme.onBackground,
+        )
+        Spacer(modifier = Modifier.height(4.dp))
+        Text(
+            text = subtitle,
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+        if (progress != null) {
+            Spacer(modifier = Modifier.height(12.dp))
+            LinearProgressIndicator(
+                progress = { progress.coerceIn(0f, 1f) },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(4.dp)
+                    .clip(CircleShape),
+                color = MaterialTheme.colorScheme.primary,
+                trackColor = extended.cardBorder,
+                strokeCap = StrokeCap.Round,
+            )
+        }
+    }
+}
+
+@Composable
+private fun OnboardingFooter(
+    primaryLabel: String,
+    primaryEnabled: Boolean,
+    onPrimary: () -> Unit,
+    secondaryLabel: String?,
+    onSecondary: (() -> Unit)?,
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 20.dp, vertical = 12.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Button(
+            onClick = onPrimary,
+            enabled = primaryEnabled,
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(52.dp),
+            shape = RoundedCornerShape(16.dp),
+            colors = ButtonDefaults.buttonColors(
+                containerColor = MaterialTheme.colorScheme.primary,
+                contentColor = MaterialTheme.colorScheme.onPrimary,
+            ),
+        ) {
+            Text(
+                text = primaryLabel,
+                style = MaterialTheme.typography.titleSmall,
+                maxLines = 1,
+                softWrap = false,
+            )
+        }
+        if (secondaryLabel != null && onSecondary != null) {
+            TextButton(onClick = onSecondary) {
+                Text(
+                    text = secondaryLabel,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    softWrap = false,
+                )
+            }
+        }
+    }
+}

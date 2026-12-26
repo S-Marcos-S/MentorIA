@@ -218,6 +218,26 @@ enum class CardRating {
 }
 
 @Serializable
+enum class StudyPathLevel {
+    BEGINNER,
+    ADVANCED,
+    PLACEMENT_TEST,
+    UNDECIDED,
+}
+
+/**
+ * One study path chosen by the student during onboarding (ENEM, CNH, school
+ * tracks, contests, or free subjects), with the starting level and the
+ * subjects already known so the trail can skip them.
+ */
+@Serializable
+data class StudyPathChoice(
+    val pathId: String,
+    val level: StudyPathLevel = StudyPathLevel.UNDECIDED,
+    val knownSubjectIds: List<String> = emptyList(),
+)
+
+@Serializable
 data class UserProgress(
     val themeMode: ThemeMode = ThemeMode.DARK_AMOLED,
     val fontScale: Float = 1.0f,
@@ -229,6 +249,8 @@ data class UserProgress(
     val seenLessonIdsInitialized: Boolean = false,
     val seenLessonIds: List<String> = emptyList(),
     val unreadNewLessonIds: List<String> = emptyList(),
+    val onboardingCompleted: Boolean = false,
+    val studyPaths: List<StudyPathChoice> = emptyList(),
 )
 
 /**

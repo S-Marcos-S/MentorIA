@@ -11,6 +11,8 @@ import com.mentoria.app.data.model.LessonItem
 import com.mentoria.app.data.model.NewLessonsDetector
 import com.mentoria.app.data.model.NewLessonsNotification
 import com.mentoria.app.data.model.OfflineIndex
+import com.mentoria.app.data.model.QuestionItem
+import com.mentoria.app.data.model.StudyPathChoice
 import com.mentoria.app.data.model.SubjectItem
 import com.mentoria.app.data.model.ThemeMode
 import com.mentoria.app.data.model.UserProgress
@@ -75,6 +77,37 @@ class MainViewModel(
                 includeBeta = container.progressStore.progress.value.receiveBetaUpdates,
             )
         }
+    }
+
+    fun saveOnboarding(choices: List<StudyPathChoice>) {
+        viewModelScope.launch {
+            container.progressStore.saveOnboarding(choices)
+        }
+    }
+
+    fun skipOnboarding() {
+        viewModelScope.launch {
+            container.progressStore.skipOnboarding()
+        }
+    }
+
+    /**
+     * Picks one real question per subject for the placement test, capped at
+     * [limit]. Subjects whose questions cannot be loaded are skipped.
+     */
+    suspend fun loadPlacementQuestions(
+        subjects: List<SubjectItem>,
+        limit: Int = 12,
+    ): List<Pair<SubjectItem, QuestionItem>> {
+        val picked = mutableListOf<Pair<SubjectItem, QuestionItem>>()
+        for (subject in subjects) {
+            if (picked.size >= limit) break
+            val lesson = subject.lessons.firstOrNull { it.hasQuestions } ?: continue
+            val question = container.studyRepository.loadQuestions(lesson)
+                .firstOrNull { it.options.size >= 2 } ?: continue
+            picked.add(subject to question)
+        }
+        return picked
     }
 
     fun selectCategory(category: String) {

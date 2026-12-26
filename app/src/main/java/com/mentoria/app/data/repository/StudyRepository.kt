@@ -194,6 +194,17 @@ class StudyRepository(
         }
     }
 
+    /**
+     * Loads only the questions of a lesson, for the onboarding placement test.
+     */
+    suspend fun loadQuestions(lesson: LessonItem): List<QuestionItem> = withContext(Dispatchers.IO) {
+        val isOffline = storage.isDownloaded(lesson.id)
+        val raw = loadTextAsset(lesson.id, "questions.json", lesson.questionsFile, isOffline)
+        raw?.let {
+            runCatching { json.decodeFromString<List<QuestionItem>>(it) }.getOrDefault(emptyList())
+        } ?: emptyList()
+    }
+
     suspend fun loadLessonBundle(lesson: LessonItem): Result<LessonBundle> = withContext(Dispatchers.IO) {
         val isOffline = storage.isDownloaded(lesson.id)
         if (!isOffline) {

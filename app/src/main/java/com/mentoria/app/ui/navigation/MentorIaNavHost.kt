@@ -8,41 +8,27 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.navigationBarsPadding
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.CheckCircleOutline
+import androidx.compose.material.icons.rounded.AutoStories
+import androidx.compose.material.icons.rounded.BarChart
 import androidx.compose.material.icons.rounded.Home
-import androidx.compose.material.icons.rounded.Style
-import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.Icon
+import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.graphics.rememberGraphicsLayer
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -56,20 +42,33 @@ import androidx.navigation.navArgument
 import com.mentoria.app.AppContainer
 import com.mentoria.app.data.model.LessonTab
 import com.mentoria.app.ui.components.NewLessonsBanner
+import com.mentoria.app.ui.components.GlassNavDestination
+import com.mentoria.app.ui.components.SoftGlassBottomBar
+import com.mentoria.app.ui.components.recordBackdrop
 import com.mentoria.app.ui.screens.HomeScreen
+import com.mentoria.app.ui.screens.HubScreen
+import com.mentoria.app.ui.screens.OnboardingScreen
+import com.mentoria.app.ui.screens.ProfileScreen
+import com.mentoria.app.ui.screens.ProgressScreen
+import com.mentoria.app.ui.screens.TrackScreen
 import com.mentoria.app.ui.screens.LessonHubScreen
 import com.mentoria.app.ui.screens.OfflineScreen
 import com.mentoria.app.ui.screens.ReviewScreen
 import com.mentoria.app.ui.screens.SettingsScreen
 import com.mentoria.app.ui.screens.SubjectDetailScreen
-import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 import com.mentoria.app.ui.viewmodel.LessonViewModel
 import com.mentoria.app.ui.viewmodel.MainViewModel
 import kotlinx.coroutines.launch
 
 private object Routes {
     const val HOME = "home"
+    const val ONBOARDING = "onboarding"
+    const val TRACK = "track/{pathId}"
+    const val REVIEW = "review"
+    const val OFFLINE = "offline"
     const val SETTINGS = "settings"
+
+    fun track(pathId: String) = "track/${Uri.encode(pathId)}"
     const val SUBJECT = "subject/{subjectId}"
     const val LESSON = "lesson/{subjectId}/{lessonId}?tab={tab}"
 
@@ -80,16 +79,11 @@ private object Routes {
     }
 }
 
-private data class BottomNavDestination(
-    val pageIndex: Int,
-    val label: String,
-    val icon: ImageVector,
-)
-
 private val TopLevelDestinations = listOf(
-    BottomNavDestination(0, "Início", Icons.Rounded.Home),
-    BottomNavDestination(1, "Revisar", Icons.Rounded.Style),
-    BottomNavDestination(2, "Offline", Icons.Rounded.CheckCircleOutline),
+    GlassNavDestination("Início", Icons.Rounded.Home),
+    GlassNavDestination("Aulas", Icons.Rounded.AutoStories),
+    GlassNavDestination("Progresso", Icons.Rounded.BarChart),
+    GlassNavDestination("Perfil", Icons.Rounded.Person),
 )
 
 @Composable
@@ -101,15 +95,33 @@ fun MentorIaNavHost(
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
-    val showBottomBar = currentRoute == Routes.HOME
+    val showGlassBar = currentRoute == Routes.HOME ||
+        currentRoute == Routes.TRACK ||
+        currentRoute == Routes.REVIEW ||
+        currentRoute == Routes.OFFLINE
     val newLessonsNotification by mainViewModel.newLessonsNotification.collectAsState()
     val lifecycleOwner = LocalLifecycleOwner.current
+    val backdropLayer = rememberGraphicsLayer()
 
-    val pagerState = rememberPagerState(initialPage = 0) { 3 }
+    // Onboarding only for a fresh install with no progress at all; existing
+    // students are never forced into it (they can redo it from Profile).
+    val startDestination = remember {
+        val initial = mainViewModel.progress.value
+        if (!initial.onboardingCompleted &&
+            initial.lessons.isEmpty() &&
+            initial.lastLessonId == null
+        ) {
+            Routes.ONBOARDING
+        } else {
+            Routes.HOME
+        }
+    }
+
+    val pagerState = rememberPagerState(initialPage = 0) { 4 }
     val coroutineScope = rememberCoroutineScope()
 
-    // When on Review or Offline tab, back gesture returns to Home tab first
-    BackHandler(enabled = showBottomBar && pagerState.currentPage != 0) {
+    // On any tab other than Início, back gesture returns to Início first.
+    BackHandler(enabled = currentRoute == Routes.HOME && pagerState.currentPage != 0) {
         coroutineScope.launch {
             pagerState.animateScrollToPage(0)
         }
@@ -128,31 +140,20 @@ fun MentorIaNavHost(
         }
     }
 
-    Box(modifier = Modifier.fillMaxSize()) {
-        Scaffold(
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background),
+    ) {
+        Box(
             modifier = Modifier
                 .fillMaxSize()
-                .background(MaterialTheme.colorScheme.background),
-            containerColor = MaterialTheme.colorScheme.background,
-            bottomBar = {
-                if (showBottomBar) {
-                    MentorIaBottomBar(
-                        selectedPageIndex = pagerState.currentPage,
-                        onSelectPage = { pageIndex ->
-                            coroutineScope.launch {
-                                pagerState.animateScrollToPage(pageIndex)
-                            }
-                        },
-                    )
-                }
-            },
-        ) { innerPadding ->
+                .recordBackdrop(backdropLayer),
+        ) {
             NavHost(
                 navController = navController,
-                startDestination = Routes.HOME,
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(bottom = innerPadding.calculateBottomPadding()),
+                startDestination = startDestination,
+                modifier = Modifier.fillMaxSize(),
                 enterTransition = {
                     slideIntoContainer(
                         towards = AnimatedContentTransitionScope.SlideDirection.Start,
@@ -180,6 +181,19 @@ fun MentorIaNavHost(
                     ) + fadeOut(tween(180))
                 },
             ) {
+                composable(route = Routes.ONBOARDING) {
+                    OnboardingScreen(
+                        viewModel = mainViewModel,
+                        onFinish = {
+                            navController.navigate(Routes.HOME) {
+                                popUpTo(Routes.ONBOARDING) { inclusive = true }
+                                launchSingleTop = true
+                            }
+                        },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
                 composable(
                     route = Routes.HOME,
                 ) {
@@ -188,7 +202,17 @@ fun MentorIaNavHost(
                         modifier = Modifier.fillMaxSize(),
                     ) { page ->
                         when (page) {
-                            0 -> HomeScreen(
+                            0 -> HubScreen(
+                                viewModel = mainViewModel,
+                                onOpenPath = { pathId ->
+                                    navController.navigate(Routes.track(pathId))
+                                },
+                                onOpenLesson = { subjectId, lessonId ->
+                                    navController.navigate(Routes.lesson(subjectId, lessonId))
+                                },
+                                modifier = Modifier.statusBarsPadding(),
+                            )
+                            1 -> HomeScreen(
                                 viewModel = mainViewModel,
                                 isDarkTheme = isDarkTheme,
                                 onOpenSubject = { subjectId ->
@@ -202,22 +226,57 @@ fun MentorIaNavHost(
                                 },
                                 modifier = Modifier.statusBarsPadding(),
                             )
-                            1 -> ReviewScreen(
+                            2 -> ProgressScreen(
                                 viewModel = mainViewModel,
-                                onOpenLessonWithTab = { subjectId, lessonId, tab ->
-                                    navController.navigate(Routes.lesson(subjectId, lessonId, tab))
-                                },
+                                onOpenReview = { navController.navigate(Routes.REVIEW) },
+                                onOpenOffline = { navController.navigate(Routes.OFFLINE) },
                                 modifier = Modifier.statusBarsPadding(),
                             )
-                            2 -> OfflineScreen(
+                            3 -> ProfileScreen(
                                 viewModel = mainViewModel,
-                                onOpenLesson = { subjectId, lessonId ->
-                                    navController.navigate(Routes.lesson(subjectId, lessonId))
+                                onRedoOnboarding = {
+                                    navController.navigate(Routes.ONBOARDING)
                                 },
                                 modifier = Modifier.statusBarsPadding(),
                             )
                         }
                     }
+                }
+
+                composable(
+                    route = Routes.TRACK,
+                    arguments = listOf(navArgument("pathId") { type = NavType.StringType }),
+                ) { entry ->
+                    val pathId = Uri.decode(entry.arguments?.getString("pathId").orEmpty())
+                    TrackScreen(
+                        pathId = pathId,
+                        viewModel = mainViewModel,
+                        onBack = { navController.popBackStack() },
+                        onOpenSubject = { subjectId ->
+                            navController.navigate(Routes.subject(subjectId))
+                        },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
+                composable(route = Routes.REVIEW) {
+                    ReviewScreen(
+                        viewModel = mainViewModel,
+                        onOpenLessonWithTab = { subjectId, lessonId, tab ->
+                            navController.navigate(Routes.lesson(subjectId, lessonId, tab))
+                        },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
+                composable(route = Routes.OFFLINE) {
+                    OfflineScreen(
+                        viewModel = mainViewModel,
+                        onOpenLesson = { subjectId, lessonId ->
+                            navController.navigate(Routes.lesson(subjectId, lessonId))
+                        },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
                 }
 
                 composable(route = Routes.SETTINGS) {
@@ -278,6 +337,27 @@ fun MentorIaNavHost(
             }
         }
 
+        if (showGlassBar) {
+            SoftGlassBottomBar(
+                destinations = TopLevelDestinations,
+                selectedIndex = when (currentRoute) {
+                    Routes.TRACK -> 0
+                    Routes.REVIEW, Routes.OFFLINE -> 2
+                    else -> pagerState.currentPage
+                },
+                onSelect = { pageIndex ->
+                    if (currentRoute != Routes.HOME) {
+                        navController.popBackStack(Routes.HOME, inclusive = false)
+                    }
+                    coroutineScope.launch {
+                        pagerState.animateScrollToPage(pageIndex)
+                    }
+                },
+                backdropLayer = backdropLayer,
+                modifier = Modifier.align(Alignment.BottomCenter),
+            )
+        }
+
         NewLessonsBanner(
             notification = newLessonsNotification,
             onOpen = { note ->
@@ -290,68 +370,5 @@ fun MentorIaNavHost(
             onDismiss = { mainViewModel.dismissNewLessonsNotification() },
             modifier = Modifier.align(Alignment.TopCenter),
         )
-    }
-}
-
-@Composable
-private fun MentorIaBottomBar(
-    selectedPageIndex: Int,
-    onSelectPage: (Int) -> Unit,
-) {
-    val extended = MentorIaThemeDefaults.extended
-    val barBg = if (extended.isPureBlackDark) MaterialTheme.colorScheme.background else extended.cardBackground
-
-    Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .background(barBg)
-            .navigationBarsPadding(),
-    ) {
-        HorizontalDivider(thickness = 1.dp, color = extended.cardBorder)
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(64.dp)
-                .padding(horizontal = 16.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.SpaceEvenly,
-        ) {
-            TopLevelDestinations.forEach { dest ->
-                val selected = selectedPageIndex == dest.pageIndex
-                val tint = if (selected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant
-                val pillBg = if (selected) MaterialTheme.colorScheme.primaryContainer else barBg
-
-                Box(
-                    modifier = Modifier
-                        .weight(1f)
-                        .padding(horizontal = 6.dp)
-                        .clip(RoundedCornerShape(14.dp))
-                        .background(pillBg)
-                        .clickable { onSelectPage(dest.pageIndex) }
-                        .padding(vertical = 7.dp),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(2.dp),
-                    ) {
-                        Icon(
-                            imageVector = dest.icon,
-                            contentDescription = dest.label,
-                            tint = tint,
-                            modifier = Modifier.size(21.dp),
-                        )
-                        Text(
-                            text = dest.label,
-                            style = MaterialTheme.typography.labelSmall,
-                            color = tint,
-                            maxLines = 1,
-                            softWrap = false,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
-                }
-            }
-        }
     }
 }

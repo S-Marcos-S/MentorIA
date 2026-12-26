@@ -3,6 +3,7 @@ package com.mentoria.app.data.local
 import android.content.Context
 import com.mentoria.app.data.model.CardRating
 import com.mentoria.app.data.model.LessonProgress
+import com.mentoria.app.data.model.StudyPathChoice
 import com.mentoria.app.data.model.ThemeMode
 import com.mentoria.app.data.model.UserProgress
 import kotlinx.coroutines.Dispatchers
@@ -25,6 +26,14 @@ class ProgressStore(
     private val file: File = File(context.filesDir, "user_progress.json")
     private val _progress = MutableStateFlow(loadSync())
     val progress: StateFlow<UserProgress> = _progress.asStateFlow()
+
+    suspend fun saveOnboarding(choices: List<StudyPathChoice>) = update {
+        it.copy(onboardingCompleted = true, studyPaths = choices)
+    }
+
+    suspend fun skipOnboarding() = update {
+        it.copy(onboardingCompleted = true)
+    }
 
     suspend fun setThemeMode(mode: ThemeMode) = update { it.copy(themeMode = mode) }
 

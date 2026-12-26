@@ -55,6 +55,7 @@ import com.mentoria.app.ui.viewmodel.MainViewModel
 fun SettingsScreen(
     viewModel: MainViewModel,
     onBack: () -> Unit,
+    embedded: Boolean = false,
 ) {
     val context = LocalContext.current
     val progress by viewModel.progress.collectAsState()
@@ -73,8 +74,8 @@ fun SettingsScreen(
             .statusBarsPadding()
             .navigationBarsPadding(),
     ) {
-        // Minimal top bar
-        Row(
+        // Minimal top bar (hidden when embedded in the Profile tab)
+        if (!embedded) Row(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 8.dp, vertical = 10.dp),
@@ -98,7 +99,7 @@ fun SettingsScreen(
 
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 32.dp),
+            contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 116.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             // Appearance section

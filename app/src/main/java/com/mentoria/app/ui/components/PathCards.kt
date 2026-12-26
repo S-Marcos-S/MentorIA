@@ -1,0 +1,222 @@
+package com.mentoria.app.ui.components
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import coil.compose.AsyncImage
+import com.mentoria.app.data.model.ContentManifest
+import com.mentoria.app.data.model.SubjectItem
+import com.mentoria.app.ui.theme.MentorIaThemeDefaults
+
+/**
+ * One study path shown on the home hub and in onboarding. The photo is a
+ * bundled asset in assets/subjects/<imageId>.webp, shown on the right side
+ * of the card, opposite to the title.
+ */
+data class StudyPath(
+    val id: String,
+    val title: String,
+    val subtitle: String,
+    val imageId: String,
+)
+
+val StudyPaths: List<StudyPath> = listOf(
+    StudyPath("enem", "ENEM", "Trilha completa até a prova", "enem-interpretacao-redacao"),
+    StudyPath("fundamental", "Ensino Fundamental", "Do 6º ao 9º ano", "ensino-fundamental"),
+    StudyPath("medio", "Ensino Médio", "Do 1º ao 3º ano", "ensino-medio"),
+    StudyPath("cnh", "CNH", "Prova teórica", "cnh"),
+    StudyPath("concursos", "Concursos", "IBGE, Português e mais", "concursos-ibge-censo"),
+    StudyPath("materias", "Matérias", "Escolha uma matéria", "enem-matematica"),
+)
+
+fun studyPathById(pathId: String): StudyPath? = StudyPaths.firstOrNull { it.id == pathId }
+
+/**
+ * Subjects that already have content for a path. School tracks and CNH have
+ * no lessons yet, so they return empty and the UI shows the planned subjects
+ * in a coming-soon state instead of invented content.
+ */
+fun subjectsForPath(manifest: ContentManifest, pathId: String): List<SubjectItem> =
+    when (pathId) {
+        "enem" -> manifest.subjects.filter { it.category.equals("ENEM", ignoreCase = true) }
+        "concursos" -> manifest.subjects.filter { it.category.equals("Concursos", ignoreCase = true) }
+        "materias" -> manifest.subjects
+        else -> emptyList()
+    }
+
+/** Planned subjects for tracks whose content does not exist yet. */
+fun plannedSubjectsForPath(pathId: String): List<String> = when (pathId) {
+    "fundamental" -> listOf(
+        "Português", "Matemática", "Ciências", "História",
+        "Geografia", "Inglês", "Arte", "Educação Física",
+    )
+    "medio" -> listOf(
+        "Matemática", "Português", "Biologia", "Física", "Química", "História",
+        "Geografia", "Inglês", "Filosofia", "Sociologia", "Literatura", "Redação",
+    )
+    "cnh" -> listOf(
+        "Legislação de Trânsito", "Direção Defensiva", "Primeiros Socorros",
+        "Meio Ambiente e Cidadania", "Mecânica Básica",
+    )
+    else -> emptyList()
+}
+
+/** School grades for the by-grade view of the school tracks. */
+fun gradesForPath(pathId: String): List<String> = when (pathId) {
+    "fundamental" -> listOf("6º ano", "7º ano", "8º ano", "9º ano")
+    "medio" -> listOf("1º ano", "2º ano", "3º ano")
+    else -> emptyList()
+}
+
+// Subjects with a realistic cover photo bundled in assets/subjects/<id>.webp.
+val SubjectImageIds: Set<String> = setOf(
+    "concursos-aulas-em-voz",
+    "concursos-ibge-censo",
+    "enem-biologia",
+    "enem-filosofia",
+    "enem-fisica",
+    "enem-geografia",
+    "enem-gramatica",
+    "enem-historia-brasil",
+    "enem-historia-geral",
+    "enem-ingles",
+    "enem-interpretacao-redacao",
+    "enem-literatura",
+    "enem-matematica",
+    "enem-quimica",
+    "enem-sociologia",
+    "portugues-questoes",
+)
+
+/**
+ * Uniform card with title and subtitle on the left and a realistic photo
+ * strip on the right, fading into the card background. Used by the hub,
+ * track screens, and onboarding so every path looks the same size.
+ */
+@Composable
+fun PhotoPathCard(
+    title: String,
+    subtitle: String,
+    imageId: String?,
+    modifier: Modifier = Modifier,
+    selected: Boolean = false,
+    trailingBadge: @Composable (() -> Unit)? = null,
+    onClick: (() -> Unit)? = null,
+) {
+    val extended = MentorIaThemeDefaults.extended
+    EditorialCard(
+        modifier = modifier.fillMaxWidth(),
+        borderColor = if (selected) MaterialTheme.colorScheme.primary else extended.cardBorder,
+        borderWidth = if (selected) 1.5.dp else 1.dp,
+        onClick = onClick,
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(IntrinsicSize.Min),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .padding(start = 18.dp, top = 16.dp, bottom = 16.dp, end = 14.dp),
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    Text(
+                        text = title,
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.onBackground,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f, fill = false),
+                    )
+                    trailingBadge?.invoke()
+                }
+                Spacer(modifier = Modifier.height(3.dp))
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+            if (imageId != null) {
+                Box(
+                    modifier = Modifier
+                        .width(88.dp)
+                        .fillMaxHeight(),
+                ) {
+                    AsyncImage(
+                        model = "file:///android_asset/subjects/$imageId.webp",
+                        contentDescription = null,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.fillMaxSize(),
+                    )
+                    // Fade the photo into the card background on its left edge.
+                    Box(
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .background(
+                                Brush.horizontalGradient(
+                                    colorStops = arrayOf(
+                                        0f to extended.cardBackground,
+                                        0.55f to Color.Transparent,
+                                    ),
+                                ),
+                            ),
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** Subject card with the same photo treatment, used in subject lists. */
+@Composable
+fun SubjectPhotoCard(
+    subject: SubjectItem,
+    hasNew: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val statsLine = buildString {
+        append("${subject.lessonCount} aulas")
+        if (subject.flashcardCount > 0) {
+            append(" · ${formatCompactCount(subject.flashcardCount)} cards")
+        } else if (subject.questionCount > 0) {
+            append(" · ${subject.questionCount} questões")
+        }
+    }
+    PhotoPathCard(
+        title = subject.name,
+        subtitle = statsLine,
+        imageId = subject.id.takeIf { it in SubjectImageIds },
+        modifier = modifier,
+        trailingBadge = if (hasNew) ({ NovaBadge() }) else null,
+        onClick = onClick,
+    )
+}

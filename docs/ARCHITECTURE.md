@@ -45,11 +45,16 @@ app/src/main/java/com/mentoria/app/
     ├── components/
     │   ├── ConceptWikiBottomSheet.kt  # ModalBottomSheet AMOLED com resumo de conceito enciclopédico e atalho para aula
     │   ├── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, links wiki via LinkAnnotation e Markdown
-    │   └── NewLessonsBanner.kt        # Notificação interna flutuante com auto-fechamento informando novas aulas desde a última visita
+    │   ├── NewLessonsBanner.kt        # Notificação interna flutuante com auto-fechamento informando novas aulas desde a última visita
+    │   ├── PathCards.kt               # Caminhos de estudo (ENEM, Fundamental, Médio, CNH, Concursos, Matérias) e cards com foto à direita
+    │   └── SoftGlassBottomBar.kt      # Menu inferior flutuante soft glass (blur de backdrop API 31+, cápsula com spring)
     ├── navigation/
-    │   └── MentorIaNavHost.kt         # Grafo de navegação + HorizontalPager entre abas + transições animadas de entrada/saída + barra inferior
+    │   └── MentorIaNavHost.kt         # Grafo de navegação + HorizontalPager (Início/Aulas/Progresso/Perfil) + menu soft glass + onboarding de primeira entrada
     ├── screens/
-    │   ├── HomeScreen.kt              # Tela inicial: Continuar, busca, filtros de categoria, matérias com bordas coloridas e pull-to-refresh
+    │   ├── HubScreen.kt               # Hub inicial (caminhos de estudo + continuar) e tela de trilha (Por matéria/Por série; CNH e escola em breve)
+    │   ├── OnboardingScreen.kt        # Primeira entrada: escolha de caminhos, nível, matérias já sabidas, provinha de nivelamento e resumo
+    │   ├── ProgressProfileScreen.kt   # Aba Progresso (estatísticas reais + Revisar/Offline) e aba Perfil (trilhas + configurações)
+    │   ├── HomeScreen.kt              # Aba Aulas: Continuar, busca, filtros de categoria, matérias com fotos e pull-to-refresh
     │   ├── SubjectDetailScreen.kt     # Lista de aulas com botão de download da matéria no cabeçalho superior e pull-to-refresh
     │   ├── LessonHubScreen.kt         # Hub unificado da aula com 6 abas (Texto, Áudio, Vídeos, Mapa, Cards, Questões) e botão Offline
     │   ├── LessonTextTab.kt           # Leitura editorial com ajuste de fonte, imagens didáticas e bloco Pontos-chave
