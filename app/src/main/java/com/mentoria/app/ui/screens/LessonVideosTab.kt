@@ -1,12 +1,17 @@
 package com.mentoria.app.ui.screens
 
 import android.annotation.SuppressLint
+import android.app.Activity
 import android.content.Context
+import android.content.ContextWrapper
+import android.content.pm.ActivityInfo
 import android.content.Intent
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
 import android.net.Uri
+import android.view.View
 import android.view.ViewGroup
+import android.widget.FrameLayout
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
 import android.webkit.WebSettings
@@ -40,7 +45,9 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.activity.compose.BackHandler
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -56,6 +63,9 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowInsetsControllerCompat
 import coil.compose.AsyncImage
 import com.mentoria.app.data.model.VideoItem
 import com.mentoria.app.ui.components.EditorialCard
@@ -444,6 +454,36 @@ private fun OfficialYouTubeEmbedPlayer(
     onOpenExternal: (String) -> Unit,
 ) {
     val html = remember(videoId) { buildOfficialYouTubeIframeHtml(videoId) }
+    val context = LocalContext.current
+
+    // HTML5 fullscreen (the YouTube player's expand button) only works when the
+    // WebChromeClient implements onShowCustomView/onHideCustomView. The plain
+    // WebChromeClient used before silently dropped the request, so the button
+    // appeared dead. The custom view is hosted on the activity decor view in
+    // landscape with the system bars hidden, and restored on exit.
+    var fullscreenView by remember { mutableStateOf<View?>(null) }
+    var fullscreenCallback by remember { mutableStateOf<WebChromeClient.CustomViewCallback?>(null) }
+
+    fun exitFullscreen() {
+        val activity = context.findActivity() ?: return
+        fullscreenView?.let { view ->
+            (activity.window.decorView as? ViewGroup)?.removeView(view)
+        }
+        fullscreenView = null
+        activity.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+        WindowCompat.getInsetsController(activity.window, activity.window.decorView)
+            .show(WindowInsetsCompat.Type.systemBars())
+    }
+
+    BackHandler(enabled = fullscreenView != null) {
+        fullscreenCallback?.onCustomViewHidden()
+    }
+
+    DisposableEffect(Unit) {
+        onDispose {
+            if (fullscreenView != null) exitFullscreen()
+        }
+    }
 
     AndroidView(
         modifier = modifier,
@@ -462,7 +502,44 @@ private fun OfficialYouTubeEmbedPlayer(
                     useWideViewPort = true
                     cacheMode = WebSettings.LOAD_DEFAULT
                 }
-                webChromeClient = WebChromeClient()
+                webChromeClient = object : WebChromeClient() {
+                    override fun onShowCustomView(
+                        view: View?,
+                        callback: CustomViewCallback?,
+                    ) {
+                        val activity = ctx.findActivity()
+                        if (view == null || activity == null) {
+                            callback?.onCustomViewHidden()
+                            return
+                        }
+                        if (fullscreenView != null) {
+                            callback?.onCustomViewHidden()
+                            return
+                        }
+                        fullscreenView = view
+                        fullscreenCallback = callback
+                        view.layoutParams = FrameLayout.LayoutParams(
+                            ViewGroup.LayoutParams.MATCH_PARENT,
+                            ViewGroup.LayoutParams.MATCH_PARENT,
+                        )
+                        (activity.window.decorView as? ViewGroup)?.addView(view)
+                        activity.requestedOrientation =
+                            ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+                        WindowCompat.getInsetsController(
+                            activity.window,
+                            activity.window.decorView,
+                        ).apply {
+                            hide(WindowInsetsCompat.Type.systemBars())
+                            systemBarsBehavior =
+                                WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+                        }
+                    }
+
+                    override fun onHideCustomView() {
+                        exitFullscreen()
+                        fullscreenCallback = null
+                    }
+                }
                 webViewClient = object : WebViewClient() {
                     override fun shouldOverrideUrlLoading(
                         view: WebView?,
@@ -510,6 +587,15 @@ private fun OfficialYouTubeEmbedPlayer(
     )
 }
 
+private fun Context.findActivity(): Activity? {
+    var current: Context? = this
+    while (current is ContextWrapper) {
+        if (current is Activity) return current
+        current = current.baseContext
+    }
+    return current as? Activity
+}
+
 private fun isValidYouTubeId(videoId: String): Boolean = VALID_YOUTUBE_ID_REGEX.matches(videoId)
 
 private fun buildOfficialYouTubeIframeHtml(videoId: String): String {
@@ -529,7 +615,7 @@ private fun buildOfficialYouTubeIframeHtml(videoId: String): String {
             src="$embedUrl"
             title="YouTube video player"
             referrerpolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
             allowfullscreen>
           </iframe>
         </body>

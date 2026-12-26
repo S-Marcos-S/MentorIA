@@ -24,6 +24,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -41,6 +42,7 @@ import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -74,7 +76,18 @@ fun LessonAudioTab(
         (audioState.activeParagraphIndex.toFloat() / audioState.paragraphs.size.coerceAtLeast(1).toFloat()).coerceIn(0f, 1f)
     } else 0f
 
+    val listState = rememberLazyListState()
+
+    // Keep the paragraph being narrated on screen while playing. The player
+    // card and the transcript header occupy the first two list positions.
+    LaunchedEffect(audioState.activeParagraphIndex, audioState.isPlaying) {
+        if (audioState.isPlaying && audioState.paragraphs.isNotEmpty()) {
+            listState.animateScrollToItem(audioState.activeParagraphIndex + 2)
+        }
+    }
+
     LazyColumn(
+        state = listState,
         modifier = Modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background),

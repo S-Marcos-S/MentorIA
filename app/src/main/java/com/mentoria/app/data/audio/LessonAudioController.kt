@@ -58,6 +58,7 @@ class LessonAudioController(
     private var tts: TextToSpeech? = null
     private var progressJob: Job? = null
     private var currentLessonId: String? = null
+    private var paragraphStartFractions: List<Double> = emptyList()
     private var onLessonCompleted: (() -> Unit)? = null
 
     fun loadLessonAudio(
@@ -75,6 +76,7 @@ class LessonAudioController(
 
         val rawScript = transcriptText?.takeIf { it.isNotBlank() } ?: fallbackMarkdown.orEmpty()
         val paragraphs = extractCleanParagraphs(rawScript)
+        paragraphStartFractions = computeParagraphStartFractions(paragraphs)
         val hasLocalFile = !localAudioPath.isNullOrBlank() && File(localAudioPath).isFile
         val audioSource = when {
             hasLocalFile -> Uri.fromFile(File(localAudioPath!!)).toString()
@@ -149,7 +151,7 @@ class LessonAudioController(
                 speakFromParagraph(safeIdx)
             }
         } else if (current.durationMs > 0L) {
-            val fraction = safeIdx.toFloat() / current.paragraphs.size.coerceAtLeast(1).toFloat()
+            val fraction = (paragraphStartFractions.getOrNull(safeIdx) ?: 0.0).toFloat()
             seekToFraction(fraction)
             _state.update { it.copy(activeParagraphIndex = safeIdx) }
         }
@@ -257,8 +259,8 @@ class LessonAudioController(
             override fun onStart(utteranceId: String?) {
                 val idx = utteranceId?.removePrefix("p_")?.toIntOrNull() ?: return
                 scope.launch {
-                    val total = _state.value.paragraphs.size.coerceAtLeast(1)
-                    val approxPos = (_state.value.durationMs * idx) / total
+                    val approxPos = (_state.value.durationMs *
+                        (paragraphStartFractions.getOrNull(idx) ?: 0.0)).toLong()
                     _state.update {
                         it.copy(
                             isPlaying = true,
@@ -328,7 +330,7 @@ class LessonAudioController(
                     val dur = player.duration.coerceAtLeast(0L)
                     val totalP = _state.value.paragraphs.size
                     val activeP = if (dur > 0L && totalP > 0) {
-                        ((pos.toDouble() / dur.toDouble()) * totalP).toInt().coerceIn(0, totalP - 1)
+                        activeParagraphForFraction(pos.toDouble() / dur.toDouble(), totalP)
                     } else 0
                     _state.update {
                         it.copy(
@@ -345,13 +347,74 @@ class LessonAudioController(
 
     private fun extractCleanParagraphs(raw: String): List<String> {
         if (raw.isBlank()) return emptyList()
-        return raw
+        // The narrated audio starts at the transcript heading. Everything above
+        // it (title, subject, estimated duration and other metadata) is never
+        // spoken; keeping it as a transcript paragraph shifted the highlight by
+        // a full paragraph for the whole lesson.
+        val scriptOnly = TRANSCRIPT_HEADING_REGEX.find(raw)
+            ?.let { raw.substring(it.range.last + 1) }
+            ?: raw
+        return scriptOnly
             .replace(Regex("^#.*$", RegexOption.MULTILINE), "")
-            .replace(Regex("^-\\s*(Matéria|Tema|Duração|Status|Voz|Formato):.*$", setOf(RegexOption.MULTILINE, RegexOption.IGNORE_CASE)), "")
+            .replace(
+                Regex(
+                    "^-\\s*(Matéria|Tema|Duração[^:]*|Status|Voz|Formato|Apresentadores):.*$",
+                    setOf(RegexOption.MULTILINE, RegexOption.IGNORE_CASE),
+                ),
+                "",
+            )
             .replace("**", "")
             .replace("*", "")
             .split(Regex("\\n\\s*\\n+"))
             .map { it.replace(Regex("\\s+"), " ").trim().removePrefix("- ").trim() }
             .filter { it.length >= 12 }
+    }
+
+    /**
+     * Start fraction (0.0..1.0) of each paragraph in the narration, weighted by
+     * how long the paragraph actually takes to speak instead of giving every
+     * paragraph an equal slice of the total duration. The weight mirrors the
+     * narrated text: speaker labels are not spoken, sentence and comma pauses
+     * and the pause between paragraphs add time, and digits are spoken as
+     * words. Fractions are normalized by the real player duration, so no
+     * per-lesson alignment data is required.
+     */
+    private fun computeParagraphStartFractions(paragraphs: List<String>): List<Double> {
+        if (paragraphs.isEmpty()) return emptyList()
+        val weights = paragraphs.map { paragraph ->
+            val spoken = paragraph.replace(SPEAKER_PREFIX_REGEX, "")
+            val sentencePauses = spoken.count { it == '.' || it == '!' || it == '?' || it == '…' }
+            val commaPauses = spoken.count { it == ',' || it == ';' || it == ':' }
+            val digits = spoken.count { it.isDigit() }
+            // Character equivalents at roughly 15 spoken characters per second:
+            // sentence pause ~0.3s, comma pause ~0.12s, paragraph pause ~0.7s,
+            // each digit is spoken as a word.
+            spoken.length + sentencePauses * 4.5 + commaPauses * 1.8 + digits * 4.0 + 10.5
+        }
+        val total = weights.sum().coerceAtLeast(1.0)
+        var accumulated = 0.0
+        return weights.map { weight ->
+            val start = accumulated / total
+            accumulated += weight
+            start
+        }
+    }
+
+    private fun activeParagraphForFraction(fraction: Double, paragraphCount: Int): Int {
+        if (paragraphStartFractions.size != paragraphCount) {
+            return (fraction * paragraphCount).toInt().coerceIn(0, paragraphCount - 1)
+        }
+        var active = 0
+        for (index in paragraphStartFractions.indices) {
+            if (fraction >= paragraphStartFractions[index]) active = index else break
+        }
+        return active
+    }
+
+    private companion object {
+        val TRANSCRIPT_HEADING_REGEX =
+            Regex("^##\\s*Roteiro.*$", setOf(RegexOption.MULTILINE, RegexOption.IGNORE_CASE))
+        val SPEAKER_PREFIX_REGEX =
+            Regex("^(Clara|Lucas)\\s*:\\s*", RegexOption.IGNORE_CASE)
     }
 }
