@@ -1,0 +1,170 @@
+[
+  {
+    "id": "q-1",
+    "topic": "bateria-alternador",
+    "question": "Com o motor do veículo funcionando, o componente que alimenta os consumidores elétricos e recarrega a bateria é o:",
+    "options": [
+      "motor de partida",
+      "fusível principal",
+      "alternador",
+      "relé de ignição",
+      "distribuidor"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com o motor ligado, o alternador, movido por correia, gera energia para os consumidores e recarrega a bateria. A bateria guarda energia e alimenta a partida; o motor de partida só consome."
+  },
+  {
+    "id": "q-2",
+    "topic": "bateria-alternador",
+    "question": "A função do motor de partida é:",
+    "options": [
+      "girar o motor a combustão nos primeiros instantes, alimentado pela bateria",
+      "gerar energia elétrica para recarregar a bateria",
+      "proteger os circuitos contra sobrecarga",
+      "alimentar os faróis com o motor desligado",
+      "regular a tensão do sistema elétrico"
+    ],
+    "answerIndex": 0,
+    "explanation": "O motor de partida é um motor elétrico alimentado pela bateria que gira o motor a combustão no início, até ele funcionar por conta própria. Quem gera energia com o motor ligado é o alternador."
+  },
+  {
+    "id": "q-3",
+    "topic": "bateria-alternador",
+    "question": "Um condutor esqueceu os faróis acesos com o veículo desligado e, horas depois, o carro não deu partida. Isso ocorreu porque:",
+    "options": [
+      "o alternador descarregou a bateria",
+      "o motor de partida consumiu a carga",
+      "os fusíveis interromperam o circuito",
+      "a correia do alternador se rompeu",
+      "sem o motor girando, o alternador não gera energia e a bateria sustentou os faróis sozinha até descarregar"
+    ],
+    "answerIndex": 4,
+    "explanation": "Com o motor desligado não há geração: os consumidores são alimentados apenas pela bateria, que se descarrega em algumas horas. O alternador só gera energia quando o motor gira e o move pela correia."
+  },
+  {
+    "id": "q-4",
+    "topic": "fusiveis",
+    "question": "A função dos fusíveis no sistema elétrico do veículo é:",
+    "options": [
+      "aumentar a tensão da bateria",
+      "proteger os circuitos contra sobrecarga e curto-circuito",
+      "recarregar a bateria com o motor desligado",
+      "acionar o motor de partida",
+      "regular a temperatura do motor"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cada circuito tem seu fusível com amperagem definida. Em caso de curto-circuito ou sobrecarga, ele se rompe e interrompe o circuito antes que a fiação aqueça e cause dano maior."
+  },
+  {
+    "id": "q-5",
+    "topic": "fusiveis",
+    "question": "Um fusível de determinado circuito queima repetidamente. A conduta correta é:",
+    "options": [
+      "substituí-lo por um de amperagem maior",
+      "retirar o fusível e ligar os fios diretamente",
+      "trocar a bateria do veículo",
+      "investigar e corrigir o defeito do circuito, mantendo fusível de mesma amperagem",
+      "desligar o alternador"
+    ],
+    "answerIndex": 3,
+    "explanation": "Fusível queimado é sintoma de defeito ou sobrecarga. A substituição deve manter a mesma amperagem; um fusível mais forte deixa a fiação desprotegida e pode causar incêndio."
+  },
+  {
+    "id": "q-6",
+    "topic": "luzes-painel",
+    "question": "A luz do óleo acesa no painel, com o motor funcionando, indica:",
+    "options": [
+      "que chegou o prazo da troca de óleo",
+      "nível de combustível baixo",
+      "pressão de óleo insuficiente no sistema de lubrificação",
+      "falha no sistema de carga da bateria",
+      "freio de estacionamento acionado"
+    ],
+    "answerIndex": 2,
+    "explanation": "A luz da almotolia alerta para pressão de óleo insuficiente, e não para o prazo de troca. Sem lubrificação adequada o motor pode se danificar rapidamente: deve-se parar em local seguro e desligar o motor."
+  },
+  {
+    "id": "q-7",
+    "topic": "luzes-painel",
+    "question": "Diante da luz de temperatura acesa, indicando superaquecimento, o condutor deve:",
+    "options": [
+      "abrir imediatamente o reservatório para completar a água",
+      "acelerar para resfriar o motor com o vento",
+      "desligar os faróis e seguir viagem",
+      "continuar até a próxima revisão programada",
+      "parar em local seguro, desligar o motor e aguardar o resfriamento, sem abrir o reservatório quente"
+    ],
+    "answerIndex": 4,
+    "explanation": "Superaquecimento pede parada e resfriamento. Abrir o reservatório com o motor quente é perigoso, pois o líquido pressurizado pode ser projetado e causar queimaduras."
+  },
+  {
+    "id": "q-8",
+    "topic": "luzes-painel",
+    "question": "A luz da bateria acesa com o motor funcionando indica, em geral:",
+    "options": [
+      "falha no sistema de carga, como defeito do alternador ou de sua correia",
+      "que a bateria está totalmente carregada",
+      "pressão de óleo baixa",
+      "nível baixo do fluido de freio",
+      "que o farol alto está acionado"
+    ],
+    "answerIndex": 0,
+    "explanation": "Apesar do desenho, a luz indica que o sistema de carga não está alimentando o circuito: o alternador deixou de gerar e a bateria passa a sustentar tudo sozinha até descarregar."
+  },
+  {
+    "id": "q-9",
+    "topic": "luzes-painel",
+    "question": "A luz da injeção eletrônica, de cor âmbar e acesa de forma fixa, indica que:",
+    "options": [
+      "o motor deve ser desligado imediatamente por falta de óleo",
+      "há uma falha detectada no gerenciamento do motor, que pede verificação em breve",
+      "o freio de estacionamento está acionado",
+      "a bateria está sendo recarregada normalmente",
+      "o nível de combustível está na reserva"
+    ],
+    "answerIndex": 1,
+    "explanation": "A luz com o contorno do motor sinaliza falha detectada no sistema de injeção e gerenciamento. Acesa fixa, pede verificação em breve; piscando, indica falha mais grave em curso."
+  },
+  {
+    "id": "q-10",
+    "topic": "luzes-painel",
+    "question": "A luz do freio permanece acesa mesmo com o freio de estacionamento solto. Nesse caso, o condutor deve:",
+    "options": [
+      "seguir viagem normalmente, pois é só um aviso",
+      "desligar o painel para apagar a luz",
+      "acelerar para testar os freios em velocidade",
+      "verificar o sistema de freios, como o nível do fluido, antes de seguir viagem",
+      "trocar o fusível dos faróis"
+    ],
+    "answerIndex": 3,
+    "explanation": "Com o freio de estacionamento solto, a luz pode indicar nível baixo do fluido de freio ou outro problema no sistema, o item de segurança mais crítico do veículo. Não se deve seguir sem verificar."
+  },
+  {
+    "id": "q-11",
+    "topic": "manutencao-preventiva",
+    "question": "Manutenção preventiva é aquela realizada:",
+    "options": [
+      "somente depois que o veículo quebra",
+      "apenas quando uma luz vermelha acende",
+      "nos prazos do manual do proprietário, antes da ocorrência de defeitos",
+      "exclusivamente em veículos novos",
+      "somente antes de viagens longas"
+    ],
+    "answerIndex": 4,
+    "explanation": "Manutenção preventiva segue o plano do fabricante, por tempo ou quilometragem, para evitar defeitos. Consertar depois da quebra é manutenção corretiva."
+  },
+  {
+    "id": "q-12",
+    "topic": "manutencao-preventiva",
+    "question": "Entre as verificações simples que o condutor pode fazer no dia a dia, com o veículo frio e em local plano, estão:",
+    "options": [
+      "desmontar o alternador e testar suas peças",
+      "abrir o reservatório de arrefecimento com o motor quente",
+      "conferir nível do óleo, líquido de arrefecimento, fluido de freio, luzes e calibragem dos pneus",
+      "substituir fusíveis por outros de maior amperagem",
+      "regular os ângulos das rodas em casa"
+    ],
+    "answerIndex": 2,
+    "explanation": "Óleo pela vareta, líquido de arrefecimento entre mínimo e máximo, fluido de freio, água do lavador, luzes externas e calibragem são conferências simples do condutor. Reparos elétricos e regulagens são trabalho de oficina."
+  }
+]

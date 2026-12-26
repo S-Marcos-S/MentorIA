@@ -52,13 +52,15 @@ val StudyPaths: List<StudyPath> = listOf(
 fun studyPathById(pathId: String): StudyPath? = StudyPaths.firstOrNull { it.id == pathId }
 
 /**
- * Subjects that already have content for a path. School tracks and CNH have
- * no lessons yet, so they return empty and the UI shows the planned subjects
- * in a coming-soon state instead of invented content.
+ * Subjects that already have content for a path. School tracks have no
+ * lessons yet, so they return empty and the UI shows the planned subjects
+ * in a coming-soon state instead of invented content. CNH already has
+ * Mecânica Básica; its remaining disciplines stay planned below.
  */
 fun subjectsForPath(manifest: ContentManifest, pathId: String): List<SubjectItem> =
     when (pathId) {
         "enem" -> manifest.subjects.filter { it.category.equals("ENEM", ignoreCase = true) }
+        "cnh" -> manifest.subjects.filter { it.category.equals("CNH", ignoreCase = true) }
         "concursos" -> manifest.subjects.filter { it.category.equals("Concursos", ignoreCase = true) }
         "materias" -> manifest.subjects
         else -> emptyList()
@@ -76,7 +78,7 @@ fun plannedSubjectsForPath(pathId: String): List<String> = when (pathId) {
     )
     "cnh" -> listOf(
         "Legislação de Trânsito", "Direção Defensiva", "Primeiros Socorros",
-        "Meio Ambiente e Cidadania", "Mecânica Básica",
+        "Meio Ambiente e Cidadania",
     )
     else -> emptyList()
 }
@@ -90,6 +92,7 @@ fun gradesForPath(pathId: String): List<String> = when (pathId) {
 
 // Subjects with a realistic cover photo bundled in assets/subjects/<id>.webp.
 val SubjectImageIds: Set<String> = setOf(
+    "cnh-mecanica-basica",
     "concursos-aulas-em-voz",
     "concursos-ibge-censo",
     "enem-biologia",

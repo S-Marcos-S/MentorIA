@@ -345,6 +345,18 @@ fun TrackScreen(
                         )
                     }
                 }
+                // Disciplines of this track that do not have lessons yet
+                // (for example the remaining CNH subjects) stay visible in
+                // a coming-soon state below the real subjects.
+                if (!isSchoolTrack && planned.isNotEmpty()) {
+                    items(planned, key = { "planned-$it" }) { subjectName ->
+                        PhotoPathCard(
+                            title = subjectName,
+                            subtitle = "Em breve",
+                            imageId = null,
+                        )
+                    }
+                }
             }
             isSchoolTrack && byGrade && selectedGrade == null -> {
                 items(grades, key = { it }) { grade ->
