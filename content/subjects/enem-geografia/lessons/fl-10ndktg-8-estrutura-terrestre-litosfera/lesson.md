@@ -1,54 +1,51 @@
-# 8 - Estrutura Terrestre - Litosfera
+# 01 - Estrutura Terrestre — Litosfera e Geologia
 
-- Matéria/grupo: ENEM · Geografia
-- Tema: 8 - Estrutura Terrestre - Litosfera
-- Duração estimada: 15 min
-- Flashcards cobertos: 62
-- Gerada em: 2026-12-11
+## 1. Intuição e Cenário Real
 
-A **litosfera** se movimenta e está dividida em **placas tectônicas**. Nesta aula, veremos a crosta, o manto e o núcleo, além dos tipos de rocha e dos domínios rochosos. Também estudaremos vulcões, terremotos e formações como estalactites e estalagmites.
+Imagine o planeta como um ovo cozido rachado: a casca fina e rígida é a camada onde vivemos, mas ela não é uma peça única. Está quebrada em grandes blocos que se deslocam lentamente, alguns centímetros por ano, sobre uma camada interna quente e maleável. É esse movimento quase imperceptível que explica, ao mesmo tempo, a Cordilheira dos Andes, os terremotos do Japão e do Chile, os vulcões do Círculo de Fogo do Pacífico e o fato de o Brasil quase não registrar tremores fortes nem vulcões ativos.
 
-## Crosta terrestre: sial e sima
-A crosta se divide em **sial** e **sima**, e o mineral **silício** está presente nos dois. O sial é a porção mais **externa** da crosta. Sua composição reúne **basalto** e **granito**.
-- **Basalto**: compõe o oceano; no sima, as rochas são basálticas.
-- **Granito**: compõe o continente.
+Pense também no que pisamos. A serra de granito, a praia de areia, a caverna de calcário com estalactites e o solo vermelho do cerrado são produtos de uma história geológica longa: rochas que nasceram do magma, foram desgastadas, depositadas em camadas, enterradas, transformadas pelo calor e pela pressão e, às vezes, derretidas de novo. Entender a estrutura interna da Terra é entender a origem do relevo, dos recursos minerais, dos combustíveis fósseis e dos riscos naturais que o ENEM conecta com o cotidiano.
 
-## Manto, núcleo e astenosfera
-O **manto**, também conhecido como **magma**, representa a maior porção do volume terrestre: cerca de **83%**. O **núcleo**, ou **Nife**, tem temperaturas elevadas e se divide em externo e interno, sendo o interno **sólido**.
-- **Astenosfera**: consistência **plástica** e presença de rochas difundidas.
-- Ela **possibilita a movimentação** das placas tectônicas.
+## 2. Fundamentos Básicos
 
-## Placas tectônicas e seus movimentos
-A **litosfera** está dividida em placas que se movimentam. Os movimentos são **divergente**, **convergente** e **transformante**, com contatos diferentes entre as bordas.
-- **Divergente**: separa as placas; contatos oceânica-oceânica ou continental-oceânica.
-- **Convergente**: contatos continental-continental, continental-oceânica e oceânica-oceânica.
-- **Transformante**: contatos continental-continental e oceânica-oceânica.
+A classificação mais conhecida divide o interior do planeta, pela composição química, em três camadas: **crosta**, **manto** e **núcleo**. A **crosta terrestre** é a camada mais externa, fina e sólida, com espessura média de cerca de 35 quilômetros nos continentes e de apenas 5 a 10 quilômetros sob os oceanos. O **manto** vem logo abaixo, tem cerca de 2.900 quilômetros de espessura e representa a maior parte do volume do planeta, em torno de 83 por cento. Atenção a uma imprecisão comum: o manto não é magma. Ele é formado por rochas silicáticas ricas em ferro e magnésio, predominantemente sólidas, embora muito quentes e capazes de fluir lentamente ao longo de milhões de anos. **Magma** é apenas a porção fundida dessa rocha, gerada em condições específicas; quando o magma extravasa na superfície, passa a se chamar **lava**.
 
-## Tipos de rocha
-Quanto à origem, as rochas se classificam em **magmáticas**, **sedimentares** e **metamórficas**. As magmáticas têm formação **antiga**.
-- **Extrusivas**: também chamadas de **vulcânicas**; o **basalto** é um exemplo.
-- **Metamórficas**: resultam da transformação de outras rochas sob condições específicas de **temperatura e pressão**.
+O **núcleo** é a camada mais interna, composta principalmente por ferro e níquel, combinação conhecida pela sigla **Nife**. Divide-se em **núcleo externo**, líquido, cujo movimento do ferro fundido gera o campo magnético terrestre, e **núcleo interno**, sólido apesar das temperaturas altíssimas, porque a pressão extrema impede a fusão do material.
 
-## Domínios rochosos
-Os domínios são **crátons**, **bacias sedimentares** e **dobramentos modernos**. Os crátons são representados pelos **escudos cristalinos** e pelas **plataformas**.
-- **Escudos cristalinos**: formados por rochas **magmáticas**.
-- **Plataformas**: blocos cratônicos mais **baixos**, recobertos por sedimentos.
-- **Bacias sedimentares**: formam-se pelo acúmulo e deposição de sedimentos e são compostas por rochas **sedimentares**.
-- **Dobramentos modernos**: cadeias montanhosas em **grandes** extensões continentais, como **Alpes** e **Andes**.
+A crosta também se divide em dois tipos. A **crosta continental** é mais espessa e menos densa, de composição predominantemente granítica, rica em silício e alumínio — daí o nome clássico **sial**, formado pelas sílabas iniciais desses elementos. A **crosta oceânica** é mais fina e mais densa, de composição basáltica, rica em silício e magnésio — o **sima**. Resumindo a associação que a prova cobra: continente combina com granito e sial; oceano combina com basalto e sima.
 
-## Vulcões e terremotos
-A estrutura de um vulcão reúne cinco partes. Nos terremotos, o foco é o **hipocentro** e o ponto da superfície onde o abalo pode ser sentido é o **epicentro**.
-- **Vulcão**: cone, cratera, chaminé, nuvem de gás e câmara magmática.
-- **Intensidade do terremoto**: medida por um **sismógrafo**.
-- **Escala Richter**: escala que define a intensidade.
+Para explicar o movimento dos continentes, porém, a divisão útil é a mecânica, pelo comportamento das rochas. A **litosfera** é a casca rígida do planeta, formada pela crosta mais a porção superior e rígida do manto; é ela que está fragmentada nas **placas tectônicas**. Logo abaixo fica a **astenosfera**, parte do manto superior quente e de consistência plástica, sobre a qual as placas se deslocam. Confundir litosfera com crosta é um erro clássico: a litosfera é mais espessa, pois inclui o topo do manto.
 
-## Estalactites e estalagmites
-Não confunda: as **estalactites** se formam pela adesão a partir do **teto** — lembre: estalactites, teto. Já as **estalagmites** são originadas a partir do **gotejamento**.
+## 3. Aprofundamento Técnico e Mecanismos
+
+O motor do sistema é o calor interno. No manto, o material mais quente e menos denso sobe devagar, enquanto o mais frio e denso desce, formando **correntes de convecção**. Nas bordas das placas, esse movimento produz três tipos de limite. No **limite divergente**, as placas se afastam: no fundo do oceano, o magma ascende e solidifica, criando crosta oceânica nova ao longo das **dorsais oceânicas** ou meso-oceânicas, como a Dorsal Mesoatlântica, que separa a América do Sul da África; em continente, o afastamento pode abrir vales de rifte, como o do leste africano. No **limite convergente**, as placas se chocam. Se uma placa oceânica encontra uma continental, a oceânica, mais densa, mergulha sob a continental em um processo chamado **subducção**, formando **fossas oceânicas** profundas, vulcões e cordilheiras — é o caso da placa de Nazca sob a Sul-Americana, que ergueu os Andes. Se duas placas continentais colidem, nenhuma subduz com facilidade, e a crosta se dobra e se espessa, gerando **dobramentos modernos**, como o Himalaia e os Alpes. No **limite transformante**, as placas deslizam lado a lado, sem criar nem destruir crosta, acumulando tensão que se libera em terremotos, como na Falha de San Andreas, na Califórnia.
+
+![Corte esquemático da Terra com crosta, manto, núcleo externo líquido e núcleo interno sólido, e os três tipos de limite entre placas: divergente, convergente com subducção e transformante](images/estrutura-terrestre-placas.webp)
+
+As rochas da crosta classificam-se, pela origem, em três grandes grupos. As **rochas magmáticas** ou ígneas nascem da solidificação do magma: se o resfriamento é lento, em profundidade, formam-se as **intrusivas** ou plutônicas, de cristais grandes e visíveis, como o **granito**; se o magma extravasa e esfria rápido na superfície, formam-se as **extrusivas** ou vulcânicas, de cristais pequenos ou ausentes, como o **basalto**. As **rochas sedimentares** resultam do acúmulo e da compactação de sedimentos ao longo do tempo — areia vira arenito, argila vira argilito, restos de organismos marinhos formam o **calcário** — e são nelas que se encontram os fósseis e os combustíveis fósseis, como petróleo e carvão mineral. As **rochas metamórficas** nascem da transformação de rochas preexistentes sob calor e pressão intensos, sem fusão completa: o calcário vira **mármore**, a argila vira **ardósia** e o granito vira **gnaisse**. Esses três grupos se interligam no **ciclo das rochas**: qualquer rocha pode ser erodida e virar sedimento, enterrada e metamorfizada, ou fundida e resfriada como nova rocha magmática.
+
+No Brasil, os **domínios rochosos** são três. Os **crátons** são as porções mais antigas e estáveis da crosta, representados pelos **escudos cristalinos**, formados por rochas magmáticas e metamórficas muito antigas, onde se concentram os minérios metálicos, como o ferro do Quadrilátero Ferrífero, e pelas plataformas, blocos cratônicos recobertos por sedimentos. As **bacias sedimentares** são áreas de deposição prolongada de sedimentos, como as bacias do Amazonas, do Paraná e do Parnaíba, importantes para petróleo, carvão e águas subterrâneas. Já os **dobramentos modernos** praticamente não existem no Brasil: o país está no interior da placa Sul-Americana, longe de suas bordas, em área de grande estabilidade tectônica. Por isso não temos cordilheiras jovens, vulcões ativos nem terremotos de grande magnitude; nossas serras, como a do Mar e a da Mantiqueira, são relevos antigos e desgastados.
+
+O **vulcanismo** ocorre sobretudo nos limites convergentes com subducção e nos divergentes, onde o magma encontra caminho até a superfície por estruturas como a câmara magmática, a chaminé, o cone e a cratera. Os **terremotos** ou abalos sísmicos resultam da liberação brusca de energia acumulada nas rochas: o ponto interno onde a ruptura começa é o **hipocentro** ou foco, e o ponto da superfície logo acima dele é o **epicentro**, onde o tremor costuma ser mais forte. Os abalos são registrados por **sismógrafos**, e sua magnitude — a energia liberada — é medida por escalas como a **escala Richter**, de caráter logarítmico: cada grau a mais representa cerca de 32 vezes mais energia liberada.
+
+Na superfície, dois processos esculpem o relevo. O **intemperismo** é a desagregação e a decomposição das rochas no próprio local, por ação da água, da temperatura e dos seres vivos, formando o solo. A **erosão** é o transporte desse material desgastado por água, vento, gelo ou gravidade. Em regiões de rocha calcária, a água levemente ácida dissolve a rocha e escava cavernas; no interior delas, o gotejamento deposita carbonato de cálcio formando as **estalactites**, que pendem do teto, e as **estalagmites**, que crescem do chão para cima, podendo se unir e formar colunas.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM raramente pede definições isoladas; ele apresenta um cenário — um terremoto no Chile, uma mina de ferro em Minas Gerais, uma caverna calcária, a separação entre América do Sul e África — e pede a explicação geológica correta. As pegadinhas mais frequentes são trocas de pares: litosfera confundida com crosta; manto tratado como um oceano de magma líquido; sial e sima invertidos; granito associado ao fundo oceânico; hipocentro e epicentro trocados; estalactite e estalagmite invertidas; e a afirmação de que o Brasil teria dobramentos modernos ou vulcões ativos por estar sobre uma placa tectônica, quando o correto é que ele está no centro estável da placa Sul-Americana.
+
+Outra armadilha é o tipo de limite: dorsal oceânica indica afastamento e criação de crosta, nunca colisão; fossa e cordilheira costeira indicam convergência com subducção; deslizamento lateral indica limite transformante. Nas rochas, desconfie de fósseis ou petróleo em rochas magmáticas ou metamórficas: eles pertencem ao domínio sedimentar, pois o calor destruiria os restos orgânicos. Por fim, magnitude mede a energia liberada no foco; os danos dependem também da profundidade do hipocentro, da distância ao epicentro e da ocupação da área.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere a situação: um terremoto de magnitude 7,8 atinge a costa do Chile, com hipocentro a 30 quilômetros de profundidade, e um tremor de magnitude 3,1 é registrado no interior de Minas Gerais, sem danos. Um estudante conclui que os dois têm a mesma origem e que o Brasil também deveria ter vulcões ativos. Vamos analisar.
+
+Primeiro passo: localizar cada região em relação às placas. O Chile está na borda ocidental da placa Sul-Americana, onde a placa de Nazca subduz sob ela; é um limite convergente, com acúmulo e liberação intensa de energia, fossas, vulcões e a Cordilheira dos Andes. Segundo passo: o interior de Minas Gerais está no centro da mesma placa, sobre um cráton antigo e estável; tremores ali são raros, fracos e ligados a acomodações locais de falhas antigas, não a um limite de placas. Terceiro passo: comparar as magnitudes. A diferença de 4,7 graus na escala logarítmica significa uma liberação de energia milhões de vezes maior no evento chileno, o que explica a diferença de efeitos. Quarto passo: avaliar a conclusão do estudante. Ela está errada nos dois pontos: as origens são distintas — subducção ativa de um lado, estabilidade cratônica do outro — e o Brasil não tem vulcões ativos justamente por estar longe das bordas da placa, sem subducção nem afastamento capazes de gerar magma em quantidade. A resposta correta, portanto, associa o terremoto chileno ao limite convergente com subducção e a tranquilidade brasileira à posição intraplaca sobre domínios cratônicos e bacias sedimentares.
 
 ## Pontos-chave
 
-- A **litosfera** está dividida em placas; o movimento **divergente** as separa e a **astenosfera plástica** possibilita sua movimentação.
-- A crosta divide-se em **sial** (porção externa) e **sima**, ambos com silício; **basalto** compõe o oceano e **granito**, o continente.
-- O **manto** ocupa cerca de **83%** do volume terrestre; o **núcleo (Nife)** tem temperaturas elevadas e sua parte interna é **sólida**.
-- Domínios rochosos: **crátons**, **bacias sedimentares** e **dobramentos modernos**, como Alpes e Andes.
-- Terremoto: **hipocentro** é o foco e **epicentro**, o ponto na superfície; a intensidade é medida por sismógrafo, na **escala Richter**.
+- Crosta, manto e núcleo são as camadas pela composição: sial granítico nos continentes, sima basáltico nos oceanos, manto rochoso predominantemente sólido e núcleo de ferro e níquel, externo líquido e interno sólido.
+- Litosfera é a casca rígida fragmentada em placas; astenosfera é a camada plástica do manto superior sobre a qual elas se movem, impulsionadas pelas correntes de convecção.
+- Limite divergente afasta e cria crosta nas dorsais; convergente choca, com subducção, fossas, vulcões e dobramentos modernos; transformante desliza lateralmente e gera terremotos.
+- Rochas magmáticas nascem do magma, sedimentares do acúmulo de sedimentos com fósseis e combustíveis fósseis, e metamórficas da transformação sob calor e pressão, todas ligadas pelo ciclo das rochas.
+- O Brasil, no interior estável da placa Sul-Americana, tem crátons e bacias sedimentares, sem dobramentos modernos nem vulcanismo ativo; terremotos medem-se pela magnitude, com hipocentro no foco e epicentro na superfície.
