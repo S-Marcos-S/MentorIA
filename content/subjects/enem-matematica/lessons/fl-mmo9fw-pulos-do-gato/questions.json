@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Pulos do Gato – área e proporção",
-    "question": "Uma palavra “eco” está escrita em fonte de tamanho 192, formada por quadrados de lado x e círculos de raio x/3. Mantida a forma da palavra, deseja-se reduzir sua área a 1/16 da área original. Qual deverá ser o novo tamanho da fonte?",
+    "topic": "Estimativa e ordem de grandeza",
+    "difficulty": "facil",
+    "question": "Sem fazer a conta exata, usando apenas estimativa, o produto 19,8 × 5,1 está mais próximo de qual valor?",
     "options": [
-      "Tamanho 12",
-      "Tamanho 48",
-      "Tamanho 96",
-      "Tamanho 64"
+      "10,1",
+      "50,5",
+      "101",
+      "505",
+      "1.010"
     ],
-    "answerIndex": 1,
-    "explanation": "Como a área varia com o quadrado da medida linear, a razão linear é a raiz quadrada de 1/16, ou seja, 1/4; logo, o tamanho passa a 192/4 = 48. Dividir 192 diretamente por 16, obtendo 12, trata a área como se variasse linearmente, e o raio x/3 é uma informação desnecessária."
+    "answerIndex": 2,
+    "explanation": "Arredondando, 19,8 × 5,1 está perto de 20 × 5 = 100. O valor exato é 100,98, portanto a alternativa mais próxima é 101; as demais erram a ordem de grandeza."
   },
   {
     "id": "q-2",
-    "topic": "Pulos do Gato – porcentagem",
-    "question": "Uma empresa tem 1.200 funcionários, dos quais 10 são pessoas com deficiência, e precisa que 5% de seu quadro seja formado por pessoas com deficiência. Contratando apenas funcionários com deficiência, qual equação determina corretamente x, o número de contratações necessárias?",
+    "topic": "Comparação de frações por multiplicação cruzada",
+    "difficulty": "facil",
+    "question": "Comparando as frações 18/84 e 8/40, é correto afirmar que:",
     "options": [
-      "0,05 × (1.200 + x) = 10 + x",
-      "0,05 × (1.200 + x) = 10",
-      "0,05 × 1.200 = 10 + x",
-      "0,05 × (1.200 + x) = x"
+      "18/84 é maior que 8/40",
+      "8/40 é maior que 18/84",
+      "As duas frações são iguais",
+      "18/84 é o dobro de 8/40",
+      "Não é possível comparar sem calculadora"
     ],
     "answerIndex": 0,
-    "explanation": "Cada contratação aumenta simultaneamente o total de funcionários e o número de funcionários com deficiência, por isso x aparece nos dois lados da equação correta. A alternativa mais tentadora mantém o total fixo em 1.200 e leva a 50 contratações, mas ignora que os 5% passam a incidir sobre um quadro maior."
+    "explanation": "Multiplicando cruzado: 18 × 40 = 720 e 8 × 84 = 672. Como 720 > 672, tem-se 18/84 > 8/40 (aproximadamente 0,214 contra 0,200)."
   },
   {
     "id": "q-3",
-    "topic": "Pulos do Gato – espessura e volume",
-    "question": "Um objeto cúbico de 20 cm de aresta será guardado, sem folga, em uma caixa cúbica cuja espessura é de 1 cm em todas as faces. Qual é o volume externo dessa caixa?",
+    "topic": "Área e proporção quadrática",
+    "difficulty": "dificil",
+    "question": "Uma palavra está escrita em fonte de tamanho 192, formada por quadrados e círculos. Mantida a forma da palavra, deseja-se reduzir sua área a 1/16 da área original. Qual deverá ser o novo tamanho da fonte?",
     "options": [
-      "9.261 cm³",
-      "8.000 cm³",
-      "10.648 cm³",
-      "13.824 cm³"
+      "12",
+      "24",
+      "64",
+      "96",
+      "48"
+    ],
+    "answerIndex": 4,
+    "explanation": "A área varia com o quadrado da medida linear, logo a razão linear é a raiz quadrada de 1/16, ou seja, 1/4. O novo tamanho é 192/4 = 48. Dividir 192 por 16, obtendo 12, trata a área como se variasse linearmente."
+  },
+  {
+    "id": "q-4",
+    "topic": "Caso particular e relação inversa quadrática",
+    "difficulty": "medio",
+    "question": "Uma força é dada por uma fórmula em que a distância d aparece ao quadrado no denominador. Se a distância entre os corpos triplicar, mantidas as demais grandezas, a força passará a ser:",
+    "options": [
+      "Um terço da original",
+      "Um nono da original",
+      "Nove vezes a original",
+      "Três vezes a original",
+      "Um sexto da original"
+    ],
+    "answerIndex": 1,
+    "explanation": "Testando com valores: se d passa de 1 para 3, o denominador passa de 1² = 1 para 3² = 9. Portanto a força fica dividida por 9, ou seja, um nono da original — e não um terço."
+  },
+  {
+    "id": "q-5",
+    "topic": "Simplificação antes de multiplicar",
+    "difficulty": "facil",
+    "question": "Usando a estratégia de dobrar um fator e dividir o outro por 2, o produto 4,5 × 16 é igual a:",
+    "options": [
+      "64",
+      "68",
+      "80",
+      "72",
+      "76"
+    ],
+    "answerIndex": 3,
+    "explanation": "Dobrar 4,5 dá 9 e dividir 16 por 2 dá 8, sem alterar o produto: 9 × 8 = 72. Conferindo diretamente, 4,5 × 16 = 72."
+  },
+  {
+    "id": "q-6",
+    "topic": "Porcentagem com base variável",
+    "difficulty": "dificil",
+    "question": "Uma empresa tem 1.200 funcionários, dos quais 10 são pessoas com deficiência, e precisa que pelo menos 5% do quadro seja formado por pessoas com deficiência. Contratando apenas pessoas com deficiência, o número mínimo de contratações é:",
+    "options": [
+      "50",
+      "52",
+      "53",
+      "60",
+      "55"
     ],
     "answerIndex": 2,
-    "explanation": "A espessura está presente nos dois lados de cada dimensão, de modo que a aresta externa mede 20 + 1 + 1 = 22 cm e o volume externo é 22³ = 10.648 cm³. A alternativa de 9.261 cm³ resulta de somar a espessura uma única vez, usando aresta de 21 cm."
+    "explanation": "Cada contratação aumenta o total e o grupo: 0,05 × (1.200 + x) = 10 + x, o que dá 60 + 0,05x = 10 + x e x ≈ 52,6. Como contratação é inteira, são necessárias pelo menos 53. Com 52, seriam 62/1.252 ≈ 4,95%, abaixo da meta; responder 50 mantém a base fixa em 1.200, que é o erro clássico."
+  },
+  {
+    "id": "q-7",
+    "topic": "Desenho e espessura",
+    "difficulty": "facil",
+    "question": "Um objeto cúbico de 20 cm de aresta será guardado, sem folga, em uma caixa cúbica cuja espessura é de 1 cm em todas as faces. A aresta externa dessa caixa mede:",
+    "options": [
+      "22 cm",
+      "21 cm",
+      "20 cm",
+      "23 cm",
+      "24 cm"
+    ],
+    "answerIndex": 0,
+    "explanation": "A espessura existe nos dois lados de cada dimensão: 20 + 1 + 1 = 22 cm. Somar a espessura uma única vez, obtendo 21 cm, é o erro que o desenho da situação evita."
+  },
+  {
+    "id": "q-8",
+    "topic": "Média ao retirar um elemento",
+    "difficulty": "medio",
+    "question": "Dez alunos fizeram uma prova e a média da turma foi 7,2. Um aluno que tirou nota 9 saiu da turma. A nova média dos alunos restantes é:",
+    "options": [
+      "7,2",
+      "6,3",
+      "6,8",
+      "7,5",
+      "7,0"
+    ],
+    "answerIndex": 4,
+    "explanation": "A soma inicial é 10 × 7,2 = 72. Retirando a nota 9, restam 63 pontos para 9 alunos: 63/9 = 7,0. O erro comum é manter o divisor 10, como se o aluno ainda estivesse na turma."
+  },
+  {
+    "id": "q-9",
+    "topic": "Escala e área",
+    "difficulty": "dificil",
+    "question": "Um mapa estava na escala 1:25.000.000 e foi ampliado para a escala 1:4.000.000. Em relação ao mapa original, a área do novo mapa foi ampliada em aproximadamente:",
+    "options": [
+      "6,25 vezes",
+      "39,06 vezes",
+      "25 vezes",
+      "62,5 vezes",
+      "390,6 vezes"
+    ],
+    "answerIndex": 1,
+    "explanation": "Os comprimentos ampliam por 25/4 = 6,25 vezes. Como área varia com o quadrado do fator linear, a área amplia por 6,25² = 39,0625, aproximadamente 39,06 vezes. Responder 6,25 confunde ampliação de comprimento com ampliação de área."
+  },
+  {
+    "id": "q-10",
+    "topic": "Proporção com ciclo completo",
+    "difficulty": "medio",
+    "question": "Uma pessoa foi condenada a 10 anos de prisão. A cada 3 dias de trabalho, 1 dia é reduzido da pena, e ela trabalha todos os dias. Considerando o ciclo completo de trabalho e redução, o tempo que ela ficará presa é de:",
+    "options": [
+      "6 anos",
+      "6,7 anos",
+      "8 anos",
+      "7,5 anos",
+      "9 anos"
+    ],
+    "answerIndex": 3,
+    "explanation": "Em cada ciclo de 4 dias de pena, ela trabalha 3 e tem 1 reduzido, ficando presa 3 dias. A razão é 3/4, logo para 10 anos: 10 × 3/4 = 7,5 anos."
+  },
+  {
+    "id": "q-11",
+    "topic": "Mistura e montagem de equação",
+    "difficulty": "dificil",
+    "question": "Um recipiente tem 1 litro de líquido com 20% da substância X e 80% da substância Y. Retira-se uma quantidade desse líquido e repõe-se o mesmo volume apenas com a substância X, de modo que a mistura final tenha 40% de X. A quantidade retirada foi de:",
+    "options": [
+      "200 mL",
+      "100 mL",
+      "250 mL",
+      "400 mL",
+      "500 mL"
+    ],
+    "answerIndex": 2,
+    "explanation": "Inicialmente há 200 mL de X. Retirando r mL da mistura, saem 0,2r mL de X; repondo r mL de X puro, o total de X fica 200 − 0,2r + r = 200 + 0,8r. Para ser 40% de 1.000 mL, ou seja, 400 mL: 0,8r = 200 e r = 250 mL."
+  },
+  {
+    "id": "q-12",
+    "topic": "Substituição de alternativas e raiz negativa",
+    "difficulty": "medio",
+    "question": "As soluções da equação (x + 3)² = 81 são:",
+    "options": [
+      "6 e −12",
+      "6 e −6",
+      "9 e −9",
+      "6 apenas",
+      "12 e −6"
+    ],
+    "answerIndex": 0,
+    "explanation": "x + 3 = 9 ou x + 3 = −9, pois 9² = 81 e (−9)² = 81. Logo x = 6 ou x = −12. Esquecer a raiz negativa e responder apenas 6 é o erro clássico, capturado ao testar as alternativas."
   }
 ]

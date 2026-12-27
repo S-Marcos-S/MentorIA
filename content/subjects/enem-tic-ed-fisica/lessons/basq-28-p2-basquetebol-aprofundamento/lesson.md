@@ -1,0 +1,58 @@
+# 28.2 - Basquetebol: Sistemas, Pick and Roll e Marcação (Intermediário)
+
+## 1. Intuição e Cenário Real
+
+Restam dezoito segundos de posse, o placar está empatado e o armador chama o pivô para perto da linha de três pontos. O pivô para ao lado do marcador, o armador dribla raspando esse bloqueio, o defensor do pivô hesita entre sair na bola ou recuar, e nesse instante o pivô gira em direção à cesta, recebe o passe livre e converte a bandeja. Foi o **pick and roll**, a ação tática mais repetida do basquetebol moderno. Se antes você aprendeu regras, posições e fundamentos, agora o passo é entender como os cinco jogadores funcionam como sistema: como o ataque cria vantagem, como a defesa tenta negá-la e como o relógio obriga a decidir rápido.
+
+A intuição central desta aula é que, no basquetebol, quase nenhuma cesta nasce de um duelo isolado. Ela nasce de uma **vantagem criada coletivamente**: um bloqueio bem feito, um espaçamento correto, uma defesa atraída para o lado errado. Quem lê o sistema enxerga a jogada antes de ela acontecer.
+
+## 2. Fundamentos Básicos
+
+Os **sistemas ofensivos** organizam os cinco atacantes para gerar arremessos de qualidade. No **ataque posicional**, a equipe já atravessou a quadra e enfrenta a defesa montada; o desenho clássico distribui jogadores por fora, ao redor da linha de três pontos, e um ou dois por dentro, perto da cesta, garantindo **espaçamento** para infiltrações e passes. No **contra-ataque**, ao contrário, a equipe acelera logo após recuperar a bola, atacando antes de a defesa se recompor, com jogadores correndo pelas laterais e o condutor pelo meio. Entre os dois existe o **ataque de transição**, que mantém a velocidade dos primeiros segundos mesmo sem superioridade numérica clara, aproveitando a defesa ainda desorganizada. A escolha depende do momento: correr quando há vantagem, organizar quando a defesa já está postada.
+
+A peça que conecta esses sistemas é o **bloqueio**, também chamado de **corta-luz**: um jogador sem bola para, de forma legal e imóvel, no caminho do marcador de um companheiro, atrasando-o por um instante. No **pick and roll**, o bloqueador é geralmente o pivô, que bloqueia o marcador do armador e, em seguida, **rola** em direção à cesta para receber o passe. Na variação **pick and pop**, em vez de rolar para dentro, o bloqueador se afasta para fora e arremessa de média ou longa distância, punindo defensores que recuam demais.
+
+Na defesa, dois sistemas básicos organizam a marcação. Na **marcação individual**, também chamada de **homem a homem**, cada defensor é responsável por um atacante específico, acompanhando-o pela quadra, com **ajudas** pontuais dos companheiros quando alguém é superado. Na **marcação por zona**, cada defensor protege uma **área da quadra** e marca quem entrar nela, deslocando-se em bloco conforme a bola se move; os desenhos mais comuns são o **dois a três**, com dois defensores na frente e três perto da cesta, e o **três a dois**, com três na frente pressionando o perímetro e dois atrás. Existe ainda a **marcação mista**, que combina os dois princípios, por exemplo com um defensor colado individualmente no melhor arremessador adversário e os demais em zona.
+
+Por fim, o **relógio de posse** é o cronômetro que limita o tempo de cada ataque: nas regras da FIBA, adotadas no Brasil, a equipe tem **vinte e quatro segundos** para arremessar e tocar o aro, sob pena de perder a posse. Quando o ataque pega o **rebote ofensivo** após um arremesso que tocou o aro, o relógio volta para apenas **quatorze segundos**. Somam-se a isso os **oito segundos** para atravessar a quadra até o campo de ataque e os **três segundos** que um atacante pode permanecer dentro do garrafão adversário. O tempo, portanto, é um adversário a mais em cada posse.
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+![Pick and roll e marcação por zona dois a três no basquetebol](images/basquetebol-sistemas.webp)
+
+Entenda o mecanismo do **pick and roll** como um problema que o ataque impõe a dois defensores. Quando o pivô bloqueia, o marcador do armador fica atrasado; o defensor do pivô precisa escolher. Se ele **recua** protegendo a cesta, o armador ganha espaço para arremessar ou infiltrar. Se ele **sai** sobre o armador para conter o drible, o pivô rola livre para a cesta e recebe o passe. Se os dois defensores **trocam de marcação**, o ataque pode explorar o desencontro: o armador rápido contra o pivô lento, ou o pivô alto contra o armador baixo perto da cesta. Se a defesa **dobra** sobre o armador com os dois defensores, sobra um companheiro livre, geralmente no canto da quadra, para o arremesso de três pontos. Não há resposta perfeita: cada escolha concede alguma coisa, e o bom ataque lê a escolha em frações de segundo. É por isso que o pick and roll exige **sincronia**: o bloqueio precisa ser firme e legal, o armador deve driblar colado ao bloqueador e os demais atacantes devem manter o espaçamento para punir as ajudas.
+
+Compare agora os sistemas defensivos. A **marcação individual** pressiona a bola, dificulta passes confortáveis, facilita identificar responsabilidades e costuma gerar mais roubos e contra-ataques; em troca, exige preparo físico elevado, sofre contra bloqueios bem executados — pois cada defensor precisa perseguir seu marcador ao redor do corta-luz — e pode ser explorada por desencontros de altura e velocidade. A **marcação por zona** protege o garrafão, reduz infiltrações, economiza energia, melhora o posicionamento para o rebote defensivo e esconde um defensor mais lento ou em problema de faltas; sua vulnerabilidade é o arremesso de longa distância e os espaços entre as áreas de responsabilidade, sobretudo nos cantos e no meio da zona, onde um atacante bem posicionado recebe livre entre dois defensores. O **dois a três** fecha o centro e concede arremessos de fora; o **três a dois** pressiona o perímetro e concede mais espaço perto da cesta e nos cantos. Contra a zona, o ataque responde com circulação rápida de bola, arremessadores nos cantos e um jogador no meio da defesa, na altura da linha do lance livre, para distribuir.
+
+O **relógio de posse** transforma essas escolhas em gestão de tempo. Uma posse bem administrada usa os primeiros segundos para atravessar a quadra e sondar a defesa, executa a ação principal — muitas vezes um pick and roll — com tempo para uma segunda opção e evita arremessos forçados nos segundos finais. A defesa, por sua vez, pode **pressionar a quadra inteira** para consumir os oito segundos de travessia e obrigar o ataque a começar a jogada com o relógio já curto. No fim dos períodos, a equipe com a bola pode segurar a posse para o último arremesso, enquanto a defesa avalia cometer falta para parar o cronômetro. Ler o relógio é, portanto, parte da tática, não um detalhe da arbitragem.
+
+Fecha o quadro o **treinamento**. Como o basquetebol alterna esforços curtos e intensos — sprints, saltos, mudanças de direção — com pausas breves, a preparação física prioriza **potência**, **agilidade** e **resistência intermitente**, sempre com progressão de cargas, aquecimento, recuperação e atenção à técnica de aterrissagem para prevenir lesões de joelho e tornozelo. O treino técnico-tático repete ações em situação de jogo reduzido, como dois contra dois e três contra três, para que leitura e decisão sejam treinadas junto com o gesto. Na escola, a BNCC orienta vivenciar esses sistemas de forma inclusiva, com adaptações para que todos participem e desenvolvam cooperação.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM cobra o basquetebol tático relacionando sistemas, marcação e relógio de posse à leitura de jogo e à tomada de decisão, dentro da cultura corporal da BNCC. As questões descrevem uma situação — um bloqueio seguido de giro, defensores protegendo áreas, uma equipe obrigada a arremessar ao fim da contagem — e pedem a interpretação correta.
+
+As pegadinhas mais comuns são inverter os sistemas, afirmando que na marcação por zona cada defensor persegue um adversário específico, quando isso descreve a marcação individual; confundir o pick and roll com um arremesso de três pontos, quando ele é um bloqueio seguido de deslocamento do bloqueador para a cesta; dizer que o relógio de posse volta sempre para vinte e quatro segundos, esquecendo os quatorze após o rebote ofensivo; e tratar o bloqueio como falta automática, quando o corta-luz legal, com o bloqueador parado, é parte legítima do jogo — a falta ocorre quando ele se move contra o defensor. Outra armadilha é apresentar a zona como sistema inferior ou proibido: ela é uma escolha estratégica legítima, com vantagens e vulnerabilidades como qualquer outra.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere a situação: sua equipe enfrenta um adversário com um pivô muito alto que domina o garrafão e arremessadores fracos de longa distância. Na defesa, sua equipe marca individualmente e sofre cestas seguidas perto da cesta, porque o pivô adversário recebe livre nas costas do marcador. A questão pede o melhor ajuste. O passo um é diagnosticar: o problema não é pressão na bola, e sim proteção do garrafão contra um jogador dominante por dentro. O passo dois é avaliar as alternativas: manter a individual repete o erro; uma zona três a dois pressionaria o perímetro, justamente onde o adversário é fraco, e deixaria só dois defensores atrás. O passo três é concluir pela **zona dois a três**: três defensores perto da cesta cercam o pivô, fecham as infiltrações e obrigam o adversário a arremessar de longe, sua maior fraqueza, aceitando o risco calculado dos arremessos externos.
+
+Aplique o método inverso no ataque: se o adversário monta uma zona dois a três contra você, não force infiltrações pelo meio congestionado. Circule a bola rapidamente de um lado ao outro, posicione um jogador no meio da zona para receber e distribuir, coloque arremessadores nos cantos e use o pick and roll no topo para obrigar os dois defensores da frente a decidir. O princípio geral é sempre o mesmo: identifique a força do adversário, perceba o que o sistema atual concede e escolha o desenho cuja vulnerabilidade ele menos consegue explorar, administrando o relógio de posse para executar a ação com tempo de sobra.
+
+## Pontos-chave
+
+- Sistemas ofensivos: contra-ataque e transição aproveitam a defesa desorganizada; o ataque posicional enfrenta a defesa montada com espaçamento.
+- Pick and roll: bloqueio do pivô seguido de giro para a cesta; cada resposta defensiva — recuar, sair, trocar ou dobrar — concede alguma vantagem ao ataque.
+- Marcação individual persegue um adversário específico e pressiona a bola; marcação por zona protege áreas, fecha o garrafão e concede arremessos de fora.
+- Zona dois a três protege o centro; zona três a dois pressiona o perímetro; a marcação mista combina os dois princípios.
+- Relógio de posse de vinte e quatro segundos, quatorze após rebote ofensivo, oito para atravessar a quadra e três no garrafão: o tempo também é tática.
+- Treinamento de potência, agilidade e resistência intermitente, com progressão, recuperação e vivência inclusiva conforme a BNCC.
+
+## Fontes
+
+- BRASIL. Ministério da Educação. Base Nacional Comum Curricular (BNCC). Brasília: MEC, 2018.
+- FEDERAÇÃO INTERNACIONAL DE BASQUETEBOL (FIBA). Regras Oficiais de Basquetebol. Mies: FIBA.
+- CONFEDERAÇÃO BRASILEIRA DE BASKETBALL (CBB). Regras oficiais e fundamentos do basquetebol. Rio de Janeiro: CBB.
+- DARIDO, Suraya Cristina; RANGEL, Irene Conceição Andrade. Educação Física na Escola: implicações para a prática pedagógica. Rio de Janeiro: Guanabara Koogan.
+- INEP. Matriz de Referência do ENEM — Linguagens, Códigos e suas Tecnologias.

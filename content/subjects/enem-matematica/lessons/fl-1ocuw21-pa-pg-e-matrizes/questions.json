@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "PA: soma e termo geral",
-    "question": "Uma PA tem soma dos n primeiros termos dada por S_n = 3n² - 2n. Um candidato determinou o primeiro termo, a razão e o vigésimo termo dessa PA. Qual trio está correto?",
+    "topic": "PA: termo geral",
+    "difficulty": "facil",
+    "question": "Numa PA de primeiro termo 4 e razão 7, qual é o décimo quinto termo?",
     "options": [
-      "a_1 = 1, r = 6 e a_20 = 115",
-      "a_1 = 1, r = 6 e a_20 = 121",
-      "a_1 = 1, r = 7 e a_20 = 134",
-      "a_1 = 8, r = 6 e a_20 = 122"
+      "98",
+      "102",
+      "109",
+      "105",
+      "95"
     ],
-    "answerIndex": 0,
-    "explanation": "Como S_1 = 1, tem-se a_1 = 1; como S_2 = 8, tem-se a_2 = 7 e, portanto, r = 6, donde a_20 = 1 + 19·6 = 115. A alternativa mais tentadora confunde a_2 = 7 com a razão, enquanto outra usa n em lugar de n - 1 no termo geral."
+    "answerIndex": 1,
+    "explanation": "São 14 saltos: a_15 = 4 + 14 · 7 = 4 + 98 = 102. Multiplicar a razão por 15 em vez de 14 daria 109, o erro mais comum."
   },
   {
     "id": "q-2",
-    "topic": "PG: razão e três termos",
-    "question": "Numa PG de termos positivos, valem a_1·q = 6 e a_1·q³ = 54. Qual trio apresenta corretamente a razão, o primeiro termo e o produto dos três primeiros termos?",
+    "topic": "PG: termo geral",
+    "difficulty": "facil",
+    "question": "Numa PG de primeiro termo 3 e razão 2, qual é o sexto termo?",
     "options": [
-      "q = 9, a_1 = 2/3 e produto = 216",
-      "q = 3, a_1 = 6 e produto = 5832",
-      "q = 3, a_1 = 2 e produto = 216",
-      "q = 3, a_1 = 2 e produto = 8"
+      "64",
+      "72",
+      "96",
+      "192",
+      "48"
     ],
     "answerIndex": 2,
-    "explanation": "Dividindo a segunda igualdade pela primeira, obtém-se q² = 9; como os termos são positivos, q = 3 e a_1 = 2. Os três primeiros termos são 2, 6 e 18, cujo produto é o cubo do termo do meio, 6³ = 216; a alternativa tentadora com produto 8 trata 2 como termo do meio, e não como primeiro termo."
+    "explanation": "O expoente é 6 − 1 = 5: a_6 = 3 · 2⁵ = 3 · 32 = 96. Usar expoente 6 daria 192, que é o sétimo termo."
   },
   {
     "id": "q-3",
-    "topic": "Matrizes: multiplicação",
-    "question": "Sejam A uma matriz 3x2 e B uma matriz 2x3. No produto AB, qual expressão fornece o elemento situado na linha 2 e na coluna 2?",
+    "topic": "Matrizes: elemento a_ij",
+    "difficulty": "facil",
+    "question": "A matriz A tem linhas (2, 5, 1) e (−3, 4, 6). Quanto vale a_22 + a_13?",
     "options": [
-      "a_21·b_21 + a_22·b_22",
-      "a_12·b_21 + a_22·b_22",
-      "a_21·b_12 + a_22·b_22",
-      "a_12·b_12 + a_22·b_22"
+      "9",
+      "3",
+      "10",
+      "5",
+      "7"
+    ],
+    "answerIndex": 3,
+    "explanation": "Em a_ij, i é a linha e j é a coluna: a_22 = 4 e a_13 = 1, logo a soma é 5. Trocar linha e coluna levaria a a_22 + a_31, que nem existe numa matriz 2 × 3."
+  },
+  {
+    "id": "q-4",
+    "topic": "PA: soma dos termos",
+    "difficulty": "facil",
+    "question": "Uma PA tem primeiro termo 10 e razão −2. Qual é a soma dos 8 primeiros termos?",
+    "options": [
+      "32",
+      "16",
+      "40",
+      "8",
+      "24"
+    ],
+    "answerIndex": 4,
+    "explanation": "O oitavo termo é 10 + 7 · (−2) = −4. A soma é (10 + (−4)) · 8 ÷ 2 = 6 · 4 = 24."
+  },
+  {
+    "id": "q-5",
+    "topic": "PA: soma dada por fórmula",
+    "difficulty": "medio",
+    "question": "A soma dos n primeiros termos de uma PA é S_n = 2n² + 3n. Qual é o décimo termo?",
+    "options": [
+      "41",
+      "45",
+      "37",
+      "49",
+      "35"
+    ],
+    "answerIndex": 0,
+    "explanation": "S_1 = 5, logo a_1 = 5. S_2 = 14, logo a_2 = 9 e r = 4. Assim, a_10 = 5 + 9 · 4 = 41. Confundir a_2 = 9 com a razão é a armadilha clássica."
+  },
+  {
+    "id": "q-6",
+    "topic": "PG: soma infinita",
+    "difficulty": "medio",
+    "question": "Qual é a soma da PG infinita 9 + 3 + 1 + 1/3 + ...?",
+    "options": [
+      "12",
+      "27/2",
+      "18",
+      "13",
+      "81/8"
+    ],
+    "answerIndex": 1,
+    "explanation": "A razão é q = 1/3, entre −1 e 1, então a soma converge: S = 9 ÷ (1 − 1/3) = 9 ÷ (2/3) = 27/2 = 13,5."
+  },
+  {
+    "id": "q-7",
+    "topic": "Matrizes: produto",
+    "difficulty": "medio",
+    "question": "A tem linhas (2, −1) e (0, 3) e B tem linhas (4, 5) e (−2, 1). Qual é o elemento da linha 1 e coluna 2 do produto A · B?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "−9",
+      "13"
     ],
     "answerIndex": 2,
-    "explanation": "Esse elemento resulta da linha 2 de A, formada por a_21 e a_22, multiplicada pela coluna 2 de B, formada por b_12 e b_22, termo a termo e somando os produtos. A alternativa mais tentadora usa b_21 em vez de b_12, trocando linha e coluna ao ler o índice de B."
+    "explanation": "Linha 1 de A por coluna 2 de B: 2 · 5 + (−1) · 1 = 10 − 1 = 9. Usar a coluna 1 de B daria 10, que é o elemento da linha 1 e coluna 1."
+  },
+  {
+    "id": "q-8",
+    "topic": "PG: três termos",
+    "difficulty": "medio",
+    "question": "As dimensões de um paralelepípedo formam uma PG de razão 2, e a dimensão do meio vale 3. Quais são, respectivamente, o volume e a soma das três dimensões?",
+    "options": [
+      "27 e 9",
+      "9 e 10,5",
+      "54 e 12",
+      "27 e 10,5",
+      "18 e 10,5"
+    ],
+    "answerIndex": 3,
+    "explanation": "As dimensões são 3 ÷ 2 = 1,5, 3 e 3 · 2 = 6. O volume é o cubo do termo do meio: 3³ = 27. A soma é 1,5 + 3 + 6 = 10,5."
+  },
+  {
+    "id": "q-9",
+    "topic": "PA: termos comuns",
+    "difficulty": "dificil",
+    "question": "Uma pessoa passa pelos andares 2, 6, 10, 14... e outra pelos andares 2, 8, 14, 20... Qual é o décimo quinto andar em que elas se encontram?",
+    "options": [
+      "158",
+      "182",
+      "146",
+      "194",
+      "170"
+    ],
+    "answerIndex": 4,
+    "explanation": "Os andares comuns formam PA de primeiro termo 2 e razão igual ao MMC de 4 e 6, que é 12: 2, 14, 26... O décimo quinto é 2 + 14 · 12 = 170."
+  },
+  {
+    "id": "q-10",
+    "topic": "PG: soma finita",
+    "difficulty": "dificil",
+    "question": "Numa PG de primeiro termo 1 e razão 2, quais são, respectivamente, o décimo termo e a soma dos 10 primeiros termos?",
+    "options": [
+      "512 e 1 023",
+      "1 024 e 2 047",
+      "512 e 1 024",
+      "256 e 511",
+      "1 024 e 1 023"
+    ],
+    "answerIndex": 0,
+    "explanation": "a_10 = 1 · 2⁹ = 512. A soma é S_10 = 1 · (2¹⁰ − 1) ÷ (2 − 1) = 1 024 − 1 = 1 023."
+  },
+  {
+    "id": "q-11",
+    "topic": "Matrizes: inversa",
+    "difficulty": "dificil",
+    "question": "A matriz A tem linhas (4, 1) e (7, 2). Qual é a soma de todos os elementos da matriz inversa de A?",
+    "options": [
+      "2",
+      "−2",
+      "0",
+      "−4",
+      "6"
+    ],
+    "answerIndex": 1,
+    "explanation": "det A = 4 · 2 − 1 · 7 = 1, logo a inversa tem linhas (2, −1) e (−7, 4). A soma dos elementos é 2 − 1 − 7 + 4 = −2."
+  },
+  {
+    "id": "q-12",
+    "topic": "Matrizes: ordem do produto",
+    "difficulty": "dificil",
+    "question": "A tem linhas (1, 2), (3, 0) e (−1, 4), e B tem linhas (2, 1, 0, 3) e (1, −1, 5, 2). Sobre os produtos A · B e B · A e o elemento da linha 3 e coluna 2 de A · B, o correto é:",
+    "options": [
+      "A · B é 2 × 2, B · A existe e o elemento vale −5",
+      "A · B é 3 × 4, B · A existe e o elemento vale 5",
+      "A · B é 3 × 4, B · A não existe e o elemento vale −5",
+      "A · B não existe e B · A é 3 × 4",
+      "A · B é 4 × 3, B · A não existe e o elemento vale −5"
+    ],
+    "answerIndex": 2,
+    "explanation": "A é 3 × 2 e B é 2 × 4: as colunas de A igualam as linhas de B, logo A · B existe e é 3 × 4. Já B · A exigiria 4 = 3, impossível. O elemento pedido é a linha 3 de A pela coluna 2 de B: (−1) · 1 + 4 · (−1) = −5."
   }
 ]

@@ -1,119 +1,182 @@
 [
   {
-    "id": "q-1",
-    "topic": "Divisibilidade",
-    "question": "Um número natural termina em 75 e a soma de seus algarismos é 18. Aplicando os critérios de divisibilidade, qual conclusão é necessariamente correta?",
+    "id": "q01",
+    "topic": "Frações",
+    "difficulty": "facil",
+    "question": "O valor de 2/5 + 1/3 é:",
     "options": [
-      "Ele é divisível por 15 e por 25, mas não por 6 nem por 10, pois, embora seja divisível por 3 e por 5, não é divisível por 2.",
-      "Ele é divisível por 6 e por 15, pois a soma dos algarismos é divisível por 3 e o último algarismo é divisível por 5.",
-      "Ele é divisível por 9 e por 10, pois a soma dos algarismos é divisível por 9 e o último algarismo é divisível por 5.",
-      "Ele é divisível por 9 e por 6, mas não por 25, pois a divisibilidade por 25 dependeria dos três últimos algarismos."
+      "3/8",
+      "3/15",
+      "5/15",
+      "7/15",
+      "11/15"
     ],
-    "answerIndex": 0,
-    "explanation": "A soma 18 garante divisibilidade por 3, o final 5 garante divisibilidade por 5 e os dois últimos algarismos, 75, garantem divisibilidade por 25; logo, o número é divisível por 15 = 3·5. A primeira alternativa é tentadora, mas 6 = 2·3 também exige divisibilidade por 2, ausente em um número terminado em 5, assim como ocorre com 10 = 2·5."
+    "answerIndex": 4,
+    "explanation": "O MMC de 5 e 3 é 15: 2/5 = 6/15 e 1/3 = 5/15, somando 11/15. A alternativa 3/8 soma numeradores e denominadores separadamente, o que é inválido."
   },
   {
-    "id": "q-2",
-    "topic": "Escala e volume",
-    "question": "Uma escultura de 500 m³ será reproduzida em uma maquete na escala 1:10. Qual é, em litros, o volume da maquete?",
+    "id": "q02",
+    "topic": "Porcentagem",
+    "difficulty": "facil",
+    "question": "20% de R$ 350,00 correspondem a:",
     "options": [
-      "500 L",
-      "50.000 L",
-      "5.000 L",
-      "50 L"
-    ],
-    "answerIndex": 0,
-    "explanation": "Como se trata de volume, a escala deve ser elevada ao cubo: 500/10³ = 0,5 m³. Como 1 m³ = 1000 L, o volume é de 500 L; os 5.000 L resultariam de elevar a escala ao quadrado, procedimento próprio para área, não para volume."
-  },
-  {
-    "id": "q-3",
-    "topic": "MDC e postos",
-    "question": "Em trechos consecutivos de 910 m, 1040 m e 780 m, já existem 4 postos, que serão mantidos na distribuição final. Deseja-se a maior distância igual possível entre postos consecutivos. Quantos postos novos deverão ser construídos?",
-    "options": [
-      "17 postos",
-      "18 postos",
-      "21 postos",
-      "22 postos"
+      "R$ 20,00",
+      "R$ 70,00",
+      "R$ 90,00",
+      "R$ 175,00",
+      "R$ 35,00"
     ],
     "answerIndex": 1,
-    "explanation": "O MDC de 910, 1040 e 780 é 130, e o percurso total de 2730 m terá 2730/130 = 21 espaços, correspondentes a 22 postos no total. Como 4 postos já existem, deverão ser construídos 18 novos; responder 22 confunde o total final com a quantidade a construir."
+    "explanation": "20% = 0,20 e 0,20 × 350 = 70. Também: 10% de 350 é 35, e o dobro é 70."
   },
   {
-    "id": "q-1-fl-p4w",
-    "topic": "Equivalência entre litro, dm³ e cm³",
-    "question": "Um reservatório tem capacidade de 2,75 L. Ao expressar essa mesma capacidade em decímetros cúbicos e em centímetros cúbicos, respectivamente, obtém-se:",
+    "id": "q03",
+    "topic": "Potências",
+    "difficulty": "facil",
+    "question": "O valor de 3² × 3³ é:",
     "options": [
-      "0,275 dm³ e 27 500 cm³",
-      "27,5 dm³ e 2 750 cm³",
-      "2,75 dm³ e 2 750 cm³",
-      "2,75 dm³ e 275 cm³"
+      "3⁵ = 125",
+      "3⁶ = 729",
+      "3⁵ = 243",
+      "9⁵ = 59.049",
+      "3¹ = 3"
     ],
     "answerIndex": 2,
-    "explanation": "Como 1 L = 1 dm³, o valor numérico não muda: 2,75 dm³. Como 1 L = 1 000 cm³, multiplica-se 2,75 por 1 000, obtendo 2 750 cm³; a alternativa com 275 cm³ é tentadora, mas aplica indevidamente o fator 100 em vez de 1 000."
+    "explanation": "Na multiplicação de mesma base somam-se os expoentes: 3² × 3³ = 3⁵ = 243. Multiplicar os expoentes daria 3⁶, erro comum."
   },
   {
-    "id": "q-2-fl-p4w",
-    "topic": "Equivalência entre litro, dm³ e cm³",
-    "question": "Considere três volumes: A = 4 dm³, B = 3 500 cm³ e C = 3,8 L. A ordem crescente correta desses volumes é:",
+    "id": "q04",
+    "topic": "Raízes",
+    "difficulty": "facil",
+    "question": "O valor de √81 + √16 é:",
     "options": [
-      "A < C < B",
-      "B < C < A",
-      "C < B < A",
-      "B < A < C"
-    ],
-    "answerIndex": 1,
-    "explanation": "Convertendo para litros, A = 4 L, pois 1 dm³ = 1 L, e B = 3,5 L, pois 1 000 cm³ = 1 L; logo, 3,5 L < 3,8 L < 4 L. A alternativa B < A < C é tentadora para quem trata 4 dm³ como menor que 3,8 L, ignorando que dm³ e litro têm o mesmo valor numérico."
-  },
-  {
-    "id": "q-3-fl-p4w",
-    "topic": "Equivalência entre litro, dm³ e cm³",
-    "question": "Um recipiente A contém 1,2 L e um recipiente B contém 900 cm³. Reunindo os dois conteúdos, o volume total, expresso em dm³, é de:",
-    "options": [
-      "12,9 dm³",
-      "2,1 dm³",
-      "10,2 dm³",
-      "1,29 dm³"
-    ],
-    "answerIndex": 1,
-    "explanation": "Tem-se 1,2 L = 1,2 dm³ e 900 cm³ = 0,9 dm³, pois 1 dm³ = 1 000 cm³; portanto, o total é 1,2 + 0,9 = 2,1 dm³. A alternativa 10,2 dm³ é tentadora, mas resulta de dividir 900 por 100, obtendo 9 dm³ em vez de 0,9 dm³."
-  },
-  {
-    "id": "q-1-fl-1x9",
-    "topic": "Número de subconjuntos",
-    "question": "Um conjunto A possui 6 elementos. Um candidato calculou o total de subconjuntos de A e, em seguida, desconsiderou o conjunto vazio, conforme solicitado. O resultado que ele deve apresentar é:",
-    "options": [
-      "35, pois o total é 6^2 = 36 e deve-se subtrair 1 pelo vazio.",
-      "32, pois desconsiderar o vazio equivale a calcular 2^(6-1).",
-      "64, pois 2^6 já exclui o conjunto vazio da contagem.",
-      "63, pois o total é 2^6 = 64 e deve-se subtrair 1 pelo vazio."
+      "√97",
+      "9",
+      "25",
+      "13",
+      "5"
     ],
     "answerIndex": 3,
-    "explanation": "O total é 2^6 = 64, e esse total já inclui o conjunto vazio; ao desconsiderá-lo, subtrai-se 1, obtendo 63. A alternativa 64 é tentadora porque aplica bem a potência, mas ignora o ajuste exigido, enquanto 32 erra ao subtrair 1 do expoente em vez do resultado."
+    "explanation": "√81 = 9 e √16 = 4, somando 13. Não se pode somar os radicandos: √97 não é o resultado."
   },
   {
-    "id": "q-2-fl-1x9",
-    "topic": "Contém e está contido",
-    "question": "Ao registrar a relação entre números reais e naturais, um estudante quer usar os dois símbolos da aula sem inverter nem o símbolo nem a leitura. A escrita correta é:",
+    "id": "q05",
+    "topic": "Razão e divisão proporcional",
+    "difficulty": "medio",
+    "question": "R$ 480,00 serão divididos entre duas pessoas na razão 3:5. A maior parte vale:",
     "options": [
-      "Reais c Naturais (Reais contém Naturais) e Naturais ⊃ Reais (Naturais está contido em Reais).",
-      "Naturais ⊃ Reais (Naturais contém Reais) e Reais c Naturais (Reais está contido em Naturais).",
-      "Reais ⊃ Naturais (Reais está contido em Naturais) e Naturais c Reais (Naturais contém Reais).",
-      "Reais ⊃ Naturais (Reais contém Naturais) e Naturais c Reais (Naturais está contido em Reais)."
-    ],
-    "answerIndex": 3,
-    "explanation": "Pela aula, ⊃ significa contém e c significa contido, como em Reais ⊃ Naturais e Naturais c Reais. A alternativa que escreve Reais c Naturais e Naturais ⊃ Reais é tentadora por manter as leituras pretendidas, mas troca os símbolos correspondentes a cada leitura."
-  },
-  {
-    "id": "q-3-fl-1x9",
-    "topic": "Soma e produto das raízes",
-    "question": "Em uma equação do segundo grau, sabe-se que a = 2, b = -6 e c = 4. Aplicando as fórmulas da aula, a soma S e o produto P das raízes são, respectivamente:",
-    "options": [
-      "S = 3 e P = 2, pois S = -b/a e P = c/a.",
-      "S = -3 e P = 2, pois S = b/a e P = c/a.",
-      "S = 3 e P = -2, pois S = -b/a e P = -c/a.",
-      "S = 2 e P = 3, pois S = c/a e P = -b/a."
+      "R$ 300,00",
+      "R$ 180,00",
+      "R$ 240,00",
+      "R$ 320,00",
+      "R$ 160,00"
     ],
     "answerIndex": 0,
-    "explanation": "A soma é -b/a = -(-6)/2 = 3 e o produto é c/a = 4/2 = 2. A alternativa com S = -3 é tentadora porque usa b/a e perde o sinal negativo da fórmula da soma, erro reforçado pelo fato de b já ser negativo."
+    "explanation": "São 3 + 5 = 8 partes de 480 ÷ 8 = R$ 60,00. A maior parte é 5 × 60 = R$ 300,00; a menor é R$ 180,00."
+  },
+  {
+    "id": "q06",
+    "topic": "Regra de três inversa",
+    "difficulty": "medio",
+    "question": "8 operários, no mesmo ritmo, concluem uma obra em 12 dias. Em quantos dias 16 operários concluiriam a mesma obra?",
+    "options": [
+      "24 dias",
+      "8 dias",
+      "4 dias",
+      "3 dias",
+      "6 dias"
+    ],
+    "answerIndex": 4,
+    "explanation": "Relação inversa: o produto se conserva, 8 × 12 = 96, e 96 ÷ 16 = 6 dias. Dobrar os operários reduz o tempo à metade."
+  },
+  {
+    "id": "q07",
+    "topic": "Descontos sucessivos",
+    "difficulty": "medio",
+    "question": "Um produto de R$ 500,00 sofre desconto de 20% e, depois, novo desconto de 10% sobre o preço já reduzido. O preço final é:",
+    "options": [
+      "R$ 350,00",
+      "R$ 360,00",
+      "R$ 400,00",
+      "R$ 450,00",
+      "R$ 390,00"
+    ],
+    "answerIndex": 1,
+    "explanation": "500 × 0,80 = 400 e 400 × 0,90 = 360. Somar os descontos como 30% daria R$ 350,00, mas porcentagens sucessivas multiplicam fatores."
+  },
+  {
+    "id": "q08",
+    "topic": "Escala",
+    "difficulty": "medio",
+    "question": "Em um mapa de escala 1:25.000, a distância entre duas cidades é de 4 cm. A distância real é de:",
+    "options": [
+      "100 m",
+      "10 km",
+      "250 m",
+      "1 km",
+      "100 km"
+    ],
+    "answerIndex": 3,
+    "explanation": "1 cm no mapa vale 25.000 cm = 250 m. Logo, 4 cm valem 4 × 250 m = 1.000 m = 1 km."
+  },
+  {
+    "id": "q09",
+    "topic": "Porcentagem inversa",
+    "difficulty": "dificil",
+    "question": "Após um desconto de 25%, um produto passou a custar R$ 240,00. O preço original era:",
+    "options": [
+      "R$ 320,00",
+      "R$ 300,00",
+      "R$ 265,00",
+      "R$ 360,00",
+      "R$ 180,00"
+    ],
+    "answerIndex": 0,
+    "explanation": "O preço com desconto é 75% do original: original = 240 ÷ 0,75 = R$ 320,00. Somar 25% de 240 daria R$ 300,00, incorreto."
+  },
+  {
+    "id": "q10",
+    "topic": "Regra de três composta",
+    "difficulty": "dificil",
+    "question": "3 máquinas, trabalhando 5 horas, produzem 900 peças. Quantas peças produzem 5 máquinas em 4 horas, no mesmo ritmo?",
+    "options": [
+      "1.500 peças",
+      "720 peças",
+      "1.200 peças",
+      "1.800 peças",
+      "432 peças"
+    ],
+    "answerIndex": 2,
+    "explanation": "A taxa é 900 ÷ (3 × 5) = 60 peças por máquina por hora. Com 5 máquinas em 4 horas: 5 × 4 × 60 = 1.200 peças."
+  },
+  {
+    "id": "q11",
+    "topic": "Variação percentual",
+    "difficulty": "dificil",
+    "question": "Um preço sobe de R$ 40,00 para R$ 50,00 e depois volta a R$ 40,00. A queda percentual no retorno é de:",
+    "options": [
+      "25%",
+      "10%",
+      "12,5%",
+      "22,5%",
+      "20%"
+    ],
+    "answerIndex": 4,
+    "explanation": "A queda é de R$ 10,00 sobre o valor inicial do retorno, R$ 50,00: 10/50 = 20%. A subida foi de 25% (10/40), mostrando a assimetria."
+  },
+  {
+    "id": "q12",
+    "topic": "Potências e raízes",
+    "difficulty": "dificil",
+    "question": "O valor de 27^(2/3) + 16^(1/2) é:",
+    "options": [
+      "13",
+      "7",
+      "11",
+      "17",
+      "22"
+    ],
+    "answerIndex": 0,
+    "explanation": "27^(2/3) é a raiz cúbica de 27 ao quadrado: 3² = 9. E 16^(1/2) = √16 = 4. Somando, 9 + 4 = 13."
   }
 ]
