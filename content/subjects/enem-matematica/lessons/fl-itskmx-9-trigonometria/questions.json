@@ -1,119 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "9 - Trigonometria: sinais das funções",
-    "question": "Um arco x está no 3º quadrante. Sem calcular seu valor numérico, um aluno precisa prever os sinais de sen x, cos x e da tangente de x para conferir um gráfico. A previsão correta, nessa ordem, é:",
+    "topic": "Triângulo retângulo",
+    "question": "Uma escada de 10 m está apoiada em uma parede, formando um ângulo de 30° com o solo. A que altura do solo está o topo da escada?",
     "options": [
-      "positivo, negativo e negativo",
-      "negativo, positivo e negativo",
-      "negativo, negativo e positivo",
-      "negativo, negativo e negativo"
+      "5 m",
+      "5√3 m",
+      "10 m",
+      "2,5 m",
+      "7,5 m"
     ],
-    "answerIndex": 2,
-    "explanation": "No 3º quadrante, o seno é negativo (3º e 4º quadrantes) e o cosseno também é negativo (2º e 3º quadrantes), enquanto a tangente é positiva (1º e 3º quadrantes). A alternativa D atrai quem supõe que, sendo seno e cosseno negativos, a tangente também será negativa, mas o 3º quadrante está justamente entre os de tangente positiva."
+    "answerIndex": 0,
+    "explanation": "A altura é o cateto oposto ao ângulo de 30° e a escada é a hipotenusa: sen 30° = h/10, logo h = 10 · 1/2 = 5 m. O valor 5√3 m resultaria de usar o cosseno (cateto adjacente, a distância da base à parede); 10 m seria a própria escada; 2,5 m e 7,5 m não correspondem a nenhuma razão com ângulo notável.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "9 - Trigonometria: valores notáveis",
-    "question": "Ao simplificar, sem calculadora, a expressão E = sen 60º − cos 30º + tangente de 45º, utilizando apenas os valores notáveis estudados, obtém-se:",
+    "topic": "Radianos",
+    "question": "A medida de 120° em radianos é:",
     "options": [
-      "0",
-      "1 + √3",
-      "√3",
-      "1"
+      "π/3 rad",
+      "2π/3 rad",
+      "3π/2 rad",
+      "π/6 rad",
+      "5π/6 rad"
     ],
-    "answerIndex": 3,
-    "explanation": "Como sen 60º = √3/2 e cos 30º = √3/2, a diferença entre eles é zero; somando a tangente de 45º, que vale 1, obtém-se E = 1. A alternativa C, 1 + √3, resulta de somar sen 60º e cos 30º em vez de subtraí-los, erro de quem reconhece os valores, mas não aplica o sinal da expressão."
+    "answerIndex": 1,
+    "explanation": "Como 180° corresponde a π rad, 120° corresponde a 120π/180 = 2π/3 rad. π/3 rad equivale a 60°, 3π/2 rad a 270°, π/6 rad a 30° e 5π/6 rad a 150°.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "9 - Trigonometria: leis e triângulo retângulo",
-    "question": "Um problema apresenta um triângulo obtusângulo, do qual se querem descobrir medidas de lados e ângulos, e um triângulo retângulo, no qual é preciso identificar seus lados. Assinale a afirmação correta.",
+    "topic": "Ciclo trigonométrico",
+    "question": "O valor de cos 180° é:",
     "options": [
-      "A lei dos senos pode ser aplicada ao triângulo obtusângulo, e, no retângulo, os catetos são os lados que formam o ângulo agudo.",
-      "A lei dos senos pode ser aplicada ao triângulo obtusângulo, e, no retângulo, os catetos são os lados que formam o ângulo reto.",
-      "A lei dos cossenos não pode ser aplicada ao triângulo obtusângulo, e, no retângulo, a hipotenusa é o lado oposto ao ângulo reto.",
-      "A lei dos cossenos pode ser aplicada apenas a triângulos acutângulos, e, no retângulo, a hipotenusa é o lado oposto ao ângulo agudo."
+      "1",
+      "0",
+      "−1",
+      "1/2",
+      "−1/2"
+    ],
+    "answerIndex": 2,
+    "explanation": "No ciclo trigonométrico, o ângulo de 180° marca o ponto (−1, 0); o cosseno é a coordenada horizontal, igual a −1. O valor 1 é o cosseno de 0°, 0 é o cosseno de 90° e de 270°, 1/2 é o cosseno de 60° e −1/2 é o cosseno de 120°.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Ângulos notáveis",
+    "question": "O valor de tg 60° é:",
+    "options": [
+      "1",
+      "√3/3",
+      "√2/2",
+      "√3",
+      "1/2"
+    ],
+    "answerIndex": 3,
+    "explanation": "tg 60° = sen 60°/cos 60° = (√3/2)/(1/2) = √3. O valor 1 é a tangente de 45°, √3/3 é a tangente de 30°, √2/2 é o seno e o cosseno de 45° e 1/2 é o seno de 30° (e o cosseno de 60°).",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Alturas e distâncias",
+    "question": "Um observador a 40 m da base de um prédio enxerga o topo sob ângulo de elevação de 45°. A altura dos olhos do observador é 1,6 m. A altura do prédio é:",
+    "options": [
+      "38,4 m",
+      "40 m",
+      "20 m",
+      "56,6 m",
+      "41,6 m"
+    ],
+    "answerIndex": 4,
+    "explanation": "Com ângulo de 45°, tg 45° = 1, logo a altura acima dos olhos é igual à distância: 40 m. Somando a altura dos olhos, 40 + 1,6 = 41,6 m. O valor 40 m esquece os olhos do observador; 38,4 m subtrai em vez de somar; 20 m e 56,6 m não decorrem de nenhuma razão correta.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Sinais por quadrante",
+    "question": "Os valores de sen 150° e cos 150° são, respectivamente:",
+    "options": [
+      "1/2 e −√3/2",
+      "1/2 e √3/2",
+      "−1/2 e −√3/2",
+      "√3/2 e −1/2",
+      "−√3/2 e 1/2"
+    ],
+    "answerIndex": 0,
+    "explanation": "O ângulo de 150° está no segundo quadrante, onde o seno é positivo e o cosseno é negativo, com os mesmos módulos de 30°: sen 150° = sen 30° = 1/2 e cos 150° = −cos 30° = −√3/2. As demais alternativas erram o sinal de uma das funções ou trocam seno por cosseno.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Lei dos senos",
+    "question": "Em um triângulo, o lado a mede 10 cm e é oposto ao ângulo de 30°. O lado b, oposto ao ângulo de 90°, mede:",
+    "options": [
+      "5 cm",
+      "20 cm",
+      "10√3 cm",
+      "15 cm",
+      "10/√3 cm"
     ],
     "answerIndex": 1,
-    "explanation": "A lei dos senos é utilizada em triângulos acutângulos e obtusângulos para descobrir medidas de lados e ângulos, e os catetos são os lados que formam o ângulo reto no triângulo retângulo. A alternativa B é tentadora porque acerta a aplicação da lei dos senos, mas troca o ângulo reto pelo agudo na caracterização dos catetos."
+    "explanation": "Pela lei dos senos, a/sen 30° = b/sen 90°, ou seja, 10/(1/2) = b/1, logo b = 20 cm, que é a hipotenusa. O valor 5 cm inverteria a proporção; 10√3 cm, 15 cm e 10/√3 cm resultam de emparelhar lados e ângulos de forma incorreta.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-1-fl-oe8",
-    "topic": "10 - Trigonometria — razões trigonométricas",
-    "question": "Em relação a um ângulo agudo, o cateto oposto mede 5, o cateto adjacente mede 12 e a hipotenusa mede 13. Um aluno calculou seno, cosseno e tangente desse ângulo, mas hesitou na ordem das divisões. Qual conjunto de resultados está correto?",
+    "id": "q-8",
+    "topic": "Período",
+    "question": "O período da função f(x) = sen(2x) é:",
     "options": [
-      "Sen = 5/13, Cos = 12/13 e Tan = 5/12",
-      "Sen = 5/12, Cos = 12/13 e Tan = 5/13",
-      "Sen = 5/13, Cos = 12/13 e Tan = 12/5",
-      "Sen = 12/13, Cos = 5/13 e Tan = 12/5"
+      "2π",
+      "π/2",
+      "π",
+      "4π",
+      "π/4"
+    ],
+    "answerIndex": 2,
+    "explanation": "O período de sen(kx) é 2π/k; com k = 2, o período é 2π/2 = π. O valor 2π é o período de sen x; π/2 e π/4 dividiriam por fatores maiores que o correto; 4π multiplicaria em vez de dividir.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Lei dos cossenos",
+    "question": "Dois lados de um triângulo medem 5 cm e 8 cm e formam entre si um ângulo de 60°. O terceiro lado mede:",
+    "options": [
+      "9 cm",
+      "√89 cm",
+      "13 cm",
+      "7 cm",
+      "√129 cm"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pela lei dos cossenos, a² = 5² + 8² − 2 · 5 · 8 · cos 60° = 25 + 64 − 80 · 1/2 = 89 − 40 = 49, logo a = 7 cm. O valor √89 cm ignora o termo com o cosseno; √129 cm soma o termo em vez de subtrair; 9 cm e 13 cm são somas ou diferenças simples dos lados, sem base trigonométrica.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Funções trigonométricas",
+    "question": "A altura da maré em um porto, em metros, é dada por h(t) = 2 + 1,5 · sen(πt/6), com t em horas. Os valores máximo e mínimo da maré e o seu período são, respectivamente:",
+    "options": [
+      "2 m, 0,5 m e 6 h",
+      "3,5 m, 0,5 m e 6 h",
+      "2 m, −1,5 m e 12 h",
+      "3,5 m, −0,5 m e 12 h",
+      "3,5 m, 0,5 m e 12 h"
+    ],
+    "answerIndex": 4,
+    "explanation": "O seno varia entre −1 e 1, logo h varia entre 2 − 1,5 = 0,5 m e 2 + 1,5 = 3,5 m. O período é 2π dividido por π/6, ou seja, 12 h. As alternativas com máximo 2 m confundem o nível médio com o máximo; as com período 6 h esquecem o 2π; a com mínimo −0,5 m erra o sinal do deslocamento.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Alturas e distâncias",
+    "question": "Dois observadores estão do mesmo lado de uma torre, alinhados com a base dela e separados por 40 m. O mais próximo enxerga o topo sob ângulo de 60° e o mais distante, sob ângulo de 30° (despreze a altura dos olhos). A altura da torre é:",
+    "options": [
+      "20√3 m",
+      "40√3 m",
+      "20 m",
+      "40/√3 m",
+      "10√3 m"
     ],
     "answerIndex": 0,
-    "explanation": "Sen = cateto oposto/hipotenusa = 5/13 e Cos = cateto adjacente/hipotenusa = 12/13, enquanto Tan = cateto oposto/cateto adjacente = 5/12. A alternativa com Tan = 12/5 é tentadora porque acerta seno e cosseno, mas inverte a tangente, trocando cateto oposto e cateto adjacente."
+    "explanation": "Seja x a distância do observador mais próximo à base e h a altura. Então h = x · tg 60° = x√3 e h = (x + 40) · tg 30° = (x + 40)/√3. Igualando, 3x = x + 40, logo x = 20 m e h = 20√3 m. O valor 40√3 m trataria os 40 m como distância do observador próximo; 20 m é a distância x, não a altura; 40/√3 m e 10√3 m não satisfazem as duas equações ao mesmo tempo.",
+    "difficulty": "dificil"
   },
   {
-    "id": "q-2-fl-oe8",
-    "topic": "10 - Trigonometria — Lei dos Senos",
-    "question": "Em um triângulo, são conhecidos sinA = 0,4, a = 10, b = 15, c = 20 e sinC = 0,8. Para determinar sinB pela Lei dos Senos, qual das igualdades abaixo deve ser montada?",
+    "id": "q-12",
+    "topic": "Relação fundamental",
+    "question": "Se sen x = 3/5 e x pertence ao segundo quadrante, o valor de tg x é:",
     "options": [
-      "0,8/15 = sinB/20",
-      "0,4/15 = sinB/10",
-      "0,4/10 = sinB/15",
-      "0,4/10 = 15/sinB"
+      "3/4",
+      "−3/4",
+      "4/3",
+      "−4/3",
+      "3/5"
     ],
-    "answerIndex": 2,
-    "explanation": "Na Lei dos Senos, cada seno é dividido pelo lado correspondente: sinA/a = sinB/b, logo 0,4/10 = sinB/15. A igualdade 0,4/15 = sinB/10 usa os mesmos números, mas troca os lados correspondentes a A e B. Os dados de C só formariam a razão sinC/c, sem misturar c com sinB."
-  },
-  {
-    "id": "q-3-fl-oe8",
-    "topic": "10 - Trigonometria — Lei dos Cossenos",
-    "question": "Pelo Teorema de Carnot, também chamado de Lei dos Cossenos, um aluno conhece b = 4, c = 7 e cosA = 0,5 e pretende obter a². Qual valor resulta da substituição correta desses dados na fórmula?",
-    "options": [
-      "a² = 9",
-      "a² = 93",
-      "a² = 37",
-      "a² = 51"
-    ],
-    "answerIndex": 2,
-    "explanation": "Pelo Teorema de Carnot, a² = b² + c² − 2bc cosA = 4² + 7² − 2·4·7·0,5 = 65 − 28 = 37. O valor 93 é tentador, mas resulta de trocar o sinal do termo −2bc cosA por positivo ao substituir os dados."
-  },
-  {
-    "id": "q-1-fl-10s",
-    "topic": "Parâmetros da função seno",
-    "question": "Considere f(x) = 5 + 3·sen(2x − π/4), escrita na forma f(x) = V + A·sen(mx + H). Qual análise dos parâmetros está correta?",
-    "options": [
-      "V = 3 é o deslocamento vertical, A = 5 é a amplitude, o período é π e o deslocamento horizontal é para a direita.",
-      "V = 5 é o deslocamento vertical, A = 3 é a amplitude, o período é π e o deslocamento horizontal é para a esquerda.",
-      "V = 5 é o deslocamento vertical, A = 3 é a amplitude, o período é π e o deslocamento horizontal é para a direita.",
-      "V = 5 é o deslocamento vertical, A = 3 é a amplitude, o período é 4π e o deslocamento horizontal é para a direita."
-    ],
-    "answerIndex": 2,
-    "explanation": "Na forma dada, V = 5, A = 3 e o período é 2π/m = 2π/2 = π. Como H = −π/4, o deslocamento horizontal é para a direita, comportamento contraintuitivo; a alternativa que indica a esquerda inverte essa regra, e outra confunde V com a amplitude ao trocá-los."
-  },
-  {
-    "id": "q-2-fl-10s",
-    "topic": "Máximo e mínimo trigonométricos",
-    "question": "Para g(t) = 8 − 4·cos(2t + π), quais são o valor máximo, o valor mínimo e uma condição do argumento para cada um deles?",
-    "options": [
-      "Máximo 12, com cos(2t + π) = −1 (por exemplo, 2t + π = π); mínimo 4, com cos(2t + π) = 1 (por exemplo, 2t + π = 0).",
-      "Máximo 12, com cos(2t + π) = −1 (por exemplo, 2t + π = 3π/2); mínimo 4, com cos(2t + π) = 1 (por exemplo, 2t + π = π/2).",
-      "Máximo 4, com cos(2t + π) = −1 (por exemplo, 2t + π = π); mínimo 12, com cos(2t + π) = 1 (por exemplo, 2t + π = 0).",
-      "Máximo 12, com cos(2t + π) = 1 (por exemplo, 2t + π = 0); mínimo 4, com cos(2t + π) = −1 (por exemplo, 2t + π = π)."
-    ],
-    "answerIndex": 0,
-    "explanation": "O sinal de menos inverte a escolha: o máximo ocorre com cosseno igual a −1, pois 8 − 4·(−1) = 12, e o mínimo com cosseno igual a 1, pois 8 − 4·1 = 4. A alternativa mais tentadora atribui o máximo ao cosseno 1, como se o coeficiente fosse positivo; já 3π/2 e π/2 são os marcos do seno, não do cosseno."
-  },
-  {
-    "id": "q-3-fl-10s",
-    "topic": "Seno, cosseno e tangente",
-    "question": "Num triângulo retângulo de hipotenusa 5, o cateto oposto ao ângulo α mede 3 e o cateto adjacente a α mede 4; β é o ângulo complementar de α. Qual é a terna (sen α, cos β, tg α)?",
-    "options": [
-      "(3/5, 4/5, 3/4)",
-      "(4/5, 4/5, 4/3)",
-      "(3/5, 3/5, 3/4)",
-      "(3/5, 3/5, 4/3)"
-    ],
-    "answerIndex": 2,
-    "explanation": "Tem-se sen α = cateto oposto/hipotenusa = 3/5 e, pelo ângulo complementar, cos β = sen α = 3/5; além disso, tg α = cateto oposto/cateto adjacente = 3/4. A terna (3/5, 4/5, 3/4) é tentadora porque usa cos α = 4/5 no lugar de cos β, ignorando a troca imposta pelo complemento."
+    "answerIndex": 1,
+    "explanation": "Pela relação fundamental, cos²x = 1 − 9/25 = 16/25, logo cos x = 4/5 ou cos x = −4/5. No segundo quadrante o cosseno é negativo, portanto cos x = −4/5 e tg x = sen x/cos x = (3/5)/(−4/5) = −3/4. O valor 3/4 ignora o sinal do quadrante; 4/3 e −4/3 invertem a razão; 3/5 é o próprio seno.",
+    "difficulty": "dificil"
   }
 ]

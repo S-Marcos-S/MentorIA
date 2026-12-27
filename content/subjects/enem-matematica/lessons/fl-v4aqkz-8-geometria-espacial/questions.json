@@ -1,119 +1,182 @@
 [
   {
-    "id": "q-1",
-    "topic": "Cilindro equilátero",
-    "question": "Um cilindro reto equilátero tem diâmetro da base igual a 10 cm. Usando π = 3,14, os valores do raio, da altura e da área lateral são, respectivamente:",
-    "options": [
-      "r = 10 cm; h = 10 cm; Al = 628,00 cm².",
-      "r = 5 cm; h = 10 cm; Al = 314,00 cm².",
-      "r = 5 cm; h = 5 cm; Al = 157,00 cm².",
-      "r = 10 cm; h = 5 cm; Al = 314,00 cm²."
-    ],
-    "answerIndex": 1,
-    "explanation": "No cilindro equilátero, o diâmetro da base equivale à geratriz; como a geratriz corresponde à altura, h = 10 cm e r = 5 cm, logo Al = 2πrh = 314,00 cm². A alternativa com r = 10 cm e h = 5 cm chega ao mesmo Al por compensação, mas troca o diâmetro pelo raio e reduz indevidamente a geratriz."
-  },
-  {
-    "id": "q-2",
-    "topic": "Cone: área lateral e volume",
-    "question": "Um cone reto tem raio r = 3 cm, altura h = 4 cm e geratriz g = 5 cm. Com π = 3,14, sua área lateral e seu volume são, respectivamente:",
-    "options": [
-      "Al = 47,10 cm²; V = 37,68 cm³.",
-      "Al = 94,20 cm²; V = 37,68 cm³.",
-      "Al = 47,10 cm²; V = 113,04 cm³.",
-      "Al = 37,68 cm²; V = 47,10 cm³."
-    ],
     "answerIndex": 0,
-    "explanation": "A área lateral do cone usa a geratriz, Al = πrg = 3,14 · 3 · 5 = 47,10 cm², enquanto o volume usa a altura e o fator um terço, V = 1/3πr²h = 37,68 cm³. A alternativa com 37,68 cm² e 47,10 cm³ é tentadora, mas apenas inverte os papéis de g e h nas duas fórmulas."
+    "difficulty": "facil",
+    "explanation": "O volume do cubo é V = a³ = 5³ = 125 cm³. O valor 150 corresponde à área total, At = 6a² = 6 · 25 = 150 cm², trocando volume por área. O valor 25 é a área de uma única face, a². O valor 75 resulta de multiplicar a aresta pelo número de faces laterais e pela altura de forma indevida, e 625 é 5 elevado à quarta potência, expoente que não existe na fórmula do volume.",
+    "id": "q-1",
+    "options": [
+      "125 cm³",
+      "150 cm³",
+      "25 cm³",
+      "75 cm³",
+      "625 cm³"
+    ],
+    "question": "Um dado maciço em forma de cubo tem aresta de 5 cm. O volume desse dado é de:",
+    "topic": "Cubo: volume e área total"
   },
   {
-    "id": "q-3",
-    "topic": "Prisma regular e paralelepípedo",
-    "question": "Considere dois prismas: X tem base em polígono regular e arestas laterais perpendiculares ao plano da base; Y tem base em paralelogramo e faces laterais em paralelogramos não retangulares. A classificação correta de X e Y, respectivamente, é:",
-    "options": [
-      "X é prisma oblíquo, com faces laterais retangulares; Y é paralelepípedo reto.",
-      "X é prisma regular, com faces laterais em paralelogramos não retangulares; Y é paralelepípedo oblíquo.",
-      "X é prisma regular, com faces laterais retangulares; Y é paralelepípedo oblíquo.",
-      "X é prisma regular, com faces laterais retangulares; Y é paralelepípedo obtuso."
-    ],
-    "answerIndex": 2,
-    "explanation": "X reúne base em polígono regular e arestas laterais perpendiculares ao plano da base, que é a definição do prisma regular; por ser reto, suas faces laterais são retangulares. Y é paralelepípedo por ter base em paralelogramo e é oblíquo, não obtuso, pois suas faces laterais são paralelogramos não retangulares."
-  },
-  {
-    "id": "q-1-fl-yyi",
-    "topic": "9 - Geometria Espacial — Cilindro",
-    "question": "Um reservatório cilíndrico fechado tem raio da base de 3 m e altura de 5 m. Adotando π = 3,14 e desprezando a espessura das paredes, qual é a área total a ser revestida, considerando as duas bases e a superfície lateral?",
-    "options": [
-      "103,62 m²",
-      "150,72 m²",
-      "244,92 m²",
-      "122,46 m²"
-    ],
     "answerIndex": 1,
-    "explanation": "A área de cada base é Ab = 3,14·3² = 28,26 m² e a lateral é Al = 2·3,14·3·5 = 94,20 m², logo At = 2Ab + Al = 150,72 m². A alternativa de 122,46 m² soma apenas uma base à lateral, erro de aplicar ao cilindro fechado a lógica de At = Al + Ab, própria da pirâmide na aula."
+    "difficulty": "facil",
+    "explanation": "O volume do cilindro é V = πr²h = 3 · 3² · 5 = 3 · 9 · 5 = 135 cm³. O valor 90 é a área lateral, Al = 2πrh = 90 cm², e 144 é a área total, At = 2πr(h + r) = 144 cm², ambos trocando volume por área. O valor 45 esquece o quadrado do raio, calculando πrh, e 540 usa o diâmetro, 6 cm, como se fosse o raio, quadruplicando o resultado.",
+    "id": "q-2",
+    "options": [
+      "90 cm³",
+      "135 cm³",
+      "45 cm³",
+      "540 cm³",
+      "144 cm³"
+    ],
+    "question": "Uma lata cilíndrica tem raio da base de 3 cm e altura de 5 cm. Usando π = 3, o volume da lata é de:",
+    "topic": "Cilindro: volume"
   },
   {
-    "id": "q-2-fl-yyi",
-    "topic": "9 - Geometria Espacial — Paralelepípedo",
-    "question": "Uma caixa em forma de paralelepípedo tem arestas de 3 cm, 4 cm e 12 cm. Desprezando a espessura do material, qual par corresponde, respectivamente, ao comprimento da maior vareta reta que cabe dentro dela e à área necessária para revestir todas as faces externas?",
-    "options": [
-      "D = 19 cm e At = 192 cm²",
-      "D = 13 cm e At = 144 cm²",
-      "D = 13 cm e At = 192 cm²",
-      "D = 13 cm e At = 96 cm²"
-    ],
     "answerIndex": 2,
-    "explanation": "A diagonal satisfaz D² = 3² + 4² + 12² = 169, portanto D = 13 cm, e a área total é At = 2(3·4 + 4·12 + 3·12) = 192 cm². A alternativa com At = 144 cm² troca a área total pelo volume V = a·b·c = 144 cm³, confundindo grandezas e fórmulas do paralelepípedo."
+    "difficulty": "facil",
+    "explanation": "O volume do cone é V = πr²h/3 = 3 · 9 · 4/3 = 36 cm³. O valor 108 esquece o fator um terço, como se o cone fosse um cilindro. O valor 45 é a área lateral, Al = πrg, com geratriz g = 5 cm obtida por Pitágoras, trocando volume por área. O valor 12 esquece o quadrado do raio, e 27 é apenas πr³ com π = 3, fórmula que não corresponde ao cone.",
+    "id": "q-3",
+    "options": [
+      "108 cm³",
+      "45 cm³",
+      "36 cm³",
+      "12 cm³",
+      "27 cm³"
+    ],
+    "question": "Um cone reto de papel tem raio da base de 3 cm e altura de 4 cm. Usando π = 3, seu volume é de:",
+    "topic": "Cone: volume"
   },
   {
-    "id": "q-3-fl-yyi",
-    "topic": "9 - Geometria Espacial — Esfera",
-    "question": "Para uma esfera de raio 3 cm, um aluno calculou a área da superfície e o volume adotando π = 3,14. Qual par de resultados ele deve obter, respectivamente, para a área da esfera e para o seu volume?",
-    "options": [
-      "Ae = 113,04 cm² e Ve = 84,78 cm³",
-      "Ae = 113,04 cm² e Ve = 339,12 cm³",
-      "Ae = 28,26 cm² e Ve = 113,04 cm³",
-      "Ae = 113,04 cm² e Ve = 113,04 cm³"
-    ],
     "answerIndex": 3,
-    "explanation": "Pelas fórmulas da aula, Ae = 4π·3² = 113,04 cm² e Ve = 4π·3³/3 = 113,04 cm³, de modo que os valores numéricos coincidem, embora as unidades sejam diferentes. A alternativa com Ve = 339,12 cm³ resulta de esquecer a divisão por 3 na fórmula do volume da esfera."
+    "difficulty": "facil",
+    "explanation": "A área da superfície esférica é A = 4πr² = 4 · 3 · 4 = 48 cm². O valor 32 é o volume da esfera, V = 4πr³/3 = 32 cm³, trocando área por volume. O valor 12 é a área de um único círculo máximo, πr², e 24 corresponde a apenas dois desses círculos. O valor 96 eleva o raio ao cubo em vez de ao quadrado, calculando 4πr³, mistura da fórmula da área com a do volume.",
+    "id": "q-4",
+    "options": [
+      "12 cm²",
+      "32 cm²",
+      "24 cm²",
+      "48 cm²",
+      "96 cm²"
+    ],
+    "question": "Uma bola esférica tem raio de 2 cm. Usando π = 3, a área de sua superfície é de:",
+    "topic": "Esfera: área da superfície"
   },
   {
-    "id": "q-1-fl-13m",
-    "topic": "Geometria Espacial – semelhança de cones",
-    "question": "Um cone é seccionado por um plano paralelo à base, gerando um cone menor semelhante ao original, cuja altura corresponde à metade da altura total. Mantidas as demais proporções lineares nessa mesma razão, quais são, respectivamente, as razões entre a área do cone menor e a do cone original e entre os seus volumes?",
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A diagonal do paralelepípedo é d = √(a² + b² + c²) = √(9 + 16 + 144) = √169 = 13 cm. O valor 5 cm é só a diagonal da face de lados 3 e 4, ignorando a terceira dimensão. O valor 12,37 cm aproxima √(3² + 12²), esquecendo a dimensão de 4 cm. O valor 19 cm soma as três dimensões, e 12 cm é apenas a maior aresta, que não liga vértices opostos pelo interior.",
+    "id": "q-5",
     "options": [
-      "1/2 para a área e 1/2 para o volume, pois ambas acompanham a razão linear.",
-      "1/4 para a área e 1/4 para o volume, pois ambas acompanham o quadrado da razão.",
-      "1/8 para a área e 1/4 para o volume, pois os expoentes são, respectivamente, 3 e 2.",
-      "1/4 para a área e 1/8 para o volume, pois os expoentes são, respectivamente, 2 e 3."
+      "5 cm",
+      "12,37 cm",
+      "19 cm",
+      "12 cm",
+      "13 cm"
     ],
-    "answerIndex": 3,
-    "explanation": "A razão linear é k = 1/2, logo a razão de áreas é k² = 1/4 e a de volumes é k³ = 1/8. A alternativa que traz 1/8 para a área e 1/4 para o volume inverte os expoentes 2 e 3, erro típico de quem memoriza as potências sem associá-las à grandeza."
+    "question": "Uma caixa em forma de paralelepípedo reto-retângulo mede 3 cm por 4 cm por 12 cm. A maior distância entre dois vértices da caixa, isto é, sua diagonal interna, mede:",
+    "topic": "Paralelepípedo: diagonal"
   },
   {
-    "id": "q-2-fl-13m",
-    "topic": "Geometria Espacial – cilindros em galpão",
-    "question": "Um galpão retangular mede 12 m de comprimento, 6 m de largura e 6 m de altura. Nele serão armazenadas, em pé e em camadas alinhadas, caixas cilíndricas de 1 m de raio e 2 m de altura. Considerando o espaço inevitavelmente perdido entre os cilindros, qual é o número de caixas armazenáveis?",
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "A área da base é Ab = 6² = 36 cm² e o volume da pirâmide é V = Ab · h/3 = 36 · 4/3 = 48 cm³. O valor 144 esquece o fator um terço. O valor 60 troca a altura pelo apótema da pirâmide, que mede √(4² + 3²) = 5 cm e só deve entrar nas áreas das faces. O valor 96 é a área total do enfeite, somando as quatro faces triangulares de 15 cm² cada com a base de 36 cm², e 24 divide o produto por 6 sem justificativa.",
+    "id": "q-6",
     "options": [
-      "108 caixas, correspondentes a 36 por camada, em 3 camadas de 2 m.",
-      "68 caixas, correspondentes à divisão do volume do galpão pelo volume de cada caixa.",
-      "54 caixas, correspondentes a 18 por camada, em 3 camadas de 2 m.",
-      "18 caixas, correspondentes apenas às que ocupam a área do piso do galpão."
+      "48 cm³",
+      "144 cm³",
+      "60 cm³",
+      "96 cm³",
+      "24 cm³"
     ],
+    "question": "Um enfeite em forma de pirâmide regular de base quadrada tem lado da base de 6 cm e altura de 4 cm. O volume do enfeite é de:",
+    "topic": "Pirâmide: volume e apótema"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "O raio é metade do diâmetro, r = 5 cm. O volume é V = πr²h = 3 · 25 · 12 = 900 cm³, e como 1 L = 1000 cm³, a capacidade é 0,9 L. O valor 3,6 L usa o diâmetro como raio, quadruplicando o volume. O valor 0,18 L esquece o quadrado do raio. O valor 900 L não faz a conversão de centímetros cúbicos para litros, e 0,36 L vem da área lateral, Al = 2πrh = 360 cm², confundida com capacidade.",
+    "id": "q-7",
+    "options": [
+      "3,6 L",
+      "0,9 L",
+      "0,18 L",
+      "900 L",
+      "0,36 L"
+    ],
+    "question": "Uma lata cilíndrica tem diâmetro da base de 10 cm e altura de 12 cm. Usando π = 3, sua capacidade, em litros, é de:",
+    "topic": "Cilindro: diâmetro e capacidade"
+  },
+  {
     "answerIndex": 2,
-    "explanation": "Cada caixa ocupa 2 m de diâmetro no piso, cabendo 6 × 3 = 18 por camada, e a altura permite 6 ÷ 2 = 3 camadas, totalizando 54 caixas. Dividir apenas os volumes levaria a cerca de 68 caixas, mas ignora o espaço perdido entre os cilindros, que não pode ser aproveitado."
+    "difficulty": "medio",
+    "explanation": "Na escala de fator k = 2, comprimentos multiplicam por k, áreas por k² = 4 e volumes por k³ = 8. A alternativa 2 e 4 aplica o fator linear à área e o quadrático ao volume, deslocando os expoentes. A alternativa 4 e 4 trata área e volume da mesma forma. A alternativa 8 e 4 inverte os papéis, e 2 e 8 acerta o volume, mas esquece que a área cresce com o quadrado do fator.",
+    "id": "q-8",
+    "options": [
+      "2 e 4",
+      "4 e 4",
+      "4 e 8",
+      "8 e 4",
+      "2 e 8"
+    ],
+    "question": "Uma fábrica produz um cubo decorativo e, depois, uma versão ampliada em que a aresta é o dobro da original. Em relação ao cubo original, a área total e o volume da versão ampliada ficam multiplicados, respectivamente, por:",
+    "topic": "Escala: áreas e volumes"
   },
   {
-    "id": "q-3-fl-13m",
-    "topic": "Geometria Espacial – arestas e Euler",
-    "question": "Um poliedro tem 8 faces triangulares e 6 faces quadrangulares, totalizando 14 faces. Aplicando a contagem de arestas pelas faces e, em seguida, a relação de Euler, quantas arestas e quantos vértices ele possui, respectivamente?",
-    "options": [
-      "24 arestas e 10 vértices.",
-      "48 arestas e 36 vértices.",
-      "25 arestas e 13 vértices.",
-      "24 arestas e 12 vértices."
-    ],
     "answerIndex": 3,
-    "explanation": "Pela contagem das faces, A = (8 × 3 + 6 × 4) ÷ 2 = 24, e, por Euler, V = A + 2 − F = 24 + 2 − 14 = 12. Obter 48 arestas e 36 vértices decorre de esquecer a divisão por dois na contagem das arestas."
+    "difficulty": "dificil",
+    "explanation": "O volume do cilindro é πr²h = 3 · 9 · 4 = 108 m³ e o do cone é πr²h/3 = 3 · 9 · 2/3 = 18 m³, totalizando 126 m³. O valor 162 esquece o um terço do cone, somando 108 com 54. O valor 108 considera só o cilindro, ignorando a tampa cônica. O valor 504 usa o diâmetro como raio nas duas partes, quadruplicando tudo, e 90 subtrai o cone em vez de somá-lo.",
+    "id": "q-9",
+    "options": [
+      "162 m³",
+      "108 m³",
+      "504 m³",
+      "126 m³",
+      "90 m³"
+    ],
+    "question": "Um silo para grãos é formado por um cilindro de raio 3 m e altura 4 m, encimado por um cone de mesmo raio e altura 2 m. Usando π = 3, o volume total do silo é de:",
+    "topic": "Sólido composto: silo"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Como a esfera toca as faces, seu diâmetro é a aresta do cubo, logo o raio é r = 3 cm. O volume da esfera é 4πr³/3 = 4 · 3 · 27/3 = 108 cm³ e o do cubo é 6³ = 216 cm³, razão de 108/216 = 1/2. As demais frações resultam de usar o raio errado, como tomar r = 6 cm, ou de aplicar o fator um terço do cone e da pirâmide onde ele não cabe, subestimando ou superestimando a ocupação da esfera no cubo.",
+    "id": "q-10",
+    "options": [
+      "1/3",
+      "2/3",
+      "1/4",
+      "3/4",
+      "1/2"
+    ],
+    "question": "Uma esfera está inscrita em um cubo de aresta 6 cm, tocando todas as faces. Usando π = 3, a razão entre o volume da esfera e o volume do cubo é de:",
+    "topic": "Esfera inscrita no cubo"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "A área lateral é Al = πrg = 3 · 5 · 13 = 195 cm² e a área da base é Ab = πr² = 3 · 25 = 75 cm², totalizando At = 270 cm². O valor 195 considera só a lateral, esquecendo a base pedida. O valor 255 usa a altura, h = √(13² − 5²) = 12 cm, no lugar da geratriz na área lateral. O valor 300 é o volume do cone, πr²h/3 = 300 cm³, e 540 usa o diâmetro como raio na fórmula da área total.",
+    "id": "q-11",
+    "options": [
+      "270 cm²",
+      "195 cm²",
+      "255 cm²",
+      "300 cm²",
+      "540 cm²"
+    ],
+    "question": "Um chapéu de festa em forma de cone reto tem raio da base de 5 cm e geratriz de 13 cm. Usando π = 3, a área total do cone, incluindo a base, é de:",
+    "topic": "Cone: geratriz e área total"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "A capacidade total é V = 8 · 4 · 1,5 = 48 m³. Oitenta por cento disso é 0,8 · 48 = 38,4 m³, e como 1 m³ = 1000 L, são necessários 38.400 L. O valor 48.000 L ignora o limite de 80%. O valor 9.600 L corresponde aos 20% que ficarão vazios. O valor 38,4 L esquece a conversão de metros cúbicos para litros, e 32.000 L usa só a área do fundo, 8 · 4 = 32 m², como se fosse volume.",
+    "id": "q-12",
+    "options": [
+      "48.000 L",
+      "38.400 L",
+      "9.600 L",
+      "38,4 L",
+      "32.000 L"
+    ],
+    "question": "Uma piscina em forma de paralelepípedo mede 8 m de comprimento, 4 m de largura e 1,5 m de profundidade. Para o uso, ela será enchida até 80% de sua capacidade total. A quantidade de água necessária, em litros, é de:",
+    "topic": "Capacidade e porcentagem"
   }
 ]
