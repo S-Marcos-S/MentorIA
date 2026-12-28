@@ -292,7 +292,22 @@ fun englishNextCefrThreshold(masteredWords: Int): Int = when {
     else -> 500
 }
 
+/**
+ * A word counts as mastered on the home card when it has objective
+ * evidence (2+ correct answers, more right than wrong) or when the
+ * student self-assessed it 4-5 at the end of the lesson (provisional
+ * mastery, consolidated later by spaced review). Without the
+ * provisional side, finishing a lesson never moved the card, because
+ * lesson completion only records the self-assessment.
+ */
+fun EnglishWordProgress.isMastered(): Boolean =
+    (correctCount >= 2 && correctCount > wrongCount) || selfScore >= 4
+
 fun EnglishProgress.masteredWordCount(): Int =
+    words.values.count { it.isMastered() }
+
+/** Objective-only mastery; this is what feeds the strict CEFR estimate. */
+fun EnglishProgress.objectiveMasteredWordCount(): Int =
     words.values.count { it.correctCount >= 2 && it.correctCount > it.wrongCount }
 
 /** Result of parsing words the student noted by hand (dictation/podcast). */

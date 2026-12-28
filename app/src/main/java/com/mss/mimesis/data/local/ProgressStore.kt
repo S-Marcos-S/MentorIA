@@ -287,6 +287,7 @@ class ProgressStore(
                     existing.nextReviewAtMillis
                 },
                 intervalDays = if (existing.intervalDays == 0) 1 else existing.intervalDays,
+                lastReviewedAtMillis = now,
             )
         }
         current.copy(english = current.english.copy(words = words))

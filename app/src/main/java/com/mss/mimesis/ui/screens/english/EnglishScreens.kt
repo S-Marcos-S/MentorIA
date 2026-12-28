@@ -91,6 +91,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
@@ -119,7 +122,9 @@ import com.mss.mimesis.data.model.EnglishNode
 import com.mss.mimesis.data.model.EnglishWord
 import com.mss.mimesis.data.model.englishCefrLevel
 import com.mss.mimesis.data.model.englishNextCefrThreshold
+import com.mss.mimesis.data.model.isMastered
 import com.mss.mimesis.data.model.masteredWordCount
+import com.mss.mimesis.data.model.objectiveMasteredWordCount
 import com.mss.mimesis.data.model.parseNotedEnglishWords
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.screens.GlassBarBottomPadding
@@ -420,14 +425,31 @@ fun EnglishHomeScreen(
 ) {
     val course = rememberEnglishCourse()
     val progress by viewModel.progress.collectAsState()
+    // Recalculate the time-based cards whenever the student comes back
+    // to this screen (finishing a lesson, a challenge or a review):
+    // progress itself is reactive via the StateFlow above, but "now"
+    // would otherwise stay frozen at first composition when the tab
+    // composition is preserved.
+    var resumeTick by remember { mutableIntStateOf(0) }
+    val lifecycleOwner = LocalLifecycleOwner.current
+    DisposableEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME) resumeTick++
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+    }
     val english = progress.english
     val mastered = english.masteredWordCount()
-    val cefr = englishCefrLevel(mastered)
-    val nextThreshold = englishNextCefrThreshold(mastered)
-    val now = System.currentTimeMillis()
+    // CEFR stays strict: objective evidence only, never self-assessment.
+    val objectiveMastered = english.objectiveMasteredWordCount()
+    val cefr = englishCefrLevel(objectiveMastered)
+    val nextThreshold = englishNextCefrThreshold(objectiveMastered)
+    val now = remember(progress, resumeTick) { System.currentTimeMillis() }
     val weekAgo = now - 7L * 24 * 60 * 60 * 1000
     val masteredThisWeek = english.words.values.count {
-        it.correctCount >= 2 && it.lastReviewedAtMillis >= weekAgo
+        it.isMastered() &&
+            maxOf(it.firstSeenAtMillis, it.lastReviewedAtMillis) >= weekAgo
     }
     val reviewToday = english.words.values.count {
         it.nextReviewAtMillis in 1..now
@@ -472,7 +494,7 @@ fun EnglishHomeScreen(
                     color = Gold,
                     modifier = Modifier.weight(1f),
                     progress = if (nextThreshold > 0) {
-                        mastered.toFloat() / nextThreshold
+                        objectiveMastered.toFloat() / nextThreshold
                     } else {
                         1f
                     },

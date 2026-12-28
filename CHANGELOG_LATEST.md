@@ -1,4 +1,3 @@
-# Novidades da versão 0.1.69
+# Novidades da versão 0.1.70
 
-- **Perfil completo**: tela nova para conta conectada e para visitante, conforme o desenho aprovado.
-- **Texto completo no card de sincronização**: "Progresso salvo" e o estado da sincronização não aparecem mais cortados.
+- **Cards do inglês atualizados**: ao concluir uma aula, desafio ou revisão e voltar à tela inicial do inglês, Palavras dominadas, nível e Revisão de hoje já mostram os valores novos, sem precisar fechar e reabrir o app.
