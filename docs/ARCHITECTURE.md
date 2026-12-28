@@ -20,10 +20,10 @@ O aplicativo adota o modelo **Offline-First com conteúdo no Cloudflare R2 e res
 - **Persistência Local:** Armazenamento atômico por aula em `filesDir/offline_lessons/<lessonId>/` + progresso/SRS/preferências em `filesDir/user_progress.json`
 - **CI/CD:** GitHub Actions (`.github/workflows/build.yml` para testes unitários + APK/Releases e `.github/workflows/update-content-manifest.yml` para indexação automática de novas aulas)
 
-## Estrutura de Pacotes (`com.mimesis.app`)
+## Estrutura de Pacotes (`com.mss.mimesis`)
 
 ```text
-app/src/main/java/com/mimesis/app/
+app/src/main/java/com/mss/mimesis/
 ├── MentorIaApplication.kt             # Inicialização do AppContainer (injeção de dependências leve)
 ├── MainActivity.kt                    # Activity principal edge-to-edge + aplicação de tema dinâmico (AMOLED/Claro)
 ├── data/

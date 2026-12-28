@@ -9,19 +9,19 @@
     kotlinx.serialization.KSerializer serializer(...);
 }
 
--keep,includedescriptorclasses class com.mimesis.app.data.model.**$$serializer { *; }
--keepclassmembers class com.mimesis.app.data.model.** {
+-keep,includedescriptorclasses class com.mss.mimesis.data.model.**$$serializer { *; }
+-keepclassmembers class com.mss.mimesis.data.model.** {
     *** Companion;
 }
--keepclasseswithmembers class com.mimesis.app.data.model.** {
+-keepclasseswithmembers class com.mss.mimesis.data.model.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 
--keep,includedescriptorclasses class com.mimesis.app.data.update.**$$serializer { *; }
--keepclassmembers class com.mimesis.app.data.update.** {
+-keep,includedescriptorclasses class com.mss.mimesis.data.update.**$$serializer { *; }
+-keepclassmembers class com.mss.mimesis.data.update.** {
     *** Companion;
 }
--keepclasseswithmembers class com.mimesis.app.data.update.** {
+-keepclasseswithmembers class com.mss.mimesis.data.update.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 

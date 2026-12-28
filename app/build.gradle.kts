@@ -23,15 +23,15 @@ val gitBranchName: String = providers.environmentVariable("GITHUB_REF_NAME").orN
 val contentBranch: String = if (gitBranchName == "test") "test" else "main"
 
 android {
-    namespace = "com.mimesis.app"
+    namespace = "com.mss.mimesis"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.mimesis.app"
+        applicationId = "com.mss.mimesis"
         minSdk = 26
         targetSdk = 35
-        versionCode = 61
-        versionName = "0.1.61"
+        versionCode = 62
+        versionName = "0.1.62"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
