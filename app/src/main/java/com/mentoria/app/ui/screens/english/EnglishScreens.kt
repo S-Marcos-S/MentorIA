@@ -112,6 +112,7 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
@@ -689,36 +690,20 @@ private fun NodeCircle(
     onClick: () -> Unit,
 ) {
     val (color, icon, size) = when (node.type) {
-        "minigame" -> Triple(Purple, Icons.Rounded.SportsEsports, 56.dp)
-        "dictation" -> Triple(Orange, Icons.Rounded.Edit, 60.dp)
-        "podcast" -> Triple(Teal, Icons.Rounded.Podcasts, 60.dp)
-        "video" -> Triple(Coral, Icons.Rounded.PlayArrow, 60.dp)
-        "exam" -> Triple(Color(0xFFF2A65A), Icons.Rounded.TrackChanges, 60.dp)
-        "challenge" -> Triple(Gold, Icons.Rounded.EmojiEvents, 64.dp)
-        else -> Triple(Blue, Icons.AutoMirrored.Rounded.MenuBook, 64.dp)
+        "minigame" -> Triple(Purple, Icons.Rounded.SportsEsports, 52.dp)
+        "dictation" -> Triple(Orange, Icons.Rounded.Edit, 56.dp)
+        "podcast" -> Triple(Teal, Icons.Rounded.Podcasts, 56.dp)
+        "video" -> Triple(Coral, Icons.Rounded.PlayArrow, 56.dp)
+        "exam" -> Triple(Color(0xFFF2A65A), Icons.Rounded.TrackChanges, 56.dp)
+        "challenge" -> Triple(Gold, Icons.Rounded.EmojiEvents, 58.dp)
+        else -> Triple(Blue, Icons.AutoMirrored.Rounded.MenuBook, 58.dp)
     }
     val bg = if (completed || isNext) color else color.copy(alpha = 0.35f)
+    Box(modifier = Modifier.width(176.dp)) {
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = Modifier.width(128.dp),
+        modifier = Modifier.fillMaxWidth(),
     ) {
-        if (isNext) {
-            Box(
-                modifier = Modifier
-                    .clip(RoundedCornerShape(10.dp))
-                    .background(color)
-                    .padding(horizontal = 10.dp, vertical = 4.dp),
-            ) {
-                Text(
-                    "Você está aqui",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = Color.White,
-                    maxLines = 1,
-                    softWrap = false,
-                )
-            }
-            Spacer(Modifier.height(6.dp))
-        }
         Box(
             modifier = Modifier
                 .size(size)
@@ -746,10 +731,32 @@ private fun NodeCircle(
             node.title,
             style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.onBackground,
-            maxLines = 1,
-            softWrap = false,
-            overflow = TextOverflow.Ellipsis,
+            textAlign = TextAlign.Center,
+            maxLines = 2,
+            softWrap = true,
+            overflow = TextOverflow.Visible,
+            modifier = Modifier.fillMaxWidth(),
         )
+    }
+    if (isNext) {
+        // Overlay badge: does not push the node down or widen row spacing.
+        Box(
+            modifier = Modifier
+                .align(Alignment.TopCenter)
+                .offset(y = (-14).dp)
+                .clip(RoundedCornerShape(10.dp))
+                .background(color)
+                .padding(horizontal = 10.dp, vertical = 4.dp),
+        ) {
+            Text(
+                "Você está aqui",
+                style = MaterialTheme.typography.labelSmall,
+                color = Color.White,
+                maxLines = 1,
+                softWrap = false,
+            )
+        }
+    }
     }
 }
 
@@ -788,7 +795,7 @@ fun EnglishLevelMapScreen(
         // linked by a dotted winding path, challenge at the top.
         item(key = "map") {
             val nodes = level?.nodes.orEmpty()
-            val rowHeight = 104.dp
+            val rowHeight = 100.dp
             val challengeNode = nodes.lastOrNull { it.type == "challenge" }
             Column(modifier = Modifier.fillMaxWidth()) {
                 if (challengeNode?.image != null) {
@@ -813,12 +820,21 @@ fun EnglishLevelMapScreen(
                     val widthPx = with(density) { maxWidth.toPx() }
                     val rowPx = with(density) { rowHeight.toPx() }
                     // Center of each node: alternate sides, climb bottom-up.
+                    fun fractionFor(index: Int): Float {
+                        // Gentle wave near the center, Duolingo-style: small
+                        // horizontal drift instead of edge-to-edge zigzag.
+                        val offsets = floatArrayOf(
+                            0f, -0.08f, -0.12f, -0.08f,
+                            0f, 0.08f, 0.12f, 0.08f,
+                        )
+                        return 0.5f + offsets[index % offsets.size]
+                    }
                     fun center(index: Int): Offset {
-                        val fraction = if (index % 2 == 0) 0.24f else 0.76f
+                        val fraction = fractionFor(index)
                         val rowFromTop = nodes.size - 1 - index
                         return Offset(
                             x = widthPx * fraction,
-                            y = rowPx * rowFromTop + rowPx * 0.42f,
+                            y = rowPx * rowFromTop + rowPx * 0.29f,
                         )
                     }
                     val pathColor = BlueLight.copy(alpha = 0.55f)
@@ -852,11 +868,11 @@ fun EnglishLevelMapScreen(
                         }
                     }
                     nodes.forEachIndexed { index, node ->
-                        val fraction = if (index % 2 == 0) 0.24f else 0.76f
+                        val fraction = fractionFor(index)
                         val rowFromTop = nodes.size - 1 - index
                         Box(
                             modifier = Modifier.offset(
-                                x = maxWidth * fraction - 64.dp,
+                                x = maxWidth * fraction - 88.dp,
                                 y = rowHeight * rowFromTop,
                             ),
                         ) {

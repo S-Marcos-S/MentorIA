@@ -1,5 +1,4 @@
-# Novidades da versão 0.1.49
+# Novidades da versão 0.1.50
 
-- Novo ícone do aplicativo: o livro aberto que forma a letra M de MentorIA, sobre o azul da marca.
-- Correção: o vídeo dos nós de vídeo do curso de Inglês agora carrega e toca dentro do aplicativo, com aviso de carregamento e opção de tentar de novo se a internet falhar.
-- Os blocos da trilha do Inglês ficaram mais próximos uns dos outros.
+- A trilha do Inglês ficou com os blocos mais próximos e o caminho em curva suave perto do centro, sem vai e vem de um lado para o outro.
+- Os títulos das aulas na trilha agora aparecem completos, quebrando em duas linhas quando necessário.
