@@ -14,6 +14,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.ContextCompat
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -131,6 +132,7 @@ private val Teal = Color(0xFF0E9F8A)
  * screen scrolls so the field rises above the IME instead of hiding
  * behind it. Pair with Modifier.imePadding() on the scrolling container.
  */
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun Modifier.keepVisibleAboveKeyboard(): Modifier {
     val requester = remember { BringIntoViewRequester() }
