@@ -1,3 +1,3 @@
-# Novidades da versão 0.1.67
+# Novidades da versão 0.1.68
 
-- **Perfil completo**: tela nova para conta conectada e para visitante, conforme o desenho aprovado — entrar ou criar conta, continuar com Google e progresso neste aparelho.
+- **Correção de fechamento inesperado**: tocar em um bloco ainda bloqueado da trilha de inglês não fecha mais o aplicativo; agora ele avisa qual bloco concluir primeiro. Os players de ditado e escuta também ficaram protegidos contra estados inválidos de áudio.

@@ -251,6 +251,10 @@ class EnglishAudioPlayer(private val context: Context) {
     }
 }
 
+/** Duration in ms, or 0 when the player is not prepared / already released. */
+private fun MediaPlayer.safeDurationMs(): Long =
+    runCatching { duration.toLong() }.getOrDefault(0L)
+
 @Composable
 fun rememberEnglishAudio(): EnglishAudioPlayer {
     val context = LocalContext.current
@@ -867,6 +871,8 @@ fun EnglishLevelMapScreen(
     val lessonCount = level?.nodes?.count { it.type == "lesson" } ?: 0
     val wordCount = level?.lessons?.sumOf { it.words.size } ?: 0
     val listState = rememberLazyListState()
+    var lockedNotice by remember { mutableStateOf<String?>(null) }
+    val nextTitle = level?.nodes?.firstOrNull { it.id == nextId }?.title
 
     // Open the list already scrolled to where the student stopped.
     LaunchedEffect(nextId, level?.nodes?.size) {
@@ -952,13 +958,38 @@ fun EnglishLevelMapScreen(
                 )
             }
         }
+        lockedNotice?.let { notice ->
+            item(key = "locked-notice") {
+                Text(
+                    notice,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(horizontal = 4.dp),
+                )
+            }
+        }
         items(level?.nodes.orEmpty(), key = { it.id }) { node ->
+            val isCompleted = node.id in completed
+            val isNext = node.id == nextId
             EnglishNodeCard(
                 node = node,
                 subtitle = englishNodeSubtitle(node, level),
-                completed = node.id in completed,
-                isNext = node.id == nextId,
-                onClick = { onOpenNode(levelNumber, node.id) },
+                completed = isCompleted,
+                isNext = isNext,
+                onClick = {
+                    if (isCompleted || isNext) {
+                        lockedNotice = null
+                        onOpenNode(levelNumber, node.id)
+                    } else {
+                        // Future node: never navigate into it early;
+                        // point the student at what comes first.
+                        lockedNotice = if (nextTitle != null) {
+                            "Conclua \"$nextTitle\" para desbloquear este bloco."
+                        } else {
+                            "Conclua os blocos anteriores para desbloquear este."
+                        }
+                    }
+                },
             )
         }
     }
@@ -2350,8 +2381,9 @@ fun EnglishPodcastScreen(
                 prepare()
             }
             if (isActive) {
-                if (prepared.duration > 0) {
-                    durationMs = prepared.duration.toLong()
+                val preparedDuration = prepared.safeDurationMs()
+                if (preparedDuration > 0) {
+                    durationMs = preparedDuration
                 }
                 player = prepared
             } else {
@@ -2370,8 +2402,9 @@ fun EnglishPodcastScreen(
         val mp = player
         mp?.setOnCompletionListener { completed ->
             playing = false
-            if (completed.duration > 0) {
-                positionMs = completed.duration.toLong()
+            val completedDuration = completed.safeDurationMs()
+            if (completedDuration > 0) {
+                positionMs = completedDuration
             }
         }
         onDispose {
@@ -2381,8 +2414,9 @@ fun EnglishPodcastScreen(
     }
     LaunchedEffect(player) {
         val mp = player
-        if (mp != null && mp.duration > 0) {
-            durationMs = mp.duration.toLong()
+        val mpDuration = mp?.safeDurationMs() ?: 0L
+        if (mpDuration > 0) {
+            durationMs = mpDuration
         }
         while (true) {
             val current = player
@@ -2825,19 +2859,23 @@ fun EnglishDictationScreen(
     var scrubbing by remember { mutableStateOf(false) }
 
     DisposableEffect(player) {
-        player?.setOnCompletionListener {
+        // Capture this instance: onDispose must release the player the
+        // effect was created for, never a newer one.
+        val mp = player
+        mp?.setOnCompletionListener {
             playing = false
             positionMs = durationMs
         }
         onDispose {
-            runCatching { player?.stop() }
-            player?.release()
+            runCatching { mp?.stop() }
+            runCatching { mp?.release() }
         }
     }
     LaunchedEffect(player) {
         val mp = player
-        if (mp != null && mp.duration > 0) {
-            durationMs = mp.duration.toLong()
+        val mpDuration = mp?.safeDurationMs() ?: 0L
+        if (mpDuration > 0) {
+            durationMs = mpDuration
         }
         while (true) {
             val current = player
@@ -2852,25 +2890,24 @@ fun EnglishDictationScreen(
     fun togglePlay() {
         val mp = player ?: return
         if (playing) {
-            mp.pause()
+            runCatching { mp.pause() }
             playing = false
         } else {
             if (durationMs > 0 && positionMs >= durationMs - 200) {
-                mp.seekTo(0)
+                runCatching { mp.seekTo(0) }
                 positionMs = 0
             }
             runCatching {
                 mp.playbackParams = PlaybackParams().setSpeed(speed)
-            }
-            mp.start()
-            playing = true
+                mp.start()
+            }.onSuccess { playing = true }
         }
     }
 
     fun seekBy(deltaMs: Long) {
         val mp = player ?: return
         val target = (positionMs + deltaMs).coerceIn(0L, durationMs.coerceAtLeast(0L))
-        mp.seekTo(target.toInt())
+        runCatching { mp.seekTo(target.toInt()) }
         positionMs = target
     }
 
@@ -2935,7 +2972,7 @@ fun EnglishDictationScreen(
                                 positionMs = (fraction * durationMs).toLong()
                             },
                             onValueChangeFinished = {
-                                player?.seekTo(positionMs.toInt())
+                                runCatching { player?.seekTo(positionMs.toInt()) }
                                 scrubbing = false
                             },
                             colors = SliderDefaults.colors(
