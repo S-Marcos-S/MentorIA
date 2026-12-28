@@ -38439,6 +38439,62 @@
           "id": "eng-l3-m1",
           "type": "minigame",
           "title": "Minigame · Ouça e escolha"
+        },
+        {
+          "id": "eng-l3-a4",
+          "type": "lesson",
+          "title": "Aula 4 · Estudo"
+        },
+        {
+          "id": "eng-l3-a4-escrita",
+          "type": "dictation",
+          "title": "Desafio · Estudo",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "My brother and I are students at the same school. I love history, English, and music, and I am very good at reading long books. My brother likes math and science, and he is good at answering difficult questions in class. Every afternoon, we do our homework at the kitchen table. Tomorrow we have an important science exam at nine o'clock. Studying at the public library is a great idea, and sport is healthy every day.",
+            "transcriptWords": [],
+            "translationPt": "Meu irmão e eu somos estudantes na mesma escola. Eu amo história, inglês e música, e sou muito bom em ler livros compridos. Meu irmão gosta de matemática e ciências, e é bom em responder questões difíceis na aula. Toda tarde, fazemos nossa lição de casa na mesa da cozinha. Amanhã temos uma prova importante de ciências às nove em ponto. Estudar na biblioteca pública é uma ótima ideia, e esporte é saudável todos os dias."
+          }
+        },
+        {
+          "id": "eng-l3-a5",
+          "type": "lesson",
+          "title": "Aula 5 · Escola em ação"
+        },
+        {
+          "id": "eng-l3-a5-escrita",
+          "type": "dictation",
+          "title": "Desafio · Escola em ação",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "Clara loves her English lessons at school. Her teacher is very polite and teaches every subject with easy examples. On Clara's desk, there is a big notebook, a blue pen, a yellow pencil, and some white paper. Today the class is reading page fifteen and writing short sentences. Clara wants to learn a lot of new words because there is a test on Friday. She would like to teach Portuguese abroad one day!",
+            "transcriptWords": [],
+            "translationPt": "Clara ama suas aulas de inglês na escola. O professor dela é muito educado e ensina cada matéria com exemplos fáceis. Na carteira da Clara, há um caderno grande, uma caneta azul, um lápis amarelo e um pouco de papel branco. Hoje a turma está lendo a página quinze e escrevendo frases curtas. Clara quer aprender muitas palavras novas porque há um teste na sexta-feira. Ela gostaria de ensinar português no exterior um dia!"
+          }
+        },
+        {
+          "id": "eng-l3-a6",
+          "type": "lesson",
+          "title": "Aula 6 · Lazer"
+        },
+        {
+          "id": "eng-l3-a6-escrita",
+          "type": "dictation",
+          "title": "Desafio · Lazer",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "On the weekend, my family loves resting at home and going to the park. My brother plays soccer every Saturday morning, and he loves watching big games on TV. My sister can sing and dance, and she is always singing happy songs in the living room. I can swim at the hotel pool, and I love taking photos with my camera. At night, our mother reads a funny story to the children, and we watch a good movie. There is a nice family picture on our wall.",
+            "transcriptWords": [],
+            "translationPt": "No fim de semana, minha família ama descansar em casa e ir ao parque. Meu irmão joga futebol todo sábado de manhã e ama assistir grandes partidas na TV. Minha irmã sabe cantar e dançar, e está sempre cantando músicas alegres na sala de estar. Eu sei nadar na piscina do hotel e amo tirar fotos com minha câmera. À noite, nossa mãe lê uma história engraçada para as crianças, e assistimos a um bom filme. Há uma bela foto de família na nossa parede."
+          }
+        },
+        {
+          "id": "eng-l3-m2",
+          "type": "minigame",
+          "title": "Minigame · Ouça e escolha"
         }
       ],
       "lessons": [
@@ -39260,6 +39316,857 @@
             "Oxford Learner's Dictionaries — verbetes de profissões e trabalho (A1)",
             "Conselho da Europa — CEFR Companion Volume, descritores Pré-A1/A1",
             "Raymond Murphy — Essential Grammar in Use (unidade de a/an com profissões)"
+          ]
+        },
+        {
+          "id": "eng-l3-a4",
+          "title": "Estudo",
+          "goal": "Falar de matérias escolares, aulas e habilidades nos estudos usando like + matéria e good at.",
+          "words": [
+            {
+              "id": "eng-l3-a4-math",
+              "en": "math",
+              "pronunciation": "mé[f]",
+              "translation": "matemática",
+              "example": "My brother is very good at math.",
+              "examplePronunciation": "mái B[r]Â-[d]e[r] íz VÉ-[r]i gúd ét mé[f].",
+              "exampleTranslation": "Meu irmão é muito bom em matemática.",
+              "mouthTip": "Boca aberta no é e ponta da língua entre os dentes soprando no th surdo; termo americano (no UK, maths).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-history",
+              "en": "history",
+              "pronunciation": "RÍS-tâ-[r]i",
+              "translation": "história",
+              "example": "I love history and reading old books.",
+              "examplePronunciation": "ái lâv RÍS-tâ-[r]i énd RÍ-din ôu[l]d búks.",
+              "exampleTranslation": "Eu amo história e ler livros antigos.",
+              "mouthTip": "Sopro leve no h inicial e força na primeira sílaba (RÍS).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-science",
+              "en": "science",
+              "pronunciation": "SÁI-âns",
+              "translation": "ciência / ciências",
+              "example": "We have science class on Tuesday.",
+              "examplePronunciation": "uí rév SÁI-âns k[l]és ón TÚZ-dêi.",
+              "exampleTranslation": "Nós temos aula de ciências na terça-feira.",
+              "mouthTip": "Força em SÁI e s final audível (SÁI-âns).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-music",
+              "en": "music",
+              "pronunciation": "MIÚ-zik",
+              "translation": "música",
+              "example": "She loves listening to music at home.",
+              "examplePronunciation": "xi lâvz LÍ-sâ-nin tu MIÚ-zik ét rôum.",
+              "exampleTranslation": "Ela ama ouvir música em casa.",
+              "mouthTip": "Força em MIÚ com z vibrado na segunda sílaba (MIÚ-zik).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-sport",
+              "en": "sport",
+              "pronunciation": "spó[r]t",
+              "translation": "esporte",
+              "example": "Walking in the park is a healthy sport.",
+              "examplePronunciation": "UÓ-kin in [d]â pá[r]k íz â RÉ[l]-[f]i spó[r]t.",
+              "exampleTranslation": "Caminhar no parque é um esporte saudável.",
+              "mouthTip": "Comece direto no s (sem is-pórt) e enrole o r antes do t.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-exam",
+              "en": "exam",
+              "pronunciation": "ig-ZÉM",
+              "translation": "prova / exame",
+              "example": "I am worried because we have an exam tomorrow.",
+              "examplePronunciation": "ái êm UÊ-[r]id bi-KÓZ uí rév én ig-ZÉM tu-MÓ-[r]ôu.",
+              "exampleTranslation": "Estou preocupado porque temos uma prova amanhã.",
+              "mouthTip": "Força na segunda sílaba (ZÉM), com z vibrado e boca aberta.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-homework",
+              "en": "homework",
+              "pronunciation": "RÔUM-uê[r]k",
+              "translation": "lição de casa / tarefa",
+              "example": "I always do my homework in the afternoon.",
+              "examplePronunciation": "ái Ó[l]-uêiz du mái RÔUM-uê[r]k in [d]i éf-te[r]-NÚN.",
+              "exampleTranslation": "Eu sempre faço minha lição de casa à tarde.",
+              "mouthTip": "Sopro no h e lábios arredondados em uê[r]k; em inglês homework é incontável (sem -s).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-question",
+              "en": "question",
+              "pronunciation": "KUÉS-tchân",
+              "translation": "pergunta / questão",
+              "example": "Can I ask a question, teacher?",
+              "examplePronunciation": "kén ái ésk â KUÉS-tchân, TÍ-tche[r]?",
+              "exampleTranslation": "Posso fazer uma pergunta, professor?",
+              "mouthTip": "Lábios arredondados em KUÉS e tion pronunciado como tchân.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-idea",
+              "en": "idea",
+              "pronunciation": "ai-DÍ-â",
+              "translation": "ideia",
+              "example": "That is a very good idea!",
+              "examplePronunciation": "[d]ét íz â VÉ-[r]i gud ai-DÍ-â!",
+              "exampleTranslation": "Essa é uma ideia muito boa!",
+              "mouthTip": "Força na segunda sílaba (DÍ).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-class",
+              "en": "class",
+              "pronunciation": "k[l]és",
+              "translation": "aula / turma",
+              "example": "Our English class starts at eight o'clock.",
+              "examplePronunciation": "ÁU-e[r] ÍN-g[l]ix k[l]és stá[r]ts ét êit â-K[l]ÓK.",
+              "exampleTranslation": "Nossa aula de inglês começa às oito em ponto.",
+              "mouthTip": "Boca aberta no é e s final audível (k[l]és).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a4-good-at",
+              "en": "good at",
+              "pronunciation": "gúd ét",
+              "translation": "bom em / boa em",
+              "example": "She is good at science and English.",
+              "examplePronunciation": "xi íz gúd ét SÁI-âns énd ÍN-g[l]ix.",
+              "exampleTranslation": "Ela é boa em ciências e inglês.",
+              "mouthTip": "Na fala natural, o d de good liga no a de at: gú-dét.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Falar de matérias e habilidades: like + matéria e good at",
+            "intro": "Para dizer de qual matéria você gosta, usamos like direto antes do nome da matéria (sem o artigo the). Para dizer no que alguém é bom, usamos be + good at + matéria ou verbo com -ing.",
+            "rows": [
+              {
+                "en": "I like history and music.",
+                "pronunciation": "ái láik RÍS-tâ-[r]i énd MIÚ-zik.",
+                "translation": "Eu gosto de história e música. (sem the)",
+                "audio": ""
+              },
+              {
+                "en": "He is good at math.",
+                "pronunciation": "rí íz gúd ét mé[f].",
+                "translation": "Ele é bom em matemática. (good at + matéria)",
+                "audio": ""
+              },
+              {
+                "en": "She is good at cooking.",
+                "pronunciation": "xi íz gúd ét KÚ-kin.",
+                "translation": "Ela é boa em cozinhar. (good at + verbo-ing)",
+                "audio": ""
+              },
+              {
+                "en": "I have a lot of homework today.",
+                "pronunciation": "ái rév â LÓT âv RÔUM-uê[r]k tu-DÊI.",
+                "translation": "Eu tenho muita lição de casa hoje. (homework sem -s)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não traduza \"bom em\" com in nem coloque homework no plural: diga good at math e my homework, nunca ~~good in math~~ nem ~~my homeworks~~.",
+            "example": {
+              "en": "My cousin is very good at science, and she always helps me with my homework.",
+              "pronunciation": "mái KÂ-zân íz VÉ-[r]i gúd ét SÁI-âns, énd xi Ó[l]-uêiz ré[l]ps mí uí[f] mái RÔUM-uê[r]k.",
+              "translation": "Minha prima é muito boa em ciências, e ela sempre me ajuda com minha lição de casa.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Preposição certa com good",
+              "sentence": "My sister is very good ___ music.",
+              "pronunciation": "mái SÍS-te[r] íz VÉ-[r]i gúd ___ MIÚ-zik.",
+              "translation": "Minha irmã é muito boa em música.",
+              "options": [
+                "in",
+                "at",
+                "on"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Em inglês a combinação fixa é sempre good at.",
+              "feedbackWrong": "Diferente do português (bom em), em inglês usamos sempre good at."
+            },
+            {
+              "title": "Good at + verbo",
+              "sentence": "Pedro is good at ___ English sentences.",
+              "pronunciation": "PÊ-dro íz gúd ét ___ ÍN-g[l]ix SÊN-tân-siz.",
+              "translation": "Pedro é bom em escrever frases em inglês.",
+              "options": [
+                "writing",
+                "write",
+                "writes"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Depois da preposição at, o verbo entra com -ing: good at writing.",
+              "feedbackWrong": "Após good at, qualquer verbo precisa terminar em -ing: writing."
+            },
+            {
+              "title": "Substantivo incontável",
+              "sentence": "We have a lot of ___ for Monday.",
+              "pronunciation": "uí rév â LÓT âv ___ fó[r] MÂN-dêi.",
+              "translation": "Nós temos muita lição de casa para segunda-feira.",
+              "options": [
+                "homeworks",
+                "a homework",
+                "homework"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Homework é incontável em inglês e nunca leva a nem -s.",
+              "feedbackWrong": "Homework não tem plural em inglês: a lot of homework."
+            },
+            {
+              "title": "Escolha a palavra certa",
+              "sentence": "Can I ask a ___ in this math class?",
+              "pronunciation": "kén ái ésk â ___ in [d]ís mé[f] k[l]és?",
+              "translation": "Posso fazer uma pergunta nesta aula de matemática?",
+              "options": [
+                "sport",
+                "question",
+                "class"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Ask a question significa fazer uma pergunta.",
+              "feedbackWrong": "Fazer uma pergunta em inglês é ask a question."
+            }
+          ],
+          "dialogue": {
+            "title": "Estudando para a prova",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Hi, Ana! Are you studying for the science exam?",
+                "pronunciation": "rái, Á-na! á[r] iú STÂ-di-in fó[r] [d]â SÁI-âns ig-ZÉM?",
+                "translation": "Oi, Ana! Você está estudando para a prova de ciências?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes, and I also have math homework for class tomorrow.",
+                "pronunciation": "iés, énd ái Ó[l]-sôu rév mé[f] RÔUM-uê[r]k fó[r] k[l]és tu-MÓ-[r]ôu.",
+                "translation": "Sim, e eu também tenho lição de matemática para a aula amanhã.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "You are very smart! Are you good at math?",
+                "pronunciation": "iú á[r] VÉ-[r]i smá[r]t! á[r] iú gúd ét mé[f]?",
+                "translation": "Você é muito inteligente! Você é boa em matemática?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "I like history and music more, but I can answer easy math questions.",
+                "pronunciation": "ái láik RÍS-tâ-[r]i énd MIÚ-zik mó[r], bât ái kén ÉN-se[r] Í-zi mé[f] KUÉS-tchânz.",
+                "translation": "Eu gosto mais de história e música, mas consigo responder questões fáceis de matemática.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Good idea: we can study at the library at two o'clock!",
+                "pronunciation": "gud ai-DÍ-â: uí kén STÂ-di ét [d]â LÁI-b[r]é-[r]i ét tú â-K[l]ÓK!",
+                "translation": "Boa ideia: podemos estudar na biblioteca às duas em ponto!",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora fala de matérias, provas e habilidades com like e good at. Desafio: diga em voz alta 2 matérias ou atividades em que você é bom usando I am good at...",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e good at + -ing",
+            "Oxford Learner's Dictionaries — verbetes escolares (math US vs maths UK; homework incontável)",
+            "Conselho da Europa — CEFR Companion Volume, descritores Pré-A1/A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de preposições após adjetivos: good at)"
+          ]
+        },
+        {
+          "id": "eng-l3-a5",
+          "title": "Escola em ação",
+          "goal": "Falar de materiais escolares, ensino e desejos usando want to e would like to.",
+          "words": [
+            {
+              "id": "eng-l3-a5-lesson",
+              "en": "lesson",
+              "pronunciation": "LÉ-sân",
+              "translation": "lição / aula",
+              "example": "Today's English lesson is very easy.",
+              "examplePronunciation": "tu-DÊIZ ÍN-g[l]ix LÉ-sân íz VÉ-[r]i Í-zi.",
+              "exampleTranslation": "A lição de inglês de hoje é muito fácil.",
+              "mouthTip": "Força na primeira sílaba (LÉ-sân).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-test",
+              "en": "test",
+              "pronunciation": "tést",
+              "translation": "teste / prova curta",
+              "example": "We have a short math test on Friday.",
+              "examplePronunciation": "uí rév â xó[r]t mé[f] tést ón F[r]ÁI-dêi.",
+              "exampleTranslation": "Nós temos um teste curto de matemática na sexta-feira.",
+              "mouthTip": "Deixe o s e o t finais audíveis (tést).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-learn",
+              "en": "learn",
+              "pronunciation": "lê[r]n",
+              "translation": "aprender",
+              "example": "I want to learn ten new words every day.",
+              "examplePronunciation": "ái uónt tu lê[r]n tén niú uê[r]dz ÉV-[r]i dêi.",
+              "exampleTranslation": "Eu quero aprender dez palavras novas todos os dias.",
+              "mouthTip": "Enrole o r na vogal fechada ê antes do n (lê[r]n).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-teach",
+              "en": "teach",
+              "pronunciation": "títch",
+              "translation": "ensinar",
+              "example": "My aunt teaches history at a public school.",
+              "examplePronunciation": "mái ént TÍ-tchiz RÍS-tâ-[r]i ét â PÂ-b[l]ik skú[l].",
+              "exampleTranslation": "Minha tia ensina história em uma escola pública.",
+              "mouthTip": "I longo + tch firme no final (títch).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-subject",
+              "en": "subject",
+              "pronunciation": "SÂB-djékt",
+              "translation": "matéria (escolar) / assunto",
+              "example": "Science is an important subject.",
+              "examplePronunciation": "SÁI-âns íz én im-PÓ[r]-tânt SÂB-djékt.",
+              "exampleTranslation": "Ciências é uma matéria importante.",
+              "mouthTip": "Força na primeira sílaba (SÂB) e kt audível no fim.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-notebook",
+              "en": "notebook",
+              "pronunciation": "NÔUT-buk",
+              "translation": "caderno",
+              "example": "I write new sentences in my notebook.",
+              "examplePronunciation": "ái [r]áit niú SÊN-tân-siz in mái NÔUT-buk.",
+              "exampleTranslation": "Eu escrevo frases novas no meu caderno.",
+              "mouthTip": "Lábios arredondados em NÔUT e u curto em buk; significa caderno (não laptop).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-pencil",
+              "en": "pencil",
+              "pronunciation": "PÊN-sâ[l]",
+              "translation": "lápis",
+              "example": "Could you give me a pencil, please?",
+              "examplePronunciation": "kúd iú gív mí â PÊN-sâ[l], p[l]íz?",
+              "exampleTranslation": "Você poderia me dar um lápis, por favor?",
+              "mouthTip": "Força em PÊN e l escuro no final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-pen",
+              "en": "pen",
+              "pronunciation": "pên",
+              "translation": "caneta",
+              "example": "There is a blue pen on my desk.",
+              "examplePronunciation": "[d]é[r] íz â b[l]ú pên ón mái désk.",
+              "exampleTranslation": "Há uma caneta azul sobre a minha escrivaninha.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-paper",
+              "en": "paper",
+              "pronunciation": "PÊI-pe[r]",
+              "translation": "papel",
+              "example": "I want some white paper to write on.",
+              "examplePronunciation": "ái uónt sâm uáit PÊI-pe[r] tu [r]áit ón.",
+              "exampleTranslation": "Eu quero um pouco de papel branco para escrever.",
+              "mouthTip": "Força em PÊI e r final suave; quando é o material papel, é incontável (some paper).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-page",
+              "en": "page",
+              "pronunciation": "pêidj",
+              "translation": "página",
+              "example": "Open your book to page ten, please.",
+              "examplePronunciation": "ÔU-pân ió[r] búk tu pêidj tén, p[l]íz.",
+              "exampleTranslation": "Abra seu livro na página dez, por favor.",
+              "mouthTip": "Som suave de dj no final (pêidj).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a5-would-like",
+              "en": "would like",
+              "pronunciation": "uúd láik",
+              "translation": "gostaria (de)",
+              "example": "She would like to teach English abroad.",
+              "examplePronunciation": "xi uúd láik tu títch ÍN-g[l]ix â-B[r]ÓD.",
+              "exampleTranslation": "Ela gostaria de ensinar inglês no exterior.",
+              "mouthTip": "O l em would é totalmente mudo (uúd); funciona igual para todas as pessoas.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Expressar desejos: want to x would like to",
+            "intro": "Usamos want to + verbo para desejos diretos (eu quero aprender) e would like to + verbo para desejos ou pedidos mais educados (eu gostaria de aprender). Atenção: would nunca muda — nem com he, she ou it!",
+            "rows": [
+              {
+                "en": "I want to learn English.",
+                "pronunciation": "ái uónt tu lê[r]n ÍN-g[l]ix.",
+                "translation": "Eu quero aprender inglês. (want + to + verbo)",
+                "audio": ""
+              },
+              {
+                "en": "He wants to teach math.",
+                "pronunciation": "rí uónts tu títch mé[f].",
+                "translation": "Ele quer ensinar matemática. (he/she -> wants)",
+                "audio": ""
+              },
+              {
+                "en": "I would like to read page five.",
+                "pronunciation": "ái uúd láik tu [r]íd pêidj fáiv.",
+                "translation": "Eu gostaria de ler a página cinco. (forma polida)",
+                "audio": ""
+              },
+              {
+                "en": "She would like to buy a notebook.",
+                "pronunciation": "xi uúd láik tu bái â NÔUT-buk.",
+                "translation": "Ela gostaria de comprar um caderno. (sem -s em would)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não esqueça o to entre want / would like e o próximo verbo, nem coloque -s em would: diga She would like to learn, nunca ~~She woulds like learn~~ nem ~~I want learn~~.",
+            "example": {
+              "en": "I want to learn this subject, and I would like to ask two questions.",
+              "pronunciation": "ái uónt tu lê[r]n [d]ís SÂB-djékt, énd ái uúd láik tu ésk tú KUÉS-tchânz.",
+              "translation": "Eu quero aprender esta matéria, e eu gostaria de fazer duas perguntas.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Não esqueça o to",
+              "sentence": "We want ___ English every morning.",
+              "pronunciation": "uí uónt ___ ÍN-g[l]ix ÉV-[r]i MÓ[r]-nin.",
+              "translation": "Nós queremos aprender inglês toda manhã.",
+              "options": [
+                "learn",
+                "to learn",
+                "learning"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Entre want e o verbo seguinte colocamos sempre to: want to learn.",
+              "feedbackWrong": "Depois de want seguido de outro verbo, usamos to + verbo: want to learn."
+            },
+            {
+              "title": "Would like com terceira pessoa",
+              "sentence": "My brother ___ to buy a new pen at the bookstore.",
+              "pronunciation": "mái B[r]Â-[d]e[r] ___ tu bái â niú pên ét [d]â BÚK-stó[r].",
+              "translation": "Meu irmão gostaria de comprar uma caneta nova na livraria.",
+              "options": [
+                "would like",
+                "would likes",
+                "woulds like"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Would like nunca muda de forma, nem com he/she/it.",
+              "feedbackWrong": "Would é modal e nunca recebe -s, nem o verbo like depois dele: would like."
+            },
+            {
+              "title": "Evite o falso cognato",
+              "sentence": "I write the lesson with a pencil in my ___.",
+              "pronunciation": "ái [r]áit [d]â LÉ-sân uí[f] â PÊN-sâ[l] in mái ___.",
+              "translation": "Eu escrevo a lição a lápis no meu caderno.",
+              "options": [
+                "subject",
+                "test",
+                "notebook"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Notebook em inglês significa caderno.",
+              "feedbackWrong": "Caderno de papel em inglês é notebook."
+            },
+            {
+              "title": "Aprender ou ensinar?",
+              "sentence": "Good teachers ___ many subjects at school.",
+              "pronunciation": "gud TÍ-tche[r]z ___ MÉ-ni SÂB-djékts ét skú[l].",
+              "translation": "Bons professores ensinam muitas matérias na escola.",
+              "options": [
+                "learn",
+                "teach",
+                "open"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Professores ensinam (teach); alunos aprendem (learn).",
+              "feedbackWrong": "Ensinar em inglês é teach (learn é aprender)."
+            }
+          ],
+          "dialogue": {
+            "title": "Na sala de aula",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Good morning, class! Today we have a new English lesson.",
+                "pronunciation": "gud MÓ[r]-nin, k[l]és! tu-DÊI uí rév â niú ÍN-g[l]ix LÉ-sân.",
+                "translation": "Bom dia, turma! Hoje temos uma nova lição de inglês.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Teacher, which page do we open?",
+                "pronunciation": "TÍ-tche[r], uítch pêidj du uí ÔU-pân?",
+                "translation": "Professor, em qual página nós abrimos?",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Open your books to page twelve, and take a pen or a pencil and your notebook.",
+                "pronunciation": "ÔU-pân ió[r] búks tu pêidj tué[l]v, énd têik â pên ó[r] â PÊN-sâ[l] énd ió[r] NÔUT-buk.",
+                "translation": "Abram seus livros na página doze, e peguem uma caneta ou um lápis e o caderno.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Excuse me! I would like to ask a question. Do we have a test this week?",
+                "pronunciation": "ik-SKIÚZ mí! ái uúd láik tu ésk â KUÉS-tchân. du uí rév â tést [d]ís uík?",
+                "translation": "Com licença! Eu gostaria de fazer uma pergunta. Nós temos um teste esta semana?",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Yes, a short test on Friday! Don't feel worried; you can learn this subject!",
+                "pronunciation": "iés, â xó[r]t tést ón F[r]ÁI-dêi! dôunt fí[l] UÊ-[r]id; iú kén lê[r]n [d]ís SÂB-djékt!",
+                "translation": "Sim, um teste curto na sexta! Não fique preocupado; você consegue aprender esta matéria!",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Great! I want to get some paper and study every day.",
+                "pronunciation": "g[r]êit! ái uónt tu gét sâm PÊI-pe[r] énd STÂ-di ÉV-[r]i dêi.",
+                "translation": "Ótimo! Eu quero pegar um pouco de papel e estudar todos os dias.",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora usa want to e would like to com vocabulário de escola e estudos. Desafio: diga em voz alta 2 coisas que você quer aprender (I want to learn...) e 1 coisa que gostaria de fazer (I would like to...).",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e want to / would like to",
+            "Oxford Learner's Dictionaries — verbetes escolares (notebook, paper, teach vs learn)",
+            "Conselho da Europa — CEFR Companion Volume, descritores Pré-A1/A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de want to e would like to)"
+          ]
+        },
+        {
+          "id": "eng-l3-a6",
+          "title": "Lazer",
+          "goal": "Conversar sobre filmes, música, esportes e hobbies usando like/love + -ing e can de habilidade.",
+          "words": [
+            {
+              "id": "eng-l3-a6-movie",
+              "en": "movie",
+              "pronunciation": "MÚ-vi",
+              "translation": "filme",
+              "example": "We love watching funny movies on Saturday.",
+              "examplePronunciation": "uí lâv UÓ-tchin FÂ-ni MÚ-viz ón SÉ-te[r]-dêi.",
+              "exampleTranslation": "Nós amamos assistir filmes engraçados no sábado.",
+              "mouthTip": "Encoste os dentes superiores no lábio inferior no v (MÚ-vi); termo americano padrão.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a6-song",
+              "en": "song",
+              "pronunciation": "sóng",
+              "translation": "música / canção",
+              "example": "I know this famous English song!",
+              "examplePronunciation": "ái nôu [d]ís FÊI-mâs ÍN-g[l]ix sóng!",
+              "exampleTranslation": "Eu conheço esta música famosa em inglês!",
+              "mouthTip": "O ng final é um som nasal suave no fundo da boca — nunca pronuncie um g duro no fim.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a6-game",
+              "en": "game",
+              "pronunciation": "gêim",
+              "translation": "jogo / partida",
+              "example": "The children like playing games in the living room.",
+              "examplePronunciation": "[d]â TCHÍ[l]-d[r]ân láik P[l]ÊI-in gêimz in [d]â LÍ-vin [r]úm.",
+              "exampleTranslation": "As crianças gostam de jogar jogos na sala de estar.",
+              "mouthTip": "Feche os lábios no m final (gêim).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a6-soccer",
+              "en": "soccer",
+              "pronunciation": "SÁ-ke[r]",
+              "translation": "futebol (padrão US)",
+              "example": "They play soccer in the park on Sunday.",
+              "examplePronunciation": "[d]êi p[l]êi SÁ-ke[r] in [d]â pá[r]k ón SÂN-dêi.",
+              "exampleTranslation": "Eles jogam futebol no parque no domingo.",
+              "mouthTip": "Termo americano padrão para futebol (no UK se ouve football); r final suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a6-story",
+              "en": "story",
+              "pronunciation": "STÓ-[r]i",
+              "translation": "história (narrativa / conto)",
+              "example": "My grandmother tells funny stories.",
+              "examplePronunciation": "mái GRÉND-mâ-[d]e[r] té[l]z FÂ-ni STÓ-[r]iz.",
+              "exampleTranslation": "Minha avó conta histórias engraçadas.",
+              "mouthTip": "Comece direto no s (sem is-tóri); story é conto/narrativa (history é a matéria História).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a6-dance",
+              "en": "dance",
+              "pronunciation": "déns",
+              "translation": "dançar / dança",
+              "example": "She loves dancing at parties!",
+              "examplePronunciation": "xi lâvz DÉN-sin ét PÁ[r]-tiz!",
+              "exampleTranslation": "Ela ama dançar em festas!",
+              "mouthTip": "Boca aberta no é e s final audível (déns).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a6-sing",
+              "en": "sing",
+              "pronunciation": "síng",
+              "translation": "cantar",
+              "example": "Can you sing this song?",
+              "examplePronunciation": "kén iú síng [d]ís sóng?",
+              "exampleTranslation": "Você consegue cantar esta canção?",
+              "mouthTip": "Termine no som nasal suave de ng, sem soltar um g extra no final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a6-swim",
+              "en": "swim",
+              "pronunciation": "suím",
+              "translation": "nadar",
+              "example": "He can swim in the pool and in the sea.",
+              "examplePronunciation": "rí kén suím in [d]â pú[l] énd in [d]â sí.",
+              "exampleTranslation": "Ele sabe nadar na piscina e no mar.",
+              "mouthTip": "Comece direto no s arredondando os lábios no w (suím).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a6-photo",
+              "en": "photo",
+              "pronunciation": "FÔU-tôu",
+              "translation": "foto",
+              "example": "I take a lot of photos with my camera.",
+              "examplePronunciation": "ái têik â LÓT âv FÔU-tôuz uí[f] mái KÉM-[r]â.",
+              "exampleTranslation": "Eu tiro muitas fotos com minha câmera.",
+              "mouthTip": "Ph tem som de f; lábios arredondados nos dois ôu.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a6-picture",
+              "en": "picture",
+              "pronunciation": "PÍK-tche[r]",
+              "translation": "imagem / foto / quadro",
+              "example": "There is a beautiful picture on the living room wall.",
+              "examplePronunciation": "[d]é[r] íz â BIÚ-ti-fâ[l] PÍK-tche[r] ón [d]â LÍ-vin [r]úm uó[l].",
+              "exampleTranslation": "Há um quadro bonito na parede da sala de estar.",
+              "mouthTip": "Força em PÍK e ture pronunciado tche[r].",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Lazer: like / love + -ing e habilidades com can",
+            "intro": "Para falar do que gostamos de fazer no lazer, usamos like / love + verbo com -ing (I love singing, dancing, watching movies). Para dizer o que sabemos fazer, usamos can + verbo base (I can swim, I can't sing). Note: em inglês \"tirar foto\" é take a photo (nunca make a photo).",
+            "rows": [
+              {
+                "en": "I love watching movies on the weekend.",
+                "pronunciation": "ái lâv UÓ-tchin MÚ-viz ón [d]â UÍK-end.",
+                "translation": "Eu amo assistir filmes no fim de semana. (love + -ing)",
+                "audio": ""
+              },
+              {
+                "en": "She likes singing and dancing.",
+                "pronunciation": "xi láiks SÍN-gin énd DÉN-sin.",
+                "translation": "Ela gosta de cantar e dançar. (sem g duro em sing)",
+                "audio": ""
+              },
+              {
+                "en": "He can swim, but he can't dance.",
+                "pronunciation": "rí kén suím, bât rí ként déns.",
+                "translation": "Ele sabe nadar, mas não sabe dançar. (can + verbo base)",
+                "audio": ""
+              },
+              {
+                "en": "Can I take a photo here?",
+                "pronunciation": "kén ái têik â FÔU-tôu rí[r]?",
+                "translation": "Posso tirar uma foto aqui? (take a photo / picture)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não use make para fotos nem confunda history (História, matéria) com story (história/conto): diga take a photo e a funny story, nunca ~~make a photo~~ nem ~~a funny history~~.",
+            "example": {
+              "en": "My friends love playing soccer, and I like taking photos of the game.",
+              "pronunciation": "mái f[r]êndz lâv P[l]ÊI-in SÁ-ke[r], énd ái láik TÊI-kin FÔU-tôuz âv [d]â gêim.",
+              "translation": "Meus amigos amam jogar futebol, e eu gosto de tirar fotos da partida.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Tirar foto em inglês",
+              "sentence": "Can you ___ a photo of our family near the beach?",
+              "pronunciation": "kén iú ___ â FÔU-tôu âv ÁU-e[r] FÉ-mâ-li ní[r] [d]â bítch?",
+              "translation": "Você pode tirar uma foto da nossa família perto da praia?",
+              "options": [
+                "make",
+                "take",
+                "do"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Em inglês tirar foto é sempre take a photo (ou take a picture).",
+              "feedbackWrong": "A combinação natural em inglês é take a photo (nunca make a photo)."
+            },
+            {
+              "title": "History ou story?",
+              "sentence": "He is reading a funny ___ to his children.",
+              "pronunciation": "rí íz RÍ-din â FÂ-ni ___ tu ríz TCHÍ[l]-d[r]ân.",
+              "translation": "Ele está lendo uma história engraçada para os filhos dele.",
+              "options": [
+                "story",
+                "history",
+                "song"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Para narrativa ou conto usamos story (history é a disciplina História).",
+              "feedbackWrong": "Conto ou narrativa para ler para crianças é story."
+            },
+            {
+              "title": "Like + verbo-ing",
+              "sentence": "My parents love ___ to old songs.",
+              "pronunciation": "mái PÉ-[r]ânts lâv ___ tu ôu[l]d sóngz.",
+              "translation": "Meus pais amam dançar ao som de músicas antigas.",
+              "options": [
+                "dance",
+                "dances",
+                "dancing"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Depois de love usamos o verbo com -ing: love dancing.",
+              "feedbackWrong": "Love para gostos gerais pede verbo com -ing: dancing."
+            },
+            {
+              "title": "Habilidade com can",
+              "sentence": "My son can ___ in the pool!",
+              "pronunciation": "mái sân kén ___ in [d]â pú[l]!",
+              "translation": "Meu filho sabe nadar na piscina!",
+              "options": [
+                "swimming",
+                "swim",
+                "to swim"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Depois de can usamos o verbo na forma base, sem -ing e sem to: can swim.",
+              "feedbackWrong": "Can vem sempre seguido direto do verbo base: can swim."
+            }
+          ],
+          "dialogue": {
+            "title": "O que você faz no sábado?",
+            "audio": "",
+            "lines": [
+              {
+                "en": "What do you like doing on Saturday, Pedro?",
+                "pronunciation": "uót du iú láik DÚ-in ón SÉ-te[r]-dêi, PÊ-dro?",
+                "translation": "O que você gosta de fazer no sábado, Pedro?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "I love playing soccer with my friends in the morning and watching a movie at night.",
+                "pronunciation": "ái lâv P[l]ÊI-in SÁ-ke[r] uí[f] mái f[r]êndz in [d]â MÓ[r]-nin énd UÓ-tchin â MÚ-vi ét náit.",
+                "translation": "Eu amo jogar futebol com meus amigos de manhã e assistir a um filme à noite.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Nice! Can you swim or dance?",
+                "pronunciation": "náis! kén iú suím ó[r] déns?",
+                "translation": "Legal! Você sabe nadar ou dançar?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "I can swim very fast, but I can't dance! And I hate singing in public.",
+                "pronunciation": "ái kén suím VÉ-[r]i fést, bât ái ként déns! énd ái rêit SÍN-gin in PÂ-b[l]ik.",
+                "translation": "Eu sei nadar muito rápido, mas não sei dançar! E odeio cantar em público.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "I love singing English songs and taking pictures in the park.",
+                "pronunciation": "ái lâv SÍN-gin ÍN-g[l]ix sóngz énd TÊI-kin PÍK-tche[r]z in [d]â pá[r]k.",
+                "translation": "Eu amo cantar músicas em inglês e tirar fotos no parque.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Great! Can you take a photo of our soccer game tomorrow?",
+                "pronunciation": "g[r]êit! kén iú têik â FÔU-tôu âv ÁU-e[r] SÁ-ke[r] gêim tu-MÓ-[r]ôu?",
+                "translation": "Ótimo! Você pode tirar uma foto da nossa partida de futebol amanhã?",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora fala de lazer e habilidades com like/love + -ing e can. Desafio: diga em voz alta 2 atividades de lazer que você ama fazer e 1 coisa que sabe fazer com can.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e soccer (US) vs football (UK)",
+            "Oxford Learner's Dictionaries — verbetes de lazer e contraste story vs history",
+            "Conselho da Europa — CEFR Companion Volume, descritores Pré-A1/A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de like/love + -ing e can)"
           ]
         }
       ]
