@@ -4,32 +4,35 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Layered open book in MentorIA brand blues -->
+    <!-- Livro-M: open book pages form the letter M of MentorIA.
+         Book spans ~72% of the visible mask width, inside the safe zone. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,34 Q33,34 32.5,38 L28,72 Q41,67 54,76 L54,50 L38.5,35.5 Q37.5,34 36,34 Z" />
+    <path
+        android:fillColor="#E8EEF9"
+        android:pathData="M72,34 Q75,34 75.5,38 L80,72 Q67,67 54,76 L54,50 L69.5,35.5 Q70.5,34 72,34 Z" />
     <path
         android:fillColor="#1E3A8A"
-        android:strokeColor="#3B82F6"
-        android:strokeWidth="2"
-        android:strokeLineJoin="round"
-        android:pathData="M54,43 C47,37 35,35 21,39 L21,76 C35,72 47,74 54,80 C61,74 73,72 87,76 L87,39 C73,35 61,37 54,43 Z" />
+        android:pathData="M52.2,50 L55.8,50 L55.8,74.5 Q54,76 52.2,74.5 Z" />
     <path
-        android:fillColor="#2563EB"
-        android:strokeColor="#3B82F6"
-        android:strokeWidth="1.6"
-        android:strokeLineJoin="round"
-        android:pathData="M54,42 C48,36 37,34 25,38 L25,73 C37,69 48,71 54,77 C60,71 71,69 83,73 L83,38 C71,34 60,36 54,42 Z" />
+        android:strokeColor="#7FB0FF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:pathData="M36,48 Q42,49 47,53" />
     <path
-        android:fillColor="#6EA8FF"
-        android:strokeColor="#93C5FD"
-        android:strokeWidth="2"
-        android:strokeLineJoin="round"
-        android:pathData="M54,41 C48,35 39,33 30,36 L30,69 C39,66 48,68 54,73 Z" />
+        android:strokeColor="#7FB0FF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:pathData="M35.5,57 Q41.5,58 46.5,62" />
     <path
-        android:fillColor="#6EA8FF"
-        android:strokeColor="#93C5FD"
-        android:strokeWidth="2"
-        android:strokeLineJoin="round"
-        android:pathData="M54,41 C60,35 69,33 78,36 L78,69 C69,66 60,68 54,73 Z" />
+        android:strokeColor="#7FB0FF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:pathData="M72,48 Q66,49 61,53" />
     <path
-        android:fillColor="#1D4ED8"
-        android:pathData="M51.5,38 Q51.5,35 54,35 Q56.5,35 56.5,38 L56.5,77 Q54,79.5 51.5,77 Z" />
+        android:strokeColor="#7FB0FF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:pathData="M72.5,57 Q66.5,58 61.5,62" />
 </vector>
