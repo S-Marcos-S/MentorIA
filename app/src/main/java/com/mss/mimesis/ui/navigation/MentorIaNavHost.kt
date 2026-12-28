@@ -74,6 +74,7 @@ import com.mss.mimesis.ui.screens.english.EnglishPlacementScreen
 import com.mss.mimesis.ui.screens.english.EnglishPodcastScreen
 import com.mss.mimesis.ui.viewmodel.LessonViewModel
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 private object Routes {
@@ -165,12 +166,25 @@ fun MentorIaNavHost(
     // back gesture -- must restore that exact page, never the generic hub.
     var aulasStackSaved by remember { mutableStateOf(false) }
 
+    // Restoring the saved Aulas stack is a navigate() call, but for the
+    // student it is going BACK to the leftmost Início tab: the restored
+    // internal screen must slide in from the left (same direction as the
+    // pager returning to page 0), never from the right like a forward
+    // navigation. This flag flips the transition direction for that one
+    // restore; it clears itself after the animation.
+    var returningToInicio by remember { mutableStateOf(false) }
+
     fun restoreAulasStack() {
         if (!aulasStackSaved) return
         aulasStackSaved = false
+        returningToInicio = true
         navController.navigate(Routes.HOME) {
             launchSingleTop = true
             restoreState = true
+        }
+        coroutineScope.launch {
+            delay(400)
+            returningToInicio = false
         }
     }
 
@@ -233,17 +247,35 @@ fun MentorIaNavHost(
                 startDestination = startDestination,
                 modifier = Modifier.fillMaxSize(),
                 enterTransition = {
-                    slideIntoContainer(
-                        towards = AnimatedContentTransitionScope.SlideDirection.Start,
-                        animationSpec = tween(280, easing = FastOutSlowInEasing),
-                    ) + fadeIn(tween(220))
+                    if (returningToInicio) {
+                        // Back to Início: the preserved internal screen
+                        // enters from the left, matching the pager
+                        // returning to page 0.
+                        slideIntoContainer(
+                            towards = AnimatedContentTransitionScope.SlideDirection.End,
+                            animationSpec = tween(280, easing = FastOutSlowInEasing),
+                        ) + fadeIn(tween(220))
+                    } else {
+                        slideIntoContainer(
+                            towards = AnimatedContentTransitionScope.SlideDirection.Start,
+                            animationSpec = tween(280, easing = FastOutSlowInEasing),
+                        ) + fadeIn(tween(220))
+                    }
                 },
                 exitTransition = {
-                    slideOutOfContainer(
-                        towards = AnimatedContentTransitionScope.SlideDirection.Start,
-                        animationSpec = tween(280, easing = FastOutSlowInEasing),
-                        targetOffset = { it / 3 },
-                    ) + fadeOut(tween(180))
+                    if (returningToInicio) {
+                        slideOutOfContainer(
+                            towards = AnimatedContentTransitionScope.SlideDirection.End,
+                            animationSpec = tween(280, easing = FastOutSlowInEasing),
+                            targetOffset = { it / 3 },
+                        ) + fadeOut(tween(180))
+                    } else {
+                        slideOutOfContainer(
+                            towards = AnimatedContentTransitionScope.SlideDirection.Start,
+                            animationSpec = tween(280, easing = FastOutSlowInEasing),
+                            targetOffset = { it / 3 },
+                        ) + fadeOut(tween(180))
+                    }
                 },
                 popEnterTransition = {
                     slideIntoContainer(

@@ -30,8 +30,8 @@ android {
         applicationId = "com.mss.mimesis"
         minSdk = 26
         targetSdk = 35
-        versionCode = 71
-        versionName = "0.1.71"
+        versionCode = 72
+        versionName = "0.1.72"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

@@ -78,6 +78,7 @@ import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -104,6 +105,9 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontStyle
@@ -112,6 +116,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -1187,9 +1192,11 @@ private fun rememberSpeakCheck(
  * sticky header with percent chip, progress bar, objective line, large
  * word cards with the example sentence inside each card (small audio
  * button beside the sentence), mouth tip box, speech feedback banner,
- * three rectangular action buttons (Ouvir / 0.5x / Falar) and a fixed
- * Continuar footer. Practice guidance, 0-5 self-score and sources follow
- * in the same visual language.
+ * three rectangular action buttons (Ouvir / 0.5x / Falar) and the
+ * Continuar button at the end of each step, in the scroll flow.
+ * Practice guidance, 0-5 self-score and sources follow in the same
+ * visual language. A-/A+ in the header scales the lesson text; the
+ * preference is the same persisted fontScale used by regular lessons.
  */
 private data class LessonPalette(
     val background: Color,
@@ -1268,6 +1275,9 @@ fun EnglishLessonScreen(
     val listState = rememberLazyListState()
     val scope = rememberCoroutineScope()
     val palette = lessonPalette()
+    val userProgress by viewModel.progress.collectAsState()
+    val fontScale = userProgress.fontScale
+    val baseDensity = LocalDensity.current
     // Full lessons walk the approved steps: words, explanation, guided
     // practice (one item per step), dialogue/shadowing, self-score.
     val hasSteps = lesson?.explanationSection != null
@@ -1325,7 +1335,24 @@ fun EnglishLessonScreen(
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f),
                 )
-                Spacer(Modifier.width(12.dp))
+                Spacer(Modifier.width(8.dp))
+                // A-/A+: lesson text size, persisted with the progress.
+                LessonFontButton(
+                    label = "A−",
+                    description = "Diminuir a fonte",
+                    enabled = fontScale > 0.86f,
+                    palette = palette,
+                    onClick = { viewModel.adjustFontScale(-0.1f) },
+                )
+                Spacer(Modifier.width(6.dp))
+                LessonFontButton(
+                    label = "A+",
+                    description = "Aumentar a fonte",
+                    enabled = fontScale < 1.39f,
+                    palette = palette,
+                    onClick = { viewModel.adjustFontScale(0.1f) },
+                )
+                Spacer(Modifier.width(8.dp))
                 Box(
                     modifier = Modifier
                         .clip(RoundedCornerShape(999.dp))
@@ -1371,16 +1398,25 @@ fun EnglishLessonScreen(
                 }
             }
 
+            // A-/A+ scales every sp text of the lesson content (all
+            // steps) while dp layout stays put, so cards just grow.
+            Box(modifier = Modifier.weight(1f)) {
+            CompositionLocalProvider(
+                LocalDensity provides Density(
+                    density = baseDensity.density,
+                    fontScale = baseDensity.fontScale * fontScale,
+                ),
+            ) {
             LazyColumn(
                 state = listState,
                 modifier = Modifier
-                    .weight(1f)
+                    .fillMaxSize()
                     .imePadding(),
                 contentPadding = PaddingValues(
                     start = 16.dp,
                     end = 16.dp,
                     top = 8.dp,
-                    bottom = GlassBarBottomPadding + 76.dp,
+                    bottom = 32.dp,
                 ),
                 verticalArrangement = Arrangement.spacedBy(24.dp),
             ) {
@@ -1459,6 +1495,26 @@ fun EnglishLessonScreen(
                     if (hasSteps && step == 2 + practiceCount) {
                         item(key = "dialogue-step") {
                             LessonDialogueStep(lesson, audio, palette)
+                        }
+                    }
+                    // Continuar lives at the END of each step, in the
+                    // scroll flow after the content -- never floating.
+                    // On the final step the Concluir button takes over.
+                    if (!hasSteps || step < totalSteps - 1) {
+                        item(key = "continue-step-$step") {
+                            LessonContinueButton(palette) {
+                                if (hasSteps) {
+                                    step++
+                                    scope.launch { listState.scrollToItem(0) }
+                                } else {
+                                    val explanationIndex =
+                                        (if (lesson.goal.isNotBlank()) 1 else 0) +
+                                            1 + lesson.words.size + 1
+                                    scope.launch {
+                                        listState.animateScrollToItem(explanationIndex)
+                                    }
+                                }
+                            }
                         }
                     }
                     if (!hasSteps) {
@@ -1639,62 +1695,77 @@ fun EnglishLessonScreen(
                     }
                 }
             }
-        }
-
-        // Fixed Continuar footer, above the floating glass navigation bar.
-        if (lesson != null) {
-            Box(
-                modifier = Modifier
-                    .align(Alignment.BottomCenter)
-                    .fillMaxWidth()
-                    .padding(
-                        start = 16.dp,
-                        end = 16.dp,
-                        bottom = GlassBarBottomPadding - 16.dp,
-                    ),
-            ) {
-                Box(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(52.dp)
-                        .clip(RoundedCornerShape(8.dp))
-                        .background(palette.primary)
-                        .clickable {
-                            if (hasSteps && step < totalSteps - 1) {
-                                step++
-                                scope.launch { listState.scrollToItem(0) }
-                            } else if (!hasSteps) {
-                                val explanationIndex =
-                                    (if (lesson.goal.isNotBlank()) 1 else 0) +
-                                        1 + lesson.words.size
-                                scope.launch {
-                                    listState.animateScrollToItem(explanationIndex)
-                                }
-                            }
-                        },
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(
-                            "Continuar",
-                            fontSize = 14.sp,
-                            lineHeight = 20.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            color = palette.onPrimary,
-                            maxLines = 1,
-                            softWrap = false,
-                        )
-                        Spacer(Modifier.width(8.dp))
-                        Icon(
-                            Icons.AutoMirrored.Rounded.ArrowForward,
-                            contentDescription = null,
-                            tint = palette.onPrimary,
-                            modifier = Modifier.size(20.dp),
-                        )
-                    }
-                }
+            }
             }
         }
+    }
+}
+
+/** Continuar at the end of a lesson step, in the scroll flow. */
+@Composable
+private fun LessonContinueButton(palette: LessonPalette, onClick: () -> Unit) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(52.dp)
+            .clip(RoundedCornerShape(8.dp))
+            .background(palette.primary)
+            .clickable(onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                "Continuar",
+                fontSize = 14.sp,
+                lineHeight = 20.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = palette.onPrimary,
+                maxLines = 1,
+                softWrap = false,
+            )
+            Spacer(Modifier.width(8.dp))
+            Icon(
+                Icons.AutoMirrored.Rounded.ArrowForward,
+                contentDescription = null,
+                tint = palette.onPrimary,
+                modifier = Modifier.size(20.dp),
+            )
+        }
+    }
+}
+
+/** Small A-/A+ chip in the lesson header. */
+@Composable
+private fun LessonFontButton(
+    label: String,
+    description: String,
+    enabled: Boolean,
+    palette: LessonPalette,
+    onClick: () -> Unit,
+) {
+    Box(
+        modifier = Modifier
+            .size(36.dp)
+            .clip(CircleShape)
+            .background(palette.primary.copy(alpha = if (enabled) 0.10f else 0.04f))
+            .border(
+                1.dp,
+                palette.primary.copy(alpha = if (enabled) 0.20f else 0.08f),
+                CircleShape,
+            )
+            .clickable(enabled = enabled, onClick = onClick)
+            .semantics { contentDescription = description },
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            label,
+            fontSize = 13.sp,
+            lineHeight = 16.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = palette.primary.copy(alpha = if (enabled) 1f else 0.4f),
+            maxLines = 1,
+            softWrap = false,
+        )
     }
 }
 

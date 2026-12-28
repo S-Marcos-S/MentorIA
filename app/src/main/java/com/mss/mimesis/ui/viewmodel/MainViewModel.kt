@@ -340,6 +340,13 @@ class MainViewModel(
         }
     }
 
+    /** A-/A+ inside lessons; persisted (and synced) with the progress. */
+    fun adjustFontScale(delta: Float) {
+        viewModelScope.launch {
+            container.progressStore.setFontScale(progress.value.fontScale + delta)
+        }
+    }
+
     fun toggleDarkLightTheme(currentlyDark: Boolean) {
         setThemeMode(if (currentlyDark) ThemeMode.LIGHT else ThemeMode.DARK_AMOLED)
     }
