@@ -935,6 +935,31 @@
           "id": "eng-l1-m2",
           "type": "minigame",
           "title": "Minigame · Ouça e escolha"
+        },
+        {
+          "id": "eng-l1-a7",
+          "type": "lesson",
+          "title": "Aula 7 · Comida e bebida"
+        },
+        {
+          "id": "eng-l1-a8",
+          "type": "lesson",
+          "title": "Aula 8 · Rotina 1"
+        },
+        {
+          "id": "eng-l1-e2",
+          "type": "dictation",
+          "title": "Desafio de escrita",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "There is a lamp on the desk and a mirror near the window. I have eggs, cheese, and fruit for breakfast. I like drinking juice and tea. I wake up, work, and cook dinner."
+          }
+        },
+        {
+          "id": "eng-l1-a9",
+          "type": "lesson",
+          "title": "Aula 9 · Rotina 2"
         }
       ],
       "lessons": [
@@ -2569,6 +2594,819 @@
             "Oxford Learner's Dictionaries — verbetes de alimentos e refeições",
             "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
             "Michael Swan — Practical English Usage (contraste have / have got US vs UK)"
+          ]
+        },
+        {
+          "id": "eng-l1-a7",
+          "title": "Comida e bebida",
+          "goal": "Pedir bebidas e comidas variadas e dizer o que gosta, ama ou odeia fazer usando like, love e hate + -ing.",
+          "words": [
+            {
+              "id": "eng-l1-a7-tea",
+              "en": "tea",
+              "pronunciation": "tí",
+              "translation": "chá",
+              "example": "I like drinking hot tea.",
+              "examplePronunciation": "ái láik D[r]ÍN-kin rót tí.",
+              "exampleTranslation": "Eu gosto de beber chá quente.",
+              "mouthTip": "I bem longo e limpo (tí).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a7-juice",
+              "en": "juice",
+              "pronunciation": "djús",
+              "translation": "suco",
+              "example": "She loves drinking cold juice.",
+              "examplePronunciation": "xi lâvz D[r]ÍN-kin kôu[l]d djús.",
+              "exampleTranslation": "Ela ama beber suco gelado.",
+              "mouthTip": "Comece com dj firme e faça o ui soar como ú longo.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a7-thirsty",
+              "en": "thirsty",
+              "pronunciation": "[f]Ê[r]S-ti",
+              "translation": "com sede",
+              "example": "I am thirsty. Water, please.",
+              "examplePronunciation": "ái êm [f]Ê[r]S-ti. UÓ-te[r], p[l]íz.",
+              "exampleTranslation": "Estou com sede. Água, por favor.",
+              "mouthTip": "Língua entre os dentes soprando no th inicial, depois r sem encostar.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a7-salad",
+              "en": "salad",
+              "pronunciation": "SÉ-[l]âd",
+              "translation": "salada",
+              "example": "We like eating salad for lunch.",
+              "examplePronunciation": "uí láik Í-tin SÉ-[l]âd fó[r] lântch.",
+              "exampleTranslation": "Nós gostamos de comer salada no almoço.",
+              "mouthTip": "Sílaba forte na primeira parte (SÉ), boca bem aberta.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a7-soup",
+              "en": "soup",
+              "pronunciation": "súp",
+              "translation": "sopa",
+              "example": "They love eating soup at night.",
+              "examplePronunciation": "[d]êi lâv Í-tin súp ét náit.",
+              "exampleTranslation": "Eles amam comer sopa à noite.",
+              "mouthTip": "Pronuncie súp com u fechado (não confunda com soap, sabão).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a7-pasta",
+              "en": "pasta",
+              "pronunciation": "PÁS-tâ",
+              "translation": "massa / macarrão",
+              "example": "My son loves eating pasta.",
+              "examplePronunciation": "mái sân lâvz Í-tin PÁS-tâ.",
+              "exampleTranslation": "Meu filho ama comer macarrão.",
+              "mouthTip": "Força na primeira sílaba (PÁS), com á aberto no inglês americano.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a7-meat",
+              "en": "meat",
+              "pronunciation": "mít",
+              "translation": "carne",
+              "example": "He likes eating meat and rice.",
+              "examplePronunciation": "rí láiks Í-tin mít énd [r]áis.",
+              "exampleTranslation": "Ele gosta de comer carne e arroz.",
+              "mouthTip": "I longo (mít).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a7-butter",
+              "en": "butter",
+              "pronunciation": "BÂ-te[r]",
+              "translation": "manteiga",
+              "example": "The butter is in the fridge.",
+              "examplePronunciation": "[d]â BÂ-te[r] íz in [d]â f[r]ídj.",
+              "exampleTranslation": "A manteiga está na geladeira.",
+              "mouthTip": "No inglês americano, o tt entre vogais soa suave, quase um r brando.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a7-cake",
+              "en": "cake",
+              "pronunciation": "kêik",
+              "translation": "bolo",
+              "example": "Our daughter loves cake.",
+              "examplePronunciation": "ÁU-e[r] DÓ-te[r] lâvz kêik.",
+              "exampleTranslation": "Nossa filha ama bolo.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a7-snack",
+              "en": "snack",
+              "pronunciation": "snék",
+              "translation": "lanche",
+              "example": "I have fruit for a snack.",
+              "examplePronunciation": "ái rév f[r]út fó[r] â snék.",
+              "exampleTranslation": "Eu como fruta no lanche.",
+              "mouthTip": "Comece direto no s (sem is-nék), com boca aberta no é.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Gostar, amar e odiar: like, love, hate + verbo com -ing",
+            "intro": "Em português dizemos \"gosto de comer\" (com verbo no infinitivo). Em inglês, depois de like, love e hate, é muito natural usar o verbo com -ing para falar de gostos gerais.",
+            "rows": [
+              {
+                "en": "I like drinking tea.",
+                "pronunciation": "ái láik D[r]ÍN-kin tí.",
+                "translation": "Eu gosto de beber chá.",
+                "audio": ""
+              },
+              {
+                "en": "She loves eating salad.",
+                "pronunciation": "xi lâvz Í-tin SÉ-[l]âd.",
+                "translation": "Ela ama comer salada.",
+                "audio": ""
+              },
+              {
+                "en": "I hate drinking cold coffee.",
+                "pronunciation": "ái rêit D[r]ÍN-kin kôu[l]d KÓ-fi.",
+                "translation": "Eu odeio beber café frio.",
+                "audio": ""
+              },
+              {
+                "en": "We like reading books.",
+                "pronunciation": "uí láik RÍ-din búks.",
+                "translation": "Nós gostamos de ler livros.",
+                "audio": ""
+              }
+            ],
+            "caution": "Não traduza o \"de\" do português usando of nem deixe o verbo solto sem -ing: diga I like eating pasta, nunca ~~I like of eat pasta~~ nem ~~I like eat pasta~~.",
+            "example": {
+              "en": "I love drinking juice, but I hate drinking hot water.",
+              "pronunciation": "ái lâv D[r]ÍN-kin djús, bât ái rêit D[r]ÍN-kin rót UÓ-te[r].",
+              "translation": "Eu amo beber suco, mas odeio beber água quente.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Complete com -ing",
+              "sentence": "I like ___ fruit for a snack.",
+              "pronunciation": "ái láik ___ f[r]út fó[r] â snék.",
+              "translation": "Eu gosto de comer fruta no lanche.",
+              "options": [
+                "eat",
+                "eating",
+                "of eating"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Depois de like usamos o verbo com -ing: like eating.",
+              "feedbackWrong": "Em inglês não colocamos of nem o verbo solto depois de like; usamos eating."
+            },
+            {
+              "title": "Escolha a palavra certa",
+              "sentence": "I am ___. Is there cold juice in the fridge?",
+              "pronunciation": "ái êm ___. íz [d]é[r] kôu[l]d djús in [d]â f[r]ídj?",
+              "translation": "Estou com sede. Tem suco gelado na geladeira?",
+              "options": [
+                "thirsty",
+                "hungry",
+                "tired"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Thirsty significa com sede (por isso pede suco).",
+              "feedbackWrong": "Quem pede suco gelado está com sede — em inglês, thirsty (e não hungry, com fome)."
+            },
+            {
+              "title": "Complete com -ing",
+              "sentence": "My parents love ___ tea at night.",
+              "pronunciation": "mái PÉ-[r]ânts lâv ___ tí ét náit.",
+              "translation": "Meus pais amam beber chá à noite.",
+              "options": [
+                "drink",
+                "drinks",
+                "drinking"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Love + verbo com -ing: love drinking.",
+              "feedbackWrong": "Depois de love para gostos gerais, acrescentamos -ing ao verbo: drinking."
+            },
+            {
+              "title": "Evite o falso cognato",
+              "sentence": "I eat fruit and cake for a ___ at four.",
+              "pronunciation": "ái ít f[r]út énd kêik fó[r] â ___ ét fó[r].",
+              "translation": "Eu como fruta e bolo no lanche às quatro.",
+              "options": [
+                "lunch",
+                "snack",
+                "dinner"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Lanche em inglês é snack (lunch é almoço).",
+              "feedbackWrong": "Lanche é snack; lunch significa almoço e dinner é jantar."
+            }
+          ],
+          "dialogue": {
+            "title": "Escolhendo o que comer e beber",
+            "audio": "",
+            "lines": [
+              {
+                "en": "I am hungry and thirsty!",
+                "pronunciation": "ái êm RÂN-g[r]i énd [f]Ê[r]S-ti!",
+                "translation": "Estou com fome e com sede!",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "There is cold juice and hot tea here.",
+                "pronunciation": "[d]é[r] íz kôu[l]d djús énd rót tí rí[r].",
+                "translation": "Tem suco gelado e chá quente aqui.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Juice, please! I love drinking cold juice.",
+                "pronunciation": "djús, p[l]íz! ái lâv D[r]ÍN-kin kôu[l]d djús.",
+                "translation": "Suco, por favor! Eu amo beber suco gelado.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "We have salad, pasta, and meat for dinner.",
+                "pronunciation": "uí rév SÉ-[l]âd, PÁS-tâ, énd mít fó[r] DÍ-ne[r].",
+                "translation": "Temos salada, macarrão e carne para o jantar.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Nice! I like eating pasta and cake.",
+                "pronunciation": "náis! ái láik Í-tin PÁS-tâ énd kêik.",
+                "translation": "Legal! Eu gosto de comer macarrão e bolo.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora expressa preferências usando like, love e hate + -ing com comidas e bebidas. Desafio: diga em voz alta algo que você ama comer e algo que não gosta de beber.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e padrões like/love/hate + -ing",
+            "Oxford Learner's Dictionaries — verbetes de alimentos e bebidas",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de like / love / hate + -ing)"
+          ]
+        },
+        {
+          "id": "eng-l1-a8",
+          "title": "Rotina 1",
+          "goal": "Descrever sua rotina diária no presente simples afirmativo com I, you, we e they.",
+          "words": [
+            {
+              "id": "eng-l1-a8-wake-up",
+              "en": "wake up",
+              "pronunciation": "uêik âp",
+              "translation": "acordar",
+              "example": "I wake up at six.",
+              "examplePronunciation": "ái uêik âp ét síks.",
+              "exampleTranslation": "Eu acordo às seis.",
+              "mouthTip": "Lábios arredondados no w inicial (uêik), ligando com âp.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a8-get-up",
+              "en": "get up",
+              "pronunciation": "gét âp",
+              "translation": "levantar-se (da cama)",
+              "example": "We get up and have breakfast.",
+              "examplePronunciation": "uí gét âp énd rév B[r]ÉK-fâst.",
+              "exampleTranslation": "Nós levantamos e tomamos café da manhã.",
+              "mouthTip": "Na fala americana natural, o t liga ao âp com um toque suave (gê-râp).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a8-sleep",
+              "en": "sleep",
+              "pronunciation": "s[l]íp",
+              "translation": "dormir",
+              "example": "I sleep at ten.",
+              "examplePronunciation": "ái s[l]íp ét tén.",
+              "exampleTranslation": "Eu durmo às dez.",
+              "mouthTip": "Comece direto no s (nunca is-líp) e alongue o í.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a8-work",
+              "en": "work",
+              "pronunciation": "uê[r]k",
+              "translation": "trabalhar",
+              "example": "They work from Monday to Friday.",
+              "examplePronunciation": "[d]êi uê[r]k f[r]âm MÂN-dêi tu F[r]ÁI-dêi.",
+              "exampleTranslation": "Eles trabalham de segunda a sexta.",
+              "mouthTip": "Arredonde os lábios no w e enrole o r — é uê[r]k, não uórk.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a8-study",
+              "en": "study",
+              "pronunciation": "STÂ-di",
+              "translation": "estudar",
+              "example": "You study at home today.",
+              "examplePronunciation": "iú STÂ-di ét rôum tu-DÊI.",
+              "exampleTranslation": "Você estuda em casa hoje.",
+              "mouthTip": "Comece no s sem colocar i antes; força na primeira sílaba (STÂ).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a8-play",
+              "en": "play",
+              "pronunciation": "p[l]êi",
+              "translation": "brincar / jogar / tocar",
+              "example": "The children play in the park.",
+              "examplePronunciation": "[d]â TCHÍ[l]-d[r]ân p[l]êi in [d]â pá[r]k.",
+              "exampleTranslation": "As crianças brincam no parque.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a8-watch",
+              "en": "watch",
+              "pronunciation": "uótch",
+              "translation": "assistir",
+              "example": "We watch TV in the living room.",
+              "examplePronunciation": "uí uótch tí-VÍ in [d]â LÍ-vin [r]úm.",
+              "exampleTranslation": "Nós assistimos TV na sala de estar.",
+              "mouthTip": "Lábios arredondados no w e final forte com tch (não x).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a8-walk",
+              "en": "walk",
+              "pronunciation": "uók",
+              "translation": "caminhar / andar a pé",
+              "example": "I walk to school with my friend.",
+              "examplePronunciation": "ái uók tu skú[l] uí[f] mái f[r]ênd.",
+              "exampleTranslation": "Eu vou a pé para a escola com meu amigo.",
+              "mouthTip": "O l é mudo: pronuncie apenas uók (lábios arredondados no w).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a8-run",
+              "en": "run",
+              "pronunciation": "[r]ân",
+              "translation": "correr",
+              "example": "We run in the park on Sunday.",
+              "examplePronunciation": "uí [r]ân in [d]â pá[r]k ón SÂN-dêi.",
+              "exampleTranslation": "Nós corremos no parque no domingo.",
+              "mouthTip": "R inicial enrolado para trás, sem som de rr da garganta.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a8-cook",
+              "en": "cook",
+              "pronunciation": "kúk",
+              "translation": "cozinhar",
+              "example": "My parents cook dinner at home.",
+              "examplePronunciation": "mái PÉ-[r]ânts kúk DÍ-ne[r] ét rôum.",
+              "exampleTranslation": "Meus pais cozinham o jantar em casa.",
+              "mouthTip": "U curto e relaxado, parecido com o u de book.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Present Simple afirmativo: I, you, we, they",
+            "intro": "Para falar de rotina e hábitos com I, you, we e they, o verbo fica exatamente igual à forma base — muito mais simples que o português, onde cada pessoa muda a terminação.",
+            "rows": [
+              {
+                "en": "I wake up at seven.",
+                "pronunciation": "ái uêik âp ét SÉ-vân.",
+                "translation": "Eu acordo às sete.",
+                "audio": ""
+              },
+              {
+                "en": "You work at home.",
+                "pronunciation": "iú uê[r]k ét rôum.",
+                "translation": "Você trabalha em casa.",
+                "audio": ""
+              },
+              {
+                "en": "We study in the afternoon.",
+                "pronunciation": "uí STÂ-di in [d]i éf-te[r]-NÚN.",
+                "translation": "Nós estudamos à tarde.",
+                "audio": ""
+              },
+              {
+                "en": "They cook dinner at night.",
+                "pronunciation": "[d]êi kúk DÍ-ne[r] ét náit.",
+                "translation": "Eles cozinham o jantar à noite.",
+                "audio": ""
+              }
+            ],
+            "caution": "Não coloque to no meio da frase nem use am/are antes do verbo de rotina: diga I work here, nunca ~~I am work here~~ nem ~~I to work here~~.",
+            "example": {
+              "en": "We wake up at six, work, and cook dinner at home.",
+              "pronunciation": "uí uêik âp ét síks, uê[r]k, énd kúk DÍ-ne[r] ét rôum.",
+              "translation": "Nós acordamos às seis, trabalhamos e cozinhamos o jantar em casa.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Escolha o verbo certo",
+              "sentence": "I ___ at six and get up at six ten.",
+              "pronunciation": "ái ___ ét síks énd gét âp ét síks tén.",
+              "translation": "Eu acordo às seis e levanto às seis e dez.",
+              "options": [
+                "sleep",
+                "wake up",
+                "watch"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Primeiro acordamos (wake up), depois levantamos da cama (get up).",
+              "feedbackWrong": "Antes de levantar (get up), acordamos — em inglês, wake up."
+            },
+            {
+              "title": "Evite o verbo be extra",
+              "sentence": "We ___ in the living room at night.",
+              "pronunciation": "uí ___ in [d]â LÍ-vin [r]úm ét náit.",
+              "translation": "Nós assistimos TV na sala à noite.",
+              "options": [
+                "are watch TV",
+                "to watch TV",
+                "watch TV"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Certo! No presente simples com we, usamos direto o verbo base: watch TV.",
+              "feedbackWrong": "Não colocamos are nem to antes do verbo de rotina: é simplesmente we watch TV."
+            },
+            {
+              "title": "Escolha a ação",
+              "sentence": "My parents ___ chicken and rice for lunch.",
+              "pronunciation": "mái PÉ-[r]ânts ___ TCHÍ-kân énd [r]áis fó[r] lântch.",
+              "translation": "Meus pais cozinham frango e arroz para o almoço.",
+              "options": [
+                "cook",
+                "walk",
+                "study"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Muito bem! Cook significa cozinhar.",
+              "feedbackWrong": "Preparar frango e arroz é cook (cozinhar)."
+            },
+            {
+              "title": "Complete a frase",
+              "sentence": "The children ___ in the yard today.",
+              "pronunciation": "[d]â TCHÍ[l]-d[r]ân ___ in [d]â iá[r]d tu-DÊI.",
+              "translation": "As crianças brincam no quintal hoje.",
+              "options": [
+                "sleep",
+                "work",
+                "play"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Perfeito! Play significa brincar (ou jogar).",
+              "feedbackWrong": "No quintal, as crianças brincam: play."
+            }
+          ],
+          "dialogue": {
+            "title": "Como é o seu dia",
+            "audio": "",
+            "lines": [
+              {
+                "en": "I wake up at six and walk in the park.",
+                "pronunciation": "ái uêik âp ét síks énd uók in [d]â pá[r]k.",
+                "translation": "Eu acordo às seis e caminho no parque.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Nice! I get up at seven and study at home.",
+                "pronunciation": "náis! ái gét âp ét SÉ-vân énd STÂ-di ét rôum.",
+                "translation": "Legal! Eu levanto às sete e estudo em casa.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "My husband and I work from nine to five.",
+                "pronunciation": "mái RÂZ-bând énd ái uê[r]k f[r]âm náin tu fáiv.",
+                "translation": "Meu marido e eu trabalhamos das nove às cinco.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "We cook dinner at seven and watch TV at night.",
+                "pronunciation": "uí kúk DÍ-ne[r] ét SÉ-vân énd uótch tí-VÍ ét náit.",
+                "translation": "Nós cozinhamos o jantar às sete e assistimos TV à noite.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "I sleep at ten. Good night!",
+                "pronunciation": "ái s[l]íp ét tén. gud náit!",
+                "translation": "Eu durmo às dez. Boa noite!",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você já sabe descrever sua rotina com I, you, we e they. Desafio: diga em voz alta 4 ações que você faz todos os dias, do momento em que acorda até a hora de dormir.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e present simple",
+            "Oxford Learner's Dictionaries — verbetes de verbos de rotina diária",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de present simple afirmativo)"
+          ]
+        },
+        {
+          "id": "eng-l1-a9",
+          "title": "Rotina 2",
+          "goal": "Descrever a rotina de outra pessoa usando o -s final do presente simples com he, she e it.",
+          "words": [
+            {
+              "id": "eng-l1-a9-clean",
+              "en": "clean",
+              "pronunciation": "k[l]ín",
+              "translation": "limpar",
+              "example": "She cleans the kitchen at night.",
+              "examplePronunciation": "xi k[l]ínz [d]â KÍ-tchân ét náit.",
+              "exampleTranslation": "Ela limpa a cozinha à noite.",
+              "mouthTip": "I longo; em cleans, o s final vibra como z (k[l]ínz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a9-wash",
+              "en": "wash",
+              "pronunciation": "uóx",
+              "translation": "lavar",
+              "example": "He washes his clothes on Saturday.",
+              "examplePronunciation": "rí UÓ-xiz ríz k[l]ôu[d]z ón SÉ-te[r]-dêi.",
+              "exampleTranslation": "Ele lava as roupas dele no sábado.",
+              "mouthTip": "Lábios arredondados no w e final com som de x (sh).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a9-buy",
+              "en": "buy",
+              "pronunciation": "bái",
+              "translation": "comprar",
+              "example": "My mother buys fruit at the store.",
+              "examplePronunciation": "mái MÂ-[d]e[r] báiz f[r]út ét [d]â stó[r].",
+              "exampleTranslation": "Minha mãe compra fruta na loja.",
+              "mouthTip": "Em buys, o s final vibra como z (báiz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a9-pay",
+              "en": "pay",
+              "pronunciation": "pêi",
+              "translation": "pagar",
+              "example": "He pays for lunch.",
+              "examplePronunciation": "rí pêiz fó[r] lântch.",
+              "exampleTranslation": "Ele paga pelo almoço.",
+              "mouthTip": "Em pays, vibre o z final (pêiz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a9-live",
+              "en": "live",
+              "pronunciation": "lív",
+              "translation": "morar / viver",
+              "example": "My cousin lives in an apartment.",
+              "examplePronunciation": "mái KÂ-zân lívz in én â-PÁ[r]T-mânt.",
+              "exampleTranslation": "Meu primo mora em um apartamento.",
+              "mouthTip": "Vogal i curta e rápida (lív), mais curta que em leave (sair).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a9-start",
+              "en": "start",
+              "pronunciation": "stá[r]t",
+              "translation": "começar",
+              "example": "She starts work at eight.",
+              "examplePronunciation": "xi stá[r]ts uê[r]k ét êit.",
+              "exampleTranslation": "Ela começa o trabalho às oito.",
+              "mouthTip": "Comece direto no s (sem is-tárt) e enrole o r antes do t.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a9-finish",
+              "en": "finish",
+              "pronunciation": "FÍ-nix",
+              "translation": "terminar / finalizar",
+              "example": "He finishes work at six.",
+              "examplePronunciation": "rí FÍ-ni-xiz uê[r]k ét síks.",
+              "exampleTranslation": "Ele termina o trabalho às seis.",
+              "mouthTip": "Força na primeira sílaba (FÍ) e sh final com som de x; ganha -es (finishes).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a9-drive",
+              "en": "drive",
+              "pronunciation": "d[r]áiv",
+              "translation": "dirigir",
+              "example": "My father drives his car to work.",
+              "examplePronunciation": "mái FÁ-[d]e[r] d[r]áivz ríz ká[r] tu uê[r]k.",
+              "exampleTranslation": "Meu pai dirige o carro dele para o trabalho.",
+              "mouthTip": "R sem encostar a língua; em drives, o s final vibra como z.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a9-leave",
+              "en": "leave",
+              "pronunciation": "líiv",
+              "translation": "sair / partir",
+              "example": "She leaves home at seven.",
+              "examplePronunciation": "xi líivz rôum ét SÉ-vân.",
+              "exampleTranslation": "Ela sai de casa às sete.",
+              "mouthTip": "Alongue bem o í (líiv) para diferenciar de live (morar).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a9-arrive",
+              "en": "arrive",
+              "pronunciation": "â-[r]ÁIV",
+              "translation": "chegar",
+              "example": "He arrives home at seven.",
+              "examplePronunciation": "rí â-[r]ÁIVZ rôum ét SÉ-vân.",
+              "exampleTranslation": "Ele chega em casa às sete.",
+              "mouthTip": "Sílaba forte na segunda parte ([r]ÁIV) com r suave.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Present Simple com he, she, it: o -s final",
+            "intro": "Quando falamos de outra pessoa no singular (he, she, it, my mother, Ana), o verbo no presente ganha -s. Se termina em sh, ch, s, x ou o, ganha -es; se termina em consoante + y, troca por -ies.",
+            "rows": [
+              {
+                "en": "She lives near the park.",
+                "pronunciation": "xi lívz ní[r] [d]â pá[r]k.",
+                "translation": "Ela mora perto do parque. (regra geral: +s)",
+                "audio": ""
+              },
+              {
+                "en": "He washes his car.",
+                "pronunciation": "rí UÓ-xiz ríz ká[r].",
+                "translation": "Ele lava o carro dele. (sh/ch: +es)",
+                "audio": ""
+              },
+              {
+                "en": "She finishes work at five.",
+                "pronunciation": "xi FÍ-ni-xiz uê[r]k ét fáiv.",
+                "translation": "Ela termina o trabalho às cinco. (sh: +es)",
+                "audio": ""
+              },
+              {
+                "en": "He studies at home.",
+                "pronunciation": "rí STÂ-diz ét rôum.",
+                "translation": "Ele estuda em casa. (consoante + y: +ies)",
+                "audio": ""
+              }
+            ],
+            "caution": "O erro mais comum de brasileiros é esquecer o -s em he/she/it: diga She works here e He watches TV, nunca ~~She work here~~ nem ~~He watch TV~~.",
+            "example": {
+              "en": "Ana leaves home at seven and arrives at work at eight.",
+              "pronunciation": "Á-na líivz rôum ét SÉ-vân énd â-[r]ÁIVZ ét uê[r]k ét êit.",
+              "translation": "Ana sai de casa às sete e chega ao trabalho às oito.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Aplique o -s final",
+              "sentence": "My uncle ___ in a big house.",
+              "pronunciation": "mái ÂN-kâ[l] ___ in â bíg ráus.",
+              "translation": "Meu tio mora em uma casa grande.",
+              "options": [
+                "live",
+                "lives",
+                "living"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! My uncle equivale a he, então o verbo recebe -s: lives.",
+              "feedbackWrong": "Como my uncle é singular (he), o verbo precisa do -s final: lives."
+            },
+            {
+              "title": "Regra do -es",
+              "sentence": "She ___ her clothes on Sunday.",
+              "pronunciation": "xi ___ rê[r] k[l]ôu[d]z ón SÂN-dêi.",
+              "translation": "Ela lava as roupas dela no domingo.",
+              "options": [
+                "washes",
+                "washs",
+                "wash"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Verbos terminados em -sh recebem -es com she: washes.",
+              "feedbackWrong": "Wash termina em -sh, então com she acrescentamos -es (washes)."
+            },
+            {
+              "title": "Regra do -ies vs vogal + y",
+              "sentence": "He ___ bread and cheese at the store.",
+              "pronunciation": "rí ___ b[r]éd énd tchíz ét [d]â stó[r].",
+              "translation": "Ele compra pão e queijo na loja.",
+              "options": [
+                "buy",
+                "buies",
+                "buys"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Como antes do y há uma vogal (u), só colocamos -s: buys.",
+              "feedbackWrong": "Buy tem vogal antes do y, então apenas acrescenta -s (buys), sem trocar o y."
+            },
+            {
+              "title": "Escolha a forma correta",
+              "sentence": "My sister ___ work at six.",
+              "pronunciation": "mái SÍS-te[r] ___ uê[r]k ét síks.",
+              "translation": "Minha irmã termina o trabalho às seis.",
+              "options": [
+                "finish",
+                "finishes",
+                "finishs"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Finish termina em -sh, então com she ganha -es: finishes.",
+              "feedbackWrong": "Verbos terminados em -sh recebem -es na terceira pessoa: finishes."
+            }
+          ],
+          "dialogue": {
+            "title": "A rotina do meu irmão",
+            "audio": "",
+            "lines": [
+              {
+                "en": "My brother lives near our parents.",
+                "pronunciation": "mái B[r]Â-[d]e[r] lívz ní[r] ÁU-e[r] PÉ-[r]ânts.",
+                "translation": "Meu irmão mora perto dos nossos pais.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "He leaves home at seven and drives to work.",
+                "pronunciation": "rí líivz rôum ét SÉ-vân énd d[r]áivz tu uê[r]k.",
+                "translation": "Ele sai de casa às sete e dirige para o trabalho.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "He starts at eight and finishes at five.",
+                "pronunciation": "rí stá[r]ts ét êit énd FÍ-ni-xiz ét fáiv.",
+                "translation": "Ele começa às oito e termina às cinco.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "He buys food at the store and arrives home at six.",
+                "pronunciation": "rí báiz fúd ét [d]â stó[r] énd â-[r]ÁIVZ rôum ét síks.",
+                "translation": "Ele compra comida na loja e chega em casa às seis.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "On Saturday, he cleans the house and washes his car.",
+                "pronunciation": "ón SÉ-te[r]-dêi, rí k[l]ínz [d]â ráus énd UÓ-xiz ríz ká[r].",
+                "translation": "No sábado, ele limpa a casa e lava o carro dele.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora conjuga verbos de rotina na terceira pessoa com -s/-es/-ies. Desafio: conte em voz alta 4 coisas que um familiar faz no dia a dia usando he ou she.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e terceira pessoa no present simple",
+            "Oxford Learner's Dictionaries — verbetes e contraste fonético live / leave",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de present simple he/she/it)"
           ]
         }
       ]
