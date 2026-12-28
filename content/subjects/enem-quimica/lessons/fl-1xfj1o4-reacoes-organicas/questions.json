@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Substituição, catalisadores e testes",
-    "question": "Um aluno revisou substituições e testes de identificação, mas costuma trocar catalisadores e pares de substâncias. Qual ficha mantém, ao mesmo tempo, o catalisador e o par distinguido exatamente como apresentados na aula?",
+    "topic": "Adição",
+    "question": "Óleos vegetais líquidos são convertidos industrialmente em gorduras pastosas, como a margarina, pela reação com hidrogênio gasoso na presença de níquel. Nessa transformação, ocorre:",
     "options": [
-      "Sulfonação — ácido sulfúrico como catalisador; teste de Baeyer — distingue alcenos de alcanos.",
-      "Nitração — trióxido de enxofre como catalisador; teste de bromo — distingue alcenos de cicloalcanos.",
-      "Halogenação — luz como catalisador; teste de Baeyer — distingue alcenos de cicloalcanos.",
-      "Nitração — ácido sulfúrico como catalisador; teste de bromo — distingue alcenos de cicloalcanos."
+      "adição de hidrogênio às ligações duplas, tornando as cadeias mais saturadas.",
+      "substituição de hidrogênios por grupos hidroxila nas cadeias.",
+      "eliminação de água entre moléculas vizinhas do óleo.",
+      "hidrólise alcalina dos triglicerídeos, formando sabão.",
+      "oxidação das duplas a ácidos carboxílicos de cadeia longa."
     ],
-    "answerIndex": 2,
-    "explanation": "A halogenação tem a luz como catalisador e o teste de Baeyer distingue alcenos de cicloalcanos. A ficha da nitração com ácido sulfúrico é tentadora por acertar o catalisador, mas erra ao atribuir ao teste de bromo o par alcenos/cicloalcanos; o teste de bromo distingue alcenos de alcanos."
+    "answerIndex": 0,
+    "explanation": "A hidrogenação catalítica é uma adição: o H2 se soma à ligação dupla, que vira simples, saturando a cadeia e elevando o ponto de fusão. Não há troca por hidroxila nem eliminação de água; hidrólise alcalina formaria sabão, não gordura pastosa; e oxidação exigiria oxidante, não hidrogênio com catalisador metálico.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Hidrólise, saponificação e transesterificação",
-    "question": "Dois processos partem de triglicerídeos e são frequentemente confundidos porque ambos geram produtos de uso cotidiano. Qual comparação distingue corretamente saponificação e transesterificação quanto à reação envolvida e aos produtos?",
+    "topic": "Adição e Markovnikov",
+    "question": "O propeno, CH3-CH=CH2, reage com brometo de hidrogênio, HBr, em ausência de peróxidos. O produto principal dessa reação é:",
     "options": [
-      "Saponificação usa triglicerídeos e álcool e gera sabão, sal de ácido sulfônico; transesterificação é hidrólise alcalina e gera biodiesel e álcool.",
-      "Saponificação é hidrólise alcalina de triglicerídeos e gera sabão, sal derivado de ácido graxo; transesterificação usa álcool e gera biodiesel e glicerol.",
-      "Saponificação usa triglicerídeos e álcool e gera biodiesel e glicerol; transesterificação é hidrólise alcalina e gera sabão, sal derivado de ácido graxo.",
-      "Saponificação é hidrólise alcalina de triglicerídeos e gera detergente, sal de ácido sulfônico; transesterificação usa álcool e gera sabão e glicerol."
+      "1-bromopropano, pois o bromo entra no carbono menos substituído.",
+      "2-bromopropano, pois o hidrogênio entra no carbono da dupla com mais hidrogênios.",
+      "1,2-dibromopropano, pois dois bromos se adicionam à dupla.",
+      "propano, pois o HBr apenas catalisa a hidrogenação do propeno.",
+      "2-propanol, pois o bromo é substituído por hidroxila no meio."
     ],
     "answerIndex": 1,
-    "explanation": "A saponificação é a hidrólise alcalina de triglicerídeos e o sabão é sal derivado de ácido graxo, enquanto a transesterificação combina triglicerídeos com álcool para formar biodiesel e glicerol. A alternativa que troca os dois processos é tentadora porque ambos partem de triglicerídeos, mas inverte a reação e os produtos de cada um."
+    "explanation": "Pela regra de Markovnikov, o H do HBr se liga ao carbono terminal CH2, que já tem mais hidrogênios, e o Br vai para o carbono central, formando 2-bromopropano. O 1-bromopropano seria o produto anti-Markovnikov, típico só com peróxidos; dibrometo exigiria Br2; propano exigiria H2; e não há fonte de hidroxila para formar álcool.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Oxidação de hidrocarbonetos e álcoois",
-    "question": "Três frascos foram submetidos a oxidações distintas: (I) hidrocarboneto em oxidação branda; (II) álcool primário oxidado; (III) álcool secundário oxidado. Quais produtos característicos correspondem, respectivamente, a I, II e III?",
+    "topic": "Substituição em aromáticos",
+    "question": "Para obter nitrobenzeno a partir do benzeno em laboratório, o procedimento correto é reagir o benzeno com:",
     "options": [
-      "Cetonas; aldeídos e ácidos carboxílicos; diálcoois vicinais.",
-      "Aldeídos e ácidos carboxílicos; diálcoois vicinais; cetonas.",
-      "Diálcoois vicinais; cetonas; aldeídos e ácidos carboxílicos.",
-      "Diálcoois vicinais; aldeídos e ácidos carboxílicos; cetonas."
+      "ácido nítrico diluído e luz ultravioleta, por mecanismo radicalar.",
+      "nitrato de sódio e trióxido de enxofre, formando um ácido sulfônico.",
+      "ácido nítrico concentrado na presença de ácido sulfúrico concentrado, que gera o íon nitrônio.",
+      "amônia sob pressão e catalisador de níquel, hidrogenando o anel.",
+      "cloreto de alumínio e cloreto de acetila, em reação de Friedel-Crafts."
+    ],
+    "answerIndex": 2,
+    "explanation": "A nitração é uma substituição eletrofílica aromática: o H2SO4 concentrado converte o HNO3 no eletrófilo NO2+, que ataca o anel e substitui um hidrogênio. Luz ultravioleta é condição da halogenação de alcanos; SO3 levaria à sulfonação; amônia com níquel não nitra o anel; e AlCl3 com cloreto de acila é acilação de Friedel-Crafts, que daria uma cetona aromática.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Eliminação e desidratação",
+    "question": "Etanol aquecido com ácido sulfúrico concentrado pode gerar dois produtos diferentes conforme a temperatura: a cerca de 170 °C predomina um gás inflamável e a cerca de 140 °C predomina um líquido volátil usado como solvente. Esses produtos são, respectivamente:",
+    "options": [
+      "etoxietano e eteno, por desidratação intra e intermolecular.",
+      "etanal e ácido etanoico, por oxidações sucessivas do etanol.",
+      "etano e etoxietano, por hidrogenação e por condensação.",
+      "eteno, por desidratação intramolecular, e etoxietano, por desidratação intermolecular.",
+      "eteno e etanal, por eliminação e por oxidação branda."
     ],
     "answerIndex": 3,
-    "explanation": "A oxidação branda de hidrocarbonetos forma diálcoois vicinais, a de álcool primário forma aldeídos e ácidos carboxílicos e a de álcool secundário forma cetonas. A alternativa que coloca cetonas no frasco II e aldeídos e ácidos carboxílicos no III inverte justamente os produtos dos álcoois primário e secundário."
+    "explanation": "A 170 °C, uma molécula de etanol perde água internamente e forma eteno, desidratação intramolecular. A 140 °C, duas moléculas perdem uma água entre si e formam etoxietano, o éter etílico, desidratação intermolecular. A primeira alternativa inverte as temperaturas; etanal e ácido etanoico exigiriam oxidante; etano exigiria hidrogenação.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-1-fl-1g6",
-    "topic": "Reações Orgânicas: transesterificação",
-    "question": "Em uma planta piloto, triglicerídeos de sementes oleaginosas reagem com metanol sob alta pressão e temperatura, formando glicerina e um éster combustível. Como essa transformação é classificada na aula e qual é o esquema geral que ela exemplifica?",
+    "id": "q-5",
+    "topic": "Oxidação de álcoois",
+    "question": "Um frasco contém propan-2-ol, álcool secundário, que é tratado com dicromato de potássio em meio ácido e aquecido. O produto orgânico principal é:",
     "options": [
-      "Saponificação; éster + base → sal carboxílico de cadeia longa + álcool, sendo esse sal o combustível formado.",
-      "Hidrólise ácida; éster + água → ácido carboxílico + álcool, no sentido reverso da esterificação de Fischer.",
-      "Transesterificação; éster + álcool → novo éster + novo álcool, sendo o éster formado o biodiesel.",
-      "Esterificação de Fischer; ácido carboxílico + álcool → éster + água, sendo a glicerina o éster formado."
+      "propanal, aldeído de três carbonos.",
+      "ácido propanoico, por oxidação completa da cadeia.",
+      "propeno, por desidratação intramolecular do álcool.",
+      "propano, por redução do grupo hidroxila.",
+      "propanona, cetona de três carbonos."
     ],
-    "answerIndex": 2,
-    "explanation": "É transesterificação: triglicerídeo e álcool de cadeia pequena, como metanol, sob alta pressão e temperatura, produzem glicerina, um triálcool, e o éster biodiesel. A saponificação é tentadora por também envolver éster de cadeia longa, mas exige base e forma sal carboxílico com mais de 13 carbonos, não glicerina e biodiesel."
+    "answerIndex": 4,
+    "explanation": "Álcool secundário oxida a cetona: o propan-2-ol perde os hidrogênios do carbono da hidroxila e do OH, formando propanona. Propanal e ácido propanoico seriam produtos de um álcool primário; propeno resultaria de desidratação com ácido concentrado e calor forte, sem oxidante; propano seria redução, o oposto do processo.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-2-fl-1g6",
-    "topic": "Reações Orgânicas: oxidação de álcoois",
-    "question": "Três amostras são tratadas com oxidante comum (KMnO4 ou K2Cr2O7): metanol, outro álcool primário e um álcool terciário. Considerando o limite de oxidação de cada uma, qual é o desfecho correto, nessa ordem?",
+    "id": "q-6",
+    "topic": "Ozonólise",
+    "question": "Um alceno de fórmula C5H10 sofreu ozonólise seguida de tratamento com água e zinco, formando etanal e propanona. Esse alceno é o:",
     "options": [
-      "O metanol chega a CO2 + H2O; o outro primário chega ao ácido carboxílico, após o aldeído; e o terciário forma uma cetona.",
-      "O metanol para no ácido metanoico; o outro primário chega a CO2 + H2O; e o terciário forma uma cetona.",
-      "O metanol chega a CO2 + H2O; o outro primário chega ao ácido carboxílico, após o aldeído; e o terciário não oxida.",
-      "O metanol chega a CO2 + H2O; o outro primário para no aldeído, sem avançar; e o terciário não oxida."
+      "2-metilbut-2-eno.",
+      "pent-2-eno.",
+      "2-metilbut-1-eno.",
+      "3-metilbut-1-eno.",
+      "pent-1-eno."
     ],
-    "answerIndex": 2,
-    "explanation": "O metanol pode chegar a CO2 + H2O porque o ácido metanoico não precisa romper ligação carbono-carbono, enquanto outro álcool primário vai a aldeído e depois a ácido carboxílico, parando aí. A alternativa com cetona é tentadora, mas cetona é produto de álcool secundário; o terciário não oxida com esses oxidantes, pois exigiria romper ligações entre carbonos."
+    "answerIndex": 0,
+    "explanation": "Na ozonólise, cada carbono da dupla vira carbonila mantendo seus substituintes: etanal veio de CH ligado a metila e propanona de carbono ligado a duas metilas, remontando CH3-CH=C(CH3)2, o 2-metilbut-2-eno. Pent-2-eno daria etanal e propanal; 2-metilbut-1-eno daria metanal e butanona; alcenos terminais dariam metanal, ausente nos produtos.",
+    "difficulty": "dificil"
   },
   {
-    "id": "q-3-fl-1g6",
-    "topic": "Reações Orgânicas: substituição em alcanos",
-    "question": "Um alcano ramificado, com carbonos primário, secundário e terciário e uma ramificação na extremidade, sofre substituição. Combinando a ordem de preferência da reação e a contagem de produtos distintos, qual afirmação está correta?",
+    "id": "q-7",
+    "topic": "Oxidação enérgica",
+    "question": "O but-1-eno, CH2=CH-CH2-CH3, é tratado com permanganato de potássio concentrado, em meio ácido e quente, em oxidação enérgica. Os produtos carbonados formados são:",
     "options": [
-      "A preferência é primário > secundário > terciário, pois o carbocátion primário é o mais estável; a ramificação na extremidade pode gerar a mesma substância.",
-      "A preferência é terciário > secundário > primário, pela estabilidade do carbocátion; nem todo carbono gera produto distinto, pois a ramificação na extremidade pode levar à mesma substância.",
-      "A preferência é secundário > terciário > primário, pela estabilidade do carbocátion; cada carbono sempre gera um produto distinto, mesmo na ramificação da extremidade.",
-      "A preferência é terciário > secundário > primário, pela estabilidade do carbocátion; cada carbono sempre gera um produto distinto, mesmo na ramificação da extremidade."
+      "butano-1,2-diol, sem rompimento da cadeia.",
+      "gás carbônico e ácido propanoico.",
+      "metanal e propanal, preservados pelo meio ácido.",
+      "ácido butanoico, mantendo os quatro carbonos unidos.",
+      "butanona e gás carbônico."
     ],
     "answerIndex": 1,
-    "explanation": "A ordem é terciário > secundário > primário porque o carbocátion terciário é o mais estável, seguido pelo secundário. A alternativa que acerta essa ordem, mas afirma que cada carbono sempre gera produto distinto, erra na contagem: na ramificação da extremidade, mudar a cadeia principal pode revelar a mesma substância."
+    "explanation": "Na oxidação enérgica a dupla se rompe: o carbono terminal CH2 é oxidado até CO2 e o carbono CH vira o carbono carboxílico do ácido propanoico, COOH-CH2-CH3. Diálcool vicinal seria oxidação branda; metanal e propanal seriam produtos de ozonólise com zinco; ácido butanoico manteria a cadeia, o que não ocorre; butanona exigiria carbono da dupla sem hidrogênio.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Saponificação e transesterificação",
+    "question": "Duas indústrias partem do mesmo óleo vegetal, um triglicerídeo. A primeira reage o óleo com solução aquosa de hidróxido de sódio; a segunda, com metanol sob catálise básica. Os produtos principais são, respectivamente:",
+    "options": [
+      "biodiesel e glicerol; sabão e glicerol.",
+      "sabão e metanol; biodiesel e água.",
+      "sabão e glicerol; biodiesel e glicerol.",
+      "ácidos graxos livres; sabão e glicerol.",
+      "glicerol e água; monoésteres e sabão."
+    ],
+    "answerIndex": 2,
+    "explanation": "Triglicerídeo com base aquosa sofre saponificação, hidrólise alcalina que gera sais de ácidos graxos, o sabão, e glicerol. Com metanol ocorre transesterificação, gerando monoésteres metílicos de ácidos graxos, o biodiesel, e glicerol. A primeira alternativa troca os processos; ácidos graxos livres viriam de hidrólise ácida; e sabão não se forma na transesterificação bem conduzida.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Testes de insaturação",
+    "question": "Dois líquidos incolores, um alcano e um alceno de cadeias semelhantes, precisam ser distinguidos em um teste rápido de bancada. O procedimento adequado é adicionar a cada um:",
+    "options": [
+      "ácido sulfúrico concentrado e observar a formação de éter.",
+      "solução de hidróxido de sódio e observar a formação de sabão.",
+      "cloro sob luz ultravioleta e observar a substituição radicalar.",
+      "água de bromo ou permanganato diluído e frio, que descolorem apenas com o alceno.",
+      "ozônio e zinco, que reagem igualmente com os dois líquidos."
+    ],
+    "answerIndex": 3,
+    "explanation": "O alceno adiciona Br2 à dupla, descolorindo a água de bromo, e sofre oxidação branda com KMnO4 diluído e frio, descolorindo o violeta no teste de Baeyer; o alcano não reage nessas condições. Ácido sulfúrico e base não distinguem os dois; cloro com luz substitui também no alcano; ozonólise só ataca o alceno, mas não é teste rápido de bancada e não reage igualmente.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Friedel-Crafts",
+    "question": "Na síntese de uma cetona aromática, o benzeno reage com cloreto de acetila na presença de cloreto de alumínio anidro. Essa reação é classificada como:",
+    "options": [
+      "adição eletrofílica, pois o anel perde a aromaticidade no produto.",
+      "nitração, pois o grupo acetila contém nitrogênio reativo.",
+      "sulfonação, pois o AlCl3 atua como fonte de trióxido de enxofre.",
+      "hidrogenação catalítica do anel, formando cicloexano substituído.",
+      "acilação de Friedel-Crafts, substituição eletrofílica que liga o grupo acila ao anel."
+    ],
+    "answerIndex": 4,
+    "explanation": "A acilação de Friedel-Crafts é uma substituição eletrofílica aromática: o AlCl3 gera o eletrófilo acílio a partir do cloreto de acila, que substitui um hidrogênio do anel e forma uma cetona aromática, preservando a aromaticidade. Não é adição, pois o anel se mantém; não envolve nitrogênio nem enxofre; e hidrogenação exigiria H2 com catalisador metálico.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Eliminação e Zaitsev",
+    "question": "O butan-2-ol é desidratado com ácido sulfúrico concentrado e calor, podendo formar but-1-eno ou but-2-eno. Pela regra de Zaitsev, o produto principal e a razão são:",
+    "options": [
+      "but-2-eno, alceno mais substituído, pois o hidrogênio sai do carbono vizinho com menos hidrogênios.",
+      "but-1-eno, alceno menos substituído, pois a dupla terminal é mais estável.",
+      "but-2-eno, pois o hidrogênio sai do carbono com mais hidrogênios, como em Markovnikov.",
+      "but-1-eno, pois a eliminação sempre forma a dupla na extremidade da cadeia.",
+      "mistura equimolar, pois os dois alcenos têm a mesma estabilidade."
+    ],
+    "answerIndex": 0,
+    "explanation": "Pela regra de Zaitsev, predomina o alceno mais substituído, o but-2-eno, formado pela saída do hidrogênio do carbono 3, que tem menos hidrogênios que o carbono 1. Dupla terminal não é mais estável; a justificativa com Markovnikov inverte a regra, que vale para adição; e os produtos não se formam em quantidades iguais.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Polimerização",
+    "question": "O PET das garrafas é obtido de um diácido e de um diálcool, com grupos éster ao longo da cadeia principal e liberação de água a cada ligação formada. Essa polimerização é classificada como:",
+    "options": [
+      "adição, pois os monômeros têm ligação dupla carbono-carbono.",
+      "condensação, pois monômeros difuncionais se unem eliminando molécula pequena.",
+      "saponificação, pois há grupos éster sendo hidrolisados pela água liberada.",
+      "transesterificação, pois um triglicerídeo troca o glicerol pelo diálcool.",
+      "substituição radicalar, pois a reação exige luz ultravioleta."
+    ],
+    "answerIndex": 1,
+    "explanation": "Na polimerização por condensação, monômeros com dois grupos funcionais se unem eliminando uma molécula pequena, aqui água, formando um poliéster. Adição exigiria dupla C=C nos monômeros e não eliminaria nada; saponificação é hidrólise alcalina de triglicerídeo; transesterificação envolve triglicerídeo e álcool simples; luz ultravioleta é condição de halogenação de alcanos.",
+    "difficulty": "dificil"
   }
 ]

@@ -1,46 +1,53 @@
-# REAÇÕES ORGÂNICAS
+# 09 - Reações Orgânicas
 
-- Matéria/grupo: ENEM · Química
-- Tema: REAÇÕES ORGÂNICAS
-- Duração estimada: 12 min
-- Flashcards cobertos: 49
-- Gerada em: 2026-12-12
+## 1. Intuição e Cenário Real
 
-Nas **reações orgânicas**, identificar reagente, catalisador e produto evita confusões muito comuns. Vamos organizar os principais tipos — **oxidação, substituição, hidrólise, eliminação e adição** — pelos produtos formados.
+Margarina a partir de óleo vegetal, sabão a partir de gordura usada, biodiesel a partir de óleo de soja, vinho que azeda e vira vinagre, plástico a partir de um gás: por trás de cada uma dessas transformações existe uma **reação orgânica**, isto é, uma reorganização das ligações de moléculas que contêm carbono. O ENEM liga a estrutura da molécula a um produto do cotidiano: a pergunta é prever o que se forma e reconhecer reagente e catalisador.
 
-## Oxidação e ozonólise
+A chave de leitura é sempre a mesma. Primeiro, identifique a **função orgânica** e os pontos reativos da molécula: uma ligação dupla carbono-carbono, um anel aromático, um grupo hidroxila, um grupo éster. Depois, observe o reagente e as condições: luz, calor, ácido sulfúrico concentrado, permanganato, ozônio, base forte. Por fim, compare reagente e produto: algo entrou, saiu, trocou de lugar ou o carbono ganhou oxigênio? Isso classifica a reação em **adição**, **substituição**, **eliminação**, **oxidação**, **hidrólise** ou **polimerização**.
 
-- **Oxidação branda** de hidrocarbonetos: forma **diálcoois vicinais**.
-- **Oxidação enérgica** de hidrocarbonetos: forma **cetonas** e **ácidos carboxílicos**.
-- **Ozonólise**: forma **aldeídos** e **cetonas**.
-- **Álcool primário** oxidado: forma **aldeídos** e **ácidos carboxílicos**.
-- **Álcool secundário** oxidado: forma **cetonas**.
+## 2. Fundamentos Básicos
 
-## Substituição, catalisadores e testes
+Na **adição**, dois reagentes se unem e formam um único produto, porque uma **ligação pi**, a parte mais fraca de uma ligação dupla ou tripla, se rompe e cada carbono recebe um novo átomo ou grupo. É a reação típica de **alcenos** e **alcinos**. Na **hidrogenação catalítica**, hidrogênio gasoso se adiciona à dupla na presença de níquel, platina ou paládio: o eteno vira etano, e óleos vegetais insaturados, líquidos, viram gorduras mais saturadas e pastosas, como na fabricação da margarina. Na **halogenação de alcenos**, cloro ou bromo se adicionam à dupla e formam um **dialeto vicinal**, com halogênios em carbonos vizinhos; é por isso que a **água de bromo**, marrom-avermelhada, descolora ao reagir com um alceno, teste clássico de insaturação. Na **hidratação**, água se adiciona à dupla em meio ácido e forma um álcool. Quando o reagente é assimétrico, como o brometo de hidrogênio ou a água, vale a **regra de Markovnikov**: o hidrogênio se liga ao carbono da dupla que já tem mais hidrogênios, e o outro grupo vai para o carbono mais substituído. Assim, propeno com brometo de hidrogênio forma principalmente 2-bromopropano, e não 1-bromopropano.
 
-- **Nitração**: catalisador **ácido sulfúrico**, que também é forte **agente desidratante**.
-- **Sulfonação**: catalisador **trióxido de enxofre**.
-- **Halogenação**: catalisador **luz**.
-- **Teste de bromo**: distingue **alcenos** de **alcanos**.
-- **Teste de Baeyer**: distingue **alcenos** de **cicloalcanos**.
+Na **substituição**, um átomo ou grupo da molécula é trocado por outro, sem que o esqueleto carbônico se desfaça. É a reação típica de **alcanos**, que não têm ligação pi para abrir, e de **aromáticos**, cujo anel é estabilizado pela ressonância e prefere trocar um hidrogênio a perder a aromaticidade. A **halogenação de alcanos** ocorre com cloro ou bromo sob luz ultravioleta ou calor, por mecanismo radicalar: metano e cloro formam clorometano e cloreto de hidrogênio. Já a **halogenação de aromáticos** usa bromo ou cloro com catalisador de Lewis, como brometo de ferro III ou cloreto de alumínio, e forma, por exemplo, bromobenzeno. Na **nitração**, o benzeno reage com ácido nítrico concentrado na presença de **ácido sulfúrico concentrado**, que gera o íon nitrônio, o eletrófilo que ataca o anel; o produto é o nitrobenzeno. Na **sulfonação**, o reagente é o **trióxido de enxofre**, presente no ácido sulfúrico fumegante, e o produto é um **ácido sulfônico**, base dos detergentes sintéticos. Nas reações de **Friedel-Crafts**, um haleto de alquila ou de acila reage com o benzeno sob cloreto de alumínio, ligando ao anel um grupo alquila, na **alquilação**, ou um grupo acila, na **acilação**.
 
-## Hidrólise, eliminação e adição
+Na **eliminação**, átomos ou grupos saem de carbonos vizinhos e surge uma ligação dupla ou tripla: é, em certo sentido, o caminho inverso da adição. O exemplo central é a **desidratação de álcoois** com ácido sulfúrico concentrado e calor. Na **desidratação intramolecular**, uma única molécula perde água e forma um alceno: etanol a cerca de 170 graus Celsius forma eteno. Na **desidratação intermolecular**, duas moléculas de álcool perdem uma molécula de água entre si e formam um **éter**: etanol a cerca de 140 graus Celsius forma etoxietano, o éter etílico. Quando há mais de um alceno possível, predomina o mais substituído, pela **regra de Zaitsev**: o hidrogênio sai preferencialmente do carbono vizinho com menos hidrogênios. Haletos de alquila com base forte e calor também eliminam haleto de hidrogênio e formam alcenos.
 
-- **Hidrólise**: quebra de ligações por reação com **água**; em ésteres, pode ser **ácida** ou **alcalina**.
-- **Hidrólise alcalina de ésteres**: forma **sal** e **álcool**.
-- **Saponificação**: hidrólise alcalina de **triglicerídeos**; **sabão** é sal derivado de **ácido graxo**.
-- **Detergente**: **sal de ácido sulfônico**.
-- **Transesterificação**: **triglicerídeos + álcool** formam **biodiesel** e **glicerol**.
-- **Biodiesel**: mistura de **monoésteres** derivados de ácidos graxos.
-- **Eliminação**: diminui a quantidade de átomos do reagente orgânico; exemplo: **desidratação**.
-- **Adição**: exemplo: **hidrogenação**.
+Na **oxidação**, o carbono ganha ligações com oxigênio ou perde hidrogênios, aumentando seu número de oxidação. Com alcenos, a **oxidação branda**, com permanganato de potássio diluído, frio e em meio neutro ou alcalino, forma um **diálcool vicinal**, com duas hidroxilas em carbonos vizinhos, e a solução violeta descolora: é o **teste de Baeyer**, que distingue alcenos de alcanos e de cicloalcanos comuns. Na **oxidação enérgica**, com permanganato concentrado em meio ácido e quente, a dupla é rompida de vez: carbono terminal do tipo CH2 vira gás carbônico, carbono CH vira ácido carboxílico e carbono sem hidrogênio vira cetona. A **ozonólise**, com ozônio seguida de água e zinco, também rompe a dupla, mas de forma mais suave: cada carbono da dupla vira um grupo carbonila, gerando aldeídos e cetonas, e o zinco impede que o aldeído continue oxidando a ácido. Com álcoois, o produto depende da classe: **álcool primário** oxida a aldeído e, continuando, a ácido carboxílico, como o etanol que vira etanal e depois ácido etanoico, o azedamento do vinho; **álcool secundário** oxida a cetona, como o propan-2-ol que vira propanona; **álcool terciário** não tem hidrogênio no carbono da hidroxila e, por isso, não oxida nas condições usuais, apenas desidrata em meio ácido quente.
 
-Para revisar, associe cada reação ao seu **produto característico** e, quando houver, ao **catalisador**. Essa associação direta é o caminho mais seguro para diferenciar **oxidação, hidrólise, eliminação e adição**.
+## 3. Aprofundamento Técnico e Mecanismos
+
+Os ésteres concentram três reações que o ENEM mistura de propósito. Na **esterificação de Fischer**, um ácido carboxílico reage com um álcool sob catálise ácida, geralmente ácido sulfúrico concentrado, formando éster e água; é um **equilíbrio**, deslocado para o produto ao retirar água ou usar excesso de um reagente. Assim se produzem essências: ácido etanoico e etanol formam etanoato de etila, de cheiro frutado. A reação inversa é a **hidrólise ácida** do éster, que devolve ácido e álcool, também em equilíbrio. Já a **hidrólise alcalina**, com hidróxido de sódio ou de potássio, é praticamente irreversível, porque forma um **sal de carboxilato** e um álcool: o meio básico consome o ácido que se formaria e puxa a reação até o fim.
+
+Quando o éster é um **triglicerídeo**, a gordura ou o óleo formado por glicerol ligado a três ácidos graxos, a hidrólise alcalina ganha nome próprio: **saponificação**. Os produtos são **glicerol** e sais de sódio ou potássio de ácidos graxos de cadeia longa, ou seja, o **sabão**, cuja molécula tem uma cabeça polar, o carboxilato, e uma cauda apolar longa, o que permite formar micelas e arrastar a sujeira gordurosa. O **detergente sintético**, em geral sal de ácido sulfônico obtido por sulfonação, funciona também em água dura, onde o sabão precipita. Se, em vez de base aquosa, o triglicerídeo reagir com metanol ou etanol sob catálise básica ou ácida, ocorre a **transesterificação**: troca-se o glicerol pelo álcool simples e formam-se três moléculas de **monoésteres de ácidos graxos**, que são o **biodiesel**, mais o glicerol como coproduto. Resumindo o trio: triglicerídeo com base aquosa vira sabão; triglicerídeo com álcool vira biodiesel; ácido carboxílico com álcool vira éster e água.
+
+![Mapa das principais reações orgânicas e seus produtos característicos](images/reacoes-organicas.webp)
+
+Por fim, a **polimerização** une muitas moléculas pequenas, os **monômeros**, em cadeias gigantes. Na **polimerização por adição**, o monômero tem ligação dupla que se abre e se liga aos vizinhos, sem perda de átomos: eteno forma polietileno, cloroeteno forma PVC, estireno forma poliestireno. Na **polimerização por condensação**, monômeros com dois grupos funcionais se unem eliminando uma molécula pequena, quase sempre água: um diácido e um diálcool formam o PET, um poliéster; uma diamina e um diácido formam o náilon, uma poliamida; aminoácidos formam proteínas. A pista visual é direta: cadeia principal só de carbonos sugere adição; oxigênio ou nitrogênio na cadeia, em grupos éster ou amida, sugere condensação.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O ENEM apresenta um contexto, margarina, sabão, biodiesel, vinagre, plástico, e pede classificação, produto ou reagente. As pegadinhas são sistemáticas. Primeira: trocar **adição** por **substituição**; alceno com bromo descolora por adição, alcano com cloro e luz substitui, benzeno com bromo e catalisador de ferro substitui, porque o anel aromático se preserva. Segunda: aplicar **Markovnikov** ao contrário, colocando o halogênio no carbono menos substituído. Terceira: confundir **oxidação branda**, que mantém a cadeia e forma diálcool vicinal, com **oxidação enérgica** e **ozonólise**, que rompem a dupla; e esquecer que, na enérgica, carbono terminal vira gás carbônico, enquanto na ozonólise com zinco ele vira aldeído. Quarta: dizer que álcool terciário oxida a cetona; quem vira cetona é o secundário. Quinta: misturar **saponificação** com **transesterificação**, pois ambas partem de triglicerídeos, mas uma usa base aquosa e gera sabão, e a outra usa álcool e gera biodiesel, ambas liberando glicerol. Sexta: atribuir catalisadores trocados, como trióxido de enxofre à nitração ou luz à halogenação do benzeno; o correto é ácido sulfúrico concentrado gerando nitrônio na nitração, trióxido de enxofre como reagente na sulfonação, luz ultravioleta na halogenação de alcanos e ácido de Lewis na do anel aromático e nas reações de Friedel-Crafts. Sétima: esquecer que esterificação e hidrólise ácida são equilíbrios, enquanto a hidrólise alcalina vai até o fim por formar sal.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Um laboratório recebe um alceno desconhecido de fórmula C5H10. Na ozonólise seguida de água e zinco, formam-se etanal e propanona. Na oxidação enérgica com permanganato ácido quente, formam-se ácido etanoico e propanona. Qual é o alceno, e por que os produtos das duas reações diferem?
+
+Passo um: na ozonólise, cada carbono da dupla vira um grupo carbonila sem mudar seus substituintes. O etanal, CH3-CHO, veio de um carbono da dupla ligado a um hidrogênio e a um grupo metila. A propanona, (CH3)2C=O, veio de um carbono da dupla ligado a dois grupos metila, sem hidrogênio. Passo dois: remontando a dupla entre esses dois carbonos, obtemos CH3-CH=C(CH3)2, o 2-metilbut-2-eno, cuja fórmula é C5H10, conferindo com o enunciado. Passo três: na oxidação enérgica, o carbono com hidrogênio não para no aldeído: continua oxidando até ácido carboxílico, e o etanal vira ácido etanoico. Já o carbono sem hidrogênio para na cetona, porque oxidar além disso exigiria romper uma ligação carbono-carbono. Portanto, a diferença está na força do oxidante e na presença do zinco na ozonólise, que protege o aldeído formado. Na oxidação branda do mesmo alceno, o produto seria o diálcool vicinal, sem rompimento da cadeia.
 
 ## Pontos-chave
 
-- Oxidação branda forma diálcoois vicinais; oxidação enérgica, cetonas e ácidos carboxílicos; ozonólise, aldeídos e cetonas.
-- Álcool primário oxidado forma aldeídos e ácidos carboxílicos; álcool secundário oxidado forma cetonas.
-- Catalisadores: nitração, ácido sulfúrico; sulfonação, trióxido de enxofre; halogenação, luz.
-- Teste de bromo distingue alcenos de alcanos; teste de Baeyer distingue alcenos de cicloalcanos.
-- Saponificação é hidrólise alcalina de triglicerídeos; transesterificação forma biodiesel e glicerol.
+- Adição abre a ligação pi de alcenos e alcinos: hidrogenação, halogenação e hidratação, com Markovnikov quando o reagente é assimétrico.
+- Substituição troca um átomo sem desfazer o esqueleto: alcanos com luz ultravioleta, aromáticos com catalisador de Lewis, nitração, sulfonação e Friedel-Crafts.
+- Eliminação cria ligação dupla: desidratação intramolecular forma alceno, intermolecular forma éter, e Zaitsev prevê o alceno principal.
+- Oxidação branda forma diálcool vicinal, enérgica e ozonólise rompem a dupla; álcool primário vira aldeído e ácido, secundário vira cetona, terciário não oxida.
+- Ésteres: esterificação e hidrólise ácida são equilíbrios, hidrólise alcalina é irreversível; triglicerídeo com base vira sabão, com álcool vira biodiesel.
+
+## Fontes
+
+- SOLOMONS, T. W. G.; FRYHLE, C. B.; SNYDER, S. A. Química Orgânica. 12. ed. Rio de Janeiro: LTC.
+- McMURRY, J. Química Orgânica. 9. ed. São Paulo: Cengage Learning.
+- BRUICE, P. Y. Química Orgânica. 4. ed. São Paulo: Pearson Prentice Hall.
+- USBERCO, J.; SALVADOR, E. Química. São Paulo: Saraiva.
+- FELTRE, R. Química: Química Orgânica. São Paulo: Moderna.

@@ -39,6 +39,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.relocation.BringIntoViewRequester
 import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -55,6 +56,7 @@ import androidx.compose.material.icons.rounded.MilitaryTech
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material.icons.rounded.SlowMotionVideo
 import androidx.compose.material.icons.rounded.Replay5
 import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.VolumeUp
@@ -967,41 +969,45 @@ private fun SpeakCheckButton(
 
 @Composable
 private fun AudioButtons(word: EnglishWord, audio: EnglishAudioPlayer) {
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Box(
             modifier = Modifier
-                .size(46.dp)
+                .size(56.dp)
                 .clip(CircleShape)
-                .background(Blue)
+                .background(BlueLight)
                 .clickable { audio.play(word.audio, slow = false) },
             contentAlignment = Alignment.Center,
         ) {
             Icon(
                 Icons.Rounded.VolumeUp,
                 contentDescription = "Ouvir ${word.en}",
-                tint = Color.White,
+                tint = Color(0xFF0A0A0C),
             )
         }
         Box(
             modifier = Modifier
-                .size(46.dp)
+                .size(56.dp)
                 .clip(CircleShape)
-                .border(1.5.dp, BlueLight, CircleShape)
+                .border(1.5.dp, MentorIaThemeDefaults.extended.cardBorder, CircleShape)
                 .clickable { audio.play(word.audio, slow = true) },
             contentAlignment = Alignment.Center,
         ) {
-            Text(
-                "0.5x",
-                style = MaterialTheme.typography.labelMedium,
-                color = BlueLight,
-                maxLines = 1,
-                softWrap = false,
+            Icon(
+                Icons.Rounded.SlowMotionVideo,
+                contentDescription = "Ouvir ${word.en} lentamente",
+                tint = BlueLight,
             )
         }
     }
 }
 
-/** Vocabulary lesson with pronunciation, mouth tips, audio and 0-5 self-score. */
+/**
+ * Vocabulary lesson following the approved Stitch layout: header with
+ * progress, "Palavras novas" word cards (word, pronunciation, translation,
+ * two audio buttons on the right), a separate "Exemplo prático" section
+ * whose example sentences carry a small audio button beside the sentence,
+ * then practice guidance, 0-5 self-score and sources.
+ */
 @Composable
 fun EnglishLessonScreen(
     levelNumber: Int,
@@ -1012,12 +1018,16 @@ fun EnglishLessonScreen(
 ) {
     val course = rememberEnglishCourse()
     val level = course.levels.firstOrNull { it.number == levelNumber }
-    val lesson = level?.lessons?.firstOrNull { it.id == lessonId }
+    val lessonIndex = level?.lessons?.indexOfFirst { it.id == lessonId } ?: -1
+    val lesson = level?.lessons?.getOrNull(lessonIndex)
     val audio = rememberEnglishAudio()
     val scores = remember { mutableStateMapOf<String, Int>() }
     var finished by remember { mutableStateOf(false) }
+    val listState = rememberLazyListState()
+    val scope = rememberCoroutineScope()
 
     LazyColumn(
+        state = listState,
         modifier = modifier
             .fillMaxSize()
             .imePadding()
@@ -1028,7 +1038,42 @@ fun EnglishLessonScreen(
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         item(key = "header") {
-            EnglishHeader(lesson?.title ?: "Aula", lesson?.goal, onBack)
+            Column {
+                EnglishHeader(
+                    if (lesson != null) {
+                        "Aula ${lessonIndex + 1} · ${lesson.title}"
+                    } else {
+                        "Aula"
+                    },
+                    null,
+                    onBack,
+                )
+                Spacer(Modifier.height(10.dp))
+                LinearProgressIndicator(
+                    progress = {
+                        if (lesson == null || lesson.words.isEmpty()) {
+                            0f
+                        } else {
+                            scores.size.toFloat() / lesson.words.size
+                        }
+                    },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(6.dp)
+                        .clip(RoundedCornerShape(3.dp)),
+                    color = BlueLight,
+                    trackColor = MentorIaThemeDefaults.extended.cardBorder
+                        .copy(alpha = 0.4f),
+                )
+                if (lesson != null && lesson.goal.isNotBlank()) {
+                    Spacer(Modifier.height(10.dp))
+                    Text(
+                        lesson.goal,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
         }
         if (lesson == null) {
             item(key = "missing") {
@@ -1038,66 +1083,53 @@ fun EnglishLessonScreen(
                 )
             }
         } else {
+            item(key = "words-title") {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        "Palavras novas",
+                        style = MaterialTheme.typography.titleLarge,
+                        color = MaterialTheme.colorScheme.onBackground,
+                        modifier = Modifier.weight(1f),
+                    )
+                    Text(
+                        "${lesson.words.size} itens",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
             items(lesson.words, key = { it.id }) { word ->
                 EditorialCard(modifier = Modifier.fillMaxWidth()) {
                     Row(
-                        modifier = Modifier.padding(16.dp),
-                        verticalAlignment = Alignment.Top,
+                        modifier = Modifier.padding(20.dp),
+                        verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Column(Modifier.weight(1f)) {
                             Text(
                                 word.en,
-                                style = MaterialTheme.typography.titleLarge,
+                                style = MaterialTheme.typography.headlineMedium,
                                 fontWeight = FontWeight.Bold,
                                 color = MaterialTheme.colorScheme.onBackground,
                             )
                             PronunciationText(word.pronunciation, BlueLight)
                             Text(
                                 word.translation,
-                                style = MaterialTheme.typography.bodyMedium,
+                                style = MaterialTheme.typography.bodyLarge,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
                             if (word.mouthTip.isNotBlank()) {
-                                Spacer(Modifier.height(6.dp))
+                                Spacer(Modifier.height(8.dp))
                                 Text(
                                     word.mouthTip,
                                     style = MaterialTheme.typography.bodySmall,
                                     color = Gold,
                                 )
                             }
-                            Spacer(Modifier.height(10.dp))
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Column(Modifier.weight(1f)) {
-                                    Text(
-                                        word.example,
-                                        style = MaterialTheme.typography.bodyMedium,
-                                        color = MaterialTheme.colorScheme.onBackground,
-                                    )
-                                    PronunciationText(word.examplePronunciation, BlueLight)
-                                    Text(
-                                        word.exampleTranslation,
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                    )
-                                }
-                                IconButton(
-                                    onClick = { audio.play(word.exampleAudio, slow = false) },
-                                ) {
-                                    Icon(
-                                        Icons.Rounded.VolumeUp,
-                                        contentDescription = "Ouvir frase de exemplo",
-                                        tint = BlueLight,
-                                    )
-                                }
-                            }
-                            Spacer(Modifier.height(8.dp))
-                            SpeakCheckButton(
-                                expected = word.example,
-                                audio = audio,
-                                slowAudioPath = word.exampleAudio,
-                            )
                         }
-                        Spacer(Modifier.width(10.dp))
+                        Spacer(Modifier.width(12.dp))
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             AudioButtons(word, audio)
                             Spacer(Modifier.height(10.dp))
@@ -1108,6 +1140,82 @@ fun EnglishLessonScreen(
                             )
                         }
                     }
+                }
+            }
+            item(key = "examples-title") {
+                Text(
+                    "Exemplo prático",
+                    style = MaterialTheme.typography.titleLarge,
+                    color = MaterialTheme.colorScheme.onBackground,
+                )
+            }
+            items(lesson.words, key = { "example-${it.id}" }) { word ->
+                EditorialCard(modifier = Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(20.dp)) {
+                        Row(verticalAlignment = Alignment.Top) {
+                            Column(Modifier.weight(1f)) {
+                                Text(
+                                    word.example,
+                                    style = MaterialTheme.typography.titleMedium,
+                                    fontWeight = FontWeight.Bold,
+                                    color = MaterialTheme.colorScheme.onBackground,
+                                )
+                                PronunciationText(word.examplePronunciation, BlueLight)
+                                Text(
+                                    word.exampleTranslation,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                            Spacer(Modifier.width(10.dp))
+                            // Small, discreet audio button beside the example
+                            // sentence, as approved by Marcos.
+                            Box(
+                                modifier = Modifier
+                                    .size(36.dp)
+                                    .clip(CircleShape)
+                                    .background(BlueLight)
+                                    .clickable {
+                                        audio.play(word.exampleAudio, slow = false)
+                                    },
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                Icon(
+                                    Icons.Rounded.VolumeUp,
+                                    contentDescription = "Ouvir frase de exemplo",
+                                    tint = Color(0xFF0A0A0C),
+                                    modifier = Modifier.size(19.dp),
+                                )
+                            }
+                        }
+                        Spacer(Modifier.height(10.dp))
+                        SpeakCheckButton(
+                            expected = word.example,
+                            audio = audio,
+                            slowAudioPath = word.exampleAudio,
+                        )
+                    }
+                }
+            }
+            item(key = "practice-button") {
+                Button(
+                    onClick = {
+                        // header + words title + words + examples title +
+                        // examples + this button -> explanation item.
+                        val explanationIndex = 2 + lesson.words.size * 2 + 2
+                        scope.launch {
+                            listState.animateScrollToItem(explanationIndex)
+                        }
+                    },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(56.dp),
+                    shape = RoundedCornerShape(16.dp),
+                ) {
+                    Text(
+                        "Praticar  →",
+                        style = MaterialTheme.typography.titleMedium,
+                    )
                 }
             }
             item(key = "explanation") {
