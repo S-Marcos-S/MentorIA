@@ -1,4 +1,4 @@
-# Novidades da versão 0.1.63
+# Novidades da versão 0.1.64
 
-- Curso de inglês: cada aula dos Níveis 0 e 1 agora tem **desafio de escrita** (ditado) e **desafio de escuta** logo depois dela, só com palavras que você já viu.
-- O desafio de escuta tem player completo e transcrição com destaque palavra a palavra enquanto o áudio toca.
+- **Revisão de palavras refeita**: agora aparece a palavra em português e você **escreve e fala em inglês** antes de ver a resposta, com pronúncia e áudio.
+- Escrita e fala têm notas separadas: o que você erra volta antes na revisão.

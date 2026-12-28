@@ -270,6 +270,18 @@ class MainViewModel(
         viewModelScope.launch { container.progressStore.recordEnglishAnswer(wordId, correct) }
     }
 
+    fun recordEnglishReview(
+        wordId: String,
+        writingCorrect: Boolean?,
+        speakingCorrect: Boolean?,
+    ) {
+        viewModelScope.launch {
+            container.progressStore.recordEnglishReview(
+                wordId, writingCorrect, speakingCorrect,
+            )
+        }
+    }
+
     fun recordEnglishPodcastReport(
         report: com.mss.mimesis.data.model.EnglishPodcastReport,
     ) {

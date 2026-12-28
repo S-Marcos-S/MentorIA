@@ -326,6 +326,83 @@ class ProgressStore(
         )
     }
 
+    /**
+     * Active review (Marcos, 28/12/2026): the prompt is in Portuguese and
+     * the student writes and speaks the English word. Writing and speaking
+     * keep separate subscores and intervals; a null result means that side
+     * was skipped or recognition failed and is never counted as an error.
+     * The word's next review is whichever side comes due first.
+     */
+    suspend fun recordEnglishReview(
+        wordId: String,
+        writingCorrect: Boolean?,
+        speakingCorrect: Boolean?,
+    ) = update { current ->
+        val now = System.currentTimeMillis()
+        val existing = current.english.words[wordId]
+            ?: com.mss.mimesis.data.model.EnglishWordProgress(wordId = wordId)
+        fun nextInterval(currentDays: Int, correct: Boolean?): Int = when {
+            correct == null -> currentDays
+            !correct -> 1
+            currentDays <= 0 -> 1
+            currentDays == 1 -> 3
+            currentDays == 3 -> 7
+            currentDays == 7 -> 14
+            currentDays == 14 -> 30
+            currentDays == 30 -> 60
+            else -> 120
+        }
+        val writingInterval = nextInterval(existing.writingIntervalDays, writingCorrect)
+        val speakingInterval = nextInterval(existing.speakingIntervalDays, speakingCorrect)
+        val nextWriting = if (writingCorrect == null) {
+            existing.nextWritingReviewAtMillis
+        } else {
+            now + writingInterval * DAY_MILLIS
+        }
+        val nextSpeaking = if (speakingCorrect == null) {
+            existing.nextSpeakingReviewAtMillis
+        } else {
+            now + speakingInterval * DAY_MILLIS
+        }
+        val anyCorrect = writingCorrect == true || speakingCorrect == true
+        val anyWrong = writingCorrect == false || speakingCorrect == false
+        val updated = existing.copy(
+            correctCount = existing.correctCount + if (anyCorrect && !anyWrong) 1 else 0,
+            wrongCount = existing.wrongCount + if (anyWrong) 1 else 0,
+            writingCorrectCount = existing.writingCorrectCount +
+                if (writingCorrect == true) 1 else 0,
+            writingWrongCount = existing.writingWrongCount +
+                if (writingCorrect == false) 1 else 0,
+            speakingCorrectCount = existing.speakingCorrectCount +
+                if (speakingCorrect == true) 1 else 0,
+            speakingWrongCount = existing.speakingWrongCount +
+                if (speakingCorrect == false) 1 else 0,
+            writingDifficultyCount = existing.writingDifficultyCount +
+                if (writingCorrect == false) 1 else 0,
+            writingIntervalDays = writingInterval,
+            speakingIntervalDays = speakingInterval,
+            nextWritingReviewAtMillis = nextWriting,
+            nextSpeakingReviewAtMillis = nextSpeaking,
+            intervalDays = minOf(
+                writingInterval.takeIf { it > 0 } ?: Int.MAX_VALUE,
+                speakingInterval.takeIf { it > 0 } ?: Int.MAX_VALUE,
+            ).takeIf { it != Int.MAX_VALUE } ?: existing.intervalDays,
+            nextReviewAtMillis = listOf(nextWriting, nextSpeaking)
+                .filter { it > 0 }.minOrNull() ?: existing.nextReviewAtMillis,
+            firstSeenAtMillis = if (existing.firstSeenAtMillis == 0L) {
+                now
+            } else {
+                existing.firstSeenAtMillis
+            },
+            lastReviewedAtMillis = now,
+        )
+        current.copy(
+            english = current.english.copy(
+                words = current.english.words + (wordId to updated),
+            ),
+        )
+    }
+
     suspend fun recordEnglishPodcastReport(
         report: com.mss.mimesis.data.model.EnglishPodcastReport,
     ) = update { current ->

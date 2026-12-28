@@ -243,6 +243,15 @@ data class EnglishWordProgress(
     val listeningDifficultyCount: Int = 0,
     /** Times noted as written wrong (dictation reports). */
     val writingDifficultyCount: Int = 0,
+    /** Active-review subscores: writing and speaking tracked separately. */
+    val writingCorrectCount: Int = 0,
+    val writingWrongCount: Int = 0,
+    val speakingCorrectCount: Int = 0,
+    val speakingWrongCount: Int = 0,
+    val writingIntervalDays: Int = 0,
+    val speakingIntervalDays: Int = 0,
+    val nextWritingReviewAtMillis: Long = 0L,
+    val nextSpeakingReviewAtMillis: Long = 0L,
 )
 
 @Serializable

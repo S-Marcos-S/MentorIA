@@ -979,11 +979,16 @@ private class SpeakCheckState {
     var status by mutableStateOf<String?>(null)
     var listening by mutableStateOf(false)
     var correct by mutableStateOf(false)
+    /** What recognition heard, or null when nothing was heard. */
+    var heard by mutableStateOf<String?>(null)
     var start: () -> Unit = {}
 }
 
 @Composable
-private fun rememberSpeakCheck(expected: String): SpeakCheckState {
+private fun rememberSpeakCheck(
+    expected: String,
+    accepted: Set<String>? = null,
+): SpeakCheckState {
     val context = LocalContext.current
     val state = remember(expected) { SpeakCheckState() }
 
@@ -1002,8 +1007,13 @@ private fun rememberSpeakCheck(expected: String): SpeakCheckState {
                 val heard = results
                     ?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
                     .orEmpty()
-                val expectedNorm = normalizeSpoken(expected)
-                state.correct = heard.any { normalizeSpoken(it) == expectedNorm }
+                val acceptedNorm = accepted
+                    ?: setOf(normalizeSpoken(expected))
+                state.heard = heard.firstOrNull()
+                state.correct = heard.any {
+                    normalizeReviewAnswer(it) in acceptedNorm ||
+                        normalizeSpoken(it) == normalizeSpoken(expected)
+                }
                 state.status = when {
                     state.correct -> "Correto!"
                     heard.isNotEmpty() ->
@@ -4769,9 +4779,10 @@ fun EnglishLevelResultScreen(
 }
 
 /**
- * SRS review of the day, exactly as the approved Stitch screen. Words come
- * from the student's real vocabulary bank (due reviews first); mastery
- * dots reflect the objective evidence stored for each word.
+ * Active SRS review (Marcos, 28/12/2026): the prompt is in Portuguese and
+ * the student produces the English word — first writing it, then speaking
+ * it — before the answer is revealed with pronunciation and audio.
+ * Writing and speaking feed separate subscores/intervals in the bank.
  */
 @Composable
 fun EnglishReviewScreen(
@@ -4802,9 +4813,8 @@ fun EnglishReviewScreen(
         }
     }
     var index by remember(queue) { mutableIntStateOf(0) }
+    var typed by remember(queue) { mutableStateOf("") }
     var revealed by remember(queue) { mutableStateOf(false) }
-    var sentence by remember(queue) { mutableStateOf("") }
-    var sentenceFeedback by remember(queue) { mutableStateOf<String?>(null) }
     val word = queue.getOrNull(index)
 
     Column(
@@ -4856,7 +4866,21 @@ fun EnglishReviewScreen(
             }
             return@Column
         }
-        val speakCheck = rememberSpeakCheck(word.en)
+        // Accepted answers: the word itself, course words with the same
+        // Portuguese translation (synonyms), contractions and article-less
+        // variants — never mark a correct variation as wrong.
+        val accepted = remember(word.id, course) {
+            val sameTranslation = allWords.values
+                .filter {
+                    it.translation.trim().lowercase() ==
+                        word.translation.trim().lowercase()
+                }
+                .map { it.en }
+            (sameTranslation + word.en).flatMap { reviewAnswerVariants(it) }
+                .toSet()
+        }
+        val speakCheck = rememberSpeakCheck(word.en, accepted)
+        val writingCorrect = normalizeReviewAnswer(typed) in accepted
         val wordProgress = progress.english.words[word.id]
         val mastery = when {
             wordProgress == null -> 0
@@ -4877,7 +4901,7 @@ fun EnglishReviewScreen(
             ),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            item(key = "card") {
+            item(key = "prompt") {
                 StepCard(palette) {
                     Column(
                         modifier = Modifier
@@ -4886,195 +4910,213 @@ fun EnglishReviewScreen(
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
                         Text(
-                            word.en,
-                            fontSize = 42.sp,
+                            "Como se diz em inglês?",
+                            fontSize = 14.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.primary,
+                        )
+                        Spacer(Modifier.height(10.dp))
+                        Text(
+                            word.translation,
+                            fontSize = 40.sp,
+                            lineHeight = 46.sp,
                             fontWeight = FontWeight.Bold,
                             color = palette.text,
                         )
-                        Spacer(Modifier.height(6.dp))
-                        PronunciationText(word.pronunciation, palette.primary, 20.sp)
                         if (revealed) {
+                            Spacer(Modifier.height(18.dp))
+                            Text(
+                                word.en,
+                                fontSize = 34.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = palette.primary,
+                            )
                             Spacer(Modifier.height(6.dp))
-                            Text(
-                                word.translation,
-                                fontSize = 17.sp,
-                                color = palette.textVariant,
+                            PronunciationText(
+                                word.pronunciation, palette.primary, 20.sp,
                             )
-                        }
-                        Spacer(Modifier.height(24.dp))
-                        Row(
-                            horizontalArrangement = Arrangement.spacedBy(16.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            RoundAudioButton(palette, 64.dp) {
-                                audio.play(word.audio, false)
-                            }
-                            Box(
-                                modifier = Modifier
-                                    .size(64.dp)
-                                    .clip(CircleShape)
-                                    .border(1.dp, palette.cardBorder, CircleShape)
-                                    .clickable { audio.play(word.audio, true) },
-                                contentAlignment = Alignment.Center,
+                            Spacer(Modifier.height(20.dp))
+                            Row(
+                                horizontalArrangement =
+                                    Arrangement.spacedBy(16.dp),
+                                verticalAlignment = Alignment.CenterVertically,
                             ) {
-                                Text(
-                                    "0.5x",
-                                    fontSize = 15.sp,
-                                    color = palette.textVariant,
-                                    maxLines = 1,
-                                    softWrap = false,
-                                )
-                            }
-                            Box(
-                                modifier = Modifier
-                                    .size(64.dp)
-                                    .clip(CircleShape)
-                                    .background(palette.primaryContainer)
-                                    .clickable { speakCheck.start() },
-                                contentAlignment = Alignment.Center,
-                            ) {
-                                Icon(
-                                    Icons.Rounded.Mic,
-                                    contentDescription = "Falar",
-                                    tint = palette.onPrimaryContainer,
-                                    modifier = Modifier.size(28.dp),
-                                )
-                            }
-                        }
-                        speakCheck.status?.let { status ->
-                            Spacer(Modifier.height(14.dp))
-                            Text(
-                                status,
-                                fontSize = 14.sp,
-                                color = if (speakCheck.correct) {
-                                    palette.secondary
-                                } else {
-                                    palette.textVariant
-                                },
-                            )
-                        }
-                    }
-                }
-            }
-            item(key = "remember") {
-                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Box(
-                        modifier = Modifier
-                            .weight(1f)
-                            .height(56.dp)
-                            .clip(RoundedCornerShape(12.dp))
-                            .border(1.dp, palette.cardBorder, RoundedCornerShape(12.dp))
-                            .clickable {
-                                if (!revealed) {
-                                    revealed = true
-                                } else {
-                                    viewModel.recordEnglishAnswer(word.id, false)
-                                    index++
-                                    revealed = false
-                                    sentence = ""
-                                    sentenceFeedback = null
+                                RoundAudioButton(palette, 64.dp) {
+                                    audio.play(word.audio, false)
                                 }
-                            },
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Text(
-                            "Não lembrei",
-                            fontSize = 16.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            color = palette.text,
-                            maxLines = 1,
-                            softWrap = false,
-                        )
-                    }
-                    Box(
-                        modifier = Modifier
-                            .weight(1f)
-                            .height(56.dp)
-                            .clip(RoundedCornerShape(12.dp))
-                            .background(palette.primary)
-                            .clickable {
-                                viewModel.recordEnglishAnswer(word.id, true)
-                                index++
-                                revealed = false
-                                sentence = ""
-                                sentenceFeedback = null
-                            },
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Text(
-                            "Lembrei",
-                            fontSize = 16.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            color = palette.onPrimary,
-                            maxLines = 1,
-                            softWrap = false,
-                        )
+                                Box(
+                                    modifier = Modifier
+                                        .size(64.dp)
+                                        .clip(CircleShape)
+                                        .border(
+                                            1.dp, palette.cardBorder,
+                                            CircleShape,
+                                        )
+                                        .clickable {
+                                            audio.play(word.audio, true)
+                                        },
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Text(
+                                        "0.5x",
+                                        fontSize = 15.sp,
+                                        color = palette.textVariant,
+                                        maxLines = 1,
+                                        softWrap = false,
+                                    )
+                                }
+                            }
+                        }
                     }
                 }
             }
-            item(key = "sentence") {
+            item(key = "write") {
                 Column {
                     Text(
-                        "Escreva uma frase com ${word.en}",
+                        "1. Escreva em inglês",
                         fontSize = 16.sp,
                         fontWeight = FontWeight.SemiBold,
                         color = palette.textVariant,
                     )
                     Spacer(Modifier.height(10.dp))
-                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        OutlinedTextField(
-                            value = sentence,
-                            onValueChange = { sentence = it },
-                            placeholder = { Text("My ${word.en} is…") },
-                            modifier = Modifier
-                                .weight(1f)
-                                .keepVisibleAboveKeyboard(),
-                            singleLine = true,
+                    OutlinedTextField(
+                        value = typed,
+                        onValueChange = { typed = it },
+                        placeholder = { Text("Escreva aqui…") },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .keepVisibleAboveKeyboard(),
+                        singleLine = true,
+                        enabled = !revealed,
+                    )
+                    if (revealed) {
+                        Spacer(Modifier.height(10.dp))
+                        Text(
+                            when {
+                                typed.isBlank() ->
+                                    "Você não escreveu. O esperado: ${word.en}"
+                                writingCorrect ->
+                                    "Escrita certa: ${typed.trim()}"
+                                else ->
+                                    "Você escreveu '${typed.trim()}' — " +
+                                        "o esperado: ${word.en}"
+                            },
+                            fontSize = 14.sp,
+                            color = if (writingCorrect) {
+                                palette.secondary
+                            } else {
+                                Color(0xFFE5484D)
+                            },
                         )
+                    }
+                }
+            }
+            item(key = "speak") {
+                Column {
+                    Text(
+                        "2. Fale em inglês",
+                        fontSize = 16.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = palette.textVariant,
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(14.dp),
+                    ) {
                         Box(
                             modifier = Modifier
-                                .height(56.dp)
-                                .clip(RoundedCornerShape(12.dp))
-                                .border(
-                                    1.dp, palette.cardBorder, RoundedCornerShape(12.dp),
-                                )
-                                .clickable {
-                                    val ok = normalizeSpoken(sentence)
-                                        .split(" ")
-                                        .contains(normalizeSpoken(word.en))
-                                    sentenceFeedback = if (ok) {
-                                        "Boa frase! Você usou ${word.en}."
-                                    } else {
-                                        "Use a palavra ${word.en} na frase."
-                                    }
-                                    if (ok) {
-                                        viewModel.recordEnglishAnswer(word.id, true)
-                                    }
-                                }
-                                .padding(horizontal = 20.dp),
+                                .size(64.dp)
+                                .clip(CircleShape)
+                                .background(palette.primaryContainer)
+                                .clickable(enabled = !revealed) {
+                                    speakCheck.start()
+                                },
                             contentAlignment = Alignment.Center,
                         ) {
-                            Text(
-                                "Conferir",
-                                fontSize = 15.sp,
-                                fontWeight = FontWeight.SemiBold,
-                                color = palette.text,
-                                maxLines = 1,
-                                softWrap = false,
+                            Icon(
+                                Icons.Rounded.Mic,
+                                contentDescription = "Falar",
+                                tint = palette.onPrimaryContainer,
+                                modifier = Modifier.size(28.dp),
                             )
                         }
+                        Text(
+                            speakCheck.status
+                                ?: "Toque no microfone e fale a palavra.",
+                            fontSize = 14.sp,
+                            color = if (speakCheck.correct) {
+                                palette.secondary
+                            } else {
+                                palette.textVariant
+                            },
+                            modifier = Modifier.weight(1f),
+                        )
                     }
-                    sentenceFeedback?.let { feedback ->
+                    if (revealed && speakCheck.heard != null) {
                         Spacer(Modifier.height(10.dp))
-                        Text(feedback, fontSize = 14.sp, color = palette.secondary)
+                        Text(
+                            if (speakCheck.correct) {
+                                "Fala certa: '${speakCheck.heard}'"
+                            } else {
+                                "Você falou '${speakCheck.heard}' — " +
+                                    "o esperado: ${word.en}"
+                            },
+                            fontSize = 14.sp,
+                            color = if (speakCheck.correct) {
+                                palette.secondary
+                            } else {
+                                Color(0xFFE5484D)
+                            },
+                        )
                     }
+                }
+            }
+            item(key = "action") {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(56.dp)
+                        .clip(RoundedCornerShape(12.dp))
+                        .background(palette.primary)
+                        .clickable {
+                            if (!revealed) {
+                                revealed = true
+                                // Speaking only counts when recognition
+                                // actually heard something; a failure or a
+                                // skip is never an error.
+                                viewModel.recordEnglishReview(
+                                    word.id,
+                                    writingCorrect =
+                                        if (typed.isBlank()) false
+                                        else writingCorrect,
+                                    speakingCorrect =
+                                        if (speakCheck.heard == null) null
+                                        else speakCheck.correct,
+                                )
+                            } else {
+                                index++
+                                typed = ""
+                                revealed = false
+                            }
+                        },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(
+                        if (revealed) "Próxima palavra" else "Conferir",
+                        fontSize = 16.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = palette.onPrimary,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
                 }
             }
             item(key = "mastery") {
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(top = 24.dp),
+                        .padding(top = 8.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Text(
@@ -5090,8 +5132,11 @@ fun EnglishReviewScreen(
                                     .size(12.dp)
                                     .clip(CircleShape)
                                     .background(
-                                        if (dot <= mastery) palette.primaryContainer
-                                        else Color.Transparent,
+                                        if (dot <= mastery) {
+                                            palette.primaryContainer
+                                        } else {
+                                            Color.Transparent
+                                        },
                                     )
                                     .border(
                                         1.dp,
@@ -5109,4 +5154,43 @@ fun EnglishReviewScreen(
             }
         }
     }
+}
+
+/** Normalizes a typed/spoken answer for fair comparison. */
+private fun normalizeReviewAnswer(text: String): String =
+    text.lowercase()
+        .replace("’", "'")
+        .replace(Regex("[^a-z0-9' ]"), "")
+        .replace(Regex("\\s+"), " ")
+        .trim()
+
+/**
+ * Correct variations of an expected answer: contraction expanded/contracted
+ * and leading article optional, so a valid form is never marked wrong.
+ */
+private fun reviewAnswerVariants(answer: String): Set<String> {
+    val base = normalizeReviewAnswer(answer)
+    val contractions = mapOf(
+        "don't" to "do not", "doesn't" to "does not",
+        "can't" to "cannot", "won't" to "will not",
+        "i'm" to "i am", "you're" to "you are", "we're" to "we are",
+        "they're" to "they are", "it's" to "it is", "that's" to "that is",
+        "what's" to "what is", "isn't" to "is not", "aren't" to "are not",
+        "i've" to "i have", "i'll" to "i will", "let's" to "let us",
+    )
+    val variants = mutableSetOf(base)
+    contractions.forEach { (short, long) ->
+        if (base == short) variants += long
+        if (base == long) variants += short
+        if (base.contains(short)) variants += base.replace(short, long)
+        if (base.contains(long)) variants += base.replace(long, short)
+    }
+    variants.toList().forEach { variant ->
+        listOf("a ", "an ", "the ").forEach { article ->
+            if (variant.startsWith(article)) {
+                variants += variant.removePrefix(article)
+            }
+        }
+    }
+    return variants
 }
