@@ -61,11 +61,11 @@ import kotlinx.coroutines.launch
  * TYPE_NO_CREDENTIAL) are diagnosable from the screen. */
 internal fun googleSignInErrorMessage(e: GetCredentialException): String =
     when (e.type) {
-        GetCredentialException.TYPE_NO_CREDENTIAL ->
+        "android.credentials.GetCredentialException.TYPE_NO_CREDENTIAL" ->
             "Nenhuma conta Google disponível para este app neste aparelho. " +
                 "Confira se há uma conta Google no celular e tente de novo. " +
                 "(código: ${e.type})"
-        GetCredentialException.TYPE_USER_CANCELED ->
+        "android.credentials.GetCredentialException.TYPE_USER_CANCELED" ->
             "Login com Google cancelado."
         else ->
             "Não foi possível entrar com o Google. (código: ${e.type})"
