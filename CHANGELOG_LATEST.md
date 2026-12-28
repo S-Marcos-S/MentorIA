@@ -1,3 +1,4 @@
-# Novidades da versão 0.1.45
+# Novidades da versão 0.1.47
 
-- Correção: o app não fecha mais ao finalizar uma aula de Inglês — o salvamento do progresso agora é seguro mesmo com vários registros ao mesmo tempo.
+- Correção: as aulas novas do curso de Inglês agora aparecem na trilha assim que são publicadas no servidor, sem precisar reinstalar o aplicativo.
+- Nível 0 de Inglês completo: 18 aulas com 180 palavras, 14 vídeos do nível, minigames, ditados e prova de fechamento, tudo baixado do servidor.

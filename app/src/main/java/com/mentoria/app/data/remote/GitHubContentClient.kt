@@ -51,6 +51,9 @@ class GitHubContentClient(
             val request = Request.Builder()
                 .url(url)
                 .header("Accept", "application/json, text/plain, */*")
+                // Content JSON must always be fresh: a stale edge-cached
+                // copy would hide newly published lessons from the trail.
+                .header("Cache-Control", "no-cache")
                 .build()
             try {
                 httpClient.newCall(request).execute().use { response ->
