@@ -1,33 +1,58 @@
-# Propriedade dos Compostos Orgânicos [TOP PRIORITY]
+# 25 - Propriedades dos Compostos Orgânicos
 
-- Matéria/grupo: Vestibular · Ciências da Natureza
-- Tema: Propriedade dos Compostos Orgânicos [TOP PRIORITY]
-- Duração estimada: 10 min
-- Flashcards cobertos: 19
-- Gerada em: 2026-12-10
+## 1. Intuição e Cenário Real
 
-Nesta aula de Propriedade dos Compostos Orgânicos [TOP PRIORITY], você revisa os fatos centrais do tópico um a um, no formato pergunta e resposta.
+Por que o álcool se mistura com a água, mas a gasolina forma uma camada separada? Por que o butano é gás no botijão, a gasolina é líquida e a parafina da vela é sólida, se todos são hidrocarbonetos? Por que o vinagre tem gosto azedo e o sabão limpa gordura? Todas essas perguntas têm a mesma raiz: a **estrutura** da molécula determina suas **propriedades**. Quem aprende a ler uma fórmula e prever comportamento físico e químico resolve a maior parte das questões de orgânica do ENEM sem decorar tabelas.
 
-- **O que reduz a eficiência do sabão** — 1- Água dura: Água rica em cálcio e magnésio reduz a solubilidade e a eficiência 2- Meio Ácido: O sabão reage com o H+ e forma ácido graxo (lipídeo), ou seja, usa o sabão para limpar a gordura e fica com mais gordura ainda
-- **Qual, entre esses 2 compostos, será aromático** — É fato que para uma molécula ser aromática, ela deve ser planar, cíclica, todos os carbonos devem ser sp2, e DEVE TER UM NÚMERO IMPAR DE PARES DE ELETRONS PI Com isso, na molécula de baixo, os elétrons do nitrogênio ficaram desemparelhados, e poderá ser utilizado para a ressonância. Porém na de cima, os eletrons tão para baixo (pensar na forma molecular do nitrogênio), e com isso, ficará um numero par de par de elétrons pi OBS: O do canto é aromático, pois apesar dos eletrons desemparelhados no nitrogênio estarem para fora, ele tem 3 pares de eletrons pi
-- **Entre o etanol e o ácido etanoico, qual terá maior temperatura de ebulição** — Ambos tem o número de carbonos muito próximos, fazem didi e ligação de hidrogênio. Para desempatar, olhar quantos pontos para fazer a ligação de hidrogênio. O ácido carbox tem 5 e o alcool tem apenas 3. Com isso, a TE do ácido etanoico será maior
-- **Entre isomeros CIS e TRANS, qual terá maior temperatura de ebulição, e qual terá maior temperatura de fusão** — Temperatura de Ebulição: CIS terá maior TE, pois a molécula será polar, e com isso, realizará di-di e dp-dp Temperatura de Fusão: TRANS terá maior TF, pois no estado sólido, apesar de só fazer di-di, elas tem um melhor empacotamento
-- **Em séries homólogas (compostos que pertencem a mesma função), qual a relação do número de carbonos e com a temperatura de ebulição** — QUANTO MAIS CARBONOS, MAIOR SERÁ A TEMPERATURA DE EBULIÇÃO Isso ocorre pois com um maior número de carbonos, há mais elétrons, o que aumenta a polarizabilidade, aumentando a intensidade das interações di-di Por exemplo, o propanol terá maior Temp ebulição que o etanol, que terá maior TE que o metanol
+As propriedades mais cobradas são quatro. Duas são físicas: **ponto de ebulição** e **solubilidade**, governadas pelas forças entre moléculas. Duas são químicas: **acidez** e **basicidade**, que envolvem reação com transferência de próton. Por trás de todas estão três ideias: a **polaridade** das ligações e da molécula, o tamanho da **cadeia carbônica** e a presença de **grupos funcionais** com oxigênio ou nitrogênio. Domine esse tripé e o restante vira consequência.
 
-- **Ambos os compostos são isomeros, qual deles apresentará maior TE? Porquê** — Sempre que tiver isomeros de cadeia, QUANTO MAIS RAMIFICAÇÕES, MENOR A TEMPERATURA DE EBULIÇÃO (relação inversamente proporcional) Nesse caso, o composto da esquerda terá maior TE A explicação para isso é que como a molécula é mais linear, ela tem uma maior superfície de contato das interações intermoleculares
-- **Entre CH3-Cl; CH3-Br; CH3-I qual terá maior temperatura de ebulição** — Em haletos orgânicos, deve-se olhar a MASSA de cada haleto, pois quanto maior a massa, maior será o número de elétrons, e consequentemente, mais intensa será a didi Nesse caso, o CH3-I é o que tem maior TE, pois possui mais massa
-- **Pq o detergente é mais efetivo que o sabao** — Pq o detergente nao perde sua funcionalidade em agua dura e meio acido
-- **Quais são os sinônimos dos sabões e dos detergentes** — • Anfífilico • Anfipático • Emulsificante • Tensoativo • Surfactante
-- **Em uma série homóloga, qual a relação do número de carbonos com a solubilidade em água? Porquê tem essa relação** — Quanto maior o número de carbonos, menor a solubidade [Além disso, para ser solúvel em água, a molécula tem que ser polar] Isso ocorre pois quando as moléculas começam a aumentar o número de carbonos, a interação di-di entre o soluto fica muito forte, e há maior dificuldade para formar interações soluto solvente
+O contexto da prova é quase sempre cotidiano ou ambiental: combustíveis, medicamentos, vitaminas, sabões e detergentes, derramamento de óleo, extração de substâncias de plantas. A questão mostra estruturas e pede para ordenar solubilidade, prever separação de misturas ou explicar a ação de um tensoativo. A resposta nunca está em decorar o nome da substância, e sim em comparar a parte polar com a parte apolar de cada molécula apresentada.
 
-O tópico tem 19 cartões no total; os demais fatos seguem o mesmo padrão dos itens acima e aparecem nas questões desta aula.
+## 2. Fundamentos Básicos
 
-Revise os itens acima até responder cada um sem olhar a resposta.
+**Polaridade** nasce da diferença de **eletronegatividade** entre átomos ligados: o mais eletronegativo atrai os elétrons e ganha carga parcial negativa. Ligações carbono-hidrogênio são praticamente apolares, por isso **hidrocarbonetos** são moléculas apolares. Já ligações com oxigênio e nitrogênio são polares, e grupos como hidroxila, carbonila e carboxila conferem caráter polar à molécula. A regra de solubilidade resume tudo: **semelhante dissolve semelhante**; polar dissolve polar, apolar dissolve apolar.
+
+Entre moléculas atuam três **forças intermoleculares**, em ordem crescente de intensidade. As **forças de London**, ou dipolo induzido, existem em todas as moléculas e são as únicas dos apolares; crescem com o tamanho e a área de contato. O **dipolo-dipolo** atua entre moléculas polares sem hidrogênio ligado a flúor, oxigênio ou nitrogênio, como éteres, aldeídos, cetonas e ésteres. A **ligação de hidrogênio**, a mais forte das três, ocorre quando há H ligado a F, O ou N, caso de álcoois, ácidos carboxílicos, fenóis, aminas e amidas.
+
+Ferver é separar moléculas vizinhas, não quebrar ligações covalentes dentro delas. Quanto mais fortes as forças intermoleculares, maior o **ponto de ebulição**. Com massas molares parecidas, a ordem crescente típica é: hidrocarboneto, éter, aldeído ou cetona, álcool e ácido carboxílico, que ainda forma dímeros por ligações de hidrogênio. Dentro de uma mesma função, cadeia maior eleva o ponto de ebulição, e ramificações o reduzem, porque a molécula compacta tem menor área de contato com as vizinhas.
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+A **solubilidade em água** resulta da disputa entre o grupo polar, **hidrofílico**, que interage bem com a água, e a cadeia carbônica, **hidrofóbica** ou lipofílica, que a rejeita. Álcoois curtos, como metanol, etanol e propanol, misturam-se com água em qualquer proporção; conforme a cadeia cresce, a solubilidade despenca: butanol dissolve pouco, hexanol quase nada, octanol praticamente zero. A mesma lógica explica as vitaminas: a C, com vários grupos OH em molécula pequena, é **hidrossolúvel**; a A, com um único OH em cadeia longa, é **lipossolúvel** e se acumula na gordura corporal.
+
+Na **acidez** orgânica, quem cede H+ com facilidade é o **ácido carboxílico**, seguido do **fenol**; álcoois comuns praticamente não têm caráter ácido em água. A explicação está na estabilidade do ânion formado: no carboxilato, a carga negativa se distribui por ressonância entre dois oxigênios; no fenóxido, espalha-se pelo anel aromático. Grupos que retiram elétrons, como cloros vizinhos, aumentam a acidez; grupos que doam elétrons a diminuem. Atenção ao detalhe: OH ligado a carbono saturado é álcool; OH ligado diretamente ao anel aromático é fenol, com comportamento bem diferente.
+
+As **aminas** são as bases orgânicas típicas: o par de elétrons livre do nitrogênio recebe H+, formando íon amônio. Amidas, apesar de terem nitrogênio, são praticamente neutras, porque o par livre está comprometido na ressonância com a carbonila. Transformar a molécula em íon muda drasticamente a solubilidade: ácido carboxílico pouco solúvel, tratado com base, vira carboxilato solúvel em água; amina, tratada com ácido, vira sal de amônio solúvel. É o truque usado em medicamentos e na extração seletiva de substâncias, e o ENEM o cobra com frequência.
+
+![Propriedades dos compostos orgânicos](images/propriedades-organicos.webp)
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+O **sabão** é o exemplo perfeito de molécula **anfifílica**: uma cabeça polar, o carboxilato, e uma cauda longa apolar. Em água, as moléculas se organizam em **micelas**, com as caudas voltadas para dentro, envolvendo a gordura, e as cabeças para fora, em contato com a água; assim a sujeira gordurosa é arrancada e enxaguada. Dois fatores reduzem a eficiência do sabão: **água dura**, rica em cálcio e magnésio, que precipita o carboxilato como sal insolúvel, e **meio ácido**, que converte o sabão de volta em ácido graxo, ou seja, em mais gordura. Detergentes sintéticos foram criados justamente para resistir à água dura.
+
+As pegadinhas mais comuns: afirmar que ferver quebra ligações covalentes, quando só separa moléculas; achar que todo composto com OH é ácido ou muito solúvel, ignorando o tamanho da cadeia; confundir fenol com álcool; supor que amida é básica como amina; e ordenar pontos de ebulição só pela massa molar, esquecendo as forças intermoleculares. Outra clássica: molécula com ligações polares pode ser apolar no conjunto, se a geometria cancelar os dipolos, como no tetracloreto de carbono. Polaridade da ligação não é, automaticamente, polaridade da molécula.
+
+Também aparece a **densidade**: a maioria dos líquidos orgânicos sem halogênios pesados é menos densa que a água e flutua, como óleo e gasolina em derramamentos; compostos clorados densos, como clorofórmio, afundam. E a **combustibilidade**: hidrocarbonetos queimam liberando CO2 e água, com fuligem crescente conforme aumenta a proporção de carbono, fato ligado à poluição por material particulado. Em todas essas questões, o caminho é o mesmo: circule os grupos com O, N ou carga, compare com o tamanho da cadeia e decida.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Exemplo um: ordenar por ponto de ebulição crescente o propano, a propanona e o propan-1-ol, massas parecidas. O propano, hidrocarboneto apolar, só tem forças de London: menor ponto de ebulição, é gás. A propanona, cetona polar sem H em oxigênio, tem dipolo-dipolo: fica no meio. O propan-1-ol, com OH, faz ligações de hidrogênio: maior ponto de ebulição. A ordem é propano, propanona, propanol, decidida apenas pela força intermolecular predominante de cada função.
+
+Exemplo dois: qual é mais solúvel em água, o etanol ou o octan-1-ol? Ambos têm um grupo OH, mas o etanol tem apenas dois carbonos, e a parte polar domina: mistura-se em qualquer proporção. O octanol tem oito carbonos, e a cauda apolar domina: solubilidade mínima. Se a questão trocar o octanol pelo seu sal, ou pelo ácido octanoico tratado com NaOH, a formação do íon carboxilato aumenta muito a solubilidade, porque íon interage fortemente com a água. Grupo polar igual, cadeia diferente, comportamento oposto.
+
+Exemplo três: uma mistura de ácido benzoico, pouco solúvel em água fria, é tratada com solução de bicarbonato de sódio. O ácido reage, forma benzoato de sódio, iônico e solúvel, e a mistura se dissolve com efervescência de CO2. Ao adicionar ácido clorídrico, o benzoato volta a ácido benzoico e precipita. Esse vai e volta entre forma molecular e iônica é a base da separação de compostos orgânicos por extração ácido-base, tema clássico de questões que misturam propriedades físicas e químicas na mesma situação.
 
 ## Pontos-chave
 
-- O que reduz a eficiência do sabão: 1- Água dura: Água rica em cálcio e magnésio reduz a solubilidade e a eficiência 2- Meio Ácido: O sabão reage com o H+ e forma ácido graxo (lipídeo), ou seja, usa o sabão para limpar a gordura e fica com m
-- Qual, entre esses 2 compostos, será aromático: É fato que para uma molécula ser aromática, ela deve ser planar, cíclica, todos os carbonos devem ser sp2, e DEVE TER UM NÚMERO IMPAR DE PARES DE ELETRONS PI Com isso, na molécula de baixo, os 
-- Entre o etanol e o ácido etanoico, qual terá maior temperatura de ebulição: Ambos tem o número de carbonos muito próximos, fazem didi e ligação de hidrogênio. Para desempatar, olhar quantos pontos para fazer a ligação de hidrogênio. O ácido
-- Entre isomeros CIS e TRANS, qual terá maior temperatura de ebulição, e qual terá maior temperatura de fusão: Temperatura de Ebulição: CIS terá maior TE, pois a molécula será polar, e com isso, realizará di-di e dp-dp Temperatura de Fusão: T
-- Em séries homólogas (compostos que pertencem a mesma função), qual a relação do número de carbonos e com a temperatura de ebulição: QUANTO MAIS CARBONOS, MAIOR SERÁ A TEMPERATURA DE EBULIÇÃO Isso ocorre pois com um maior número de carbonos,
+- Semelhante dissolve semelhante: polar com polar, apolar com apolar.
+- Forças intermoleculares crescem: London, dipolo-dipolo e ligação de hidrogênio, que exige H em F, O ou N.
+- Ponto de ebulição sobe com força intermolecular e tamanho da cadeia; ramificação reduz.
+- Solubilidade em água cai conforme a cadeia carbônica cresce em relação ao grupo polar.
+- Ácido carboxílico e fenol são ácidos; aminas são bases; virar íon aumenta a solubilidade em água.
+
+## Fontes
+
+- ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.
+- FELTRE, Ricardo. Química: química orgânica. São Paulo: Moderna.
+- INEP. Matriz de Referência do ENEM: Ciências da Natureza e suas Tecnologias. Brasília: INEP.
+- BRASIL. Base Nacional Comum Curricular (BNCC). Brasília: MEC, 2018.

@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Temperatura de ebulição em séries heterólogas",
-    "question": "Considerando compostos comparáveis e o critério das interações intermoleculares, qual ordem crescente de temperatura de ebulição reúne alcano, éter, cetona, etanol e ácido etanoico?",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "A regra semelhante dissolve semelhante prevê que gasolina, mistura de hidrocarbonetos, não se mistura com água porque:",
     "options": [
-      "alcano < éter < cetona < etanol < ácido etanoico",
-      "alcano < éter < cetona < ácido etanoico < etanol",
-      "éter < alcano < cetona < etanol < ácido etanoico",
-      "alcano < cetona < éter < ácido etanoico < etanol"
+      "a gasolina é mais densa que a água",
+      "hidrocarbonetos são apolares e a água é polar",
+      "a gasolina tem ligações de hidrogênio",
+      "a água é apolar",
+      "hidrocarbonetos são iônicos"
     ],
     "answerIndex": 0,
-    "explanation": "O alcano faz apenas di-di, o éter acrescenta dp-dp fraca e a cetona, dp-dp mais forte, enquanto etanol e ácido etanoico fazem ligação de hidrogênio. Entre esses dois, o ácido tem 5 pontos para essa ligação contra 3 do etanol, por isso a alternativa que coloca o etanol acima do ácido inverte o critério de desempate."
+    "explanation": "Apolar não interage bem com polar; além disso a gasolina é menos densa e flutua sobre a água.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Isômeros cis e trans: ebulição e fusão",
-    "question": "Dois isômeros geométricos, cis e trans, são comparados quanto às temperaturas de ebulição e de fusão. Qual par de previsões está correto?",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "Entre etanol e octan-1-ol, o mais solúvel em água é o etanol porque:",
     "options": [
-      "O cis tem maior ebulição e maior fusão, pois sua polaridade e seu melhor empacotamento no sólido intensificam ambas.",
-      "O cis tem maior ebulição, por ser polar e fazer di-di e dp-dp; o trans tem maior fusão, por melhor empacotamento no sólido, apesar de só fazer di-di.",
-      "O trans tem maior ebulição e maior fusão, pois seu melhor empacotamento compensa a ausência de dp-dp em ambas.",
-      "O trans tem maior ebulição, por só fazer di-di; o cis tem maior fusão, por ser polar e fazer di-di e dp-dp no sólido."
+      "tem maior massa molar",
+      "tem mais carbonos",
+      "a parte polar domina em cadeia curta",
+      "faz ligação iônica com a água",
+      "é um ácido forte"
     ],
     "answerIndex": 1,
-    "explanation": "O cis, polar, realiza di-di e dp-dp e por isso tem maior temperatura de ebulição. Na fusão prevalece o melhor empacotamento do trans no sólido, mesmo fazendo só di-di, de modo que atribuir maior ebulição e maior fusão ao mesmo isômero confunde os dois critérios."
+    "explanation": "Com dois carbonos, o OH domina; com oito, a cauda hidrofóbica torna o octanol quase insolúvel.",
+    "difficulty": "medio"
   },
   {
     "id": "q-3",
-    "topic": "Solubilidade em água: éter e fenol",
-    "question": "Um aluno prevê a solubilidade em água apenas pela presença de oxigênio e conclui que éter e fenol devem dissolver-se bem. Qual correção está adequada?",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "Ordenando propano, propanona e propan-1-ol por ponto de ebulição crescente, obtém-se:",
     "options": [
-      "O éter é praticamente insolúvel por ser pouco polar, mas o fenol é bem solúvel porque seus 6 carbonos aumentam a interação com a água.",
-      "O fenol é praticamente insolúvel pelos 6 carbonos, mas o éter é bem solúvel porque sua baixa polaridade favorece a interação com a água polar.",
-      "Ambos são praticamente insolúveis: o éter é pouco polar e o fenol, com 6 carbonos, já tem a dissolução em água dificultada.",
-      "Ambos são praticamente insolúveis: o éter tem 6 carbonos que dificultam a dissolução e o fenol é pouco polar."
+      "propano, propanol, propanona",
+      "propanol, propano, propanona",
+      "propanol, propanona, propano",
+      "propano, propanona, propanol",
+      "propanona, propano, propanol"
     ],
     "answerIndex": 2,
-    "explanation": "Éter e fenol são praticamente insolúveis, mas por motivos distintos: o éter é pouco polar e o fenol já reúne 6 carbonos, o que dificulta sua dissolução em água. A alternativa que troca esses motivos parece correta por manter a insolubilidade, mas associa cada causa ao composto errado."
+    "explanation": "London no propano, dipolo-dipolo na cetona e ligação de hidrogênio no álcool definem a ordem.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "A força intermolecular predominante entre moléculas de etanol é:",
+    "options": [
+      "dipolo-dipolo sem H em O",
+      "ligação iônica",
+      "ligação metálica",
+      "London apenas",
+      "ligação de hidrogênio"
+    ],
+    "answerIndex": 3,
+    "explanation": "O grupo OH, com H ligado ao oxigênio, permite ligações de hidrogênio entre as moléculas.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "O caráter ácido mais acentuado entre as opções é do:",
+    "options": [
+      "ácido carboxílico",
+      "éter dietílico",
+      "alcano",
+      "éster",
+      "álcool etílico"
+    ],
+    "answerIndex": 4,
+    "explanation": "O carboxilato é estabilizado por ressonância entre dois oxigênios, facilitando a saída do H+.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "Um ácido carboxílico pouco solúvel tratado com NaOH torna-se mais solúvel porque:",
+    "options": [
+      "forma um éster",
+      "forma o carboxilato, espécie iônica",
+      "perde a cadeia carbônica",
+      "vira hidrocarboneto",
+      "polimeriza"
+    ],
+    "answerIndex": 0,
+    "explanation": "Íons interagem fortemente com a água; a conversão em sal aumenta muito a solubilidade.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "Com massas molares parecidas, o maior ponto de ebulição tende a ser do:",
+    "options": [
+      "gás nobre",
+      "hidrocarboneto",
+      "éter",
+      "álcool",
+      "alcano ramificado"
+    ],
+    "answerIndex": 1,
+    "explanation": "Álcoois fazem ligações de hidrogênio, mais fortes que London e dipolo-dipolo das demais opções.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "Fenol se diferencia de um álcool porque o OH está:",
+    "options": [
+      "ausente da molécula",
+      "ligado a um halogênio",
+      "ligado a carbono saturado",
+      "ligado diretamente ao anel aromático",
+      "ligado ao nitrogênio"
+    ],
+    "answerIndex": 2,
+    "explanation": "OH no anel define fenol, com acidez maior que a dos álcoois comuns.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "A eficiência do sabão é reduzida em água dura porque:",
+    "options": [
+      "o sabão evapora",
+      "a micela fica maior",
+      "o pH fica neutro",
+      "a água dura é apolar",
+      "cálcio e magnésio precipitam o carboxilato como sal insolúvel"
+    ],
+    "answerIndex": 3,
+    "explanation": "Os cátions divalentes formam sais insolúveis com o sabão, retirando-o de ação; meio ácido também prejudica.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "Ao aumentar a cadeia carbônica de um álcool, sua solubilidade em água:",
+    "options": [
+      "diminui",
+      "não muda",
+      "torna-se infinita",
+      "depende só da temperatura",
+      "aumenta"
+    ],
+    "answerIndex": 4,
+    "explanation": "A parte apolar cresce em relação ao grupo OH e passa a dominar o comportamento da molécula.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "As aminas apresentam caráter básico porque:",
+    "options": [
+      "cedem H+ com facilidade",
+      "o par de elétrons livre do nitrogênio recebe H+",
+      "contêm grupo carboxila",
+      "são sempre iônicas",
+      "fazem apenas forças de London"
+    ],
+    "answerIndex": 0,
+    "explanation": "A basicidade vem da captura do próton pelo par livre do nitrogênio, formando íon amônio.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Propriedades dos Compostos Orgânicos",
+    "question": "Ramificações na cadeia de um alcano, mantida a fórmula molecular, tendem a:",
+    "options": [
+      "aumentar a solubilidade em água",
+      "elevar o ponto de ebulição",
+      "reduzir o ponto de ebulição por menor área de contato",
+      "tornar a molécula polar",
+      "criar ligações de hidrogênio"
+    ],
+    "answerIndex": 1,
+    "explanation": "Molécula compacta tem menos contato com vizinhas, forças de London menores e ebulição mais baixa.",
+    "difficulty": "dificil"
   }
 ]
