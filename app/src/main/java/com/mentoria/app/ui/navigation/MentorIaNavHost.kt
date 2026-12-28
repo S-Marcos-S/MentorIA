@@ -23,6 +23,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -148,10 +150,46 @@ fun MentorIaNavHost(
     val pagerState = rememberPagerState(initialPage = 0) { 4 }
     val coroutineScope = rememberCoroutineScope()
 
-    // On any tab other than Início, back gesture returns to Início first.
+    // True while an Aulas stack (track/subject/lesson/English screen) is
+    // saved after leaving it for another tab. Every way back to Início --
+    // bottom-bar button, sideways swipe across the pager, or the system
+    // back gesture -- must restore that exact page, never the generic hub.
+    var aulasStackSaved by remember { mutableStateOf(false) }
+
+    fun restoreAulasStack() {
+        if (!aulasStackSaved) return
+        aulasStackSaved = false
+        navController.navigate(Routes.HOME) {
+            launchSingleTop = true
+            restoreState = true
+        }
+    }
+
+    // Sideways swipe across the pager landing on Início restores the
+    // preserved Aulas page, exactly like tapping the Início button.
+    // Only on a real page transition into 0, so leaving the stack for
+    // another tab (pager still momentarily on page 0) never bounces back.
+    var previousPagerPage by remember { mutableStateOf(0) }
+    LaunchedEffect(pagerState.currentPage, currentRoute) {
+        val page = pagerState.currentPage
+        if (currentRoute == Routes.HOME && page == 0 && previousPagerPage != 0) {
+            restoreAulasStack()
+        }
+        previousPagerPage = page
+    }
+
+    // On any tab other than Início, the back gesture returns to the
+    // preserved Aulas page when one is saved, otherwise to Início.
     BackHandler(enabled = currentRoute == Routes.HOME && pagerState.currentPage != 0) {
-        coroutineScope.launch {
-            pagerState.animateScrollToPage(0)
+        if (aulasStackSaved) {
+            coroutineScope.launch {
+                pagerState.scrollToPage(0)
+            }
+            restoreAulasStack()
+        } else {
+            coroutineScope.launch {
+                pagerState.animateScrollToPage(0)
+            }
         }
     }
 
@@ -520,14 +558,12 @@ fun MentorIaNavHost(
                             coroutineScope.launch {
                                 pagerState.animateScrollToPage(0)
                             }
-                            navController.navigate(Routes.HOME) {
-                                launchSingleTop = true
-                                restoreState = true
-                            }
+                            restoreAulasStack()
                         }
                         // Already inside the Aulas stack: stay where you are.
                     } else {
                         if (currentRoute != Routes.HOME) {
+                            aulasStackSaved = true
                             navController.navigate(Routes.HOME) {
                                 popUpTo(Routes.HOME) { saveState = true }
                                 launchSingleTop = true
