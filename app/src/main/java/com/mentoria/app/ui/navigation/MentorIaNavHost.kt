@@ -62,6 +62,9 @@ import com.mentoria.app.ui.screens.SubjectDetailScreen
 import com.mentoria.app.ui.screens.english.EnglishBandScreen
 import com.mentoria.app.ui.screens.english.EnglishChallengeScreen
 import com.mentoria.app.ui.screens.english.EnglishDictationScreen
+import com.mentoria.app.ui.screens.english.EnglishExamScreen
+import com.mentoria.app.ui.screens.english.EnglishReviewScreen
+import com.mentoria.app.ui.screens.english.EnglishVideoScreen
 import com.mentoria.app.ui.screens.english.EnglishHomeScreen
 import com.mentoria.app.ui.screens.english.EnglishLessonScreen
 import com.mentoria.app.ui.screens.english.EnglishLevelMapScreen
@@ -85,6 +88,7 @@ private object Routes {
     fun track(pathId: String) = "track/${Uri.encode(pathId)}"
     const val ENGLISH_HOME = "english"
     const val ENGLISH_PLACEMENT = "english/placement"
+    const val ENGLISH_REVIEW = "english/review"
     const val ENGLISH_BAND = "english/band/{bandId}"
     const val ENGLISH_LEVEL = "english/level/{levelNumber}"
     const val ENGLISH_NODE = "english/node/{levelNumber}/{nodeId}"
@@ -126,6 +130,7 @@ fun MentorIaNavHost(
         currentRoute == Routes.ENGLISH_BAND ||
         currentRoute == Routes.ENGLISH_LEVEL ||
         currentRoute == Routes.ENGLISH_NODE ||
+        currentRoute == Routes.ENGLISH_REVIEW ||
         currentRoute == Routes.REVIEW ||
         currentRoute == Routes.OFFLINE ||
         currentRoute == Routes.ALL_SUBJECTS
@@ -349,6 +354,17 @@ fun MentorIaNavHost(
                         onOpenPlacement = {
                             navController.navigate(Routes.ENGLISH_PLACEMENT)
                         },
+                        onOpenReview = {
+                            navController.navigate(Routes.ENGLISH_REVIEW)
+                        },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
+                composable(route = Routes.ENGLISH_REVIEW) {
+                    EnglishReviewScreen(
+                        viewModel = mainViewModel,
+                        onBack = { navController.popBackStack() },
                         modifier = Modifier.statusBarsPadding(),
                     )
                 }
@@ -420,6 +436,20 @@ fun MentorIaNavHost(
                             modifier = Modifier.statusBarsPadding(),
                         )
                         nodeId.contains("-p") -> EnglishPodcastScreen(
+                            levelNumber = levelNumber,
+                            nodeId = nodeId,
+                            viewModel = mainViewModel,
+                            onBack = { navController.popBackStack() },
+                            modifier = Modifier.statusBarsPadding(),
+                        )
+                        nodeId.contains("-v") -> EnglishVideoScreen(
+                            levelNumber = levelNumber,
+                            nodeId = nodeId,
+                            viewModel = mainViewModel,
+                            onBack = { navController.popBackStack() },
+                            modifier = Modifier.statusBarsPadding(),
+                        )
+                        nodeId.contains("-x") -> EnglishExamScreen(
                             levelNumber = levelNumber,
                             nodeId = nodeId,
                             viewModel = mainViewModel,
@@ -544,7 +574,7 @@ fun MentorIaNavHost(
                 selectedIndex = when (currentRoute) {
                     Routes.TRACK, Routes.SUBJECT, Routes.ENGLISH_HOME,
                     Routes.ENGLISH_BAND, Routes.ENGLISH_LEVEL,
-                    Routes.ENGLISH_NODE -> 0
+                    Routes.ENGLISH_NODE, Routes.ENGLISH_REVIEW -> 0
                     Routes.REVIEW, Routes.OFFLINE -> 2
                     Routes.ALL_SUBJECTS -> 1
                     else -> pagerState.currentPage

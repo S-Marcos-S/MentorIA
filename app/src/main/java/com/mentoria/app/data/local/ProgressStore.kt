@@ -241,6 +241,25 @@ class ProgressStore(
         }
     }
 
+    /** Stores a level exam result; passing also completes the exam node. */
+    suspend fun recordEnglishExamResult(
+        result: com.mentoria.app.data.model.EnglishExamResult,
+        passed: Boolean,
+    ) = update { current ->
+        current.copy(
+            english = current.english.copy(
+                examResults = current.english.examResults + (result.nodeId to result),
+                completedNodeIds = if (
+                    passed && result.nodeId !in current.english.completedNodeIds
+                ) {
+                    current.english.completedNodeIds + result.nodeId
+                } else {
+                    current.english.completedNodeIds
+                },
+            ),
+        )
+    }
+
     /** Stores the 0-5 self-assessment and schedules the first SRS review. */
     suspend fun recordEnglishSelfScores(scores: Map<String, Int>) = update { current ->
         val now = System.currentTimeMillis()

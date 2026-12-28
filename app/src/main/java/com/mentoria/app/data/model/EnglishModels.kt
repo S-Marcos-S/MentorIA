@@ -5,7 +5,8 @@ import kotlinx.serialization.Serializable
 /**
  * English course structure: bands (faixas) of numbered levels, each level a
  * fixed-order progression of lesson / minigame / challenge nodes. Content
- * ships in assets/english/course.json and is mirrored in content/english/.
+ * lives on the server at content/english/course.json (R2 primary,
+ * GitHub fallback) and is cached on device; nothing is bundled in the APK.
  */
 @Serializable
 data class EnglishCourse(
@@ -35,7 +36,7 @@ data class EnglishLevel(
 @Serializable
 data class EnglishNode(
     val id: String,
-    /** lesson | minigame | challenge | podcast | dictation */
+    /** lesson | minigame | challenge | podcast | dictation | video | exam */
     val type: String,
     val title: String,
     val image: String? = null,
@@ -43,6 +44,68 @@ data class EnglishNode(
     val podcast: EnglishPodcast? = null,
     /** Dictation nodes: writing challenge, the mirror of the podcast. */
     val dictation: EnglishDictation? = null,
+    /** Video nodes: one of the level's video set, official YouTube embed. */
+    val video: EnglishVideo? = null,
+    /** Exam nodes: level closing test across the four skills. */
+    val exam: EnglishExam? = null,
+)
+
+/** A short English phrase with pronunciation guide, translation and audio. */
+@Serializable
+data class EnglishPhrase(
+    val en: String = "",
+    val pronunciation: String = "",
+    val translation: String = "",
+    /** Server-relative audio path, e.g. content/english/audio/x.mp3. */
+    val audio: String = "",
+    /** Dialogue bubble side: left | right. */
+    val side: String = "left",
+)
+
+/**
+ * One video of the level's video set: words presented before watching,
+ * official YouTube embed (never downloaded or rehosted, outside any
+ * paywall), comprehension question after.
+ */
+@Serializable
+data class EnglishVideo(
+    val youtubeId: String = "",
+    val title: String = "",
+    val channel: String = "",
+    val theme: String = "",
+    val words: List<EnglishPhrase> = emptyList(),
+    val question: String = "",
+    val options: List<String> = emptyList(),
+    val answerIndex: Int = 0,
+)
+
+/** Level closing exam: four skills, multiple choice never replaces production. */
+@Serializable
+data class EnglishExam(
+    val cutPercent: Int = 80,
+    val questions: List<EnglishExamQuestion> = emptyList(),
+)
+
+@Serializable
+data class EnglishExamQuestion(
+    /** Listening | Speaking | Reading | Writing */
+    val skill: String = "",
+    val prompt: String = "",
+    val options: List<String> = emptyList(),
+    val answerIndex: Int = 0,
+    /** Listening audio, server-relative path. */
+    val audio: String = "",
+    /** Expected production for Speaking/Writing questions. */
+    val expected: String = "",
+)
+
+/** Stored result of a level exam attempt, per skill (0..5). */
+@Serializable
+data class EnglishExamResult(
+    val nodeId: String,
+    val percent: Int = 0,
+    val skillScores: Map<String, Float> = emptyMap(),
+    val takenAtMillis: Long = 0L,
 )
 
 /**
@@ -52,7 +115,7 @@ data class EnglishNode(
  */
 @Serializable
 data class EnglishDictation(
-    /** Bundled asset path, e.g. english-audio/eng-l0-e1-dictation.mp3. */
+    /** Server-relative audio path, e.g. content/english/audio/eng-l0-e1-dictation.mp3. */
     val audio: String = "",
     val durationSeconds: Int = 0,
     /** Exact transcript of the audio, revealed only on demand. */
@@ -108,6 +171,44 @@ data class EnglishLesson(
     val explanation: String = "",
     val words: List<EnglishWord> = emptyList(),
     val sources: List<String> = emptyList(),
+    /** Full lesson steps (approved Stitch layout); null = words-only lesson. */
+    val explanationSection: EnglishExplanation? = null,
+    val practice: List<EnglishPracticeItem> = emptyList(),
+    val dialogue: EnglishDialogue? = null,
+    val reviewChallenge: String = "",
+)
+
+/** Explanation step: rule in Portuguese, contrast rows, caution, example. */
+@Serializable
+data class EnglishExplanation(
+    val title: String = "",
+    val intro: String = "",
+    val rows: List<EnglishPhrase> = emptyList(),
+    /** Caution text; ~~word~~ marks a struck-through wrong form. */
+    val caution: String = "",
+    val example: EnglishPhrase? = null,
+)
+
+/** Guided practice item with immediate feedback. */
+@Serializable
+data class EnglishPracticeItem(
+    val title: String = "",
+    val sentence: String = "",
+    val pronunciation: String = "",
+    val translation: String = "",
+    val options: List<String> = emptyList(),
+    val answerIndex: Int = 0,
+    val feedbackCorrect: String = "",
+    val feedbackWrong: String = "",
+)
+
+/** Real-use dialogue with per-line audio and a shadowing step. */
+@Serializable
+data class EnglishDialogue(
+    val title: String = "",
+    /** Whole-dialogue audio for shadowing, server-relative path. */
+    val audio: String = "",
+    val lines: List<EnglishPhrase> = emptyList(),
 )
 
 @Serializable
@@ -153,6 +254,7 @@ data class EnglishProgress(
     val placementScore: Int = -1,
     val podcastReports: Map<String, EnglishPodcastReport> = emptyMap(),
     val dictationReports: Map<String, EnglishDictationReport> = emptyMap(),
+    val examResults: Map<String, EnglishExamResult> = emptyMap(),
 )
 
 /**

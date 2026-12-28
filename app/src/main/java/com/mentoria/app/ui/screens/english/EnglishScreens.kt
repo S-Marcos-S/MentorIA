@@ -19,6 +19,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -52,6 +53,7 @@ import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.Forward5
+import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.Podcasts
@@ -136,6 +138,7 @@ private val Gold = Color(0xFFD9A441)
 private val Purple = Color(0xFF8B5CF6)
 private val Orange = Color(0xFFE07A3F)
 private val Teal = Color(0xFF0E9F8A)
+private val Coral = Color(0xFFFF6B5E)
 
 /**
  * Keeps a text field visible above the keyboard: when it gains focus, the
@@ -160,28 +163,78 @@ private fun Modifier.keepVisibleAboveKeyboard(): Modifier {
         }
 }
 
+/**
+ * English course content lives on the server (R2 primary, GitHub Raw
+ * fallback, like the rest of MentorIA content) and is cached on device.
+ * Nothing of the course content is bundled in the APK.
+ */
 @Composable
 fun rememberEnglishCourse(): EnglishCourse {
     val context = LocalContext.current
-    return remember {
-        runCatching {
-            val text = context.assets.open("english/course.json")
-                .bufferedReader().use { it.readText() }
-            Json { ignoreUnknownKeys = true }.decodeFromString<EnglishCourse>(text)
-        }.getOrDefault(EnglishCourse())
+    val json = remember { Json { ignoreUnknownKeys = true } }
+    var course by remember {
+        mutableStateOf(
+            runCatching {
+                val cached = java.io.File(context.filesDir, "english/course.json")
+                if (cached.exists()) {
+                    json.decodeFromString<EnglishCourse>(cached.readText())
+                } else {
+                    EnglishCourse()
+                }
+            }.getOrDefault(EnglishCourse()),
+        )
     }
+    LaunchedEffect(Unit) {
+        runCatching {
+            val text = com.mentoria.app.data.remote.GitHubContentClient()
+                .fetchText("content/english/course.json")
+            val parsed = json.decodeFromString<EnglishCourse>(text)
+            if (parsed.levels.isNotEmpty()) {
+                val cached = java.io.File(context.filesDir, "english/course.json")
+                cached.parentFile?.mkdirs()
+                cached.writeText(text)
+                course = parsed
+            }
+        }
+    }
+    return course
 }
 
-/** Plays a bundled word/example audio; slow mode lowers playback speed. */
+/**
+ * Plays a word/example audio downloaded from the server (R2 primary,
+ * GitHub fallback) and cached on device; slow mode lowers playback speed.
+ */
 class EnglishAudioPlayer(private val context: Context) {
     private var player: MediaPlayer? = null
+    private val scope = kotlinx.coroutines.CoroutineScope(
+        kotlinx.coroutines.Dispatchers.Main,
+    )
 
-    fun play(assetPath: String, slow: Boolean) {
+    fun play(serverPath: String, slow: Boolean) {
+        if (serverPath.isBlank()) return
+        stop()
+        val cached = java.io.File(
+            context.filesDir,
+            "english-audio/${serverPath.substringAfterLast('/')}",
+        )
+        if (cached.exists() && cached.length() > 0) {
+            playFile(cached, slow)
+            return
+        }
+        scope.launch {
+            runCatching {
+                com.mentoria.app.data.remote.GitHubContentClient()
+                    .downloadToFile(serverPath, cached)
+                playFile(cached, slow)
+            }
+        }
+    }
+
+    private fun playFile(file: java.io.File, slow: Boolean) {
         stop()
         runCatching {
-            val afd = context.assets.openFd(assetPath)
             player = MediaPlayer().apply {
-                setDataSource(afd.fileDescriptor, afd.startOffset, afd.length)
+                setDataSource(file.absolutePath)
                 prepare()
                 if (slow) {
                     playbackParams = PlaybackParams().setSpeed(0.55f)
@@ -189,7 +242,6 @@ class EnglishAudioPlayer(private val context: Context) {
                 setOnCompletionListener { stop() }
                 start()
             }
-            afd.close()
         }
     }
 
@@ -281,10 +333,12 @@ private fun StatCard(
     modifier: Modifier = Modifier,
     progress: Float? = null,
     showDot: Boolean = false,
+    onClick: (() -> Unit)? = null,
 ) {
     Box(
         modifier = modifier
             .clip(RoundedCornerShape(16.dp))
+            .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
             .background(
                 Brush.linearGradient(
                     listOf(color.copy(alpha = 0.28f), color.copy(alpha = 0.08f)),
@@ -358,6 +412,7 @@ fun EnglishHomeScreen(
     onOpenBand: (String) -> Unit,
     onOpenNode: (Int, String) -> Unit,
     onOpenPlacement: () -> Unit,
+    onOpenReview: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val course = rememberEnglishCourse()
@@ -427,6 +482,7 @@ fun EnglishHomeScreen(
                     color = Purple,
                     modifier = Modifier.weight(1f),
                     showDot = reviewToday > 0,
+                    onClick = onOpenReview,
                 )
             }
         }
@@ -633,6 +689,8 @@ private fun NodeCircle(
         "minigame" -> Triple(Purple, Icons.Rounded.SportsEsports, 56.dp)
         "dictation" -> Triple(Orange, Icons.Rounded.Edit, 60.dp)
         "podcast" -> Triple(Teal, Icons.Rounded.Podcasts, 60.dp)
+        "video" -> Triple(Coral, Icons.Rounded.PlayArrow, 60.dp)
+        "exam" -> Triple(Color(0xFFF2A65A), Icons.Rounded.TrackChanges, 60.dp)
         "challenge" -> Triple(Gold, Icons.Rounded.EmojiEvents, 64.dp)
         else -> Triple(Blue, Icons.AutoMirrored.Rounded.MenuBook, 64.dp)
     }
@@ -732,7 +790,8 @@ fun EnglishLevelMapScreen(
             Column(modifier = Modifier.fillMaxWidth()) {
                 if (challengeNode?.image != null) {
                     AsyncImage(
-                        model = "file:///android_asset/${challengeNode.image}",
+                        model = com.mentoria.app.data.remote.GitHubContentClient()
+                            .buildContentUrl(challengeNode.image),
                         contentDescription = null,
                         contentScale = ContentScale.Crop,
                         modifier = Modifier
@@ -1037,10 +1096,21 @@ fun EnglishLessonScreen(
     val listState = rememberLazyListState()
     val scope = rememberCoroutineScope()
     val palette = lessonPalette()
-    val progress = if (lesson == null || lesson.words.isEmpty()) {
+    // Full lessons walk the approved steps: words, explanation, guided
+    // practice (one item per step), dialogue/shadowing, self-score.
+    val hasSteps = lesson?.explanationSection != null
+    val practiceCount = lesson?.practice?.size ?: 0
+    val totalSteps = if (hasSteps) 2 + practiceCount + 2 else 1
+    var step by remember(lessonId) { mutableIntStateOf(0) }
+    val progress = if (hasSteps) {
+        (step + 1).toFloat() / totalSteps
+    } else if (lesson == null || lesson.words.isEmpty()) {
         0f
     } else {
         scores.size.toFloat() / lesson.words.size
+    }
+    androidx.activity.compose.BackHandler(enabled = hasSteps && step > 0) {
+        step--
     }
 
     Box(
@@ -1056,7 +1126,10 @@ fun EnglishLessonScreen(
                     .padding(start = 8.dp, end = 16.dp, top = 12.dp, bottom = 12.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                IconButton(onClick = onBack, modifier = Modifier.size(40.dp)) {
+                IconButton(
+                    onClick = { if (hasSteps && step > 0) step-- else onBack() },
+                    modifier = Modifier.size(40.dp),
+                ) {
                     Icon(
                         imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
                         contentDescription = "Voltar",
@@ -1148,7 +1221,7 @@ fun EnglishLessonScreen(
                         )
                     }
                 } else {
-                    if (lesson.goal.isNotBlank()) {
+                    if (lesson.goal.isNotBlank() && (!hasSteps || step == 0)) {
                         item(key = "objective") {
                             Row(
                                 verticalAlignment = Alignment.CenterVertically,
@@ -1170,7 +1243,7 @@ fun EnglishLessonScreen(
                             }
                         }
                     }
-                    item(key = "words-title") {
+                    if (!hasSteps || step == 0) item(key = "words-title") {
                         Row(
                             modifier = Modifier.fillMaxWidth(),
                             verticalAlignment = Alignment.CenterVertically,
@@ -1194,28 +1267,70 @@ fun EnglishLessonScreen(
                             )
                         }
                     }
-                    items(lesson.words, key = { it.id }) { word ->
-                        LessonWordCard(word = word, audio = audio, palette = palette)
+                    if (!hasSteps || step == 0) {
+                        items(lesson.words, key = { it.id }) { word ->
+                            LessonWordCard(word = word, audio = audio, palette = palette)
+                        }
                     }
-                    item(key = "explanation") {
-                        Column {
-                            Text(
-                                "Como praticar",
-                                fontSize = 18.sp,
-                                lineHeight = 24.sp,
-                                fontWeight = FontWeight.SemiBold,
-                                color = palette.text,
-                            )
-                            Spacer(Modifier.height(6.dp))
-                            Text(
-                                lesson.explanation,
-                                fontSize = 14.sp,
-                                lineHeight = 20.sp,
-                                color = palette.textVariant,
+                    if (hasSteps && step == 1) {
+                        item(key = "explanation-step") {
+                            LessonExplanationStep(lesson, audio, palette)
+                        }
+                    }
+                    if (hasSteps && step in 2 until 2 + practiceCount) {
+                        item(key = "practice-step-$step") {
+                            LessonPracticeStep(
+                                lesson.practice[step - 2], palette,
                             )
                         }
                     }
-                    item(key = "selfscore-title") {
+                    if (hasSteps && step == 2 + practiceCount) {
+                        item(key = "dialogue-step") {
+                            LessonDialogueStep(lesson, audio, palette)
+                        }
+                    }
+                    if (!hasSteps) {
+                        item(key = "explanation") {
+                            Column {
+                                Text(
+                                    "Como praticar",
+                                    fontSize = 18.sp,
+                                    lineHeight = 24.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = palette.text,
+                                )
+                                Spacer(Modifier.height(6.dp))
+                                Text(
+                                    lesson.explanation,
+                                    fontSize = 14.sp,
+                                    lineHeight = 20.sp,
+                                    color = palette.textVariant,
+                                )
+                            }
+                        }
+                    }
+                    if (hasSteps && step == totalSteps - 1 &&
+                        lesson.reviewChallenge.isNotBlank()
+                    ) {
+                        item(key = "review-challenge") {
+                            Column {
+                                Text(
+                                    "REVISÃO E DESAFIO",
+                                    fontSize = 12.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = palette.primary,
+                                )
+                                Spacer(Modifier.height(8.dp))
+                                Text(
+                                    lesson.reviewChallenge,
+                                    fontSize = 16.sp,
+                                    lineHeight = 24.sp,
+                                    color = palette.text,
+                                )
+                            }
+                        }
+                    }
+                    if (!hasSteps || step == totalSteps - 1) item(key = "selfscore-title") {
                         Column {
                             Text(
                                 "Quanto você aprendeu de cada palavra?",
@@ -1233,7 +1348,7 @@ fun EnglishLessonScreen(
                             )
                         }
                     }
-                    items(lesson.words, key = { "score-${it.id}" }) { word ->
+                    if (!hasSteps || step == totalSteps - 1) items(lesson.words, key = { "score-${it.id}" }) { word ->
                         Box(
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -1299,7 +1414,7 @@ fun EnglishLessonScreen(
                             }
                         }
                     }
-                    item(key = "finish") {
+                    if (!hasSteps || step == totalSteps - 1) item(key = "finish") {
                         Column {
                             Button(
                                 onClick = {
@@ -1373,13 +1488,16 @@ fun EnglishLessonScreen(
                         .clip(RoundedCornerShape(8.dp))
                         .background(palette.primary)
                         .clickable {
-                            // objective? + words title + word cards ->
-                            // explanation item.
-                            val explanationIndex =
-                                (if (lesson.goal.isNotBlank()) 1 else 0) +
-                                    1 + lesson.words.size
-                            scope.launch {
-                                listState.animateScrollToItem(explanationIndex)
+                            if (hasSteps && step < totalSteps - 1) {
+                                step++
+                                scope.launch { listState.scrollToItem(0) }
+                            } else if (!hasSteps) {
+                                val explanationIndex =
+                                    (if (lesson.goal.isNotBlank()) 1 else 0) +
+                                        1 + lesson.words.size
+                                scope.launch {
+                                    listState.animateScrollToItem(explanationIndex)
+                                }
                             }
                         },
                     contentAlignment = Alignment.Center,
@@ -2277,18 +2395,25 @@ fun EnglishDictationScreen(
     var finished by remember { mutableStateOf(false) }
     var savedWords by remember { mutableStateOf<List<String>>(emptyList()) }
 
-    // Full player over the bundled dictation audio.
-    val player = remember(dictation?.audio) {
-        if (dictation == null || dictation.audio.isBlank()) {
-            null
-        } else {
-            runCatching {
-                val afd = context.assets.openFd(dictation.audio)
-                MediaPlayer().apply {
-                    setDataSource(afd.fileDescriptor, afd.startOffset, afd.length)
-                    prepare()
-                }.also { afd.close() }
-            }.getOrNull()
+    // Full player over the dictation audio, downloaded from the server
+    // (R2 primary, GitHub fallback) and cached on device.
+    var player by remember(dictation?.audio) { mutableStateOf<MediaPlayer?>(null) }
+    LaunchedEffect(dictation?.audio) {
+        val path = dictation?.audio.orEmpty()
+        if (path.isBlank()) return@LaunchedEffect
+        runCatching {
+            val cached = java.io.File(
+                context.filesDir,
+                "english-audio/${path.substringAfterLast('/')}",
+            )
+            if (!cached.exists() || cached.length() == 0L) {
+                com.mentoria.app.data.remote.GitHubContentClient()
+                    .downloadToFile(path, cached)
+            }
+            player = MediaPlayer().apply {
+                setDataSource(cached.absolutePath)
+                prepare()
+            }
         }
     }
     var playing by remember { mutableStateOf(false) }
@@ -2621,6 +2746,1856 @@ fun EnglishDictationScreen(
                             Button(onClick = onBack, modifier = Modifier.fillMaxWidth()) {
                                 Text("Voltar ao mapa")
                             }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Approved Stitch screens (28/12/2026): lesson explanation, guided practice,
+// dialogue/shadowing, level video, closing exam + result, level result and
+// SRS review. Layouts follow the Stitch references element by element:
+// dark background, large cards, percent/question chip, fixed footer button.
+// ---------------------------------------------------------------------------
+
+@Composable
+private fun StepCard(
+    palette: LessonPalette,
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit,
+) {
+    Box(
+        modifier = modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(16.dp))
+            .background(Brush.verticalGradient(listOf(palette.cardTop, palette.cardBottom)))
+            .border(1.dp, palette.cardBorder, RoundedCornerShape(16.dp))
+            .padding(20.dp),
+    ) { content() }
+}
+
+@Composable
+private fun StepTitle(eyebrow: String, title: String, palette: LessonPalette) {
+    Column {
+        Text(
+            eyebrow,
+            fontSize = 13.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = palette.primary,
+            maxLines = 1,
+            softWrap = false,
+        )
+        Spacer(Modifier.height(8.dp))
+        Text(
+            title,
+            fontSize = 28.sp,
+            lineHeight = 34.sp,
+            fontWeight = FontWeight.Bold,
+            color = palette.text,
+        )
+    }
+}
+
+@Composable
+private fun RoundAudioButton(
+    palette: LessonPalette,
+    size: androidx.compose.ui.unit.Dp = 52.dp,
+    onClick: () -> Unit,
+) {
+    Box(
+        modifier = Modifier
+            .size(size)
+            .clip(CircleShape)
+            .background(palette.primary.copy(alpha = 0.16f))
+            .border(1.dp, palette.cardBorder, CircleShape)
+            .clickable(onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) {
+        Icon(
+            Icons.Rounded.VolumeUp,
+            contentDescription = "Ouvir",
+            tint = palette.primary,
+            modifier = Modifier.size(24.dp),
+        )
+    }
+}
+
+/** Explanation step, exactly as the approved Stitch screen. */
+@Composable
+private fun LessonExplanationStep(
+    lesson: com.mentoria.app.data.model.EnglishLesson,
+    audio: EnglishAudioPlayer,
+    palette: LessonPalette,
+) {
+    val section = lesson.explanationSection ?: return
+    Column(verticalArrangement = Arrangement.spacedBy(18.dp)) {
+        StepTitle("EXPLICAÇÃO", section.title, palette)
+        StepCard(palette) {
+            Column {
+                if (section.intro.isNotBlank()) {
+                    Text(
+                        section.intro,
+                        fontSize = 16.sp,
+                        lineHeight = 24.sp,
+                        color = palette.textVariant,
+                    )
+                    Spacer(Modifier.height(10.dp))
+                }
+                section.rows.forEachIndexed { index, row ->
+                    if (index > 0) {
+                        Box(
+                            Modifier
+                                .fillMaxWidth()
+                                .height(1.dp)
+                                .background(palette.cardBorder),
+                        )
+                    }
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 14.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            row.en,
+                            fontSize = 24.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.primary,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                        Spacer(Modifier.width(12.dp))
+                        Text(
+                            "→  ${row.translation}",
+                            fontSize = 16.sp,
+                            color = palette.textVariant,
+                            modifier = Modifier.weight(1f),
+                        )
+                        RoundAudioButton(palette) { audio.play(row.audio, false) }
+                    }
+                }
+            }
+        }
+        if (section.caution.isNotBlank()) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(16.dp))
+                    .background(palette.tertiary.copy(alpha = 0.08f))
+                    .border(1.dp, palette.tertiary.copy(alpha = 0.55f), RoundedCornerShape(16.dp))
+                    .padding(20.dp),
+            ) {
+                Column {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            Icons.Rounded.Info,
+                            contentDescription = null,
+                            tint = palette.tertiary,
+                            modifier = Modifier.size(20.dp),
+                        )
+                        Spacer(Modifier.width(8.dp))
+                        Text(
+                            "Cuidado",
+                            fontSize = 17.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.tertiary,
+                        )
+                    }
+                    Spacer(Modifier.height(10.dp))
+                    val annotated = buildAnnotatedString {
+                        var rest = section.caution
+                        while (true) {
+                            val start = rest.indexOf("~~")
+                            if (start < 0) { append(rest); break }
+                            append(rest.substring(0, start))
+                            val end = rest.indexOf("~~", start + 2)
+                            if (end < 0) { append(rest.substring(start + 2)); break }
+                            withStyle(SpanStyle(textDecoration = TextDecoration.LineThrough)) {
+                                append(rest.substring(start + 2, end))
+                            }
+                            rest = rest.substring(end + 2)
+                        }
+                    }
+                    Text(
+                        annotated,
+                        fontSize = 16.sp,
+                        lineHeight = 24.sp,
+                        color = palette.textVariant,
+                    )
+                }
+            }
+        }
+        section.example?.let { example ->
+            StepCard(palette) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text(
+                            example.en,
+                            fontSize = 22.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.text,
+                        )
+                        Spacer(Modifier.height(4.dp))
+                        PronunciationText(example.pronunciation, palette.primary, 15.sp)
+                        Spacer(Modifier.height(4.dp))
+                        Text(
+                            example.translation,
+                            fontSize = 15.sp,
+                            color = palette.textVariant,
+                        )
+                    }
+                    RoundAudioButton(palette, 60.dp) { audio.play(example.audio, false) }
+                }
+            }
+        }
+    }
+}
+
+/** Guided practice step with immediate feedback, as approved in Stitch. */
+@Composable
+private fun LessonPracticeStep(
+    item: com.mentoria.app.data.model.EnglishPracticeItem,
+    palette: LessonPalette,
+) {
+    var selected by remember(item.sentence) { mutableIntStateOf(-1) }
+    Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        StepTitle("PRÁTICA", item.title, palette)
+        StepCard(palette) {
+            Column {
+                Text(
+                    item.sentence,
+                    fontSize = 26.sp,
+                    lineHeight = 34.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = palette.text,
+                )
+                Spacer(Modifier.height(8.dp))
+                PronunciationText(item.pronunciation, palette.primary, 16.sp)
+                Spacer(Modifier.height(8.dp))
+                Text(item.translation, fontSize = 16.sp, color = palette.textVariant)
+            }
+        }
+        item.options.forEachIndexed { index, option ->
+            val isSelected = selected == index
+            val isCorrect = index == item.answerIndex
+            val borderColor = when {
+                isSelected && isCorrect -> palette.secondary
+                isSelected -> Color(0xFFE5484D)
+                else -> palette.cardBorder
+            }
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(14.dp))
+                    .background(
+                        if (isSelected && isCorrect) {
+                            palette.secondary.copy(alpha = 0.12f)
+                        } else {
+                            palette.cardBottom
+                        },
+                    )
+                    .border(1.dp, borderColor, RoundedCornerShape(14.dp))
+                    .clickable { selected = index }
+                    .padding(horizontal = 20.dp, vertical = 18.dp),
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        option,
+                        fontSize = 18.sp,
+                        color = palette.text,
+                        modifier = Modifier.weight(1f),
+                    )
+                    if (isSelected && isCorrect) {
+                        Icon(
+                            Icons.Rounded.CheckCircle,
+                            contentDescription = null,
+                            tint = palette.secondary,
+                        )
+                    }
+                }
+            }
+        }
+        if (selected >= 0) {
+            val correct = selected == item.answerIndex
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(14.dp))
+                    .background(
+                        (if (correct) palette.secondary else Color(0xFFE5484D))
+                            .copy(alpha = 0.12f),
+                    )
+                    .border(
+                        1.dp,
+                        if (correct) palette.secondary else Color(0xFFE5484D),
+                        RoundedCornerShape(14.dp),
+                    )
+                    .padding(horizontal = 18.dp, vertical = 16.dp),
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        Icons.Rounded.CheckCircle,
+                        contentDescription = null,
+                        tint = if (correct) palette.secondary else Color(0xFFE5484D),
+                    )
+                    Spacer(Modifier.width(10.dp))
+                    Text(
+                        if (correct) item.feedbackCorrect else item.feedbackWrong,
+                        fontSize = 16.sp,
+                        color = palette.text,
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** Dialogue + shadowing step, as approved in Stitch. */
+@Composable
+private fun LessonDialogueStep(
+    lesson: com.mentoria.app.data.model.EnglishLesson,
+    audio: EnglishAudioPlayer,
+    palette: LessonPalette,
+) {
+    val dialogue = lesson.dialogue ?: return
+    Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        StepTitle("DIÁLOGO", dialogue.title, palette)
+        dialogue.lines.forEach { line ->
+            val right = line.side == "right"
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = if (right) Arrangement.End else Arrangement.Start,
+            ) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth(if (right) 0.88f else 0.92f)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(
+                            if (right) palette.primary.copy(alpha = 0.14f)
+                            else palette.cardBottom,
+                        )
+                        .border(1.dp, palette.cardBorder, RoundedCornerShape(14.dp))
+                        .padding(18.dp),
+                ) {
+                    Row(verticalAlignment = Alignment.Top) {
+                        Column(Modifier.weight(1f)) {
+                            Text(
+                                line.en,
+                                fontSize = 19.sp,
+                                lineHeight = 27.sp,
+                                color = palette.text,
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            PronunciationText(line.pronunciation, palette.primary, 15.sp)
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                line.translation,
+                                fontSize = 15.sp,
+                                color = palette.textVariant,
+                            )
+                        }
+                        Spacer(Modifier.width(10.dp))
+                        RoundAudioButton(palette, 44.dp) { audio.play(line.audio, false) }
+                    }
+                }
+            }
+        }
+        StepCard(palette) {
+            Column {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Box(
+                        modifier = Modifier
+                            .size(52.dp)
+                            .clip(RoundedCornerShape(12.dp))
+                            .background(palette.track),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Icon(
+                            Icons.Rounded.RecordVoiceOver,
+                            contentDescription = null,
+                            tint = palette.primary,
+                        )
+                    }
+                    Spacer(Modifier.width(14.dp))
+                    Column {
+                        Text(
+                            "Repita junto",
+                            fontSize = 20.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.text,
+                        )
+                        Text(
+                            "Ouça e fale junto, imitando o ritmo.",
+                            fontSize = 15.sp,
+                            color = palette.textVariant,
+                        )
+                    }
+                }
+                Spacer(Modifier.height(16.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Box(
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(56.dp)
+                            .clip(RoundedCornerShape(12.dp))
+                            .background(palette.primary)
+                            .clickable { audio.play(dialogue.audio, false) },
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Icon(
+                                Icons.Rounded.PlayArrow,
+                                contentDescription = null,
+                                tint = palette.onPrimary,
+                            )
+                            Spacer(Modifier.width(6.dp))
+                            Text(
+                                "Ouvir e repetir",
+                                fontSize = 15.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.onPrimary,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                    }
+                    Box(
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(56.dp)
+                            .clip(RoundedCornerShape(12.dp))
+                            .border(1.dp, palette.cardBorder, RoundedCornerShape(12.dp))
+                            .clickable { audio.play(dialogue.audio, true) },
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text(
+                            "0.5x lento",
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.text,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** Shared header for the new screens: back, title, chip on the right. */
+@Composable
+private fun EnglishStepHeader(
+    title: String,
+    chip: String,
+    palette: LessonPalette,
+    chipColor: Color = palette.primary,
+    onBack: () -> Unit,
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = 8.dp, end = 16.dp, top = 12.dp, bottom = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        IconButton(onClick = onBack, modifier = Modifier.size(40.dp)) {
+            Icon(
+                Icons.AutoMirrored.Rounded.ArrowBack,
+                contentDescription = "Voltar",
+                tint = palette.text,
+                modifier = Modifier.size(22.dp),
+            )
+        }
+        Spacer(Modifier.width(4.dp))
+        Text(
+            title,
+            fontSize = 18.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = palette.text,
+            maxLines = 1,
+            softWrap = false,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.weight(1f),
+        )
+        if (chip.isNotBlank()) {
+            Spacer(Modifier.width(12.dp))
+            Box(
+                modifier = Modifier
+                    .clip(RoundedCornerShape(999.dp))
+                    .background(chipColor.copy(alpha = 0.14f))
+                    .border(1.dp, chipColor.copy(alpha = 0.45f), RoundedCornerShape(999.dp))
+                    .padding(horizontal = 12.dp, vertical = 5.dp),
+            ) {
+                Text(
+                    chip,
+                    fontSize = 12.sp,
+                    fontWeight = FontWeight.Medium,
+                    color = chipColor,
+                    maxLines = 1,
+                    softWrap = false,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun EnglishFooterButton(
+    label: String,
+    palette: LessonPalette,
+    background: Color = palette.primary,
+    contentColor: Color = palette.onPrimary,
+    enabled: Boolean = true,
+    onClick: () -> Unit,
+) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(56.dp)
+            .clip(RoundedCornerShape(12.dp))
+            .background(if (enabled) background else background.copy(alpha = 0.35f))
+            .then(if (enabled) Modifier.clickable(onClick = onClick) else Modifier),
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            label,
+            fontSize = 16.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = contentColor,
+            maxLines = 1,
+            softWrap = false,
+        )
+    }
+}
+
+/**
+ * Level video node, exactly as the approved Stitch screen: words before
+ * watching, official YouTube embed, comprehension question after.
+ * Coral is the video node color.
+ */
+@Composable
+fun EnglishVideoScreen(
+    levelNumber: Int,
+    nodeId: String,
+    viewModel: MainViewModel,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val course = rememberEnglishCourse()
+    val level = course.levels.firstOrNull { it.number == levelNumber }
+    val node = level?.nodes?.firstOrNull { it.id == nodeId }
+    val video = node?.video
+    val audio = rememberEnglishAudio()
+    val palette = lessonPalette()
+    var selected by remember(nodeId) { mutableIntStateOf(-1) }
+
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(palette.background),
+    ) {
+        EnglishStepHeader(
+            title = "Vídeo · ${video?.theme ?: ""}",
+            chip = "Nível $levelNumber",
+            palette = palette,
+            chipColor = Coral,
+            onBack = onBack,
+        )
+        LazyColumn(
+            modifier = Modifier
+                .weight(1f)
+                .imePadding(),
+            contentPadding = PaddingValues(
+                start = 16.dp, end = 16.dp, top = 8.dp,
+                bottom = GlassBarBottomPadding + 76.dp,
+            ),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            if (video == null) {
+                item(key = "missing") {
+                    Text("Vídeo em breve.", color = palette.textVariant, fontSize = 14.sp)
+                }
+            } else {
+                item(key = "before") {
+                    Text(
+                        "Antes de assistir",
+                        fontSize = 17.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = palette.textVariant,
+                    )
+                }
+                items(video.words, key = { it.en }) { word ->
+                    StepCard(palette) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f)) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Text(
+                                        word.en,
+                                        fontSize = 20.sp,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = palette.text,
+                                    )
+                                    Spacer(Modifier.width(10.dp))
+                                    PronunciationText(
+                                        word.pronunciation, palette.primary, 15.sp,
+                                    )
+                                }
+                                Spacer(Modifier.height(2.dp))
+                                Text(
+                                    word.translation,
+                                    fontSize = 15.sp,
+                                    color = palette.textVariant,
+                                )
+                            }
+                            RoundAudioButton(palette, 56.dp) {
+                                audio.play(word.audio, false)
+                            }
+                            Spacer(Modifier.width(10.dp))
+                            Box(
+                                modifier = Modifier
+                                    .size(56.dp)
+                                    .clip(CircleShape)
+                                    .border(1.dp, palette.cardBorder, CircleShape)
+                                    .clickable { audio.play(word.audio, true) },
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                Text(
+                                    "0.5x",
+                                    fontSize = 14.sp,
+                                    color = palette.textVariant,
+                                    maxLines = 1,
+                                    softWrap = false,
+                                )
+                            }
+                        }
+                    }
+                }
+                item(key = "player") {
+                    Column {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .aspectRatio(16f / 9f)
+                                .clip(RoundedCornerShape(16.dp))
+                                .background(Color.Black),
+                        ) {
+                            androidx.compose.ui.viewinterop.AndroidView(
+                                modifier = Modifier.fillMaxSize(),
+                                factory = { ctx ->
+                                    android.webkit.WebView(ctx).apply {
+                                        setBackgroundColor(android.graphics.Color.BLACK)
+                                        settings.javaScriptEnabled = true
+                                        settings.domStorageEnabled = true
+                                        settings.mediaPlaybackRequiresUserGesture = false
+                                        webChromeClient =
+                                            android.webkit.WebChromeClient()
+                                        loadDataWithBaseURL(
+                                            "https://www.youtube-nocookie.com",
+                                            """
+                                            <html><body style="margin:0;background:#000">
+                                            <iframe width="100%" height="100%"
+                                              src="https://www.youtube-nocookie.com/embed/${video.youtubeId}?rel=0"
+                                              frameborder="0" allowfullscreen
+                                              allow="accelerometer; autoplay; encrypted-media; picture-in-picture">
+                                            </iframe></body></html>
+                                            """.trimIndent(),
+                                            "text/html",
+                                            "utf-8",
+                                            null,
+                                        )
+                                    }
+                                },
+                            )
+                        }
+                        Spacer(Modifier.height(14.dp))
+                        Text(
+                            video.title,
+                            fontSize = 24.sp,
+                            lineHeight = 30.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = palette.text,
+                        )
+                        Spacer(Modifier.height(2.dp))
+                        Text(
+                            video.channel,
+                            fontSize = 15.sp,
+                            color = palette.textVariant,
+                        )
+                    }
+                }
+                item(key = "question") {
+                    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                        Text(
+                            "Você entendeu?",
+                            fontSize = 16.sp,
+                            color = palette.textVariant,
+                        )
+                        Text(
+                            video.question,
+                            fontSize = 20.sp,
+                            lineHeight = 28.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.text,
+                        )
+                        video.options.forEachIndexed { index, option ->
+                            val isSelected = selected == index
+                            val isCorrect = index == video.answerIndex
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clip(RoundedCornerShape(14.dp))
+                                    .background(palette.cardBottom)
+                                    .border(
+                                        1.dp,
+                                        when {
+                                            isSelected && isCorrect -> palette.secondary
+                                            isSelected -> Color(0xFFE5484D)
+                                            else -> palette.cardBorder
+                                        },
+                                        RoundedCornerShape(14.dp),
+                                    )
+                                    .clickable { selected = index }
+                                    .padding(horizontal = 20.dp, vertical = 18.dp),
+                            ) {
+                                Text(option, fontSize = 17.sp, color = palette.text)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(
+                    start = 16.dp, end = 16.dp,
+                    bottom = GlassBarBottomPadding - 16.dp,
+                ),
+        ) {
+            EnglishFooterButton(
+                label = "Concluir vídeo",
+                palette = palette,
+                background = Coral.copy(alpha = 0.85f),
+                contentColor = Color(0xFF4A0E0A),
+                enabled = selected >= 0,
+            ) {
+                viewModel.completeEnglishNode(nodeId)
+                onBack()
+            }
+        }
+    }
+}
+
+private val ExamSkills = listOf("Listening", "Speaking", "Reading", "Writing")
+
+private fun skillColor(skill: String, palette: LessonPalette): Color = when (skill) {
+    "Listening" -> palette.primaryContainer
+    "Speaking" -> palette.primary
+    "Reading" -> palette.secondary
+    else -> palette.tertiary
+}
+
+private fun formatScore(score: Float): String =
+    String.format(java.util.Locale("pt", "BR"), "%.1f", score)
+
+/**
+ * Level closing exam + result, exactly as the approved Stitch screens.
+ * Speaking and Writing are production (never multiple choice); recovery
+ * redoes only the skill that fell short. Scores come from the student's
+ * real answers, never invented.
+ */
+@Composable
+fun EnglishExamScreen(
+    levelNumber: Int,
+    nodeId: String,
+    viewModel: MainViewModel,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val course = rememberEnglishCourse()
+    val progress by viewModel.progress.collectAsState()
+    val level = course.levels.firstOrNull { it.number == levelNumber }
+    val node = level?.nodes?.firstOrNull { it.id == nodeId }
+    val exam = node?.exam
+    val audio = rememberEnglishAudio()
+    val palette = lessonPalette()
+
+    var recoverySkill by remember(nodeId) { mutableStateOf<String?>(null) }
+    val questions = remember(exam, recoverySkill) {
+        exam?.questions?.filter {
+            recoverySkill == null || it.skill == recoverySkill
+        }.orEmpty()
+    }
+    var index by remember(nodeId, recoverySkill) { mutableIntStateOf(0) }
+    var selected by remember(nodeId, recoverySkill) { mutableIntStateOf(-1) }
+    var typed by remember(nodeId, recoverySkill) { mutableStateOf("") }
+    val answers = remember(nodeId, recoverySkill) {
+        mutableStateMapOf<Int, Boolean>()
+    }
+    var showResult by remember(nodeId) { mutableStateOf(false) }
+    var showLevelResult by remember(nodeId) { mutableStateOf(false) }
+
+    if (showLevelResult && level != null) {
+        EnglishLevelResultScreen(
+            levelNumber = levelNumber,
+            viewModel = viewModel,
+            onBack = onBack,
+            modifier = modifier,
+        )
+        return
+    }
+
+    val stored = progress.english.examResults[nodeId]
+    val question = questions.getOrNull(index)
+
+    fun finish() {
+        val all = exam?.questions.orEmpty()
+        val skillScores = ExamSkills.associateWith { skill ->
+            val skillQuestions = all.withIndex().filter { it.value.skill == skill }
+            if (recoverySkill == skill) {
+                val correct = questions.indices.count { answers[it] == true }
+                if (questions.isEmpty()) 0f
+                else correct.toFloat() / questions.size * 5f
+            } else if (recoverySkill != null && stored != null) {
+                stored.skillScores[skill] ?: 0f
+            } else {
+                val correct = skillQuestions.count { answers[it.index] == true }
+                if (skillQuestions.isEmpty()) 0f
+                else correct.toFloat() / skillQuestions.size * 5f
+            }
+        }
+        val percent = if (all.isEmpty()) {
+            0
+        } else {
+            (skillScores.values.average() / 5.0 * 100).toInt()
+        }
+        val passed = percent >= (exam?.cutPercent ?: 80) &&
+            skillScores.values.all { it >= 3f }
+        viewModel.recordEnglishExamResult(
+            com.mentoria.app.data.model.EnglishExamResult(
+                nodeId = nodeId,
+                percent = percent,
+                skillScores = skillScores,
+                takenAtMillis = System.currentTimeMillis(),
+            ),
+            passed = passed,
+        )
+        showResult = true
+    }
+
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(palette.background),
+    ) {
+        EnglishStepHeader(
+            title = "Prova · Nível $levelNumber",
+            chip = if (showResult || question == null) {
+                ""
+            } else {
+                "Questão ${index + 1} de ${questions.size}"
+            },
+            palette = palette,
+            chipColor = palette.tertiary,
+            onBack = onBack,
+        )
+        if (exam == null) {
+            Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                Text("Prova em breve.", color = palette.textVariant)
+            }
+            return@Column
+        }
+        if (showResult) {
+            val result = stored
+            val percent = result?.percent ?: 0
+            val passed = percent >= exam.cutPercent &&
+                (result?.skillScores?.values?.all { it >= 3f } == true)
+            val missing = ExamSkills.firstOrNull {
+                (result?.skillScores?.get(it) ?: 0f) < 4f
+            }
+            LazyColumn(
+                modifier = Modifier
+                    .weight(1f)
+                    .imePadding(),
+                contentPadding = PaddingValues(
+                    start = 16.dp, end = 16.dp, top = 8.dp,
+                    bottom = GlassBarBottomPadding + 140.dp,
+                ),
+                verticalArrangement = Arrangement.spacedBy(16.dp),
+            ) {
+                item(key = "score") {
+                    StepCard(palette) {
+                        Column {
+                            Text(
+                                "$percent%",
+                                fontSize = 44.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = palette.text,
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            Text(
+                                if (passed) "Você passou" else "Quase lá",
+                                fontSize = 24.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.text,
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                "Corte do nível: ${exam.cutPercent}%",
+                                fontSize = 15.sp,
+                                color = palette.textVariant,
+                            )
+                        }
+                    }
+                }
+                item(key = "skills") {
+                    StepCard(palette) {
+                        Column(verticalArrangement = Arrangement.spacedBy(18.dp)) {
+                            ExamSkills.forEach { skill ->
+                                val score = result?.skillScores?.get(skill) ?: 0f
+                                Column {
+                                    Row(verticalAlignment = Alignment.CenterVertically) {
+                                        Text(
+                                            skill,
+                                            fontSize = 17.sp,
+                                            color = palette.text,
+                                        )
+                                        if (score < 4f) {
+                                            Spacer(Modifier.width(10.dp))
+                                            Box(
+                                                modifier = Modifier
+                                                    .clip(RoundedCornerShape(999.dp))
+                                                    .background(
+                                                        palette.tertiary.copy(alpha = 0.16f),
+                                                    )
+                                                    .border(
+                                                        1.dp,
+                                                        palette.tertiary.copy(alpha = 0.5f),
+                                                        RoundedCornerShape(999.dp),
+                                                    )
+                                                    .padding(
+                                                        horizontal = 10.dp, vertical = 3.dp,
+                                                    ),
+                                            ) {
+                                                Text(
+                                                    "recuperar",
+                                                    fontSize = 12.sp,
+                                                    color = palette.tertiary,
+                                                    maxLines = 1,
+                                                    softWrap = false,
+                                                )
+                                            }
+                                        }
+                                        Spacer(Modifier.weight(1f))
+                                        Text(
+                                            formatScore(score),
+                                            fontSize = 17.sp,
+                                            fontWeight = FontWeight.SemiBold,
+                                            color = palette.text,
+                                        )
+                                    }
+                                    Spacer(Modifier.height(8.dp))
+                                    Box(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .height(7.dp)
+                                            .clip(RoundedCornerShape(999.dp))
+                                            .background(palette.track),
+                                    ) {
+                                        Box(
+                                            modifier = Modifier
+                                                .fillMaxWidth((score / 5f).coerceIn(0f, 1f))
+                                                .height(7.dp)
+                                                .clip(RoundedCornerShape(999.dp))
+                                                .background(skillColor(skill, palette)),
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                if (missing != null) {
+                    item(key = "missing") {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(16.dp))
+                                .background(palette.tertiary.copy(alpha = 0.10f))
+                                .border(
+                                    1.dp,
+                                    palette.tertiary.copy(alpha = 0.45f),
+                                    RoundedCornerShape(16.dp),
+                                )
+                                .padding(20.dp),
+                        ) {
+                            Column {
+                                Text(
+                                    "Falta só $missing",
+                                    fontSize = 20.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = palette.tertiary,
+                                )
+                                Spacer(Modifier.height(6.dp))
+                                Text(
+                                    "Refaça só essa parte para fechar o nível — " +
+                                        "o resto já está garantido.",
+                                    fontSize = 16.sp,
+                                    lineHeight = 24.sp,
+                                    color = palette.textVariant,
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+            Column(
+                modifier = Modifier.padding(
+                    start = 16.dp, end = 16.dp,
+                    bottom = GlassBarBottomPadding - 16.dp,
+                ),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(56.dp)
+                        .clip(RoundedCornerShape(12.dp))
+                        .border(1.dp, palette.cardBorder, RoundedCornerShape(12.dp))
+                        .clickable(onClick = onBack),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(
+                        "Voltar ao mapa",
+                        fontSize = 16.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = palette.text,
+                    )
+                }
+                if (missing != null) {
+                    EnglishFooterButton("Refazer $missing", palette) {
+                        recoverySkill = missing
+                        showResult = false
+                    }
+                } else {
+                    EnglishFooterButton("Ver resultado do nível", palette) {
+                        showLevelResult = true
+                    }
+                }
+            }
+            return@Column
+        }
+
+        if (question == null) return@Column
+        // Question progress bar (orange, as in the Stitch reference).
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(4.dp)
+                .background(palette.track),
+        ) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth(
+                        if (questions.isEmpty()) 0f
+                        else (index + 1).toFloat() / questions.size,
+                    )
+                    .height(4.dp)
+                    .background(palette.tertiary),
+            )
+        }
+        val speakCheck = rememberSpeakCheck(question.expected)
+        val answered = when (question.skill) {
+            "Speaking" -> speakCheck.status != null
+            "Writing" -> typed.isNotBlank()
+            else -> selected >= 0
+        }
+        LazyColumn(
+            modifier = Modifier
+                .weight(1f)
+                .imePadding(),
+            contentPadding = PaddingValues(
+                start = 16.dp, end = 16.dp, top = 20.dp,
+                bottom = GlassBarBottomPadding + 76.dp,
+            ),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            item(key = "prompt") {
+                StepTitle(
+                    question.skill.uppercase(),
+                    question.prompt,
+                    palette,
+                )
+            }
+            when (question.skill) {
+                "Listening" -> {
+                    item(key = "audio") {
+                        StepCard(palette) {
+                            Column(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(110.dp)
+                                        .clip(CircleShape)
+                                        .background(palette.primaryContainer)
+                                        .clickable { audio.play(question.audio, false) },
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Icon(
+                                        Icons.Rounded.VolumeUp,
+                                        contentDescription = "Ouvir",
+                                        tint = palette.onPrimaryContainer,
+                                        modifier = Modifier.size(48.dp),
+                                    )
+                                }
+                                Spacer(Modifier.height(20.dp))
+                                Box(
+                                    modifier = Modifier
+                                        .clip(RoundedCornerShape(10.dp))
+                                        .border(
+                                            1.dp, palette.cardBorder,
+                                            RoundedCornerShape(10.dp),
+                                        )
+                                        .clickable { audio.play(question.audio, true) }
+                                        .padding(horizontal = 18.dp, vertical = 12.dp),
+                                ) {
+                                    Row(verticalAlignment = Alignment.CenterVertically) {
+                                        Icon(
+                                            Icons.Rounded.Refresh,
+                                            contentDescription = null,
+                                            tint = palette.textVariant,
+                                            modifier = Modifier.size(18.dp),
+                                        )
+                                        Spacer(Modifier.width(8.dp))
+                                        Text(
+                                            "Ouvir de novo · 0.5x",
+                                            fontSize = 15.sp,
+                                            color = palette.textVariant,
+                                            maxLines = 1,
+                                            softWrap = false,
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                "Speaking" -> {
+                    item(key = "speak") {
+                        StepCard(palette) {
+                            Column(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(110.dp)
+                                        .clip(CircleShape)
+                                        .background(palette.primaryContainer)
+                                        .clickable { speakCheck.start() },
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Icon(
+                                        Icons.Rounded.Mic,
+                                        contentDescription = "Falar",
+                                        tint = palette.onPrimaryContainer,
+                                        modifier = Modifier.size(48.dp),
+                                    )
+                                }
+                                Spacer(Modifier.height(16.dp))
+                                Text(
+                                    speakCheck.status ?: "Toque e fale em inglês",
+                                    fontSize = 15.sp,
+                                    color = palette.textVariant,
+                                )
+                            }
+                        }
+                    }
+                }
+                "Writing" -> {
+                    item(key = "write") {
+                        OutlinedTextField(
+                            value = typed,
+                            onValueChange = { typed = it },
+                            placeholder = { Text("Escreva em inglês…") },
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .keepVisibleAboveKeyboard(),
+                            singleLine = true,
+                        )
+                    }
+                }
+                else -> Unit
+            }
+            if (question.options.isNotEmpty()) {
+                items(
+                    question.options.withIndex().toList(),
+                    key = { "opt-${it.index}" },
+                ) { (optionIndex, option) ->
+                    val isSelected = selected == optionIndex
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(palette.cardBottom)
+                            .border(
+                                1.dp,
+                                if (isSelected) palette.primary else palette.cardBorder,
+                                RoundedCornerShape(14.dp),
+                            )
+                            .clickable { selected = optionIndex }
+                            .padding(horizontal = 20.dp, vertical = 18.dp),
+                    ) {
+                        Text(option, fontSize = 18.sp, color = palette.text)
+                    }
+                }
+            }
+        }
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(
+                    start = 16.dp, end = 16.dp,
+                    bottom = GlassBarBottomPadding - 16.dp,
+                ),
+        ) {
+            EnglishFooterButton(
+                label = "Responder",
+                palette = palette,
+                enabled = answered,
+            ) {
+                val correct = when (question.skill) {
+                    "Speaking" -> speakCheck.correct
+                    "Writing" -> normalizeSpoken(typed) ==
+                        normalizeSpoken(question.expected)
+                    else -> selected == question.answerIndex
+                }
+                answers[index] = correct
+                selected = -1
+                typed = ""
+                if (index + 1 >= questions.size) {
+                    finish()
+                } else {
+                    index++
+                }
+            }
+        }
+    }
+}
+
+/**
+ * Level result, exactly as the approved Stitch screen. Every number comes
+ * from the student's real progress and exam result.
+ */
+@Composable
+fun EnglishLevelResultScreen(
+    levelNumber: Int,
+    viewModel: MainViewModel,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val course = rememberEnglishCourse()
+    val progress by viewModel.progress.collectAsState()
+    val level = course.levels.firstOrNull { it.number == levelNumber }
+    val palette = lessonPalette()
+    val examNode = level?.nodes?.firstOrNull { it.type == "exam" }
+    val result = examNode?.let { progress.english.examResults[it.id] }
+    val levelWords = level?.lessons?.flatMap { it.words }.orEmpty()
+    val dominated = levelWords.count { word ->
+        val wordProgress = progress.english.words[word.id]
+        wordProgress != null && wordProgress.correctCount >= 2 &&
+            wordProgress.correctCount > wordProgress.wrongCount
+    }
+    val lessonCount = level?.nodes?.count { it.type == "lesson" } ?: 0
+
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(palette.background),
+    ) {
+        EnglishStepHeader(
+            title = "Nível $levelNumber concluído",
+            chip = "",
+            palette = palette,
+            onBack = onBack,
+        )
+        LazyColumn(
+            modifier = Modifier
+                .weight(1f)
+                .imePadding(),
+            contentPadding = PaddingValues(
+                start = 16.dp, end = 16.dp, top = 8.dp,
+                bottom = GlassBarBottomPadding + 140.dp,
+            ),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            item(key = "seal") {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(16.dp))
+                        .background(
+                            Brush.linearGradient(
+                                listOf(
+                                    palette.tertiary.copy(alpha = 0.20f),
+                                    palette.cardBottom,
+                                ),
+                            ),
+                        )
+                        .border(
+                            1.dp,
+                            palette.tertiary.copy(alpha = 0.5f),
+                            RoundedCornerShape(16.dp),
+                        )
+                        .padding(22.dp),
+                ) {
+                    Row(verticalAlignment = Alignment.Top) {
+                        Column(Modifier.weight(1f)) {
+                            Text(
+                                level?.cefr ?: "",
+                                fontSize = 40.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = palette.text,
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                level?.title ?: "",
+                                fontSize = 20.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.text,
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                "${levelWords.size} palavras · $lessonCount aulas",
+                                fontSize = 15.sp,
+                                color = palette.textVariant,
+                            )
+                        }
+                        Box(
+                            modifier = Modifier
+                                .size(64.dp)
+                                .clip(RoundedCornerShape(14.dp))
+                                .background(palette.tertiary.copy(alpha = 0.18f))
+                                .border(
+                                    1.dp,
+                                    palette.tertiary.copy(alpha = 0.5f),
+                                    RoundedCornerShape(14.dp),
+                                ),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Icon(
+                                Icons.Rounded.MilitaryTech,
+                                contentDescription = null,
+                                tint = palette.tertiary,
+                                modifier = Modifier.size(32.dp),
+                            )
+                        }
+                    }
+                }
+            }
+            item(key = "skills") {
+                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                    ExamSkills.chunked(2).forEach { rowSkills ->
+                        Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                            rowSkills.forEach { skill ->
+                                val score = result?.skillScores?.get(skill) ?: 0f
+                                Box(
+                                    modifier = Modifier
+                                        .weight(1f)
+                                        .clip(RoundedCornerShape(16.dp))
+                                        .background(
+                                            Brush.verticalGradient(
+                                                listOf(palette.cardTop, palette.cardBottom),
+                                            ),
+                                        )
+                                        .border(
+                                            1.dp, palette.cardBorder,
+                                            RoundedCornerShape(16.dp),
+                                        )
+                                        .padding(18.dp),
+                                ) {
+                                    Column {
+                                        Row(
+                                            verticalAlignment = Alignment.CenterVertically,
+                                        ) {
+                                            Text(
+                                                skill,
+                                                fontSize = 16.sp,
+                                                color = palette.textVariant,
+                                                modifier = Modifier.weight(1f),
+                                                maxLines = 1,
+                                                softWrap = false,
+                                            )
+                                            Icon(
+                                                when (skill) {
+                                                    "Listening" ->
+                                                        Icons.Rounded.Headphones
+                                                    "Speaking" -> Icons.Rounded.Mic
+                                                    "Reading" ->
+                                                        Icons.AutoMirrored.Rounded.MenuBook
+                                                    else -> Icons.Rounded.Edit
+                                                },
+                                                contentDescription = null,
+                                                tint = skillColor(skill, palette),
+                                                modifier = Modifier.size(20.dp),
+                                            )
+                                        }
+                                        Spacer(Modifier.height(10.dp))
+                                        Text(
+                                            formatScore(score),
+                                            fontSize = 32.sp,
+                                            fontWeight = FontWeight.Bold,
+                                            color = palette.text,
+                                        )
+                                        Spacer(Modifier.height(10.dp))
+                                        Box(
+                                            modifier = Modifier
+                                                .fillMaxWidth()
+                                                .height(6.dp)
+                                                .clip(RoundedCornerShape(999.dp))
+                                                .background(palette.track),
+                                        ) {
+                                            Box(
+                                                modifier = Modifier
+                                                    .fillMaxWidth(
+                                                        (score / 5f).coerceIn(0f, 1f),
+                                                    )
+                                                    .height(6.dp)
+                                                    .clip(RoundedCornerShape(999.dp))
+                                                    .background(skillColor(skill, palette)),
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            item(key = "words") {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(16.dp))
+                        .background(palette.primary.copy(alpha = 0.10f))
+                        .border(1.dp, palette.cardBorder, RoundedCornerShape(16.dp))
+                        .padding(22.dp),
+                ) {
+                    Column {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text(
+                                "Palavras dominadas",
+                                fontSize = 16.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.primary,
+                                modifier = Modifier.weight(1f),
+                            )
+                            Icon(
+                                Icons.AutoMirrored.Rounded.MenuBook,
+                                contentDescription = null,
+                                tint = palette.primary,
+                            )
+                        }
+                        Spacer(Modifier.height(10.dp))
+                        Text(
+                            "$dominated de ${levelWords.size}",
+                            fontSize = 38.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = palette.text,
+                        )
+                        Spacer(Modifier.height(12.dp))
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(7.dp)
+                                .clip(RoundedCornerShape(999.dp))
+                                .background(palette.track),
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxWidth(
+                                        if (levelWords.isEmpty()) 0f
+                                        else dominated.toFloat() / levelWords.size,
+                                    )
+                                    .height(7.dp)
+                                    .clip(RoundedCornerShape(999.dp))
+                                    .background(palette.primaryContainer),
+                            )
+                        }
+                    }
+                }
+            }
+        }
+        Column(
+            modifier = Modifier.padding(
+                start = 16.dp, end = 16.dp,
+                bottom = GlassBarBottomPadding - 16.dp,
+            ),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(56.dp)
+                    .clip(RoundedCornerShape(12.dp))
+                    .border(1.dp, palette.cardBorder, RoundedCornerShape(12.dp))
+                    .clickable(onClick = onBack),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    "Voltar ao mapa",
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = palette.text,
+                )
+            }
+            EnglishFooterButton("Começar o Nível ${levelNumber + 1}", palette) {
+                onBack()
+            }
+        }
+    }
+}
+
+/**
+ * SRS review of the day, exactly as the approved Stitch screen. Words come
+ * from the student's real vocabulary bank (due reviews first); mastery
+ * dots reflect the objective evidence stored for each word.
+ */
+@Composable
+fun EnglishReviewScreen(
+    viewModel: MainViewModel,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val course = rememberEnglishCourse()
+    val progress by viewModel.progress.collectAsState()
+    val audio = rememberEnglishAudio()
+    val palette = lessonPalette()
+    val now = remember { System.currentTimeMillis() }
+    val allWords = remember(course) {
+        course.levels.flatMap { it.lessons }.flatMap { it.words }
+            .associateBy { it.id }
+    }
+    val queue = remember(course) {
+        val english = progress.english
+        val due = english.words.values
+            .filter { it.nextReviewAtMillis in 1..now }
+            .sortedBy { it.nextReviewAtMillis }
+            .mapNotNull { allWords[it.wordId] }
+        due.ifEmpty {
+            english.words.values
+                .sortedBy { it.selfScore }
+                .mapNotNull { allWords[it.wordId] }
+                .take(12)
+        }
+    }
+    var index by remember(queue) { mutableIntStateOf(0) }
+    var revealed by remember(queue) { mutableStateOf(false) }
+    var sentence by remember(queue) { mutableStateOf("") }
+    var sentenceFeedback by remember(queue) { mutableStateOf<String?>(null) }
+    val word = queue.getOrNull(index)
+
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(palette.background),
+    ) {
+        EnglishStepHeader(
+            title = "Revisão de hoje",
+            chip = if (queue.isEmpty()) "" else "${queue.size} palavras",
+            palette = palette,
+            onBack = onBack,
+        )
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(4.dp)
+                .background(palette.track),
+        ) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth(
+                        if (queue.isEmpty()) 0f
+                        else index.toFloat() / queue.size,
+                    )
+                    .height(4.dp)
+                    .background(palette.primaryContainer),
+            )
+        }
+        if (word == null) {
+            Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth()
+                    .padding(24.dp),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    if (queue.isEmpty()) {
+                        "Nenhuma palavra para revisar ainda. " +
+                            "Faça uma aula e elas aparecem aqui."
+                    } else {
+                        "Revisão concluída. Bom trabalho!"
+                    },
+                    fontSize = 16.sp,
+                    lineHeight = 24.sp,
+                    color = palette.textVariant,
+                )
+            }
+            return@Column
+        }
+        val speakCheck = rememberSpeakCheck(word.en)
+        val wordProgress = progress.english.words[word.id]
+        val mastery = when {
+            wordProgress == null -> 0
+            wordProgress.correctCount >= 4 -> 5
+            wordProgress.correctCount == 3 -> 4
+            wordProgress.correctCount == 2 -> 3
+            wordProgress.correctCount == 1 -> 2
+            wordProgress.selfScore >= 0 -> 1
+            else -> 0
+        }
+        LazyColumn(
+            modifier = Modifier
+                .weight(1f)
+                .imePadding(),
+            contentPadding = PaddingValues(
+                start = 16.dp, end = 16.dp, top = 20.dp,
+                bottom = GlassBarBottomPadding + 20.dp,
+            ),
+            verticalArrangement = Arrangement.spacedBy(16.dp),
+        ) {
+            item(key = "card") {
+                StepCard(palette) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 18.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                    ) {
+                        Text(
+                            word.en,
+                            fontSize = 42.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = palette.text,
+                        )
+                        Spacer(Modifier.height(6.dp))
+                        PronunciationText(word.pronunciation, palette.primary, 20.sp)
+                        if (revealed) {
+                            Spacer(Modifier.height(6.dp))
+                            Text(
+                                word.translation,
+                                fontSize = 17.sp,
+                                color = palette.textVariant,
+                            )
+                        }
+                        Spacer(Modifier.height(24.dp))
+                        Row(
+                            horizontalArrangement = Arrangement.spacedBy(16.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            RoundAudioButton(palette, 64.dp) {
+                                audio.play(word.audio, false)
+                            }
+                            Box(
+                                modifier = Modifier
+                                    .size(64.dp)
+                                    .clip(CircleShape)
+                                    .border(1.dp, palette.cardBorder, CircleShape)
+                                    .clickable { audio.play(word.audio, true) },
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                Text(
+                                    "0.5x",
+                                    fontSize = 15.sp,
+                                    color = palette.textVariant,
+                                    maxLines = 1,
+                                    softWrap = false,
+                                )
+                            }
+                            Box(
+                                modifier = Modifier
+                                    .size(64.dp)
+                                    .clip(CircleShape)
+                                    .background(palette.primaryContainer)
+                                    .clickable { speakCheck.start() },
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                Icon(
+                                    Icons.Rounded.Mic,
+                                    contentDescription = "Falar",
+                                    tint = palette.onPrimaryContainer,
+                                    modifier = Modifier.size(28.dp),
+                                )
+                            }
+                        }
+                        speakCheck.status?.let { status ->
+                            Spacer(Modifier.height(14.dp))
+                            Text(
+                                status,
+                                fontSize = 14.sp,
+                                color = if (speakCheck.correct) {
+                                    palette.secondary
+                                } else {
+                                    palette.textVariant
+                                },
+                            )
+                        }
+                    }
+                }
+            }
+            item(key = "remember") {
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Box(
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(56.dp)
+                            .clip(RoundedCornerShape(12.dp))
+                            .border(1.dp, palette.cardBorder, RoundedCornerShape(12.dp))
+                            .clickable {
+                                if (!revealed) {
+                                    revealed = true
+                                } else {
+                                    viewModel.recordEnglishAnswer(word.id, false)
+                                    index++
+                                    revealed = false
+                                    sentence = ""
+                                    sentenceFeedback = null
+                                }
+                            },
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text(
+                            "Não lembrei",
+                            fontSize = 16.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.text,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                    }
+                    Box(
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(56.dp)
+                            .clip(RoundedCornerShape(12.dp))
+                            .background(palette.primary)
+                            .clickable {
+                                viewModel.recordEnglishAnswer(word.id, true)
+                                index++
+                                revealed = false
+                                sentence = ""
+                                sentenceFeedback = null
+                            },
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text(
+                            "Lembrei",
+                            fontSize = 16.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.onPrimary,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                    }
+                }
+            }
+            item(key = "sentence") {
+                Column {
+                    Text(
+                        "Escreva uma frase com ${word.en}",
+                        fontSize = 16.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = palette.textVariant,
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        OutlinedTextField(
+                            value = sentence,
+                            onValueChange = { sentence = it },
+                            placeholder = { Text("My ${word.en} is…") },
+                            modifier = Modifier
+                                .weight(1f)
+                                .keepVisibleAboveKeyboard(),
+                            singleLine = true,
+                        )
+                        Box(
+                            modifier = Modifier
+                                .height(56.dp)
+                                .clip(RoundedCornerShape(12.dp))
+                                .border(
+                                    1.dp, palette.cardBorder, RoundedCornerShape(12.dp),
+                                )
+                                .clickable {
+                                    val ok = normalizeSpoken(sentence)
+                                        .split(" ")
+                                        .contains(normalizeSpoken(word.en))
+                                    sentenceFeedback = if (ok) {
+                                        "Boa frase! Você usou ${word.en}."
+                                    } else {
+                                        "Use a palavra ${word.en} na frase."
+                                    }
+                                    if (ok) {
+                                        viewModel.recordEnglishAnswer(word.id, true)
+                                    }
+                                }
+                                .padding(horizontal = 20.dp),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Text(
+                                "Conferir",
+                                fontSize = 15.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.text,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                    }
+                    sentenceFeedback?.let { feedback ->
+                        Spacer(Modifier.height(10.dp))
+                        Text(feedback, fontSize = 14.sp, color = palette.secondary)
+                    }
+                }
+            }
+            item(key = "mastery") {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 24.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        "Domínio $mastery de 5",
+                        fontSize = 15.sp,
+                        color = palette.textVariant,
+                        modifier = Modifier.weight(1f),
+                    )
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        (1..5).forEach { dot ->
+                            Box(
+                                modifier = Modifier
+                                    .size(12.dp)
+                                    .clip(CircleShape)
+                                    .background(
+                                        if (dot <= mastery) palette.primaryContainer
+                                        else Color.Transparent,
+                                    )
+                                    .border(
+                                        1.dp,
+                                        if (dot <= mastery) {
+                                            palette.primaryContainer
+                                        } else {
+                                            palette.outline
+                                        },
+                                        CircleShape,
+                                    ),
+                            )
                         }
                     }
                 }

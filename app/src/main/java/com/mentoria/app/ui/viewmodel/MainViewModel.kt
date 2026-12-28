@@ -285,6 +285,15 @@ class MainViewModel(
         }
     }
 
+    fun recordEnglishExamResult(
+        result: com.mentoria.app.data.model.EnglishExamResult,
+        passed: Boolean,
+    ) {
+        viewModelScope.launch {
+            container.progressStore.recordEnglishExamResult(result, passed)
+        }
+    }
+
     fun recordEnglishPlacement(level: Int, score: Int) {
         viewModelScope.launch { container.progressStore.recordEnglishPlacement(level, score) }
     }

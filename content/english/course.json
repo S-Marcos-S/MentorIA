@@ -1,508 +1,884 @@
 {
- "schemaVersion": 1,
- "bands": [
-  {
-   "id": "iniciantes",
-   "title": "Iniciantes",
-   "cefr": "A1",
-   "levels": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ]
-  },
-  {
-   "id": "pre-intermediario",
-   "title": "Pré-intermediário",
-   "cefr": "A2",
-   "levels": [
-    5,
-    6,
-    7,
-    8
-   ]
-  },
-  {
-   "id": "intermediario",
-   "title": "Intermediário",
-   "cefr": "B1",
-   "levels": [
-    9,
-    10,
-    11,
-    12
-   ]
-  },
-  {
-   "id": "pre-avancado",
-   "title": "Pré-avançado",
-   "cefr": "B2",
-   "levels": [
-    13,
-    14,
-    15,
-    16
-   ]
-  },
-  {
-   "id": "avancado",
-   "title": "Avançado",
-   "cefr": "C1",
-   "levels": [
-    17,
-    18,
-    19,
-    20
-   ]
-  }
- ],
- "levels": [
-  {
-   "number": 0,
-   "bandId": "iniciantes",
-   "title": "Primeiros passos",
-   "cefr": "Pré-A1",
-   "nodes": [
+  "schemaVersion": 1,
+  "bands": [
     {
-     "id": "eng-l0-a1",
-     "type": "lesson",
-     "title": "Aula 1 · Cumprimentos"
+      "id": "iniciantes",
+      "title": "Iniciantes",
+      "cefr": "A1",
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
     },
     {
-     "id": "eng-l0-a2",
-     "type": "lesson",
-     "title": "Aula 2 · Apresentações"
+      "id": "pre-intermediario",
+      "title": "Pré-intermediário",
+      "cefr": "A2",
+      "levels": [
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
-     "id": "eng-l0-m1",
-     "type": "minigame",
-     "title": "Minigame · Ouça e escolha"
+      "id": "intermediario",
+      "title": "Intermediário",
+      "cefr": "B1",
+      "levels": [
+        9,
+        10,
+        11,
+        12
+      ]
     },
     {
-     "id": "eng-l0-a3",
-     "type": "lesson",
-     "title": "Aula 3 · O dia a dia"
+      "id": "pre-avancado",
+      "title": "Pré-avançado",
+      "cefr": "B2",
+      "levels": [
+        13,
+        14,
+        15,
+        16
+      ]
     },
     {
-     "id": "eng-l0-e1",
-     "type": "dictation",
-     "title": "Desafio de escrita",
-     "dictation": {
-      "audio": "english-audio/eng-l0-e1-dictation.mp3",
-      "durationSeconds": 13,
-      "transcript": "Good morning, teacher. My name is Ana. I am a student. I am happy today. Water, please. Thank you very much. See you tomorrow. Goodbye!"
-     }
-    },
-    {
-     "id": "eng-l0-d1",
-     "type": "challenge",
-     "title": "Desafio do nível",
-     "image": "english/level0-challenge.webp"
+      "id": "avancado",
+      "title": "Avançado",
+      "cefr": "C1",
+      "levels": [
+        17,
+        18,
+        19,
+        20
+      ]
     }
-   ],
-   "lessons": [
+  ],
+  "levels": [
     {
-     "id": "eng-l0-a1",
-     "title": "Cumprimentos",
-     "goal": "Cumprimentar, agradecer e se despedir.",
-     "words": [
-      {
-       "id": "eng-l0-a1-hello",
-       "en": "hello",
-       "pronunciation": "re[l]ôu",
-       "translation": "olá",
-       "example": "Hello, friend!",
-       "examplePronunciation": "re[l]ôu, f[r]ênd",
-       "exampleTranslation": "Olá, amigo!",
-       "mouthTip": "O h inicial é um sopro leve, como um suspiro.",
-       "audio": "english-audio/eng-l0-a1-hello.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-hello-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a1-hi",
-       "en": "hi",
-       "pronunciation": "rái",
-       "translation": "oi",
-       "example": "Hi! Good morning.",
-       "examplePronunciation": "rái! gud mórnin",
-       "exampleTranslation": "Oi! Bom dia.",
-       "mouthTip": "Sopro leve no h, boca aberta no ái.",
-       "audio": "english-audio/eng-l0-a1-hi.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-hi-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a1-good-morning",
-       "en": "good morning",
-       "pronunciation": "gud mórnin",
-       "translation": "bom dia",
-       "example": "Good morning, teacher.",
-       "examplePronunciation": "gud mórnin, títcher",
-       "exampleTranslation": "Bom dia, professor(a).",
-       "mouthTip": "",
-       "audio": "english-audio/eng-l0-a1-good-morning.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-good-morning-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a1-please",
-       "en": "please",
-       "pronunciation": "p[l]íz",
-       "translation": "por favor",
-       "example": "Water, please.",
-       "examplePronunciation": "uóte[r], p[l]íz",
-       "exampleTranslation": "Água, por favor.",
-       "mouthTip": "O z final vibra: segure o som de zzz.",
-       "audio": "english-audio/eng-l0-a1-please.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-please-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a1-thank-you",
-       "en": "thank you",
-       "pronunciation": "[f]ênk iú",
-       "translation": "obrigado(a)",
-       "example": "Thank you very much.",
-       "examplePronunciation": "[f]ênk iú vé[r]i mâtch",
-       "exampleTranslation": "Muito obrigado(a).",
-       "mouthTip": "Língua entre os dentes no th, soprando.",
-       "audio": "english-audio/eng-l0-a1-thank-you.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-thank-you-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a1-yes",
-       "en": "yes",
-       "pronunciation": "iés",
-       "translation": "sim",
-       "example": "Yes, please.",
-       "examplePronunciation": "iés, p[l]íz",
-       "exampleTranslation": "Sim, por favor.",
-       "mouthTip": "",
-       "audio": "english-audio/eng-l0-a1-yes.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-yes-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a1-no",
-       "en": "no",
-       "pronunciation": "nôu",
-       "translation": "não",
-       "example": "No, thank you.",
-       "examplePronunciation": "nôu, [f]ênk iú",
-       "exampleTranslation": "Não, obrigado(a).",
-       "mouthTip": "Lábios arredondados no ôu.",
-       "audio": "english-audio/eng-l0-a1-no.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-no-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a1-sorry",
-       "en": "sorry",
-       "pronunciation": "só[r]i",
-       "translation": "desculpe",
-       "example": "Sorry, my friend.",
-       "examplePronunciation": "só[r]i, mái f[r]ênd",
-       "exampleTranslation": "Desculpe, meu amigo.",
-       "mouthTip": "O r inglês não encosta a língua no céu da boca.",
-       "audio": "english-audio/eng-l0-a1-sorry.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-sorry-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a1-goodbye",
-       "en": "goodbye",
-       "pronunciation": "gudbái",
-       "translation": "adeus / tchau",
-       "example": "Goodbye! See you.",
-       "examplePronunciation": "gudbái! sí iú",
-       "exampleTranslation": "Tchau! Até logo.",
-       "mouthTip": "",
-       "audio": "english-audio/eng-l0-a1-goodbye.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-goodbye-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a1-welcome",
-       "en": "welcome",
-       "pronunciation": "uélcâm",
-       "translation": "bem-vindo(a)",
-       "example": "Welcome home.",
-       "examplePronunciation": "uélcâm rôum",
-       "exampleTranslation": "Bem-vindo(a) em casa.",
-       "mouthTip": "Lábios arredondados no ué inicial.",
-       "audio": "english-audio/eng-l0-a1-welcome.mp3",
-       "exampleAudio": "english-audio/eng-l0-a1-welcome-ex.mp3"
-      }
-     ],
-     "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
-     "sources": [
-      "Oxford English Dictionary — verbetes e pronúncia",
-      "Cambridge Dictionary — pronúncia e exemplos",
-      "CEFR (Conselho da Europa) — descritores A1"
-     ]
-    },
-    {
-     "id": "eng-l0-a2",
-     "title": "Apresentações",
-     "goal": "Dizer seu nome e quem você é.",
-     "words": [
-      {
-       "id": "eng-l0-a2-i",
-       "en": "I",
-       "pronunciation": "ái",
-       "translation": "eu",
-       "example": "I am a student.",
-       "examplePronunciation": "ái êm â stiúdânt",
-       "exampleTranslation": "Eu sou estudante.",
-       "mouthTip": "",
-       "audio": "english-audio/eng-l0-a2-i.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-i-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a2-you",
-       "en": "you",
-       "pronunciation": "iú",
-       "translation": "você",
-       "example": "You are my friend.",
-       "examplePronunciation": "iú á[r] mái f[r]ênd",
-       "exampleTranslation": "Você é meu amigo.",
-       "mouthTip": "Lábios arredondados no iú.",
-       "audio": "english-audio/eng-l0-a2-you.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-you-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a2-name",
-       "en": "name",
-       "pronunciation": "nêim",
-       "translation": "nome",
-       "example": "My name is Ana.",
-       "examplePronunciation": "mái nêim íz âna",
-       "exampleTranslation": "Meu nome é Ana.",
-       "mouthTip": "O z de is vibra: íz, não ís.",
-       "audio": "english-audio/eng-l0-a2-name.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-name-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a2-my",
-       "en": "my",
-       "pronunciation": "mái",
-       "translation": "meu / minha",
-       "example": "My house is here.",
-       "examplePronunciation": "mái ráus íz rí[r]",
-       "exampleTranslation": "Minha casa é aqui.",
-       "mouthTip": "",
-       "audio": "english-audio/eng-l0-a2-my.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-my-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a2-friend",
-       "en": "friend",
-       "pronunciation": "f[r]ênd",
-       "translation": "amigo(a)",
-       "example": "You are my friend.",
-       "examplePronunciation": "iú á[r] mái f[r]ênd",
-       "exampleTranslation": "Você é meu amigo.",
-       "mouthTip": "R sem encostar a língua.",
-       "audio": "english-audio/eng-l0-a2-friend.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-friend-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a2-teacher",
-       "en": "teacher",
-       "pronunciation": "títche[r]",
-       "translation": "professor(a)",
-       "example": "Good morning, teacher.",
-       "examplePronunciation": "gud mórnin, títche[r]",
-       "exampleTranslation": "Bom dia, professor(a).",
-       "mouthTip": "",
-       "audio": "english-audio/eng-l0-a2-teacher.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-teacher-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a2-student",
-       "en": "student",
-       "pronunciation": "stiúdânt",
-       "translation": "estudante",
-       "example": "I am a student.",
-       "examplePronunciation": "ái êm â stiúdânt",
-       "exampleTranslation": "Eu sou estudante.",
-       "mouthTip": "",
-       "audio": "english-audio/eng-l0-a2-student.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-student-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a2-from",
-       "en": "from",
-       "pronunciation": "f[r]âm",
-       "translation": "de (origem)",
-       "example": "I am from Brazil.",
-       "examplePronunciation": "ái êm f[r]âm b[r]â[z]íl",
-       "exampleTranslation": "Eu sou do Brasil.",
-       "mouthTip": "R sem encostar; z de Brazil vibra.",
-       "audio": "english-audio/eng-l0-a2-from.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-from-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a2-here",
-       "en": "here",
-       "pronunciation": "rí[r]",
-       "translation": "aqui",
-       "example": "Welcome here.",
-       "examplePronunciation": "uélcâm rí[r]",
-       "exampleTranslation": "Bem-vindo(a) aqui.",
-       "mouthTip": "Sopro no h; r final sem encostar.",
-       "audio": "english-audio/eng-l0-a2-here.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-here-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a2-happy",
-       "en": "happy",
-       "pronunciation": "répi",
-       "translation": "feliz",
-       "example": "I am happy today.",
-       "examplePronunciation": "ái êm répi tudêi",
-       "exampleTranslation": "Estou feliz hoje.",
-       "mouthTip": "Sopro leve no h.",
-       "audio": "english-audio/eng-l0-a2-happy.mp3",
-       "exampleAudio": "english-audio/eng-l0-a2-happy-ex.mp3"
-      }
-     ],
-     "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
-     "sources": [
-      "Oxford English Dictionary — verbetes e pronúncia",
-      "Cambridge Dictionary — pronúncia e exemplos",
-      "CEFR (Conselho da Europa) — descritores A1"
-     ]
-    },
-    {
-     "id": "eng-l0-a3",
-     "title": "O dia a dia",
-     "goal": "Falar de coisas e momentos do dia.",
-     "words": [
-      {
-       "id": "eng-l0-a3-water",
-       "en": "water",
-       "pronunciation": "uóte[r]",
-       "translation": "água",
-       "example": "Water, please.",
-       "examplePronunciation": "uóte[r], p[l]íz",
-       "exampleTranslation": "Água, por favor.",
-       "mouthTip": "Lábios arredondados no uó; r final sem encostar.",
-       "audio": "english-audio/eng-l0-a3-water.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-water-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a3-food",
-       "en": "food",
-       "pronunciation": "fúd",
-       "translation": "comida",
-       "example": "The food is good.",
-       "examplePronunciation": "[d]â fúd íz gud",
-       "exampleTranslation": "A comida está boa.",
-       "mouthTip": "Língua entre os dentes no th de the, vibrando.",
-       "audio": "english-audio/eng-l0-a3-food.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-food-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a3-house",
-       "en": "house",
-       "pronunciation": "ráus",
-       "translation": "casa",
-       "example": "My house is here.",
-       "examplePronunciation": "mái ráus íz rí[r]",
-       "exampleTranslation": "Minha casa é aqui.",
-       "mouthTip": "Sopro no h.",
-       "audio": "english-audio/eng-l0-a3-house.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-house-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a3-book",
-       "en": "book",
-       "pronunciation": "búk",
-       "translation": "livro",
-       "example": "My book is here.",
-       "examplePronunciation": "mái búk íz rí[r]",
-       "exampleTranslation": "Meu livro está aqui.",
-       "mouthTip": "U curto e fechado, lábios levemente arredondados.",
-       "audio": "english-audio/eng-l0-a3-book.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-book-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a3-phone",
-       "en": "phone",
-       "pronunciation": "fôun",
-       "translation": "telefone / celular",
-       "example": "My phone is new.",
-       "examplePronunciation": "mái fôun íz niú",
-       "exampleTranslation": "Meu celular é novo.",
-       "mouthTip": "Lábios arredondados no ôu.",
-       "audio": "english-audio/eng-l0-a3-phone.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-phone-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a3-day",
-       "en": "day",
-       "pronunciation": "dêi",
-       "translation": "dia",
-       "example": "Have a good day.",
-       "examplePronunciation": "rév â gud dêi",
-       "exampleTranslation": "Tenha um bom dia.",
-       "mouthTip": "",
-       "audio": "english-audio/eng-l0-a3-day.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-day-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a3-night",
-       "en": "night",
-       "pronunciation": "náit",
-       "translation": "noite",
-       "example": "Good night, friend.",
-       "examplePronunciation": "gud náit, f[r]ênd",
-       "exampleTranslation": "Boa noite, amigo.",
-       "mouthTip": "O gh não soa: é só náit.",
-       "audio": "english-audio/eng-l0-a3-night.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-night-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a3-today",
-       "en": "today",
-       "pronunciation": "tudêi",
-       "translation": "hoje",
-       "example": "I am happy today.",
-       "examplePronunciation": "ái êm répi tudêi",
-       "exampleTranslation": "Estou feliz hoje.",
-       "mouthTip": "",
-       "audio": "english-audio/eng-l0-a3-today.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-today-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a3-tomorrow",
-       "en": "tomorrow",
-       "pronunciation": "tumó[r]ôu",
-       "translation": "amanhã",
-       "example": "See you tomorrow.",
-       "examplePronunciation": "sí iú tumó[r]ôu",
-       "exampleTranslation": "Até amanhã.",
-       "mouthTip": "R sem encostar a língua.",
-       "audio": "english-audio/eng-l0-a3-tomorrow.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-tomorrow-ex.mp3"
-      },
-      {
-       "id": "eng-l0-a3-time",
-       "en": "time",
-       "pronunciation": "táim",
-       "translation": "tempo / hora",
-       "example": "What time is it?",
-       "examplePronunciation": "uót táim íz ít",
-       "exampleTranslation": "Que horas são?",
-       "mouthTip": "Lábios arredondados no uó de what.",
-       "audio": "english-audio/eng-l0-a3-time.mp3",
-       "exampleAudio": "english-audio/eng-l0-a3-time-ex.mp3"
-      }
-     ],
-     "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
-     "sources": [
-      "Oxford English Dictionary — verbetes e pronúncia",
-      "Cambridge Dictionary — pronúncia e exemplos",
-      "CEFR (Conselho da Europa) — descritores A1"
-     ]
+      "number": 0,
+      "bandId": "iniciantes",
+      "title": "Primeiros passos",
+      "cefr": "Pré-A1",
+      "nodes": [
+        {
+          "id": "eng-l0-a1",
+          "type": "lesson",
+          "title": "Aula 1 · Cumprimentos"
+        },
+        {
+          "id": "eng-l0-v1",
+          "type": "video",
+          "title": "Vídeo · Apresentações",
+          "video": {
+            "youtubeId": "BM7Cg905Wo8",
+            "title": "What's Your Name? | Let's Be Friends!",
+            "channel": "Super Simple Songs - Kids Songs",
+            "theme": "Apresentações",
+            "words": [
+              {
+                "en": "nice",
+                "pronunciation": "náis",
+                "translation": "legal / prazer (em nice to meet you)",
+                "audio": "content/english/audio/eng-l0-v1-nice.mp3"
+              },
+              {
+                "en": "meet",
+                "pronunciation": "mít",
+                "translation": "conhecer / encontrar",
+                "audio": "content/english/audio/eng-l0-v1-meet.mp3"
+              },
+              {
+                "en": "Nice to meet you.",
+                "pronunciation": "náis tu mít iú",
+                "translation": "Prazer em conhecer você.",
+                "audio": "content/english/audio/eng-l0-v1-nice-to-meet-you.mp3"
+              }
+            ],
+            "question": "O que eles perguntam o tempo todo no vídeo?",
+            "options": [
+              "Qual é o seu nome?",
+              "Quantos anos você tem?",
+              "Onde você mora?"
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "eng-l0-a2",
+          "type": "lesson",
+          "title": "Aula 2 · Apresentações"
+        },
+        {
+          "id": "eng-l0-m1",
+          "type": "minigame",
+          "title": "Minigame · Ouça e escolha"
+        },
+        {
+          "id": "eng-l0-a3",
+          "type": "lesson",
+          "title": "Aula 3 · O dia a dia"
+        },
+        {
+          "id": "eng-l0-e1",
+          "type": "dictation",
+          "title": "Desafio de escrita",
+          "dictation": {
+            "audio": "content/english/audio/eng-l0-e1-dictation.mp3",
+            "durationSeconds": 13,
+            "transcript": "Good morning, teacher. My name is Ana. I am a student. I am happy today. Water, please. Thank you very much. See you tomorrow. Goodbye!"
+          }
+        },
+        {
+          "id": "eng-l0-x1",
+          "type": "exam",
+          "title": "Prova · Nível 0",
+          "exam": {
+            "cutPercent": 80,
+            "questions": [
+              {
+                "skill": "Listening",
+                "prompt": "Ouça e escolha o que você ouviu",
+                "options": [
+                  "Good morning",
+                  "Good night",
+                  "Goodbye",
+                  "Thank you"
+                ],
+                "answerIndex": 0,
+                "audio": "content/english/audio/eng-l0-a1-good-morning.mp3",
+                "expected": ""
+              },
+              {
+                "skill": "Listening",
+                "prompt": "Ouça e escolha o que você ouviu",
+                "options": [
+                  "Sorry",
+                  "Please",
+                  "Welcome",
+                  "Yes"
+                ],
+                "answerIndex": 1,
+                "audio": "content/english/audio/eng-l0-a1-please.mp3",
+                "expected": ""
+              },
+              {
+                "skill": "Listening",
+                "prompt": "Ouça e escolha o que você ouviu",
+                "options": [
+                  "Hello",
+                  "Hi",
+                  "No",
+                  "Bye"
+                ],
+                "answerIndex": 0,
+                "audio": "content/english/audio/eng-l0-a1-hello.mp3",
+                "expected": ""
+              },
+              {
+                "skill": "Listening",
+                "prompt": "Ouça e escolha o que você ouviu",
+                "options": [
+                  "Teacher",
+                  "Student",
+                  "Friend",
+                  "Name"
+                ],
+                "answerIndex": 2,
+                "audio": "content/english/audio/eng-l0-a2-friend.mp3",
+                "expected": ""
+              },
+              {
+                "skill": "Listening",
+                "prompt": "Ouça e escolha o que você ouviu",
+                "options": [
+                  "Water",
+                  "Food",
+                  "House",
+                  "Book"
+                ],
+                "answerIndex": 0,
+                "audio": "content/english/audio/eng-l0-a3-water.mp3",
+                "expected": ""
+              },
+              {
+                "skill": "Reading",
+                "prompt": "O que significa “thank you”?",
+                "options": [
+                  "por favor",
+                  "obrigado(a)",
+                  "desculpe",
+                  "bem-vindo(a)"
+                ],
+                "answerIndex": 1,
+                "audio": "",
+                "expected": ""
+              },
+              {
+                "skill": "Reading",
+                "prompt": "Complete: I ___ a student.",
+                "options": [
+                  "am",
+                  "is",
+                  "are",
+                  "be"
+                ],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": ""
+              },
+              {
+                "skill": "Reading",
+                "prompt": "O que significa “goodbye”?",
+                "options": [
+                  "bom dia",
+                  "olá",
+                  "adeus / tchau",
+                  "sim"
+                ],
+                "answerIndex": 2,
+                "audio": "",
+                "expected": ""
+              },
+              {
+                "skill": "Reading",
+                "prompt": "Complete: She ___ my teacher.",
+                "options": [
+                  "am",
+                  "are",
+                  "is",
+                  "be"
+                ],
+                "answerIndex": 2,
+                "audio": "",
+                "expected": ""
+              },
+              {
+                "skill": "Reading",
+                "prompt": "O que significa “tomorrow”?",
+                "options": [
+                  "hoje",
+                  "amanhã",
+                  "noite",
+                  "tempo"
+                ],
+                "answerIndex": 1,
+                "audio": "",
+                "expected": ""
+              },
+              {
+                "skill": "Speaking",
+                "prompt": "Fale em inglês: bom dia",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "good morning"
+              },
+              {
+                "skill": "Speaking",
+                "prompt": "Fale em inglês: obrigado",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "thank you"
+              },
+              {
+                "skill": "Speaking",
+                "prompt": "Fale em inglês: olá",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "hello"
+              },
+              {
+                "skill": "Speaking",
+                "prompt": "Fale em inglês: por favor",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "please"
+              },
+              {
+                "skill": "Speaking",
+                "prompt": "Fale em inglês: adeus",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "goodbye"
+              },
+              {
+                "skill": "Writing",
+                "prompt": "Escreva em inglês: obrigado",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "thank you"
+              },
+              {
+                "skill": "Writing",
+                "prompt": "Escreva em inglês: bom dia",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "good morning"
+              },
+              {
+                "skill": "Writing",
+                "prompt": "Escreva em inglês: desculpe",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "sorry"
+              },
+              {
+                "skill": "Writing",
+                "prompt": "Escreva em inglês: bem-vindo",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "welcome"
+              },
+              {
+                "skill": "Writing",
+                "prompt": "Escreva em inglês: amigo",
+                "options": [],
+                "answerIndex": 0,
+                "audio": "",
+                "expected": "friend"
+              }
+            ]
+          }
+        },
+        {
+          "id": "eng-l0-d1",
+          "type": "challenge",
+          "title": "Desafio do nível",
+          "image": "content/english/level0-challenge.webp"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "eng-l0-a1",
+          "title": "Cumprimentos",
+          "goal": "Cumprimentar, agradecer e se despedir.",
+          "words": [
+            {
+              "id": "eng-l0-a1-hello",
+              "en": "hello",
+              "pronunciation": "re[l]ôu",
+              "translation": "olá",
+              "example": "Hello, friend!",
+              "examplePronunciation": "re[l]ôu, f[r]ênd",
+              "exampleTranslation": "Olá, amigo!",
+              "mouthTip": "O h inicial é um sopro leve, como um suspiro.",
+              "audio": "content/english/audio/eng-l0-a1-hello.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-hello-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a1-hi",
+              "en": "hi",
+              "pronunciation": "rái",
+              "translation": "oi",
+              "example": "Hi! Good morning.",
+              "examplePronunciation": "rái! gud mórnin",
+              "exampleTranslation": "Oi! Bom dia.",
+              "mouthTip": "Sopro leve no h, boca aberta no ái.",
+              "audio": "content/english/audio/eng-l0-a1-hi.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-hi-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a1-good-morning",
+              "en": "good morning",
+              "pronunciation": "gud mórnin",
+              "translation": "bom dia",
+              "example": "Good morning, teacher.",
+              "examplePronunciation": "gud mórnin, títcher",
+              "exampleTranslation": "Bom dia, professor(a).",
+              "mouthTip": "",
+              "audio": "content/english/audio/eng-l0-a1-good-morning.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-good-morning-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a1-please",
+              "en": "please",
+              "pronunciation": "p[l]íz",
+              "translation": "por favor",
+              "example": "Water, please.",
+              "examplePronunciation": "uóte[r], p[l]íz",
+              "exampleTranslation": "Água, por favor.",
+              "mouthTip": "O z final vibra: segure o som de zzz.",
+              "audio": "content/english/audio/eng-l0-a1-please.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-please-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a1-thank-you",
+              "en": "thank you",
+              "pronunciation": "[f]ênk iú",
+              "translation": "obrigado(a)",
+              "example": "Thank you very much.",
+              "examplePronunciation": "[f]ênk iú vé[r]i mâtch",
+              "exampleTranslation": "Muito obrigado(a).",
+              "mouthTip": "Língua entre os dentes no th, soprando.",
+              "audio": "content/english/audio/eng-l0-a1-thank-you.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-thank-you-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a1-yes",
+              "en": "yes",
+              "pronunciation": "iés",
+              "translation": "sim",
+              "example": "Yes, please.",
+              "examplePronunciation": "iés, p[l]íz",
+              "exampleTranslation": "Sim, por favor.",
+              "mouthTip": "",
+              "audio": "content/english/audio/eng-l0-a1-yes.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-yes-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a1-no",
+              "en": "no",
+              "pronunciation": "nôu",
+              "translation": "não",
+              "example": "No, thank you.",
+              "examplePronunciation": "nôu, [f]ênk iú",
+              "exampleTranslation": "Não, obrigado(a).",
+              "mouthTip": "Lábios arredondados no ôu.",
+              "audio": "content/english/audio/eng-l0-a1-no.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-no-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a1-sorry",
+              "en": "sorry",
+              "pronunciation": "só[r]i",
+              "translation": "desculpe",
+              "example": "Sorry, my friend.",
+              "examplePronunciation": "só[r]i, mái f[r]ênd",
+              "exampleTranslation": "Desculpe, meu amigo.",
+              "mouthTip": "O r inglês não encosta a língua no céu da boca.",
+              "audio": "content/english/audio/eng-l0-a1-sorry.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-sorry-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a1-goodbye",
+              "en": "goodbye",
+              "pronunciation": "gudbái",
+              "translation": "adeus / tchau",
+              "example": "Goodbye! See you.",
+              "examplePronunciation": "gudbái! sí iú",
+              "exampleTranslation": "Tchau! Até logo.",
+              "mouthTip": "",
+              "audio": "content/english/audio/eng-l0-a1-goodbye.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-goodbye-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a1-welcome",
+              "en": "welcome",
+              "pronunciation": "uélcâm",
+              "translation": "bem-vindo(a)",
+              "example": "Welcome home.",
+              "examplePronunciation": "uélcâm rôum",
+              "exampleTranslation": "Bem-vindo(a) em casa.",
+              "mouthTip": "Lábios arredondados no ué inicial.",
+              "audio": "content/english/audio/eng-l0-a1-welcome.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a1-welcome-ex.mp3"
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia e exemplos de cumprimentos",
+            "Oxford English Dictionary — verbetes e pronúncia",
+            "Conselho da Europa — CEFR Companion Volume, descritores Pré-A1/A1",
+            "Super Simple Songs (YouTube) — vídeo do tema, canal oficial"
+          ],
+          "explanationSection": {
+            "title": "O verbo be: am, is, are",
+            "intro": "O be muda conforme a pessoa.",
+            "rows": [
+              {
+                "en": "I am",
+                "pronunciation": "ái êm",
+                "translation": "eu sou / estou",
+                "audio": "content/english/audio/eng-l0-a1-exp-i-am.mp3"
+              },
+              {
+                "en": "You are",
+                "pronunciation": "iú á[r]",
+                "translation": "você é / está",
+                "audio": "content/english/audio/eng-l0-a1-exp-you-are.mp3"
+              },
+              {
+                "en": "She is",
+                "pronunciation": "xi íz",
+                "translation": "ela é / está",
+                "audio": "content/english/audio/eng-l0-a1-exp-she-is.mp3"
+              }
+            ],
+            "caution": "Em inglês não dá para omitir: é I am happy, nunca ~~happy~~.",
+            "example": {
+              "en": "I am a student.",
+              "pronunciation": "ái êm â stiú-dent",
+              "translation": "Eu sou estudante.",
+              "audio": "content/english/audio/eng-l0-a2-i-ex.mp3"
+            }
+          },
+          "practice": [
+            {
+              "title": "Complete a frase",
+              "sentence": "She ___ a teacher.",
+              "pronunciation": "xi ___ â tí-tcher",
+              "translation": "Ela é professora.",
+              "options": [
+                "am",
+                "is",
+                "are"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Com she, usamos is.",
+              "feedbackWrong": "Com she, usamos is."
+            },
+            {
+              "title": "Complete a frase",
+              "sentence": "I ___ happy.",
+              "pronunciation": "ái ___ répi",
+              "translation": "Eu estou feliz.",
+              "options": [
+                "am",
+                "is",
+                "are"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Isso! Com I, usamos am.",
+              "feedbackWrong": "Com I, usamos am."
+            },
+            {
+              "title": "Complete a frase",
+              "sentence": "You ___ my friend.",
+              "pronunciation": "iú ___ mái f[r]ênd",
+              "translation": "Você é meu amigo.",
+              "options": [
+                "am",
+                "is",
+                "are"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Isso! Com you, usamos are.",
+              "feedbackWrong": "Com you, usamos are."
+            },
+            {
+              "title": "Escolha o cumprimento",
+              "sentence": "___ morning, teacher!",
+              "pronunciation": "___ mórnin, tí-tcher!",
+              "translation": "Bom dia, professora!",
+              "options": [
+                "Good",
+                "Thank",
+                "Sorry"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Isso! Good morning é bom dia.",
+              "feedbackWrong": "Bom dia é good morning."
+            }
+          ],
+          "dialogue": {
+            "title": "Conhecendo alguém",
+            "audio": "content/english/audio/eng-l0-a1-dialogue.mp3",
+            "lines": [
+              {
+                "en": "Hello! What's your name?",
+                "pronunciation": "he-LÔU! uóts iór nêim?",
+                "translation": "Olá! Qual é o seu nome?",
+                "audio": "content/english/audio/eng-l0-a1-dlg-1.mp3",
+                "side": "left"
+              },
+              {
+                "en": "My name is Ana. Nice to meet you!",
+                "pronunciation": "mái nêim iz Á-na. náis tu mít iú!",
+                "translation": "Meu nome é Ana. Prazer em conhecer você!",
+                "audio": "content/english/audio/eng-l0-a1-dlg-2.mp3",
+                "side": "right"
+              },
+              {
+                "en": "Nice to meet you too!",
+                "pronunciation": "náis tu mít iú tú!",
+                "translation": "Prazer em conhecer você também!",
+                "audio": "content/english/audio/eng-l0-a1-dlg-3.mp3",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Desafio: cumprimente alguém em voz alta — hello, good morning e thank you."
+        },
+        {
+          "id": "eng-l0-a2",
+          "title": "Apresentações",
+          "goal": "Dizer seu nome e quem você é.",
+          "words": [
+            {
+              "id": "eng-l0-a2-i",
+              "en": "I",
+              "pronunciation": "ái",
+              "translation": "eu",
+              "example": "I am a student.",
+              "examplePronunciation": "ái êm â stiúdânt",
+              "exampleTranslation": "Eu sou estudante.",
+              "mouthTip": "",
+              "audio": "content/english/audio/eng-l0-a2-i.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-i-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a2-you",
+              "en": "you",
+              "pronunciation": "iú",
+              "translation": "você",
+              "example": "You are my friend.",
+              "examplePronunciation": "iú á[r] mái f[r]ênd",
+              "exampleTranslation": "Você é meu amigo.",
+              "mouthTip": "Lábios arredondados no iú.",
+              "audio": "content/english/audio/eng-l0-a2-you.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-you-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a2-name",
+              "en": "name",
+              "pronunciation": "nêim",
+              "translation": "nome",
+              "example": "My name is Ana.",
+              "examplePronunciation": "mái nêim íz âna",
+              "exampleTranslation": "Meu nome é Ana.",
+              "mouthTip": "O z de is vibra: íz, não ís.",
+              "audio": "content/english/audio/eng-l0-a2-name.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-name-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a2-my",
+              "en": "my",
+              "pronunciation": "mái",
+              "translation": "meu / minha",
+              "example": "My house is here.",
+              "examplePronunciation": "mái ráus íz rí[r]",
+              "exampleTranslation": "Minha casa é aqui.",
+              "mouthTip": "",
+              "audio": "content/english/audio/eng-l0-a2-my.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-my-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a2-friend",
+              "en": "friend",
+              "pronunciation": "f[r]ênd",
+              "translation": "amigo(a)",
+              "example": "You are my friend.",
+              "examplePronunciation": "iú á[r] mái f[r]ênd",
+              "exampleTranslation": "Você é meu amigo.",
+              "mouthTip": "R sem encostar a língua.",
+              "audio": "content/english/audio/eng-l0-a2-friend.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-friend-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a2-teacher",
+              "en": "teacher",
+              "pronunciation": "títche[r]",
+              "translation": "professor(a)",
+              "example": "Good morning, teacher.",
+              "examplePronunciation": "gud mórnin, títche[r]",
+              "exampleTranslation": "Bom dia, professor(a).",
+              "mouthTip": "",
+              "audio": "content/english/audio/eng-l0-a2-teacher.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-teacher-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a2-student",
+              "en": "student",
+              "pronunciation": "stiúdânt",
+              "translation": "estudante",
+              "example": "I am a student.",
+              "examplePronunciation": "ái êm â stiúdânt",
+              "exampleTranslation": "Eu sou estudante.",
+              "mouthTip": "",
+              "audio": "content/english/audio/eng-l0-a2-student.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-student-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a2-from",
+              "en": "from",
+              "pronunciation": "f[r]âm",
+              "translation": "de (origem)",
+              "example": "I am from Brazil.",
+              "examplePronunciation": "ái êm f[r]âm b[r]â[z]íl",
+              "exampleTranslation": "Eu sou do Brasil.",
+              "mouthTip": "R sem encostar; z de Brazil vibra.",
+              "audio": "content/english/audio/eng-l0-a2-from.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-from-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a2-here",
+              "en": "here",
+              "pronunciation": "rí[r]",
+              "translation": "aqui",
+              "example": "Welcome here.",
+              "examplePronunciation": "uélcâm rí[r]",
+              "exampleTranslation": "Bem-vindo(a) aqui.",
+              "mouthTip": "Sopro no h; r final sem encostar.",
+              "audio": "content/english/audio/eng-l0-a2-here.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-here-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a2-happy",
+              "en": "happy",
+              "pronunciation": "répi",
+              "translation": "feliz",
+              "example": "I am happy today.",
+              "examplePronunciation": "ái êm répi tudêi",
+              "exampleTranslation": "Estou feliz hoje.",
+              "mouthTip": "Sopro leve no h.",
+              "audio": "content/english/audio/eng-l0-a2-happy.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a2-happy-ex.mp3"
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "sources": [
+            "Oxford English Dictionary — verbetes e pronúncia",
+            "Cambridge Dictionary — pronúncia e exemplos",
+            "CEFR (Conselho da Europa) — descritores A1"
+          ]
+        },
+        {
+          "id": "eng-l0-a3",
+          "title": "O dia a dia",
+          "goal": "Falar de coisas e momentos do dia.",
+          "words": [
+            {
+              "id": "eng-l0-a3-water",
+              "en": "water",
+              "pronunciation": "uóte[r]",
+              "translation": "água",
+              "example": "Water, please.",
+              "examplePronunciation": "uóte[r], p[l]íz",
+              "exampleTranslation": "Água, por favor.",
+              "mouthTip": "Lábios arredondados no uó; r final sem encostar.",
+              "audio": "content/english/audio/eng-l0-a3-water.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-water-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a3-food",
+              "en": "food",
+              "pronunciation": "fúd",
+              "translation": "comida",
+              "example": "The food is good.",
+              "examplePronunciation": "[d]â fúd íz gud",
+              "exampleTranslation": "A comida está boa.",
+              "mouthTip": "Língua entre os dentes no th de the, vibrando.",
+              "audio": "content/english/audio/eng-l0-a3-food.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-food-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a3-house",
+              "en": "house",
+              "pronunciation": "ráus",
+              "translation": "casa",
+              "example": "My house is here.",
+              "examplePronunciation": "mái ráus íz rí[r]",
+              "exampleTranslation": "Minha casa é aqui.",
+              "mouthTip": "Sopro no h.",
+              "audio": "content/english/audio/eng-l0-a3-house.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-house-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a3-book",
+              "en": "book",
+              "pronunciation": "búk",
+              "translation": "livro",
+              "example": "My book is here.",
+              "examplePronunciation": "mái búk íz rí[r]",
+              "exampleTranslation": "Meu livro está aqui.",
+              "mouthTip": "U curto e fechado, lábios levemente arredondados.",
+              "audio": "content/english/audio/eng-l0-a3-book.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-book-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a3-phone",
+              "en": "phone",
+              "pronunciation": "fôun",
+              "translation": "telefone / celular",
+              "example": "My phone is new.",
+              "examplePronunciation": "mái fôun íz niú",
+              "exampleTranslation": "Meu celular é novo.",
+              "mouthTip": "Lábios arredondados no ôu.",
+              "audio": "content/english/audio/eng-l0-a3-phone.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-phone-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a3-day",
+              "en": "day",
+              "pronunciation": "dêi",
+              "translation": "dia",
+              "example": "Have a good day.",
+              "examplePronunciation": "rév â gud dêi",
+              "exampleTranslation": "Tenha um bom dia.",
+              "mouthTip": "",
+              "audio": "content/english/audio/eng-l0-a3-day.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-day-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a3-night",
+              "en": "night",
+              "pronunciation": "náit",
+              "translation": "noite",
+              "example": "Good night, friend.",
+              "examplePronunciation": "gud náit, f[r]ênd",
+              "exampleTranslation": "Boa noite, amigo.",
+              "mouthTip": "O gh não soa: é só náit.",
+              "audio": "content/english/audio/eng-l0-a3-night.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-night-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a3-today",
+              "en": "today",
+              "pronunciation": "tudêi",
+              "translation": "hoje",
+              "example": "I am happy today.",
+              "examplePronunciation": "ái êm répi tudêi",
+              "exampleTranslation": "Estou feliz hoje.",
+              "mouthTip": "",
+              "audio": "content/english/audio/eng-l0-a3-today.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-today-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a3-tomorrow",
+              "en": "tomorrow",
+              "pronunciation": "tumó[r]ôu",
+              "translation": "amanhã",
+              "example": "See you tomorrow.",
+              "examplePronunciation": "sí iú tumó[r]ôu",
+              "exampleTranslation": "Até amanhã.",
+              "mouthTip": "R sem encostar a língua.",
+              "audio": "content/english/audio/eng-l0-a3-tomorrow.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-tomorrow-ex.mp3"
+            },
+            {
+              "id": "eng-l0-a3-time",
+              "en": "time",
+              "pronunciation": "táim",
+              "translation": "tempo / hora",
+              "example": "What time is it?",
+              "examplePronunciation": "uót táim íz ít",
+              "exampleTranslation": "Que horas são?",
+              "mouthTip": "Lábios arredondados no uó de what.",
+              "audio": "content/english/audio/eng-l0-a3-time.mp3",
+              "exampleAudio": "content/english/audio/eng-l0-a3-time-ex.mp3"
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "sources": [
+            "Oxford English Dictionary — verbetes e pronúncia",
+            "Cambridge Dictionary — pronúncia e exemplos",
+            "CEFR (Conselho da Europa) — descritores A1"
+          ]
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
