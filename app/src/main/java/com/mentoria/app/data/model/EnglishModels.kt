@@ -35,12 +35,38 @@ data class EnglishLevel(
 @Serializable
 data class EnglishNode(
     val id: String,
-    /** lesson | minigame | challenge | podcast */
+    /** lesson | minigame | challenge | podcast | dictation */
     val type: String,
     val title: String,
     val image: String? = null,
     /** Podcast nodes (advanced levels): human-voice listening episode. */
     val podcast: EnglishPodcast? = null,
+    /** Dictation nodes: writing challenge, the mirror of the podcast. */
+    val dictation: EnglishDictation? = null,
+)
+
+/**
+ * Writing dictation: the student listens with a full player, writes what
+ * they heard in a notebook, then reveals the transcript and notes the
+ * words they got wrong. Only vocabulary already presented.
+ */
+@Serializable
+data class EnglishDictation(
+    /** Bundled asset path, e.g. english-audio/eng-l0-e1-dictation.mp3. */
+    val audio: String = "",
+    val durationSeconds: Int = 0,
+    /** Exact transcript of the audio, revealed only on demand. */
+    val transcript: String = "",
+)
+
+/** Student's end-of-dictation report, stored for personalization. */
+@Serializable
+data class EnglishDictationReport(
+    val nodeId: String,
+    /** Words the student wrote wrong, as noted by the student. */
+    val wrongWords: List<String> = emptyList(),
+    val sawTranscript: Boolean = false,
+    val reportedAtMillis: Long = 0L,
 )
 
 /**
@@ -112,6 +138,10 @@ data class EnglishWordProgress(
     /** Spaced-repetition due date; 0 means not scheduled yet. */
     val nextReviewAtMillis: Long = 0L,
     val intervalDays: Int = 0,
+    /** Times noted as hard to hear (podcast reports). */
+    val listeningDifficultyCount: Int = 0,
+    /** Times noted as written wrong (dictation reports). */
+    val writingDifficultyCount: Int = 0,
 )
 
 @Serializable
@@ -122,6 +152,7 @@ data class EnglishProgress(
     val placementLevel: Int = -1,
     val placementScore: Int = -1,
     val podcastReports: Map<String, EnglishPodcastReport> = emptyMap(),
+    val dictationReports: Map<String, EnglishDictationReport> = emptyMap(),
 )
 
 /**

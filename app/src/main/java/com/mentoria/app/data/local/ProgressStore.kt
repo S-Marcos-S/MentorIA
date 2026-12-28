@@ -315,6 +315,45 @@ class ProgressStore(
         )
     }
 
+    /**
+     * Stores the dictation report and marks the matched words as writing
+     * difficulty in the individual bank, pulling their SRS review to
+     * tomorrow so personalization prioritizes them.
+     */
+    suspend fun recordEnglishDictationReport(
+        report: com.mentoria.app.data.model.EnglishDictationReport,
+        wrongWordIds: List<String>,
+    ) = update { current ->
+        val now = System.currentTimeMillis()
+        val words = current.english.words.toMutableMap()
+        wrongWordIds.distinct().forEach { wordId ->
+            val existing = words[wordId]
+                ?: com.mentoria.app.data.model.EnglishWordProgress(wordId = wordId)
+            words[wordId] = existing.copy(
+                writingDifficultyCount = existing.writingDifficultyCount + 1,
+                firstSeenAtMillis = if (existing.firstSeenAtMillis == 0L) {
+                    now
+                } else {
+                    existing.firstSeenAtMillis
+                },
+                intervalDays = 1,
+                nextReviewAtMillis = now + DAY_MILLIS,
+            )
+        }
+        current.copy(
+            english = current.english.copy(
+                words = words,
+                dictationReports = current.english.dictationReports +
+                    (report.nodeId to report),
+                completedNodeIds = if (report.nodeId in current.english.completedNodeIds) {
+                    current.english.completedNodeIds
+                } else {
+                    current.english.completedNodeIds + report.nodeId
+                },
+            ),
+        )
+    }
+
     suspend fun recordEnglishPlacement(level: Int, score: Int) = update { current ->
         current.copy(
             english = current.english.copy(

@@ -59,6 +59,7 @@ import com.mentoria.app.ui.screens.SettingsScreen
 import com.mentoria.app.ui.screens.SubjectDetailScreen
 import com.mentoria.app.ui.screens.english.EnglishBandScreen
 import com.mentoria.app.ui.screens.english.EnglishChallengeScreen
+import com.mentoria.app.ui.screens.english.EnglishDictationScreen
 import com.mentoria.app.ui.screens.english.EnglishHomeScreen
 import com.mentoria.app.ui.screens.english.EnglishLessonScreen
 import com.mentoria.app.ui.screens.english.EnglishLevelMapScreen
@@ -365,6 +366,13 @@ fun MentorIaNavHost(
                     val nodeId = Uri.decode(entry.arguments?.getString("nodeId").orEmpty())
                     when {
                         nodeId.contains("-m") -> EnglishMinigameScreen(
+                            levelNumber = levelNumber,
+                            nodeId = nodeId,
+                            viewModel = mainViewModel,
+                            onBack = { navController.popBackStack() },
+                            modifier = Modifier.statusBarsPadding(),
+                        )
+                        nodeId.contains("-e") -> EnglishDictationScreen(
                             levelNumber = levelNumber,
                             nodeId = nodeId,
                             viewModel = mainViewModel,

@@ -276,6 +276,15 @@ class MainViewModel(
         viewModelScope.launch { container.progressStore.recordEnglishPodcastReport(report) }
     }
 
+    fun recordEnglishDictationReport(
+        report: com.mentoria.app.data.model.EnglishDictationReport,
+        wrongWordIds: List<String>,
+    ) {
+        viewModelScope.launch {
+            container.progressStore.recordEnglishDictationReport(report, wrongWordIds)
+        }
+    }
+
     fun recordEnglishPlacement(level: Int, score: Int) {
         viewModelScope.launch { container.progressStore.recordEnglishPlacement(level, score) }
     }

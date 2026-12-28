@@ -18,6 +18,8 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -37,13 +39,17 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.EmojiEvents
+import androidx.compose.material.icons.rounded.Forward5
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.Podcasts
 import androidx.compose.material.icons.rounded.MilitaryTech
+import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material.icons.rounded.Replay5
 import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.VolumeUp
 import androidx.compose.material3.Button
@@ -53,12 +59,17 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -97,6 +108,8 @@ private val Blue = Color(0xFF2563EB)
 private val BlueLight = Color(0xFF6EA8FF)
 private val Gold = Color(0xFFD9A441)
 private val Purple = Color(0xFF8B5CF6)
+private val Orange = Color(0xFFE07A3F)
+private val Teal = Color(0xFF0E9F8A)
 
 @Composable
 fun rememberEnglishCourse(): EnglishCourse {
@@ -558,7 +571,8 @@ private fun NodeCircle(
 ) {
     val (color, icon, size) = when (node.type) {
         "minigame" -> Triple(Purple, Icons.Rounded.SportsEsports, 56.dp)
-        "podcast" -> Triple(Color(0xFF0E9F8A), Icons.Rounded.Podcasts, 60.dp)
+        "dictation" -> Triple(Orange, Icons.Rounded.Edit, 60.dp)
+        "podcast" -> Triple(Teal, Icons.Rounded.Podcasts, 60.dp)
         "challenge" -> Triple(Gold, Icons.Rounded.EmojiEvents, 64.dp)
         else -> Triple(Blue, Icons.AutoMirrored.Rounded.MenuBook, 64.dp)
     }
@@ -622,6 +636,7 @@ private fun NodeCircle(
  * Level map, bottom-up: the student starts at the bottom and climbs to the
  * golden challenge at the top, over a full-width realistic image block.
  */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun EnglishLevelMapScreen(
     levelNumber: Int,
@@ -687,13 +702,15 @@ fun EnglishLevelMapScreen(
         }
         item(key = "legend") {
             Column {
-                Row(
+                FlowRow(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(6.dp),
                 ) {
                     LegendDot(Blue, "Aula")
                     LegendDot(Purple, "Minigame")
-                    LegendDot(Color(0xFF0E9F8A), "Podcast")
+                    LegendDot(Orange, "Escrita")
+                    LegendDot(Teal, "Podcast")
                     LegendDot(Gold, "Desafio")
                 }
                 Spacer(Modifier.height(10.dp))
@@ -1671,6 +1688,398 @@ fun EnglishPodcastScreen(
                         modifier = Modifier.fillMaxWidth(),
                     ) {
                         Text("Concluir podcast")
+                    }
+                }
+            }
+        }
+    }
+}
+
+private fun formatPlayerTime(millis: Long): String {
+    val totalSeconds = (millis / 1000).coerceAtLeast(0)
+    return "%d:%02d".format(totalSeconds / 60, totalSeconds % 60)
+}
+
+/**
+ * Writing dictation challenge: full audio player (play/pause, seek,
+ * back/forward 5s, speed), the student writes what they heard in a
+ * notebook, reveals the transcript only on demand, notes the words they
+ * got wrong, and those words are saved as writing difficulty in the
+ * individual bank, feeding SRS personalization.
+ */
+@Composable
+fun EnglishDictationScreen(
+    levelNumber: Int,
+    nodeId: String,
+    viewModel: MainViewModel,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val course = rememberEnglishCourse()
+    val level = course.levels.firstOrNull { it.number == levelNumber }
+    val node = level?.nodes?.firstOrNull { it.id == nodeId }
+    val dictation = node?.dictation
+    val context = LocalContext.current
+
+    var confirmingReveal by remember { mutableStateOf(false) }
+    var revealed by remember { mutableStateOf(false) }
+    var wrongWordsText by remember { mutableStateOf("") }
+    var finished by remember { mutableStateOf(false) }
+    var savedCount by remember { mutableIntStateOf(0) }
+
+    // Full player over the bundled dictation audio.
+    val player = remember(dictation?.audio) {
+        if (dictation == null || dictation.audio.isBlank()) {
+            null
+        } else {
+            runCatching {
+                val afd = context.assets.openFd(dictation.audio)
+                MediaPlayer().apply {
+                    setDataSource(afd.fileDescriptor, afd.startOffset, afd.length)
+                    prepare()
+                }.also { afd.close() }
+            }.getOrNull()
+        }
+    }
+    var playing by remember { mutableStateOf(false) }
+    var positionMs by remember { mutableLongStateOf(0L) }
+    var durationMs by remember {
+        mutableLongStateOf((dictation?.durationSeconds ?: 0) * 1000L)
+    }
+    var speed by remember { mutableFloatStateOf(1f) }
+    var scrubbing by remember { mutableStateOf(false) }
+
+    DisposableEffect(player) {
+        player?.setOnCompletionListener {
+            playing = false
+            positionMs = durationMs
+        }
+        onDispose {
+            runCatching { player?.stop() }
+            player?.release()
+        }
+    }
+    LaunchedEffect(player) {
+        if (player != null && player.duration > 0) {
+            durationMs = player.duration.toLong()
+        }
+        while (true) {
+            if (player != null && playing && !scrubbing) {
+                positionMs = runCatching { player.currentPosition.toLong() }
+                    .getOrDefault(positionMs)
+            }
+            kotlinx.coroutines.delay(250)
+        }
+    }
+
+    fun togglePlay() {
+        val mp = player ?: return
+        if (playing) {
+            mp.pause()
+            playing = false
+        } else {
+            if (durationMs > 0 && positionMs >= durationMs - 200) {
+                mp.seekTo(0)
+                positionMs = 0
+            }
+            runCatching {
+                mp.playbackParams = PlaybackParams().setSpeed(speed)
+            }
+            mp.start()
+            playing = true
+        }
+    }
+
+    fun seekBy(deltaMs: Long) {
+        val mp = player ?: return
+        val target = (positionMs + deltaMs).coerceIn(0L, durationMs.coerceAtLeast(0L))
+        mp.seekTo(target.toInt())
+        positionMs = target
+    }
+
+    fun cycleSpeed() {
+        speed = when (speed) {
+            1f -> 0.75f
+            0.75f -> 1.25f
+            else -> 1f
+        }
+        if (playing) {
+            runCatching {
+                player?.playbackParams = PlaybackParams().setSpeed(speed)
+            }
+        }
+    }
+
+    LazyColumn(
+        modifier = modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background),
+        contentPadding = PaddingValues(
+            start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
+        ),
+        verticalArrangement = Arrangement.spacedBy(14.dp),
+    ) {
+        item(key = "header") {
+            EnglishHeader(
+                node?.title ?: "Desafio de escrita",
+                "Ditado · Nível $levelNumber",
+                onBack,
+            )
+        }
+        if (dictation == null || dictation.audio.isBlank() || player == null) {
+            item(key = "soon") {
+                Text(
+                    "Este ditado chega em breve.",
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        } else {
+            item(key = "instruction") {
+                Text(
+                    "Ouça o áudio e escreva no caderno tudo o que você ouvir. " +
+                        "Pode pausar e voltar quantas vezes quiser.",
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onBackground,
+                )
+            }
+            item(key = "player") {
+                EditorialCard(modifier = Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(16.dp)) {
+                        Slider(
+                            value = if (durationMs > 0) {
+                                (positionMs.toFloat() / durationMs).coerceIn(0f, 1f)
+                            } else {
+                                0f
+                            },
+                            onValueChange = { fraction ->
+                                scrubbing = true
+                                positionMs = (fraction * durationMs).toLong()
+                            },
+                            onValueChangeFinished = {
+                                player?.seekTo(positionMs.toInt())
+                                scrubbing = false
+                            },
+                            colors = SliderDefaults.colors(
+                                thumbColor = Orange,
+                                activeTrackColor = Orange,
+                                inactiveTrackColor = Orange.copy(alpha = 0.25f),
+                            ),
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                        ) {
+                            Text(
+                                formatPlayerTime(positionMs),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                            Text(
+                                formatPlayerTime(durationMs),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                        Spacer(Modifier.height(10.dp))
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.Center,
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            IconButton(onClick = { seekBy(-5_000) }) {
+                                Icon(
+                                    Icons.Rounded.Replay5,
+                                    contentDescription = "Voltar 5 segundos",
+                                    tint = Orange,
+                                    modifier = Modifier.size(34.dp),
+                                )
+                            }
+                            Spacer(Modifier.width(14.dp))
+                            Box(
+                                modifier = Modifier
+                                    .size(68.dp)
+                                    .clip(CircleShape)
+                                    .background(Orange)
+                                    .clickable { togglePlay() },
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                Icon(
+                                    if (playing) {
+                                        Icons.Rounded.Pause
+                                    } else {
+                                        Icons.Rounded.PlayArrow
+                                    },
+                                    contentDescription = if (playing) "Pausar" else "Ouvir",
+                                    tint = Color.White,
+                                    modifier = Modifier.size(36.dp),
+                                )
+                            }
+                            Spacer(Modifier.width(14.dp))
+                            IconButton(onClick = { seekBy(5_000) }) {
+                                Icon(
+                                    Icons.Rounded.Forward5,
+                                    contentDescription = "Avançar 5 segundos",
+                                    tint = Orange,
+                                    modifier = Modifier.size(34.dp),
+                                )
+                            }
+                            Spacer(Modifier.width(14.dp))
+                            Box(
+                                modifier = Modifier
+                                    .clip(RoundedCornerShape(12.dp))
+                                    .border(1.5.dp, Orange, RoundedCornerShape(12.dp))
+                                    .clickable { cycleSpeed() }
+                                    .padding(horizontal = 10.dp, vertical = 6.dp),
+                            ) {
+                                Text(
+                                    when (speed) {
+                                        0.75f -> "0.75x"
+                                        1.25f -> "1.25x"
+                                        else -> "1x"
+                                    },
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = Orange,
+                                    maxLines = 1,
+                                    softWrap = false,
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+            item(key = "transcript") {
+                Column {
+                    if (!revealed && !confirmingReveal) {
+                        OutlinedButton(
+                            onClick = { confirmingReveal = true },
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Text("Ver transcrição")
+                        }
+                    } else if (!revealed) {
+                        EditorialCard(modifier = Modifier.fillMaxWidth()) {
+                            Column(Modifier.padding(16.dp)) {
+                                Text(
+                                    "Você já escreveu no caderno?",
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = MaterialTheme.colorScheme.onBackground,
+                                )
+                                Spacer(Modifier.height(12.dp))
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                                ) {
+                                    OutlinedButton(
+                                        onClick = { confirmingReveal = false },
+                                        modifier = Modifier.weight(1f),
+                                    ) {
+                                        Text("Ainda não", maxLines = 1, softWrap = false)
+                                    }
+                                    Button(
+                                        onClick = {
+                                            confirmingReveal = false
+                                            revealed = true
+                                        },
+                                        modifier = Modifier.weight(1f),
+                                    ) {
+                                        Text("Já escrevi", maxLines = 1, softWrap = false)
+                                    }
+                                }
+                            }
+                        }
+                    } else {
+                        EditorialCard(modifier = Modifier.fillMaxWidth()) {
+                            Column(Modifier.padding(16.dp)) {
+                                Text(
+                                    "Transcrição",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = Orange,
+                                )
+                                Spacer(Modifier.height(6.dp))
+                                Text(
+                                    dictation.transcript,
+                                    style = MaterialTheme.typography.bodyLarge,
+                                    color = MaterialTheme.colorScheme.onBackground,
+                                )
+                            }
+                        }
+                        Spacer(Modifier.height(14.dp))
+                        Text(
+                            "Compare com o seu caderno e anote as palavras que você errou. " +
+                                "Elas voltam nas suas revisões.",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                        Spacer(Modifier.height(10.dp))
+                        OutlinedTextField(
+                            value = wrongWordsText,
+                            onValueChange = { wrongWordsText = it },
+                            modifier = Modifier.fillMaxWidth(),
+                            label = { Text("Palavras que eu errei") },
+                            placeholder = { Text("Separe por vírgula") },
+                            enabled = !finished,
+                        )
+                        Spacer(Modifier.height(14.dp))
+                        if (!finished) {
+                            Button(
+                                onClick = {
+                                    val wrongWords = wrongWordsText
+                                        .split(",", ";", "\n")
+                                        .map { it.trim() }
+                                        .filter { it.isNotEmpty() }
+                                    // Match noted words to the level vocabulary
+                                    // so they enter the individual bank.
+                                    val byText = mutableMapOf<String, String>()
+                                    level?.lessons.orEmpty().forEach { lesson ->
+                                        lesson.words.forEach { word ->
+                                            byText[word.en.lowercase()] = word.id
+                                            word.en.lowercase()
+                                                .split(" ")
+                                                .forEach { token ->
+                                                    byText.putIfAbsent(token, word.id)
+                                                }
+                                        }
+                                    }
+                                    val wrongWordIds = wrongWords.mapNotNull { noted ->
+                                        byText[noted.lowercase()
+                                            .replace(Regex("[^a-z ]"), "").trim()]
+                                    }.distinct()
+                                    savedCount = wrongWords.size
+                                    viewModel.recordEnglishDictationReport(
+                                        com.mentoria.app.data.model
+                                            .EnglishDictationReport(
+                                                nodeId = nodeId,
+                                                wrongWords = wrongWords,
+                                                sawTranscript = true,
+                                                reportedAtMillis =
+                                                    System.currentTimeMillis(),
+                                            ),
+                                        wrongWordIds,
+                                    )
+                                    finished = true
+                                },
+                                modifier = Modifier.fillMaxWidth(),
+                            ) {
+                                Text("Concluir ditado")
+                            }
+                        } else {
+                            Text(
+                                if (savedCount > 0) {
+                                    "Ditado concluído. Suas $savedCount palavra(s) " +
+                                        "ficaram salvas como dificuldade de escrita."
+                                } else {
+                                    "Ditado concluído. Nenhuma palavra errada — ótimo!"
+                                },
+                                style = MaterialTheme.typography.bodyLarge,
+                                color = Color(0xFF2E9E5B),
+                            )
+                            Spacer(Modifier.height(12.dp))
+                            Button(onClick = onBack, modifier = Modifier.fillMaxWidth()) {
+                                Text("Voltar ao mapa")
+                            }
+                        }
                     }
                 }
             }
