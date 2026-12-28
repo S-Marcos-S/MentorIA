@@ -1,119 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Equilíbrio heterogêneo e pressão",
-    "question": "Considere o sistema em equilíbrio X(s) ⇌ 2Y(g) + Z(s). Em intervenções separadas, aumenta-se a pressão e, depois, adiciona-se X(s). Qual alternativa reúne corretamente a expressão de Kc e os efeitos dessas intervenções?",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Num sistema em equilíbrio químico, é correto afirmar que:",
     "options": [
-      "Kc = [X][Z]/[Y]^2; a pressão desloca para o 1º membro e adicionar X(s) não desloca o equilíbrio.",
-      "Kc = [Y]^2/([X][Z]); a pressão desloca para o 2º membro e adicionar X(s) desloca para o 2º membro.",
-      "Kc = [Y]^2; a pressão desloca para o 1º membro e adicionar X(s) não desloca o equilíbrio.",
-      "Kc = [Y]^2; a pressão desloca para o 2º membro e adicionar X(s) desloca para o 2º membro."
+      "as concentrações de reagentes e produtos são iguais",
+      "as velocidades direta e inversa são iguais e as concentrações permanecem constantes",
+      "as reações direta e inversa param de ocorrer",
+      "a velocidade direta é maior que a inversa",
+      "todas as substâncias têm a mesma quantidade em mols"
     ],
-    "answerIndex": 2,
-    "explanation": "Sólidos não entram em Kc, restando [Y]^2 pelo coeficiente de Y; o aumento de pressão favorece o menor volume gasoso, o 1º membro, e adicionar X(s) não desloca o equilíbrio. A alternativa C é tentadora por acertar Kc, mas inverte o efeito da pressão e trata o sólido como se seu aumento deslocasse o sistema."
+    "answerIndex": 1,
+    "explanation": "Equilíbrio é dinâmico: os dois sentidos continuam com velocidades iguais e concentrações constantes, não necessariamente iguais.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Deslocamento e constante de equilíbrio",
-    "question": "Um sistema reversível está em equilíbrio a temperatura constante. Adiciona-se uma substância do 2º membro e, em seguida, um catalisador, sem alterar a temperatura. O que ocorre com a posição do equilíbrio e com a constante de equilíbrio?",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Para H2 mais I2 em equilíbrio com 2 HI, com concentrações de equilíbrio 0,1, 0,1 e 0,8 mol por litro, Kc vale:",
     "options": [
-      "Desloca-se para o 1º membro, a constante permanece inalterada e o catalisador não interfere no equilíbrio.",
-      "Não se desloca, pois o catalisador compensa a adição, e a constante permanece inalterada sem mudança de temperatura.",
-      "Desloca-se para o 2º membro, pois o aumento de concentração favorece produzir essa substância, e a constante aumenta.",
-      "Desloca-se para o 1º membro, mas a constante diminui, pois somente a temperatura e a concentração a alteram."
+      "8",
+      "0,64",
+      "64",
+      "16",
+      "6,4"
     ],
-    "answerIndex": 0,
-    "explanation": "Aumentar a concentração de uma substância do 2º membro desloca o equilíbrio no sentido contrário ao de produzi-la, isto é, para o 1º membro. Como a temperatura não mudou, a constante não se altera — só ela a altera — e o catalisador não interfere; B erra ao supor que ele compensaria a adição."
+    "answerIndex": 2,
+    "explanation": "Kc é o quadrado de 0,8 dividido por 0,1 vezes 0,1, ou seja, 0,64 dividido por 0,01, igual a 64.",
+    "difficulty": "medio"
   },
   {
     "id": "q-3",
-    "topic": "Equilíbrio iônico, Ka e α",
-    "question": "Dois ácidos fracos, HA e HB, estão em soluções de mesma concentração inicial e temperatura, e o Ka de HA é maior que o de HB. Em seguida, a solução de HA é diluída. Qual conclusão é compatível com o equilíbrio iônico descrito na aula?",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "O valor da constante de equilíbrio K de uma reação muda quando se altera:",
     "options": [
-      "HB é mais forte que HA, tem maior α e a diluição de HA reduz α, pois maior Ka indica menor força ácida.",
-      "HA é mais fraco que HB, tem menor α e sua diluição reduz ainda mais α, pois Ka e α são inversamente proporcionais.",
-      "HA é mais forte que HB, mas tem menor α e sua diluição reduz α, pois a ionização ácida é expressa por Kb.",
-      "HA é mais forte que HB, tem maior α e sua diluição aumenta α, pois Ka e α são diretamente proporcionais."
-    ],
-    "answerIndex": 3,
-    "explanation": "Maior Ka indica ácido mais forte e, pela aula, Ka e α são diretamente proporcionais, logo HA tem maior α que HB nas mesmas condições. Pela lei de Ostwald, diluir HA aumenta α; D é tentadora por acertar a força, mas inverte α e atribui Kb, constante das bases, a um ácido."
-  },
-  {
-    "id": "q-1-fl-7xy",
-    "topic": "Cálculo de pH e pOH",
-    "question": "Duas amostras distintas são analisadas: na amostra X, conhece-se [H+] = 10^-3; na amostra Y, conhece-se [OH-] = 10^-5. Aplicando as fórmulas da aula, os valores de pH de X e de pOH de Y são, respectivamente:",
-    "options": [
-      "-3 e -5",
-      "3 e -5",
-      "5 e 3",
-      "3 e 5"
-    ],
-    "answerIndex": 3,
-    "explanation": "Pela aula, pH = -log[H+] = -log(10^-3) = 3 e pOH = -log[OH-] = -log(10^-5) = 5. A alternativa '5 e 3' é tentadora para quem troca os íons associados a pH e pOH, invertendo os dois resultados."
-  },
-  {
-    "id": "q-2-fl-7xy",
-    "topic": "Constante de hidrólise",
-    "question": "Ao revisar a legenda de um esquema de hidrólise, um aluno precisa identificar, nesta ordem, a constante de hidrólise, o produto iônico da água e a constante do ácido ou base. A sequência correta de símbolos é:",
-    "options": [
-      "Kw, Kh e K (a ou b)",
-      "Kh, K (a ou b) e Kw",
-      "K (a ou b), Kw e Kh",
-      "Kh, Kw e K (a ou b)"
-    ],
-    "answerIndex": 3,
-    "explanation": "Segundo a aula, Kh é a constante de hidrólise, Kw é o produto iônico da água e K (a ou b) é a constante do ácido ou base. A sequência que começa por Kw e Kh troca justamente os dois primeiros símbolos, erro comum pela semelhança entre eles."
-  },
-  {
-    "id": "q-3-fl-7xy",
-    "topic": "pOH e constante de hidrólise",
-    "question": "Um aluno registrou: 'para o pOH, uso -log[H+]; na hidrólise, Kw é a constante de hidrólise e Kh é o produto iônico da água'. A correção completa desse registro é:",
-    "options": [
-      "Usar -log[OH-] para o pOH, reconhecendo Kw como constante de hidrólise e Kh como produto iônico da água.",
-      "Usar -log[H+] para o pOH, reconhecendo Kw como produto iônico da água e Kh como constante de hidrólise.",
-      "Usar -log[OH-] para o pOH, reconhecendo Kw como produto iônico da água e Kh como constante de hidrólise.",
-      "Usar -log[OH-] para o pOH, reconhecendo Kw como constante do ácido ou base e Kh como produto iônico da água."
-    ],
-    "answerIndex": 2,
-    "explanation": "A fórmula correta é pOH = -log[OH-], e os símbolos são Kh para a constante de hidrólise e Kw para o produto iônico da água. A primeira alternativa corrige apenas o íon do pOH, mas mantém a inversão entre Kh e Kw."
-  },
-  {
-    "id": "q-1-fl-1ew",
-    "topic": "Autoionização da água",
-    "question": "Uma amostra de água pura é aquecida e mantida na nova temperatura até restabelecer-se o equilíbrio de autoionização. Considerando apenas esse aquecimento, assinale a alternativa correta.",
-    "options": [
-      "A autoionização aumenta e a condutividade melhora, mas o pH neutro permanece igual a 7, pois a neutralidade tem valor fixo.",
-      "A autoionização diminui, pois a reação é endotérmica e muito pouco espontânea, e o pH neutro passa a ser maior que o inicial.",
-      "A autoionização aumenta e a condutividade melhora, mas o pH neutro também aumenta, pois a maior formação de íons eleva o pH.",
-      "A autoionização aumenta e a condutividade melhora, enquanto o pH neutro diminui, sendo dado por pKw/2 na nova temperatura."
-    ],
-    "answerIndex": 3,
-    "explanation": "A autoionização é endotérmica, logo aquecer desloca o equilíbrio para os produtos, aumentando a ionização e a condutividade; ao mesmo tempo, quanto maior a temperatura, menor o pH neutro, calculado por pKw/2. A alternativa que mantém o pH neutro em 7 erra ao tratar esse valor como fixo, quando ele varia com a temperatura."
-  },
-  {
-    "id": "q-2-fl-1ew",
-    "topic": "Le Chatelier e sólidos",
-    "question": "Considere o sistema em equilíbrio C(s) + 1/2 O2(g) ⇌ CO(g). Em experimentos independentes: I) reduz-se o volume do recipiente; II) adiciona-se mais C(s), sem alterar volume e temperatura. Os efeitos são, respectivamente:",
-    "options": [
-      "nenhum deslocamento, pois a presença de sólido impede o efeito da pressão; e nenhum deslocamento, pois a concentração do sólido é constante.",
-      "deslocamento para a direita, pois há 1,5 mol de reagentes contra 1 mol de produto; e deslocamento para a direita, pois aumenta a quantidade de um reagente.",
-      "deslocamento para a esquerda, pois há 0,5 mol de gás nos reagentes contra 1 mol nos produtos; e deslocamento para a direita, pois aumenta a quantidade de um reagente.",
-      "deslocamento para a esquerda, pois há 0,5 mol de gás nos reagentes contra 1 mol nos produtos; e nenhum deslocamento, pois a concentração do sólido é constante."
-    ],
-    "answerIndex": 3,
-    "explanation": "Na compressão contam apenas os gases: 0,5 mol nos reagentes contra 1 mol nos produtos, de modo que o equilíbrio se desloca para a esquerda, o lado de menor quantidade gasosa. A alternativa mais tentadora erra ao incluir o carbono sólido nessa contagem e ao tratar sua adição como aumento de concentração, quando sólidos têm concentração constante e não deslocam o equilíbrio."
-  },
-  {
-    "id": "q-3-fl-1ew",
-    "topic": "Quociente de reação e catalisador",
-    "question": "Numa mistura reversível fora do equilíbrio, calcula-se Q maior que Kc. Adiciona-se então um catalisador, mantendo a temperatura constante. O que se espera até o equilíbrio ser atingido?",
-    "options": [
-      "Deslocamento no sentido inverso, pois Q > Kc favorece os reagentes, e o catalisador apenas reduz o tempo para atingir o equilíbrio, sem deslocá-lo.",
-      "Nenhum deslocamento líquido, pois o catalisador iguala de imediato as velocidades direta e inversa, mantendo Q maior que Kc.",
-      "Deslocamento no sentido direto, pois Q > Kc indica excesso de reagentes, e o catalisador desloca o equilíbrio para os produtos.",
-      "Deslocamento no sentido inverso, pois Q > Kc favorece os reagentes, e o catalisador aumenta Kc ao acelerar preferencialmente esse sentido."
+      "a temperatura do sistema",
+      "a concentração de um reagente",
+      "a pressão sobre os gases",
+      "a quantidade de catalisador",
+      "o volume do recipiente"
     ],
     "answerIndex": 0,
-    "explanation": "Se Q > Kc, o sentido espontâneo é o inverso, até que o equilíbrio seja restabelecido; o catalisador acelera os sentidos direto e inverso e só reduz o tempo necessário, sem deslocar o equilíbrio. A alternativa que faz o catalisador aumentar Kc acerta o sentido do deslocamento, mas erra o papel do catalisador, pois Kc só é alterado por temperatura e coeficiente estequiométrico."
+    "explanation": "K só depende da temperatura; as outras perturbações deslocam concentrações até restabelecer o mesmo K.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Na síntese da amônia, N2 mais 3 H2 em equilíbrio com 2 NH3, aumentar a pressão desloca o equilíbrio:",
+    "options": [
+      "para os reagentes, lado com mais mols de gás",
+      "para nenhum lado, pois pressão não afeta gases",
+      "para a amônia apenas se houver catalisador",
+      "para a amônia, lado com menos mols de gás",
+      "para os reagentes, pois a reação é exotérmica"
+    ],
+    "answerIndex": 3,
+    "explanation": "Comprimir favorece o lado de menor número de mols gasosos: quatro mols de reagentes viram dois de amônia.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Um catalisador adicionado a um sistema em equilíbrio:",
+    "options": [
+      "desloca o equilíbrio para os produtos",
+      "aumenta o valor de Kc",
+      "desloca o equilíbrio para os reagentes",
+      "diminui a energia dos produtos",
+      "acelera os dois sentidos e não desloca o equilíbrio"
+    ],
+    "answerIndex": 4,
+    "explanation": "Catalisador reduz a energia de ativação dos dois sentidos; muda a velocidade, não a posição do equilíbrio.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Uma solução com concentração de H+ igual a 10 elevado a menos 5 mol por litro tem pH:",
+    "options": [
+      "9, sendo básica",
+      "5, sendo básica",
+      "5, sendo ácida",
+      "menos 5, sendo ácida",
+      "7, sendo neutra"
+    ],
+    "answerIndex": 2,
+    "explanation": "pH é menos log de H+; com 10 elevado a menos 5, o pH é 5, abaixo de 7, meio ácido.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Uma solução de NaOH a 0,01 mol por litro, a 25 graus, tem pH igual a:",
+    "options": [
+      "2",
+      "12",
+      "11",
+      "10",
+      "7"
+    ],
+    "answerIndex": 1,
+    "explanation": "OH- igual a 10 elevado a menos 2 dá pOH 2; pH igual a 14 menos 2, ou seja, 12.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Ao passar de pH 5 para pH 3, a concentração de H+ fica:",
+    "options": [
+      "2 vezes maior",
+      "10 vezes maior",
+      "100 vezes menor",
+      "20 vezes maior",
+      "100 vezes maior"
+    ],
+    "answerIndex": 4,
+    "explanation": "Cada unidade de pH vale dez vezes; duas unidades valem cem vezes na concentração de H+.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "A solução aquosa de acetato de sódio, sal de ácido fraco com base forte, é:",
+    "options": [
+      "básica, por hidrólise do ânion",
+      "ácida, por hidrólise do cátion",
+      "neutra, pois todo sal é neutro",
+      "ácida, pois o acetato libera H+",
+      "básica apenas se aquecida"
+    ],
+    "answerIndex": 0,
+    "explanation": "O ânion de ácido fraco reage com a água gerando OH-, deixando a solução básica.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Uma solução-tampão é formada por:",
+    "options": [
+      "ácido forte e base forte em quantidades iguais",
+      "apenas água pura com indicador",
+      "sal de ácido forte com base forte",
+      "ácido fraco e seu sal correspondente, resistindo a variações de pH",
+      "ácido fraco puro, sem sal"
+    ],
+    "answerIndex": 3,
+    "explanation": "O par ácido fraco e base conjugada absorve H+ ou OH- adicionados, mantendo o pH quase constante.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Para o equilíbrio CaCO3 sólido em equilíbrio com CaO sólido mais CO2 gasoso, Kc é expresso por:",
+    "options": [
+      "concentração de CaO vezes CO2 sobre CaCO3",
+      "concentração de CaCO3 sobre CO2",
+      "apenas a concentração de CO2",
+      "concentração de CaO sobre CaCO3",
+      "o produto das três concentrações"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sólidos puros não entram na expressão de Kc; resta somente o gás CO2.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Equilíbrio Químico e Iônico",
+    "question": "Adicionar íons cloreto a uma solução saturada de cloreto de prata provoca:",
+    "options": [
+      "dissolução completa do precipitado",
+      "precipitação de mais AgCl, pelo efeito do íon comum",
+      "aumento do valor de Kps",
+      "mudança da temperatura de equilíbrio",
+      "formação de solução-tampão"
+    ],
+    "answerIndex": 1,
+    "explanation": "O íon comum desloca o equilíbrio de solubilidade para o sólido, sem alterar o Kps à mesma temperatura.",
+    "difficulty": "dificil"
   }
 ]

@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "9 - Eletroquímica: pilha e eletrólise",
-    "question": "Dois sistemas são comparados: em I, energia química é convertida em elétrica espontaneamente; em II, a passagem de corrente elétrica decompõe uma substância composta em substâncias simples. Considerando a polaridade e a semirreação do ânodo, é correto afirmar que:",
+    "topic": "Eletroquímica",
+    "question": "Na pilha de Daniell, o eletrodo de zinco é o ânodo porque nele ocorre:",
     "options": [
-      "em I, o ânodo é o polo negativo; em II, também é o polo negativo, ocorrendo oxidação em ambos os sistemas.",
-      "em I, o ânodo é o polo negativo; em II, é o polo positivo, ocorrendo redução em ambos os sistemas.",
-      "em I, o ânodo é o polo negativo; em II, é o polo positivo, ocorrendo oxidação em ambos os sistemas.",
-      "em I, o ânodo é o polo positivo; em II, é o polo negativo, ocorrendo oxidação em ambos os sistemas."
+      "redução, com ganho de massa",
+      "oxidação, com perda de elétrons e de massa",
+      "oxidação, com ganho de elétrons",
+      "redução, com perda de massa",
+      "deposição de cobre metálico"
     ],
-    "answerIndex": 2,
-    "explanation": "O sistema I é uma pilha, na qual o ânodo é o polo negativo; o sistema II é uma eletrólise, na qual a polaridade se inverte e o ânodo é o polo positivo. A alternativa que indica redução no ânodo é tentadora por acertar os polos, mas troca as semirreações: no ânodo ocorre oxidação e no cátodo, redução."
+    "answerIndex": 1,
+    "explanation": "O zinco perde elétrons e vira Zn2+ em solução; oxidação define o ânodo e a placa perde massa.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "9 - Eletroquímica: tensão da pilha",
-    "question": "Uma pilha hipotética apresenta potencial de oxidação de 0,85 V e potencial de redução de 0,35 V. Aplicando a relação estudada para a tensão e tratando o resultado como o potencial padrão da pilha, conclui-se que ela apresenta:",
+    "topic": "Eletroquímica",
+    "question": "A ddp da pilha formada por zinco, E igual a menos 0,76 V, e cobre, E igual a mais 0,34 V, é:",
     "options": [
-      "ddp de -1,20 V, valor negativo, e reação não espontânea.",
-      "ddp de 1,20 V, valor positivo, e reação espontânea.",
-      "ddp de 0,50 V, valor positivo, e reação espontânea.",
-      "ddp de 1,20 V, valor positivo, e reação não espontânea."
+      "menos 1,10 V",
+      "mais 0,42 V",
+      "mais 1,10 V",
+      "menos 0,42 V",
+      "mais 2,20 V"
     ],
-    "answerIndex": 1,
-    "explanation": "A tensão é calculada por ddp = Eoxid + Ered, ou seja, 0,85 + 0,35 = 1,20 V; sendo o potencial padrão positivo, a reação é espontânea. A alternativa com 0,50 V resulta de subtrair os potenciais, em vez de somar o potencial de oxidação ao de redução."
+    "answerIndex": 2,
+    "explanation": "ddp é E do cátodo menos E do ânodo: 0,34 menos o valor negativo de 0,76 resulta mais 1,10 V.",
+    "difficulty": "medio"
   },
   {
     "id": "q-3",
-    "topic": "9 - Eletroquímica: tipos de eletrólise",
-    "question": "Considere três situações: I, processamento a partir de um eletrólito fundido; II, uso da água como solvente ionizante, com eletrodos ativos; III, realização de uma galvanização. A classificação correta dessas situações é:",
+    "topic": "Eletroquímica",
+    "question": "Na eletrólise, o ânodo é o polo positivo, mas continua sendo o eletrodo onde ocorre:",
     "options": [
-      "I é aquosa, pois usa eletrólito fundido; II é ígnea, pois usa água; III ocorre por eletrólise.",
-      "I é ígnea, pois usa eletrólito fundido; II é aquosa e admite eletrodos ativos; III ocorre por eletrólise.",
-      "I é ígnea, pois usa eletrólito fundido; II é aquosa, mas só admite eletrodos inertes; III ocorre por eletrólise.",
-      "I é ígnea, pois usa eletrólito fundido; II é aquosa e admite eletrodos ativos; III ocorre em pilha espontânea."
-    ],
-    "answerIndex": 1,
-    "explanation": "A eletrólise ígnea parte de um eletrólito fundido, enquanto a aquosa usa água como solvente ionizante e pode ter eletrodos inertes ou ativos; a galvanização ocorre por eletrólise. A alternativa que restringe a eletrólise aquosa a eletrodos inertes erra ao excluir os eletrodos ativos, expressamente admitidos."
-  },
-  {
-    "id": "q-1-fl-1ke",
-    "topic": "Eletrólise aquosa",
-    "question": "Em uma eletrólise aquosa contendo íons Al3+ e F−, um estudante prevê os processos nos eletrodos considerando também a disputa com a água. Qual previsão está correta?",
-    "options": [
-      "A água é reduzida no polo negativo e a água é oxidada no polo positivo, vencendo Al3+ e F−.",
-      "O Al3+ é reduzido no polo negativo e o F− é oxidado no polo positivo, sem reação da água.",
-      "O Al3+ é reduzido no polo negativo e a água é oxidada no polo positivo, vencendo apenas o F−.",
-      "A água é reduzida no polo negativo e o F− é oxidado no polo positivo, vencendo apenas o Al3+."
+      "oxidação",
+      "redução",
+      "deposição de metal",
+      "ganho de elétrons",
+      "formação de hidrogênio sempre"
     ],
     "answerIndex": 0,
-    "explanation": "Na redução, a água ganha dos cátions dos metais dos grupos 1 e 2 e do alumínio; na oxidação, ganha dos ânions oxigenados e do flúor, reagindo nos dois eletrodos. A alternativa que mantém a oxidação do F− confunde o flúor com os ânions não oxigenados, para os quais a água perde."
+    "explanation": "Ânodo é definido pela oxidação nos dois processos; apenas o sinal do polo muda entre pilha e eletrólise.",
+    "difficulty": "dificil"
   },
   {
-    "id": "q-2-fl-1ke",
-    "topic": "Espontaneidade e agentes redox",
-    "question": "Dois testes são feitos: I) alumínio sólido mergulhado em solução de Cu2+; II) cobre sólido mergulhado em solução contendo alumínio em sua forma oxidada. Sabendo que o alumínio é mais reativo que o cobre, qual análise está correta?",
+    "id": "q-4",
+    "topic": "Eletroquímica",
+    "question": "A função da ponte salina numa pilha é:",
     "options": [
-      "Apenas I é espontâneo, mas o alumínio é agente oxidante por oxidar, e o Cu2+ é agente redutor por reduzir.",
-      "Apenas I é espontâneo: o alumínio reduzido oxida como agente redutor, e o Cu2+ em forma oxidada sofre redução.",
-      "Apenas II é espontâneo: o cobre reduzido oxida como agente redutor, e o alumínio em forma oxidada sofre redução.",
-      "Ambos são espontâneos: em cada teste, um metal reduzido pode oxidar e um cátion em forma oxidada pode reduzir."
-    ],
-    "answerIndex": 1,
-    "explanation": "Na reação espontânea, a espécie mais reativa deve estar na forma reduzida e oxidar, enquanto a menos reativa deve estar na forma oxidada e reduzir, como ocorre apenas em I. Quem oxida perde elétrons e promove a redução de outra espécie, sendo o agente redutor — e não oxidante, como afirma a alternativa que inverte os nomes."
-  },
-  {
-    "id": "q-3-fl-1ke",
-    "topic": "NOX",
-    "question": "Aplicando as regras de NOX da aula a PbS, CH4, NaH e ao íon peróxido (O2^2−), qual sequência traz, respectivamente, os NOX de Pb, C, H no NaH e O no peróxido?",
-    "options": [
-      "−2, −4, −1 e −1",
-      "+2, −4, +1 e −1",
-      "+2, +4, −1 e −2",
-      "+2, −4, −1 e −1"
+      "conduzir elétrons entre os eletrodos",
+      "aumentar a ddp da pilha",
+      "impedir a oxidação do ânodo",
+      "permitir a migração de íons e manter a neutralidade elétrica",
+      "fornecer o metal que se deposita"
     ],
     "answerIndex": 3,
-    "explanation": "No PbS, o S tem NOX −2 e o Pb, +2; no CH4, o carbono, mais eletronegativo que o hidrogênio, fica com NOX −4; no peróxido, divide-se a carga −2 pelos dois oxigênios, obtendo −1. A sequência com H igual a +1 aplica a regra geral e ignora a exceção dos hidretos metálicos, como o NaH, em que o H tem NOX −1."
+    "explanation": "Íons migram pela ponte compensando cargas; elétrons circulam pelo fio externo, não pela ponte.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Eletroquímica",
+    "question": "Para proteger uma tubulação de ferro da corrosão, ligam-se blocos de zinco porque o zinco:",
+    "options": [
+      "tem maior potencial e reduz no lugar do ferro",
+      "é inerte e não reage com o meio",
+      "forma uma camada impermeável de óxido de ferro",
+      "aumenta a ddp da corrosão",
+      "tem menor potencial de redução e oxida no lugar do ferro"
+    ],
+    "answerIndex": 4,
+    "explanation": "O zinco funciona como ânodo de sacrifício: oxida preferencialmente e mantém o ferro como cátodo protegido.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Eletroquímica",
+    "question": "Na galvanoplastia, a peça que receberá o revestimento metálico deve ser ligada como:",
+    "options": [
+      "ânodo, onde o metal se oxida",
+      "ponte salina do sistema",
+      "cátodo, onde os íons do metal se reduzem e depositam",
+      "eletrodo inerte sem reação",
+      "fonte de elétrons do circuito"
+    ],
+    "answerIndex": 2,
+    "explanation": "A deposição é uma redução; logo, a peça é o cátodo da cuba eletrolítica.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Eletroquímica",
+    "question": "Dobrar a quantidade de zinco e de cobre numa pilha de Daniell faz a ddp:",
+    "options": [
+      "dobrar para 2,20 V",
+      "permanecer a mesma, pois potencial é propriedade intensiva",
+      "cair pela metade",
+      "zerar, pois as semirreações se cancelam",
+      "aumentar proporcionalmente à massa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Potencial não depende da quantidade de material nem se multiplica por coeficiente estequiométrico.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Eletroquímica",
+    "question": "Na eletrólise aquosa do cloreto de sódio concentrado, os produtos nos eletrodos são:",
+    "options": [
+      "sódio metálico no cátodo e oxigênio no ânodo",
+      "oxigênio no cátodo e hidrogênio no ânodo",
+      "sódio no cátodo e cloro no ânodo",
+      "hidrogênio no ânodo e cloro no cátodo",
+      "hidrogênio no cátodo e cloro no ânodo"
+    ],
+    "answerIndex": 4,
+    "explanation": "O sódio perde para a água no cátodo, formando H2 e OH-; o cloreto concentrado forma Cl2 no ânodo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Eletroquímica",
+    "question": "Numa pilha, o fluxo de elétrons no circuito externo vai:",
+    "options": [
+      "do ânodo para o cátodo",
+      "do cátodo para o ânodo",
+      "da ponte salina para o ânodo",
+      "do cátodo para a ponte salina",
+      "em sentidos alternados a cada segundo"
+    ],
+    "answerIndex": 0,
+    "explanation": "Elétrons são liberados na oxidação, no ânodo, e consumidos na redução, no cátodo.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Eletroquímica",
+    "question": "Uma pilha de magnésio, E igual a menos 2,37 V, com prata, E igual a mais 0,80 V, tem ddp de:",
+    "options": [
+      "1,57 V, com o magnésio como cátodo",
+      "3,17 V, com o magnésio como cátodo",
+      "menos 3,17 V, processo não espontâneo",
+      "3,17 V, com a prata como cátodo",
+      "1,57 V, com a prata como ânodo"
+    ],
+    "answerIndex": 3,
+    "explanation": "Maior potencial, a prata, é o cátodo; ddp igual a 0,80 menos o valor negativo de 2,37, ou seja, 3,17 V.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Eletroquímica",
+    "question": "O aumento do nox de uma espécie indica que ela sofreu:",
+    "options": [
+      "redução, ganhando elétrons",
+      "neutralização ácido-base",
+      "oxidação, perdendo elétrons",
+      "hidrólise salina",
+      "precipitação"
+    ],
+    "answerIndex": 2,
+    "explanation": "Perder elétrons eleva o número de oxidação; ganhar elétrons o diminui.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Eletroquímica",
+    "question": "Na eletrólise ígnea do cloreto de magnésio fundido, obtêm-se:",
+    "options": [
+      "hidrogênio no cátodo e oxigênio no ânodo",
+      "magnésio metálico no cátodo e cloro no ânodo",
+      "magnésio no ânodo e cloro no cátodo",
+      "óxido de magnésio nos dois eletrodos",
+      "apenas gás cloro, sem metal"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sem água competindo, Mg2+ reduz a magnésio no cátodo e Cl- oxida a cloro no ânodo.",
+    "difficulty": "dificil"
   }
 ]

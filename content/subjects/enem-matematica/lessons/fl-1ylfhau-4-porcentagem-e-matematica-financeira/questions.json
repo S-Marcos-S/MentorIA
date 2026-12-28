@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Taxas nominais e equivalentes",
-    "question": "Um banco divulga uma taxa de 18% ao ano, mas realiza a capitalização dos juros mensalmente. Um cliente afirma que se trata de taxa efetiva porque o percentual anual já expressa o rendimento do período. A análise correta é:",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Um produto de R$ 400 sofre aumento de 25% e, depois, desconto de 20%. O preço final é:",
     "options": [
-      "É uma taxa equivalente, pois taxas equivalentes são aquelas cujo prazo de referência difere da capitalização.",
-      "É uma taxa efetiva, pois a capitalização mensal apenas fraciona o rendimento anual anunciado.",
-      "É uma taxa nominal, pois o prazo de referência da taxa difere do período de capitalização.",
-      "É uma taxa nominal, pois taxas nominais são as que produzem o mesmo montante sobre o mesmo capital inicial."
+      "R$ 380",
+      "R$ 400",
+      "R$ 420",
+      "R$ 360",
+      "R$ 440"
     ],
-    "answerIndex": 2,
-    "explanation": "É nominal porque a referência é anual e a capitalização é mensal, ou seja, os prazos são diferentes, como no caso de 10% ao mês com capitalização diária. A alternativa que também a chama de nominal, mas a define por produzir o mesmo montante sobre o mesmo capital, troca sua definição pela de taxas equivalentes."
+    "answerIndex": 1,
+    "explanation": "400 vezes 1,25 resulta 500; 500 vezes 0,80 resulta 400. Os fatores 1,25 e 0,80 se compensam exatamente, embora os percentuais pareçam diferentes.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Juros simples e compostos",
-    "question": "Duas aplicações partem do mesmo capital e da mesma taxa mensal: na primeira, os juros de cada mês são calculados sempre sobre o valor inicial; na segunda, o juro de cada mês é incorporado ao montante. Quanto à evolução dos saldos, é correto afirmar que:",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Uma loja dá 50% de desconto e mais 10% sobre o valor já reduzido. O desconto total equivale a:",
     "options": [
-      "a primeira evolui em progressão aritmética e a segunda em progressão geométrica, pois apenas a segunda calcula juros sempre sobre o valor inicial.",
-      "a primeira evolui em progressão geométrica e a segunda em progressão aritmética, pois apenas a segunda incorpora o juro ao montante.",
-      "a primeira evolui em progressão aritmética e a segunda também em progressão aritmética, pois ambas partem da mesma taxa mensal.",
-      "a primeira evolui em progressão aritmética e a segunda em progressão geométrica, pois apenas a segunda incorpora o juro ao montante."
+      "60% do preço original",
+      "45% do preço original",
+      "55% do preço original",
+      "50% do preço original",
+      "40% do preço original"
     ],
-    "answerIndex": 3,
-    "explanation": "Nos juros simples, calculados sobre o valor inicial, o saldo cresce em progressão aritmética; nos compostos, o juro incorporado ao montante gera progressão geométrica. A alternativa tentadora com as mesmas progressões erra ao atribuir aos compostos o cálculo sempre sobre o valor inicial, característica dos juros simples."
+    "answerIndex": 2,
+    "explanation": "Sobram 0,50 vezes 0,90, igual a 0,45 do preço; logo o desconto total é de 55%, e não a soma de 50 com 10.",
+    "difficulty": "medio"
   },
   {
     "id": "q-3",
-    "topic": "Porcentagem e taxa de crescimento",
-    "question": "Um produto custava R$ 600 e, após um aumento, passou a custar R$ 816. Se, em seguida, o preço retornar de R$ 816 para R$ 600, a taxa de crescimento percentual nessa segunda variação será de aproximadamente:",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Um valor sobe de 80 para 100. A variação percentual é de:",
     "options": [
-      "-26,47%, pois a diferença de R$ 216 deve ser dividida pelo preço vigente antes da queda.",
-      "-73,53%, pois o valor final corresponde a essa proporção do valor anterior à queda.",
-      "+26,47%, pois a diferença de R$ 216 deve ser dividida pelo maior preço envolvido.",
-      "-36,00%, pois a queda desfaz exatamente o aumento percentual anterior."
+      "25% de aumento",
+      "20% de aumento",
+      "25% de queda",
+      "20% de queda",
+      "12,5% de aumento"
     ],
     "answerIndex": 0,
-    "explanation": "Na queda, o valor velho é R$ 816, logo t = (600/816 - 1) · 100 ≈ -26,47%. Não é -36% porque o aumento anterior foi calculado sobre R$ 600, base menor que a utilizada na redução."
+    "explanation": "A diferença de 20 é dividida pelo valor inicial 80, resultando 0,25, ou seja, aumento de 25%.",
+    "difficulty": "dificil"
   },
   {
-    "id": "q-1-fl-19j",
-    "topic": "Juros sobre saldo devedor",
-    "question": "Um produto custa R$ 500 à vista. Na loja A, paga-se R$ 300 de entrada e R$ 260 um mês depois; na loja B, R$ 100 de entrada e R$ 480 um mês depois. Qual afirmação sobre a taxa mensal de juros de cada loja está correta?",
+    "id": "q-4",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Aplicando R$ 2.000 a juros simples de 3% ao mês por 5 meses, o montante é:",
     "options": [
-      "Ambas cobram 12% ao mês, pois o acréscimo de R$ 60 deve ser comparado ao preço à vista de R$ 500 nas duas lojas.",
-      "A loja A cobra 30% ao mês e a loja B, 20% ao mês, pois os saldos devedores são, respectivamente, R$ 200 e R$ 400.",
-      "A loja A cobra cerca de 23% ao mês e a loja B, 12,5% ao mês, pois o acréscimo de R$ 60 deve ser comparado a cada parcela.",
-      "A loja A cobra 20% ao mês e a loja B, 30% ao mês, pois a maior parcela da loja B representa maior incidência de juros."
+      "R$ 2.318",
+      "R$ 2.060",
+      "R$ 2.150",
+      "R$ 2.300",
+      "R$ 2.500"
+    ],
+    "answerIndex": 3,
+    "explanation": "Juros simples: 2.000 vezes 0,03 vezes 5 resulta 300 de juros; montante de R$ 2.300.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Nos juros compostos, o rendimento de cada período incide sobre:",
+    "options": [
+      "apenas o capital inicial",
+      "apenas os juros do primeiro período",
+      "a taxa multiplicada pelo tempo",
+      "o valor final dividido pelo prazo",
+      "o montante acumulado até o período anterior"
+    ],
+    "answerIndex": 4,
+    "explanation": "É a definição de capitalização composta: juros sobre juros, com crescimento exponencial do montante.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Um banco anuncia 18% ao ano com capitalização mensal. Essa taxa é:",
+    "options": [
+      "efetiva, pois já expressa o rendimento anual real",
+      "equivalente, pois gera o mesmo montante que 1,5% ao mês",
+      "nominal, pois a referência difere da capitalização",
+      "nominal, pois taxas nominais geram montantes iguais",
+      "efetiva, pois a capitalização mensal fraciona o rendimento"
+    ],
+    "answerIndex": 2,
+    "explanation": "Taxa nominal é aquela cujo período de referência, o ano, difere do período de capitalização, o mês.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Para recuperar um salário que caiu de R$ 2.000 para R$ 1.800, o reajuste necessário é de aproximadamente:",
+    "options": [
+      "10%",
+      "11,11%",
+      "9,09%",
+      "12%",
+      "8%"
     ],
     "answerIndex": 1,
-    "explanation": "Os juros incidem sobre o saldo devedor após a entrada: na loja A, 260/200 = 1,30, ou 30%; na loja B, 480/400 = 1,20, ou 20%. A taxa de 12% é tentadora porque o acréscimo total é igual nas duas lojas, mas ela usa o preço à vista como base e ignora que as entradas diferentes deixam saldos diferentes."
+    "explanation": "É preciso multiplicar 1.800 por 2.000 dividido por 1.800, fator 1,1111, ou seja, aumento de cerca de 11,11% sobre a nova base.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-2-fl-19j",
-    "topic": "Antecipação de parcelas",
-    "question": "No ato de quitar um parcelamento a juros compostos de 10% ao mês, restam três parcelas: uma de R$ 200, que vence hoje; outra de R$ 220, que vence em um mês; e outra de R$ 242, que vence em dois meses. Qual valor quita as três parcelas nesse ato?",
+    "id": "q-8",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Um investimento rende 1% ao mês em juros compostos. A taxa anual equivalente é aproximadamente:",
     "options": [
-      "R$ 601,67",
-      "R$ 594,02",
-      "R$ 600,00",
-      "R$ 581,82"
+      "12%",
+      "12,10%",
+      "13,5%",
+      "11,5%",
+      "12,68%"
     ],
-    "answerIndex": 2,
-    "explanation": "A parcela que vence hoje não sofre desconto, e as demais são divididas pelo fator de acréscimo elevado ao prazo: 200 + 220/1,10 + 242/(1,10)² = 200 + 200 + 200 = R$ 600. O valor de R$ 594,02 resulta de subtrair 10% ao mês das parcelas futuras, em vez de dividi-las pelo fator 1,10 elevado ao número de meses."
+    "answerIndex": 4,
+    "explanation": "1,01 elevado a 12 resulta aproximadamente 1,1268; a taxa anual equivalente é de cerca de 12,68%, maior que 12 vezes 1%.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-3-fl-19j",
-    "topic": "Variação percentual composta",
-    "question": "Em um ano, uma família gastava 25% do salário com moradia. No ano seguinte, o salário aumentou 10% e o gasto com moradia passou a representar 30% do novo salário. Qual foi o aumento percentual do valor gasto com moradia?",
+    "id": "q-9",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Um produto custa R$ 500 à vista com 20% de desconto no Pix, ou 10 parcelas de R$ 50. O custo de parcelar, sobre o preço à vista, é de:",
     "options": [
-      "5%",
+      "25%",
+      "20%",
+      "10%",
+      "50%",
+      "15%"
+    ],
+    "answerIndex": 0,
+    "explanation": "À vista custa R$ 400; parcelado, R$ 500. Os R$ 100 de diferença representam 25% de R$ 400.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Se um preço cai 20% e depois sobe 20%, o valor final em relação ao inicial é:",
+    "options": [
+      "igual",
+      "4% maior",
+      "2% menor",
+      "4% menor",
+      "8% menor"
+    ],
+    "answerIndex": 3,
+    "explanation": "0,80 vezes 1,20 resulta 0,96; o valor final é 4% menor que o inicial, pois as bases das duas variações diferem.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Um lucro de R$ 60 sobre um custo de R$ 240 corresponde, sobre o preço de venda de R$ 300, a:",
+    "options": [
+      "25%",
       "30%",
-      "32%",
-      "20%"
+      "20%",
+      "15%",
+      "24%"
     ],
     "answerIndex": 2,
-    "explanation": "Tomando o salário inicial como S, o gasto passa de 0,25S para 0,30 × 1,10S = 0,33S, cuja razão é 0,33/0,25 = 1,32, ou seja, aumento de 32%. Os 20% consideram apenas a mudança da participação no salário, e somar 20% com 10% também é incorreto porque os fatores percentuais se multiplicam."
+    "explanation": "Sobre o custo, 60 dividido por 240 é 25%; sobre a venda, 60 dividido por 300 é 20%. A base muda o percentual.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Porcentagem e Matemática Financeira",
+    "question": "Em 2 anos, R$ 1.000 a 10% ao ano rendem, em juros compostos, montante de:",
+    "options": [
+      "R$ 1.200",
+      "R$ 1.210",
+      "R$ 1.100",
+      "R$ 1.220",
+      "R$ 1.331"
+    ],
+    "answerIndex": 1,
+    "explanation": "1.000 vezes 1,10 elevado a 2 resulta 1.210; nos juros simples seriam R$ 1.200, diferença de R$ 10 já no segundo ano.",
+    "difficulty": "dificil"
   }
 ]
