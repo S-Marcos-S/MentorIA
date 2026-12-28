@@ -3343,8 +3343,7 @@ fun EnglishDictationScreen(
                                                 val timedWord =
                                                     timed.endMillis > timed.startMillis
                                                 val current = timedWord &&
-                                                    positionMs in timed.startMillis
-                                                        until timed.endMillis
+                                                    positionMs in (timed.startMillis until timed.endMillis)
                                                 val heard = !timedWord ||
                                                     timed.endMillis <= positionMs
                                                 withStyle(
