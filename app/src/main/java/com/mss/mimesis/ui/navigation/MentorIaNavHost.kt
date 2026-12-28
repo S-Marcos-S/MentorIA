@@ -327,7 +327,7 @@ fun MentorIaNavHost(
                                     navController.navigate(Routes.AUTH)
                                 },
                                 onRedoOnboarding = {
-                                    navController.navigate(Routes.ONBOARDING)
+                                    navController.navigate(Routes.PERSONALIZE)
                                 },
                                 modifier = Modifier.statusBarsPadding(),
                             )

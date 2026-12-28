@@ -41,7 +41,12 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.RequestBody.Companion.toRequestBody
 
-data class AuthUser(val id: String, val email: String, val name: String)
+data class AuthUser(
+    val id: String,
+    val email: String,
+    val name: String,
+    val provider: String = "email",
+)
 
 sealed interface AuthState {
     data object Guest : AuthState
@@ -73,18 +78,26 @@ class AuthRepository(
         _state.value = AuthState.Guest
     }
 
+    /** Updates the display name shown in the profile on this device. */
+    fun updateDisplayName(name: String) {
+        val current = _state.value as? AuthState.SignedIn ?: return
+        if (name.isBlank()) return
+        prefs.edit().putString(KEY_USER_NAME, name).apply()
+        _state.value = current.copy(user = current.user.copy(name = name))
+    }
+
     suspend fun register(name: String, email: String, password: String) =
-        authenticate("/v1/auth/register", buildJsonObject {
+        authenticate("/v1/auth/register", "email", buildJsonObject {
             put("name", name); put("email", email); put("password", password)
         })
 
     suspend fun login(email: String, password: String) =
-        authenticate("/v1/auth/login", buildJsonObject {
+        authenticate("/v1/auth/login", "email", buildJsonObject {
             put("email", email); put("password", password)
         })
 
     suspend fun loginWithGoogle(idToken: String) =
-        authenticate("/v1/auth/google", buildJsonObject { put("idToken", idToken) })
+        authenticate("/v1/auth/google", "google", buildJsonObject { put("idToken", idToken) })
 
     suspend fun requestPasswordReset(email: String) {
         post("/v1/auth/reset-request", buildJsonObject { put("email", email) })
@@ -202,7 +215,7 @@ class AuthRepository(
         }
     }
 
-    private suspend fun authenticate(path: String, body: JsonObject) {
+    private suspend fun authenticate(path: String, provider: String, body: JsonObject) {
         val response = post(path, body)
         val userObj = response["user"]?.jsonObject
             ?: throw AuthException("Resposta inválida do servidor.")
@@ -210,6 +223,7 @@ class AuthRepository(
             id = userObj["id"]?.jsonPrimitive?.content.orEmpty(),
             email = userObj["email"]?.jsonPrimitive?.content.orEmpty(),
             name = userObj["name"]?.jsonPrimitive?.content.orEmpty(),
+            provider = provider,
         )
         accessToken = response["accessToken"]?.jsonPrimitive?.content
         val refresh = response["refreshToken"]?.jsonPrimitive?.content
@@ -219,6 +233,7 @@ class AuthRepository(
             .putString(KEY_USER_ID, user.id)
             .putString(KEY_USER_EMAIL, user.email)
             .putString(KEY_USER_NAME, user.name)
+            .putString(KEY_USER_PROVIDER, user.provider)
             .putBoolean(KEY_GUEST, false)
             .apply()
         _state.value = AuthState.SignedIn(user)
@@ -247,13 +262,14 @@ class AuthRepository(
             id,
             prefs.getString(KEY_USER_EMAIL, "").orEmpty(),
             prefs.getString(KEY_USER_NAME, "").orEmpty(),
+            prefs.getString(KEY_USER_PROVIDER, "email").orEmpty(),
         ))
     }
 
     private fun clearSession() {
         accessToken = null
         prefs.edit().remove(KEY_REFRESH).remove(KEY_USER_ID)
-            .remove(KEY_USER_EMAIL).remove(KEY_USER_NAME).apply()
+            .remove(KEY_USER_EMAIL).remove(KEY_USER_NAME).remove(KEY_USER_PROVIDER).apply()
         _state.value = AuthState.Guest
     }
 
@@ -350,6 +366,7 @@ class AuthRepository(
         const val KEY_USER_ID = "user_id"
         const val KEY_USER_EMAIL = "user_email"
         const val KEY_USER_NAME = "user_name"
+        const val KEY_USER_PROVIDER = "user_provider"
         const val KEY_GUEST = "guest_chosen"
     }
 }
