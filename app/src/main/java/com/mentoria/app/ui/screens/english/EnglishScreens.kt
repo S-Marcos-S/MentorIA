@@ -1,8 +1,18 @@
 package com.mentoria.app.ui.screens.english
 
+import android.Manifest
 import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageManager
 import android.media.MediaPlayer
 import android.media.PlaybackParams
+import android.os.Bundle
+import android.speech.RecognitionListener
+import android.speech.RecognizerIntent
+import android.speech.SpeechRecognizer
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -29,6 +39,7 @@ import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.Lock
+import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.MilitaryTech
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Refresh
@@ -731,6 +742,152 @@ private fun LegendDot(color: Color, label: String) {
     }
 }
 
+private fun normalizeSpoken(text: String): String =
+    text.lowercase().replace(Regex("[^a-z0-9 ]"), "").replace(Regex("\\s+"), " ").trim()
+
+/**
+ * Speak-and-check: Android speech recognition in en-US compares what the
+ * student said with the expected word/phrase. Any failure (no permission,
+ * no recognition service, no network) shows a clear message and never
+ * blocks the lesson.
+ */
+@Composable
+private fun SpeakCheckButton(
+    expected: String,
+    audio: EnglishAudioPlayer,
+    slowAudioPath: String,
+) {
+    val context = LocalContext.current
+    var status by remember(expected) { mutableStateOf<String?>(null) }
+    var listening by remember(expected) { mutableStateOf(false) }
+    var correct by remember(expected) { mutableStateOf(false) }
+
+    fun startListening() {
+        if (!SpeechRecognizer.isRecognitionAvailable(context)) {
+            status = "Reconhecimento de voz indisponível neste aparelho."
+            return
+        }
+        val recognizer = SpeechRecognizer.createSpeechRecognizer(context)
+        listening = true
+        status = "Ouvindo… fale agora."
+        recognizer.setRecognitionListener(object : RecognitionListener {
+            override fun onResults(results: Bundle?) {
+                listening = false
+                val heard = results
+                    ?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+                    .orEmpty()
+                val expectedNorm = normalizeSpoken(expected)
+                correct = heard.any { normalizeSpoken(it) == expectedNorm }
+                status = when {
+                    correct -> "Correto!"
+                    heard.isNotEmpty() -> "Você disse \"${heard.first()}\". Tente de novo."
+                    else -> "Não entendi. Tente de novo."
+                }
+                recognizer.destroy()
+            }
+
+            override fun onError(error: Int) {
+                listening = false
+                status = when (error) {
+                    SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
+                        "Permissão de microfone negada."
+                    SpeechRecognizer.ERROR_NETWORK,
+                    SpeechRecognizer.ERROR_NETWORK_TIMEOUT,
+                    SpeechRecognizer.ERROR_SERVER ->
+                        "Sem conexão para reconhecer a voz. A aula continua normalmente."
+                    SpeechRecognizer.ERROR_NO_MATCH,
+                    SpeechRecognizer.ERROR_SPEECH_TIMEOUT ->
+                        "Não entendi. Tente de novo, perto do microfone."
+                    else -> "Não foi possível ouvir agora. Tente de novo."
+                }
+                recognizer.destroy()
+            }
+
+            override fun onReadyForSpeech(params: Bundle?) {}
+            override fun onBeginningOfSpeech() {}
+            override fun onRmsChanged(rmsdB: Float) {}
+            override fun onBufferReceived(buffer: ByteArray?) {}
+            override fun onEndOfSpeech() {}
+            override fun onPartialResults(partialResults: Bundle?) {}
+            override fun onEvent(eventType: Int, params: Bundle?) {}
+        })
+        val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+            putExtra(
+                RecognizerIntent.EXTRA_LANGUAGE_MODEL,
+                RecognizerIntent.LANGUAGE_MODEL_FREE_FORM,
+            )
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE, "en-US")
+            putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
+        }
+        runCatching { recognizer.startListening(intent) }.onFailure {
+            listening = false
+            status = "Não foi possível ouvir agora. Tente de novo."
+            recognizer.destroy()
+        }
+    }
+
+    val permissionLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission(),
+    ) { granted ->
+        if (granted) {
+            startListening()
+        } else {
+            status = "Permissão de microfone negada. A aula continua normalmente."
+        }
+    }
+
+    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+        Box(
+            modifier = Modifier
+                .size(46.dp)
+                .clip(CircleShape)
+                .background(
+                    when {
+                        correct -> Color(0xFF2E9E5B)
+                        listening -> Gold
+                        else -> Purple
+                    },
+                )
+                .clickable(enabled = !listening) {
+                    val granted = ContextCompat.checkSelfPermission(
+                        context,
+                        Manifest.permission.RECORD_AUDIO,
+                    ) == PackageManager.PERMISSION_GRANTED
+                    if (granted) {
+                        startListening()
+                    } else {
+                        permissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
+                    }
+                },
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(
+                if (correct) Icons.Rounded.Check else Icons.Rounded.Mic,
+                contentDescription = "Falar e conferir: $expected",
+                tint = Color.White,
+            )
+        }
+        if (status != null) {
+            Spacer(Modifier.height(6.dp))
+            Text(
+                status.orEmpty(),
+                style = MaterialTheme.typography.bodySmall,
+                color = if (correct) Color(0xFF2E9E5B) else Gold,
+            )
+            if (!correct && !listening) {
+                Text(
+                    "Ouvir devagar",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = BlueLight,
+                    modifier = Modifier
+                        .clickable { audio.play(slowAudioPath, slow = true) }
+                        .padding(4.dp),
+                )
+            }
+        }
+    }
+}
+
 @Composable
 private fun AudioButtons(word: EnglishWord, audio: EnglishAudioPlayer) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -855,9 +1012,23 @@ fun EnglishLessonScreen(
                                     )
                                 }
                             }
+                            Spacer(Modifier.height(8.dp))
+                            SpeakCheckButton(
+                                expected = word.example,
+                                audio = audio,
+                                slowAudioPath = word.exampleAudio,
+                            )
                         }
                         Spacer(Modifier.width(10.dp))
-                        AudioButtons(word, audio)
+                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                            AudioButtons(word, audio)
+                            Spacer(Modifier.height(10.dp))
+                            SpeakCheckButton(
+                                expected = word.en,
+                                audio = audio,
+                                slowAudioPath = word.audio,
+                            )
+                        }
                     }
                 }
             }
