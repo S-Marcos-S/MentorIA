@@ -30,8 +30,8 @@ android {
         applicationId = "com.mentoria.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 58
-        versionName = "0.1.58"
+        versionCode = 59
+        versionName = "0.1.59"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -42,7 +42,7 @@ android {
         buildConfigField("String", "CONTENT_BRANCH", "\"$contentBranch\"")
         buildConfigField("String", "AUTH_BASE_URL", "\"https://mentoria-auth.mentoria-app.workers.dev\"")
         // Web OAuth client ID from Google Cloud; empty until Marcos registers it.
-        buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"\"")
+        buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"635295517500-u419f7t9pcr879sre9mdcdi3j0cits0t.apps.googleusercontent.com\"")
         buildConfigField("String", "R2_CONTENT_BASE_URL", "\"https://pub-28bcf44565a04f1ab414587bd1333486.r2.dev\"")
     }
 

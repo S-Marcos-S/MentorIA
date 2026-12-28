@@ -134,7 +134,7 @@ class AuthRepository(
                 local.simulados), now))
             add(item("activityDays", json.encodeToJsonElement(
                 kotlinx.serialization.builtins.MapSerializer(
-                    serializer<String>(),
+                    kotlinx.serialization.builtins.StringSerializer,
                     DayActivity.serializer()), local.activityDays), now))
             add(item("preferences", buildJsonObject {
                 put("themeMode", local.themeMode.name)
