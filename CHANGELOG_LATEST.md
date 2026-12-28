@@ -1,4 +1,4 @@
-# Novidades da versão 0.1.47
+# Novidades da versão 0.1.48
 
-- Correção: as aulas novas do curso de Inglês agora aparecem na trilha assim que são publicadas no servidor, sem precisar reinstalar o aplicativo.
-- Nível 0 de Inglês completo: 18 aulas com 180 palavras, 14 vídeos do nível, minigames, ditados e prova de fechamento, tudo baixado do servidor.
+- Correção: o vídeo dos nós de vídeo do curso de Inglês agora carrega e toca dentro do aplicativo, com aviso de carregamento e opção de tentar de novo se a internet falhar.
+- Os blocos da trilha do Inglês ficaram mais próximos uns dos outros.

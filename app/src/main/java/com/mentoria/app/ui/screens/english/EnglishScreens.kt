@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.media.MediaPlayer
+import android.net.Uri
 import android.media.PlaybackParams
 import android.os.Bundle
 import android.speech.RecognitionListener
@@ -68,6 +69,7 @@ import androidx.compose.material.icons.rounded.Replay5
 import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.VolumeUp
 import androidx.compose.material3.Button
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
@@ -82,6 +84,7 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
@@ -785,7 +788,7 @@ fun EnglishLevelMapScreen(
         // linked by a dotted winding path, challenge at the top.
         item(key = "map") {
             val nodes = level?.nodes.orEmpty()
-            val rowHeight = 138.dp
+            val rowHeight = 104.dp
             val challengeNode = nodes.lastOrNull { it.type == "challenge" }
             Column(modifier = Modifier.fillMaxWidth()) {
                 if (challengeNode?.image != null) {
@@ -815,7 +818,7 @@ fun EnglishLevelMapScreen(
                         val rowFromTop = nodes.size - 1 - index
                         return Offset(
                             x = widthPx * fraction,
-                            y = rowPx * rowFromTop + rowPx * 0.46f,
+                            y = rowPx * rowFromTop + rowPx * 0.42f,
                         )
                     }
                     val pathColor = BlueLight.copy(alpha = 0.55f)
@@ -3274,6 +3277,152 @@ private fun EnglishFooterButton(
 }
 
 /**
+ * Official YouTube embed for the English video nodes. Uses the same
+ * proven page structure as the lesson videos tab (viewport meta and
+ * html/body/iframe at 100% — without them the iframe collapses and the
+ * player area stays black), plus a visible loading state and an error
+ * state with retry, so the player area is never silently empty.
+ */
+@Composable
+private fun EnglishYouTubePlayer(
+    youtubeId: String,
+    palette: LessonPalette,
+) {
+    val context = LocalContext.current
+    var attempt by remember(youtubeId) { mutableIntStateOf(0) }
+    var loading by remember(youtubeId, attempt) { mutableStateOf(true) }
+    var failed by remember(youtubeId, attempt) { mutableStateOf(false) }
+
+    LaunchedEffect(youtubeId, attempt) {
+        delay(20_000)
+        if (loading) {
+            loading = false
+            failed = true
+        }
+    }
+
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .aspectRatio(16f / 9f)
+            .clip(RoundedCornerShape(16.dp))
+            .background(Color.Black),
+        contentAlignment = Alignment.Center,
+    ) {
+        if (!failed) {
+            key(youtubeId, attempt) {
+                androidx.compose.ui.viewinterop.AndroidView(
+                    modifier = Modifier.fillMaxSize(),
+                    factory = { ctx ->
+                        android.webkit.WebView(ctx).apply {
+                            layoutParams = android.view.ViewGroup.LayoutParams(
+                                android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+                                android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+                            )
+                            setBackgroundColor(android.graphics.Color.BLACK)
+                            settings.javaScriptEnabled = true
+                            settings.domStorageEnabled = true
+                            settings.mediaPlaybackRequiresUserGesture = false
+                            settings.loadWithOverviewMode = true
+                            settings.useWideViewPort = true
+                            webChromeClient = android.webkit.WebChromeClient()
+                            webViewClient = object : android.webkit.WebViewClient() {
+                                override fun onPageFinished(
+                                    view: android.webkit.WebView?,
+                                    url: String?,
+                                ) {
+                                    loading = false
+                                }
+
+                                override fun onReceivedError(
+                                    view: android.webkit.WebView?,
+                                    request: android.webkit.WebResourceRequest?,
+                                    error: android.webkit.WebResourceError?,
+                                ) {
+                                    if (request?.isForMainFrame == true) {
+                                        loading = false
+                                        failed = true
+                                    }
+                                }
+                            }
+                            loadDataWithBaseURL(
+                                "https://www.youtube-nocookie.com",
+                                """
+                                <!DOCTYPE html>
+                                <html>
+                                <head>
+                                  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+                                  <style>
+                                    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000000; overflow: hidden; }
+                                    iframe { border: 0; width: 100%; height: 100%; display: block; }
+                                  </style>
+                                </head>
+                                <body>
+                                  <iframe
+                                    src="https://www.youtube-nocookie.com/embed/$youtubeId?rel=0&modestbranding=1&playsinline=1"
+                                    title="YouTube video player"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+                                    allowfullscreen>
+                                  </iframe>
+                                </body>
+                                </html>
+                                """.trimIndent(),
+                                "text/html",
+                                "utf-8",
+                                null,
+                            )
+                        }
+                    },
+                    onRelease = { webView ->
+                        webView.stopLoading()
+                        webView.loadUrl("about:blank")
+                        webView.destroy()
+                    },
+                )
+            }
+        }
+        if (loading && !failed) {
+            CircularProgressIndicator(color = Coral)
+        }
+        if (failed) {
+            Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.padding(20.dp),
+            ) {
+                Text(
+                    "Não foi possível carregar o vídeo. Verifique a internet.",
+                    color = Color.White,
+                    fontSize = 15.sp,
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Button(onClick = { attempt++ }) {
+                        Text("Tentar de novo")
+                    }
+                    OutlinedButton(
+                        onClick = {
+                            runCatching {
+                                context.startActivity(
+                                    Intent(
+                                        Intent.ACTION_VIEW,
+                                        Uri.parse(
+                                            "https://www.youtube.com/watch?v=$youtubeId",
+                                        ),
+                                    ),
+                                )
+                            }
+                        },
+                    ) {
+                        Text("Abrir no YouTube", color = Color.White)
+                    }
+                }
+            }
+        }
+    }
+}
+
+/**
  * Level video node, exactly as the approved Stitch screen: words before
  * watching, official YouTube embed, comprehension question after.
  * Coral is the video node color.
@@ -3377,41 +3526,10 @@ fun EnglishVideoScreen(
                 }
                 item(key = "player") {
                     Column {
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .aspectRatio(16f / 9f)
-                                .clip(RoundedCornerShape(16.dp))
-                                .background(Color.Black),
-                        ) {
-                            androidx.compose.ui.viewinterop.AndroidView(
-                                modifier = Modifier.fillMaxSize(),
-                                factory = { ctx ->
-                                    android.webkit.WebView(ctx).apply {
-                                        setBackgroundColor(android.graphics.Color.BLACK)
-                                        settings.javaScriptEnabled = true
-                                        settings.domStorageEnabled = true
-                                        settings.mediaPlaybackRequiresUserGesture = false
-                                        webChromeClient =
-                                            android.webkit.WebChromeClient()
-                                        loadDataWithBaseURL(
-                                            "https://www.youtube-nocookie.com",
-                                            """
-                                            <html><body style="margin:0;background:#000">
-                                            <iframe width="100%" height="100%"
-                                              src="https://www.youtube-nocookie.com/embed/${video.youtubeId}?rel=0"
-                                              frameborder="0" allowfullscreen
-                                              allow="accelerometer; autoplay; encrypted-media; picture-in-picture">
-                                            </iframe></body></html>
-                                            """.trimIndent(),
-                                            "text/html",
-                                            "utf-8",
-                                            null,
-                                        )
-                                    }
-                                },
-                            )
-                        }
+                        EnglishYouTubePlayer(
+                            youtubeId = video.youtubeId,
+                            palette = palette,
+                        )
                         Spacer(Modifier.height(14.dp))
                         Text(
                             video.title,
