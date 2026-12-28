@@ -990,6 +990,26 @@
             "durationSeconds": 0,
             "transcript": "She cleans the house, washes the clothes, and buys food. Do you live near the park? My neighbor is tall and quiet. He is busy today, but he is ready for work."
           }
+        },
+        {
+          "id": "eng-l1-a13",
+          "type": "lesson",
+          "title": "Aula 13 · Tempo e frequência"
+        },
+        {
+          "id": "eng-l1-a14",
+          "type": "lesson",
+          "title": "Aula 14 · Meses"
+        },
+        {
+          "id": "eng-l1-m4",
+          "type": "minigame",
+          "title": "Minigame · Ouça e escolha"
+        },
+        {
+          "id": "eng-l1-a15",
+          "type": "lesson",
+          "title": "Aula 15 · Meses e datas"
         }
       ],
       "lessons": [
@@ -4257,6 +4277,819 @@
             "Oxford Learner's Dictionaries — verbetes e pronúncia de busy/wrong/ready",
             "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
             "Raymond Murphy — Essential Grammar in Use (unidades de a/an e the)"
+          ]
+        },
+        {
+          "id": "eng-l1-a13",
+          "title": "Tempo e frequência",
+          "goal": "Dizer com que frequência você faz suas atividades usando always, usually, sometimes e never na posição certa da frase.",
+          "words": [
+            {
+              "id": "eng-l1-a13-always",
+              "en": "always",
+              "pronunciation": "Ó[l]-uêiz",
+              "translation": "sempre",
+              "example": "I always drink water in the morning.",
+              "examplePronunciation": "ái Ó[l]-uêiz d[r]ínk UÓ-te[r] in [d]â MÓ[r]-nin.",
+              "exampleTranslation": "Eu sempre bebo água de manhã.",
+              "mouthTip": "L escuro na primeira sílaba, lábios arredondados no w e z final vibrado.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a13-usually",
+              "en": "usually",
+              "pronunciation": "IÚ-ju-â-li",
+              "translation": "geralmente / normalmente",
+              "example": "She usually cooks dinner at seven.",
+              "examplePronunciation": "xi IÚ-ju-â-li kúks DÍ-ne[r] ét SÉ-vân.",
+              "exampleTranslation": "Ela geralmente cozinha o jantar às sete.",
+              "mouthTip": "Sílaba forte em IÚ e som suave de j (como em hoje) no meio.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a13-sometimes",
+              "en": "sometimes",
+              "pronunciation": "SÂM-táimz",
+              "translation": "às vezes",
+              "example": "We sometimes run in the park.",
+              "examplePronunciation": "uí SÂM-táimz [r]ân in [d]â pá[r]k.",
+              "exampleTranslation": "Nós às vezes corremos no parque.",
+              "mouthTip": "Vibre bem o z no final (SÂM-táimz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a13-never",
+              "en": "never",
+              "pronunciation": "NÉ-ve[r]",
+              "translation": "nunca",
+              "example": "He never drinks coffee at night.",
+              "examplePronunciation": "rí NÉ-ve[r] d[r]ínks KÓ-fi ét náit.",
+              "exampleTranslation": "Ele nunca bebe café à noite.",
+              "mouthTip": "Sílaba forte em NÉ e r final enrolado de leve.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a13-every-day",
+              "en": "every day",
+              "pronunciation": "ÉV-[r]i dêi",
+              "translation": "todos os dias",
+              "example": "They study English every day.",
+              "examplePronunciation": "[d]êi STÂ-di ÍN-g[l]ix ÉV-[r]i dêi.",
+              "exampleTranslation": "Eles estudam inglês todos os dias.",
+              "mouthTip": "Em every, o segundo e quase some: soa em duas sílabas (ÉV-[r]i).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a13-weekend",
+              "en": "weekend",
+              "pronunciation": "UÍK-end",
+              "translation": "fim de semana",
+              "example": "I rest on the weekend.",
+              "examplePronunciation": "ái [r]ést ón [d]â UÍK-end.",
+              "exampleTranslation": "Eu descanso no fim de semana.",
+              "mouthTip": "Lábios arredondados no w inicial (uík); nos EUA dizemos on the weekend.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a13-month",
+              "en": "month",
+              "pronunciation": "mân[f]",
+              "translation": "mês",
+              "example": "This month is very busy.",
+              "examplePronunciation": "[d]ís mân[f] íz VÉ-[r]i BÍ-zi.",
+              "exampleTranslation": "Este mês está muito ocupado.",
+              "mouthTip": "Termine com a língua entre os dentes soprando suavemente no th.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a13-year",
+              "en": "year",
+              "pronunciation": "ií[r]",
+              "translation": "ano",
+              "example": "We travel every year.",
+              "examplePronunciation": "uí T[r]É-vâ[l] ÉV-[r]i ií[r].",
+              "exampleTranslation": "Nós viajamos todo ano.",
+              "mouthTip": "Comece com i suave deslizando para í (sem som de dj) e r final suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a13-birthday",
+              "en": "birthday",
+              "pronunciation": "BÊ[r][f]-dêi",
+              "translation": "aniversário",
+              "example": "Today is my mother's birthday!",
+              "examplePronunciation": "tu-DÊI íz mái MÂ-[d]e[r]z BÊ[r][f]-dêi!",
+              "exampleTranslation": "Hoje é o aniversário da minha mãe!",
+              "mouthTip": "Enrole o r e logo ponha a língua entre os dentes no th surdo antes de dêi.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a13-age",
+              "en": "age",
+              "pronunciation": "êidj",
+              "translation": "idade",
+              "example": "What is your age?",
+              "examplePronunciation": "uót íz ió[r] êidj?",
+              "exampleTranslation": "Qual é a sua idade?",
+              "mouthTip": "Finalize com dj suave (êidj).",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Advérbios de frequência e posição na frase",
+            "intro": "Advérbios como always, usually, sometimes e never têm lugar fixo: vêm ANTES do verbo principal (I always walk), mas DEPOIS do verbo be (She is always ready). Já every day fica no fim da frase.",
+            "rows": [
+              {
+                "en": "I always wake up at six.",
+                "pronunciation": "ái Ó[l]-uêiz uêik âp ét síks.",
+                "translation": "Eu sempre acordo às seis. (antes do verbo principal)",
+                "audio": ""
+              },
+              {
+                "en": "She is usually busy.",
+                "pronunciation": "xi íz IÚ-ju-â-li BÍ-zi.",
+                "translation": "Ela geralmente está ocupada. (depois do verbo be)",
+                "audio": ""
+              },
+              {
+                "en": "He never eats fish.",
+                "pronunciation": "rí NÉ-ve[r] íts fíx.",
+                "translation": "Ele nunca come peixe. (sem doesn't junto com never)",
+                "audio": ""
+              },
+              {
+                "en": "We study every day.",
+                "pronunciation": "uí STÂ-di ÉV-[r]i dêi.",
+                "translation": "Nós estudamos todos os dias. (no fim da frase)",
+                "audio": ""
+              }
+            ],
+            "caution": "Em inglês não usamos dupla negação com never, nem colocamos always antes de is/are: diga I never drink tea e She is always late, nunca ~~I don't never drink tea~~ nem ~~She always is late~~.",
+            "example": {
+              "en": "I am never late for work, and I usually walk every day.",
+              "pronunciation": "ái êm NÉ-ve[r] lêit fó[r] uê[r]k, énd ái IÚ-ju-â-li uók ÉV-[r]i dêi.",
+              "translation": "Eu nunca me atraso para o trabalho, e geralmente vou a pé todos os dias.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Posição com verbo de ação",
+              "sentence": "She ___ tea in the afternoon.",
+              "pronunciation": "xi ___ tí in [d]i éf-te[r]-NÚN.",
+              "translation": "Ela sempre bebe chá à tarde.",
+              "options": [
+                "drinks always",
+                "always drinks",
+                "is always drink"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Com verbos de ação, always vem antes do verbo: always drinks.",
+              "feedbackWrong": "O advérbio de frequência vai antes do verbo principal: She always drinks."
+            },
+            {
+              "title": "Posição com o verbo be",
+              "sentence": "My neighbor ___ happy in the morning.",
+              "pronunciation": "mái NÊI-bo[r] ___ RÉ-pi in [d]â MÓ[r]-nin.",
+              "translation": "Meu vizinho geralmente está feliz de manhã.",
+              "options": [
+                "is usually",
+                "usually is",
+                "usually"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Com o verbo be (am/is/are), o advérbio vem depois: is usually.",
+              "feedbackWrong": "Quando o verbo é be (is), o advérbio de frequência vem depois dele: is usually."
+            },
+            {
+              "title": "Evite a dupla negação",
+              "sentence": "I ___ sugar in my coffee.",
+              "pronunciation": "ái ___ XÚ-ge[r] in mái KÓ-fi.",
+              "translation": "Eu nunca coloco açúcar no meu café.",
+              "options": [
+                "don't never have",
+                "never don't have",
+                "never have"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Never já torna a frase negativa, sem usar don't.",
+              "feedbackWrong": "Em inglês never já é negativo; nunca combine don't + never na mesma frase."
+            },
+            {
+              "title": "Onde fica every day?",
+              "sentence": "We walk to school ___.",
+              "pronunciation": "uí uók tu skú[l] ___.",
+              "translation": "Nós vamos a pé para a escola todos os dias.",
+              "options": [
+                "never",
+                "every day",
+                "always"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Expressões como every day ficam naturalmente no fim da frase.",
+              "feedbackWrong": "No fim da frase usamos every day; always e never viriam antes do verbo walk."
+            }
+          ],
+          "dialogue": {
+            "title": "Hábitos da semana",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Do you cook every day?",
+                "pronunciation": "du iú kúk ÉV-[r]i dêi?",
+                "translation": "Você cozinha todos os dias?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "I usually cook dinner from Monday to Friday.",
+                "pronunciation": "ái IÚ-ju-â-li kúk DÍ-ne[r] f[r]âm MÂN-dêi tu F[r]ÁI-dêi.",
+                "translation": "Eu geralmente cozinho o jantar de segunda a sexta.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "And on the weekend?",
+                "pronunciation": "énd ón [d]â UÍK-end?",
+                "translation": "E no fim de semana?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "We sometimes eat at a restaurant. I never cook on Sunday!",
+                "pronunciation": "uí SÂM-táimz ít ét â RÉS-t[r]ânt. ái NÉ-ve[r] kúk ón SÂN-dêi!",
+                "translation": "Nós às vezes comemos em um restaurante. Eu nunca cozinho no domingo!",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Nice! My parents always have lunch with us on Sunday.",
+                "pronunciation": "náis! mái PÉ-[r]ânts Ó[l]-uêiz rév lântch uí[f] âs ón SÂN-dêi.",
+                "translation": "Legal! Meus pais sempre almoçam conosco no domingo.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora fala da frequência dos seus hábitos com always, usually, sometimes, never e every day. Desafio: diga em voz alta algo que você always faz, algo que sometimes faz e algo que never faz.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e adverbs of frequency",
+            "Oxford Learner's Dictionaries — verbetes e uso de on the weekend (US) vs at the weekend (UK)",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de word order / frequency adverbs)"
+          ]
+        },
+        {
+          "id": "eng-l1-a14",
+          "title": "Meses",
+          "goal": "Dizer os seis primeiros meses do ano e usar corretamente as preposições de tempo in, on e at.",
+          "words": [
+            {
+              "id": "eng-l1-a14-january",
+              "en": "January",
+              "pronunciation": "DJÉ-niu-é-[r]i",
+              "translation": "janeiro",
+              "example": "The year starts in January.",
+              "examplePronunciation": "[d]â ií[r] stá[r]ts in DJÉ-niu-é-[r]i.",
+              "exampleTranslation": "O ano começa em janeiro.",
+              "mouthTip": "Comece com dj firme e boca aberta no é (sempre com letra maiúscula).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a14-february",
+              "en": "February",
+              "pronunciation": "FÉ-biu-é-[r]i",
+              "translation": "fevereiro",
+              "example": "February is a short month.",
+              "examplePronunciation": "FÉ-biu-é-[r]i íz â xó[r]t mân[f].",
+              "exampleTranslation": "Fevereiro é um mês curto.",
+              "mouthTip": "Na fala americana cotidiana, o primeiro r costuma sumir: FÉ-biu-é-[r]i.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a14-march",
+              "en": "March",
+              "pronunciation": "má[r]tch",
+              "translation": "março",
+              "example": "School starts in March.",
+              "examplePronunciation": "skú[l] stá[r]ts in má[r]tch.",
+              "exampleTranslation": "A escola começa em março.",
+              "mouthTip": "Enrole o r e feche firme com tch (não x).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a14-april",
+              "en": "April",
+              "pronunciation": "ÊI-p[r]â[l]",
+              "translation": "abril",
+              "example": "My uncle's birthday is in April.",
+              "examplePronunciation": "mái ÂN-kâ[l]z BÊ[r][f]-dêi íz in ÊI-p[r]â[l].",
+              "exampleTranslation": "O aniversário do meu tio é em abril.",
+              "mouthTip": "Sílaba forte em ÊI, r suave e l escuro no final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a14-may",
+              "en": "May",
+              "pronunciation": "mêi",
+              "translation": "maio",
+              "example": "We travel in May.",
+              "examplePronunciation": "uí T[r]É-vâ[l] in mêi.",
+              "exampleTranslation": "Nós viajamos em maio.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a14-june",
+              "en": "June",
+              "pronunciation": "djún",
+              "translation": "junho",
+              "example": "June is cold in my city.",
+              "examplePronunciation": "djún íz kôu[l]d in mái SÍ-ti.",
+              "exampleTranslation": "Junho é frio na minha cidade.",
+              "mouthTip": "Comece com dj firme e u longo (djún).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a14-date",
+              "en": "date",
+              "pronunciation": "dêit",
+              "translation": "data",
+              "example": "What is the date today?",
+              "examplePronunciation": "uót íz [d]â dêit tu-DÊI?",
+              "exampleTranslation": "Qual é a data de hoje?",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a14-calendar",
+              "en": "calendar",
+              "pronunciation": "KÉ-[l]ân-de[r]",
+              "translation": "calendário",
+              "example": "There is a calendar on the wall.",
+              "examplePronunciation": "[d]é[r] íz â KÉ-[l]ân-de[r] ón [d]â uó[l].",
+              "exampleTranslation": "Há um calendário na parede.",
+              "mouthTip": "Sílaba forte na primeira parte (KÉ) e r final suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a14-season",
+              "en": "season",
+              "pronunciation": "SÍ-zân",
+              "translation": "estação (do ano) / temporada",
+              "example": "This season is hot in Brazil.",
+              "examplePronunciation": "[d]ís SÍ-zân íz rót in b[r]â-ZÍ[l].",
+              "exampleTranslation": "Esta estação é quente no Brasil.",
+              "mouthTip": "I longo na primeira sílaba e s vibrando como z (SÍ-zân).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a14-week",
+              "en": "week",
+              "pronunciation": "uík",
+              "translation": "semana",
+              "example": "I work five days a week.",
+              "examplePronunciation": "ái uê[r]k fáiv dêiz â uík.",
+              "exampleTranslation": "Eu trabalho cinco dias por semana.",
+              "mouthTip": "Arredonde os lábios no w inicial e alongue o í (uík).",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Preposições de tempo: in, on e at",
+            "intro": "Pense em tamanho do período: in para períodos maiores (meses, anos, estações); on para dias específicos e datas completas (dias da semana, mês + dia); at para horários exatos e night. Meses em inglês levam sempre inicial maiúscula.",
+            "rows": [
+              {
+                "en": "in January / in 2026",
+                "pronunciation": "in DJÉ-niu-é-[r]i / in tu-ÊN-ti tu-ÊN-ti síks",
+                "translation": "em janeiro / em 2026 (meses e anos -> in)",
+                "audio": ""
+              },
+              {
+                "en": "on Monday / on May 10",
+                "pronunciation": "ón MÂN-dêi / ón mêi tén[f]",
+                "translation": "na segunda / no dia 10 de maio (dias e datas -> on)",
+                "audio": ""
+              },
+              {
+                "en": "at seven / at night",
+                "pronunciation": "ét SÉ-vân / ét náit",
+                "translation": "às sete / à noite (horas exatas e night -> at)",
+                "audio": ""
+              },
+              {
+                "en": "on the weekend (US)",
+                "pronunciation": "ón [d]â UÍK-end",
+                "translation": "no fim de semana (no inglês britânico, também se ouve at the weekend)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não use in para dias da semana nem datas com dia específico: diga on May 5 e on Friday, nunca ~~in May 5~~ nem ~~in Friday~~. E lembre: meses começam com letra maiúscula (March, nunca ~~march~~).",
+            "example": {
+              "en": "My birthday is in April, on April 12, and dinner is at eight.",
+              "pronunciation": "mái BÊ[r][f]-dêi íz in ÊI-p[r]â[l], ón ÊI-p[r]â[l] tué[l]f[f], énd DÍ-ne[r] íz ét êit.",
+              "translation": "Meu aniversário é em abril, no dia 12 de abril, e o jantar é às oito.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Preposição com mês",
+              "sentence": "We always travel ___ January.",
+              "pronunciation": "uí Ó[l]-uêiz T[r]É-vâ[l] ___ DJÉ-niu-é-[r]i.",
+              "translation": "Nós sempre viajamos em janeiro.",
+              "options": [
+                "on",
+                "in",
+                "at"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Antes de mês sozinho usamos in: in January.",
+              "feedbackWrong": "Para meses sozinhos (sem o dia específico), a preposição correta é in."
+            },
+            {
+              "title": "Preposição com data completa",
+              "sentence": "Her birthday is ___ May 15.",
+              "pronunciation": "rê[r] BÊ[r][f]-dêi íz ___ mêi fif-TÍN[f].",
+              "translation": "O aniversário dela é em 15 de maio.",
+              "options": [
+                "in",
+                "at",
+                "on"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Certo! Quando há o dia específico junto com o mês (May 15), usamos on.",
+              "feedbackWrong": "Como temos uma data específica (dia + mês), usamos on, e não in."
+            },
+            {
+              "title": "Preposição com horário",
+              "sentence": "I start work ___ eight every Monday.",
+              "pronunciation": "ái stá[r]t uê[r]k ___ êit ÉV-[r]i MÂN-dêi.",
+              "translation": "Eu começo a trabalhar às oito toda segunda-feira.",
+              "options": [
+                "at",
+                "on",
+                "in"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Muito bem! Antes de horas exatas usamos sempre at.",
+              "feedbackWrong": "Para horários exatos (eight), usamos at."
+            },
+            {
+              "title": "Escolha o mês certo",
+              "sentence": "January, February, ___, April.",
+              "pronunciation": "DJÉ-niu-é-[r]i, FÉ-biu-é-[r]i, ___, ÊI-p[r]â[l].",
+              "translation": "Janeiro, fevereiro, março, abril.",
+              "options": [
+                "June",
+                "March",
+                "May"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! O terceiro mês do ano é March.",
+              "feedbackWrong": "Entre fevereiro (February) e abril (April) vem março: March."
+            }
+          ],
+          "dialogue": {
+            "title": "Olhando o calendário",
+            "audio": "",
+            "lines": [
+              {
+                "en": "What is the date today?",
+                "pronunciation": "uót íz [d]â dêit tu-DÊI?",
+                "translation": "Qual é a data de hoje?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "It is March 10. There is a calendar on the wall.",
+                "pronunciation": "ít íz má[r]tch tén[f]. [d]é[r] íz â KÉ-[l]ân-de[r] ón [d]â uó[l].",
+                "translation": "É 10 de março. Há um calendário na parede.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Oh! My daughter's birthday is in April, on April 4.",
+                "pronunciation": "ôu! mái DÓ-te[r]z BÊ[r][f]-dêi íz in ÊI-p[r]â[l], ón ÊI-p[r]â[l] fó[r][f].",
+                "translation": "Ah! O aniversário da minha filha é em abril, no dia 4 de abril.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Nice! Do you travel in May or June?",
+                "pronunciation": "náis! du iú T[r]É-vâ[l] in mêi ó[r] djún?",
+                "translation": "Legal! Vocês viajam em maio ou junho?",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "We usually travel in June for one week.",
+                "pronunciation": "uí IÚ-ju-â-li T[r]É-vâ[l] in djún fó[r] uân uík.",
+                "translation": "Nós geralmente viajamos em junho por uma semana.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você já sabe os seis primeiros meses e as preposições in, on e at. Desafio: diga em voz alta o mês de um evento importante com in, uma data completa com on e um horário com at.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e prepositions of time (in/on/at)",
+            "Oxford Learner's Dictionaries — verbetes e pronúncia dos meses do ano",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de at / on / in para tempo)"
+          ]
+        },
+        {
+          "id": "eng-l1-a15",
+          "title": "Meses e datas",
+          "goal": "Completar os doze meses do ano, usar datas iniciais (first, second, third) e perguntar ou dizer idade e aniversário.",
+          "words": [
+            {
+              "id": "eng-l1-a15-july",
+              "en": "July",
+              "pronunciation": "dju-LÁI",
+              "translation": "julho",
+              "example": "My cousin's birthday is in July.",
+              "examplePronunciation": "mái KÂ-zânz BÊ[r][f]-dêi íz in dju-LÁI.",
+              "exampleTranslation": "O aniversário do meu primo é em julho.",
+              "mouthTip": "A sílaba forte cai no final (dju-LÁI), diferente de junho (djún).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a15-august",
+              "en": "August",
+              "pronunciation": "Ó-gâst",
+              "translation": "agosto",
+              "example": "August is a busy month at work.",
+              "examplePronunciation": "Ó-gâst íz â BÍ-zi mân[f] ét uê[r]k.",
+              "exampleTranslation": "Agosto é um mês ocupado no trabalho.",
+              "mouthTip": "Sílaba forte na primeira parte (Ó-gâst), nunca a-GÓST.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a15-september",
+              "en": "September",
+              "pronunciation": "sep-TÊM-be[r]",
+              "translation": "setembro",
+              "example": "His birthday is on September second.",
+              "examplePronunciation": "ríz BÊ[r][f]-dêi íz ón sep-TÊM-be[r] SÉ-kând.",
+              "exampleTranslation": "O aniversário dele é no dia 2 de setembro.",
+              "mouthTip": "Sílaba forte no meio (TÊM) e r final suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a15-october",
+              "en": "October",
+              "pronunciation": "ak-TÔU-be[r]",
+              "translation": "outubro",
+              "example": "October is a nice month here.",
+              "examplePronunciation": "ak-TÔU-be[r] íz â náis mân[f] rí[r].",
+              "exampleTranslation": "Outubro é um mês agradável aqui.",
+              "mouthTip": "Sílaba forte em TÔU com lábios arredondados.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a15-november",
+              "en": "November",
+              "pronunciation": "nôu-VÊM-be[r]",
+              "translation": "novembro",
+              "example": "We have a big party in November.",
+              "examplePronunciation": "uí rév â bíg PÁ[r]-ti in nôu-VÊM-be[r].",
+              "exampleTranslation": "Nós temos uma grande festa em novembro.",
+              "mouthTip": "Sílaba forte em VÊM e r final sem encostar.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a15-december",
+              "en": "December",
+              "pronunciation": "di-SÊM-be[r]",
+              "translation": "dezembro",
+              "example": "My parents travel in December.",
+              "examplePronunciation": "mái PÉ-[r]ânts T[r]É-vâ[l] in di-SÊM-be[r].",
+              "exampleTranslation": "Meus pais viajam em dezembro.",
+              "mouthTip": "Sílaba forte em SÊM e r final suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a15-first",
+              "en": "first",
+              "pronunciation": "fê[r]st",
+              "translation": "primeiro(a) (1st)",
+              "example": "Today is January first.",
+              "examplePronunciation": "tu-DÊI íz DJÉ-niu-é-[r]i fê[r]st.",
+              "exampleTranslation": "Hoje é primeiro de janeiro.",
+              "mouthTip": "Enrole o r antes do st (fê[r]st), sem som de i.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a15-second",
+              "en": "second",
+              "pronunciation": "SÉ-kând",
+              "translation": "segundo(a) (2nd)",
+              "example": "Her party is on August second.",
+              "examplePronunciation": "rê[r] PÁ[r]-ti íz ón Ó-gâst SÉ-kând.",
+              "exampleTranslation": "A festa dela é no dia 2 de agosto.",
+              "mouthTip": "Sílaba forte na primeira parte (SÉ).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a15-third",
+              "en": "third",
+              "pronunciation": "[f]ê[r]d",
+              "translation": "terceiro(a) (3rd)",
+              "example": "My birthday is on October third.",
+              "examplePronunciation": "mái BÊ[r][f]-dêi íz ón ak-TÔU-be[r] [f]ê[r]d.",
+              "exampleTranslation": "Meu aniversário é no dia 3 de outubro.",
+              "mouthTip": "Língua entre os dentes soprando no th inicial, seguido de r retroflexo.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a15-party",
+              "en": "party",
+              "pronunciation": "PÁ[r]-ti",
+              "translation": "festa",
+              "example": "Welcome to my birthday party!",
+              "examplePronunciation": "UÉ[l]-kâm tu mái BÊ[r][f]-dêi PÁ[r]-ti!",
+              "exampleTranslation": "Bem-vindo à minha festa de aniversário!",
+              "mouthTip": "R retroflexo em PÁ[r] e t suave no inglês americano.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Perguntar e dizer idade e aniversário: How old...?",
+            "intro": "Em português dizemos \"eu tenho 20 anos\" (com o verbo ter). Em inglês, idade usa SEMPRE o verbo be (am, is, are), nunca have! E nas datas no inglês americano, falamos primeiro o mês e depois o número ordinal (October third).",
+            "rows": [
+              {
+                "en": "How old are you?",
+                "pronunciation": "ráu ôu[l]d á[r] iú?",
+                "translation": "Quantos anos você tem?",
+                "audio": ""
+              },
+              {
+                "en": "I am twenty years old.",
+                "pronunciation": "ái êm TUÊN-ti ií[r]z ôu[l]d.",
+                "translation": "Eu tenho vinte anos. (também pode encurtar: I am twenty.)",
+                "audio": ""
+              },
+              {
+                "en": "How old is your son? — He is ten.",
+                "pronunciation": "ráu ôu[l]d íz ió[r] sân? — rí íz tén.",
+                "translation": "Quantos anos tem seu filho? — Ele tem dez.",
+                "audio": ""
+              },
+              {
+                "en": "When is your birthday? — On July first.",
+                "pronunciation": "uén íz ió[r] BÊ[r][f]-dêi? — ón dju-LÁI fê[r]st.",
+                "translation": "Quando é seu aniversário? — Em primeiro de julho.",
+                "audio": ""
+              }
+            ],
+            "caution": "Nunca use have para idade: diga I am eighteen ou She is ten years old, nunca ~~I have eighteen years~~. E se disser years, não esqueça old (ou pare no número: I am eighteen).",
+            "example": {
+              "en": "How old is Ana? She is nineteen, and her birthday is on December third.",
+              "pronunciation": "ráu ôu[l]d íz Á-na? xi íz náin-TÍN, énd rê[r] BÊ[r][f]-dêi íz ón di-SÊM-be[r] [f]ê[r]d.",
+              "translation": "Quantos anos Ana tem? Ela tem dezenove, e o aniversário dela é em 3 de dezembro.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Diga a idade corretamente",
+              "sentence": "My daughter ___ seven years old.",
+              "pronunciation": "mái DÓ-te[r] ___ SÉ-vân ií[r]z ôu[l]d.",
+              "translation": "Minha filha tem sete anos.",
+              "options": [
+                "has",
+                "is",
+                "have"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Em inglês usamos o verbo be (is) para dizer a idade, nunca have/has.",
+              "feedbackWrong": "Para idade usamos sempre o verbo be (is para she/my daughter), e não have ou has."
+            },
+            {
+              "title": "Pergunte a idade",
+              "sentence": "___ is your brother?",
+              "pronunciation": "___ íz ió[r] B[r]Â-[d]e[r]?",
+              "translation": "Quantos anos tem seu irmão?",
+              "options": [
+                "How old",
+                "What age have",
+                "Who old"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Para perguntar a idade usamos sempre How old + be.",
+              "feedbackWrong": "A pergunta padrão de idade em inglês é How old is your brother?."
+            },
+            {
+              "title": "Complete a data ordinal",
+              "sentence": "The party is on November ___ (3rd).",
+              "pronunciation": "[d]â PÁ[r]-ti íz ón nôu-VÊM-be[r] ___.",
+              "translation": "A festa é no dia 3 de novembro.",
+              "options": [
+                "first",
+                "second",
+                "third"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! 3rd em inglês é third.",
+              "feedbackWrong": "1st = first, 2nd = second e 3rd = third."
+            },
+            {
+              "title": "Escolha a forma natural",
+              "sentence": "I am ___.",
+              "pronunciation": "ái êm ___.",
+              "translation": "Eu tenho vinte anos.",
+              "options": [
+                "twenty years",
+                "twenty years old",
+                "have twenty"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Ou dizemos I am twenty ou a forma completa I am twenty years old.",
+              "feedbackWrong": "Não paramos em twenty years; dizemos I am twenty ou I am twenty years old."
+            }
+          ],
+          "dialogue": {
+            "title": "Aniversário e idade",
+            "audio": "",
+            "lines": [
+              {
+                "en": "When is your birthday, Lucas?",
+                "pronunciation": "uén íz ió[r] BÊ[r][f]-dêi, LÚ-kas?",
+                "translation": "Quando é o seu aniversário, Lucas?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "My birthday is on October third. And your birthday?",
+                "pronunciation": "mái BÊ[r][f]-dêi íz ón ak-TÔU-be[r] [f]ê[r]d. énd ió[r] BÊ[r][f]-dêi?",
+                "translation": "Meu aniversário é em 3 de outubro. E o seu aniversário?",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "It is in July, on July first!",
+                "pronunciation": "ít íz in dju-LÁI, ón dju-LÁI fê[r]st!",
+                "translation": "É em julho, no dia primeiro de julho!",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "How old is your son now?",
+                "pronunciation": "ráu ôu[l]d íz ió[r] sân náu?",
+                "translation": "Quantos anos seu filho tem agora?",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "He is nine years old. His party is on December second.",
+                "pronunciation": "rí íz náin ií[r]z ôu[l]d. ríz PÁ[r]-ti íz ón di-SÊM-be[r] SÉ-kând.",
+                "translation": "Ele tem nove anos. A festa dele é no dia 2 de dezembro.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora sabe os 12 meses do ano e perguntar ou dizer idade e aniversário. Desafio: diga em voz alta quantos anos você tem (usando I am...) e a data do seu aniversário (usando in e on).",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e expressão de idade com be",
+            "Oxford Learner's Dictionaries — verbetes dos meses e números ordinais (first, second, third)",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Michael Swan — Practical English Usage (datas no inglês americano vs britânico)"
           ]
         }
       ]
