@@ -112,3 +112,7 @@ Sempre que houver mudanças na estrutura do projeto — como criação, remoçã
 - **Alimentação Gradual da Fila em Cada Sincronização:** Em cada ciclo de geração/revisão de aulas, o agente reflete sobre o texto produzido, extrai os conceitos-chave que cabem aulas dedicadas e adiciona esses termos à fila oficial em `content/curriculum/concept_queue.json`.
 - **Formato das Micro-Aulas de Conceito da Fila:** Para conceitos da fila que receberem aulas, o formato é direto e conciso: texto explicativo profundo, podcast Clara & Lucas, 3–5 flashcards e 2–4 questões pontuais (sem necessidade de mapas mentais complexos). Conforme cada aula for criada, o termo é marcado como concluído na fila e seu link no app passa a direcionar para a nova aula.
 
+
+## Ordenação pedagógica das aulas (28/12/2026)
+- O campo `order` do `meta.json` é a **posição pedagógica** da aula dentro da matéria (a ordem em que o aluno deve assistir, do início do conteúdo até o final), em passos de 10 — nunca apenas o número do tópico.
+- Depois de gerar/revisar aulas e **antes** de `build_manifest.py`, rode `python3 scripts/order_lessons.py`: ele posiciona as curriculares pela ordem dos tópicos do cronograma (parte 1 → 2 → 3), ancora as legadas logo depois do tema equivalente e aplica as sequências pedagógicas das matérias só legadas. Aula nova sem âncora em matéria mista deve ganhar entrada em `LEGACY_ANCHORS` no script.
