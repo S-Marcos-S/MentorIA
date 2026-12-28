@@ -30,8 +30,8 @@ android {
         applicationId = "com.mentoria.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 51
-        versionName = "0.1.51"
+        versionCode = 52
+        versionName = "0.1.52"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -40,6 +40,9 @@ android {
 
         buildConfigField("String", "GITHUB_REPO", "\"S-Marcos-S/MentorIA\"")
         buildConfigField("String", "CONTENT_BRANCH", "\"$contentBranch\"")
+        buildConfigField("String", "AUTH_BASE_URL", "\"https://mentoria-auth.mentoria-app.workers.dev\"")
+        // Web OAuth client ID from Google Cloud; empty until Marcos registers it.
+        buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"\"")
         buildConfigField("String", "R2_CONTENT_BASE_URL", "\"https://pub-28bcf44565a04f1ab414587bd1333486.r2.dev\"")
     }
 
@@ -115,6 +118,9 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("androidx.credentials:credentials:1.3.0")
+    implementation("androidx.credentials:credentials-play-services-auth:1.3.0")
+    implementation("com.google.android.libraries.identity.googleid:googleid:1.1.1")
 
     implementation("androidx.media3:media3-exoplayer:1.4.1")
     implementation("androidx.media3:media3-common:1.4.1")

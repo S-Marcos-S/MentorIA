@@ -47,6 +47,9 @@ class ProgressStore(
         it.copy(onboardingCompleted = true)
     }
 
+    /** Applies a merged progress state coming from account sync. */
+    suspend fun applyExternal(transform: (UserProgress) -> UserProgress) = update(transform)
+
     suspend fun setThemeMode(mode: ThemeMode) = update { it.copy(themeMode = mode) }
 
     suspend fun setReceiveBetaUpdates(enabled: Boolean) = update { it.copy(receiveBetaUpdates = enabled) }

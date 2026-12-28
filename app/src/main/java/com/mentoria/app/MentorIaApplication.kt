@@ -2,6 +2,7 @@ package com.mentoria.app
 
 import android.app.Application
 import com.mentoria.app.data.audio.LessonAudioController
+import com.mentoria.app.data.auth.AuthRepository
 import com.mentoria.app.data.local.OfflineStorageManager
 import com.mentoria.app.data.local.ProgressStore
 import com.mentoria.app.data.remote.GitHubContentClient
@@ -28,6 +29,7 @@ class AppContainer(application: Application) {
         storage = offlineStorage,
         json = json,
     )
+    val authRepository = AuthRepository(application, progressStore, json)
     val audioController = LessonAudioController(application)
     val updateManager = AppUpdateManager(application, json)
 }

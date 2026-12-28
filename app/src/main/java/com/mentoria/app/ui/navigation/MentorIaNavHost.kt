@@ -58,6 +58,7 @@ import com.mentoria.app.ui.screens.LessonHubScreen
 import com.mentoria.app.ui.screens.OfflineScreen
 import com.mentoria.app.ui.screens.ReviewScreen
 import com.mentoria.app.ui.screens.SettingsScreen
+import com.mentoria.app.ui.screens.auth.AuthScreen
 import com.mentoria.app.ui.screens.SubjectDetailScreen
 import com.mentoria.app.ui.screens.english.EnglishBandScreen
 import com.mentoria.app.ui.screens.english.EnglishChallengeScreen
@@ -78,6 +79,7 @@ import kotlinx.coroutines.launch
 private object Routes {
     const val HOME = "home"
     const val ONBOARDING = "onboarding"
+    const val AUTH = "auth"
     const val PERSONALIZE = "personalize"
     const val TRACK = "track/{pathId}"
     const val REVIEW = "review"
@@ -203,6 +205,9 @@ fun MentorIaNavHost(
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_RESUME) {
                 mainViewModel.syncIfStale()
+                coroutineScope.launch {
+                    runCatching { container.authRepository.syncProgress() }
+                }
             }
         }
         lifecycleOwner.lifecycle.addObserver(observer)
@@ -265,6 +270,14 @@ fun MentorIaNavHost(
                     )
                 }
 
+                composable(route = Routes.AUTH) {
+                    AuthScreen(
+                        auth = container.authRepository,
+                        onDone = { navController.popBackStack() },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
                 composable(
                     route = Routes.HOME,
                 ) {
@@ -307,6 +320,10 @@ fun MentorIaNavHost(
                             )
                             3 -> ProfileScreen(
                                 viewModel = mainViewModel,
+                                auth = container.authRepository,
+                                onOpenAuth = {
+                                    navController.navigate(Routes.AUTH)
+                                },
                                 onRedoOnboarding = {
                                     navController.navigate(Routes.ONBOARDING)
                                 },

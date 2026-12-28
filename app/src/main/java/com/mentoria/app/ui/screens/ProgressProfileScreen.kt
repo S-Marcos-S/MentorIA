@@ -22,6 +22,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.mentoria.app.ui.components.EditorialCard
 import com.mentoria.app.ui.components.studyPathById
+import com.mentoria.app.data.auth.AuthRepository
+import com.mentoria.app.ui.screens.auth.AccountCard
 import com.mentoria.app.ui.viewmodel.MainViewModel
 
 /**
@@ -31,6 +33,8 @@ import com.mentoria.app.ui.viewmodel.MainViewModel
 @Composable
 fun ProfileScreen(
     viewModel: MainViewModel,
+    auth: AuthRepository,
+    onOpenAuth: () -> Unit,
     onRedoOnboarding: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -73,6 +77,11 @@ fun ProfileScreen(
                 overflow = TextOverflow.Ellipsis,
             )
         }
+        AccountCard(
+            auth = auth,
+            onOpenAuth = onOpenAuth,
+            modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 14.dp),
+        )
         EditorialCard(
             modifier = Modifier
                 .fillMaxWidth()

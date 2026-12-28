@@ -1,3 +1,5 @@
-# Novidades da versão 0.1.51
+# Novidades da versão 0.1.52
 
-- A trilha do Inglês ficou com os blocos um pouco mais separados, e os botões e nomes das aulas maiores e mais legíveis.
+- Conta do MentorIA: entre com e-mail ou continue como visitante, sem perder o progresso que já está no aparelho.
+- Com conta, seu progresso sincroniza entre aparelhos.
+- No Perfil você pode sincronizar, sair ou excluir a conta quando quiser.
