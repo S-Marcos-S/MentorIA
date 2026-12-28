@@ -27,11 +27,14 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -73,9 +76,11 @@ import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -98,10 +103,13 @@ import com.mentoria.app.data.model.EnglishWord
 import com.mentoria.app.data.model.englishCefrLevel
 import com.mentoria.app.data.model.englishNextCefrThreshold
 import com.mentoria.app.data.model.masteredWordCount
+import com.mentoria.app.data.model.parseNotedEnglishWords
 import com.mentoria.app.ui.components.EditorialCard
 import com.mentoria.app.ui.screens.GlassBarBottomPadding
 import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 import com.mentoria.app.ui.viewmodel.MainViewModel
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import kotlinx.serialization.json.Json
 
 private val Blue = Color(0xFF2563EB)
@@ -110,6 +118,28 @@ private val Gold = Color(0xFFD9A441)
 private val Purple = Color(0xFF8B5CF6)
 private val Orange = Color(0xFFE07A3F)
 private val Teal = Color(0xFF0E9F8A)
+
+/**
+ * Keeps a text field visible above the keyboard: when it gains focus, the
+ * screen scrolls so the field rises above the IME instead of hiding
+ * behind it. Pair with Modifier.imePadding() on the scrolling container.
+ */
+@Composable
+private fun Modifier.keepVisibleAboveKeyboard(): Modifier {
+    val requester = remember { BringIntoViewRequester() }
+    val scope = rememberCoroutineScope()
+    return this
+        .bringIntoViewRequester(requester)
+        .onFocusChanged { state ->
+            if (state.isFocused) {
+                scope.launch {
+                    // Let the keyboard finish opening, then scroll.
+                    delay(350)
+                    runCatching { requester.bringIntoView() }
+                }
+            }
+        }
+}
 
 @Composable
 fun rememberEnglishCourse(): EnglishCourse {
@@ -327,6 +357,7 @@ fun EnglishHomeScreen(
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
+            .imePadding()
             .background(MaterialTheme.colorScheme.background),
         contentPadding = PaddingValues(
             start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
@@ -496,6 +527,7 @@ fun EnglishBandScreen(
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
+            .imePadding()
             .background(MaterialTheme.colorScheme.background),
         contentPadding = PaddingValues(
             start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
@@ -655,6 +687,7 @@ fun EnglishLevelMapScreen(
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
+            .imePadding()
             .background(MaterialTheme.colorScheme.background),
         contentPadding = PaddingValues(
             start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
@@ -963,6 +996,7 @@ fun EnglishLessonScreen(
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
+            .imePadding()
             .background(MaterialTheme.colorScheme.background),
         contentPadding = PaddingValues(
             start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
@@ -1374,6 +1408,7 @@ fun EnglishChallengeScreen(
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
+            .imePadding()
             .background(MaterialTheme.colorScheme.background),
         contentPadding = PaddingValues(
             start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
@@ -1408,7 +1443,9 @@ fun EnglishChallengeScreen(
                 OutlinedTextField(
                     value = answer,
                     onValueChange = { answer = it },
-                    modifier = Modifier.fillMaxWidth(),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .keepVisibleAboveKeyboard(),
                     minLines = 3,
                     placeholder = { Text("Hello! My name is...") },
                 )
@@ -1568,8 +1605,8 @@ fun EnglishPodcastScreen(
     modifier: Modifier = Modifier,
 ) {
     val course = rememberEnglishCourse()
-    val node = course.levels.firstOrNull { it.number == levelNumber }
-        ?.nodes?.firstOrNull { it.id == nodeId }
+    val level = course.levels.firstOrNull { it.number == levelNumber }
+    val node = level?.nodes?.firstOrNull { it.id == nodeId }
     val podcast = node?.podcast
     var understood by remember { mutableIntStateOf(-1) }
     var hardest by remember { mutableStateOf("") }
@@ -1578,6 +1615,7 @@ fun EnglishPodcastScreen(
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
+            .imePadding()
             .background(MaterialTheme.colorScheme.background),
         contentPadding = PaddingValues(
             start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
@@ -1650,9 +1688,11 @@ fun EnglishPodcastScreen(
                     OutlinedTextField(
                         value = hardest,
                         onValueChange = { hardest = it },
-                        modifier = Modifier.fillMaxWidth(),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .keepVisibleAboveKeyboard(),
                         label = { Text("Palavras mais difíceis") },
-                        placeholder = { Text("Separe por vírgula") },
+                        placeholder = { Text("Vírgula, espaço ou ponto") },
                     )
                     Spacer(Modifier.height(14.dp))
                     if (!sawTranslation) {
@@ -1676,8 +1716,13 @@ fun EnglishPodcastScreen(
                                 com.mentoria.app.data.model.EnglishPodcastReport(
                                     nodeId = nodeId,
                                     understoodScore = understood,
-                                    hardestWords = hardest.split(",")
-                                        .map { it.trim() }.filter { it.isNotEmpty() },
+                                    hardestWords = parseNotedEnglishWords(
+                                        input = hardest,
+                                        knownWords = level?.lessons.orEmpty()
+                                            .flatMap { it.words },
+                                        extraKnownTexts = podcast.transcript
+                                            .map { it.word },
+                                    ).words,
                                     sawTranslation = sawTranslation,
                                     reportedAtMillis = System.currentTimeMillis(),
                                 ),
@@ -1725,7 +1770,7 @@ fun EnglishDictationScreen(
     var revealed by remember { mutableStateOf(false) }
     var wrongWordsText by remember { mutableStateOf("") }
     var finished by remember { mutableStateOf(false) }
-    var savedCount by remember { mutableIntStateOf(0) }
+    var savedWords by remember { mutableStateOf<List<String>>(emptyList()) }
 
     // Full player over the bundled dictation audio.
     val player = remember(dictation?.audio) {
@@ -1813,6 +1858,7 @@ fun EnglishDictationScreen(
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
+            .imePadding()
             .background(MaterialTheme.colorScheme.background),
         contentPadding = PaddingValues(
             start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
@@ -2016,47 +2062,38 @@ fun EnglishDictationScreen(
                         OutlinedTextField(
                             value = wrongWordsText,
                             onValueChange = { wrongWordsText = it },
-                            modifier = Modifier.fillMaxWidth(),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .keepVisibleAboveKeyboard(),
                             label = { Text("Palavras que eu errei") },
-                            placeholder = { Text("Separe por vírgula") },
+                            placeholder = { Text("Vírgula, espaço ou ponto") },
                             enabled = !finished,
                         )
                         Spacer(Modifier.height(14.dp))
                         if (!finished) {
                             Button(
                                 onClick = {
-                                    val wrongWords = wrongWordsText
-                                        .split(",", ";", "\n")
-                                        .map { it.trim() }
-                                        .filter { it.isNotEmpty() }
-                                    // Match noted words to the level vocabulary
-                                    // so they enter the individual bank.
-                                    val byText = mutableMapOf<String, String>()
-                                    level?.lessons.orEmpty().forEach { lesson ->
-                                        lesson.words.forEach { word ->
-                                            byText[word.en.lowercase()] = word.id
-                                            word.en.lowercase()
-                                                .split(" ")
-                                                .forEach { token ->
-                                                    byText.putIfAbsent(token, word.id)
-                                                }
-                                        }
-                                    }
-                                    val wrongWordIds = wrongWords.mapNotNull { noted ->
-                                        byText[noted.lowercase()
-                                            .replace(Regex("[^a-z ]"), "").trim()]
-                                    }.distinct()
-                                    savedCount = wrongWords.size
+                                    // Robust parsing: commas, spaces, periods
+                                    // or line breaks separate words, and a
+                                    // misspelling still matches the known
+                                    // word, which is saved in correct form.
+                                    val parsed = parseNotedEnglishWords(
+                                        input = wrongWordsText,
+                                        knownWords = level?.lessons.orEmpty()
+                                            .flatMap { it.words },
+                                        extraKnownTexts = listOf(dictation.transcript),
+                                    )
+                                    savedWords = parsed.words
                                     viewModel.recordEnglishDictationReport(
                                         com.mentoria.app.data.model
                                             .EnglishDictationReport(
                                                 nodeId = nodeId,
-                                                wrongWords = wrongWords,
+                                                wrongWords = parsed.words,
                                                 sawTranscript = true,
                                                 reportedAtMillis =
                                                     System.currentTimeMillis(),
                                             ),
-                                        wrongWordIds,
+                                        parsed.wordIds,
                                     )
                                     finished = true
                                 },
@@ -2066,9 +2103,9 @@ fun EnglishDictationScreen(
                             }
                         } else {
                             Text(
-                                if (savedCount > 0) {
-                                    "Ditado concluído. Suas $savedCount palavra(s) " +
-                                        "ficaram salvas como dificuldade de escrita."
+                                if (savedWords.isNotEmpty()) {
+                                    "Ditado concluído. Salvas como dificuldade " +
+                                        "de escrita: ${savedWords.joinToString(", ")}."
                                 } else {
                                     "Ditado concluído. Nenhuma palavra errada — ótimo!"
                                 },

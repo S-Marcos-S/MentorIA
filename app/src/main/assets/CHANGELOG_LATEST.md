@@ -1,4 +1,4 @@
-# Novidades da versão 0.1.33
+# Novidades da versão 0.1.34
 
-- Novo desafio de escrita na trilha de Inglês: ouça o ditado com player completo (pausar, voltar e avançar 5 segundos, velocidade), escreva no caderno e depois confira com a transcrição.
-- As palavras que você errar no ditado ficam salvas como dificuldade de escrita e voltam nas suas revisões.
+- Correção no desafio de escrita: ao tocar no campo das palavras erradas, a tela agora sobe e o campo fica visível acima do teclado.
+- As palavras anotadas são reconhecidas separadas por vírgula, espaço ou ponto — e mesmo escritas com erro de grafia, o app identifica a palavra certa e salva a forma correta nas suas revisões.

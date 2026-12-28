@@ -183,3 +183,154 @@ fun englishNextCefrThreshold(masteredWords: Int): Int = when {
 
 fun EnglishProgress.masteredWordCount(): Int =
     words.values.count { it.correctCount >= 2 && it.correctCount > it.wrongCount }
+
+/** Result of parsing words the student noted by hand (dictation/podcast). */
+data class ParsedNotedWords(
+    /** Canonical known words for matches; unmatched words kept as written. */
+    val words: List<String> = emptyList(),
+    /** Bank ids of the matched known words, deduplicated. */
+    val wordIds: List<String> = emptyList(),
+)
+
+private fun normalizeNotedWord(text: String): String {
+    val decomposed = java.text.Normalizer.normalize(
+        text.lowercase().trim(),
+        java.text.Normalizer.Form.NFD,
+    )
+    return decomposed
+        .replace(Regex("\\p{Mn}+"), "")
+        .replace("'", "")
+        .replace(Regex("[^a-z ]"), " ")
+        .replace(Regex("\\s+"), " ")
+        .trim()
+}
+
+/** Comparison key that forgives doubled letters and common sound spellings. */
+private fun notedWordKey(text: String): String =
+    normalizeNotedWord(text)
+        .replace("ph", "f")
+        .replace("ck", "k")
+        .replace(Regex("(.)\\1+"), "$1")
+
+private fun levenshtein(a: String, b: String): Int {
+    if (a == b) return 0
+    if (a.isEmpty()) return b.length
+    if (b.isEmpty()) return a.length
+    var previous = IntArray(b.length + 1) { it }
+    for (i in 1..a.length) {
+        val current = IntArray(b.length + 1)
+        current[0] = i
+        for (j in 1..b.length) {
+            val cost = if (a[i - 1] == b[j - 1]) 0 else 1
+            current[j] = minOf(
+                previous[j] + 1,
+                current[j - 1] + 1,
+                previous[j - 1] + cost,
+            )
+        }
+        previous = current
+    }
+    return previous[b.length]
+}
+
+/**
+ * Parses free-form noted words: separators may be commas, spaces, periods,
+ * semicolons or line breaks, mixed freely. A misspelled word still matches
+ * the known vocabulary (dictation/transcript words and the level bank) by
+ * approximate matching, and the correct word is saved. Words matching
+ * nothing known are kept exactly as written, never silently dropped.
+ */
+fun parseNotedEnglishWords(
+    input: String,
+    knownWords: List<EnglishWord>,
+    extraKnownTexts: List<String> = emptyList(),
+): ParsedNotedWords {
+    // Candidate texts: full expressions and their tokens, plus extra texts
+    // (e.g. every word of the dictation transcript).
+    data class Candidate(val text: String, val wordId: String?)
+
+    val candidates = mutableListOf<Candidate>()
+    knownWords.forEach { word ->
+        candidates += Candidate(word.en, word.id)
+        word.en.split(" ").filter { it.isNotBlank() }
+            .forEach { token -> candidates += Candidate(token, word.id) }
+    }
+    extraKnownTexts.forEach { text ->
+        normalizeNotedWord(text).split(" ").filter { it.isNotBlank() }
+            .forEach { token -> candidates += Candidate(token, null) }
+    }
+    val distinctCandidates = candidates
+        .distinctBy { normalizeNotedWord(it.text) to it.wordId }
+
+    fun match(noted: String): Candidate? {
+        val normalized = normalizeNotedWord(noted)
+        if (normalized.isEmpty()) return null
+        distinctCandidates.firstOrNull {
+            normalizeNotedWord(it.text) == normalized
+        }?.let { return it }
+        val key = notedWordKey(noted)
+        distinctCandidates.firstOrNull { notedWordKey(it.text) == key }
+            ?.let { return it }
+        val maxDistance = when {
+            key.length <= 4 -> 1
+            key.length <= 7 -> 2
+            else -> 3
+        }
+        val scored = distinctCandidates
+            .map { candidate ->
+                candidate to levenshtein(key, notedWordKey(candidate.text))
+            }
+            .filter { (_, distance) -> distance in 1..maxDistance }
+            .sortedWith(
+                compareBy<Pair<Candidate, Int>> { it.second }
+                    .thenByDescending {
+                        key.commonPrefixWith(notedWordKey(it.first.text)).length
+                    },
+            )
+        val best = scored.firstOrNull() ?: return null
+        // Ambiguous: another different word is just as close. Keep the
+        // student's own spelling instead of guessing wrong.
+        val rival = scored.getOrNull(1)
+        if (rival != null && rival.second == best.second &&
+            normalizeNotedWord(rival.first.text) !=
+            normalizeNotedWord(best.first.text) &&
+            key.commonPrefixWith(notedWordKey(rival.first.text)).length >=
+            key.commonPrefixWith(notedWordKey(best.first.text)).length
+        ) {
+            return null
+        }
+        return best.first
+    }
+
+    val words = mutableListOf<String>()
+    val wordIds = mutableListOf<String>()
+    fun add(noted: String) {
+        val trimmed = noted.trim().trim('.', ',', ';', '!', '?')
+        if (trimmed.isEmpty()) return
+        val matched = match(trimmed)
+        val saved = matched?.text?.lowercase() ?: trimmed
+        if (words.none { normalizeNotedWord(it) == normalizeNotedWord(saved) }) {
+            words += saved
+        }
+        matched?.wordId?.let { if (it !in wordIds) wordIds += it }
+    }
+
+    // Chunks separated by punctuation/line breaks may be whole expressions
+    // ("thank you"); otherwise each space-separated token is one word.
+    input.split(Regex("[,;.!?\\n\\r•/|]+")).forEach { chunk ->
+        val trimmed = chunk.trim()
+        if (trimmed.isEmpty()) return@forEach
+        val wholeMatch = match(trimmed)
+        if (wholeMatch != null && trimmed.contains(" ") &&
+            kotlin.math.abs(
+                normalizeNotedWord(wholeMatch.text).length -
+                    normalizeNotedWord(trimmed).length,
+            ) <= 2
+        ) {
+            add(trimmed)
+        } else {
+            trimmed.split(Regex("\\s+")).forEach { token -> add(token) }
+        }
+    }
+    return ParsedNotedWords(words = words, wordIds = wordIds)
+}
