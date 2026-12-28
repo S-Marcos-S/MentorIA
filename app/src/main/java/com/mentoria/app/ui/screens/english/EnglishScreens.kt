@@ -615,11 +615,7 @@ private fun NodeCircle(
         "challenge" -> Triple(Gold, Icons.Rounded.EmojiEvents, 64.dp)
         else -> Triple(Blue, Icons.AutoMirrored.Rounded.MenuBook, 64.dp)
     }
-    val bg = when {
-        completed -> color
-        isNext -> color
-        else -> MentorIaThemeDefaults.extended.cardBorder
-    }
+    val bg = if (completed || isNext) color else color.copy(alpha = 0.35f)
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier.width(128.dp),
@@ -792,37 +788,23 @@ fun EnglishLevelMapScreen(
                 }
             }
         }
-        item(key = "legend") {
-            Column {
-                FlowRow(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(14.dp),
-                    verticalArrangement = Arrangement.spacedBy(6.dp),
-                ) {
-                    LegendDot(Blue, "Aula")
-                    LegendDot(Purple, "Minigame")
-                    LegendDot(Orange, "Escrita")
-                    LegendDot(Teal, "Podcast")
-                    LegendDot(Gold, "Desafio")
-                }
-                Spacer(Modifier.height(10.dp))
-                LinearProgressIndicator(
-                    progress = {
-                        if (level == null || level.nodes.isEmpty()) {
-                            0f
-                        } else {
-                            doneCount.toFloat() / level.nodes.size
-                        }
-                    },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(5.dp)
-                        .clip(CircleShape),
-                    color = BlueLight,
-                    trackColor = MentorIaThemeDefaults.extended.cardBorder,
-                    strokeCap = StrokeCap.Round,
-                )
-            }
+        item(key = "progress") {
+            LinearProgressIndicator(
+                progress = {
+                    if (level == null || level.nodes.isEmpty()) {
+                        0f
+                    } else {
+                        doneCount.toFloat() / level.nodes.size
+                    }
+                },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(5.dp)
+                    .clip(CircleShape),
+                color = BlueLight,
+                trackColor = MentorIaThemeDefaults.extended.cardBorder,
+                strokeCap = StrokeCap.Round,
+            )
         }
         item(key = "header") {
             EnglishHeader(
@@ -834,25 +816,6 @@ fun EnglishLevelMapScreen(
     }
 }
 
-@Composable
-private fun LegendDot(color: Color, label: String) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(
-            Modifier
-                .size(10.dp)
-                .clip(CircleShape)
-                .background(color),
-        )
-        Spacer(Modifier.width(5.dp))
-        Text(
-            label,
-            style = MaterialTheme.typography.labelMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            maxLines = 1,
-            softWrap = false,
-        )
-    }
-}
 
 private fun normalizeSpoken(text: String): String =
     text.lowercase().replace(Regex("[^a-z0-9 ]"), "").replace(Regex("\\s+"), " ").trim()
