@@ -1,3 +1,4 @@
-# Novidades da versão 0.1.68
+# Novidades da versão 0.1.69
 
-- **Correção de fechamento inesperado**: tocar em um bloco ainda bloqueado da trilha de inglês não fecha mais o aplicativo; agora ele avisa qual bloco concluir primeiro. Os players de ditado e escuta também ficaram protegidos contra estados inválidos de áudio.
+- **Perfil completo**: tela nova para conta conectada e para visitante, conforme o desenho aprovado.
+- **Texto completo no card de sincronização**: "Progresso salvo" e o estado da sincronização não aparecem mais cortados.

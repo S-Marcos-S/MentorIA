@@ -365,13 +365,13 @@ fun ProfileScreen(
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(18.dp),
+                        .padding(16.dp),
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(14.dp),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
                     Box(
                         modifier = Modifier
-                            .size(48.dp)
+                            .size(44.dp)
                             .clip(RoundedCornerShape(14.dp))
                             .background(extended.subtleSurface),
                         contentAlignment = Alignment.Center,
@@ -399,8 +399,7 @@ fun ProfileScreen(
                             },
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onBackground,
-                            maxLines = 1,
-                            softWrap = false,
+                            maxLines = 2,
                         )
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
@@ -423,8 +422,7 @@ fun ProfileScreen(
                                 },
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
+                                maxLines = 2,
                             )
                         }
                     }
@@ -440,6 +438,10 @@ fun ProfileScreen(
                         SingleLinePill(
                             label = if (busy) "Sincronizando" else "Sincronizar agora",
                             selected = false,
+                            paddingValues = PaddingValues(
+                                horizontal = 10.dp,
+                                vertical = 8.dp,
+                            ),
                             onClick = {
                                 if (!busy) {
                                     busy = true
