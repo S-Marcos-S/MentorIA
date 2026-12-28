@@ -1,119 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Análise combinatória — arranjo",
-    "question": "Seis finalistas disputam os três lugares de um pódio, sem empates, e cada finalista pode ocupar no máximo um lugar. Considerando que trocar dois finalistas de lugar no pódio gera uma classificação diferente, quantas classificações distintas são possíveis para os três primeiros lugares?",
+    "topic": "Princípio fundamental da contagem",
+    "difficulty": "facil",
+    "question": "Um restaurante oferece 3 opções de entrada, 4 opções de prato principal e 2 opções de sobremesa. Um cliente monta uma refeição escolhendo uma entrada, um prato principal e uma sobremesa. Quantas refeições completas diferentes podem ser montadas?",
     "options": [
-      "20 classificações distintas.",
-      "216 classificações distintas.",
-      "120 classificações distintas.",
-      "720 classificações distintas."
+      "24 refeições diferentes.",
+      "9 refeições diferentes.",
+      "12 refeições diferentes.",
+      "18 refeições diferentes.",
+      "36 refeições diferentes."
     ],
-    "answerIndex": 2,
-    "explanation": "Como a ordem dos três primeiros importa, trata-se de arranjo: A6,3 = 6!/(6-3)! = 6×5×4 = 120. As 20 classificações correspondem à combinação C6,3, que apenas escolhe os três finalistas e ignora a ordem entre eles no pódio."
+    "answerIndex": 0,
+    "explanation": "Pelo princípio fundamental da contagem, multiplicam-se as possibilidades de cada etapa: 3 × 4 × 2 = 24. A alternativa 9 soma as opções (3 + 4 + 2), o que valeria para uma escolha exclusiva, não para etapas sucessivas. As alternativas 12 e 18 multiplicam apenas duas das três etapas, esquecendo uma delas. A alternativa 36 não corresponde a nenhuma combinação correta dos valores dados."
   },
   {
     "id": "q-2",
-    "topic": "Proporcionalidade — regra de três composta",
-    "question": "Trabalhando nas mesmas condições, 5 operários montam 240 computadores em 4 dias. Quantos computadores 4 operários montarão em 6 dias?",
+    "topic": "Permutação simples",
+    "difficulty": "facil",
+    "question": "Cinco livros distintos serão organizados lado a lado em uma prateleira. De quantas maneiras diferentes esses livros podem ser ordenados?",
     "options": [
-      "200 computadores.",
-      "288 computadores.",
-      "128 computadores.",
-      "450 computadores."
+      "25 maneiras.",
+      "120 maneiras.",
+      "60 maneiras.",
+      "20 maneiras.",
+      "5 maneiras."
     ],
     "answerIndex": 1,
-    "explanation": "A produção é diretamente proporcional ao número de operários e ao número de dias: 240×(4/5)×(6/4) = 288. Os 450 computadores resultam de inverter a razão dos operários, como se a redução de 5 para 4 operários aumentasse a produção."
+    "explanation": "Ordenar todos os 5 livros distintos é uma permutação simples: 5! = 5 × 4 × 3 × 2 × 1 = 120. A alternativa 25 seria 5 × 5, sem reduzir as opções a cada posição. A alternativa 60 é metade do total, sem justificativa. As alternativas 20 e 5 tratam a contagem como soma ou como o próprio número de livros, ignorando as ordenações."
   },
   {
     "id": "q-3",
-    "topic": "Probabilidade condicional",
-    "question": "De um baralho de 52 cartas, retira-se uma carta e sabe-se que ela é de ouro. Qual é a probabilidade de ela ser um Ás, e por que esse valor difere da probabilidade de retirar, sem essa informação, justamente o Ás de ouro?",
+    "topic": "Probabilidade clássica",
+    "difficulty": "facil",
+    "question": "No lançamento de um dado honesto de seis faces, numeradas de 1 a 6, qual é a probabilidade de sair um número par?",
     "options": [
-      "13/52, pois basta considerar a probabilidade de sair uma carta de ouro.",
-      "1/52, pois a informação de ser ouro não altera o espaço amostral de 52 cartas.",
-      "12/13, pois restam 12 cartas de ouro que não são Ás entre as 13 de ouro.",
-      "1/13, pois, restrito às 13 cartas de ouro, há apenas 1 Ás entre elas."
+      "1/6.",
+      "1/3.",
+      "1/2.",
+      "2/3.",
+      "5/6."
+    ],
+    "answerIndex": 2,
+    "explanation": "Os casos favoráveis são 2, 4 e 6, ou seja, 3 casos em um espaço amostral de 6 resultados equiprováveis: P = 3/6 = 1/2. A alternativa 1/6 seria a probabilidade de uma face específica. A alternativa 1/3 contaria apenas 2 casos favoráveis. A alternativa 2/3 contaria 4 casos, e 5/6 corresponderia a quase todos os resultados, o que não ocorre."
+  },
+  {
+    "id": "q-4",
+    "topic": "Proporcionalidade direta e regra de três",
+    "difficulty": "facil",
+    "question": "Quatro cadernos iguais custam R$ 60,00. Mantido o preço unitário, quanto custam sete desses cadernos?",
+    "options": [
+      "R$ 84,00.",
+      "R$ 96,00.",
+      "R$ 100,00.",
+      "R$ 105,00.",
+      "R$ 120,00."
     ],
     "answerIndex": 3,
-    "explanation": "Pela probabilidade condicional, P(Ás|ouro) = P(Ás e ouro)/P(ouro) = (1/52)/(13/52) = 1/13. O valor 1/52 é a probabilidade conjunta de sair o Ás de ouro sem condicionamento; saber que a carta é de ouro reduz o espaço considerado às 13 cartas desse naipe."
+    "explanation": "Quantidade e preço são diretamente proporcionais. Cada caderno custa 60 / 4 = 15 reais, logo 7 cadernos custam 7 × 15 = 105 reais; pela regra de três, 4/7 = 60/x, donde x = 105. As alternativas 84, 96 e 100 não mantêm o preço unitário de 15 reais, e 120 reais corresponderia a 8 cadernos, o dobro da quantidade inicial."
   },
   {
-    "id": "q-1-fl-1ez",
-    "topic": "PFC com restrições sobrepostas",
-    "question": "Considere os números pares de três algarismos distintos, maiores que 700. Um candidato calculou 3·8·5 = 120, atribuindo 3 opções à centena, 8 à dezena e 5 à unidade. Qual é o diagnóstico correto desse cálculo e o total de números?",
+    "id": "q-5",
+    "topic": "Arranjo simples",
+    "difficulty": "medio",
+    "question": "Oito atletas disputam uma corrida sem empates. Considerando apenas os três primeiros lugares do pódio, em que trocar dois atletas de lugar gera uma classificação diferente, quantas classificações distintas são possíveis?",
     "options": [
-      "O cálculo falha porque o 8 pode estar na centena ou na unidade; separando conforme o número termine ou não em 8, há 112 números.",
-      "O cálculo falha porque o zero não pode ocupar a unidade de um número de três algarismos; excluindo o zero dessa posição, há 88 números.",
-      "O cálculo está correto, pois as escolhas da centena, da dezena e da unidade são independentes; há 120 números.",
-      "O cálculo falha porque um número maior que 700 não pode começar por 7; restringindo a centena a 8 ou 9, há 72 números."
+      "56 classificações.",
+      "120 classificações.",
+      "210 classificações.",
+      "512 classificações.",
+      "336 classificações."
+    ],
+    "answerIndex": 4,
+    "explanation": "Como a ordem dos três primeiros importa, trata-se de arranjo: A(8,3) = 8 × 7 × 6 = 336. A alternativa 56 é a combinação C(8,3), que apenas escolhe os três atletas e ignora a ordem no pódio. A alternativa 120 usaria apenas parte dos fatores ou outro total de atletas. A alternativa 210 também não reproduz o produto correto, e 512 seria 8 × 8 × 8, permitindo repetição de atletas, o que a corrida não admite."
+  },
+  {
+    "id": "q-6",
+    "topic": "Combinação simples",
+    "difficulty": "medio",
+    "question": "Uma comissão de 3 pessoas será formada a partir de um grupo de 10 funcionários, sem cargos diferenciados entre os membros. Quantas comissões diferentes podem ser formadas?",
+    "options": [
+      "120 comissões.",
+      "720 comissões.",
+      "30 comissões.",
+      "240 comissões.",
+      "90 comissões."
     ],
     "answerIndex": 0,
-    "explanation": "Terminando em 8, há 2 opções para a centena (7 ou 9) e 8 para a dezena: 16 números. Não terminando em 8, há 4 opções para a unidade, 3 para a centena e 8 para a dezena: 96 números, totalizando 112. O 120 supõe sempre 5 unidades pares disponíveis, mas, se a centena for 8, restam apenas 4."
+    "explanation": "Sem cargos diferenciados, a ordem de escolha não importa: é combinação, C(10,3) = 10! / (3! × 7!) = (10 × 9 × 8) / 6 = 120. A alternativa 720 é o arranjo A(10,3), que contaria cada comissão 6 vezes, uma para cada ordem. As alternativas 30 e 90 multiplicam ou somam valores sem a estrutura da combinação, e 240 é o dobro do resultado correto."
   },
   {
-    "id": "q-2-fl-1ez",
-    "topic": "Combinação e caso complementar",
-    "question": "Em uma escola há 6 professores de matemática e 4 de física. Quantas comissões de 5 professores podem ser formadas com pelo menos um professor de física?",
+    "id": "q-7",
+    "topic": "Permutação com repetição",
+    "difficulty": "medio",
+    "question": "Quantos anagramas distintos podem ser formados com as letras da palavra BANANA, usando todas as letras?",
     "options": [
-      "60 comissões",
-      "252 comissões",
-      "246 comissões",
-      "126 comissões"
-    ],
-    "answerIndex": 2,
-    "explanation": "Sem restrição há C(10,5) = 252 comissões; as formadas só por matemáticos são C(6,5) = 6, logo restam 252 − 6 = 246. O valor 126 contaria apenas as comissões com um físico previamente fixado, e não aquelas com qualquer um dos quatro físicos."
-  },
-  {
-    "id": "q-3-fl-1ez",
-    "topic": "Combinação com repetição (pau-bola)",
-    "question": "Considere apenas quantos carrinhos ficam de cada cor. Situação I: 10 carrinhos serão pintados de verde, vermelho, azul e branco, com pelo menos 1 de cada cor. Situação II: 4 carrinhos já estão pintados, um de cada uma dessas cores, e os 6 restantes serão pintados com essas cores, sem obrigação de usar todas. Quais são, respectivamente, os números de distribuições possíveis?",
-    "options": [
-      "286 e 84",
-      "84 e 10",
-      "84 e 84",
-      "504 e 504"
-    ],
-    "answerIndex": 2,
-    "explanation": "Na situação I, reservar 1 carrinho de cada cor deixa 6 para distribuir entre as 4 cores; com 6 bolas e 3 barras, são 9!/(6!·3!) = 84 distribuições. Na situação II, distribuem-se diretamente os 6 restantes entre as 4 cores, o que leva à mesma conta e a 84. O par 286 e 84 é tentador, mas 286 ignora a exigência de pelo menos 1 de cada cor na situação I."
-  },
-  {
-    "id": "q-1-fl-14s",
-    "topic": "Etapas consecutivas",
-    "question": "Considere duas retiradas sem reposição. I: de uma urna com 10 bolas, 5 pretas, saem duas pretas consecutivas. II: entre os números de 1 a 50, o 13 sai somente na segunda jogada. Qual é o par (I, II) de probabilidades?",
-    "options": [
-      "I = 1/5 e II = 1/50.",
-      "I = 2/9 e II = 1/50.",
-      "I = 1/4 e II = 1/49.",
-      "I = 2/9 e II = 49/2500."
+      "720 anagramas.",
+      "60 anagramas.",
+      "120 anagramas.",
+      "30 anagramas.",
+      "180 anagramas."
     ],
     "answerIndex": 1,
-    "explanation": "Na urna, após uma preta restam 4 pretas em 9 bolas, logo 5/10 · 4/9 = 2/9; para o 13 sair só na segunda, é preciso não sair na primeira e sair na segunda: 49/50 · 1/49 = 1/50. O par com 49/2500 é tentador porque acerta a urna, mas mantém 50 no denominador da segunda jogada, ignorando o número já retirado."
+    "explanation": "BANANA tem 6 letras, com a letra A repetida 3 vezes e a letra N repetida 2 vezes. Pela permutação com repetição: 6! / (3! × 2!) = 720 / 12 = 60. A alternativa 720 é 6!, ignorando as repetições. A alternativa 120 divide apenas por 3! ou apenas por 2! de forma incompleta, 30 divide a mais, e 180 não corresponde a nenhuma divisão correta pelos fatoriais das repetições."
   },
   {
-    "id": "q-2-fl-14s",
-    "topic": "Cenários complementares",
-    "question": "Em determinado dia, a probabilidade de chover é de 30%. Uma pessoa tem probabilidade 1/2 de se atrasar se chover e 1/4 de se atrasar se não chover. Qual é a probabilidade de ela se atrasar nesse dia?",
+    "id": "q-8",
+    "topic": "Probabilidade do evento complementar",
+    "difficulty": "dificil",
+    "question": "Uma urna contém 4 bolas brancas e 6 bolas pretas. Retiram-se duas bolas ao acaso, sem reposição. Qual é a probabilidade de sair pelo menos uma bola branca?",
     "options": [
-      "3/20, obtido por 30% · 1/2, considerando o cenário de chuva.",
-      "13/40, obtido por 30% · 1/2 + 70% · 1/4, reunindo os dois cenários.",
-      "7/40, obtido por 70% · 1/4, considerando o cenário sem chuva.",
-      "3/8, obtido por (1/2 + 1/4)/2, reunindo os dois cenários."
+      "1/3.",
+      "4/15.",
+      "2/3.",
+      "3/5.",
+      "8/15."
     ],
-    "answerIndex": 1,
-    "explanation": "O atraso pode ocorrer com chuva ou sem chuva, por isso somam-se os cenários ponderados: 30% · 1/2 + 70% · 1/4 = 13/40. O valor 3/20 é tentador, mas conta apenas o cenário de chuva e esquece os 70% de não chover; já 3/8 usa média simples e ignora esses pesos."
+    "answerIndex": 2,
+    "explanation": "Pelo evento complementar, calcula-se a probabilidade de nenhuma branca sair: os pares possíveis são C(10,2) = 45 e os pares só com pretas são C(6,2) = 15, logo P(nenhuma branca) = 15/45 = 1/3 e P(pelo menos uma branca) = 1 − 1/3 = 2/3. A alternativa 1/3 é justamente a probabilidade complementar, não a pedida. A alternativa 3/5 seria a chance de uma única retirada ser preta. As alternativas 4/15 e 8/15 não correspondem à contagem correta dos pares."
   },
   {
-    "id": "q-3-fl-14s",
-    "topic": "Permutação das ordens",
-    "question": "Suponha que, em cada nascimento, de forma independente, menino e menina tenham probabilidade 1/2. Para um casal com 5 filhos, qual é a probabilidade de nascerem exatamente 2 meninos e 3 meninas, em qualquer ordem?",
+    "id": "q-9",
+    "topic": "Probabilidade condicional",
+    "difficulty": "dificil",
+    "question": "Em uma turma de 100 alunos, 60 estudam Matemática, 40 estudam Física e 25 estudam as duas disciplinas. Escolhendo ao acaso um aluno que estuda Física, qual é a probabilidade de que ele também estude Matemática?",
     "options": [
-      "5/16, pois há 10 ordens possíveis, cada uma com probabilidade 1/32.",
-      "5/32, pois há 5 ordens possíveis, cada uma com probabilidade 1/32.",
-      "1/32, pois basta a ordem HHMMM, com probabilidade 1/32.",
-      "3/8, pois há 12 ordens possíveis, cada uma com probabilidade 1/32."
+      "1/4.",
+      "3/5.",
+      "2/5.",
+      "5/8.",
+      "3/8."
+    ],
+    "answerIndex": 3,
+    "explanation": "Na probabilidade condicional, o universo se restringe aos 40 alunos que estudam Física, dos quais 25 também estudam Matemática: P = 25/40 = 5/8. A alternativa 1/4 divide 25 pelo total de 100 alunos, ignorando a condição. A alternativa 3/5 é a proporção de quem estuda Matemática na turma inteira. As alternativas 2/5 e 3/8 usam numeradores ou denominadores trocados e não representam a interseção dentro do grupo de Física."
+  },
+  {
+    "id": "q-10",
+    "topic": "Probabilidade da união de eventos",
+    "difficulty": "medio",
+    "question": "Retira-se uma carta ao acaso de um baralho comum de 52 cartas. Qual é a probabilidade de a carta ser um rei ou uma carta de copas?",
+    "options": [
+      "17/52.",
+      "1/4.",
+      "5/13.",
+      "1/13.",
+      "4/13."
+    ],
+    "answerIndex": 4,
+    "explanation": "Há 4 reis e 13 cartas de copas, mas o rei de copas pertence aos dois grupos e não pode ser contado duas vezes: casos favoráveis = 4 + 13 − 1 = 16, logo P = 16/52 = 4/13. A alternativa 17/52 soma 4 + 13 sem subtrair a interseção. A alternativa 1/4 é apenas a probabilidade de sair copas. A alternativa 5/13 infla os casos favoráveis, e 1/13 é somente a probabilidade de sair um rei."
+  },
+  {
+    "id": "q-11",
+    "topic": "Permutação circular com restrição",
+    "difficulty": "dificil",
+    "question": "Seis pessoas, entre elas um casal, sentam-se em volta de uma mesa redonda. De quantas maneiras elas podem se sentar de modo que o casal fique lado a lado?",
+    "options": [
+      "48 maneiras.",
+      "120 maneiras.",
+      "240 maneiras.",
+      "60 maneiras.",
+      "24 maneiras."
     ],
     "answerIndex": 0,
-    "explanation": "Uma sequência específica, como HHMMM, tem probabilidade (1/2)^5 = 1/32, e há 10 ordens com 2 meninos e 3 meninas, totalizando 10/32 = 5/16. O valor 1/32 é tentador porque calcula uma única ordem e ignora as demais, como HMHMM e MMMHH."
+    "explanation": "Trata-se o casal como um único bloco: restam 5 elementos para arranjar em círculo, o que dá (5 − 1)! = 24 disposições, e dentro do bloco o casal pode trocar de lugar de 2! = 2 maneiras, totalizando 24 × 2 = 48. A alternativa 120 é (6 − 1)!, o total sem a restrição de ficarem juntos. A alternativa 24 esquece a troca interna do casal. As alternativas 240 e 60 não aplicam corretamente a permutação circular com o bloco."
+  },
+  {
+    "id": "q-12",
+    "topic": "Regra de três composta",
+    "difficulty": "dificil",
+    "question": "Quatro máquinas, trabalhando 6 horas por dia durante 5 dias, produzem 1.200 peças. Mantido o mesmo ritmo, em quantos dias 6 máquinas, trabalhando 8 horas por dia, produzem 2.400 peças?",
+    "options": [
+      "8 dias.",
+      "6 dias.",
+      "5 dias.",
+      "4 dias.",
+      "10 dias."
+    ],
+    "answerIndex": 2,
+    "explanation": "A taxa de produção é 1.200 / (4 × 6 × 5) = 10 peças por máquina em cada hora. Com 6 máquinas a 8 horas por dia, produzem-se 6 × 8 × 10 = 480 peças por dia, e 2.400 / 480 = 5 dias. A alternativa 10 dias apenas dobra o prazo pela produção dobrada, ignorando o aumento de máquinas e horas. As alternativas 8 e 6 dias tratam alguma grandeza como direta em vez de inversa, e 4 dias superestima o ganho de ritmo."
   }
 ]

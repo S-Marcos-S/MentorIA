@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Conjuntos: pertence e contido",
-    "question": "Considere A = {1, 2, {3}} e as afirmações: I. 1 ∈ A; II. {1} ∈ A; III. {3} ∈ A; IV. {{3}} ⊂ A. Assinale a sequência correta dos valores lógicos de I a IV, distinguindo pertinência de inclusão.",
+    "topic": "ângulos complementares",
+    "question": "Num projeto de marcenaria, duas peças formam ângulos complementares. Se um deles mede 37°, o outro mede:",
     "options": [
-      "V – F – F – V",
-      "V – F – V – V",
-      "V – V – F – V",
-      "V – V – V – V"
+      "43°",
+      "53°",
+      "63°",
+      "143°",
+      "127°"
     ],
     "answerIndex": 1,
-    "explanation": "Pertence exige elemento explicitamente listado: 1 e {3} pertencem a A, mas {1} não pertence. Já {{3}} está contido em A, pois a inclusão aceita subconjunto formado por elemento de A. A alternativa V–V–F–V inverte II e III, confundindo o elemento {3} com um subconjunto não listado, {1}."
+    "explanation": "Ângulos complementares somam 90°, logo o outro mede 90° − 37° = 53°. O valor 143° seria o suplementar, que soma 180°, e 43° e 63° resultam de subtrações equivocadas.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Trapézio: base média, área e ângulos",
-    "question": "Um trapézio tem bases de 14 cm e 6 cm, altura de 5 cm e um ângulo interno de 115°. Quais são, respectivamente, sua base média, sua área e o ângulo consecutivo ao de 115°, situado do mesmo lado?",
+    "topic": "área do trapézio",
+    "question": "Um canteiro em forma de trapézio tem bases de 12 m e 8 m e altura de 5 m. A área do canteiro é:",
     "options": [
-      "10 cm; 50 cm²; 65°",
-      "10 cm; 100 cm²; 65°",
-      "20 cm; 50 cm²; 65°",
-      "10 cm; 50 cm²; 115°"
+      "40 m²",
+      "45 m²",
+      "100 m²",
+      "50 m²",
+      "60 m²"
     ],
-    "answerIndex": 0,
-    "explanation": "A base média é (14+6)/2 = 10 cm e a área é (14+6)·5/2 = 50 cm². No trapézio, ângulos consecutivos do mesmo lado são suplementares, logo o outro mede 180°−115° = 65°. A alternativa com 115° confunde essa propriedade com a congruência de ângulos opostos do paralelogramo."
+    "answerIndex": 3,
+    "explanation": "A área do trapézio é (B + b) · h/2 = (12 + 8) · 5/2 = 20 · 2,5 = 50 m². O valor 100 m² esquece a divisão por 2, e 60 m² e 40 m² usam só uma das bases vezes a altura.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Médias e desvio padrão",
-    "question": "Em uma avaliação, a nota 8 tem peso 2 e a nota 5 tem peso 3. A turma apresentou desvio padrão alto em relação à média. Considerando também a relação entre as médias dos dados, assinale a conclusão correta.",
+    "topic": "ordem das médias",
+    "question": "Para os valores positivos 4 e 9, as médias aritmética, geométrica e harmônica valem, respectivamente, 6,5, 6 e aproximadamente 5,54. A relação correta entre elas é:",
     "options": [
-      "Média ponderada de 6,2; amostra homogênea, próxima da média e regular; aritmética > geométrica > harmônica.",
-      "Média ponderada de 6,2; amostra heterogênea, afastada da média e irregular; harmônica > geométrica > aritmética.",
-      "Média ponderada de 6,2; amostra heterogênea, afastada da média e irregular; aritmética > geométrica > harmônica.",
-      "Média ponderada de 6,5; amostra heterogênea, afastada da média e irregular; aritmética > geométrica > harmônica."
+      "aritmética > geométrica > harmônica",
+      "geométrica > aritmética > harmônica",
+      "harmônica > geométrica > aritmética",
+      "aritmética > harmônica > geométrica",
+      "as três são sempre iguais"
+    ],
+    "answerIndex": 0,
+    "explanation": "Para valores positivos vale aritmética ≥ geométrica ≥ harmônica, com igualdade só quando todos os valores são iguais; aqui 6,5 > 6 > 5,54. As demais ordens invertem essa desigualdade clássica.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "pertence e contido",
+    "question": "Considere o conjunto A = {1, 2, {3}}. A afirmação verdadeira é:",
+    "options": [
+      "{1} ∈ A",
+      "3 ∈ A",
+      "{3} ∈ A",
+      "{2, 3} ⊂ A",
+      "{{1}} ⊂ A"
     ],
     "answerIndex": 2,
-    "explanation": "A média ponderada é (8·2+5·3)/(2+3) = 31/5 = 6,2, e desvio padrão alto indica amostra heterogênea, afastada da média e irregular. Além disso, média aritmética > geométrica > harmônica. A alternativa com 6,5 é tentadora porque usa a média simples das notas, ignorando os pesos."
+    "explanation": "Os elementos de A são 1, 2 e o conjunto {3}; portanto {3} ∈ A. O número 3 sozinho não é elemento, {1} não aparece como elemento, e {2, 3} não está contido porque 3 não pertence a A.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "período de sen(2x)",
+    "question": "A função f(x) = sen(2x) tem período igual a:",
+    "options": [
+      "4π",
+      "2π",
+      "π/2",
+      "π/4",
+      "π"
+    ],
+    "answerIndex": 4,
+    "explanation": "O período de sen(bx) é 2π/|b|; com b = 2, o período é 2π/2 = π, metade do período de sen x. O valor 2π é o período sem o coeficiente interno, e 4π corresponderia a sen(x/2).",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "desvio padrão e regularidade",
+    "question": "Cinco processos têm a mesma média de produção, 10 unidades. O processo mais regular, de menor desvio padrão, é o que apresenta os valores:",
+    "options": [
+      "0, 5, 10, 15, 20",
+      "9, 9, 10, 11, 11",
+      "5, 5, 10, 15, 15",
+      "2, 6, 10, 14, 18",
+      "6, 8, 10, 12, 14"
+    ],
+    "answerIndex": 1,
+    "explanation": "Todos têm média 10, mas 9, 9, 10, 11, 11 concentra os valores perto da média, gerando o menor desvio padrão e o processo mais regular. Os demais espalham os valores para longe da média, aumentando a dispersão.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "MMC e ciclos",
+    "question": "Dois ônibus partem juntos de um terminal às 7h. Um retorna ao terminal a cada 12 minutos e o outro a cada 18 minutos. Eles voltarão a partir juntos, pela primeira vez, às:",
+    "options": [
+      "7h24",
+      "7h30",
+      "7h36",
+      "7h48",
+      "8h"
+    ],
+    "answerIndex": 2,
+    "explanation": "A coincidência ocorre no MMC de 12 e 18, que é 36 minutos; somando às 7h, obtemos 7h36. O valor 7h24 usa um múltiplo só do primeiro ciclo, e 7h30 seria a média dos períodos, sem significado no problema.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "racionalização",
+    "question": "Racionalizando o denominador da fração 6/(√5 − 1), obtém-se:",
+    "options": [
+      "3(√5 + 1)/2",
+      "3(√5 − 1)/2",
+      "√5 + 1",
+      "3√5/2",
+      "6(√5 + 1)"
+    ],
+    "answerIndex": 0,
+    "explanation": "Multiplicando numerador e denominador pelo conjugado √5 + 1, o denominador vira 5 − 1 = 4, e a fração fica 6(√5 + 1)/4 = 3(√5 + 1)/2. Usar o mesmo sinal no conjugado não elimina a raiz do denominador.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "intervalos e bolinha aberta",
+    "question": "Um equipamento funciona com temperaturas x, em graus, no intervalo [2, 5). Das temperaturas abaixo, a que está dentro da faixa de funcionamento é:",
+    "options": [
+      "5",
+      "5,1",
+      "1,9",
+      "2",
+      "−2"
+    ],
+    "answerIndex": 3,
+    "explanation": "O colchete fechado em 2 inclui o extremo, e o parêntese em 5 exclui o 5; logo 2 pertence ao intervalo, mas 5 e 5,1 estão fora, assim como 1,9 e −2, abaixo do limite inferior.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "base média do trapézio",
+    "question": "A base média de um trapézio mede 11 cm e sua base maior mede 15 cm. A base menor mede:",
+    "options": [
+      "4 cm",
+      "13 cm",
+      "8 cm",
+      "11 cm",
+      "7 cm"
+    ],
+    "answerIndex": 4,
+    "explanation": "A base média é (B + b)/2; assim, 11 = (15 + b)/2, donde 15 + b = 22 e b = 7 cm. O valor 4 cm seria a diferença entre base média e base maior, sem dobrar a base média.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "produto e soma",
+    "question": "As raízes da equação x² − 7x + 12 = 0 são dois números cuja soma é 7 e cujo produto é 12. A maior dessas raízes é:",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "12",
+      "7"
+    ],
+    "answerIndex": 2,
+    "explanation": "Os números que somam 7 e multiplicam 12 são 3 e 4; a maior raiz é 4. O valor 3 é a menor raiz, 7 é a soma e 12 é o produto, não raízes da equação.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "transformações do seno",
+    "question": "Para a função f(x) = 3 · sen(2x) + 1, a imagem e o período são, respectivamente:",
+    "options": [
+      "[−3, 3] e π",
+      "[−2, 4] e π",
+      "[−2, 4] e 2π",
+      "[1, 4] e π",
+      "[−2, 4] e π/2"
+    ],
+    "answerIndex": 1,
+    "explanation": "A amplitude é 3 e o deslocamento vertical é 1, logo a imagem vai de 1 − 3 = −2 até 1 + 3 = 4. O período é 2π/2 = π. Ignorar o deslocamento daria [−3, 3], e ignorar o coeficiente interno daria período 2π.",
+    "difficulty": "dificil"
   }
 ]

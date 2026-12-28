@@ -1,24 +1,58 @@
 {
-  "center": "2 - Progressão Aritmética e Geométrica",
+  "center": "Progressão Aritmética e Geométrica",
   "branches": [
     {
-      "title": "Conteúdo",
+      "title": "PA: somar r",
       "points": [
-        "Nesta aula de 2 - Progressão Aritmética e Geométrica, você revisa os fatos centrais do tóp",
-        "Progressão geométrica fómula da soma finita dos termos — Caso informe o ultimo termo - Sn ",
-        "Progressão geométrica Definição — Sequencia de números em que a razão (q) entre dois termo",
-        "Soma dos n primeiros ímpares positivos Fórmula — Sn = n2",
-        "Exemplifique uma PA crescente — 2, 4, 6, 8, 10. r = +2."
+        "r = termo menos antecessor",
+        "r > 0 crescente; r < 0 decrescente; r = 0 constante",
+        "crescimento linear: pontos sobre uma reta",
+        "ex.: eleições de 4 em 4 anos"
       ]
     },
     {
-      "title": "Pontos-chave",
+      "title": "Termo geral e soma da PA",
       "points": [
-        "Progressão geométrica fómula da soma finita dos termos: Caso informe o ultimo termo - Sn =",
-        "Progressão geométrica Definição: Sequencia de números em que a razão (q) entre dois termos",
-        "Soma dos n primeiros ímpares positivos Fórmula: Sn = n2",
-        "Exemplifique uma PA crescente: 2, 4, 6, 8, 10. r = +2.",
-        "Exemplifique uma PA constante: 3, 3, 3, 3 r = 0."
+        "a_n = a_1 + (n-1)·r",
+        "a_n = a_p + (n-p)·r",
+        "S_n = (a_1 + a_n)·n/2",
+        "soma dos n primeiros ímpares = n²"
+      ]
+    },
+    {
+      "title": "PG: multiplicar q",
+      "points": [
+        "q = termo dividido pelo antecessor",
+        "0 < q < 1: termos encolhem",
+        "q < 0: PG alternante, sinais alternam",
+        "crescimento exponencial: curva"
+      ]
+    },
+    {
+      "title": "Termo geral e somas da PG",
+      "points": [
+        "a_n = a_1·q^(n-1)",
+        "S_n = a_1·(q^n - 1)/(q - 1), q diferente de 1",
+        "soma infinita: a_1/(1 - q), só com |q| < 1",
+        "q = 1: S_n = n·a_1"
+      ]
+    },
+    {
+      "title": "Interpolação e médias",
+      "points": [
+        "k meios criam k+1 intervalos",
+        "termo central da PA: média aritmética",
+        "termo central da PG: média geométrica em módulo",
+        "produto da PG: pares equidistantes se repetem"
+      ]
+    },
+    {
+      "title": "Aplicações e pegadinhas",
+      "points": [
+        "juros simples: PA; juros compostos: PG",
+        "população e meia-vida: PG",
+        "índice usa n-1 saltos",
+        "não confundir r (somar) com q (multiplicar)"
       ]
     }
   ]

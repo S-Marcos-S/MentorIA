@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Progressão aritmética: termo geral e soma",
-    "question": "Em uma progressão aritmética, sabe-se que a5 = 14 e a17 = 50. Usando a relação entre dois termos quaisquer e a fórmula da soma dos termos, os valores de a10 e de S10 são, respectivamente:",
+    "topic": "PA: termo geral",
+    "question": "Uma arquibancada tem 4 lugares na primeira fileira e cada fileira seguinte tem 3 lugares a mais que a anterior. O número de lugares da 15ª fileira é:",
     "options": [
-      "32 e 170.",
-      "29 e 310.",
-      "26 e 140.",
-      "29 e 155."
+      "43",
+      "45",
+      "46",
+      "49",
+      "52"
     ],
-    "answerIndex": 3,
-    "explanation": "Entre a5 e a17 há 12 intervalos, logo r = (50 − 14)/12 = 3; assim, a10 = 14 + 5×3 = 29, a1 = 2 e S10 = (2 + 29)×10/2 = 155. O par 32 e 170 resulta de contar seis intervalos entre a5 e a10, quando a diferença de índices é 10 − 5 = 5."
+    "answerIndex": 2,
+    "explanation": "É uma PA com a1 = 4 e r = 3. O termo geral dá a15 = 4 + 14·3 = 46. O valor 49 vem de usar 15·r em vez de (15-1)·r, esquecendo que o primeiro termo não recebe a razão; 43 corresponderia a a14, e 45 e 52 não resultam de nenhum número inteiro de saltos de tamanho 3 a partir de 4.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Progressão geométrica: razão, termo geral e soma infinita",
-    "question": "Considere a PG (6, 3, 3/2, 3/4, ...). Determinando sua razão pela divisão de um termo pelo seu antecessor, o 5º termo e a soma de todos os seus infinitos termos são, respectivamente:",
+    "topic": "PG: termo geral",
+    "question": "Um prêmio dobra a cada pergunta certa: a primeira vale 3 pontos, a segunda 6, a terceira 12, e assim por diante. A pontuação da sexta pergunta é:",
     "options": [
-      "3/8 e 93/8.",
-      "3/8 e 12.",
-      "3/16 e 12.",
-      "3/4 e 12."
+      "96",
+      "48",
+      "72",
+      "64",
+      "128"
     ],
-    "answerIndex": 1,
-    "explanation": "A razão é q = 3/6 = 1/2, obtida dividindo um termo pelo antecessor; logo, a5 = 6×(1/2)^4 = 3/8 e a soma infinita é 6/(1 − 1/2) = 12. O valor 93/8 corresponde apenas à soma dos cinco primeiros termos, não à soma de todos os termos da PG."
+    "answerIndex": 0,
+    "explanation": "É uma PG com a1 = 3 e q = 2. Logo a6 = 3·2⁵ = 3·32 = 96. O valor 48 é a5, um salto a menos; 128 seria 2⁷, ignorando o a1 = 3; 72 e 64 não seguem a duplicação a partir de 3.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Progressão aritmética de segunda ordem",
-    "question": "Um estudante examina uma sequência em que as diferenças entre termos consecutivos não são constantes e tenta tratá-la como uma PA comum, com uma única razão r obtida por subtração. Diante do conceito de PA de segunda ordem apresentado na aula, a correção adequada é:",
+    "topic": "PA decrescente",
+    "question": "Um tanque perde água de forma regular: no primeiro dia restam 20 mil litros, no segundo 17 mil, no terceiro 14 mil, mantendo o mesmo ritmo. No oitavo dia, restarão, em mil litros:",
     "options": [
-      "Não há uma razão única r para usar an = a1 + (n − 1)r; deve-se usar an = a1 (primeira ordem) + S_{n−1} (segunda ordem).",
-      "Não há uma razão única r para usar an = a1 + (n − 1)r; deve-se usar an = a1 (segunda ordem) + S_{n−1} (primeira ordem).",
-      "Há uma razão única r, obtida dividindo um termo pelo antecessor, e deve-se usar an = a1 × q^(n−1), como numa PG.",
-      "Há uma razão única r, obtida subtraindo o primeiro termo do segundo, ainda que as diferenças seguintes sejam diferentes dela."
+      "2",
+      "0",
+      "-2",
+      "1",
+      "-1"
+    ],
+    "answerIndex": 4,
+    "explanation": "É uma PA com a1 = 20 e r = -3. Então a8 = 20 + 7·(-3) = 20 - 21 = -1. O valor 2 é a7 e 1 não aparece na sequência de saltos de 3 a partir de 20; usar 8 saltos daria -4, e parar em zero ignora que a PA continua decrescente.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "PG: soma infinita",
+    "question": "Uma bola é solta de 8 metros e, a cada quique, sobe metade da altura anterior: 4 m, 2 m, 1 m, e assim por diante. Somando a altura inicial e todas as alturas seguintes, o total, em metros, tende a:",
+    "options": [
+      "12",
+      "16",
+      "15",
+      "24",
+      "infinito, pois são infinitos termos"
+    ],
+    "answerIndex": 1,
+    "explanation": "As alturas formam PG com a1 = 8 e q = 1/2. Como |q| < 1, a soma infinita converge para 8/(1 - 1/2) = 16. O valor 15 é apenas a soma dos quatro primeiros termos; infinitos termos não implicam soma infinita quando os termos tendem a zero rápido o bastante.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "PA: soma dos termos",
+    "question": "Uma fábrica produz 5 toneladas no primeiro mês e aumenta a produção em 4 toneladas a cada mês. A produção total acumulada nos 10 primeiros meses, em toneladas, é:",
+    "options": [
+      "185",
+      "410",
+      "225",
+      "230",
+      "460"
+    ],
+    "answerIndex": 3,
+    "explanation": "PA com a1 = 5 e r = 4: a10 = 5 + 9·4 = 41. A soma é S10 = (5 + 41)·10/2 = 230. O valor 460 esquece a divisão por 2; 410 usa só o último termo como média; 225 e 185 correspondem a somas com número errado de termos ou de saltos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Interpolação aritmética",
+    "question": "Inserindo 4 meios aritméticos entre 3 e 23, obtém-se uma PA de 6 termos. A soma dos 4 meios inseridos é:",
+    "options": [
+      "48",
+      "56",
+      "52",
+      "60",
+      "44"
+    ],
+    "answerIndex": 2,
+    "explanation": "São 5 intervalos entre 3 e 23, logo r = 20/5 = 4 e os meios são 7, 11, 15 e 19, cuja soma é 52. Dividir por 4 intervalos, erro clássico de contagem, daria r = 5 e meios 8, 13, 18, 23, que nem terminam em 23 como extremo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "PG: soma finita",
+    "question": "Uma corrente de mensagens começa com 2 pessoas e cada rodada triplica o número de novos alcançados, formando uma PG de razão 3. Somando os alcançados nas 5 primeiras rodadas, o total é:",
+    "options": [
+      "121",
+      "363",
+      "364",
+      "80",
+      "242"
+    ],
+    "answerIndex": 4,
+    "explanation": "PG com a1 = 2 e q = 3: S5 = 2·(3⁵ - 1)/(3 - 1) = 2·242/2 = 242, que também é 2 + 6 + 18 + 54 + 162. O valor 121 é a soma com a1 = 1; 364 esquece o -1 do numerador; 363 e 80 não correspondem à soma dos cinco termos dessa PG.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Juros compostos como PG",
+    "question": "Um capital de R$ 1.000,00 é aplicado a juros compostos de 10% ao ano. O montante após 3 anos completos é:",
+    "options": [
+      "R$ 1.300,00",
+      "R$ 1.331,00",
+      "R$ 1.210,00",
+      "R$ 1.100,00",
+      "R$ 1.464,10"
+    ],
+    "answerIndex": 1,
+    "explanation": "Juros compostos formam PG de razão q = 1,10: após 3 anos, 1000·1,10³ = 1000·1,331 = R$ 1.331,00. R$ 1.300,00 seria juros simples (PA); R$ 1.210,00 é o montante após 2 anos; R$ 1.464,10 corresponde a 4 anos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "PA: dois termos e soma",
+    "question": "Em uma PA, sabe-se que a5 = 14 e a17 = 50. Os valores de a10 e de S10 são, respectivamente:",
+    "options": [
+      "32 e 170",
+      "29 e 310",
+      "26 e 140",
+      "29 e 155",
+      "32 e 155"
+    ],
+    "answerIndex": 3,
+    "explanation": "Entre a5 e a17 há 12 intervalos: r = (50 - 14)/12 = 3. Então a10 = 14 + 5·3 = 29, a1 = 14 - 4·3 = 2 e S10 = (2 + 29)·10/2 = 155. O par 32 e 170 conta 6 intervalos entre a5 e a10, quando são 5; 310 esquece a divisão por 2 na soma.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Interpolação geométrica e produto",
+    "question": "Inserindo 3 meios geométricos positivos entre 2 e 162, obtém-se uma PG de 5 termos. O produto dos 3 meios inseridos é:",
+    "options": [
+      "972",
+      "2916",
+      "5832",
+      "17496",
+      "324"
+    ],
+    "answerIndex": 2,
+    "explanation": "São 4 intervalos: q⁴ = 162/2 = 81, logo q = 3 e os meios são 6, 18 e 54, com produto 6·18·54 = 5832. O valor 324 é apenas 6·54, esquecendo o meio central; 17496 inclui um extremo a mais no produto.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "PG alternante: soma infinita",
+    "question": "Considere a PG infinita de primeiro termo 12 e razão -1/3. A soma de todos os seus termos é:",
+    "options": [
+      "9",
+      "18",
+      "8",
+      "6",
+      "não converge, pois a razão é negativa"
     ],
     "answerIndex": 0,
-    "explanation": "Na PA de segunda ordem, as diferenças não são constantes, logo não existe um único r para a fórmula da PA comum; a aula expressa an = a1 (primeira ordem) + S_{n−1} (segunda ordem). A alternativa que inverte 'primeira' e 'segunda' ordens parece equivalente, mas troca justamente os papéis de a1 e de S_{n−1} previstos na fórmula."
+    "explanation": "A condição de convergência é |q| < 1, e |-1/3| = 1/3 < 1, mesmo com razão negativa. Logo S = 12/(1 - (-1/3)) = 12/(4/3) = 9. O valor 18 viria de usar 1 - 1/3 no denominador, ignorando o sinal; razão negativa alterna os sinais, mas não impede a convergência.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Meia-vida como PG",
+    "question": "Uma substância radioativa tem 800 g e meia-vida de 5 horas, ou seja, sua massa cai à metade a cada 5 horas. O tempo necessário para a massa chegar a 25 g é:",
+    "options": [
+      "20 horas",
+      "15 horas",
+      "30 horas",
+      "25 horas",
+      "35 horas"
+    ],
+    "answerIndex": 3,
+    "explanation": "As massas formam PG de razão 1/2: 800, 400, 200, 100, 50, 25. São 5 meias-vidas até 25 g, ou seja, 5·5 = 25 horas. O valor 20 horas corresponde a 50 g, uma meia-vida a menos; contar o instante inicial como período decorrido gera o erro de um intervalo.",
+    "difficulty": "dificil"
   }
 ]

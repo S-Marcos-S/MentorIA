@@ -7,38 +7,38 @@
 
 ## Roteiro / transcrição
 
-**Clara:** Geometria plana e analítica são dois olhares sobre o mesmo espaço: um desenha a figura e mede ângulos, perímetros e áreas; o outro coloca a figura num plano de coordenadas e transforma cada desenho em número e equação.
+**Clara:** Geometria plana e analítica é a matemática do espaço: cercar um terreno, cobrir um piso, medir o caminho mais curto entre dois pontos. A primeira decisão em qualquer questão é separar contorno de superfície, porque perímetro e área respondem perguntas completamente diferentes, com unidades diferentes também: metros para o contorno e metros quadrados para a superfície da figura.
 
-**Lucas:** Pense num terreno: a cerca que contorna é o perímetro, medido em metros, e o piso que cobre é a área, medida em metros quadrados. Confundir os dois é um dos erros mais comuns, porque a prova mistura custo por metro de cerca com custo por metro quadrado de piso na mesma questão.
+**Lucas:** Começando pelos ângulos. Agudo é menor que noventa graus, reto é exatamente noventa, obtuso fica entre noventa e cento e oitenta. Complementares somam noventa, suplementares somam cento e oitenta, e ângulos opostos pelo vértice têm sempre a mesma medida.
 
-**Clara:** As áreas básicas saem quase todas do retângulo, base vezes altura. O paralelogramo usa a mesma fórmula, mas a altura é a distância perpendicular entre as bases, nunca o lado inclinado. O triângulo é metade de um paralelogramo, por isso base vezes altura dividido por dois.
+**Clara:** Quando duas retas paralelas são cortadas por uma transversal, os ângulos correspondentes e os alternos internos são iguais, enquanto os colaterais internos são suplementares. E a regra mais usada de todas: os ângulos internos de qualquer triângulo somam cento e oitenta graus.
 
-**Lucas:** O trapézio soma as duas bases, multiplica pela altura e divide por dois. O losango multiplica as diagonais e divide por dois. E o círculo tem área pi vezes raio ao quadrado, enquanto o comprimento da circunferência é dois pi vezes raio. Raio, sempre raio: usar o diâmetro no lugar dele é pegadinha clássica.
+**Lucas:** Nas áreas, o retângulo é base vezes altura, o quadrado é lado ao quadrado e o paralelogramo também é base vezes altura, lembrando que altura é perpendicular à base, nunca o lado inclinado da figura.
 
-**Clara:** Nos ângulos, três fatos resolvem quase tudo: a soma dos ângulos internos do triângulo é cento e oitenta graus; ângulos opostos pelo vértice são iguais; e uma transversal cortando retas paralelas gera ângulos correspondentes e alternos iguais, e colaterais somando cento e oitenta.
+**Clara:** Triângulo é base vezes altura dividido por dois. Trapézio é a soma das bases vezes a altura, também dividido por dois. Losango é o produto das diagonais dividido por dois. Esquecer esse dois é o distrator favorito das provas, e ele aparece justamente nas alternativas, esperando quem calcula depressa demais sem conferir a fórmula inteira antes de marcar.
 
-**Lucas:** Um polígono de n lados pode ser dividido em n menos dois triângulos, então a soma dos ângulos internos é n menos dois, vezes cento e oitenta graus. Num hexágono, por exemplo, são quatro triângulos, setecentos e vinte graus no total.
+**Lucas:** O teorema de Pitágoras vale só para triângulo retângulo: o quadrado da hipotenusa é a soma dos quadrados dos catetos. Guardar as ternas três, quatro e cinco, e cinco, doze e treze economiza muito tempo de conta.
 
-**Clara:** O teorema de Pitágoras vale só no triângulo retângulo: o quadrado da hipotenusa, o maior lado, oposto ao ângulo reto, é a soma dos quadrados dos catetos. As ternas três, quatro, cinco e cinco, doze, treze aparecem tanto que vale reconhecê-las de imediato, sem conta.
+**Clara:** Em figuras semelhantes, se os comprimentos multiplicam pela escala cá, os perímetros multiplicam por cá, mas as áreas multiplicam por cá ao quadrado. Dobrar os lados de um terreno quadruplica a área, e essa é uma pegadinha clássica.
 
-**Lucas:** A semelhança de triângulos é a ferramenta das sombras: altura do prédio sobre altura da pessoa é igual a sombra do prédio sobre sombra da pessoa. E atenção à escala: se os comprimentos são multiplicados por k, o perímetro também multiplica por k, mas a área multiplica por k ao quadrado.
+**Lucas:** A soma dos ângulos internos de um polígono de ene lados é ene menos dois, vezes cento e oitenta graus. E conhecendo só os três lados de um triângulo, a fórmula de Heron entrega a área usando o semiperímetro.
 
-**Clara:** Dobrar o lado de um quadrado quadruplica a área. Na circunferência, o ângulo inscrito, com vértice sobre ela, mede metade do arco correspondente, e a reta tangente toca num único ponto, perpendicular ao raio naquele ponto. Setor circular é fração do círculo: ângulo sobre trezentos e sessenta graus da área total.
+**Clara:** Circunferência é só a curva, o contorno; círculo é a região de dentro. O comprimento da circunferência é dois pi erre, e a área do círculo é pi erre ao quadrado. Trocar raio por diâmetro muda tudo pelo dobro no comprimento e pelo quádruplo na área, então vale sublinhar no enunciado qual dos dois foi dado antes de começar qualquer conta.
 
-**Lucas:** Passando ao plano cartesiano, cada ponto vira um par ordenado: primeiro a posição horizontal, depois a vertical. Trocar a ordem muda o ponto. A distância entre dois pontos é Pitágoras disfarçado: diferenças de x e de y são os catetos, e a distância é a raiz da soma dos quadrados.
+**Lucas:** O ângulo inscrito, com vértice sobre a circunferência, mede metade do ângulo central correspondente. A reta tangente toca em um único ponto e é perpendicular ao raio ali. O setor circular é a fatia proporcional ao ângulo central.
 
-**Clara:** De um, dois até quatro, seis: diferença horizontal três, vertical quatro, distância cinco. É a terna três, quatro, cinco escondida no mapa. O ponto médio é ainda mais simples: média das coordenadas de x e média das coordenadas de y, separadamente.
+**Clara:** Passando para a geometria analítica, cada ponto vira um par de coordenadas. A distância entre dois pontos é Pitágoras aplicado às diferenças de xis e de ípsilon, e o ponto médio é simplesmente a média das coordenadas.
 
-**Lucas:** O coeficiente angular de uma reta mede a inclinação: variação de y sobre variação de x. Positivo, a reta sobe; negativo, desce; zero, é horizontal. A equação reduzida é y igual a m x mais n, em que n é onde a reta cruza o eixo vertical.
+**Lucas:** A reta na forma ípsilon igual a eme xis mais ene mostra tudo: eme é o coeficiente angular, a inclinação, e ene é onde ela cruza o eixo vertical. Na forma geral, a equação é a xis mais bê ípsilon mais cê igual a zero.
 
-**Clara:** Conhecendo um ponto e a inclinação, a forma ponto-inclinação monta a equação em uma linha: y menos y zero igual a m vezes x menos x zero. Depois é só conferir substituindo o outro ponto conhecido: se a igualdade fecha, a equação está certa.
+**Clara:** Retas paralelas têm o mesmo coeficiente angular. Retas perpendiculares têm produto dos coeficientes igual a menos um: se uma inclina com eme igual a dois, a perpendicular tem eme igual a menos um meio.
 
-**Lucas:** Retas paralelas têm o mesmo coeficiente angular. Retas perpendiculares têm produto dos coeficientes igual a menos um: a inclinação de uma é o oposto do inverso da outra. Se uma sobe com coeficiente dois, a perpendicular desce com coeficiente menos um meio.
+**Lucas:** A distância de um ponto até uma reta usa o módulo de a xis zero mais bê ípsilon zero mais cê, dividido pela raiz de a ao quadrado mais bê ao quadrado. Sem o denominador, o resultado não é distância, é só um número solto; o módulo no numerador existe para garantir que a distância final seja sempre positiva, como toda medida de comprimento.
 
-**Clara:** A distância de um ponto a uma reta é medida na direção perpendicular, e a fórmula usa a equação na forma geral: módulo de a x zero mais b y zero mais c, dividido pela raiz de a ao quadrado mais b ao quadrado. O módulo garante resultado positivo.
+**Clara:** A circunferência de centro a, bê e raio erre tem equação xis menos a ao quadrado, mais ípsilon menos bê ao quadrado, igual a erre ao quadrado. Atenção ao sinal: centro dois, menos três gera ípsilon mais três.
 
-**Lucas:** A circunferência também vira equação: x menos a ao quadrado, mais y menos b ao quadrado, igual a r ao quadrado, com centro no ponto a, b. Repare nos sinais invertidos dentro dos parênteses e que o lado direito é o raio ao quadrado, não o raio.
+**Lucas:** Para voltar da equação geral para a reduzida, completamos quadrados agrupando os termos em xis e em ípsilon. Assim, xis ao quadrado mais ípsilon ao quadrado menos seis xis mais quatro ípsilon menos doze igual a zero vira centro três, menos dois e raio cinco.
 
-**Clara:** Se a equação vem na forma geral, com x ao quadrado mais y ao quadrado mais D x mais E y mais F igual a zero, o centro é menos D sobre dois, menos E sobre dois, completando os quadrados. Comparar a distância de um ponto ao centro com o raio diz se ele está dentro, sobre ou fora da circunferência.
+**Clara:** Juntando tudo: comparar a distância do centro até uma reta com o raio diz se ela é tangente, secante ou externa. E um segmento como diâmetro entrega o centro pelo ponto médio e o raio pela metade da distância entre as extremidades, o que monta a equação da circunferência em poucos passos bem diretos.
 
-**Lucas:** Juntando tudo: desenhe a figura, marque o que é dado e o que se pede, confira se é comprimento ou área, raio ou diâmetro, e só então calcule. Geometria no ENEM é leitura de figura com poucas contas, e quem traduz o desenho para a relação certa já resolveu metade da questão.
+**Lucas:** Síntese final: contorno não é superfície, raio não é diâmetro, área escala com o quadrado da escala, perpendiculares multiplicam para menos um e o centro da circunferência se lê com o sinal trocado. Com isso, a geometria inteira vira conta organizada.

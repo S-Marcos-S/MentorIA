@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Matrizes especiais",
-    "question": "Considere uma matriz quadrada M cujos elementos fora da diagonal principal são todos nulos e cujos elementos da diagonal principal são 2 e 3. Um aluno a classificou como identidade apenas por ser quadrada e ter zeros fora da diagonal principal. A classificação correta de M, segundo as definições da aula, é:",
+    "topic": "condição do produto",
+    "question": "Sejam A uma matriz 2 × 3 e B uma matriz de ordem desconhecida. Para que o produto A · B exista e resulte em uma matriz 2 × 4, a ordem de B deve ser:",
     "options": [
-      "Matriz identidade, mas não diagonal: na diagonal principal há elementos diferentes de zero, mas fora dela os elementos deveriam ser iguais a 1.",
-      "Matriz diagonal, mas não identidade: fora da diagonal principal há zeros, mas nela os elementos deveriam ser iguais a 1 para ser identidade.",
-      "Matriz diagonal e identidade: sendo quadrada e tendo zeros fora da diagonal principal, os valores 2 e 3 nela não alteram a classificação.",
-      "Matriz nula, mas não diagonal: fora da diagonal principal há zeros, e isso bastaria para considerar todos os seus elementos como nulos."
+      "2 × 4",
+      "3 × 4",
+      "4 × 3",
+      "2 × 3",
+      "3 × 2"
     ],
     "answerIndex": 1,
-    "explanation": "M é diagonal porque é quadrada e tem zeros fora da diagonal principal, mas não é identidade porque os elementos dessa diagonal são 2 e 3, e não 1. A alternativa que também a classifica como identidade erra ao considerar apenas a forma quadrada e os zeros externos, ignorando o valor exigido na diagonal principal."
+    "explanation": "O produto A · B exige que as colunas de A (3) sejam iguais às linhas de B, e o resultado tem as linhas de A (2) e as colunas de B (4); logo B é 3 × 4. A ordem 4 × 3 inverteria a condição, 2 × 4 e 2 × 3 têm linhas incompatíveis com as 3 colunas de A, e 3 × 2 geraria resultado 2 × 2.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Operações com matrizes",
-    "question": "Sejam A e B matrizes, ambas com 2 linhas e 3 colunas. Um aluno afirma que pode somá-las e também multiplicá-las, pois ambas têm exatamente as mesmas dimensões. Avaliando separadamente as condições apresentadas na aula para cada operação, conclui-se que:",
+    "topic": "elemento a_ij",
+    "question": "Na matriz formada pelas linhas (1, 2, 3) e (4, 5, 6), o elemento a_23 é:",
     "options": [
-      "Só a adição é possível, pois ela exige o mesmo número de linhas e colunas, enquanto a multiplicação exige linhas de uma iguais às colunas da outra.",
-      "Nenhuma é possível, pois ambas as operações exigiriam linhas de uma iguais às colunas da outra, e não apenas o mesmo número de linhas e colunas.",
-      "Ambas são possíveis, pois o mesmo número de linhas e colunas satisfaz tanto a condição exigida para a adição quanto a exigida para a multiplicação.",
-      "Só a multiplicação é possível, pois ela exige o mesmo número de linhas e colunas, enquanto a adição exige linhas de uma iguais às colunas da outra."
+      "6",
+      "2",
+      "3",
+      "5",
+      "4"
     ],
     "answerIndex": 0,
-    "explanation": "A e B têm o mesmo número de linhas e colunas, condição da adição entre elementos correspondentes, mas têm 2 linhas e 3 colunas, de modo que as linhas de uma não igualam as colunas da outra, condição da multiplicação. A alternativa que autoriza ambas as operações confunde as duas condições e trata a igualdade de dimensões como suficiente também para multiplicar."
+    "explanation": "Em a_ij, i indica a linha e j indica a coluna; a_23 é o elemento da segunda linha e da terceira coluna, que vale 6. O valor 3 seria a_13, o 5 seria a_22 e o 4 seria a_21.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Teorema de Laplace",
-    "question": "Ao aplicar o Teorema de Laplace, um aluno escolheu uma fila da matriz e precisa do cofator do elemento situado na linha 2 e na coluna 3, para multiplicá-lo pelo respectivo elemento na soma prevista pelo teorema. Esse cofator deve ser escrito como:",
+    "topic": "determinante 2 × 2",
+    "question": "O determinante da matriz de linhas (3, 1) e (2, 4) é:",
     "options": [
-      "A23 = (-1)^(2+3) · D23, com D23 obtido ao eliminar a linha 2 e a coluna 3 da matriz.",
-      "A23 = (-1)^(2·3) · D23, com D23 obtido ao eliminar a linha 2 e a coluna 3 da matriz.",
-      "A23 = (-1)^(2+3) · D32, com D32 obtido ao eliminar a linha 3 e a coluna 2 da matriz.",
-      "A23 = (-1)^(2+3) · D23, com D23 obtido ao manter a linha 2 e a coluna 3 e eliminar as demais."
+      "10",
+      "14",
+      "12",
+      "7",
+      "−10"
     ],
     "answerIndex": 0,
-    "explanation": "Para o elemento da linha 2 e da coluna 3, i vale 2 e j vale 3, logo o cofator é (-1)^(2+3) · D23, com D23 obtido pela eliminação dessa linha e dessa coluna. A alternativa com D32 é tentadora por manter a soma dos índices, mas inverte linha e coluna e, portanto, elimina as filas erradas."
+    "explanation": "Na ordem dois, o determinante é o produto da diagonal principal menos o da secundária: 3 · 4 − 1 · 2 = 12 − 2 = 10. Somar os produtos daria 14, e inverter a subtração daria −10.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "matriz transposta",
+    "question": "A transposta de uma matriz de ordem 2 × 3 tem ordem:",
+    "options": [
+      "2 × 3",
+      "6 × 1",
+      "1 × 6",
+      "3 × 2",
+      "3 × 3"
+    ],
+    "answerIndex": 3,
+    "explanation": "A transposta troca linhas por colunas, transformando uma matriz 2 × 3 em uma matriz 3 × 2. Manter 2 × 3 seria não transpor, e 6 × 1 ou 1 × 6 confundem o total de elementos com a ordem.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "produto de matrizes",
+    "question": "Sejam A de linhas (1, 2) e (0, 3) e B de linhas (2, 0) e (1, 4). O elemento da primeira linha e da segunda coluna do produto A · B é:",
+    "options": [
+      "0",
+      "4",
+      "12",
+      "2",
+      "8"
+    ],
+    "answerIndex": 4,
+    "explanation": "O elemento c_12 combina a primeira linha de A com a segunda coluna de B: 1 · 0 + 2 · 4 = 8. O valor 4 seria c_11, o 12 seria c_22 e o 0 resultaria de multiplicar elemento a elemento, o que não é o produto de matrizes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "não comutatividade",
+    "question": "Com A de linhas (1, 2) e (0, 3) e B de linhas (2, 0) e (1, 4), é correto afirmar que:",
+    "options": [
+      "A · B = B · A",
+      "A · B e B · A não existem",
+      "B · A tem linhas (2, 4) e (1, 14), diferente de A · B",
+      "A · B é a matriz identidade",
+      "B · A tem linhas (4, 8) e (3, 12)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Calculando, A · B tem linhas (4, 8) e (3, 12), enquanto B · A tem linhas (2, 4) e (1, 14); os produtos existem, mas são diferentes, pois o produto de matrizes não é comutativo em geral. A última alternativa descreve A · B, não B · A.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "sistema 2 × 2",
+    "question": "A solução do sistema x + y = 7 e x − y = 3 é:",
+    "options": [
+      "x = 2 e y = 5",
+      "x = 4 e y = 3",
+      "x = 5 e y = 2",
+      "x = 7 e y = 0",
+      "x = 3 e y = 4"
+    ],
+    "answerIndex": 2,
+    "explanation": "Somando as equações, 2x = 10, logo x = 5; substituindo na primeira, y = 2. A dupla x = 2 e y = 5 satisfaz a soma, mas não a diferença, e x = 4 e y = 3 também falha na segunda equação.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "classificação SI",
+    "question": "O sistema 2x + 2y = 4 e x + y = 3 é classificado como:",
+    "options": [
+      "possível e determinado, com solução única",
+      "impossível, sem solução",
+      "possível e indeterminado, com infinitas soluções",
+      "homogêneo",
+      "possível e determinado, com solução x = 1 e y = 1"
+    ],
+    "answerIndex": 1,
+    "explanation": "O determinante principal é 2 · 1 − 2 · 1 = 0 e o determinante secundário Dx = 4 · 1 − 2 · 3 = −2 é diferente de zero, logo o sistema é impossível: as retas são paralelas distintas. Infinitas soluções exigiriam todos os secundários nulos, e o sistema não é homogêneo porque os termos independentes não são zero.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "regra de Sarrus",
+    "question": "O determinante da matriz de linhas (1, 2, 0), (0, 1, 3) e (2, 0, 1), calculado pela regra de Sarrus, é:",
+    "options": [
+      "1",
+      "7",
+      "−13",
+      "13",
+      "19"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pela regra de Sarrus, os produtos no sentido da diagonal principal somam 1 · 1 · 1 + 2 · 3 · 2 + 0 · 0 · 0 = 13, e os do sentido da secundária somam 0 · 1 · 2 + 1 · 3 · 0 + 2 · 0 · 1 = 0; o determinante é 13 − 0 = 13. O valor −13 inverteria a subtração, e 7 ou 19 viriam de produtos trocados.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "sistema homogêneo",
+    "question": "Sobre o sistema homogêneo x + 2y = 0 e 2x + 4y = 0, é correto afirmar que:",
+    "options": [
+      "não possui solução",
+      "possui apenas a solução x = 1 e y = 1",
+      "possui solução única diferente da trivial",
+      "é impossível, pois o determinante é zero",
+      "possui infinitas soluções, incluindo a trivial x = 0 e y = 0"
+    ],
+    "answerIndex": 4,
+    "explanation": "O determinante principal é 1 · 4 − 2 · 2 = 0 e, sendo homogêneo, o sistema sempre admite a solução trivial; com determinante zero, surgem infinitas soluções, como x = 2 e y = −1. Sistema homogêneo nunca é impossível, e x = 1 e y = 1 não satisfaz nenhuma das equações.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "matriz inversa",
+    "question": "Para que a matriz de linhas (k, 2) e (3, 6) NÃO possua inversa, o valor de k deve ser:",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "answerIndex": 1,
+    "explanation": "A inversa não existe quando o determinante é zero: k · 6 − 2 · 3 = 6k − 6 = 0, logo k = 1. Para k = 0 o determinante vale −6, e para os demais valores listados ele também é diferente de zero, garantindo a inversa.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "sistema em contexto",
+    "question": "Em uma papelaria, 2 cadernos e 1 caneta custam R$ 23,00, e 1 caderno e 2 canetas custam R$ 19,00. O preço de um caderno é:",
+    "options": [
+      "R$ 5,00",
+      "R$ 7,00",
+      "R$ 9,00",
+      "R$ 10,00",
+      "R$ 11,50"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com x para o caderno e y para a caneta, o sistema 2x + y = 23 e x + 2y = 19 tem determinante principal 3, Dx = 27 e Dy = 15, dando x = 9 e y = 5. O valor R$ 5,00 é o preço da caneta, e R$ 11,50 seria dividir 23 por 2 ignorando a caneta da primeira compra.",
+    "difficulty": "dificil"
   }
 ]

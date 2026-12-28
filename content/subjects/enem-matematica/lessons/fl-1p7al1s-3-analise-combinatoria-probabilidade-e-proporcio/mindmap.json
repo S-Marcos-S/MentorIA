@@ -1,60 +1,58 @@
 {
-  "center": "3 - Análise Combinatória, Probabilidade e Proporcionalidade",
+  "center": "Análise Combinatória, Probabilidade e Proporcionalidade",
   "branches": [
     {
-      "title": "Conteúdo",
+      "title": "Princípios de contagem",
       "points": [
-        "Nesta aula de 3 - Análise Combinatória, Probabilidade e Proporcionalidade, você revisa os ",
-        "Probabilidade Fórmula — P(E) = n(E) / n(Ω) Onde E representa o número de eventos e Ω o esp",
-        "A regra de três simples pode ser — Diretamente ou inversamente proporcional.",
-        "V ou F? Na regra de três simples é necessário que dois valores sejam apresentados, para qu",
-        "Permutação com repetição — Pnabc = n!/a!b!c! Onde: n - nº total de elementos; \"a, b e c\" -"
+        "Princípio fundamental: etapas sucessivas multiplicam",
+        "Princípio aditivo: casos exclusivos somam",
+        "Fatorial n! e a convenção 0! = 1",
+        "Pergunta decisiva: a ordem importa?"
       ]
     },
     {
-      "title": "Pontos-chave",
+      "title": "Permutações",
       "points": [
-        "Probabilidade Fórmula: P(E) = n(E) / n(Ω) Onde E representa o número de eventos e Ω o espa",
-        "A regra de três simples pode ser: Diretamente ou inversamente proporcional.",
-        "V ou F? Na regra de três simples é necessário que dois valores sejam apresentados, para qu",
-        "Permutação com repetição: Pnabc = n!/a!b!c! Onde: n - nº total de elementos; \"a, b e c\" - ",
-        "V ou F? Nos arranjos os agrupamentos dos elementos são dependentes da ordem e da natureza "
+        "Simples: P(n) = n!, todos os elementos",
+        "Com repetição: n! dividido pelos fatoriais das repetições",
+        "Circular: (n-1)!, rotações não contam",
+        "Anagramas e mesa redonda"
       ]
     },
     {
-      "title": "Separar em partes",
+      "title": "Arranjo e combinação",
       "points": [
-        "Erro comum: esquecer etapa, cenário ou ordem",
-        "Calcule cada probabilidade separadamente",
-        "Combine por multiplicação, complementar ou permutação"
+        "Arranjo A(n,k) = n!/(n-k)!: ordem importa",
+        "Combinação C(n,k) = n!/(k!(n-k)!): ordem não importa",
+        "Pódio e senha são arranjo",
+        "Comissão e equipe são combinação"
       ]
     },
     {
-      "title": "Etapas consecutivas",
+      "title": "Probabilidade",
       "points": [
-        "Atualize o que restou e multiplique",
-        "Duas pretas em 10: 5/10 · 4/9",
-        "Após a primeira: restam 4 pretas em 9",
-        "13 só na segunda: 49/50 · 1/49 = 1/50",
-        "Primeiro: qualquer número exceto o 13"
+        "Clássica: casos favoráveis sobre casos possíveis",
+        "Complementar: 1 - P(A), ideal para pelo menos um",
+        "União: somar e subtrair a interseção",
+        "Condicional: restringir o universo ao evento conhecido"
       ]
     },
     {
-      "title": "Caso complementar",
+      "title": "Proporcionalidade",
       "points": [
-        "Pelo menos um = 1 − nenhum",
-        "3 alunos, 30% falam inglês cada",
-        "Nenhum fala: 7/10 · 7/10 · 7/10",
-        "Resultado: 1 − (7/10)³ = 657/1000"
+        "Direta: divisão constante, multiplicar em cruz",
+        "Inversa: produto constante, igualar produtos",
+        "Regra de três simples e composta",
+        "Partes proporcionais segundo pesos"
       ]
     },
     {
-      "title": "Atraso: chuva ou não",
+      "title": "Pegadinhas do ENEM",
       "points": [
-        "Chuva: 30% · 1/2",
-        "Não chover: 70% · 1/4",
-        "Some os dois cenários: 13/40",
-        "Nunca esqueça a probabilidade de não chover"
+        "Restrições: bloco junto, casos proibidos",
+        "Com ou sem reposição muda o denominador",
+        "Taxa fixa quebra a proporcionalidade",
+        "Conferir unidades e bom senso da resposta"
       ]
     }
   ]
