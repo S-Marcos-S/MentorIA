@@ -48,6 +48,7 @@ import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 @Composable
 fun LessonTextTab(
     bundle: LessonBundle,
+    lessonDisplayTitle: String = "",
     fontScale: Float,
     hasAudioTab: Boolean,
     hasQuestionsTab: Boolean,
@@ -63,14 +64,7 @@ fun LessonTextTab(
     val blocks = remember(bundle.writtenMarkdown) {
         parseEditorialMarkdown(bundle.writtenMarkdown.orEmpty())
     }
-    val displayTitle = remember(bundle.lesson.title, blocks) {
-        val markdownH1 = blocks.filterIsInstance<MarkdownBlock.Heading>().firstOrNull { it.level == 1 }?.text
-        if (!markdownH1.isNullOrBlank() && (markdownH1.contains(bundle.lesson.title, ignoreCase = true) || markdownH1.length >= bundle.lesson.title.length)) {
-            markdownH1
-        } else {
-            bundle.lesson.title
-        }
-    }
+    val displayTitle = lessonDisplayTitle.ifBlank { bundle.lesson.title }
     val contentBlocks = remember(blocks) {
         blocks.filterNot { it is MarkdownBlock.Heading && it.level == 1 }
     }

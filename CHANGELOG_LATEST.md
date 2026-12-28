@@ -1,5 +1,5 @@
-# Novidades da versão 0.1.82
+# Novidades da versão 0.1.84
 
-- **Desafio unificado no inglês**: os desafios de escrita e de escuta viraram um só, chamado apenas "Desafio", logo após cada aula.
-- **Transcrição ao vivo**: depois de escrever e revelar, a transcrição acompanha o áudio palavra a palavra.
-- **Traduzir**: opção para ver a tradução completa do desafio em português.
+- **Numeração simples das aulas**: cada matéria numera suas aulas como Aula 1, Aula 2, Aula 3… na ordem de estudo, sem códigos internos nos títulos.
+- **Desafio unificado no inglês**: um só desafio após cada aula, com transcrição ao vivo e opção de traduzir.
+- **Títulos completos nos cards de aula**: o título quebra em quantas linhas forem necessárias, sem cortar.

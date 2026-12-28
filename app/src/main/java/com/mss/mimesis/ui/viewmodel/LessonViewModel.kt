@@ -12,6 +12,7 @@ import com.mss.mimesis.data.model.LessonBundle
 import com.mss.mimesis.data.model.LessonItem
 import com.mss.mimesis.data.model.LessonTab
 import com.mss.mimesis.data.model.UserProgress
+import com.mss.mimesis.data.model.displayTitle
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -22,6 +23,7 @@ data class LessonUiState(
     val isLoading: Boolean = true,
     val errorMessage: String? = null,
     val subjectName: String = "",
+    val lessonDisplayTitle: String = "",
     val bundle: LessonBundle? = null,
     val activeTab: LessonTab = LessonTab.TEXT,
     val availableTabs: List<LessonTab> = listOf(LessonTab.TEXT),
@@ -89,6 +91,7 @@ class LessonViewModel(
                         it.copy(
                             isLoading = false,
                             subjectName = subject?.name ?: "",
+                            lessonDisplayTitle = subject?.displayTitle(lesson) ?: lesson.title,
                             bundle = bundle,
                             availableTabs = tabs,
                             activeTab = startTab,

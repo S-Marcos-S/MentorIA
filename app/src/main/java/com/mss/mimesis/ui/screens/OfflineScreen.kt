@@ -38,6 +38,7 @@ import com.mss.mimesis.ui.components.SingleLinePill
 import com.mss.mimesis.ui.components.formatByteSize
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import com.mss.mimesis.data.model.displayTitle
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -174,11 +175,9 @@ fun OfflineScreen(
                         )
                         Column(modifier = Modifier.weight(1f)) {
                             Text(
-                                text = lesson.title,
+                                text = subject.displayTitle(lesson),
                                 style = MaterialTheme.typography.titleSmall,
                                 color = MaterialTheme.colorScheme.onBackground,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
                             )
                             Text(
                                 text = "${subject.name} · ${formatByteSize(record.bytes)}",

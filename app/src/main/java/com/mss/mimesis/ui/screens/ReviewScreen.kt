@@ -38,6 +38,7 @@ import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.components.formatCompactCount
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import com.mss.mimesis.data.model.displayTitle
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -154,11 +155,9 @@ fun ReviewScreen(
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
                             Text(
-                                text = lesson.title,
+                                text = subject.displayTitle(lesson),
                                 style = MaterialTheme.typography.titleSmall,
                                 color = MaterialTheme.colorScheme.onBackground,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
                             )
                             Text(
                                 text = "${subject.name} · ${lesson.flashcardCount} cards",
@@ -201,11 +200,9 @@ fun ReviewScreen(
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
                             Text(
-                                text = lesson.title,
+                                text = subject.displayTitle(lesson),
                                 style = MaterialTheme.typography.titleSmall,
                                 color = MaterialTheme.colorScheme.onBackground,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
                             )
                             Text(
                                 text = "${subject.name} · ${lesson.questionCount} questões",

@@ -72,6 +72,18 @@ data class LessonItem(
     val hasVideos: Boolean get() = !videosFile.isNullOrBlank() && videoCount > 0
 }
 
+
+/**
+ * Student-facing lesson title: sequential "Aula N" within the subject (by
+ * pedagogical [LessonItem.order]) plus the theme, without internal topic
+ * codes such as "40.7". Display only — ids and progress are untouched.
+ */
+fun SubjectItem.displayTitle(lesson: LessonItem): String {
+    val index = lessons.sortedBy { it.order }.indexOfFirst { it.id == lesson.id }
+    val theme = lesson.title.replace(Regex("""^\d+(\.\d+)?\s*[-–—:]\s*"""), "").trim()
+    return if (index >= 0) "Aula ${index + 1} · $theme" else theme
+}
+
 @Serializable
 data class VideoItem(
     val videoId: String,

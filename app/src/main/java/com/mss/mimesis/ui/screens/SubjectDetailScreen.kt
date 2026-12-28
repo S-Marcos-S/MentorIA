@@ -55,6 +55,7 @@ import com.mss.mimesis.ui.components.formatByteSize
 import com.mss.mimesis.ui.components.parseHexColor
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import com.mss.mimesis.data.model.displayTitle
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -199,6 +200,7 @@ fun SubjectDetailScreen(
                 items(subject.lessons, key = { it.id }) { lesson ->
                     LessonRowCard(
                         lesson = lesson,
+                        displayTitle = subject.displayTitle(lesson),
                         isCompleted = progress.lessons[lesson.id]?.manuallyCompleted == true,
                         isNew = lesson.id in unreadLessonIds,
                         onClick = { onOpenLesson(subject.id, lesson.id) },
@@ -212,6 +214,7 @@ fun SubjectDetailScreen(
 @Composable
 private fun LessonRowCard(
     lesson: LessonItem,
+    displayTitle: String,
     isCompleted: Boolean,
     isNew: Boolean = false,
     onClick: () -> Unit,
@@ -247,11 +250,9 @@ private fun LessonRowCard(
                             )
                         }
                         Text(
-                            text = lesson.title,
+                            text = displayTitle,
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onBackground,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.weight(1f),
                         )
                         if (isNew) {

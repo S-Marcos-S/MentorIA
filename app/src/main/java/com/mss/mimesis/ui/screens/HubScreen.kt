@@ -50,6 +50,7 @@ import com.mss.mimesis.ui.components.studyPathById
 import com.mss.mimesis.ui.components.subjectsForPath
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import com.mss.mimesis.data.model.displayTitle
 import java.time.LocalTime
 
 /** Bottom space so list content can scroll behind the floating glass bar. */
@@ -203,11 +204,9 @@ fun HubScreen(
                             )
                             Spacer(modifier = Modifier.height(6.dp))
                             Text(
-                                text = "${subject.name} · ${lesson.title}",
+                                text = "${subject.name} · ${subject.displayTitle(lesson)}",
                                 style = MaterialTheme.typography.titleMedium,
                                 color = MaterialTheme.colorScheme.onBackground,
-                                maxLines = 2,
-                                overflow = TextOverflow.Ellipsis,
                             )
                             Spacer(modifier = Modifier.height(12.dp))
                             Row(
@@ -309,7 +308,7 @@ fun HubScreen(
                     },
                     nextLessonLabel = when {
                         nextPair != null ->
-                            "Próxima: ${nextPair.first.name} · ${nextPair.second.title}"
+                            "Próxima: ${nextPair.first.name} · ${nextPair.first.displayTitle(nextPair.second)}"
                         totalLessons > 0 -> "Trilha concluída · revise quando quiser"
                         else -> "Aulas em preparação"
                     },

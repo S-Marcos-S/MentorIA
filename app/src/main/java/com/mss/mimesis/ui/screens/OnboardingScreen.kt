@@ -56,6 +56,7 @@ import com.mss.mimesis.ui.components.plannedSubjectsForPath
 import com.mss.mimesis.ui.components.subjectsForPath
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import com.mss.mimesis.data.model.displayTitle
 
 private enum class OnboardingStep {
     WELCOME,
@@ -441,7 +442,7 @@ fun OnboardingScreen(
                         val subtitle = when {
                             startSubject != null ->
                                 "Começa em ${startSubject.name} · " +
-                                    startSubject.lessons.first().title
+                                    startSubject.displayTitle(startSubject.lessons.first())
                             choice?.level == StudyPathLevel.BEGINNER ||
                                 choice == null -> "Começa do zero · ${path.subtitle}"
                             else -> path.subtitle

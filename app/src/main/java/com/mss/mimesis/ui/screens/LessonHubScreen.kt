@@ -202,6 +202,7 @@ fun LessonHubScreen(
                     when (activeTab) {
                         LessonTab.TEXT -> LessonTextTab(
                             bundle = bundle,
+                            lessonDisplayTitle = uiState.lessonDisplayTitle,
                             fontScale = progress.fontScale,
                             hasAudioTab = uiState.availableTabs.contains(LessonTab.AUDIO),
                             hasQuestionsTab = uiState.availableTabs.contains(LessonTab.QUESTIONS),
@@ -215,7 +216,7 @@ fun LessonHubScreen(
                         )
 
                         LessonTab.AUDIO -> LessonAudioTab(
-                            lessonTitle = bundle.lesson.title,
+                            lessonTitle = uiState.lessonDisplayTitle.ifBlank { bundle.lesson.title },
                             audioState = audioState,
                             isOffline = bundle.isOffline,
                             onTogglePlay = { viewModel.toggleAudioPlayPause() },
@@ -227,7 +228,7 @@ fun LessonHubScreen(
 
                         LessonTab.VIDEOS -> LessonVideosTab(
                             subjectName = uiState.subjectName,
-                            lessonTitle = bundle.lesson.title,
+                            lessonTitle = uiState.lessonDisplayTitle.ifBlank { bundle.lesson.title },
                             videos = bundle.videos,
                             onStartVideoPlayback = { viewModel.pauseAudioIfPlaying() },
                         )

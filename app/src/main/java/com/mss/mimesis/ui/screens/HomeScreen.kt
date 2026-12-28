@@ -69,6 +69,7 @@ import com.mss.mimesis.ui.components.formatCompactCount
 import com.mss.mimesis.ui.components.parseHexColor
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import com.mss.mimesis.data.model.displayTitle
 
 // Subjects with a realistic cover photo bundled in assets/subjects/<id>.webp.
 // Only ENEM and Concursos subjects have photos; others keep the plain card.
@@ -304,11 +305,9 @@ fun HomeScreen(
                                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                             ) {
                                 Text(
-                                    text = "${subj.name} · ${lesson.title}",
+                                    text = "${subj.name} · ${subj.displayTitle(lesson)}",
                                     style = MaterialTheme.typography.titleMedium,
                                     color = MaterialTheme.colorScheme.onBackground,
-                                    maxLines = 2,
-                                    overflow = TextOverflow.Ellipsis,
                                     modifier = Modifier.weight(1f),
                                 )
                                 if (lesson.id in unreadLessonIds) {
@@ -404,11 +403,9 @@ fun HomeScreen(
                                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                             ) {
                                 Text(
-                                    text = lesson.title,
+                                    text = subject.displayTitle(lesson),
                                     style = MaterialTheme.typography.titleSmall,
                                     color = MaterialTheme.colorScheme.onBackground,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis,
                                     modifier = Modifier.weight(1f),
                                 )
                                 if (lesson.id in unreadLessonIds) {
