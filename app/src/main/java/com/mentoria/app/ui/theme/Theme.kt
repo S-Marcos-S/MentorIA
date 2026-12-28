@@ -9,7 +9,7 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 
-// Pure 100% black AMOLED dark palette inspired by MentorIA Stitch designs.
+// Pure 100% black AMOLED dark palette inspired by Mimesis Stitch designs.
 private val AmoledBlack = Color(0xFF000000)
 private val AmoledCard = Color(0xFF0A0A0C)
 private val AmoledSurfaceHigh = Color(0xFF121216)

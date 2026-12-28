@@ -141,7 +141,7 @@ fun HubScreen(
                     modifier = Modifier.size(26.dp),
                 )
                 Text(
-                    text = "MentorIA",
+                    text = "Mimesis",
                     style = MaterialTheme.typography.headlineMedium,
                     color = MaterialTheme.colorScheme.primary,
                     maxLines = 1,

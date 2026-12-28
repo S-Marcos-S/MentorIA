@@ -104,7 +104,7 @@ fun ConceptWikiBottomSheet(
                     }
 
                     Text(
-                        text = "Enciclopédia MentorIA",
+                        text = "Enciclopédia Mimesis",
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         maxLines = 1,

@@ -1,4 +1,4 @@
-# MentorIA
+# Mimesis
 
 Aplicativo Android nativo em **Kotlin + Jetpack Compose** focado em estudos com aulas escritas, aulas em voz (áudio + TTS), mapas mentais interativos, flashcards e questões comentadas — com interface **editorial minimalista**, tema **claro** e tema **escuro 100% preto (AMOLED)**, e **download offline completo por aula**.
 

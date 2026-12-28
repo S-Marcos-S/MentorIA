@@ -60,7 +60,7 @@ sealed interface UpdateUiState {
 }
 
 /**
- * Checks GitHub Releases for newer MentorIA APK versions, supports opting into
+ * Checks GitHub Releases for newer Mimesis APK versions, supports opting into
  * beta pre-releases, downloads the APK with progress reporting, and launches
  * Android's native package installer via FileProvider.
  */
@@ -84,7 +84,7 @@ class AppUpdateManager(
         val request = Request.Builder()
             .url(url)
             .header("Accept", "application/vnd.github+json")
-            .header("User-Agent", "MentorIA-Android/${BuildConfig.VERSION_NAME}")
+            .header("User-Agent", "Mimesis-Android/${BuildConfig.VERSION_NAME}")
             .build()
 
         val resultState = try {
@@ -120,7 +120,7 @@ class AppUpdateManager(
 
             val request = Request.Builder()
                 .url(info.apkDownloadUrl)
-                .header("User-Agent", "MentorIA-Android/${BuildConfig.VERSION_NAME}")
+                .header("User-Agent", "Mimesis-Android/${BuildConfig.VERSION_NAME}")
                 .build()
 
             httpClient.newCall(request).execute().use { response ->

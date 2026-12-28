@@ -70,7 +70,7 @@ import com.mentoria.app.data.model.DownloadState
 import com.mentoria.app.ui.theme.MentorIaThemeDefaults
 
 /**
- * Hairline bordered surface matching MentorIA's editorial minimalist aesthetic
+ * Hairline bordered surface matching Mimesis's editorial minimalist aesthetic
  * in both Pure Black AMOLED and Light themes.
  */
 @Composable

@@ -102,7 +102,7 @@ fun AuthScreen(
                 fontWeight = FontWeight.Bold)
         }
         Spacer(Modifier.height(28.dp))
-        Text("MentorIA", color = Color.White, fontSize = 38.sp,
+        Text("Mimesis", color = Color.White, fontSize = 38.sp,
             fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
         Text("Estude no seu ritmo", color = Color(0xFFB8C0CC), fontSize = 17.sp)
         Spacer(Modifier.height(56.dp))

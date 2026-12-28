@@ -1,4 +1,4 @@
-# MentorIA account service — security checklist
+# Mimesis account service — security checklist
 
 Implemented and covered by `test/auth.test.mjs` (7 tests):
 

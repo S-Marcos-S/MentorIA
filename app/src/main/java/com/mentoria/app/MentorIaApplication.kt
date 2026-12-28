@@ -11,7 +11,7 @@ import com.mentoria.app.data.update.AppUpdateManager
 import kotlinx.serialization.json.Json
 
 /**
- * Lightweight dependency container shared across the MentorIA application.
+ * Lightweight dependency container shared across the Mimesis application.
  */
 class AppContainer(application: Application) {
     val json: Json = Json {

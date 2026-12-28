@@ -1,4 +1,4 @@
-// MentorIA account service: email/password, Google ID tokens, sessions and
+// Mimesis account service: email/password, Google ID tokens, sessions and
 // per-item progress sync. Passwords are never stored or logged in plain text.
 const ACCESS_TTL = 15 * 60;
 const REFRESH_TTL = 60 * 24 * 60 * 60;
@@ -283,7 +283,7 @@ async function resetRequest(env, request) {
           headers: { authorization: `Bearer ${env.RESEND_API_KEY}`,
             "content-type": "application/json" },
           body: JSON.stringify({ from: env.EMAIL_FROM, to: mail,
-            subject: "MentorIA — redefinir senha",
+            subject: "Mimesis — redefinir senha",
             text: `Use este código para redefinir sua senha (vale 1 hora): ${token}` }),
         }).catch(() => {});
       }
@@ -312,13 +312,13 @@ async function resetConfirm(env, request) {
 
 const deletePage = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MentorIA — excluir conta</title>
+<title>Mimesis — excluir conta</title>
 <style>body{background:#000;color:#fff;font-family:system-ui;margin:0;display:grid;place-items:center;min-height:100vh}
 main{max-width:380px;padding:24px;width:100%;box-sizing:border-box}h1{font-size:24px}
 p{color:#b8c0cc;line-height:1.5}input,button{width:100%;padding:14px;margin:8px 0;border-radius:12px;
 border:1px solid #333;background:#111;color:#fff;box-sizing:border-box;font-size:16px}
 button{background:#b3261e;border:0;font-weight:600}#msg{min-height:24px}</style></head>
-<body><main><h1>Excluir conta do MentorIA</h1>
+<body><main><h1>Excluir conta do Mimesis</h1>
 <p>Isso apaga sua conta, sessões e todo o progresso sincronizado. Não dá para desfazer.</p>
 <input id="email" type="email" placeholder="E-mail" autocomplete="email">
 <input id="password" type="password" placeholder="Senha" autocomplete="current-password">

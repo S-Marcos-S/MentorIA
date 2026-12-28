@@ -29,7 +29,7 @@ import java.io.File
 import java.util.Locale
 
 /**
- * Single source of truth for MentorIA study content.
+ * Single source of truth for Mimesis study content.
  * Loads instantly from local cache or bundled seed manifest, syncs new AI
  * lessons from Cloudflare R2 with GitHub fallback, and downloads complete per-lesson offline bundles.
  */
@@ -173,7 +173,7 @@ class StudyRepository(
             accentColor = subject?.accentColor ?: "#748FFC",
             lessonId = "",
             lessonTitle = "Conceito em Catalogação",
-            lessonSummary = "O conceito \"${rawTerm.trim()}\" está sendo estruturado pelo cronograma editorial do MentorIA.",
+            lessonSummary = "O conceito \"${rawTerm.trim()}\" está sendo estruturado pelo cronograma editorial do Mimesis.",
             definition = "Conceito em processo de catalogação para os estudos do ENEM.",
             durationMinutes = 0,
             hasLesson = false,

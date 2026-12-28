@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MentorIA"
+rootProject.name = "Mimesis"
 include(":app")

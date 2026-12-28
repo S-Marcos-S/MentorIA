@@ -10,7 +10,7 @@ import java.io.IOException
 import java.util.concurrent.TimeUnit
 
 /**
- * Fetches MentorIA content from the Cloudflare R2 public bucket first, with
+ * Fetches Mimesis content from the Cloudflare R2 public bucket first, with
  * automatic fallback to GitHub Raw (configured branch, then main) and to the
  * original GitHub media release URL for lesson audio.
  */

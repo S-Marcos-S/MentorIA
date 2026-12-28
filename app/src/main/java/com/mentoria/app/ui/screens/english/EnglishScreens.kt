@@ -162,7 +162,7 @@ private fun Modifier.keepVisibleAboveKeyboard(): Modifier {
 
 /**
  * English course content lives on the server (R2 primary, GitHub Raw
- * fallback, like the rest of MentorIA content) and is cached on device.
+ * fallback, like the rest of Mimesis content) and is cached on device.
  * Nothing of the course content is bundled in the APK.
  */
 @Composable
@@ -717,7 +717,7 @@ private fun englishNodeSubtitle(node: EnglishNode, level: EnglishLevel?): String
 
 /**
  * One trail card, following the approved Stitch list screen
- * ("MentorIA — Nível 0 · Primeiros passos"): tinted icon circle, full
+ * ("Mimesis — Nível 0 · Primeiros passos"): tinted icon circle, full
  * title, short subtitle and state on the right — green check when done,
  * lock when still ahead, colored border + "Você está aqui" chip on the
  * current node.
