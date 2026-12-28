@@ -2435,12 +2435,14 @@ fun EnglishDictationScreen(
         }
     }
     LaunchedEffect(player) {
-        if (player != null && player.duration > 0) {
-            durationMs = player.duration.toLong()
+        val mp = player
+        if (mp != null && mp.duration > 0) {
+            durationMs = mp.duration.toLong()
         }
         while (true) {
-            if (player != null && playing && !scrubbing) {
-                positionMs = runCatching { player.currentPosition.toLong() }
+            val current = player
+            if (current != null && playing && !scrubbing) {
+                positionMs = runCatching { current.currentPosition.toLong() }
                     .getOrDefault(positionMs)
             }
             kotlinx.coroutines.delay(250)

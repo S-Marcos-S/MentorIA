@@ -1,4 +1,4 @@
-# Novidades da versão 0.1.43
+# Novidades da versão 0.1.44
 
 - A Aula 1 de Inglês agora é completa: palavras, explicação do verbo be, prática guiada com correção imediata, diálogo com shadowing e autoavaliação — nas telas aprovadas.
 - Novo nó de vídeo no mapa do nível: palavras antes de assistir, vídeo embutido e pergunta de compreensão.
