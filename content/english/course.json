@@ -879,6 +879,842 @@
           ]
         }
       ]
+    },
+    {
+      "number": 1,
+      "bandId": "iniciantes",
+      "title": "Minha vida",
+      "cefr": "A1",
+      "nodes": [
+        {
+          "id": "eng-l1-a1",
+          "type": "lesson",
+          "title": "Aula 1 · Família"
+        },
+        {
+          "id": "eng-l1-a2",
+          "type": "lesson",
+          "title": "Aula 2 · Família e pessoas"
+        },
+        {
+          "id": "eng-l1-m1",
+          "type": "minigame",
+          "title": "Minigame · Ouça e escolha"
+        },
+        {
+          "id": "eng-l1-a3",
+          "type": "lesson",
+          "title": "Aula 3 · Casa"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "eng-l1-a1",
+          "title": "Família",
+          "goal": "Apresentar membros da sua família e dizer de quem cada pessoa ou coisa é usando his, her, our e their.",
+          "words": [
+            {
+              "id": "eng-l1-a1-husband",
+              "en": "husband",
+              "pronunciation": "RÂZ-bând",
+              "translation": "marido",
+              "example": "Her husband is a teacher.",
+              "examplePronunciation": "rê[r] RÂZ-bând íz â TÍ-tche[r].",
+              "exampleTranslation": "O marido dela é professor.",
+              "mouthTip": "Sopro leve no h inicial e z vibrado no meio (RÂZ).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a1-wife",
+              "en": "wife",
+              "pronunciation": "uáif",
+              "translation": "esposa",
+              "example": "His wife is from Brazil.",
+              "examplePronunciation": "ríz uáif íz f[r]âm b[r]â-ZÍ[l].",
+              "exampleTranslation": "A esposa dele é do Brasil.",
+              "mouthTip": "Arredonde os lábios no uá inicial, sem fazer som de v.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a1-son",
+              "en": "son",
+              "pronunciation": "sân",
+              "translation": "filho",
+              "example": "Our son is a student.",
+              "examplePronunciation": "ÁU-e[r] sân íz â STIÚ-dânt.",
+              "exampleTranslation": "Nosso filho é estudante.",
+              "mouthTip": "O o tem som curto de â, como em sun (sol).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a1-daughter",
+              "en": "daughter",
+              "pronunciation": "DÓ-te[r]",
+              "translation": "filha",
+              "example": "Their daughter is happy today.",
+              "examplePronunciation": "[d]é[r] DÓ-te[r] íz RÉ-pi tu-DÊI.",
+              "exampleTranslation": "A filha deles está feliz hoje.",
+              "mouthTip": "O gh não soa; o r final enrola leve sem encostar no céu da boca.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a1-child",
+              "en": "child",
+              "pronunciation": "tchái[l]d",
+              "translation": "criança / filho(a)",
+              "example": "This child is my cousin.",
+              "examplePronunciation": "[d]ís tchái[l]d íz mái KÂ-zân.",
+              "exampleTranslation": "Esta criança é meu primo.",
+              "mouthTip": "Comece com tch forte (como em tchau) e erga a língua no l antes do d.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a1-children",
+              "en": "children",
+              "pronunciation": "TCHÍ[l]-d[r]ân",
+              "translation": "crianças / filhos",
+              "example": "Our children are at school.",
+              "examplePronunciation": "ÁU-e[r] TCHÍ[l]-d[r]ân á[r] ét skú[l].",
+              "exampleTranslation": "Nossos filhos estão na escola.",
+              "mouthTip": "Comece com tch (não x) e faça o r sem encostar a língua no céu da boca.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a1-parents",
+              "en": "parents",
+              "pronunciation": "PÉ-[r]ânts",
+              "translation": "pais (pai e mãe)",
+              "example": "My parents are here today.",
+              "examplePronunciation": "mái PÉ-[r]ânts á[r] rí[r] tu-DÊI.",
+              "exampleTranslation": "Meus pais estão aqui hoje.",
+              "mouthTip": "Sílaba forte no PÉ e r suave sem vibrar a língua.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a1-grandmother",
+              "en": "grandmother",
+              "pronunciation": "GRÉND-mâ-[d]e[r]",
+              "translation": "avó",
+              "example": "Her grandmother is very nice.",
+              "examplePronunciation": "rê[r] GRÉND-mâ-[d]e[r] íz VÉ-[r]i náis.",
+              "exampleTranslation": "A avó dela é muito simpática.",
+              "mouthTip": "No th de mother, coloque a ponta da língua entre os dentes vibrando a voz.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a1-grandfather",
+              "en": "grandfather",
+              "pronunciation": "GRÉND-fá-[d]e[r]",
+              "translation": "avô",
+              "example": "His grandfather is at home.",
+              "examplePronunciation": "ríz GRÉND-fá-[d]e[r] íz ét rôum.",
+              "exampleTranslation": "O avô dele está em casa.",
+              "mouthTip": "No th de father, língua entre os dentes com vibração na garganta.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a1-cousin",
+              "en": "cousin",
+              "pronunciation": "KÂ-zân",
+              "translation": "primo / prima",
+              "example": "My cousin is my friend.",
+              "examplePronunciation": "mái KÂ-zân íz mái f[r]ênd.",
+              "exampleTranslation": "Meu primo é meu amigo.",
+              "mouthTip": "O s tem som de z vibrado (KÂ-zân); serve tanto para primo quanto para prima.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Possessivos: his, her, our, their",
+            "intro": "Em inglês, o possessivo concorda com quem possui, e não com o objeto ou pessoa possuída. Diferente do português (seu/sua), dele é sempre his e dela é sempre her.",
+            "rows": [
+              {
+                "en": "his wife / his son",
+                "pronunciation": "ríz uáif / ríz sân",
+                "translation": "a esposa dele / o filho dele",
+                "audio": ""
+              },
+              {
+                "en": "her husband / her daughter",
+                "pronunciation": "rê[r] RÂZ-bând / rê[r] DÓ-te[r]",
+                "translation": "o marido dela / a filha dela",
+                "audio": ""
+              },
+              {
+                "en": "our parents",
+                "pronunciation": "ÁU-e[r] PÉ-[r]ânts",
+                "translation": "nossos pais",
+                "audio": ""
+              },
+              {
+                "en": "their children",
+                "pronunciation": "[d]é[r] TCHÍ[l]-d[r]ân",
+                "translation": "os filhos deles / delas",
+                "audio": ""
+              }
+            ],
+            "caution": "Não use artigo antes do possessivo nem confunda parents com parentes: diga My parents are here, nunca ~~The my parents~~. E para a filha dele, diga his daughter, nunca ~~her daughter~~.",
+            "example": {
+              "en": "Her husband is my cousin.",
+              "pronunciation": "rê[r] RÂZ-bând íz mái KÂ-zân.",
+              "translation": "O marido dela é meu primo.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Escolha o possessivo",
+              "sentence": "Ana is here. ___ husband is a teacher.",
+              "pronunciation": "Á-na íz rí[r]. ___ RÂZ-bând íz â TÍ-tche[r].",
+              "translation": "Ana está aqui. O marido dela é professor.",
+              "options": [
+                "His",
+                "Her",
+                "Their"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! O marido pertence a Ana (ela), então usamos her.",
+              "feedbackWrong": "O possessivo segue quem possui: Ana é mulher (she), então usamos her, mesmo antes de husband."
+            },
+            {
+              "title": "Escolha o possessivo",
+              "sentence": "Pedro is my friend. ___ daughter is happy.",
+              "pronunciation": "PÊ-dro íz mái f[r]ênd. ___ DÓ-te[r] íz RÉ-pi.",
+              "translation": "Pedro é meu amigo. A filha dele está feliz.",
+              "options": [
+                "His",
+                "Her",
+                "Our"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! A filha é de Pedro (ele), então usamos his.",
+              "feedbackWrong": "Mesmo que daughter seja feminino, quem possui é Pedro (he), por isso usamos his."
+            },
+            {
+              "title": "Escolha o possessivo",
+              "sentence": "We are happy. ___ parents are from Brazil.",
+              "pronunciation": "uí á[r] RÉ-pi. ___ PÉ-[r]ânts á[r] f[r]âm b[r]â-ZÍ[l].",
+              "translation": "Nós estamos felizes. Nossos pais são do Brasil.",
+              "options": [
+                "Their",
+                "His",
+                "Our"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Perfeito! Para we (nós), o possessivo é our.",
+              "feedbackWrong": "A frase fala de we (nós), então o possessivo correspondente é our (nossos)."
+            },
+            {
+              "title": "Complete com a palavra certa",
+              "sentence": "They have two happy ___.",
+              "pronunciation": "[d]êi rév tú RÉ-pi ___.",
+              "translation": "Eles têm dois filhos felizes.",
+              "options": [
+                "child",
+                "children",
+                "parents"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Muito bem! Children é o plural de child.",
+              "feedbackWrong": "Com two (dois), precisamos do plural irregular children, e não do singular child."
+            }
+          ],
+          "dialogue": {
+            "title": "Apresentando a família",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Hello! Who is this?",
+                "pronunciation": "re-[l]ôu! rú íz [d]ís?",
+                "translation": "Olá! Quem é este?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "This is my cousin. His wife is here too.",
+                "pronunciation": "[d]ís íz mái KÂ-zân. ríz uáif íz rí[r] tú.",
+                "translation": "Este é meu primo. A esposa dele está aqui também.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Are these their children?",
+                "pronunciation": "á[r] [d]íz [d]é[r] TCHÍ[l]-d[r]ân?",
+                "translation": "Estes são os filhos deles?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! Their son is five and their daughter is two.",
+                "pronunciation": "iés! [d]é[r] sân íz fáiv énd [d]é[r] DÓ-te[r] íz tú.",
+                "translation": "Sim! O filho deles tem cinco e a filha deles tem dois.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "And our grandmother is happy with them!",
+                "pronunciation": "énd ÁU-e[r] GRÉND-mâ-[d]e[r] íz RÉ-pi uí[f] [d]ém!",
+                "translation": "E a nossa avó está feliz com eles!",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Agora você sabe apresentar parentes próximos e usar his, her, our e their. Desafio: diga em voz alta três frases sobre sua família usando his, her e our.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e exemplos de família",
+            "Oxford Learner's Dictionaries — verbetes e transcrições fonéticas americanas",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de possessivos)"
+          ]
+        },
+        {
+          "id": "eng-l1-a2",
+          "title": "Família e pessoas",
+          "goal": "Falar de pessoas ao seu redor e indicar posse com 's (como Ana's house).",
+          "words": [
+            {
+              "id": "eng-l1-a2-neighbor",
+              "en": "neighbor",
+              "pronunciation": "NÊI-bo[r]",
+              "translation": "vizinho / vizinha",
+              "example": "My neighbor is very nice.",
+              "examplePronunciation": "mái NÊI-bo[r] íz VÉ-[r]i náis.",
+              "exampleTranslation": "Meu vizinho é muito simpático.",
+              "mouthTip": "O gh é mudo e o r final não encosta no céu da boca.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a2-uncle",
+              "en": "uncle",
+              "pronunciation": "ÂN-kâ[l]",
+              "translation": "tio",
+              "example": "My uncle is a good teacher.",
+              "examplePronunciation": "mái ÂN-kâ[l] íz â gud TÍ-tche[r].",
+              "exampleTranslation": "Meu tio é um bom professor.",
+              "mouthTip": "Erga o fundo da língua no l final (l escuro), sem virar u puro.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a2-aunt",
+              "en": "aunt",
+              "pronunciation": "ént",
+              "translation": "tia",
+              "example": "Ana's aunt is from Brazil.",
+              "examplePronunciation": "Á-naz ént íz f[r]âm b[r]â-ZÍ[l].",
+              "exampleTranslation": "A tia da Ana é do Brasil.",
+              "mouthTip": "No inglês americano padrão, abre bem a boca no é (como em ant).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a2-person",
+              "en": "person",
+              "pronunciation": "PÊ[r]-sân",
+              "translation": "pessoa",
+              "example": "She is a good person.",
+              "examplePronunciation": "xi íz â gud PÊ[r]-sân.",
+              "exampleTranslation": "Ela é uma boa pessoa.",
+              "mouthTip": "Sílaba forte no PÊ[r], enrolando levemente a língua no r.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a2-people",
+              "en": "people",
+              "pronunciation": "PÍ-pâ[l]",
+              "translation": "pessoas / gente",
+              "example": "These people are my neighbors.",
+              "examplePronunciation": "[d]íz PÍ-pâ[l] á[r] mái NÊI-bo[r]z.",
+              "exampleTranslation": "Estas pessoas são meus vizinhos.",
+              "mouthTip": "I longo na primeira sílaba e l escuro no final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a2-man",
+              "en": "man",
+              "pronunciation": "mén",
+              "translation": "homem",
+              "example": "That man is my uncle.",
+              "examplePronunciation": "[d]ét mén íz mái ÂN-kâ[l].",
+              "exampleTranslation": "Aquele homem é meu tio.",
+              "mouthTip": "Abra bem a boca no é (som entre é e á).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a2-woman",
+              "en": "woman",
+              "pronunciation": "UÚ-mân",
+              "translation": "mulher",
+              "example": "That woman is Pedro's aunt.",
+              "examplePronunciation": "[d]ét UÚ-mân íz PÊ-droz ént.",
+              "exampleTranslation": "Aquela mulher é a tia do Pedro.",
+              "mouthTip": "Comece arredondando os lábios no w, com u curto na primeira sílaba.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a2-boy",
+              "en": "boy",
+              "pronunciation": "bói",
+              "translation": "menino / garoto",
+              "example": "This boy is my neighbor's son.",
+              "examplePronunciation": "[d]ís bói íz mái NÊI-bo[r]z sân.",
+              "exampleTranslation": "Este menino é o filho do meu vizinho.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a2-girl",
+              "en": "girl",
+              "pronunciation": "gê[r][l]",
+              "translation": "menina / garota",
+              "example": "The girl is my cousin.",
+              "examplePronunciation": "[d]â gê[r][l] íz mái KÂ-zân.",
+              "exampleTranslation": "A menina é minha prima.",
+              "mouthTip": "Enrole a língua no r sem encostar e suba a ponta para o l no fim.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a2-partner",
+              "en": "partner",
+              "pronunciation": "PÁ[r]T-ne[r]",
+              "translation": "parceiro(a) / companheiro(a)",
+              "example": "My brother's partner is nice.",
+              "examplePronunciation": "mái B[r]Â-[d]e[r]z PÁ[r]T-ne[r] íz náis.",
+              "exampleTranslation": "A parceira do meu irmão é simpática.",
+              "mouthTip": "Os dois r são suaves, sem encostar a língua no céu da boca.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "O possessivo com 's (caso genitivo)",
+            "intro": "Para dizer que algo ou alguém pertence a uma pessoa, colocamos quem possui primeiro, seguido de 's, e depois o que pertence a ela — ordem inversa do português.",
+            "rows": [
+              {
+                "en": "Ana's house",
+                "pronunciation": "Á-naz ráus",
+                "translation": "a casa da Ana",
+                "audio": ""
+              },
+              {
+                "en": "my uncle's book",
+                "pronunciation": "mái ÂN-kâ[l]z búk",
+                "translation": "o livro do meu tio",
+                "audio": ""
+              },
+              {
+                "en": "my neighbor's daughter",
+                "pronunciation": "mái NÊI-bo[r]z DÓ-te[r]",
+                "translation": "a filha do meu vizinho",
+                "audio": ""
+              },
+              {
+                "en": "my parents' house",
+                "pronunciation": "mái PÉ-[r]ânts ráus",
+                "translation": "a casa dos meus pais (plural em -s leva só apóstrofo)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não traduza ao pé da letra com of para pessoas: diga Ana's sister, nunca ~~the sister of Ana~~.",
+            "example": {
+              "en": "My neighbor's son is a good boy.",
+              "pronunciation": "mái NÊI-bo[r]z sân íz â gud bói.",
+              "translation": "O filho do meu vizinho é um bom menino.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Escolha a forma possessiva",
+              "sentence": "This is ___ phone.",
+              "pronunciation": "[d]ís íz ___ fôun.",
+              "translation": "Este é o celular do Pedro.",
+              "options": [
+                "Pedro",
+                "Pedro's",
+                "of Pedro"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Colocamos 's no nome de quem possui: Pedro's phone.",
+              "feedbackWrong": "Para indicar posse com pessoas, colocamos 's depois do dono: Pedro's phone."
+            },
+            {
+              "title": "Complete a frase",
+              "sentence": "That woman is my ___ wife.",
+              "pronunciation": "[d]ét UÚ-mân íz mái ___ uáif.",
+              "translation": "Aquela mulher é a esposa do meu tio.",
+              "options": [
+                "uncle",
+                "uncles",
+                "uncle's"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Certo! My uncle's wife significa a esposa do meu tio.",
+              "feedbackWrong": "Precisamos do apóstrofo + s (uncle's) para ligar o tio à esposa."
+            },
+            {
+              "title": "Singular ou plural?",
+              "sentence": "Those ___ are my neighbors.",
+              "pronunciation": "[d]ôuz ___ á[r] mái NÊI-bo[r]z.",
+              "translation": "Aquelas pessoas são meus vizinhos.",
+              "options": [
+                "people",
+                "person",
+                "man"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Muito bem! People já é plural e combina com are.",
+              "feedbackWrong": "A frase usa are (plural), então precisa de people (pessoas), e não person ou man."
+            },
+            {
+              "title": "Escolha a ordem correta",
+              "sentence": "Here is ___.",
+              "pronunciation": "rí[r] íz ___.",
+              "translation": "Aqui está a casa da minha tia.",
+              "options": [
+                "house my aunt's",
+                "my aunt house",
+                "my aunt's house"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Perfeito! Primeiro o dono com 's (my aunt's), depois o objeto (house).",
+              "feedbackWrong": "Em inglês o dono com 's vem antes da coisa: my aunt's house."
+            }
+          ],
+          "dialogue": {
+            "title": "Conhecendo os vizinhos",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Hi! Who is that woman at the door?",
+                "pronunciation": "rái! rú íz [d]ét UÚ-mân ét [d]â dó[r]?",
+                "translation": "Oi! Quem é aquela mulher na porta?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "That is Clara. She is my neighbor's sister.",
+                "pronunciation": "[d]ét íz KLÁ-[r]â. xi íz mái NÊI-bo[r]z SÍS-te[r].",
+                "translation": "Aquela é a Clara. Ela é irmã do meu vizinho.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "And is that man her partner?",
+                "pronunciation": "énd íz [d]ét mén rê[r] PÁ[r]T-ne[r]?",
+                "translation": "E aquele homem é o parceiro dela?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "No, he is Clara's uncle. These people are very nice.",
+                "pronunciation": "nôu, rí íz KLÁ-[r]âz ÂN-kâ[l]. [d]íz PÍ-pâ[l] á[r] VÉ-[r]i náis.",
+                "translation": "Não, ele é o tio da Clara. Essas pessoas são muito simpáticas.",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você aprendeu palavras de pessoas e como indicar posse com 's. Desafio: diga em voz alta quem é o dono de três coisas ao seu redor usando 's (ex.: Ana's book).",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e possessive 's",
+            "Oxford Learner's Dictionaries — verbetes e uso de person/people",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de 's possessivo)"
+          ]
+        },
+        {
+          "id": "eng-l1-a3",
+          "title": "Casa",
+          "goal": "Descrever cômodos e partes de uma casa ou apartamento usando there is e there are.",
+          "words": [
+            {
+              "id": "eng-l1-a3-apartment",
+              "en": "apartment",
+              "pronunciation": "â-PÁ[r]T-mânt",
+              "translation": "apartamento",
+              "example": "My apartment is small, but nice.",
+              "examplePronunciation": "mái â-PÁ[r]T-mânt íz smó[l], bât náis.",
+              "exampleTranslation": "Meu apartamento é pequeno, mas agradável.",
+              "mouthTip": "Sílaba tônica na segunda parte (PÁ[r]T), com r sem encostar a língua.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a3-living-room",
+              "en": "living room",
+              "pronunciation": "LÍ-vin [r]úm",
+              "translation": "sala de estar",
+              "example": "There is a big table in the living room.",
+              "examplePronunciation": "[d]é[r] íz â bíg TÊI-bâ[l] in [d]â LÍ-vin [r]úm.",
+              "exampleTranslation": "Há uma mesa grande na sala de estar.",
+              "mouthTip": "R inglês em room, sem raspar a garganta.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a3-bedroom",
+              "en": "bedroom",
+              "pronunciation": "BÉD-[r]um",
+              "translation": "quarto",
+              "example": "There are two bedrooms in our house.",
+              "examplePronunciation": "[d]é[r] á[r] tú BÉD-[r]umz in ÁU-e[r] ráus.",
+              "exampleTranslation": "Há dois quartos na nossa casa.",
+              "mouthTip": "Sílaba forte em BÉD e r suave no início de room.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a3-garden",
+              "en": "garden",
+              "pronunciation": "GÁ[r]-dân",
+              "translation": "jardim",
+              "example": "Her grandmother is in the garden.",
+              "examplePronunciation": "rê[r] GRÉND-mâ-[d]e[r] íz in [d]â GÁ[r]-dân.",
+              "exampleTranslation": "A avó dela está no jardim.",
+              "mouthTip": "R retroflexo logo depois do á, sem encostar a língua.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a3-window",
+              "en": "window",
+              "pronunciation": "UÍN-dôu",
+              "translation": "janela",
+              "example": "Please open the window.",
+              "examplePronunciation": "p[l]íz ÔU-pân [d]â UÍN-dôu.",
+              "exampleTranslation": "Por favor, abra a janela.",
+              "mouthTip": "Arredonde os lábios no w inicial e no ôu final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a3-floor",
+              "en": "floor",
+              "pronunciation": "f[l]ó[r]",
+              "translation": "chão / andar",
+              "example": "This floor is new.",
+              "examplePronunciation": "[d]ís f[l]ó[r] íz niú.",
+              "exampleTranslation": "Este chão é novo.",
+              "mouthTip": "Finalize no r retroflexo sem acrescentar vogal depois.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a3-wall",
+              "en": "wall",
+              "pronunciation": "uó[l]",
+              "translation": "parede / muro",
+              "example": "That wall is big.",
+              "examplePronunciation": "[d]ét uó[l] íz bíg.",
+              "exampleTranslation": "Aquela parede é grande.",
+              "mouthTip": "Lábios arredondados no uó e língua levantada no l final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a3-stairs",
+              "en": "stairs",
+              "pronunciation": "sté[r]z",
+              "translation": "escada / degraus",
+              "example": "The stairs are here.",
+              "examplePronunciation": "[d]â sté[r]z á[r] rí[r].",
+              "exampleTranslation": "A escada fica aqui.",
+              "mouthTip": "Comece direto no s (sem dizer is-térs) e vibre o z final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a3-garage",
+              "en": "garage",
+              "pronunciation": "gâ-RÁJ",
+              "translation": "garagem",
+              "example": "There is a small garage here.",
+              "examplePronunciation": "[d]é[r] íz â smó[l] gâ-RÁJ rí[r].",
+              "exampleTranslation": "Há uma garagem pequena aqui.",
+              "mouthTip": "No inglês americano, a sílaba forte é a segunda (RÁJ), com j suave como em hoje.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a3-yard",
+              "en": "yard",
+              "pronunciation": "iá[r]d",
+              "translation": "quintal",
+              "example": "The children are in the yard.",
+              "examplePronunciation": "[d]â TCHÍ[l]-d[r]ân á[r] in [d]â iá[r]d.",
+              "exampleTranslation": "As crianças estão no quintal.",
+              "mouthTip": "Enrole a língua no r antes do d final; termo padrão americano para quintal.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Dizer o que existe: there is e there are",
+            "intro": "No português do dia a dia dizemos \"tem uma janela\". Em inglês, para dizer que algo existe em um lugar, usamos there is (singular) e there are (plural).",
+            "rows": [
+              {
+                "en": "There is a garden.",
+                "pronunciation": "[d]é[r] íz â GÁ[r]-dân.",
+                "translation": "Há / Tem um jardim. (singular)",
+                "audio": ""
+              },
+              {
+                "en": "There are two bedrooms.",
+                "pronunciation": "[d]é[r] á[r] tú BÉD-[r]umz.",
+                "translation": "Há / Tem dois quartos. (plural)",
+                "audio": ""
+              },
+              {
+                "en": "Is there a garage?",
+                "pronunciation": "íz [d]é[r] â gâ-RÁJ?",
+                "translation": "Há uma garagem? (pergunta)",
+                "audio": ""
+              },
+              {
+                "en": "There isn't a yard.",
+                "pronunciation": "[d]é[r] Í-zânt â iá[r]d.",
+                "translation": "Não há quintal. (negativa)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não use have sozinho para dizer que algo existe num lugar: diga There is a window here, nunca ~~Have a window here~~.",
+            "example": {
+              "en": "There are three windows in the living room.",
+              "pronunciation": "[d]é[r] á[r] [f][r]í UÍN-dôuz in [d]â LÍ-vin [r]úm.",
+              "translation": "Há três janelas na sala de estar.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Singular ou plural?",
+              "sentence": "___ a big window in the kitchen.",
+              "pronunciation": "___ â bíg UÍN-dôu in [d]â KÍ-tchân.",
+              "translation": "Há uma janela grande na cozinha.",
+              "options": [
+                "There is",
+                "There are",
+                "Have"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Isso! Uma janela (a big window) é singular, então usamos There is.",
+              "feedbackWrong": "Para dizer que existe uma coisa (singular), usamos There is, e não There are nem Have."
+            },
+            {
+              "title": "Singular ou plural?",
+              "sentence": "___ two bathrooms in my house.",
+              "pronunciation": "___ tú BÉ[f]-[r]umz in mái ráus.",
+              "translation": "Há dois banheiros na minha casa.",
+              "options": [
+                "There is",
+                "There are",
+                "It is"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Certo! Two bathrooms está no plural, então usamos There are.",
+              "feedbackWrong": "Como temos dois banheiros (plural), usamos There are."
+            },
+            {
+              "title": "Complete a pergunta",
+              "sentence": "___ a garden in your house?",
+              "pronunciation": "___ â GÁ[r]-dân in ió[r] ráus?",
+              "translation": "Há um jardim na sua casa?",
+              "options": [
+                "There is",
+                "Are there",
+                "Is there"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Na pergunta no singular, invertemos para Is there.",
+              "feedbackWrong": "Para perguntar no singular, invertemos a ordem: Is there a garden...?"
+            },
+            {
+              "title": "Escolha o cômodo",
+              "sentence": "My bed is in the ___.",
+              "pronunciation": "mái béd íz in [d]â ___.",
+              "translation": "Minha cama fica no quarto.",
+              "options": [
+                "garage",
+                "bedroom",
+                "yard"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Exato! Bedroom é o quarto de dormir.",
+              "feedbackWrong": "A cama (bed) fica no bedroom (quarto), não na garagem nem no quintal."
+            }
+          ],
+          "dialogue": {
+            "title": "Conhecendo o apartamento novo",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Welcome to my new apartment!",
+                "pronunciation": "UÉ[l]-kâm tu mái niú â-PÁ[r]T-mânt!",
+                "translation": "Bem-vindo ao meu apartamento novo!",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Thank you! The living room is very nice.",
+                "pronunciation": "[f]ênk iú! [d]â LÍ-vin [r]úm íz VÉ-[r]i náis.",
+                "translation": "Obrigado! A sala de estar é muito bonita.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "There are two bedrooms and a small kitchen.",
+                "pronunciation": "[d]é[r] á[r] tú BÉD-[r]umz énd â smó[l] KÍ-tchân.",
+                "translation": "Há dois quartos e uma cozinha pequena.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Is there a garage?",
+                "pronunciation": "íz [d]é[r] â gâ-RÁJ?",
+                "translation": "Tem garagem?",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Yes, there is a small garage and a yard here.",
+                "pronunciation": "iés, [d]é[r] íz â smó[l] gâ-RÁJ énd â iá[r]d rí[r].",
+                "translation": "Sim, há uma garagem pequena e um quintal aqui.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora nomeia cômodos da casa e usa there is / there are. Desafio: diga em voz alta três frases descrevendo onde você mora usando there is e there are.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e there is / there are",
+            "Oxford Learner's Dictionaries — verbetes de habitação (apartment, yard, garage)",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de there is / there are)"
+          ]
+        }
+      ]
     }
   ]
 }
