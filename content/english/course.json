@@ -960,6 +960,36 @@
           "id": "eng-l1-a9",
           "type": "lesson",
           "title": "Aula 9 · Rotina 2"
+        },
+        {
+          "id": "eng-l1-a10",
+          "type": "lesson",
+          "title": "Aula 10 · Perguntas de rotina"
+        },
+        {
+          "id": "eng-l1-m3",
+          "type": "minigame",
+          "title": "Minigame · Ouça e escolha"
+        },
+        {
+          "id": "eng-l1-a11",
+          "type": "lesson",
+          "title": "Aula 11 · Descrição"
+        },
+        {
+          "id": "eng-l1-a12",
+          "type": "lesson",
+          "title": "Aula 12 · Descrição 2"
+        },
+        {
+          "id": "eng-l1-e3",
+          "type": "dictation",
+          "title": "Desafio de escrita",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "She cleans the house, washes the clothes, and buys food. Do you live near the park? My neighbor is tall and quiet. He is busy today, but he is ready for work."
+          }
         }
       ],
       "lessons": [
@@ -3407,6 +3437,826 @@
             "Oxford Learner's Dictionaries — verbetes e contraste fonético live / leave",
             "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
             "Raymond Murphy — Essential Grammar in Use (unidades de present simple he/she/it)"
+          ]
+        },
+        {
+          "id": "eng-l1-a10",
+          "title": "Perguntas de rotina",
+          "goal": "Fazer perguntas e negar ações da rotina no presente usando do, does, don't e doesn't.",
+          "words": [
+            {
+              "id": "eng-l1-a10-brush",
+              "en": "brush",
+              "pronunciation": "b[r]âx",
+              "translation": "escovar",
+              "example": "I brush in the morning.",
+              "examplePronunciation": "ái b[r]âx in [d]â MÓ[r]-nin.",
+              "exampleTranslation": "Eu escovo de manhã.",
+              "mouthTip": "R sem encostar a língua e sh final com som de x.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a10-shower",
+              "en": "shower",
+              "pronunciation": "XÁU-e[r]",
+              "translation": "tomar banho (de chuveiro) / chuveiro",
+              "example": "Do you shower in the morning?",
+              "examplePronunciation": "du iú XÁU-e[r] in [d]â MÓ[r]-nin?",
+              "exampleTranslation": "Você toma banho de manhã?",
+              "mouthTip": "Sh inicial com som de x (XÁU) e r final suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a10-rest",
+              "en": "rest",
+              "pronunciation": "[r]ést",
+              "translation": "descansar",
+              "example": "We rest on Sunday.",
+              "examplePronunciation": "uí [r]ést ón SÂN-dêi.",
+              "exampleTranslation": "Nós descansamos no domingo.",
+              "mouthTip": "R inicial enrolado para trás, sem som de rr na garganta.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a10-listen",
+              "en": "listen",
+              "pronunciation": "LÍ-sân",
+              "translation": "ouvir / escutar",
+              "example": "Does she listen to the teacher?",
+              "examplePronunciation": "dâz xi LÍ-sân tu [d]â TÍ-tche[r]?",
+              "exampleTranslation": "Ela escuta o professor?",
+              "mouthTip": "O t é totalmente mudo: diga LÍ-sân.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a10-call",
+              "en": "call",
+              "pronunciation": "kó[l]",
+              "translation": "ligar (por telefone) / chamar",
+              "example": "I call my parents on Sunday.",
+              "examplePronunciation": "ái kó[l] mái PÉ-[r]ânts ón SÂN-dêi.",
+              "exampleTranslation": "Eu ligo para os meus pais no domingo.",
+              "mouthTip": "Erga o fundo da língua no l escuro final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a10-wait",
+              "en": "wait",
+              "pronunciation": "uêit",
+              "translation": "esperar",
+              "example": "They wait in front of the school.",
+              "examplePronunciation": "[d]êi uêit in F[r]ÂNT âv [d]â skú[l].",
+              "exampleTranslation": "Eles esperam na frente da escola.",
+              "mouthTip": "Arredonde os lábios no w inicial (uêit).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a10-stay",
+              "en": "stay",
+              "pronunciation": "stêi",
+              "translation": "ficar / permanecer",
+              "example": "He doesn't stay at home on Friday.",
+              "examplePronunciation": "rí DÂ-zânt stêi ét rôum ón F[r]ÁI-dêi.",
+              "exampleTranslation": "Ele não fica em casa na sexta-feira.",
+              "mouthTip": "Comece direto no s (sem is-têi).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a10-travel",
+              "en": "travel",
+              "pronunciation": "T[r]É-vâ[l]",
+              "translation": "viajar",
+              "example": "Do they travel by car?",
+              "examplePronunciation": "du [d]êi T[r]É-vâ[l] bái ká[r]?",
+              "exampleTranslation": "Eles viajam de carro?",
+              "mouthTip": "R suave, é aberto na primeira sílaba e l escuro no final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a10-shop",
+              "en": "shop",
+              "pronunciation": "xóp",
+              "translation": "fazer compras",
+              "example": "We don't shop at that store.",
+              "examplePronunciation": "uí dôunt xóp ét [d]ét stó[r].",
+              "exampleTranslation": "Nós não fazemos compras naquela loja.",
+              "mouthTip": "Sh inicial tem som de x (diferente de tch).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a10-talk",
+              "en": "talk",
+              "pronunciation": "tók",
+              "translation": "conversar / falar",
+              "example": "She talks to her neighbor in the morning.",
+              "examplePronunciation": "xi tóks tu rê[r] NÊI-bo[r] in [d]â MÓ[r]-nin.",
+              "exampleTranslation": "Ela conversa com o vizinho dela de manhã.",
+              "mouthTip": "O l é mudo, exatamente como em walk: pronuncie apenas tók.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Perguntas e negativas no presente: do / does e don't / doesn't",
+            "intro": "Em português fazemos pergunta só mudando a entonação. Em inglês, verbos de ação (work, live, study, call...) precisam do auxiliar do (I/you/we/they) ou does (he/she/it) nas perguntas e negativas.",
+            "rows": [
+              {
+                "en": "Do you work here?",
+                "pronunciation": "du iú uê[r]k rí[r]?",
+                "translation": "Você trabalha aqui? (pergunta: I/you/we/they)",
+                "audio": ""
+              },
+              {
+                "en": "I don't drink coffee.",
+                "pronunciation": "ái dôunt d[r]ínk KÓ-fi.",
+                "translation": "Eu não bebo café. (negativa: don't)",
+                "audio": ""
+              },
+              {
+                "en": "Does she live near here?",
+                "pronunciation": "dâz xi lív ní[r] rí[r]?",
+                "translation": "Ela mora perto daqui? (pergunta: he/she/it)",
+                "audio": ""
+              },
+              {
+                "en": "He doesn't drive to work.",
+                "pronunciation": "rí DÂ-zânt d[r]áiv tu uê[r]k.",
+                "translation": "Ele não dirige para o trabalho. (negativa: doesn't)",
+                "audio": ""
+              }
+            ],
+            "caution": "Quando does ou doesn't entra na frase, o verbo principal perde o -s: diga Does he live here? e She doesn't work today, nunca ~~Does he lives here?~~ nem ~~She don't work~~.",
+            "example": {
+              "en": "Do you call your parents on Sunday? — Yes, I do.",
+              "pronunciation": "du iú kó[l] ió[r] PÉ-[r]ânts ón SÂN-dêi? — iés, ái dú.",
+              "translation": "Você liga para os seus pais no domingo? — Sim, eu ligo.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Escolha o auxiliar",
+              "sentence": "___ you live in an apartment?",
+              "pronunciation": "___ iú lív in én â-PÁ[r]T-mânt?",
+              "translation": "Você mora em um apartamento?",
+              "options": [
+                "Does",
+                "Do",
+                "Are"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Com you e o verbo de ação live, usamos Do.",
+              "feedbackWrong": "Live é verbo de ação (não é o verbo be) e o sujeito é you, então perguntamos com Do."
+            },
+            {
+              "title": "Terceira pessoa na negativa",
+              "sentence": "My brother ___ drink tea.",
+              "pronunciation": "mái B[r]Â-[d]e[r] ___ d[r]ínk tí.",
+              "translation": "Meu irmão não bebe chá.",
+              "options": [
+                "don't",
+                "isn't",
+                "doesn't"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Certo! Para he (my brother), a negativa com verbo de ação é doesn't.",
+              "feedbackWrong": "My brother equivale a he, então usamos doesn't (e não don't nem isn't)."
+            },
+            {
+              "title": "Atenção ao verbo após does",
+              "sentence": "Does your cousin ___ on Saturday?",
+              "pronunciation": "dâz ió[r] KÂ-zân ___ ón SÉ-te[r]-dêi?",
+              "translation": "Seu primo trabalha no sábado?",
+              "options": [
+                "work",
+                "works",
+                "working"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Muito bem! Como does já carrega a marca de terceira pessoa, o verbo volta para work.",
+              "feedbackWrong": "Depois de does, o verbo principal fica na forma base sem -s: work."
+            },
+            {
+              "title": "Complete a negativa",
+              "sentence": "We ___ stay at home on Saturday.",
+              "pronunciation": "uí ___ stêi ét rôum ón SÉ-te[r]-dêi.",
+              "translation": "Nós não ficamos em casa no sábado.",
+              "options": [
+                "doesn't",
+                "don't",
+                "not"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Com we usamos don't antes do verbo principal.",
+              "feedbackWrong": "Para negar no presente com we, usamos don't + verbo (e não not sozinho nem doesn't)."
+            }
+          ],
+          "dialogue": {
+            "title": "Conversando sobre a rotina",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Do you wake up at six on Monday?",
+                "pronunciation": "du iú uêik âp ét síks ón MÂN-dêi?",
+                "translation": "Você acorda às seis na segunda-feira?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes, I do. I shower, have breakfast, and walk to work.",
+                "pronunciation": "iés, ái dú. ái XÁU-e[r], rév B[r]ÉK-fâst, énd uók tu uê[r]k.",
+                "translation": "Sim, eu acordo. Tomo banho, tomo café da manhã e vou a pé para o trabalho.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Does your husband work near your house too?",
+                "pronunciation": "dâz ió[r] RÂZ-bând uê[r]k ní[r] ió[r] ráus tú?",
+                "translation": "Seu marido trabalha perto da sua casa também?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "No, he doesn't. He drives to the city.",
+                "pronunciation": "nôu, rí DÂ-zânt. rí d[r]áivz tu [d]â SÍ-ti.",
+                "translation": "Não, ele não trabalha. Ele dirige para a cidade.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "And do you rest on Sunday?",
+                "pronunciation": "énd du iú [r]ést ón SÂN-dêi?",
+                "translation": "E vocês descansam no domingo?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! We stay home, cook lunch, and talk with our parents.",
+                "pronunciation": "iés! uí stêi rôum, kúk lântch, énd tók uí[f] ÁU-e[r] PÉ-[r]ânts.",
+                "translation": "Sim! Ficamos em casa, fazemos o almoço e conversamos com nossos pais.",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você já sabe perguntar e negar sobre rotina com do, does, don't e doesn't. Desafio: faça em voz alta duas perguntas com Do you...? e diga duas coisas que você não faz usando I don't...",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e auxiliar do/does",
+            "Oxford Learner's Dictionaries — verbetes de verbos de rotina e pronúncia de listen/talk",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de present simple negative e questions)"
+          ]
+        },
+        {
+          "id": "eng-l1-a11",
+          "title": "Descrição",
+          "goal": "Descrever pessoas, lugares e objetos usando adjetivos com o verbo be e antes de substantivos.",
+          "words": [
+            {
+              "id": "eng-l1-a11-young",
+              "en": "young",
+              "pronunciation": "iâng",
+              "translation": "jovem",
+              "example": "Our teacher is young.",
+              "examplePronunciation": "ÁU-e[r] TÍ-tche[r] íz iâng.",
+              "exampleTranslation": "Nossa professora é jovem.",
+              "mouthTip": "Comece com i deslizando para âng; o g final é bem suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a11-tall",
+              "en": "tall",
+              "pronunciation": "tó[l]",
+              "translation": "alto(a)",
+              "example": "My brother is tall.",
+              "examplePronunciation": "mái B[r]Â-[d]e[r] íz tó[l].",
+              "exampleTranslation": "Meu irmão é alto.",
+              "mouthTip": "Erga a língua no l escuro final (tó[l]).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a11-short",
+              "en": "short",
+              "pronunciation": "xó[r]t",
+              "translation": "baixo(a) / curto(a)",
+              "example": "His sister is short.",
+              "examplePronunciation": "ríz SÍS-te[r] íz xó[r]t.",
+              "exampleTranslation": "A irmã dele é baixa.",
+              "mouthTip": "Sh inicial com som de x e r enrolado antes do t.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a11-long",
+              "en": "long",
+              "pronunciation": "lóng",
+              "translation": "longo(a) / comprido(a)",
+              "example": "This street is very long.",
+              "examplePronunciation": "[d]ís st[r]ít íz VÉ-[r]i lóng.",
+              "exampleTranslation": "Esta rua é muito comprida.",
+              "mouthTip": "Não pronuncie um g duro no fim; deixe o som nasalizar suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a11-fast",
+              "en": "fast",
+              "pronunciation": "fést",
+              "translation": "rápido(a)",
+              "example": "Her new computer is fast.",
+              "examplePronunciation": "rê[r] niú kâm-PIÚ-te[r] íz fést.",
+              "exampleTranslation": "O computador novo dela é rápido.",
+              "mouthTip": "Boca bem aberta no é (fést).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a11-slow",
+              "en": "slow",
+              "pronunciation": "s[l]ôu",
+              "translation": "devagar / lento(a)",
+              "example": "My old phone is slow.",
+              "examplePronunciation": "mái ôu[l]d fôun íz s[l]ôu.",
+              "exampleTranslation": "Meu celular antigo é lento.",
+              "mouthTip": "Comece direto no s (sem is-lôu) e arredonde os lábios no ôu final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a11-quiet",
+              "en": "quiet",
+              "pronunciation": "KUÁI-ât",
+              "translation": "silencioso(a) / calmo(a)",
+              "example": "Our apartment is very quiet.",
+              "examplePronunciation": "ÁU-e[r] â-PÁ[r]T-mânt íz VÉ-[r]i KUÁI-ât.",
+              "exampleTranslation": "Nosso apartamento é muito silencioso.",
+              "mouthTip": "Duas sílabas: força em KUÁI, terminando leve em ât.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a11-dirty",
+              "en": "dirty",
+              "pronunciation": "DÊ[r]-ti",
+              "translation": "sujo(a)",
+              "example": "My shoes are dirty today.",
+              "examplePronunciation": "mái xúz á[r] DÊ[r]-ti tu-DÊI.",
+              "exampleTranslation": "Meus sapatos estão sujos hoje.",
+              "mouthTip": "R retroflexo no meio (DÊ[r]) e t suave no inglês americano.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a11-cheap",
+              "en": "cheap",
+              "pronunciation": "tchíp",
+              "translation": "barato(a)",
+              "example": "This shirt is cheap.",
+              "examplePronunciation": "[d]ís xê[r]t íz tchíp.",
+              "exampleTranslation": "Esta camisa é barata.",
+              "mouthTip": "Comece com tch firme (contraste com sh de short) e i longo.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a11-expensive",
+              "en": "expensive",
+              "pronunciation": "ik-SPÊN-siv",
+              "translation": "caro(a)",
+              "example": "That car is very expensive.",
+              "examplePronunciation": "[d]ét ká[r] íz VÉ-[r]i ik-SPÊN-siv.",
+              "exampleTranslation": "Aquele carro é muito caro.",
+              "mouthTip": "A sílaba mais forte é a do meio: ik-SPÊN-siv.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Adjetivos com be e antes do substantivo",
+            "intro": "Diferente do português, os adjetivos em inglês NÃO mudam de gênero nem ganham plural — e quando acompanham um substantivo, vêm sempre antes dele. (Dica: clean, já vista como verbo na Aula 9, também funciona como adjetivo: clean shoes = sapatos limpos.)",
+            "rows": [
+              {
+                "en": "a tall man / two tall women",
+                "pronunciation": "â tó[l] mén / tú tó[l] UÍ-mân",
+                "translation": "um homem alto / duas mulheres altas (sem -s em tall)",
+                "audio": ""
+              },
+              {
+                "en": "a fast car",
+                "pronunciation": "â fést ká[r]",
+                "translation": "um carro rápido (adjetivo antes do substantivo)",
+                "audio": ""
+              },
+              {
+                "en": "My shoes are dirty.",
+                "pronunciation": "mái xúz á[r] DÊ[r]-ti.",
+                "translation": "Meus sapatos estão sujos. (sem plural em dirty)",
+                "audio": ""
+              },
+              {
+                "en": "It is an expensive bike.",
+                "pronunciation": "ít íz én ik-SPÊN-siv báik.",
+                "translation": "É uma bicicleta cara.",
+                "audio": ""
+              }
+            ],
+            "caution": "Nunca coloque o adjetivo no plural nem depois do substantivo como no português: diga cheap shoes e a quiet room, nunca ~~cheaps shoes~~ nem ~~a room quiet~~.",
+            "example": {
+              "en": "They live in a quiet street, but the houses are expensive.",
+              "pronunciation": "[d]êi lív in â KUÁI-ât st[r]ít, bât [d]â RÁU-ziz á[r] ik-SPÊN-siv.",
+              "translation": "Eles moram em uma rua silenciosa, mas as casas são caras.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Ordem das palavras",
+              "sentence": "She has ___.",
+              "pronunciation": "xi réz ___.",
+              "translation": "Ela tem um computador rápido.",
+              "options": [
+                "a computer fast",
+                "a fast computer",
+                "a fasts computer"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Em inglês o adjetivo vem antes do substantivo e não varia: a fast computer.",
+              "feedbackWrong": "O adjetivo sempre vem antes do substantivo e não ganha -s: a fast computer."
+            },
+            {
+              "title": "Adjetivo no plural",
+              "sentence": "Those cars are very ___.",
+              "pronunciation": "[d]ôuz ká[r]z á[r] VÉ-[r]i ___.",
+              "translation": "Aqueles carros são muito caros.",
+              "options": [
+                "expensive",
+                "expensives",
+                "cheap"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Adjetivos nunca vão para o plural em inglês: expensive.",
+              "feedbackWrong": "Em inglês o adjetivo não recebe -s no plural (expensive), e cheap significa barato."
+            },
+            {
+              "title": "Escolha o oposto",
+              "sentence": "My old phone is slow, but my new phone is ___.",
+              "pronunciation": "mái ôu[l]d fôun íz s[l]ôu, bât mái niú fôun íz ___.",
+              "translation": "Meu celular antigo é lento, mas meu celular novo é rápido.",
+              "options": [
+                "short",
+                "dirty",
+                "fast"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! O oposto de slow (lento) é fast (rápido).",
+              "feedbackWrong": "O contraste com slow (lento) é fast (rápido)."
+            },
+            {
+              "title": "Complete a frase",
+              "sentence": "We live in a ___ house near the park.",
+              "pronunciation": "uí lív in â ___ ráus ní[r] [d]â pá[r]k.",
+              "translation": "Nós moramos em uma casa silenciosa perto do parque.",
+              "options": [
+                "quiet",
+                "tall",
+                "young"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Perfeito! Quiet descreve um lugar silencioso e calmo.",
+              "feedbackWrong": "Para descrever uma casa silenciosa, usamos quiet."
+            }
+          ],
+          "dialogue": {
+            "title": "Comprando roupas e falando de casa",
+            "audio": "",
+            "lines": [
+              {
+                "en": "I like this dress! Is it expensive?",
+                "pronunciation": "ái láik [d]ís d[r]és! íz ít ik-SPÊN-siv?",
+                "translation": "Eu gosto deste vestido! Ele é caro?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "No, it is cheap. And this long shirt is nice too.",
+                "pronunciation": "nôu, ít íz tchíp. énd [d]ís lóng xê[r]t íz náis tú.",
+                "translation": "Não, é barato. E esta camisa comprida é bonita também.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Oh, my shoes are dirty from the park!",
+                "pronunciation": "ôu, mái xúz á[r] DÊ[r]-ti f[r]âm [d]â pá[r]k!",
+                "translation": "Ah, meus sapatos estão sujos do parque!",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "I wash my shoes at home. Is your new apartment quiet?",
+                "pronunciation": "ái uóx mái xúz ét rôum. íz ió[r] niú â-PÁ[r]T-mânt KUÁI-ât?",
+                "translation": "Eu lavo meus sapatos em casa. Seu apartamento novo é silencioso?",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Yes, very quiet! And the neighbors are young and nice.",
+                "pronunciation": "iés, VÉ-[r]i KUÁI-ât! énd [d]â NÊI-bo[r]z á[r] iâng énd náis.",
+                "translation": "Sim, muito silencioso! E os vizinhos são jovens e simpáticos.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora descreve pessoas e objetos com adjetivos invariáveis antes do substantivo ou após be. Desafio: diga em voz alta 3 frases descrevendo objetos da sua casa usando pares opostos (fast/slow, cheap/expensive, tall/short).",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e ordem dos adjetivos",
+            "Oxford Learner's Dictionaries — verbetes de adjetivos descritivos de nível A1",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de adjetivos)"
+          ]
+        },
+        {
+          "id": "eng-l1-a12",
+          "title": "Descrição 2",
+          "goal": "Descrever estados e situações do dia a dia e usar corretamente os artigos a, an e the.",
+          "words": [
+            {
+              "id": "eng-l1-a12-free",
+              "en": "free",
+              "pronunciation": "f[r]í",
+              "translation": "livre / gratuito(a)",
+              "example": "Are you free on Saturday?",
+              "examplePronunciation": "á[r] iú f[r]í ón SÉ-te[r]-dêi?",
+              "exampleTranslation": "Você está livre no sábado?",
+              "mouthTip": "R suave sem encostar e í longo no final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a12-busy",
+              "en": "busy",
+              "pronunciation": "BÍ-zi",
+              "translation": "ocupado(a) / movimentado(a)",
+              "example": "She is very busy today.",
+              "examplePronunciation": "xi íz VÉ-[r]i BÍ-zi tu-DÊI.",
+              "exampleTranslation": "Ela está muito ocupada hoje.",
+              "mouthTip": "Atenção: o u soa como i curto e o s vibra como z (BÍ-zi).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a12-ready",
+              "en": "ready",
+              "pronunciation": "[r]É-di",
+              "translation": "pronto(a)",
+              "example": "Dinner is ready!",
+              "examplePronunciation": "DÍ-ne[r] íz [r]É-di!",
+              "exampleTranslation": "O jantar está pronto!",
+              "mouthTip": "R inicial enrolado e ea curto como é (nunca rídi).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a12-right",
+              "en": "right",
+              "pronunciation": "[r]áit",
+              "translation": "certo(a) / correto(a) / direita",
+              "example": "You are right!",
+              "examplePronunciation": "iú á[r] [r]áit!",
+              "exampleTranslation": "Você está certo!",
+              "mouthTip": "R inicial enrolado e gh completamente mudo.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a12-wrong",
+              "en": "wrong",
+              "pronunciation": "[r]óng",
+              "translation": "errado(a)",
+              "example": "That street is wrong.",
+              "examplePronunciation": "[d]ét st[r]ít íz [r]óng.",
+              "exampleTranslation": "Aquela rua está errada.",
+              "mouthTip": "O w inicial é mudo: comece direto no r inglês ([r]óng).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a12-easy",
+              "en": "easy",
+              "pronunciation": "Í-zi",
+              "translation": "fácil",
+              "example": "This book is easy to read.",
+              "examplePronunciation": "[d]ís búk íz Í-zi tu [r]íd.",
+              "exampleTranslation": "Este livro é fácil de ler.",
+              "mouthTip": "I longo no início e z vibrado no meio (Í-zi).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a12-hard",
+              "en": "hard",
+              "pronunciation": "rá[r]d",
+              "translation": "difícil / duro(a)",
+              "example": "His work is hard, but good.",
+              "examplePronunciation": "ríz uê[r]k íz rá[r]d, bât gud.",
+              "exampleTranslation": "O trabalho dele é difícil, mas bom.",
+              "mouthTip": "Sopro no h inicial e r retroflexo antes do d.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a12-strong",
+              "en": "strong",
+              "pronunciation": "st[r]óng",
+              "translation": "forte",
+              "example": "I like strong coffee in the morning.",
+              "examplePronunciation": "ái láik st[r]óng KÓ-fi in [d]â MÓ[r]-nin.",
+              "exampleTranslation": "Eu gosto de café forte de manhã.",
+              "mouthTip": "Comece direto no s (sem is-tróng) e r suave sem vibrar.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a12-safe",
+              "en": "safe",
+              "pronunciation": "sêif",
+              "translation": "seguro(a)",
+              "example": "Our street is safe at night.",
+              "examplePronunciation": "ÁU-e[r] st[r]ít íz sêif ét náit.",
+              "exampleTranslation": "Nossa rua é segura à noite.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a12-late",
+              "en": "late",
+              "pronunciation": "lêit",
+              "translation": "atrasado(a) / tarde",
+              "example": "Sorry, I am late!",
+              "examplePronunciation": "SÓ-[r]i, ái êm lêit!",
+              "exampleTranslation": "Desculpe, estou atrasado!",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Artigos em uso básico: a, an e the",
+            "intro": "Usamos a / an (um, uma) quando falamos de algo no singular pela primeira vez ou sem especificar qual. Usamos the (o, a, os, as) quando os dois já sabem de qual coisa específica se trata.",
+            "rows": [
+              {
+                "en": "a busy day / a safe street",
+                "pronunciation": "â BÍ-zi dêi / â sêif st[r]ít",
+                "translation": "um dia ocupado / uma rua segura (a antes de som de consoante)",
+                "audio": ""
+              },
+              {
+                "en": "an easy book / an apartment",
+                "pronunciation": "én Í-zi búk / én â-PÁ[r]T-mânt",
+                "translation": "um livro fácil / um apartamento (an antes de som de vogal)",
+                "audio": ""
+              },
+              {
+                "en": "The coffee is strong.",
+                "pronunciation": "[d]â KÓ-fi íz st[r]óng.",
+                "translation": "O café está forte. (um café específico)",
+                "audio": ""
+              },
+              {
+                "en": "I like coffee. (sem artigo)",
+                "pronunciation": "ái láik KÓ-fi.",
+                "translation": "Eu gosto de café. (no sentido geral, sem the)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não use the para coisas no sentido geral nem esqueça a/an antes de profissões: diga I like fruit e She is a teacher, nunca ~~I like the fruit~~ (em geral) nem ~~She is teacher~~.",
+            "example": {
+              "en": "I have an easy book. The book is on the desk.",
+              "pronunciation": "ái rév én Í-zi búk. [d]â búk íz ón [d]â désk.",
+              "translation": "Eu tenho um livro fácil. O livro está na escrivaninha.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Escolha a ou an",
+              "sentence": "This is ___ easy book.",
+              "pronunciation": "[d]ís íz ___ Í-zi búk.",
+              "translation": "Este é um livro fácil.",
+              "options": [
+                "a",
+                "an",
+                "the"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Easy começa com som de vogal (í), então usamos an.",
+              "feedbackWrong": "Antes de som de vogal no singular não específico (easy), usamos an."
+            },
+            {
+              "title": "Geral ou específico?",
+              "sentence": "Open ___ window, please. It is hot here.",
+              "pronunciation": "ÔU-pân ___ UÍN-dôu, p[l]íz. ít íz rót rí[r].",
+              "translation": "Abra a janela, por favor. Está quente aqui.",
+              "options": [
+                "the",
+                "an",
+                "a"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Os dois sabem qual janela está ali no cômodo, por isso usamos the.",
+              "feedbackWrong": "Como é uma janela específica do ambiente onde estão, usamos the."
+            },
+            {
+              "title": "Escolha o adjetivo certo",
+              "sentence": "I work from eight to seven today. I am very ___.",
+              "pronunciation": "ái uê[r]k f[r]âm êit tu SÉ-vân tu-DÊI. ái êm VÉ-[r]i ___.",
+              "translation": "Eu trabalho das oito às sete hoje. Estou muito ocupado.",
+              "options": [
+                "free",
+                "safe",
+                "busy"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Quem trabalha o dia todo está busy (ocupado).",
+              "feedbackWrong": "Busy significa ocupado; free é livre e safe é seguro."
+            },
+            {
+              "title": "Complete com a ou an",
+              "sentence": "My uncle lives in ___ safe city.",
+              "pronunciation": "mái ÂN-kâ[l] lívz in ___ sêif SÍ-ti.",
+              "translation": "Meu tio mora em uma cidade segura.",
+              "options": [
+                "a",
+                "an",
+                "the"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Perfeito! Safe começa com som de consoante (s), então usamos a.",
+              "feedbackWrong": "Uma cidade segura (não especificada) antes do som de consoante s pede a."
+            }
+          ],
+          "dialogue": {
+            "title": "Combinando um encontro",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Hi, Ana! Are you ready?",
+                "pronunciation": "rái, Á-na! á[r] iú [r]É-di?",
+                "translation": "Oi, Ana! Você está pronta?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Sorry, I am late! Today is a very busy day.",
+                "pronunciation": "SÓ-[r]i, ái êm lêit! tu-DÊI íz â VÉ-[r]i BÍ-zi dêi.",
+                "translation": "Desculpe, estou atrasada! Hoje é um dia muito ocupado.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "That is fine! Are you free for lunch?",
+                "pronunciation": "[d]ét íz fáin! á[r] iú f[r]í fó[r] lântch?",
+                "translation": "Tudo bem! Você está livre para o almoço?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! There is a nice restaurant near the park.",
+                "pronunciation": "iés! [d]é[r] íz â náis RÉS-t[r]ânt ní[r] [d]â pá[r]k.",
+                "translation": "Sim! Há um restaurante legal perto do parque.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "You are right! The street is safe and the coffee is strong.",
+                "pronunciation": "iú á[r] [r]áit! [d]â st[r]ít íz sêif énd [d]â KÓ-fi íz st[r]óng.",
+                "translation": "Você tem razão! A rua é segura e o café é forte.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora domina adjetivos de situação e o uso básico de a, an e the. Desafio: diga em voz alta 3 frases usando a, an e the para falar do seu dia hoje.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e artigos a/an/the",
+            "Oxford Learner's Dictionaries — verbetes e pronúncia de busy/wrong/ready",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de a/an e the)"
           ]
         }
       ]
