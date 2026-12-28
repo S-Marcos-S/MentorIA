@@ -18,6 +18,7 @@ import javax.crypto.KeyGenerator
 import javax.crypto.SecretKey
 import javax.crypto.spec.GCMParameterSpec
 import kotlinx.coroutines.Dispatchers
+import kotlinx.serialization.builtins.serializer
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -132,7 +133,7 @@ class AuthRepository(
                 local.simulados), now))
             add(item("activityDays", json.encodeToJsonElement(
                 kotlinx.serialization.builtins.MapSerializer(
-                    kotlinx.serialization.builtins.serializer<String>(),
+                    serializer<String>(),
                     DayActivity.serializer()), local.activityDays), now))
             add(item("preferences", buildJsonObject {
                 put("themeMode", local.themeMode.name)
