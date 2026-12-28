@@ -1010,6 +1010,36 @@
           "id": "eng-l1-a15",
           "type": "lesson",
           "title": "Aula 15 · Meses e datas"
+        },
+        {
+          "id": "eng-l1-a16",
+          "type": "lesson",
+          "title": "Aula 16 · Cores"
+        },
+        {
+          "id": "eng-l1-e4",
+          "type": "dictation",
+          "title": "Desafio de escrita",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "I always walk in the morning and sometimes run on the weekend. My birthday is in May. Her party is on the second of October. I have a blue shirt and a gray hat."
+          }
+        },
+        {
+          "id": "eng-l1-a17",
+          "type": "lesson",
+          "title": "Aula 17 · Corpo"
+        },
+        {
+          "id": "eng-l1-a18",
+          "type": "lesson",
+          "title": "Aula 18 · Corpo e descrição final"
+        },
+        {
+          "id": "eng-l1-m5",
+          "type": "minigame",
+          "title": "Minigame · Ouça e escolha"
         }
       ],
       "lessons": [
@@ -5090,6 +5120,826 @@
             "Oxford Learner's Dictionaries — verbetes dos meses e números ordinais (first, second, third)",
             "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
             "Michael Swan — Practical English Usage (datas no inglês americano vs britânico)"
+          ]
+        },
+        {
+          "id": "eng-l1-a16",
+          "title": "Cores",
+          "goal": "Nomear as dez cores básicas e combiná-las antes de substantivos na ordem natural do inglês.",
+          "words": [
+            {
+              "id": "eng-l1-a16-red",
+              "en": "red",
+              "pronunciation": "[r]éd",
+              "translation": "vermelho(a)",
+              "example": "She has a red car.",
+              "examplePronunciation": "xi réz â [r]éd ká[r].",
+              "exampleTranslation": "Ela tem um carro vermelho.",
+              "mouthTip": "Enrole o r inicial sem raspar a garganta ([r]éd).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a16-blue",
+              "en": "blue",
+              "pronunciation": "b[l]ú",
+              "translation": "azul",
+              "example": "My new shirt is blue.",
+              "examplePronunciation": "mái niú xê[r]t íz b[l]ú.",
+              "exampleTranslation": "Minha camisa nova é azul.",
+              "mouthTip": "U longo e limpo no final (b[l]ú).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a16-green",
+              "en": "green",
+              "pronunciation": "g[r]ín",
+              "translation": "verde",
+              "example": "There is a green apple on the table.",
+              "examplePronunciation": "[d]é[r] íz â g[r]ín É-pâ[l] ón [d]â TÊI-bâ[l].",
+              "exampleTranslation": "Há uma maçã verde sobre a mesa.",
+              "mouthTip": "R sem encostar a língua e i longo.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a16-black",
+              "en": "black",
+              "pronunciation": "b[l]ék",
+              "translation": "preto(a)",
+              "example": "He has black shoes for work.",
+              "examplePronunciation": "rí réz b[l]ék xúz fó[r] uê[r]k.",
+              "exampleTranslation": "Ele tem sapatos pretos para o trabalho.",
+              "mouthTip": "Boca bem aberta no é (b[l]ék).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a16-white",
+              "en": "white",
+              "pronunciation": "uáit",
+              "translation": "branco(a)",
+              "example": "The walls in my bedroom are white.",
+              "examplePronunciation": "[d]â uó[l]z in mái BÉD-[r]um á[r] uáit.",
+              "exampleTranslation": "As paredes do meu quarto são brancas.",
+              "mouthTip": "Arredonde os lábios no w inicial (uáit).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a16-yellow",
+              "en": "yellow",
+              "pronunciation": "IÉ-[l]ôu",
+              "translation": "amarelo(a)",
+              "example": "That yellow house is my uncle's.",
+              "examplePronunciation": "[d]ét IÉ-[l]ôu ráus íz mái ÂN-kâ[l]z.",
+              "exampleTranslation": "Aquela casa amarela é do meu tio.",
+              "mouthTip": "Sílaba forte em IÉ e lábios arredondados no ôu final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a16-brown",
+              "en": "brown",
+              "pronunciation": "b[r]áun",
+              "translation": "marrom",
+              "example": "My desk is brown.",
+              "examplePronunciation": "mái désk íz b[r]áun.",
+              "exampleTranslation": "Minha escrivaninha é marrom.",
+              "mouthTip": "R sem encostar a língua logo depois do b.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a16-pink",
+              "en": "pink",
+              "pronunciation": "pínk",
+              "translation": "rosa",
+              "example": "Our daughter loves her pink bike.",
+              "examplePronunciation": "ÁU-e[r] DÓ-te[r] lâvz rê[r] pínk báik.",
+              "exampleTranslation": "Nossa filha ama a bicicleta rosa dela.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a16-orange",
+              "en": "orange",
+              "pronunciation": "Ó-[r]ândj",
+              "translation": "laranja",
+              "example": "I drink orange juice for breakfast.",
+              "examplePronunciation": "ái d[r]ínk Ó-[r]ândj djús fó[r] B[r]ÉK-fâst.",
+              "exampleTranslation": "Eu bebo suco de laranja no café da manhã.",
+              "mouthTip": "Duas sílabas rápidas no inglês americano (Ó-[r]ândj), com r suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a16-gray",
+              "en": "gray",
+              "pronunciation": "g[r]êi",
+              "translation": "cinza",
+              "example": "His hat is gray.",
+              "examplePronunciation": "ríz rét íz g[r]êi.",
+              "exampleTranslation": "O chapéu dele é cinza.",
+              "mouthTip": "R suave sem vibrar; grafia americana gray (no inglês britânico também aparece grey).",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Cor + substantivo: ordem dos adjetivos",
+            "intro": "Em inglês, a cor funciona como qualquer outro adjetivo: vem ANTES do substantivo e nunca ganha plural. Quando juntamos tamanho ou opinião + cor, a cor fica mais perto do substantivo (a big blue car).",
+            "rows": [
+              {
+                "en": "a red dress",
+                "pronunciation": "â [r]éd d[r]és",
+                "translation": "um vestido vermelho (cor antes do substantivo)",
+                "audio": ""
+              },
+              {
+                "en": "two white shirts",
+                "pronunciation": "tú uáit xê[r]ts",
+                "translation": "duas camisas brancas (sem -s em white)",
+                "audio": ""
+              },
+              {
+                "en": "a small yellow bag",
+                "pronunciation": "â smó[l] IÉ-[l]ôu bég",
+                "translation": "uma bolsa amarela pequena (tamanho -> cor -> substantivo)",
+                "audio": ""
+              },
+              {
+                "en": "a new gray computer",
+                "pronunciation": "â niú g[r]êi kâm-PIÚ-te[r]",
+                "translation": "um computador cinza novo (idade -> cor -> substantivo)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não coloque a cor depois do substantivo nem no plural: diga black shoes e a green house, nunca ~~shoes blacks~~ nem ~~a house green~~.",
+            "example": {
+              "en": "She has a big red bag and new brown shoes.",
+              "pronunciation": "xi réz â bíg [r]éd bég énd niú b[r]áun xúz.",
+              "translation": "Ela tem uma bolsa vermelha grande e sapatos marrons novos.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Ordem correta",
+              "sentence": "My brother drives ___.",
+              "pronunciation": "mái B[r]Â-[d]e[r] d[r]áivz ___.",
+              "translation": "Meu irmão dirige um carro preto.",
+              "options": [
+                "a car black",
+                "a black car",
+                "a blacks car"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! A cor vem sempre antes do substantivo: a black car.",
+              "feedbackWrong": "Em inglês dizemos a black car (cor antes do substantivo e sem plural)."
+            },
+            {
+              "title": "Tamanho + cor + substantivo",
+              "sentence": "There is ___ in the garden.",
+              "pronunciation": "[d]é[r] íz ___ in [d]â GÁ[r]-dân.",
+              "translation": "Há uma mesa branca grande no jardim.",
+              "options": [
+                "a big white table",
+                "a white big table",
+                "a table big white"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Primeiro o tamanho (big), depois a cor (white) e por fim o substantivo (table).",
+              "feedbackWrong": "Na ordem natural do inglês, tamanho vem antes da cor: a big white table."
+            },
+            {
+              "title": "Plural sem mudar a cor",
+              "sentence": "I want two ___ for lunch.",
+              "pronunciation": "ái uónt tú ___ fó[r] lântch.",
+              "translation": "Eu quero duas maçãs verdes para o almoço.",
+              "options": [
+                "greens apples",
+                "apples green",
+                "green apples"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Só o substantivo vai para o plural: green apples.",
+              "feedbackWrong": "A cor nunca recebe -s e vem antes do substantivo: green apples."
+            },
+            {
+              "title": "Escolha a combinação certa",
+              "sentence": "I always drink ___ in the morning.",
+              "pronunciation": "ái Ó[l]-uêiz d[r]ínk ___ in [d]â MÓ[r]-nin.",
+              "translation": "Eu sempre bebo suco de laranja de manhã.",
+              "options": [
+                "juice orange",
+                "orange juice",
+                "oranges juice"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Suco de laranja é orange juice.",
+              "feedbackWrong": "Em inglês o sabor/tipo vem antes de juice, sem plural: orange juice."
+            }
+          ],
+          "dialogue": {
+            "title": "Escolhendo roupas na loja",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Do you like this blue shirt or that gray shirt?",
+                "pronunciation": "du iú láik [d]ís b[l]ú xê[r]t ó[r] [d]ét g[r]êi xê[r]t?",
+                "translation": "Você gosta desta camisa azul ou daquela camisa cinza?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "I love the blue shirt! And this white hat is very cheap.",
+                "pronunciation": "ái lâv [d]â b[l]ú xê[r]t! énd [d]ís uáit rét íz VÉ-[r]i tchíp.",
+                "translation": "Eu amo a camisa azul! E este chapéu branco é muito barato.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Do you like these brown shoes?",
+                "pronunciation": "du iú láik [d]íz b[r]áun xúz?",
+                "translation": "Você gosta destes sapatos marrons?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "They are nice, but I need black shoes for work.",
+                "pronunciation": "[d]êi á[r] náis, bât ái níd b[l]ék xúz fó[r] uê[r]k.",
+                "translation": "Eles são bonitos, mas eu preciso de sapatos pretos para o trabalho.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "There are black shoes next to the red bag!",
+                "pronunciation": "[d]é[r] á[r] b[l]ék xúz nékst tu [d]â [r]éd bég!",
+                "translation": "Há sapatos pretos ao lado da bolsa vermelha!",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora nomeia as cores e as posiciona corretamente antes dos substantivos. Desafio: diga em voz alta a cor de 4 objetos ou roupas que você vê agora (ex.: a black phone, a white wall).",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e grafia gray/grey",
+            "Oxford Learner's Dictionaries — verbetes de cores e ordem dos adjetivos",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de ordem dos adjetivos)"
+          ]
+        },
+        {
+          "id": "eng-l1-a17",
+          "title": "Corpo",
+          "goal": "Nomear as principais partes do corpo e dominar os plurais irregulares mais frequentes do inglês.",
+          "words": [
+            {
+              "id": "eng-l1-a17-head",
+              "en": "head",
+              "pronunciation": "réd",
+              "translation": "cabeça",
+              "example": "He has a gray hat on his head.",
+              "examplePronunciation": "rí réz â g[r]êi rét ón ríz réd.",
+              "exampleTranslation": "Ele tem um chapéu cinza na cabeça.",
+              "mouthTip": "Sopro leve no h inicial; ea soa curto como é.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a17-eye",
+              "en": "eye",
+              "pronunciation": "ái",
+              "translation": "olho",
+              "example": "My daughter has brown eyes.",
+              "examplePronunciation": "mái DÓ-te[r] réz b[r]áun áiz.",
+              "exampleTranslation": "Minha filha tem olhos castanhos.",
+              "mouthTip": "Soa igual a I (eu); no plural eyes, vibre bem o z final (áiz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a17-ear",
+              "en": "ear",
+              "pronunciation": "í[r]",
+              "translation": "orelha / ouvido",
+              "example": "We listen with our ears.",
+              "examplePronunciation": "uí LÍ-sân uí[f] ÁU-e[r] í[r]z.",
+              "exampleTranslation": "Nós ouvimos com os nossos ouvidos.",
+              "mouthTip": "R final suave sem encostar; no plural ears, vibre o z final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a17-nose",
+              "en": "nose",
+              "pronunciation": "nôuz",
+              "translation": "nariz",
+              "example": "The child has a small nose.",
+              "examplePronunciation": "[d]â tchái[l]d réz â smó[l] nôuz.",
+              "exampleTranslation": "A criança tem um nariz pequeno.",
+              "mouthTip": "Lábios arredondados no ôu e z final bem vibrado (nôuz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a17-mouth",
+              "en": "mouth",
+              "pronunciation": "máu[f]",
+              "translation": "boca",
+              "example": "Open your mouth, please.",
+              "examplePronunciation": "ÔU-pân ió[r] máu[f], p[l]íz.",
+              "exampleTranslation": "Abra a sua boca, por favor.",
+              "mouthTip": "Termine com a ponta da língua entre os dentes soprando suavemente no th.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a17-hand",
+              "en": "hand",
+              "pronunciation": "rénd",
+              "translation": "mão",
+              "example": "I always wash my hands every day.",
+              "examplePronunciation": "ái Ó[l]-uêiz uóx mái réndz ÉV-[r]i dêi.",
+              "exampleTranslation": "Eu sempre lavo minhas mãos todos os dias.",
+              "mouthTip": "Sopro no h inicial e boca aberta no é; em hands o s vibra como z.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a17-arm",
+              "en": "arm",
+              "pronunciation": "á[r]m",
+              "translation": "braço",
+              "example": "He has strong arms.",
+              "examplePronunciation": "rí réz st[r]óng á[r]mz.",
+              "exampleTranslation": "Ele tem braços fortes.",
+              "mouthTip": "Enrole o r antes de fechar os lábios no m.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a17-leg",
+              "en": "leg",
+              "pronunciation": "lég",
+              "translation": "perna",
+              "example": "She has long legs and runs fast.",
+              "examplePronunciation": "xi réz lóng légz énd [r]ânz fést.",
+              "exampleTranslation": "Ela tem pernas longas e corre rápido.",
+              "mouthTip": "No plural legs, o s final vibra como z (légz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a17-foot",
+              "en": "foot",
+              "pronunciation": "fút",
+              "translation": "pé (plural: feet)",
+              "example": "My feet are cold today.",
+              "examplePronunciation": "mái fít á[r] kôu[l]d tu-DÊI.",
+              "exampleTranslation": "Meus pés estão frios hoje.",
+              "mouthTip": "Em foot o u é curto (fút); no plural irregular feet, o í é bem longo (fít).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a17-body",
+              "en": "body",
+              "pronunciation": "BÁ-di",
+              "translation": "corpo",
+              "example": "Water is good for your body.",
+              "examplePronunciation": "UÓ-te[r] íz gud fó[r] ió[r] BÁ-di.",
+              "exampleTranslation": "Água é boa para o seu corpo.",
+              "mouthTip": "No inglês americano, a primeira sílaba abre como BÁ-di.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Plurais irregulares frequentes: children, men, women, feet",
+            "intro": "A maioria dos substantivos em inglês ganha -s no plural (hands, legs, eyes). Porém, algumas palavras muito usadas mudam a forma da palavra em vez de levar -s.",
+            "rows": [
+              {
+                "en": "one child -> two children",
+                "pronunciation": "uân tchái[l]d -> tú TCHÍ[l]-d[r]ân",
+                "translation": "uma criança -> duas crianças",
+                "audio": ""
+              },
+              {
+                "en": "one man -> two men",
+                "pronunciation": "uân mén -> tú mên",
+                "translation": "um homem -> dois homens (vogal menos aberta no plural)",
+                "audio": ""
+              },
+              {
+                "en": "one woman -> two women",
+                "pronunciation": "uân UÚ-mân -> tú UÍ-mân",
+                "translation": "uma mulher -> duas mulheres (atenção: pronuncia-se UÍ-mân!)",
+                "audio": ""
+              },
+              {
+                "en": "one foot -> two feet",
+                "pronunciation": "uân fút -> tú fít",
+                "translation": "um pé -> dois pés",
+                "audio": ""
+              }
+            ],
+            "caution": "Nunca coloque -s em plurais que já são irregulares: diga two feet, three women e four children, nunca ~~two foots~~, ~~three womans~~ nem ~~four childrens~~.",
+            "example": {
+              "en": "Two men, three women, and four children are in the park.",
+              "pronunciation": "tú mên, [f][r]í UÍ-mân, énd fó[r] TCHÍ[l]-d[r]ân á[r] in [d]â pá[r]k.",
+              "translation": "Dois homens, três mulheres e quatro crianças estão no parque.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Plural irregular de foot",
+              "sentence": "These shoes are small for my ___.",
+              "pronunciation": "[d]íz xúz á[r] smó[l] fó[r] mái ___.",
+              "translation": "Estes sapatos são pequenos para os meus pés.",
+              "options": [
+                "foots",
+                "feet",
+                "foot"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! O plural irregular de foot é feet.",
+              "feedbackWrong": "Foot tem plural irregular: feet (nunca foots)."
+            },
+            {
+              "title": "Plural irregular de woman",
+              "sentence": "Two ___ are talking near the window.",
+              "pronunciation": "tú ___ á[r] TÓ-kin ní[r] [d]â UÍN-dôu.",
+              "translation": "Duas mulheres estão conversando perto da janela.",
+              "options": [
+                "women",
+                "woman",
+                "womans"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! O plural de woman é women (pronuncia-se UÍ-mân).",
+              "feedbackWrong": "Woman não recebe -s; seu plural irregular é women."
+            },
+            {
+              "title": "Plural irregular de man",
+              "sentence": "The three ___ work at the hospital.",
+              "pronunciation": "[d]â [f][r]í ___ uê[r]k ét [d]â RÓS-pi-tâ[l].",
+              "translation": "Os três homens trabalham no hospital.",
+              "options": [
+                "man",
+                "mans",
+                "men"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! O plural de man é men.",
+              "feedbackWrong": "Com three (plural), man muda para men (sem -s)."
+            },
+            {
+              "title": "Escolha a parte do corpo",
+              "sentence": "She has green ___.",
+              "pronunciation": "xi réz g[r]ín ___.",
+              "translation": "Ela tem olhos verdes.",
+              "options": [
+                "ears",
+                "eyes",
+                "arms"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Olhos verdes é green eyes.",
+              "feedbackWrong": "Olhos em inglês é eyes (ears são orelhas e arms são braços)."
+            }
+          ],
+          "dialogue": {
+            "title": "Depois da corrida no parque",
+            "audio": "",
+            "lines": [
+              {
+                "en": "I am tired! My legs and my feet are tired today.",
+                "pronunciation": "ái êm TÁI-e[r]d! mái légz énd mái fít á[r] TÁI-e[r]d tu-DÊI.",
+                "translation": "Estou cansado! Minhas pernas e meus pés estão cansados hoje.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Do you run in the park every day?",
+                "pronunciation": "du iú [r]ân in [d]â pá[r]k ÉV-[r]i dêi?",
+                "translation": "Você corre no parque todos os dias?",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Not every day. I usually run three days a week. It is good for my body.",
+                "pronunciation": "nót ÉV-[r]i dêi. ái IÚ-ju-â-li [r]ân [f][r]í dêiz â uík. ít íz gud fó[r] mái BÁ-di.",
+                "translation": "Não todos os dias. Eu geralmente corro três dias por semana. Faz bem para o meu corpo.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! Men, women, and children walk there on Sunday.",
+                "pronunciation": "iés! mên, UÍ-mân, énd TCHÍ[l]-d[r]ân uók [d]é[r] ón SÂN-dêi.",
+                "translation": "Sim! Homens, mulheres e crianças caminham lá no domingo.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Now I need cold water! Please wash your hands, lunch is ready.",
+                "pronunciation": "náu ái níd kôu[l]d UÓ-te[r]! p[l]íz uóx ió[r] réndz, lântch íz [r]É-di.",
+                "translation": "Agora eu preciso de água gelada! Por favor, lave as mãos, o almoço está pronto.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora conhece partes do corpo e os plurais irregulares children, men, women e feet. Desafio: diga em voz alta o singular e o plural dessas quatro palavras e duas frases sobre partes do corpo.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e irregular plurals",
+            "Oxford Learner's Dictionaries — verbetes de partes do corpo e pronúncia de woman/women",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de plurais irregulares)"
+          ]
+        },
+        {
+          "id": "eng-l1-a18",
+          "title": "Corpo e descrição final",
+          "goal": "Descrever a aparência, a personalidade e a rotina de uma pessoa integrando tudo o que você aprendeu no Nível 1.",
+          "words": [
+            {
+              "id": "eng-l1-a18-hair",
+              "en": "hair",
+              "pronunciation": "ré[r]",
+              "translation": "cabelo",
+              "example": "She has long brown hair.",
+              "examplePronunciation": "xi réz lóng b[r]áun ré[r].",
+              "exampleTranslation": "Ela tem cabelo castanho comprido.",
+              "mouthTip": "Sopro no h inicial e r final suave; em inglês hair é incontável (sem -s).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a18-face",
+              "en": "face",
+              "pronunciation": "fêis",
+              "translation": "rosto",
+              "example": "I wash my face every morning.",
+              "examplePronunciation": "ái uóx mái fêis ÉV-[r]i MÓ[r]-nin.",
+              "exampleTranslation": "Eu lavo o rosto toda manhã.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a18-tooth",
+              "en": "tooth",
+              "pronunciation": "tú[f]",
+              "translation": "dente",
+              "example": "The baby has one new tooth!",
+              "examplePronunciation": "[d]â BÊI-bi réz uân niú tú[f]!",
+              "exampleTranslation": "O bebê tem um dente novo!",
+              "mouthTip": "U longo e ponta da língua entre os dentes soprando no th final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a18-teeth",
+              "en": "teeth",
+              "pronunciation": "tí[f]",
+              "translation": "dentes (plural de tooth)",
+              "example": "I always brush my teeth in the morning.",
+              "examplePronunciation": "ái Ó[l]-uêiz b[r]âx mái tí[f] in [d]â MÓ[r]-nin.",
+              "exampleTranslation": "Eu sempre escovo os dentes de manhã.",
+              "mouthTip": "I longo + th surdo soprando entre os dentes; plural irregular de tooth.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a18-back",
+              "en": "back",
+              "pronunciation": "bék",
+              "translation": "costas / parte de trás",
+              "example": "My back is tired today.",
+              "examplePronunciation": "mái bék íz TÁI-e[r]d tu-DÊI.",
+              "exampleTranslation": "Minhas costas estão cansadas hoje.",
+              "mouthTip": "Boca aberta no é (bék); diferente de bike.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a18-finger",
+              "en": "finger",
+              "pronunciation": "FÍN-ge[r]",
+              "translation": "dedo (da mão)",
+              "example": "We have ten fingers.",
+              "examplePronunciation": "uí rév tén FÍN-ge[r]z.",
+              "exampleTranslation": "Nós temos dez dedos nas mãos.",
+              "mouthTip": "Pronuncie o g no meio (FÍN-ge[r]) e r final suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a18-smile",
+              "en": "smile",
+              "pronunciation": "smái[l]",
+              "translation": "sorriso / sorrir",
+              "example": "My grandmother has a kind smile.",
+              "examplePronunciation": "mái GRÉND-mâ-[d]e[r] réz â káind smái[l].",
+              "exampleTranslation": "Minha avó tem um sorriso gentil.",
+              "mouthTip": "Comece direto no s (sem is-mái) e suba a língua no l final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a18-glasses",
+              "en": "glasses",
+              "pronunciation": "G[l]É-siz",
+              "translation": "óculos",
+              "example": "My glasses are on the desk.",
+              "examplePronunciation": "mái G[l]É-siz á[r] ón [d]â désk.",
+              "exampleTranslation": "Meus óculos estão na escrivaninha.",
+              "mouthTip": "Boca aberta no é e z final vibrado; sempre usado no plural com are.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a18-beard",
+              "en": "beard",
+              "pronunciation": "bí[r]d",
+              "translation": "barba",
+              "example": "My uncle has a short gray beard.",
+              "examplePronunciation": "mái ÂN-kâ[l] réz â xó[r]t g[r]êi bí[r]d.",
+              "exampleTranslation": "Meu tio tem barba curta grisalha.",
+              "mouthTip": "I seguido de r retroflexo antes do d (bí[r]d), não confunda com bird (pássaro).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a18-kind",
+              "en": "kind",
+              "pronunciation": "káind",
+              "translation": "gentil / bondoso(a)",
+              "example": "Our teacher is very kind.",
+              "examplePronunciation": "ÁU-e[r] TÍ-tche[r] íz VÉ-[r]i káind.",
+              "exampleTranslation": "Nossa professora é muito gentil.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Revisão do Nível 1: descrever uma pessoa e a rotina",
+            "intro": "Para descrever alguém de forma completa, combine be (altura, idade, personalidade) com have / has (cabelo, olhos, barba, óculos) e o present simple com frequência para contar a rotina.",
+            "rows": [
+              {
+                "en": "He is tall, young, and kind.",
+                "pronunciation": "rí íz tó[l], iâng, énd káind.",
+                "translation": "Ele é alto, jovem e gentil. (verbo be + características)",
+                "audio": ""
+              },
+              {
+                "en": "She has short black hair and green eyes.",
+                "pronunciation": "xi réz xó[r]t b[l]ék ré[r] énd g[r]ín áiz.",
+                "translation": "Ela tem cabelo preto curto e olhos verdes. (have/has + aparência)",
+                "audio": ""
+              },
+              {
+                "en": "He has a beard and glasses.",
+                "pronunciation": "rí réz â bí[r]d énd G[l]É-siz.",
+                "translation": "Ele tem barba e usa óculos.",
+                "audio": ""
+              },
+              {
+                "en": "She always wakes up at six and works near home.",
+                "pronunciation": "xi Ó[l]-uêiz uêiks âp ét síks énd uê[r]ks ní[r] rôum.",
+                "translation": "Ela sempre acorda às seis e trabalha perto de casa. (rotina + frequência)",
+                "audio": ""
+              }
+            ],
+            "caution": "Em inglês, hair é incontável (não leva a nem -s) e o plural de tooth é teeth: diga She has long hair e I brush my teeth, nunca ~~She has a long hair~~ nem ~~my tooths~~.",
+            "example": {
+              "en": "My brother is tall, has brown hair and a beard, and always runs in the morning.",
+              "pronunciation": "mái B[r]Â-[d]e[r] íz tó[l], réz b[r]áun ré[r] énd â bí[r]d, énd Ó[l]-uêiz [r]ânz in [d]â MÓ[r]-nin.",
+              "translation": "Meu irmão é alto, tem cabelo castanho e barba, e sempre corre de manhã.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Cabelo em inglês (incontável)",
+              "sentence": "My sister has ___.",
+              "pronunciation": "mái SÍS-te[r] réz ___.",
+              "translation": "Minha irmã tem cabelo preto comprido.",
+              "options": [
+                "a long black hair",
+                "long black hair",
+                "long blacks hairs"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Hair é incontável em inglês, então não usamos a nem -s: long black hair.",
+              "feedbackWrong": "Para descrever cabelo em geral, não usamos a nem plural em hair: long black hair."
+            },
+            {
+              "title": "Plural irregular de tooth",
+              "sentence": "I wash my face and brush my ___ every day.",
+              "pronunciation": "ái uóx mái fêis énd b[r]âx mái ___ ÉV-[r]i dêi.",
+              "translation": "Eu lavo o rosto e escovo os dentes todos os dias.",
+              "options": [
+                "teeth",
+                "tooths",
+                "tooth"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! O plural irregular de tooth é teeth.",
+              "feedbackWrong": "Tooth muda para teeth no plural (nunca tooths)."
+            },
+            {
+              "title": "Verbo be ou have?",
+              "sentence": "My grandfather ___ kind, and he ___ gray hair.",
+              "pronunciation": "mái GRÉND-fá-[d]e[r] ___ káind, énd rí ___ g[r]êi ré[r].",
+              "translation": "Meu avô é gentil e ele tem cabelo grisalho.",
+              "options": [
+                "has / is",
+                "is / have",
+                "is / has"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Usamos is para personalidade (kind) e has para posse/aparência (gray hair).",
+              "feedbackWrong": "Com he (my grandfather): is kind (be) e has gray hair (has)."
+            },
+            {
+              "title": "Singular ou plural com glasses?",
+              "sentence": "Where ___ my glasses? They are next to the lamp.",
+              "pronunciation": "ué[r] ___ mái G[l]É-siz? [d]êi á[r] nékst tu [d]â lémp.",
+              "translation": "Onde estão meus óculos? Eles estão ao lado da luminária.",
+              "options": [
+                "is",
+                "are",
+                "am"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Glasses é sempre plural em inglês, então usamos are e they.",
+              "feedbackWrong": "Assim como shoes e clothes, glasses é plural e pede are."
+            }
+          ],
+          "dialogue": {
+            "title": "Descrevendo alguém da família",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Who is that tall man with the gray beard?",
+                "pronunciation": "rú íz [d]ét tó[l] mén uí[f] [d]â g[r]êi bí[r]d?",
+                "translation": "Quem é aquele homem alto com a barba grisalha?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "That is my uncle Carlos. He is my father's brother and very kind!",
+                "pronunciation": "[d]ét íz mái ÂN-kâ[l] KÁ[r]-los. rí íz mái FÁ-[d]e[r]z B[r]Â-[d]e[r] énd VÉ-[r]i káind!",
+                "translation": "Aquele é meu tio Carlos. Ele é irmão do meu pai e muito gentil!",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "And is that woman with glasses his wife?",
+                "pronunciation": "énd íz [d]ét UÚ-mân uí[f] G[l]É-siz ríz uáif?",
+                "translation": "E aquela mulher de óculos é a esposa dele?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes, my aunt Sofia! She has short brown hair and a nice smile.",
+                "pronunciation": "iés, mái ént so-FÍ-â! xi réz xó[r]t b[r]áun ré[r] énd â náis smái[l].",
+                "translation": "Sim, minha tia Sofia! Ela tem cabelo castanho curto e um sorriso bonito.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Do they live near your apartment?",
+                "pronunciation": "du [d]êi lív ní[r] ió[r] â-PÁ[r]T-mânt?",
+                "translation": "Eles moram perto do seu apartamento?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! They walk in the park every morning and always have lunch with us on Sunday.",
+                "pronunciation": "iés! [d]êi uók in [d]â pá[r]k ÉV-[r]i MÓ[r]-nin énd Ó[l]-uêiz rév lântch uí[f] âs ón SÂN-dêi.",
+                "translation": "Sim! Eles caminham no parque toda manhã e sempre almoçam conosco no domingo.",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Parabéns! Você fechou todo o conteúdo do Nível 1. Desafio final: fale ou escreva 5 frases descrevendo alguém próximo — nome, idade, aparência (hair/eyes/tall), personalidade e rotina diária.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e substantivos incontáveis (hair)",
+            "Oxford Learner's Dictionaries — verbetes de aparência física e plural tooth/teeth",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1 (descrição pessoal e rotina)",
+            "Raymond Murphy — Essential Grammar in Use (revisão de be, have, present simple e plurais)"
           ]
         }
       ]
