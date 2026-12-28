@@ -30,8 +30,8 @@ android {
         applicationId = "com.mentoria.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 36
-        versionName = "0.1.36"
+        versionCode = 37
+        versionName = "0.1.37"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

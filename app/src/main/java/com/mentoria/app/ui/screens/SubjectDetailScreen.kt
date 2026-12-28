@@ -193,7 +193,7 @@ fun SubjectDetailScreen(
         ) {
             LazyColumn(
                 modifier = Modifier.fillMaxSize(),
-                contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 6.dp, bottom = 28.dp),
+                contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 6.dp, bottom = GlassBarBottomPadding),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 items(subject.lessons, key = { it.id }) { lesson ->

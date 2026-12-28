@@ -119,9 +119,11 @@ fun MentorIaNavHost(
     val currentRoute = backStackEntry?.destination?.route
     val showGlassBar = currentRoute == Routes.HOME ||
         currentRoute == Routes.TRACK ||
+        currentRoute == Routes.SUBJECT ||
         currentRoute == Routes.ENGLISH_HOME ||
         currentRoute == Routes.ENGLISH_BAND ||
         currentRoute == Routes.ENGLISH_LEVEL ||
+        currentRoute == Routes.ENGLISH_NODE ||
         currentRoute == Routes.REVIEW ||
         currentRoute == Routes.OFFLINE ||
         currentRoute == Routes.ALL_SUBJECTS
@@ -502,18 +504,38 @@ fun MentorIaNavHost(
             SoftGlassBottomBar(
                 destinations = TopLevelDestinations,
                 selectedIndex = when (currentRoute) {
-                    Routes.TRACK, Routes.ENGLISH_HOME, Routes.ENGLISH_BAND,
-                    Routes.ENGLISH_LEVEL -> 0
+                    Routes.TRACK, Routes.SUBJECT, Routes.ENGLISH_HOME,
+                    Routes.ENGLISH_BAND, Routes.ENGLISH_LEVEL,
+                    Routes.ENGLISH_NODE -> 0
                     Routes.REVIEW, Routes.OFFLINE -> 2
                     Routes.ALL_SUBJECTS -> 1
                     else -> pagerState.currentPage
                 },
                 onSelect = { pageIndex ->
-                    if (currentRoute != Routes.HOME) {
-                        navController.popBackStack(Routes.HOME, inclusive = false)
-                    }
-                    coroutineScope.launch {
-                        pagerState.animateScrollToPage(pageIndex)
+                    // Preserve the Início/Aulas stack exactly as left:
+                    // leaving for another tab saves it, tapping Início
+                    // restores it (same screen, same scroll position).
+                    if (pageIndex == 0) {
+                        if (currentRoute == Routes.HOME) {
+                            coroutineScope.launch {
+                                pagerState.animateScrollToPage(0)
+                            }
+                            navController.navigate(Routes.HOME) {
+                                launchSingleTop = true
+                                restoreState = true
+                            }
+                        }
+                        // Already inside the Aulas stack: stay where you are.
+                    } else {
+                        if (currentRoute != Routes.HOME) {
+                            navController.navigate(Routes.HOME) {
+                                popUpTo(Routes.HOME) { saveState = true }
+                                launchSingleTop = true
+                            }
+                        }
+                        coroutineScope.launch {
+                            pagerState.animateScrollToPage(pageIndex)
+                        }
                     }
                 },
                 backdropLayer = backdropLayer,
