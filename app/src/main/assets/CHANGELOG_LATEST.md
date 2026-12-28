@@ -1,5 +1,3 @@
-# Novidades da versão 0.1.54
+# Novidades da versão 0.1.56
 
-- Conta do MentorIA: entre com e-mail ou continue como visitante, sem perder o progresso que já está no aparelho.
-- Com conta, seu progresso sincroniza entre aparelhos.
-- No Perfil você pode sincronizar, sair ou excluir a conta quando quiser.
+- Trilha de inglês nova: em vez dos blocos, agora é uma lista de cards com cada aula, vídeo, minigame, ditado, desafio e prova na ordem do nível, com título completo e o seu progresso no topo.

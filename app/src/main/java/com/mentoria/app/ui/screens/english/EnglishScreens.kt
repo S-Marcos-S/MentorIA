@@ -14,7 +14,6 @@ import android.speech.SpeechRecognizer
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.ContextCompat
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -22,7 +21,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Column
@@ -97,17 +95,12 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.PathEffect
-import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontStyle
@@ -682,89 +675,174 @@ fun EnglishBandScreen(
     }
 }
 
+private fun englishNodeColor(type: String): Color = when (type) {
+    "minigame" -> Purple
+    "dictation" -> Orange
+    "podcast" -> Teal
+    "video" -> Coral
+    "exam" -> Color(0xFFF2A65A)
+    "challenge" -> Gold
+    else -> BlueLight
+}
+
+private fun englishNodeIcon(type: String): ImageVector = when (type) {
+    "minigame" -> Icons.Rounded.SportsEsports
+    "dictation" -> Icons.Rounded.Edit
+    "podcast" -> Icons.Rounded.Podcasts
+    "video" -> Icons.Rounded.PlayArrow
+    "exam" -> Icons.Rounded.TrackChanges
+    "challenge" -> Icons.Rounded.EmojiEvents
+    else -> Icons.AutoMirrored.Rounded.MenuBook
+}
+
+private fun englishNodeSubtitle(node: EnglishNode, level: EnglishLevel?): String =
+    when (node.type) {
+        "lesson" -> {
+            val lesson = level?.lessons?.firstOrNull { it.id == node.id }
+            if (lesson == null || lesson.words.isEmpty()) {
+                "Vocabulário novo"
+            } else {
+                val examples = lesson.words.take(2).joinToString(", ") { it.en }
+                "${lesson.words.size} palavras · $examples"
+            }
+        }
+        "video" -> node.video?.title?.takeIf { it.isNotBlank() } ?: "Assista e compreenda"
+        "minigame" -> "Revisão das palavras aprendidas"
+        "dictation" -> "Ditado com áudio"
+        "podcast" -> "Ouça e acompanhe a transcrição"
+        "exam" -> "Listening, Speaking, Reading e Writing"
+        "challenge" -> "Use tudo que você aprendeu no nível"
+        else -> ""
+    }
+
+/**
+ * One trail card, following the approved Stitch list screen
+ * ("MentorIA — Nível 0 · Primeiros passos"): tinted icon circle, full
+ * title, short subtitle and state on the right — green check when done,
+ * lock when still ahead, colored border + "Você está aqui" chip on the
+ * current node.
+ */
 @Composable
-private fun NodeCircle(
+private fun EnglishNodeCard(
     node: EnglishNode,
+    subtitle: String,
     completed: Boolean,
     isNext: Boolean,
     onClick: () -> Unit,
 ) {
-    val (color, icon, size) = when (node.type) {
-        "minigame" -> Triple(Purple, Icons.Rounded.SportsEsports, 62.dp)
-        "dictation" -> Triple(Orange, Icons.Rounded.Edit, 66.dp)
-        "podcast" -> Triple(Teal, Icons.Rounded.Podcasts, 66.dp)
-        "video" -> Triple(Coral, Icons.Rounded.PlayArrow, 66.dp)
-        "exam" -> Triple(Color(0xFFF2A65A), Icons.Rounded.TrackChanges, 66.dp)
-        "challenge" -> Triple(Gold, Icons.Rounded.EmojiEvents, 68.dp)
-        else -> Triple(Blue, Icons.AutoMirrored.Rounded.MenuBook, 68.dp)
-    }
-    val bg = if (completed || isNext) color else color.copy(alpha = 0.35f)
-    Box(modifier = Modifier.width(200.dp)) {
-    Column(
-        horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = Modifier.fillMaxWidth(),
+    val color = englishNodeColor(node.type)
+    val future = !completed && !isNext
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(18.dp))
+            .background(MaterialTheme.colorScheme.surface)
+            .then(
+                if (isNext) {
+                    Modifier.border(1.5.dp, color, RoundedCornerShape(18.dp))
+                } else {
+                    Modifier.border(
+                        1.dp,
+                        MentorIaThemeDefaults.extended.cardBorder,
+                        RoundedCornerShape(18.dp),
+                    )
+                },
+            )
+            .clickable(onClick = onClick)
+            .padding(horizontal = 18.dp, vertical = 16.dp),
     ) {
         Box(
-            modifier = Modifier
-                .size(size)
-                .clip(CircleShape)
-                .background(bg)
-                .then(
-                    if (isNext) {
-                        Modifier.border(3.dp, color.copy(alpha = 0.45f), CircleShape)
-                    } else {
-                        Modifier
-                    },
-                )
-                .clickable(onClick = onClick),
             contentAlignment = Alignment.Center,
+            modifier = Modifier
+                .size(56.dp)
+                .clip(CircleShape)
+                .background(color.copy(alpha = if (future) 0.14f else 0.22f)),
         ) {
             Icon(
-                imageVector = if (completed) Icons.Rounded.Check else icon,
-                contentDescription = node.title,
-                tint = Color.White,
-                modifier = Modifier.size(32.dp),
+                imageVector = englishNodeIcon(node.type),
+                contentDescription = null,
+                tint = if (future) color.copy(alpha = 0.55f) else color,
+                modifier = Modifier.size(28.dp),
             )
         }
-        Spacer(Modifier.height(6.dp))
-        Text(
-            node.title,
-            style = MaterialTheme.typography.titleSmall,
-            color = MaterialTheme.colorScheme.onBackground,
-            textAlign = TextAlign.Center,
-            maxLines = 2,
-            softWrap = true,
-            overflow = TextOverflow.Visible,
-            modifier = Modifier.fillMaxWidth(),
-        )
-    }
-    if (isNext) {
-        // Overlay badge: does not push the node down or widen row spacing.
-        Box(
-            modifier = Modifier
-                .align(Alignment.TopCenter)
-                .offset(y = (-14).dp)
-                .clip(RoundedCornerShape(10.dp))
-                .background(color)
-                .padding(horizontal = 10.dp, vertical = 4.dp),
-        ) {
+        Spacer(Modifier.width(16.dp))
+        Column(modifier = Modifier.weight(1f)) {
+            if (isNext) {
+                Box(
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(50))
+                        .background(color.copy(alpha = 0.18f))
+                        .padding(horizontal = 10.dp, vertical = 3.dp),
+                ) {
+                    Text(
+                        "Você está aqui",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = color,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
+                }
+                Spacer(Modifier.height(6.dp))
+            }
             Text(
-                "Você está aqui",
-                style = MaterialTheme.typography.labelSmall,
-                color = Color.White,
-                maxLines = 1,
-                softWrap = false,
+                node.title,
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.SemiBold,
+                color = if (future) {
+                    MaterialTheme.colorScheme.onSurfaceVariant
+                } else {
+                    MaterialTheme.colorScheme.onBackground
+                },
+            )
+            if (subtitle.isNotBlank()) {
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    subtitle,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+        Spacer(Modifier.width(12.dp))
+        when {
+            completed -> Box(
+                contentAlignment = Alignment.Center,
+                modifier = Modifier
+                    .size(34.dp)
+                    .clip(CircleShape)
+                    .background(Teal.copy(alpha = 0.85f)),
+            ) {
+                Icon(
+                    Icons.Rounded.Check,
+                    contentDescription = "Concluído",
+                    tint = Color.White,
+                    modifier = Modifier.size(20.dp),
+                )
+            }
+            isNext -> Icon(
+                Icons.AutoMirrored.Rounded.ArrowForward,
+                contentDescription = "Continuar",
+                tint = color,
+                modifier = Modifier.size(24.dp),
+            )
+            else -> Icon(
+                Icons.Rounded.Lock,
+                contentDescription = "Ainda não alcançado",
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(22.dp),
             )
         }
-    }
     }
 }
 
 /**
- * Level map, bottom-up: the student starts at the bottom and climbs to the
- * golden challenge at the top, over a full-width realistic image block.
+ * Level trail as a plain list of cards (approved Stitch screen),
+ * replacing the old bottom-up zigzag blocks: header with the level
+ * name, a summary card with CEFR seal, lesson/word counts and
+ * progress, then every node of the level in order as its own card.
+ * The bottom menu stays visible here and hides inside the nodes.
  */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun EnglishLevelMapScreen(
     levelNumber: Int,
@@ -779,8 +857,25 @@ fun EnglishLevelMapScreen(
     val completed = progress.english.completedNodeIds.toSet()
     val nextId = level?.nodes?.firstOrNull { it.id !in completed }?.id
     val doneCount = level?.nodes?.count { it.id in completed } ?: 0
+    val fraction = if (level == null || level.nodes.isEmpty()) {
+        0f
+    } else {
+        doneCount.toFloat() / level.nodes.size
+    }
+    val lessonCount = level?.nodes?.count { it.type == "lesson" } ?: 0
+    val wordCount = level?.lessons?.sumOf { it.words.size } ?: 0
+    val listState = rememberLazyListState()
+
+    // Open the list already scrolled to where the student stopped.
+    LaunchedEffect(nextId, level?.nodes?.size) {
+        val index = level?.nodes?.indexOfFirst { it.id == nextId } ?: -1
+        if (index > 2) {
+            listState.scrollToItem(index + 2)
+        }
+    }
 
     LazyColumn(
+        state = listState,
         modifier = modifier
             .fillMaxSize()
             .imePadding()
@@ -788,128 +883,80 @@ fun EnglishLevelMapScreen(
         contentPadding = PaddingValues(
             start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
         ),
-        verticalArrangement = Arrangement.spacedBy(18.dp),
-        reverseLayout = true,
+        verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        // Bottom-up snake trail: nodes alternate left/right as they climb,
-        // linked by a dotted winding path, challenge at the top.
-        item(key = "map") {
-            val nodes = level?.nodes.orEmpty()
-            val rowHeight = 118.dp
-            val challengeNode = nodes.lastOrNull { it.type == "challenge" }
-            Column(modifier = Modifier.fillMaxWidth()) {
-                if (challengeNode?.image != null) {
-                    AsyncImage(
-                        model = com.mentoria.app.data.remote.GitHubContentClient()
-                            .buildContentUrl(challengeNode.image),
-                        contentDescription = null,
-                        contentScale = ContentScale.Crop,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(150.dp)
-                            .clip(RoundedCornerShape(16.dp)),
-                    )
-                    Spacer(Modifier.height(10.dp))
-                }
-                BoxWithConstraints(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(rowHeight * nodes.size.coerceAtLeast(1)),
-                ) {
-                    val density = LocalDensity.current
-                    val widthPx = with(density) { maxWidth.toPx() }
-                    val rowPx = with(density) { rowHeight.toPx() }
-                    // Center of each node: alternate sides, climb bottom-up.
-                    fun fractionFor(index: Int): Float {
-                        // Gentle wave near the center, Duolingo-style: small
-                        // horizontal drift instead of edge-to-edge zigzag.
-                        val offsets = floatArrayOf(
-                            0f, -0.08f, -0.12f, -0.08f,
-                            0f, 0.08f, 0.12f, 0.08f,
-                        )
-                        return 0.5f + offsets[index % offsets.size]
-                    }
-                    fun center(index: Int): Offset {
-                        val fraction = fractionFor(index)
-                        val rowFromTop = nodes.size - 1 - index
-                        return Offset(
-                            x = widthPx * fraction,
-                            y = rowPx * rowFromTop + rowPx * 0.29f,
-                        )
-                    }
-                    val pathColor = BlueLight.copy(alpha = 0.55f)
-                    Canvas(modifier = Modifier.fillMaxSize()) {
-                        if (nodes.size > 1) {
-                            val path = Path()
-                            val first = center(0)
-                            path.moveTo(first.x, first.y)
-                            for (index in 1 until nodes.size) {
-                                val previous = center(index - 1)
-                                val current = center(index)
-                                val midY = (previous.y + current.y) / 2f
-                                path.cubicTo(
-                                    previous.x, midY,
-                                    current.x, midY,
-                                    current.x, current.y,
-                                )
-                            }
-                            drawPath(
-                                path = path,
-                                color = pathColor,
-                                style = Stroke(
-                                    width = 5f,
-                                    pathEffect = PathEffect.dashPathEffect(
-                                        floatArrayOf(2f, 16f),
-                                        0f,
-                                    ),
-                                    cap = StrokeCap.Round,
-                                ),
-                            )
-                        }
-                    }
-                    nodes.forEachIndexed { index, node ->
-                        val fraction = fractionFor(index)
-                        val rowFromTop = nodes.size - 1 - index
-                        Box(
-                            modifier = Modifier.offset(
-                                x = maxWidth * fraction - 100.dp,
-                                y = rowHeight * rowFromTop,
-                            ),
-                        ) {
-                            NodeCircle(
-                                node = node,
-                                completed = node.id in completed,
-                                isNext = node.id == nextId,
-                                onClick = { onOpenNode(levelNumber, node.id) },
-                            )
-                        }
-                    }
-                }
-            }
-        }
-        item(key = "progress") {
-            LinearProgressIndicator(
-                progress = {
-                    if (level == null || level.nodes.isEmpty()) {
-                        0f
-                    } else {
-                        doneCount.toFloat() / level.nodes.size
-                    }
-                },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(5.dp)
-                    .clip(CircleShape),
-                color = BlueLight,
-                trackColor = MentorIaThemeDefaults.extended.cardBorder,
-                strokeCap = StrokeCap.Round,
-            )
-        }
         item(key = "header") {
             EnglishHeader(
-                title = "Nível $levelNumber",
-                subtitle = level?.let { "${it.title} · ${it.cefr}" },
+                title = "Nível $levelNumber · ${level?.title ?: ""}".trim(),
+                subtitle = null,
                 onBack = onBack,
+            )
+        }
+        item(key = "summary") {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(18.dp))
+                    .background(MaterialTheme.colorScheme.surface)
+                    .border(
+                        1.dp,
+                        MentorIaThemeDefaults.extended.cardBorder,
+                        RoundedCornerShape(18.dp),
+                    )
+                    .padding(horizontal = 18.dp, vertical = 16.dp),
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    if (level != null) {
+                        Box(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(50))
+                                .background(Gold.copy(alpha = 0.18f))
+                                .border(1.dp, Gold.copy(alpha = 0.55f), RoundedCornerShape(50))
+                                .padding(horizontal = 12.dp, vertical = 4.dp),
+                        ) {
+                            Text(
+                                level.cefr,
+                                style = MaterialTheme.typography.labelMedium,
+                                color = Gold,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                        Spacer(Modifier.width(12.dp))
+                    }
+                    Text(
+                        "$lessonCount aulas · $wordCount palavras",
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = MaterialTheme.colorScheme.onBackground,
+                        modifier = Modifier.weight(1f),
+                    )
+                    Text(
+                        "${(fraction * 100).toInt()}%",
+                        style = MaterialTheme.typography.bodyLarge,
+                        fontWeight = FontWeight.SemiBold,
+                        color = BlueLight,
+                    )
+                }
+                Spacer(Modifier.height(14.dp))
+                LinearProgressIndicator(
+                    progress = { fraction },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(6.dp)
+                        .clip(CircleShape),
+                    color = BlueLight,
+                    trackColor = MentorIaThemeDefaults.extended.cardBorder,
+                    strokeCap = StrokeCap.Round,
+                )
+            }
+        }
+        items(level?.nodes.orEmpty(), key = { it.id }) { node ->
+            EnglishNodeCard(
+                node = node,
+                subtitle = englishNodeSubtitle(node, level),
+                completed = node.id in completed,
+                isNext = node.id == nextId,
+                onClick = { onOpenNode(levelNumber, node.id) },
             )
         }
     }

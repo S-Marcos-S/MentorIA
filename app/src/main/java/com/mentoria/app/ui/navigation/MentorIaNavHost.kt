@@ -131,7 +131,9 @@ fun MentorIaNavHost(
         currentRoute == Routes.ENGLISH_HOME ||
         currentRoute == Routes.ENGLISH_BAND ||
         currentRoute == Routes.ENGLISH_LEVEL ||
-        currentRoute == Routes.ENGLISH_NODE ||
+        // Inside an English trail block (lesson, video, minigame,
+        // dictation, exam, challenge) the bottom menu hides so the
+        // content gets the full screen; it returns on the trail/home.
         currentRoute == Routes.ENGLISH_REVIEW ||
         currentRoute == Routes.REVIEW ||
         currentRoute == Routes.OFFLINE ||
