@@ -389,7 +389,7 @@ private fun StatCard(
                 overflow = TextOverflow.Ellipsis,
             )
             if (progress != null) {
-                Spacer(Modifier.height(6.dp))
+                Spacer(Modifier.height(8.dp))
                 LinearProgressIndicator(
                     progress = { progress.coerceIn(0f, 1f) },
                     modifier = Modifier
@@ -690,16 +690,16 @@ private fun NodeCircle(
     onClick: () -> Unit,
 ) {
     val (color, icon, size) = when (node.type) {
-        "minigame" -> Triple(Purple, Icons.Rounded.SportsEsports, 52.dp)
-        "dictation" -> Triple(Orange, Icons.Rounded.Edit, 56.dp)
-        "podcast" -> Triple(Teal, Icons.Rounded.Podcasts, 56.dp)
-        "video" -> Triple(Coral, Icons.Rounded.PlayArrow, 56.dp)
-        "exam" -> Triple(Color(0xFFF2A65A), Icons.Rounded.TrackChanges, 56.dp)
-        "challenge" -> Triple(Gold, Icons.Rounded.EmojiEvents, 58.dp)
-        else -> Triple(Blue, Icons.AutoMirrored.Rounded.MenuBook, 58.dp)
+        "minigame" -> Triple(Purple, Icons.Rounded.SportsEsports, 62.dp)
+        "dictation" -> Triple(Orange, Icons.Rounded.Edit, 66.dp)
+        "podcast" -> Triple(Teal, Icons.Rounded.Podcasts, 66.dp)
+        "video" -> Triple(Coral, Icons.Rounded.PlayArrow, 66.dp)
+        "exam" -> Triple(Color(0xFFF2A65A), Icons.Rounded.TrackChanges, 66.dp)
+        "challenge" -> Triple(Gold, Icons.Rounded.EmojiEvents, 68.dp)
+        else -> Triple(Blue, Icons.AutoMirrored.Rounded.MenuBook, 68.dp)
     }
     val bg = if (completed || isNext) color else color.copy(alpha = 0.35f)
-    Box(modifier = Modifier.width(176.dp)) {
+    Box(modifier = Modifier.width(200.dp)) {
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier.fillMaxWidth(),
@@ -723,13 +723,13 @@ private fun NodeCircle(
                 imageVector = if (completed) Icons.Rounded.Check else icon,
                 contentDescription = node.title,
                 tint = Color.White,
-                modifier = Modifier.size(28.dp),
+                modifier = Modifier.size(32.dp),
             )
         }
         Spacer(Modifier.height(6.dp))
         Text(
             node.title,
-            style = MaterialTheme.typography.labelMedium,
+            style = MaterialTheme.typography.titleSmall,
             color = MaterialTheme.colorScheme.onBackground,
             textAlign = TextAlign.Center,
             maxLines = 2,
@@ -795,7 +795,7 @@ fun EnglishLevelMapScreen(
         // linked by a dotted winding path, challenge at the top.
         item(key = "map") {
             val nodes = level?.nodes.orEmpty()
-            val rowHeight = 100.dp
+            val rowHeight = 118.dp
             val challengeNode = nodes.lastOrNull { it.type == "challenge" }
             Column(modifier = Modifier.fillMaxWidth()) {
                 if (challengeNode?.image != null) {
@@ -872,7 +872,7 @@ fun EnglishLevelMapScreen(
                         val rowFromTop = nodes.size - 1 - index
                         Box(
                             modifier = Modifier.offset(
-                                x = maxWidth * fraction - 88.dp,
+                                x = maxWidth * fraction - 100.dp,
                                 y = rowHeight * rowFromTop,
                             ),
                         ) {
