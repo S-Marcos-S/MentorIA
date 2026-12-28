@@ -1,4 +1,3 @@
-# Novidades da versão 0.1.64
+# Novidades da versão 0.1.65
 
-- **Revisão de palavras refeita**: agora aparece a palavra em português e você **escreve e fala em inglês** antes de ver a resposta, com pronúncia e áudio.
-- Escrita e fala têm notas separadas: o que você erra volta antes na revisão.
+- **Ícone corrigido na tela de login**: agora aparece o Livro-M oficial, o mesmo do ícone do app.

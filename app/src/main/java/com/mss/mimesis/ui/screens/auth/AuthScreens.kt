@@ -1,5 +1,6 @@
 package com.mss.mimesis.ui.screens.auth
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -32,8 +33,10 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
@@ -46,6 +49,7 @@ import androidx.credentials.GetCredentialRequest
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.mss.mimesis.BuildConfig
+import com.mss.mimesis.R
 import com.mss.mimesis.data.auth.AuthRepository
 import com.mss.mimesis.data.auth.AuthState
 import kotlinx.coroutines.launch
@@ -92,14 +96,22 @@ fun AuthScreen(
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Spacer(Modifier.height(72.dp))
+        // Official Livro-M brand, same vectors as the launcher icon.
         Box(
             modifier = Modifier
                 .size(112.dp)
-                .background(BrandBlue, RoundedCornerShape(26.dp)),
-            contentAlignment = Alignment.Center,
+                .clip(RoundedCornerShape(26.dp)),
         ) {
-            Text("M", color = Color.White, fontSize = 56.sp,
-                fontWeight = FontWeight.Bold)
+            Image(
+                painter = painterResource(R.drawable.ic_launcher_background),
+                contentDescription = null,
+                modifier = Modifier.fillMaxSize(),
+            )
+            Image(
+                painter = painterResource(R.drawable.ic_launcher_foreground),
+                contentDescription = "Mimesis",
+                modifier = Modifier.fillMaxSize(),
+            )
         }
         Spacer(Modifier.height(28.dp))
         Text("Mimesis", color = Color.White, fontSize = 38.sp,
