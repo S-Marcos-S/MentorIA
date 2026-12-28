@@ -187,17 +187,33 @@ private fun Modifier.keepVisibleAboveKeyboard(): Modifier {
  * never appeared until the app was killed. Now every screen reads the same
  * state and re-checks the server whenever it comes back to the foreground.
  */
+/** Sync state shown discreetly on the trail so stale content is visible. */
+data class EnglishCourseSyncState(
+    val updating: Boolean = false,
+    val lastUpdatedMs: Long = 0L,
+    val lastFailed: Boolean = false,
+)
+
 private object EnglishCourseStore {
     val course = kotlinx.coroutines.flow.MutableStateFlow(EnglishCourse())
+    val syncState = kotlinx.coroutines.flow.MutableStateFlow(EnglishCourseSyncState())
     private val json = Json { ignoreUnknownKeys = true }
-    private var loadedFromDisk = false
-    private var lastFetchMs = 0L
-    private var fetching = false
+    private val loadedFromDisk = java.util.concurrent.atomic.AtomicBoolean(false)
+    private val fetching = java.util.concurrent.atomic.AtomicBoolean(false)
+    @Volatile private var lastSuccessMs = 0L
 
-    fun refresh(context: Context) {
+    private fun EnglishCourse.totalNodes(): Int = levels.sumOf { it.nodes.size }
+
+    /**
+     * Re-checks the server. [force] is used when the trail itself opens:
+     * opening the trail must always end with the newest published content,
+     * never with whatever copy happened to be cached. Only a successful
+     * check starts the throttle window -- after a failure the next entry
+     * (and the internal retry below) tries again instead of waiting.
+     */
+    fun refresh(context: Context, force: Boolean = false) {
         val appContext = context.applicationContext
-        if (!loadedFromDisk) {
-            loadedFromDisk = true
+        if (loadedFromDisk.compareAndSet(false, true)) {
             runCatching {
                 val cached = java.io.File(appContext.filesDir, "english/course.json")
                 if (cached.exists()) {
@@ -207,44 +223,81 @@ private object EnglishCourseStore {
             }
         }
         val now = System.currentTimeMillis()
-        // Re-check on every return to an English screen, but do not hammer
-        // the server when several screens resume in the same second.
-        if (fetching || now - lastFetchMs < 10_000L) return
-        fetching = true
-        lastFetchMs = now
+        val throttleMs = if (force) 15_000L else 60_000L
+        if (now - lastSuccessMs < throttleMs) return
+        if (!fetching.compareAndSet(false, true)) return
+        syncState.value = syncState.value.copy(updating = true)
         kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.IO).launch {
             try {
-                val text = com.mss.mimesis.data.remote.GitHubContentClient()
-                    .fetchText("content/english/course.json")
-                val parsed = json.decodeFromString<EnglishCourse>(text)
-                if (parsed.levels.isNotEmpty()) {
-                    val cached = java.io.File(appContext.filesDir, "english/course.json")
-                    cached.parentFile?.mkdirs()
-                    cached.writeText(text)
-                    course.value = parsed
+                var updated = false
+                // Two attempts: a transient failure (for example the R2
+                // dev domain rate-limiting) must not leave the trail stale
+                // until the student leaves and comes back.
+                for (attempt in 0..1) {
+                    if (attempt > 0) delay(3_000L)
+                    // Ask every source and keep the most complete copy:
+                    // one stale or rate-limited source can no longer hide
+                    // newly published nodes (the listening challenges).
+                    val bodies = runCatching {
+                        com.mss.mimesis.data.remote.GitHubContentClient()
+                            .fetchTextFromAllSources("content/english/course.json")
+                    }.getOrDefault(emptyList())
+                    val parsedCopies = bodies.mapNotNull { body ->
+                        runCatching {
+                            body to json.decodeFromString<EnglishCourse>(body)
+                        }.getOrNull()
+                    }.filter { it.second.levels.isNotEmpty() }
+                    val best = parsedCopies.maxByOrNull { it.second.totalNodes() }
+                    if (best != null) {
+                        // Never regress to a smaller copy than the one
+                        // already on screen / on disk.
+                        if (best.second.totalNodes() >= course.value.totalNodes()) {
+                            course.value = best.second
+                            runCatching {
+                                val cached = java.io.File(
+                                    appContext.filesDir, "english/course.json",
+                                )
+                                cached.parentFile?.mkdirs()
+                                cached.writeText(best.first)
+                            }
+                        }
+                        updated = true
+                        break
+                    }
                 }
-            } catch (_: Exception) {
-                // Offline or server error: keep showing the cached course.
+                if (updated) {
+                    lastSuccessMs = System.currentTimeMillis()
+                    syncState.value = EnglishCourseSyncState(
+                        updating = false,
+                        lastUpdatedMs = lastSuccessMs,
+                        lastFailed = false,
+                    )
+                } else {
+                    syncState.value = syncState.value.copy(
+                        updating = false,
+                        lastFailed = true,
+                    )
+                }
             } finally {
-                fetching = false
+                fetching.set(false)
             }
         }
     }
 }
 
 @Composable
-fun rememberEnglishCourse(): EnglishCourse {
+fun rememberEnglishCourse(forceRefresh: Boolean = false): EnglishCourse {
     val context = LocalContext.current
     val lifecycleOwner = LocalLifecycleOwner.current
     val course by EnglishCourseStore.course.collectAsState()
-    DisposableEffect(lifecycleOwner) {
+    DisposableEffect(lifecycleOwner, forceRefresh) {
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_RESUME) {
-                EnglishCourseStore.refresh(context)
+                EnglishCourseStore.refresh(context, force = forceRefresh)
             }
         }
         lifecycleOwner.lifecycle.addObserver(observer)
-        EnglishCourseStore.refresh(context)
+        EnglishCourseStore.refresh(context, force = forceRefresh)
         onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
     }
     return course
@@ -925,7 +978,10 @@ fun EnglishLevelMapScreen(
     onOpenNode: (Int, String) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val course = rememberEnglishCourse()
+    // Opening the trail always re-checks the server (forced), so newly
+    // published blocks appear without closing the app.
+    val course = rememberEnglishCourse(forceRefresh = true)
+    val syncState by EnglishCourseStore.syncState.collectAsState()
     val progress by viewModel.progress.collectAsState()
     val level: EnglishLevel? = course.levels.firstOrNull { it.number == levelNumber }
     val completed = progress.english.completedNodeIds.toSet()
@@ -1024,6 +1080,28 @@ fun EnglishLevelMapScreen(
                     trackColor = MentorIaThemeDefaults.extended.cardBorder,
                     strokeCap = StrokeCap.Round,
                 )
+                val syncLabel = when {
+                    syncState.updating -> "Atualizando conteúdo…"
+                    syncState.lastFailed ->
+                        "Sem conexão agora — mostrando o conteúdo salvo"
+                    syncState.lastUpdatedMs > 0L -> {
+                        val time = java.text.SimpleDateFormat(
+                            "HH:mm", java.util.Locale("pt", "BR"),
+                        ).format(java.util.Date(syncState.lastUpdatedMs))
+                        "Conteúdo atualizado às $time"
+                    }
+                    else -> null
+                }
+                if (syncLabel != null) {
+                    Spacer(Modifier.height(10.dp))
+                    Text(
+                        syncLabel,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
+                }
             }
         }
         lockedNotice?.let { notice ->

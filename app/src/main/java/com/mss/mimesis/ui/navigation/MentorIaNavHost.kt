@@ -472,42 +472,42 @@ fun MentorIaNavHost(
                     val levelNumber = entry.arguments?.getInt("levelNumber") ?: 0
                     val nodeId = Uri.decode(entry.arguments?.getString("nodeId").orEmpty())
                     when {
-                        nodeId.contains("-m") -> EnglishMinigameScreen(
+                        Regex("-m\\d+$").containsMatchIn(nodeId) -> EnglishMinigameScreen(
                             levelNumber = levelNumber,
                             nodeId = nodeId,
                             viewModel = mainViewModel,
                             onBack = { navController.popBackStack() },
                             modifier = Modifier.statusBarsPadding(),
                         )
-                        nodeId.contains("-e") -> EnglishDictationScreen(
+                        (nodeId.endsWith("-escrita") || Regex("-e\\d+$").containsMatchIn(nodeId)) -> EnglishDictationScreen(
                             levelNumber = levelNumber,
                             nodeId = nodeId,
                             viewModel = mainViewModel,
                             onBack = { navController.popBackStack() },
                             modifier = Modifier.statusBarsPadding(),
                         )
-                        nodeId.contains("-p") -> EnglishPodcastScreen(
+                        (nodeId.endsWith("-escuta") || Regex("-p\\d+$").containsMatchIn(nodeId)) -> EnglishPodcastScreen(
                             levelNumber = levelNumber,
                             nodeId = nodeId,
                             viewModel = mainViewModel,
                             onBack = { navController.popBackStack() },
                             modifier = Modifier.statusBarsPadding(),
                         )
-                        nodeId.contains("-v") -> EnglishVideoScreen(
+                        Regex("-v\\d+$").containsMatchIn(nodeId) -> EnglishVideoScreen(
                             levelNumber = levelNumber,
                             nodeId = nodeId,
                             viewModel = mainViewModel,
                             onBack = { navController.popBackStack() },
                             modifier = Modifier.statusBarsPadding(),
                         )
-                        nodeId.contains("-x") -> EnglishExamScreen(
+                        Regex("-x\\d+$").containsMatchIn(nodeId) -> EnglishExamScreen(
                             levelNumber = levelNumber,
                             nodeId = nodeId,
                             viewModel = mainViewModel,
                             onBack = { navController.popBackStack() },
                             modifier = Modifier.statusBarsPadding(),
                         )
-                        nodeId.contains("-d") -> EnglishChallengeScreen(
+                        Regex("-d\\d+$").containsMatchIn(nodeId) -> EnglishChallengeScreen(
                             levelNumber = levelNumber,
                             nodeId = nodeId,
                             viewModel = mainViewModel,

@@ -2,6 +2,9 @@ package com.mss.mimesis.data.remote
 
 import com.mss.mimesis.BuildConfig
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.supervisorScope
 import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -43,6 +46,41 @@ class GitHubContentClient(
     /** GitHub fallback URL for a relative path or a known GitHub URL, if any. */
     fun fallbackUrlFor(urlOrRelativePath: String): String? =
         buildCandidateUrls(urlOrRelativePath).getOrNull(1)
+
+    /**
+     * Fetches the same file from every source in parallel and returns each
+     * successful body. Callers that must never show stale content (the
+     * English trail) compare the copies and keep the most complete one, so
+     * one rate-limited or edge-cached source cannot hide new content while
+     * another source already has it.
+     */
+    suspend fun fetchTextFromAllSources(relativePath: String): List<String> =
+        supervisorScope {
+            buildCandidateUrls(relativePath).map { url ->
+                async(Dispatchers.IO) {
+                    runCatching { fetchTextFromUrl(url, relativePath) }.getOrNull()
+                }
+            }.awaitAll().filterNotNull()
+        }
+
+    private fun fetchTextFromUrl(url: String, relativePath: String): String {
+        val freshUrl = if (relativePath.endsWith(".json")) {
+            url + (if (url.contains('?')) "&" else "?") +
+                "t=" + System.currentTimeMillis()
+        } else {
+            url
+        }
+        val request = Request.Builder()
+            .url(freshUrl)
+            .header("Accept", "application/json, text/plain, */*")
+            .header("Cache-Control", "no-cache")
+            .build()
+        httpClient.newCall(request).execute().use { response ->
+            val body = response.body?.string()
+            if (response.isSuccessful && body != null) return body
+            throw IOException("HTTP ${response.code} for $url")
+        }
+    }
 
     suspend fun fetchText(relativePath: String): String = withContext(Dispatchers.IO) {
         val urls = buildCandidateUrls(relativePath)
