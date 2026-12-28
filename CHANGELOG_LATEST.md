@@ -1,4 +1,4 @@
-# Novidades da versão 0.1.53
+# Novidades da versão 0.1.54
 
 - Conta do MentorIA: entre com e-mail ou continue como visitante, sem perder o progresso que já está no aparelho.
 - Com conta, seu progresso sincroniza entre aparelhos.
