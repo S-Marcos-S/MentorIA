@@ -44061,6 +44061,906 @@
           ]
         }
       ]
+    },
+    {
+      "number": 4,
+      "bandId": "iniciantes",
+      "title": "A1 completo",
+      "cefr": "A1",
+      "nodes": [
+        {
+          "id": "eng-l4-a1",
+          "type": "lesson",
+          "title": "Aula 1 · Saúde básica"
+        },
+        {
+          "id": "eng-l4-a1-escrita",
+          "type": "dictation",
+          "title": "Desafio · Saúde básica",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "Yesterday Ana was sick and stayed at home. She had a bad headache, a cough, and a small fever, so she didn't go to the office. In the afternoon, her mother took her to the doctor near the pharmacy. Ana said her stomach didn't hurt, but she had pain in her left knee after our walk on Saturday. The doctor gave her useful medicine and said she needed to rest and drink hot tea. Next Monday, Ana is going to visit the dentist for a short appointment, and then she is going to begin daily exercise again!",
+            "transcriptWords": [],
+            "translationPt": "Ontem Ana estava doente e ficou em casa. Ela teve uma dor de cabeça forte, tosse e uma febre baixa, por isso não foi ao escritório. À tarde, a mãe dela a levou ao médico perto da farmácia. Ana disse que o estômago dela não doía, mas ela tinha dor no joelho esquerdo depois da nossa caminhada no sábado. O médico deu a ela um remédio útil e disse que ela precisava descansar e beber chá quente. Na próxima segunda, Ana vai ao dentista para uma consulta curta, e depois vai começar o exercício diário de novo!"
+          }
+        },
+        {
+          "id": "eng-l4-a2",
+          "type": "lesson",
+          "title": "Aula 2 · Corpo por dentro"
+        },
+        {
+          "id": "eng-l4-a2-escrita",
+          "type": "dictation",
+          "title": "Desafio · Corpo por dentro",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "Our body is an amazing thing, and daily exercise is very important for life. Good food and water help our skin, bones, and blood stay healthy. Walking and swimming are great for our heart and chest, and good sleep helps our brain work well every morning. Last week, Pedro hurt his left shoulder and his neck at the gym because he didn't move carefully. His leg muscles and one toe hurt too, so he stayed home and slept well for two days. Today he feels better and is ready for a slow walk in the park!",
+            "transcriptWords": [],
+            "translationPt": "Nosso corpo é uma coisa incrível, e o exercício diário é muito importante para a vida. Boa comida e água ajudam nossa pele, ossos e sangue a ficarem saudáveis. Caminhar e nadar fazem muito bem para o nosso coração e peito, e um bom sono ajuda nosso cérebro a funcionar bem toda manhã. Na semana passada, Pedro machucou o ombro esquerdo e o pescoço na academia porque não se movimentou com cuidado. Os músculos das pernas dele e um dedo do pé doeram também, por isso ele ficou em casa e dormiu bem por dois dias. Hoje ele se sente melhor e está pronto para uma caminhada devagar no parque!"
+          }
+        },
+        {
+          "id": "eng-l4-a3",
+          "type": "lesson",
+          "title": "Aula 3 · Tecnologia do dia a dia"
+        },
+        {
+          "id": "eng-l4-a3-escrita",
+          "type": "dictation",
+          "title": "Desafio · Tecnologia do dia a dia",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "Every morning at the office, Sofia uses her computer and the internet to read her email. Her new keyboard and mouse are very comfortable, and her big screen makes work easy! Yesterday she got an important message from a customer on the company app. She went to the company website, wrote her private password carefully, and saw the customer's question. Then she used the answer box, wrote a polite email quickly, and gave the customer useful information before ten o'clock. Now Sofia always remembers to click carefully and keep her password safe!",
+            "transcriptWords": [],
+            "translationPt": "Toda manhã no escritório, Sofia usa o computador e a internet para ler seu e-mail. O teclado e o mouse novos dela são muito confortáveis, e a tela grande torna o trabalho fácil! Ontem ela recebeu uma mensagem importante de um cliente no aplicativo da empresa. Ela foi ao site da empresa, escreveu sua senha privada com cuidado e viu a pergunta do cliente. Depois usou a caixa de resposta, escreveu um e-mail educado rapidamente e deu ao cliente informações úteis antes das dez em ponto. Agora Sofia sempre lembra de clicar com cuidado e manter sua senha segura!"
+          }
+        },
+        {
+          "id": "eng-l4-m1",
+          "type": "minigame",
+          "title": "Minigame · Ouça e escolha"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "eng-l4-a1",
+          "title": "Saúde básica",
+          "goal": "Descrever dores e sintomas simples no consultório e dizer do que você precisa usando have a..., feel e hurt.",
+          "words": [
+            {
+              "id": "eng-l4-a1-dentist",
+              "en": "dentist",
+              "pronunciation": "DÊN-tâst",
+              "translation": "dentista",
+              "example": "I have a dentist appointment on Thursday morning.",
+              "examplePronunciation": "ái rév â DÊN-tâst â-PÓINT-mânt ón [f]Ê[r]Z-dêi MÓ[r]-nin.",
+              "exampleTranslation": "Eu tenho uma consulta no dentista na quinta de manhã.",
+              "mouthTip": "Força na primeira sílaba (DÊN) e st final audível.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a1-medicine",
+              "en": "medicine",
+              "pronunciation": "MÉ-dâ-sân",
+              "translation": "remédio / medicina",
+              "example": "I bought this medicine at the pharmacy near home.",
+              "examplePronunciation": "ái bót [d]ís MÉ-dâ-sân ét [d]â FÁ[r]-mâ-si ní[r] rôum.",
+              "exampleTranslation": "Eu comprei este remédio na farmácia perto de casa.",
+              "mouthTip": "No inglês americano costuma ter 3 sílabas rápidas: MÉ-dâ-sân.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a1-pain",
+              "en": "pain",
+              "pronunciation": "pêin",
+              "translation": "dor",
+              "example": "He has a strong pain in his back today.",
+              "examplePronunciation": "rí réz â st[r]óng pêin in ríz bék tu-DÊI.",
+              "exampleTranslation": "Ele está com uma dor forte nas costas hoje.",
+              "mouthTip": "Ditongo êi claro antes do n final (pêin).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a1-headache",
+              "en": "headache",
+              "pronunciation": "RÉ-dêik",
+              "translation": "dor de cabeça",
+              "example": "I have a terrible headache, so I need to rest.",
+              "examplePronunciation": "ái rév â TÉ-[r]â-bâ[l] RÉ-dêik, sôu ái níd tu [r]ést.",
+              "exampleTranslation": "Eu estou com uma dor de cabeça terrível, então preciso descansar.",
+              "mouthTip": "H soprado no início e ch com som de k no final (RÉ-dêik, nunca ch como x).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a1-fever",
+              "en": "fever",
+              "pronunciation": "FÍ-ve[r]",
+              "translation": "febre",
+              "example": "Our son has a fever and feels very hot.",
+              "examplePronunciation": "ÁU-e[r] sân réz â FÍ-ve[r] énd fí[l]z VÉ-[r]i rót.",
+              "exampleTranslation": "Nosso filho está com febre e se sente muito quente.",
+              "mouthTip": "I longo na tônica, v com dentes no lábio inferior e r suave no fim (FÍ-ve[r]).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a1-cough",
+              "en": "cough",
+              "pronunciation": "kóf",
+              "translation": "tosse / tossir",
+              "example": "She has a bad cough, so she stayed at home.",
+              "examplePronunciation": "xi réz â béd kóf, sôu xi stêid ét rôum.",
+              "exampleTranslation": "Ela está com uma tosse forte, por isso ficou em casa.",
+              "mouthTip": "O gh no final tem som de f (kóf, nunca côug).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a1-hurt",
+              "en": "hurt",
+              "pronunciation": "rê[r]t",
+              "translation": "doer / machucar",
+              "example": "My leg hurts after soccer.",
+              "examplePronunciation": "mái lég rê[r]ts ÉF-te[r] SÁ-ke[r].",
+              "exampleTranslation": "Minha perna dói depois do futebol.",
+              "mouthTip": "H soprado no início, vogal central com r sem encostar a língua e t final (rê[r]t).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a1-exercise",
+              "en": "exercise",
+              "pronunciation": "ÉK-se[r]-sáiz",
+              "translation": "exercício / exercitar-se",
+              "example": "Daily exercise helps you stay healthy and strong.",
+              "examplePronunciation": "DÊI-li ÉK-se[r]-sáiz ré[l]ps iú stêi RÉ[l]-[f]i énd st[r]óng.",
+              "exampleTranslation": "Exercício diário ajuda você a ficar saudável e forte.",
+              "mouthTip": "Força na primeira sílaba (ÉK) e z final bem vibrado (sáiz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a1-stomach",
+              "en": "stomach",
+              "pronunciation": "STÂ-mâk",
+              "translation": "estômago / barriga",
+              "example": "My stomach hurts because I ate too quickly.",
+              "examplePronunciation": "mái STÂ-mâk rê[r]ts bi-KÓZ ái êit tú KUÍK-li.",
+              "exampleTranslation": "Meu estômago dói porque eu comi rápido demais.",
+              "mouthTip": "Comece direto no s (sem is) e pronuncie o ch final como k (STÂ-mâk).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a1-knee",
+              "en": "knee",
+              "pronunciation": "ní",
+              "translation": "joelho",
+              "example": "He hurt his left knee when he ran in the park.",
+              "examplePronunciation": "rí rê[r]t ríz léft ní uén rí [r]én in [d]â pá[r]k.",
+              "exampleTranslation": "Ele machucou o joelho esquerdo quando correu no parque.",
+              "mouthTip": "O k inicial é totalmente mudo: diga ní com i longo.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Consolidação: falando de sintomas (have a..., feel + adjetivo, hurt)",
+            "intro": "Unindo estruturas que você já domina dos Níveis 1–3: com sintomas contáveis (headache, fever, cough) colocamos have a...; para estados gerais (sick, tired, weak, better) colocamos feel + adjetivo; para dizer onde dói, colocamos a parte do corpo + hurt(s) — e need to + verbo para o que precisa fazer.",
+            "rows": [
+              {
+                "en": "I have a headache and a fever.",
+                "pronunciation": "ái rév â RÉ-dêik énd â FÍ-ve[r].",
+                "translation": "Eu estou com dor de cabeça e febre. (have + a + sintoma)",
+                "audio": ""
+              },
+              {
+                "en": "She feels sick and weak today.",
+                "pronunciation": "xi fí[l]z sík énd uík tu-DÊI.",
+                "translation": "Ela se sente doente e fraca hoje. (feel + adjetivo)",
+                "audio": ""
+              },
+              {
+                "en": "My knee hurts. / My knees hurt.",
+                "pronunciation": "mái ní rê[r]ts. / mái níz rê[r]t.",
+                "translation": "Meu joelho dói. / Meus joelhos doem. (singular + -s / plural sem -s)",
+                "audio": ""
+              },
+              {
+                "en": "You need to take medicine and rest.",
+                "pronunciation": "iú níd tu têik MÉ-dâ-sân énd [r]ést.",
+                "translation": "Você precisa tomar remédio e descansar. (need to + verbo base)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não esqueça o artigo a antes de headache/fever/cough nem diga \"I am with fever\": diga I have a fever e My stomach hurts, nunca ~~I am with fever~~ nem ~~I have fever~~.",
+            "example": {
+              "en": "I feel sick and I have a bad cough, so I need to see a doctor and take medicine.",
+              "pronunciation": "ái fí[l] sík énd ái rév â béd kóf, sôu ái níd tu sí â DÁK-te[r] énd têik MÉ-dâ-sân.",
+              "translation": "Eu me sinto doente e estou com uma tosse forte, então preciso ir ao médico e tomar remédio.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Artigo com sintomas",
+              "sentence": "Pedro didn't go to work because he has ___.",
+              "pronunciation": "PÊ-dro DÍ-dânt gôu tu uê[r]k bi-KÓZ rí réz ___.",
+              "translation": "Pedro não foi trabalhar porque está com febre.",
+              "options": [
+                "a fever",
+                "fever",
+                "with fever"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Isso! Em inglês, sintomas como fever, headache e cough levam o artigo a: has a fever.",
+              "feedbackWrong": "Em inglês sempre dizemos have a fever (com o artigo a, nunca sem artigo nem com with)."
+            },
+            {
+              "title": "Dizendo onde dói",
+              "sentence": "My right knee ___ after long walks.",
+              "pronunciation": "mái [r]áit ní ___ ÉF-te[r] lóng uóks.",
+              "translation": "Meu joelho direito dói depois de caminhadas longas.",
+              "options": [
+                "hurt",
+                "hurts",
+                "hurting"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Certo! My right knee é singular (it), então no present simple o verbo recebe -s: hurts.",
+              "feedbackWrong": "No presente com sujeito singular (my right knee = it), colocamos hurts."
+            },
+            {
+              "title": "Escolhendo o profissional",
+              "sentence": "My tooth hurts, so I need to visit the ___.",
+              "pronunciation": "mái tú[f] rê[r]ts, sôu ái níd tu VÍ-zât [d]â ___.",
+              "translation": "Meu dente dói, por isso preciso ir ao dentista.",
+              "options": [
+                "driver",
+                "farmer",
+                "dentist"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Para dor de dente (tooth), o profissional certo é o dentist.",
+              "feedbackWrong": "Quando um dente (tooth) dói, procuramos o dentist (dentista)."
+            },
+            {
+              "title": "Verbo certo com remédio",
+              "sentence": "The doctor said I need to ___ this medicine twice a day.",
+              "pronunciation": "[d]â DÁK-te[r] séd ái níd tu ___ [d]ís MÉ-dâ-sân tuáis â dêi.",
+              "translation": "A médica disse que eu preciso tomar este remédio duas vezes por dia.",
+              "options": [
+                "make",
+                "take",
+                "play"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Em inglês, \"tomar remédio\" é sempre take medicine.",
+              "feedbackWrong": "O bloco natural em inglês para tomar remédio é take medicine."
+            }
+          ],
+          "dialogue": {
+            "title": "No consultório médico",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Good morning, Carlos! How do you feel today?",
+                "pronunciation": "gúd MÓ[r]-nin, KÁ[r]-los! ráu dú iú fí[l] tu-DÊI?",
+                "translation": "Bom dia, Carlos! Como você se sente hoje?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Not very well, doctor. I have a headache and a bad cough.",
+                "pronunciation": "nát VÉ-[r]i ué[l], DÁK-te[r]. ái rév â RÉ-dêik énd â béd kóf.",
+                "translation": "Não muito bem, doutora. Estou com dor de cabeça e uma tosse forte.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Do you have a fever or pain in your stomach?",
+                "pronunciation": "dú iú rév â FÍ-ve[r] ó[r] pêin in ió[r] STÂ-mâk?",
+                "translation": "Você tem febre ou dor no estômago?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "My stomach feels OK, but I had a small fever last night and my left knee hurts too.",
+                "pronunciation": "mái STÂ-mâk fí[l]z ôu-KÊI, bât ái réd â smó[l] FÍ-ve[r] lést náit énd mái léft ní rê[r]ts tú.",
+                "translation": "Meu estômago está bem, mas tive uma febre baixa ontem à noite e meu joelho esquerdo também dói.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "You need to take this medicine after breakfast and dinner, drink a lot of water, and rest for three days.",
+                "pronunciation": "iú níd tu têik [d]ís MÉ-dâ-sân ÉF-te[r] B[r]ÉK-fâst énd DÍ-ne[r], d[r]ínk â lát âv UÓ-te[r], énd [r]ést fó[r] [f][r]í dêiz.",
+                "translation": "Você precisa tomar este remédio depois do café da manhã e do jantar, beber bastante água e descansar por três dias.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Thank you, doctor! Can I do exercise next week when I feel better?",
+                "pronunciation": "[f]énk iú, DÁK-te[r]! kén ái dú ÉK-se[r]-sáiz nékst uík uén ái fí[l] BÉ-te[r]?",
+                "translation": "Obrigado, doutora! Posso fazer exercício na semana que vem quando eu me sentir melhor?",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora descreve sintomas e dores com have a headache/fever/cough, feel e hurt. Desafio: diga em voz alta 3 frases de consulta médica explicando um sintoma, uma dor e o que precisa fazer.",
+          "sources": [
+            "Cambridge Dictionary — verbetes e pronúncia americana (US) de vocabulário de saúde (medicine, headache, cough, stomach, knee)",
+            "Oxford Learner's Dictionaries — colocações have a headache/fever/cough e take medicine",
+            "Conselho da Europa — CEFR Companion Volume, descritores A1 de saúde e necessidades imediatas",
+            "Raymond Murphy — Essential Grammar in Use (unidades de have, feel e present simple)"
+          ]
+        },
+        {
+          "id": "eng-l4-a2",
+          "title": "Corpo por dentro",
+          "goal": "Nomear mais dez partes internas e externas do corpo e falar de dores usando possessivos (my/his/her) e singular/plural com hurt.",
+          "words": [
+            {
+              "id": "eng-l4-a2-neck",
+              "en": "neck",
+              "pronunciation": "nék",
+              "translation": "pescoço",
+              "example": "My neck hurts after working on the computer.",
+              "examplePronunciation": "mái nék rê[r]ts ÉF-te[r] UÊ[r]-kin ón [d]â kâm-PIÚ-te[r].",
+              "exampleTranslation": "Meu pescoço dói depois de trabalhar no computador.",
+              "mouthTip": "Vogal é curta e k final leve (nék).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a2-shoulder",
+              "en": "shoulder",
+              "pronunciation": "XÔU[l]-de[r]",
+              "translation": "ombro",
+              "example": "He has a big bag on his right shoulder.",
+              "examplePronunciation": "rí réz â bíg bég ón ríz [r]áit XÔU[l]-de[r].",
+              "exampleTranslation": "Ele tem uma bolsa grande no ombro direito.",
+              "mouthTip": "Sh suave (xôu), l vocalizado e r final sem encostar a língua (XÔU[l]-de[r]).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a2-chest",
+              "en": "chest",
+              "pronunciation": "tchést",
+              "translation": "peito / tórax",
+              "example": "Tell the doctor when you have pain in your chest.",
+              "examplePronunciation": "té[l] [d]â DÁK-te[r] uén iú rév pêin in ió[r] tchést.",
+              "exampleTranslation": "Diga ao médico quando você tiver dor no peito.",
+              "mouthTip": "Ch explosivo (tch) no começo e st claro no final (tchést).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a2-heart",
+              "en": "heart",
+              "pronunciation": "rá[r]t",
+              "translation": "coração",
+              "example": "Walking every day is great for your heart.",
+              "examplePronunciation": "UÓ-kin ÉV-[r]i dêi íz g[r]êit fó[r] ió[r] rá[r]t.",
+              "exampleTranslation": "Caminhar todos os dias é ótimo para o seu coração.",
+              "mouthTip": "H soprado, a aberto com r retroflexo e t final (rá[r]t — diferente de hurt = rê[r]t!).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a2-blood",
+              "en": "blood",
+              "pronunciation": "b[l]âd",
+              "translation": "sangue",
+              "example": "The nurse took a blood test at the hospital.",
+              "examplePronunciation": "[d]â nê[r]s túk â b[l]âd tést ét [d]â RÁS-pi-tâ[l].",
+              "exampleTranslation": "A enfermeira fez um exame de sangue no hospital.",
+              "mouthTip": "Atenção: oo aqui tem som de â fechado, nunca ú (b[l]âd).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a2-bone",
+              "en": "bone",
+              "pronunciation": "bôun",
+              "translation": "osso",
+              "example": "Milk helps keep your bones strong.",
+              "examplePronunciation": "mí[l]k ré[l]ps kíp ió[r] bôunz st[r]óng.",
+              "exampleTranslation": "Leite ajuda a manter seus ossos fortes.",
+              "mouthTip": "Lábios arredondados no ôu longo antes do n (bôun).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a2-skin",
+              "en": "skin",
+              "pronunciation": "skín",
+              "translation": "pele",
+              "example": "Drinking water is very good for your skin.",
+              "examplePronunciation": "D[r]ÍN-kin UÓ-te[r] íz VÉ-[r]i gúd fó[r] ió[r] skín.",
+              "exampleTranslation": "Beber água é muito bom para a sua pele.",
+              "mouthTip": "Comece direto no s, sem colocar \"is\" antes (skín).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a2-brain",
+              "en": "brain",
+              "pronunciation": "b[r]êin",
+              "translation": "cérebro",
+              "example": "Good sleep helps your brain remember new words.",
+              "examplePronunciation": "gúd slíp ré[l]ps ió[r] b[r]êin [r]i-MÊM-be[r] niú uê[r]dz.",
+              "exampleTranslation": "Um bom sono ajuda seu cérebro a lembrar palavras novas.",
+              "mouthTip": "R suave logo após o b e ditongo êi antes do n (b[r]êin).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a2-muscle",
+              "en": "muscle",
+              "pronunciation": "MÂ-sâ[l]",
+              "translation": "músculo",
+              "example": "Swimming is good exercise for your arm muscles.",
+              "examplePronunciation": "SUÍ-min íz gúd ÉK-se[r]-sáiz fó[r] ió[r] á[r]m MÂ-sâ[l]z.",
+              "exampleTranslation": "Nadar é um bom exercício para os músculos dos seus braços.",
+              "mouthTip": "O c é mudo: diga MÂ-sâ[l] com l final vocalizado.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a2-toe",
+              "en": "toe",
+              "pronunciation": "tôu",
+              "translation": "dedo do pé",
+              "example": "We have ten fingers and ten toes.",
+              "examplePronunciation": "uí rév tén FÍN-ge[r]z énd tén tôuz.",
+              "exampleTranslation": "Nós temos dez dedos nas mãos e dez dedos nos pés.",
+              "mouthTip": "Lábios arredondados no ôu (tôu); em inglês finger é só da mão e toe é só do pé!",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Consolidação: partes do corpo com possessivos (my/his/her) e hurt(s)",
+            "intro": "Diferente do português (\"machuquei o ombro\"), o inglês quase sempre coloca o possessivo antes de partes do corpo (my neck, his shoulder, her foot). Relembre também o contraste singular × plural com hurt e os plurais irregulares já vistos no Nível 1 (foot → feet, tooth → teeth).",
+            "rows": [
+              {
+                "en": "My shoulder hurts. / My shoulders hurt.",
+                "pronunciation": "mái XÔU[l]-de[r] rê[r]ts. / mái XÔU[l]-de[r]z rê[r]t.",
+                "translation": "Meu ombro dói. / Meus ombros doem. (singular + -s / plural sem -s)",
+                "audio": ""
+              },
+              {
+                "en": "Her foot hurts. / Her feet hurt.",
+                "pronunciation": "rê[r] fút rê[r]ts. / rê[r] fít rê[r]t.",
+                "translation": "O pé dela dói. / Os pés dela doem. (plural irregular foot → feet)",
+                "audio": ""
+              },
+              {
+                "en": "He hurt his toe and his knee.",
+                "pronunciation": "rí rê[r]t ríz tôu énd ríz ní.",
+                "translation": "Ele machucou o dedo do pé e o joelho. (possessivo his obrigatório)",
+                "audio": ""
+              },
+              {
+                "en": "Exercise is good for our heart and muscles.",
+                "pronunciation": "ÉK-se[r]-sáiz íz gúd fó[r] ÁU-e[r] rá[r]t énd MÂ-sâ[l]z.",
+                "translation": "Exercício faz bem para o nosso coração e músculos.",
+                "audio": ""
+              }
+            ],
+            "caution": "Não troque o possessivo por the com partes do corpo nem confunda finger (mão) com toe (pé): diga My neck hurts e I hurt my toe, nunca ~~The neck hurts~~ nem ~~I hurt my foot finger~~.",
+            "example": {
+              "en": "My feet and leg muscles hurt after the long walk, so I need a good rest tonight.",
+              "pronunciation": "mái fít énd lég MÂ-sâ[l]z rê[r]t ÉF-te[r] [d]â lóng uók, sôu ái níd â gúd [r]ést tu-NÁIT.",
+              "translation": "Meus pés e os músculos das minhas pernas doem depois da longa caminhada, então preciso de um bom descanso hoje à noite.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Possessivo com partes do corpo",
+              "sentence": "She worked ten hours, and now ___ neck hurts.",
+              "pronunciation": "xi uê[r]kt tén ÁU-e[r]z, énd náu ___ nék rê[r]ts.",
+              "translation": "Ela trabalhou dez horas, e agora o pescoço dela dói.",
+              "options": [
+                "the",
+                "her",
+                "his"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Com partes do corpo em inglês colocamos o possessivo correspondente ao sujeito: she → her neck.",
+              "feedbackWrong": "Como o sujeito é she, o possessivo correto antes de neck é her."
+            },
+            {
+              "title": "Singular ou plural com hurt?",
+              "sentence": "After a long walk, my legs and feet ___.",
+              "pronunciation": "ÉF-te[r] â lóng uók, mái légz énd fít ___.",
+              "translation": "Depois de uma caminhada longa, minhas pernas e meus pés doem.",
+              "options": [
+                "hurt",
+                "hurts",
+                "is hurt"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Legs and feet formam sujeito plural (they), então o verbo fica sem -s: hurt.",
+              "feedbackWrong": "Com sujeito no plural (my legs and feet), o presente fica sem -s: hurt."
+            },
+            {
+              "title": "Dedo da mão × dedo do pé",
+              "sentence": "I walked at the beach and hurt my big ___.",
+              "pronunciation": "ái uókt ét [d]â bítch énd rê[r]t mái bíg ___.",
+              "translation": "Eu caminhei na praia e machuquei meu dedão do pé.",
+              "options": [
+                "finger",
+                "ear",
+                "toe"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Em inglês, dedo do pé é sempre toe (finger é só da mão).",
+              "feedbackWrong": "Para dedo do pé, a palavra correta em inglês é toe."
+            },
+            {
+              "title": "Saúde do corpo por dentro",
+              "sentence": "The nurse took a ___ test before I saw the doctor.",
+              "pronunciation": "[d]â nê[r]s túk â ___ tést bi-FÓ[r] ái só [d]â DÁK-te[r].",
+              "translation": "A enfermeira fez um exame de sangue antes de eu ver a médica.",
+              "options": [
+                "skin",
+                "blood",
+                "bone"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Blood test é o bloco natural para exame de sangue.",
+              "feedbackWrong": "Exame de sangue em inglês é blood test."
+            }
+          ],
+          "dialogue": {
+            "title": "Conversa depois da academia",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Hi, Lucas! You look tired today. Did you go to the gym?",
+                "pronunciation": "rái, LÚ-kas! iú lúk TÁI-e[r]d tu-DÊI. díd iú gôu tu [d]â djím?",
+                "translation": "Oi, Lucas! Você parece cansado hoje. Você foi à academia?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! I did a lot of exercise yesterday, and now my shoulders and arm muscles hurt.",
+                "pronunciation": "iés! ái díd â lát âv ÉK-se[r]-sáiz IÉS-te[r]-dêi, énd náu mái XÔU[l]-de[r]z énd á[r]m MÂ-sâ[l]z rê[r]t.",
+                "translation": "Sim! Eu fiz bastante exercício ontem, e agora meus ombros e os músculos dos braços doem.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Does your neck or back hurt too?",
+                "pronunciation": "dâz ió[r] nék ó[r] bék rê[r]t tú?",
+                "translation": "Seu pescoço ou suas costas doem também?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "No, only my muscles! My doctor said exercise is great for my heart, bones, and brain.",
+                "pronunciation": "nôu, ÔUN-li mái MÂ-sâ[l]z! mái DÁK-te[r] séd ÉK-se[r]-sáiz íz g[r]êit fó[r] mái rá[r]t, bôunz, énd b[r]êin.",
+                "translation": "Não, só meus músculos! Meu médico disse que exercício faz muito bem para o meu coração, ossos e cérebro.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "That is true! Did you have your blood test last month?",
+                "pronunciation": "[d]ét íz t[r]ú! díd iú rév ió[r] b[l]âd tést lést mân[f]?",
+                "translation": "Isso é verdade! Você fez seu exame de sangue no mês passado?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! The nurse said my heart and blood are very healthy, and drinking water helps my skin too.",
+                "pronunciation": "iés! [d]â nê[r]s séd mái rá[r]t énd b[l]âd á[r] VÉ-[r]i RÉ[l]-[f]i, énd D[r]ÍN-kin UÓ-te[r] ré[l]ps mái skín tú.",
+                "translation": "Sim! A enfermeira disse que meu coração e meu sangue estão muito saudáveis, e beber água ajuda minha pele também.",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora nomeia partes internas e externas do corpo e relata dores com possessivos e hurt(s). Desafio: diga em voz alta 3 frases dizendo o que ajuda o heart, o brain e os bones, e 1 frase com my ... hurts.",
+          "sources": [
+            "Cambridge Dictionary — verbetes e pronúncia americana (US) de partes do corpo (shoulder, heart, blood, muscle, toe)",
+            "Oxford Learner's Dictionaries — contraste finger × toe e possessivos com partes do corpo",
+            "Conselho da Europa — CEFR Companion Volume, descritores A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de possessivos e plurais irregulares)"
+          ]
+        },
+        {
+          "id": "eng-l4-a3",
+          "title": "Tecnologia do dia a dia",
+          "goal": "Dar e entender instruções curtas no computador e no celular usando imperativos, can e vocabulário básico de tecnologia.",
+          "words": [
+            {
+              "id": "eng-l4-a3-internet",
+              "en": "internet",
+              "pronunciation": "ÍN-te[r]-nét",
+              "translation": "internet",
+              "example": "The hotel has fast internet in every room.",
+              "examplePronunciation": "[d]â rôu-TÉ[l] réz fést ÍN-te[r]-nét in ÉV-[r]i [r]úm.",
+              "exampleTranslation": "O hotel tem internet rápida em todos os quartos.",
+              "mouthTip": "Força na primeira sílaba (ÍN) e t final leve (ÍN-te[r]-nét).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a3-email",
+              "en": "email",
+              "pronunciation": "Í-mêi[l]",
+              "translation": "e-mail",
+              "example": "Please send an email to our manager today.",
+              "examplePronunciation": "p[l]íz sênd én Í-mêi[l] tu ÁU-e[r] MÉ-nâ-dje[r] tu-DÊI.",
+              "exampleTranslation": "Por favor, envie um e-mail para o nosso gerente hoje.",
+              "mouthTip": "I longo na primeira sílaba e l final vocalizado (Í-mêi[l]).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a3-message",
+              "en": "message",
+              "pronunciation": "MÉ-sâdj",
+              "translation": "mensagem",
+              "example": "I got a short message from my sister on my phone.",
+              "examplePronunciation": "ái gát â xó[r]t MÉ-sâdj f[r]âm mái SÍS-te[r] ón mái fôun.",
+              "exampleTranslation": "Eu recebi uma mensagem curta da minha irmã no meu celular.",
+              "mouthTip": "Força em MÉ e final suave em dj (MÉ-sâdj).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a3-app",
+              "en": "app",
+              "pronunciation": "ép",
+              "translation": "aplicativo",
+              "example": "This English app is very useful and easy.",
+              "examplePronunciation": "[d]ís ÍN-g[l]ix ép íz VÉ-[r]i IÚS-fâ[l] énd Í-zi.",
+              "exampleTranslation": "Este aplicativo de inglês é muito útil e fácil.",
+              "mouthTip": "Boca aberta no é e p final leve sem vogal extra (ép).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a3-password",
+              "en": "password",
+              "pronunciation": "PÉS-uê[r]d",
+              "translation": "senha",
+              "example": "Keep your password private and safe!",
+              "examplePronunciation": "kíp ió[r] PÉS-uê[r]d P[r]ÁI-vât énd sêif!",
+              "exampleTranslation": "Mantenha sua senha privada e segura!",
+              "mouthTip": "Boca aberta em PÉS, lábios arredondados no w e r retroflexo em uê[r]d.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a3-website",
+              "en": "website",
+              "pronunciation": "UÉB-sáit",
+              "translation": "site",
+              "example": "You can buy train tickets on the company website.",
+              "examplePronunciation": "iú kén bái t[r]êin TÍ-kâts ón [d]â KÂM-pâ-ni UÉB-sáit.",
+              "exampleTranslation": "Você pode comprar passagens de trem no site da empresa.",
+              "mouthTip": "Lábios arredondados no w inicial (UÉB) e t final claro em sáit.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a3-screen",
+              "en": "screen",
+              "pronunciation": "sk[r]ín",
+              "translation": "tela",
+              "example": "My phone screen is broken, so I need help.",
+              "examplePronunciation": "mái fôun sk[r]ín íz B[r]ÔU-kân, sôu ái níd ré[l]p.",
+              "exampleTranslation": "A tela do meu celular está quebrada, então preciso de ajuda.",
+              "mouthTip": "Comece direto no s (sem is) e faça r suave sem encostar a língua (sk[r]ín).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a3-keyboard",
+              "en": "keyboard",
+              "pronunciation": "KÍ-bó[r]d",
+              "translation": "teclado",
+              "example": "The new keyboard on my desk is very comfortable.",
+              "examplePronunciation": "[d]â niú KÍ-bó[r]d ón mái désk íz VÉ-[r]i KÂMF-tâ-bâ[l].",
+              "exampleTranslation": "O teclado novo na minha escrivaninha é muito confortável.",
+              "mouthTip": "Força na primeira sílaba (KÍ) e r suave antes do d final (KÍ-bó[r]d).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a3-mouse",
+              "en": "mouse",
+              "pronunciation": "máus",
+              "translation": "mouse (de computador) / camundongo",
+              "example": "Move the mouse to the green sign on the screen.",
+              "examplePronunciation": "múv [d]â máus tu [d]â g[r]ín sáin ón [d]â sk[r]ín.",
+              "exampleTranslation": "Mova o mouse até o ícone verde na tela.",
+              "mouthTip": "Ditongo áu e s surdo no final (máus, sem vibrar como z).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l4-a3-click",
+              "en": "click",
+              "pronunciation": "k[l]ík",
+              "translation": "clicar",
+              "example": "Click here to open the map.",
+              "examplePronunciation": "k[l]ík rí[r] tu ÔU-pân [d]â mép.",
+              "exampleTranslation": "Clique aqui para abrir o mapa.",
+              "mouthTip": "I curto e k final leve sem adicionar vogal (k[l]ík).",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Consolidação: instruções curtas (imperativo + can) e preposição on",
+            "intro": "Na tecnologia do dia a dia, você junta duas estruturas já vistas no Nível 2: o imperativo para instruções diretas (Open the app, Click here, Don't forget your password) e can para possibilidades ou pedidos polidos (Can you send me a message?). Repare na preposição on com telas e serviços digitais: on the internet, on the website, on the screen, on my phone.",
+            "rows": [
+              {
+                "en": "Open the website and click on the green sign.",
+                "pronunciation": "ÔU-pân [d]â UÉB-sáit énd k[l]ík ón [d]â g[r]ín sáin.",
+                "translation": "Abra o site e clique no sinal verde. (imperativo direto)",
+                "audio": ""
+              },
+              {
+                "en": "Don't forget your password!",
+                "pronunciation": "dôunt fe[r]-GÉT ió[r] PÉS-uê[r]d!",
+                "translation": "Não esqueça sua senha! (imperativo negativo com Don't)",
+                "audio": ""
+              },
+              {
+                "en": "Can you send me an email before noon?",
+                "pronunciation": "kén iú sênd mí én Í-mêi[l] bi-FÓ[r] nún?",
+                "translation": "Você pode me enviar um e-mail antes do meio-dia? (pedido com Can)",
+                "audio": ""
+              },
+              {
+                "en": "You can find the schedule on the internet.",
+                "pronunciation": "iú kén fáind [d]â SKÉ-dju[l] ón [d]i ÍN-te[r]-nét.",
+                "translation": "Você pode encontrar a agenda na internet. (on the internet)",
+                "audio": ""
+              }
+            ],
+            "caution": "Com internet, site e tela, empregue on (não in), e nunca ponha to depois de click on: diga on the website e Click here, nunca ~~in the website~~ nem ~~To click here~~.",
+            "example": {
+              "en": "Open the app on your phone, write your password carefully, and send a message to our group.",
+              "pronunciation": "ÔU-pân [d]i ép ón ió[r] fôun, [r]áit ió[r] PÉS-uê[r]d KÉ[r]-fâ-li, énd sênd â MÉ-sâdj tu ÁU-e[r] g[r]úp.",
+              "translation": "Abra o aplicativo no seu celular, escreva sua senha com cuidado e envie uma mensagem para o nosso grupo.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Preposição com site e internet",
+              "sentence": "You can read the museum schedule ___ their website.",
+              "pronunciation": "iú kén [r]íd [d]â miu-ZÍ-âm SKÉ-dju[l] ___ [d]é[r] UÉB-sáit.",
+              "translation": "Você pode ler a programação do museu no site deles.",
+              "options": [
+                "on",
+                "at",
+                "under"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Isso! Com website, internet, screen e phone empregamos sempre a preposição on.",
+              "feedbackWrong": "Para sites, telas e internet, a preposição natural em inglês é on."
+            },
+            {
+              "title": "Artigo antes de email",
+              "sentence": "Could you send me ___ email with the photos?",
+              "pronunciation": "kúd iú sênd mí ___ Í-mêi[l] uí[f] [d]â FÔU-tôuz?",
+              "translation": "Você poderia me enviar um e-mail com as fotos?",
+              "options": [
+                "a",
+                "an",
+                "two"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Certo! Como email começa com som de vogal (Í-mêi[l]), colocamos an email.",
+              "feedbackWrong": "Antes de som de vogal (email), o artigo indefinido singular é an."
+            },
+            {
+              "title": "Imperativo negativo",
+              "sentence": "___ tell your password to other people!",
+              "pronunciation": "___ té[l] ió[r] PÉS-uê[r]d tu Â-[d]e[r] PÍ-pâ[l]!",
+              "translation": "Não diga sua senha para outras pessoas!",
+              "options": [
+                "No",
+                "Not",
+                "Don't"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! No imperativo negativo começamos sempre com Don't + verbo base.",
+              "feedbackWrong": "Ordens ou conselhos negativos em inglês começam com Don't (nunca No nem Not)."
+            },
+            {
+              "title": "Vocabulário de computador",
+              "sentence": "Move the ___ and click on the map to see our street.",
+              "pronunciation": "múv [d]â ___ énd k[l]ík ón [d]â mép tu sí ÁU-e[r] st[r]ít.",
+              "translation": "Mova o mouse e clique no mapa para ver nossa rua.",
+              "options": [
+                "password",
+                "mouse",
+                "message"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Você move o mouse (move the mouse) para clicar na tela.",
+              "feedbackWrong": "O equipamento que movemos para clicar na tela é o mouse."
+            }
+          ],
+          "dialogue": {
+            "title": "Ajuda com o aplicativo novo",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Hi, Ana! Can you help me? This new app isn't opening on my computer.",
+                "pronunciation": "rái, Á-na! kén iú ré[l]p mí? [d]ís niú ép Í-zânt ÔU-pâ-nin ón mái kâm-PIÚ-te[r].",
+                "translation": "Oi, Ana! Você pode me ajudar? Este aplicativo novo não está abrindo no meu computador.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Sure! First, make sure the internet is working, then open the company website.",
+                "pronunciation": "xú[r]! fê[r]st, mêik xú[r] [d]i ÍN-te[r]-nét íz UÊ[r]-kin, [d]ên ÔU-pân [d]â KÂM-pâ-ni UÉB-sáit.",
+                "translation": "Claro! Primeiro, tenha certeza de que a internet está funcionando, depois abra o site da empresa.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "OK, the website is open on the screen! What do I do now?",
+                "pronunciation": "ôu-KÊI, [d]â UÉB-sáit íz ÔU-pân ón [d]â sk[r]ín! uót dú ái dú náu?",
+                "translation": "Certo, o site está aberto na tela! O que eu faço agora?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Move the mouse to the right, click there, and write your email and password with the keyboard.",
+                "pronunciation": "múv [d]â máus tu [d]â [r]áit, k[l]ík [d]é[r], énd [r]áit ió[r] Í-mêi[l] énd PÉS-uê[r]d uí[f] [d]â KÍ-bó[r]d.",
+                "translation": "Mova o mouse para a direita, clique lá e escreva seu e-mail e senha com o teclado.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Great, it worked! Can I send a message to our boss here too?",
+                "pronunciation": "g[r]êit, ít uê[r]kt! kén ái sênd â MÉ-sâdj tu ÁU-e[r] bós rí[r] tú?",
+                "translation": "Ótimo, funcionou! Eu posso enviar uma mensagem para o nosso chefe aqui também?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! Write a short message, click send, and don't forget to close your private page when you finish.",
+                "pronunciation": "iés! [r]áit â xó[r]t MÉ-sâdj, k[l]ík sênd, énd dôunt fe[r]-GÉT tu k[l]ôuz ió[r] P[r]ÁI-vât pêidj uén iú FÍ-nix.",
+                "translation": "Sim! Escreva uma mensagem curta, clique em enviar e não esqueça de fechar sua página privada quando terminar.",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora dá e entende instruções curtas de tecnologia com imperativos, can e a preposição on. Desafio: diga em voz alta 3 passos para abrir um site, colocar a senha e enviar um e-mail.",
+          "sources": [
+            "Cambridge Dictionary — verbetes e pronúncia americana (US) de tecnologia básica (internet, email, password, keyboard, screen)",
+            "Oxford Learner's Dictionaries — preposição on em contextos digitais (on the internet, on the screen)",
+            "Conselho da Europa — CEFR Companion Volume, descritores A1 de instruções simples e mensagens curtas",
+            "Raymond Murphy — Essential Grammar in Use (unidades de imperativo e can/could)"
+          ]
+        }
+      ]
     }
   ]
 }
