@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Conjuntos numéricos e subconjuntos",
-    "question": "Ao classificar números combinando os subconjuntos estudados, um estudante registrou quatro conclusões. Considerando naturais, inteiros e racionais, assinale a única classificação compatível com as definições da aula.",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "Sobre os conjuntos numéricos, é correto afirmar que:",
     "options": [
-      "3 pertence aos naturais primos e a Z*+, mas não pertence aos inteiros, por ser também um número racional.",
-      "0 pertence a Z*+ e aos naturais não nulos, mas não pertence a Z+ nem ao conjunto dos naturais.",
-      "0 pertence a Z+ e ao conjunto dos naturais, mas não pertence a Z*- nem aos naturais não nulos.",
-      "-1 pertence a Z*- e aos inteiros não positivos, mas não pertence aos racionais nem aos reais."
+      "0 pertence aos naturais não nulos",
+      "0 pertence aos naturais e aos inteiros não negativos, mas não aos inteiros não nulos",
+      "-1 é natural, pois é inteiro",
+      "todo real é racional",
+      "a raiz de 2 é racional, pois é real"
     ],
-    "answerIndex": 2,
-    "explanation": "Os naturais incluem o zero e Z+ reúne os inteiros não negativos, enquanto Z*- contém apenas negativos, sem o zero, e os naturais não nulos começam em 1. A classificação que coloca 0 em Z*+ e nos naturais não nulos inverte justamente o papel do asterisco, que indica a exclusão do zero."
+    "answerIndex": 1,
+    "explanation": "Naturais incluem o zero; o asterisco exclui o zero dos não nulos. Raiz de 2 é irracional.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Função de 2º grau: b, c e Δ",
-    "question": "Uma função quadrática f(x) = ax² + bx + c tem b < 0 e discriminante Δ = b² - 4ac igual a zero. Combinando o papel de b, o papel de c e o efeito de Δ sobre as raízes, assinale a conclusão correta.",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "Uma função afim decrescente f(x)=ax+b tem, necessariamente:",
     "options": [
-      "A parábola intersecta o eixo y de forma crescente, no ponto indicado por b, e não possui raiz real.",
-      "A parábola intersecta o eixo y de forma decrescente, no ponto indicado por c, e possui uma única raiz real.",
-      "A parábola intersecta o eixo y de forma decrescente, no ponto indicado por b, e possui uma única raiz real.",
-      "A parábola intersecta o eixo y de forma crescente, no ponto indicado por c, e não possui raiz real."
+      "b negativo",
+      "a positivo",
+      "a negativo",
+      "b igual a zero",
+      "a igual a zero"
     ],
-    "answerIndex": 1,
-    "explanation": "Com b < 0, a intersecção com o eixo y é decrescente, mas é c — não b — que indica o ponto dessa intersecção. Além disso, Δ = 0 corresponde a uma única raiz real, ao contrário de Δ < 0, que indicaria nenhuma raiz real; por isso a opção decrescente com ponto indicado por b erra na troca de papéis."
+    "answerIndex": 2,
+    "explanation": "Quem decide crescimento da reta é o coeficiente angular a; decrescente pede a negativo, qualquer que seja b.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Funções de 1º e 2º grau: coeficientes",
-    "question": "Comparando uma função afim decrescente f(x) = ax + b com uma função quadrática g(x) = ax² + bx + c cujo b é negativo — em cada fórmula, os coeficientes são os da respectiva função —, assinale a interpretação que distingue corretamente o papel dos coeficientes.",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "Se f(1)=3 e f(-2)=12 para uma função afim, então f(x) é:",
     "options": [
-      "Na afim, b é o coeficiente angular da reta decrescente; na quadrática, b indica o ponto de intersecção com o eixo y, e c indica se ela é crescente ou decrescente.",
-      "Na afim, b negativo garante o decrescimento da reta; na quadrática, a negativo indica intersecção decrescente com o eixo y, e c indica o ponto dessa intersecção.",
-      "Na afim, a negativo garante o decrescimento da reta; na quadrática, b negativo indica intersecção decrescente com o eixo y, e c indica o ponto dessa intersecção.",
-      "Na afim, a negativo garante o decrescimento da reta; na quadrática, c negativo indica intersecção decrescente com o eixo y, e b indica o ponto dessa intersecção."
-    ],
-    "answerIndex": 2,
-    "explanation": "Na função afim, quem define a inclinação e o decrescimento é o coeficiente angular a, negativo nesse caso. Na quadrática, b < 0 sinaliza intersecção decrescente com o eixo y e c marca o ponto dessa intersecção; a alternativa que troca b e c na quadrática mantém a parte da afim correta, mas inverte esses dois papéis."
-  },
-  {
-    "id": "q-1-fl-azx",
-    "topic": "Função afim: sistema",
-    "question": "Sejam f e g funções afins tais que f(1)=3, f(-2)=12, g(4)=5 e g(0)=1. Montando os sistemas a partir do esqueleto f(x)=ax+b, as expressões de f e de g são, respectivamente:",
-    "options": [
-      "f(x)=-3x+6 e g(x)=x+1",
-      "f(x)=3x e g(x)=x+1",
-      "f(x)=-3x+6 e g(x)=x+5",
-      "f(x)=-3x+6 e g(x)=4x+1"
-    ],
-    "answerIndex": 0,
-    "explanation": "Para f, a+b=3 e -2a+b=12 dão a=-3 e b=6; para g, b=g(0)=1 e 4a+1=5 dão a=1. A opção f(x)=3x inverte o sinal da inclinação — quando x cai de 1 para -2, f sobe de 3 para 12 — e daria f(-2)=-6, e não 12."
-  },
-  {
-    "id": "q-2-fl-azx",
-    "topic": "Lucro máximo e vértice",
-    "question": "Uma empresa tem receita F(n)=-n²+3800n e custo C(n)=200n+3200, em que n é o número de peças produzidas. O número de peças que proporciona o lucro máximo é:",
-    "options": [
-      "1900 peças",
-      "2000 peças",
-      "3600 peças",
-      "1800 peças"
+      "f(x) = 3x",
+      "f(x) = -3x + 3",
+      "f(x) = 3x + 6",
+      "f(x) = -3x + 6",
+      "f(x) = -x + 4"
     ],
     "answerIndex": 3,
-    "explanation": "O lucro é L(n)=F(n)-C(n)=-n²+3600n-3200, cujo máximo ocorre em xv=-3600/(2·(-1))=1800. O valor 1900 maximiza apenas a receita, ignorando o custo variável 200n, enquanto 3600 resulta de esquecer o denominador 2a do vértice."
+    "explanation": "Sistema: a+b=3 e -2a+b=12 dão a=-3 e b=6.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-3-fl-azx",
-    "topic": "Arrecadação e inequação",
-    "question": "Numa padaria, a quantidade q de pães vendidos em função do preço p é q=400-100p. Para que a arrecadação não fique abaixo de R$ 300, a maior quantidade de pães que pode ser vendida é:",
+    "id": "q-4",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "Uma quadrática com b negativo e delta igual a zero:",
     "options": [
-      "300 pães",
-      "100 pães",
-      "400 pães",
-      "200 pães"
+      "cruza o eixo y subindo e não tem raiz real",
+      "cruza o eixo y descendo, no ponto b, e tem duas raízes",
+      "não cruza o eixo y",
+      "tem concavidade para baixo necessariamente",
+      "cruza o eixo y descendo, no ponto c, e tem uma única raiz real"
+    ],
+    "answerIndex": 4,
+    "explanation": "b negativo indica cruzamento descendente; quem marca o ponto é c. Delta zero dá raiz dupla.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "O vértice de f(x) = x² - 6x + 5 é:",
+    "options": [
+      "(3, -4)",
+      "(-3, 32)",
+      "(3, 4)",
+      "(6, 5)",
+      "(1, 0)"
     ],
     "answerIndex": 0,
-    "explanation": "A arrecadação é A(p)=p(400-100p); impondo A(p)≥300, obtêm-se as raízes p=1 e p=3, logo 1≤p≤3 e a maior quantidade ocorre em p=1: q=400-100=300. Os 200 pães correspondem ao vértice de arrecadação máxima, mas a quantidade ainda pode crescer até a arrecadação voltar a R$ 300."
+    "explanation": "x do vértice: 6/2=3; f(3)=9-18+5=-4.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "Receita F(n)=-n²+3800n e custo C(n)=200n+3200. O lucro máximo ocorre em:",
+    "options": [
+      "1900 peças",
+      "3600 peças",
+      "1800 peças",
+      "2000 peças",
+      "1600 peças"
+    ],
+    "answerIndex": 2,
+    "explanation": "Lucro: -n²+3600n-3200; vértice em 3600/2=1800. O 1900 maximiza só a receita.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "Em uma pesquisa, 60 pessoas gostam de A, 45 de B e 20 de ambos. Quantas gostam de pelo menos um?",
+    "options": [
+      "105",
+      "85",
+      "65",
+      "125",
+      "40"
+    ],
+    "answerIndex": 1,
+    "explanation": "União: 60+45-20=85, sem contar a intersecção duas vezes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "As raízes de x² - 5x + 6 = 0 têm soma e produto iguais a:",
+    "options": [
+      "-5 e 6",
+      "5 e -6",
+      "-5 e -6",
+      "6 e 5",
+      "5 e 6"
+    ],
+    "answerIndex": 4,
+    "explanation": "Soma é -b/a=5 e produto é c/a=6; raízes 2 e 3.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "Quantidade q=400-100p e arrecadação mínima de 300 reais. A maior quantidade vendida é:",
+    "options": [
+      "200 pães, no vértice",
+      "100 pães, com preço de 3 reais",
+      "400 pães, com preço zero",
+      "300 pães, com preço de 1 real",
+      "250 pães, com preço de 1,50"
+    ],
+    "answerIndex": 3,
+    "explanation": "Arrecadação p(400-100p) maior ou igual a 300 dá preço entre 1 e 3; maior quantidade no menor preço, p=1, q=300.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "O intervalo de reais x com -2 menor que x e x menor ou igual a 3 inclui:",
+    "options": [
+      "3, mas não inclui -2",
+      "-2 e 3",
+      "nem -2 nem 3",
+      "-2, mas não 3",
+      "apenas inteiros"
+    ],
+    "answerIndex": 0,
+    "explanation": "Desigualdade estrita exclui -2; menor ou igual inclui 3. Intervalo real inclui todos os reais entre eles.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "Se a parábola tem a positivo e delta negativo, então f(x):",
+    "options": [
+      "é sempre negativa",
+      "muda de sinal duas vezes",
+      "é sempre positiva",
+      "toca o eixo x uma vez",
+      "tem máximo"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sem raízes reais e abrindo para cima, a parábola fica inteira acima do eixo x.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Conjuntos e Funções de 1º e 2º grau",
+    "question": "Dois planos: A custa 30 mais 2 por unidade; B custa 10 mais 4 por unidade. Eles empatam em:",
+    "options": [
+      "5 unidades",
+      "10 unidades",
+      "20 unidades",
+      "15 unidades",
+      "8 unidades"
+    ],
+    "answerIndex": 1,
+    "explanation": "Igualando os planos, 30+2x=10+4x, logo 20=2x e x=10 unidades; abaixo disso B é mais barato, acima A vence.",
+    "difficulty": "medio"
   }
 ]

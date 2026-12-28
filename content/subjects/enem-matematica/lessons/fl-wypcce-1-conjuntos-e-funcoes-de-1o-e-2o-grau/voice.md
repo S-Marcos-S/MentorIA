@@ -1,30 +1,53 @@
-# Conjuntos Numéricos e Funções de Primeiro e Segundo Grau
+# Podcast da Aula — 03 - Conjuntos e Funções de 1º e 2º grau
 
-- Matéria: ENEM · Matemática
-- Tema: 1 - Conjuntos e Funções de 1º e 2º grau
-- Duração do áudio: 9min00s
-- Status: ready
+- Matéria: Matemática
+- Tema: Conjuntos e Funções de 1º e 2º grau
+- Formato: Podcast 2 Apresentadores (Clara & Lucas)
+- Duração estimada: 6 minutos
 
 ## Roteiro / transcrição
 
-Conjuntos numéricos e funções de primeiro e segundo grau formam uma base muito cobrada em provas de concurso, porque uma única questão pode misturar classificação de números, leitura de gráfico, raízes e crescimento. A estratégia é simples. Primeiro, identificar a que conjunto cada número pertence. Depois, reconhecer a fórmula da função e o que cada coeficiente revela.
+**Clara:** Plano de celular com taxa fixa mais valor por gigabyte é função de primeiro grau: cada gigabyte soma o mesmo valor. Bola lançada para cima é segundo grau, uma parábola, esse cuidado muda a resposta.
 
-São cinco os conjuntos principais: naturais, inteiros, racionais, irracionais e reais. Pense em caixas encaixadas. Os naturais estão dentro dos inteiros, os inteiros estão dentro dos racionais, e os racionais estão dentro dos reais. Os irracionais também estão dentro dos reais, mas ficam ao lado dos racionais, sem se misturar com eles. Portanto, todo número real é racional ou irracional, nunca os dois ao mesmo tempo.
+**Lucas:** Antes das funções, os conjuntos dizem onde cada número mora. Naturais incluem o zero, inteiros acrescentam negativos, racionais são razões de inteiros e irracionais completam os reais, vale conferir no contexto da questão.
 
-Os naturais são zero, um, dois, três, quatro e assim por diante. Repare que, nessa convenção, o zero faz parte dos naturais. Entre eles, os pares são zero, dois, quatro e seis; os ímpares são um, três, cinco e sete; os não nulos começam em um; e os primos começam em dois, três, cinco e sete, pois têm apenas dois divisores naturais: o um e eles mesmos. Os inteiros acrescentam os negativos: menos três, menos dois, menos um, zero, um, dois e três. Nas notações, zê com asterisco indica inteiros não nulos, ou seja, sem o zero. Zê com sinal de mais indica inteiros não negativos, incluindo o zero. Zê com asterisco e sinal de menos indica apenas os negativos, sem o zero. E inteiros não positivos são menos três, menos dois, menos um e zero.
+**Clara:** O asterisco exclui o zero. E os conjuntos são encaixados: todo natural é inteiro, todo inteiro é racional. Dízima periódica também é racional, é o tipo de detalhe que a prova testa.
 
-Racional vem de razão, isto é, de divisão entre inteiros, com denominador diferente de zero. Por isso, todo inteiro é racional: o número cinco, por exemplo, pode ser escrito como cinco dividido por um. Também são racionais as frações, os decimais exatos e as dízimas periódicas. Na dízima simples, o período aparece logo depois da vírgula, como em zero vírgula três, três, três, que corresponde a um terço. Na dízima composta, há algarismos entre a vírgula e o período, chamados de antiperíodo, como em zero vírgula um, seis, seis, seis, em que o um é o antiperíodo e o seis é o período. Já o irracional é um número real que não pode ser obtido pela divisão de dois inteiros. Os exemplos clássicos são o pi e a raiz quadrada de dois, cuja representação decimal é infinita e não periódica.
+**Lucas:** União junta quem está em pelo menos um grupo, intersecção fica com quem está nos dois. No diagrama de Venn, cuidado para não contar a intersecção duas vezes, guarde esse contraste para a revisão.
 
-Nas operações entre conjuntos, o conjunto vazio é o elemento neutro da união: a união de um conjunto qualquer com o vazio resulta no próprio conjunto. Na interseção, o elemento neutro é o conjunto universo: a interseção de um conjunto com o universo também resulta nele mesmo. Vale ainda a propriedade associativa: na união ou na interseção de três conjuntos, tanto faz agrupar os dois primeiros ou os dois últimos, o resultado é o mesmo. Nos intervalos reais, a pergunta central é se os extremos entram ou não. Intervalo fechado inclui os dois extremos. Intervalo aberto não inclui nenhum dos dois. E há os intervalos abertos só à direita ou só à esquerda, que incluem um extremo e excluem o outro.
+**Clara:** Função associa cada entrada a uma única saída. Domínio é o conjunto das entradas possíveis no contexto: peças são naturais, temperatura pode ser qualquer real, a interpretação vem sempre depois da conta.
 
-Passando às funções, a função de primeiro grau, também chamada de função afim, tem a forma efe de xis igual a a xis mais bê. O gráfico é sempre uma reta. O coeficiente a é o coeficiente angular e manda na inclinação. Se a é positivo, a reta sobe da esquerda para a direita e a função é crescente. Se a é negativo, a reta desce e a função é decrescente. Se a é igual a zero, sobra apenas o valor constante bê, e o gráfico é uma reta horizontal. O coeficiente bê indica onde a reta cruza o eixo vertical.
+**Lucas:** Na função afim, a é a inclinação da reta: positivo cresce, negativo decresce. O b é onde a reta cruza o eixo vertical, o valor inicial, esse é o ponto que separa leitura de chute.
 
-Um exemplo do cotidiano ajuda. Imagine um serviço que cobra dez reais de taxa fixa mais cinco reais por quilômetro rodado. O valor total é cinco vezes a distância mais dez. Como o coeficiente da distância é positivo, quanto maior a distância, maior o preço: função crescente. Para quatro quilômetros, a conta é cinco vezes quatro, que dá vinte, mais dez, total de trinta reais. Já um tanque que começa com cinquenta litros e perde dois litros por hora segue a regra cinquenta menos dois vezes o tempo. O coeficiente é negativo, então a função é decrescente. A raiz da função afim é o valor de xis que zera o resultado. Em dois xis menos seis, igualando a zero, xis vale três, pois dois vezes três menos seis é zero.
+**Clara:** Montar a função a partir de dois pontos é resolver um sistema com a x mais b. Taxa de variação é diferença dos valores de f sobre diferença dos x, esse cuidado muda a resposta.
 
-A função de segundo grau tem a forma efe de xis igual a a xis ao quadrado mais bê xis mais cê, com a diferente de zero. O gráfico é uma parábola. Se a é positivo, a parábola tem concavidade voltada para cima e possui ponto de mínimo. Se a é negativo, a concavidade é voltada para baixo e há ponto de máximo. Esse ponto extremo é o vértice, justamente onde o comportamento muda, de crescente para decrescente ou de decrescente para crescente. O coeficiente cê mostra onde a parábola cruza o eixo vertical. Nesse cruzamento, se bê é positivo, a parábola está subindo; se bê é negativo, ela está descendo.
+**Lucas:** Na quadrática, o sinal de a decide a concavidade: positivo abre para cima com mínimo, negativo abre para baixo com máximo. O c cruza o eixo vertical, vale conferir no contexto da questão.
 
-Para encontrar as raízes, usa-se o delta, calculado por bê ao quadrado menos quatro vezes a vezes cê. Depois, xis é igual a menos bê, mais ou menos a raiz quadrada de delta, tudo dividido por dois a. Se delta é positivo, há duas raízes reais diferentes. Se delta é igual a zero, há uma única raiz real, e a parábola toca o eixo horizontal em um só ponto. Se delta é menor que zero, não há raiz real, e a parábola não cruza esse eixo. Veja o exemplo xis ao quadrado menos cinco xis mais seis. O delta é vinte e cinco menos vinte e quatro, igual a um. As raízes são cinco mais um, dividido por dois, que dá três, e cinco menos um, dividido por dois, que dá dois. A soma das raízes também pode ser obtida por menos bê dividido por a, que aqui dá cinco, conferindo dois mais três.
+**Clara:** Delta positivo, duas raízes; delta zero, uma raiz dupla; delta negativo, nenhuma raiz real. Soma das raízes é menos b sobre a, produto é c sobre a, é o tipo de detalhe que a prova testa.
 
-As pegadinhas mais comuns são bem previsíveis. O zero é natural, inteiro e racional, mas não é positivo nem negativo; ele é não negativo e também não positivo. Todo inteiro é racional, mas nem todo racional é inteiro. Dízima periódica é racional, por mais longa que pareça. Na função afim, quem decide o crescimento é o sinal de a, não o de bê. Na função de segundo grau, se a for zero, ela deixa de ser de segundo grau. E delta negativo significa ausência de raízes reais, não erro de conta. Como macete, guarde três frases: o sinal de a manda na direção da reta; na parábola, a manda na concavidade, cê marca o cruzamento vertical e delta manda na quantidade de raízes.
+**Lucas:** O vértice fica no meio das raízes, com x igual a menos b sobre dois a. Substituindo na função, sai o valor máximo ou mínimo, guarde esse contraste para a revisão.
 
-Para revisar: naturais dentro dos inteiros, inteiros dentro dos racionais, e racionais e irracionais formando os reais. Função afim é reta, com a como coeficiente angular. Função de segundo grau é parábola, com vértice, delta e soma das raízes igual a menos bê sobre a. Agora, três perguntas de fixação. Primeira: o número menos quatro é natural, inteiro ou irracional? Pense aí... Ele é inteiro e, portanto, também racional e real, mas não é natural nem irracional. Segunda: em efe de xis igual a menos três xis mais sete, a função é crescente ou decrescente? Pense aí... É decrescente, porque o coeficiente a, igual a menos três, é negativo. Terceira: se o delta de uma função de segundo grau for igual a zero, quantas raízes reais ela tem? Pense aí... Uma única raiz real. Dominando a classificação dos números e o papel de cada coeficiente, gráfico, raízes e crescimento deixam de ser decoreba e passam a ser leitura direta da fórmula.
+**Clara:** No ENEM, dois planos de tarifa empatam onde as funções se igualam. Antes e depois desse ponto, um plano vence o outro, a interpretação vem sempre depois da conta.
+
+**Lucas:** Na quadrática, o clássico é lucro máximo e área máxima. A pegadinha é maximizar a receita esquecendo de subtrair o custo, esse é o ponto que separa leitura de chute.
+
+**Clara:** Outra confusão: achar o x do vértice quando a pergunta pede o valor máximo, que é o y do vértice. Quantidade e valor são respostas diferentes, esse cuidado muda a resposta.
+
+**Lucas:** No exemplo, receita menos custo deu lucro igual a menos n ao quadrado mais três mil e seiscentos n menos três mil e duzentos, vale conferir no contexto da questão.
+
+**Clara:** O vértice ficou em mil e oitocentas peças. Mil e novecentas maximizava só a receita, ignorando o custo variável por peça, é o tipo de detalhe que a prova testa.
+
+**Lucas:** Estudo do sinal também cai: na parábola, o sinal muda nas raízes, e entre elas é contrário ao sinal de a, guarde esse contraste para a revisão.
+
+**Clara:** Resumo: conjuntos dizem o que é aceitável, a reta modela variação constante e a parábola modela subida com virada, a interpretação vem sempre depois da conta.
+
+**Lucas:** Identifique o modelo, monte a função, respeite o domínio e confira se a resposta responde à pergunta feita, esse é o ponto que separa leitura de chute.
+
+**Clara:** Função composta é etapa dentro de etapa: desconto e depois imposto sobre o valor descontado. Trocar a ordem muda o resultado, por isso compor exige atenção a quem entra primeiro.
+
+**Lucas:** A função inversa desfaz o caminho da original, como converter moeda de ida e de volta. No gráfico, as duas curvas são simétricas em relação à reta y igual a x.
+
+**Clara:** Estudo do sinal resolve inequação: na reta, a raiz separa onde a função é positiva e onde é negativa. É assim que se acha a partir de quantas unidades o lucro fica positivo.
+
+**Lucas:** Na parábola, entre as raízes o sinal é contrário ao de a, e fora delas acompanha o sinal de a. Desenhar a curva antes de responder evita decorar regra sem imagem.
+

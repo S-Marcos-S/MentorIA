@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Equação exponencial",
-    "question": "Um estudante precisa determinar todos os valores reais de x que satisfazem a equação 2^x · 2^x − 6 · 2^x + 8 = 0. O conjunto solução dessa equação é:",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "A solução de 2 elevado a x igual a 32 é:",
     "options": [
-      "S = {2, 4}",
-      "S = {1, 2}",
-      "S = {1, 4}",
-      "S = {0, 2}"
+      "x = 4",
+      "x = 5",
+      "x = 6",
+      "x = 16",
+      "x = 3"
     ],
     "answerIndex": 1,
-    "explanation": "Substituindo y = 2^x, obtém-se y² − 6y + 8 = 0, logo y = 2 ou y = 4; ainda é preciso resolver 2^x = 2 e 2^x = 4, obtendo x = 1 ou x = 2. A alternativa {2, 4} é tentadora porque para na substituição e confunde os valores de y com os valores de x."
+    "explanation": "Como 32 é 2 elevado a 5, igualar as bases dá x igual a 5; conferir a potência evita confundir expoente com resultado.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Propriedades dos logaritmos",
-    "question": "Sabendo que log 2 = 0,30 e log 3 = 0,48, o valor de log 45, obtido pela decomposição adequada do logaritmando, é:",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "log de 1000, sem base escrita, vale:",
     "options": [
-      "0,66",
-      "2,26",
-      "1,66",
-      "1,18"
+      "10",
+      "2",
+      "3",
+      "100",
+      "0"
     ],
     "answerIndex": 2,
-    "explanation": "Como 45 = 3² · (10/2), tem-se log 45 = 2·log 3 + log 10 − log 2 = 0,96 + 1 − 0,30 = 1,66. O valor 0,66 resulta de esquecer que log 10 = 1 ao decompor o 5, enquanto 2,26 soma log 2 em vez de subtraí-lo no quociente."
+    "explanation": "Base omitida é 10; 10 elevado a 3 é 1000.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Equação logarítmica",
-    "question": "Na equação log(x² − 4x) = log(x + 6), após igualar os logaritmandos e conferir as condições de existência das soluções encontradas, o conjunto solução é:",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "Com log 2 = 0,30 e log 3 = 0,48, log 45 vale:",
     "options": [
-      "S = {6}",
-      "S = {1, 6}",
-      "S = {−6, 1}",
-      "S = {−1, 6}"
+      "0,66",
+      "2,26",
+      "1,18",
+      "1,66",
+      "1,44"
     ],
     "answerIndex": 3,
-    "explanation": "Igualando os logaritmandos, x² − 5x − 6 = 0, cujas raízes são −1 e 6; conferindo, elas produzem logaritmandos iguais a 5 e 12, respectivamente, ambos positivos. A alternativa {6} erra ao descartar −1 pelo sinal de x, pois a condição de existência recai sobre os logaritmandos, não sobre x isoladamente."
+    "explanation": "45 = 3 ao quadrado vezes 10/2; log = 0,96+1-0,30=1,66.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "As soluções de 2^x · 2^x - 6·2^x + 8 = 0 são:",
+    "options": [
+      "x = 2 e x = 4",
+      "x = 0 e x = 2",
+      "x = 1 e x = 4",
+      "x = -1 e x = -2",
+      "x = 1 e x = 2"
+    ],
+    "answerIndex": 4,
+    "explanation": "Com y=2^x, y²-6y+8=0 dá y=2 ou 4; voltando, x=1 ou 2. Parar em y é a pegadinha.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "Um capital dobra a 10% ao mês quando 2 = 1,1 elevado a t. O tempo t é:",
+    "options": [
+      "log 2 dividido por log 1,1",
+      "log 1,1 dividido por log 2",
+      "2 dividido por 1,1",
+      "log 2 menos log 1,1",
+      "20 meses"
+    ],
+    "answerIndex": 0,
+    "explanation": "Aplicando log: log 2 = t·log 1,1, logo t = log 2 / log 1,1, cerca de 7,3 meses.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "log de (x ao quadrado) é igual a:",
+    "options": [
+      "(log x) ao quadrado",
+      "log 2x",
+      "2·log x, para x positivo",
+      "2 + log x",
+      "log x dividido por 2"
+    ],
+    "answerIndex": 2,
+    "explanation": "Propriedade da potência: o expoente desce multiplicando.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "Na equação log(x²-4x) = log(x+6), o conjunto solução é:",
+    "options": [
+      "{6}",
+      "{-1, 6}",
+      "{1, 6}",
+      "{-6, 1}",
+      "{0, 5}"
+    ],
+    "answerIndex": 1,
+    "explanation": "Igualando logaritmandos: x²-5x-6=0, raízes -1 e 6; ambas dão logaritmandos positivos, 5 e 12.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "O pH cai de 5 para 3. A concentração de H+:",
+    "options": [
+      "multiplica por 2",
+      "aumenta 2 unidades de concentração",
+      "divide por 100",
+      "multiplica por 10",
+      "multiplica por 100"
+    ],
+    "answerIndex": 4,
+    "explanation": "pH é escala logarítmica de base 10; duas unidades significam 10 ao quadrado, cem vezes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "Aumentos sucessivos de 10% e 10% equivalem a aumento total de:",
+    "options": [
+      "20%",
+      "10%",
+      "22%",
+      "21%",
+      "19%"
+    ],
+    "answerIndex": 3,
+    "explanation": "Fatores multiplicam: 1,1·1,1=1,21, aumento de 21%.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "A função f(x) = (1/2) elevado a x é:",
+    "options": [
+      "decrescente, com valores sempre positivos",
+      "crescente",
+      "constante",
+      "negativa para x grande",
+      "igual a zero em algum ponto"
+    ],
+    "answerIndex": 0,
+    "explanation": "Base entre 0 e 1 decai; potência de base positiva nunca é zero nem negativa.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "log de 8 na base 2, escrito com mudança para base 10, é:",
+    "options": [
+      "log 2 dividido por log 8",
+      "log 8 menos log 2",
+      "log 8 dividido por log 2",
+      "log 4",
+      "3·log 2"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mudança de base: logaritmando em cima, base antiga embaixo. O valor é 3.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Funções Logarítmicas e Exponenciais",
+    "question": "Uma substância tem meia-vida de 6 horas. Após 18 horas, resta:",
+    "options": [
+      "um terço",
+      "um oitavo da quantidade inicial",
+      "um sexto",
+      "um quarto",
+      "metade"
+    ],
+    "answerIndex": 1,
+    "explanation": "Três meias-vidas: metade, um quarto, um oitavo.",
+    "difficulty": "facil"
   }
 ]

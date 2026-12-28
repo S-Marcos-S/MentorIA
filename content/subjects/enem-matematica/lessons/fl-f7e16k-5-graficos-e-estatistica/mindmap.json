@@ -2,58 +2,57 @@
   "center": "Gráficos e Estatística",
   "branches": [
     {
-      "title": "Função e elementos",
+      "title": "Gráficos",
       "points": [
-        "Representação visual de dados e valores numéricos",
-        "Demonstram padrões, tendências e comparações",
-        "Permitem análises qualitativas e quantitativas",
-        "Elementos: título, fonte, dados e legenda"
+        "Colunas comparam categorias",
+        "Linhas mostram evolução",
+        "Setores: partes do todo",
+        "Histograma: intervalos encostados"
       ]
     },
     {
-      "title": "Tipos de gráficos",
+      "title": "Centro",
       "points": [
-        "Linhas/segmento: evolução ou diminuição do fenômeno",
-        "Colunas/barras: horizontais ou verticais",
-        "Pizza/setores: conceito central é proporcionalidade",
-        "Área: linhas e pontos, área preenchida"
+        "Média reparte o total",
+        "Mediana: meio ordenado",
+        "Moda: mais frequente",
+        "Ponderada divide pelos pesos"
       ]
     },
     {
-      "title": "Histogramas",
+      "title": "Dispersão",
       "points": [
-        "Indicam a distribuição dos dados",
-        "Sem espaços entre barras, diferem das colunas"
+        "Amplitude: maior menos menor",
+        "Variância: quadrados dos desvios",
+        "Desvio padrão: raiz da variância",
+        "CV relativiza pela média"
       ]
     },
     {
-      "title": "Forma da distribuição",
+      "title": "Leitura crítica",
       "points": [
-        "Simétrico: frequência cai nas bordas; média = mediana",
-        "Platô: frequências próximas ao centro semelhantes",
-        "Retângulos isolados: lacunas por anormalidades ou erros",
-        "Bimodal/dois picos: duas modas diferentes",
-        "Outras formas: assimétrico e despenhadeiro"
+        "Eixo fora do zero exagera",
+        "Base da porcentagem",
+        "População versus amostra",
+        "Frequência relativa e acumulada"
       ]
     },
     {
-      "title": "Tendência central",
+      "title": "Escolha da medida",
       "points": [
-        "Média aritmética: M=(x1+...+xn)/n",
-        "Média ponderada: Σ(peso×valor) ÷ soma dos pesos",
-        "Exemplo: notas 80,50,40,90; pesos 3,2,3,2 → 64",
-        "Mediana: centro dos ordenados; se par, média dos centrais",
-        "Valores muito baixos/altos reduzem/aumentam a média"
+        "Extremos pedem mediana",
+        "Qualitativo pede moda",
+        "Total pede média",
+        "Homogeneidade pede CV"
       ]
     },
     {
-      "title": "Inferência e dispersão",
+      "title": "Pegadinhas",
       "points": [
-        "Inferência: afirmações sobre população baseadas em amostra",
-        "Mede o grau de variabilidade dos dados",
-        "Amplitude: A = maior − menor",
-        "Variância: V=Σ(x−M)²/(n−1); menor, mais perto da média",
-        "Desvio padrão: DP=√V (≥0); CV=100·DP/M"
+        "Mediana sem ordenar",
+        "Média de médias",
+        "Trocar variância e desvio",
+        "Ignorar os pesos"
       ]
     }
   ]
