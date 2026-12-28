@@ -905,6 +905,36 @@
           "id": "eng-l1-a3",
           "type": "lesson",
           "title": "Aula 3 · Casa"
+        },
+        {
+          "id": "eng-l1-a4",
+          "type": "lesson",
+          "title": "Aula 4 · Casa e objetos"
+        },
+        {
+          "id": "eng-l1-e1",
+          "type": "dictation",
+          "title": "Desafio de escrita",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "My husband is here. Her daughter is a happy child. Our apartment has a big living room and a small garden. My shoes are under the bed and his hat is on the table."
+          }
+        },
+        {
+          "id": "eng-l1-a5",
+          "type": "lesson",
+          "title": "Aula 5 · Onde está"
+        },
+        {
+          "id": "eng-l1-a6",
+          "type": "lesson",
+          "title": "Aula 6 · Comida"
+        },
+        {
+          "id": "eng-l1-m2",
+          "type": "minigame",
+          "title": "Minigame · Ouça e escolha"
         }
       ],
       "lessons": [
@@ -1712,6 +1742,833 @@
             "Oxford Learner's Dictionaries — verbetes de habitação (apartment, yard, garage)",
             "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
             "Raymond Murphy — Essential Grammar in Use (unidade de there is / there are)"
+          ]
+        },
+        {
+          "id": "eng-l1-a4",
+          "title": "Casa e objetos",
+          "goal": "Nomear objetos da casa e roupas comuns, e indicar onde estão usando in, on, under e next to.",
+          "words": [
+            {
+              "id": "eng-l1-a4-fridge",
+              "en": "fridge",
+              "pronunciation": "f[r]ídj",
+              "translation": "geladeira",
+              "example": "The milk is in the fridge.",
+              "examplePronunciation": "[d]â mí[l]k íz in [d]â f[r]ídj.",
+              "exampleTranslation": "O leite está na geladeira.",
+              "mouthTip": "R sem encostar a língua e som de dj curto no final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a4-tv",
+              "en": "TV",
+              "pronunciation": "tí-VÍ",
+              "translation": "TV / televisão",
+              "example": "There is a TV in the living room.",
+              "examplePronunciation": "[d]é[r] íz â tí-VÍ in [d]â LÍ-vin [r]úm.",
+              "exampleTranslation": "Há uma TV na sala de estar.",
+              "mouthTip": "A sílaba mais forte cai na segunda letra: tí-VÍ.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a4-computer",
+              "en": "computer",
+              "pronunciation": "kâm-PIÚ-te[r]",
+              "translation": "computador",
+              "example": "My computer is on the table.",
+              "examplePronunciation": "mái kâm-PIÚ-te[r] íz ón [d]â TÊI-bâ[l].",
+              "exampleTranslation": "Meu computador está sobre a mesa.",
+              "mouthTip": "Sílaba forte em PIÚ e r final enrolado leve.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a4-car",
+              "en": "car",
+              "pronunciation": "ká[r]",
+              "translation": "carro",
+              "example": "His car is in the garage.",
+              "examplePronunciation": "ríz ká[r] íz in [d]â gâ-RÁJ.",
+              "exampleTranslation": "O carro dele está na garagem.",
+              "mouthTip": "O r final não raspa a garganta; apenas enrole a ponta da língua.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a4-bike",
+              "en": "bike",
+              "pronunciation": "báik",
+              "translation": "bicicleta",
+              "example": "Her bike is in the yard.",
+              "examplePronunciation": "rê[r] báik íz in [d]â iá[r]d.",
+              "exampleTranslation": "A bicicleta dela está no quintal.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a4-clothes",
+              "en": "clothes",
+              "pronunciation": "k[l]ôu[d]z",
+              "translation": "roupas",
+              "example": "My clothes are on the bed.",
+              "examplePronunciation": "mái k[l]ôu[d]z á[r] ón [d]â béd.",
+              "exampleTranslation": "Minhas roupas estão sobre a cama.",
+              "mouthTip": "Uma sílaba só: o th sonoro encosta de leve e já vibra no z final.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a4-shirt",
+              "en": "shirt",
+              "pronunciation": "xê[r]t",
+              "translation": "camisa",
+              "example": "This shirt is new.",
+              "examplePronunciation": "[d]ís xê[r]t íz niú.",
+              "exampleTranslation": "Esta camisa é nova.",
+              "mouthTip": "Sh tem som de x (como em chave); enrole o r antes do t.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a4-dress",
+              "en": "dress",
+              "pronunciation": "d[r]és",
+              "translation": "vestido",
+              "example": "Her dress is nice.",
+              "examplePronunciation": "rê[r] d[r]és íz náis.",
+              "exampleTranslation": "O vestido dela é bonito.",
+              "mouthTip": "R sem encostar a língua logo depois do d.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a4-shoes",
+              "en": "shoes",
+              "pronunciation": "xúz",
+              "translation": "sapatos",
+              "example": "My shoes are under the bed.",
+              "examplePronunciation": "mái xúz á[r] ÂN-de[r] [d]â béd.",
+              "exampleTranslation": "Meus sapatos estão embaixo da cama.",
+              "mouthTip": "Comece com x (sh) e termine vibrando bem o z final (xúz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a4-hat",
+              "en": "hat",
+              "pronunciation": "rét",
+              "translation": "chapéu / boné",
+              "example": "His hat is next to the bag.",
+              "examplePronunciation": "ríz rét íz nékst tu [d]â bég.",
+              "exampleTranslation": "O chapéu dele está ao lado da bolsa.",
+              "mouthTip": "Sopro leve no h inicial e boca aberta no é.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Preposições de lugar: in, on, under, next to",
+            "intro": "Em português usamos \"no/na\" para várias situações. Em inglês, escolhemos a preposição pela posição exata: dentro (in), em cima tocando a superfície (on), embaixo (under) ou ao lado (next to).",
+            "rows": [
+              {
+                "en": "in the fridge",
+                "pronunciation": "in [d]â f[r]ídj",
+                "translation": "dentro da geladeira",
+                "audio": ""
+              },
+              {
+                "en": "on the table",
+                "pronunciation": "ón [d]â TÊI-bâ[l]",
+                "translation": "em cima da mesa",
+                "audio": ""
+              },
+              {
+                "en": "under the bed",
+                "pronunciation": "ÂN-de[r] [d]â béd",
+                "translation": "embaixo da cama",
+                "audio": ""
+              },
+              {
+                "en": "next to the window",
+                "pronunciation": "nékst tu [d]â UÍN-dôu",
+                "translation": "ao lado da janela",
+                "audio": ""
+              }
+            ],
+            "caution": "Não troque on por in quando algo está apoiado em uma superfície: diga on the table, nunca ~~in the table~~. E não esqueça o to em next to: nunca ~~next the chair~~.",
+            "example": {
+              "en": "The keys are on the table, next to my phone.",
+              "pronunciation": "[d]â kíz á[r] ón [d]â TÊI-bâ[l], nékst tu mái fôun.",
+              "translation": "As chaves estão sobre a mesa, ao lado do meu celular.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Escolha a preposição",
+              "sentence": "The water is ___ the fridge.",
+              "pronunciation": "[d]â UÓ-te[r] íz ___ [d]â f[r]ídj.",
+              "translation": "A água está dentro da geladeira.",
+              "options": [
+                "on",
+                "in",
+                "under"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Dentro de um espaço fechado usamos in.",
+              "feedbackWrong": "A água fica dentro da geladeira, por isso usamos in (e não on nem under)."
+            },
+            {
+              "title": "Escolha a preposição",
+              "sentence": "My computer is ___ the table.",
+              "pronunciation": "mái kâm-PIÚ-te[r] íz ___ [d]â TÊI-bâ[l].",
+              "translation": "Meu computador está em cima da mesa.",
+              "options": [
+                "on",
+                "in",
+                "under"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Sobre uma superfície usamos on.",
+              "feedbackWrong": "Como o computador está apoiado em cima da mesa, a preposição é on."
+            },
+            {
+              "title": "Escolha a preposição",
+              "sentence": "My shoes are ___ the chair.",
+              "pronunciation": "mái xúz á[r] ___ [d]â tché[r].",
+              "translation": "Meus sapatos estão embaixo da cadeira.",
+              "options": [
+                "in",
+                "on",
+                "under"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Under indica embaixo de algo.",
+              "feedbackWrong": "Embaixo da cadeira se diz under the chair."
+            },
+            {
+              "title": "Complete corretamente",
+              "sentence": "The bike is ___ the car.",
+              "pronunciation": "[d]â báik íz ___ [d]â ká[r].",
+              "translation": "A bicicleta está ao lado do carro.",
+              "options": [
+                "next",
+                "next to",
+                "in"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Ao lado é sempre next to (com o to).",
+              "feedbackWrong": "Para dizer ao lado de algo, usamos sempre a expressão completa next to."
+            }
+          ],
+          "dialogue": {
+            "title": "Procurando as coisas em casa",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Where is my shirt?",
+                "pronunciation": "ué[r] íz mái xê[r]t?",
+                "translation": "Onde está a minha camisa?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Your clothes are on the bed.",
+                "pronunciation": "ió[r] k[l]ôu[d]z á[r] ón [d]â béd.",
+                "translation": "Suas roupas estão em cima da cama.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Thank you! And where are my shoes?",
+                "pronunciation": "[f]ênk iú! énd ué[r] á[r] mái xúz?",
+                "translation": "Obrigado! E onde estão meus sapatos?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "They are under the bed, next to your bag.",
+                "pronunciation": "[d]êi á[r] ÂN-de[r] [d]â béd, nékst tu ió[r] bég.",
+                "translation": "Eles estão embaixo da cama, ao lado da sua bolsa.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Good! My hat is on the table too.",
+                "pronunciation": "gud! mái rét íz ón [d]â TÊI-bâ[l] tú.",
+                "translation": "Ótimo! Meu chapéu está sobre a mesa também.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Agora você localiza objetos e roupas usando in, on, under e next to. Desafio: olhe ao redor agora e diga em voz alta onde estão 3 objetos perto de você.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e prepositions of place",
+            "Oxford Learner's Dictionaries — verbetes de objetos domésticos e vestuário",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de in, on, under, next to)"
+          ]
+        },
+        {
+          "id": "eng-l1-a5",
+          "title": "Onde está",
+          "goal": "Perguntar e explicar a posição exata de objetos e móveis usando behind, between, in front of e near.",
+          "words": [
+            {
+              "id": "eng-l1-a5-behind",
+              "en": "behind",
+              "pronunciation": "bi-RÁIND",
+              "translation": "atrás de",
+              "example": "The bike is behind the car.",
+              "examplePronunciation": "[d]â báik íz bi-RÁIND [d]â ká[r].",
+              "exampleTranslation": "A bicicleta está atrás do carro.",
+              "mouthTip": "A sílaba forte é a segunda (RÁIND), com sopro no h.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a5-between",
+              "en": "between",
+              "pronunciation": "bi-TUÍN",
+              "translation": "entre (dois pontos)",
+              "example": "The table is between the two chairs.",
+              "examplePronunciation": "[d]â TÊI-bâ[l] íz bi-TUÍN [d]â tú tché[r]z.",
+              "exampleTranslation": "A mesa está entre as duas cadeiras.",
+              "mouthTip": "Sílaba forte em TUÍN, arredondando os lábios no w.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a5-in-front-of",
+              "en": "in front of",
+              "pronunciation": "in F[r]ÂNT âv",
+              "translation": "na frente de",
+              "example": "His car is in front of the house.",
+              "examplePronunciation": "ríz ká[r] íz in F[r]ÂNT âv [d]â ráus.",
+              "exampleTranslation": "O carro dele está na frente da casa.",
+              "mouthTip": "Em front, o o soa como â; o f de of vibra como v suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a5-near",
+              "en": "near",
+              "pronunciation": "ní[r]",
+              "translation": "perto de",
+              "example": "Our apartment is near the park.",
+              "examplePronunciation": "ÁU-e[r] â-PÁ[r]T-mânt íz ní[r] [d]â pá[r]k.",
+              "exampleTranslation": "Nosso apartamento é perto do parque.",
+              "mouthTip": "R final suave sem encostar a língua no céu da boca.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a5-corner",
+              "en": "corner",
+              "pronunciation": "KÓ[r]-ne[r]",
+              "translation": "canto / esquina",
+              "example": "The lamp is in the corner.",
+              "examplePronunciation": "[d]â lémp íz in [d]â KÓ[r]-ne[r].",
+              "exampleTranslation": "A luminária está no canto.",
+              "mouthTip": "Os dois r enrolam levemente sem vibrar; força na primeira sílaba.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a5-shelf",
+              "en": "shelf",
+              "pronunciation": "xé[l]f",
+              "translation": "prateleira / estante",
+              "example": "My books are on the shelf.",
+              "examplePronunciation": "mái búks á[r] ón [d]â xé[l]f.",
+              "exampleTranslation": "Meus livros estão na prateleira.",
+              "mouthTip": "Comece com som de x (sh) e levante a língua no l antes do f.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a5-box",
+              "en": "box",
+              "pronunciation": "bóks",
+              "translation": "caixa",
+              "example": "The shoes are in the box.",
+              "examplePronunciation": "[d]â xúz á[r] in [d]â bóks.",
+              "exampleTranslation": "Os sapatos estão na caixa.",
+              "mouthTip": "Pronuncie o x final claramente como ks.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a5-desk",
+              "en": "desk",
+              "pronunciation": "désk",
+              "translation": "escrivaninha / mesa de estudo",
+              "example": "The computer is on the desk.",
+              "examplePronunciation": "[d]â kâm-PIÚ-te[r] íz ón [d]â désk.",
+              "exampleTranslation": "O computador está na escrivaninha.",
+              "mouthTip": "",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a5-mirror",
+              "en": "mirror",
+              "pronunciation": "MÍ-[r]e[r]",
+              "translation": "espelho",
+              "example": "There is a mirror on the wall.",
+              "examplePronunciation": "[d]é[r] íz â MÍ-[r]e[r] ón [d]â uó[l].",
+              "exampleTranslation": "Há um espelho na parede.",
+              "mouthTip": "I curto inicial seguido de dois r suaves sem encostar no céu da boca.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a5-lamp",
+              "en": "lamp",
+              "pronunciation": "lémp",
+              "translation": "luminária / abajur",
+              "example": "There is a lamp next to my bed.",
+              "examplePronunciation": "[d]é[r] íz â lémp nékst tu mái béd.",
+              "exampleTranslation": "Há uma luminária ao lado da minha cama.",
+              "mouthTip": "Boca aberta no é (lémp).",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Preposições completas e perguntas com Where / There is",
+            "intro": "Combine Where is / Where are com as preposições para localizar qualquer coisa. Lembre-se: behind, between e near NÃO levam \"of\" depois delas — só in front of leva of.",
+            "rows": [
+              {
+                "en": "Where is the lamp? — Behind the TV.",
+                "pronunciation": "ué[r] íz [d]â lémp? — bi-RÁIND [d]â tí-VÍ.",
+                "translation": "Onde está a luminária? — Atrás da TV.",
+                "audio": ""
+              },
+              {
+                "en": "between the desk and the bed",
+                "pronunciation": "bi-TUÍN [d]â désk énd [d]â béd",
+                "translation": "entre a escrivaninha e a cama",
+                "audio": ""
+              },
+              {
+                "en": "in front of the window",
+                "pronunciation": "in F[r]ÂNT âv [d]â UÍN-dôu",
+                "translation": "na frente da janela",
+                "audio": ""
+              },
+              {
+                "en": "Is there a mirror near the door?",
+                "pronunciation": "íz [d]é[r] â MÍ-[r]e[r] ní[r] [d]â dó[r]?",
+                "translation": "Há um espelho perto da porta?",
+                "audio": ""
+              }
+            ],
+            "caution": "Não acrescente of depois de near ou behind por influência do português \"perto de / atrás de\": diga near the park e behind the door, nunca ~~near of the park~~ nem ~~behind of the door~~.",
+            "example": {
+              "en": "There is a box behind the desk, near the corner.",
+              "pronunciation": "[d]é[r] íz â bóks bi-RÁIND [d]â désk, ní[r] [d]â KÓ[r]-ne[r].",
+              "translation": "Há uma caixa atrás da escrivaninha, perto do canto.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Escolha a preposição",
+              "sentence": "The chair is ___ the desk and the window.",
+              "pronunciation": "[d]â tché[r] íz ___ [d]â désk énd [d]â UÍN-dôu.",
+              "translation": "A cadeira está entre a escrivaninha e a janela.",
+              "options": [
+                "behind",
+                "between",
+                "near"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Entre dois pontos (desk and window) usamos between.",
+              "feedbackWrong": "Quando algo está no meio de duas coisas, usamos between."
+            },
+            {
+              "title": "Evite o erro comum",
+              "sentence": "Our school is ___ my house.",
+              "pronunciation": "ÁU-e[r] skú[l] íz ___ mái ráus.",
+              "translation": "Nossa escola fica perto da minha casa.",
+              "options": [
+                "near",
+                "near of",
+                "in front"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Near já significa perto de, sem precisar de of.",
+              "feedbackWrong": "Em inglês dizemos apenas near + lugar (nunca near of), e in front precisaria de of."
+            },
+            {
+              "title": "Complete a frase",
+              "sentence": "The car is ___ the house.",
+              "pronunciation": "[d]â ká[r] íz ___ [d]â ráus.",
+              "translation": "O carro está na frente da casa.",
+              "options": [
+                "in front",
+                "behind of",
+                "in front of"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Perfeito! A expressão completa é in front of.",
+              "feedbackWrong": "Para dizer na frente de, usamos os três elementos: in front of."
+            },
+            {
+              "title": "Pergunte onde estão",
+              "sentence": "___ the keys? They are on the shelf.",
+              "pronunciation": "___ [d]â kíz? [d]êi á[r] ón [d]â xé[l]f.",
+              "translation": "Onde estão as chaves? Elas estão na prateleira.",
+              "options": [
+                "Where is",
+                "Where are",
+                "There are"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Muito bem! Keys está no plural, então perguntamos Where are.",
+              "feedbackWrong": "Como keys está no plural e é uma pergunta, usamos Where are."
+            }
+          ],
+          "dialogue": {
+            "title": "Arrumando o quarto",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Where is the lamp?",
+                "pronunciation": "ué[r] íz [d]â lémp?",
+                "translation": "Onde está a luminária?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "It is in that box, near the corner.",
+                "pronunciation": "ít íz in [d]ét bóks, ní[r] [d]â KÓ[r]-ne[r].",
+                "translation": "Ela está naquela caixa, perto do canto.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "And is there a mirror in this bedroom?",
+                "pronunciation": "énd íz [d]é[r] â MÍ-[r]e[r] in [d]ís BÉD-[r]um?",
+                "translation": "E tem um espelho neste quarto?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes, it is behind the door.",
+                "pronunciation": "iés, ít íz bi-RÁIND [d]â dó[r].",
+                "translation": "Sim, está atrás da porta.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Good! My desk is in front of the window.",
+                "pronunciation": "gud! mái désk íz in F[r]ÂNT âv [d]â UÍN-dôu.",
+                "translation": "Ótimo! Minha escrivaninha fica na frente da janela.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Nice! And the shelf between the desk and the bed.",
+                "pronunciation": "náis! énd [d]â xé[l]f bi-TUÍN [d]â désk énd [d]â béd.",
+                "translation": "Legal! E a prateleira entre a escrivaninha e a cama.",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora domina todas as preposições básicas de lugar com Where e there is/are. Desafio: descreva em voz alta a posição de 3 móveis do seu quarto usando behind, between e in front of.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e prepositions of place",
+            "Oxford Learner's Dictionaries — verbetes de localização e mobiliário",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de preposições de lugar)"
+          ]
+        },
+        {
+          "id": "eng-l1-a6",
+          "title": "Comida",
+          "goal": "Falar das três refeições do dia e de alimentos comuns usando o verbo have.",
+          "words": [
+            {
+              "id": "eng-l1-a6-breakfast",
+              "en": "breakfast",
+              "pronunciation": "B[r]ÉK-fâst",
+              "translation": "café da manhã",
+              "example": "I have bread and coffee for breakfast.",
+              "examplePronunciation": "ái rév b[r]éd énd KÓ-fi fó[r] B[r]ÉK-fâst.",
+              "exampleTranslation": "Eu como pão e café no café da manhã.",
+              "mouthTip": "Não diga brêik: a primeira sílaba é B[r]ÉK curto, com r sem encostar.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a6-lunch",
+              "en": "lunch",
+              "pronunciation": "lântch",
+              "translation": "almoço",
+              "example": "We have rice and chicken for lunch.",
+              "examplePronunciation": "uí rév [r]áis énd TCHÍ-kân fó[r] lântch.",
+              "exampleTranslation": "Nós comemos arroz e frango no almoço.",
+              "mouthTip": "Ch final forte como tch (não x) e cuidado: lunch é almoço, não lanche.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a6-dinner",
+              "en": "dinner",
+              "pronunciation": "DÍ-ne[r]",
+              "translation": "jantar",
+              "example": "Dinner is at seven.",
+              "examplePronunciation": "DÍ-ne[r] íz ét SÉ-vân.",
+              "exampleTranslation": "O jantar é às sete.",
+              "mouthTip": "I curto na primeira sílaba e r final enrolado de leve.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a6-egg",
+              "en": "egg",
+              "pronunciation": "ég",
+              "translation": "ovo",
+              "example": "I have two eggs for breakfast.",
+              "examplePronunciation": "ái rév tú égz fó[r] B[r]ÉK-fâst.",
+              "exampleTranslation": "Eu como dois ovos no café da manhã.",
+              "mouthTip": "No plural eggs, o s final vibra como z (égz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a6-cheese",
+              "en": "cheese",
+              "pronunciation": "tchíz",
+              "translation": "queijo",
+              "example": "The cheese is in the fridge.",
+              "examplePronunciation": "[d]â tchíz íz in [d]â f[r]ídj.",
+              "exampleTranslation": "O queijo está na geladeira.",
+              "mouthTip": "Comece com tch (não x) e termine vibrando o z final (tchíz).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a6-chicken",
+              "en": "chicken",
+              "pronunciation": "TCHÍ-kân",
+              "translation": "frango",
+              "example": "This chicken is very good.",
+              "examplePronunciation": "[d]ís TCHÍ-kân íz VÉ-[r]i gud.",
+              "exampleTranslation": "Este frango está muito bom.",
+              "mouthTip": "Sílaba forte em TCHÍ, começando com tch firme.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a6-fish",
+              "en": "fish",
+              "pronunciation": "fíx",
+              "translation": "peixe",
+              "example": "They have fish for dinner.",
+              "examplePronunciation": "[d]êi rév fíx fó[r] DÍ-ne[r].",
+              "exampleTranslation": "Eles comem peixe no jantar.",
+              "mouthTip": "Sh final tem som de x suave (contraste com tch de chicken).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a6-fruit",
+              "en": "fruit",
+              "pronunciation": "f[r]út",
+              "translation": "fruta / frutas",
+              "example": "She has fruit in the morning.",
+              "examplePronunciation": "xi réz f[r]út in [d]â MÓ[r]-nin.",
+              "exampleTranslation": "Ela come fruta de manhã.",
+              "mouthTip": "O ui soa como um ú longo (não pronuncie o i).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a6-sugar",
+              "en": "sugar",
+              "pronunciation": "XÚ-ge[r]",
+              "translation": "açúcar",
+              "example": "No sugar in my coffee, please.",
+              "examplePronunciation": "nôu XÚ-ge[r] in mái KÓ-fi, p[l]íz.",
+              "exampleTranslation": "Sem açúcar no meu café, por favor.",
+              "mouthTip": "Atenção: o s inicial tem som de x (XÚ-ge[r]), com r final suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l1-a6-salt",
+              "en": "salt",
+              "pronunciation": "só[l]t",
+              "translation": "sal",
+              "example": "The salt is on the table.",
+              "examplePronunciation": "[d]â só[l]t íz ón [d]â TÊI-bâ[l].",
+              "exampleTranslation": "O sal está sobre a mesa.",
+              "mouthTip": "Suba a ponta da língua no l antes de soltar o t.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "O verbo have para posse e refeições",
+            "intro": "Em inglês americano, usamos have (e has com he/she/it) tanto para posse quanto para fazer uma refeição (tomar café, almoçar, jantar). No inglês britânico você pode ouvir have got para posse — reconheça, mas produza com have.",
+            "rows": [
+              {
+                "en": "I have breakfast at home.",
+                "pronunciation": "ái rév B[r]ÉK-fâst ét rôum.",
+                "translation": "Eu tomo café da manhã em casa.",
+                "audio": ""
+              },
+              {
+                "en": "She has chicken for lunch.",
+                "pronunciation": "xi réz TCHÍ-kân fó[r] lântch.",
+                "translation": "Ela come frango no almoço.",
+                "audio": ""
+              },
+              {
+                "en": "We have a big kitchen.",
+                "pronunciation": "uí rév â bíg KÍ-tchân.",
+                "translation": "Nós temos uma cozinha grande.",
+                "audio": ""
+              },
+              {
+                "en": "He has two children.",
+                "pronunciation": "rí réz tú TCHÍ[l]-d[r]ân.",
+                "translation": "Ele tem dois filhos.",
+                "audio": ""
+              }
+            ],
+            "caution": "Com he, she e it, have muda para has (nunca ~~she have~~). E antes de breakfast, lunch e dinner em geral não usamos artigo: diga for lunch, nunca ~~for the lunch~~.",
+            "example": {
+              "en": "He has eggs and fruit for breakfast.",
+              "pronunciation": "rí réz égz énd f[r]út fó[r] B[r]ÉK-fâst.",
+              "translation": "Ele come ovos e fruta no café da manhã.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Complete com have ou has",
+              "sentence": "She ___ cheese and bread for breakfast.",
+              "pronunciation": "xi ___ tchíz énd b[r]éd fó[r] B[r]ÉK-fâst.",
+              "translation": "Ela come queijo e pão no café da manhã.",
+              "options": [
+                "have",
+                "has",
+                "is"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Com she, usamos has.",
+              "feedbackWrong": "Para he, she e it, o verbo have muda para has."
+            },
+            {
+              "title": "Escolha a refeição certa",
+              "sentence": "We have rice and fish for ___ at one.",
+              "pronunciation": "uí rév [r]áis énd fíx fó[r] ___ ét uân.",
+              "translation": "Nós comemos arroz e peixe no almoço à uma.",
+              "options": [
+                "breakfast",
+                "dinner",
+                "lunch"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Certo! Lunch é o almoço (no meio do dia).",
+              "feedbackWrong": "À uma da tarde fazemos o almoço, que em inglês é lunch (não confunda com lanche)."
+            },
+            {
+              "title": "Escolha a forma natural",
+              "sentence": "I ___ coffee with no sugar.",
+              "pronunciation": "ái ___ KÓ-fi uí[f] nôu XÚ-ge[r].",
+              "translation": "Eu tomo café sem açúcar.",
+              "options": [
+                "have",
+                "has",
+                "am"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Muito bem! Com I, usamos have para tomar café ou fazer refeições.",
+              "feedbackWrong": "Com I usamos have (e não has nem am) para falar de comidas e bebidas."
+            },
+            {
+              "title": "Evite o artigo extra",
+              "sentence": "We have fish ___.",
+              "pronunciation": "uí rév fíx ___.",
+              "translation": "Nós comemos peixe no jantar.",
+              "options": [
+                "for the dinner",
+                "for dinner",
+                "in dinner"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Dizemos for breakfast, for lunch e for dinner sem the.",
+              "feedbackWrong": "Em inglês dizemos for dinner (sem o artigo the)."
+            }
+          ],
+          "dialogue": {
+            "title": "Na cozinha antes do almoço",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Hi, Mom! What is for lunch today?",
+                "pronunciation": "rái, mám! uót íz fó[r] lântch tu-DÊI?",
+                "translation": "Oi, mãe! O que tem para o almoço hoje?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "We have rice, chicken, and fruit.",
+                "pronunciation": "uí rév [r]áis, TCHÍ-kân, énd f[r]út.",
+                "translation": "Temos arroz, frango e fruta.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Nice! Is there cheese in the fridge?",
+                "pronunciation": "náis! íz [d]é[r] tchíz in [d]â f[r]ídj?",
+                "translation": "Legal! Tem queijo na geladeira?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes, and there are eggs too.",
+                "pronunciation": "iés, énd [d]é[r] á[r] égz tú.",
+                "translation": "Sim, e há ovos também.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "And fish for dinner today?",
+                "pronunciation": "énd fíx fó[r] DÍ-ne[r] tu-DÊI?",
+                "translation": "E peixe para o jantar hoje?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! And the salt is on the table.",
+                "pronunciation": "iés! énd [d]â só[l]t íz ón [d]â TÊI-bâ[l].",
+                "translation": "Sim! E o sal está sobre a mesa.",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você já sabe falar das refeições e alimentos básicos usando have e has. Desafio: diga em voz alta o que você costuma comer no breakfast, no lunch e no dinner.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e usos de have",
+            "Oxford Learner's Dictionaries — verbetes de alimentos e refeições",
+            "Conselho da Europa — CEFR Companion Volume, descritores de nível A1",
+            "Michael Swan — Practical English Usage (contraste have / have got US vs UK)"
           ]
         }
       ]
