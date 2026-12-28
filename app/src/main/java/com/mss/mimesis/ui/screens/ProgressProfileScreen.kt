@@ -30,6 +30,9 @@ import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.InstallMobile
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.Route
+import androidx.compose.material.icons.rounded.Smartphone
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material.icons.rounded.Shield
@@ -43,6 +46,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
@@ -58,6 +62,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -78,7 +83,13 @@ import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.components.SingleLinePill
 import com.mss.mimesis.ui.components.formatByteSize
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
+import com.mss.mimesis.ui.components.studyPathById
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import androidx.credentials.CredentialManager
+import androidx.credentials.CustomCredential
+import androidx.credentials.GetCredentialRequest
+import com.google.android.libraries.identity.googleid.GetGoogleIdOption
+import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import kotlinx.coroutines.launch
 
 private val BrandBlue = Color(0xFF2563EB)
@@ -116,6 +127,7 @@ fun ProfileScreen(
     var showEditProfile by remember { mutableStateOf(false) }
     var showTerms by remember { mutableStateOf(false) }
     var showPrivacy by remember { mutableStateOf(false) }
+    var showMyPaths by remember { mutableStateOf(false) }
 
     val signedIn = authState as? AuthState.SignedIn
     val totalOfflineBytes = offlineIndex.lessons.values.sumOf { it.bytes }
@@ -142,8 +154,150 @@ fun ProfileScreen(
             )
         }
 
-        // Account card: avatar, name + provider chip, email.
+        // Account card: signed-in (avatar, name + provider chip, email) or
+        // guest variant conforme Stitch "Mimesis — Perfil (Visitante)".
         item(key = "account") {
+            if (signedIn == null) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(20.dp))
+                        .background(
+                            Brush.linearGradient(
+                                listOf(AvatarNavy, extended.cardBackground),
+                            ),
+                        )
+                        .border(1.dp, extended.cardBorder, RoundedCornerShape(20.dp))
+                        .padding(20.dp),
+                ) {
+                    Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(16.dp),
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(64.dp)
+                                    .clip(CircleShape)
+                                    .background(AvatarNavy)
+                                    .border(
+                                        1.dp,
+                                        BrandBlue.copy(alpha = 0.55f),
+                                        CircleShape,
+                                    ),
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Person,
+                                    contentDescription = null,
+                                    tint = Color(0xFFB8C4FF),
+                                    modifier = Modifier.size(32.dp),
+                                )
+                            }
+                            Column(
+                                modifier = Modifier.weight(1f),
+                                verticalArrangement = Arrangement.spacedBy(3.dp),
+                            ) {
+                                Text(
+                                    text = "Você está como visitante",
+                                    style = MaterialTheme.typography.titleLarge,
+                                    color = MaterialTheme.colorScheme.onBackground,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis,
+                                )
+                                Text(
+                                    text = "Seu progresso fica só neste aparelho.",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                        }
+                        Button(
+                            onClick = onOpenAuth,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(56.dp),
+                            shape = RoundedCornerShape(14.dp),
+                            colors = ButtonDefaults.buttonColors(
+                                containerColor = Color(0xFF6B89FF),
+                                contentColor = Color(0xFF0A1B4D),
+                            ),
+                        ) {
+                            Text(
+                                "Entrar ou criar conta",
+                                style = MaterialTheme.typography.titleMedium,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                        OutlinedButton(
+                            onClick = {
+                                if (!busy) {
+                                    if (BuildConfig.GOOGLE_WEB_CLIENT_ID.isBlank()) {
+                                        message = "O login com Google ainda está " +
+                                            "sendo configurado. Use e-mail por enquanto."
+                                    } else {
+                                        busy = true
+                                        scope.launch {
+                                            runCatching {
+                                                val option = GetGoogleIdOption.Builder()
+                                                    .setServerClientId(
+                                                        BuildConfig.GOOGLE_WEB_CLIENT_ID,
+                                                    )
+                                                    .setFilterByAuthorizedAccounts(false)
+                                                    .build()
+                                                val request = GetCredentialRequest.Builder()
+                                                    .addCredentialOption(option).build()
+                                                val result = CredentialManager
+                                                    .create(context)
+                                                    .getCredential(context, request)
+                                                val credential = result.credential
+                                                if (credential is CustomCredential &&
+                                                    credential.type ==
+                                                    GoogleIdTokenCredential
+                                                        .TYPE_GOOGLE_ID_TOKEN_CREDENTIAL
+                                                ) {
+                                                    val token = GoogleIdTokenCredential
+                                                        .createFrom(credential.data).idToken
+                                                    auth.loginWithGoogle(token)
+                                                } else {
+                                                    throw IllegalStateException(
+                                                        "Não foi possível entrar com o Google.",
+                                                    )
+                                                }
+                                            }.onFailure {
+                                                message = it.message
+                                                    ?: "Não foi possível entrar com o Google."
+                                            }
+                                            busy = false
+                                        }
+                                    }
+                                }
+                            },
+                            enabled = !busy,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(56.dp),
+                            shape = RoundedCornerShape(14.dp),
+                        ) {
+                            Text(
+                                "G",
+                                fontWeight = FontWeight.Bold,
+                                fontSize = 20.sp,
+                                color = MaterialTheme.colorScheme.onBackground,
+                            )
+                            Spacer(modifier = Modifier.size(10.dp))
+                            Text(
+                                "Continuar com Google",
+                                style = MaterialTheme.typography.titleMedium,
+                                color = MaterialTheme.colorScheme.onBackground,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                    }
+                }
+            } else {
             EditorialCard(modifier = Modifier.fillMaxWidth(), cornerRadius = 20.dp) {
                 Row(
                     modifier = Modifier
@@ -152,8 +306,7 @@ fun ProfileScreen(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
-                    if (signedIn != null) {
-                        Box(
+                    Box(
                             modifier = Modifier
                                 .size(64.dp)
                                 .clip(CircleShape)
@@ -169,21 +322,6 @@ fun ProfileScreen(
                                 color = Color.White,
                             )
                         }
-                    } else {
-                        Box(
-                            modifier = Modifier
-                                .size(64.dp)
-                                .clip(CircleShape)
-                                .background(BrandBlue),
-                            contentAlignment = Alignment.Center,
-                        ) {
-                            Image(
-                                painter = painterResource(R.drawable.ic_launcher_foreground),
-                                contentDescription = null,
-                                modifier = Modifier.size(64.dp),
-                            )
-                        }
-                    }
                     Column(
                         modifier = Modifier.weight(1f),
                         verticalArrangement = Arrangement.spacedBy(3.dp),
@@ -193,8 +331,7 @@ fun ProfileScreen(
                             horizontalArrangement = Arrangement.spacedBy(8.dp),
                         ) {
                             Text(
-                                text = signedIn?.user?.name?.ifBlank { "Minha conta" }
-                                    ?: "Visitante",
+                                text = signedIn.user.name.ifBlank { "Minha conta" },
                                 style = MaterialTheme.typography.titleLarge,
                                 color = MaterialTheme.colorScheme.onBackground,
                                 maxLines = 1,
@@ -202,36 +339,24 @@ fun ProfileScreen(
                                 modifier = Modifier.weight(1f, fill = false),
                             )
                             ProviderChip(
-                                label = when {
-                                    signedIn == null -> "Visitante"
-                                    signedIn.user.provider == "google" -> "Google"
-                                    else -> "E-mail"
+                                label = if (signedIn.user.provider == "google") {
+                                    "Google"
+                                } else {
+                                    "E-mail"
                                 },
                             )
                         }
                         Text(
-                            text = signedIn?.user?.email
-                                ?: "Progresso salvo só neste aparelho",
+                            text = signedIn.user.email,
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
-                        if (signedIn == null) {
-                            Spacer(modifier = Modifier.height(8.dp))
-                            Button(
-                                onClick = onOpenAuth,
-                                colors = ButtonDefaults.buttonColors(
-                                    containerColor = BrandBlue,
-                                ),
-                                shape = RoundedCornerShape(12.dp),
-                            ) {
-                                Text("Entrar ou criar conta", maxLines = 1, softWrap = false)
-                            }
-                        }
                     }
                 }
             }
+                    }
         }
 
         // Progress saved card with sync action.
@@ -252,7 +377,11 @@ fun ProfileScreen(
                         contentAlignment = Alignment.Center,
                     ) {
                         Icon(
-                            imageVector = Icons.Rounded.CloudDone,
+                            imageVector = if (signedIn != null) {
+                                Icons.Rounded.CloudDone
+                            } else {
+                                Icons.Rounded.Smartphone
+                            },
                             contentDescription = null,
                             tint = MaterialTheme.colorScheme.primary,
                             modifier = Modifier.size(26.dp),
@@ -263,7 +392,11 @@ fun ProfileScreen(
                         verticalArrangement = Arrangement.spacedBy(3.dp),
                     ) {
                         Text(
-                            text = "Progresso salvo",
+                            text = if (signedIn != null) {
+                                "Progresso salvo"
+                            } else {
+                                "Progresso neste aparelho"
+                            },
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onBackground,
                             maxLines = 1,
@@ -273,15 +406,18 @@ fun ProfileScreen(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(6.dp),
                         ) {
-                            Box(
-                                modifier = Modifier
-                                    .size(8.dp)
-                                    .clip(CircleShape)
-                                    .background(extended.tealAccent),
-                            )
+                            if (signedIn != null) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(8.dp)
+                                        .clip(CircleShape)
+                                        .background(extended.tealAccent),
+                                )
+                            }
                             Text(
                                 text = when {
-                                    signedIn == null -> "Neste aparelho"
+                                    signedIn == null ->
+                                        "Será mantido ao criar a conta"
                                     signedIn.lastSyncAtMillis > 0 -> "Atualizado agora"
                                     else -> "Sincroniza ao abrir o app"
                                 },
@@ -291,6 +427,14 @@ fun ProfileScreen(
                                 overflow = TextOverflow.Ellipsis,
                             )
                         }
+                    }
+                    if (signedIn == null) {
+                        Box(
+                            modifier = Modifier
+                                .size(10.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.onSurfaceVariant),
+                        )
                     }
                     if (signedIn != null) {
                         SingleLinePill(
@@ -329,11 +473,21 @@ fun ProfileScreen(
             SectionLabel("ESTUDOS")
             Spacer(modifier = Modifier.height(8.dp))
             EditorialCard(modifier = Modifier.fillMaxWidth(), cornerRadius = 20.dp) {
-                ProfileRow(
-                    icon = Icons.Rounded.Tune,
-                    label = "Personalizar trilhas",
-                    onClick = onRedoOnboarding,
-                )
+                Column {
+                    ProfileRow(
+                        icon = Icons.Rounded.Tune,
+                        label = "Personalizar trilhas",
+                        onClick = onRedoOnboarding,
+                    )
+                    if (signedIn == null) {
+                        RowDivider()
+                        ProfileRow(
+                            icon = Icons.Rounded.Route,
+                            label = "Minhas trilhas",
+                            onClick = { showMyPaths = true },
+                        )
+                    }
+                }
             }
         }
 
@@ -412,7 +566,7 @@ fun ProfileScreen(
                         icon = Icons.Rounded.Info,
                         label = "Sobre o Mimesis",
                         trailingText = "v${BuildConfig.VERSION_NAME}",
-                        showChevron = false,
+                        showChevron = signedIn == null,
                         onClick = { showAbout = !showAbout },
                     )
                     AnimatedVisibility(visible = showAbout) {
@@ -480,42 +634,44 @@ fun ProfileScreen(
 
         // CONTA E PRIVACIDADE
         item(key = "account-privacy") {
-            SectionLabel("CONTA E PRIVACIDADE")
+            SectionLabel(if (signedIn != null) "CONTA E PRIVACIDADE" else "PRIVACIDADE")
             Spacer(modifier = Modifier.height(8.dp))
             EditorialCard(modifier = Modifier.fillMaxWidth(), cornerRadius = 20.dp) {
                 Column {
-                    ProfileRow(
-                        icon = Icons.Rounded.Edit,
-                        label = "Editar perfil",
-                        onClick = {
-                            if (signedIn != null) showEditProfile = true else onOpenAuth()
-                        },
-                    )
-                    RowDivider()
-                    ProfileRow(
-                        icon = Icons.Rounded.Lock,
-                        label = "Alterar senha",
-                        onClick = {
-                            if (signedIn != null) {
-                                busy = true
-                                scope.launch {
-                                    runCatching {
-                                        auth.requestPasswordReset(signedIn.user.email)
-                                    }.onSuccess {
-                                        message = "Enviamos as instruções de " +
-                                            "redefinição para o seu e-mail."
-                                    }.onFailure {
-                                        message = it.message
-                                            ?: "Não foi possível enviar agora."
+                    if (signedIn != null) {
+                        ProfileRow(
+                            icon = Icons.Rounded.Edit,
+                            label = "Editar perfil",
+                            onClick = {
+                                if (signedIn != null) showEditProfile = true else onOpenAuth()
+                            },
+                        )
+                        RowDivider()
+                        ProfileRow(
+                            icon = Icons.Rounded.Lock,
+                            label = "Alterar senha",
+                            onClick = {
+                                if (signedIn != null) {
+                                    busy = true
+                                    scope.launch {
+                                        runCatching {
+                                            auth.requestPasswordReset(signedIn.user.email)
+                                        }.onSuccess {
+                                            message = "Enviamos as instruções de " +
+                                                "redefinição para o seu e-mail."
+                                        }.onFailure {
+                                            message = it.message
+                                                ?: "Não foi possível enviar agora."
+                                        }
+                                        busy = false
                                     }
-                                    busy = false
+                                } else {
+                                    onOpenAuth()
                                 }
-                            } else {
-                                onOpenAuth()
-                            }
-                        },
-                    )
-                    RowDivider()
+                            },
+                        )
+                        RowDivider()
+                    }
                     ProfileRow(
                         icon = Icons.Rounded.Description,
                         label = "Termos de Uso",
@@ -636,6 +792,33 @@ fun ProfileScreen(
             },
             dismissButton = {
                 TextButton(onClick = { showEditProfile = false }) { Text("Cancelar") }
+            },
+        )
+    }
+
+    if (showMyPaths) {
+        val titles = progress.studyPaths
+            .mapNotNull { studyPathById(it.pathId)?.title }
+        AlertDialog(
+            onDismissRequest = { showMyPaths = false },
+            title = { Text("Minhas trilhas") },
+            text = {
+                Text(
+                    if (titles.isEmpty()) {
+                        "Você ainda não escolheu trilhas."
+                    } else {
+                        titles.joinToString("\n") { "• $it" }
+                    },
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    showMyPaths = false
+                    onRedoOnboarding()
+                }) { Text("Personalizar") }
+            },
+            dismissButton = {
+                TextButton(onClick = { showMyPaths = false }) { Text("Fechar") }
             },
         )
     }

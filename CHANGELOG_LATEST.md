@@ -1,3 +1,3 @@
-# Novidades da versão 0.1.66
+# Novidades da versão 0.1.67
 
-- **Perfil novo**: tela redesenhada — conta com avatar e provedor, progresso salvo com sincronização, estudos, aplicativo e conta e privacidade organizados em grupos.
+- **Perfil completo**: tela nova para conta conectada e para visitante, conforme o desenho aprovado — entrar ou criar conta, continuar com Google e progresso neste aparelho.
