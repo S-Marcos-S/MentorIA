@@ -25,6 +25,7 @@ import java.util.Locale
  * position, lesson completion, quiz answers, and flashcard ratings locally.
  */
 private const val NEW_LESSON_NOTICE_TTL_MILLIS = 24L * 60L * 60L * 1000L
+private const val DAY_MILLIS = 24L * 60L * 60L * 1000L
 
 class ProgressStore(
     context: Context,
@@ -224,6 +225,88 @@ class ProgressStore(
 
     suspend fun recordSimulado(record: SimuladoRecord) = update { current ->
         current.copy(simulados = current.simulados + record)
+    }
+
+    // ---- English course ----
+
+    suspend fun completeEnglishNode(nodeId: String) = update { current ->
+        if (nodeId in current.english.completedNodeIds) {
+            current
+        } else {
+            current.copy(
+                english = current.english.copy(
+                    completedNodeIds = current.english.completedNodeIds + nodeId,
+                ),
+            )
+        }
+    }
+
+    /** Stores the 0-5 self-assessment and schedules the first SRS review. */
+    suspend fun recordEnglishSelfScores(scores: Map<String, Int>) = update { current ->
+        val now = System.currentTimeMillis()
+        val words = current.english.words.toMutableMap()
+        scores.forEach { (wordId, score) ->
+            val existing = words[wordId]
+                ?: com.mentoria.app.data.model.EnglishWordProgress(wordId = wordId)
+            words[wordId] = existing.copy(
+                selfScore = score.coerceIn(0, 5),
+                firstSeenAtMillis = if (existing.firstSeenAtMillis == 0L) {
+                    now
+                } else {
+                    existing.firstSeenAtMillis
+                },
+                nextReviewAtMillis = if (existing.nextReviewAtMillis == 0L) {
+                    now + DAY_MILLIS
+                } else {
+                    existing.nextReviewAtMillis
+                },
+                intervalDays = if (existing.intervalDays == 0) 1 else existing.intervalDays,
+            )
+        }
+        current.copy(english = current.english.copy(words = words))
+    }
+
+    /** Objective evidence from minigames/reviews; drives SRS spacing. */
+    suspend fun recordEnglishAnswer(wordId: String, correct: Boolean) = update { current ->
+        val now = System.currentTimeMillis()
+        val existing = current.english.words[wordId]
+            ?: com.mentoria.app.data.model.EnglishWordProgress(wordId = wordId)
+        val interval = if (correct) {
+            when {
+                existing.intervalDays <= 0 -> 1
+                existing.intervalDays == 1 -> 3
+                existing.intervalDays == 3 -> 7
+                else -> (existing.intervalDays * 2).coerceAtMost(60)
+            }
+        } else {
+            1
+        }
+        val updated = existing.copy(
+            correctCount = existing.correctCount + if (correct) 1 else 0,
+            wrongCount = existing.wrongCount + if (correct) 0 else 1,
+            firstSeenAtMillis = if (existing.firstSeenAtMillis == 0L) {
+                now
+            } else {
+                existing.firstSeenAtMillis
+            },
+            lastReviewedAtMillis = now,
+            intervalDays = interval,
+            nextReviewAtMillis = now + interval * DAY_MILLIS,
+        )
+        current.copy(
+            english = current.english.copy(
+                words = current.english.words + (wordId to updated),
+            ),
+        )
+    }
+
+    suspend fun recordEnglishPlacement(level: Int, score: Int) = update { current ->
+        current.copy(
+            english = current.english.copy(
+                placementLevel = level,
+                placementScore = score,
+            ),
+        )
     }
 
     private fun UserProgress.withActivity(

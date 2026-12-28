@@ -358,6 +358,7 @@ data class UserProgress(
     val studyPaths: List<StudyPathChoice> = emptyList(),
     val simulados: List<SimuladoRecord> = emptyList(),
     val activityDays: Map<String, DayActivity> = emptyMap(),
+    val english: EnglishProgress = EnglishProgress(),
 )
 
 /**

@@ -50,6 +50,7 @@ val StudyPaths: List<StudyPath> = listOf(
     StudyPath("medio", "Ensino Médio", "Do 1º ao 3º ano", "ensino-medio"),
     StudyPath("cnh", "CNH", "Prova teórica", "cnh"),
     StudyPath("concursos", "Concursos", "IBGE, Português e mais", "concursos-ibge-censo"),
+    StudyPath("ingles", "Inglês", "Do zero à conversação", "enem-ingles"),
     StudyPath("materias", "Matérias", "Escolha uma matéria", "enem-matematica"),
 )
 

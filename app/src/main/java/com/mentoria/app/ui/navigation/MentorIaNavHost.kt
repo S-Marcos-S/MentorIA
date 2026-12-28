@@ -57,6 +57,13 @@ import com.mentoria.app.ui.screens.OfflineScreen
 import com.mentoria.app.ui.screens.ReviewScreen
 import com.mentoria.app.ui.screens.SettingsScreen
 import com.mentoria.app.ui.screens.SubjectDetailScreen
+import com.mentoria.app.ui.screens.english.EnglishBandScreen
+import com.mentoria.app.ui.screens.english.EnglishChallengeScreen
+import com.mentoria.app.ui.screens.english.EnglishHomeScreen
+import com.mentoria.app.ui.screens.english.EnglishLessonScreen
+import com.mentoria.app.ui.screens.english.EnglishLevelMapScreen
+import com.mentoria.app.ui.screens.english.EnglishMinigameScreen
+import com.mentoria.app.ui.screens.english.EnglishPlacementScreen
 import com.mentoria.app.ui.viewmodel.LessonViewModel
 import com.mentoria.app.ui.viewmodel.MainViewModel
 import kotlinx.coroutines.launch
@@ -72,6 +79,16 @@ private object Routes {
     const val ALL_SUBJECTS = "all_subjects"
 
     fun track(pathId: String) = "track/${Uri.encode(pathId)}"
+    const val ENGLISH_HOME = "english"
+    const val ENGLISH_PLACEMENT = "english/placement"
+    const val ENGLISH_BAND = "english/band/{bandId}"
+    const val ENGLISH_LEVEL = "english/level/{levelNumber}"
+    const val ENGLISH_NODE = "english/node/{levelNumber}/{nodeId}"
+
+    fun englishBand(bandId: String) = "english/band/${Uri.encode(bandId)}"
+    fun englishLevel(levelNumber: Int) = "english/level/$levelNumber"
+    fun englishNode(levelNumber: Int, nodeId: String) =
+        "english/node/$levelNumber/${Uri.encode(nodeId)}"
     const val SUBJECT = "subject/{subjectId}"
     const val LESSON = "lesson/{subjectId}/{lessonId}?tab={tab}"
 
@@ -100,6 +117,9 @@ fun MentorIaNavHost(
     val currentRoute = backStackEntry?.destination?.route
     val showGlassBar = currentRoute == Routes.HOME ||
         currentRoute == Routes.TRACK ||
+        currentRoute == Routes.ENGLISH_HOME ||
+        currentRoute == Routes.ENGLISH_BAND ||
+        currentRoute == Routes.ENGLISH_LEVEL ||
         currentRoute == Routes.REVIEW ||
         currentRoute == Routes.OFFLINE ||
         currentRoute == Routes.ALL_SUBJECTS
@@ -209,7 +229,11 @@ fun MentorIaNavHost(
                             0 -> HubScreen(
                                 viewModel = mainViewModel,
                                 onOpenPath = { pathId ->
-                                    navController.navigate(Routes.track(pathId))
+                                    if (pathId == "ingles") {
+                                        navController.navigate(Routes.ENGLISH_HOME)
+                                    } else {
+                                        navController.navigate(Routes.track(pathId))
+                                    }
                                 },
                                 onOpenLesson = { subjectId, lessonId ->
                                     navController.navigate(Routes.lesson(subjectId, lessonId))
@@ -268,6 +292,99 @@ fun MentorIaNavHost(
                         },
                         modifier = Modifier.statusBarsPadding(),
                     )
+                }
+
+                composable(route = Routes.ENGLISH_HOME) {
+                    EnglishHomeScreen(
+                        viewModel = mainViewModel,
+                        onBack = { navController.popBackStack() },
+                        onOpenBand = { bandId ->
+                            navController.navigate(Routes.englishBand(bandId))
+                        },
+                        onOpenNode = { levelNumber, nodeId ->
+                            navController.navigate(Routes.englishNode(levelNumber, nodeId))
+                        },
+                        onOpenPlacement = {
+                            navController.navigate(Routes.ENGLISH_PLACEMENT)
+                        },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
+                composable(route = Routes.ENGLISH_PLACEMENT) {
+                    EnglishPlacementScreen(
+                        viewModel = mainViewModel,
+                        onBack = { navController.popBackStack() },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
+                composable(
+                    route = Routes.ENGLISH_BAND,
+                    arguments = listOf(navArgument("bandId") { type = NavType.StringType }),
+                ) { entry ->
+                    val bandId = Uri.decode(entry.arguments?.getString("bandId").orEmpty())
+                    EnglishBandScreen(
+                        bandId = bandId,
+                        viewModel = mainViewModel,
+                        onBack = { navController.popBackStack() },
+                        onOpenLevel = { levelNumber ->
+                            navController.navigate(Routes.englishLevel(levelNumber))
+                        },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
+                composable(
+                    route = Routes.ENGLISH_LEVEL,
+                    arguments = listOf(
+                        navArgument("levelNumber") { type = NavType.IntType },
+                    ),
+                ) { entry ->
+                    val levelNumber = entry.arguments?.getInt("levelNumber") ?: 0
+                    EnglishLevelMapScreen(
+                        levelNumber = levelNumber,
+                        viewModel = mainViewModel,
+                        onBack = { navController.popBackStack() },
+                        onOpenNode = { number, nodeId ->
+                            navController.navigate(Routes.englishNode(number, nodeId))
+                        },
+                        modifier = Modifier.statusBarsPadding(),
+                    )
+                }
+
+                composable(
+                    route = Routes.ENGLISH_NODE,
+                    arguments = listOf(
+                        navArgument("levelNumber") { type = NavType.IntType },
+                        navArgument("nodeId") { type = NavType.StringType },
+                    ),
+                ) { entry ->
+                    val levelNumber = entry.arguments?.getInt("levelNumber") ?: 0
+                    val nodeId = Uri.decode(entry.arguments?.getString("nodeId").orEmpty())
+                    when {
+                        nodeId.contains("-m") -> EnglishMinigameScreen(
+                            levelNumber = levelNumber,
+                            nodeId = nodeId,
+                            viewModel = mainViewModel,
+                            onBack = { navController.popBackStack() },
+                            modifier = Modifier.statusBarsPadding(),
+                        )
+                        nodeId.contains("-d") -> EnglishChallengeScreen(
+                            levelNumber = levelNumber,
+                            nodeId = nodeId,
+                            viewModel = mainViewModel,
+                            onBack = { navController.popBackStack() },
+                            modifier = Modifier.statusBarsPadding(),
+                        )
+                        else -> EnglishLessonScreen(
+                            levelNumber = levelNumber,
+                            lessonId = nodeId,
+                            viewModel = mainViewModel,
+                            onBack = { navController.popBackStack() },
+                            modifier = Modifier.statusBarsPadding(),
+                        )
+                    }
                 }
 
                 composable(route = Routes.REVIEW) {
@@ -369,7 +486,8 @@ fun MentorIaNavHost(
             SoftGlassBottomBar(
                 destinations = TopLevelDestinations,
                 selectedIndex = when (currentRoute) {
-                    Routes.TRACK -> 0
+                    Routes.TRACK, Routes.ENGLISH_HOME, Routes.ENGLISH_BAND,
+                    Routes.ENGLISH_LEVEL -> 0
                     Routes.REVIEW, Routes.OFFLINE -> 2
                     Routes.ALL_SUBJECTS -> 1
                     else -> pagerState.currentPage

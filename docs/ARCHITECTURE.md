@@ -95,3 +95,8 @@ app/src/main/java/com/mentoria/app/
 - `content/exams/enem/index.json` lista as edições oficiais disponíveis; cada ano vive em `content/exams/enem/<ano>/` com `dia-1.json`, `dia-2.json`, `redacao.json` e `images/` (recortes do caderno oficial para questões com imagem/fórmula).
 - O app baixa índice e questões pelo mesmo canal de conteúdo (R2 com fallback GitHub), então novos anos entram só como conteúdo, sem nova versão do app.
 - Na tela Praticar, o simulado do ENEM oferece "Provas anteriores" (ano + 1º/2º dia + língua estrangeira no 1º dia) e "Treino por dificuldade". Questões anuladas pelo INEP não contam contra o aluno; o resultado entra no Progresso identificado como prova anterior.
+
+## Trilha de Inglês (28/12/2026)
+- Curso separado do ENEM: faixas (Iniciantes A1 → Avançado C1) de níveis numerados, progressão em ordem fixa com nós de aula/minigame/desafio, mapa de baixo para cima e bloco de imagem no desafio de nível.
+- Conteúdo em `content/english/course.json` (espelho em `app/src/main/assets/english/course.json`); áudios de palavra/frase em `app/src/main/assets/english-audio/` (voz feminina oficial, 64 kbps mono; lento via velocidade de reprodução 0.55x).
+- Telas em `ui/screens/english/EnglishScreens.kt` (home com cards palavras dominadas/CEFR/revisão, faixa com todos os níveis, mapa, aula com autoavaliação 0–5, minigame Ouça e escolha, desafio, nivelamento). Banco individual de vocabulário + SRS em `UserProgress.english`; CEFR calculado por palavras dominadas com evidência objetiva, nunca inflado. Sem ofensiva/XP e sem vídeo embutido nesta etapa.

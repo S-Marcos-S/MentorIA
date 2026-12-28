@@ -1,4 +1,5 @@
-# Novidades da versão 0.1.31
+# Novidades da versão 0.1.32
 
-- Simulado da CNH agora segue o formato da prova teórica real: 30 questões, com 12 de Legislação de Trânsito, 10 de Direção Defensiva, 3 de Primeiros Socorros, 3 de Meio Ambiente e Cidadania e 2 de Mecânica Básica.
-- A tela inicial mostra a estrutura da prova (60 minutos) e o resultado diz se você foi aprovado, com o critério real de 20 acertos e os acertos por disciplina.
+- Nova trilha de Inglês: curso do zero com níveis, aulas de vocabulário com pronúncia escrita e áudio normal e lento, minigames e desafios.
+- Mapa do nível de baixo para cima, autoavaliação de cada palavra ao fim da aula e revisão espaçada das palavras aprendidas.
+- Cards de palavras dominadas, nível CEFR real e revisão do dia — sem ofensiva e sem XP.

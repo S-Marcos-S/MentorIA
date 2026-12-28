@@ -258,6 +258,22 @@ class MainViewModel(
     fun examImageUrls(path: String): Pair<String, String?> =
         container.studyRepository.examImageUrls(path)
 
+    fun completeEnglishNode(nodeId: String) {
+        viewModelScope.launch { container.progressStore.completeEnglishNode(nodeId) }
+    }
+
+    fun recordEnglishSelfScores(scores: Map<String, Int>) {
+        viewModelScope.launch { container.progressStore.recordEnglishSelfScores(scores) }
+    }
+
+    fun recordEnglishAnswer(wordId: String, correct: Boolean) {
+        viewModelScope.launch { container.progressStore.recordEnglishAnswer(wordId, correct) }
+    }
+
+    fun recordEnglishPlacement(level: Int, score: Int) {
+        viewModelScope.launch { container.progressStore.recordEnglishPlacement(level, score) }
+    }
+
     fun recordSimulado(record: SimuladoRecord) {
         viewModelScope.launch { container.progressStore.recordSimulado(record) }
     }
