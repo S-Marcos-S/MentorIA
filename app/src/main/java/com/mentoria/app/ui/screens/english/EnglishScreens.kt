@@ -13,11 +13,13 @@ import android.speech.SpeechRecognizer
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.ContextCompat
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Column
@@ -82,12 +84,17 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
@@ -613,7 +620,10 @@ private fun NodeCircle(
         isNext -> color
         else -> MentorIaThemeDefaults.extended.cardBorder
     }
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(
+        horizontalAlignment = Alignment.CenterHorizontally,
+        modifier = Modifier.width(128.dp),
+    ) {
         if (isNext) {
             Box(
                 modifier = Modifier
@@ -660,6 +670,7 @@ private fun NodeCircle(
             color = MaterialTheme.colorScheme.onBackground,
             maxLines = 1,
             softWrap = false,
+            overflow = TextOverflow.Ellipsis,
         )
     }
 }
@@ -695,13 +706,16 @@ fun EnglishLevelMapScreen(
         verticalArrangement = Arrangement.spacedBy(18.dp),
         reverseLayout = true,
     ) {
-        // Bottom-up: first items render at the bottom of the screen.
-        items(level?.nodes.orEmpty(), key = { it.id }) { node ->
-            val index = level?.nodes?.indexOf(node) ?: 0
+        // Bottom-up snake trail: nodes alternate left/right as they climb,
+        // linked by a dotted winding path, challenge at the top.
+        item(key = "map") {
+            val nodes = level?.nodes.orEmpty()
+            val rowHeight = 138.dp
+            val challengeNode = nodes.lastOrNull { it.type == "challenge" }
             Column(modifier = Modifier.fillMaxWidth()) {
-                if (node.type == "challenge" && node.image != null) {
+                if (challengeNode?.image != null) {
                     AsyncImage(
-                        model = "file:///android_asset/${node.image}",
+                        model = "file:///android_asset/${challengeNode.image}",
                         contentDescription = null,
                         contentScale = ContentScale.Crop,
                         modifier = Modifier
@@ -709,26 +723,71 @@ fun EnglishLevelMapScreen(
                             .height(150.dp)
                             .clip(RoundedCornerShape(16.dp)),
                     )
-                    Spacer(Modifier.height(14.dp))
+                    Spacer(Modifier.height(10.dp))
                 }
-                Box(modifier = Modifier.fillMaxWidth()) {
-                    Box(
-                        modifier = Modifier
-                            .align(
-                                when (index % 3) {
-                                    0 -> Alignment.CenterStart
-                                    1 -> Alignment.Center
-                                    else -> Alignment.CenterEnd
-                                },
-                            )
-                            .offset(x = if (index % 3 == 1) 0.dp else 24.dp * if (index % 3 == 0) 1 else -1),
-                    ) {
-                        NodeCircle(
-                            node = node,
-                            completed = node.id in completed,
-                            isNext = node.id == nextId,
-                            onClick = { onOpenNode(levelNumber, node.id) },
+                BoxWithConstraints(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(rowHeight * nodes.size.coerceAtLeast(1)),
+                ) {
+                    val density = LocalDensity.current
+                    val widthPx = with(density) { maxWidth.toPx() }
+                    val rowPx = with(density) { rowHeight.toPx() }
+                    // Center of each node: alternate sides, climb bottom-up.
+                    fun center(index: Int): Offset {
+                        val fraction = if (index % 2 == 0) 0.24f else 0.76f
+                        val rowFromTop = nodes.size - 1 - index
+                        return Offset(
+                            x = widthPx * fraction,
+                            y = rowPx * rowFromTop + rowPx * 0.46f,
                         )
+                    }
+                    val pathColor = BlueLight.copy(alpha = 0.55f)
+                    Canvas(modifier = Modifier.fillMaxSize()) {
+                        if (nodes.size > 1) {
+                            val path = Path()
+                            val first = center(0)
+                            path.moveTo(first.x, first.y)
+                            for (index in 1 until nodes.size) {
+                                val previous = center(index - 1)
+                                val current = center(index)
+                                val midY = (previous.y + current.y) / 2f
+                                path.cubicTo(
+                                    previous.x, midY,
+                                    current.x, midY,
+                                    current.x, current.y,
+                                )
+                            }
+                            drawPath(
+                                path = path,
+                                color = pathColor,
+                                style = Stroke(
+                                    width = 5f,
+                                    pathEffect = PathEffect.dashPathEffect(
+                                        floatArrayOf(2f, 16f),
+                                        0f,
+                                    ),
+                                    cap = StrokeCap.Round,
+                                ),
+                            )
+                        }
+                    }
+                    nodes.forEachIndexed { index, node ->
+                        val fraction = if (index % 2 == 0) 0.24f else 0.76f
+                        val rowFromTop = nodes.size - 1 - index
+                        Box(
+                            modifier = Modifier.offset(
+                                x = maxWidth * fraction - 64.dp,
+                                y = rowHeight * rowFromTop,
+                            ),
+                        ) {
+                            NodeCircle(
+                                node = node,
+                                completed = node.id in completed,
+                                isNext = node.id == nextId,
+                                onClick = { onOpenNode(levelNumber, node.id) },
+                            )
+                        }
                     }
                 }
             }
