@@ -74,6 +74,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.mss.mimesis.BuildConfig
+import com.mss.mimesis.ui.screens.auth.googleSignInErrorMessage
 import com.mss.mimesis.R
 import com.mss.mimesis.data.auth.AuthRepository
 import com.mss.mimesis.data.auth.AuthState
@@ -88,6 +89,7 @@ import com.mss.mimesis.ui.viewmodel.MainViewModel
 import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
+import androidx.credentials.exceptions.GetCredentialException
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import kotlinx.coroutines.launch
@@ -266,8 +268,12 @@ fun ProfileScreen(
                                                     )
                                                 }
                                             }.onFailure {
-                                                message = it.message
-                                                    ?: "Não foi possível entrar com o Google."
+                                                message = if (it is GetCredentialException) {
+                                                    googleSignInErrorMessage(it)
+                                                } else {
+                                                    it.message
+                                                        ?: "Não foi possível entrar com o Google."
+                                                }
                                             }
                                             busy = false
                                         }

@@ -46,6 +46,7 @@ import androidx.compose.ui.unit.sp
 import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
+import androidx.credentials.exceptions.GetCredentialException
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.mss.mimesis.BuildConfig
@@ -53,6 +54,22 @@ import com.mss.mimesis.R
 import com.mss.mimesis.data.auth.AuthRepository
 import com.mss.mimesis.data.auth.AuthState
 import kotlinx.coroutines.launch
+
+
+/** Friendly Google sign-in error with the Credential Manager error type,
+ * so configuration problems (signing SHA-1/package mismatch shows as
+ * TYPE_NO_CREDENTIAL) are diagnosable from the screen. */
+internal fun googleSignInErrorMessage(e: GetCredentialException): String =
+    when (e.type) {
+        GetCredentialException.TYPE_NO_CREDENTIAL ->
+            "Nenhuma conta Google disponível para este app neste aparelho. " +
+                "Confira se há uma conta Google no celular e tente de novo. " +
+                "(código: ${e.type})"
+        GetCredentialException.TYPE_USER_CANCELED ->
+            "Login com Google cancelado."
+        else ->
+            "Não foi possível entrar com o Google. (código: ${e.type})"
+    }
 
 private enum class AuthStep { ENTRY, LOGIN, REGISTER, RESET, RESET_CODE }
 
@@ -134,8 +151,14 @@ fun AuthScreen(
                                     .build()
                                 val request = GetCredentialRequest.Builder()
                                     .addCredentialOption(option).build()
-                                val result = CredentialManager.create(context)
-                                    .getCredential(context, request)
+                                val result = try {
+                                    CredentialManager.create(context)
+                                        .getCredential(context, request)
+                                } catch (e: GetCredentialException) {
+                                    throw IllegalStateException(
+                                        googleSignInErrorMessage(e),
+                                    )
+                                }
                                 val credential = result.credential
                                 if (credential is CustomCredential &&
                                     credential.type ==
