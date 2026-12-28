@@ -1,5 +1,5 @@
-# Novidades da versão 0.1.39
+# Novidades da versão 0.1.40
 
-- A tela de aula de Inglês foi refeita seguindo o layout aprovado: cabeçalho com barra de progresso, seção "Palavras novas" com cards limpos (palavra, pronúncia com som difícil sublinhado, tradução e os dois botões de áudio à direita) e seção separada "Exemplo prático".
-- Cada frase de exemplo ganhou um botão pequeno de áudio ao lado da frase, para ouvir a frase sem sair do card.
-- Botão "Praticar" no fim dos exemplos leva direto à prática e à autoavaliação de 0 a 5 de cada palavra.
+- A tela de aula de Inglês agora segue fielmente o layout aprovado: cabeçalho com percentual e barra de progresso, objetivo da aula e cards grandes de palavra.
+- Cada card traz a frase de exemplo dentro dele, com botão pequeno de áudio ao lado da frase, dica de movimento da boca e retorno visual ao falar.
+- Botões "Ouvir", "0.5x" e "Falar" em fileira no fim de cada card e botão "Continuar" fixo na parte inferior da tela.

@@ -44,8 +44,11 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.Forward5
@@ -55,7 +58,9 @@ import androidx.compose.material.icons.rounded.Podcasts
 import androidx.compose.material.icons.rounded.MilitaryTech
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.RecordVoiceOver
 import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material.icons.rounded.TrackChanges
 import androidx.compose.material.icons.rounded.SlowMotionVideo
 import androidx.compose.material.icons.rounded.Replay5
 import androidx.compose.material.icons.rounded.SportsEsports
@@ -100,11 +105,14 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 import com.mentoria.app.data.model.EnglishCourse
 import com.mentoria.app.data.model.EnglishLevel
@@ -202,7 +210,11 @@ fun rememberEnglishAudio(): EnglishAudioPlayer {
 
 /** Pronunciation with [x] segments underlined (complex sounds). */
 @Composable
-fun PronunciationText(markup: String, color: Color) {
+fun PronunciationText(
+    markup: String,
+    color: Color,
+    fontSize: TextUnit = TextUnit.Unspecified,
+) {
     val annotated = buildAnnotatedString {
         var i = 0
         while (i < markup.length) {
@@ -220,7 +232,12 @@ fun PronunciationText(markup: String, color: Color) {
             i++
         }
     }
-    Text(text = annotated, style = MaterialTheme.typography.bodyMedium, color = color)
+    Text(
+        text = annotated,
+        style = MaterialTheme.typography.bodyMedium,
+        fontSize = fontSize,
+        color = color,
+    )
 }
 
 @Composable
@@ -830,44 +847,48 @@ private fun normalizeSpoken(text: String): String =
  * no recognition service, no network) shows a clear message and never
  * blocks the lesson.
  */
+/** State of one speak-and-check interaction, shared by the lesson cards. */
+private class SpeakCheckState {
+    var status by mutableStateOf<String?>(null)
+    var listening by mutableStateOf(false)
+    var correct by mutableStateOf(false)
+    var start: () -> Unit = {}
+}
+
 @Composable
-private fun SpeakCheckButton(
-    expected: String,
-    audio: EnglishAudioPlayer,
-    slowAudioPath: String,
-) {
+private fun rememberSpeakCheck(expected: String): SpeakCheckState {
     val context = LocalContext.current
-    var status by remember(expected) { mutableStateOf<String?>(null) }
-    var listening by remember(expected) { mutableStateOf(false) }
-    var correct by remember(expected) { mutableStateOf(false) }
+    val state = remember(expected) { SpeakCheckState() }
 
     fun startListening() {
         if (!SpeechRecognizer.isRecognitionAvailable(context)) {
-            status = "Reconhecimento de voz indisponível neste aparelho."
+            state.status = "Reconhecimento de voz indisponível neste aparelho."
             return
         }
         val recognizer = SpeechRecognizer.createSpeechRecognizer(context)
-        listening = true
-        status = "Ouvindo… fale agora."
+        state.listening = true
+        state.correct = false
+        state.status = "Ouvindo… fale agora."
         recognizer.setRecognitionListener(object : RecognitionListener {
             override fun onResults(results: Bundle?) {
-                listening = false
+                state.listening = false
                 val heard = results
                     ?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
                     .orEmpty()
                 val expectedNorm = normalizeSpoken(expected)
-                correct = heard.any { normalizeSpoken(it) == expectedNorm }
-                status = when {
-                    correct -> "Correto!"
-                    heard.isNotEmpty() -> "Você disse \"${heard.first()}\". Tente de novo."
+                state.correct = heard.any { normalizeSpoken(it) == expectedNorm }
+                state.status = when {
+                    state.correct -> "Correto!"
+                    heard.isNotEmpty() ->
+                        "Você disse '${heard.first()}' — tente de novo"
                     else -> "Não entendi. Tente de novo."
                 }
                 recognizer.destroy()
             }
 
             override fun onError(error: Int) {
-                listening = false
-                status = when (error) {
+                state.listening = false
+                state.status = when (error) {
                     SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
                         "Permissão de microfone negada."
                     SpeechRecognizer.ERROR_NETWORK,
@@ -899,8 +920,8 @@ private fun SpeakCheckButton(
             putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
         }
         runCatching { recognizer.startListening(intent) }.onFailure {
-            listening = false
-            status = "Não foi possível ouvir agora. Tente de novo."
+            state.listening = false
+            state.status = "Não foi possível ouvir agora. Tente de novo."
             recognizer.destroy()
         }
     }
@@ -911,103 +932,93 @@ private fun SpeakCheckButton(
         if (granted) {
             startListening()
         } else {
-            status = "Permissão de microfone negada. A aula continua normalmente."
+            state.status = "Permissão de microfone negada. A aula continua normalmente."
         }
     }
 
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Box(
-            modifier = Modifier
-                .size(46.dp)
-                .clip(CircleShape)
-                .background(
-                    when {
-                        correct -> Color(0xFF2E9E5B)
-                        listening -> Gold
-                        else -> Purple
-                    },
-                )
-                .clickable(enabled = !listening) {
-                    val granted = ContextCompat.checkSelfPermission(
-                        context,
-                        Manifest.permission.RECORD_AUDIO,
-                    ) == PackageManager.PERMISSION_GRANTED
-                    if (granted) {
-                        startListening()
-                    } else {
-                        permissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
-                    }
-                },
-            contentAlignment = Alignment.Center,
-        ) {
-            Icon(
-                if (correct) Icons.Rounded.Check else Icons.Rounded.Mic,
-                contentDescription = "Falar e conferir: $expected",
-                tint = Color.White,
-            )
-        }
-        if (status != null) {
-            Spacer(Modifier.height(6.dp))
-            Text(
-                status.orEmpty(),
-                style = MaterialTheme.typography.bodySmall,
-                color = if (correct) Color(0xFF2E9E5B) else Gold,
-            )
-            if (!correct && !listening) {
-                Text(
-                    "Ouvir devagar",
-                    style = MaterialTheme.typography.labelMedium,
-                    color = BlueLight,
-                    modifier = Modifier
-                        .clickable { audio.play(slowAudioPath, slow = true) }
-                        .padding(4.dp),
-                )
-            }
+    state.start = {
+        val granted = ContextCompat.checkSelfPermission(
+            context,
+            Manifest.permission.RECORD_AUDIO,
+        ) == PackageManager.PERMISSION_GRANTED
+        if (granted) {
+            startListening()
+        } else {
+            permissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
         }
     }
-}
-
-@Composable
-private fun AudioButtons(word: EnglishWord, audio: EnglishAudioPlayer) {
-    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        Box(
-            modifier = Modifier
-                .size(56.dp)
-                .clip(CircleShape)
-                .background(BlueLight)
-                .clickable { audio.play(word.audio, slow = false) },
-            contentAlignment = Alignment.Center,
-        ) {
-            Icon(
-                Icons.Rounded.VolumeUp,
-                contentDescription = "Ouvir ${word.en}",
-                tint = Color(0xFF0A0A0C),
-            )
-        }
-        Box(
-            modifier = Modifier
-                .size(56.dp)
-                .clip(CircleShape)
-                .border(1.5.dp, MentorIaThemeDefaults.extended.cardBorder, CircleShape)
-                .clickable { audio.play(word.audio, slow = true) },
-            contentAlignment = Alignment.Center,
-        ) {
-            Icon(
-                Icons.Rounded.SlowMotionVideo,
-                contentDescription = "Ouvir ${word.en} lentamente",
-                tint = BlueLight,
-            )
-        }
-    }
+    return state
 }
 
 /**
- * Vocabulary lesson following the approved Stitch layout: header with
- * progress, "Palavras novas" word cards (word, pronunciation, translation,
- * two audio buttons on the right), a separate "Exemplo prático" section
- * whose example sentences carry a small audio button beside the sentence,
- * then practice guidance, 0-5 self-score and sources.
+ * Vocabulary lesson screen built to match the approved Stitch reference
+ * (projects/2753891411711589479/screens/1d7b607cafe3411998d66f02c9d408f6):
+ * sticky header with percent chip, progress bar, objective line, large
+ * word cards with the example sentence inside each card (small audio
+ * button beside the sentence), mouth tip box, speech feedback banner,
+ * three rectangular action buttons (Ouvir / 0.5x / Falar) and a fixed
+ * Continuar footer. Practice guidance, 0-5 self-score and sources follow
+ * in the same visual language.
  */
+private data class LessonPalette(
+    val background: Color,
+    val cardTop: Color,
+    val cardBottom: Color,
+    val cardBorder: Color,
+    val text: Color,
+    val textVariant: Color,
+    val outline: Color,
+    val primary: Color,
+    val onPrimary: Color,
+    val primaryContainer: Color,
+    val onPrimaryContainer: Color,
+    val secondary: Color,
+    val tertiary: Color,
+    val tipBackground: Color,
+    val track: Color,
+)
+
+@Composable
+private fun lessonPalette(): LessonPalette =
+    if (MentorIaThemeDefaults.extended.isPureBlackDark) {
+        // Exact colors from the Stitch reference HTML.
+        LessonPalette(
+            background = Color(0xFF0E0E0E),
+            cardTop = Color(0xFF1F1F1F),
+            cardBottom = Color(0xFF1B1B1B),
+            cardBorder = Color(0xFF444654).copy(alpha = 0.6f),
+            text = Color(0xFFE2E2E2),
+            textVariant = Color(0xFFC4C5D6),
+            outline = Color(0xFF8E90A0),
+            primary = Color(0xFFB8C4FF),
+            onPrimary = Color(0xFF002585),
+            primaryContainer = Color(0xFF6B89FF),
+            onPrimaryContainer = Color(0xFF001F75),
+            secondary = Color(0xFF44E2CD),
+            tertiary = Color(0xFFFFB77D),
+            tipBackground = Color(0xFF0E0E0E).copy(alpha = 0.8f),
+            track = Color(0xFF2A2A2A),
+        )
+    } else {
+        LessonPalette(
+            background = Color(0xFFE9ECF1),
+            cardTop = Color(0xFFFFFFFF),
+            cardBottom = Color(0xFFF7F9FC),
+            cardBorder = Color(0xFFD2D8E2),
+            text = Color(0xFF111318),
+            textVariant = Color(0xFF5B6472),
+            outline = Color(0xFF8A93A3),
+            primary = Color(0xFF2563EB),
+            onPrimary = Color.White,
+            primaryContainer = Color(0xFF2563EB),
+            onPrimaryContainer = Color.White,
+            secondary = Color(0xFF0F766E),
+            tertiary = Color(0xFFB45309),
+            tipBackground = Color(0xFFF1F5F9),
+            track = Color(0xFFDEE3EA),
+        )
+    }
+
 @Composable
 fun EnglishLessonScreen(
     levelNumber: Int,
@@ -1025,307 +1036,669 @@ fun EnglishLessonScreen(
     var finished by remember { mutableStateOf(false) }
     val listState = rememberLazyListState()
     val scope = rememberCoroutineScope()
+    val palette = lessonPalette()
+    val progress = if (lesson == null || lesson.words.isEmpty()) {
+        0f
+    } else {
+        scores.size.toFloat() / lesson.words.size
+    }
 
-    LazyColumn(
-        state = listState,
+    Box(
         modifier = modifier
             .fillMaxSize()
-            .imePadding()
-            .background(MaterialTheme.colorScheme.background),
-        contentPadding = PaddingValues(
-            start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
-        ),
-        verticalArrangement = Arrangement.spacedBy(14.dp),
+            .background(palette.background),
     ) {
-        item(key = "header") {
-            Column {
-                EnglishHeader(
-                    if (lesson != null) {
+        Column(modifier = Modifier.fillMaxSize()) {
+            // Sticky header: back, title, percent chip, progress bar.
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(start = 8.dp, end = 16.dp, top = 12.dp, bottom = 12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                IconButton(onClick = onBack, modifier = Modifier.size(40.dp)) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
+                        contentDescription = "Voltar",
+                        tint = palette.text,
+                        modifier = Modifier.size(22.dp),
+                    )
+                }
+                Spacer(Modifier.width(4.dp))
+                Text(
+                    text = if (lesson != null) {
                         "Aula ${lessonIndex + 1} · ${lesson.title}"
                     } else {
                         "Aula"
                     },
-                    null,
-                    onBack,
+                    fontSize = 18.sp,
+                    lineHeight = 24.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = palette.text,
+                    maxLines = 1,
+                    softWrap = false,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f),
                 )
-                Spacer(Modifier.height(10.dp))
-                LinearProgressIndicator(
-                    progress = {
-                        if (lesson == null || lesson.words.isEmpty()) {
-                            0f
-                        } else {
-                            scores.size.toFloat() / lesson.words.size
-                        }
-                    },
+                Spacer(Modifier.width(12.dp))
+                Box(
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(999.dp))
+                        .background(palette.primary.copy(alpha = 0.10f))
+                        .border(
+                            1.dp,
+                            palette.primary.copy(alpha = 0.20f),
+                            RoundedCornerShape(999.dp),
+                        )
+                        .padding(horizontal = 10.dp, vertical = 4.dp),
+                ) {
+                    Text(
+                        text = "${(progress * 100).toInt()}%",
+                        fontSize = 11.sp,
+                        lineHeight = 14.sp,
+                        fontWeight = FontWeight.Medium,
+                        color = palette.primary,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
+                }
+            }
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp)
+                    .padding(top = 4.dp, bottom = 12.dp),
+            ) {
+                Box(
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(6.dp)
-                        .clip(RoundedCornerShape(3.dp)),
-                    color = BlueLight,
-                    trackColor = MentorIaThemeDefaults.extended.cardBorder
-                        .copy(alpha = 0.4f),
-                )
-                if (lesson != null && lesson.goal.isNotBlank()) {
-                    Spacer(Modifier.height(10.dp))
-                    Text(
-                        lesson.goal,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            }
-        }
-        if (lesson == null) {
-            item(key = "missing") {
-                Text(
-                    "Aula em breve.",
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
-        } else {
-            item(key = "words-title") {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
+                        .clip(RoundedCornerShape(999.dp))
+                        .background(palette.track),
                 ) {
-                    Text(
-                        "Palavras novas",
-                        style = MaterialTheme.typography.titleLarge,
-                        color = MaterialTheme.colorScheme.onBackground,
-                        modifier = Modifier.weight(1f),
-                    )
-                    Text(
-                        "${lesson.words.size} itens",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth(progress.coerceIn(0f, 1f))
+                            .height(6.dp)
+                            .clip(RoundedCornerShape(999.dp))
+                            .background(palette.primary),
                     )
                 }
             }
-            items(lesson.words, key = { it.id }) { word ->
-                EditorialCard(modifier = Modifier.fillMaxWidth()) {
-                    Row(
-                        modifier = Modifier.padding(20.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Column(Modifier.weight(1f)) {
-                            Text(
-                                word.en,
-                                style = MaterialTheme.typography.headlineMedium,
-                                fontWeight = FontWeight.Bold,
-                                color = MaterialTheme.colorScheme.onBackground,
-                            )
-                            PronunciationText(word.pronunciation, BlueLight)
-                            Text(
-                                word.translation,
-                                style = MaterialTheme.typography.bodyLarge,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                            if (word.mouthTip.isNotBlank()) {
-                                Spacer(Modifier.height(8.dp))
-                                Text(
-                                    word.mouthTip,
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = Gold,
-                                )
-                            }
-                        }
-                        Spacer(Modifier.width(12.dp))
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            AudioButtons(word, audio)
-                            Spacer(Modifier.height(10.dp))
-                            SpeakCheckButton(
-                                expected = word.en,
-                                audio = audio,
-                                slowAudioPath = word.audio,
-                            )
-                        }
-                    }
-                }
-            }
-            item(key = "examples-title") {
-                Text(
-                    "Exemplo prático",
-                    style = MaterialTheme.typography.titleLarge,
-                    color = MaterialTheme.colorScheme.onBackground,
-                )
-            }
-            items(lesson.words, key = { "example-${it.id}" }) { word ->
-                EditorialCard(modifier = Modifier.fillMaxWidth()) {
-                    Column(Modifier.padding(20.dp)) {
-                        Row(verticalAlignment = Alignment.Top) {
-                            Column(Modifier.weight(1f)) {
-                                Text(
-                                    word.example,
-                                    style = MaterialTheme.typography.titleMedium,
-                                    fontWeight = FontWeight.Bold,
-                                    color = MaterialTheme.colorScheme.onBackground,
-                                )
-                                PronunciationText(word.examplePronunciation, BlueLight)
-                                Text(
-                                    word.exampleTranslation,
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                )
-                            }
-                            Spacer(Modifier.width(10.dp))
-                            // Small, discreet audio button beside the example
-                            // sentence, as approved by Marcos.
-                            Box(
-                                modifier = Modifier
-                                    .size(36.dp)
-                                    .clip(CircleShape)
-                                    .background(BlueLight)
-                                    .clickable {
-                                        audio.play(word.exampleAudio, slow = false)
-                                    },
-                                contentAlignment = Alignment.Center,
-                            ) {
-                                Icon(
-                                    Icons.Rounded.VolumeUp,
-                                    contentDescription = "Ouvir frase de exemplo",
-                                    tint = Color(0xFF0A0A0C),
-                                    modifier = Modifier.size(19.dp),
-                                )
-                            }
-                        }
-                        Spacer(Modifier.height(10.dp))
-                        SpeakCheckButton(
-                            expected = word.example,
-                            audio = audio,
-                            slowAudioPath = word.exampleAudio,
+
+            LazyColumn(
+                state = listState,
+                modifier = Modifier
+                    .weight(1f)
+                    .imePadding(),
+                contentPadding = PaddingValues(
+                    start = 16.dp,
+                    end = 16.dp,
+                    top = 8.dp,
+                    bottom = GlassBarBottomPadding + 76.dp,
+                ),
+                verticalArrangement = Arrangement.spacedBy(24.dp),
+            ) {
+                if (lesson == null) {
+                    item(key = "missing") {
+                        Text(
+                            "Aula em breve.",
+                            color = palette.textVariant,
+                            fontSize = 14.sp,
                         )
                     }
-                }
-            }
-            item(key = "practice-button") {
-                Button(
-                    onClick = {
-                        // header + words title + words + examples title +
-                        // examples + this button -> explanation item.
-                        val explanationIndex = 2 + lesson.words.size * 2 + 2
-                        scope.launch {
-                            listState.animateScrollToItem(explanationIndex)
+                } else {
+                    if (lesson.goal.isNotBlank()) {
+                        item(key = "objective") {
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                modifier = Modifier.padding(bottom = 4.dp),
+                            ) {
+                                Icon(
+                                    Icons.Rounded.TrackChanges,
+                                    contentDescription = null,
+                                    tint = palette.primary,
+                                    modifier = Modifier.size(18.dp),
+                                )
+                                Spacer(Modifier.width(10.dp))
+                                Text(
+                                    lesson.goal,
+                                    fontSize = 14.sp,
+                                    lineHeight = 20.sp,
+                                    color = palette.textVariant,
+                                )
+                            }
                         }
-                    },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(56.dp),
-                    shape = RoundedCornerShape(16.dp),
-                ) {
-                    Text(
-                        "Praticar  →",
-                        style = MaterialTheme.typography.titleMedium,
-                    )
-                }
-            }
-            item(key = "explanation") {
-                Column {
-                    Text(
-                        "Como praticar",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = MaterialTheme.colorScheme.onBackground,
-                    )
-                    Text(
-                        lesson.explanation,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            }
-            item(key = "selfscore-title") {
-                Column {
-                    Text(
-                        "Quanto você aprendeu de cada palavra?",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = MaterialTheme.colorScheme.onBackground,
-                    )
-                    Text(
-                        "0 = não aprendi · 5 = domino",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            }
-            items(lesson.words, key = { "score-${it.id}" }) { word ->
-                EditorialCard(modifier = Modifier.fillMaxWidth()) {
-                    Column(Modifier.padding(14.dp)) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Text(
-                                word.en,
-                                style = MaterialTheme.typography.titleMedium,
-                                color = MaterialTheme.colorScheme.onBackground,
-                                modifier = Modifier.weight(1f),
-                            )
-                            PronunciationText(word.pronunciation, BlueLight)
-                        }
-                        Spacer(Modifier.height(10.dp))
+                    }
+                    item(key = "words-title") {
                         Row(
                             modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            (0..5).forEach { score ->
-                                val selected = scores[word.id] == score
-                                Box(
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .height(44.dp)
-                                        .clip(RoundedCornerShape(12.dp))
-                                        .background(
-                                            if (selected) {
-                                                Blue
-                                            } else {
-                                                MentorIaThemeDefaults.extended.cardBorder
-                                                    .copy(alpha = 0.35f)
-                                            },
-                                        )
-                                        .clickable { scores[word.id] = score },
-                                    contentAlignment = Alignment.Center,
-                                ) {
+                            Text(
+                                "Palavras novas",
+                                fontSize = 14.sp,
+                                lineHeight = 20.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.textVariant,
+                                modifier = Modifier.weight(1f),
+                            )
+                            Text(
+                                "${lesson.words.size} itens",
+                                fontSize = 11.sp,
+                                lineHeight = 14.sp,
+                                fontWeight = FontWeight.Medium,
+                                color = palette.outline,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                    }
+                    items(lesson.words, key = { it.id }) { word ->
+                        LessonWordCard(word = word, audio = audio, palette = palette)
+                    }
+                    item(key = "explanation") {
+                        Column {
+                            Text(
+                                "Como praticar",
+                                fontSize = 18.sp,
+                                lineHeight = 24.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.text,
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            Text(
+                                lesson.explanation,
+                                fontSize = 14.sp,
+                                lineHeight = 20.sp,
+                                color = palette.textVariant,
+                            )
+                        }
+                    }
+                    item(key = "selfscore-title") {
+                        Column {
+                            Text(
+                                "Quanto você aprendeu de cada palavra?",
+                                fontSize = 18.sp,
+                                lineHeight = 24.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.text,
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                "0 = não aprendi · 5 = domino",
+                                fontSize = 12.sp,
+                                lineHeight = 16.sp,
+                                color = palette.textVariant,
+                            )
+                        }
+                    }
+                    items(lesson.words, key = { "score-${it.id}" }) { word ->
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(12.dp))
+                                .background(
+                                    Brush.verticalGradient(
+                                        listOf(palette.cardTop, palette.cardBottom),
+                                    ),
+                                )
+                                .border(1.dp, palette.cardBorder, RoundedCornerShape(12.dp))
+                                .padding(16.dp),
+                        ) {
+                            Column {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
                                     Text(
-                                        score.toString(),
-                                        color = if (selected) {
-                                            Color.White
-                                        } else {
-                                            MaterialTheme.colorScheme.onBackground
-                                        },
-                                        fontWeight = FontWeight.Bold,
+                                        word.en,
+                                        fontSize = 16.sp,
+                                        lineHeight = 24.sp,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = palette.text,
+                                        modifier = Modifier.weight(1f),
                                     )
+                                    PronunciationText(
+                                        word.pronunciation,
+                                        palette.primary,
+                                        fontSize = 14.sp,
+                                    )
+                                }
+                                Spacer(Modifier.height(12.dp))
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                ) {
+                                    (0..5).forEach { score ->
+                                        val selected = scores[word.id] == score
+                                        Box(
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .height(44.dp)
+                                                .clip(RoundedCornerShape(8.dp))
+                                                .background(
+                                                    if (selected) {
+                                                        palette.primaryContainer
+                                                    } else {
+                                                        palette.track.copy(alpha = 0.55f)
+                                                    },
+                                                )
+                                                .clickable { scores[word.id] = score },
+                                            contentAlignment = Alignment.Center,
+                                        ) {
+                                            Text(
+                                                score.toString(),
+                                                color = if (selected) {
+                                                    palette.onPrimaryContainer
+                                                } else {
+                                                    palette.text
+                                                },
+                                                fontWeight = FontWeight.Bold,
+                                            )
+                                        }
+                                    }
                                 }
                             }
                         }
                     }
-                }
-            }
-            item(key = "finish") {
-                Column {
-                    Button(
-                        onClick = {
-                            viewModel.recordEnglishSelfScores(scores.toMap())
-                            viewModel.completeEnglishNode(lesson.id)
-                            finished = true
-                        },
-                        enabled = scores.size == lesson.words.size && !finished,
-                        modifier = Modifier.fillMaxWidth(),
-                    ) {
-                        Text(if (finished) "Aula concluída" else "Concluir aula")
-                    }
-                    if (finished) {
-                        Spacer(Modifier.height(8.dp))
-                        OutlinedButton(onClick = onBack, modifier = Modifier.fillMaxWidth()) {
-                            Text("Voltar ao mapa")
+                    item(key = "finish") {
+                        Column {
+                            Button(
+                                onClick = {
+                                    viewModel.recordEnglishSelfScores(scores.toMap())
+                                    viewModel.completeEnglishNode(lesson.id)
+                                    finished = true
+                                },
+                                enabled = scores.size == lesson.words.size && !finished,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(52.dp),
+                                shape = RoundedCornerShape(8.dp),
+                            ) {
+                                Text(
+                                    if (finished) "Aula concluída" else "Concluir aula",
+                                    fontSize = 14.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                )
+                            }
+                            if (finished) {
+                                Spacer(Modifier.height(8.dp))
+                                OutlinedButton(
+                                    onClick = onBack,
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(52.dp),
+                                    shape = RoundedCornerShape(8.dp),
+                                ) {
+                                    Text("Voltar ao mapa")
+                                }
+                            }
+                            Spacer(Modifier.height(20.dp))
+                            Text(
+                                "Fontes",
+                                fontSize = 14.sp,
+                                lineHeight = 20.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.text,
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            lesson.sources.forEach { source ->
+                                Text(
+                                    "• $source",
+                                    fontSize = 12.sp,
+                                    lineHeight = 16.sp,
+                                    color = palette.textVariant,
+                                )
+                            }
                         }
                     }
-                    Spacer(Modifier.height(16.dp))
-                    Text(
-                        "Fontes",
-                        style = MaterialTheme.typography.titleSmall,
-                        color = MaterialTheme.colorScheme.onBackground,
-                    )
-                    lesson.sources.forEach { source ->
+                }
+            }
+        }
+
+        // Fixed Continuar footer, above the floating glass navigation bar.
+        if (lesson != null) {
+            Box(
+                modifier = Modifier
+                    .align(Alignment.BottomCenter)
+                    .fillMaxWidth()
+                    .padding(
+                        start = 16.dp,
+                        end = 16.dp,
+                        bottom = GlassBarBottomPadding - 16.dp,
+                    ),
+            ) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(52.dp)
+                        .clip(RoundedCornerShape(8.dp))
+                        .background(palette.primary)
+                        .clickable {
+                            // objective? + words title + word cards ->
+                            // explanation item.
+                            val explanationIndex =
+                                (if (lesson.goal.isNotBlank()) 1 else 0) +
+                                    1 + lesson.words.size
+                            scope.launch {
+                                listState.animateScrollToItem(explanationIndex)
+                            }
+                        },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(
-                            "• $source",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            "Continuar",
+                            fontSize = 14.sp,
+                            lineHeight = 20.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.onPrimary,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                        Spacer(Modifier.width(8.dp))
+                        Icon(
+                            Icons.AutoMirrored.Rounded.ArrowForward,
+                            contentDescription = null,
+                            tint = palette.onPrimary,
+                            modifier = Modifier.size(20.dp),
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+/**
+ * One word card exactly as in the Stitch reference: word, pronunciation,
+ * translation, mouth tip box, example sentence with a small audio button
+ * beside it, speech feedback banner and the Ouvir / 0.5x / Falar row.
+ */
+@Composable
+private fun LessonWordCard(
+    word: EnglishWord,
+    audio: EnglishAudioPlayer,
+    palette: LessonPalette,
+) {
+    val speak = rememberSpeakCheck(word.en)
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(12.dp))
+            .background(
+                Brush.verticalGradient(listOf(palette.cardTop, palette.cardBottom)),
+            )
+            .border(1.dp, palette.cardBorder, RoundedCornerShape(12.dp))
+            .padding(20.dp),
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(
+                    word.en,
+                    fontSize = 32.sp,
+                    lineHeight = 40.sp,
+                    fontWeight = FontWeight.Bold,
+                    letterSpacing = (-0.64).sp,
+                    color = palette.text,
+                )
+                PronunciationText(
+                    word.pronunciation,
+                    palette.primary,
+                    fontSize = 16.sp,
+                )
+                Text(
+                    word.translation,
+                    fontSize = 14.sp,
+                    lineHeight = 20.sp,
+                    color = palette.textVariant,
+                    modifier = Modifier.padding(top = 2.dp),
+                )
+            }
+
+            if (word.mouthTip.isNotBlank()) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(8.dp))
+                        .background(palette.tipBackground)
+                        .border(
+                            1.dp,
+                            palette.cardBorder.copy(alpha = 0.7f),
+                            RoundedCornerShape(8.dp),
+                        )
+                        .padding(horizontal = 12.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Icon(
+                        Icons.Rounded.RecordVoiceOver,
+                        contentDescription = null,
+                        tint = palette.primary,
+                        modifier = Modifier.size(18.dp),
+                    )
+                    Spacer(Modifier.width(10.dp))
+                    Text(
+                        word.mouthTip,
+                        fontSize = 12.sp,
+                        lineHeight = 16.sp,
+                        color = palette.textVariant,
+                    )
+                }
+            }
+
+            // Example sentence inside the card, small audio button beside it.
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Box(
+                    modifier = Modifier
+                        .width(2.dp)
+                        .height(64.dp)
+                        .background(palette.primary.copy(alpha = 0.4f)),
+                )
+                Spacer(Modifier.width(12.dp))
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(4.dp),
+                ) {
+                    Text(
+                        "“${word.example}”",
+                        fontSize = 16.sp,
+                        lineHeight = 24.sp,
+                        fontStyle = FontStyle.Italic,
+                        color = palette.text,
+                    )
+                    PronunciationText(
+                        word.examplePronunciation,
+                        palette.primary.copy(alpha = 0.9f),
+                        fontSize = 12.sp,
+                    )
+                    Text(
+                        word.exampleTranslation,
+                        fontSize = 12.sp,
+                        lineHeight = 16.sp,
+                        color = palette.textVariant,
+                    )
+                }
+                Spacer(Modifier.width(12.dp))
+                Box(
+                    modifier = Modifier
+                        .size(36.dp)
+                        .clip(CircleShape)
+                        .background(palette.primary.copy(alpha = 0.15f))
+                        .border(
+                            1.dp,
+                            palette.primary.copy(alpha = 0.30f),
+                            CircleShape,
+                        )
+                        .clickable { audio.play(word.exampleAudio, slow = false) },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Icon(
+                        Icons.Rounded.VolumeUp,
+                        contentDescription = "Ouvir frase de exemplo",
+                        tint = palette.primary,
+                        modifier = Modifier.size(18.dp),
+                    )
+                }
+            }
+
+            // Speech feedback banner, as in the reference.
+            val status = speak.status
+            if (status != null) {
+                val bannerColor = when {
+                    speak.correct -> palette.secondary
+                    speak.listening -> palette.primary
+                    else -> palette.tertiary
+                }
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(8.dp))
+                        .background(bannerColor.copy(alpha = 0.10f))
+                        .border(
+                            1.dp,
+                            bannerColor.copy(alpha = 0.30f),
+                            RoundedCornerShape(8.dp),
+                        )
+                        .padding(horizontal = 14.dp, vertical = 10.dp),
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            when {
+                                speak.correct -> Icons.Rounded.CheckCircle
+                                speak.listening -> Icons.Rounded.Mic
+                                else -> Icons.Rounded.Info
+                            },
+                            contentDescription = null,
+                            tint = bannerColor,
+                            modifier = Modifier.size(20.dp),
+                        )
+                        Spacer(Modifier.width(10.dp))
+                        Text(
+                            status,
+                            fontSize = if (speak.correct) 14.sp else 12.sp,
+                            lineHeight = if (speak.correct) 20.sp else 16.sp,
+                            fontWeight = if (speak.correct) {
+                                FontWeight.SemiBold
+                            } else {
+                                FontWeight.Normal
+                            },
+                            color = bannerColor,
+                        )
+                    }
+                    if (!speak.correct && !speak.listening) {
+                        Spacer(Modifier.height(8.dp))
+                        Box(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(6.dp))
+                                .background(palette.tertiary.copy(alpha = 0.15f))
+                                .border(
+                                    1.dp,
+                                    palette.tertiary.copy(alpha = 0.40f),
+                                    RoundedCornerShape(6.dp),
+                                )
+                                .clickable { audio.play(word.audio, slow = true) }
+                                .padding(horizontal = 10.dp, vertical = 4.dp),
+                        ) {
+                            Text(
+                                "Ouvir devagar",
+                                fontSize = 11.sp,
+                                lineHeight = 14.sp,
+                                fontWeight = FontWeight.Medium,
+                                color = palette.tertiary,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                    }
+                }
+            }
+
+            // Ouvir / 0.5x / Falar action row.
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 4.dp),
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                Box(
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(48.dp)
+                        .clip(RoundedCornerShape(8.dp))
+                        .background(palette.primary)
+                        .clickable { audio.play(word.audio, slow = false) },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            Icons.Rounded.VolumeUp,
+                            contentDescription = null,
+                            tint = palette.onPrimary,
+                            modifier = Modifier.size(20.dp),
+                        )
+                        Spacer(Modifier.width(6.dp))
+                        Text(
+                            "Ouvir",
+                            fontSize = 14.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.onPrimary,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                    }
+                }
+                Box(
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(48.dp)
+                        .clip(RoundedCornerShape(8.dp))
+                        .border(1.dp, palette.primary, RoundedCornerShape(8.dp))
+                        .clickable { audio.play(word.audio, slow = true) },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            Icons.Rounded.SlowMotionVideo,
+                            contentDescription = null,
+                            tint = palette.primary,
+                            modifier = Modifier.size(20.dp),
+                        )
+                        Spacer(Modifier.width(6.dp))
+                        Text(
+                            "0.5x",
+                            fontSize = 14.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.primary,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                    }
+                }
+                Box(
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(48.dp)
+                        .clip(RoundedCornerShape(8.dp))
+                        .background(palette.primaryContainer)
+                        .clickable(enabled = !speak.listening) { speak.start() },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            Icons.Rounded.Mic,
+                            contentDescription = null,
+                            tint = palette.onPrimaryContainer,
+                            modifier = Modifier.size(20.dp),
+                        )
+                        Spacer(Modifier.width(6.dp))
+                        Text(
+                            if (speak.listening) "Ouvindo…" else "Falar",
+                            fontSize = 14.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.onPrimaryContainer,
+                            maxLines = 1,
+                            softWrap = false,
                         )
                     }
                 }
