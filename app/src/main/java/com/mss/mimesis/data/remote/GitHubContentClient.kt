@@ -48,8 +48,16 @@ class GitHubContentClient(
         val urls = buildCandidateUrls(relativePath)
         var lastError: IOException? = null
         for (url in urls) {
+            // Cache-busting query on JSON: an edge-cached course.json hid
+            // newly published trail nodes even with no-cache headers.
+            val freshUrl = if (relativePath.endsWith(".json")) {
+                url + (if (url.contains('?')) "&" else "?") +
+                    "t=" + System.currentTimeMillis()
+            } else {
+                url
+            }
             val request = Request.Builder()
-                .url(url)
+                .url(freshUrl)
                 .header("Accept", "application/json, text/plain, */*")
                 // Content JSON must always be fresh: a stale edge-cached
                 // copy would hide newly published lessons from the trail.

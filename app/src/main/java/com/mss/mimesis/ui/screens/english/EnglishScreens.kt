@@ -172,34 +172,75 @@ private fun Modifier.keepVisibleAboveKeyboard(): Modifier {
  * fallback, like the rest of Mimesis content) and is cached on device.
  * Nothing of the course content is bundled in the APK.
  */
+/**
+ * Single shared copy of the English course for every English screen.
+ *
+ * Before this store each screen kept its own `remember` copy and fetched
+ * only once (`LaunchedEffect(Unit)`): with navigation state preserved, the
+ * trail kept showing the course as it was when first opened, so newly
+ * published nodes (e.g. the listening challenge added after each lesson)
+ * never appeared until the app was killed. Now every screen reads the same
+ * state and re-checks the server whenever it comes back to the foreground.
+ */
+private object EnglishCourseStore {
+    val course = kotlinx.coroutines.flow.MutableStateFlow(EnglishCourse())
+    private val json = Json { ignoreUnknownKeys = true }
+    private var loadedFromDisk = false
+    private var lastFetchMs = 0L
+    private var fetching = false
+
+    fun refresh(context: Context) {
+        val appContext = context.applicationContext
+        if (!loadedFromDisk) {
+            loadedFromDisk = true
+            runCatching {
+                val cached = java.io.File(appContext.filesDir, "english/course.json")
+                if (cached.exists()) {
+                    val parsed = json.decodeFromString<EnglishCourse>(cached.readText())
+                    if (parsed.levels.isNotEmpty()) course.value = parsed
+                }
+            }
+        }
+        val now = System.currentTimeMillis()
+        // Re-check on every return to an English screen, but do not hammer
+        // the server when several screens resume in the same second.
+        if (fetching || now - lastFetchMs < 10_000L) return
+        fetching = true
+        lastFetchMs = now
+        kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.IO).launch {
+            try {
+                val text = com.mss.mimesis.data.remote.GitHubContentClient()
+                    .fetchText("content/english/course.json")
+                val parsed = json.decodeFromString<EnglishCourse>(text)
+                if (parsed.levels.isNotEmpty()) {
+                    val cached = java.io.File(appContext.filesDir, "english/course.json")
+                    cached.parentFile?.mkdirs()
+                    cached.writeText(text)
+                    course.value = parsed
+                }
+            } catch (_: Exception) {
+                // Offline or server error: keep showing the cached course.
+            } finally {
+                fetching = false
+            }
+        }
+    }
+}
+
 @Composable
 fun rememberEnglishCourse(): EnglishCourse {
     val context = LocalContext.current
-    val json = remember { Json { ignoreUnknownKeys = true } }
-    var course by remember {
-        mutableStateOf(
-            runCatching {
-                val cached = java.io.File(context.filesDir, "english/course.json")
-                if (cached.exists()) {
-                    json.decodeFromString<EnglishCourse>(cached.readText())
-                } else {
-                    EnglishCourse()
-                }
-            }.getOrDefault(EnglishCourse()),
-        )
-    }
-    LaunchedEffect(Unit) {
-        runCatching {
-            val text = com.mss.mimesis.data.remote.GitHubContentClient()
-                .fetchText("content/english/course.json")
-            val parsed = json.decodeFromString<EnglishCourse>(text)
-            if (parsed.levels.isNotEmpty()) {
-                val cached = java.io.File(context.filesDir, "english/course.json")
-                cached.parentFile?.mkdirs()
-                cached.writeText(text)
-                course = parsed
+    val lifecycleOwner = LocalLifecycleOwner.current
+    val course by EnglishCourseStore.course.collectAsState()
+    DisposableEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME) {
+                EnglishCourseStore.refresh(context)
             }
         }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        EnglishCourseStore.refresh(context)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
     }
     return course
 }

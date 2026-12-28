@@ -1,3 +1,3 @@
-# Novidades da versão 0.1.70
+# Novidades da versão 0.1.71
 
-- **Cards do inglês atualizados**: ao concluir uma aula, desafio ou revisão e voltar à tela inicial do inglês, Palavras dominadas, nível e Revisão de hoje já mostram os valores novos, sem precisar fechar e reabrir o app.
+- **Trilha de inglês sempre atualizada**: o conteúdo do curso agora é compartilhado entre as telas e conferido no servidor ao voltar para a trilha, sem cache antigo escondendo blocos novos — o desafio de escuta de cada aula aparece na lista.
