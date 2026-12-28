@@ -40,6 +40,7 @@ import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Mic
+import androidx.compose.material.icons.rounded.Podcasts
 import androidx.compose.material.icons.rounded.MilitaryTech
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Refresh
@@ -557,6 +558,7 @@ private fun NodeCircle(
 ) {
     val (color, icon, size) = when (node.type) {
         "minigame" -> Triple(Purple, Icons.Rounded.SportsEsports, 56.dp)
+        "podcast" -> Triple(Color(0xFF0E9F8A), Icons.Rounded.Podcasts, 60.dp)
         "challenge" -> Triple(Gold, Icons.Rounded.EmojiEvents, 64.dp)
         else -> Triple(Blue, Icons.AutoMirrored.Rounded.MenuBook, 64.dp)
     }
@@ -691,6 +693,7 @@ fun EnglishLevelMapScreen(
                 ) {
                     LegendDot(Blue, "Aula")
                     LegendDot(Purple, "Minigame")
+                    LegendDot(Color(0xFF0E9F8A), "Podcast")
                     LegendDot(Gold, "Desafio")
                 }
                 Spacer(Modifier.height(10.dp))
@@ -1528,6 +1531,148 @@ fun EnglishPlacementScreen(
                     )
                 }
                 Spacer(Modifier.height(10.dp))
+            }
+        }
+    }
+}
+
+/**
+ * Listening podcast node (advanced levels). Structure is ready: episode
+ * audio, timed English transcript, end report (understood score, hardest
+ * words, optional full Portuguese text) stored for personalization.
+ * Real episodes arrive with the advanced levels.
+ */
+@Composable
+fun EnglishPodcastScreen(
+    levelNumber: Int,
+    nodeId: String,
+    viewModel: MainViewModel,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val course = rememberEnglishCourse()
+    val node = course.levels.firstOrNull { it.number == levelNumber }
+        ?.nodes?.firstOrNull { it.id == nodeId }
+    val podcast = node?.podcast
+    var understood by remember { mutableIntStateOf(-1) }
+    var hardest by remember { mutableStateOf("") }
+    var sawTranslation by remember { mutableStateOf(false) }
+
+    LazyColumn(
+        modifier = modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background),
+        contentPadding = PaddingValues(
+            start = 20.dp, end = 20.dp, top = 8.dp, bottom = GlassBarBottomPadding,
+        ),
+        verticalArrangement = Arrangement.spacedBy(14.dp),
+    ) {
+        item(key = "header") {
+            EnglishHeader(node?.title ?: "Podcast", "Listening · Nível $levelNumber", onBack)
+        }
+        if (podcast == null || podcast.audioUrl.isBlank()) {
+            item(key = "soon") {
+                Text(
+                    "Os podcasts de listening chegam nos níveis mais avançados, " +
+                        "só com palavras que você já sabe.",
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        } else {
+            item(key = "transcript") {
+                Text(
+                    podcast.transcript.joinToString(" ") { it.word },
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onBackground,
+                )
+            }
+            item(key = "report") {
+                Column {
+                    Text(
+                        "Quanto você entendeu?",
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.onBackground,
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    ) {
+                        (0..5).forEach { score ->
+                            val selected = understood == score
+                            Box(
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .height(44.dp)
+                                    .clip(RoundedCornerShape(12.dp))
+                                    .background(
+                                        if (selected) {
+                                            Color(0xFF0E9F8A)
+                                        } else {
+                                            MentorIaThemeDefaults.extended.cardBorder
+                                                .copy(alpha = 0.35f)
+                                        },
+                                    )
+                                    .clickable { understood = score },
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                Text(
+                                    score.toString(),
+                                    color = if (selected) {
+                                        Color.White
+                                    } else {
+                                        MaterialTheme.colorScheme.onBackground
+                                    },
+                                    fontWeight = FontWeight.Bold,
+                                )
+                            }
+                        }
+                    }
+                    Spacer(Modifier.height(14.dp))
+                    OutlinedTextField(
+                        value = hardest,
+                        onValueChange = { hardest = it },
+                        modifier = Modifier.fillMaxWidth(),
+                        label = { Text("Palavras mais difíceis") },
+                        placeholder = { Text("Separe por vírgula") },
+                    )
+                    Spacer(Modifier.height(14.dp))
+                    if (!sawTranslation) {
+                        OutlinedButton(
+                            onClick = { sawTranslation = true },
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Text("Ver o texto em português")
+                        }
+                    } else {
+                        Text(
+                            podcast.translationPt,
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                    Spacer(Modifier.height(14.dp))
+                    Button(
+                        onClick = {
+                            viewModel.recordEnglishPodcastReport(
+                                com.mentoria.app.data.model.EnglishPodcastReport(
+                                    nodeId = nodeId,
+                                    understoodScore = understood,
+                                    hardestWords = hardest.split(",")
+                                        .map { it.trim() }.filter { it.isNotEmpty() },
+                                    sawTranslation = sawTranslation,
+                                    reportedAtMillis = System.currentTimeMillis(),
+                                ),
+                            )
+                            onBack()
+                        },
+                        enabled = understood >= 0,
+                        modifier = Modifier.fillMaxWidth(),
+                    ) {
+                        Text("Concluir podcast")
+                    }
+                }
             }
         }
     }

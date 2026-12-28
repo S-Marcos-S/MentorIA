@@ -300,6 +300,21 @@ class ProgressStore(
         )
     }
 
+    suspend fun recordEnglishPodcastReport(
+        report: com.mentoria.app.data.model.EnglishPodcastReport,
+    ) = update { current ->
+        current.copy(
+            english = current.english.copy(
+                podcastReports = current.english.podcastReports + (report.nodeId to report),
+                completedNodeIds = if (report.nodeId in current.english.completedNodeIds) {
+                    current.english.completedNodeIds
+                } else {
+                    current.english.completedNodeIds + report.nodeId
+                },
+            ),
+        )
+    }
+
     suspend fun recordEnglishPlacement(level: Int, score: Int) = update { current ->
         current.copy(
             english = current.english.copy(

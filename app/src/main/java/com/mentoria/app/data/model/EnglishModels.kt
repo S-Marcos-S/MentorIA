@@ -35,10 +35,43 @@ data class EnglishLevel(
 @Serializable
 data class EnglishNode(
     val id: String,
-    /** lesson | minigame | challenge */
+    /** lesson | minigame | challenge | podcast */
     val type: String,
     val title: String,
     val image: String? = null,
+    /** Podcast nodes (advanced levels): human-voice listening episode. */
+    val podcast: EnglishPodcast? = null,
+)
+
+/**
+ * Listening podcast episode: only words the student already knows, English
+ * transcript with per-word timing for real-time highlighting, and the full
+ * Portuguese text behind an option at the end.
+ */
+@Serializable
+data class EnglishPodcast(
+    val audioUrl: String = "",
+    val durationSeconds: Int = 0,
+    val transcript: List<EnglishTranscriptWord> = emptyList(),
+    val translationPt: String = "",
+)
+
+@Serializable
+data class EnglishTranscriptWord(
+    val word: String,
+    val startMillis: Long,
+    val endMillis: Long,
+)
+
+/** Student's end-of-podcast report, stored for personalization. */
+@Serializable
+data class EnglishPodcastReport(
+    val nodeId: String,
+    /** How much the student understood, 0..5. */
+    val understoodScore: Int = -1,
+    val hardestWords: List<String> = emptyList(),
+    val sawTranslation: Boolean = false,
+    val reportedAtMillis: Long = 0L,
 )
 
 @Serializable
@@ -88,6 +121,7 @@ data class EnglishProgress(
     /** Placement test result (suggested starting level); -1 = not taken. */
     val placementLevel: Int = -1,
     val placementScore: Int = -1,
+    val podcastReports: Map<String, EnglishPodcastReport> = emptyMap(),
 )
 
 /**
