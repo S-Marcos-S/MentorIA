@@ -38377,6 +38377,892 @@
           ]
         }
       ]
+    },
+    {
+      "number": 3,
+      "bandId": "iniciantes",
+      "title": "Pessoas, planos e passado",
+      "cefr": "Pré-A1",
+      "nodes": [
+        {
+          "id": "eng-l3-a1",
+          "type": "lesson",
+          "title": "Aula 1 · Como as pessoas são"
+        },
+        {
+          "id": "eng-l3-a1-escrita",
+          "type": "dictation",
+          "title": "Desafio · Como as pessoas são",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "My family has very different people. My grandfather is serious, polite, and very smart. My cousin Pedro is funny and friendly, and every neighbor likes Pedro. My sister is never lazy; she wakes up early and studies every day. Good friends are very important, not rich or famous people. In our neighborhood, people help poor families at the church on Sunday.",
+            "transcriptWords": [],
+            "translationPt": "Minha família tem pessoas muito diferentes. Meu avô é sério, educado e muito inteligente. Meu primo Pedro é engraçado e simpático, e todo vizinho gosta do Pedro. Minha irmã nunca é preguiçosa; ela acorda cedo e estuda todos os dias. Bons amigos são muito importantes, não pessoas ricas ou famosas. No nosso bairro, as pessoas ajudam famílias pobres na igreja no domingo."
+          }
+        },
+        {
+          "id": "eng-l3-a2",
+          "type": "lesson",
+          "title": "Aula 2 · Sentimentos e saúde"
+        },
+        {
+          "id": "eng-l3-a2-escrita",
+          "type": "dictation",
+          "title": "Desafio · Sentimentos e saúde",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "How do you feel today? I feel healthy and very excited because my vacation starts tomorrow. My brother feels sick and weak, and he is staying at home. Our mother is worried, and she makes hot vegetable soup for lunch. Don't be angry or afraid when you have a small problem. When my grandfather is ill, we go to the hospital near downtown.",
+            "transcriptWords": [],
+            "translationPt": "Como você se sente hoje? Eu me sinto saudável e muito animado porque minhas férias começam amanhã. Meu irmão se sente doente e fraco, e está ficando em casa. Nossa mãe está preocupada, e ela faz sopa quente de legumes para o almoço. Não fique bravo nem com medo quando tiver um pequeno problema. Quando meu avô fica doente, nós vamos ao hospital perto do centro."
+          }
+        },
+        {
+          "id": "eng-l3-a3",
+          "type": "lesson",
+          "title": "Aula 3 · Trabalho"
+        },
+        {
+          "id": "eng-l3-a3-escrita",
+          "type": "dictation",
+          "title": "Desafio · Trabalho",
+          "dictation": {
+            "audio": "",
+            "durationSeconds": 0,
+            "transcript": "People in my family have very different jobs. My mother is a doctor, and my aunt is a nurse at the same hospital. My father is a bus driver, and he always arrives early. My brother works in a modern office for a big company downtown. His manager is very smart, and his boss is polite to every worker. My grandfather is a farmer in a quiet village, and he sells healthy fruit at the market.",
+            "transcriptWords": [],
+            "translationPt": "As pessoas na minha família têm empregos muito diferentes. Minha mãe é médica, e minha tia é enfermeira no mesmo hospital. Meu pai é motorista de ônibus, e ele sempre chega cedo. Meu irmão trabalha em um escritório moderno para uma grande empresa no centro. O gerente dele é muito inteligente, e o chefe dele é educado com todo funcionário. Meu avô é agricultor em uma vila tranquila, e ele vende frutas saudáveis no mercado."
+          }
+        },
+        {
+          "id": "eng-l3-m1",
+          "type": "minigame",
+          "title": "Minigame · Ouça e escolha"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "eng-l3-a1",
+          "title": "Como as pessoas são",
+          "goal": "Descrever a personalidade e características de pessoas usando o verbo be, very e adjetivos essenciais.",
+          "words": [
+            {
+              "id": "eng-l3-a1-friendly",
+              "en": "friendly",
+              "pronunciation": "F[r]ÊND-li",
+              "translation": "amigável / simpático(a)",
+              "example": "Our new neighbor is very friendly.",
+              "examplePronunciation": "ÁU-e[r] niú NÊI-bo[r] íz VÉ-[r]i F[r]ÊND-li.",
+              "exampleTranslation": "Nosso vizinho novo é muito simpático.",
+              "mouthTip": "R suave logo após o f; mesmo terminando em -ly, friendly é adjetivo.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a1-funny",
+              "en": "funny",
+              "pronunciation": "FÂ-ni",
+              "translation": "engraçado(a)",
+              "example": "My uncle is very funny.",
+              "examplePronunciation": "mái ÂN-kâ[l] íz VÉ-[r]i FÂ-ni.",
+              "exampleTranslation": "Meu tio é muito engraçado.",
+              "mouthTip": "Força na primeira sílaba (FÂ-ni) com â curto.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a1-serious",
+              "en": "serious",
+              "pronunciation": "SÍ-[r]i-âs",
+              "translation": "sério(a)",
+              "example": "That man is serious at work, but kind at home.",
+              "examplePronunciation": "[d]ét mén íz SÍ-[r]i-âs ét uê[r]k, bât káind ét rôum.",
+              "exampleTranslation": "Aquele homem é sério no trabalho, mas gentil em casa.",
+              "mouthTip": "Força em SÍ, r suave no meio e s final audível.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a1-smart",
+              "en": "smart",
+              "pronunciation": "smá[r]t",
+              "translation": "inteligente / esperto(a)",
+              "example": "Her daughter is a very smart student.",
+              "examplePronunciation": "rê[r] DÓ-te[r] íz â VÉ-[r]i smá[r]t STIÚ-dânt.",
+              "exampleTranslation": "A filha dela é uma estudante muito inteligente.",
+              "mouthTip": "Comece direto no s (sem is-márt) e enrole o r antes do t.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a1-polite",
+              "en": "polite",
+              "pronunciation": "pâ-LÁIT",
+              "translation": "educado(a)",
+              "example": "The waiter at this restaurant is always polite.",
+              "examplePronunciation": "[d]â UÊI-te[r] ét [d]ís RÉS-t[r]ânt íz Ó[l]-uêiz pâ-LÁIT.",
+              "exampleTranslation": "O garçom deste restaurante é sempre educado.",
+              "mouthTip": "Força na segunda sílaba (LÁIT) e t final leve.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a1-lazy",
+              "en": "lazy",
+              "pronunciation": "LÊI-zi",
+              "translation": "preguiçoso(a)",
+              "example": "My cat is lazy on Sunday morning.",
+              "examplePronunciation": "mái két íz LÊI-zi ón SÂN-dêi MÓ[r]-nin.",
+              "exampleTranslation": "Meu gato fica preguiçoso no domingo de manhã.",
+              "mouthTip": "Vibre bem o z na segunda sílaba (LÊI-zi).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a1-rich",
+              "en": "rich",
+              "pronunciation": "[r]ítch",
+              "translation": "rico(a)",
+              "example": "That famous family is very rich.",
+              "examplePronunciation": "[d]ét FÊI-mâs FÉ-mâ-li íz VÉ-[r]i [r]ítch.",
+              "exampleTranslation": "Aquela família famosa é muito rica.",
+              "mouthTip": "R inicial enrolado e ch final firme como tch.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a1-poor",
+              "en": "poor",
+              "pronunciation": "pú[r]",
+              "translation": "pobre",
+              "example": "He helps poor people in his neighborhood.",
+              "examplePronunciation": "rí ré[l]ps pú[r] PÍ-pâ[l] in ríz NÊI-be[r]-rud.",
+              "exampleTranslation": "Ele ajuda pessoas pobres no bairro dele.",
+              "mouthTip": "R final suave sem raspar a garganta (pú[r]).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a1-famous",
+              "en": "famous",
+              "pronunciation": "FÊI-mâs",
+              "translation": "famoso(a)",
+              "example": "That museum is famous in the world.",
+              "examplePronunciation": "[d]ét miu-ZÍ-âm íz FÊI-mâs in [d]â uê[r][l]d.",
+              "exampleTranslation": "Aquele museu é famoso no mundo.",
+              "mouthTip": "Força na primeira sílaba (FÊI) e s final audível.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a1-important",
+              "en": "important",
+              "pronunciation": "im-PÓ[r]-tânt",
+              "translation": "importante",
+              "example": "I have an important appointment at noon.",
+              "examplePronunciation": "ái rév én im-PÓ[r]-tânt â-PÓINT-mânt ét nún.",
+              "exampleTranslation": "Eu tenho um compromisso importante ao meio-dia.",
+              "mouthTip": "Força na sílaba do meio (PÓ[r]) e t final claro.",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Descrever pessoas com be + very + adjetivo",
+            "intro": "Para dizer como alguém é, ligamos o sujeito ao adjetivo com am, is ou are. Colocamos very logo antes do adjetivo para dar intensidade — e lembrando: adjetivos em inglês nunca variam em gênero nem plural.",
+            "rows": [
+              {
+                "en": "She is very smart and polite.",
+                "pronunciation": "xi íz VÉ-[r]i smá[r]t énd pâ-LÁIT.",
+                "translation": "Ela é muito inteligente e educada.",
+                "audio": ""
+              },
+              {
+                "en": "He is a funny friend.",
+                "pronunciation": "rí íz â FÂ-ni f[r]ênd.",
+                "translation": "Ele é um amigo engraçado. (a/an + adjetivo + substantivo)",
+                "audio": ""
+              },
+              {
+                "en": "My neighbors are very friendly.",
+                "pronunciation": "mái NÊI-bo[r]z á[r] VÉ-[r]i F[r]ÊND-li.",
+                "translation": "Meus vizinhos são muito simpáticos. (sem -s em friendly)",
+                "audio": ""
+              },
+              {
+                "en": "This is an important day.",
+                "pronunciation": "[d]ís íz én im-PÓ[r]-tânt dêi.",
+                "translation": "Este é um dia importante. (an antes de som de vogal)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não use plural no adjetivo nem esqueça a/an antes de um substantivo singular: diga He is a smart man e They are polite, nunca ~~He is smart man~~ nem ~~They are polites~~.",
+            "example": {
+              "en": "Our teacher is serious at school, but very friendly and funny.",
+              "pronunciation": "ÁU-e[r] TÍ-tche[r] íz SÍ-[r]i-âs ét skú[l], bât VÉ-[r]i F[r]ÊND-li énd FÂ-ni.",
+              "translation": "Nossa professora é séria na escola, mas muito simpática e engraçada.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Use a ou an corretamente",
+              "sentence": "She has ___ important reservation tonight.",
+              "pronunciation": "xi réz ___ im-PÓ[r]-tânt [r]é-ze[r]-VÊI-xân tu-NÁIT.",
+              "translation": "Ela tem uma reserva importante hoje à noite.",
+              "options": [
+                "a",
+                "an",
+                "the"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Important começa com som de vogal (i), então usamos an.",
+              "feedbackWrong": "Antes de uma palavra com som de vogal no singular não específico (important), usamos an."
+            },
+            {
+              "title": "Posição de very",
+              "sentence": "My cousins are ___.",
+              "pronunciation": "mái KÂ-zânz á[r] ___.",
+              "translation": "Meus primos são muito simpáticos.",
+              "options": [
+                "very friendly",
+                "friendly very",
+                "very friendlies"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Very vem sempre antes do adjetivo, e friendly nunca vai para o plural.",
+              "feedbackWrong": "Colocamos very antes do adjetivo e nunca acrescentamos plural ao adjetivo: very friendly."
+            },
+            {
+              "title": "Escolha o oposto",
+              "sentence": "My sister is serious, but my brother is very ___.",
+              "pronunciation": "mái SÍS-te[r] íz SÍ-[r]i-âs, bât mái B[r]Â-[d]e[r] íz VÉ-[r]i ___.",
+              "translation": "Minha irmã é séria, mas meu irmão é muito engraçado.",
+              "options": [
+                "poor",
+                "lazy",
+                "funny"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Funny (engraçado) contrasta diretamente com serious (sério).",
+              "feedbackWrong": "O contraste natural para serious (sério) é funny (engraçado)."
+            },
+            {
+              "title": "Escolha o adjetivo certo",
+              "sentence": "He always says please and thank you. He is very ___.",
+              "pronunciation": "rí Ó[l]-uêiz séz p[l]íz énd [f]ênk iú. rí íz VÉ-[r]i ___.",
+              "translation": "Ele sempre diz por favor e obrigado. Ele é muito educado.",
+              "options": [
+                "lazy",
+                "polite",
+                "famous"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Quem trata os outros com gentileza e respeito é polite (educado).",
+              "feedbackWrong": "Educado em inglês é polite."
+            }
+          ],
+          "dialogue": {
+            "title": "Falando dos novos vizinhos",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Do you know our new neighbors in apartment five?",
+                "pronunciation": "du iú nôu ÁU-e[r] niú NÊI-bo[r]z in â-PÁ[r]T-mânt fáiv?",
+                "translation": "Você conhece nossos vizinhos novos no apartamento cinco?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes! They are very friendly and polite.",
+                "pronunciation": "iés! [d]êi á[r] VÉ-[r]i F[r]ÊND-li énd pâ-LÁIT.",
+                "translation": "Sim! Eles são muito simpáticos e educados.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Is the man serious? He never talks in the elevator.",
+                "pronunciation": "íz [d]â mén SÍ-[r]i-âs? rí NÉ-ve[r] tóks in [d]i É-[l]â-vêi-te[r].",
+                "translation": "O homem é sério? Ele nunca conversa no elevador.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "He is quiet in the morning, but he is very funny and smart! His wife is a famous teacher.",
+                "pronunciation": "rí íz KUÁI-ât in [d]â MÓ[r]-nin, bât rí íz VÉ-[r]i FÂ-ni énd smá[r]t! ríz uáif íz â FÊI-mâs TÍ-tche[r].",
+                "translation": "Ele fica quieto de manhã, mas é muito engraçado e inteligente! A esposa dele é uma professora famosa.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Great! Friendly neighbors are very important in a building.",
+                "pronunciation": "g[r]êit! F[r]ÊND-li NÊI-bo[r]z á[r] VÉ-[r]i im-PÓ[r]-tânt in â BÍ[l]-din.",
+                "translation": "Ótimo! Vizinhos simpáticos são muito importantes em um prédio.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora descreve a personalidade de pessoas com be, very e adjetivos essenciais. Desafio: diga em voz alta 3 frases descrevendo amigos ou familiares usando friendly, funny, smart ou polite.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e adjetivos de personalidade",
+            "Oxford Learner's Dictionaries — verbetes A1/A2 de descrição pessoal",
+            "Conselho da Europa — CEFR Companion Volume, descritores Pré-A1/A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de adjetivos e intensificadores)"
+          ]
+        },
+        {
+          "id": "eng-l3-a2",
+          "title": "Sentimentos e saúde",
+          "goal": "Perguntar como alguém está se sentindo (How do you feel?) e expressar emoções e estados de saúde com feel + adjetivo.",
+          "words": [
+            {
+              "id": "eng-l3-a2-angry",
+              "en": "angry",
+              "pronunciation": "ÉN-g[r]i",
+              "translation": "bravo(a) / com raiva",
+              "example": "Why is that customer angry?",
+              "examplePronunciation": "uái íz [d]ét KÂS-tâ-me[r] ÉN-g[r]i?",
+              "exampleTranslation": "Por que aquele cliente está bravo?",
+              "mouthTip": "Boca aberta em ÉN e r suave sem vibrar.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a2-afraid",
+              "en": "afraid",
+              "pronunciation": "â-F[r]ÊID",
+              "translation": "com medo / assustado(a)",
+              "example": "The child is afraid of the big dog.",
+              "examplePronunciation": "[d]â tchái[l]d íz â-F[r]ÊID âv [d]â bíg dóg.",
+              "exampleTranslation": "A criança está com medo do cachorro grande.",
+              "mouthTip": "Força na segunda sílaba (F[r]ÊID) e d final leve; usamos afraid of.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a2-sick",
+              "en": "sick",
+              "pronunciation": "sík",
+              "translation": "doente (padrão US)",
+              "example": "I feel sick today, and I am staying at home.",
+              "examplePronunciation": "ái fí[l] sík tu-DÊI, énd ái êm STÊI-in ét rôum.",
+              "exampleTranslation": "Eu me sinto doente hoje, e estou ficando em casa.",
+              "mouthTip": "I curto e k final claro (sík); termo mais comum no inglês americano para doente.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a2-ill",
+              "en": "ill",
+              "pronunciation": "í[l]",
+              "translation": "doente / enfermo(a)",
+              "example": "My grandfather is ill at the hospital.",
+              "examplePronunciation": "mái GRÉND-fá-[d]e[r] íz í[l] ét [d]â RÓS-pi-tâ[l].",
+              "exampleTranslation": "Meu avô está doente no hospital.",
+              "mouthTip": "I curto seguido de l escuro (í[l]); muito usado em textos formais e no inglês britânico.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a2-healthy",
+              "en": "healthy",
+              "pronunciation": "RÉ[l]-[f]i",
+              "translation": "saudável",
+              "example": "Fruit and vegetables are healthy food.",
+              "examplePronunciation": "f[r]út énd VÉDJ-tâ-bâ[l]z á[r] RÉ[l]-[f]i fúd.",
+              "exampleTranslation": "Frutas e legumes são comida saudável.",
+              "mouthTip": "Sopro no h inicial, l escuro e ponta da língua entre os dentes soprando no th surdo.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a2-weak",
+              "en": "weak",
+              "pronunciation": "uík",
+              "translation": "fraco(a)",
+              "example": "I feel weak when I don't eat breakfast.",
+              "examplePronunciation": "ái fí[l] uík uén ái dôunt ít B[r]ÉK-fâst.",
+              "exampleTranslation": "Eu me sinto fraco quando não tomo café da manhã.",
+              "mouthTip": "Lábios arredondados no w e i longo — pronuncia-se exatamente igual a week (semana).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a2-worried",
+              "en": "worried",
+              "pronunciation": "UÊ-[r]id",
+              "translation": "preocupado(a)",
+              "example": "My parents are worried because I am late.",
+              "examplePronunciation": "mái PÉ-[r]ânts á[r] UÊ-[r]id bi-KÓZ ái êm lêit.",
+              "exampleTranslation": "Meus pais estão preocupados porque estou atrasado.",
+              "mouthTip": "Lábios arredondados no w, som fechado UÊ e d final audível.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a2-excited",
+              "en": "excited",
+              "pronunciation": "ik-SÁI-tâd",
+              "translation": "animado(a) / empolgado(a)",
+              "example": "We are very excited for our vacation!",
+              "examplePronunciation": "uí á[r] VÉ-[r]i ik-SÁI-tâd fó[r] ÁU-e[r] vei-KÊI-xân!",
+              "exampleTranslation": "Nós estamos muito animados para as nossas férias!",
+              "mouthTip": "Força em SÁI, t suave no americano e d final audível; significa animado, empolgado.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a2-surprised",
+              "en": "surprised",
+              "pronunciation": "se[r]-P[r]ÁIZD",
+              "translation": "surpreso(a)",
+              "example": "She is surprised to see her cousin here.",
+              "examplePronunciation": "xi íz se[r]-P[r]ÁIZD tu sí rê[r] KÂ-zân rí[r].",
+              "exampleTranslation": "Ela está surpresa em ver o primo dela aqui.",
+              "mouthTip": "Força em P[r]ÁIZD, terminando com z vibrado + d audível (sem adicionar sílaba).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a2-feel",
+              "en": "feel",
+              "pronunciation": "fí[l]",
+              "translation": "sentir / sentir-se",
+              "example": "How do you feel today?",
+              "examplePronunciation": "ráu du iú fí[l] tu-DÊI?",
+              "exampleTranslation": "Como você se sente hoje?",
+              "mouthTip": "I longo seguido de l escuro no final (fí[l]).",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Expressar emoções e saúde: How do you feel? e feel + adjetivo",
+            "intro": "Em português dizemos \"eu me sinto cansado\" ou \"estou com medo\". Em inglês, feel vai direto antes do adjetivo (sem \"me\"!), e estados como medo e raiva usam be ou feel + adjetivo, nunca have.",
+            "rows": [
+              {
+                "en": "How do you feel today?",
+                "pronunciation": "ráu du iú fí[l] tu-DÊI?",
+                "translation": "Como você se sente hoje?",
+                "audio": ""
+              },
+              {
+                "en": "I feel healthy and excited!",
+                "pronunciation": "ái fí[l] RÉ[l]-[f]i énd ik-SÁI-tâd!",
+                "translation": "Eu me sinto saudável e animado!",
+                "audio": ""
+              },
+              {
+                "en": "She feels sick and weak.",
+                "pronunciation": "xi fí[l]z sík énd uík.",
+                "translation": "Ela se sente doente e fraca. (com she -> feels)",
+                "audio": ""
+              },
+              {
+                "en": "He is afraid of dogs.",
+                "pronunciation": "rí íz â-F[r]ÊID âv dógz.",
+                "translation": "Ele tem medo de cachorros. (be + afraid of)",
+                "audio": ""
+              }
+            ],
+            "caution": "Não traduza \"eu me sinto\" com me nem \"tenho medo\" com have: diga I feel tired e I am afraid, nunca ~~I feel me tired~~ nem ~~I have afraid~~.",
+            "example": {
+              "en": "How do you feel now? I feel healthy today, not sick or worried.",
+              "pronunciation": "ráu du iú fí[l] náu? ái fí[l] RÉ[l]-[f]i tu-DÊI, nót sík ó[r] UÊ-[r]id.",
+              "translation": "Como você se sente agora? Eu me sinto saudável hoje, não doente nem preocupado.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Uso correto de feel",
+              "sentence": "I ___ very excited for my birthday party!",
+              "pronunciation": "ái ___ VÉ-[r]i ik-SÁI-tâd fó[r] mái BÊ[r][f]-dêi PÁ[r]-ti!",
+              "translation": "Eu me sinto muito animado para a minha festa de aniversário!",
+              "options": [
+                "feel me",
+                "feel",
+                "have"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Em inglês feel dispensa o pronome reflexivo: I feel excited.",
+              "feedbackWrong": "Nunca dizemos feel me; usamos apenas I feel + adjetivo."
+            },
+            {
+              "title": "Dizer que está com medo",
+              "sentence": "The small boy ___ of that big dog.",
+              "pronunciation": "[d]â smó[l] bói ___ âv [d]ét bíg dóg.",
+              "translation": "O menino pequeno está com medo daquele cachorro grande.",
+              "options": [
+                "is afraid",
+                "has afraid",
+                "feels angry"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! Estar com medo em inglês usa be + afraid of.",
+              "feedbackWrong": "Em inglês medo usa o verbo be (is afraid of), nunca have/has."
+            },
+            {
+              "title": "Escolha o oposto de strong",
+              "sentence": "When she is sick, she feels very ___.",
+              "pronunciation": "uén xi íz sík, xi fí[l]z VÉ-[r]i ___.",
+              "translation": "Quando ela está doente, ela se sente muito fraca.",
+              "options": [
+                "healthy",
+                "excited",
+                "weak"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Weak significa fraco(a), o oposto de strong.",
+              "feedbackWrong": "Quem está doente costuma se sentir weak (fraco), e não healthy (saudável)."
+            },
+            {
+              "title": "Terceira pessoa com feel",
+              "sentence": "How ___ your mother feel today?",
+              "pronunciation": "ráu ___ ió[r] MÂ-[d]e[r] fí[l] tu-DÊI?",
+              "translation": "Como a sua mãe se sente hoje?",
+              "options": [
+                "do",
+                "does",
+                "is"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Feel é verbo de ação no presente simples e your mother equivale a she, então usamos does.",
+              "feedbackWrong": "Com she (your mother) e o verbo feel, a pergunta no presente simples usa does."
+            }
+          ],
+          "dialogue": {
+            "title": "Cuidando de um amigo doente",
+            "audio": "",
+            "lines": [
+              {
+                "en": "Hi, Lucas! You aren't at work today. How do you feel?",
+                "pronunciation": "rái, LÚ-kas! iú á[r]nt ét uê[r]k tu-DÊI. ráu du iú fí[l]?",
+                "translation": "Oi, Lucas! Você não está no trabalho hoje. Como você se sente?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "I feel sick and a little weak today. I am resting in bed.",
+                "pronunciation": "ái fí[l] sík énd â LÍ-tâ[l] uík tu-DÊI. ái êm RÉS-tin in béd.",
+                "translation": "Eu me sinto doente e um pouco fraco hoje. Estou descansando na cama.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "I am sorry! Are you worried? Can I bring you hot soup from the market?",
+                "pronunciation": "ái êm SÓ-[r]i! á[r] iú UÊ-[r]id? kén ái b[r]íng iú rót súp f[r]âm [d]â MÁ[r]-kât?",
+                "translation": "Sinto muito! Você está preocupado? Posso levar sopa quente do mercado para você?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Thank you! I am surprised and very happy! Hot soup is healthy.",
+                "pronunciation": "[f]ênk iú! ái êm se[r]-P[r]ÁIZD énd VÉ-[r]i RÉ-pi! rót súp íz RÉ[l]-[f]i.",
+                "translation": "Obrigado! Fico surpreso e muito feliz! Sopa quente é saudável.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "Don't feel worried! I can also go to the pharmacy near your apartment.",
+                "pronunciation": "dôunt fí[l] UÊ-[r]id! ái kén Ó[l]-sôu gôu tu [d]â FÁ[r]-mâ-si ní[r] ió[r] â-PÁ[r]T-mânt.",
+                "translation": "Não fique preocupado! Eu também posso ir à farmácia perto do seu apartamento.",
+                "audio": "",
+                "side": "left"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora fala de sentimentos e saúde com How do you feel? e feel + adjetivo. Desafio: diga em voz alta como você se sente hoje e duas coisas que fazem você se sentir excited ou healthy.",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e sick (US) vs ill (UK)",
+            "Oxford Learner's Dictionaries — verbetes de emoções e falso cognato excited",
+            "Conselho da Europa — CEFR Companion Volume, descritores Pré-A1/A1",
+            "Raymond Murphy — Essential Grammar in Use (unidades de feel/be + adjetivo)"
+          ]
+        },
+        {
+          "id": "eng-l3-a3",
+          "title": "Trabalho",
+          "goal": "Falar de profissões e locais de trabalho usando sempre o artigo a ou an antes de profissões no singular.",
+          "words": [
+            {
+              "id": "eng-l3-a3-job",
+              "en": "job",
+              "pronunciation": "djób",
+              "translation": "emprego / trabalho (ocupação)",
+              "example": "She has a new job downtown.",
+              "examplePronunciation": "xi réz â niú djób dáun-TÁUN.",
+              "exampleTranslation": "Ela tem um emprego novo no centro.",
+              "mouthTip": "Comece com dj firme e feche os lábios no b final (djób).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a3-office",
+              "en": "office",
+              "pronunciation": "Ó-fis",
+              "translation": "escritório",
+              "example": "My office is on the third floor.",
+              "examplePronunciation": "mái Ó-fis íz ón [d]â [f]ê[r]d f[l]ó[r].",
+              "exampleTranslation": "Meu escritório fica no terceiro andar.",
+              "mouthTip": "Força na primeira sílaba (Ó-fis) e s final audível.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a3-company",
+              "en": "company",
+              "pronunciation": "KÂM-pâ-ni",
+              "translation": "empresa",
+              "example": "He works for a big modern company.",
+              "examplePronunciation": "rí uê[r]ks fó[r] â bíg MÁ-de[r]n KÂM-pâ-ni.",
+              "exampleTranslation": "Ele trabalha para uma empresa grande e moderna.",
+              "mouthTip": "O o tem som curto de â (KÂM-pâ-ni).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a3-manager",
+              "en": "manager",
+              "pronunciation": "MÉ-nâ-dje[r]",
+              "translation": "gerente",
+              "example": "Our manager is smart and friendly.",
+              "examplePronunciation": "ÁU-e[r] MÉ-nâ-dje[r] íz smá[r]t énd F[r]ÊND-li.",
+              "exampleTranslation": "Nossa gerente é inteligente e simpática.",
+              "mouthTip": "Boca aberta em MÉ, dj suave e r final sem encostar.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a3-doctor",
+              "en": "doctor",
+              "pronunciation": "DÁK-te[r]",
+              "translation": "médico(a)",
+              "example": "My aunt is a doctor at the public hospital.",
+              "examplePronunciation": "mái ént íz â DÁK-te[r] ét [d]â PÂ-b[l]ik RÓS-pi-tâ[l].",
+              "exampleTranslation": "Minha tia é médica no hospital público.",
+              "mouthTip": "Força na primeira sílaba (DÁK) e r final suave.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a3-nurse",
+              "en": "nurse",
+              "pronunciation": "nê[r]s",
+              "translation": "enfermeiro(a)",
+              "example": "The nurse is very kind to sick people.",
+              "examplePronunciation": "[d]â nê[r]s íz VÉ-[r]i káind tu sík PÍ-pâ[l].",
+              "exampleTranslation": "A enfermeira é muito gentil com pessoas doentes.",
+              "mouthTip": "Enrole a língua no r (nê[r]s) e feche no s audível.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a3-driver",
+              "en": "driver",
+              "pronunciation": "D[r]ÁI-ve[r]",
+              "translation": "motorista",
+              "example": "My uncle is a bus driver.",
+              "examplePronunciation": "mái ÂN-kâ[l] íz â bâs D[r]ÁI-ve[r].",
+              "exampleTranslation": "Meu tio é motorista de ônibus.",
+              "mouthTip": "R suave, v com dentes superiores no lábio inferior (D[r]ÁI-ve[r]).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a3-farmer",
+              "en": "farmer",
+              "pronunciation": "FÁ[r]-me[r]",
+              "translation": "fazendeiro(a) / agricultor(a)",
+              "example": "That farmer sells fruit and vegetables at the market.",
+              "examplePronunciation": "[d]ét FÁ[r]-me[r] sé[l]z f[r]út énd VÉDJ-tâ-bâ[l]z ét [d]â MÁ[r]-kât.",
+              "exampleTranslation": "Aquele agricultor vende frutas e legumes no mercado.",
+              "mouthTip": "Os dois r são suaves sem vibrar a língua.",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a3-boss",
+              "en": "boss",
+              "pronunciation": "bós",
+              "translation": "chefe",
+              "example": "My boss is serious, but very polite.",
+              "examplePronunciation": "mái bós íz SÍ-[r]i-âs, bât VÉ-[r]i pâ-LÁIT.",
+              "exampleTranslation": "Meu chefe é sério, mas muito educado.",
+              "mouthTip": "S final audível (bós).",
+              "audio": "",
+              "exampleAudio": ""
+            },
+            {
+              "id": "eng-l3-a3-worker",
+              "en": "worker",
+              "pronunciation": "UÊ[r]-ke[r]",
+              "translation": "trabalhador(a) / funcionário(a)",
+              "example": "Every worker in this company has a daily schedule.",
+              "examplePronunciation": "ÉV-[r]i UÊ[r]-ke[r] in [d]ís KÂM-pâ-ni réz â DÊI-li SKÉ-dju[l].",
+              "exampleTranslation": "Todo funcionário nesta empresa tem uma agenda diária.",
+              "mouthTip": "Arredonde os lábios no w inicial e enrole os dois r suaves (UÊ[r]-ke[r]).",
+              "audio": "",
+              "exampleAudio": ""
+            }
+          ],
+          "explanation": "Ouça cada palavra, repita em voz alta junto com o áudio lento (shadowing) e só depois marque seu nível no fim da aula.",
+          "explanationSection": {
+            "title": "Profissões em inglês: artigo a / an obrigatório no singular",
+            "intro": "Em português dizemos \"Ela é médica\" (sem artigo). Em inglês, antes de qualquer profissão no singular, o artigo a ou an é OBRIGATÓRIO: She is a doctor. No plural, o artigo some: They are doctors.",
+            "rows": [
+              {
+                "en": "She is a doctor.",
+                "pronunciation": "xi íz â DÁK-te[r].",
+                "translation": "Ela é médica. (artigo a obrigatório)",
+                "audio": ""
+              },
+              {
+                "en": "He is an office worker.",
+                "pronunciation": "rí íz én Ó-fis UÊ[r]-ke[r].",
+                "translation": "Ele é funcionário de escritório. (an antes de som de vogal)",
+                "audio": ""
+              },
+              {
+                "en": "My parents are farmers.",
+                "pronunciation": "mái PÉ-[r]ânts á[r] FÁ[r]-me[r]z.",
+                "translation": "Meus pais são agricultores. (no plural, sem a/an)",
+                "audio": ""
+              },
+              {
+                "en": "What is your job? / Where do you work?",
+                "pronunciation": "uót íz ió[r] djób? / ué[r] du iú uê[r]k?",
+                "translation": "Qual é o seu trabalho? / Onde você trabalha?",
+                "audio": ""
+              }
+            ],
+            "caution": "Nunca omita a/an antes de uma profissão no singular: diga I am a nurse e He is a driver, nunca ~~I am nurse~~ nem ~~He is driver~~.",
+            "example": {
+              "en": "My sister is a nurse at the hospital, and my brother is a manager in a company.",
+              "pronunciation": "mái SÍS-te[r] íz â nê[r]s ét [d]â RÓS-pi-tâ[l], énd mái B[r]Â-[d]e[r] íz â MÉ-nâ-dje[r] in â KÂM-pâ-ni.",
+              "translation": "Minha irmã é enfermeira no hospital, e meu irmão é gerente em uma empresa.",
+              "audio": ""
+            }
+          },
+          "practice": [
+            {
+              "title": "Artigo obrigatório com profissão",
+              "sentence": "My cousin is ___ at the hospital.",
+              "pronunciation": "mái KÂ-zân íz ___ ét [d]â RÓS-pi-tâ[l].",
+              "translation": "Meu primo é médico no hospital.",
+              "options": [
+                "doctor",
+                "a doctor",
+                "an doctor"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Isso! Antes de profissão no singular usamos a (ou an antes de vogal): a doctor.",
+              "feedbackWrong": "Em inglês nunca deixamos a profissão no singular sem artigo: a doctor."
+            },
+            {
+              "title": "Singular ou plural?",
+              "sentence": "Ana and Clara are ___ in the same company.",
+              "pronunciation": "Á-na énd KLÁ-[r]â á[r] ___ in [d]â sêim KÂM-pâ-ni.",
+              "translation": "Ana e Clara são gerentes na mesma empresa.",
+              "options": [
+                "managers",
+                "a managers",
+                "manager"
+              ],
+              "answerIndex": 0,
+              "feedbackCorrect": "Certo! No plural, retiramos o a/an e colocamos -s: managers.",
+              "feedbackWrong": "São duas pessoas (plural), então usamos managers sem a."
+            },
+            {
+              "title": "Escolha a profissão certa",
+              "sentence": "He drives a taxi downtown every day. He is a ___.",
+              "pronunciation": "rí d[r]áivz â TÉK-si dáun-TÁUN ÉV-[r]i dêi. rí íz â ___.",
+              "translation": "Ele dirige um táxi no centro todos os dias. Ele é motorista.",
+              "options": [
+                "farmer",
+                "nurse",
+                "driver"
+              ],
+              "answerIndex": 2,
+              "feedbackCorrect": "Muito bem! Quem dirige táxi ou ônibus é a driver (motorista).",
+              "feedbackWrong": "Motorista em inglês é driver (de drive + -er)."
+            },
+            {
+              "title": "Escolha a ou an",
+              "sentence": "Pedro is ___ office worker near the station.",
+              "pronunciation": "PÊ-dro íz ___ Ó-fis UÊ[r]-ke[r] ní[r] [d]â STÊI-xân.",
+              "translation": "Pedro é funcionário de escritório perto da estação.",
+              "options": [
+                "a",
+                "an",
+                "the"
+              ],
+              "answerIndex": 1,
+              "feedbackCorrect": "Perfeito! Office começa com som de vogal (ó), então usamos an.",
+              "feedbackWrong": "Antes do som de vogal em office, usamos an: an office worker."
+            }
+          ],
+          "dialogue": {
+            "title": "Conversando sobre trabalho",
+            "audio": "",
+            "lines": [
+              {
+                "en": "What is your job, Sofia?",
+                "pronunciation": "uót íz ió[r] djób, so-FÍ-â?",
+                "translation": "Qual é o seu trabalho, Sofia?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "I am a nurse at the public hospital downtown.",
+                "pronunciation": "ái êm â nê[r]s ét [d]â PÂ-b[l]ik RÓS-pi-tâ[l] dáun-TÁUN.",
+                "translation": "Eu sou enfermeira no hospital público no centro.",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "That is a very important job! Do you work with nice doctors?",
+                "pronunciation": "[d]ét íz â VÉ-[r]i im-PÓ[r]-tânt djób! du iú uê[r]k uí[f] náis DÁK-te[r]z?",
+                "translation": "Esse é um trabalho muito importante! Você trabalha com médicos legais?",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Yes, every doctor there is friendly and polite. And where do you work?",
+                "pronunciation": "iés, ÉV-[r]i DÁK-te[r] [d]é[r] íz F[r]ÊND-li énd pâ-LÁIT. énd ué[r] du iú uê[r]k?",
+                "translation": "Sim, todo médico lá é simpático e educado. E onde você trabalha?",
+                "audio": "",
+                "side": "right"
+              },
+              {
+                "en": "I am a manager at a small company. My office is near the subway station.",
+                "pronunciation": "ái êm â MÉ-nâ-dje[r] ét â smó[l] KÂM-pâ-ni. mái Ó-fis íz ní[r] [d]â SÂB-uêi STÊI-xân.",
+                "translation": "Eu sou gerente em uma empresa pequena. Meu escritório fica perto da estação de metrô.",
+                "audio": "",
+                "side": "left"
+              },
+              {
+                "en": "Nice! Is your boss friendly too?",
+                "pronunciation": "náis! íz ió[r] bós F[r]ÊND-li tú?",
+                "translation": "Legal! Seu chefe é simpático também?",
+                "audio": "",
+                "side": "right"
+              }
+            ]
+          },
+          "reviewChallenge": "Você agora fala de profissões e locais de trabalho usando sempre a ou an no singular. Desafio: diga em voz alta a profissão de 3 pessoas que você conhece (usando is a / is an).",
+          "sources": [
+            "Cambridge Dictionary — verbetes, pronúncia americana (US) e a/an with jobs",
+            "Oxford Learner's Dictionaries — verbetes de profissões e trabalho (A1)",
+            "Conselho da Europa — CEFR Companion Volume, descritores Pré-A1/A1",
+            "Raymond Murphy — Essential Grammar in Use (unidade de a/an com profissões)"
+          ]
+        }
+      ]
     }
   ]
 }
