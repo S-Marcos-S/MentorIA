@@ -47,7 +47,7 @@ app/src/main/java/com/mss/mimesis/
     │   ├── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, links wiki via LinkAnnotation e Markdown
     │   ├── NewLessonsBanner.kt        # Notificação interna flutuante com auto-fechamento informando novas aulas desde a última visita
     │   ├── PathCards.kt               # Caminhos de estudo (ENEM, Fundamental, Médio, CNH, Concursos, Matérias) e cards com foto à direita
-    │   └── SoftGlassBottomBar.kt      # Menu inferior flutuante soft glass (blur de backdrop API 31+, cápsula com spring)
+    │   └── SoftGlassBottomBar.kt      # Menu inferior flutuante com efeito Liquid Glass real (AGSL RuntimeShader API 33+ com refração SDF, dispersão cromática e borda Fresnel; fallback BlurEffect API 31-32 e vidro translúcido API 26-30)
     ├── navigation/
     │   └── MentorIaNavHost.kt         # Grafo de navegação + HorizontalPager (Início/Praticar/Progresso/Perfil) + menu soft glass + onboarding e personalização de trilhas
     ├── screens/

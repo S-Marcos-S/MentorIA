@@ -1,4 +1,3 @@
-# Novidades da versão 0.1.77
+# Novidades da versão 0.1.78
 
-- **Desafio de escuta com orelha verde**: na lista da trilha de inglês, os desafios de escuta agora têm ícone de orelha em verde, fácil de reconhecer entre os outros blocos.
-- **Trilha de inglês sempre com o conteúdo mais novo**: ao abrir a trilha, o app confere o servidor em todas as fontes e mostra a versão mais completa do curso, com um aviso discreto de quando o conteúdo foi atualizado.
+- **Barra de navegação com efeito vidro líquido real**: o menu inferior manteve o mesmo visual limpo, agora com transparência cristalina, refração óptica nas bordas curvas, reflexos luminosos sutis e cápsula de seleção elástica acompanhando o conteúdo que passa por trás.
