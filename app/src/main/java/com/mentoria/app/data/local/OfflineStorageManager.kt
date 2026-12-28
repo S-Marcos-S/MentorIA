@@ -115,14 +115,23 @@ class OfflineStorageManager(
         _index.value = next
     }
 
+    // Unique temp file per write: concurrent writers sharing one .tmp
+    // crashed the app when a rename consumed it before another copy.
+    @Synchronized
     private fun writeAtomically(target: File, text: String) {
-        target.parentFile?.mkdirs()
-        val temp = File(target.parentFile, "${target.name}.tmp")
-        temp.writeText(text, Charsets.UTF_8)
-        if (target.exists()) target.delete()
-        if (!temp.renameTo(target)) {
-            temp.copyTo(target, overwrite = true)
-            temp.delete()
+        runCatching {
+            target.parentFile?.mkdirs()
+            val temp = File.createTempFile(target.name, ".tmp", target.parentFile)
+            try {
+                temp.writeText(text, Charsets.UTF_8)
+                if (!temp.renameTo(target)) {
+                    temp.copyTo(target, overwrite = true)
+                }
+            } finally {
+                temp.delete()
+            }
+        }.onFailure { error ->
+            android.util.Log.e("OfflineStorage", "Failed to write ${target.name}", error)
         }
     }
 }

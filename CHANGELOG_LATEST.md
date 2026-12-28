@@ -1,7 +1,3 @@
-# Novidades da versão 0.1.44
+# Novidades da versão 0.1.45
 
-- A Aula 1 de Inglês agora é completa: palavras, explicação do verbo be, prática guiada com correção imediata, diálogo com shadowing e autoavaliação — nas telas aprovadas.
-- Novo nó de vídeo no mapa do nível: palavras antes de assistir, vídeo embutido e pergunta de compreensão.
-- Prova de fechamento do nível com Listening, Speaking, Reading e Writing, resultado por habilidade e recuperação só da parte que faltou.
-- Revisão de hoje abre a revisão espaçada das suas palavras, com áudio, microfone e frase escrita.
-- O conteúdo do curso de Inglês agora fica no servidor e é baixado pelo app, como o restante das aulas.
+- Correção: o app não fecha mais ao finalizar uma aula de Inglês — o salvamento do progresso agora é seguro mesmo com vários registros ao mesmo tempo.

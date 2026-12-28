@@ -89,7 +89,11 @@ class GitHubContentClient(
                     val body = response.body ?: return@use
                     val totalBytes = body.contentLength()
                     targetFile.parentFile?.mkdirs()
-                    val tempFile = File(targetFile.parentFile, "${targetFile.name}.tmp")
+                    // Unique temp per download: parallel downloads of the
+                    // same target must not consume each other's .tmp file.
+                    val tempFile = File.createTempFile(
+                        targetFile.name, ".tmp", targetFile.parentFile,
+                    )
                     body.byteStream().use { input ->
                         tempFile.outputStream().use { output ->
                             val buffer = ByteArray(16 * 1024)
@@ -103,9 +107,11 @@ class GitHubContentClient(
                             }
                         }
                     }
-                    if (targetFile.exists()) targetFile.delete()
-                    if (!tempFile.renameTo(targetFile)) {
-                        tempFile.copyTo(targetFile, overwrite = true)
+                    try {
+                        if (!tempFile.renameTo(targetFile)) {
+                            tempFile.copyTo(targetFile, overwrite = true)
+                        }
+                    } finally {
                         tempFile.delete()
                     }
                     return@withContext

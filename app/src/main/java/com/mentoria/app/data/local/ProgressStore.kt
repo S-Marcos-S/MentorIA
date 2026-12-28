@@ -8,8 +8,11 @@ import com.mentoria.app.data.model.LessonProgress
 import com.mentoria.app.data.model.StudyPathChoice
 import com.mentoria.app.data.model.ThemeMode
 import com.mentoria.app.data.model.UserProgress
+import android.util.Log
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.withContext
@@ -32,6 +35,7 @@ class ProgressStore(
     private val json: Json,
 ) {
     private val file: File = File(context.filesDir, "user_progress.json")
+    private val updateMutex = Mutex()
     private val _progress = MutableStateFlow(loadSync())
     val progress: StateFlow<UserProgress> = _progress.asStateFlow()
 
@@ -413,17 +417,33 @@ class ProgressStore(
         )
     }
 
-    private suspend fun update(transform: (UserProgress) -> UserProgress) = withContext(Dispatchers.IO) {
-        val next = transform(_progress.value)
-        val temp = File(file.parentFile, "${file.name}.tmp")
-        temp.writeText(json.encodeToString(next), Charsets.UTF_8)
-        if (file.exists()) file.delete()
-        if (!temp.renameTo(file)) {
-            temp.copyTo(file, overwrite = true)
-            temp.delete()
+    // Serialized: finishing a lesson fires several saves at once, and
+    // concurrent writers sharing one .tmp file crashed the app when one
+    // rename consumed the temp file before another save copied it.
+    private suspend fun update(transform: (UserProgress) -> UserProgress) =
+        updateMutex.withLock {
+            withContext(Dispatchers.IO) {
+                val next = transform(_progress.value)
+                _progress.value = next
+                runCatching {
+                    file.parentFile?.mkdirs()
+                    val temp = File.createTempFile(file.name, ".tmp", file.parentFile)
+                    try {
+                        temp.writeText(json.encodeToString(next), Charsets.UTF_8)
+                        if (!temp.renameTo(file)) {
+                            temp.copyTo(file, overwrite = true)
+                        }
+                    } finally {
+                        temp.delete()
+                    }
+                }.onFailure { error ->
+                    // Persistence failure must never crash the app; the
+                    // in-memory state is already updated and the next
+                    // save retries writing the full progress.
+                    Log.e("ProgressStore", "Failed to persist user progress", error)
+                }
+            }
         }
-        _progress.value = next
-    }
 
     private fun loadSync(): UserProgress {
         if (!file.isFile) return UserProgress()
