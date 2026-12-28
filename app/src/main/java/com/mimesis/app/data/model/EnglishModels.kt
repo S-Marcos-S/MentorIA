@@ -1,0 +1,438 @@
+package com.mimesis.app.data.model
+
+import kotlinx.serialization.Serializable
+
+/**
+ * English course structure: bands (faixas) of numbered levels, each level a
+ * fixed-order progression of lesson / minigame / challenge nodes. Content
+ * lives on the server at content/english/course.json (R2 primary,
+ * GitHub fallback) and is cached on device; nothing is bundled in the APK.
+ */
+@Serializable
+data class EnglishCourse(
+    val schemaVersion: Int = 1,
+    val bands: List<EnglishBand> = emptyList(),
+    val levels: List<EnglishLevel> = emptyList(),
+)
+
+@Serializable
+data class EnglishBand(
+    val id: String,
+    val title: String,
+    val cefr: String,
+    val levels: List<Int> = emptyList(),
+)
+
+@Serializable
+data class EnglishLevel(
+    val number: Int,
+    val bandId: String,
+    val title: String,
+    val cefr: String,
+    val nodes: List<EnglishNode> = emptyList(),
+    val lessons: List<EnglishLesson> = emptyList(),
+)
+
+@Serializable
+data class EnglishNode(
+    val id: String,
+    /** lesson | minigame | challenge | podcast | dictation | video | exam */
+    val type: String,
+    val title: String,
+    val image: String? = null,
+    /** Podcast nodes (advanced levels): human-voice listening episode. */
+    val podcast: EnglishPodcast? = null,
+    /** Dictation nodes: writing challenge, the mirror of the podcast. */
+    val dictation: EnglishDictation? = null,
+    /** Video nodes: one of the level's video set, official YouTube embed. */
+    val video: EnglishVideo? = null,
+    /** Exam nodes: level closing test across the four skills. */
+    val exam: EnglishExam? = null,
+)
+
+/** A short English phrase with pronunciation guide, translation and audio. */
+@Serializable
+data class EnglishPhrase(
+    val en: String = "",
+    val pronunciation: String = "",
+    val translation: String = "",
+    /** Server-relative audio path, e.g. content/english/audio/x.mp3. */
+    val audio: String = "",
+    /** Dialogue bubble side: left | right. */
+    val side: String = "left",
+)
+
+/**
+ * One video of the level's video set: words presented before watching,
+ * official YouTube embed (never downloaded or rehosted, outside any
+ * paywall), comprehension question after.
+ */
+@Serializable
+data class EnglishVideo(
+    val youtubeId: String = "",
+    val title: String = "",
+    val channel: String = "",
+    val theme: String = "",
+    val words: List<EnglishPhrase> = emptyList(),
+    val question: String = "",
+    val options: List<String> = emptyList(),
+    val answerIndex: Int = 0,
+)
+
+/** Level closing exam: four skills, multiple choice never replaces production. */
+@Serializable
+data class EnglishExam(
+    val cutPercent: Int = 80,
+    val questions: List<EnglishExamQuestion> = emptyList(),
+)
+
+@Serializable
+data class EnglishExamQuestion(
+    /** Listening | Speaking | Reading | Writing */
+    val skill: String = "",
+    val prompt: String = "",
+    val options: List<String> = emptyList(),
+    val answerIndex: Int = 0,
+    /** Listening audio, server-relative path. */
+    val audio: String = "",
+    /** Expected production for Speaking/Writing questions. */
+    val expected: String = "",
+)
+
+/** Stored result of a level exam attempt, per skill (0..5). */
+@Serializable
+data class EnglishExamResult(
+    val nodeId: String,
+    val percent: Int = 0,
+    val skillScores: Map<String, Float> = emptyMap(),
+    val takenAtMillis: Long = 0L,
+)
+
+/**
+ * Writing dictation: the student listens with a full player, writes what
+ * they heard in a notebook, then reveals the transcript and notes the
+ * words they got wrong. Only vocabulary already presented.
+ */
+@Serializable
+data class EnglishDictation(
+    /** Server-relative audio path, e.g. content/english/audio/eng-l0-e1-dictation.mp3. */
+    val audio: String = "",
+    val durationSeconds: Int = 0,
+    /** Exact transcript of the audio, revealed only on demand. */
+    val transcript: String = "",
+)
+
+/** Student's end-of-dictation report, stored for personalization. */
+@Serializable
+data class EnglishDictationReport(
+    val nodeId: String,
+    /** Words the student wrote wrong, as noted by the student. */
+    val wrongWords: List<String> = emptyList(),
+    val sawTranscript: Boolean = false,
+    val reportedAtMillis: Long = 0L,
+)
+
+/**
+ * Listening podcast episode: only words the student already knows, English
+ * transcript with per-word timing for real-time highlighting, and the full
+ * Portuguese text behind an option at the end.
+ */
+@Serializable
+data class EnglishPodcast(
+    val audioUrl: String = "",
+    val durationSeconds: Int = 0,
+    val transcript: List<EnglishTranscriptWord> = emptyList(),
+    val translationPt: String = "",
+)
+
+@Serializable
+data class EnglishTranscriptWord(
+    val word: String,
+    val startMillis: Long,
+    val endMillis: Long,
+)
+
+/** Student's end-of-podcast report, stored for personalization. */
+@Serializable
+data class EnglishPodcastReport(
+    val nodeId: String,
+    /** How much the student understood, 0..5. */
+    val understoodScore: Int = -1,
+    val hardestWords: List<String> = emptyList(),
+    val sawTranslation: Boolean = false,
+    val reportedAtMillis: Long = 0L,
+)
+
+@Serializable
+data class EnglishLesson(
+    val id: String,
+    val title: String,
+    val goal: String,
+    val explanation: String = "",
+    val words: List<EnglishWord> = emptyList(),
+    val sources: List<String> = emptyList(),
+    /** Full lesson steps (approved Stitch layout); null = words-only lesson. */
+    val explanationSection: EnglishExplanation? = null,
+    val practice: List<EnglishPracticeItem> = emptyList(),
+    val dialogue: EnglishDialogue? = null,
+    val reviewChallenge: String = "",
+)
+
+/** Explanation step: rule in Portuguese, contrast rows, caution, example. */
+@Serializable
+data class EnglishExplanation(
+    val title: String = "",
+    val intro: String = "",
+    val rows: List<EnglishPhrase> = emptyList(),
+    /** Caution text; ~~word~~ marks a struck-through wrong form. */
+    val caution: String = "",
+    val example: EnglishPhrase? = null,
+)
+
+/** Guided practice item with immediate feedback. */
+@Serializable
+data class EnglishPracticeItem(
+    val title: String = "",
+    val sentence: String = "",
+    val pronunciation: String = "",
+    val translation: String = "",
+    val options: List<String> = emptyList(),
+    val answerIndex: Int = 0,
+    val feedbackCorrect: String = "",
+    val feedbackWrong: String = "",
+)
+
+/** Real-use dialogue with per-line audio and a shadowing step. */
+@Serializable
+data class EnglishDialogue(
+    val title: String = "",
+    /** Whole-dialogue audio for shadowing, server-relative path. */
+    val audio: String = "",
+    val lines: List<EnglishPhrase> = emptyList(),
+)
+
+@Serializable
+data class EnglishWord(
+    val id: String,
+    val en: String,
+    /** Pronunciation written with Portuguese letters; [x] marks a complex sound to underline. */
+    val pronunciation: String,
+    val translation: String,
+    val example: String,
+    val examplePronunciation: String,
+    val exampleTranslation: String,
+    val mouthTip: String = "",
+    val audio: String,
+    val exampleAudio: String,
+)
+
+/** One word in the student's individual vocabulary bank. */
+@Serializable
+data class EnglishWordProgress(
+    val wordId: String,
+    /** Self-assessment 0..5 marked at the end of the lesson. */
+    val selfScore: Int = -1,
+    val correctCount: Int = 0,
+    val wrongCount: Int = 0,
+    val firstSeenAtMillis: Long = 0L,
+    val lastReviewedAtMillis: Long = 0L,
+    /** Spaced-repetition due date; 0 means not scheduled yet. */
+    val nextReviewAtMillis: Long = 0L,
+    val intervalDays: Int = 0,
+    /** Times noted as hard to hear (podcast reports). */
+    val listeningDifficultyCount: Int = 0,
+    /** Times noted as written wrong (dictation reports). */
+    val writingDifficultyCount: Int = 0,
+)
+
+@Serializable
+data class EnglishProgress(
+    val completedNodeIds: List<String> = emptyList(),
+    val words: Map<String, EnglishWordProgress> = emptyMap(),
+    /** Placement test result (suggested starting level); -1 = not taken. */
+    val placementLevel: Int = -1,
+    val placementScore: Int = -1,
+    val podcastReports: Map<String, EnglishPodcastReport> = emptyMap(),
+    val dictationReports: Map<String, EnglishDictationReport> = emptyMap(),
+    val examResults: Map<String, EnglishExamResult> = emptyMap(),
+)
+
+/**
+ * Strict CEFR estimate from objectively mastered words. A word counts as
+ * mastered only with objective evidence (correct answers), never from the
+ * 0-5 self-assessment alone, so the level shown is never inflated.
+ * Thresholds follow common CEFR vocabulary-size guidance.
+ */
+fun englishCefrLevel(masteredWords: Int): String = when {
+    masteredWords >= 8000 -> "C2"
+    masteredWords >= 5000 -> "C1"
+    masteredWords >= 3500 -> "B2"
+    masteredWords >= 2000 -> "B1"
+    masteredWords >= 1000 -> "A2"
+    masteredWords >= 500 -> "A1"
+    else -> "Pré-A1"
+}
+
+fun englishNextCefrThreshold(masteredWords: Int): Int = when {
+    masteredWords >= 8000 -> 8000
+    masteredWords >= 5000 -> 8000
+    masteredWords >= 3500 -> 5000
+    masteredWords >= 2000 -> 3500
+    masteredWords >= 1000 -> 2000
+    masteredWords >= 500 -> 1000
+    else -> 500
+}
+
+fun EnglishProgress.masteredWordCount(): Int =
+    words.values.count { it.correctCount >= 2 && it.correctCount > it.wrongCount }
+
+/** Result of parsing words the student noted by hand (dictation/podcast). */
+data class ParsedNotedWords(
+    /** Canonical known words for matches; unmatched words kept as written. */
+    val words: List<String> = emptyList(),
+    /** Bank ids of the matched known words, deduplicated. */
+    val wordIds: List<String> = emptyList(),
+)
+
+private fun normalizeNotedWord(text: String): String {
+    val decomposed = java.text.Normalizer.normalize(
+        text.lowercase().trim(),
+        java.text.Normalizer.Form.NFD,
+    )
+    return decomposed
+        .replace(Regex("\\p{Mn}+"), "")
+        .replace("'", "")
+        .replace(Regex("[^a-z ]"), " ")
+        .replace(Regex("\\s+"), " ")
+        .trim()
+}
+
+/** Comparison key that forgives doubled letters and common sound spellings. */
+private fun notedWordKey(text: String): String =
+    normalizeNotedWord(text)
+        .replace("ph", "f")
+        .replace("ck", "k")
+        .replace(Regex("(.)\\1+"), "$1")
+
+private fun levenshtein(a: String, b: String): Int {
+    if (a == b) return 0
+    if (a.isEmpty()) return b.length
+    if (b.isEmpty()) return a.length
+    var previous = IntArray(b.length + 1) { it }
+    for (i in 1..a.length) {
+        val current = IntArray(b.length + 1)
+        current[0] = i
+        for (j in 1..b.length) {
+            val cost = if (a[i - 1] == b[j - 1]) 0 else 1
+            current[j] = minOf(
+                previous[j] + 1,
+                current[j - 1] + 1,
+                previous[j - 1] + cost,
+            )
+        }
+        previous = current
+    }
+    return previous[b.length]
+}
+
+/**
+ * Parses free-form noted words: separators may be commas, spaces, periods,
+ * semicolons or line breaks, mixed freely. A misspelled word still matches
+ * the known vocabulary (dictation/transcript words and the level bank) by
+ * approximate matching, and the correct word is saved. Words matching
+ * nothing known are kept exactly as written, never silently dropped.
+ */
+fun parseNotedEnglishWords(
+    input: String,
+    knownWords: List<EnglishWord>,
+    extraKnownTexts: List<String> = emptyList(),
+): ParsedNotedWords {
+    // Candidate texts: full expressions and their tokens, plus extra texts
+    // (e.g. every word of the dictation transcript).
+    data class Candidate(val text: String, val wordId: String?)
+
+    val candidates = mutableListOf<Candidate>()
+    knownWords.forEach { word ->
+        candidates += Candidate(word.en, word.id)
+        word.en.split(" ").filter { it.isNotBlank() }
+            .forEach { token -> candidates += Candidate(token, word.id) }
+    }
+    extraKnownTexts.forEach { text ->
+        normalizeNotedWord(text).split(" ").filter { it.isNotBlank() }
+            .forEach { token -> candidates += Candidate(token, null) }
+    }
+    val distinctCandidates = candidates
+        .distinctBy { normalizeNotedWord(it.text) to it.wordId }
+
+    fun match(noted: String): Candidate? {
+        val normalized = normalizeNotedWord(noted)
+        if (normalized.isEmpty()) return null
+        distinctCandidates.firstOrNull {
+            normalizeNotedWord(it.text) == normalized
+        }?.let { return it }
+        val key = notedWordKey(noted)
+        distinctCandidates.firstOrNull { notedWordKey(it.text) == key }
+            ?.let { return it }
+        val maxDistance = when {
+            key.length <= 4 -> 1
+            key.length <= 7 -> 2
+            else -> 3
+        }
+        val scored = distinctCandidates
+            .map { candidate ->
+                candidate to levenshtein(key, notedWordKey(candidate.text))
+            }
+            .filter { (_, distance) -> distance in 1..maxDistance }
+            .sortedWith(
+                compareBy<Pair<Candidate, Int>> { it.second }
+                    .thenByDescending {
+                        key.commonPrefixWith(notedWordKey(it.first.text)).length
+                    },
+            )
+        val best = scored.firstOrNull() ?: return null
+        // Ambiguous: another different word is just as close. Keep the
+        // student's own spelling instead of guessing wrong.
+        val rival = scored.getOrNull(1)
+        if (rival != null && rival.second == best.second &&
+            normalizeNotedWord(rival.first.text) !=
+            normalizeNotedWord(best.first.text) &&
+            key.commonPrefixWith(notedWordKey(rival.first.text)).length >=
+            key.commonPrefixWith(notedWordKey(best.first.text)).length
+        ) {
+            return null
+        }
+        return best.first
+    }
+
+    val words = mutableListOf<String>()
+    val wordIds = mutableListOf<String>()
+    fun add(noted: String) {
+        val trimmed = noted.trim().trim('.', ',', ';', '!', '?')
+        if (trimmed.isEmpty()) return
+        val matched = match(trimmed)
+        val saved = matched?.text?.lowercase() ?: trimmed
+        if (words.none { normalizeNotedWord(it) == normalizeNotedWord(saved) }) {
+            words += saved
+        }
+        matched?.wordId?.let { if (it !in wordIds) wordIds += it }
+    }
+
+    // Chunks separated by punctuation/line breaks may be whole expressions
+    // ("thank you"); otherwise each space-separated token is one word.
+    input.split(Regex("[,;.!?\\n\\r•/|]+")).forEach { chunk ->
+        val trimmed = chunk.trim()
+        if (trimmed.isEmpty()) return@forEach
+        val wholeMatch = match(trimmed)
+        if (wholeMatch != null && trimmed.contains(" ") &&
+            kotlin.math.abs(
+                normalizeNotedWord(wholeMatch.text).length -
+                    normalizeNotedWord(trimmed).length,
+            ) <= 2
+        ) {
+            add(trimmed)
+        } else {
+            trimmed.split(Regex("\\s+")).forEach { token -> add(token) }
+        }
+    }
+    return ParsedNotedWords(words = words, wordIds = wordIds)
+}

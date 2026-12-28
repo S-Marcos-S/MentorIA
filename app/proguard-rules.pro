@@ -9,19 +9,19 @@
     kotlinx.serialization.KSerializer serializer(...);
 }
 
--keep,includedescriptorclasses class com.mentoria.app.data.model.**$$serializer { *; }
--keepclassmembers class com.mentoria.app.data.model.** {
+-keep,includedescriptorclasses class com.mimesis.app.data.model.**$$serializer { *; }
+-keepclassmembers class com.mimesis.app.data.model.** {
     *** Companion;
 }
--keepclasseswithmembers class com.mentoria.app.data.model.** {
+-keepclasseswithmembers class com.mimesis.app.data.model.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 
--keep,includedescriptorclasses class com.mentoria.app.data.update.**$$serializer { *; }
--keepclassmembers class com.mentoria.app.data.update.** {
+-keep,includedescriptorclasses class com.mimesis.app.data.update.**$$serializer { *; }
+-keepclassmembers class com.mimesis.app.data.update.** {
     *** Companion;
 }
--keepclasseswithmembers class com.mentoria.app.data.update.** {
+-keepclasseswithmembers class com.mimesis.app.data.update.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 
