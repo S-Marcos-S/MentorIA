@@ -174,9 +174,27 @@ fun MentorIaNavHost(
     // restore; it clears itself after the animation.
     var returningToInicio by remember { mutableStateOf(false) }
 
+    // Leaving the Aulas stack for another bottom tab is also a navigate()
+    // call (to HOME, saving the stack), but the sideways motion there is
+    // owned by the pager animating to the tapped page. Sliding HOME in
+    // from the right on top of that made the whole move look reversed, so
+    // this one transition is fade-only and the pager sets the direction.
+    var leavingAulasToTab by remember { mutableStateOf(false) }
+
+    // Every ordinary forward navigation (Início -> internal screen, or
+    // deeper) resets both special-direction flags BEFORE navigating, so a
+    // restore/tab-leave flag can never leak into the next screen and flip
+    // its entry side. Forward always enters from the right (Start).
+    fun navigateForward(route: String) {
+        returningToInicio = false
+        leavingAulasToTab = false
+        navController.navigate(route)
+    }
+
     fun restoreAulasStack() {
         if (!aulasStackSaved) return
         aulasStackSaved = false
+        leavingAulasToTab = false
         returningToInicio = true
         navController.navigate(Routes.HOME) {
             launchSingleTop = true
@@ -247,7 +265,10 @@ fun MentorIaNavHost(
                 startDestination = startDestination,
                 modifier = Modifier.fillMaxSize(),
                 enterTransition = {
-                    if (returningToInicio) {
+                    if (leavingAulasToTab) {
+                        // Tab leave: the pager owns the sideways motion.
+                        fadeIn(tween(220))
+                    } else if (returningToInicio) {
                         // Back to Início: the preserved internal screen
                         // enters from the left, matching the pager
                         // returning to page 0.
@@ -263,7 +284,9 @@ fun MentorIaNavHost(
                     }
                 },
                 exitTransition = {
-                    if (returningToInicio) {
+                    if (leavingAulasToTab) {
+                        fadeOut(tween(180))
+                    } else if (returningToInicio) {
                         slideOutOfContainer(
                             towards = AnimatedContentTransitionScope.SlideDirection.End,
                             animationSpec = tween(280, easing = FastOutSlowInEasing),
@@ -324,42 +347,42 @@ fun MentorIaNavHost(
                                 viewModel = mainViewModel,
                                 onOpenPath = { pathId ->
                                     if (pathId == "ingles") {
-                                        navController.navigate(Routes.ENGLISH_HOME)
+                                        navigateForward(Routes.ENGLISH_HOME)
                                     } else {
-                                        navController.navigate(Routes.track(pathId))
+                                        navigateForward(Routes.track(pathId))
                                     }
                                 },
                                 onOpenLesson = { subjectId, lessonId ->
-                                    navController.navigate(Routes.lesson(subjectId, lessonId))
+                                    navigateForward(Routes.lesson(subjectId, lessonId))
                                 },
                                 onPersonalize = {
-                                    navController.navigate(Routes.PERSONALIZE)
+                                    navigateForward(Routes.PERSONALIZE)
                                 },
                                 modifier = Modifier.statusBarsPadding(),
                             )
                             1 -> PracticeScreen(
                                 viewModel = mainViewModel,
-                                onOpenReview = { navController.navigate(Routes.REVIEW) },
-                                onOpenOffline = { navController.navigate(Routes.OFFLINE) },
+                                onOpenReview = { navigateForward(Routes.REVIEW) },
+                                onOpenOffline = { navigateForward(Routes.OFFLINE) },
                                 onOpenAllSubjects = {
-                                    navController.navigate(Routes.ALL_SUBJECTS)
+                                    navigateForward(Routes.ALL_SUBJECTS)
                                 },
                                 modifier = Modifier.statusBarsPadding(),
                             )
                             2 -> ProgressScreen(
                                 viewModel = mainViewModel,
-                                onOpenReview = { navController.navigate(Routes.REVIEW) },
-                                onOpenOffline = { navController.navigate(Routes.OFFLINE) },
+                                onOpenReview = { navigateForward(Routes.REVIEW) },
+                                onOpenOffline = { navigateForward(Routes.OFFLINE) },
                                 modifier = Modifier.statusBarsPadding(),
                             )
                             3 -> ProfileScreen(
                                 viewModel = mainViewModel,
                                 auth = container.authRepository,
                                 onOpenAuth = {
-                                    navController.navigate(Routes.AUTH)
+                                    navigateForward(Routes.AUTH)
                                 },
                                 onRedoOnboarding = {
-                                    navController.navigate(Routes.PERSONALIZE)
+                                    navigateForward(Routes.PERSONALIZE)
                                 },
                                 modifier = Modifier.statusBarsPadding(),
                             )
@@ -386,7 +409,7 @@ fun MentorIaNavHost(
                         viewModel = mainViewModel,
                         onBack = { navController.popBackStack() },
                         onOpenSubject = { subjectId ->
-                            navController.navigate(Routes.subject(subjectId))
+                            navigateForward(Routes.subject(subjectId))
                         },
                         modifier = Modifier.statusBarsPadding(),
                     )
@@ -397,16 +420,16 @@ fun MentorIaNavHost(
                         viewModel = mainViewModel,
                         onBack = { navController.popBackStack() },
                         onOpenBand = { bandId ->
-                            navController.navigate(Routes.englishBand(bandId))
+                            navigateForward(Routes.englishBand(bandId))
                         },
                         onOpenNode = { levelNumber, nodeId ->
-                            navController.navigate(Routes.englishNode(levelNumber, nodeId))
+                            navigateForward(Routes.englishNode(levelNumber, nodeId))
                         },
                         onOpenPlacement = {
-                            navController.navigate(Routes.ENGLISH_PLACEMENT)
+                            navigateForward(Routes.ENGLISH_PLACEMENT)
                         },
                         onOpenReview = {
-                            navController.navigate(Routes.ENGLISH_REVIEW)
+                            navigateForward(Routes.ENGLISH_REVIEW)
                         },
                         modifier = Modifier.statusBarsPadding(),
                     )
@@ -438,7 +461,7 @@ fun MentorIaNavHost(
                         viewModel = mainViewModel,
                         onBack = { navController.popBackStack() },
                         onOpenLevel = { levelNumber ->
-                            navController.navigate(Routes.englishLevel(levelNumber))
+                            navigateForward(Routes.englishLevel(levelNumber))
                         },
                         modifier = Modifier.statusBarsPadding(),
                     )
@@ -456,7 +479,7 @@ fun MentorIaNavHost(
                         viewModel = mainViewModel,
                         onBack = { navController.popBackStack() },
                         onOpenNode = { number, nodeId ->
-                            navController.navigate(Routes.englishNode(number, nodeId))
+                            navigateForward(Routes.englishNode(number, nodeId))
                         },
                         modifier = Modifier.statusBarsPadding(),
                     )
@@ -528,7 +551,7 @@ fun MentorIaNavHost(
                     ReviewScreen(
                         viewModel = mainViewModel,
                         onOpenLessonWithTab = { subjectId, lessonId, tab ->
-                            navController.navigate(Routes.lesson(subjectId, lessonId, tab))
+                            navigateForward(Routes.lesson(subjectId, lessonId, tab))
                         },
                         modifier = Modifier.statusBarsPadding(),
                     )
@@ -538,7 +561,7 @@ fun MentorIaNavHost(
                     OfflineScreen(
                         viewModel = mainViewModel,
                         onOpenLesson = { subjectId, lessonId ->
-                            navController.navigate(Routes.lesson(subjectId, lessonId))
+                            navigateForward(Routes.lesson(subjectId, lessonId))
                         },
                         modifier = Modifier.statusBarsPadding(),
                     )
@@ -549,13 +572,13 @@ fun MentorIaNavHost(
                         viewModel = mainViewModel,
                         isDarkTheme = isDarkTheme,
                         onOpenSubject = { subjectId ->
-                            navController.navigate(Routes.subject(subjectId))
+                            navigateForward(Routes.subject(subjectId))
                         },
                         onOpenLesson = { subjectId, lessonId ->
-                            navController.navigate(Routes.lesson(subjectId, lessonId))
+                            navigateForward(Routes.lesson(subjectId, lessonId))
                         },
                         onOpenSettings = {
-                            navController.navigate(Routes.SETTINGS)
+                            navigateForward(Routes.SETTINGS)
                         },
                         modifier = Modifier.statusBarsPadding(),
                     )
@@ -578,7 +601,7 @@ fun MentorIaNavHost(
                         viewModel = mainViewModel,
                         onBack = { navController.popBackStack() },
                         onOpenLesson = { sId, lId ->
-                            navController.navigate(Routes.lesson(sId, lId))
+                            navigateForward(Routes.lesson(sId, lId))
                         },
                     )
                 }
@@ -612,7 +635,7 @@ fun MentorIaNavHost(
                         viewModel = lessonViewModel,
                         onBack = { navController.popBackStack() },
                         onOpenLesson = { sId, lId ->
-                            navController.navigate(Routes.lesson(sId, lId))
+                            navigateForward(Routes.lesson(sId, lId))
                         },
                     )
                 }
@@ -645,6 +668,8 @@ fun MentorIaNavHost(
                     } else {
                         if (currentRoute != Routes.HOME) {
                             aulasStackSaved = true
+                            returningToInicio = false
+                            leavingAulasToTab = true
                             navController.navigate(Routes.HOME) {
                                 popUpTo(Routes.HOME) { saveState = true }
                                 launchSingleTop = true
@@ -652,6 +677,8 @@ fun MentorIaNavHost(
                         }
                         coroutineScope.launch {
                             pagerState.animateScrollToPage(pageIndex)
+                            delay(400)
+                            leavingAulasToTab = false
                         }
                     }
                 },
@@ -666,7 +693,7 @@ fun MentorIaNavHost(
                 mainViewModel.dismissNewLessonsNotification()
                 val subjectId = note.firstSubjectId
                 if (!subjectId.isNullOrBlank()) {
-                    navController.navigate(Routes.subject(subjectId))
+                    navigateForward(Routes.subject(subjectId))
                 }
             },
             onDismiss = { mainViewModel.dismissNewLessonsNotification() },
