@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Fenol e ácido carboxílico",
-    "question": "Em laboratório, duas amostras incolores, uma de fenol e outra de ácido carboxílico, recebem bicarbonato de sódio. Sabendo que o fenol é mais ácido que um álcool, qual resultado permite identificar corretamente as amostras?",
+    "topic": "Ordem de acidez",
+    "question": "Ordenando pela força ácida crescente, isto é, do ácido mais fraco para o mais forte, a sequência correta entre etanol, fenol, ácido acético e ácido benzenossulfônico é:",
     "options": [
-      "Só o ácido carboxílico reage com o bicarbonato, pois o fenol, embora mais ácido que o álcool, só reage com bases fortes.",
-      "Ambas reagem com o bicarbonato, pois o fenol, mais ácido que o álcool, também supera o ácido carboxílico em acidez.",
-      "Nenhuma reage com o bicarbonato, pois somente o ácido sulfônico, mais ácido que ambos, reagiria com essa base.",
-      "Só o fenol reage com o bicarbonato, pois a ressonância do anel atrai elétrons e o torna mais ácido que o ácido carboxílico."
+      "Ácido benzenossulfônico, ácido acético, fenol, etanol",
+      "Fenol, etanol, ácido acético, ácido benzenossulfônico",
+      "Etanol, fenol, ácido acético, ácido benzenossulfônico",
+      "Etanol, ácido acético, fenol, ácido benzenossulfônico",
+      "Ácido acético, fenol, etanol, ácido benzenossulfônico"
     ],
-    "answerIndex": 0,
-    "explanation": "O bicarbonato diferencia os dois porque o ácido carboxílico reage com ele, enquanto o fenol só reage com bases fortes. A alternativa que faz ambas reagirem confunde ser mais ácido que o álcool com ter acidez suficiente para reagir com bicarbonato."
+    "answerIndex": 2,
+    "explanation": "Os pKa aproximados são etanol 16, fenol 10, ácido acético 4,8 e ácido sulfônico bem abaixo de zero; menor pKa significa ácido mais forte, logo a ordem crescente de força é etanol, fenol, acético e sulfônico. As demais sequências trocam fenol com etanol ou colocam o carboxílico acima do sulfônico, contrariando a estabilidade dos ânions sulfonato e carboxilato.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Força básica das aminas",
-    "question": "Considerando simultaneamente o efeito eletrorepelente da cadeia carbônica e o impedimento estérico, qual é a ordem decrescente de força básica entre etilamina, metilamina e trimetilamina?",
+    "topic": "Bicarbonato de sódio",
+    "question": "Em um laboratório, três frascos contêm ácido benzoico, fenol e etanol. Ao adicionar solução de bicarbonato de sódio a cada um, observa-se liberação de gás em apenas um frasco, que corresponde ao:",
     "options": [
-      "Etilamina > metilamina > trimetilamina, pois a cadeia maior favorece a etilamina e o impedimento estérico desfavorece a trimetilamina.",
-      "Metilamina > etilamina > trimetilamina, pois qualquer aumento da cadeia carbônica dificulta estericamente o recebimento de H+.",
-      "Trimetilamina > etilamina > metilamina, pois o maior número de carbonos sempre aumenta a densidade eletrônica do nitrogênio.",
-      "Etilamina > trimetilamina > metilamina, pois o impedimento estérico reduz a trimetilamina, mas não a coloca abaixo da metilamina."
+      "Ácido benzoico, pois só o ácido carboxílico é forte o bastante para protonar o bicarbonato e liberar CO2",
+      "Fenol, pois sua ressonância o torna mais ácido que o ácido carboxílico",
+      "Etanol, pois álcoois reagem com bicarbonato liberando hidrogênio",
+      "Ácido benzoico e fenol, pois ambos têm pKa menor que o do ácido carbônico",
+      "Fenol e etanol, pois ambos possuem grupo OH ligado a carbono"
     ],
     "answerIndex": 0,
-    "explanation": "A etilamina supera a metilamina pelo maior efeito eletrorepelente da cadeia, enquanto a trimetilamina fica abaixo da metilamina pelo impedimento estérico ao receber H+. Colocar a trimetilamina no topo aplica só o efeito dos carbonos e ignora a dificuldade espacial da amina terciária."
+    "explanation": "O ácido benzoico, carboxílico de pKa próximo de 4,2, protona o bicarbonato, cujo ácido conjugado tem pKa próximo de 6,4, liberando CO2. O fenol, pKa próximo de 10, é fraco demais para essa reação, e o etanol, pKa próximo de 16, também não reage; dizer que o fenol supera o carboxílico inverte a escala de acidez.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Teorias ácido-base",
-    "question": "Na reação CH3-NH2 + H+ → CH3NH3+ e na interação de um composto de boro, com orbital livre no estado excitado, com um composto de nitrogênio dotado de par não ligante, quais classificações estão corretas?",
+    "topic": "Par conjugado",
+    "question": "Na reação CH3NH2 + H2O em equilíbrio com CH3NH3+ + OH-, as espécies que formam um par conjugado ácido-base são:",
     "options": [
-      "CH3NH3+ é o ácido conjugado, e o composto de boro é o ácido de Lewis que recebe elétrons.",
-      "CH3-NH2 é o ácido conjugado, e o composto de boro é a base de Lewis que doa o par não ligante.",
-      "CH3NH3+ é a base conjugada, e o composto de boro é o ácido de Lewis que recebe elétrons.",
-      "CH3NH3+ é uma amina básica, e o composto de nitrogênio é o ácido de Lewis que recebe elétrons."
+      "CH3NH2 e OH-, pois diferem por um próton",
+      "H2O e CH3NH3+, pois ambos contêm hidrogênio",
+      "CH3NH3+ e OH-, pois são os produtos da reação",
+      "CH3NH2 e CH3NH3+, pois diferem por exatamente um H+",
+      "H2O e OH- apenas, pois aminas não formam pares conjugados"
+    ],
+    "answerIndex": 3,
+    "explanation": "Um par conjugado difere por um único H+: a metilamina recebe o próton e vira o íon metilamônio, seu ácido conjugado. H2O e OH- também formam par, mas a alternativa que os apresenta como únicos erra ao negar o par da amina; as demais juntam espécies que não diferem por um próton.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "pKa e força",
+    "question": "Quatro ácidos têm pKa iguais a 3, 5, 9 e 16. O ácido mais forte e a razão aproximada entre sua força e a do ácido de pKa 5 são, respectivamente:",
+    "options": [
+      "pKa 16, cerca de dez vezes mais forte",
+      "pKa 3, cerca de cem vezes mais forte",
+      "pKa 3, cerca de duas vezes mais forte",
+      "pKa 9, cerca de cem vezes mais forte",
+      "pKa 5, pois pKa intermediário indica maior ionização"
+    ],
+    "answerIndex": 1,
+    "explanation": "Menor pKa indica maior Ka e ácido mais forte, portanto o de pKa 3. A diferença de duas unidades em escala logarítmica corresponde a dez elevado a dois, ou seja, cerca de cem vezes. Escolher pKa 16 ou 9 inverte a leitura da escala, e duas vezes ignora o caráter logarítmico do pKa.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Efeito indutivo",
+    "question": "Comparando ácido acético, ácido cloroacético, ácido dicloroacético e ácido tricloroacético, a ordem decrescente de acidez é explicada porque:",
+    "options": [
+      "Cada cloro doa elétrons e estabiliza o ácido intacto",
+      "O cloro aumenta a massa molar e, com isso, a acidez",
+      "A cadeia fica mais longa a cada cloro adicionado",
+      "O cloro bloqueia a saída do próton por impedimento estérico",
+      "Cada cloro retirador estabiliza o carboxilato, facilitando a saída do H+"
+    ],
+    "answerIndex": 4,
+    "explanation": "O cloro é retirador de elétrons por efeito indutivo: quanto mais cloros próximos à carboxila, mais estabilizada fica a carga negativa do carboxilato e maior a acidez, na ordem tricloro, dicloro, cloro e acético. Doação eletrônica e bloqueio estérico teriam efeito contrário, e massa molar ou comprimento de cadeia não explicam a tendência.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Fenol x álcool",
+    "question": "O fenol é cerca de um milhão de vezes mais ácido que o etanol principalmente porque:",
+    "options": [
+      "O fenol tem massa molar maior e dissolve melhor em água",
+      "No fenóxido, a carga negativa se deslocaliza pelo anel aromático",
+      "O etanol não possui hidrogênio ligado a oxigênio",
+      "O anel benzênico doa elétrons ao oxigênio e expulsa o próton",
+      "O fenol é um álcool terciário, classe mais ácida que a primária"
+    ],
+    "answerIndex": 1,
+    "explanation": "No fenóxido, a carga se espalha do oxigênio para as posições orto e para do anel, estabilizando a base conjugada e favorecendo a ionização, com pKa próximo de 10 contra cerca de 16 do etanol. No etóxido a carga fica localizada; massa molar não explica a diferença, o etanol tem OH, e fenol não é álcool de nenhuma classe.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Força básica das aminas",
+    "question": "A ordem decrescente de força básica entre etilamina, amônia e anilina, e sua explicação correta, são:",
+    "options": [
+      "Anilina, amônia, etilamina; o anel concentra o par livre no nitrogênio",
+      "Amônia, etilamina, anilina; hidrogênios doam mais que cadeias alquílicas",
+      "Etilamina, amônia, anilina; a cadeia doa elétrons ao nitrogênio e o anel deslocaliza o par livre",
+      "Etilamina, anilina, amônia; aminas sempre superam a amônia",
+      "Amônia, anilina, etilamina; cadeias alquílicas retiram elétrons do nitrogênio"
+    ],
+    "answerIndex": 2,
+    "explanation": "A etilamina supera a amônia pelo efeito doador da cadeia alquílica, que aumenta a disponibilidade do par livre e estabiliza o íon amônio. A anilina fica por último porque seu par livre entra em ressonância com o anel. As demais ordens invertem o papel doador da cadeia ou ignoram a deslocalização na amina aromática.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Lewis",
+    "question": "O BF3 reage com a metilamina formando um aduto em que o nitrogênio se liga ao boro. Nessa reação, segundo a teoria de Lewis:",
+    "options": [
+      "O BF3 é a base, pois doa o par de elétrons da ligação",
+      "A metilamina é o ácido, pois recebe o próton do BF3",
+      "Ambos são ácidos, pois a reação não envolve prótons",
+      "O BF3 é o ácido, pois recebe o par livre do nitrogênio em orbital vazio",
+      "A metilamina é a base de Arrhenius, pois libera OH- na reação"
+    ],
+    "answerIndex": 3,
+    "explanation": "O boro do BF3 tem orbital vazio e recebe o par livre do nitrogênio: é o ácido de Lewis, e a metilamina é a base de Lewis. Não há próton transferido, o que exclui as leituras de Brönsted e Arrhenius, e inverter doador e receptor troca os papéis dos dois reagentes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Metilaminas em água",
+    "question": "Em solução aquosa, a ordem decrescente de força básica das metilaminas e da amônia é dimetilamina, metilamina, trimetilamina e amônia. A trimetilamina fica abaixo da metilamina porque:",
+    "options": [
+      "Seus três grupos metila retiram elétrons do nitrogênio",
+      "Ela não possui par de elétrons livre no nitrogênio",
+      "Seu cátion é mal solvatado, com apenas uma ligação N-H, e o nitrogênio é estericamente protegido",
+      "A amônia deveria ser a mais forte, pois tem três ligações N-H",
+      "Grupos metila sempre reduzem a basicidade em qualquer meio"
+    ],
+    "answerIndex": 2,
+    "explanation": "Em água competem efeito indutivo doador, solvatação do cátion e impedimento estérico. O íon trimetilamônio tem só uma ligação N-H para ligações de hidrogênio com a água e o nitrogênio é protegido pelos três grupos, de modo que a trimetilamina perde para a metilamina. Metila é doadora, não retiradora, e a amônia, sem doação alquílica, é a mais fraca do grupo.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Fenóis substituídos",
+    "question": "Entre fenol, p-nitrofenol, p-metilfenol e 2,4,6-trinitrofenol, o mais ácido e o menos ácido são, respectivamente:",
+    "options": [
+      "p-Metilfenol e trinitrofenol, pois metila retira e nitro doa elétrons",
+      "Fenol e p-nitrofenol, pois substituintes sempre reduzem a acidez",
+      "p-Nitrofenol e fenol, pois três grupos nitro se anulam",
+      "Trinitrofenol e fenol, pois metila não exerce efeito algum",
+      "Trinitrofenol e p-metilfenol, pois nitro estabiliza o fenóxido e metila o desestabiliza"
+    ],
+    "answerIndex": 4,
+    "explanation": "Grupos nitro, fortemente retiradores por indução e ressonância, estabilizam o fenóxido; com três deles, o trinitrofenol é o mais ácido. A metila, doadora, desestabiliza o ânion e torna o p-metilfenol o menos ácido, abaixo do fenol. As alternativas que tratam nitro como doador ou metila como retiradora invertem os efeitos eletrônicos.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Separação de mistura",
+    "question": "Uma mistura de ácido benzoico, fenol e tolueno em éter é extraída primeiro com solução aquosa de bicarbonato de sódio e depois com solução aquosa de hidróxido de sódio. O comportamento esperado é:",
+    "options": [
+      "O bicarbonato extrai o fenol e o hidróxido extrai o ácido benzoico",
+      "O bicarbonato extrai o ácido benzoico, o hidróxido extrai o fenol e o tolueno permanece no éter",
+      "Ambas as soluções extraem o tolueno, por ser o mais ácido",
+      "O bicarbonato extrai os três, pois todos reagem com bases",
+      "Nenhuma extração ocorre, pois sais orgânicos são insolúveis em água"
+    ],
+    "answerIndex": 1,
+    "explanation": "O bicarbonato só desprotona o ácido benzoico, formando benzoato solúvel em água. O hidróxido, base forte, desprotona o fenol restante, formando fenóxido aquoso. O tolueno, neutro, fica na fase orgânica. Inverter a ordem das extrações ignora que o fenol não reage com bicarbonato, e sais orgânicos iônicos são justamente solúveis em água.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Amina x amida",
+    "question": "A acetamida, CH3CONH2, é praticamente neutra, enquanto a etilamina é uma base apreciável, embora ambas tenham nitrogênio com par de elétrons. A diferença se deve a que:",
+    "options": [
+      "Na amida, o par do nitrogênio está em ressonância com a carbonila e pouco disponível",
+      "Na amida, o nitrogênio não possui par de elétrons livre",
+      "A etilamina libera OH- diretamente, como base de Arrhenius",
+      "A carbonila doa elétrons ao nitrogênio e aumenta sua basicidade",
+      "Amidas são ácidos fortes e neutralizam a própria basicidade"
     ],
     "answerIndex": 0,
-    "explanation": "CH3-NH2 recebe H+ e atua como base, formando CH3NH3+, seu ácido conjugado, e não uma amina básica. O boro, com orbital livre no estado excitado, recebe elétrons e é ácido de Lewis, ao contrário da alternativa que chama CH3NH3+ de base conjugada apenas por conter nitrogênio."
+    "explanation": "Na amida, o par livre do nitrogênio se deslocaliza para a carbonila vizinha, ficando pouco disponível para capturar H+; protonar destruiria essa estabilização. Na etilamina o par está localizado e disponível. O nitrogênio da amida tem par livre, apenas deslocalizado, e amidas não são ácidos fortes nem a etilamina libera OH- diretamente.",
+    "difficulty": "dificil"
   }
 ]

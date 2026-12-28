@@ -1,3 +1,5 @@
-# Novidades da versão 0.1.80
+# Novidades da versão 0.1.81
 
-- **Assinatura definitiva**: o aplicativo passa a ser assinado com a chave definitiva do Mimesis, permitindo o login com Google e atualizações estáveis sem reinstalar.
+- **Desafio unificado no inglês**: os desafios de escrita e de escuta viraram um só, chamado apenas "Desafio", logo após cada aula.
+- **Transcrição ao vivo**: depois de escrever e revelar, a transcrição acompanha o áudio palavra a palavra.
+- **Traduzir**: opção para ver a tradução completa do desafio em português.

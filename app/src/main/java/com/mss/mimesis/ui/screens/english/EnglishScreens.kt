@@ -837,7 +837,7 @@ private fun englishNodeSubtitle(node: EnglishNode, level: EnglishLevel?): String
         }
         "video" -> node.video?.title?.takeIf { it.isNotBlank() } ?: "Assista e compreenda"
         "minigame" -> "Revisão das palavras aprendidas"
-        "dictation" -> "Ditado com áudio"
+        "dictation" -> "Ouça, escreva e acompanhe a transcrição"
         "podcast" -> "Ouça e acompanhe a transcrição"
         "exam" -> "Listening, Speaking, Reading e Writing"
         "challenge" -> "Use tudo que você aprendeu no nível"
@@ -3039,6 +3039,7 @@ fun EnglishDictationScreen(
 
     var confirmingReveal by remember { mutableStateOf(false) }
     var revealed by remember { mutableStateOf(false) }
+    var showTranslation by remember { mutableStateOf(false) }
     var wrongWordsText by remember { mutableStateOf("") }
     var finished by remember { mutableStateOf(false) }
     var savedWords by remember { mutableStateOf<List<String>>(emptyList()) }
@@ -3150,15 +3151,15 @@ fun EnglishDictationScreen(
     ) {
         item(key = "header") {
             EnglishHeader(
-                node?.title ?: "Desafio de escrita",
-                "Ditado · Nível $levelNumber",
+                node?.title ?: "Desafio",
+                "Desafio · Nível $levelNumber",
                 onBack,
             )
         }
         if (dictation == null || dictation.audio.isBlank() || player == null) {
             item(key = "soon") {
                 Text(
-                    "Este ditado chega em breve.",
+                    "Este desafio chega em breve.",
                     style = MaterialTheme.typography.bodyLarge,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -3327,11 +3328,87 @@ fun EnglishDictationScreen(
                                     color = Orange,
                                 )
                                 Spacer(Modifier.height(6.dp))
-                                Text(
-                                    dictation.transcript,
-                                    style = MaterialTheme.typography.bodyLarge,
-                                    color = MaterialTheme.colorScheme.onBackground,
-                                )
+                                if (dictation.transcriptWords.isNotEmpty()) {
+                                    // Live transcript: follows the audio
+                                    // word by word (play/pause, ±5s and
+                                    // scrubbing all move the highlight).
+                                    val onBackground =
+                                        MaterialTheme.colorScheme.onBackground
+                                    val futureColor = MaterialTheme.colorScheme
+                                        .onSurfaceVariant.copy(alpha = 0.55f)
+                                    val annotated = buildAnnotatedString {
+                                        dictation.transcriptWords
+                                            .forEachIndexed { index, timed ->
+                                                if (index > 0) append(" ")
+                                                val timedWord =
+                                                    timed.endMillis > timed.startMillis
+                                                val current = timedWord &&
+                                                    positionMs in timed.startMillis
+                                                        until timed.endMillis
+                                                val heard = !timedWord ||
+                                                    timed.endMillis <= positionMs
+                                                withStyle(
+                                                    SpanStyle(
+                                                        color = if (current || heard) {
+                                                            onBackground
+                                                        } else {
+                                                            futureColor
+                                                        },
+                                                        background = if (current) {
+                                                            Orange.copy(alpha = 0.35f)
+                                                        } else {
+                                                            Color.Transparent
+                                                        },
+                                                        fontWeight = if (current) {
+                                                            FontWeight.Bold
+                                                        } else {
+                                                            FontWeight.Normal
+                                                        },
+                                                    ),
+                                                ) {
+                                                    append(timed.word)
+                                                }
+                                            }
+                                    }
+                                    Text(
+                                        text = annotated,
+                                        fontSize = 18.sp,
+                                        lineHeight = 28.sp,
+                                        color = onBackground,
+                                    )
+                                } else {
+                                    Text(
+                                        dictation.transcript,
+                                        style = MaterialTheme.typography.bodyLarge,
+                                        color = MaterialTheme.colorScheme.onBackground,
+                                    )
+                                }
+                                if (dictation.translationPt.isNotBlank()) {
+                                    Spacer(Modifier.height(12.dp))
+                                    OutlinedButton(
+                                        onClick = {
+                                            showTranslation = !showTranslation
+                                        },
+                                        modifier = Modifier.fillMaxWidth(),
+                                    ) {
+                                        Text(
+                                            if (showTranslation) {
+                                                "Ocultar tradução"
+                                            } else {
+                                                "Traduzir"
+                                            },
+                                        )
+                                    }
+                                    if (showTranslation) {
+                                        Spacer(Modifier.height(10.dp))
+                                        Text(
+                                            dictation.translationPt,
+                                            style = MaterialTheme.typography.bodyMedium,
+                                            color = MaterialTheme.colorScheme
+                                                .onSurfaceVariant,
+                                        )
+                                    }
+                                }
                             }
                         }
                         Spacer(Modifier.height(14.dp))
@@ -3382,15 +3459,15 @@ fun EnglishDictationScreen(
                                 },
                                 modifier = Modifier.fillMaxWidth(),
                             ) {
-                                Text("Concluir ditado")
+                                Text("Concluir desafio")
                             }
                         } else {
                             Text(
                                 if (savedWords.isNotEmpty()) {
-                                    "Ditado concluído. Salvas como dificuldade " +
+                                    "Desafio concluído. Salvas como dificuldade " +
                                         "de escrita: ${savedWords.joinToString(", ")}."
                                 } else {
-                                    "Ditado concluído. Nenhuma palavra errada — ótimo!"
+                                    "Desafio concluído. Nenhuma palavra errada — ótimo!"
                                 },
                                 style = MaterialTheme.typography.bodyLarge,
                                 color = Color(0xFF2E9E5B),

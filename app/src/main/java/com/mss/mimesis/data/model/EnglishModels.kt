@@ -109,17 +109,23 @@ data class EnglishExamResult(
 )
 
 /**
- * Writing dictation: the student listens with a full player, writes what
- * they heard in a notebook, then reveals the transcript and notes the
- * words they got wrong. Only vocabulary already presented.
+ * Lesson challenge (unified writing + listening, 28/12/2026): the student
+ * listens with a full player, writes what they heard in a notebook, then
+ * reveals the transcript — which follows the audio live, word by word —
+ * with an optional Portuguese translation, and notes the words they got
+ * wrong. Only vocabulary already presented.
  */
 @Serializable
 data class EnglishDictation(
-    /** Server-relative audio path, e.g. content/english/audio/eng-l0-e1-dictation.mp3. */
+    /** Server-relative audio path, e.g. content/english/audio/eng-l0-a1-escuta.mp3. */
     val audio: String = "",
     val durationSeconds: Int = 0,
     /** Exact transcript of the audio, revealed only on demand. */
     val transcript: String = "",
+    /** Per-word timing for the live highlight after the reveal. */
+    val transcriptWords: List<EnglishTranscriptWord> = emptyList(),
+    /** Full Portuguese translation, behind the Traduzir option. */
+    val translationPt: String = "",
 )
 
 /** Student's end-of-dictation report, stored for personalization. */
