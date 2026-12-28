@@ -55,6 +55,7 @@ import androidx.compose.material.icons.rounded.Forward5
 import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Mic
+import androidx.compose.material.icons.rounded.Hearing
 import androidx.compose.material.icons.rounded.Podcasts
 import androidx.compose.material.icons.rounded.MilitaryTech
 import androidx.compose.material.icons.rounded.Pause
@@ -147,6 +148,7 @@ private val Gold = Color(0xFFD9A441)
 private val Purple = Color(0xFF8B5CF6)
 private val Orange = Color(0xFFE07A3F)
 private val Teal = Color(0xFF0E9F8A)
+private val ListeningGreen = Color(0xFF22A85C)
 private val Coral = Color(0xFFFF6B5E)
 
 /**
@@ -805,7 +807,7 @@ fun EnglishBandScreen(
 private fun englishNodeColor(type: String): Color = when (type) {
     "minigame" -> Purple
     "dictation" -> Orange
-    "podcast" -> Teal
+    "podcast" -> ListeningGreen
     "video" -> Coral
     "exam" -> Color(0xFFF2A65A)
     "challenge" -> Gold
@@ -815,7 +817,7 @@ private fun englishNodeColor(type: String): Color = when (type) {
 private fun englishNodeIcon(type: String): ImageVector = when (type) {
     "minigame" -> Icons.Rounded.SportsEsports
     "dictation" -> Icons.Rounded.Edit
-    "podcast" -> Icons.Rounded.Podcasts
+    "podcast" -> Icons.Rounded.Hearing
     "video" -> Icons.Rounded.PlayArrow
     "exam" -> Icons.Rounded.TrackChanges
     "challenge" -> Icons.Rounded.EmojiEvents
