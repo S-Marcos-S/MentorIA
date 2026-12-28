@@ -125,7 +125,9 @@ import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.screens.GlassBarBottomPadding
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.serialization.json.Json
 
@@ -2280,10 +2282,14 @@ fun EnglishPlacementScreen(
 }
 
 /**
- * Listening podcast node (advanced levels). Structure is ready: episode
- * audio, timed English transcript, end report (understood score, hardest
+ * Listening challenge ("desafio de escuta"): full audio player over the
+ * episode audio (downloaded from the server, R2 primary / GitHub
+ * fallback, cached on device — the same player as the dictation, in
+ * Teal), English transcript highlighted word by word in real time from
+ * the per-word timings, and the end report (understood score, hardest
  * words, optional full Portuguese text) stored for personalization.
- * Real episodes arrive with the advanced levels.
+ * podcast.audioUrl carries the relative server path
+ * (e.g. content/english/audio/eng-l0-a1-escuta.mp3).
  */
 @Composable
 fun EnglishPodcastScreen(
@@ -2297,9 +2303,123 @@ fun EnglishPodcastScreen(
     val level = course.levels.firstOrNull { it.number == levelNumber }
     val node = level?.nodes?.firstOrNull { it.id == nodeId }
     val podcast = node?.podcast
-    var understood by remember { mutableIntStateOf(-1) }
-    var hardest by remember { mutableStateOf("") }
-    var sawTranslation by remember { mutableStateOf(false) }
+    val context = LocalContext.current
+    var understood by remember(nodeId) { mutableIntStateOf(-1) }
+    var hardest by remember(nodeId) { mutableStateOf("") }
+    var sawTranslation by remember(nodeId) { mutableStateOf(false) }
+
+    // Full player over the episode audio, downloaded from the server
+    // (R2 primary, GitHub fallback) and cached on device, exactly like
+    // the dictation player. audioUrl is the relative server path.
+    var player by remember(podcast?.audioUrl) { mutableStateOf<MediaPlayer?>(null) }
+    var playing by remember(podcast?.audioUrl) { mutableStateOf(false) }
+    var positionMs by remember(podcast?.audioUrl) { mutableLongStateOf(0L) }
+    var durationMs by remember(podcast?.audioUrl) {
+        mutableLongStateOf((podcast?.durationSeconds ?: 0) * 1000L)
+    }
+    var speed by remember(podcast?.audioUrl) { mutableFloatStateOf(1f) }
+    var scrubbing by remember(podcast?.audioUrl) { mutableStateOf(false) }
+    var loadFailed by remember(podcast?.audioUrl) { mutableStateOf(false) }
+    var loadAttempt by remember(podcast?.audioUrl) { mutableIntStateOf(0) }
+
+    LaunchedEffect(podcast?.audioUrl, loadAttempt) {
+        val path = podcast?.audioUrl.orEmpty()
+        if (path.isBlank()) return@LaunchedEffect
+        loadFailed = false
+        try {
+            val cached = java.io.File(
+                context.filesDir,
+                "english-audio/${path.substringAfterLast('/')}",
+            )
+            if (!cached.exists() || cached.length() == 0L) {
+                com.mss.mimesis.data.remote.GitHubContentClient()
+                    .downloadToFile(path, cached)
+            }
+            val prepared = MediaPlayer().apply {
+                setDataSource(cached.absolutePath)
+                prepare()
+            }
+            if (isActive) {
+                if (prepared.duration > 0) {
+                    durationMs = prepared.duration.toLong()
+                }
+                player = prepared
+            } else {
+                prepared.release()
+            }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            loadFailed = true
+        }
+    }
+
+    DisposableEffect(player) {
+        // Capture this instance: onDispose must release the player the
+        // effect was created for, never a newer one.
+        val mp = player
+        mp?.setOnCompletionListener { completed ->
+            playing = false
+            if (completed.duration > 0) {
+                positionMs = completed.duration.toLong()
+            }
+        }
+        onDispose {
+            runCatching { mp?.stop() }
+            mp?.release()
+        }
+    }
+    LaunchedEffect(player) {
+        val mp = player
+        if (mp != null && mp.duration > 0) {
+            durationMs = mp.duration.toLong()
+        }
+        while (true) {
+            val current = player
+            if (current != null && playing && !scrubbing) {
+                positionMs = runCatching { current.currentPosition.toLong() }
+                    .getOrDefault(positionMs)
+            }
+            delay(100)
+        }
+    }
+
+    fun togglePlay() {
+        val mp = player ?: return
+        if (playing) {
+            runCatching { mp.pause() }
+            playing = false
+        } else {
+            if (durationMs > 0 && positionMs >= durationMs - 200) {
+                runCatching { mp.seekTo(0) }
+                positionMs = 0
+            }
+            runCatching {
+                mp.playbackParams = PlaybackParams().setSpeed(speed)
+                mp.start()
+            }.onSuccess { playing = true }
+        }
+    }
+
+    fun seekBy(deltaMs: Long) {
+        val mp = player ?: return
+        val target = (positionMs + deltaMs).coerceIn(0L, durationMs.coerceAtLeast(0L))
+        runCatching { mp.seekTo(target.toInt()) }
+        positionMs = target
+    }
+
+    fun cycleSpeed() {
+        speed = when (speed) {
+            1f -> 0.75f
+            0.75f -> 1.25f
+            else -> 1f
+        }
+        if (playing) {
+            runCatching {
+                player?.playbackParams = PlaybackParams().setSpeed(speed)
+            }
+        }
+    }
 
     LazyColumn(
         modifier = modifier
@@ -2312,24 +2432,228 @@ fun EnglishPodcastScreen(
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         item(key = "header") {
-            EnglishHeader(node?.title ?: "Podcast", "Listening · Nível $levelNumber", onBack)
+            EnglishHeader(
+                node?.title ?: "Desafio de escuta",
+                "Escuta · Nível $levelNumber",
+                onBack,
+            )
         }
         if (podcast == null || podcast.audioUrl.isBlank()) {
             item(key = "soon") {
                 Text(
-                    "Os podcasts de listening chegam nos níveis mais avançados, " +
-                        "só com palavras que você já sabe.",
+                    "Este desafio de escuta chega em breve.",
                     style = MaterialTheme.typography.bodyLarge,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
         } else {
-            item(key = "transcript") {
+            item(key = "instruction") {
                 Text(
-                    podcast.transcript.joinToString(" ") { it.word },
+                    "Ouça o áudio acompanhando a transcrição: a palavra que " +
+                        "está tocando fica destacada. Pode pausar e voltar " +
+                        "quantas vezes quiser.",
                     style = MaterialTheme.typography.bodyLarge,
                     color = MaterialTheme.colorScheme.onBackground,
                 )
+            }
+            item(key = "player") {
+                EditorialCard(modifier = Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(16.dp)) {
+                        if (player == null) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (loadFailed) {
+                                    Text(
+                                        "Não foi possível baixar o áudio. " +
+                                            "Verifique a conexão.",
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        modifier = Modifier.weight(1f),
+                                    )
+                                    Spacer(Modifier.width(12.dp))
+                                    OutlinedButton(onClick = { loadAttempt++ }) {
+                                        Text(
+                                            "Tentar de novo",
+                                            maxLines = 1,
+                                            softWrap = false,
+                                        )
+                                    }
+                                } else {
+                                    CircularProgressIndicator(
+                                        color = Teal,
+                                        modifier = Modifier.size(22.dp),
+                                    )
+                                    Spacer(Modifier.width(12.dp))
+                                    Text(
+                                        "Baixando áudio…",
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    )
+                                }
+                            }
+                        } else {
+                            Slider(
+                                value = if (durationMs > 0) {
+                                    (positionMs.toFloat() / durationMs).coerceIn(0f, 1f)
+                                } else {
+                                    0f
+                                },
+                                onValueChange = { fraction ->
+                                    scrubbing = true
+                                    positionMs = (fraction * durationMs).toLong()
+                                },
+                                onValueChangeFinished = {
+                                    runCatching { player?.seekTo(positionMs.toInt()) }
+                                    scrubbing = false
+                                },
+                                colors = SliderDefaults.colors(
+                                    thumbColor = Teal,
+                                    activeTrackColor = Teal,
+                                    inactiveTrackColor = Teal.copy(alpha = 0.25f),
+                                ),
+                                modifier = Modifier.fillMaxWidth(),
+                            )
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                            ) {
+                                Text(
+                                    formatPlayerTime(positionMs),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                                Text(
+                                    formatPlayerTime(durationMs),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                            Spacer(Modifier.height(10.dp))
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.Center,
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                IconButton(onClick = { seekBy(-5_000) }) {
+                                    Icon(
+                                        Icons.Rounded.Replay5,
+                                        contentDescription = "Voltar 5 segundos",
+                                        tint = Teal,
+                                        modifier = Modifier.size(34.dp),
+                                    )
+                                }
+                                Spacer(Modifier.width(14.dp))
+                                Box(
+                                    modifier = Modifier
+                                        .size(68.dp)
+                                        .clip(CircleShape)
+                                        .background(Teal)
+                                        .clickable { togglePlay() },
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Icon(
+                                        if (playing) {
+                                            Icons.Rounded.Pause
+                                        } else {
+                                            Icons.Rounded.PlayArrow
+                                        },
+                                        contentDescription = if (playing) {
+                                            "Pausar"
+                                        } else {
+                                            "Ouvir"
+                                        },
+                                        tint = Color.White,
+                                        modifier = Modifier.size(36.dp),
+                                    )
+                                }
+                                Spacer(Modifier.width(14.dp))
+                                IconButton(onClick = { seekBy(5_000) }) {
+                                    Icon(
+                                        Icons.Rounded.Forward5,
+                                        contentDescription = "Avançar 5 segundos",
+                                        tint = Teal,
+                                        modifier = Modifier.size(34.dp),
+                                    )
+                                }
+                                Spacer(Modifier.width(14.dp))
+                                Box(
+                                    modifier = Modifier
+                                        .clip(RoundedCornerShape(12.dp))
+                                        .border(1.5.dp, Teal, RoundedCornerShape(12.dp))
+                                        .clickable { cycleSpeed() }
+                                        .padding(horizontal = 10.dp, vertical = 6.dp),
+                                ) {
+                                    Text(
+                                        when (speed) {
+                                            0.75f -> "0.75x"
+                                            1.25f -> "1.25x"
+                                            else -> "1x"
+                                        },
+                                        style = MaterialTheme.typography.labelLarge,
+                                        color = Teal,
+                                        maxLines = 1,
+                                        softWrap = false,
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            if (podcast.transcript.isNotEmpty()) {
+                item(key = "transcript") {
+                    EditorialCard(modifier = Modifier.fillMaxWidth()) {
+                        Column(Modifier.padding(16.dp)) {
+                            Text(
+                                "Transcrição",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = Teal,
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            val onBackground = MaterialTheme.colorScheme.onBackground
+                            val futureColor = MaterialTheme.colorScheme
+                                .onSurfaceVariant.copy(alpha = 0.55f)
+                            // Word-by-word highlight from the timings:
+                            // current word highlighted, already heard in
+                            // the normal color, upcoming words dimmed.
+                            // Words without timing (0..0) stay normal.
+                            val annotated = buildAnnotatedString {
+                                podcast.transcript.forEachIndexed { index, timed ->
+                                    if (index > 0) append(" ")
+                                    val current = positionMs in
+                                        timed.startMillis until timed.endMillis
+                                    val heard = timed.endMillis <= positionMs
+                                    withStyle(
+                                        SpanStyle(
+                                            color = if (current || heard) {
+                                                onBackground
+                                            } else {
+                                                futureColor
+                                            },
+                                            background = if (current) {
+                                                Teal.copy(alpha = 0.35f)
+                                            } else {
+                                                Color.Transparent
+                                            },
+                                            fontWeight = if (current) {
+                                                FontWeight.Bold
+                                            } else {
+                                                FontWeight.Normal
+                                            },
+                                        ),
+                                    ) {
+                                        append(timed.word)
+                                    }
+                                }
+                            }
+                            Text(
+                                text = annotated,
+                                fontSize = 18.sp,
+                                lineHeight = 28.sp,
+                                color = onBackground,
+                            )
+                        }
+                    }
+                }
             }
             item(key = "report") {
                 Column {
@@ -2352,7 +2676,7 @@ fun EnglishPodcastScreen(
                                     .clip(RoundedCornerShape(12.dp))
                                     .background(
                                         if (selected) {
-                                            Color(0xFF0E9F8A)
+                                            Teal
                                         } else {
                                             MentorIaThemeDefaults.extended.cardBorder
                                                 .copy(alpha = 0.35f)

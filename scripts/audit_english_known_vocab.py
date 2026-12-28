@@ -79,6 +79,8 @@ for l in d['levels']:
         known=avail  # video words are presented in the node
     elif n['type']=='dictation':
         check(n['dictation'].get('transcript'),known,f"{n['id']} dictation")
+    elif n['type']=='podcast':
+        check(' '.join(w['word'] for w in n['podcast'].get('transcript',[])),known,f"{n['id']} podcast")
     elif n['type']=='exam':
         for q in n['exam'].get('questions',[]):
             for o in q.get('options',[]): check(o,known,f"{n['id']} exam.option")
