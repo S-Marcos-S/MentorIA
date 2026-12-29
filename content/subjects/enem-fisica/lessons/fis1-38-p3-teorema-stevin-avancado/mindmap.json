@@ -1,0 +1,59 @@
+{
+  "center": "Teorema de Stevin",
+  "branches": [
+    {
+      "title": "Pressão com camadas sobrepostas",
+      "points": [
+        "com líquidos imiscíveis sobrepostos, a pressão num ponto soma as contribuições de cada camada acima dele",
+        "Cada camada entra com sua densidade e sua espessura na conta de Stevin",
+        "Pegadinha: na interface entre óleo e água, a pressão muda bruscamente",
+        "Correção: a pressão é contínua na interface; o que muda é a taxa de crescimento com a profundidade"
+      ]
+    },
+    {
+      "title": "Interface entre dois líquidos",
+      "points": [
+        "a interface entre dois líquidos imiscíveis em repouso é horizontal, e a pressão é contínua ao atravessá-la",
+        "O líquido mais denso fica embaixo, em equilíbrio estável",
+        "Pegadinha: a força numa comporta é a pressão no fundo vezes a área",
+        "Correção: usa-se a pressão média, correspondente à profundidade do centro da comporta"
+      ]
+    },
+    {
+      "title": "Tubo em U com três fluidos",
+      "points": [
+        "em manômetros com vários fluidos, igualam-se as pressões no nível de referência dentro do fluido mais denso e somam-se as colunas de cada lado",
+        "Organizar os níveis é mais importante que a álgebra",
+        "Pegadinha: o líquido menos denso pode ficar embaixo em equilíbrio estável",
+        "Correção: o mais denso fica embaixo; inverter as camadas gera instabilidade e mistura"
+      ]
+    },
+    {
+      "title": "Força em comporta vertical",
+      "points": [
+        "a força da água sobre uma comporta vertical é a pressão média, na profundidade do centro da comporta, multiplicada pela área",
+        "O ponto de aplicação fica abaixo do centro, onde a pressão é maior",
+        "Pegadinha: na interface entre óleo e água, a pressão muda bruscamente",
+        "Correção: a pressão é contínua na interface; o que muda é a taxa de crescimento com a profundidade"
+      ]
+    },
+    {
+      "title": "Empuxo deduzido de Stevin",
+      "points": [
+        "o empuxo de Arquimedes pode ser deduzido de Stevin, somando as pressões sobre a superfície do corpo imerso",
+        "A diferença entre base e topo produz exatamente o peso do fluido deslocado",
+        "Pegadinha: a força numa comporta é a pressão no fundo vezes a área",
+        "Correção: usa-se a pressão média, correspondente à profundidade do centro da comporta"
+      ]
+    },
+    {
+      "title": "Stevin em fluidos acelerados",
+      "points": [
+        "num recipiente acelerado horizontalmente, a superfície livre inclina e as superfícies de mesma pressão também inclinam",
+        "O teorema se generaliza trocando a gravidade pela gravidade efetiva do referencial",
+        "Pegadinha: o líquido menos denso pode ficar embaixo em equilíbrio estável",
+        "Correção: o mais denso fica embaixo; inverter as camadas gera instabilidade e mistura"
+      ]
+    }
+  ]
+}
