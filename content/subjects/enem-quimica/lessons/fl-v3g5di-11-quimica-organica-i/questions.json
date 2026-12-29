@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "11 - Química Orgânica I — Isomeria óptica",
-    "question": "Um composto apresenta três carbonos quirais, saturados e ligados a quatro ligantes diferentes. Em uma análise, a luz polarizada que o atravessa é desviada para a direita. Quantos isômeros ativos esse composto pode apresentar e como se classifica o isômero observado?",
-    "options": [
-      "Seis isômeros ativos; levógiro, representado pela letra l.",
-      "Oito isômeros ativos; levógiro, representado pela letra l.",
-      "Oito isômeros ativos; dextrógiro, representado pela letra d.",
-      "Seis isômeros ativos; dextrógiro, representado pela letra d."
-    ],
+    "topic": "Química Orgânica I — Carbono e cadeias",
+    "difficulty": "facil",
     "answerIndex": 2,
-    "explanation": "O número de isômeros ativos é 2^n; com três carbonos quirais, obtêm-se 2³ = 8. O desvio da luz polarizada para a direita caracteriza o isômero dextrógiro, representado por d, enquanto a alternativa com seis resulta do erro de calcular 2 × n em vez de 2^n."
+    "question": "O 2-metilbutano, componente da gasolina, tem fórmula condensada CH₃–CH(CH₃)–CH₂–CH₃. Nessa molécula, o número de carbonos primários é:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "explanation": "Carbonos primários são os ligados a apenas um outro carbono: os dois CH₃ das extremidades da cadeia principal e o CH₃ da ramificação, totalizando 3. O CH é terciário (ligado a três carbonos) e o CH₂ é secundário (ligado a dois), o que elimina as demais contagens; 4 e 5 excederiam até o total de carbonos primários possíveis numa molécula de cinco carbonos com um terciário e um secundário."
   },
   {
     "id": "q-2",
-    "topic": "11 - Química Orgânica I — Isomeria plana",
-    "question": "Dois pares de compostos têm a mesma fórmula molecular. No par I, a função orgânica é a mesma, mas as cadeias carbônicas são diferentes. No par II, a diferença está na posição do heteroátomo na cadeia. Como os pares I e II são classificados, respectivamente?",
-    "options": [
-      "I, isomeria de cadeia; II, metameria, ambas formas de isomeria plana.",
-      "I, isomeria de cadeia; II, metameria, ambas formas de isomeria espacial.",
-      "I, isomeria de função; II, metameria, ambas formas de isomeria plana.",
-      "I, metameria; II, isomeria de cadeia, ambas formas de isomeria plana."
-    ],
+    "topic": "Química Orgânica I — Ligações sigma e pi",
+    "difficulty": "facil",
     "answerIndex": 0,
-    "explanation": "Funções iguais associadas a cadeias carbônicas diferentes caracterizam isomeria de cadeia, e a variação da posição do heteroátomo caracteriza a metameria, ambas planas. A alternativa de função é tentadora, mas está errada porque o enunciado afirma que a função do par I permanece a mesma."
+    "question": "No eteno (CH₂=CH₂), gás que acelera o amadurecimento de frutas, a ligação dupla entre os carbonos é formada por:",
+    "options": [
+      "uma ligação sigma e uma ligação pi",
+      "duas ligações sigma",
+      "duas ligações pi",
+      "uma ligação sigma e duas ligações pi",
+      "três ligações sigma"
+    ],
+    "explanation": "Toda ligação entre dois átomos começa com uma sigma, a primeira e mais forte; as ligações adicionais são pi. Logo, a dupla tem uma sigma e uma pi. Duas sigma ou duas pi não ocorrem entre o mesmo par de átomos; uma sigma e duas pi descreve a ligação tripla; três sigma não existe entre dois carbonos."
   },
   {
     "id": "q-3",
-    "topic": "11 - Química Orgânica I — Funções oxigenadas",
-    "question": "Considere três situações: (1) reação entre um ácido carboxílico e um álcool; (2) obtenção de um composto por desidratação de ácidos; (3) composto com hidroxila ligada a um carbono de anel aromático. As classificações corretas de (1), (2) e (3) são, respectivamente:",
+    "topic": "Química Orgânica I — Hidrocarbonetos",
+    "difficulty": "facil",
+    "answerIndex": 4,
+    "question": "Um hidrocarboneto de cadeia aberta com quatro carbonos e duas ligações duplas, usado na produção de borracha sintética, recebe o nome oficial de:",
     "options": [
-      "esterificação, anidrido e fenol.",
-      "esterificação, éter e fenol.",
-      "formação de anidrido, éter e fenol.",
-      "esterificação, anidrido e álcool."
+      "butano",
+      "buteno",
+      "butino",
+      "butadiino",
+      "butadieno"
     ],
+    "explanation": "Quatro carbonos dão o prefixo but; duas ligações duplas dão o infixo dien; o sufixo dos hidrocarbonetos é o: butadieno. Butano é saturado (infixo an), buteno tem uma só dupla (en), butino tem uma tripla (in) e butadiino teria duas triplas (diin), incompatível com as duas duplas descritas."
+  },
+  {
+    "id": "q-4",
+    "topic": "Química Orgânica I — Funções oxigenadas",
+    "difficulty": "medio",
+    "answerIndex": 1,
+    "question": "Uma substância usada como desinfetante apresenta um grupo –OH ligado diretamente a um carbono do anel benzênico. Essa substância pertence à função:",
+    "options": [
+      "álcool",
+      "fenol",
+      "aldeído",
+      "cetona",
+      "ácido carboxílico"
+    ],
+    "explanation": "Hidroxila ligada diretamente ao anel aromático define o fenol. Não é álcool, pois no álcool o –OH se liga a carbono saturado fora do anel; não há formila de aldeído, carbonila interna de cetona nem carboxila de ácido carboxílico na descrição."
+  },
+  {
+    "id": "q-5",
+    "topic": "Química Orgânica I — Isomeria de função",
+    "difficulty": "medio",
+    "answerIndex": 3,
+    "question": "O propanal (CH₃–CH₂–CHO) e a propanona (CH₃–CO–CH₃) têm a mesma fórmula molecular, C₃H₆O, mas propriedades diferentes. A relação entre eles é de isomeria de:",
+    "options": [
+      "cadeia",
+      "posição",
+      "metameria",
+      "função",
+      "tautomeria"
+    ],
+    "explanation": "O propanal é um aldeído (formila na extremidade) e a propanona é uma cetona (carbonila no meio): funções diferentes com a mesma fórmula molecular caracterizam isomeria de função. Não é de cadeia nem de posição, pois a função muda; não há heteroátomo mudando de lugar (metameria) nem equilíbrio dinâmico entre eles (tautomeria)."
+  },
+  {
+    "id": "q-6",
+    "topic": "Química Orgânica I — Esterificação",
+    "difficulty": "facil",
+    "answerIndex": 1,
+    "question": "Aromatizantes com cheiro de banana e de morango são obtidos em laboratório pela reação entre um ácido carboxílico e um álcool, com liberação de água. Essa reação, chamada esterificação, produz um:",
+    "options": [
+      "aldeído",
+      "éster",
+      "fenol",
+      "nitrocomposto",
+      "anidrido"
+    ],
+    "explanation": "Ácido carboxílico mais álcool produz éster e água: é a esterificação, base dos aromatizantes frutais. Aldeído e fenol são outras funções oxigenadas que não resultam dessa reação; nitrocomposto contém nitrogênio, ausente nos reagentes; anidrido vem da desidratação de ácidos, sem álcool."
+  },
+  {
+    "id": "q-7",
+    "topic": "Química Orgânica I — Funções nitrogenadas",
+    "difficulty": "medio",
+    "answerIndex": 4,
+    "question": "A trimetilamina, responsável pelo cheiro de peixe, tem o nitrogênio ligado a três grupos metila, sem nenhum hidrogênio ligado ao nitrogênio. Ela é classificada como amina:",
+    "options": [
+      "primária",
+      "secundária",
+      "quaternária",
+      "aromática",
+      "terciária"
+    ],
+    "explanation": "Aminas classificam-se pelo número de grupos carbônicos ligados ao nitrogênio: um grupo, primária; dois, secundária; três, terciária, como a trimetilamina. Não existe amina quaternária nessa classificação (sal de amônio quaternário é outra espécie) e aromática descreveria a presença de anel benzênico, ausente aqui."
+  },
+  {
+    "id": "q-8",
+    "topic": "Química Orgânica I — Metameria",
+    "difficulty": "dificil",
     "answerIndex": 0,
-    "explanation": "Ácido carboxílico reagindo com álcool realiza esterificação, a desidratação de ácidos produz anidridos e a hidroxila ligada a anel aromático caracteriza um fenol. A alternativa com éter é a mais tentadora, mas troca o produto da desidratação de ácidos, que é o anidrido."
+    "question": "O etoxietano (CH₃–CH₂–O–CH₂–CH₃) e o metoxipropano (CH₃–O–CH₂–CH₂–CH₃) são éteres de mesma fórmula molecular, C₄H₁₀O, que diferem pela posição do oxigênio na cadeia. Esse caso é de:",
+    "options": [
+      "metameria",
+      "isomeria de posição",
+      "isomeria de função",
+      "tautomeria",
+      "isomeria geométrica"
+    ],
+    "explanation": "Quando o que muda de lugar é o heteroátomo (o oxigênio) entre carbonos, mantida a mesma função, ocorre metameria. Isomeria de posição refere-se a grupo funcional ou insaturação, não ao heteroátomo; a função é a mesma nos dois (éter), afastando isomeria de função; não há equilíbrio dinâmico (tautomeria) nem dupla ligação para isomeria geométrica."
+  },
+  {
+    "id": "q-9",
+    "topic": "Química Orgânica I — Tautomeria",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "question": "Em solução, a propanona coexiste com uma pequena quantidade de propen-2-ol (CH₂=C(OH)–CH₃), e as duas formas se convertem continuamente uma na outra por migração de um hidrogênio. Esse equilíbrio dinâmico entre isômeros é chamado de:",
+    "options": [
+      "metameria",
+      "isomeria de cadeia",
+      "isomeria óptica",
+      "tautomeria",
+      "isomeria cis-trans"
+    ],
+    "explanation": "A coexistência em equilíbrio dinâmico de isômeros que se interconvertem, tipicamente cetona e enol, é a tautomeria. Metameria envolve posição de heteroátomo sem interconversão; isomeria de cadeia muda o esqueleto; não há carbono quiral para isomeria óptica nem dupla com ligantes adequados para cis-trans nesse par."
+  },
+  {
+    "id": "q-10",
+    "topic": "Química Orgânica I — Isomeria geométrica",
+    "difficulty": "medio",
+    "answerIndex": 2,
+    "question": "O but-2-eno (CH₃–CH=CH–CH₃) existe em duas formas espaciais: numa, os dois grupos metila estão do mesmo lado da dupla ligação; na outra, em lados opostos. Essas formas são, respectivamente, os isômeros:",
+    "options": [
+      "dextrógiro e levógiro",
+      "de cadeia e de posição",
+      "cis e trans",
+      "E e Z de um carbono quiral",
+      "tautômeros enol e cetona"
+    ],
+    "explanation": "Na isomeria geométrica, grupos de referência do mesmo lado da dupla definem o isômero cis; em lados opostos, o trans. Dextrógiro e levógiro são da isomeria óptica, que exige carbono quiral, ausente no but-2-eno; não é isomeria plana (cadeia/posição) nem tautomeria, pois as formas não se interconvertem por migração de hidrogênio."
+  },
+  {
+    "id": "q-11",
+    "topic": "Química Orgânica I — Isomeria óptica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "question": "Um aminoácido hipotético tem fórmula CH₃–CH(OH)–CH(NH₂)–COOH. Considerando apenas os carbonos quirais dessa molécula, o número máximo de isômeros opticamente ativos é:",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "explanation": "Há dois carbonos quirais: o CH(OH), ligado a CH₃, OH, H e ao restante da cadeia, e o CH(NH₂), ligado a NH₂, H, COOH e ao restante da cadeia — em cada um, quatro ligantes diferentes. O máximo de isômeros ativos é 2 elevado a n, com n igual a 2, ou seja, 4. Os valores 2, 6, 8 e 16 corresponderiam a um, nenhum cálculo válido, três ou quatro carbonos quirais."
+  },
+  {
+    "id": "q-12",
+    "topic": "Química Orgânica I — Identificação de funções",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "question": "A aspirina (ácido acetilsalicílico) possui um anel benzênico com dois substituintes: um grupo –COOH e um grupo –O–CO–CH₃. As funções orgânicas presentes na molécula são:",
+    "options": [
+      "fenol e cetona",
+      "álcool e aldeído",
+      "ácido carboxílico e cetona",
+      "ácido carboxílico e éster",
+      "fenol e éster"
+    ],
+    "explanation": "O grupo –COOH é a carboxila de um ácido carboxílico, e o grupo –O–CO–CH₃, com oxigênio ligado a uma carbonila e ao anel, é um éster. Não há fenol, pois nenhum –OH está ligado ao anel (o oxigênio do éster não carrega hidrogênio); não há cetona, porque a carbonila está ligada a um oxigênio, não a dois carbonos; e não há álcool nem aldeído na estrutura."
   }
 ]

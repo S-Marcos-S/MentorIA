@@ -1,0 +1,59 @@
+{
+  "center": "1ª Lei da Termodinâmica",
+  "branches": [
+    {
+      "title": "Processo isotérmico",
+      "points": [
+        "a temperatura constante, a energia interna do gás ideal não varia, e todo o calor recebido vira trabalho de expansão",
+        "Comprimir isotermicamente exige ceder calor na mesma medida do trabalho recebido",
+        "Pegadinha: num processo adiabático, a temperatura não muda porque não entra calor",
+        "Correção: o trabalho muda a energia interna: expansão adiabática esfria e compressão adiabática esquenta"
+      ]
+    },
+    {
+      "title": "Processo isocórico",
+      "points": [
+        "a volume constante, o trabalho é zero e todo o calor recebido aumenta a energia interna e a temperatura",
+        "É o aquecimento de um recipiente rígido e fechado",
+        "Pegadinha: num processo isotérmico, não há troca de calor",
+        "Correção: há troca de calor exatamente igual ao trabalho, para manter a temperatura constante"
+      ]
+    },
+    {
+      "title": "Processo isobárico",
+      "points": [
+        "a pressão constante, o calor recebido se divide entre aumentar a energia interna e realizar o trabalho de expansão p vezes delta V",
+        "Aquecer um gás sob êmbolo livre é o exemplo padrão",
+        "Pegadinha: o trabalho num ciclo é a soma das áreas sob cada trecho sem sinal",
+        "Correção: expansão conta positivo e compressão negativo; o líquido é a área interna do ciclo"
+      ]
+    },
+    {
+      "title": "Processo adiabático",
+      "points": [
+        "sem troca de calor com o ambiente, a variação de energia interna é o negativo do trabalho: expandir adiabaticamente esfria o gás e comprimir esquenta",
+        "É o que acontece na bomba de bicicleta e no spray que gela ao sair",
+        "Pegadinha: num processo adiabático, a temperatura não muda porque não entra calor",
+        "Correção: o trabalho muda a energia interna: expansão adiabática esfria e compressão adiabática esquenta"
+      ]
+    },
+    {
+      "title": "Trabalho como área no gráfico p-V",
+      "points": [
+        "o trabalho de um processo é a área sob a curva no diagrama pressão-volume, positiva na expansão e negativa na compressão",
+        "Em ciclos, o trabalho líquido é a área interna do ciclo",
+        "Pegadinha: num processo isotérmico, não há troca de calor",
+        "Correção: há troca de calor exatamente igual ao trabalho, para manter a temperatura constante"
+      ]
+    },
+    {
+      "title": "Expansão livre",
+      "points": [
+        "na expansão livre para o vácuo, o gás não realiza trabalho nem troca calor, e a temperatura do gás ideal não muda",
+        "É um processo irreversível que a segunda lei vai julgar depois",
+        "Pegadinha: o trabalho num ciclo é a soma das áreas sob cada trecho sem sinal",
+        "Correção: expansão conta positivo e compressão negativo; o líquido é a área interna do ciclo"
+      ]
+    }
+  ]
+}
