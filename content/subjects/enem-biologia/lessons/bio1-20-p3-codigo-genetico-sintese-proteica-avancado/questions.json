@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-01",
+    "topic": "Mutação silenciosa",
+    "difficulty": "medio",
+    "question": "Os códons GGU e GGC codificam ambos o aminoácido glicina. Uma substituição que transforme GGU em GGC em um gene é classificada como mutação:",
+    "options": [
+      "sem sentido.",
+      "silenciosa.",
+      "de deslocamento de moldura.",
+      "de troca de sentido grave.",
+      "cromossômica estrutural."
+    ],
+    "answerIndex": 1,
+    "explanation": "A correta é a B: o códon muda, mas o aminoácido é o mesmo, caracterizando mutação silenciosa pela degeneração do código. Não há parada, frameshift nem troca de aminoácido."
+  },
+  {
+    "id": "q-02",
+    "topic": "Frameshift",
+    "difficulty": "dificil",
+    "question": "A deleção de uma única base no meio da região codificante de um gene tende a ser especialmente grave porque:",
+    "options": [
+      "remove exatamente um aminoácido e preserva o restante.",
+      "converte o gene em RNA transportador.",
+      "impede a transcrição do gene inteiro.",
+      "desloca a moldura de leitura, alterando todos os códons seguintes.",
+      "transforma todos os códons em códons de parada."
+    ],
+    "answerIndex": 3,
+    "explanation": "A correta é a D: sem múltiplo de três, o agrupamento em trincas muda daí em diante, alterando a sequência de aminoácidos e frequentemente gerando parada prematura. Não é remoção pontual de um aminoácido."
+  },
+  {
+    "id": "q-03",
+    "topic": "Inserção de três bases",
+    "difficulty": "medio",
+    "question": "A inserção de três bases consecutivas na região codificante de um gene, sem criar códon de parada, em geral:",
+    "options": [
+      "acrescenta um aminoácido e preserva a moldura de leitura.",
+      "desloca a moldura de leitura inteira.",
+      "impede a ligação do ribossomo ao mensageiro.",
+      "converte o mensageiro em DNA.",
+      "elimina a degeneração do código."
+    ],
+    "answerIndex": 0,
+    "explanation": "A correta é a A: três bases formam um códon completo, inserindo um aminoácido sem reagrupar as trincas seguintes. O frameshift ocorre fora de múltiplos de três."
+  },
+  {
+    "id": "q-04",
+    "topic": "Anemia falciforme",
+    "difficulty": "dificil",
+    "question": "Na anemia falciforme, o códon GAG, do ácido glutâmico, é substituído por GUG, da valina, na cadeia beta da hemoglobina. A mutação e sua consequência são, respectivamente:",
+    "options": [
+      "silenciosa e sem efeito sobre a hemácia.",
+      "sem sentido e ausência total de hemoglobina.",
+      "frameshift e troca de todos os aminoácidos seguintes.",
+      "cromossômica e perda do cromossomo inteiro.",
+      "de troca de sentido e polimerização da hemoglobina desoxigenada, deformando hemácias."
+    ],
+    "answerIndex": 4,
+    "explanation": "A correta é a E: há troca de aminoácido por outro de propriedade oposta, gerando agregação da hemoglobina e hemácias em foice. Não é silenciosa, sem sentido, frameshift nem alteração cromossômica."
+  },
+  {
+    "id": "q-05",
+    "topic": "Oscilação códon-anticódon",
+    "difficulty": "dificil",
+    "question": "O número de RNAs transportadores de uma célula é menor que o número de códons com sentido porque:",
+    "options": [
+      "cada transportador carrega vários aminoácidos ao mesmo tempo.",
+      "os códons são lidos em duplas no ribossomo.",
+      "o pareamento na terceira posição do códon é flexível, a oscilação.",
+      "metade dos códons não é usada em nenhum gene.",
+      "o ribossomo corrige qualquer anticódon errado."
+    ],
+    "answerIndex": 2,
+    "explanation": "A correta é a C: pela oscilação, um transportador reconhece códons que diferem na terceira base. Cada transportador carrega um aminoácido específico e a leitura continua em trincas."
+  },
+  {
+    "id": "q-06",
+    "topic": "Exceções do código",
+    "difficulty": "medio",
+    "question": "A afirmação mais precisa sobre o código genético é que ele é:",
+    "options": [
+      "absolutamente idêntico em todos os compartimentos de todos os seres.",
+      "diferente para cada tecido do corpo humano.",
+      "praticamente universal, com exceções como as das mitocôndrias.",
+      "formado por duplas de bases em bactérias.",
+      "inexistente em células sem núcleo."
+    ],
+    "answerIndex": 2,
+    "explanation": "A correta é a C: o código padrão vale quase universalmente, mas mitocôndrias leem alguns códons de modo diferente. Tecidos humanos usam o mesmo código citosólico."
+  },
+  {
+    "id": "q-07",
+    "topic": "Mutação sem sentido e vigilância",
+    "difficulty": "dificil",
+    "question": "Uma mutação cria um códon de parada muito prematuro e quase nenhuma proteína do gene é encontrada na célula. Além da tradução interrompida, isso pode ocorrer porque:",
+    "options": [
+      "o ribossomo converte a proteína truncada em DNA.",
+      "o códon de parada passa a codificar metionina.",
+      "a fita codificante substitui o mensageiro.",
+      "os transportadores destroem o gene no núcleo.",
+      "o mensageiro defeituoso é degradado pelo controle de qualidade celular."
+    ],
+    "answerIndex": 4,
+    "explanation": "A correta é a E: mensageiros com parada prematura são alvo de degradação, reduzindo proteínas truncadas. As demais alternativas inventam mecanismos inexistentes."
+  },
+  {
+    "id": "q-08",
+    "topic": "CRISPR",
+    "difficulty": "medio",
+    "question": "No sistema CRISPR, o RNA guia direciona a enzima Cas nove ao ponto exato do DNA a ser cortado porque o guia é:",
+    "options": [
+      "idêntico à proteína alvo.",
+      "complementar à sequência alvo do DNA.",
+      "formado apenas por códons de parada.",
+      "um anticódon carregado com aminoácido.",
+      "uma cópia da cauda poli-A."
+    ],
+    "answerIndex": 1,
+    "explanation": "A correta é a B: o pareamento complementar entre RNA guia e DNA alvo posiciona a Cas9 para o corte preciso. Não se trata de anticódon nem de códons de parada."
+  },
+  {
+    "id": "q-09",
+    "topic": "Posição da troca no códon",
+    "difficulty": "medio",
+    "question": "Substituições na terceira base do códon têm maior chance de serem silenciosas porque:",
+    "options": [
+      "a terceira base nunca é transcrita.",
+      "o ribossomo ignora a terceira base de todas as trincas.",
+      "a terceira base é sempre uracila.",
+      "a degeneração do código se concentra na terceira posição.",
+      "transportadores não possuem anticódon completo."
+    ],
+    "answerIndex": 3,
+    "explanation": "A correta é a D: muitos códons que diferem só na terceira base codificam o mesmo aminoácido. A base é transcrita e lida, apenas com pareamento mais flexível."
+  },
+  {
+    "id": "q-10",
+    "topic": "Fita codificante e mutação",
+    "difficulty": "dificil",
+    "question": "O DNA codificante de um trecho gênico apresenta a trinca GTG, correspondente ao códon GUG do mensageiro. Se uma mutação trocar GTG por GAG no DNA codificante, o novo códon e o efeito serão:",
+    "options": [
+      "GAG, com troca do aminoácido codificado.",
+      "GUG, sem mudança de aminoácido.",
+      "CUC, com parada prematura.",
+      "GTG no mensageiro, com timina incorporada.",
+      "UGA, com encerramento imediato da transcrição."
+    ],
+    "answerIndex": 0,
+    "explanation": "A correta é a A: a fita codificante espelha o mensageiro com timina no lugar de uracila; GAG no DNA gera GAG no mensageiro, códon de ácido glutâmico, diferente de GUG, da valina. Mensageiro não contém timina."
+  },
+  {
+    "id": "q-11",
+    "topic": "Regulação epigenética",
+    "difficulty": "medio",
+    "question": "A metilação intensa do promotor de um gene pode desligar sua expressão sem alterar a sequência de bases. Esse fenômeno é um exemplo de regulação:",
+    "options": [
+      "por frameshift.",
+      "por oscilação de códon.",
+      "por mutação sem sentido.",
+      "por splicing alternativo obrigatório.",
+      "epigenética."
+    ],
+    "answerIndex": 4,
+    "explanation": "A correta é a E: marcas epigenéticas alteram a expressão sem mudar a sequência do DNA. Frameshift e mutação sem sentido alteram a sequência ou a leitura dos códons."
+  },
+  {
+    "id": "q-12",
+    "topic": "Silenciosa nem sempre neutra",
+    "difficulty": "facil",
+    "question": "Embora mutações silenciosas não mudem o aminoácido, elas podem, em alguns casos, afetar a proteína porque podem alterar:",
+    "options": [
+      "o significado universal de todos os códons.",
+      "sítios de splicing ou a velocidade de tradução e o dobramento.",
+      "o número de cromossomos da célula.",
+      "a estrutura dos ribossomos permanentemente.",
+      "a complementaridade entre DNA e RNA em todo o genoma."
+    ],
+    "answerIndex": 1,
+    "explanation": "A correta é a B: mesmo sem trocar aminoácido, a alteração pode interferir no processamento do mensageiro ou na dinâmica da tradução. Não muda cromossomos nem o código como um todo."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-01",
+    "topic": "Antígenos e anticorpos",
+    "difficulty": "facil",
+    "question": "Uma pessoa do grupo sanguíneo B apresenta, respectivamente, nas hemácias e no plasma:",
+    "options": [
+      "nenhum antígeno e anticorpos anti-A e anti-B.",
+      "antígeno B e anticorpo anti-B.",
+      "antígeno B e anticorpo anti-A.",
+      "antígeno A e anticorpo anti-B.",
+      "antígenos A e B e nenhum anticorpo."
+    ],
+    "answerIndex": 2,
+    "explanation": "A correta é a C: o grupo B tem antígeno B e anti-A. A D descreve o grupo A; a E, o AB; a A, o O; a B viola a regra de não ter anticorpo contra o próprio antígeno."
+  },
+  {
+    "id": "q-02",
+    "topic": "Genótipos ABO",
+    "difficulty": "facil",
+    "question": "O genótipo de uma pessoa do grupo O é necessariamente:",
+    "options": [
+      "ii.",
+      "IAIA.",
+      "IAi.",
+      "IAIB.",
+      "IBi."
+    ],
+    "answerIndex": 0,
+    "explanation": "A correta é a A: o grupo O só ocorre com dois alelos recessivos i. As demais correspondem aos grupos A, A, AB e B, respectivamente."
+  },
+  {
+    "id": "q-03",
+    "topic": "Polialelia",
+    "difficulty": "facil",
+    "question": "O sistema ABO é considerado caso de polialelia porque:",
+    "options": [
+      "há três cromossomos determinando o grupo sanguíneo.",
+      "o heterozigoto apresenta três fenótipos ao mesmo tempo.",
+      "existem três antígenos nas hemácias do grupo AB.",
+      "cada pessoa possui três alelos para o gene.",
+      "o gene apresenta três alelos diferentes na população."
+    ],
+    "answerIndex": 4,
+    "explanation": "A correta é a E: polialelia é a existência de mais de dois alelos na população. A D é falsa porque indivíduos diploides carregam dois alelos; A, B e C descrevem fatos inexistentes."
+  },
+  {
+    "id": "q-04",
+    "topic": "Codominância ABO",
+    "difficulty": "facil",
+    "question": "A relação entre os alelos IA e IB é de:",
+    "options": [
+      "dominância completa de IB.",
+      "codominância, com expressão dos dois antígenos no heterozigoto.",
+      "ausência de dominância, com antígeno intermediário.",
+      "recessividade de ambos em relação a i.",
+      "dominância completa de IA."
+    ],
+    "answerIndex": 1,
+    "explanation": "A correta é a B: o genótipo IAIB expressa antígenos A e B simultaneamente. E, A e D invertem as relações; a C exigiria fenótipo intermediário, que não existe no AB."
+  },
+  {
+    "id": "q-05",
+    "topic": "Sistema Rh",
+    "difficulty": "facil",
+    "question": "Uma pessoa Rh negativa, que nunca recebeu transfusão nem engravidou, apresenta no plasma:",
+    "options": [
+      "anticorpos anti-A e anti-B obrigatoriamente.",
+      "genótipo Rr.",
+      "anticorpos anti-D naturais desde o nascimento.",
+      "nenhum anticorpo anti-D, pois ele só surge após sensibilização.",
+      "antígeno D em pequena quantidade."
+    ],
+    "answerIndex": 3,
+    "explanation": "A correta é a D: diferente do ABO, o anti-D não é natural e depende de contato prévio com hemácias Rh positivas. A C é a pegadinha clássica; a E contradiz o fenótipo; a A depende do grupo ABO; a B seria Rh positivo."
+  },
+  {
+    "id": "q-06",
+    "topic": "Transfusão de hemácias",
+    "difficulty": "medio",
+    "question": "Em uma emergência sem tempo para tipagem completa, o sangue mais seguro para transfundir hemácias em um receptor desconhecido é o:",
+    "options": [
+      "AB negativo.",
+      "O positivo.",
+      "O negativo.",
+      "A negativo.",
+      "AB positivo."
+    ],
+    "answerIndex": 2,
+    "explanation": "A correta é a C: O negativo não tem antígenos A, B nem D para serem atacados. O AB positivo é receptor universal, não doador; O positivo tem antígeno D; A negativo tem antígeno A."
+  },
+  {
+    "id": "q-07",
+    "topic": "Herança ABO",
+    "difficulty": "medio",
+    "question": "Um homem do grupo A e uma mulher do grupo B têm um filho do grupo O. A probabilidade de o próximo filho ser AB é de:",
+    "options": [
+      "metade.",
+      "três quartos.",
+      "cem por cento.",
+      "zero.",
+      "um quarto."
+    ],
+    "answerIndex": 4,
+    "explanation": "A correta é a E: o filho O prova que ambos são heterozigotos, IAi e IBi, gerando AB, A, B e O em um quarto cada. As demais ignoram a dedução dos genótipos ou a independência entre gestações."
+  },
+  {
+    "id": "q-08",
+    "topic": "Filho de O com AB",
+    "difficulty": "medio",
+    "question": "Uma mulher do grupo O e um homem do grupo AB podem ter filhos dos grupos:",
+    "options": [
+      "A e B apenas.",
+      "A, B, AB e O.",
+      "O apenas.",
+      "AB apenas.",
+      "AB e O apenas."
+    ],
+    "answerIndex": 0,
+    "explanation": "A correta é a A: a mãe só transmite i e o pai transmite IA ou IB, gerando IAi ou IBi. AB exigiria receber IA e IB, e O exigiria i do pai, impossível nesse cruzamento."
+  },
+  {
+    "id": "q-09",
+    "topic": "Tipagem sanguínea",
+    "difficulty": "medio",
+    "question": "O sangue de um paciente aglutinou com soro anti-B e com soro anti-D, mas não aglutinou com soro anti-A. O grupo do paciente é:",
+    "options": [
+      "B negativo.",
+      "O positivo.",
+      "A positivo.",
+      "B positivo.",
+      "AB positivo."
+    ],
+    "answerIndex": 3,
+    "explanation": "A correta é a D: aglutinação com anti-B revela antígeno B, com anti-D revela Rh positivo, e a ausência com anti-A exclui antígeno A. As demais contradizem algum dos três testes."
+  },
+  {
+    "id": "q-10",
+    "topic": "Sistema MN",
+    "difficulty": "facil",
+    "question": "Um casal em que o homem é do grupo M e a mulher é do grupo N terá filhos:",
+    "options": [
+      "todos N.",
+      "todos MN.",
+      "metade M e metade N.",
+      "um quarto M, metade MN e um quarto N.",
+      "todos M."
+    ],
+    "answerIndex": 1,
+    "explanation": "A correta é a B: homozigotos M e N só transmitem seus respectivos alelos, gerando apenas heterozigotos MN por codominância. As demais supõem segregação que não existe em homozigotos."
+  },
+  {
+    "id": "q-11",
+    "topic": "Plasma",
+    "difficulty": "dificil",
+    "question": "O doador universal de plasma é o grupo AB porque o plasma AB:",
+    "options": [
+      "contém anti-A e anti-B em grande quantidade.",
+      "não contém hemácias nem proteínas.",
+      "possui antígeno D obrigatoriamente.",
+      "contém antígenos A e B que protegem o receptor.",
+      "não contém anticorpos anti-A nem anti-B para atacar as hemácias do receptor."
+    ],
+    "answerIndex": 4,
+    "explanation": "A correta é a E: no plasma importam os anticorpos do doador, e o AB não tem anti-A nem anti-B. A D inverte o raciocínio das hemácias; a A descreve o plasma O; D e E são falsas."
+  },
+  {
+    "id": "q-12",
+    "topic": "Combinação ABO e Rh",
+    "difficulty": "medio",
+    "question": "Um pai AB positivo heterozigoto para o Rh e uma mãe O negativa têm um filho. A probabilidade de a criança ser A negativa é de:",
+    "options": [
+      "zero.",
+      "um oitavo.",
+      "um quarto.",
+      "metade.",
+      "três quartos."
+    ],
+    "answerIndex": 2,
+    "explanation": "A correta é a C: a chance de grupo A é metade, pois o pai transmite IA ou IB e a mãe, i; a chance de Rh negativo é metade, pois o pai é Rr e a mãe, rr; multiplicando, um quarto. As demais erram uma das duas probabilidades."
+  }
+]

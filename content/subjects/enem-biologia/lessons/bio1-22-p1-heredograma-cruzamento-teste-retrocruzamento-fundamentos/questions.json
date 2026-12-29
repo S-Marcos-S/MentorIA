@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-01",
+    "topic": "Símbolos do heredograma",
+    "question": "Num heredograma, um círculo preenchido representa:",
+    "options": [
+      "um homem afetado.",
+      "uma mulher que apresenta a característica estudada.",
+      "uma mulher normal.",
+      "um casal afetado.",
+      "uma geração inteira afetada."
+    ],
+    "answerIndex": 1,
+    "explanation": "Círculo indica sexo feminino e o preenchimento indica presença da característica; logo, é uma mulher afetada.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-02",
+    "topic": "Padrão recessivo",
+    "question": "Um casal normal tem um filho afetado por uma característica. O padrão de herança mais provável é:",
+    "options": [
+      "dominante, com ambos os pais homozigotos dominantes.",
+      "dominante, pois a característica apareceu nos filhos.",
+      "recessivo, com um dos pais necessariamente afetado.",
+      "recessivo, com ambos os pais portadores.",
+      "impossível, pois pais normais nunca têm filhos afetados."
+    ],
+    "answerIndex": 3,
+    "explanation": "Filho afetado de pais normais recebeu um alelo de cada genitor; a característica é recessiva e os pais são heterozigotos portadores.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-03",
+    "topic": "Padrão dominante",
+    "question": "Dois genitores afetados têm um filho normal. Esse fato indica que a característica é:",
+    "options": [
+      "dominante, e ambos os genitores são heterozigotos.",
+      "recessiva, e o filho é homozigoto dominante.",
+      "recessiva, pois o filho normal é o raro.",
+      "dominante, e ambos os genitores são homozigotos dominantes.",
+      "ligada ao sexo obrigatoriamente."
+    ],
+    "answerIndex": 0,
+    "explanation": "O filho normal recebeu o alelo recessivo dos dois genitores afetados; logo, a característica é dominante e os pais são heterozigotos.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-04",
+    "topic": "Genótipo certo",
+    "question": "Numa herança autossômica recessiva, o genótipo de um indivíduo afetado é certamente:",
+    "options": [
+      "heterozigoto.",
+      "homozigoto dominante.",
+      "homozigoto recessivo.",
+      "impossível de saber.",
+      "o mesmo dos pais normais."
+    ],
+    "answerIndex": 2,
+    "explanation": "A característica recessiva só se manifesta com dois alelos recessivos; o afetado é aa com certeza.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-05",
+    "topic": "Portador obrigatório",
+    "question": "Uma mulher afetada por doença autossômica recessiva tem um filho normal. Esse filho é:",
+    "options": [
+      "homozigoto dominante com certeza.",
+      "afetado tardio obrigatoriamente.",
+      "livre do alelo da doença.",
+      "homozigoto recessivo.",
+      "portador obrigatório do alelo da doença."
+    ],
+    "answerIndex": 4,
+    "explanation": "A mãe aa transmite sempre o alelo a; o filho normal recebeu A do pai e é Aa, portador obrigatório.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-06",
+    "topic": "Irmão saudável",
+    "question": "Os pais de uma criança com doença recessiva são normais. O irmão saudável dessa criança tem probabilidade de ser portador igual a:",
+    "options": [
+      "metade.",
+      "dois terços.",
+      "um quarto.",
+      "um terço.",
+      "um inteiro."
+    ],
+    "answerIndex": 1,
+    "explanation": "Os pais são Aa e o irmão saudável exclui aa; entre os saudáveis, dois terços são Aa e um terço é AA.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-07",
+    "topic": "Cruzamento-teste",
+    "question": "O cruzamento-teste é realizado entre um indivíduo de fenótipo dominante e genótipo desconhecido e um indivíduo:",
+    "options": [
+      "homozigoto dominante.",
+      "heterozigoto conhecido.",
+      "de fenótipo dominante qualquer.",
+      "homozigoto recessivo.",
+      "da mesma ninhada obrigatoriamente."
+    ],
+    "answerIndex": 3,
+    "explanation": "O parceiro homozigoto recessivo só produz gametas recessivos e revela os gametas do indivíduo testado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-08",
+    "topic": "Resultado do teste",
+    "question": "No cruzamento-teste de um animal dominante com parceira recessiva, nasce um filhote recessivo. Conclui-se que o animal testado é:",
+    "options": [
+      "heterozigoto.",
+      "homozigoto dominante.",
+      "homozigoto recessivo.",
+      "portador apenas da mãe.",
+      "mutante novo."
+    ],
+    "answerIndex": 0,
+    "explanation": "O filhote recessivo recebeu um alelo recessivo de cada genitor; o testado, de fenótipo dominante, é heterozigoto.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-09",
+    "topic": "Retrocruzamento",
+    "question": "Um híbrido Aa é cruzado de volta com o genitor AA. Esse cruzamento é:",
+    "options": [
+      "um cruzamento-teste clássico.",
+      "um cruzamento entre recessivos.",
+      "um retrocruzamento que não funciona como cruzamento-teste.",
+      "impossível em genética clássica.",
+      "um cruzamento que gera metade de recessivos."
+    ],
+    "answerIndex": 2,
+    "explanation": "Retrocruzar com o genitor dominante gera só filhos de fenótipo dominante e não revela genótipos; teste exige parceiro recessivo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Distribuição entre sexos",
+    "question": "Uma característica afeta homens e mulheres em proporções semelhantes e pula gerações. O padrão mais compatível é:",
+    "options": [
+      "autossômico dominante.",
+      "ligado ao Y.",
+      "restrito ao sexo feminino.",
+      "dominante com penetrância total em todas as gerações.",
+      "autossômico recessivo."
+    ],
+    "answerIndex": 4,
+    "explanation": "Igualdade entre sexos indica gene autossômico e pular gerações indica recessividade com portadores normais.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Genótipo provável",
+    "question": "Num heredograma de herança dominante, um homem afetado filho de mãe normal e pai afetado tem genótipo:",
+    "options": [
+      "homozigoto dominante com certeza.",
+      "heterozigoto com certeza.",
+      "impossível de deduzir.",
+      "homozigoto recessivo.",
+      "o mesmo da mãe."
+    ],
+    "answerIndex": 1,
+    "explanation": "Ele recebeu o alelo recessivo normal da mãe aa e o dominante do pai; portanto é Aa com certeza.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Certeza versus probabilidade",
+    "question": "Um reprodutor dominante cruzado com fêmeas recessivas gerou seis filhotes, todos dominantes. É correto afirmar que:",
+    "options": [
+      "ele é certamente homozigoto dominante.",
+      "ele é certamente heterozigoto.",
+      "o cruzamento-teste falhou e deve ser descartado.",
+      "ele é provavelmente homozigoto dominante, sem certeza absoluta.",
+      "seis filhotes provam que o alelo recessivo desapareceu."
+    ],
+    "answerIndex": 3,
+    "explanation": "Se fosse heterozigoto, a chance de seis dominantes seguidos seria metade elevado a seis; provável homozigose, não certeza.",
+    "difficulty": "dificil"
+  }
+]

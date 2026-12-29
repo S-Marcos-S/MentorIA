@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-01",
+    "topic": "Segregação dos alelos",
+    "question": "Dois cães pretos cruzam e nasce um filhote marrom, característica recessiva. A explicação genética correta é que:",
+    "options": [
+      "o filhote sofreu uma mutação nova obrigatoriamente herdada da mãe.",
+      "ambos os pais são heterozigotos e o filhote recebeu o alelo recessivo dos dois.",
+      "a cor marrom é dominante e só aparece em filhotes de pais pretos.",
+      "os pais são homozigotos recessivos com fenótipo preto.",
+      "o alelo marrom surgiu por mistura dos alelos pretos dos pais."
+    ],
+    "answerIndex": 1,
+    "explanation": "Filho recessivo aa só nasce se receber a de cada genitor; pais com fenótipo dominante que geram filho recessivo são heterozigotos Aa. Não é preciso mutação nova, marrom foi declarado recessivo, pais aa teriam fenótipo marrom e alelos não se misturam.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-02",
+    "topic": "Cruzamento entre heterozigotos",
+    "question": "No cruzamento Aa × Aa, com dominância completa de A sobre a, a proporção fenotípica esperada na descendência é:",
+    "options": [
+      "um dominante para um recessivo.",
+      "dois dominantes para dois recessivos.",
+      "quatro dominantes para nenhum recessivo.",
+      "três dominantes para um recessivo.",
+      "um dominante para três recessivos."
+    ],
+    "answerIndex": 3,
+    "explanation": "Os genótipos são um quarto AA, metade Aa e um quarto aa. AA e Aa têm fenótipo dominante, somando três quartos contra um quarto recessivo: três para um.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-03",
+    "topic": "Probabilidade simples",
+    "question": "Um casal em que ambos são heterozigotos para uma doença autossômica recessiva pergunta a chance de um filho nascer afetado. A resposta correta é:",
+    "options": [
+      "um quarto em cada gestação.",
+      "metade em cada gestação.",
+      "três quartos em cada gestação.",
+      "um oitavo em cada gestação.",
+      "zero, pois os pais são saudáveis."
+    ],
+    "answerIndex": 0,
+    "explanation": "No cruzamento Aa × Aa, o genótipo afetado aa corresponde a um quarto das combinações. Pais saudáveis portadores podem sim ter filhos afetados.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-04",
+    "topic": "Gametas do heterozigoto",
+    "question": "Um indivíduo heterozigoto Aa forma gametas dos tipos:",
+    "options": [
+      "somente A, pois ele é dominante.",
+      "somente a, pois ele é recessivo.",
+      "A e a, em proporções iguais.",
+      "Aa, com os dois alelos juntos.",
+      "AA e aa, em proporções iguais."
+    ],
+    "answerIndex": 2,
+    "explanation": "Pela segregação na meiose, cada gameta recebe um alelo do par; o heterozigoto produz metade de gametas A e metade de gametas a.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-05",
+    "topic": "Regra do e",
+    "question": "Um casal de heterozigotos para o albinismo, gene autossômico recessivo, quer saber a probabilidade de o filho ser menina e albina. Essa probabilidade é:",
+    "options": [
+      "um quarto.",
+      "metade.",
+      "três oitavos.",
+      "um dezesseis avos.",
+      "um oitavo."
+    ],
+    "answerIndex": 4,
+    "explanation": "Ser albina tem chance de um quarto e ser menina, de metade; eventos independentes pedidos juntos multiplicam-se: um quarto vezes metade igual a um oitavo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-06",
+    "topic": "Probabilidade condicional",
+    "question": "Dois portadores de fibrose cística, doença recessiva, têm um filho saudável. A probabilidade de esse filho ser portador do alelo da doença é:",
+    "options": [
+      "metade.",
+      "dois terços.",
+      "um quarto.",
+      "três quartos.",
+      "um terço."
+    ],
+    "answerIndex": 1,
+    "explanation": "Sabendo que o filho é saudável, exclui-se o genótipo afetado. Entre os saudáveis de Aa × Aa, um terço é AA e dois terços são Aa portadores.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-07",
+    "topic": "Independência dos nascimentos",
+    "question": "Um casal de heterozigotos já teve um filho com uma doença recessiva. A probabilidade de o próximo filho também nascer afetado é:",
+    "options": [
+      "zero, pois a cota de filhos afetados já foi cumprida.",
+      "metade, pois o risco aumenta após o primeiro caso.",
+      "um dezesseis avos, pois é preciso repetir o evento raro.",
+      "um quarto, igual à de qualquer gestação do casal.",
+      "três quartos, pois o próximo tende a compensar."
+    ],
+    "answerIndex": 3,
+    "explanation": "Cada fecundação é independente; o cruzamento continua Aa × Aa e a chance de aa permanece um quarto em cada gestação.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-08",
+    "topic": "Regra do ou",
+    "question": "No cruzamento Aa × Aa, a probabilidade de um descendente ter genótipo AA ou Aa é:",
+    "options": [
+      "três quartos.",
+      "metade.",
+      "um quarto.",
+      "um oitavo.",
+      "um inteiro."
+    ],
+    "answerIndex": 0,
+    "explanation": "AA tem chance de um quarto e Aa de metade; são eventos exclusivos no mesmo indivíduo, logo somam-se: um quarto mais metade igual a três quartos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-09",
+    "topic": "Dois filhos seguidos",
+    "question": "Qual é a probabilidade de um casal de heterozigotos para uma doença recessiva ter dois filhos afetados em duas gestações seguidas?",
+    "options": [
+      "Um quarto.",
+      "Metade.",
+      "Um dezesseis avos.",
+      "Um oitavo.",
+      "Um meio mais um quarto."
+    ],
+    "answerIndex": 2,
+    "explanation": "Cada filho afetado tem chance de um quarto; para os dois eventos independentes ocorrerem, multiplica-se um quarto por um quarto, obtendo um dezesseis avos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Dedução de genótipos",
+    "question": "Uma planta de flores vermelhas, fenótipo dominante, cruzada com uma de flores brancas recessivas gera descendentes vermelhos e brancos em proporções semelhantes. O genótipo da planta vermelha é:",
+    "options": [
+      "homozigoto dominante.",
+      "homozigoto recessivo.",
+      "impossível de deduzir em qualquer caso.",
+      "o mesmo da planta branca.",
+      "heterozigoto."
+    ],
+    "answerIndex": 4,
+    "explanation": "O cruzamento Aa × aa gera metade dominante e metade recessivo. Se a planta vermelha fosse AA, todos os descendentes seriam vermelhos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Probabilidade condicional avançada",
+    "question": "Um casal de heterozigotos para uma doença autossômica recessiva teve um menino saudável. Sabendo disso, a probabilidade de ele ser portador é:",
+    "options": [
+      "um terço.",
+      "dois terços.",
+      "metade.",
+      "um oitavo.",
+      "três quartos."
+    ],
+    "answerIndex": 1,
+    "explanation": "O sexo não altera o gene autossômico. Dado que é saudável, exclui-se aa; entre os saudáveis, dois terços são heterozigotos portadores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Amostra e proporção",
+    "question": "Um casal Aa × Aa teve quatro filhos, todos com fenótipo dominante. A interpretação correta desse resultado é:",
+    "options": [
+      "prova que um dos pais não é heterozigoto.",
+      "indica que o próximo filho será certamente recessivo.",
+      "mostra que a primeira lei de Mendel não se aplica a humanos.",
+      "é um resultado possível pelo acaso, pois a proporção três para um é expectativa estatística, não garantia por família.",
+      "significa que a probabilidade de filho recessivo caiu para zero."
+    ],
+    "answerIndex": 3,
+    "explanation": "Com poucos descendentes, desvios do esperado são comuns; a chance de quatro dominantes seguidos é três quartos elevado à quarta, resultado perfeitamente possível sem invalidar a segregação.",
+    "difficulty": "dificil"
+  }
+]

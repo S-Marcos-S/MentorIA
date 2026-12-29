@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Numeração e ramificações",
-    "question": "Uma cadeia carbônica apresenta uma insaturação e as ramificações metil e sec-butil, sem grupo funcional. Ao numerá-la, um aluno propõe começar pelo extremo que dá o menor número ao sec-butil, mesmo que a insaturação receba número maior. Qual avaliação está correta?",
+    "topic": "Famílias e fórmulas gerais",
+    "question": "Um hidrocarboneto de cadeia aberta e saturada possui 7 átomos de carbono. Sua fórmula molecular é:",
     "options": [
-      "A proposta está correta, pois as ramificações têm prioridade sobre as insaturações, e a ordem alfabética só desempata em último caso.",
-      "A proposta está incorreta, pois a insaturação tem prioridade sobre as ramificações; no empate, usa-se a ordem alfabética, considerando o b de butil.",
-      "A proposta está incorreta apenas porque a ordem alfabética, contando o s de sec, deve prevalecer sobre os menores números das ramificações.",
-      "A proposta está correta, desde que o sec-butil seja considerado pela letra s na ordem alfabética, antes do metil."
+      "C7H16, pois alcanos seguem CnH2n+2.",
+      "C7H12, pois alcanos seguem CnH2n-2.",
+      "C7H8, pois toda cadeia com 7 carbonos perde hidrogênios.",
+      "C7H18, pois cada carbono carrega quase 3 hidrogênios.",
+      "C7H14, pois alcanos seguem CnH2n."
     ],
-    "answerIndex": 1,
-    "explanation": "A ordem de prioridade é grupo funcional, depois insaturações e só então ramificações; a ordem alfabética é apenas desempate e desconsidera o sec, valendo o b de butil. A alternativa que aprova a proposta inverte a prioridade entre insaturação e ramificação."
+    "answerIndex": 0,
+    "explanation": "Alcano de cadeia aberta segue CnH2n+2; com n igual a 7, são 16 hidrogênios. CnH2n seria alceno ou cicloalcano e CnH2n-2 seria alcino, alcadieno ou cicloalceno.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Fórmula molecular e hibridização",
-    "question": "Um hidrocarboneto possui 8 carbonos, um anel e duas ligações duplas, sem que nenhum carbono participe de mais de uma dupla. Aplicando a fórmula geral dos alcanos abertos e a classificação de hibridização, qual é sua fórmula molecular e o ângulo nos carbonos das duplas?",
+    "topic": "Definição",
+    "question": "Qual das substâncias a seguir NÃO é um hidrocarboneto?",
     "options": [
-      "C8H14; carbonos das duplas sp2, com ângulo de 120°.",
-      "C8H12; carbonos das duplas sp2, com ângulo de 120°.",
-      "C8H10; carbonos das duplas sp2, com ângulo de 120°.",
-      "C8H12; carbonos das duplas sp3, com ângulo de 109°28'."
+      "C10H8, o naftaleno.",
+      "C2H5OH, o etanol.",
+      "C3H8, o propano do GLP.",
+      "CH4, o metano do gás natural.",
+      "C6H6, o benzeno."
     ],
     "answerIndex": 1,
-    "explanation": "Parte-se de C8H18 e subtraem-se 2 hidrogênios pelo anel e 2 por cada dupla, chegando a C8H12; carbono com uma dupla é sp2, com ângulo de 120°. A alternativa C8H14 é tentadora porque desconta as duplas, mas esquece que a formação do anel também retira 2 hidrogênios."
+    "explanation": "Hidrocarboneto contém apenas carbono e hidrogênio. O etanol tem oxigênio na hidroxila, sendo um álcool. Metano, benzeno, naftaleno e propano têm só C e H.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Petróleo e octanagem",
-    "question": "Na destilação fracionada do petróleo, compare a fração A, formada predominantemente por alcanos longos e pouco ramificados, com a fração B, de cadeias mais curtas e mais ramificadas. Qual previsão reúne corretamente a condensação na torre e a octanagem?",
+    "topic": "Alcenos e eteno",
+    "question": "Frutas verdes guardadas em saco fechado amadurecem mais rápido porque liberam um gás que acelera o processo. Esse gás é:",
     "options": [
-      "B condensa primeiro, por ser mais volátil, e B apresenta maior octanagem por ser mais ramificada.",
-      "A condensa primeiro, por ter maior temperatura de ebulição, e B apresenta maior octanagem por ser mais ramificada.",
-      "A condensa primeiro, por ter maior temperatura de ebulição, e A apresenta maior octanagem por ter cadeias mais longas.",
-      "A condensa por último, por ter maior temperatura de ebulição, e B apresenta maior octanagem por ser mais ramificada."
+      "o propano, alcano do gás de cozinha.",
+      "o etino, alcino conhecido como acetileno.",
+      "o eteno, alceno também chamado etileno.",
+      "o metano, alcano do gás natural.",
+      "o benzeno, aromático de seis carbonos."
+    ],
+    "answerIndex": 2,
+    "explanation": "O hormônio vegetal do amadurecimento é o eteno (etileno), alceno C2H4. O acetileno é o etino, alcino usado em solda, e não amadurece frutas.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Hibridização",
+    "question": "No etino (HC≡CH), os carbonos apresentam hibridização e geometria, respectivamente:",
+    "options": [
+      "sp3 e tetraédrica.",
+      "sp2 e trigonal plana.",
+      "sp3 e linear.",
+      "sp e linear.",
+      "sp2 e tetraédrica."
+    ],
+    "answerIndex": 3,
+    "explanation": "Carbono de ligação tripla é sp, com geometria linear e ângulo de 180 graus. sp3 tetraédrico é carbono só com simples e sp2 trigonal planar é carbono de dupla.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Nomenclatura",
+    "question": "O nome IUPAC da estrutura CH3–CH(CH3)–CH=CH–CH3 é:",
+    "options": [
+      "3-metilpent-2-eno, pois a ramificação fica no centro.",
+      "4-metilpent-3-eno, numerando da esquerda para a direita.",
+      "2-metilpent-2-eno, pois a dupla e a ramificação coincidem.",
+      "2-metilpent-3-eno, numerando para favorecer a ramificação.",
+      "4-metilpent-2-eno, pois a insaturação tem prioridade na numeração."
+    ],
+    "answerIndex": 4,
+    "explanation": "A cadeia principal tem 5 carbonos com a dupla. Numerando da direita, a dupla recebe 2 e o metil fica no carbono 4: 4-metilpent-2-eno. Numerar pela ramificação daria localizador pior à insaturação, que tem prioridade.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Fórmula e família",
+    "question": "Um composto de fórmula C6H12 pode ser, sem informação adicional da estrutura:",
+    "options": [
+      "alceno ou cicloalcano, pois ambos seguem CnH2n.",
+      "aromático, pois 6 carbonos formam anel benzênico.",
+      "alcadieno, pois duas duplas dão CnH2n.",
+      "apenas alcano, pois tem 12 hidrogênios.",
+      "apenas alcino, pois CnH2n indica tripla."
+    ],
+    "answerIndex": 0,
+    "explanation": "C6H12 segue CnH2n, fórmula de alcenos de cadeia aberta e de cicloalcanos. Alcano seria C6H14, alcino ou alcadieno C6H10 e benzeno C6H6.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Propriedades físicas",
+    "question": "Entre os isômeros n-pentano, isopentano e neopentano, o de menor ponto de ebulição é:",
+    "options": [
+      "o n-pentano, pois forças de London são mais fracas em cadeias retas.",
+      "o neopentano, por ser o mais ramificado e compacto.",
+      "o n-pentano, por ser a cadeia mais longa e retilínea.",
+      "o isopentano, por ter ramificação intermediária.",
+      "todos iguais, pois têm a mesma fórmula molecular."
     ],
     "answerIndex": 1,
-    "explanation": "Cadeias mais longas têm maior temperatura de ebulição e, na torre, as substâncias de maior temperatura de ebulição condensam primeiro; já a maior ramificação eleva a octanagem de B. A alternativa que atribui maior octanagem a A confunde comprimento da cadeia com ramificação, que é o fator indicado para a octanagem."
+    "explanation": "Entre isômeros, ramificar torna a molécula mais compacta, reduz a superfície de contato e enfraquece as forças de London, abaixando o ponto de ebulição. O neopentano, mais ramificado, ferve a cerca de 9,5 graus Celsius, contra 36 do n-pentano.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Combustão",
+    "question": "A combustão completa do butano (C4H10), componente do GLP, é corretamente representada por:",
+    "options": [
+      "C4H10 + 4 O2 → 4 CO + 5 H2O.",
+      "C4H10 + 9/2 O2 → 4 CO2 + 5 H2.",
+      "C4H10 + 13/2 O2 → 4 CO2 + 5 H2O.",
+      "C4H10 + 13 O2 → 4 CO2 + 5 H2O.",
+      "C4H10 + 6 O2 → 4 CO2 + 5 H2O."
+    ],
+    "answerIndex": 2,
+    "explanation": "Combustão completa gera CO2 e H2O: 4 carbonos viram 4 CO2 e 10 hidrogênios viram 5 H2O, totalizando 13 átomos de oxigênio nos produtos, ou 13/2 O2. CO indicaria combustão incompleta.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Numeração e ramificações",
+    "question": "Numa cadeia com insaturação e ramificações metil e terc-butil, sem grupo funcional, a numeração correta deve:",
+    "options": [
+      "priorizar a ramificação mais próxima da extremidade, ignorando a dupla.",
+      "começar pelo carbono da ramificação alfabeticamente primeira, sempre.",
+      "numerar de modo que metil receba o menor número, pois m vem antes de t.",
+      "priorizar a insaturação; a ordem alfabética só desempata, e terc- não conta na letra.",
+      "priorizar o menor número para o terc-butil, por ordem alfabética."
+    ],
+    "answerIndex": 3,
+    "explanation": "A hierarquia é grupo funcional, insaturações e só depois ramificações. A ordem alfabética é apenas desempate final, e em terc-butil a letra considerada é o b, pois sec- e terc- não contam.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Aromaticidade",
+    "question": "Um anel cíclico, planar e conjugado com 10 elétrons pi é aromático porque:",
+    "options": [
+      "10 é múltiplo de 5, condição de Hückel.",
+      "todo anel planar com duplas alternadas é aromático.",
+      "10 elétrons pi significam 5 pares, número ímpar qualquer.",
+      "anéis com mais de 7 carbonos são sempre aromáticos.",
+      "obedece a 4n+2 com n igual a 2, como o naftaleno."
+    ],
+    "answerIndex": 4,
+    "explanation": "A regra de Hückel exige 4n+2 elétrons pi em sistema cíclico, planar e conjugado; 10 corresponde a n igual a 2, caso do naftaleno. Nem todo anel com duplas é aromático, e tamanho do anel não decide.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Octanagem",
+    "question": "A gasolina de maior octanagem é aquela cujas moléculas:",
+    "options": [
+      "fervem em temperatura mais alta, por serem mais pesadas.",
+      "são mais ramificadas, resistindo melhor à detonação sob compressão.",
+      "contêm mais benzeno, pois aromáticos sempre têm octanagem máxima.",
+      "são alcinos, pois a tripla ligação resiste à compressão.",
+      "são cadeias retas longas, como o n-heptano."
+    ],
+    "answerIndex": 1,
+    "explanation": "Octanagem mede resistência à detonação: n-heptano vale 0 e o isooctano ramificado vale 100. Moléculas ramificadas e compactas suportam melhor a compressão do motor.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Petróleo e fracionamento",
+    "question": "Na torre de destilação fracionada do petróleo, as frações recolhidas no topo, em relação às da base, são:",
+    "options": [
+      "mais ricas em oxigênio, pois o topo é oxidante.",
+      "sólidas, pois esfriam ao subir na torre.",
+      "mais leves e de menor ponto de ebulição, como gases e gasolina.",
+      "mais pesadas e de maior ponto de ebulição, como o asfalto.",
+      "iguais em massa, separadas apenas pela cor."
+    ],
+    "answerIndex": 2,
+    "explanation": "O fracionamento separa por ponto de ebulição: frações leves, de cadeias curtas e baixo ponto de ebulição, sobem e condensam no topo; as pesadas, como óleos e asfalto, ficam na base.",
+    "difficulty": "dificil"
   }
 ]

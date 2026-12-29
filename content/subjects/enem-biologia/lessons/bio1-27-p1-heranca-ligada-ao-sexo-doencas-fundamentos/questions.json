@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Hemizigose",
+    "difficulty": "facil",
+    "question": "Um homem manifesta o daltonismo com um único alelo recessivo porque, para os genes da região não homóloga do cromossomo X, ele é:",
+    "options": [
+      "hemizigoto, com uma única cópia do gene",
+      "homozigoto dominante",
+      "heterozigoto",
+      "portador assintomático",
+      "homozigoto recessivo"
+    ],
+    "answerIndex": 0,
+    "explanation": "O homem tem um só cromossomo X, logo uma única cópia desses genes. O alelo presente, mesmo recessivo, se manifesta: ele é hemizigoto."
+  },
+  {
+    "id": "q-2",
+    "topic": "Genótipos do daltonismo",
+    "difficulty": "facil",
+    "question": "Uma mulher de visão normal, portadora do alelo do daltonismo, tem genótipo:",
+    "options": [
+      "X^D Y, homem de visão normal",
+      "X^d Y, homem daltônico",
+      "X^D X^D, mulher normal não portadora",
+      "X^D X^d, mulher normal portadora",
+      "X^d X^d, mulher daltônica"
+    ],
+    "answerIndex": 3,
+    "explanation": "A portadora é heterozigota X^D X^d: visão normal pelo alelo dominante, mas capaz de transmitir o alelo d aos filhos."
+  },
+  {
+    "id": "q-3",
+    "topic": "Mãe portadora",
+    "difficulty": "medio",
+    "question": "Uma mãe portadora do alelo da hemofilia casa-se com um homem normal. Sabendo que a criança é um menino, a probabilidade de ele ser hemofílico é:",
+    "options": [
+      "zero",
+      "1/2",
+      "3/4",
+      "1/4",
+      "1/8"
+    ],
+    "answerIndex": 1,
+    "explanation": "O menino recebe o X da mãe, que tem metade de chance de transmitir o alelo alterado. Condicionada ao sexo masculino, a probabilidade é de 1/2."
+  },
+  {
+    "id": "q-4",
+    "topic": "Condicionamento pelo sexo",
+    "difficulty": "medio",
+    "question": "No mesmo casal, mãe portadora e pai normal, a probabilidade de uma criança, antes de saber o sexo, ser um menino hemofílico é:",
+    "options": [
+      "zero",
+      "1/2",
+      "1/8",
+      "3/4",
+      "1/4"
+    ],
+    "answerIndex": 4,
+    "explanation": "É preciso nascer menino, probabilidade 1/2, e receber o alelo alterado da mãe, probabilidade 1/2. O produto é 1/4."
+  },
+  {
+    "id": "q-5",
+    "topic": "Pai afetado",
+    "difficulty": "facil",
+    "question": "Um homem daltônico casa-se com uma mulher de visão normal e não portadora. Sobre os filhos do casal, é correto afirmar que:",
+    "options": [
+      "todos os filhos homens serão daltônicos",
+      "metade das filhas será daltônica",
+      "todas as filhas serão portadoras e os filhos homens, normais",
+      "nenhum descendente carregará o alelo",
+      "todos os descendentes serão daltônicos"
+    ],
+    "answerIndex": 2,
+    "explanation": "As filhas recebem o X^d do pai e são portadoras. Os filhos homens recebem o Y do pai e o X normal da mãe, portanto têm visão normal."
+  },
+  {
+    "id": "q-6",
+    "topic": "Filha de pai daltônico",
+    "difficulty": "medio",
+    "question": "Uma mulher de visão normal, filha de pai daltônico, casa-se com um homem de visão normal. A probabilidade de o casal ter uma criança daltônica, antes de saber o sexo, é:",
+    "options": [
+      "1/4",
+      "1/8",
+      "1/2",
+      "3/4",
+      "zero"
+    ],
+    "answerIndex": 0,
+    "explanation": "A mulher é portadora obrigatória, pois recebeu o X^d do pai. Com marido normal, uma das quatro combinações de descendentes é o menino daltônico: probabilidade de 1/4."
+  },
+  {
+    "id": "q-7",
+    "topic": "Mãe afetada",
+    "difficulty": "medio",
+    "question": "Uma mulher hemofílica casa-se com um homem normal. Sobre os descendentes, espera-se que:",
+    "options": [
+      "todas as meninas sejam hemofílicas",
+      "metade das meninas seja hemofílica",
+      "metade dos meninos seja hemofílica",
+      "todos os meninos sejam hemofílicos e todas as meninas, portadoras",
+      "nenhum descendente seja afetado"
+    ],
+    "answerIndex": 3,
+    "explanation": "A mãe afetada transmite o X alterado a todos os filhos. Meninos, hemizigotos, manifestam; meninas recebem o X normal do pai e são portadoras."
+  },
+  {
+    "id": "q-8",
+    "topic": "Dominante ligada ao X",
+    "difficulty": "dificil",
+    "question": "No raquitismo hipofosfatêmico, herança dominante ligada ao X, um pai afetado e uma mãe normal terão:",
+    "options": [
+      "apenas filhos homens afetados",
+      "todas as filhas afetadas e nenhum filho homem afetado",
+      "metade das filhas afetadas e metade dos filhos afetados",
+      "todos os descendentes afetados",
+      "nenhum descendente afetado"
+    ],
+    "answerIndex": 1,
+    "explanation": "As filhas recebem o X com o alelo dominante do pai e manifestam a característica. Os filhos homens recebem o Y do pai e o X normal da mãe."
+  },
+  {
+    "id": "q-9",
+    "topic": "Restrita ao Y",
+    "difficulty": "facil",
+    "question": "Uma característica presente apenas em homens e transmitida sempre de pai para filho homem, sem aparecer em mulheres, sugere herança:",
+    "options": [
+      "recessiva ligada ao X",
+      "dominante ligada ao X",
+      "autossômica recessiva",
+      "influenciada pelo sexo",
+      "restrita ao sexo, com gene no cromossomo Y"
+    ],
+    "answerIndex": 4,
+    "explanation": "Genes da região não homóloga do Y existem só em homens e passam de pai para filho: herança restrita ao sexo, ou holândrica."
+  },
+  {
+    "id": "q-10",
+    "topic": "Inativação do X",
+    "difficulty": "medio",
+    "question": "A pelagem manchada da gata cálico se explica porque:",
+    "options": [
+      "os genes da cor estão no cromossomo Y",
+      "há epistasia entre genes autossômicos",
+      "a inativação aleatória de um dos cromossomos X em cada célula faz regiões diferentes expressarem alelos diferentes da cor",
+      "a gata é heterozigota para genes de dois cromossomos diferentes",
+      "cada mancha é causada por uma mutação nova"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mulheres e fêmeas heterozigotas são mosaicos celulares pela inativação aleatória do X. Regiões em que um X está ativo expressam um alelo da cor; onde o outro está ativo, expressam o outro."
+  },
+  {
+    "id": "q-11",
+    "topic": "Mulher afetada rara",
+    "difficulty": "dificil",
+    "question": "Uma menina é daltônica. Sobre os pais dela, pode-se concluir que:",
+    "options": [
+      "o pai é daltônico e a mãe é pelo menos portadora",
+      "ambos os pais têm visão normal e não são portadores",
+      "o pai é portador do alelo",
+      "o pai tem visão normal e a mãe é normal não portadora",
+      "a mãe é daltônica e o pai é normal"
+    ],
+    "answerIndex": 0,
+    "explanation": "A menina X^d X^d recebeu um X^d do pai, que portanto é daltônico, e outro X^d da mãe, que é pelo menos portadora. Homens não são portadores de genes do X, pois são hemizigotos."
+  },
+  {
+    "id": "q-12",
+    "topic": "Heredograma",
+    "difficulty": "dificil",
+    "question": "Num heredograma, homens afetados aparecem em várias gerações, sempre filhos de mulheres normais, e nenhum pai afetado transmite a característica aos filhos homens. O padrão mais provável é:",
+    "options": [
+      "herança dominante ligada ao cromossomo X",
+      "herança autossômica dominante",
+      "herança restrita ao cromossomo Y",
+      "herança recessiva ligada ao cromossomo X",
+      "herança autossômica recessiva com igual frequência nos sexos"
+    ],
+    "answerIndex": 3,
+    "explanation": "Homens afetados ligados por mulheres normais portadoras, sem transmissão de pai para filho homem, é a assinatura da herança recessiva ligada ao X, como no daltonismo e na hemofilia."
+  }
+]

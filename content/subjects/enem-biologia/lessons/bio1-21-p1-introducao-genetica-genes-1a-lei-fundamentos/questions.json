@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-01",
+    "topic": "Genótipo e fenótipo",
+    "difficulty": "facil",
+    "question": "Em uma característica de dominância completa, indivíduos AA e Aa apresentam o mesmo fenótipo dominante. Isso ocorre porque:",
+    "options": [
+      "o alelo recessivo desaparece no heterozigoto.",
+      "o alelo dominante se expressa também em heterozigose.",
+      "AA e Aa possuem exatamente os mesmos alelos.",
+      "o fenótipo independe do genótipo.",
+      "o alelo recessivo é sempre deletado na meiose."
+    ],
+    "answerIndex": 1,
+    "explanation": "A correta é a B: na dominância completa, basta um alelo dominante para o fenótipo dominante aparecer. O alelo recessivo permanece no heterozigoto e pode ser transmitido aos descendentes."
+  },
+  {
+    "id": "q-02",
+    "topic": "Primeira lei de Mendel",
+    "difficulty": "facil",
+    "question": "A primeira lei de Mendel afirma que, na formação dos gametas:",
+    "options": [
+      "os dois alelos de um gene vão juntos para o mesmo gameta.",
+      "os alelos se misturam e perdem sua identidade.",
+      "apenas alelos dominantes entram nos gametas.",
+      "os alelos de um gene se segregam, e cada gameta recebe um deles.",
+      "cada gameta recebe o genoma completo em dose dupla."
+    ],
+    "answerIndex": 3,
+    "explanation": "A correta é a D: a segregação separa os alelos do par, de modo que cada gameta carrega um único alelo de cada gene, processo explicado pela meiose."
+  },
+  {
+    "id": "q-03",
+    "topic": "Cruzamento entre heterozigotos",
+    "difficulty": "medio",
+    "question": "No cruzamento entre dois heterozigotos Aa, a probabilidade de um descendente apresentar fenótipo recessivo é de:",
+    "options": [
+      "um quarto.",
+      "um meio.",
+      "três quartos.",
+      "zero.",
+      "um inteiro."
+    ],
+    "answerIndex": 0,
+    "explanation": "A correta é a A: as combinações são um quarto AA, metade Aa e um quarto aa; só aa mostra o fenótipo recessivo, totalizando um quarto."
+  },
+  {
+    "id": "q-04",
+    "topic": "Pais dominantes com filho recessivo",
+    "difficulty": "medio",
+    "question": "Um casal de fenótipo dominante teve um filho de fenótipo recessivo para uma característica de dominância completa. Os genótipos dos pais são necessariamente:",
+    "options": [
+      "ambos homozigotos dominantes (AA).",
+      "um homozigoto dominante (AA) e outro homozigoto recessivo (aa).",
+      "ambos homozigotos recessivos (aa).",
+      "impossíveis de deduzir a partir do enunciado.",
+      "ambos heterozigotos (Aa)."
+    ],
+    "answerIndex": 4,
+    "explanation": "A correta é a E: o filho aa recebeu um alelo recessivo de cada genitor, logo ambos carregam o alelo a e, tendo fenótipo dominante, são heterozigotos Aa."
+  },
+  {
+    "id": "q-05",
+    "topic": "Independência dos eventos",
+    "difficulty": "medio",
+    "question": "Um casal de heterozigotos já teve três filhos de fenótipo dominante. A probabilidade de o quarto filho apresentar fenótipo recessivo é:",
+    "options": [
+      "maior que um quarto, para compensar os anteriores.",
+      "menor que um quarto, pois o recessivo já foi gasto.",
+      "igual a um quarto, pois cada fecundação é independente.",
+      "igual a zero após três dominantes seguidos.",
+      "igual a três quartos."
+    ],
+    "answerIndex": 2,
+    "explanation": "A correta é a C: cada filho resulta de sorteio independente de gametas, mantendo um quarto de chance de genótipo aa. Não há compensação nem gasto de probabilidades."
+  },
+  {
+    "id": "q-06",
+    "topic": "Cruzamento-teste",
+    "difficulty": "medio",
+    "question": "Para descobrir se uma planta de sementes amarelas, fenótipo dominante, é AA ou Aa, o cruzamento-teste adequado é com planta de genótipo:",
+    "options": [
+      "homozigota dominante (AA).",
+      "heterozigota (Aa).",
+      "homozigota recessiva (aa).",
+      "qualquer um, pois o resultado é o mesmo.",
+      "apenas com ela mesma, por autofecundação obrigatória."
+    ],
+    "answerIndex": 2,
+    "explanation": "A correta é a C: cruzando com aa, descendentes recessivos só surgem se a planta testada fornecer o alelo a, revelando heterozigose. Cruzamentos com AA mascarariam o resultado."
+  },
+  {
+    "id": "q-07",
+    "topic": "Alelo e gene",
+    "difficulty": "facil",
+    "question": "A relação correta entre gene e alelos é que alelos são:",
+    "options": [
+      "genes de cromossomos diferentes com a mesma função.",
+      "cromossomos homólogos inteiros.",
+      "proteínas produzidas pelo gene.",
+      "gametas que carregam o gene.",
+      "versões alternativas de um mesmo gene no mesmo lócus."
+    ],
+    "answerIndex": 4,
+    "explanation": "A correta é a E: alelos ocupam o mesmo lócus em cromossomos homólogos e representam versões do mesmo gene. Não são cromossomos, proteínas nem gametas."
+  },
+  {
+    "id": "q-08",
+    "topic": "Probabilidade com regra do e",
+    "difficulty": "dificil",
+    "question": "Um casal de heterozigotos Aa planeja ter dois filhos. A probabilidade de ambos apresentarem fenótipo recessivo é:",
+    "options": [
+      "um meio.",
+      "um dezesseis avos.",
+      "um quarto.",
+      "três quartos.",
+      "um oitavo."
+    ],
+    "answerIndex": 1,
+    "explanation": "A correta é a B: cada filho tem um quarto de chance de ser aa; para os dois, eventos independentes, multiplica-se um quarto por um quarto, resultando em um dezesseis avos."
+  },
+  {
+    "id": "q-09",
+    "topic": "Probabilidade com regra do ou",
+    "difficulty": "dificil",
+    "question": "No cruzamento Aa com Aa, a probabilidade de um descendente ser homozigoto, seja AA ou aa, é de:",
+    "options": [
+      "um quarto.",
+      "três quartos.",
+      "um inteiro.",
+      "metade.",
+      "um dezesseis avos."
+    ],
+    "answerIndex": 3,
+    "explanation": "A correta é a D: AA tem probabilidade de um quarto e aa também de um quarto; sendo eventos mutuamente exclusivos, somam-se, totalizando metade."
+  },
+  {
+    "id": "q-10",
+    "topic": "Dominância e frequência",
+    "difficulty": "medio",
+    "question": "Um alelo dominante pode ser raro em uma população, enquanto um alelo recessivo pode ser o mais comum. Isso mostra que dominância se refere:",
+    "options": [
+      "à expressão do alelo no heterozigoto, e não à sua frequência.",
+      "à vantagem adaptativa do alelo.",
+      "à quantidade de cópias do gene no cromossomo.",
+      "à velocidade de mutação do gene.",
+      "ao tamanho físico do alelo."
+    ],
+    "answerIndex": 0,
+    "explanation": "A correta é a A: dominância descreve apenas qual fenótipo aparece no heterozigoto, sem relação necessária com frequência populacional ou vantagem."
+  },
+  {
+    "id": "q-11",
+    "topic": "Meiose e segregação",
+    "difficulty": "facil",
+    "question": "A base celular da primeira lei de Mendel é a separação, durante a meiose, dos:",
+    "options": [
+      "ribossomos, que distribuem proteínas aos gametas.",
+      "genes de cromossomos diferentes em um único gameta diploide.",
+      "alelos dominantes apenas, que migram para o mesmo polo.",
+      "cromossomos duplicados em mitose comum.",
+      "cromossomos homólogos, que levam os alelos para células diferentes."
+    ],
+    "answerIndex": 4,
+    "explanation": "A correta é a E: na primeira divisão meiótica, homólogos se separam e cada gameta recebe um alelo de cada par. Não se trata de mitose nem de migração só de dominantes."
+  },
+  {
+    "id": "q-12",
+    "topic": "Proporção três para um",
+    "difficulty": "medio",
+    "question": "Um casal de heterozigotos teve quatro filhos, todos de fenótipo dominante. Esse resultado:",
+    "options": [
+      "contradiz a primeira lei de Mendel.",
+      "é compatível com a lei, pois três para um é expectativa probabilística, não garantia em poucos descendentes.",
+      "prova que os pais são homozigotos dominantes.",
+      "mostra que o alelo recessivo foi eliminado da família.",
+      "indica que o próximo filho será certamente recessivo."
+    ],
+    "answerIndex": 1,
+    "explanation": "A correta é a B: com poucos filhos, o acaso pode gerar só dominantes; a proporção três para um descreve expectativa em muitos descendentes. Não prova homozigose nem elimina o alelo."
+  }
+]

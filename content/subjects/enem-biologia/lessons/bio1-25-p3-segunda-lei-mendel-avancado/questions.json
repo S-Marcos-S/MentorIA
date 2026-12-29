@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Reconhecer linkage",
+    "difficulty": "medio",
+    "question": "Um diíbrido AaBb cruzado com aabb gera, numa descendência numerosa, 42% de descendentes com os dois fenótipos dominantes, 43% com os dois recessivos, 7% com o primeiro dominante e o segundo recessivo e 8% com o primeiro recessivo e o segundo dominante. Conclui-se que:",
+    "options": [
+      "os genes segregam independentemente",
+      "há ligação gênica, com o diíbrido em posição trans",
+      "um dos genes é letal em homozigose",
+      "há ligação gênica, com o diíbrido em posição cis",
+      "há dominância incompleta nos dois genes"
+    ],
+    "answerIndex": 3,
+    "explanation": "Os fenótipos predominantes são os parentais, com os dois dominantes e com os dois recessivos, indicando gametas parentais AB e ab, ou seja, posição cis. Sem linkage, o cruzamento-teste daria quatro fenótipos em proporções iguais."
+  },
+  {
+    "id": "q-2",
+    "topic": "Taxa de recombinação",
+    "difficulty": "medio",
+    "question": "No cruzamento-teste anterior, com 1000 descendentes, 70 têm o primeiro fenótipo dominante e o segundo recessivo e 80 têm o primeiro recessivo e o segundo dominante. A distância estimada entre os genes é de:",
+    "options": [
+      "15 centimorgans",
+      "30 centimorgans",
+      "50 centimorgans",
+      "85 centimorgans",
+      "7,5 centimorgans"
+    ],
+    "answerIndex": 0,
+    "explanation": "Os recombinantes são 70 mais 80, ou seja, 150 em 1000, taxa de 15%. Como 1% de recombinação equivale a 1 centimorgan, a distância é de cerca de 15 centimorgans."
+  },
+  {
+    "id": "q-3",
+    "topic": "Posição trans",
+    "difficulty": "dificil",
+    "question": "Um diíbrido com genes ligados em posição trans é cruzado com o duplo recessivo. Os fenótipos mais frequentes na descendência serão:",
+    "options": [
+      "os quatro fenótipos em proporções iguais",
+      "apenas o fenótipo com os dois recessivos",
+      "um dominante com um recessivo, nas duas combinações",
+      "os dois dominantes e os dois recessivos",
+      "apenas o fenótipo com os dois dominantes"
+    ],
+    "answerIndex": 2,
+    "explanation": "Em trans, os gametas parentais são Ab e aB, que geram fenótipos com um dominante e um recessivo. Os fenótipos parentais são sempre os mais frequentes no cruzamento-teste com linkage."
+  },
+  {
+    "id": "q-4",
+    "topic": "Limite da recombinação",
+    "difficulty": "medio",
+    "question": "Dois genes apresentam taxa de recombinação de 50% num cruzamento-teste com descendência numerosa. Isso significa que:",
+    "options": [
+      "um dos genes é epistático sobre o outro",
+      "os genes estão certamente em cromossomos diferentes",
+      "os genes estão certamente no mesmo cromossomo, colados um ao outro",
+      "não houve permutação entre os genes",
+      "os genes se comportam como independentes, estejam em cromossomos diferentes ou muito distantes no mesmo cromossomo"
+    ],
+    "answerIndex": 4,
+    "explanation": "Genes muito distantes no mesmo cromossomo recombinam tão frequentemente que imitam a segregação independente. Taxa de 50% não distingue as duas situações."
+  },
+  {
+    "id": "q-5",
+    "topic": "Dominância incompleta",
+    "difficulty": "dificil",
+    "question": "Um gene A tem dominância incompleta e um gene B, independente, tem dominância completa. No cruzamento AaBb x AaBb, o número de fenótipos distintos e a maior proporção fenotípica são:",
+    "options": [
+      "quatro fenótipos, maior proporção 9/16",
+      "seis fenótipos, maior proporção 6/16",
+      "três fenótipos, maior proporção 9/16",
+      "seis fenótipos, maior proporção 9/16",
+      "nove fenótipos, maior proporção 4/16"
+    ],
+    "answerIndex": 1,
+    "explanation": "Multiplicando 1:2:1 do gene A por 3:1 do gene B, surgem seis fenótipos nas proporções 3, 6, 3, 1, 2 e 1 dezesseis avos. A maior é 6/16, heterozigoto em A com fenótipo dominante em B."
+  },
+  {
+    "id": "q-6",
+    "topic": "Gene letal",
+    "difficulty": "dificil",
+    "question": "Numa planta, o genótipo AA é letal e os indivíduos morrem antes de serem contados. No cruzamento AaBb x AaBb, com genes independentes e dominância completa em B, a fração de sobreviventes com os dois fenótipos dominantes é:",
+    "options": [
+      "6/12",
+      "9/12",
+      "3/4",
+      "9/13",
+      "9/16"
+    ],
+    "answerIndex": 0,
+    "explanation": "As classes com AA somam 4/16 e são eliminadas, restando 12/16 de sobreviventes. Com os dois fenótipos dominantes e sobreviventes, restam AaBB e AaBb, que somam 6/16. A fração entre sobreviventes é 6/12."
+  },
+  {
+    "id": "q-7",
+    "topic": "Amostra pequena",
+    "difficulty": "facil",
+    "question": "Uma ninhada de 8 filhotes de um cruzamento AaBb x AaBb apresentou 5 filhotes com os dois fenótipos dominantes e 3 com outros fenótipos. Sobre esse resultado, é correto afirmar que:",
+    "options": [
+      "ele prova que um gene é letal",
+      "ele mostra dominância incompleta",
+      "ele refuta a segunda lei de Mendel",
+      "ele é compatível com o acaso, pois proporções mendelianas são médias para descendências grandes",
+      "ele prova que há linkage entre os genes"
+    ],
+    "answerIndex": 3,
+    "explanation": "Em amostras pequenas, o acaso produz desvios grandes em relação às proporções esperadas. Conclusões sobre linkage ou letalidade exigem descendências numerosas."
+  },
+  {
+    "id": "q-8",
+    "topic": "Permutação",
+    "difficulty": "facil",
+    "question": "Os gametas recombinantes de um diíbrido com genes ligados surgem porque, na meiose, ocorre:",
+    "options": [
+      "a inativação de um cromossomo",
+      "a duplicação dos cromossomos",
+      "a troca de segmentos entre cromátides homólogas",
+      "a separação das cromátides-irmãs",
+      "a fecundação entre gametas diferentes"
+    ],
+    "answerIndex": 2,
+    "explanation": "A permutação, ou crossing-over, troca segmentos entre cromátides homólogas na prófase I e cria combinações novas de alelos nos gametas."
+  },
+  {
+    "id": "q-9",
+    "topic": "Mapa genético",
+    "difficulty": "medio",
+    "question": "Três genes no mesmo cromossomo apresentam taxas de recombinação: entre A e B, 8%; entre B e C, 5%; entre A e C, 13%. A ordem mais provável dos genes é:",
+    "options": [
+      "B, A, C",
+      "A, C, B",
+      "C, A, B",
+      "impossível ordenar com esses dados",
+      "A, B, C"
+    ],
+    "answerIndex": 4,
+    "explanation": "A maior distância é entre A e C, 13%, soma aproximada de 8% e 5%. Logo, B está entre A e C, na ordem A, B, C."
+  },
+  {
+    "id": "q-10",
+    "topic": "Conceitos vizinhos",
+    "difficulty": "medio",
+    "question": "Assinale a afirmação correta sobre dominância e ligação gênica:",
+    "options": [
+      "linkage é a relação entre alelos do mesmo gene",
+      "dominância é relação entre alelos do mesmo gene, e linkage é a presença de genes diferentes no mesmo cromossomo",
+      "genes ligados nunca sofrem permutação",
+      "dominância completa impede a segregação independente",
+      "dominância é a relação entre genes de cromossomos diferentes"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dominância descreve como alelos do mesmo gene se relacionam no heterozigoto. Linkage descreve a localização física de genes diferentes no mesmo cromossomo, com tendência a serem herdados juntos."
+  },
+  {
+    "id": "q-11",
+    "topic": "Probabilidade com linkage",
+    "difficulty": "dificil",
+    "question": "Um diíbrido em cis, com taxa de recombinação de 20% entre os genes, é cruzado com o duplo recessivo. A probabilidade de um descendente apresentar os dois fenótipos dominantes é:",
+    "options": [
+      "40%",
+      "10%",
+      "80%",
+      "25%",
+      "50%"
+    ],
+    "answerIndex": 0,
+    "explanation": "Os gametas parentais somam 80% e se dividem igualmente entre AB e ab, ou seja, 40% cada um. O descendente com os dois dominantes recebeu o gameta parental AB, com probabilidade de 40%."
+  },
+  {
+    "id": "q-12",
+    "topic": "Interpretação de desvio",
+    "difficulty": "dificil",
+    "question": "Uma descendência numerosa de AaBb x AaBb apresenta fenótipos na proporção aproximada de 9:3:4, com genes em cromossomos diferentes. A explicação mais adequada é:",
+    "options": [
+      "erro de contagem, pois a proporção deveria ser 9:3:3:1",
+      "linkage em posição cis",
+      "epistasia recessiva, com reagrupamento de classes fenotípicas",
+      "dominância incompleta nos dois genes",
+      "gene letal em homozigose dominante"
+    ],
+    "answerIndex": 2,
+    "explanation": "A proporção 9:3:4 soma 16 partes e resulta do reagrupamento das classes do diibridismo quando um gene em homozigose recessiva mascara o outro: epistasia recessiva. Os genes segregam normalmente; o desvio está na leitura do fenótipo."
+  }
+]

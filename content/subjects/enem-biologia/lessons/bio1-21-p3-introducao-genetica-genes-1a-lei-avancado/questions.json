@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-01",
+    "topic": "Complemento",
+    "question": "Um casal de heterozigotos para uma doença autossômica recessiva terá dois filhos. A probabilidade de pelo menos um deles ser afetado é:",
+    "options": [
+      "um quarto.",
+      "sete dezesseis avos.",
+      "metade.",
+      "um dezesseis avos.",
+      "nove dezesseis avos."
+    ],
+    "answerIndex": 1,
+    "explanation": "Nenhum afetado tem chance de três quartos vezes três quartos, nove dezesseis avos. Pelo menos um é o complemento: um menos nove dezesseis avos igual a sete dezesseis avos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-02",
+    "topic": "Exatamente um",
+    "question": "Um casal Aa × Aa terá três filhos. A probabilidade de exatamente um deles ser aa é:",
+    "options": [
+      "um quarto.",
+      "um sessenta e quatro avos.",
+      "trinta e sete sessenta e quatro avos.",
+      "vinte e sete sessenta e quatro avos.",
+      "nove sessenta e quatro avos."
+    ],
+    "answerIndex": 3,
+    "explanation": "Há três arranjos para a posição do filho aa, cada um com probabilidade um quarto vezes três quartos vezes três quartos. Somando os três, obtêm-se vinte e sete sessenta e quatro avos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-03",
+    "topic": "Condicional e sexo",
+    "question": "Um casal de portadores de doença autossômica recessiva teve uma menina saudável. A probabilidade de ela ser portadora é:",
+    "options": [
+      "dois terços.",
+      "um terço.",
+      "um oitavo.",
+      "metade.",
+      "um quarto."
+    ],
+    "answerIndex": 0,
+    "explanation": "O sexo não interfere no gene autossômico. Dado que é saudável, exclui-se aa; entre os saudáveis, dois terços são heterozigotos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-04",
+    "topic": "Conjunta versus condicional",
+    "question": "Para um casal de heterozigotos de doença autossômica recessiva, é correto afirmar que:",
+    "options": [
+      "a chance de menino e afetado é um quarto, igual à de afetado entre meninos.",
+      "a chance de afetado entre meninos é um oitavo.",
+      "a chance de filho menino e afetado é um oitavo, mas a chance de afetado entre os meninos é um quarto.",
+      "o sexo altera a segregação do gene autossômico.",
+      "meninas têm menor risco porque o gene é autossômico."
+    ],
+    "answerIndex": 2,
+    "explanation": "A pergunta conjunta multiplica um quarto por metade, dando um oitavo. Condicionando ao sexo masculino, o gene autossômico mantém um quarto de risco.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-05",
+    "topic": "Inferência de genótipo",
+    "question": "Um touro de pelagem dominante cruzado com vacas recessivas gerou doze bezerros, todos de pelagem dominante. A conclusão cientificamente correta é:",
+    "options": [
+      "ele é certamente homozigoto dominante.",
+      "ele é certamente heterozigoto.",
+      "o cruzamento prova que pelagem dominante é recessiva.",
+      "doze bezerros são amostra grande demais para concluir qualquer coisa.",
+      "ele é muito provavelmente homozigoto dominante, mas sem certeza absoluta."
+    ],
+    "answerIndex": 4,
+    "explanation": "Se fosse heterozigoto, a chance de doze filhos dominantes seria metade elevado a doze, muito pequena mas não nula; a conclusão é probabilística.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-06",
+    "topic": "Desvio estatístico",
+    "question": "Em mil sementes de Aa × Aa, contaram-se setecentas e quarenta dominantes e duzentas e sessenta recessivas. A interpretação adequada é:",
+    "options": [
+      "refutação da primeira lei de Mendel.",
+      "resultado compatível com a proporção três para um, com desvio estatístico esperado.",
+      "prova de que o cruzamento era Aa × aa.",
+      "evidência de que recessivos têm maior viabilidade.",
+      "erro de contagem obrigatório, pois o esperado é exato."
+    ],
+    "answerIndex": 1,
+    "explanation": "O esperado é cerca de setecentas e cinquenta para duzentas e cinquenta; desvios dessa magnitude são normais pelo acaso em amostras grandes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-07",
+    "topic": "Proporção deformada",
+    "question": "Numa amostra grande, um cruzamento entre plantas de fenótipo dominante gerou descendentes dominantes e recessivos em proporção próxima de um para um. A hipótese mais plausível é:",
+    "options": [
+      "desvio estatístico comum de Aa × Aa.",
+      "a primeira lei deixou de valer naquela espécie.",
+      "os recessivos se converteram em dominantes.",
+      "um dos genitores não era heterozigoto, e o cruzamento real se aproxima de Aa × aa, ou outra condição do modelo falhou.",
+      "a amostra grande torna proporções imprevisíveis."
+    ],
+    "answerIndex": 3,
+    "explanation": "Aa × Aa espera três para um; um para um em amostra grande não é ruído, e sim sinal de cruzamento ou condição diferente da suposta.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-08",
+    "topic": "Nenhum afetado",
+    "question": "Um casal Aa × Aa terá dois filhos. A probabilidade de nenhum deles ser aa é:",
+    "options": [
+      "nove dezesseis avos.",
+      "um dezesseis avos.",
+      "sete dezesseis avos.",
+      "três quartos.",
+      "metade."
+    ],
+    "answerIndex": 0,
+    "explanation": "Cada filho não afetado tem chance de três quartos; para os dois, multiplica-se três quartos por três quartos, obtendo nove dezesseis avos.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-09",
+    "topic": "Amostra pequena",
+    "question": "Um casal de heterozigotos teve quatro filhos, todos com fenótipo dominante. Isso significa que:",
+    "options": [
+      "o casal não é formado por heterozigotos.",
+      "o próximo filho será certamente recessivo.",
+      "é um resultado possível pelo acaso e não altera o risco das próximas gestações.",
+      "a probabilidade de filho recessivo passou a zero.",
+      "a proporção três para um foi refutada."
+    ],
+    "answerIndex": 2,
+    "explanation": "Quatro dominantes seguidos têm probabilidade de três quartos elevado à quarta, resultado comum; cada gestação mantém um quarto de risco de aa.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Dois terços fora de contexto",
+    "question": "Uma mulher saudável, sem histórico familiar, casa-se com um portador confirmado de doença recessiva rara. Sem dados populacionais, a chance de ela ser portadora:",
+    "options": [
+      "é dois terços, como em qualquer pessoa saudável.",
+      "é metade, pois toda pessoa saudável é heterozigota ou homozigota com igual chance.",
+      "é zero, pois não há casos na família.",
+      "é um quarto, pelo cruzamento entre heterozigotos.",
+      "não é dois terços; depende da frequência de portadores na população."
+    ],
+    "answerIndex": 4,
+    "explanation": "Dois terços vale só para filho saudável de dois portadores confirmados. Para alguém da população geral, usa-se a frequência populacional de portadores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Pelo menos um em quatro",
+    "question": "Um casal Aa × Aa terá quatro filhos. A probabilidade de pelo menos um ser aa é:",
+    "options": [
+      "um quarto.",
+      "um menos oitenta e um duzentos e cinquenta e seis avos.",
+      "quatro vezes um quarto, ou seja, certeza.",
+      "oitenta e um duzentos e cinquenta e seis avos.",
+      "um duzentos e cinquenta e seis avos."
+    ],
+    "answerIndex": 1,
+    "explanation": "Nenhum aa tem chance de três quartos elevado à quarta, oitenta e um duzentos e cinquenta e seis avos; pelo menos um é o complemento desse valor.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Suposições do modelo",
+    "question": "A proporção um para dois para um de Aa × Aa depende de:",
+    "options": [
+      "dominância do alelo mais frequente na população.",
+      "mistura dos alelos no heterozigoto.",
+      "herança dos caracteres adquiridos pelos pais.",
+      "segregação equitativa, fecundação ao acaso e viabilidade igual dos genótipos.",
+      "número par de filhos por casal."
+    ],
+    "answerIndex": 3,
+    "explanation": "São as três condições do modelo mendeliano de um gene; a falha de qualquer uma deforma a proporção observada.",
+    "difficulty": "medio"
+  }
+]

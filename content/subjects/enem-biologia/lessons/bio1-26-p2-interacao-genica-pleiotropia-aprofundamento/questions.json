@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Epistasia recessiva",
+    "difficulty": "medio",
+    "question": "Dois labradores pretos, heterozigotos para os genes da cor e do depósito do pigmento, cruzam entre si. As cores esperadas nos filhotes, em média, são:",
+    "options": [
+      "todos pretos",
+      "3 pretos : 1 chocolate",
+      "9 pretos : 3 chocolates : 4 dourados",
+      "12 pretos : 3 chocolates : 1 dourado",
+      "1 preto : 2 chocolates : 1 dourado"
+    ],
+    "answerIndex": 2,
+    "explanation": "Quem deposita pigmento é preto ou chocolate, conforme o gene da cor; quem não deposita é dourado. As classes somam 9 pretos, 3 chocolates e 4 dourados: epistasia recessiva 9:3:4."
+  },
+  {
+    "id": "q-2",
+    "topic": "Epistasia dominante",
+    "difficulty": "medio",
+    "question": "Em certas abóboras, um alelo dominante impede a formação de pigmento e o fruto é branco; sem ele, o outro gene decide entre amarelo e verde. Cruzando dois diíbridos, a proporção esperada é:",
+    "options": [
+      "9 brancas : 7 amarelas",
+      "15 brancas : 1 verde",
+      "3 brancas : 1 amarela",
+      "9 brancas : 3 amarelas : 4 verdes",
+      "12 brancas : 3 amarelas : 1 verde"
+    ],
+    "answerIndex": 4,
+    "explanation": "O alelo dominante inibidor mascara o gene da cor nas classes de 9 e de 3, somando 12 brancas. Restam 3 amarelas e 1 verde: epistasia dominante 12:3:1."
+  },
+  {
+    "id": "q-3",
+    "topic": "Identificar fenômeno",
+    "difficulty": "facil",
+    "question": "Uma descendência numerosa de diíbridos apresenta fenótipos na proporção 9:3:4. O fenômeno envolvido é:",
+    "options": [
+      "genes duplicados",
+      "epistasia recessiva",
+      "pleiotropia",
+      "epistasia dominante",
+      "genes complementares"
+    ],
+    "answerIndex": 1,
+    "explanation": "A proporção 9:3:4 resulta de juntar uma classe de 3 com a classe de 1, assinatura da epistasia recessiva, em que o par recessivo mascara o outro gene."
+  },
+  {
+    "id": "q-4",
+    "topic": "Genes duplicados",
+    "difficulty": "dificil",
+    "question": "Numa planta, qualquer um de dois genes, com pelo menos um alelo dominante, produz fruto triangular; só o duplo recessivo produz fruto alongado. No cruzamento entre diíbridos, a proporção esperada é:",
+    "options": [
+      "15 triangulares : 1 alongado",
+      "13 triangulares : 3 alongados",
+      "9 triangulares : 7 alongados",
+      "12 triangulares : 4 alongados",
+      "3 triangulares : 1 alongado"
+    ],
+    "answerIndex": 0,
+    "explanation": "Só a classe duplo recessiva, 1/16, é alongada; todas as outras, 15/16, têm dominante em pelo menos um gene e são triangulares: genes duplicados 15:1."
+  },
+  {
+    "id": "q-5",
+    "topic": "Herança quantitativa",
+    "difficulty": "facil",
+    "question": "Características como a altura humana apresentam gradação contínua, com muitos fenótipos intermediários e extremos raros, porque dependem de:",
+    "options": [
+      "um único gene com dominância completa",
+      "um gene ligado ao cromossomo Y",
+      "epistasia dominante",
+      "vários genes com efeitos aditivos, além do ambiente",
+      "pleiotropia de um único gene"
+    ],
+    "answerIndex": 3,
+    "explanation": "Gradação contínua com distribuição em sino é a assinatura da herança quantitativa: muitos genes aditivos somando efeitos pequenos, com influência do ambiente."
+  },
+  {
+    "id": "q-6",
+    "topic": "Classes quantitativas",
+    "difficulty": "medio",
+    "question": "No modelo escolar com três pares de genes aditivos para uma característica, o número de classes fenotípicas é:",
+    "options": [
+      "4",
+      "6",
+      "9",
+      "3",
+      "7"
+    ],
+    "answerIndex": 4,
+    "explanation": "Com n pares, há 2n mais 1 classes. Para três pares, são sete classes, conforme a quantidade de alelos aditivos, de zero a seis."
+  },
+  {
+    "id": "q-7",
+    "topic": "Estimar número de genes",
+    "difficulty": "dificil",
+    "question": "Numa característica quantitativa, cada fenótipo extremo aparece na frequência de 1 em 64 descendentes de um cruzamento entre heterozigotos para todos os pares. O número de pares de genes envolvidos é:",
+    "options": [
+      "6",
+      "8",
+      "3",
+      "2",
+      "4"
+    ],
+    "answerIndex": 2,
+    "explanation": "A frequência de cada extremo é 1/4 elevado a n. Como 1/4 elevado ao cubo é 1/64, são três pares de genes."
+  },
+  {
+    "id": "q-8",
+    "topic": "Alelo escondido",
+    "difficulty": "dificil",
+    "question": "Entre os filhotes dourados de dois labradores diíbridos, a probabilidade de um filhote carregar pelo menos um alelo dominante do gene da cor do pigmento é:",
+    "options": [
+      "1/16",
+      "3/4",
+      "1/4",
+      "1/2",
+      "9/16"
+    ],
+    "answerIndex": 1,
+    "explanation": "Os dourados somam 4/16: 3/16 têm dominante no gene da cor e 1/16 é recessivo nos dois genes. Dentro da classe dourada, a fração é 3/4."
+  },
+  {
+    "id": "q-9",
+    "topic": "Critério de classificação",
+    "difficulty": "facil",
+    "question": "Para distinguir epistasia recessiva de epistasia dominante, o critério é:",
+    "options": [
+      "quem mascara: o par recessivo ou um alelo dominante",
+      "a cor do fenótipo mascarado",
+      "o número de cromossomos envolvidos",
+      "se os genes estão no mesmo cromossomo",
+      "se há dominância incompleta"
+    ],
+    "answerIndex": 0,
+    "explanation": "Se o mascaramento exige homozigose recessiva do gene epistático, é epistasia recessiva; se basta um alelo dominante, é epistasia dominante."
+  },
+  {
+    "id": "q-10",
+    "topic": "Modelo da cor da pele",
+    "difficulty": "medio",
+    "question": "Sobre o modelo escolar de dois pares de genes para a cor da pele humana, é correto afirmar que:",
+    "options": [
+      "a cor da pele não tem componente genético",
+      "cada pessoa tem apenas dois alelos para a pigmentação",
+      "o ambiente não influencia a pigmentação",
+      "é uma simplificação didática; a pigmentação real envolve muitos genes e o ambiente",
+      "ele descreve completamente a pigmentação humana"
+    ],
+    "answerIndex": 3,
+    "explanation": "O modelo treina o raciocínio aditivo, mas a pigmentação real depende de muitos genes com efeitos de tamanhos diferentes, além de exposição ao sol e outros fatores."
+  },
+  {
+    "id": "q-11",
+    "topic": "Proporção 13:3",
+    "difficulty": "dificil",
+    "question": "Em galinhas, um alelo dominante inibidor impede a cor da plumagem, e a cor só aparece sem o inibidor e com dominante no gene da cor. Cruzando dois diíbridos, a proporção de brancas para coloridas é:",
+    "options": [
+      "15:1",
+      "3:1",
+      "9:7",
+      "12:4",
+      "13:3"
+    ],
+    "answerIndex": 4,
+    "explanation": "Só a classe com dominante no gene da cor e sem inibidor, 3/16, é colorida. Todas as outras, 13/16, são brancas: mascaramento combinado 13:3."
+  },
+  {
+    "id": "q-12",
+    "topic": "Reagrupamento",
+    "difficulty": "medio",
+    "question": "Todas as proporções modificadas da interação gênica entre diíbridos podem ser obtidas:",
+    "options": [
+      "eliminando a classe duplo recessiva",
+      "aplicando a primeira lei uma única vez",
+      "reagrupando as classes 9, 3, 3 e 1 conforme a regra do fenômeno",
+      "contando apenas os gametas parentais",
+      "supondo linkage entre os genes"
+    ],
+    "answerIndex": 2,
+    "explanation": "Os genes segregam normalmente e geram as classes 9, 3, 3 e 1. Cada fenômeno reagrupa essas classes em fenótipos diferentes, produzindo 9:7, 9:3:4, 12:3:1, 13:3 ou 15:1."
+  }
+]

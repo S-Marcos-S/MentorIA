@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Gametas do diíbrido",
+    "difficulty": "facil",
+    "question": "Um indivíduo de genótipo AaBb, com os genes em cromossomos diferentes, forma gametas dos tipos:",
+    "options": [
+      "AB, Ab, aB e ab, em proporções iguais",
+      "AB e ab apenas",
+      "Aa e Bb apenas",
+      "A, a, B e b, um alelo por gameta sem combinação",
+      "AABB, AaBb e aabb"
+    ],
+    "answerIndex": 0,
+    "explanation": "Na segregação independente, cada gameta recebe um alelo de cada gene: AB, Ab, aB e ab, cada um com probabilidade de 1/4. AB e ab apenas seria o esperado sem recombinação entre genes ligados, e as demais alternativas confundem gameta com genótipo diploide."
+  },
+  {
+    "id": "q-2",
+    "topic": "Número de gametas",
+    "difficulty": "facil",
+    "question": "Um indivíduo de genótipo AaBbCcDd, com todos os genes em cromossomos diferentes, produz quantos tipos de gametas?",
+    "options": [
+      "8",
+      "12",
+      "16",
+      "32",
+      "4"
+    ],
+    "answerIndex": 2,
+    "explanation": "O número de tipos é 2 elevado ao número de pares em heterozigose: 2 elevado a 4 é igual a 16. Contar apenas os genes ou multiplicar por dois uma única vez subestima as combinações."
+  },
+  {
+    "id": "q-3",
+    "topic": "Gametas com homozigose",
+    "difficulty": "medio",
+    "question": "Um indivíduo de genótipo AaBBcc, com genes em cromossomos diferentes, produz gametas dos tipos:",
+    "options": [
+      "Aa, BB e cc",
+      "Oito tipos diferentes",
+      "ABC, ABc, aBC e abc",
+      "AB, Ab, aB e ab",
+      "ABc e aBc"
+    ],
+    "answerIndex": 4,
+    "explanation": "Só o gene A está em heterozigose; B só oferece o alelo B e c só oferece o alelo c. Os gametas possíveis são ABc e aBc. O expoente da fórmula conta apenas pares heterozigotos."
+  },
+  {
+    "id": "q-4",
+    "topic": "Proporção diíbrida",
+    "difficulty": "facil",
+    "question": "No cruzamento AaBb x AaBb, com dominância completa e genes independentes, a fração esperada de descendentes com os dois fenótipos recessivos é:",
+    "options": [
+      "1/2",
+      "1/16",
+      "9/16",
+      "3/16",
+      "1/4"
+    ],
+    "answerIndex": 1,
+    "explanation": "O duplo recessivo aabb exige o gameta ab dos dois genitores: 1/4 x 1/4 = 1/16, a menor classe da proporção 9:3:3:1."
+  },
+  {
+    "id": "q-5",
+    "topic": "Regra do produto",
+    "difficulty": "medio",
+    "question": "Dois genes independentes, A e B, têm dominância completa. No cruzamento AaBb x AaBb, a probabilidade de um descendente apresentar o fenótipo dominante de A e o recessivo de B é:",
+    "options": [
+      "3/4",
+      "9/16",
+      "1/4",
+      "3/16",
+      "7/16"
+    ],
+    "answerIndex": 3,
+    "explanation": "Fenótipo dominante de A tem probabilidade 3/4 e recessivo de B, 1/4. Pela regra do produto, 3/4 x 1/4 = 3/16."
+  },
+  {
+    "id": "q-6",
+    "topic": "Cruzamento-teste",
+    "difficulty": "medio",
+    "question": "Um diíbrido AaBb é cruzado com um duplo recessivo aabb e a descendência é numerosa. Se os genes segregam independentemente, os quatro fenótipos aparecem:",
+    "options": [
+      "apenas dois fenótipos, em proporções iguais",
+      "na proporção 3:1",
+      "na proporção 1:1:1:1",
+      "todos com os dois fenótipos dominantes",
+      "na proporção 9:3:3:1"
+    ],
+    "answerIndex": 2,
+    "explanation": "O genitor aabb só produz gametas ab, de modo que cada fenótipo revela o gameta do diíbrido. Como os quatro gametas são igualmente prováveis, os fenótipos surgem em 1:1:1:1."
+  },
+  {
+    "id": "q-7",
+    "topic": "Probabilidade condicional",
+    "difficulty": "medio",
+    "question": "No cruzamento AaBb x AaBb, um descendente apresenta os dois fenótipos dominantes. A probabilidade de ele ser homozigoto dominante para os dois genes é:",
+    "options": [
+      "1/9",
+      "4/9",
+      "2/3",
+      "1/16",
+      "1/4"
+    ],
+    "answerIndex": 0,
+    "explanation": "A classe AABB representa 1/16 do total, e o grupo com os dois fenótipos dominantes representa 9/16. Dentro do grupo, a fração é 1/9. Usar 1/16 ignora o condicionamento pelo fenótipo já conhecido."
+  },
+  {
+    "id": "q-8",
+    "topic": "Triibridismo",
+    "difficulty": "dificil",
+    "question": "No cruzamento AaBbCc x AaBbCc, com genes independentes e dominância completa, a probabilidade de um descendente apresentar os três fenótipos recessivos é:",
+    "options": [
+      "27/64",
+      "1/8",
+      "3/64",
+      "1/16",
+      "1/64"
+    ],
+    "answerIndex": 4,
+    "explanation": "Para cada gene, o fenótipo recessivo tem probabilidade 1/4. Multiplicando os três genes: 1/4 x 1/4 x 1/4 = 1/64. Já 27/64 seria a probabilidade dos três fenótipos dominantes."
+  },
+  {
+    "id": "q-9",
+    "topic": "Base celular",
+    "difficulty": "facil",
+    "question": "A segregação independente dos genes de cromossomos diferentes se explica, na meiose, por:",
+    "options": [
+      "a duplicação do DNA na interfase",
+      "a orientação aleatória dos pares de homólogos na metáfase da primeira divisão",
+      "a separação das cromátides-irmãs na segunda divisão",
+      "a fecundação ao acaso dos gametas",
+      "a permutação entre cromossomos não homólogos"
+    ],
+    "answerIndex": 1,
+    "explanation": "Na metáfase I, cada par de homólogos se orienta ao acaso em relação aos polos, sem influenciar os outros pares. É isso que distribui os alelos de genes diferentes em todas as combinações."
+  },
+  {
+    "id": "q-10",
+    "topic": "Pelo menos um",
+    "difficulty": "dificil",
+    "question": "Um casal AaBb x AaBb terá dois filhos. A probabilidade de pelo menos um deles apresentar os dois fenótipos recessivos é:",
+    "options": [
+      "2/16",
+      "1/8",
+      "225/256",
+      "31/256",
+      "1/16"
+    ],
+    "answerIndex": 3,
+    "explanation": "A probabilidade de um filho ser duplo recessivo é 1/16, e a de não ser é 15/16. Pelo complementar: 1 menos 15/16 x 15/16 = 1 menos 225/256 = 31/256."
+  },
+  {
+    "id": "q-11",
+    "topic": "Melhoramento genético",
+    "difficulty": "medio",
+    "question": "Um melhorista cruza uma linhagem resistente a uma doença, mas pouco produtiva, com outra produtiva, mas sensível. A segregação independente é útil porque permite:",
+    "options": [
+      "fazer os genes passarem para o mesmo cromossomo",
+      "garantir que todos os descendentes sejam resistentes e produtivos",
+      "reunir numa mesma planta os alelos de resistência e de produtividade",
+      "impedir o aparecimento de combinações novas",
+      "eliminar todos os alelos recessivos da população"
+    ],
+    "answerIndex": 2,
+    "explanation": "Como os genes segregam independentemente, surgem descendentes com combinações novas dos alelos, incluindo resistência junto com produtividade, que podem ser selecionados. Não há garantia para todos os descendentes nem eliminação automática de recessivos."
+  },
+  {
+    "id": "q-12",
+    "topic": "Sequência de filhos",
+    "difficulty": "dificil",
+    "question": "Um casal AaBb x aabb terá dois filhos, em ordem. A probabilidade de o primeiro apresentar os dois fenótipos dominantes e o segundo, os dois recessivos, é:",
+    "options": [
+      "1/16",
+      "3/16",
+      "1/4",
+      "1/8",
+      "1/2"
+    ],
+    "answerIndex": 0,
+    "explanation": "No cruzamento-teste, cada fenótipo tem probabilidade 1/4 em cada nascimento. Como os nascimentos são independentes e a ordem foi especificada: 1/4 x 1/4 = 1/16."
+  }
+]

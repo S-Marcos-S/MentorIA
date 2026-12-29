@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Fenótipo Bombaim",
+    "difficulty": "dificil",
+    "question": "Uma mulher classificada como grupo O tem um filho classificado como grupo AB. Uma explicação genética possível é que a mulher:",
+    "options": [
+      "não é a mãe biológica da criança",
+      "sofreu uma mutação que criou os alelos A e B no filho",
+      "é heterozigota para o gene do precursor e manifesta os dois grupos",
+      "transmitiu ao filho um cromossomo Y com genes ABO",
+      "tem o fenótipo Bombaim, sem o precursor H, mas carrega e transmitiu alelos do sistema ABO"
+    ],
+    "answerIndex": 4,
+    "explanation": "Sem o precursor H, os antígenos A e B não são montados e a pessoa parece grupo O, mas pode transmitir alelos A ou B. O filho, recebendo precursor funcional do pai, manifesta o grupo correspondente."
+  },
+  {
+    "id": "q-2",
+    "topic": "Via metabólica",
+    "difficulty": "dificil",
+    "question": "Numa planta, um precursor incolor vira intermediário amarelo pela enzima do gene C, e o intermediário vira pigmento roxo pela enzima do gene P. Cruzando CcPp x CcPp, as cores esperadas são:",
+    "options": [
+      "12 roxas : 3 amarelas : 1 branca",
+      "9 roxas : 3 amarelas : 4 brancas",
+      "3 roxas : 1 amarela",
+      "9 amarelas : 3 roxas : 4 brancas",
+      "9 roxas : 7 amarelas"
+    ],
+    "answerIndex": 1,
+    "explanation": "Roxa exige dominante nos dois genes: 9/16. Amarela exige C funcionando e P ausente: 3/16. Sem C, a via para no precursor incolor: 4/16 brancas. É epistasia recessiva 9:3:4."
+  },
+  {
+    "id": "q-3",
+    "topic": "Genótipo possível",
+    "difficulty": "dificil",
+    "question": "Na planta da questão anterior, uma planta de flor amarela cruza com uma planta ccpp. A probabilidade de nascer um descendente de flor roxa é:",
+    "options": [
+      "1/3",
+      "3/4",
+      "1/2",
+      "zero",
+      "1/4"
+    ],
+    "answerIndex": 3,
+    "explanation": "A planta amarela é pp e a outra é ccpp; nenhum genitor fornece alelo dominante P. Sem a segunda enzima em nenhum descendente, nenhum pode ser roxo."
+  },
+  {
+    "id": "q-4",
+    "topic": "Teste de complementação",
+    "difficulty": "medio",
+    "question": "Dois mutantes de flores brancas, de linhagens diferentes, cruzam e todos os descendentes têm flores roxas. Conclui-se que:",
+    "options": [
+      "os defeitos estão em genes diferentes, e cada genitor forneceu a cópia funcional que faltava ao outro",
+      "os genes estão ligados no mesmo cromossomo",
+      "os defeitos estão no mesmo gene",
+      "houve mutação reversa nos descendentes",
+      "a cor roxa é recessiva"
+    ],
+    "answerIndex": 0,
+    "explanation": "É o teste de complementação: o retorno ao fenótipo normal indica defeitos em genes diferentes, cada genitor complementando o outro."
+  },
+  {
+    "id": "q-5",
+    "topic": "Penetrância",
+    "difficulty": "medio",
+    "question": "Numa família, todos os portadores de certo alelo dominante deveriam manifestar uma característica, mas apenas 70% deles a manifestam. Esse fenômeno é chamado de:",
+    "options": [
+      "pleiotropia",
+      "expressividade variável",
+      "penetrância incompleta",
+      "epistasia dominante",
+      "herança quantitativa"
+    ],
+    "answerIndex": 2,
+    "explanation": "Penetrância é a fração dos portadores que manifesta o fenótipo. Quando é menor que 100%, fala-se em penetrância incompleta."
+  },
+  {
+    "id": "q-6",
+    "topic": "Expressividade",
+    "difficulty": "medio",
+    "question": "Pessoas com a mesma mutação apresentam sintomas que variam de muito leves a muito graves. Essa variação de intensidade é chamada de:",
+    "options": [
+      "pleiotropia",
+      "expressividade variável",
+      "complementação",
+      "polialelia",
+      "penetrância"
+    ],
+    "answerIndex": 1,
+    "explanation": "Expressividade descreve a intensidade ou a forma do fenótipo em quem o manifesta. Pleiotropia seria um gene afetando várias características diferentes."
+  },
+  {
+    "id": "q-7",
+    "topic": "Identificar proporção",
+    "difficulty": "facil",
+    "question": "Uma descendência numerosa de diíbridos apresenta fenótipos na proporção 15:1. O fenômeno mais provável é:",
+    "options": [
+      "dominância incompleta",
+      "linkage total",
+      "genes complementares",
+      "epistasia recessiva",
+      "genes duplicados"
+    ],
+    "answerIndex": 4,
+    "explanation": "Só o duplo recessivo difere, pois qualquer um dos dois genes com dominante produz o mesmo fenótipo: genes duplicados, proporção 15:1."
+  },
+  {
+    "id": "q-8",
+    "topic": "Pleiotropia e ambiente",
+    "difficulty": "medio",
+    "question": "O alelo da anemia falciforme é mais frequente em regiões onde a malária é comum porque:",
+    "options": [
+      "a seleção natural elimina o alelo normal",
+      "a malária causa a mutação falciforme",
+      "homozigotos falciformes são imunes a todas as doenças",
+      "heterozigotos têm vantagem, pois o parasita se desenvolve pior em suas hemácias",
+      "o alelo só se manifesta em presença do parasita"
+    ],
+    "answerIndex": 3,
+    "explanation": "Heterozigotos, com o traço falciforme, resistem melhor à malária, o que mantém o alelo na população apesar do custo para os homozigotos afetados."
+  },
+  {
+    "id": "q-9",
+    "topic": "Conceitos vizinhos",
+    "difficulty": "dificil",
+    "question": "Assinale a associação correta:",
+    "options": [
+      "genes modificadores: genes que atenuam ou agravam o efeito do gene principal",
+      "pleiotropia: vários genes para uma característica",
+      "penetrância: intensidade dos sintomas",
+      "expressividade: fração de portadores que manifesta",
+      "interação gênica: um gene para várias características"
+    ],
+    "answerIndex": 0,
+    "explanation": "Genes modificadores modulam o efeito principal. Pleiotropia é um gene com vários efeitos, interação é vários genes numa característica, penetrância é a fração que manifesta e expressividade é a intensidade."
+  },
+  {
+    "id": "q-10",
+    "topic": "Bloqueio de via",
+    "difficulty": "facil",
+    "question": "Numa via metabólica em duas etapas, um indivíduo sem a enzima da primeira etapa, mas com a enzima da segunda, acumula:",
+    "options": [
+      "o intermediário",
+      "nenhuma substância",
+      "o precursor, pois a via para no início",
+      "o produto final em metade da quantidade",
+      "o produto final"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sem a primeira enzima, o intermediário não é produzido e a segunda enzima fica sem substrato. Acumula-se o precursor."
+  },
+  {
+    "id": "q-11",
+    "topic": "Característica complexa",
+    "difficulty": "medio",
+    "question": "Sobre características como a altura humana, é correto afirmar que:",
+    "options": [
+      "são exemplos de pleiotropia de um gene só",
+      "dependem de muitos genes de efeito pequeno e do ambiente, com distribuição contínua",
+      "não sofrem influência da nutrição",
+      "são determinadas por um único gene dominante",
+      "seguem a proporção 9:3:3:1"
+    ],
+    "answerIndex": 1,
+    "explanation": "Altura é característica quantitativa: centenas de variantes genéticas de efeito pequeno somadas a fatores como nutrição e saúde, gerando distribuição contínua."
+  },
+  {
+    "id": "q-12",
+    "topic": "Interação e linkage",
+    "difficulty": "dificil",
+    "question": "Genes que interagem sobre a mesma característica, produzindo proporção 9:3:4 entre diíbridos, em geral:",
+    "options": [
+      "não segregam na meiose",
+      "estão no mesmo cromossomo e não sofrem permutação",
+      "são alelos do mesmo gene",
+      "estão no cromossomo Y",
+      "segregam independentemente; o desvio está na leitura do fenótipo, não na distribuição dos gametas"
+    ],
+    "answerIndex": 4,
+    "explanation": "Na epistasia, os gametas se formam normalmente e as classes genotípicas são as do diibridismo. O reagrupamento acontece na correspondência entre genótipo e fenótipo, não por linkage."
+  }
+]
