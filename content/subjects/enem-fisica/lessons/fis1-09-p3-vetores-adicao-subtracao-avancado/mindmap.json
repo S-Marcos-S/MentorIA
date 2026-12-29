@@ -1,0 +1,59 @@
+{
+  "center": "Vetores: Adição e Subtração Vetorial",
+  "branches": [
+    {
+      "title": "Subtração de vetores",
+      "points": [
+        "subtrair um vetor é somar o seu oposto: a diferença entre A e B é A mais o oposto de B, desenhada da ponta de B para a ponta de A quando partem da mesma origem",
+        "A subtração não é comutativa, e trocar a ordem inverte o resultado",
+        "Pegadinha: se a rapidez é constante numa curva, a variação de velocidade é nula",
+        "Correção: a direção muda, logo o vetor velocidade muda e sua variação não é nula"
+      ]
+    },
+    {
+      "title": "Variação de velocidade",
+      "points": [
+        "a variação de velocidade é a velocidade final menos a inicial, uma subtração vetorial essencial em curvas e colisões",
+        "Mesmo com rapidez constante numa curva, a variação de velocidade é diferente de zero porque a direção muda",
+        "Pegadinha: subtrair vetores é subtrair os módulos",
+        "Correção: só vale no mesmo sentido; em geral, soma-se o oposto geometricamente"
+      ]
+    },
+    {
+      "title": "Resultante nula e equilíbrio",
+      "points": [
+        "quando a soma de todos os vetores é nula, eles formam um polígono fechado, condição de equilíbrio de forças sobre um ponto",
+        "Três forças em equilíbrio formam um triângulo quando desenhadas ponta com origem",
+        "Pegadinha: apontar contra a correnteza aumenta a velocidade resultante do barco",
+        "Correção: a resultante na direção desejada fica menor que a velocidade própria, pois parte dela compensa o arrasto"
+      ]
+    },
+    {
+      "title": "Compensação de correnteza e vento",
+      "points": [
+        "para seguir trajetória reta apesar da correnteza ou do vento lateral, o barco ou avião aponta inclinado contra o arrasto, de modo que a soma das velocidades fique na direção desejada",
+        "A velocidade resultante é menor que a velocidade própria",
+        "Pegadinha: se a rapidez é constante numa curva, a variação de velocidade é nula",
+        "Correção: a direção muda, logo o vetor velocidade muda e sua variação não é nula"
+      ]
+    },
+    {
+      "title": "Soma de muitos vetores",
+      "points": [
+        "com muitos vetores, a regra do polígono continua válida, mas decompor em componentes costuma ser mais rápido e menos sujeito a erro de desenho",
+        "O método das componentes é o tema da próxima aula e o padrão em problemas longos",
+        "Pegadinha: subtrair vetores é subtrair os módulos",
+        "Correção: só vale no mesmo sentido; em geral, soma-se o oposto geometricamente"
+      ]
+    },
+    {
+      "title": "Desigualdade triangular",
+      "points": [
+        "o módulo da soma nunca supera a soma dos módulos nem fica abaixo do módulo da diferença, consequência da geometria do triângulo",
+        "Essa faixa limita respostas possíveis e elimina alternativas absurdas sem cálculo completo",
+        "Pegadinha: apontar contra a correnteza aumenta a velocidade resultante do barco",
+        "Correção: a resultante na direção desejada fica menor que a velocidade própria, pois parte dela compensa o arrasto"
+      ]
+    }
+  ]
+}

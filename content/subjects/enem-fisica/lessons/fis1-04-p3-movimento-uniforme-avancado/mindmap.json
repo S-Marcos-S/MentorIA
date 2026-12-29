@@ -1,0 +1,59 @@
+{
+  "center": "Movimento Uniforme",
+  "branches": [
+    {
+      "title": "Trechos com velocidades diferentes",
+      "points": [
+        "em viagens por trechos, some distâncias e tempos separadamente antes de calcular qualquer média",
+        "A velocidade média total fica mais perto da velocidade do trecho mais demorado, e não no meio aritmético entre elas",
+        "Pegadinha: a velocidade média da ida e volta é a média aritmética das velocidades",
+        "Correção: é a média harmônica, menor que a aritmética porque o trecho lento dura mais"
+      ]
+    },
+    {
+      "title": "Média harmônica da ida e volta",
+      "points": [
+        "indo e voltando pelo mesmo caminho com velocidades diferentes, a velocidade média é a média harmônica das duas, dois vezes o produto dividido pela soma",
+        "Ela é sempre menor que a média aritmética, porque o trecho lento consome mais tempo",
+        "Pegadinha: no eco, a distância é velocidade do som vezes o tempo medido",
+        "Correção: o som vai e volta; a distância é metade desse produto"
+      ]
+    },
+    {
+      "title": "Eco e distância",
+      "points": [
+        "no eco, o som percorre o caminho de ida e volta, então a distância até o obstáculo é metade do produto da velocidade do som pelo tempo medido",
+        "Esquecer de dividir por dois dobra a resposta e é o distrator padrão",
+        "Pegadinha: quem parte depois pode ser tratado como se partisse junto, bastando somar velocidades",
+        "Correção: o atraso cria vantagem inicial que precisa entrar na montagem das posições"
+      ]
+    },
+    {
+      "title": "Radar e tempo de voo",
+      "points": [
+        "radares e sonares medem o tempo de ida e volta de pulsos de luz ou som para calcular distâncias com enorme precisão",
+        "A mesma ideia mede a distância até a Lua com laser refletido em espelhos deixados por astronautas",
+        "Pegadinha: a velocidade média da ida e volta é a média aritmética das velocidades",
+        "Correção: é a média harmônica, menor que a aritmética porque o trecho lento dura mais"
+      ]
+    },
+    {
+      "title": "Encontro com atraso de partida",
+      "points": [
+        "quando um móvel parte depois do outro, desconte a vantagem inicial de distância ou de tempo antes de igualar as posições",
+        "Montar as funções horárias com o atraso embutido evita o erro de tratar os dois como simultâneos",
+        "Pegadinha: no eco, a distância é velocidade do som vezes o tempo medido",
+        "Correção: o som vai e volta; a distância é metade desse produto"
+      ]
+    },
+    {
+      "title": "Leitura crítica de tabelas de horário",
+      "points": [
+        "tabelas de ônibus e trens escondem velocidades médias entre paradas, incluindo o tempo parado na estação",
+        "Comparar horários de chegada e partida separa o tempo de movimento do tempo total da viagem",
+        "Pegadinha: quem parte depois pode ser tratado como se partisse junto, bastando somar velocidades",
+        "Correção: o atraso cria vantagem inicial que precisa entrar na montagem das posições"
+      ]
+    }
+  ]
+}

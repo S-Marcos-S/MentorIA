@@ -1,0 +1,59 @@
+{
+  "center": "Movimento Uniforme",
+  "branches": [
+    {
+      "title": "Encontro em sentidos opostos",
+      "points": [
+        "quando dois móveis vêm em sentidos opostos, a distância entre eles diminui com a soma das rapidez, e o tempo de encontro é a distância inicial dividida por essa soma",
+        "O local do encontro sai aplicando esse tempo à função horária de qualquer um deles",
+        "Pegadinha: na ultrapassagem, somam-se as velocidades dos dois veículos",
+        "Correção: no mesmo sentido, a distância fecha com a diferença das velocidades"
+      ]
+    },
+    {
+      "title": "Ultrapassagem no mesmo sentido",
+      "points": [
+        "no mesmo sentido, quem vem atrás só alcança se for mais rápido, e a distância fecha com a diferença das velocidades",
+        "Se as velocidades forem iguais, a distância nunca muda e não há ultrapassagem, por mais tempo que passe",
+        "Pegadinha: para atravessar um túnel, o trem percorre só o comprimento do túnel",
+        "Correção: percorre túnel mais o próprio comprimento para sair por completo"
+      ]
+    },
+    {
+      "title": "Velocidade relativa",
+      "points": [
+        "a velocidade de um móvel em relação ao outro é a diferença vetorial das velocidades, e no caso colinear basta subtrair com sinais",
+        "Ela transforma o problema de dois móveis num problema de um móvel só, muito mais rápido de resolver",
+        "Pegadinha: se dois móveis têm a mesma velocidade, o de trás alcança com o tempo",
+        "Correção: com velocidades iguais, a distância entre eles permanece constante"
+      ]
+    },
+    {
+      "title": "Trens, pontes e túneis",
+      "points": [
+        "para um trem atravessar ponte ou túnel por completo, a frente percorre o comprimento da estrutura mais o comprimento do próprio trem",
+        "Para passar por um poste, basta o comprimento do trem, pois o poste é um ponto",
+        "Pegadinha: na ultrapassagem, somam-se as velocidades dos dois veículos",
+        "Correção: no mesmo sentido, a distância fecha com a diferença das velocidades"
+      ]
+    },
+    {
+      "title": "Gráficos de dois móveis",
+      "points": [
+        "no mesmo gráfico posição-tempo, o encontro é o cruzamento das retas e a inclinação de cada uma é a velocidade correspondente",
+        "Reta que parte mais alto pode ser alcançada pela mais inclinada, e o cruzamento mostra quando",
+        "Pegadinha: para atravessar um túnel, o trem percorre só o comprimento do túnel",
+        "Correção: percorre túnel mais o próprio comprimento para sair por completo"
+      ]
+    },
+    {
+      "title": "Sinal e orientação comum",
+      "points": [
+        "para montar as funções horárias de dois móveis, adote a mesma origem e o mesmo sentido positivo para ambos",
+        "Quem vem em sentido contrário entra com velocidade negativa, e o sinal errado é a causa mais comum de encontro impossível",
+        "Pegadinha: se dois móveis têm a mesma velocidade, o de trás alcança com o tempo",
+        "Correção: com velocidades iguais, a distância entre eles permanece constante"
+      ]
+    }
+  ]
+}

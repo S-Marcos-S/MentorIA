@@ -1,0 +1,59 @@
+{
+  "center": "Lançamento Horizontal e Oblíquo",
+  "branches": [
+    {
+      "title": "Decomposição da velocidade inicial",
+      "points": [
+        "a velocidade inicial inclinada se decompõe em componente horizontal, módulo vezes cosseno do ângulo, e componente vertical, módulo vezes seno do ângulo",
+        "A horizontal permanece constante e a vertical varia com a gravidade, como num lançamento vertical",
+        "Pegadinha: no ponto mais alto do oblíquo, a velocidade é zero",
+        "Correção: a componente vertical é zero, mas a horizontal permanece; a velocidade é mínima, não nula"
+      ]
+    },
+    {
+      "title": "Tempo de voo",
+      "points": [
+        "o tempo total de voo, retornando ao nível de lançamento, é duas vezes a componente vertical inicial dividida pela gravidade",
+        "Ele depende só da componente vertical, e não da horizontal, que apenas transporta o corpo durante o voo",
+        "Pegadinha: o ângulo de noventa graus dá o maior alcance",
+        "Correção: dá alcance zero; o máximo ocorre a quarenta e cinco graus, no mesmo nível de chegada"
+      ]
+    },
+    {
+      "title": "Altura máxima do oblíquo",
+      "points": [
+        "a altura máxima é o quadrado da componente vertical inicial dividido por duas vezes a gravidade, atingida quando a componente vertical se anula",
+        "Nesse ponto, a velocidade é puramente horizontal e mínima ao longo da trajetória",
+        "Pegadinha: a componente horizontal diminui durante o voo por causa da gravidade",
+        "Correção: a gravidade é vertical e não altera a componente horizontal, desprezado o ar"
+      ]
+    },
+    {
+      "title": "Alcance do oblíquo",
+      "points": [
+        "o alcance é a componente horizontal multiplicada pelo tempo total de voo, resultando em velocidade inicial ao quadrado vezes seno de duas vezes o ângulo, dividido pela gravidade",
+        "O alcance máximo, para dada velocidade, ocorre a quarenta e cinco graus",
+        "Pegadinha: no ponto mais alto do oblíquo, a velocidade é zero",
+        "Correção: a componente vertical é zero, mas a horizontal permanece; a velocidade é mínima, não nula"
+      ]
+    },
+    {
+      "title": "Ângulos complementares",
+      "points": [
+        "ângulos complementares, como trinta e sessenta graus, produzem o mesmo alcance com a mesma velocidade inicial, mas tempos de voo e alturas diferentes",
+        "O chute alto e o chute rasante podem cair no mesmo ponto",
+        "Pegadinha: o ângulo de noventa graus dá o maior alcance",
+        "Correção: dá alcance zero; o máximo ocorre a quarenta e cinco graus, no mesmo nível de chegada"
+      ]
+    },
+    {
+      "title": "Simetria da trajetória",
+      "points": [
+        "desprezado o ar, a parábola é simétrica em relação ao ponto mais alto, com velocidades de mesmo módulo em alturas iguais na subida e na descida",
+        "A componente horizontal é a mesma do início ao fim do voo",
+        "Pegadinha: a componente horizontal diminui durante o voo por causa da gravidade",
+        "Correção: a gravidade é vertical e não altera a componente horizontal, desprezado o ar"
+      ]
+    }
+  ]
+}

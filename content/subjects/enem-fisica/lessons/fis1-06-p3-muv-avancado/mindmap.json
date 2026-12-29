@@ -1,0 +1,59 @@
+{
+  "center": "Movimento Uniformemente Variado",
+  "branches": [
+    {
+      "title": "Movimento em duas etapas",
+      "points": [
+        "muitos problemas combinam um trecho uniforme com um trecho acelerado, como reagir e depois frear, ou acelerar e depois manter a velocidade",
+        "Resolva etapa por etapa, usando a velocidade final de uma como inicial da seguinte",
+        "Pegadinha: no alcance, as velocidades dos dois móveis são iguais",
+        "Correção: as posições são iguais; o perseguidor acelerado chega mais rápido"
+      ]
+    },
+    {
+      "title": "Perseguição com aceleração",
+      "points": [
+        "para o perseguidor acelerado alcançar quem vai em movimento uniforme, iguale as posições dos dois em função do tempo",
+        "A equação resultante é do segundo grau e a raiz fisicamente válida é a positiva, em geral a maior quando há duas",
+        "Pegadinha: a equação do segundo grau da perseguição tem sempre uma única raiz aproveitável sem análise",
+        "Correção: é preciso descartar raiz negativa ou anterior à partida, interpretando o resultado"
+      ]
+    },
+    {
+      "title": "Velocidade no alcance",
+      "points": [
+        "no instante do alcance, o perseguidor acelerado está mais rápido que o perseguido, pois precisou compensar a desvantagem inicial",
+        "Alcançar não significa igualar velocidades, e sim igualar posições naquele instante",
+        "Pegadinha: aceleração constante se mantém em qualquer velocidade num carro real",
+        "Correção: resistência do ar e limites do motor reduzem a aceleração em alta velocidade"
+      ]
+    },
+    {
+      "title": "Gráficos combinados",
+      "points": [
+        "gráficos velocidade-tempo com trechos horizontais e inclinados descrevem viagens completas de metrô e elevador",
+        "A área total sob a curva é a distância da viagem, calculável por retângulos, triângulos e trapézios",
+        "Pegadinha: no alcance, as velocidades dos dois móveis são iguais",
+        "Correção: as posições são iguais; o perseguidor acelerado chega mais rápido"
+      ]
+    },
+    {
+      "title": "Limites do modelo MUV",
+      "points": [
+        "aceleração constante é idealização: motores perdem força em alta velocidade e o ar freia cada vez mais",
+        "O modelo vale bem para trechos curtos e velocidades moderadas, e questões sérias indicam quando desprezar resistências",
+        "Pegadinha: a equação do segundo grau da perseguição tem sempre uma única raiz aproveitável sem análise",
+        "Correção: é preciso descartar raiz negativa ou anterior à partida, interpretando o resultado"
+      ]
+    },
+    {
+      "title": "Estratégia de resolução",
+      "points": [
+        "liste dados com unidades, desenhe a situação, escolha a equação que liga dados e incógnita e confira o resultado por ordem de grandeza",
+        "Esse ritual de quatro passos resolve a maioria das questões de cinemática do ENEM sem chute",
+        "Pegadinha: aceleração constante se mantém em qualquer velocidade num carro real",
+        "Correção: resistência do ar e limites do motor reduzem a aceleração em alta velocidade"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "center": "Grandezas Físicas, Notação Padrão e Ordem de Grandeza",
+  "branches": [
+    {
+      "title": "Ordem de grandeza",
+      "points": [
+        "a ordem de grandeza de um número é a potência de dez mais próxima dele em escala multiplicativa",
+        "Ela responde em que casa o valor vive, dezenas, milhares ou milhões, e serve para conferir se um resultado é plausível",
+        "Pegadinha: ordem de grandeza é simplesmente arredondar para o inteiro mais próximo",
+        "Correção: é a potência de dez mais próxima em escala multiplicativa, decidida pelo critério da raiz de dez"
+      ]
+    },
+    {
+      "title": "Critério da raiz de dez",
+      "points": [
+        "escrevendo o número em notação científica, compara-se a mantissa com a raiz quadrada de dez, aproximadamente três vírgula dezesseis",
+        "Mantissa menor mantém o expoente; mantissa maior ou igual eleva o expoente em uma unidade",
+        "Pegadinha: um metro quadrado tem cem centímetros quadrados",
+        "Correção: tem dez mil, porque o fator de conversão também é elevado ao quadrado"
+      ]
+    },
+    {
+      "title": "Estimativa de Fermi",
+      "points": [
+        "estimativa de Fermi decompõe uma pergunta impossível em fatores estimáveis, como população, consumo por pessoa e dias por ano",
+        "O erro de cada fator se compensa parcialmente, e o resultado acerta a ordem de grandeza mesmo sem dados exatos",
+        "Pegadinha: ano-luz mede tempo de viagem da luz",
+        "Correção: ano-luz é unidade de distância, o percurso da luz em um ano"
+      ]
+    },
+    {
+      "title": "Conversão de área",
+      "points": [
+        "converter área eleva o fator ao quadrado: um metro quadrado contém dez mil centímetros quadrados, porque cem centímetros por cem centímetros",
+        "Esquecer o quadrado é o erro clássico em questões de piso, terreno e pressão",
+        "Pegadinha: ordem de grandeza é simplesmente arredondar para o inteiro mais próximo",
+        "Correção: é a potência de dez mais próxima em escala multiplicativa, decidida pelo critério da raiz de dez"
+      ]
+    },
+    {
+      "title": "Conversão de volume e capacidade",
+      "points": [
+        "converter volume eleva o fator ao cubo: um metro cúbico contém mil litros e um milhão de centímetros cúbicos",
+        "Um litro corresponde a um decímetro cúbico, ponte útil entre volume e capacidade em questões de caixa d'água",
+        "Pegadinha: um metro quadrado tem cem centímetros quadrados",
+        "Correção: tem dez mil, porque o fator de conversão também é elevado ao quadrado"
+      ]
+    },
+    {
+      "title": "Ano-luz e escalas extremas",
+      "points": [
+        "o ano-luz é distância, não tempo: é o quanto a luz percorre em um ano, cerca de nove vírgula cinco vezes dez elevado a quinze metros",
+        "Na outra ponta, o nanômetro mede estruturas atômicas e moléculas em tecnologia e biologia",
+        "Pegadinha: ano-luz mede tempo de viagem da luz",
+        "Correção: ano-luz é unidade de distância, o percurso da luz em um ano"
+      ]
+    }
+  ]
+}

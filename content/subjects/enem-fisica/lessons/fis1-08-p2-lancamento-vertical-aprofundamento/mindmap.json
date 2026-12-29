@@ -1,0 +1,59 @@
+{
+  "center": "Lançamento Vertical",
+  "branches": [
+    {
+      "title": "Lançamento a partir de uma altura",
+      "points": [
+        "lançado para cima do alto de um prédio, o corpo sobe, retorna ao nível inicial com a velocidade de lançamento e continua caindo até o solo",
+        "O tempo total é maior que o de um lançamento do solo com a mesma velocidade inicial",
+        "Pegadinha: lançado para cima do alto de um prédio, o corpo volta ao solo com a velocidade inicial",
+        "Correção: volta ao nível de lançamento com a velocidade inicial e ganha mais velocidade até o solo"
+      ]
+    },
+    {
+      "title": "Duas passagens pela mesma altura",
+      "points": [
+        "abaixo da altura máxima, o corpo passa duas vezes por cada posição, uma subindo e outra descendo, com velocidades de mesmo módulo e sentidos opostos",
+        "A equação da posição é do segundo grau e suas duas raízes são esses dois instantes",
+        "Pegadinha: cada altura é ocupada uma única vez no lançamento vertical",
+        "Correção: abaixo do topo, há passagem na subida e na descida, com velocidades opostas"
+      ]
+    },
+    {
+      "title": "Gráfico velocidade-tempo vertical",
+      "points": [
+        "o gráfico velocidade-tempo do lançamento vertical é uma reta descendente que cruza o zero no topo, com inclinação menos g",
+        "A área acima do eixo é a altura ganha na subida; a área abaixo, a distância da descida",
+        "Pegadinha: dois corpos em queda têm aceleração relativa igual a duas vezes g",
+        "Correção: ambos aceleram a g, logo a aceleração relativa é nula e a velocidade relativa é constante"
+      ]
+    },
+    {
+      "title": "Encontro vertical",
+      "points": [
+        "dois corpos lançados verticalmente se encontram quando ocupam a mesma altura no mesmo instante, igualando suas funções de posição",
+        "Se ambos estão sob a mesma gravidade, a aceleração se cancela e o movimento relativo é uniforme",
+        "Pegadinha: lançado para cima do alto de um prédio, o corpo volta ao solo com a velocidade inicial",
+        "Correção: volta ao nível de lançamento com a velocidade inicial e ganha mais velocidade até o solo"
+      ]
+    },
+    {
+      "title": "Lançamento para baixo de altura",
+      "points": [
+        "lançado para baixo, o corpo combina velocidade inicial com a queda, atingindo o solo mais rápido e com maior velocidade que no abandono",
+        "As equações são as da queda com velocidade inicial no sentido da gravidade",
+        "Pegadinha: cada altura é ocupada uma única vez no lançamento vertical",
+        "Correção: abaixo do topo, há passagem na subida e na descida, com velocidades opostas"
+      ]
+    },
+    {
+      "title": "Escolha da origem e do sinal",
+      "points": [
+        "fixar origem no solo ou no ponto de lançamento muda os valores da posição, mas não os tempos nem as velocidades do problema",
+        "Declare a convenção no início e mantenha os sinais coerentes até o fim da resolução",
+        "Pegadinha: dois corpos em queda têm aceleração relativa igual a duas vezes g",
+        "Correção: ambos aceleram a g, logo a aceleração relativa é nula e a velocidade relativa é constante"
+      ]
+    }
+  ]
+}

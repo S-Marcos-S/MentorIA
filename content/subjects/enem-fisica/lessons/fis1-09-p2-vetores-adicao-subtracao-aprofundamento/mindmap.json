@@ -1,0 +1,59 @@
+{
+  "center": "Vetores: Adição e Subtração Vetorial",
+  "branches": [
+    {
+      "title": "Regra do polígono",
+      "points": [
+        "na regra do polígono, desenha-se o segundo vetor a partir da ponta do primeiro, e a soma liga a origem do primeiro à ponta do último",
+        "Funciona para qualquer número de vetores, em qualquer ordem, sempre com o mesmo resultado",
+        "Pegadinha: somar vetores é somar seus módulos",
+        "Correção: só vale no mesmo sentido; em geral, o ângulo entre eles reduz a resultante"
+      ]
+    },
+    {
+      "title": "Regra do paralelogramo",
+      "points": [
+        "na regra do paralelogramo, os dois vetores partem da mesma origem e a soma é a diagonal do paralelogramo formado por eles",
+        "É a leitura geométrica mais rápida para dois vetores com ângulo conhecido entre si",
+        "Pegadinha: a resultante de três e quatro perpendiculares é sete",
+        "Correção: é cinco, pelo teorema de Pitágoras"
+      ]
+    },
+    {
+      "title": "Vetores na mesma direção",
+      "points": [
+        "vetores de mesma direção e sentido somam os módulos; em sentidos opostos, subtraem-se os módulos e prevalece o sentido do maior",
+        "É o caso de forças colineares e de velocidades no mesmo eixo",
+        "Pegadinha: a ordem dos vetores na regra do polígono altera a soma",
+        "Correção: a soma vetorial é comutativa; o resultado final é o mesmo"
+      ]
+    },
+    {
+      "title": "Vetores perpendiculares",
+      "points": [
+        "para vetores perpendiculares, o módulo da soma sai pelo teorema de Pitágoras, raiz da soma dos quadrados dos módulos",
+        "Três e quatro perpendiculares resultam em cinco, o triângulo clássico das questões",
+        "Pegadinha: somar vetores é somar seus módulos",
+        "Correção: só vale no mesmo sentido; em geral, o ângulo entre eles reduz a resultante"
+      ]
+    },
+    {
+      "title": "Lei dos cossenos vetorial",
+      "points": [
+        "para ângulo qualquer entre os vetores, o quadrado do módulo da soma é a soma dos quadrados mais duas vezes o produto dos módulos pelo cosseno do ângulo",
+        "Ângulo de sessenta graus e de cento e vinte são os casos mais cobrados",
+        "Pegadinha: a resultante de três e quatro perpendiculares é sete",
+        "Correção: é cinco, pelo teorema de Pitágoras"
+      ]
+    },
+    {
+      "title": "Resultante máxima e mínima",
+      "points": [
+        "a resultante é máxima quando os vetores têm mesmo sentido, somando os módulos, e mínima quando têm sentidos opostos, subtraindo-os",
+        "Qualquer outro ângulo produz resultante entre esses dois extremos",
+        "Pegadinha: a ordem dos vetores na regra do polígono altera a soma",
+        "Correção: a soma vetorial é comutativa; o resultado final é o mesmo"
+      ]
+    }
+  ]
+}

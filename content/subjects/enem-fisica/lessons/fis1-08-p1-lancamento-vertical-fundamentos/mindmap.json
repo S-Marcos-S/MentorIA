@@ -1,0 +1,59 @@
+{
+  "center": "Lançamento Vertical",
+  "branches": [
+    {
+      "title": "Subida como movimento retardado",
+      "points": [
+        "na subida, a gravidade aponta contra a velocidade, que diminui dez metros por segundo a cada segundo até zerar no ponto mais alto",
+        "É um MUV retardado com aceleração igual a menos g, adotando o sentido para cima como positivo",
+        "Pegadinha: no ponto mais alto, a aceleração é zero",
+        "Correção: a velocidade é zero por um instante; a aceleração da gravidade continua"
+      ]
+    },
+    {
+      "title": "Tempo de subida",
+      "points": [
+        "o tempo de subida é a velocidade inicial dividida pela gravidade, pois a velocidade perde g a cada segundo até zerar",
+        "Lançar a vinte metros por segundo, com g igual a dez, leva dois segundos para atingir o topo",
+        "Pegadinha: dobrar a velocidade de lançamento dobra a altura máxima",
+        "Correção: a altura cresce com o quadrado da velocidade: dobrar quadruplica"
+      ]
+    },
+    {
+      "title": "Altura máxima",
+      "points": [
+        "a altura máxima é o quadrado da velocidade inicial dividido por duas vezes a gravidade, resultado da equação de Torricelli com velocidade final zero",
+        "Dobrar a velocidade de lançamento quadruplica a altura atingida",
+        "Pegadinha: a descida é mais rápida que a subida porque a gravidade ajuda",
+        "Correção: sem ar, tempos e rapidez em cada altura são simétricos entre subida e descida"
+      ]
+    },
+    {
+      "title": "Simetria subida-descida",
+      "points": [
+        "desprezado o ar, o tempo de descida até o nível de lançamento iguala o tempo de subida, e a velocidade de retorno tem o mesmo módulo da inicial",
+        "A trajetória é percorrida em câmera reversa, com velocidades opostas em cada altura",
+        "Pegadinha: no ponto mais alto, a aceleração é zero",
+        "Correção: a velocidade é zero por um instante; a aceleração da gravidade continua"
+      ]
+    },
+    {
+      "title": "Ponto mais alto",
+      "points": [
+        "no ponto mais alto, a velocidade é nula por um instante, mas a aceleração continua igual a g para baixo",
+        "É essa aceleração que faz a velocidade crescer no sentido descendente logo em seguida",
+        "Pegadinha: dobrar a velocidade de lançamento dobra a altura máxima",
+        "Correção: a altura cresce com o quadrado da velocidade: dobrar quadruplica"
+      ]
+    },
+    {
+      "title": "Equações com sinal",
+      "points": [
+        "adotando para cima como positivo, a posição é velocidade inicial vezes tempo menos metade de g vezes tempo ao quadrado, e a velocidade é inicial menos g vezes tempo",
+        "O sinal negativo carrega toda a física da gravidade contrária à subida",
+        "Pegadinha: a descida é mais rápida que a subida porque a gravidade ajuda",
+        "Correção: sem ar, tempos e rapidez em cada altura são simétricos entre subida e descida"
+      ]
+    }
+  ]
+}

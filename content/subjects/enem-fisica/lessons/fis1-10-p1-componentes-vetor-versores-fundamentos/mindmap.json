@@ -1,0 +1,59 @@
+{
+  "center": "Componentes de um Vetor e Versores",
+  "branches": [
+    {
+      "title": "Decomposição em componentes",
+      "points": [
+        "qualquer vetor no plano pode ser decomposto em duas componentes perpendiculares, em geral horizontal e vertical, cuja soma reproduz o vetor original",
+        "Trabalhar com componentes transforma geometria em álgebra simples, eixo por eixo",
+        "Pegadinha: a componente horizontal é sempre módulo vezes seno do ângulo",
+        "Correção: depende de onde o ângulo é medido; com ângulo da horizontal, horizontal é cosseno"
+      ]
+    },
+    {
+      "title": "Componente adjacente e oposta",
+      "points": [
+        "com ângulo em relação à horizontal, a componente horizontal é o módulo vezes o cosseno do ângulo, cateto adjacente, e a vertical é o módulo vezes o seno, cateto oposto",
+        "Trocar seno e cosseno é o erro mais comum da decomposição",
+        "Pegadinha: decompor um vetor altera seu efeito físico",
+        "Correção: as componentes somadas reproduzem exatamente o vetor original"
+      ]
+    },
+    {
+      "title": "Reconstrução do vetor",
+      "points": [
+        "conhecidas as componentes perpendiculares, o módulo é a raiz da soma dos quadrados e a direção sai da tangente do ângulo, componente vertical sobre horizontal",
+        "É o caminho inverso da decomposição, usado para apresentar a resultante",
+        "Pegadinha: os eixos precisam ser sempre horizontal e vertical",
+        "Correção: podem ser escolhidos conforme o problema, como ao longo de uma rampa"
+      ]
+    },
+    {
+      "title": "Componentes da velocidade inicial",
+      "points": [
+        "no lançamento oblíquo, a velocidade inicial se decompõe em componente horizontal constante e componente vertical que varia com a gravidade",
+        "Essa separação é a chave de todos os problemas de projéteis",
+        "Pegadinha: a componente horizontal é sempre módulo vezes seno do ângulo",
+        "Correção: depende de onde o ângulo é medido; com ângulo da horizontal, horizontal é cosseno"
+      ]
+    },
+    {
+      "title": "Componentes de uma força inclinada",
+      "points": [
+        "uma força inclinada tem componente ao longo do movimento, que acelera ou freia, e componente perpendicular, que altera a força normal e o atrito",
+        "Puxar inclinado para cima reduz a normal; empurrar inclinado para baixo aumenta",
+        "Pegadinha: decompor um vetor altera seu efeito físico",
+        "Correção: as componentes somadas reproduzem exatamente o vetor original"
+      ]
+    },
+    {
+      "title": "Escolha dos eixos",
+      "points": [
+        "os eixos de decomposição são escolha de quem resolve, e alinhar um eixo com a superfície inclinada simplifica problemas de rampa",
+        "A física não muda com os eixos; muda apenas a facilidade das contas",
+        "Pegadinha: os eixos precisam ser sempre horizontal e vertical",
+        "Correção: podem ser escolhidos conforme o problema, como ao longo de uma rampa"
+      ]
+    }
+  ]
+}
