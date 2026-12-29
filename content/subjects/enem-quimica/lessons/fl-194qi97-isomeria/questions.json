@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Isomeria óptica",
-    "question": "Em uma análise, duas preparações opticamente inativas foram comparadas: a primeira contém quantidades equimolares de enantiômeros; a segunda é um composto meso. Considerando o mecanismo responsável pela inatividade de cada uma, assinale a alternativa correta.",
+    "topic": "Isomeria de função",
+    "difficulty": "facil",
+    "answerIndex": 2,
+    "question": "O etanol, CH3-CH2-OH, e o éter dimetílico, CH3-O-CH3, têm a mesma fórmula molecular, C2H6O, mas propriedades muito diferentes. A relação entre eles é de isomeria de:",
     "options": [
-      "A primeira é inativa por compensação interna, e a segunda, por compensação externa.",
-      "Ambas são inativas por compensação interna, pois a inatividade decorre da presença de carbono quiral.",
-      "Ambas são inativas por compensação externa, pois a inatividade decorre da presença de enantiômeros.",
-      "A primeira é inativa por compensação externa, e a segunda, por compensação interna."
+      "cadeia, pois um tem cadeia normal e o outro, cadeia ramificada",
+      "posição, pois o grupo OH muda de carbono entre os dois compostos",
+      "função, pois um é um álcool e o outro é um éter",
+      "metameria, pois o oxigênio muda de posição na cadeia",
+      "tautomeria, pois os dois coexistem em equilíbrio químico"
     ],
-    "answerIndex": 3,
-    "explanation": "A primeira preparação é uma mistura racêmica, formada por quantidades equimolares de enantiômeros e inativa por compensação externa; o composto meso é inativo por compensação interna. A alternativa A é tentadora porque reconhece os dois mecanismos, mas inverte a correspondência entre eles e as preparações."
+    "explanation": "Mesma fórmula molecular com funções orgânicas diferentes, álcool e éter, caracteriza isomeria de função. Não é cadeia porque nenhum dos dois é ramificado; não é posição porque o grupo funcional não apenas muda de lugar, ele muda de natureza; não é metameria porque só o éter tem heteroátomo entre carbonos; e não é tautomeria porque não há equilíbrio entre enol e forma carbonilada."
   },
   {
     "id": "q-2",
-    "topic": "Isomeria constitucional",
-    "question": "Um estudante montou um quadro para não confundir os casos particulares da isomeria constitucional, relacionando metameria e tautomeria aos seus sinônimos e aos tipos mais gerais dos quais são casos particulares. A relação correta é:",
+    "topic": "Isomeria de cadeia",
+    "difficulty": "facil",
+    "answerIndex": 0,
+    "question": "Butano e isobutano (metilpropano), ambos C4H10, são usados como combustíveis e têm pontos de ebulição diferentes. Eles são isômeros de:",
     "options": [
-      "metameria, também chamada dinâmica, é caso particular da posicional; tautomeria, também chamada compensação, é caso particular da funcional.",
-      "metameria, também chamada compensação, é caso particular da posicional; tautomeria, também chamada dinâmica, é caso particular da funcional.",
-      "metameria, também chamada compensação, é caso particular da funcional; tautomeria, também chamada dinâmica, é caso particular da posicional.",
-      "metameria, também chamada dinâmica, é caso particular da funcional; tautomeria, também chamada compensação, é caso particular da posicional."
+      "cadeia, pois um tem cadeia normal e o outro, cadeia ramificada, mantida a mesma função",
+      "função, pois pertencem a funções orgânicas diferentes",
+      "posição, pois a ligação dupla muda de lugar entre os dois",
+      "metameria, pois o heteroátomo muda de posição na cadeia",
+      "tautomeria, pois coexistem em equilíbrio químico"
     ],
-    "answerIndex": 1,
-    "explanation": "Compensação é sinônimo de metameria e caso particular da isomeria posicional, enquanto dinâmica é sinônimo de tautomeria e caso particular da funcional. A alternativa B acerta os sinônimos, mas troca os tipos gerais, erro típico de quem memoriza os pares sem fixar a hierarquia."
+    "explanation": "Os dois são hidrocarbonetos da mesma função, mas o esqueleto muda de cadeia normal para ramificada: isomeria de cadeia. Não há mudança de função, não há ligação dupla para mudar de posição, não há heteroátomo para metameria e não há equilíbrio de tautomeria entre eles."
   },
   {
     "id": "q-3",
-    "topic": "Estereoisomeria",
-    "question": "Três pares de estereoisômeros foram descritos assim: I, suas imagens são especulares e não sobreponíveis; II, suas imagens não são especulares; III, diferem na posição dos átomos em relação a um plano imaginário, no sistema cis-trans e E-Z. A classificação correta de I, II e III é, respectivamente:",
+    "topic": "Isomeria de posição",
+    "difficulty": "facil",
+    "answerIndex": 4,
+    "question": "Propan-1-ol e propan-2-ol têm a mesma fórmula molecular, C3H8O, a mesma função álcool e o mesmo tipo de cadeia. A diferença entre eles está apenas no carbono que carrega o grupo OH. Trata-se de isomeria de:",
     "options": [
-      "isomeria geométrica; diastereoisômeros; enantiômeros.",
-      "enantiômeros; isomeria geométrica; diastereoisômeros.",
-      "enantiômeros; diastereoisômeros; isomeria geométrica.",
-      "diastereoisômeros; enantiômeros; isomeria geométrica."
+      "função, pois os dois pertencem a funções diferentes",
+      "cadeia, pois um é ramificado e o outro é normal",
+      "metameria, pois o oxigênio é heteroátomo entre carbonos",
+      "tautomeria, pois estão em equilíbrio químico",
+      "posição, pois muda apenas a posição do grupo funcional"
     ],
-    "answerIndex": 2,
-    "explanation": "Imagens especulares não sobreponíveis caracterizam enantiômeros, imagens não especulares caracterizam diastereoisômeros e a diferença em relação a um plano imaginário no sistema cis-trans e E-Z corresponde à isomeria geométrica. A alternativa B troca enantiômeros e diastereoisômeros, confundindo justamente o critério especular que os distingue."
+    "explanation": "Função e cadeia iguais, com mudança apenas do carbono do grupo OH, é isomeria de posição. Não é função porque os dois são álcoois; não é cadeia porque nenhum é ramificado; não é metameria porque o oxigênio do álcool não está entre carbonos como heteroátomo de éter; e não há equilíbrio de tautomeria."
   },
   {
-    "id": "q-1-fl-1u2",
-    "topic": "Isomeria plana e metameria",
-    "question": "Dois compostos isômeros apresentam a mesma fórmula molecular e a mesma função. Em um deles, o oxigênio está entre dois carbonos; no outro, o oxigênio está em uma extremidade da cadeia. Um estudante classificou o par como metameria apenas porque o oxigênio mudou de posição. A classificação adequada é:",
-    "options": [
-      "isomeria de cadeia, pois, na extremidade, o oxigênio deixa de ser heteroátomo e a cadeia passa de heterogênea a homogênea.",
-      "metameria, também chamada de compensação, pois qualquer deslocamento do heteroátomo, inclusive para a extremidade, mantém esse tipo de isomeria.",
-      "isomeria de função, pois, pela ordem FUCAPO, a função tem prioridade sobre cadeia e posição sempre que houver oxigênio na estrutura.",
-      "isomeria de posição, pois a função e a cadeia permanecem inalteradas e somente a posição do oxigênio é modificada entre os compostos."
-    ],
-    "answerIndex": 0,
-    "explanation": "Na extremidade, o oxigênio deixa de atuar como heteroátomo, e a cadeia passa de heterogênea a homogênea, caracterizando isomeria de cadeia. A alternativa da metameria é tentadora porque houve deslocamento do oxigênio, mas a metameria exige que ele continue sendo heteroátomo em outra posição."
-  },
-  {
-    "id": "q-2-fl-1u2",
-    "topic": "Enantiômeros e diastereoisômeros",
-    "question": "Considere dois pares de estereoisômeros: no par I, as estruturas são imagens especulares não sobreponíveis; no par II, os compostos são os isômeros geométricos cis e trans. A análise correta é:",
-    "options": [
-      "O par I reúne enantiômeros, de propriedades físicas, químicas e biológicas iguais, pois ambos se encaixam igualmente nas enzimas; o par II reúne diastereoisômeros.",
-      "O par I reúne enantiômeros, de propriedades físicas e químicas iguais e biológicas diferentes pelo encaixe nas enzimas; o par II reúne diastereoisômeros.",
-      "O par I reúne diastereoisômeros, de propriedades biológicas diferentes pelo encaixe específico nas enzimas; o par II reúne enantiômeros geométricos.",
-      "O par I reúne diastereoisômeros e o par II, enantiômeros, pois cis e trans são imagens especulares não sobreponíveis um do outro."
-    ],
+    "id": "q-4",
+    "topic": "Condição da isomeria geométrica",
+    "difficulty": "facil",
     "answerIndex": 1,
-    "explanation": "Imagens especulares não sobreponíveis são enantiômeros, cujas propriedades físicas e químicas são iguais, mas as biológicas diferem pelo encaixe específico nas enzimas; cis e trans são diastereoisômeros. A alternativa que iguala também as propriedades biológicas erra ao estender aos sistemas enzimáticos a igualdade física e química."
+    "question": "Um estudante afirmou que o prop-1-eno, CH2=CH-CH3, apresenta isômeros cis e trans. A afirmação está errada porque:",
+    "options": [
+      "a ligação dupla permite rotação livre, apagando a diferença cis-trans",
+      "um carbono da dupla tem dois ligantes iguais, dois hidrogênios, o que impede a isomeria geométrica",
+      "o prop-1-eno não tem fórmula molecular definida",
+      "isomeria geométrica só ocorre em compostos com oxigênio",
+      "cis e trans só existem em cadeias fechadas"
+    ],
+    "explanation": "A isomeria geométrica exige dois ligantes diferentes em cada carbono da dupla; no prop-1-eno, o primeiro carbono tem dois hidrogênios, logo não há cis e trans. A ligação dupla, ao contrário, impede a rotação livre; a fórmula molecular existe; oxigênio não é requisito; e cis-trans também ocorre em cadeias abertas com dupla, como no but-2-eno."
   },
   {
-    "id": "q-3-fl-1u2",
+    "id": "q-5",
+    "topic": "Metameria",
+    "difficulty": "medio",
+    "answerIndex": 3,
+    "question": "Os éteres etoxietano, CH3-CH2-O-CH2-CH3, e metoxipropano, CH3-O-CH2-CH2-CH3, têm a mesma fórmula, C4H10O, e a mesma função. A relação entre eles é de:",
+    "options": [
+      "isomeria de função, pois um é éter e o outro é álcool",
+      "isomeria de cadeia, pois um deles é ramificado",
+      "tautomeria, pois estão em equilíbrio químico",
+      "metameria, pois muda a posição do heteroátomo oxigênio na cadeia",
+      "isomeria geométrica, pois o oxigênio gera formas cis e trans"
+    ],
+    "explanation": "Mesma função éter, com o heteroátomo oxigênio em posições diferentes entre os carbonos, é metameria, caso particular da isomeria de posição. Os dois são éteres, nenhum é ramificado nem álcool, não há equilíbrio de tautomeria e não há dupla ligação ou anel para isomeria geométrica."
+  },
+  {
+    "id": "q-6",
     "topic": "Tautomeria",
-    "question": "Um sistema apresenta equilíbrio químico entre um enol e uma cetona, sendo que o carbono do grupo funcional está no meio da cadeia. Observa-se formação predominante da cetona. Esse caso corresponde a:",
+    "difficulty": "medio",
+    "answerIndex": 0,
+    "question": "Em solução, um enol se converte continuamente em uma cetona e a cetona volta a formar pequenas quantidades do enol, com predominância da cetona. Esse fenômeno é:",
     "options": [
-      "tautomeria aldo-enólica, com equilíbrio deslocado para o enol, pois a forma enólica é a mais estável entre as duas em equilíbrio.",
-      "tautomeria ceto-enólica, com equilíbrio deslocado para a cetona, pois o enol é muito instável e se forma em menor quantidade.",
-      "tautomeria ceto-enólica, com equilíbrio deslocado para o enol, pois sua instabilidade favorece continuamente a sua própria formação.",
-      "tautomeria aldo-enólica, com equilíbrio deslocado para a cetona, pois o carbono funcional no meio caracteriza a forma aldeídica."
+      "tautomeria ceto-enólica, com equilíbrio deslocado para a cetona, forma mais estável",
+      "tautomeria aldo-enólica, com equilíbrio deslocado para o enol, forma mais estável",
+      "metameria, pois o oxigênio muda de posição entre os carbonos",
+      "isomeria de cadeia, pois o esqueleto carbônico muda",
+      "isomeria óptica, pois o enol desvia a luz polarizada"
     ],
+    "explanation": "Equilíbrio entre enol e cetona é tautomeria ceto-enólica, caso particular da isomeria de função, deslocado para a cetona porque o enol é instável e minoritário. Não é aldo-enólica porque a forma carbonilada é cetona, não aldeído; não é metameria nem cadeia porque muda a função em equilíbrio; e não envolve desvio de luz polarizada."
+  },
+  {
+    "id": "q-7",
+    "topic": "Isomeria geométrica cis-trans",
+    "difficulty": "medio",
+    "answerIndex": 2,
+    "question": "O ácido maleico e o ácido fumárico têm a mesma fórmula, C4H4O4, e as mesmas ligações, mas diferem em ponto de fusão e solubilidade. No maleico, os grupos carboxila estão do mesmo lado da ligação dupla; no fumárico, em lados opostos. Eles são, respectivamente:",
+    "options": [
+      "enantiômeros dextrogiro e levogiro",
+      "isômeros de função, ácido e éster",
+      "isômeros geométricos cis e trans, diastereoisômeros entre si",
+      "isômeros de cadeia, normal e ramificada",
+      "tautômeros em equilíbrio químico"
+    ],
+    "explanation": "Mesmas ligações com arranjo espacial diferente em torno da dupla rígida caracteriza isomeria geométrica: maleico cis e fumárico trans, que são diastereoisômeros e têm propriedades físicas diferentes. Não são enantiômeros porque não são imagens especulares; a função é a mesma nos dois; o esqueleto não muda; e não estão em equilíbrio de tautomeria."
+  },
+  {
+    "id": "q-8",
+    "topic": "Carbono quiral",
+    "difficulty": "medio",
     "answerIndex": 1,
-    "explanation": "Como a forma carbonilada é uma cetona e o carbono do grupo funcional está no meio, trata-se de tautomeria ceto-enólica, com equilíbrio deslocado para a cetona. A alternativa ceto-enólica deslocada para o enol acerta o nome, mas inverte a consequência da instabilidade do enol, que o torna minoritário."
+    "question": "No ácido láctico, CH3-CH(OH)-COOH, o carbono central está ligado a CH3, OH, H e COOH. Sobre essa molécula, é correto afirmar que:",
+    "options": [
+      "não apresenta isomeria óptica, pois o carbono central tem dois grupos iguais",
+      "o carbono central é quiral e existem dois enantiômeros, um dextrogiro e um levogiro",
+      "o carbono central é quiral apenas quando o hidrogênio é desconsiderado",
+      "os dois enantiômeros têm pontos de fusão muito diferentes em ambiente comum",
+      "a mistura dos dois enantiômeros em quantidades iguais é opticamente ativa"
+    ],
+    "explanation": "O carbono central tem quatro grupos diferentes, incluindo o hidrogênio, logo é quiral e gera dois enantiômeros espelhados, dextrogiro e levogiro. Os grupos não são iguais; o hidrogênio conta como ligante; enantiômeros têm as mesmas propriedades físicas em ambiente aquiral; e a mistura equimolar é racêmica, opticamente inativa."
+  },
+  {
+    "id": "q-9",
+    "topic": "Mistura racêmica e composto meso",
+    "difficulty": "dificil",
+    "answerIndex": 4,
+    "question": "Duas amostras não desviam a luz polarizada. A primeira contém quantidades iguais dos dois enantiômeros de um composto. A segunda é uma substância única, com carbonos quirais e um plano de simetria interno. As amostras são, respectivamente:",
+    "options": [
+      "composto meso, inativo por compensação externa; mistura racêmica, inativa por compensação interna",
+      "mistura racêmica, inativa por compensação interna; composto meso, inativo por compensação externa",
+      "ambas misturas racêmicas, inativas por compensação externa",
+      "ambas compostos meso, inativos por compensação interna",
+      "mistura racêmica, inativa por compensação externa; composto meso, inativo por compensação interna"
+    ],
+    "explanation": "Quantidades iguais de enantiômeros formam a mistura racêmica, inativa porque os desvios se cancelam na mistura: compensação externa. A substância única com plano de simetria interno é o composto meso, inativo por compensação interna. As demais alternativas trocam os mecanismos ou tratam as duas amostras como se fossem o mesmo caso."
+  },
+  {
+    "id": "q-10",
+    "topic": "Notação E-Z",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "question": "Num alceno com os quatro ligantes da dupla diferentes, os ligantes de maior prioridade, definidos pelo maior número atômico em cada carbono, estão do mesmo lado do plano da dupla. Esse isômero é classificado como:",
+    "options": [
+      "E, pois os prioritários estão em lados opostos",
+      "cis, pois a notação E-Z é apenas outro nome para cis e trans em qualquer caso",
+      "trans, pois grupos diferentes sempre ficam em lados opostos",
+      "Z, pois os ligantes prioritários estão juntos, do mesmo lado",
+      "meso, pois há compensação interna entre os lados da dupla"
+    ],
+    "explanation": "Na notação E-Z, prioritários do mesmo lado formam o isômero Z, de zusammen, juntos; em lados opostos, o isômero E. Cis e trans dependem de grupos de referência iguais e não substituem o E-Z quando os quatro ligantes diferem; e meso é conceito da isomeria óptica com simetria interna, não de alcenos."
+  },
+  {
+    "id": "q-11",
+    "topic": "Número de estereoisômeros",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "question": "Uma molécula tem três carbonos quirais diferentes e nenhum plano de simetria interno. O número máximo de estereoisômeros dessa molécula é:",
+    "options": [
+      "8, pois o máximo é 2 elevado a n, com n igual a 3",
+      "6, pois o máximo é o dobro do número de carbonos quirais",
+      "3, pois cada carbono quiral gera um único estereoisômero",
+      "9, pois o máximo é n elevado a 2",
+      "4, pois metade das combinações é sempre meso"
+    ],
+    "explanation": "Sem simetria interna, o teto é 2 elevado a n; com n igual a 3, são 8 estereoisômeros, organizados em pares de enantiômeros. Dobrar n, igualar a n ou elevar n ao quadrado são contas sem base; e formas meso só aparecem quando há simetria interna, ausente neste caso."
+  },
+  {
+    "id": "q-12",
+    "topic": "Enantiômeros e atividade biológica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "question": "Um fármaco quiral é vendido como um único enantiômero, embora os dois enantiômeros tenham o mesmo ponto de fusão e a mesma solubilidade em água. A justificativa correta é que:",
+    "options": [
+      "enantiômeros têm propriedades físicas diferentes e só um deles é sólido",
+      "enzimas e receptores do corpo são quirais e podem responder de forma diferente a cada enantiômero",
+      "apenas um enantiômero desvia a luz polarizada, e o outro é sempre inativo no corpo",
+      "o outro enantiômero é um composto meso e não tem efeito algum",
+      "enantiômeros reagem de forma diferente com qualquer reagente, mesmo aquiral"
+    ],
+    "explanation": "Enantiômeros coincidem nas propriedades físicas em ambiente aquiral, mas diferem diante de moléculas quirais como enzimas e receptores, o que muda efeito e segurança do fármaco. Os dois desviam a luz polarizada, em sentidos opostos; nenhum deles é meso, pois meso é substância única com simetria interna; e com reagentes aquirais eles reagem igual."
   }
 ]

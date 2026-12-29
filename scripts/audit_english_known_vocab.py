@@ -32,7 +32,7 @@ def variants(w):
     vs.add(w+"'s"); vs.add(w+"s'")
     return vs
 known=set(); problems=[]
-PT_HOMO={'a','e','o','do','no','me','as','em','se','da','de','ao','os','um','uma','com','para','por','que','na','nas','nos','das','dos','à','é','come','look','some'}
+PT_HOMO={'a','e','o','do','no','me','as','em','se','da','de','ao','os','um','uma','com','para','por','que','na','nas','nos','das','dos','à','é','come','look','some','use','real','soap'}
 PT_FIELDS=('exp.title','exp.intro','exp.caution','feedback','mouthTip','reviewChallenge','explanation','video.option','exam.option')
 def check(text, avail, where):
     for t in toks(text or ''):

@@ -1,0 +1,59 @@
+# 27.3 - Las Medicinas: Saúde Pública, Ética e Leitura Crítica (Avançado)
+
+## 1. Intuição e Cenário Real
+
+Nas partes anteriores, o remédio aparecia na farmácia e dentro da caixa. Agora a câmera abre: quem paga pelo medicamento, quem decide quais vacinas entram no calendário, o que acontece quando o preço de um tratamento essencial é alto demais para a maioria das famílias? Esse é o território da **salud pública**, a saúde pública, e é também onde os textos em espanhol ficam mais densos, porque deixam de ser instruções e passam a ser notícias, campanhas, editoriais e debates. Para o ENEM, é o nível em que a questão não pergunta apenas o que uma palavra significa, mas qual é a tese do texto, a quem ele se dirige e que ação ele quer provocar.
+
+Imagine um cartaz num centro de saúde de Madri ou de Buenos Aires: **Vacúnate: protege a tu familia y a tu comunidad**. Ao lado, uma notícia discute **el precio de los medicamentos** e outra anuncia uma **campaña de vacunación** contra o sarampo. Quem lê só o vocabulário entende as palavras; quem lê criticamente percebe o argumento: vacinar não protege apenas quem recebe a dose, protege também quem não pode se vacinar. Essa passagem do individual ao coletivo é a ideia central desta aula e a chave de leitura dos textos avançados do tema.
+
+## 2. Fundamentos Básicos
+
+O sistema de saúde aparece com um vocabulário próprio. **La seguridad social** é a seguridade social, o sistema público de proteção que, em vários países hispânicos, financia o atendimento. **La atención primaria** é a atenção primária, a porta de entrada do sistema, comparável à atenção básica brasileira. O local desse atendimento é **el centro de salud**, o centro ou posto de saúde, onde trabalha **el médico de cabecera**, o médico de referência da família. Para casos graves, os textos distinguem **urgencias**, o pronto-socorro ou setor de urgência, de **emergencias**, situações de risco imediato de vida, embora no uso cotidiano os dois termos se aproximem. Na Espanha, **la tarjeta sanitaria** é o cartão do sistema público de saúde, equivalente funcional ao cartão do SUS. Somam-se **la cobertura sanitaria**, a cobertura de saúde, e **el acceso a la salud**, o acesso à saúde.
+
+No campo da prevenção, os termos-chave são **la vacunación**, a vacinação; **el calendario de vacunación**, o calendário vacinal; **la dosis de refuerzo**, a dose de reforço; **la campaña de vacunación**, a campanha de vacinação; e **la inmunidad colectiva** ou **inmunidad de grupo**, a imunidade coletiva ou de rebanho. A lógica é cumulativa: cada pessoa vacinada reduz a circulação do vírus ou da bactéria, até que o agente encontra tanta gente protegida que deixa de se espalhar. Por isso as campanhas falam em **cobertura vacunal**, cobertura vacinal, e em **grupos prioritarios**, grupos prioritários, como **las personas mayores**, os idosos, **las embarazadas**, as gestantes, e **los niños menores de cinco años**, as crianças menores de cinco anos. Prevenir, nesse vocabulário, é **prevenir** mesmo, e o substantivo é **la prevención**.
+
+O debate ético gira em torno de três expressões. **El medicamento genérico** é o medicamento genérico, que contém o mesmo **principio activo**, princípio ativo, do medicamento de referência, mas costuma custar menos porque não carrega os custos de lançamento da marca. **La patente**, a patente, garante exclusividade temporária a quem desenvolveu o produto; quando ela **vence** ou **caduca**, expira, os genéricos podem entrar no mercado. Daí nasce a tensão entre **el acceso a medicamentos esenciales**, o acesso a medicamentos essenciais, e o financiamento da pesquisa. A expressão que resume a posição dos órgãos de saúde é **el uso racional de los medicamentos**, o uso racional de medicamentos: o remédio certo, na dose certa, pelo tempo certo, ao menor custo possível para o paciente e para a comunidade.
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+Os textos desse nível argumentam, e argumentar em espanhol tem conectores próprios que você precisa reconhecer de imediato. **Sin embargo** significa no entanto e introduz uma objeção ou um contraste parcial. **En cambio** significa já, por outro lado, e opõe dois elementos comparados. **Además** é além disso, soma de argumentos na mesma direção. **Por lo tanto** é portanto, conclusão lógica. **En consecuencia** é em consequência. **Aunque** é embora, concessão. Cada conector anuncia o movimento seguinte do argumento, e seguir esses sinais resolve muitas questões.
+
+![Sistema de saúde, prevenção e leitura crítica de campanha](images/salud-publica-prevencion.webp)
+
+As recomendações oficiais usam uma estrutura gramatical característica: verbos e expressões de recomendação seguidos de subjuntivo. **Es importante que** a população se vacine; **se recomienda que** os idosos recebam a dose de reforço; **es necesario que** o calendário seja cumprido. Em espanhol: **es importante que la población se vacune**, **se recomienda que las personas mayores reciban la dosis de refuerzo**. O subjuntivo aparece porque não se afirma um fato, expressa-se um desejo, uma necessidade ou uma recomendação sobre outra pessoa. Reconhecer esse padrão ajuda a identificar a recomendação do texto mesmo quando ela vem disfarçada de frase longa e formal. O mesmo vale para **hay que**, é preciso, seguido de infinitivo: **hay que completar el calendario de vacunación**.
+
+Os falsos amigos avançados do campo semântico merecem uma lista própria. **La constipación** pode significar resfriado na Espanha e prisão de ventre em outros contextos, nunca constipação no sentido brasileiro genérico. **Embarazada** é grávida, não envergonhada. **La molestia** é o incômodo ou desconforto, e **molestar** é incomodar, não molestar no sentido português. **El taller** de uma campanha de saúde é a oficina ou atividade prática, não uma oficina mecânica necessariamente. **La jornada** de vacinação é o dia ou período da campanha, não apenas jornada de trabalho. **Actual** significa atual, de agora, e não real ou efetivo; **actualmente** é atualmente. **Sensible** é sensível, mas **sensato** é sensato, e confundir os dois muda o elogio em diagnóstico. Por fim, **la intoxicación** é intoxicação ou envenenamento, inclusive alimentar, sentido mais amplo que o uso brasileiro cotidiano.
+
+A leitura crítica de uma campanha segue um roteiro de quatro perguntas. Qual é a tese, a ideia defendida? Que dados a sustentam, números, percentuais, comparações? Quem é o público-alvo, percebido pelo tratamento, pelo vocabulário e pelas imagens descritas? E qual é a chamada para ação, o verbo no imperativo ou a recomendação que fecha o texto? Uma campanha bem construída responde às quatro; uma notícia sobre preço de medicamentos pode apresentar tese e dados, mas trocar a chamada para ação por uma cobrança às autoridades. Distinguir campanha, notícia e editorial pelo objetivo é metade das questões avançadas.
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+No nível avançado, o ENEM tende a apresentar uma campanha, uma notícia curta ou um trecho de divulgação sobre vacinação, genéricos ou acesso a medicamentos, e perguntar pela tese, pelo público-alvo, pela função de um dado ou pelo sentido de um conector. A alternativa correta costuma parafrasear o texto sem repetir suas palavras; as erradas exageram, invertem o contraste marcado por **sin embargo** ou **en cambio**, ou atribuem ao texto uma recomendação que ele apenas menciona para criticar. Outra cobrança frequente é o vocabulário em contexto: **principio activo**, **dosis de refuerzo**, **tarjeta sanitaria** e **atención primaria** aparecem dentro de frases em que só o sentido preciso sustenta a interpretação.
+
+As pegadinhas mais prováveis são de inversão e de generalização. Se o texto afirma que a cobertura vacunal caiu entre crianças, a alternativa que fala em queda entre idosos está errada por troca de grupo. Se afirma que o genérico tem o mesmo princípio ativo, a alternativa que diz que ele é uma cópia inferior contradiz o texto. Se a campanha se dirige às mães com imperativo informal, tratá-la como comunicado técnico para profissionais erra o público-alvo. E atenção aos números: percentuais de cobertura, anos do calendário e idades dos grupos prioritários são dados que as alternativas distorcem com frequência, porque o leitor apressado guarda a ideia geral e perde o detalhe.
+
+Também confunde a relação entre patente e preço. O texto pode defender que a patente financia a pesquisa e, ao mesmo tempo, criticar preços que bloqueiam o acesso; as duas ideias convivem, ligadas por um conector de contraste. Quem lê só a primeira metade marca a alternativa que transforma o autor em defensor absoluto das patentes; quem lê só a segunda o transforma em crítico absoluto. A leitura avançada sustenta as duas metades e percebe a posição intermediária, que costuma ser a resposta.
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Leia esta campanha fictícia. **Campaña de vacunación contra el sarampión. El año pasado, la cobertura vacunal de los niños menores de cinco años bajó del 95 por ciento al 88 por ciento. Sin embargo, el sarampión se puede prevenir: la vacuna es gratuita en todos los centros de salud. Es importante que las familias revisen la tarjeta de vacunación y completen las dosis que falten. Además, cuando casi toda la comunidad está vacunada, también quedan protegidos los bebés que aún no pueden recibir la vacuna. Acércate a tu centro de salud esta semana.**
+
+Passo um, a tese: é preciso vacinar as crianças contra o sarampo, porque a cobertura caiu e a doença é prevenível. Passo dois, o dado que sustenta a urgência: a cobertura dos menores de cinco anos caiu de 95 para 88 por cento, números que uma questão pode cobrar literalmente. Passo três, o conector: **sin embargo** opõe a queda ao fato de a prevenção ser possível e gratuita, ou seja, o problema não é falta de vacina, é falta de procura. Passo quatro, a recomendação com subjuntivo: **es importante que las familias revisen** e completem as doses, recomendação dirigida às famílias, público-alvo confirmado pelo imperativo informal final, **acércate**, aproxime-se. Passo cinco, o argumento coletivo: **además** soma a imunidade de grupo, protegendo até os bebês ainda não vacinados.
+
+Agora imagine as perguntas. Se pedirem o público-alvo, são as famílias com crianças menores de cinco anos, não profissionais de saúde. Se pedirem a função do dado percentual, é mostrar a queda que justifica a campanha. Se pedirem o sentido de **sin embargo**, é contraste entre o problema e a solução disponível. Se pedirem a chamada para ação, é ir ao centro de saúde nesta semana. Repare que nenhuma resposta exige opinião sobre vacinas: exige seguir tese, dado, conector, público e chamada, exatamente o roteiro desta aula.
+
+## Pontos-chave
+
+- Sistema: la seguridad social, la atención primaria, el centro de salud, urgencias, la tarjeta sanitaria.
+- Prevenção: la vacunación, el calendario de vacunación, la dosis de refuerzo, la inmunidad colectiva, la cobertura vacunal.
+- Ética: el medicamento genérico tem o mesmo principio activo; la patente expira e o acesso a medicamentos esenciales entra em debate.
+- Conectores: sin embargo e en cambio contrastam, además soma, por lo tanto conclui; recomendações usam es importante que e se recomienda que com subjuntivo.
+- Leitura crítica: tese, dados, público-alvo e chamada para ação, nessa ordem.
+
+## Fontes
+
+- REAL ACADEMIA ESPAÑOLA. Diccionario de la lengua española. Madrid: RAE.
+- INSTITUTO CERVANTES. Plan curricular del Instituto Cervantes: niveles de referencia para el español. Madrid: Biblioteca Nueva.
+- ORGANIZACIÓN PANAMERICANA DE LA SALUD. Materiais sobre vacinação, atenção primária e acesso a medicamentos essenciais. Washington: OPS/OMS.
+- INEP. Matriz de Referência do ENEM: Linguagens, Códigos e suas Tecnologias. Brasília: INEP.
+- BRASIL. Base Nacional Comum Curricular (BNCC). Brasília: MEC, 2018.
