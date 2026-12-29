@@ -1,0 +1,59 @@
+{
+  "center": "Aplicação das Leis de Newton",
+  "branches": [
+    {
+      "title": "Diagrama de corpo livre",
+      "points": [
+        "o diagrama de corpo livre isola um corpo e desenha apenas as forças que agem sobre ele, nunca as que ele exerce nos outros",
+        "Peso, normal, atrito, tração e empurrões de contato são os suspeitos habituais, um para cada interação",
+        "Pegadinha: a força de contato entre blocos empurrados é igual à força aplicada",
+        "Correção: é menor, pois só precisa acelerar o bloco da frente, não o conjunto"
+      ]
+    },
+    {
+      "title": "Método de resolução",
+      "points": [
+        "o método padrão é: desenhar os diagramas, escolher eixos e sinais, escrever a segunda lei para cada corpo e resolver o sistema de equações",
+        "Pular o desenho é a origem da maioria dos erros de sinal e de força esquecida",
+        "Pegadinha: no diagrama de corpo livre entram também as forças que o corpo exerce",
+        "Correção: entram só as forças recebidas pelo corpo isolado"
+      ]
+    },
+    {
+      "title": "Blocos em contato",
+      "points": [
+        "blocos encostados empurrados juntos têm a mesma aceleração, calculada tratando o conjunto como um corpo só de massa total",
+        "A força de contato entre eles sai aplicando a segunda lei ao bloco da frente, que só é empurrado por essa força",
+        "Pegadinha: a tração num fio que liga dois blocos acelerados é igual ao peso de um deles",
+        "Correção: a tração é a força que acelera o bloco puxado e em geral difere dos pesos"
+      ]
+    },
+    {
+      "title": "Blocos ligados por fio",
+      "points": [
+        "um fio inextensível obriga os blocos a terem acelerações de mesmo módulo, e a tração é a mesma nas duas pontas do fio ideal",
+        "A aceleração do conjunto usa a resultante externa total dividida pela massa total",
+        "Pegadinha: a força de contato entre blocos empurrados é igual à força aplicada",
+        "Correção: é menor, pois só precisa acelerar o bloco da frente, não o conjunto"
+      ]
+    },
+    {
+      "title": "Sistema versus corpo isolado",
+      "points": [
+        "tratar o conjunto como sistema elimina as forças internas e entrega a aceleração rapidamente, mas esconde trações e contatos",
+        "Para achar essas forças internas, volta-se a um corpo isolado com a aceleração já conhecida",
+        "Pegadinha: no diagrama de corpo livre entram também as forças que o corpo exerce",
+        "Correção: entram só as forças recebidas pelo corpo isolado"
+      ]
+    },
+    {
+      "title": "Sinais e eixos",
+      "points": [
+        "escolher o sentido positivo como o da aceleração esperada simplifica os sinais e deixa a resultante positiva",
+        "Se o resultado vier negativo, a aceleração real é no sentido contrário ao suposto, sem drama",
+        "Pegadinha: a tração num fio que liga dois blocos acelerados é igual ao peso de um deles",
+        "Correção: a tração é a força que acelera o bloco puxado e em geral difere dos pesos"
+      ]
+    }
+  ]
+}

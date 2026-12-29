@@ -1,0 +1,59 @@
+{
+  "center": "Atrito Estático e Atrito Dinâmico",
+  "branches": [
+    {
+      "title": "Atrito na rampa",
+      "points": [
+        "na rampa, a componente do peso ao longo do plano disputa com o atrito, enquanto a normal reduzida diminui o atrito máximo disponível",
+        "O bloco fica parado enquanto a componente paralela não supera o atrito estático máximo",
+        "Pegadinha: carro mais pesado precisa de mais distância para parar, no modelo simples",
+        "Correção: a desaceleração máxima é coeficiente vezes g, sem a massa; a distância não depende dela"
+      ]
+    },
+    {
+      "title": "Ângulo de iminência",
+      "points": [
+        "elevando a rampa devagar, o deslizamento começa quando a tangente do ângulo iguala o coeficiente de atrito estático",
+        "Medir esse ângulo é um método simples de laboratório para determinar o coeficiente entre duas superfícies",
+        "Pegadinha: dobrar a velocidade dobra a distância de frenagem",
+        "Correção: quadruplica, pois a distância cresce com o quadrado da velocidade"
+      ]
+    },
+    {
+      "title": "Descida com atrito",
+      "points": [
+        "deslizando rampa abaixo, a aceleração é g vezes a diferença entre seno do ângulo e coeficiente cinético vezes cosseno do ângulo",
+        "Se o termo do atrito vencer o do seno, o bloco nem desce, ou para se já estiver deslizando",
+        "Pegadinha: rodas travadas freiam melhor que rodas girando no limite da aderência",
+        "Correção: o atrito estático é maior que o cinético; travar piora a frenagem e perde a direção"
+      ]
+    },
+    {
+      "title": "Frenagem e distância de parada",
+      "points": [
+        "na frenagem com rodas travadas ou no limite da aderência, a desaceleração máxima é o coeficiente de atrito vezes g, independente da massa do veículo",
+        "A distância de parada cresce com o quadrado da velocidade inicial",
+        "Pegadinha: carro mais pesado precisa de mais distância para parar, no modelo simples",
+        "Correção: a desaceleração máxima é coeficiente vezes g, sem a massa; a distância não depende dela"
+      ]
+    },
+    {
+      "title": "Freios ABS e aderência",
+      "points": [
+        "o sistema ABS evita o travamento das rodas para manter o atrito no regime estático, maior que o cinético, encurtando a frenagem e preservando a direção",
+        "Roda travada desliza com atrito menor e sem controle direcional",
+        "Pegadinha: dobrar a velocidade dobra a distância de frenagem",
+        "Correção: quadruplica, pois a distância cresce com o quadrado da velocidade"
+      ]
+    },
+    {
+      "title": "Atrito e segurança viária",
+      "points": [
+        "pista molhada reduz o coeficiente de atrito e alonga a distância de parada, razão dos limites menores em dias de chuva",
+        "Pneus carecas perdem a capacidade de escoar a água e aquaplanam sobre uma lâmina líquida",
+        "Pegadinha: rodas travadas freiam melhor que rodas girando no limite da aderência",
+        "Correção: o atrito estático é maior que o cinético; travar piora a frenagem e perde a direção"
+      ]
+    }
+  ]
+}
