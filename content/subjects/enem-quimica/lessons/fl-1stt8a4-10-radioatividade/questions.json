@@ -1,119 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "10 - Radioatividade: cinética radioativa",
-    "question": "Uma amostra com n0 átomos emissores e intensidade inicial i0 é observada por um tempo t igual a três meias-vidas (t = 3T), sem alteração da constante radioativa C. Ao final desse intervalo, os valores de n (átomos restantes) e de i (intensidade) serão, respectivamente:",
+    "topic": "Emissão alfa e lei de Soddy",
+    "difficulty": "facil",
+    "question": "O rádio-226, de número atômico 88, é usado historicamente em estudos de radioatividade e decai emitindo uma partícula alfa. O nuclídeo formado nesse decaimento tem número de massa e número atômico, respectivamente, iguais a:",
     "options": [
-      "n = n0/6 e i = i0/6, pois a redução de n é proporcional ao dobro do número de meias-vidas decorridas.",
-      "n = n0/8 e i = i0/8, pois n = n0/2^(t/T) e i = C·n, com a constante radioativa C inalterada.",
-      "n = n0/3 e i = i0/3, pois cada meia-vida elimina uma fração fixa de um terço dos átomos iniciais.",
-      "n = n0/8 e i = i0/2, pois n segue n = n0/2^(t/T), mas a intensidade depende apenas da constante C."
+      "222 e 86, correspondentes ao radônio.",
+      "222 e 90, pois a emissão alfa eleva o número atômico.",
+      "230 e 86, pois apenas o número atômico diminui.",
+      "224 e 87, pois alfa retira duas unidades de massa e uma de carga.",
+      "226 e 88, pois a emissão alfa não altera o núcleo."
     ],
-    "answerIndex": 1,
-    "explanation": "Com t/T = 3, tem-se n = n0/2^3 = n0/8; como i = C·n e C não muda, a intensidade também cai para i0/8. A alternativa com i = i0/2 é tentadora por associar a intensidade a uma única semidesintegração, mas ignora sua proporcionalidade direta com o número de átomos restantes."
+    "answerIndex": 0,
+    "explanation": "Pela primeira lei de Soddy, a emissão alfa (massa 4, carga +2) reduz a massa de 226 para 222 e o número atômico de 88 para 86, formando o radônio-222. As demais alternativas trocam os valores retirados ou invertem o sinal da variação do número atômico."
   },
   {
     "id": "q-2",
-    "topic": "10 - Radioatividade: radiações alfa, beta e gama",
-    "question": "Num ensaio de blindagem, a radiação da fonte X atravessa papel e placa de metal, sendo barrada apenas por placas de chumbo; a da fonte Y é barrada já por uma folha de papel. Considerando também a natureza de cada radiação, conclui-se que:",
+    "topic": "Penetração das radiações",
+    "difficulty": "facil",
+    "question": "Em um laboratório de radioproteção, três fontes são testadas atrás de barreiras sucessivas: a fonte X é barrada por uma folha de papel, a fonte Y atravessa o papel mas é barrada por uma placa fina de alumínio, e a fonte Z só é atenuada por uma parede espessa de concreto. As radiações de X, Y e Z são, respectivamente:",
     "options": [
-      "X é gama, onda eletromagnética de carga e massa nulas e maior penetração, e Y é alfa, de carga +2 e massa 4.",
-      "X é alfa, de carga +2 e massa 4, e Y é beta, originada da desintegração de um nêutron.",
-      "X é gama, mas sua maior penetração decorre de sua carga +2, e Y é alfa, onda eletromagnética de massa nula.",
-      "X é beta, formada por elétrons de alta energia, e Y é gama, onda eletromagnética de carga e massa nulas."
+      "gama, beta e alfa.",
+      "alfa, gama e beta.",
+      "beta, alfa e gama.",
+      "alfa, beta e gama.",
+      "gama, alfa e beta."
     ],
-    "answerIndex": 0,
-    "explanation": "A ordem de penetração é alfa (barrada por papel) menor que beta (não atravessa metal) menor que gama (barrada por chumbo ou concreto), logo X é gama e Y é alfa. Atribuir X à beta é tentador pela alta energia de seus elétrons, mas a aula estabelece que a beta não atravessa uma placa de metal."
+    "answerIndex": 3,
+    "explanation": "O poder de penetração cresce na ordem alfa, barrada por papel; beta, barrada por metal fino; gama, que exige chumbo espesso ou concreto. Logo X é alfa, Y é beta e Z é gama."
   },
   {
     "id": "q-3",
-    "topic": "10 - Radioatividade: reações nucleares",
-    "question": "Considere dois processos: no processo P, um núcleo se divide em dois núcleos menores, em reação em cadeia; no processo Q, dois núcleos de hidrogênio se unem, como ocorre no Sol. Sobre P e Q, é correto afirmar que:",
+    "topic": "Fissão nuclear e reação em cadeia",
+    "difficulty": "facil",
+    "question": "Nas usinas nucleares atuais, como Angra 1 e Angra 2, a energia elétrica é gerada a partir do calor liberado por um processo nuclear controlado. Esse processo e a condição para que ele se sustente são, respectivamente:",
     "options": [
-      "P é fissão e Q é fusão, ambos com absorção de energia; a massa crítica é a massa necessária para unir os núcleos em Q.",
-      "P é fissão e Q é fusão, com maior liberação de energia em Q; a massa crítica mantém autossustentada a reação em cadeia de P.",
-      "P é fissão e libera mais energia que Q, que é fusão; a massa crítica mantém autossustentada a reação em cadeia de Q.",
-      "P é fusão e libera mais energia que Q, que é fissão e depende da massa crítica para se manter autossustentada."
+      "fusão de núcleos de hidrogênio, mantida pela massa crítica do combustível.",
+      "fissão do urânio-235 em reação em cadeia, sustentada por nêutrons livres e quantidade suficiente de material físsil.",
+      "fissão do urânio-238, que dispensa nêutrons por ser espontânea e contínua.",
+      "emissão gama do cobalto-60, cuja energia aquece diretamente as turbinas.",
+      "fusão do deutério com o trítio, já usada comercialmente nas usinas brasileiras."
     ],
     "answerIndex": 1,
-    "explanation": "P descreve a fissão em cadeia, cuja manutenção autossustentada exige a massa crítica, enquanto Q descreve a fusão, que libera mais energia que a fissão. A alternativa que inverte essa comparação erra ao atribuir a maior liberação de energia à fissão e a massa crítica à fusão, trocando os dois conceitos vizinhos."
+    "explanation": "As usinas atuais usam a fissão do urânio-235: cada núcleo que se divide libera energia e novos nêutrons, que fissionam outros núcleos em cadeia. A fusão alimenta o Sol, mas ainda não é a base comercial das usinas."
   },
   {
-    "id": "q-1-fl-1u5",
-    "topic": "4 - Radioatividade — constante radioativa e vida média",
-    "question": "Uma amostra radioativa apresenta vida média Vm = 5,0 e número final de mol de átomos n = 0,40 mol. Usando as relações da aula, quais são a constante radioativa C e a variação do número de mol de átomos desintegrados Δn?",
+    "id": "q-4",
+    "topic": "Fusão nuclear no Sol",
+    "difficulty": "facil",
+    "question": "A energia que o Sol irradia para a Terra tem origem em reações que ocorrem em seu núcleo, a temperaturas de milhões de graus. A descrição correta desse processo é:",
     "options": [
-      "C = 5,0 e Δn = 0,08 mol",
-      "C = 5,0 e Δn = 2,0 mol",
-      "C = 0,20 e Δn = 2,0 mol",
-      "C = 0,20 e Δn = 0,08 mol"
+      "núcleos pesados de urânio se dividem em núcleos menores, liberando nêutrons.",
+      "átomos de hidrogênio queimam com oxigênio, como numa combustão comum.",
+      "núcleos leves de hidrogênio se unem formando núcleos de hélio, com liberação de energia.",
+      "elétrons saltam entre camadas da eletrosfera, emitindo radiação gama.",
+      "núcleos de hélio se dividem em prótons livres, absorvendo energia."
+    ],
+    "answerIndex": 2,
+    "explanation": "No Sol ocorre fusão nuclear: núcleos leves de hidrogênio se unem formando hélio e liberando grande quantidade de energia. A divisão de núcleos pesados é a fissão, processo das usinas, e não o das estrelas."
+  },
+  {
+    "id": "q-5",
+    "topic": "Emissão beta menos",
+    "difficulty": "medio",
+    "question": "O carbono-14, de número atômico 6, decai emitindo uma partícula beta menos, um elétron de alta energia originado no núcleo. Após esse decaimento, o nuclídeo formado apresenta:",
+    "options": [
+      "número de massa 14 e número atômico 5, pois o elétron emitido reduz a carga nuclear.",
+      "número de massa 13 e número atômico 6, pois a massa do elétron é subtraída do núcleo.",
+      "número de massa 14 e número atômico 6, pois a emissão beta não altera o núcleo.",
+      "número de massa 15 e número atômico 7, pois um nêutron é acrescentado ao núcleo.",
+      "número de massa 14 e número atômico 7, pois um nêutron se transforma em próton."
+    ],
+    "answerIndex": 4,
+    "explanation": "Na emissão beta menos, um nêutron vira próton: a massa permanece 14 e o número atômico sobe de 6 para 7, formando nitrogênio-14. A alternativa que reduz o número atômico confunde a carga do elétron emitido com o efeito sobre o núcleo."
+  },
+  {
+    "id": "q-6",
+    "topic": "Meia-vida: cálculo da massa restante",
+    "difficulty": "medio",
+    "question": "O césio-137, envolvido no acidente de Goiânia em 1987, tem meia-vida de aproximadamente 30 anos. Considerando uma amostra que continha 80 g desse isótopo em 1987, a massa de césio-137 restante no ano de 2077 será de aproximadamente:",
+    "options": [
+      "40 g, pois decorre apenas uma meia-vida no período.",
+      "10 g, pois decorrem três meias-vidas e a massa cai para um oitavo da inicial.",
+      "20 g, pois decorrem duas meias-vidas no período de 90 anos.",
+      "5 g, pois decorrem quatro meias-vidas no período.",
+      "0 g, pois após três meias-vidas todo o material já decaiu."
+    ],
+    "answerIndex": 1,
+    "explanation": "De 1987 a 2077 decorrem 90 anos, ou seja, três meias-vidas de 30 anos. A massa cai sucessivamente: 80 g, 40 g, 20 g e 10 g, um oitavo da inicial. A amostra nunca zera de uma vez; ela apenas se reduz pela metade a cada período."
+  },
+  {
+    "id": "q-7",
+    "topic": "Datação por carbono-14",
+    "difficulty": "medio",
+    "question": "Arqueólogos encontraram um pedaço de madeira cuja proporção de carbono-14 é um quarto da proporção encontrada em madeira viva. Sabendo que a meia-vida do carbono-14 é de 5.730 anos, a idade estimada dessa madeira e uma limitação do método são, respectivamente:",
+    "options": [
+      "5.730 anos; o método só funciona para rochas vulcânicas.",
+      "17.190 anos; o método exige que o material ainda esteja vivo.",
+      "11.460 anos; o método só se aplica a materiais de origem viva e com até cerca de 50 mil anos.",
+      "22.920 anos; o método depende da temperatura do local da escavação.",
+      "11.460 anos; o método é ideal para datar fósseis de dinossauros."
+    ],
+    "answerIndex": 2,
+    "explanation": "Restar um quarto significa duas meias-vidas: 2 vezes 5.730 anos, ou seja, 11.460 anos. O método exige material que já foi vivo, pois depende da troca de carbono com o ambiente, e perde precisão além de cerca de 50 mil anos, não servindo para fósseis de dinossauros."
+  },
+  {
+    "id": "q-8",
+    "topic": "Estabilidade nuclear",
+    "difficulty": "medio",
+    "question": "A estabilidade de um núcleo depende do equilíbrio entre prótons e nêutrons: em núcleos leves a razão entre nêutrons e prótons fica próxima de 1, em núcleos pesados ela pode chegar a cerca de 1,5, e acima de 83 prótons não existem isótopos estáveis. Com base nesse critério, o núcleo que certamente não possui isótopo estável é o que tem:",
+    "options": [
+      "16 prótons e 16 nêutrons.",
+      "60 prótons e 84 nêutrons.",
+      "26 prótons e 30 nêutrons.",
+      "8 prótons e 8 nêutrons.",
+      "92 prótons e 146 nêutrons."
+    ],
+    "answerIndex": 4,
+    "explanation": "O núcleo com 92 prótons, o urânio-238, está acima do limite de 83 prótons, acima do qual não há isótopos estáveis. Os demais respeitam o critério de estabilidade descrito: razões próximas de 1 nos núcleos leves e de até cerca de 1,5 nos pesados."
+  },
+  {
+    "id": "q-9",
+    "topic": "Irradiação e contaminação",
+    "difficulty": "dificil",
+    "question": "Alimentos podem ser expostos a radiação gama em instalações licenciadas para eliminar microrganismos e prolongar sua conservação. Sobre esse processo e sobre o acidente de Goiânia, é correto afirmar que:",
+    "options": [
+      "o alimento irradiado torna-se radioativo e passa a emitir radiação gama na prateleira.",
+      "em Goiânia, as vítimas foram apenas irradiadas, sem contato com o material radioativo.",
+      "irradiação e contaminação são sinônimos, pois ambas tornam o corpo radioativo.",
+      "o alimento é apenas irradiado e não se torna radioativo, enquanto em Goiânia houve contaminação pelo pó de césio-137 sobre e dentro do corpo das vítimas.",
+      "o alimento irradiado fica contaminado com césio-137, como ocorreu em Goiânia."
     ],
     "answerIndex": 3,
-    "explanation": "Como Vm = 1/C, tem-se C = 1/5,0 = 0,20; de C = Δn/n, obtém-se Δn = C·n = 0,20·0,40 = 0,08 mol. A alternativa com C = 0,20 e Δn = 2,0 mol acerta C, mas inverte o rearranjo ao calcular Δn = n/C."
+    "explanation": "Irradiação é exposição à radiação sem incorporação do material radioativo: o alimento não se torna emissor. Em Goiânia houve contaminação, pois o pó de césio-137 ficou sobre a pele, foi inalado e ingerido, emitindo continuamente dentro do corpo."
   },
   {
-    "id": "q-2-fl-1u5",
-    "topic": "4 - Radioatividade — meia-vida e velocidade de desintegração",
-    "question": "Um material sofreu x = 4 meias-vidas em t = 20 unidades de tempo. No mesmo intervalo, Δt = 20 unidades de tempo e a variação da quantidade de átomos foi Δn = 50 átomos. Quais são a meia-vida P e a velocidade de desintegração v?",
+    "id": "q-10",
+    "topic": "Pósitron e exame PET",
+    "difficulty": "dificil",
+    "question": "No exame PET, um radiofármaco emite pósitrons, partículas de carga positiva conhecidas como beta mais, emitidas por núcleos com excesso de prótons. Quando um núcleo emite um pósitron, seu número atômico e seu número de massa, respectivamente:",
     "options": [
-      "P = 5,0 unidades de tempo e v = 2,5 átomos por unidade de tempo",
-      "P = 5,0 unidades de tempo e v = 0,40 átomo por unidade de tempo",
-      "P = 0,20 unidade de tempo e v = 2,5 átomos por unidade de tempo",
-      "P = 0,20 unidade de tempo e v = 0,40 átomo por unidade de tempo"
+      "diminuem de 1 e permanecem o mesmo.",
+      "aumentam de 1 e permanecem o mesmo.",
+      "diminuem de 1 e diminuem de 1.",
+      "permanecem o mesmo e diminuem de 4.",
+      "aumentam de 1 e aumentam de 1."
     ],
     "answerIndex": 0,
-    "explanation": "A meia-vida é P = t/x = 20/4 = 5,0 unidades de tempo, e a velocidade é v = Δn/Δt = 50/20 = 2,5 átomos por unidade de tempo. A alternativa com P correto e v = 0,40 inverte a segunda razão, calculando Δt/Δn em vez de Δn/Δt."
+    "explanation": "Na emissão de pósitron, um próton se transforma em nêutron: o número atômico diminui de 1 e a massa não muda. É o comportamento oposto ao da emissão beta menos, em que o número atômico aumenta de 1, confusão clássica entre os dois tipos de decaimento beta."
   },
   {
-    "id": "q-3-fl-1u5",
-    "topic": "4 - Radioatividade — relações entre P, C e Vm",
-    "question": "Considere duas alterações independentes: (i) mantido o tempo t, a quantidade de meias-vidas sofridas x dobra; (ii) mantido o número final de mol de átomos n, a variação Δn dobra. Segundo as relações da aula, o que ocorre, respectivamente, com P, C e Vm?",
+    "id": "q-11",
+    "topic": "Enriquecimento do urânio e usina",
+    "difficulty": "dificil",
+    "question": "O urânio natural contém cerca de 0,7 por cento de urânio-235, o isótopo físsil usado nas usinas, e o restante é praticamente urânio-238. O enriquecimento do urânio e um impacto ambiental típico da operação de uma usina nuclear são, respectivamente:",
     "options": [
-      "P dobra, C dobra e Vm cai à metade",
-      "P cai à metade, C dobra e Vm dobra",
-      "P cai à metade, C dobra e Vm cai à metade",
-      "P cai à metade, C cai à metade e Vm dobra"
+      "criar urânio-235 a partir do urânio-238 por transmutação; a emissão intensa de gases de efeito estufa.",
+      "retirar parte do urânio-238, elevando o percentual de urânio-235 sem criá-lo; o aquecimento da água de resfriamento devolvida ao rio ou ao mar.",
+      "adicionar prótons ao urânio-238 até ele virar urânio-235; a chuva ácida causada pelo vapor das turbinas.",
+      "fundir núcleos de urânio-238 para formar urânio-235; a poluição térmica dos rios.",
+      "separar o urânio-235 por decaimento alfa acelerado; a liberação rotineira de césio-137 no ambiente."
+    ],
+    "answerIndex": 1,
+    "explanation": "Enriquecer é concentrar: retira-se parte do urânio-238 e o percentual de urânio-235 sobe, sem que nenhum átomo novo dele seja criado. Na operação da usina, a água usada para condensar o vapor é devolvida mais quente ao ambiente, causando poluição térmica."
+  },
+  {
+    "id": "q-12",
+    "topic": "Meia-vida: resto, decaimento e atividade",
+    "difficulty": "dificil",
+    "question": "Uma fonte radioativa de meia-vida igual a 6 horas é monitorada em um hospital. Após 18 horas, um técnico registra que 87,5 por cento dos átomos iniciais já decaíram. Nesse instante, a fração de átomos restantes e a atividade da fonte, em relação aos valores iniciais, são, respectivamente:",
+    "options": [
+      "12,5 por cento dos átomos e atividade igual à inicial, pois a constante radioativa não muda.",
+      "87,5 por cento dos átomos e atividade reduzida a um oitavo da inicial.",
+      "12,5 por cento dos átomos e atividade reduzida a um oitavo da inicial.",
+      "25 por cento dos átomos e atividade reduzida à metade da inicial.",
+      "12,5 por cento dos átomos e atividade reduzida a um terço da inicial, pois decorreram três meias-vidas."
     ],
     "answerIndex": 2,
-    "explanation": "Com t fixo, dobrar x reduz P = t/x à metade; com n fixo, dobrar Δn dobra C = Δn/n. Como Vm = 1/C, o dobro de C reduz Vm à metade, e não o dobra como na alternativa em que P e C estão corretos, mas Vm dobra."
-  },
-  {
-    "id": "q-1-fl-61c",
-    "topic": "Estabilidade nuclear",
-    "question": "Quatro núcleos hipotéticos são descritos por seus números de prótons (p) e nêutrons (n): X (16p, 16n), Y (16p, 24n), Z (60p, 84n) e W (90p, 126n). Aplicando o critério da razão n/p apresentado na aula, atendem à condição de estabilidade apenas:",
-    "options": [
-      "Z e W.",
-      "X e Y.",
-      "Y e W.",
-      "X e Z."
-    ],
-    "answerIndex": 3,
-    "explanation": "X tem 16 prótons e razão 1, e Z tem 60 prótons e razão 84/60 = 1,4, dentro da faixa de 1 a 1,53 para núcleos de 21 a 83 prótons. Y é a armadilha de aplicar essa faixa a um núcleo de 16 prótons, que exige razão 1; W, com 90 prótons, não pode ser estável, mesmo com razão 1,4."
-  },
-  {
-    "id": "q-2-fl-61c",
-    "topic": "Decaimento beta e pósitron",
-    "question": "Um núcleo P emite partícula beta, um elétron oriundo do núcleo. Outro núcleo Q, com menos nêutrons que prótons, emite um pósitron (beta +), antipartícula do elétron. Comparando os números atômicos finais com os iniciais, é correto afirmar que:",
-    "options": [
-      "P diminui em 1 pela perda do elétron nuclear, enquanto Q aumenta em 1 pela emissão da partícula positiva.",
-      "P e Q aumentam em 1, pois beta e beta + correspondem ao mesmo tipo de emissão nuclear.",
-      "P aumenta em 1, enquanto Q diminui em 1, embora as duas emissões sejam denominadas beta.",
-      "P e Q diminuem em 1, pois ambos os núcleos perdem uma partícula durante o decaimento."
-    ],
-    "answerIndex": 2,
-    "explanation": "Na emissão beta, o número atômico aumenta em 1; no decaimento por pósitron (beta +), que ocorre com menos nêutrons que prótons, ele diminui em 1. A alternativa que inverte os dois resultados confunde o efeito nuclear com a simples perda intuitiva da carga da partícula emitida."
-  },
-  {
-    "id": "q-3-fl-61c",
-    "topic": "Enriquecimento e fusão nuclear",
-    "question": "Ao comparar o enriquecimento do urânio com a formação do hélio a partir de deutério (massa 2) e trítio (massa 3), a afirmação fiel ao conteúdo da aula é:",
-    "options": [
-      "O enriquecimento cria U-235 a partir do U-238, elevando seu percentual; deutério e trítio unem-se, com grande gasto de energia para superar a repulsão, formando hélio e um nêutron.",
-      "O enriquecimento retira U-238, elevando o percentual de U-235 sem criá-lo; deutério e trítio unem-se, com grande gasto de energia para superar a repulsão, formando hélio e um próton.",
-      "O enriquecimento retira U-238, elevando o percentual de U-235 sem criá-lo; deutério e trítio unem-se, com grande gasto de energia para superar a repulsão, formando hélio e um nêutron.",
-      "O enriquecimento retira U-238, elevando o percentual de U-235 sem criá-lo; deutério e trítio unem-se, com pequeno gasto de energia devido à repulsão, formando hélio e um nêutron."
-    ],
-    "answerIndex": 2,
-    "explanation": "Enriquecer é retirar U-238 para aumentar a proporção de U-235, sem criar U-235; na fusão, deutério e trítio unem-se formando hélio e um nêutron, exigindo muita energia contra a repulsão. A alternativa da criação de U-235 é tentadora porque 'enriquecer' sugere produzir mais material, mas a aula destaca justamente o contrário."
+    "explanation": "Em 18 horas decorrem três meias-vidas de 6 horas, restando um oitavo dos átomos, ou 12,5 por cento, o que confirma os 87,5 por cento decaídos. Como a atividade é proporcional ao número de átomos restantes, ela também cai para um oitavo, mesmo com a constante radioativa inalterada."
   }
 ]

@@ -25,7 +25,7 @@
   },
   {
     "id": "AP6<}pJ&.I",
-    "front": "Fissão nuclear\nO que a massa crítica?",
+    "front": "Fissão nuclear\nO que é a massa crítica?",
     "back": "Massa necessária para manter uma reação nuclear em cadeia autossustentada.",
     "image": null,
     "imageBack": null,
@@ -65,8 +65,8 @@
   },
   {
     "id": "F:N$?nTfF/",
-    "front": "A radiação ______ (gama/alfa) são as mais perigosas.",
-    "back": "Gama.",
+    "front": "A radiação ______ (gama/alfa) é a mais penetrante e exige blindagem espessa.",
+    "back": "Gama. (A alfa, porém, é muito ionizante se a fonte estiver dentro do corpo.)",
     "image": null,
     "imageBack": "https://s3.amazonaws.com/brainscape-prod/system/cm/259/275/614/a_image_card.jpg?1543945342",
     "tags": []
@@ -90,7 +90,7 @@
   {
     "id": "Hfj<Qp80B@",
     "front": "Fissão nuclear\nPrincipal produto?",
-    "back": "Nêutrons livres.",
+    "back": "Núcleos menores (produtos de fissão), nêutrons livres e energia.",
     "image": null,
     "imageBack": "https://s3.amazonaws.com/brainscape-prod/system/cm/259/275/637/a_image_card.png?1544234335",
     "tags": []
@@ -137,8 +137,8 @@
   },
   {
     "id": "Jze>_#Dh7;",
-    "front": "V ou F?\nNa velocidade de desintegração o valor de âˆ†n será sempre positivo.",
-    "back": "Falso.\nNa velocidade de desintegração o valor de âˆ†n será sempre negativo.",
+    "front": "V ou F?\nNa velocidade de desintegração o valor de Δn será sempre positivo.",
+    "back": "Falso.\nNa velocidade de desintegração o valor de Δn será sempre negativo.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -162,7 +162,7 @@
   {
     "id": "PwYyZE9l@q",
     "front": "Fissão nuclear\nComo ocorre?",
-    "back": "Ruptura do núcleo por bombardeamento.",
+    "back": "Maior.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -186,7 +186,7 @@
   {
     "id": "Q2>{IwJ?Jd",
     "front": "V ou F?\nSegundo a constante radioativa a velocidade de desintegração é proporcional ao número de átomos radioativos.",
-    "back": "Verdadeiro.",
+    "back": "Comprimento de onda muito curto, em geral abaixo de 0,1 Å (10^-11 m).",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -209,8 +209,8 @@
   },
   {
     "id": "b%pjhmB(c[",
-    "front": "V ou F?\nRadiações beta possuem massa.",
-    "back": "Falso.\nRadiações beta não possuem massa.",
+    "front": "V ou F?\nRadiações beta não possuem massa.",
+    "back": "Falso, a rigor.\nA partícula beta é um elétron, de massa muito pequena (desprezível nas contas escolares).",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -234,7 +234,7 @@
   {
     "id": "eHvp7Yl{<u",
     "front": "Cinética radioativa\nO que indica a vida média?",
-    "back": "Tempo para que os átomos de um isótopo levam para desintegrar-se.",
+    "back": "Tempo médio de existência dos átomos de um conjunto (grupo), dado por Vm = 1/C.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -250,7 +250,7 @@
   {
     "id": "ff9r:k*8-h",
     "front": "Cinética radioativa\nO que estuda?",
-    "back": "Relação dada entre a velocidade das desintegrações e número de átomos desintegrados.",
+    "back": "Relação entre a velocidade das desintegrações e o número de átomos radioativos presentes.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -266,7 +266,7 @@
   {
     "id": "h>{9805fMa",
     "front": "Acidente radioativo de Goiânia\nElemento químico envolvido?",
-    "back": "Césio.",
+    "back": "Césio-137.",
     "image": null,
     "imageBack": "https://s3.amazonaws.com/brainscape-prod/system/cm/259/275/618/a_image_card.jpg?1543945439",
     "tags": []
@@ -274,7 +274,7 @@
   {
     "id": "itVzP-z7lJ",
     "front": "V ou F?\nUm elemento cujo número de atômico (Z) saltou de 90 para 88 emitiu uma radiação beta.",
-    "back": "Falso.\nUm elemento cujo número de massa (Z) saltou de 90 para 88 emitiu uma radiação alfa.",
+    "back": "Falso.\nUm elemento cujo número atômico (Z) saltou de 90 para 88 emitiu uma radiação alfa.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -298,7 +298,7 @@
   {
     "id": "jU3OMi#a+7",
     "front": "Cinética radioativa\nFórmula para cálculo de meia vida?",
-    "back": "n = n0/2t/T\nOnde\nm - massa final;\nm0 - massa inicial;\nt - tempo de desintegração;\nT - tempo de meia vida.",
+    "back": "n = n0/2^(t/T)\nOnde\nn - quantidade final de átomos (ou massa) do isótopo;\nn0 - quantidade inicial;\nt - tempo decorrido;\nT - meia-vida.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -361,8 +361,8 @@
   },
   {
     "id": "s!O6]miC.l",
-    "front": "Intensidade da radiação\nUnidade de medida?",
-    "back": "Roentgen (r).",
+    "front": "Intensidade/atividade da radiação\nUnidades usuais?",
+    "back": "Atividade: becquerel (Bq), desintegrações por segundo. O roentgen (R) é unidade antiga de exposição.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -402,7 +402,7 @@
   {
     "id": "v/O@kj]xB(",
     "front": "Cinética radioativa\nFórmula para velocidade de desintegração?",
-    "back": "v = âˆ†n/âˆ†t.\nOnde\nâˆ†n - variação do número de átomos;\nâˆ†t - variação de tempo.",
+    "back": "v = |Δn|/Δt\nOnde\nv - velocidade de desintegração;\nΔn - variação do número de átomos (negativa, pois n diminui);\nΔt - variação de tempo.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -482,7 +482,7 @@
   {
     "id": "GvT~2kD]uC",
     "front": "Velocidade de desintegração",
-    "back": "v = Δn/Δt\nOnde:\nv - velocidade de desintegração;\nΔn - variação da quantidade de átomos;\nΔt - tempo decorrido.",
+    "back": "v = |Δn|/Δt\nOnde:\nv - velocidade de desintegração;\nΔn - variação da quantidade de átomos (negativa);\nΔt - tempo decorrido.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -498,7 +498,7 @@
   {
     "id": "g<CQLmwlPU",
     "front": "Constante radioativa",
-    "back": "C = âˆ†n/n\nOnde:\nâˆ†n - variação do número de mol de átomos desintegrados;\nn - número final de mol de átomos.",
+    "back": "C = v/n, ou seja, a fração dos átomos que decai por unidade de tempo.\nOnde:\nv - velocidade de desintegração;\nn - número de átomos radioativos presentes.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -506,7 +506,7 @@
   {
     "id": "yv.Nz@bMW*",
     "front": "Vida média",
-    "back": "Vm = 1/C\nOnde:\nVm - vída média;\nC - constante radioativa.",
+    "back": "Vm = 1/C\nOnde:\nVm - vida média;\nC - constante radioativa.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -514,7 +514,7 @@
   {
     "id": "E8D]Qj$Lqn",
     "front": "Quais são as características dos raios alfa beta e gama?",
-    "back": "Alfa = Possui 2 neutrons e 2 protons, baixo poder penetrante, alto poder ionizante, e viaja a 10% da velocidade da luz (após perder energia, absorve eletrons, e vira hélio) - QUEIMADURAS 1 GRAU\n\nBeta = É um elétron emitido do núcleo, o átomo pai aumenta em 1 unidade o número atômico. Possui médio poder penetrante e ionizante. Viaja a 90% da velocidade da luz. - QUEIMADURAS 2 e 3 GRAU\n\nGama = Radiação eletromag, ocorre após emissões alfa e beta. Não possui massa nem carga. Poder penetrante muito alto e baixo poder ionizante. Viaja na velocidade da luz. - CAUSA CANCER E MUTAÇÕES",
+    "back": "Alfa = 2 prótons e 2 nêutrons, baixo poder penetrante (barrada por papel), alto poder ionizante; ao perder energia e captar elétrons, vira hélio.\n\nBeta = elétron emitido do núcleo (um nêutron vira próton, Z aumenta 1). Poder penetrante e ionizante intermediários; barrada por placa fina de metal.\n\nGama = radiação eletromagnética, geralmente emitida após alfa ou beta. Sem massa nem carga, poder penetrante muito alto e ionizante relativamente baixo; atenuada por chumbo espesso ou concreto. Viaja na velocidade da luz.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -522,23 +522,23 @@
   {
     "id": "H4UCp6V-Y}",
     "front": "O que é a fusão nuclear?",
-    "back": "União de núcleos pequenos instáveis para formar um núcleo maior e estável.\n\nEsse processo exige muita energia para ocorrer, já que é necessário superar a força de repulsão do núcleos.\n\nA reação mais famosa é a da formação do hélio:\n\nDeutério (H com 2 de massa) + Trítio (H com 3 de massa) = He + 1 neutron",
+    "back": "União de núcleos leves para formar um núcleo mais pesado, com liberação de energia.\n\nExige temperaturas altíssimas para superar a repulsão elétrica entre os núcleos.\n\nExemplo: deutério (H de massa 2) + trítio (H de massa 3) = hélio + 1 nêutron. É o processo que alimenta o Sol.",
     "image": null,
     "imageBack": null,
     "tags": []
   },
   {
     "id": "I=^F+VRE[k",
-    "front": "Em qual etapa da usina nuclear está associada com a poluição térmica dos rios?",
-    "back": "Esse problema está associado com o uso da água de rios para condensar o vapor d'gua no final do processo",
+    "front": "Em qual etapa da usina nuclear está associada a poluição térmica dos rios?",
+    "back": "Na condensação do vapor: a água de rios ou do mar usada para resfriar o vapor é devolvida mais quente ao ambiente.",
     "image": null,
     "imageBack": null,
     "tags": []
   },
   {
     "id": "cX!k:0~)e.",
-    "front": "É possível utilizar Carbono 14 para datar a idade de qualquer fossível?",
-    "back": "NÃO! Apenas para fosséis de até 50 mil anos de idade",
+    "front": "É possível utilizar carbono-14 para datar a idade de qualquer fóssil?",
+    "back": "NÃO! Apenas materiais de origem viva (osso, madeira, tecido) com até cerca de 50 mil anos.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -546,7 +546,7 @@
   {
     "id": "d#DElr=,3y",
     "front": "O que torna um átomo instável ou não?",
-    "back": "Estabiliade nuclear está relacionada com a razão de neutrons/protons\n\nPara núcleos com até 20 protons, a razão deve ser igual a 1\n\nPara núcleos de 21 a 83 a razão deve estar entre 1 e 1,53 (quanto maior o número de protons, maior deve ser a razão)\n\nE para núcleos com mais de 83 protons, não tem como ser estável",
+    "back": "A estabilidade nuclear está relacionada com a razão nêutrons/prótons.\n\nPara núcleos leves (até cerca de 20 prótons), a razão fica próxima de 1.\n\nPara núcleos mais pesados, a razão necessária cresce até cerca de 1,5.\n\nAcima de 83 prótons, não existem isótopos estáveis.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -554,7 +554,7 @@
   {
     "id": "irE@_dY4!M",
     "front": "Qual parte do processo de geração da energia nuclear é responsável por ocasionar a poluição térmica?",
-    "back": "A água dos rios é utilizado para condensar o vapor de água utilizado para girar a turbina. Nessa parte do processo que ocorre o aquecimento da água dos rios",
+    "back": "A água de rios ou do mar usada para condensar o vapor que gira a turbina é devolvida mais quente, aquecendo o ambiente aquático.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -562,7 +562,7 @@
   {
     "id": "pvF&VnaL_g",
     "front": "O que é o enriquecimento do urânio?",
-    "back": "O enriquecimento do urânio são processos físicos e químicos que visam aumentar o percentual de U235, retirando o U238\n\nCom isso, aumenta a proporção do U235, MAS NÃO É CRIADO U235!",
+    "back": "O enriquecimento do urânio aumenta o percentual de U-235 retirando parte do U-238.\n\nA proporção de U-235 aumenta, MAS NÃO É CRIADO U-235!",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -570,7 +570,7 @@
   {
     "id": "rg{FOn|N,&",
     "front": "O que é fissão nuclear?",
-    "back": "Ruptura de um núcleo maior em núcleos menores, liberando muita energia.\n\nNeutron é acelerado contra um átomo de urânio, que se divide em 2, e libera mais neutrons, que colidem em mais átomos de urânio, assim formando uma reação em cadeia",
+    "back": "Divisão de um núcleo pesado em núcleos menores, com liberação de muita energia e de nêutrons livres.\n\nUm nêutron atinge um núcleo de U-235, que se divide e libera mais nêutrons, que fissionam outros núcleos: reação em cadeia.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -578,7 +578,7 @@
   {
     "id": "tUb,XL3I8U",
     "front": "O que é o decaimento por emissão de positrons? O número atômico aumenta ou diminui?",
-    "back": "Posítron é a antiparticula do eletron, que possui carga positiva.\n\nÉ utilizado em PET CT e MRIf.\n\nOcorre quando o número de neutrons é menor que o número de protons.\n\nO número atômico reduz em um.\n\nEssa radiação é também conhecida como Beta +",
+    "back": "O pósitron é a antipartícula do elétron, com carga positiva (beta +).\n\nÉ usado no exame PET.\n\nOcorre em núcleos com excesso de prótons (poucos nêutrons em relação aos prótons).\n\nO número atômico diminui em um e a massa não muda.",
     "image": null,
     "imageBack": null,
     "tags": []
@@ -586,7 +586,7 @@
   {
     "id": "u)_-2N@v}4",
     "front": "Quais são as vantagens e desvantagens das usinas nucleares?",
-    "back": "VANTAGENS: Produz mt energia, área construida é pequena, não polui a atmosfera, produz poucos resíduos e não depende de fatores climáticos\n\nDESVANTAGENS: Alto custo de construção, elemento combustível muito caro, armazenamento dos resíduos radioativos, vida útil pequena (65 anos +-), poluição térmica",
+    "back": "VANTAGENS: produz muita energia em área construída pequena, baixas emissões de gases de efeito estufa na operação, poucos resíduos em volume e independência de fatores climáticos.\n\nDESVANTAGENS: alto custo de construção, armazenamento dos resíduos radioativos, poluição térmica e risco de acidentes graves, ainda que raros.",
     "image": null,
     "imageBack": null,
     "tags": []

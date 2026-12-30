@@ -1,65 +1,58 @@
 {
-  "center": "Radioatividade nuclear",
+  "center": "Radioatividade",
   "branches": [
     {
-      "title": "Conceito básico",
+      "title": "Conceito e origem",
       "points": [
-        "Elementos instáveis emitem partículas ou radiação eletromagnética",
-        "Fenômeno ligado ao núcleo do átomo"
+        "Núcleos instáveis emitem partículas ou radiação eletromagnética",
+        "Fenômeno nuclear: temperatura e pressão não o alteram",
+        "Natural ou artificial",
+        "Transmutação: muda o elemento químico"
       ]
     },
     {
-      "title": "Alfa e beta",
+      "title": "Emissões",
       "points": [
-        "Alfa: núcleo de hélio, 2 prótons, 2 nêutrons",
-        "Alfa: carga +2 e massa 4",
-        "Lei de Soddy: Z cai 2, massa 4; ex. 90→88",
-        "Beta: elétrons de alta energia, de nêutron desintegrado"
+        "Alfa: núcleo de hélio, carga +2, massa 4, barrada por papel",
+        "Beta menos: elétron nuclear, penetração intermediária",
+        "Pósitron (beta mais): carga +1, usado no PET",
+        "Gama: onda eletromagnética, a mais penetrante, exige chumbo ou concreto"
       ]
     },
     {
-      "title": "Gama e penetração",
+      "title": "Leis de Soddy",
       "points": [
-        "Gama: onda eletromagnética, carga e massa nulas",
-        "Comprimento de onda: 0,5 a 0,005 Å",
-        "Penetração crescente: alfa < beta < gama",
-        "Alfa barrada por papel; beta, por metal",
-        "Gama barrada por chumbo ou concreto; mais perigosa"
+        "Alfa: número atômico cai 2, massa cai 4",
+        "Beta menos: número atômico sobe 1, massa não muda",
+        "Pósitron: número atômico cai 1, massa não muda",
+        "Gama: não altera número atômico nem massa"
       ]
     },
     {
-      "title": "Reações nucleares",
+      "title": "Cinética e meia-vida",
       "points": [
-        "Fissão: um núcleo vira dois menores, em cadeia",
-        "Massa crítica: mantém cadeia autossustentada",
-        "Fusão: união de dois núcleos",
-        "Ambas liberam energia; fusão libera mais"
+        "Atividade proporcional ao número de átomos: i = C·n",
+        "Meia-vida: tempo para metade dos átomos decair",
+        "Após x meias-vidas resta n0 dividido por 2 elevado a x",
+        "Carbono-14 data material orgânico até cerca de 50 mil anos"
       ]
     },
     {
-      "title": "Cinética radioativa",
+      "title": "Fissão e fusão",
       "points": [
-        "Relação: velocidade de desintegração e nº de átomos",
-        "Mais átomos emissores, maior intensidade; diminuem com tempo",
-        "Intensidade: alfa/beta por período, em roentgen (r)",
-        "i = C·n (C constante; n = nº átomos)",
-        "Constante radioativa: C = v/n (v = velocidade)"
+        "Fissão: núcleo pesado se divide em cadeia, move as usinas",
+        "Massa crítica e enriquecimento do urânio-235",
+        "Fusão: núcleos leves se unem, alimenta o Sol",
+        "Fusão libera mais energia por unidade de massa"
       ]
     },
     {
-      "title": "Meia-vida e vida média",
+      "title": "Efeitos e segurança",
       "points": [
-        "Semidesintegração: tempo para metade dos átomos desintegrar",
-        "n = n0/2^(t/T) (t tempo; T meia-vida)",
-        "Vida média: grupo de átomos, não um único"
-      ]
-    },
-    {
-      "title": "Efeitos e acidentes",
-      "points": [
-        "Destruição celular, queimaduras e doenças genéticas",
-        "Acidentes: Chernobyl, Fukushima e Pensilvânia",
-        "Goiânia: acidente com césio"
+        "Ionização danifica células e DNA",
+        "Irradiação não torna o material radioativo",
+        "Contaminação é ter o material radioativo no corpo",
+        "Acidentes: Three Mile Island, Chernobyl, Goiânia e Fukushima"
       ]
     }
   ]
