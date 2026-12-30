@@ -1,6 +1,7 @@
 package com.mss.mimesis.ui.screens
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -45,6 +46,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.mss.mimesis.data.model.DownloadState
@@ -197,12 +200,15 @@ fun SubjectDetailScreen(
                 contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 6.dp, bottom = GlassBarBottomPadding),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                items(subject.lessons, key = { it.id }) { lesson ->
+                items(subject.lessons.sortedBy { it.order }, key = { it.id }) { lesson ->
+                    val isSkipped = lesson.id in progress.skippedLessonIds
                     LessonRowCard(
                         lesson = lesson,
                         displayTitle = subject.displayTitle(lesson),
                         isCompleted = progress.lessons[lesson.id]?.manuallyCompleted == true,
                         isNew = lesson.id in unreadLessonIds,
+                        isSkipped = isSkipped,
+                        onUndoSkip = { viewModel.setLessonSkipped(lesson.id, false) },
                         onClick = { onOpenLesson(subject.id, lesson.id) },
                     )
                 }
@@ -217,6 +223,8 @@ private fun LessonRowCard(
     displayTitle: String,
     isCompleted: Boolean,
     isNew: Boolean = false,
+    isSkipped: Boolean = false,
+    onUndoSkip: () -> Unit = {},
     onClick: () -> Unit,
 ) {
     val extended = MentorIaThemeDefaults.extended
@@ -251,10 +259,36 @@ private fun LessonRowCard(
                         }
                         Text(
                             text = displayTitle,
-                            style = MaterialTheme.typography.titleMedium,
-                            color = MaterialTheme.colorScheme.onBackground,
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                textDecoration = if (isSkipped) {
+                                    TextDecoration.LineThrough
+                                } else {
+                                    TextDecoration.None
+                                },
+                            ),
+                            color = if (isSkipped) {
+                                MaterialTheme.colorScheme.onSurfaceVariant
+                            } else {
+                                MaterialTheme.colorScheme.onBackground
+                            },
                             modifier = Modifier.weight(1f),
                         )
+                        if (isSkipped) {
+                            // Tapping the chip undoes the skip; the row itself
+                            // still opens the lesson for review.
+                            Text(
+                                text = "Pulada",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = Color(0xFF2563EB),
+                                maxLines = 1,
+                                softWrap = false,
+                                modifier = Modifier
+                                    .clip(CircleShape)
+                                    .background(Color(0xFFE3E9FB))
+                                    .clickable { onUndoSkip() }
+                                    .padding(horizontal = 10.dp, vertical = 4.dp),
+                            )
+                        }
                         if (isNew) {
                             NovaBadge()
                         }

@@ -135,8 +135,11 @@ fun HubScreen(
         }
     }
 
+    val skippedLessonIds = remember(progress.skippedLessonIds) {
+        progress.skippedLessonIds.toSet()
+    }
     val continuePair: Pair<SubjectItem, LessonItem>? =
-        remember(manifest, progress.lastLessonId, progress.studyPaths) {
+        remember(manifest, progress.lastLessonId, progress.studyPaths, skippedLessonIds) {
             val chosenSubjectIds = if (progress.studyPaths.isEmpty()) {
                 null
             } else {
@@ -145,7 +148,7 @@ fun HubScreen(
                     .map { it.id }
                     .toSet()
             }
-            val lastId = progress.lastLessonId
+            val lastId = progress.lastLessonId?.takeIf { it !in skippedLessonIds }
             if (lastId != null) {
                 for (subject in manifest.subjects) {
                     if (chosenSubjectIds != null && subject.id !in chosenSubjectIds) {
@@ -156,12 +159,16 @@ fun HubScreen(
                 }
             }
             // No usable progress yet: first lesson of the first chosen path
-            // with content, skipping subjects the student already knows.
+            // with content, skipping subjects the student already knows and
+            // lessons marked as skipped ("puladas") in onboarding.
             for (choice in progress.studyPaths) {
                 val subjects = subjectsForChoice(manifest, choice)
                     .filterNot { it.id in choice.knownSubjectIds }
-                val subject = subjects.firstOrNull { it.lessons.isNotEmpty() } ?: continue
-                return@remember subject to subject.lessons.first()
+                for (subject in subjects) {
+                    val lesson = subject.lessons.sortedBy { it.order }
+                        .firstOrNull { it.id !in skippedLessonIds } ?: continue
+                    return@remember subject to lesson
+                }
             }
             null
         }
@@ -318,9 +325,11 @@ fun HubScreen(
                     val completedLessons = subject.lessons.count { lesson ->
                         progress.lessons[lesson.id]?.manuallyCompleted == true
                     }
-                    val nextLesson = subject.lessons.firstOrNull { lesson ->
-                        (progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f) < 1f
-                    }
+                    val nextLesson = subject.lessons.sortedBy { it.order }
+                        .firstOrNull { lesson ->
+                            lesson.id !in skippedLessonIds &&
+                                (progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f) < 1f
+                        }
                     PhotoPathCard(
                         title = subject.name,
                         subtitle = subject.category,
@@ -370,12 +379,15 @@ fun HubScreen(
                         val nextPair = subjects
                             .filterNot { it.id in (choice?.knownSubjectIds ?: emptyList()) }
                             .firstNotNullOfOrNull { subject ->
-                                subject.lessons.firstOrNull { lesson ->
-                                    (progress.lessons[lesson.id]
-                                        ?.completionRatio(lesson) ?: 0f) < 1f
-                                }?.let { lesson -> subject to lesson }
+                                subject.lessons.sortedBy { it.order }
+                                    .firstOrNull { lesson ->
+                                        lesson.id !in skippedLessonIds &&
+                                            (progress.lessons[lesson.id]
+                                                ?.completionRatio(lesson) ?: 0f) < 1f
+                                    }?.let { lesson -> subject to lesson }
                             } ?: lessons.firstOrNull { (_, lesson) ->
-                            (progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f) < 1f
+                            lesson.id !in skippedLessonIds &&
+                                (progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f) < 1f
                         }
                         PhotoPathCard(
                             title = path.title,

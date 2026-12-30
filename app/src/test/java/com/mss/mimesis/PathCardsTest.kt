@@ -7,9 +7,8 @@ import com.mss.mimesis.ui.components.isActivePracticeTrack
 import com.mss.mimesis.ui.components.plannedSubjectsForPath
 import com.mss.mimesis.ui.components.subjectsForChoice
 import com.mss.mimesis.ui.components.subjectsForPath
-import com.mss.mimesis.ui.screens.OnboardingStep
-import com.mss.mimesis.ui.screens.initialOnboardingStepForPath
-import com.mss.mimesis.ui.screens.shouldConfigurePathInOnboarding
+import com.mss.mimesis.ui.screens.OnboardingObjectiveIds
+import com.mss.mimesis.ui.screens.OpenEditalConcursoIds
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -105,15 +104,32 @@ class PathCardsTest {
     }
 
     @Test
-    fun materiasSkipsDifficultyAndAlwaysOpensSubjectPickerInOnboarding() {
-        assertEquals(OnboardingStep.PICK_SUBJECTS, initialOnboardingStepForPath("materias"))
-        assertEquals(OnboardingStep.LEVEL, initialOnboardingStepForPath("enem"))
-        assertEquals(OnboardingStep.LEVEL, initialOnboardingStepForPath("cnh"))
+    fun onboardingObjectivesFollowApprovedOrder() {
+        assertEquals(
+            listOf("enem", "vestibular", "concursos", "ingles", "conhecimentos"),
+            OnboardingObjectiveIds,
+        )
+        assertEquals(
+            setOf("concursos-ibge-censo", "concursos-seedf"),
+            OpenEditalConcursoIds,
+        )
+    }
 
-        val existing = setOf("enem", "materias")
-        assertFalse(shouldConfigurePathInOnboarding("enem", personalize = true, existingPathIds = existing))
-        assertTrue(shouldConfigurePathInOnboarding("materias", personalize = true, existingPathIds = existing))
-        assertTrue(shouldConfigurePathInOnboarding("cnh", personalize = true, existingPathIds = existing))
-        assertTrue(shouldConfigurePathInOnboarding("enem", personalize = false, existingPathIds = existing))
+    @Test
+    fun concursosChoiceKeepsOnlySelectedConcursos() {
+        val manifest = ContentManifest(
+            subjects = listOf(
+                subject("concursos-ibge-censo", "IBGE · Censo Agro", "Concursos"),
+                subject("concursos-inss", "INSS", "Concursos"),
+            ),
+        )
+        val choice = StudyPathChoice(
+            pathId = "concursos",
+            selectedSubjectIds = listOf("concursos-ibge-censo"),
+        )
+        assertEquals(
+            listOf("concursos-ibge-censo"),
+            subjectsForChoice(manifest, choice).map { it.id },
+        )
     }
 }

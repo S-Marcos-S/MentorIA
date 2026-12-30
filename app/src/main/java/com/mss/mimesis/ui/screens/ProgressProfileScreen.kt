@@ -486,7 +486,7 @@ fun ProfileScreen(
                 Column {
                     ProfileRow(
                         icon = Icons.Rounded.Tune,
-                        label = "Personalizar trilhas",
+                        label = "Refazer boas-vindas",
                         onClick = onRedoOnboarding,
                     )
                     if (signedIn == null) {

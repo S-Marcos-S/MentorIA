@@ -2448,6 +2448,7 @@ fun EnglishPlacementScreen(
     viewModel: MainViewModel,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
+    onDone: () -> Unit = onBack,
 ) {
     val questions = remember {
         listOf(
@@ -2495,7 +2496,7 @@ fun EnglishPlacementScreen(
             Button(
                 onClick = {
                     viewModel.recordEnglishPlacement(suggested, score)
-                    onBack()
+                    onDone()
                 },
                 modifier = Modifier.fillMaxWidth(),
             ) {

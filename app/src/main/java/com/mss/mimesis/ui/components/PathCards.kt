@@ -47,6 +47,8 @@ data class StudyPath(
 
 val StudyPaths: List<StudyPath> = listOf(
     StudyPath("enem", "ENEM", "Trilha completa até a prova", "enem-interpretacao-redacao"),
+    StudyPath("vestibular", "Vestibular", "Foco nas universidades que você quer", "enem-matematica"),
+    StudyPath("conhecimentos", "Adquirir conhecimentos", "Aprender por curiosidade, no seu ritmo", "enem-literatura"),
     StudyPath("fundamental", "Ensino Fundamental", "Do 6º ao 9º ano", "ensino-fundamental"),
     StudyPath("medio", "Ensino Médio", "Do 1º ao 3º ano", "ensino-medio"),
     StudyPath("cnh", "CNH", "Prova teórica", "cnh"),
@@ -68,6 +70,11 @@ fun subjectsForPath(manifest: ContentManifest, pathId: String): List<SubjectItem
         "enem" -> manifest.subjects.filter { it.category.equals("ENEM", ignoreCase = true) }
         "cnh" -> manifest.subjects.filter { it.category.equals("CNH", ignoreCase = true) }
         "concursos" -> manifest.subjects.filter { it.category.equals("Concursos", ignoreCase = true) }
+        "vestibular" -> manifest.subjects.filter { it.category.equals("Vestibular", ignoreCase = true) }
+        "conhecimentos" -> manifest.subjects.filter {
+            it.category.equals("Geral", ignoreCase = true) ||
+                it.category.equals("Tecnologia", ignoreCase = true)
+        }
         "fundamental" -> manifest.subjects.filter {
             it.category.equals("Ensino Fundamental", ignoreCase = true) ||
                 it.category.equals("Fundamental", ignoreCase = true)
@@ -82,12 +89,12 @@ fun subjectsForPath(manifest: ContentManifest, pathId: String): List<SubjectItem
     }.distinctBy { it.id }
 
 /**
- * Resolves the subjects belonging to a saved [StudyPathChoice]. For the free
- * "materias" path, returns only the individually selected subjects (falling
- * back to all subjects if a legacy choice has an empty selection list).
+ * Resolves the subjects belonging to a saved [StudyPathChoice]. When the
+ * student picked individual subjects (free "materias", specific concursos),
+ * returns only those; an empty selection falls back to the whole path.
  */
 fun subjectsForChoice(manifest: ContentManifest, choice: StudyPathChoice): List<SubjectItem> {
-    if (choice.pathId == "materias" && choice.selectedSubjectIds.isNotEmpty()) {
+    if (choice.selectedSubjectIds.isNotEmpty()) {
         val byId = manifest.subjects.associateBy { it.id }
         return choice.selectedSubjectIds.distinct().mapNotNull { byId[it] }
     }

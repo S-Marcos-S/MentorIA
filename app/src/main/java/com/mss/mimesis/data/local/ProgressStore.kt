@@ -39,8 +39,25 @@ class ProgressStore(
     private val _progress = MutableStateFlow(loadSync())
     val progress: StateFlow<UserProgress> = _progress.asStateFlow()
 
-    suspend fun saveOnboarding(choices: List<StudyPathChoice>) = update {
-        it.copy(onboardingCompleted = true, studyPaths = choices)
+    suspend fun saveOnboarding(
+        choices: List<StudyPathChoice>,
+        skippedLessonIds: List<String> = emptyList(),
+    ) = update {
+        it.copy(
+            onboardingCompleted = true,
+            studyPaths = choices,
+            skippedLessonIds = skippedLessonIds.distinct(),
+        )
+    }
+
+    /** Marks/unmarks one lesson as skipped ("já sei") from the subject trail. */
+    suspend fun setLessonSkipped(lessonId: String, skipped: Boolean) = update { current ->
+        val next = if (skipped) {
+            (current.skippedLessonIds + lessonId).distinct()
+        } else {
+            current.skippedLessonIds.filterNot { it == lessonId }
+        }
+        current.copy(skippedLessonIds = next)
     }
 
     suspend fun skipOnboarding() = update {

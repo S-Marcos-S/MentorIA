@@ -55,7 +55,7 @@ app/src/main/java/com/mss/mimesis/
     │   └── TabNavigationState.kt      # Pilhas imutáveis por aba (TabBackStack) e resolução determinística do botão voltar entre abas
     ├── screens/
     │   ├── HubScreen.kt               # Início personalizado (trilhas escolhidas e matérias individuais selecionadas sob Matérias, com progresso, próxima aula e Personalizar no topo) e tela de trilha
-    │   ├── OnboardingScreen.kt        # Primeira entrada e personalização: escolha de caminhos, seleção direta de matérias individuais para "Matérias" (sem etapa de dificuldade), nível/provinha para demais trilhas e resumo
+    │   ├── OnboardingScreen.kt        # Boas-vindas aprovadas (Stitch 30/12/2026): boas-vindas sem cadastro, objetivos múltiplos (ENEM/vestibular/concursos/inglês/conhecimentos), personalização encadeada por objetivo, "Monte do seu jeito" com aulas puladas (skippedLessonIds, reversível na trilha, fora da próxima aula e sem contar como concluída), resumo da trilha pronta; refazer pelo perfil (personalize, pré-preenchido, preserva trilhas fora dos objetivos)
     │   ├── ProgressProfileScreen.kt   # Aba Progresso (estatísticas reais + Revisar/Offline) e aba Perfil (trilhas + configurações)
     │   ├── HomeScreen.kt              # Aba Aulas: Continuar, busca, filtros de categoria, matérias com fotos e pull-to-refresh
     │   ├── SubjectDetailScreen.kt     # Lista de aulas com botão de download da matéria no cabeçalho superior e pull-to-refresh

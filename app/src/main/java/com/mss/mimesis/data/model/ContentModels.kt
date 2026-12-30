@@ -320,6 +320,7 @@ enum class CardRating {
 @Serializable
 enum class StudyPathLevel {
     BEGINNER,
+    INTERMEDIATE,
     ADVANCED,
     PLACEMENT_TEST,
     UNDECIDED,
@@ -336,6 +337,10 @@ data class StudyPathChoice(
     val level: StudyPathLevel = StudyPathLevel.UNDECIDED,
     val knownSubjectIds: List<String> = emptyList(),
     val selectedSubjectIds: List<String> = emptyList(),
+    /** Target exam year chosen in onboarding (ENEM); null = not decided. */
+    val examYear: Int? = null,
+    /** Free-form onboarding detail (English starting point, intention, ...). */
+    val detail: String = "",
 )
 
 @Serializable
@@ -384,6 +389,12 @@ data class UserProgress(
     val unreadNewLessonDetectedAt: Map<String, Long> = emptyMap(),
     val onboardingCompleted: Boolean = false,
     val studyPaths: List<StudyPathChoice> = emptyList(),
+    /**
+     * Lessons the student marked as already known ("puladas") in onboarding
+     * or undid in the subject trail. Skipped lessons stay visible struck
+     * through, leave the next-lesson queue, and never count as completed.
+     */
+    val skippedLessonIds: List<String> = emptyList(),
     val simulados: List<SimuladoRecord> = emptyList(),
     val activityDays: Map<String, DayActivity> = emptyMap(),
     val english: EnglishProgress = EnglishProgress(),

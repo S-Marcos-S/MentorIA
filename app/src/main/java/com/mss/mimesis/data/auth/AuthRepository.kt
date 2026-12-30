@@ -34,8 +34,10 @@ import kotlinx.serialization.json.decodeFromJsonElement
 import kotlinx.serialization.json.encodeToJsonElement
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.booleanOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.put
+import kotlinx.serialization.json.putJsonArray
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -150,14 +152,20 @@ class AuthRepository(
                 kotlinx.serialization.builtins.MapSerializer(
                     serializer<String>(),
                     DayActivity.serializer()), local.activityDays), now))
-            add(item("preferences", buildJsonObject {
-                put("themeMode", local.themeMode.name)
-                put("fontScale", local.fontScale)
-                put("studyPaths", json.encodeToJsonElement(
-                    kotlinx.serialization.builtins.ListSerializer(
-                        com.mss.mimesis.data.model.StudyPathChoice.serializer()),
-                    local.studyPaths))
-            }, now))
+            if (local.onboardingCompleted) {
+                add(item("preferences", buildJsonObject {
+                    put("themeMode", local.themeMode.name)
+                    put("fontScale", local.fontScale)
+                    put("onboardingCompleted", true)
+                    put("studyPaths", json.encodeToJsonElement(
+                        kotlinx.serialization.builtins.ListSerializer(
+                            com.mss.mimesis.data.model.StudyPathChoice.serializer()),
+                        local.studyPaths))
+                    putJsonArray("skippedLessonIds") {
+                        local.skippedLessonIds.forEach { add(JsonPrimitive(it)) }
+                    }
+                }, now))
+            }
         }
         val response = post("/v1/progress/sync",
             buildJsonObject { put("items", items) }, token)
@@ -202,6 +210,29 @@ class AuthRepository(
                             if (cardId !in next.cardRatings) {
                                 next = next.copy(cardRatings =
                                     next.cardRatings + (cardId to rating))
+                            }
+                        }
+                        key == "preferences" && !next.onboardingCompleted -> {
+                            val prefs = value.jsonObject
+                            if (prefs["onboardingCompleted"]?.jsonPrimitive
+                                    ?.booleanOrNull == true
+                            ) {
+                                val paths = prefs["studyPaths"]?.let { element ->
+                                    json.decodeFromJsonElement(
+                                        kotlinx.serialization.builtins.ListSerializer(
+                                            com.mss.mimesis.data.model
+                                                .StudyPathChoice.serializer()),
+                                        element)
+                                } ?: emptyList()
+                                val skipped = prefs["skippedLessonIds"]
+                                    ?.jsonArray
+                                    ?.mapNotNull { it.jsonPrimitive.content }
+                                    ?: emptyList()
+                                next = next.copy(
+                                    onboardingCompleted = true,
+                                    studyPaths = paths,
+                                    skippedLessonIds = skipped,
+                                )
                             }
                         }
                         key == "english" && next.english.completedNodeIds.isEmpty() -> {

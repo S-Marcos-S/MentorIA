@@ -92,9 +92,18 @@ class MainViewModel(
         }
     }
 
-    fun saveOnboarding(choices: List<StudyPathChoice>) {
+    fun saveOnboarding(
+        choices: List<StudyPathChoice>,
+        skippedLessonIds: List<String> = emptyList(),
+    ) {
         viewModelScope.launch {
-            container.progressStore.saveOnboarding(choices)
+            container.progressStore.saveOnboarding(choices, skippedLessonIds)
+        }
+    }
+
+    fun setLessonSkipped(lessonId: String, skipped: Boolean) {
+        viewModelScope.launch {
+            container.progressStore.setLessonSkipped(lessonId, skipped)
         }
     }
 
