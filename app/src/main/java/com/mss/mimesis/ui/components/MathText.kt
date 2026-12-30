@@ -286,7 +286,6 @@ private fun InlineMathText(
                                     height = (heightEm * fontSizeSp).sp,
                                     placeholderVerticalAlign = PlaceholderVerticalAlign.TextCenter,
                                 ),
-                                alternateText = plain,
                             ) {
                                 Box(contentAlignment = Alignment.Center) {
                                     MathNodeView(
