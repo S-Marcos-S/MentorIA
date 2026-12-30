@@ -1,0 +1,65 @@
+{
+  "center": "Circuito Simples: Gerador/Resistor",
+  "branches": [
+    {
+      "title": "Circuito simples",
+      "points": [
+        "é o laço único formado por um gerador e um resistor externo, sem ramificações",
+        "A mesma corrente atravessa todos os elementos",
+        "É o modelo base para entender circuitos maiores",
+        "Pegadinha: a corrente do circuito simples é épsilon sobre R, ignorando o gerador",
+        "Correção: a resistência interna também entra no denominador"
+      ]
+    },
+    {
+      "title": "Lei de Pouillet",
+      "points": [
+        "a corrente do circuito simples é a força eletromotriz dividida pela soma das resistências externa e interna: i igual a épsilon sobre R mais r",
+        "É a lei de Ohm aplicada ao laço inteiro",
+        "Toda a FEM se distribui entre queda interna e tensão no resistor",
+        "Pegadinha: com o interruptor aberto, não há tensão em lugar nenhum",
+        "Correção: a tensão nos terminais do gerador continua igual à FEM"
+      ]
+    },
+    {
+      "title": "Tensão no resistor externo",
+      "points": [
+        "é R vezes i, e também é a tensão nos terminais do gerador",
+        "Quanto maior R em relação a r, maior a fração da FEM entregue ao resistor",
+        "Circuito aberto corresponde a R infinito e corrente zero",
+        "Pegadinha: aumentar R sempre aumenta a potência útil sem limite",
+        "Correção: a corrente cai e a potência útil tem máximo quando R iguala r"
+      ]
+    },
+    {
+      "title": "Energia no circuito simples",
+      "points": [
+        "a potência total gerada se divide entre calor no resistor externo e calor dentro do gerador",
+        "A fração útil cresce quando R é muito maior que r",
+        "Fontes eficientes trabalham nessa condição",
+        "Pegadinha: a corrente do circuito simples é épsilon sobre R, ignorando o gerador",
+        "Correção: a resistência interna também entra no denominador"
+      ]
+    },
+    {
+      "title": "Medindo a FEM e a resistência interna",
+      "points": [
+        "com circuito aberto, o voltímetro lê a FEM",
+        "Com uma carga conhecida, a queda de tensão revela a resistência interna",
+        "Dois experimentos simples caracterizam completamente um gerador",
+        "Pegadinha: com o interruptor aberto, não há tensão em lugar nenhum",
+        "Correção: a tensão nos terminais do gerador continua igual à FEM"
+      ]
+    },
+    {
+      "title": "Interruptor e circuito aberto",
+      "points": [
+        "abrir o interruptor interrompe o caminho e a corrente zera, mas a tensão nos terminais do gerador continua presente",
+        "É por isso que tomadas desligadas ainda podem apresentar tensão",
+        "Circuito aberto não significa ausência de tensão",
+        "Pegadinha: aumentar R sempre aumenta a potência útil sem limite",
+        "Correção: a corrente cai e a potência útil tem máximo quando R iguala r"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: o carregador, gerador de FEM maior, força corrente contrária na bateria, que atua como receptor. O conceito descrito é:",
+    "options": [
+      "Carregamento de bateria",
+      "Resistor de partida e controle",
+      "Análise de potências do laço",
+      "Rendimento global",
+      "Corrente de carga segura"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a carregamento de bateria: o carregador, gerador de FEM maior, força corrente contrária na bateria, que atua como receptor. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: resistor de partida e controle refere-se a um resistor em série com o motor limita a corrente de partida e pode controlar a velocidade, ao custo de dissipar energia em calor.; análise de potências do laço refere-se a cada elemento tem sua parcela: gerador produz épsilon i, receptor converte épsilon linha i e resistências dissipam R i ao quadrado. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Um estudante afirmou que resistor de controle de velocidade não desperdiça energia. A correção adequada dessa afirmação é:",
+    "options": [
+      "O tema não tem relação com carregamento de bateria.",
+      "Ele dissipa em calor a energia que não chega ao motor.",
+      "Resistor de controle de velocidade não desperdiça energia.",
+      "É correto afirmar que carregar bateria mais rápido é sempre melhor para ela.",
+      "É correto afirmar que um receptor nunca devolve energia ao circuito."
+    ],
+    "answerIndex": 1,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: ele dissipa em calor a energia que não chega ao motor. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Um carregador de 14 V carrega uma bateria de 12 V com resistência total de 0,5 ohm. A corrente de carga é:",
+    "options": [
+      "26 A",
+      "0,25 A",
+      "4 A",
+      "28 A",
+      "2 A"
+    ],
+    "answerIndex": 2,
+    "explanation": "Dois volts sobre zero vírgula cinco dá quatro ampères. Os demais valores resultam de trocar a operação, ignorar a conversão de unidades ou aplicar a relação do conceito vizinho, e por isso devem ser descartados.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: um resistor em série com o motor limita a corrente de partida e pode controlar a velocidade, ao custo de dissipar energia em calor. O conceito descrito é:",
+    "options": [
+      "Análise de potências do laço",
+      "Rendimento global",
+      "Corrente de carga segura",
+      "Resistor de partida e controle",
+      "Carregamento de bateria"
+    ],
+    "answerIndex": 3,
+    "explanation": "A descrição corresponde a resistor de partida e controle: um resistor em série com o motor limita a corrente de partida e pode controlar a velocidade, ao custo de dissipar energia em calor. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: carregamento de bateria refere-se a o carregador, gerador de FEM maior, força corrente contrária na bateria, que atua como receptor.; análise de potências do laço refere-se a cada elemento tem sua parcela: gerador produz épsilon i, receptor converte épsilon linha i e resistências dissipam R i ao quadrado. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Um estudante afirmou que carregar bateria mais rápido é sempre melhor para ela. A correção adequada dessa afirmação é:",
+    "options": [
+      "Carregar bateria mais rápido é sempre melhor para ela.",
+      "É correto afirmar que resistor de controle de velocidade não desperdiça energia.",
+      "É correto afirmar que um receptor nunca devolve energia ao circuito.",
+      "O tema não tem relação com resistor de partida e controle.",
+      "Corrente excessiva aquece e reduz a vida útil."
+    ],
+    "answerIndex": 4,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: corrente excessiva aquece e reduz a vida útil. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "O resistor em série usado para controlar um motor tem como desvantagem:",
+    "options": [
+      "dissipar energia em calor",
+      "aumentar a FCEM",
+      "eliminar a corrente",
+      "gerar energia",
+      "proteger contra tudo"
+    ],
+    "answerIndex": 0,
+    "explanation": "Parte da potência vira calor no resistor. Os demais valores resultam de trocar a operação, ignorar a conversão de unidades ou aplicar a relação do conceito vizinho, e por isso devem ser descartados.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: cada elemento tem sua parcela: gerador produz épsilon i, receptor converte épsilon linha i e resistências dissipam R i ao quadrado. O conceito descrito é:",
+    "options": [
+      "Corrente de carga segura",
+      "Análise de potências do laço",
+      "Carregamento de bateria",
+      "Resistor de partida e controle",
+      "Rendimento global"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a análise de potências do laço: cada elemento tem sua parcela: gerador produz épsilon i, receptor converte épsilon linha i e resistências dissipam R i ao quadrado. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: carregamento de bateria refere-se a o carregador, gerador de FEM maior, força corrente contrária na bateria, que atua como receptor.; resistor de partida e controle refere-se a um resistor em série com o motor limita a corrente de partida e pode controlar a velocidade, ao custo de dissipar energia em calor. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Um estudante afirmou que um receptor nunca devolve energia ao circuito. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que carregar bateria mais rápido é sempre melhor para ela.",
+      "O tema não tem relação com análise de potências do laço.",
+      "Se a FCEM superar a FEM, a corrente inverte e ele gera.",
+      "Um receptor nunca devolve energia ao circuito.",
+      "É correto afirmar que resistor de controle de velocidade não desperdiça energia."
+    ],
+    "answerIndex": 2,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: se a FCEM superar a FEM, a corrente inverte e ele gera. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Se um motor em descida de carga gera FCEM maior que a FEM da fonte, ele passa a:",
+    "options": [
+      "parar instantaneamente",
+      "virar isolante",
+      "queimar sempre",
+      "devolver energia ao circuito",
+      "consumir o dobro"
+    ],
+    "answerIndex": 3,
+    "explanation": "A corrente inverte de sentido. Os demais valores resultam de trocar a operação, ignorar a conversão de unidades ou aplicar a relação do conceito vizinho, e por isso devem ser descartados.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: é a potência útil final dividida pela potência total gerada, incluindo perdas em fios e resistores de controle. O conceito descrito é:",
+    "options": [
+      "Carregamento de bateria",
+      "Resistor de partida e controle",
+      "Análise de potências do laço",
+      "Corrente de carga segura",
+      "Rendimento global"
+    ],
+    "answerIndex": 4,
+    "explanation": "A descrição corresponde a rendimento global: é a potência útil final dividida pela potência total gerada, incluindo perdas em fios e resistores de controle. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: carregamento de bateria refere-se a o carregador, gerador de FEM maior, força corrente contrária na bateria, que atua como receptor.; resistor de partida e controle refere-se a um resistor em série com o motor limita a corrente de partida e pode controlar a velocidade, ao custo de dissipar energia em calor. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: baterias têm corrente de carga recomendada, geralmente fração da capacidade por hora. O conceito descrito é:",
+    "options": [
+      "Corrente de carga segura",
+      "Carregamento de bateria",
+      "Resistor de partida e controle",
+      "Análise de potências do laço",
+      "Rendimento global"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a corrente de carga segura: baterias têm corrente de carga recomendada, geralmente fração da capacidade por hora. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: carregamento de bateria refere-se a o carregador, gerador de FEM maior, força corrente contrária na bateria, que atua como receptor.; resistor de partida e controle refere-se a um resistor em série com o motor limita a corrente de partida e pode controlar a velocidade, ao custo de dissipar energia em calor. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: se a FCEM superar a FEM, por exemplo num motor girado por uma carga descendente, a corrente inverte e o receptor devolve energia. O conceito descrito é:",
+    "options": [
+      "Rendimento global",
+      "Quando o receptor vira gerador",
+      "Carregamento de bateria",
+      "Resistor de partida e controle",
+      "Análise de potências do laço"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a quando o receptor vira gerador: se a FCEM superar a FEM, por exemplo num motor girado por uma carga descendente, a corrente inverte e o receptor devolve energia. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: carregamento de bateria refere-se a o carregador, gerador de FEM maior, força corrente contrária na bateria, que atua como receptor.; resistor de partida e controle refere-se a um resistor em série com o motor limita a corrente de partida e pode controlar a velocidade, ao custo de dissipar energia em calor. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  }
+]

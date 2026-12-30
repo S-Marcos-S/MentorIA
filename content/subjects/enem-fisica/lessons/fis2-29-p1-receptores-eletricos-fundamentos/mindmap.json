@@ -1,0 +1,65 @@
+{
+  "center": "Receptores Elétricos",
+  "branches": [
+    {
+      "title": "Receptor elétrico",
+      "points": [
+        "dispositivo que transforma energia elétrica em outra forma de energia que não seja apenas calor, como movimento, luz ou energia química",
+        "Motores, LEDs e baterias em carga são receptores",
+        "Resistores puros, que só aquecem, não são receptores nesse sentido",
+        "Pegadinha: motor elétrico é apenas um resistor que gira",
+        "Correção: ele converte energia em movimento e gera força contraeletromotriz"
+      ]
+    },
+    {
+      "title": "Força contraeletromotriz",
+      "points": [
+        "é a energia útil convertida por unidade de carga no receptor, medida em volts",
+        "Num motor, nasce da rotação e se opõe à tensão aplicada, limitando a corrente",
+        "Representa a parcela da tensão que vira trabalho útil",
+        "Pegadinha: com o motor travado, a corrente diminui porque ele não trabalha",
+        "Correção: sem força contraeletromotriz, a corrente dispara e pode queimar o motor"
+      ]
+    },
+    {
+      "title": "Resistência interna do receptor",
+      "points": [
+        "parte da energia se perde em calor nos enrolamentos e contatos do receptor, representada por uma resistência interna r linha",
+        "Essa perda é inevitável, mas deve ser pequena",
+        "Motor quente demais está dissipando energia em excesso",
+        "Pegadinha: a força contraeletromotriz ajuda a fonte a empurrar a corrente",
+        "Correção: ela se opõe à tensão aplicada, limitando a corrente"
+      ]
+    },
+    {
+      "title": "Equação do receptor",
+      "points": [
+        "a tensão aplicada é a força contraeletromotriz mais a queda interna: U igual a épsilon linha mais r linha vezes i",
+        "A fonte precisa vencer a oposição e ainda cobrir a perda interna",
+        "Comparar com a equação do gerador fixa os sinais",
+        "Pegadinha: motor elétrico é apenas um resistor que gira",
+        "Correção: ele converte energia em movimento e gera força contraeletromotriz"
+      ]
+    },
+    {
+      "title": "Motor travado",
+      "points": [
+        "com o eixo impedido de girar, a força contraeletromotriz some e o motor vira quase um resistor de baixa resistência",
+        "A corrente dispara e pode queimar os enrolamentos",
+        "É por isso que motores travados esquentam e desarmam proteções",
+        "Pegadinha: com o motor travado, a corrente diminui porque ele não trabalha",
+        "Correção: sem força contraeletromotriz, a corrente dispara e pode queimar o motor"
+      ]
+    },
+    {
+      "title": "Partida do motor",
+      "points": [
+        "no instante de ligar, o motor ainda não gira e a corrente de partida é alta",
+        "Conforme acelera, a força contraeletromotriz cresce e a corrente cai ao valor normal",
+        "Disjuntores de motores toleram esse pico breve",
+        "Pegadinha: a força contraeletromotriz ajuda a fonte a empurrar a corrente",
+        "Correção: ela se opõe à tensão aplicada, limitando a corrente"
+      ]
+    }
+  ]
+}

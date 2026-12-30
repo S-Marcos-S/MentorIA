@@ -1,0 +1,164 @@
+[
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c01",
+    "front": "O que é escolha das malhas independentes?",
+    "back": "Cada nova malha deve incluir pelo menos um ramo ainda não usado nas anteriores. Malhas redundantes geram equações repetidas e sistema sem solução única. Contar ramos e nós indica quantas malhas independentes existem.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c02",
+    "front": "Qual conceito é descrito assim: cada nova malha deve incluir pelo menos um ramo ainda não usado nas anteriores.",
+    "back": "Escolha das malhas independentes. Malhas redundantes geram equações repetidas e sistema sem solução única.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c03",
+    "front": "Como diferenciar escolha das malhas independentes de método das correntes de malha?",
+    "back": "Escolha das malhas independentes: cada nova malha deve incluir pelo menos um ramo ainda não usado nas anteriores. Já método das correntes de malha: atribuir uma corrente circulante a cada malha e escrever as equações diretamente acelera a montagem.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c04",
+    "front": "O que é método das correntes de malha?",
+    "back": "Atribuir uma corrente circulante a cada malha e escrever as equações diretamente acelera a montagem. Correntes de ramo são somas algébricas das correntes de malha vizinhas. É a versão profissional do método de Kirchhoff.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c05",
+    "front": "Qual conceito é descrito assim: atribuir uma corrente circulante a cada malha e escrever as equações diretamente acelera a montagem.",
+    "back": "Método das correntes de malha. Correntes de ramo são somas algébricas das correntes de malha vizinhas.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c06",
+    "front": "Como diferenciar método das correntes de malha de erros de sinal mais comuns?",
+    "back": "Método das correntes de malha: atribuir uma corrente circulante a cada malha e escrever as equações diretamente acelera a montagem. Já erros de sinal mais comuns: trocar o sinal da fonte ao percorrer do positivo para o negativo, esquecer o resistor compartilhado numa das malhas e misturar sentidos de corrente são os deslizes clássicos.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c07",
+    "front": "O que é erros de sinal mais comuns?",
+    "back": "Trocar o sinal da fonte ao percorrer do positivo para o negativo, esquecer o resistor compartilhado numa das malhas e misturar sentidos de corrente são os deslizes clássicos. Percorrer cada malha devagar, anotando cada tensão, evita quase todos.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c08",
+    "front": "Qual conceito é descrito assim: trocar o sinal da fonte ao percorrer do positivo para o negativo, esquecer o resistor compartilhado numa das malhas e misturar sentidos de corrente são os deslizes clássicos.",
+    "back": "Erros de sinal mais comuns. Percorrer cada malha devagar, anotando cada tensão, evita quase todos.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c09",
+    "front": "Como diferenciar erros de sinal mais comuns de fontes em oposição na rede?",
+    "back": "Erros de sinal mais comuns: trocar o sinal da fonte ao percorrer do positivo para o negativo, esquecer o resistor compartilhado numa das malhas e misturar sentidos de corrente são os deslizes clássicos. Já fontes em oposição na rede: fontes disputando ramos podem fazer correntes circularem entre elas mesmo sem carga útil.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c10",
+    "front": "O que é fontes em oposição na rede?",
+    "back": "Fontes disputando ramos podem fazer correntes circularem entre elas mesmo sem carga útil. Identificar esses laços ajuda a interpretar resultados estranhos. Baterias em paralelo com tensões diferentes são o exemplo prático.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c11",
+    "front": "Qual conceito é descrito assim: fontes disputando ramos podem fazer correntes circularem entre elas mesmo sem carga útil.",
+    "back": "Fontes em oposição na rede. Identificar esses laços ajuda a interpretar resultados estranhos.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c12",
+    "front": "Como diferenciar fontes em oposição na rede de conferência sistemática?",
+    "back": "Fontes em oposição na rede: fontes disputando ramos podem fazer correntes circularem entre elas mesmo sem carga útil. Já conferência sistemática: substituir as correntes na lei dos nós e numa malha não usada, e fechar o balanço de potências, valida a solução inteira.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c13",
+    "front": "O que é conferência sistemática?",
+    "back": "Substituir as correntes na lei dos nós e numa malha não usada, e fechar o balanço de potências, valida a solução inteira. Três conferências rápidas valem mais que refazer a álgebra. Em prova, esse hábito salva pontos.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c14",
+    "front": "Qual conceito é descrito assim: substituir as correntes na lei dos nós e numa malha não usada, e fechar o balanço de potências, valida a solução inteira.",
+    "back": "Conferência sistemática. Três conferências rápidas valem mais que refazer a álgebra.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c15",
+    "front": "Como diferenciar conferência sistemática de limites do método manual?",
+    "back": "Conferência sistemática: substituir as correntes na lei dos nós e numa malha não usada, e fechar o balanço de potências, valida a solução inteira. Já limites do método manual: redes com dezenas de nós são resolvidas por computador com as mesmas leis de Kirchhoff em forma matricial.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c16",
+    "front": "O que é limites do método manual?",
+    "back": "Redes com dezenas de nós são resolvidas por computador com as mesmas leis de Kirchhoff em forma matricial. O método manual basta para os circuitos de prova e para entender o comportamento. A física é a mesma, muda a escala.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c17",
+    "front": "Qual conceito é descrito assim: redes com dezenas de nós são resolvidas por computador com as mesmas leis de Kirchhoff em forma matricial.",
+    "back": "Limites do método manual. O método manual basta para os circuitos de prova e para entender o comportamento.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  },
+  {
+    "id": "fis2-33-p3-leis-kirchhoff-avancado-c18",
+    "front": "Como diferenciar limites do método manual de escolha das malhas independentes?",
+    "back": "Limites do método manual: redes com dezenas de nós são resolvidas por computador com as mesmas leis de Kirchhoff em forma matricial. Já escolha das malhas independentes: cada nova malha deve incluir pelo menos um ramo ainda não usado nas anteriores.",
+    "tags": [
+      "fisica",
+      "fis2-33-p3-leis-kirchhoff-avancado"
+    ]
+  }
+]

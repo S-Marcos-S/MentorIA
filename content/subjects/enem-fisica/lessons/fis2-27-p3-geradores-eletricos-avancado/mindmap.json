@@ -1,0 +1,65 @@
+{
+  "center": "Geradores Elétricos",
+  "branches": [
+    {
+      "title": "Capacidade da bateria",
+      "points": [
+        "é a carga total que a bateria pode fornecer, medida em ampère-hora ou miliampère-hora",
+        "Uma bateria de três mil miliampère-hora fornece, idealmente, um ampère por três horas",
+        "Capacidade é carga armazenada, não energia diretamente",
+        "Pegadinha: miliampère-hora é unidade de energia",
+        "Correção: é unidade de carga; energia exige multiplicar pela tensão"
+      ]
+    },
+    {
+      "title": "Energia armazenada",
+      "points": [
+        "multiplicando capacidade em ampère-hora pela tensão, obtém-se a energia em watt-hora",
+        "Comparar baterias exige considerar tensão e capacidade juntas",
+        "É esse número que decide quanto tempo um aparelho funciona",
+        "Pegadinha: carregar a bateria apenas repõe elétrons que acabaram",
+        "Correção: reverte reações químicas, armazenando energia novamente"
+      ]
+    },
+    {
+      "title": "Taxa de descarga e queda de tensão",
+      "points": [
+        "pedir corrente alta de uma bateria faz a tensão nos terminais cair pela resistência interna e pode reduzir a capacidade útil",
+        "Motores de partida exigem baterias de baixa resistência interna",
+        "Eletrônicos sensíveis desligam quando a tensão cai abaixo do mínimo",
+        "Pegadinha: bateria velha falha só porque perdeu capacidade",
+        "Correção: a resistência interna maior também derruba a tensão sob carga"
+      ]
+    },
+    {
+      "title": "Carregamento de baterias",
+      "points": [
+        "carregar é forçar corrente no sentido contrário, convertendo energia elétrica em química armazenada",
+        "Parte da energia vira calor, e carregamento rápido demais acelera o desgaste",
+        "Circuitos de carga controlam corrente e tensão para proteger a bateria",
+        "Pegadinha: miliampère-hora é unidade de energia",
+        "Correção: é unidade de carga; energia exige multiplicar pela tensão"
+      ]
+    },
+    {
+      "title": "Autodescarga e envelhecimento",
+      "points": [
+        "mesmo sem uso, baterias perdem carga lentamente e sua capacidade diminui com ciclos e idade",
+        "A resistência interna cresce com o envelhecimento, piorando o desempenho sob carga",
+        "Guardar baterias em local fresco retarda a degradação",
+        "Pegadinha: carregar a bateria apenas repõe elétrons que acabaram",
+        "Correção: reverte reações químicas, armazenando energia novamente"
+      ]
+    },
+    {
+      "title": "Geradores e meio ambiente",
+      "points": [
+        "pilhas e baterias contêm metais e substâncias que não devem ir para o lixo comum",
+        "Pontos de coleta recolhem esse material para reciclagem segura",
+        "Descartar corretamente é parte do uso responsável da eletricidade",
+        "Pegadinha: bateria velha falha só porque perdeu capacidade",
+        "Correção: a resistência interna maior também derruba a tensão sob carga"
+      ]
+    }
+  ]
+}

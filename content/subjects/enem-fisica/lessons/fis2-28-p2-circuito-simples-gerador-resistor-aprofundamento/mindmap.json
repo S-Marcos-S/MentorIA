@@ -1,0 +1,65 @@
+{
+  "center": "Circuito Simples: Gerador/Resistor",
+  "branches": [
+    {
+      "title": "Corrente em função de R",
+      "points": [
+        "a corrente cai com o aumento da resistência externa segundo uma curva hiperbólica: i igual a épsilon sobre R mais r",
+        "Com R zero, corrente máxima de curto; com R enorme, corrente tende a zero",
+        "Dobrar R não reduz a corrente exatamente à metade por causa de r",
+        "Pegadinha: dobrar a resistência externa sempre reduz a corrente à metade",
+        "Correção: a resistência interna impede a redução exata à metade"
+      ]
+    },
+    {
+      "title": "Tensão útil em função de R",
+      "points": [
+        "a tensão no resistor cresce com R e se aproxima da FEM quando R é muito maior que r",
+        "Com R igual a r, a tensão útil é metade da FEM",
+        "É o divisor de tensão entre resistência interna e externa",
+        "Pegadinha: a potência útil cresce sempre que R aumenta",
+        "Correção: ela tem máximo em R igual a r e depois diminui"
+      ]
+    },
+    {
+      "title": "Potência útil em função de R",
+      "points": [
+        "começa zero no curto, sobe até o máximo quando R iguala r e volta a cair para R grande",
+        "A curva em sino explica por que existe uma carga ideal para máxima entrega de potência",
+        "Rendimento, porém, cresce sempre com R",
+        "Pegadinha: rendimento e potência útil são máximos na mesma condição",
+        "Correção: rendimento cresce com R; potência máxima ocorre em R igual a r"
+      ]
+    },
+    {
+      "title": "Reostato no circuito",
+      "points": [
+        "variar R continuamente permite controlar corrente e brilho, como em dimmers antigos e controles de velocidade simples",
+        "Parte da energia se perde no próprio reostato em forma de calor",
+        "Eletrônica moderna substitui esse desperdício por chaveamento rápido",
+        "Pegadinha: dobrar a resistência externa sempre reduz a corrente à metade",
+        "Correção: a resistência interna impede a redução exata à metade"
+      ]
+    },
+    {
+      "title": "Curto-circuito parcial",
+      "points": [
+        "um caminho de baixa resistência em paralelo com a carga rouba corrente e derruba a tensão útil",
+        "Aparelhos param de funcionar e os fios aquecem",
+        "É a versão prática e perigosa de reduzir R demais",
+        "Pegadinha: a potência útil cresce sempre que R aumenta",
+        "Correção: ela tem máximo em R igual a r e depois diminui"
+      ]
+    },
+    {
+      "title": "Escolha da carga para a fonte",
+      "points": [
+        "fontes de energia devem alimentar cargas de resistência muito maior que r, para alto rendimento",
+        "Fontes de sinal, como antenas e sensores, buscam casamento de impedância para máxima potência",
+        "O objetivo decide a condição ideal",
+        "Pegadinha: rendimento e potência útil são máximos na mesma condição",
+        "Correção: rendimento cresce com R; potência máxima ocorre em R igual a r"
+      ]
+    }
+  ]
+}

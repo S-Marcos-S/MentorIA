@@ -1,0 +1,65 @@
+{
+  "center": "Circuito Simples: Gerador/Resistor",
+  "branches": [
+    {
+      "title": "Geradores em série concordante",
+      "points": [
+        "ligados positivo com negativo, as forças eletromotrizes se somam e as resistências internas também",
+        "A tensão total aumenta, ideal para aparelhos que pedem mais volts",
+        "É a ligação típica de lanternas e controles",
+        "Pegadinha: pilhas em paralelo somam a tensão como em série",
+        "Correção: em paralelo a tensão se mantém e a autonomia aumenta"
+      ]
+    },
+    {
+      "title": "Geradores em oposição",
+      "points": [
+        "ligados positivo com positivo no mesmo laço, as FEM se subtraem e vence a maior, impondo o sentido da corrente",
+        "O gerador menor pode ser forçado a receber corrente, como num carregamento",
+        "O sinal na equação de Pouillet decide tudo",
+        "Pegadinha: dois geradores em oposição sempre anulam a corrente",
+        "Correção: só se as FEM forem iguais; vence a maior"
+      ]
+    },
+    {
+      "title": "Geradores em paralelo",
+      "points": [
+        "geradores iguais em paralelo mantêm a FEM e a resistência interna equivalente cai à metade",
+        "A corrente disponível dobra e a autonomia aumenta",
+        "Geradores diferentes em paralelo geram correntes circulantes indesejadas",
+        "Pegadinha: associar pilhas em série não altera a resistência interna total",
+        "Correção: as resistências internas também se somam"
+      ]
+    },
+    {
+      "title": "Análise completa do laço",
+      "points": [
+        "some as FEM com sinal conforme o sentido percorrido, some todas as resistências e divida: é Pouillet generalizado",
+        "Depois calcule tensões e potências elemento a elemento",
+        "O método resolve qualquer laço único",
+        "Pegadinha: pilhas em paralelo somam a tensão como em série",
+        "Correção: em paralelo a tensão se mantém e a autonomia aumenta"
+      ]
+    },
+    {
+      "title": "Bateria de carro e alternador",
+      "points": [
+        "com o motor ligado, o alternador, de FEM maior, alimenta o carro e carrega a bateria, forçando corrente contrária nela",
+        "Desligado o motor, a bateria assume sozinha",
+        "É gerador em oposição trabalhando a favor do sistema",
+        "Pegadinha: dois geradores em oposição sempre anulam a corrente",
+        "Correção: só se as FEM forem iguais; vence a maior"
+      ]
+    },
+    {
+      "title": "Limites da associação",
+      "points": [
+        "somar pilhas em série aumenta tensão, mas também a resistência interna total",
+        "Em paralelo, correntes desiguais podem sobrecarregar uma das fontes",
+        "Associar exige geradores compatíveis e atenção aos limites de corrente",
+        "Pegadinha: associar pilhas em série não altera a resistência interna total",
+        "Correção: as resistências internas também se somam"
+      ]
+    }
+  ]
+}

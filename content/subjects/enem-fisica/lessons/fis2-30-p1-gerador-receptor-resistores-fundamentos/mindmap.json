@@ -1,0 +1,65 @@
+{
+  "center": "Gerador, Receptor e Resistores",
+  "branches": [
+    {
+      "title": "Laço com gerador e receptor",
+      "points": [
+        "gerador e receptor no mesmo circuito disputam a tensão: a FEM empurra e a FCEM se opõe",
+        "A corrente é determinada pela diferença entre elas",
+        "Se a FCEM igualasse a FEM, a corrente seria zero",
+        "Pegadinha: num laço com gerador e receptor, somam-se FEM e FCEM",
+        "Correção: a FCEM se opõe e entra subtraindo no numerador"
+      ]
+    },
+    {
+      "title": "Lei de Pouillet generalizada",
+      "points": [
+        "a corrente é a soma algébrica das FEM e FCEM, com sinal conforme o sentido, dividida pela soma de todas as resistências do laço",
+        "Resistências internas e externas entram igualmente no denominador",
+        "É a equação mestra dos circuitos de malha única",
+        "Pegadinha: as resistências internas não entram no cálculo da corrente",
+        "Correção: todas as resistências do laço entram no denominador"
+      ]
+    },
+    {
+      "title": "Sentido da corrente",
+      "points": [
+        "o sinal do numerador indica o sentido real: positivo no sentido adotado, negativo no contrário",
+        "Quem tem maior força, FEM ou FCEM, impõe o sentido",
+        "Interpretar o sinal é parte da resposta",
+        "Pegadinha: se a corrente calculada der negativa, a conta está errada",
+        "Correção: o sinal apenas indica sentido contrário ao adotado"
+      ]
+    },
+    {
+      "title": "Tensões em cada elemento",
+      "points": [
+        "calculada a corrente, cada elemento tem sua tensão: gerador entrega épsilon menos r i, receptor recebe épsilon linha mais r linha i, resistor fica com R i",
+        "A soma das quedas iguala a soma das elevações no laço",
+        "Conferir essa soma valida a conta",
+        "Pegadinha: num laço com gerador e receptor, somam-se FEM e FCEM",
+        "Correção: a FCEM se opõe e entra subtraindo no numerador"
+      ]
+    },
+    {
+      "title": "Balanço de potências",
+      "points": [
+        "a potência gerada se reparte entre potência útil do receptor e calor em todas as resistências",
+        "Nenhum watt some nem aparece",
+        "O balanço é a prova real da resolução",
+        "Pegadinha: as resistências internas não entram no cálculo da corrente",
+        "Correção: todas as resistências do laço entram no denominador"
+      ]
+    },
+    {
+      "title": "Exemplos do cotidiano",
+      "points": [
+        "furadeira ligada na tomada, carregador de bateria e motor com resistor de partida são laços com gerador, receptor e resistores",
+        "Modelar cada um com Pouillet generalizado prevê corrente e aquecimento",
+        "É a física dos aparelhos de verdade",
+        "Pegadinha: se a corrente calculada der negativa, a conta está errada",
+        "Correção: o sinal apenas indica sentido contrário ao adotado"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Amperímetro e Voltímetro",
+  "branches": [
+    {
+      "title": "Resistor shunt",
+      "points": [
+        "ligado em paralelo com o galvanômetro, desvia a maior parte da corrente e permite medir correntes muito maiores que a de fundo de escala do movimento",
+        "Quanto menor o shunt, maior a corrente total mensurável",
+        "É a construção do amperímetro",
+        "Pegadinha: o shunt é ligado em série com o galvanômetro",
+        "Correção: em paralelo, para desviar a maior parte da corrente"
+      ]
+    },
+    {
+      "title": "Resistor multiplicador",
+      "points": [
+        "ligado em série com o galvanômetro, absorve a maior parte da tensão e permite medir tensões muito maiores",
+        "Quanto maior o multiplicador, maior a tensão de fundo de escala",
+        "É a construção do voltímetro",
+        "Pegadinha: o resistor multiplicador é ligado em paralelo",
+        "Correção: em série, para absorver a maior parte da tensão"
+      ]
+    },
+    {
+      "title": "Fundo de escala do galvanômetro",
+      "points": [
+        "cada movimento tem corrente máxima e resistência interna próprias, que definem os cálculos de adaptação",
+        "No fundo de escala, a tensão sobre o galvanômetro é sua resistência vezes a corrente máxima",
+        "Todos os projetos partem desses dois dados",
+        "Pegadinha: instrumentos digitais não usam nenhum princípio dos analógicos",
+        "Correção: a medida de corrente continua baseada num shunt interno"
+      ]
+    },
+    {
+      "title": "Projeto de amperímetro",
+      "points": [
+        "para medir corrente total máxima conhecida, o shunt é calculado impondo que, no fundo de escala, o galvanômetro receba exatamente sua corrente máxima",
+        "O restante passa pelo shunt, sob a mesma tensão",
+        "Divisor de corrente em ação",
+        "Pegadinha: o shunt é ligado em série com o galvanômetro",
+        "Correção: em paralelo, para desviar a maior parte da corrente"
+      ]
+    },
+    {
+      "title": "Projeto de voltímetro",
+      "points": [
+        "para medir tensão máxima conhecida, o multiplicador é calculado impondo corrente de fundo de escala no conjunto em série",
+        "A resistência total é a tensão máxima dividida pela corrente do movimento",
+        "Subtrai-se a resistência do galvanômetro para achar o multiplicador",
+        "Pegadinha: o resistor multiplicador é ligado em paralelo",
+        "Correção: em série, para absorver a maior parte da tensão"
+      ]
+    },
+    {
+      "title": "Instrumentos digitais modernos",
+      "points": [
+        "conversores eletrônicos medem tensão com altíssima resistência de entrada e exibem o valor em dígitos",
+        "Corrente é medida pela tensão sobre um shunt interno de precisão",
+        "O princípio físico continua o mesmo dos analógicos",
+        "Pegadinha: instrumentos digitais não usam nenhum princípio dos analógicos",
+        "Correção: a medida de corrente continua baseada num shunt interno"
+      ]
+    }
+  ]
+}

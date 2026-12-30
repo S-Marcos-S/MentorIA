@@ -1,0 +1,65 @@
+{
+  "center": "Geradores Elétricos",
+  "branches": [
+    {
+      "title": "Potência total do gerador",
+      "points": [
+        "é a energia convertida por segundo dentro do gerador: P total igual a épsilon vezes i",
+        "Inclui o que será entregue ao circuito e o que se perderá internamente",
+        "É o orçamento completo da fonte",
+        "Pegadinha: rendimento máximo e potência útil máxima acontecem juntos",
+        "Correção: potência máxima ocorre com rendimento de cinquenta por cento"
+      ]
+    },
+    {
+      "title": "Potência útil e dissipada",
+      "points": [
+        "a útil é entregue ao circuito externo: U vezes i",
+        "A dissipada vira calor na resistência interna: r vezes i ao quadrado",
+        "A soma das duas é a potência total, conservação de energia em ação",
+        "Pegadinha: pilhas em paralelo somam as tensões",
+        "Correção: em paralelo a tensão se mantém; quem soma é a capacidade de corrente"
+      ]
+    },
+    {
+      "title": "Rendimento do gerador",
+      "points": [
+        "é a razão entre potência útil e total, que simplifica para U sobre épsilon",
+        "Gerador com resistência interna pequena rende perto de cem por cento",
+        "Sob correntes altas, o rendimento cai porque a queda interna cresce",
+        "Pegadinha: no gráfico do gerador, a inclinação é a força eletromotriz",
+        "Correção: a inclinação é a resistência interna; a FEM é o intercepto"
+      ]
+    },
+    {
+      "title": "Gráfico tensão por corrente",
+      "points": [
+        "a equação do gerador desenha uma reta decrescente: intercepta o eixo U na força eletromotriz e o eixo i na corrente de curto-circuito",
+        "A inclinação, em módulo, é a resistência interna",
+        "Ler esses três elementos resolve questões gráficas inteiras",
+        "Pegadinha: rendimento máximo e potência útil máxima acontecem juntos",
+        "Correção: potência máxima ocorre com rendimento de cinquenta por cento"
+      ]
+    },
+    {
+      "title": "Potência útil máxima",
+      "points": [
+        "a potência entregue ao circuito é máxima quando a resistência externa iguala a resistência interna",
+        "Nesse ponto, o rendimento é de apenas cinquenta por cento",
+        "É um compromisso usado em eletrônica de sinais, não em transmissão de energia",
+        "Pegadinha: pilhas em paralelo somam as tensões",
+        "Correção: em paralelo a tensão se mantém; quem soma é a capacidade de corrente"
+      ]
+    },
+    {
+      "title": "Associação de geradores",
+      "points": [
+        "pilhas em série somam forças eletromotrizes e resistências internas, aumentando a tensão total",
+        "Em paralelo, geradores iguais mantêm a tensão e dividem a corrente, durando mais",
+        "Controles remotos e lanternas exploram essas combinações",
+        "Pegadinha: no gráfico do gerador, a inclinação é a força eletromotriz",
+        "Correção: a inclinação é a resistência interna; a FEM é o intercepto"
+      ]
+    }
+  ]
+}

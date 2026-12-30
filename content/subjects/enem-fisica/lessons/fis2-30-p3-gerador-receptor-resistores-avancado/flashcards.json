@@ -1,0 +1,164 @@
+[
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c01",
+    "front": "O que é redução prévia das resistências?",
+    "back": "Associações de resistores externos devem ser reduzidas a uma equivalente antes de aplicar Pouillet. Só então o laço vira o modelo simples de FEM, FCEM e resistência total. Pular essa etapa é a maior fonte de erro.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c02",
+    "front": "Qual conceito é descrito assim: associações de resistores externos devem ser reduzidas a uma equivalente antes de aplicar Pouillet.",
+    "back": "Redução prévia das resistências. Só então o laço vira o modelo simples de FEM, FCEM e resistência total.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c03",
+    "front": "Como diferenciar redução prévia das resistências de tensão entre dois pontos?",
+    "back": "Redução prévia das resistências: associações de resistores externos devem ser reduzidas a uma equivalente antes de aplicar Pouillet. Já tensão entre dois pontos: com a corrente principal conhecida, a tensão entre pontos do laço é calculada somando quedas e elevações ao longo do caminho entre eles.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c04",
+    "front": "O que é tensão entre dois pontos?",
+    "back": "Com a corrente principal conhecida, a tensão entre pontos do laço é calculada somando quedas e elevações ao longo do caminho entre eles. Escolher o caminho mais simples evita contas longas. O resultado independe do caminho, conferência útil.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c05",
+    "front": "Qual conceito é descrito assim: com a corrente principal conhecida, a tensão entre pontos do laço é calculada somando quedas e elevações ao longo do caminho entre eles.",
+    "back": "Tensão entre dois pontos. Escolher o caminho mais simples evita contas longas.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c06",
+    "front": "Como diferenciar tensão entre dois pontos de potência em cada ramo?",
+    "back": "Tensão entre dois pontos: com a corrente principal conhecida, a tensão entre pontos do laço é calculada somando quedas e elevações ao longo do caminho entre eles. Já potência em cada ramo: ramos em paralelo têm a mesma tensão e potências proporcionais ao inverso das resistências.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c07",
+    "front": "O que é potência em cada ramo?",
+    "back": "Ramos em paralelo têm a mesma tensão e potências proporcionais ao inverso das resistências. Calcular a tensão do trecho primeiro simplifica todas as parcelas. A soma das potências dos ramos é a do trecho.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c08",
+    "front": "Qual conceito é descrito assim: ramos em paralelo têm a mesma tensão e potências proporcionais ao inverso das resistências.",
+    "back": "Potência em cada ramo. Calcular a tensão do trecho primeiro simplifica todas as parcelas.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c09",
+    "front": "Como diferenciar potência em cada ramo de interpretação física do resultado?",
+    "back": "Potência em cada ramo: ramos em paralelo têm a mesma tensão e potências proporcionais ao inverso das resistências. Já interpretação física do resultado: corrente negativa, tensão maior que a FEM ou rendimento acima de cem por cento sinalizam interpretação ou erro.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c10",
+    "front": "O que é interpretação física do resultado?",
+    "back": "Corrente negativa, tensão maior que a FEM ou rendimento acima de cem por cento sinalizam interpretação ou erro. Cada número deve contar uma história física plausível. Revisar o sentido dos elementos faz parte da resolução.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c11",
+    "front": "Qual conceito é descrito assim: corrente negativa, tensão maior que a FEM ou rendimento acima de cem por cento sinalizam interpretação ou erro.",
+    "back": "Interpretação física do resultado. Cada número deve contar uma história física plausível.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c12",
+    "front": "Como diferenciar interpretação física do resultado de circuito com chave e configurações?",
+    "back": "Interpretação física do resultado: corrente negativa, tensão maior que a FEM ou rendimento acima de cem por cento sinalizam interpretação ou erro. Já circuito com chave e configurações: abrir ou fechar uma chave muda a associação e, portanto, corrente e potências.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c13",
+    "front": "O que é circuito com chave e configurações?",
+    "back": "Abrir ou fechar uma chave muda a associação e, portanto, corrente e potências. Resolver cada configuração separadamente, comparando os resultados, é o padrão dessas questões. A chave em curto pode anular resistores inteiros.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c14",
+    "front": "Qual conceito é descrito assim: abrir ou fechar uma chave muda a associação e, portanto, corrente e potências.",
+    "back": "Circuito com chave e configurações. Resolver cada configuração separadamente, comparando os resultados, é o padrão dessas questões.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c15",
+    "front": "Como diferenciar circuito com chave e configurações de estratégia geral de resolução?",
+    "back": "Circuito com chave e configurações: abrir ou fechar uma chave muda a associação e, portanto, corrente e potências. Já estratégia geral de resolução: desenhe, reduza, aplique Pouillet, detalhe tensões e potências e confira pelo balanço de energia.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c16",
+    "front": "O que é estratégia geral de resolução?",
+    "back": "Desenhe, reduza, aplique Pouillet, detalhe tensões e potências e confira pelo balanço de energia. Esse roteiro resolve qualquer circuito de malha única com gerador e receptor. Disciplina de método vale mais que pressa.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c17",
+    "front": "Qual conceito é descrito assim: desenhe, reduza, aplique Pouillet, detalhe tensões e potências e confira pelo balanço de energia.",
+    "back": "Estratégia geral de resolução. Esse roteiro resolve qualquer circuito de malha única com gerador e receptor.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  },
+  {
+    "id": "fis2-30-p3-gerador-receptor-resistores-avancado-c18",
+    "front": "Como diferenciar estratégia geral de resolução de redução prévia das resistências?",
+    "back": "Estratégia geral de resolução: desenhe, reduza, aplique Pouillet, detalhe tensões e potências e confira pelo balanço de energia. Já redução prévia das resistências: associações de resistores externos devem ser reduzidas a uma equivalente antes de aplicar Pouillet.",
+    "tags": [
+      "fisica",
+      "fis2-30-p3-gerador-receptor-resistores-avancado"
+    ]
+  }
+]

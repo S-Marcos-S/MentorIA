@@ -1,0 +1,65 @@
+{
+  "center": "Resolução de Circuitos Elétricos",
+  "branches": [
+    {
+      "title": "Leitura do esquema",
+      "points": [
+        "identifique fontes, resistores, chaves e instrumentos, e marque os nós com letras",
+        "Pontos ligados por fio ideal têm o mesmo potencial e recebem a mesma letra",
+        "Essa marcação revela séries e paralelos escondidos",
+        "Pegadinha: o desenho original do circuito sempre mostra a estrutura verdadeira",
+        "Correção: redesenhar marcando nós revela séries e paralelos escondidos"
+      ]
+    },
+    {
+      "title": "Redesenho do circuito",
+      "points": [
+        "reorganize o desenho colocando a fonte à esquerda e os ramos em ordem, sem cruzar fios desnecessariamente",
+        "Circuitos redesenhados costumam revelar a estrutura verdadeira",
+        "Muitos problemas difíceis são desenhos confusos de circuitos simples",
+        "Pegadinha: voltímetro ideal deve ser tratado como fio na redução",
+        "Correção: ele é circuito aberto; o amperímetro ideal é que é fio"
+      ]
+    },
+    {
+      "title": "Redução das associações",
+      "points": [
+        "substitua grupos em série e em paralelo por suas equivalentes, de dentro para fora, até sobrar um resistor único ou um laço simples",
+        "Anote cada etapa para poder desfazer depois",
+        "A redução é o coração da resolução",
+        "Pegadinha: responder sem unidades é aceitável se o número estiver certo",
+        "Correção: unidade faz parte da resposta física"
+      ]
+    },
+    {
+      "title": "Corrente principal e tensões",
+      "points": [
+        "com a equivalente e a fonte, calcule a corrente total e as tensões dos trechos principais",
+        "Depois desfaça as reduções, distribuindo correntes nos paralelos e tensões nas séries",
+        "Trabalhar de fora para dentro evita becos sem saída",
+        "Pegadinha: o desenho original do circuito sempre mostra a estrutura verdadeira",
+        "Correção: redesenhar marcando nós revela séries e paralelos escondidos"
+      ]
+    },
+    {
+      "title": "Grandezas pedidas e conferência",
+      "points": [
+        "volte ao enunciado e responda exatamente o que foi pedido, com unidades",
+        "Confira pelo balanço de potências ou por uma lei de Kirchhoff não usada",
+        "Resposta sem unidade está incompleta",
+        "Pegadinha: voltímetro ideal deve ser tratado como fio na redução",
+        "Correção: ele é circuito aberto; o amperímetro ideal é que é fio"
+      ]
+    },
+    {
+      "title": "Instrumentos no esquema",
+      "points": [
+        "amperímetros ideais são fios e voltímetros ideais são circuitos abertos para efeito de redução",
+        "Substituí-los assim simplifica o circuito sem perder as leituras, que são a corrente do ramo e a tensão entre os pontos",
+        "É um atalho clássico de prova",
+        "Pegadinha: responder sem unidades é aceitável se o número estiver certo",
+        "Correção: unidade faz parte da resposta física"
+      ]
+    }
+  ]
+}

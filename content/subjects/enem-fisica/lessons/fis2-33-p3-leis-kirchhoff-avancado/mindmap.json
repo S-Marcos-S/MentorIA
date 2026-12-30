@@ -1,0 +1,64 @@
+{
+  "center": "Leis de Kirchhoff",
+  "branches": [
+    {
+      "title": "Escolha das malhas independentes",
+      "points": [
+        "cada nova malha deve incluir pelo menos um ramo ainda não usado nas anteriores",
+        "Malhas redundantes geram equações repetidas e sistema sem solução única",
+        "Contar ramos e nós indica quantas malhas independentes existem",
+        "Pegadinha: qualquer conjunto de malhas serve para montar o sistema",
+        "Correção: as malhas precisam ser independentes entre si"
+      ]
+    },
+    {
+      "title": "Método das correntes de malha",
+      "points": [
+        "atribuir uma corrente circulante a cada malha e escrever as equações diretamente acelera a montagem",
+        "Correntes de ramo são somas algébricas das correntes de malha vizinhas",
+        "É a versão profissional do método de Kirchhoff",
+        "Pegadinha: conferir o resultado é perda de tempo em prova",
+        "Correção: a conferência rápida evita perder a questão inteira por um sinal"
+      ]
+    },
+    {
+      "title": "Erros de sinal mais comuns",
+      "points": [
+        "trocar o sinal da fonte ao percorrer do positivo para o negativo, esquecer o resistor compartilhado numa das malhas e misturar sentidos de corrente são os deslizes clássicos",
+        "Percorrer cada malha devagar, anotando cada tensão, evita quase todos",
+        "Pegadinha: Kirchhoff só vale para circuitos pequenos de laboratório",
+        "Correção: vale para qualquer rede; computadores aplicam as mesmas leis em escala"
+      ]
+    },
+    {
+      "title": "Fontes em oposição na rede",
+      "points": [
+        "fontes disputando ramos podem fazer correntes circularem entre elas mesmo sem carga útil",
+        "Identificar esses laços ajuda a interpretar resultados estranhos",
+        "Baterias em paralelo com tensões diferentes são o exemplo prático",
+        "Pegadinha: qualquer conjunto de malhas serve para montar o sistema",
+        "Correção: as malhas precisam ser independentes entre si"
+      ]
+    },
+    {
+      "title": "Conferência sistemática",
+      "points": [
+        "substituir as correntes na lei dos nós e numa malha não usada, e fechar o balanço de potências, valida a solução inteira",
+        "Três conferências rápidas valem mais que refazer a álgebra",
+        "Em prova, esse hábito salva pontos",
+        "Pegadinha: conferir o resultado é perda de tempo em prova",
+        "Correção: a conferência rápida evita perder a questão inteira por um sinal"
+      ]
+    },
+    {
+      "title": "Limites do método manual",
+      "points": [
+        "redes com dezenas de nós são resolvidas por computador com as mesmas leis de Kirchhoff em forma matricial",
+        "O método manual basta para os circuitos de prova e para entender o comportamento",
+        "A física é a mesma, muda a escala",
+        "Pegadinha: Kirchhoff só vale para circuitos pequenos de laboratório",
+        "Correção: vale para qualquer rede; computadores aplicam as mesmas leis em escala"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "2ª Lei de Ohm: Fusíveis e Disjuntores",
+  "branches": [
+    {
+      "title": "Sobrecarga e curto-circuito",
+      "points": [
+        "sobrecarga é corrente acima do previsto por tempo prolongado, como muitos aparelhos na mesma tomada",
+        "Curto-circuito é contato direto entre fase e neutro, com resistência quase nula e corrente enorme",
+        "Ambos aquecem os fios perigosamente, o segundo de forma instantânea",
+        "Pegadinha: se o disjuntor desarma sempre, basta trocar por um maior",
+        "Correção: isso elimina a proteção dos fios e cria risco de incêndio"
+      ]
+    },
+    {
+      "title": "Fusível",
+      "points": [
+        "elo de metal de baixo ponto de fusão ligado em série com o circuito",
+        "Se a corrente supera o valor nominal, o elo derrete por efeito Joule e abre o circuito",
+        "Depois de atuar, o fusível precisa ser substituído por outro de mesmo valor",
+        "Pegadinha: fusível protege contra choques elétricos em pessoas",
+        "Correção: ele protege a instalação contra sobrecorrente; pessoas são protegidas por aterramento e diferencial"
+      ]
+    },
+    {
+      "title": "Disjuntor termomagnético",
+      "points": [
+        "interruptor automático que desarma por aquecimento em sobrecargas e por efeito magnético em curtos-circuitos",
+        "Pode ser religado após corrigida a causa, sem troca de peça",
+        "É o padrão dos quadros de distribuição residenciais atuais",
+        "Pegadinha: curto-circuito é apenas uma sobrecarga um pouco maior",
+        "Correção: no curto a resistência é quase nula e a corrente é enorme e instantânea"
+      ]
+    },
+    {
+      "title": "Dimensionamento da proteção",
+      "points": [
+        "o fusível ou disjuntor deve suportar a corrente normal dos aparelhos, mas atuar antes de os fios superaquecerem",
+        "Trocar por um de valor maior para parar de desarmar elimina a proteção e cria risco de incêndio",
+        "A bitola do fio manda no valor da proteção",
+        "Pegadinha: se o disjuntor desarma sempre, basta trocar por um maior",
+        "Correção: isso elimina a proteção dos fios e cria risco de incêndio"
+      ]
+    },
+    {
+      "title": "Corrente nominal e efeito Joule",
+      "points": [
+        "o aquecimento dos fios cresce com o quadrado da corrente, por isso pequenas sobrecargas já importam",
+        "A corrente nominal indica o limite seguro contínuo de fios e proteções",
+        "Trabalhar perto do limite por horas degrada o isolamento",
+        "Pegadinha: fusível protege contra choques elétricos em pessoas",
+        "Correção: ele protege a instalação contra sobrecorrente; pessoas são protegidas por aterramento e diferencial"
+      ]
+    },
+    {
+      "title": "Aterramento e disjuntor diferencial",
+      "points": [
+        "o fio terra oferece caminho seguro para correntes de fuga, protegendo pessoas de choques em carcaças metálicas",
+        "O dispositivo diferencial residual detecta fugas pequenas e desliga em milissegundos",
+        "Proteção de pessoas e de fios são funções distintas e complementares",
+        "Pegadinha: curto-circuito é apenas uma sobrecarga um pouco maior",
+        "Correção: no curto a resistência é quase nula e a corrente é enorme e instantânea"
+      ]
+    }
+  ]
+}

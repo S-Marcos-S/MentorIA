@@ -1,0 +1,64 @@
+{
+  "center": "Associação de Resistores e Resistores no Dia-a-Dia",
+  "branches": [
+    {
+      "title": "Pontos equipotenciais",
+      "points": [
+        "nós ligados por fios ideais ou simetria do circuito têm o mesmo potencial",
+        "Fundi-los num único nó redesenha a rede e revela séries e paralelos escondidos",
+        "É a técnica central dos circuitos simétricos",
+        "Pegadinha: resistor entre pontos de mesmo potencial conduz a maior corrente",
+        "Correção: com tensão nula sobre ele, a corrente é zero"
+      ]
+    },
+    {
+      "title": "Simetria da rede",
+      "points": [
+        "se a rede é simétrica em relação aos terminais de entrada, correntes em ramos simétricos são iguais",
+        "Resistores entre pontos equipotenciais não conduzem corrente e podem ser removidos ou fundidos",
+        "A simetria corta o problema pela metade",
+        "Pegadinha: associação infinita tem resistência infinita",
+        "Correção: a equivalente converge para um valor finito, obtido por equação"
+      ]
+    },
+    {
+      "title": "Associação infinita",
+      "points": [
+        "uma escada de resistores que se repete indefinidamente tem resistência equivalente que satisfaz uma equação: retirar o primeiro estágio deixa a mesma estrutura",
+        "Nomear a equivalente de X e montar a equação resolve o infinito com álgebra simples",
+        "Pegadinha: a corrente se divide igualmente entre ramos em paralelo",
+        "Correção: divide-se na razão inversa das resistências"
+      ]
+    },
+    {
+      "title": "Resistor entre nós do mesmo potencial",
+      "points": [
+        "se os dois extremos de um resistor estão no mesmo potencial, a corrente nele é zero e ele não dissipa potência",
+        "Retirá-lo não muda o circuito",
+        "Pontes equilibradas exploram exatamente essa situação",
+        "Pegadinha: resistor entre pontos de mesmo potencial conduz a maior corrente",
+        "Correção: com tensão nula sobre ele, a corrente é zero"
+      ]
+    },
+    {
+      "title": "Divisão de corrente",
+      "points": [
+        "entre dois ramos em paralelo, a corrente se divide na razão inversa das resistências",
+        "O ramo de menor resistência fica com a maior fração da corrente total",
+        "A fórmula do divisor de corrente evita passar pela tensão intermediária",
+        "Pegadinha: associação infinita tem resistência infinita",
+        "Correção: a equivalente converge para um valor finito, obtido por equação"
+      ]
+    },
+    {
+      "title": "Conferência por limites",
+      "points": [
+        "testar casos extremos valida a equivalente: se um resistor tende a zero ou a infinito, o resultado deve fazer sentido físico",
+        "Equivalente fora do intervalo esperado denuncia erro de redução",
+        "É o controle de qualidade do resolvedor",
+        "Pegadinha: a corrente se divide igualmente entre ramos em paralelo",
+        "Correção: divide-se na razão inversa das resistências"
+      ]
+    }
+  ]
+}

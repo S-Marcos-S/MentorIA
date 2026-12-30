@@ -1,0 +1,65 @@
+{
+  "center": "Resolução de Circuitos Elétricos",
+  "branches": [
+    {
+      "title": "Chave aberta e fechada",
+      "points": [
+        "chave aberta interrompe o ramo, que sai do circuito; chave fechada é um fio ideal que pode curto-circuitar trechos",
+        "Cada posição define um circuito diferente",
+        "Resolver as duas configurações e comparar é o padrão da questão",
+        "Pegadinha: fechar uma chave sempre aumenta o brilho de todas as lâmpadas",
+        "Correção: depende da nova associação; alguma lâmpada pode apagar ou enfraquecer"
+      ]
+    },
+    {
+      "title": "Brilho comparativo de lâmpadas",
+      "points": [
+        "o brilho acompanha a potência dissipada na lâmpada, calculada em cada configuração",
+        "Fechar uma chave pode aumentar ou diminuir o brilho conforme a nova associação",
+        "Prever sem calcular é arriscado; a conta decide",
+        "Pegadinha: chave fechada em paralelo com resistor aumenta a resistência total",
+        "Correção: ela curto-circuita o resistor e reduz a equivalente"
+      ]
+    },
+    {
+      "title": "Resistor curto-circuitado por chave",
+      "points": [
+        "ao fechar a chave em paralelo com um resistor, a corrente prefere o fio ideal e o resistor sai da análise",
+        "A resistência total cai e a corrente principal sobe",
+        "É o efeito mais cobrado das chaves",
+        "Pegadinha: comparar configurações exige sempre os valores absolutos",
+        "Correção: razões entre grandezas costumam bastar e simplificam a conta"
+      ]
+    },
+    {
+      "title": "Configurações de aquecimento",
+      "points": [
+        "seletores de chuveiros e fornos ligam resistências em série ou paralelo para obter potências diferentes",
+        "Paralelo reduz a equivalente e aumenta a potência na tensão fixa",
+        "É associação de resistores como controle de aparelho",
+        "Pegadinha: fechar uma chave sempre aumenta o brilho de todas as lâmpadas",
+        "Correção: depende da nova associação; alguma lâmpada pode apagar ou enfraquecer"
+      ]
+    },
+    {
+      "title": "Comparação por razões",
+      "points": [
+        "muitas questões pedem a razão entre correntes ou potências de duas configurações, sem valores absolutos",
+        "Trabalhar com razões simplifica a álgebra e dispensa dados desnecessários",
+        "Identificar o que se cancela é a habilidade testada",
+        "Pegadinha: chave fechada em paralelo com resistor aumenta a resistência total",
+        "Correção: ela curto-circuita o resistor e reduz a equivalente"
+      ]
+    },
+    {
+      "title": "Segurança ao chavear",
+      "points": [
+        "abrir circuitos com corrente alta pode gerar faíscas, e fechar chaves sobre curtos pode danificar contatos",
+        "Disjuntores são chaves projetadas para interromper correntes de falha com segurança",
+        "O circuito ideal da prova esconde esses cuidados reais",
+        "Pegadinha: comparar configurações exige sempre os valores absolutos",
+        "Correção: razões entre grandezas costumam bastar e simplificam a conta"
+      ]
+    }
+  ]
+}

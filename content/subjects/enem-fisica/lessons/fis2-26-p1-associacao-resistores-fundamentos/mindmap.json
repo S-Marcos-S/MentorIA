@@ -1,0 +1,65 @@
+{
+  "center": "Associação de Resistores e Resistores no Dia-a-Dia",
+  "branches": [
+    {
+      "title": "Associação em série",
+      "points": [
+        "resistores ligados um após o outro, num único caminho para a corrente",
+        "A corrente é a mesma em todos e a tensão total se divide entre eles",
+        "Se um elemento abre, todo o circuito para",
+        "Pegadinha: associar resistores em paralelo aumenta a resistência total",
+        "Correção: a equivalente em paralelo é menor que a menor resistência"
+      ]
+    },
+    {
+      "title": "Resistência equivalente em série",
+      "points": [
+        "é a soma das resistências individuais: Req igual a R um mais R dois e assim por diante",
+        "Associar em série sempre aumenta a resistência total",
+        "Para a mesma tensão, a corrente total diminui",
+        "Pegadinha: em série, a tensão é a mesma em todos os resistores",
+        "Correção: em série a corrente é a mesma; a tensão se divide"
+      ]
+    },
+    {
+      "title": "Associação em paralelo",
+      "points": [
+        "resistores ligados entre os mesmos dois pontos, oferecendo caminhos alternativos à corrente",
+        "A tensão é a mesma em todos e a corrente total se divide entre os ramos",
+        "É a ligação das instalações residenciais",
+        "Pegadinha: no paralelo, o ramo de maior resistência recebe maior corrente",
+        "Correção: recebe a menor corrente, na proporção inversa"
+      ]
+    },
+    {
+      "title": "Resistência equivalente em paralelo",
+      "points": [
+        "o inverso da equivalente é a soma dos inversos das resistências",
+        "Para dois resistores, vale o produto dividido pela soma",
+        "A equivalente é sempre menor que a menor resistência do conjunto",
+        "Pegadinha: associar resistores em paralelo aumenta a resistência total",
+        "Correção: a equivalente em paralelo é menor que a menor resistência"
+      ]
+    },
+    {
+      "title": "Corrente em cada ramo",
+      "points": [
+        "no paralelo, o ramo de menor resistência recebe a maior corrente, na proporção inversa das resistências",
+        "A corrente total é a soma das correntes dos ramos",
+        "Desligar um ramo não afeta os demais",
+        "Pegadinha: em série, a tensão é a mesma em todos os resistores",
+        "Correção: em série a corrente é a mesma; a tensão se divide"
+      ]
+    },
+    {
+      "title": "Reconhecendo a associação",
+      "points": [
+        "dois resistores estão em série se a mesma corrente é obrigada a passar pelos dois, sem desvio entre eles",
+        "Estão em paralelo se seus terminais ligam os mesmos dois nós",
+        "Redesenhar o circuito marcando os nós revela a estrutura",
+        "Pegadinha: no paralelo, o ramo de maior resistência recebe maior corrente",
+        "Correção: recebe a menor corrente, na proporção inversa"
+      ]
+    }
+  ]
+}

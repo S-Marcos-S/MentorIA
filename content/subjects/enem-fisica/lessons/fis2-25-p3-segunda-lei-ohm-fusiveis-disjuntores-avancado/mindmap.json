@@ -1,0 +1,65 @@
+{
+  "center": "2ª Lei de Ohm: Fusíveis e Disjuntores",
+  "branches": [
+    {
+      "title": "Bitola e corrente admissível",
+      "points": [
+        "cada seção de fio de cobre suporta uma corrente máxima contínua sem superaquecer o isolamento",
+        "Chuveiros e ar-condicionados exigem bitolas maiores que lâmpadas e tomadas comuns",
+        "A tabela de bitolas traduz a segunda lei de Ohm em norma prática",
+        "Pegadinha: fio fino numa extensão longa só reduz um pouco o desempenho, sem risco",
+        "Correção: ele aquece por efeito Joule e pode derreter o isolamento"
+      ]
+    },
+    {
+      "title": "Queda de tensão no percurso",
+      "points": [
+        "a resistência dos fios de ida e volta consome parte da tensão, proporcional à corrente e ao comprimento",
+        "Em percursos longos, aumentar a bitola compensa a distância",
+        "Aparelho recebendo tensão baixa funciona mal e pode danificar motores",
+        "Pegadinha: a queda de tensão nos fios não depende da corrente",
+        "Correção: ela é resistência dos fios vezes corrente: cresce com o uso"
+      ]
+    },
+    {
+      "title": "Aquecimento do cabo embutido",
+      "points": [
+        "fios dentro de conduítes e paredes dissipam calor pior que fios ao ar livre",
+        "A corrente admissível cai nessas condições e vários circuitos no mesmo conduíte se aquecem mutuamente",
+        "O dimensionamento considera o ambiente de instalação",
+        "Pegadinha: tomada escurecida é apenas sujeira acumulada",
+        "Correção: pode ser aquecimento por mau contato, sinal de risco elétrico"
+      ]
+    },
+    {
+      "title": "Extensões e benjamins",
+      "points": [
+        "ligar muitos aparelhos potentes numa única tomada concentra corrente num trecho dimensionado para pouco",
+        "Extensões finas e enroladas aquecem ainda mais, pois o calor não escapa",
+        "É a causa clássica de incêndios domésticos evitáveis",
+        "Pegadinha: fio fino numa extensão longa só reduz um pouco o desempenho, sem risco",
+        "Correção: ele aquece por efeito Joule e pode derreter o isolamento"
+      ]
+    },
+    {
+      "title": "Resistência de contato",
+      "points": [
+        "conexões frouxas ou oxidadas criam resistência concentrada num ponto, que aquece intensamente com a corrente",
+        "Tomadas escurecidas e cheiro de queimado são sinais de mau contato",
+        "Apertar e limpar conexões é manutenção de segurança",
+        "Pegadinha: a queda de tensão nos fios não depende da corrente",
+        "Correção: ela é resistência dos fios vezes corrente: cresce com o uso"
+      ]
+    },
+    {
+      "title": "Projeto completo de um circuito",
+      "points": [
+        "dimensionar envolve somar potências, calcular a corrente, escolher bitola pela corrente e pela queda de tensão, e selecionar a proteção compatível",
+        "Cada etapa usa uma relação desta unidade",
+        "É a eletrodinâmica trabalhando como engenharia",
+        "Pegadinha: tomada escurecida é apenas sujeira acumulada",
+        "Correção: pode ser aquecimento por mau contato, sinal de risco elétrico"
+      ]
+    }
+  ]
+}

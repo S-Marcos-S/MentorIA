@@ -1,0 +1,65 @@
+{
+  "center": "Ponte de Wheatstone",
+  "branches": [
+    {
+      "title": "Estrutura da ponte",
+      "points": [
+        "quatro resistores formam um losango alimentado por uma fonte entre dois vértices opostos",
+        "Entre os outros dois vértices liga-se um galvanômetro",
+        "Um dos resistores é o desconhecido que se quer medir",
+        "Pegadinha: na ponte equilibrada, o galvanômetro conduz a maior corrente",
+        "Correção: no equilíbrio a corrente no galvanômetro é zero"
+      ]
+    },
+    {
+      "title": "Condição de equilíbrio",
+      "points": [
+        "a ponte está equilibrada quando o galvanômetro indica zero, ou seja, os pontos onde ele se liga têm o mesmo potencial",
+        "Nesse caso, vale a igualdade entre os produtos das resistências opostas",
+        "É a relação que permite calcular a desconhecida",
+        "Pegadinha: a ponte mede a resistência desconhecida lendo um valor no galvanômetro",
+        "Correção: ela compara com resistências conhecidas até o zero"
+      ]
+    },
+    {
+      "title": "Medida por comparação",
+      "points": [
+        "ajustando uma resistência conhecida até zerar o galvanômetro, obtém-se a desconhecida pela proporção entre os braços",
+        "O método é muito preciso porque depende de detectar zero, não de ler um valor",
+        "Sensores de balanças e termômetros usam pontes",
+        "Pegadinha: os produtos iguais são entre resistências vizinhas do losango",
+        "Correção: são entre resistências opostas, ou razões correspondentes"
+      ]
+    },
+    {
+      "title": "Divisores de tensão na ponte",
+      "points": [
+        "cada lado da ponte é um divisor de tensão alimentado pela mesma fonte",
+        "O equilíbrio ocorre quando os dois divisores entregam a mesma tensão ao galvanômetro",
+        "Essa leitura explica a condição de produtos iguais",
+        "Pegadinha: na ponte equilibrada, o galvanômetro conduz a maior corrente",
+        "Correção: no equilíbrio a corrente no galvanômetro é zero"
+      ]
+    },
+    {
+      "title": "Ponte de fio",
+      "points": [
+        "variante em que dois braços são trechos de um fio uniforme separados por um contato deslizante",
+        "As resistências são proporcionais aos comprimentos dos trechos",
+        "Equilibrar a ponte vira medir comprimentos com uma régua",
+        "Pegadinha: a ponte mede a resistência desconhecida lendo um valor no galvanômetro",
+        "Correção: ela compara com resistências conhecidas até o zero"
+      ]
+    },
+    {
+      "title": "Aplicações modernas",
+      "points": [
+        "extensômetros que medem deformação, balanças eletrônicas e sensores de temperatura usam pontes de Wheatstone",
+        "Pequenas variações de resistência desequilibram a ponte e geram sinal mensurável",
+        "É a eletrônica de precisão nascida de um circuito do século dezenove",
+        "Pegadinha: os produtos iguais são entre resistências vizinhas do losango",
+        "Correção: são entre resistências opostas, ou razões correspondentes"
+      ]
+    }
+  ]
+}

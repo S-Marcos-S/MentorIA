@@ -1,0 +1,65 @@
+{
+  "center": "Leis de Kirchhoff",
+  "branches": [
+    {
+      "title": "Nó, ramo e malha",
+      "points": [
+        "nó é o ponto onde três ou mais condutores se encontram; ramo é o trecho entre dois nós; malha é qualquer caminho fechado do circuito",
+        "Nomear esses elementos organiza a análise",
+        "Circuitos complexos são redes de nós e malhas",
+        "Pegadinha: carga elétrica pode se acumular num nó do circuito",
+        "Correção: em regime permanente, o que entra no nó sai do nó"
+      ]
+    },
+    {
+      "title": "Lei dos nós",
+      "points": [
+        "a soma das correntes que chegam a um nó é igual à soma das que saem, pois carga não se acumula no nó",
+        "É a conservação da carga elétrica",
+        "Com sinais, a soma algébrica das correntes do nó é zero",
+        "Pegadinha: a lei das malhas é conservação da carga",
+        "Correção: é conservação da energia por unidade de carga"
+      ]
+    },
+    {
+      "title": "Lei das malhas",
+      "points": [
+        "percorrendo uma malha fechada, a soma algébrica das tensões é zero: elevações igualam quedas",
+        "É a conservação da energia por unidade de carga",
+        "O sinal de cada tensão depende do sentido do percurso",
+        "Pegadinha: corrente calculada negativa significa erro de conta",
+        "Correção: indica apenas sentido contrário ao adotado"
+      ]
+    },
+    {
+      "title": "Convenções de sinal",
+      "points": [
+        "adota-se um sentido de percurso e somam-se tensões positivas ao passar do menor para o maior potencial em fontes, e quedas negativas em resistores no sentido da corrente",
+        "Consistência de sinais é metade da resolução",
+        "Corrente negativa indica sentido real contrário",
+        "Pegadinha: carga elétrica pode se acumular num nó do circuito",
+        "Correção: em regime permanente, o que entra no nó sai do nó"
+      ]
+    },
+    {
+      "title": "Correntes de ramo como incógnitas",
+      "points": [
+        "cada ramo tem sua corrente desconhecida, e as leis fornecem equações em número suficiente",
+        "Lei dos nós reduz as incógnitas e lei das malhas completa o sistema",
+        "Resolver o sistema linear entrega todas as correntes",
+        "Pegadinha: a lei das malhas é conservação da carga",
+        "Correção: é conservação da energia por unidade de carga"
+      ]
+    },
+    {
+      "title": "Quando usar Kirchhoff",
+      "points": [
+        "circuitos com mais de uma fonte, pontes desequilibradas e redes com vários ramos pedem Kirchhoff",
+        "Circuitos redutíveis por série e paralelo dispensam o método completo",
+        "Escolher a ferramenta certa economiza tempo de prova",
+        "Pegadinha: corrente calculada negativa significa erro de conta",
+        "Correção: indica apenas sentido contrário ao adotado"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Associação de Resistores e Resistores no Dia-a-Dia",
+  "branches": [
+    {
+      "title": "Associação mista",
+      "points": [
+        "combina trechos em série e em paralelo no mesmo circuito",
+        "A resolução reduz primeiro os grupos mais internos, substituindo cada grupo por sua equivalente",
+        "Repetindo o processo, sobra um único resistor entre os terminais",
+        "Pegadinha: ligar mais aparelhos em casa aumenta a resistência equivalente total",
+        "Correção: em paralelo, mais ramos reduzem a equivalente e aumentam a corrente total"
+      ]
+    },
+    {
+      "title": "Estratégia de redução",
+      "points": [
+        "identifique nós, marque pontos de mesmo potencial e redesenhe o circuito de forma limpa",
+        "Resolva paralelos e séries evidentes, um de cada vez, sem tentar tudo de uma vez",
+        "Ao final, volte desfazendo as reduções para achar correntes e tensões pedidas",
+        "Pegadinha: numa associação mista, deve-se somar todas as resistências de uma vez",
+        "Correção: é preciso reduzir grupo a grupo, respeitando série e paralelo"
+      ]
+    },
+    {
+      "title": "Resistores no chuveiro",
+      "points": [
+        "o seletor de temperatura liga trechos da resistência em configurações diferentes, alterando a equivalente e a potência",
+        "Posições com resistências em paralelo reduzem a equivalente e aquecem mais",
+        "É associação de resistores trabalhando no banho",
+        "Pegadinha: a potência total é a média das potências dos resistores",
+        "Correção: é a soma das potências dissipadas em cada um"
+      ]
+    },
+    {
+      "title": "Instalação residencial em paralelo",
+      "points": [
+        "tomadas e lâmpadas de uma casa estão em paralelo, cada uma recebendo a tensão da rede",
+        "Ligar mais aparelhos reduz a resistência equivalente total e aumenta a corrente no disjuntor",
+        "É por isso que muitos aparelhos simultâneos derrubam a proteção",
+        "Pegadinha: ligar mais aparelhos em casa aumenta a resistência equivalente total",
+        "Correção: em paralelo, mais ramos reduzem a equivalente e aumentam a corrente total"
+      ]
+    },
+    {
+      "title": "Curto que simplifica",
+      "points": [
+        "um fio ideal ligando os extremos de um resistor o retira do circuito, pois anula sua tensão",
+        "Pontos ligados por fio ideal têm o mesmo potencial e podem ser fundidos no redesenho",
+        "Muitos circuitos assustadores desabam com essa observação",
+        "Pegadinha: numa associação mista, deve-se somar todas as resistências de uma vez",
+        "Correção: é preciso reduzir grupo a grupo, respeitando série e paralelo"
+      ]
+    },
+    {
+      "title": "Potência na associação",
+      "points": [
+        "a potência total dissipada é a soma das potências de cada resistor, sempre",
+        "Em série, dissipa mais o de maior resistência; em paralelo, o de menor",
+        "Conferir a soma das potências valida a resolução inteira",
+        "Pegadinha: a potência total é a média das potências dos resistores",
+        "Correção: é a soma das potências dissipadas em cada um"
+      ]
+    }
+  ]
+}

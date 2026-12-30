@@ -1,0 +1,65 @@
+{
+  "center": "Ponte de Wheatstone",
+  "branches": [
+    {
+      "title": "Reconhecendo a ponte em esquemas",
+      "points": [
+        "a ponte pode aparecer desenhada como dois divisores em paralelo com um ramo ligando os pontos médios",
+        "Identificar os quatro braços e o ramo central é o primeiro passo",
+        "Redesenhar em losango ajuda a enxergar os opostos",
+        "Pegadinha: a condição de produtos iguais vale para qualquer ponte",
+        "Correção: só vale no equilíbrio, com galvanômetro zerado"
+      ]
+    },
+    {
+      "title": "Equivalente da ponte equilibrada",
+      "points": [
+        "sem corrente no ramo central, a equivalente é o paralelo das somas dos dois lados",
+        "Cada lado é uma série de dois resistores",
+        "O cálculo fica simples justamente no equilíbrio",
+        "Pegadinha: a equivalente da ponte é sempre a soma dos quatro resistores",
+        "Correção: no equilíbrio é o paralelo das somas dos lados"
+      ]
+    },
+    {
+      "title": "Equivalente fora do equilíbrio",
+      "points": [
+        "sem equilíbrio, a rede não se reduz por séries e paralelos simples e exige métodos gerais, como Kirchhoff ou transformações estrela-triângulo",
+        "Questões de ensino médio evitam esse caso ou pedem apenas o sentido da corrente no ramo central",
+        "Saber o limite do método importa",
+        "Pegadinha: o sentido da corrente no ramo central é impossível de prever",
+        "Correção: comparar potenciais dos pontos médios revela o sentido"
+      ]
+    },
+    {
+      "title": "Sentido da corrente no ramo central",
+      "points": [
+        "comparando os potenciais dos pontos médios dos dois divisores, descobre-se para onde a corrente flui no galvanômetro",
+        "O lado com maior tensão no ponto médio empurra corrente para o outro",
+        "É análise de divisor, sem conta pesada",
+        "Pegadinha: a condição de produtos iguais vale para qualquer ponte",
+        "Correção: só vale no equilíbrio, com galvanômetro zerado"
+      ]
+    },
+    {
+      "title": "Ponte com resistores iguais",
+      "points": [
+        "quatro resistores iguais equilibram a ponte automaticamente e a equivalente é igual ao valor de cada um",
+        "Simetrias desse tipo aparecem como atalho em questões de equivalente",
+        "Conferir a simetria economiza tempo",
+        "Pegadinha: a equivalente da ponte é sempre a soma dos quatro resistores",
+        "Correção: no equilíbrio é o paralelo das somas dos lados"
+      ]
+    },
+    {
+      "title": "Erros frequentes",
+      "points": [
+        "trocar quais resistores são opostos, aplicar a condição fora do equilíbrio e esquecer que o galvanômetro ideal tem resistência própria são os deslizes clássicos",
+        "Marcar os vértices e nomear os braços evita a confusão",
+        "Método antes de conta, sempre",
+        "Pegadinha: o sentido da corrente no ramo central é impossível de prever",
+        "Correção: comparar potenciais dos pontos médios revela o sentido"
+      ]
+    }
+  ]
+}

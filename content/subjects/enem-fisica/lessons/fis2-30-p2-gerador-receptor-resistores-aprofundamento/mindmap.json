@@ -1,0 +1,65 @@
+{
+  "center": "Gerador, Receptor e Resistores",
+  "branches": [
+    {
+      "title": "Carregamento de bateria",
+      "points": [
+        "o carregador, gerador de FEM maior, força corrente contrária na bateria, que atua como receptor",
+        "A corrente de carga é a diferença das FEM dividida pelas resistências do laço",
+        "Resistência limitadora protege contra corrente excessiva",
+        "Pegadinha: resistor de controle de velocidade não desperdiça energia",
+        "Correção: ele dissipa em calor a energia que não chega ao motor"
+      ]
+    },
+    {
+      "title": "Resistor de partida e controle",
+      "points": [
+        "um resistor em série com o motor limita a corrente de partida e pode controlar a velocidade, ao custo de dissipar energia em calor",
+        "Conforme o motor acelera e a FCEM cresce, a corrente cai",
+        "Eletrônica de potência faz esse controle sem desperdício",
+        "Pegadinha: carregar bateria mais rápido é sempre melhor para ela",
+        "Correção: corrente excessiva aquece e reduz a vida útil"
+      ]
+    },
+    {
+      "title": "Análise de potências do laço",
+      "points": [
+        "cada elemento tem sua parcela: gerador produz épsilon i, receptor converte épsilon linha i e resistências dissipam R i ao quadrado",
+        "Somar as parcelas e comparar com a produção confere o resultado",
+        "Questões pedem frequentemente uma dessas parcelas",
+        "Pegadinha: um receptor nunca devolve energia ao circuito",
+        "Correção: se a FCEM superar a FEM, a corrente inverte e ele gera"
+      ]
+    },
+    {
+      "title": "Rendimento global",
+      "points": [
+        "é a potência útil final dividida pela potência total gerada, incluindo perdas em fios e resistores de controle",
+        "Cada etapa de conversão cobra seu pedágio energético",
+        "Sistemas bem projetados minimizam etapas e perdas",
+        "Pegadinha: resistor de controle de velocidade não desperdiça energia",
+        "Correção: ele dissipa em calor a energia que não chega ao motor"
+      ]
+    },
+    {
+      "title": "Corrente de carga segura",
+      "points": [
+        "baterias têm corrente de carga recomendada, geralmente fração da capacidade por hora",
+        "Exceder essa corrente aquece, reduz a vida útil e pode danificar células",
+        "O resistor limitador ou o circuito eletrônico garante o valor seguro",
+        "Pegadinha: carregar bateria mais rápido é sempre melhor para ela",
+        "Correção: corrente excessiva aquece e reduz a vida útil"
+      ]
+    },
+    {
+      "title": "Quando o receptor vira gerador",
+      "points": [
+        "se a FCEM superar a FEM, por exemplo num motor girado por uma carga descendente, a corrente inverte e o receptor devolve energia",
+        "Elevadores e guindastes recuperam energia na descida",
+        "O sinal da corrente conta essa história",
+        "Pegadinha: um receptor nunca devolve energia ao circuito",
+        "Correção: se a FCEM superar a FEM, a corrente inverte e ele gera"
+      ]
+    }
+  ]
+}

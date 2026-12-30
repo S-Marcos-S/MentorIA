@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: gerador e receptor no mesmo circuito disputam a tensão: a FEM empurra e a FCEM se opõe. O conceito descrito é:",
+    "options": [
+      "Laço com gerador e receptor",
+      "Lei de Pouillet generalizada",
+      "Sentido da corrente",
+      "Tensões em cada elemento",
+      "Balanço de potências"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a laço com gerador e receptor: gerador e receptor no mesmo circuito disputam a tensão: a FEM empurra e a FCEM se opõe. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: lei de pouillet generalizada refere-se a a corrente é a soma algébrica das FEM e FCEM, com sinal conforme o sentido, dividida pela soma de todas as resistências do laço.; sentido da corrente refere-se a o sinal do numerador indica o sentido real: positivo no sentido adotado, negativo no contrário. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Um estudante afirmou que num laço com gerador e receptor, somam-se FEM e FCEM. A correção adequada dessa afirmação é:",
+    "options": [
+      "O tema não tem relação com laço com gerador e receptor.",
+      "A FCEM se opõe e entra subtraindo no numerador.",
+      "Num laço com gerador e receptor, somam-se FEM e FCEM.",
+      "É correto afirmar que as resistências internas não entram no cálculo da corrente.",
+      "É correto afirmar que se a corrente calculada der negativa, a conta está errada."
+    ],
+    "answerIndex": 1,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: a FCEM se opõe e entra subtraindo no numerador. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Um gerador de 20 V alimenta um receptor de FCEM 14 V num laço de resistência total 3 ohms. A corrente é:",
+    "options": [
+      "0,5 A",
+      "34 A",
+      "2 A",
+      "11,3 A",
+      "6 A"
+    ],
+    "answerIndex": 2,
+    "explanation": "Vinte menos quatorze, sobre três, dá dois ampères. Os demais valores resultam de trocar a operação, ignorar a conversão de unidades ou aplicar a relação do conceito vizinho, e por isso devem ser descartados.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: a corrente é a soma algébrica das FEM e FCEM, com sinal conforme o sentido, dividida pela soma de todas as resistências do laço. O conceito descrito é:",
+    "options": [
+      "Sentido da corrente",
+      "Tensões em cada elemento",
+      "Balanço de potências",
+      "Lei de Pouillet generalizada",
+      "Laço com gerador e receptor"
+    ],
+    "answerIndex": 3,
+    "explanation": "A descrição corresponde a lei de pouillet generalizada: a corrente é a soma algébrica das FEM e FCEM, com sinal conforme o sentido, dividida pela soma de todas as resistências do laço. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: laço com gerador e receptor refere-se a gerador e receptor no mesmo circuito disputam a tensão: a FEM empurra e a FCEM se opõe.; sentido da corrente refere-se a o sinal do numerador indica o sentido real: positivo no sentido adotado, negativo no contrário. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Um estudante afirmou que as resistências internas não entram no cálculo da corrente. A correção adequada dessa afirmação é:",
+    "options": [
+      "As resistências internas não entram no cálculo da corrente.",
+      "É correto afirmar que num laço com gerador e receptor, somam-se FEM e FCEM.",
+      "É correto afirmar que se a corrente calculada der negativa, a conta está errada.",
+      "O tema não tem relação com lei de pouillet generalizada.",
+      "Todas as resistências do laço entram no denominador."
+    ],
+    "answerIndex": 4,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: todas as resistências do laço entram no denominador. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Se a FCEM de um receptor igualar a FEM do gerador no mesmo laço, a corrente será:",
+    "options": [
+      "zero",
+      "máxima",
+      "infinita",
+      "igual à de curto-circuito",
+      "alternada"
+    ],
+    "answerIndex": 0,
+    "explanation": "Numerador nulo em Pouillet generalizado. Os demais valores resultam de trocar a operação, ignorar a conversão de unidades ou aplicar a relação do conceito vizinho, e por isso devem ser descartados.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: o sinal do numerador indica o sentido real: positivo no sentido adotado, negativo no contrário. O conceito descrito é:",
+    "options": [
+      "Balanço de potências",
+      "Sentido da corrente",
+      "Laço com gerador e receptor",
+      "Lei de Pouillet generalizada",
+      "Tensões em cada elemento"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a sentido da corrente: o sinal do numerador indica o sentido real: positivo no sentido adotado, negativo no contrário. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: laço com gerador e receptor refere-se a gerador e receptor no mesmo circuito disputam a tensão: a FEM empurra e a FCEM se opõe.; lei de pouillet generalizada refere-se a a corrente é a soma algébrica das FEM e FCEM, com sinal conforme o sentido, dividida pela soma de todas as resistências do laço. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Um estudante afirmou que se a corrente calculada der negativa, a conta está errada. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que as resistências internas não entram no cálculo da corrente.",
+      "O tema não tem relação com sentido da corrente.",
+      "O sinal apenas indica sentido contrário ao adotado.",
+      "Se a corrente calculada der negativa, a conta está errada.",
+      "É correto afirmar que num laço com gerador e receptor, somam-se FEM e FCEM."
+    ],
+    "answerIndex": 2,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: o sinal apenas indica sentido contrário ao adotado. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Num laço único, a soma das quedas de tensão é igual:",
+    "options": [
+      "à corrente total",
+      "à resistência total",
+      "à potência dissipada",
+      "à soma das elevações de tensão",
+      "a zero sempre em cada elemento"
+    ],
+    "answerIndex": 3,
+    "explanation": "É a conservação de energia por carga no laço. Os demais valores resultam de trocar a operação, ignorar a conversão de unidades ou aplicar a relação do conceito vizinho, e por isso devem ser descartados.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: calculada a corrente, cada elemento tem sua tensão: gerador entrega épsilon menos r i, receptor recebe épsilon linha mais r linha i, resistor fica com R i. O conceito descrito é:",
+    "options": [
+      "Laço com gerador e receptor",
+      "Lei de Pouillet generalizada",
+      "Sentido da corrente",
+      "Balanço de potências",
+      "Tensões em cada elemento"
+    ],
+    "answerIndex": 4,
+    "explanation": "A descrição corresponde a tensões em cada elemento: calculada a corrente, cada elemento tem sua tensão: gerador entrega épsilon menos r i, receptor recebe épsilon linha mais r linha i, resistor fica com R i. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: laço com gerador e receptor refere-se a gerador e receptor no mesmo circuito disputam a tensão: a FEM empurra e a FCEM se opõe.; lei de pouillet generalizada refere-se a a corrente é a soma algébrica das FEM e FCEM, com sinal conforme o sentido, dividida pela soma de todas as resistências do laço. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: a potência gerada se reparte entre potência útil do receptor e calor em todas as resistências. O conceito descrito é:",
+    "options": [
+      "Balanço de potências",
+      "Laço com gerador e receptor",
+      "Lei de Pouillet generalizada",
+      "Sentido da corrente",
+      "Tensões em cada elemento"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a balanço de potências: a potência gerada se reparte entre potência útil do receptor e calor em todas as resistências. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: laço com gerador e receptor refere-se a gerador e receptor no mesmo circuito disputam a tensão: a FEM empurra e a FCEM se opõe.; lei de pouillet generalizada refere-se a a corrente é a soma algébrica das FEM e FCEM, com sinal conforme o sentido, dividida pela soma de todas as resistências do laço. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Gerador, Receptor e Resistores",
+    "question": "Considere a descrição a seguir: furadeira ligada na tomada, carregador de bateria e motor com resistor de partida são laços com gerador, receptor e resistores. O conceito descrito é:",
+    "options": [
+      "Tensões em cada elemento",
+      "Exemplos do cotidiano",
+      "Laço com gerador e receptor",
+      "Lei de Pouillet generalizada",
+      "Sentido da corrente"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a exemplos do cotidiano: furadeira ligada na tomada, carregador de bateria e motor com resistor de partida são laços com gerador, receptor e resistores. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: laço com gerador e receptor refere-se a gerador e receptor no mesmo circuito disputam a tensão: a FEM empurra e a FCEM se opõe.; lei de pouillet generalizada refere-se a a corrente é a soma algébrica das FEM e FCEM, com sinal conforme o sentido, dividida pela soma de todas as resistências do laço. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  }
+]

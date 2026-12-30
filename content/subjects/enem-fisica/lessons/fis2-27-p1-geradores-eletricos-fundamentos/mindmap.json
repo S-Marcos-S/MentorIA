@@ -1,0 +1,65 @@
+{
+  "center": "Geradores Elétricos",
+  "branches": [
+    {
+      "title": "Gerador elétrico",
+      "points": [
+        "dispositivo que converte outra forma de energia em energia elétrica, mantendo a corrente no circuito",
+        "Pilhas convertem energia química, usinas convertem energia mecânica, painéis convertem luz",
+        "O gerador não cria cargas, apenas as empurra pelo circuito",
+        "Pegadinha: força eletromotriz é uma força medida em newtons",
+        "Correção: é energia por carga, medida em volts"
+      ]
+    },
+    {
+      "title": "Força eletromotriz",
+      "points": [
+        "é a energia que o gerador fornece a cada unidade de carga que o atravessa, medida em volts",
+        "Apesar do nome, não é força, é energia por carga",
+        "Representa a tensão máxima teórica do gerador, sem perdas internas",
+        "Pegadinha: a tensão nos terminais de um gerador é sempre igual à sua força eletromotriz",
+        "Correção: só com corrente zero; sob carga, U é menor que épsilon"
+      ]
+    },
+    {
+      "title": "Resistência interna",
+      "points": [
+        "todo gerador real tem resistência interna, onde parte da energia se dissipa em calor dentro dele",
+        "Pilha velha tem resistência interna alta e entrega pouca tensão sob carga",
+        "É o motivo de aparelhos falharem com pilhas fracas",
+        "Pegadinha: pilha fraca falha porque sua força eletromotriz zerou",
+        "Correção: principalmente porque a resistência interna aumentou"
+      ]
+    },
+    {
+      "title": "Equação do gerador",
+      "points": [
+        "a tensão nos terminais é a força eletromotriz menos a queda interna: U igual a épsilon menos r vezes i",
+        "Com corrente zero, a tensão medida é a própria força eletromotriz",
+        "Quanto maior a corrente pedida, menor a tensão entregue",
+        "Pegadinha: força eletromotriz é uma força medida em newtons",
+        "Correção: é energia por carga, medida em volts"
+      ]
+    },
+    {
+      "title": "Gerador ideal e real",
+      "points": [
+        "o gerador ideal teria resistência interna zero e manteria a tensão constante para qualquer corrente",
+        "Geradores reais se aproximam disso quando r é muito menor que a resistência do circuito",
+        "Fontes de laboratório reguladas imitam bem o ideal",
+        "Pegadinha: a tensão nos terminais de um gerador é sempre igual à sua força eletromotriz",
+        "Correção: só com corrente zero; sob carga, U é menor que épsilon"
+      ]
+    },
+    {
+      "title": "Curto-circuito do gerador",
+      "points": [
+        "ligar os terminais com fio de resistência desprezível produz a corrente máxima, épsilon sobre r",
+        "Toda a energia vira calor dentro do gerador, com risco de dano e até explosão em baterias",
+        "Nunca se deve curto-circuitar uma fonte",
+        "Pegadinha: pilha fraca falha porque sua força eletromotriz zerou",
+        "Correção: principalmente porque a resistência interna aumentou"
+      ]
+    }
+  ]
+}

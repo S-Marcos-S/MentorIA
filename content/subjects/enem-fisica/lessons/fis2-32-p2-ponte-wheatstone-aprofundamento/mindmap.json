@@ -1,0 +1,65 @@
+{
+  "center": "Ponte de Wheatstone",
+  "branches": [
+    {
+      "title": "Ponte desequilibrada",
+      "points": [
+        "quando os produtos opostos diferem, surge tensão entre os pontos do galvanômetro e corrente atravessa o ramo central",
+        "O sinal cresce com o desequilíbrio e muda de sinal conforme o lado que pesa mais",
+        "É um detector de diferenças muito sensível",
+        "Pegadinha: a ponte só serve exatamente no equilíbrio",
+        "Correção: desequilibrada, ela funciona como sensor de pequenas variações"
+      ]
+    },
+    {
+      "title": "Sensibilidade da ponte",
+      "points": [
+        "depende da tensão de alimentação e dos valores dos braços: braços semelhantes aos do sensor maximizam a resposta",
+        "Galvanômetros sensíveis detectam desequilíbrios minúsculos",
+        "Projetar a ponte é casar braços e sensor",
+        "Pegadinha: o sinal de saída da ponte é grande e dispensa amplificação",
+        "Correção: é de milivolts e exige amplificador de instrumentação"
+      ]
+    },
+    {
+      "title": "Extensômetro",
+      "points": [
+        "resistor colado a uma estrutura que muda de resistência ao ser deformado",
+        "Ligado numa ponte, transforma deformação mecânica em sinal elétrico",
+        "Balanças, células de carga e testes de materiais usam esse princípio",
+        "Pegadinha: retirar o galvanômetro sempre altera a ponte",
+        "Correção: no equilíbrio, sem corrente nele, retirá-lo não muda o circuito"
+      ]
+    },
+    {
+      "title": "Compensação de temperatura",
+      "points": [
+        "variações de temperatura afetam todos os braços de forma semelhante e tendem a se cancelar na ponte",
+        "Usar resistores gêmeos, um ativo e um de referência, melhora a estabilidade",
+        "É uma vantagem clássica do método diferencial",
+        "Pegadinha: a ponte só serve exatamente no equilíbrio",
+        "Correção: desequilibrada, ela funciona como sensor de pequenas variações"
+      ]
+    },
+    {
+      "title": "Simplificação no equilíbrio",
+      "points": [
+        "com a ponte equilibrada, o ramo do galvanômetro pode ser retirado ou curto-circuitado sem mudar nada, pois não há corrente nem tensão nele",
+        "Isso simplifica o cálculo da resistência equivalente do conjunto",
+        "Fora do equilíbrio, a simplificação não vale",
+        "Pegadinha: o sinal de saída da ponte é grande e dispensa amplificação",
+        "Correção: é de milivolts e exige amplificador de instrumentação"
+      ]
+    },
+    {
+      "title": "Leitura do sinal de saída",
+      "points": [
+        "a tensão de saída da ponte é pequena, de milivolts, e precisa de amplificação eletrônica",
+        "Amplificadores de instrumentação fazem essa tarefa com precisão",
+        "O conjunto ponte mais amplificador é o coração de muitos sensores",
+        "Pegadinha: retirar o galvanômetro sempre altera a ponte",
+        "Correção: no equilíbrio, sem corrente nele, retirá-lo não muda o circuito"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Amperímetro e Voltímetro",
+  "branches": [
+    {
+      "title": "Amperímetro real",
+      "points": [
+        "tem resistência interna pequena, mas não nula, que se soma à do circuito e reduz ligeiramente a corrente medida",
+        "Quanto menor sua resistência frente à do circuito, menor o erro",
+        "Bons amperímetros têm resistência de frações de ohm",
+        "Pegadinha: o voltímetro real não altera em nada o circuito",
+        "Correção: sua resistência finita desvia corrente e reduz a tensão medida"
+      ]
+    },
+    {
+      "title": "Voltímetro real",
+      "points": [
+        "tem resistência interna grande, mas finita, que desvia parte da corrente e reduz a tensão medida",
+        "Em circuitos de alta resistência, o erro pode ser enorme",
+        "Voltímetros eletrônicos têm resistência de megaohm e perturbam pouco",
+        "Pegadinha: medir resistência pode ser feito com o circuito ligado",
+        "Correção: o ohmímetro exige componente desligado e sem alimentação"
+      ]
+    },
+    {
+      "title": "Erro de inserção",
+      "points": [
+        "é a alteração que o instrumento provoca no circuito ao ser ligado",
+        "Ele é sistemático e pode ser corrigido se conhecidas as resistências envolvidas",
+        "Medir bem é conhecer o próprio instrumento",
+        "Pegadinha: usar a menor escala sempre melhora a medida",
+        "Correção: escala pequena demais pode sobrecarregar e danificar o instrumento"
+      ]
+    },
+    {
+      "title": "Escalas e fundo de escala",
+      "points": [
+        "cada escala do instrumento tem valor máximo e precisão associados",
+        "Medir perto do fundo de escala reduz o erro relativo da leitura",
+        "Começar pela escala maior protege o instrumento de sobrecargas",
+        "Pegadinha: o voltímetro real não altera em nada o circuito",
+        "Correção: sua resistência finita desvia corrente e reduz a tensão medida"
+      ]
+    },
+    {
+      "title": "Resistência interna do voltímetro por volt",
+      "points": [
+        "voltímetros analógicos especificam ohms por volt, indicando a resistência em cada escala",
+        "Escalas maiores têm resistência total maior e perturbam menos",
+        "É um dado essencial para prever o erro de medida",
+        "Pegadinha: medir resistência pode ser feito com o circuito ligado",
+        "Correção: o ohmímetro exige componente desligado e sem alimentação"
+      ]
+    },
+    {
+      "title": "Medindo resistência com ohmímetro",
+      "points": [
+        "o ohmímetro aplica uma tensão conhecida e mede a corrente resultante, calculando a resistência",
+        "O componente deve estar desligado do circuito e sem alimentação externa",
+        "Medir resistência em circuito energizado danifica o aparelho",
+        "Pegadinha: usar a menor escala sempre melhora a medida",
+        "Correção: escala pequena demais pode sobrecarregar e danificar o instrumento"
+      ]
+    }
+  ]
+}

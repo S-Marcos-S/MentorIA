@@ -1,0 +1,65 @@
+{
+  "center": "Resistores: 1ª Lei de Ohm",
+  "branches": [
+    {
+      "title": "Divisor de tensão",
+      "points": [
+        "dois resistores em série dividem a tensão da fonte na proporção de suas resistências",
+        "A tensão sobre cada um é a total vezes sua fração da soma",
+        "Sensores e entradas de circuitos leem essa tensão intermediária como sinal",
+        "Pegadinha: num divisor de tensão, o resistor menor fica com a maior tensão",
+        "Correção: a tensão é proporcional à resistência: o maior fica com a maior fatia"
+      ]
+    },
+    {
+      "title": "Reostato e potenciômetro",
+      "points": [
+        "resistor variável que ajusta corrente ou tensão ao girar um eixo ou deslizar um contato",
+        "Como reostato, controla a corrente em série; como potenciômetro, fornece tensão ajustável entre os extremos",
+        "Volume de aparelhos antigos e dimmers usam esse princípio",
+        "Pegadinha: LED pode ser ligado direto na fonte sem resistor",
+        "Correção: sem limitador, a corrente dispara e o LED queima"
+      ]
+    },
+    {
+      "title": "Resistor limitador de LED",
+      "points": [
+        "um LED precisa de corrente controlada, pois sua resistência é muito baixa quando conduz",
+        "O resistor em série absorve o excesso de tensão e fixa a corrente segura",
+        "Sem ele, o LED queima quase instantaneamente",
+        "Pegadinha: potenciômetro muda a tensão da fonte",
+        "Correção: ele apenas divide a tensão existente entre seus terminais"
+      ]
+    },
+    {
+      "title": "Sensor resistivo",
+      "points": [
+        "termistores mudam a resistência com a temperatura e fotorresistores com a luz",
+        "Ligados num divisor de tensão, transformam temperatura ou luminosidade em sinal elétrico mensurável",
+        "Termômetros digitais e postes automáticos nascem dessa ideia",
+        "Pegadinha: num divisor de tensão, o resistor menor fica com a maior tensão",
+        "Correção: a tensão é proporcional à resistência: o maior fica com a maior fatia"
+      ]
+    },
+    {
+      "title": "Aquecimento controlado",
+      "points": [
+        "resistências de chuveiros, fornos e aquecedores são resistores projetados para dissipar muita potência em calor",
+        "O material, geralmente nicromo, suporta altas temperaturas sem derreter",
+        "Controlar a potência é controlar o aquecimento",
+        "Pegadinha: LED pode ser ligado direto na fonte sem resistor",
+        "Correção: sem limitador, a corrente dispara e o LED queima"
+      ]
+    },
+    {
+      "title": "Tolerância e valor real",
+      "points": [
+        "o valor nominal do resistor tem tolerância, como cinco por cento para mais ou para menos",
+        "Circuitos de precisão usam resistores de tolerância pequena",
+        "Medir com ohmímetro revela o valor real de cada componente",
+        "Pegadinha: potenciômetro muda a tensão da fonte",
+        "Correção: ele apenas divide a tensão existente entre seus terminais"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Resistores: 1ª Lei de Ohm",
+  "branches": [
+    {
+      "title": "Resistor e resistência elétrica",
+      "points": [
+        "resistor é o componente fabricado para ter resistência elétrica conhecida e estável, medida em ohms",
+        "Ele limita a corrente e converte energia elétrica em calor por efeito Joule",
+        "Sem resistores, circuitos eletrônicos não teriam controle de corrente nem de tensão",
+        "Pegadinha: a lei de Ohm vale com R constante para qualquer componente",
+        "Correção: só para condutores ôhmicos; lâmpada e diodo têm R variável"
+      ]
+    },
+    {
+      "title": "Primeira lei de Ohm",
+      "points": [
+        "em um resistor ôhmico, a tensão aplicada é proporcional à corrente: U igual a R vezes i, com R constante",
+        "Dobrar a tensão dobra a corrente, mantida a temperatura",
+        "É a relação mais usada da eletrodinâmica, em todas as suas três formas",
+        "Pegadinha: no gráfico U por i, a resistência é a área sob a reta",
+        "Correção: a resistência é a inclinação da reta, U sobre i"
+      ]
+    },
+    {
+      "title": "Gráfico tensão por corrente",
+      "points": [
+        "para um resistor ôhmico, o gráfico de U em função de i é uma reta que passa pela origem",
+        "A inclinação da reta é a própria resistência: reta mais inclinada, maior R",
+        "Curva no gráfico denuncia comportamento não ôhmico",
+        "Pegadinha: resistor consome a corrente que passa por ele",
+        "Correção: a corrente que entra é a mesma que sai; o que ele transforma é energia em calor"
+      ]
+    },
+    {
+      "title": "Condutores ôhmicos e não ôhmicos",
+      "points": [
+        "metais a temperatura constante e resistores comuns são ôhmicos",
+        "Lâmpadas incandescentes, diodos e LEDs são não ôhmicos: sua resistência muda com tensão, corrente ou temperatura",
+        "A lei de Ohm na forma simples só vale para os ôhmicos",
+        "Pegadinha: a lei de Ohm vale com R constante para qualquer componente",
+        "Correção: só para condutores ôhmicos; lâmpada e diodo têm R variável"
+      ]
+    },
+    {
+      "title": "Código de cores dos resistores",
+      "points": [
+        "faixas coloridas no corpo do resistor indicam os algarismos do valor, o multiplicador e a tolerância",
+        "É a etiqueta de um componente pequeno demais para números impressos",
+        "Ler o código é habilidade prática de eletrônica e de laboratório",
+        "Pegadinha: no gráfico U por i, a resistência é a área sob a reta",
+        "Correção: a resistência é a inclinação da reta, U sobre i"
+      ]
+    },
+    {
+      "title": "Potência máxima do resistor",
+      "points": [
+        "cada resistor suporta dissipar até certa potência sem queimar, indicada pelo tamanho do corpo",
+        "Ultrapassar esse limite aquece, altera o valor e pode destruir o componente",
+        "Projetar o circuito inclui conferir a potência dissipada em cada resistor",
+        "Pegadinha: resistor consome a corrente que passa por ele",
+        "Correção: a corrente que entra é a mesma que sai; o que ele transforma é energia em calor"
+      ]
+    }
+  ]
+}

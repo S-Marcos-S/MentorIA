@@ -1,0 +1,65 @@
+{
+  "center": "Leis de Kirchhoff",
+  "branches": [
+    {
+      "title": "Montando o sistema",
+      "points": [
+        "atribua correntes aos ramos com sentidos arbitrários e escreva a lei dos nós num dos nós principais",
+        "Depois escreva a lei das malhas para cada malha independente",
+        "O número de equações deve igualar o de incógnitas",
+        "Pegadinha: cada malha pode ser resolvida isoladamente, sem a outra",
+        "Correção: o ramo compartilhado acopla as equações das malhas"
+      ]
+    },
+    {
+      "title": "Resistor compartilhado",
+      "points": [
+        "o ramo central, comum às duas malhas, é atravessado pela soma ou diferença das correntes laterais, conforme a lei dos nós",
+        "Sua tensão entra nas duas equações de malha com sinais opostos",
+        "É o acoplamento entre as malhas",
+        "Pegadinha: uma fonte num circuito sempre fornece potência",
+        "Correção: ela pode receber corrente e absorver potência"
+      ]
+    },
+    {
+      "title": "Duas fontes no circuito",
+      "points": [
+        "fontes em malhas diferentes podem colaborar ou disputar, e cada ramo responde ao balanço local",
+        "Uma fonte pode até receber corrente e funcionar como receptor",
+        "O sistema de equações revela esses papéis",
+        "Pegadinha: o número de equações pode ser menor que o de incógnitas",
+        "Correção: é preciso uma equação independente para cada incógnita"
+      ]
+    },
+    {
+      "title": "Resolução algébrica",
+      "points": [
+        "substituir a equação do nó nas malhas reduz o problema a duas equações e duas incógnitas",
+        "Resolver por adição ou substituição exige cuidado com sinais",
+        "Conferir substituindo os valores nas equações originais valida o resultado",
+        "Pegadinha: cada malha pode ser resolvida isoladamente, sem a outra",
+        "Correção: o ramo compartilhado acopla as equações das malhas"
+      ]
+    },
+    {
+      "title": "Potências após as correntes",
+      "points": [
+        "conhecidas as correntes, calculam-se tensões e potências em cada elemento e o balanço de energia do circuito inteiro",
+        "Fontes que recebem corrente absorvem potência em vez de fornecer",
+        "O balanço fecha a análise",
+        "Pegadinha: uma fonte num circuito sempre fornece potência",
+        "Correção: ela pode receber corrente e absorver potência"
+      ]
+    },
+    {
+      "title": "Simplificações possíveis",
+      "points": [
+        "simetrias, resistores em curto e ramos sem fonte às vezes reduzem o circuito antes de Kirchhoff",
+        "Procurar essas simplificações primeiro economiza álgebra",
+        "Nem todo circuito de duas malhas precisa do sistema completo",
+        "Pegadinha: o número de equações pode ser menor que o de incógnitas",
+        "Correção: é preciso uma equação independente para cada incógnita"
+      ]
+    }
+  ]
+}

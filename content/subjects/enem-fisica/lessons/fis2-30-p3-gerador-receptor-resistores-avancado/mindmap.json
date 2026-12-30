@@ -1,0 +1,65 @@
+{
+  "center": "Gerador, Receptor e Resistores",
+  "branches": [
+    {
+      "title": "Redução prévia das resistências",
+      "points": [
+        "associações de resistores externos devem ser reduzidas a uma equivalente antes de aplicar Pouillet",
+        "Só então o laço vira o modelo simples de FEM, FCEM e resistência total",
+        "Pular essa etapa é a maior fonte de erro",
+        "Pegadinha: pode-se aplicar Pouillet antes de reduzir associações de resistores",
+        "Correção: a redução prévia é necessária para obter a resistência total"
+      ]
+    },
+    {
+      "title": "Tensão entre dois pontos",
+      "points": [
+        "com a corrente principal conhecida, a tensão entre pontos do laço é calculada somando quedas e elevações ao longo do caminho entre eles",
+        "Escolher o caminho mais simples evita contas longas",
+        "O resultado independe do caminho, conferência útil",
+        "Pegadinha: a tensão entre dois pontos depende do caminho escolhido para calcular",
+        "Correção: o valor é único; caminhos diferentes devem concordar"
+      ]
+    },
+    {
+      "title": "Potência em cada ramo",
+      "points": [
+        "ramos em paralelo têm a mesma tensão e potências proporcionais ao inverso das resistências",
+        "Calcular a tensão do trecho primeiro simplifica todas as parcelas",
+        "A soma das potências dos ramos é a do trecho",
+        "Pegadinha: fechar uma chave em curto aumenta a resistência total",
+        "Correção: o curto anula trechos e reduz a resistência total"
+      ]
+    },
+    {
+      "title": "Interpretação física do resultado",
+      "points": [
+        "corrente negativa, tensão maior que a FEM ou rendimento acima de cem por cento sinalizam interpretação ou erro",
+        "Cada número deve contar uma história física plausível",
+        "Revisar o sentido dos elementos faz parte da resolução",
+        "Pegadinha: pode-se aplicar Pouillet antes de reduzir associações de resistores",
+        "Correção: a redução prévia é necessária para obter a resistência total"
+      ]
+    },
+    {
+      "title": "Circuito com chave e configurações",
+      "points": [
+        "abrir ou fechar uma chave muda a associação e, portanto, corrente e potências",
+        "Resolver cada configuração separadamente, comparando os resultados, é o padrão dessas questões",
+        "A chave em curto pode anular resistores inteiros",
+        "Pegadinha: a tensão entre dois pontos depende do caminho escolhido para calcular",
+        "Correção: o valor é único; caminhos diferentes devem concordar"
+      ]
+    },
+    {
+      "title": "Estratégia geral de resolução",
+      "points": [
+        "desenhe, reduza, aplique Pouillet, detalhe tensões e potências e confira pelo balanço de energia",
+        "Esse roteiro resolve qualquer circuito de malha única com gerador e receptor",
+        "Disciplina de método vale mais que pressa",
+        "Pegadinha: fechar uma chave em curto aumenta a resistência total",
+        "Correção: o curto anula trechos e reduz a resistência total"
+      ]
+    }
+  ]
+}
