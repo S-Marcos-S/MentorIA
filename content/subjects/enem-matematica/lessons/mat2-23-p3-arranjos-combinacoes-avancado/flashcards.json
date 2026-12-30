@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Escolher $p$ itens entre $n$ tipos com repetição permitida e ordem irrelevante.",
+    "front": "O que é combinação completa?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "$CR_{n,p} = C_{n+p-1,p}$, pelo método das estrelas e barras.",
+    "front": "Qual é a fórmula da combinação completa?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Representar a escolha com $p$ estrelas e $n-1$ barras separando os tipos, e escolher as posições de um dos símbolos.",
+    "front": "Como funciona o método das estrelas e barras?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "$C_{7,3} = 35$ pedidos.",
+    "front": "De quantas maneiras comprar 3 sorvetes entre 5 sabores, podendo repetir?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "$C_{12,2} = 66$ soluções, distribuindo 10 unidades em 3 variáveis.",
+    "front": "Quantas soluções inteiras não negativas tem $x + y + z = 10$?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Entregar o mínimo a cada um primeiro e distribuir o restante livremente por estrelas e barras.",
+    "front": "Como resolver cota mínima em distribuição de itens idênticos?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "$C_{n,p} = C_{n-1,p-1} + C_{n-1,p}$: cada número de Pascal é a soma dos dois acima dele.",
+    "front": "O que afirma a relação de Stifel?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "$2^n$, o total de subconjuntos de um conjunto com $n$ elementos.",
+    "front": "Qual é a soma da linha $n$ do triângulo de Pascal?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "$2^n$ subconjuntos, incluindo o vazio e o conjunto todo.",
+    "front": "Quantos subconjuntos tem um conjunto com $n$ elementos?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Os coeficientes de $(a+b)^n$ são as combinações $C_{n,p}$ da linha $n$ de Pascal.",
+    "front": "Qual é a ligação entre Pascal e o binômio de Newton?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "$C_{5,2} \\cdot 2^2 = 40$.",
+    "front": "Qual é o coeficiente de $x^3$ em $(x+2)^5$?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Arranjo com repetição: $n^p$ sequências.",
+    "front": "Ordem importa e pode repetir: qual é o modelo?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Combinação completa: $C_{n+p-1,p}$.",
+    "front": "Ordem não importa e pode repetir: qual é o modelo?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Arranjo simples: $A_{n,p} = \\dfrac{n!}{(n-p)!}$.",
+    "front": "Ordem importa e não pode repetir: qual é o modelo?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Combinação simples: $C_{n,p} = \\dfrac{n!}{p!(n-p)!}$.",
+    "front": "Ordem não importa e não pode repetir: qual é o modelo?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Entregando um a cada um, restam 4 livres: $C_{7,3} = 35$ maneiras.",
+    "front": "Distribuir 8 livros idênticos entre 4 alunos, cada um com pelo menos um: quantas maneiras?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "$1, 4, 6, 4, 1$, com soma $16 = 2^4$.",
+    "front": "Qual é a linha 4 do triângulo de Pascal?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Porque expandir o produto é escolher em quais fatores entra cada parcela.",
+    "front": "Por que os coeficientes do binômio são combinações?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  },
+  {
+    "back": "Testar a fórmula num caso listável, como 2 balas entre 2 crianças, que tem 3 resultados.",
+    "front": "Como conferir uma distribuição com números pequenos?",
+    "id": "mat2-23-p3-arranjos-combinacoes-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-23-p3-arranjos-combinacoes-avancado"
+    ]
+  }
+]

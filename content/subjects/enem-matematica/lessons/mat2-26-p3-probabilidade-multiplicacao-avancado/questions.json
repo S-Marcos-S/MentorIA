@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Probabilidade total: 0,6×0,02 + 0,4×0,05 = 0,032. Somar as taxas ou tirar média simples ignora os pesos.",
+    "id": "q-1",
+    "options": [
+      "$7\\\\%$",
+      "$3{,}2\\\\%$",
+      "$3{,}5\\\\%$",
+      "$0{,}1\\\\%$",
+      "$2\\\\%$"
+    ],
+    "question": "Duas máquinas produzem 60% e 40% das peças, com defeitos de 2% e 5%. A probabilidade de uma peça ser defeituosa é:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Caminho da segunda: 0,020. Total de defeitos: 0,032. Fração: 0,020/0,032 = 62,5%. O 37,5% é a primeira máquina.",
+    "id": "q-2",
+    "options": [
+      "$40\\\\%$",
+      "$5\\\\%$",
+      "$62{,}5\\\\%$",
+      "$37{,}5\\\\%$",
+      "$71\\\\%$"
+    ],
+    "question": "Sabendo que a peça é defeituosa, a probabilidade de vir da segunda máquina é:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Bayes inverte a condicional ponderando pelos cenários iniciais; sem a taxa base, a inversão é a falácia clássica.",
+    "id": "q-3",
+    "options": [
+      "a condicional invertida usando a taxa base",
+      "a sensibilidade do teste",
+      "a probabilidade total apenas",
+      "a interseção de eventos exclusivos",
+      "a média das condicionais"
+    ],
+    "question": "O teorema de Bayes calcula:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Positivos: 0,99×0,001 + 0,01×0,999 ≈ 0,011. Doentes entre eles: 0,00099/0,011 ≈ 9%. Responder 99% é a falácia da taxa base.",
+    "id": "q-4",
+    "options": [
+      "$99\\\\%$",
+      "$50\\\\%$",
+      "$1\\\\%$",
+      "$9\\\\%$",
+      "$90\\\\%$"
+    ],
+    "question": "Doença com prevalência de 0,1%, teste com sensibilidade de 99% e falso positivo de 1%. Dado positivo, estar doente tem probabilidade aproximada de:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Sem a prevalência, confunde-se positivo dado doente com doente dado positivo, valores muito diferentes com raridade.",
+    "id": "q-5",
+    "options": [
+      "multiplicar probabilidades independentes",
+      "usar o complementar",
+      "somar caminhos da árvore",
+      "repetir o exame",
+      "ignorar a frequência inicial dos cenários ao inverter a condicional"
+    ],
+    "question": "A falácia da taxa base consiste em:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Caminhos: 0,24 e 0,21, total 0,45. Fração da urna um: 0,24/0,45 ≈ 53%. O 24% é o caminho sem dividir pelo total.",
+    "id": "q-6",
+    "options": [
+      "$30\\\\%$",
+      "$80\\\\%$",
+      "$53\\\\%$",
+      "$47\\\\%$",
+      "$24\\\\%$"
+    ],
+    "question": "Urna um, escolhida com 30%, tem 80% de bolas brancas; urna dois, com 70%, tem 30%. Saiu branca: a probabilidade de ser da urna um é aproximadamente:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "São frações do mesmo total da evidência; se não fecharem um, algum caminho foi esquecido.",
+    "id": "q-7",
+    "options": [
+      "a probabilidade total",
+      "$1$",
+      "a maior priori",
+      "$0$",
+      "a sensibilidade"
+    ],
+    "question": "As probabilidades a posteriori de todos os cenários, dada a evidência, somam:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Doentes positivos: 99. Falsos positivos: 1% de 99 900 ≈ 999. É por isso que doente dado positivo fica perto de 9%.",
+    "id": "q-8",
+    "options": [
+      "99 e 99",
+      "990 e 999",
+      "100 e 1000",
+      "99 e 90000",
+      "99 e 999"
+    ],
+    "question": "Em frequências naturais, cem mil pessoas, cem doentes com 99% de positivo e 99 900 saudáveis com 1% de falso positivo geram positivos doentes e saudáveis de aproximadamente:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "A posteriori vira priori da nova atualização; dois falsos positivos seguidos são raros, então a evidência composta é forte.",
+    "id": "q-9",
+    "options": [
+      "elevar muito a probabilidade de doença, por atualização em cadeia",
+      "manter a probabilidade igual",
+      "reduzir a probabilidade a zero",
+      "dobrar exatamente a probabilidade",
+      "anular o primeiro teste"
+    ],
+    "question": "Um segundo teste positivo independente, após o primeiro, tende a:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Sensibilidade é a condicional direta; doente dado positivo é o valor preditivo, calculado por Bayes.",
+    "id": "q-10",
+    "options": [
+      "doente dado que o teste foi positivo",
+      "positivo em pessoa saudável",
+      "doença na população",
+      "positivo dado que a pessoa está doente",
+      "negativo dado doente"
+    ],
+    "question": "Sensibilidade de um teste é a probabilidade de:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Caminhos são priori vezes condicional; sem o peso, cenários raros e frequentes contam igual.",
+    "id": "q-11",
+    "options": [
+      "condicionais não podem ser somadas nunca",
+      "a total deve ser um produto",
+      "cada caminho precisa ser ponderado pelo tamanho do cenário",
+      "priori são sempre iguais",
+      "a evidência deve ser rara"
+    ],
+    "question": "Ao montar a probabilidade total, somar as condicionais sem multiplicar pelas priori está errado porque:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Posteriori são frações do total da evidência e devem fechar um; faltar 0,2 indica caminho omitido.",
+    "id": "q-12",
+    "options": [
+      "a taxa base é rara",
+      "o teste é perfeito",
+      "as priori somam um",
+      "a evidência é impossível",
+      "um caminho que produz a evidência foi esquecido na total"
+    ],
+    "question": "Se as posteriori calculadas somam 0,8, o erro provável é:",
+    "topic": "Probabilidade: Multiplicação"
+  }
+]

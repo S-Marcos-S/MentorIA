@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Bloco NN mais B e três As: $\\dfrac{5!}{3!} = 20$ anagramas.",
+    "front": "Quantos anagramas de BANANA têm os dois Ns juntos?",
+    "id": "mat2-22-p3-permutacoes-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Não visível: trocar letras iguais não muda a sequência, então não se multiplica por ordem interna.",
+    "front": "Bloco de letras iguais tem permutação interna?",
+    "id": "mat2-22-p3-permutacoes-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Sim: as letras do bloco podem trocar de ordem, multiplicando a contagem.",
+    "front": "Bloco de letras distintas tem permutação interna?",
+    "id": "mat2-22-p3-permutacoes-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Dividir em casos pela letra fixada em cada extremidade, recalculando as repetições do miolo e somando os casos.",
+    "front": "Como tratar restrições nas duas extremidades de um anagrama?",
+    "id": "mat2-22-p3-permutacoes-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Casos A...B e A...N: $6 + 12 = 18$ anagramas.",
+    "front": "Quantos anagramas de BANANA começam com vogal e terminam com consoante?",
+    "id": "mat2-22-p3-permutacoes-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Quando as quantidades dos dois tipos diferem de no máximo um.",
+    "front": "Quando a alternância em fila é possível?",
+    "id": "mat2-22-p3-permutacoes-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Apenas com quantidades iguais dos dois tipos.",
+    "front": "Quando a alternância em círculo é possível?",
+    "id": "mat2-22-p3-permutacoes-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Dois padrões, cada grupo ordenado de $4!$ maneiras: $2 \\cdot 4! \\cdot 4! = 1152$.",
+    "front": "Quantas filas alternam 4 homens e 4 mulheres?",
+    "id": "mat2-22-p3-permutacoes-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Contar casos do tipo nenhum junto, corrigindo com sinais alternados as contagens repetidas.",
+    "front": "Para que serve a inclusão-exclusão em permutações?",
+    "id": "mat2-22-p3-permutacoes-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Por inclusão-exclusão: $120 - 144 + 72 - 16 = 32$ disposições.",
+    "front": "Três casais numa mesa redonda, nenhum casal junto: quantas disposições?",
+    "id": "mat2-22-p3-permutacoes-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Uma permutação em que nenhum elemento fica na posição original, como no amigo secreto sem ninguém tirar o próprio nome.",
+    "front": "O que é uma permutação caótica?",
+    "id": "mat2-22-p3-permutacoes-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "$D_4 = 9$.",
+    "front": "Quanto vale $D_4$, o número de desarranjos de 4 elementos?",
+    "id": "mat2-22-p3-permutacoes-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "$D_5 = 44$, pela recorrência $D_n = (n-1)(D_{n-1} + D_{n-2})$.",
+    "front": "Quanto vale $D_5$?",
+    "id": "mat2-22-p3-permutacoes-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "$D_n = (n-1)(D_{n-1} + D_{n-2})$, com $D_1 = 0$ e $D_2 = 1$.",
+    "front": "Qual é a recorrência dos desarranjos?",
+    "id": "mat2-22-p3-permutacoes-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "A $1/e$, cerca de trinta e sete por cento, para grupos grandes.",
+    "front": "A fração de permutações caóticas tende a quanto?",
+    "id": "mat2-22-p3-permutacoes-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Quatro blocos em círculo, $(4-1)! = 6$, vezes $2!^4 = 16$ ordens internas: $96$.",
+    "front": "Quatro casais numa mesa redonda, cada casal junto: quantas disposições?",
+    "id": "mat2-22-p3-permutacoes-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Fixar primeiro o elemento mais restrito e reduzir o problema a um modelo conhecido.",
+    "front": "Qual é a estratégia geral para restrições múltiplas?",
+    "id": "mat2-22-p3-permutacoes-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Aplicá-la a um caso pequeno que pode ser listado e conferir se reproduz o resultado.",
+    "front": "Como testar uma fórmula de contagem em prova?",
+    "id": "mat2-22-p3-permutacoes-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  },
+  {
+    "back": "Não: para 4 elementos há 9 desarranjos, mas apenas 3 trocas em pares.",
+    "front": "Desarranjo é o mesmo que trocar todos em pares?",
+    "id": "mat2-22-p3-permutacoes-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-22-p3-permutacoes-avancado"
+    ]
+  }
+]

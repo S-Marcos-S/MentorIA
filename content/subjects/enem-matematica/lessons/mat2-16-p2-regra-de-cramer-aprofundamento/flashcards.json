@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Quatro: $D$, $D_x$, $D_y$ e $D_z$.",
+    "front": "Quantos determinantes pede Cramer em ordem três?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "$x = D_x/D$, $y = D_y/D$ e $z = D_z/D$.",
+    "front": "Qual é a solução em ordem três, se $D \\ne 0$?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Se $D = 0$, não há solução única e os auxiliares podem ser desnecessários.",
+    "front": "Por que calcular $D$ primeiro?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Impossível, pois a razão exigiria divisão de número não nulo por zero.",
+    "front": "Se $D = 0$ e algum auxiliar é diferente de zero, o sistema é:",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Cramer não decide: pode ser indeterminado ou impossível; o escalonamento resolve.",
+    "front": "Se $D = 0$ e todos os auxiliares são zero, o que concluir?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: pode ser possível e indeterminado, com infinitas soluções.",
+    "front": "$D = 0$ implica sistema impossível?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: há sistemas impossíveis com todos os auxiliares nulos, como planos contraditórios.",
+    "front": "Auxiliares nulos garantem infinitas soluções?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Retas paralelas, distintas no caso impossível e coincidentes no indeterminado.",
+    "front": "Geometricamente, $D = 0$ em ordem dois significa:",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "$D = 7$, diferente de zero, logo a solução é única.",
+    "front": "No sistema $x+y+z=6$, $2x-y+z=3$, $x+2y-z=2$, quanto vale $D$?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "$x = 1$, $y = 2$ e $z = 3$, pois os auxiliares valem $7$, $14$ e $21$.",
+    "front": "Nesse sistema, qual é a solução?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "$D_x = xD$; cada auxiliar é a incógnita multiplicada pelo determinante principal.",
+    "front": "Qual é a relação entre $D_x$, $x$ e $D$?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Por Sarrus ou Laplace, escolhendo a fila com mais zeros quando houver.",
+    "front": "Como calcular cada determinante de ordem três?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Os valores que anulam o determinante principal; fora deles, há solução única.",
+    "front": "Com parâmetro, quais são os casos especiais?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando $k \\ne 6$: $D = 0$ e os auxiliares são diferentes de zero.",
+    "front": "No sistema $x+2y=3$, $2x+4y=k$, quando ele é impossível?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando $k = 6$: a segunda equação é o dobro da primeira e as retas coincidem.",
+    "front": "Nesse sistema, quando ele é indeterminado?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "A solução $X = A^{-1}B$ produz, em cada coordenada, exatamente a razão de Cramer.",
+    "front": "Qual é a ligação de Cramer com a adjunta?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Os três planos têm um único ponto comum.",
+    "front": "Em três incógnitas, $D \\ne 0$ significa geometricamente:",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "Erro de sinal em Sarrus contamina a razão final; confira nas equações originais.",
+    "front": "Qual erro se propaga em ordem três?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  },
+  {
+    "back": "$D \\ne 0$: única; $D = 0$ com auxiliar não nulo: impossível; tudo nulo: escalonar.",
+    "front": "Qual é o mapa de casos da discussão?",
+    "id": "mat2-16-p2-regra-de-cramer-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-16-p2-regra-de-cramer-aprofundamento"
+    ]
+  }
+]

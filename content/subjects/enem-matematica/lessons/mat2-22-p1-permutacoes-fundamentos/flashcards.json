@@ -1,0 +1,173 @@
+[
+  {
+    "back": "A ordenação de todos os $n$ elementos distintos de um conjunto; o número de permutações é $P_n = n!$.",
+    "front": "O que é uma permutação simples?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$P_n = n! = n \\cdot (n-1) \\cdots 2 \\cdot 1$, contando as escolhas posição por posição.",
+    "front": "Qual é a fórmula da permutação simples?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Se uma decisão tem etapas com $a$, $b$, ... possibilidades, o total de maneiras é o produto $a \\cdot b \\cdots$ das possibilidades de cada etapa.",
+    "front": "O que afirma o princípio fundamental da contagem?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$0! = 1$, por convenção, para manter as fórmulas da combinatória válidas nos casos extremos.",
+    "front": "Quanto vale $0!$?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$6! = 720$, pois $6 \\cdot 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1 = 720$.",
+    "front": "Quanto vale $6!$?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Elementos distintos, todos os elementos usados e ordem importando.",
+    "front": "Quais são as três condições para usar $P_n = n!$?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$5! = 120$ maneiras, ordenando as cinco pessoas distintas em todas as posições.",
+    "front": "De quantas maneiras 5 pessoas podem se sentar em fila?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$5! = 120$ anagramas, pois as cinco letras são distintas.",
+    "front": "Quantos anagramas tem a palavra LIVRO?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Fixado o L, restam 4 letras: $4! = 24$ anagramas.",
+    "front": "Quantos anagramas de LIVRO começam com L?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Duas vogais para a primeira posição e $4!$ ordens do restante: $2 \\cdot 24 = 48$.",
+    "front": "Quantos anagramas de LIVRO começam com vogal?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Cancelando o $6!$ com a parte final do $8!$: resta $8 \\cdot 7 = 56$.",
+    "front": "Como simplificar $\\dfrac{8!}{6!}$?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Amarrar os elementos que devem ficar juntos numa unidade, permutar as unidades e multiplicar pela permutação interna do bloco.",
+    "front": "O que é o método do bloco?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "O bloco e as outras 3 pessoas são 4 unidades: $4! \\cdot 2! = 48$ filas.",
+    "front": "Numa fila de 5 pessoas, de quantas maneiras um casal específico fica junto?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Seis pessoas, pois $6! = 720$.",
+    "front": "Se uma fila admite 720 ordens, quantas pessoas há nela?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$n! = n \\cdot (n-1)!$, útil para simplificar frações de fatoriais.",
+    "front": "Qual é a relação de recorrência do fatorial?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$6! = 720$, pois as seis letras são distintas.",
+    "front": "Quantos anagramas tem a palavra ESCOLA?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque há letras repetidas: trocar cópias iguais não gera anagrama novo, e a contagem precisa ser corrigida.",
+    "front": "Por que $n!$ não serve para anagramas de BANANA?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$4! = 24$ maneiras.",
+    "front": "De quantas maneiras 4 livros distintos podem ser ordenados numa prateleira?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Ele é multiplicado pelo novo total de elementos: de $n!$ para $(n+1)! = (n+1) \\cdot n!$.",
+    "front": "O que acontece com o número de permutações ao acrescentar um elemento distinto?",
+    "id": "mat2-22-p1-permutacoes-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-22-p1-permutacoes-fundamentos"
+    ]
+  }
+]

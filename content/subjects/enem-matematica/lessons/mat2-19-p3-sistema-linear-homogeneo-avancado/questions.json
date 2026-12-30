@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$A(X_p+X_h)=B+0=B$: particular mais homogênea resolve o completo. $2B$ seria a soma de duas particulares.",
+    "id": "q-1",
+    "options": [
+      "$AX=0$",
+      "$AX=B$",
+      "$AX=2B$",
+      "nenhum sistema",
+      "$AX=-B$"
+    ],
+    "question": "Se $X_p$ resolve $AX=B$ e $X_h$ resolve $AX=0$, então $X_p+X_h$ resolve:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Subtraindo as igualdades, os segundos membros se cancelam: $A(X_1-X_2)=0$, o homogêneo associado.",
+    "id": "q-2",
+    "options": [
+      "o próprio sistema completo",
+      "o sistema com o dobro do segundo membro",
+      "o homogêneo associado",
+      "nenhum sistema",
+      "o sistema transposto"
+    ],
+    "question": "A diferença entre duas soluções de um sistema completo resolve:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Posto-nulidade: nulidade $=n-p=6-4=2$, o grau de liberdade do homogêneo associado.",
+    "id": "q-3",
+    "options": [
+      "$2$",
+      "$4$",
+      "$6$",
+      "$10$",
+      "$0$"
+    ],
+    "question": "Uma matriz com $6$ colunas e posto $4$ tem nulidade:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "O homogêneo associado tem $D=-2\\ne0$, só a trivial; o completo é SPD com solução única $(2,1)$.",
+    "id": "q-4",
+    "options": [
+      "$(2+t,1+t)$",
+      "$(2+t,1-t)$",
+      "infinitas soluções",
+      "apenas $(2,1)$, pois o homogêneo só tem a trivial",
+      "nenhuma solução"
+    ],
+    "question": "A solução geral de $x+y=3$ e $x-y=1$ somada às direções do homogêneo associado é:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Particular $(2,2,0)$ mais homogênea $(t,t,-2t)$ dá $(2+t,2+t,-2t)$, que satisfaz as duas equações para todo $t$.",
+    "id": "q-5",
+    "options": [
+      "$(t,t,-2t)$",
+      "$(2,2,0)$ apenas",
+      "$(4+t,t,-2t)$",
+      "$(2+t,2-t,0)$",
+      "$(2+t,2+t,-2t)$"
+    ],
+    "question": "As soluções de $x+y+z=4$ e $x-y=0$ são descritas por:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Cada elemento gera equação homogênea nos coeficientes; a solução geral dá os coeficientes a menos de múltiplo, ajustado aos menores inteiros positivos.",
+    "id": "q-6",
+    "options": [
+      "completo, com solução única fracionária",
+      "homogêneo, a menos de um múltiplo comum",
+      "impossível",
+      "homogêneo só com a solução trivial",
+      "sem incógnitas livres"
+    ],
+    "question": "No balanceamento químico, os coeficientes são obtidos de um sistema:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Particular mais reta do homogêneo gera reta deslocada, paralela à do homogêneo e sem passar pela origem, salvo se o completo for homogêneo.",
+    "id": "q-7",
+    "options": [
+      "um único ponto",
+      "uma reta pela origem",
+      "um plano pela origem",
+      "uma reta que não passa pela origem",
+      "o conjunto vazio"
+    ],
+    "question": "Se o homogêneo associado tem grau de liberdade $1$ e o completo é possível, suas soluções formam:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Substituindo $(1,-1)$: $k-1=0$ e $1-k=0$, logo $k=1$, que de fato gera o sistema SPI $x+y=0$ e $x+y=0$. Com $k=-1$ a não trivial teria $x=y$.",
+    "id": "q-8",
+    "options": [
+      "$k=1$",
+      "$k=-1$",
+      "$k=0$",
+      "nenhum valor de $k$",
+      "$k=2$"
+    ],
+    "question": "Sabendo que $(1,-1)$ é solução não trivial de $kx+y=0$ e $x+ky=0$, conclui-se que:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "O homogêneo com não trivial exclui SPD, mas o completo pode ser SPI, se compatível, ou SI, se os termos independentes forem incompatíveis.",
+    "id": "q-9",
+    "options": [
+      "necessariamente SPI",
+      "necessariamente SPD",
+      "SPI ou SI, conforme a compatibilidade",
+      "necessariamente SI",
+      "homogêneo"
+    ],
+    "question": "Um sistema completo cujo homogêneo associado tem soluções não triviais pode ser:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Posto mais nulidade é o número de incógnitas: $3+2=5$.",
+    "id": "q-10",
+    "options": [
+      "$1$",
+      "$6$",
+      "$3$",
+      "$2$",
+      "$5$"
+    ],
+    "question": "Posto $3$, nulidade $2$: o número de incógnitas é:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$A(X_1+X_2)=B+B=2B$. Quem resolve o completo é particular mais homogênea, não particular mais particular.",
+    "id": "q-11",
+    "options": [
+      "$AX=B$",
+      "$AX=2B$",
+      "$AX=0$",
+      "nenhum sistema linear",
+      "$AX=-B$"
+    ],
+    "question": "A soma de duas soluções particulares de $AX=B$, com $B\\ne0$, resolve:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Com $x=y\\ne0$, a primeira equação dá $(1+k)x=0$, logo $k=-1$, que também satisfaz a segunda. Com $k=1$ a não trivial tem $x=-y$.",
+    "id": "q-12",
+    "options": [
+      "$k=1$",
+      "$k=0$",
+      "$k=-1$",
+      "$k=2$",
+      "nenhum valor"
+    ],
+    "question": "Para o homogêneo $x+ky=0$, $kx+y=0$ admitir solução não trivial com $x=y$, deve-se ter:",
+    "topic": "Sistema Linear Homogêneo"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Uma sequência ordenada de $p$ elementos distintos escolhidos entre $n$; a ordem importa.",
+    "front": "O que é um arranjo simples?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$A_{n,p} = \\dfrac{n!}{(n-p)!}$, produto de $p$ fatores decrescentes a partir de $n$.",
+    "front": "Qual é a fórmula do arranjo simples?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Um subconjunto de $p$ elementos distintos escolhidos entre $n$, sem ordem.",
+    "front": "O que é uma combinação simples?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$C_{n,p} = \\dfrac{n!}{p!\\,(n-p)!}$, também escrita $\\binom{n}{p}$.",
+    "front": "Qual é a fórmula da combinação simples?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$A_{n,p} = C_{n,p} \\cdot p!$: o arranjo escolhe e depois ordena.",
+    "front": "Qual é a relação entre arranjo e combinação?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Trocar dois elementos do agrupamento: se o resultado muda, é arranjo; se não muda, é combinação.",
+    "front": "O que é o teste da troca?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$A_{10,3} = 10 \\cdot 9 \\cdot 8 = 720$ pódios.",
+    "front": "Quantos pódios podem se formar com 10 atletas?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$C_{10,3} = 120$ grupos, sem ordem entre os representantes.",
+    "front": "Quantos grupos de 3 representantes podem ser formados entre 10 atletas?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$C_{n,p} = C_{n,n-p}$: escolher quem entra equivale a escolher quem fica de fora.",
+    "front": "O que afirma a simetria da combinação?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Pela simetria, $C_{10,2} = 45$.",
+    "front": "Quanto vale $C_{10,8}$?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Ambos valem 1: só há uma maneira de escolher nenhum ou todos.",
+    "front": "Quanto vale $C_{n,0}$ e $C_{n,n}$?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$n$: há $n$ maneiras de escolher um único elemento.",
+    "front": "Quanto vale $C_{n,1}$?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Arranjo, porque os cargos distinguem as posições dos escolhidos.",
+    "front": "Comissão com presidente, relator e secretário definidos é arranjo ou combinação?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: é $10^3 = 1000$ possibilidades, pelo princípio multiplicativo.",
+    "front": "Senha de 3 dígitos com repetição permitida é arranjo simples?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Do arranjo com $p = n$: $A_{n,n} = n! = P_n$.",
+    "front": "A permutação simples é caso particular de qual modelo?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$8 \\cdot 7 = 56$.",
+    "front": "Quanto vale $A_{8,2}$?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$495$, simplificando os fatores antes de multiplicar.",
+    "front": "Quanto vale $C_{12,4}$?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "$C_{10,3} \\cdot 3 = 360$ equipes com capitão.",
+    "front": "Equipe de 3 entre 10 com um capitão designado: quantas equipes?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Inflar a resposta por um fator $p!$, contando cada grupo várias vezes.",
+    "front": "Qual é o erro de usar arranjo onde a ordem não importa?",
+    "id": "mat2-23-p1-arranjos-combinacoes-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-23-p1-arranjos-combinacoes-fundamentos"
+    ]
+  }
+]

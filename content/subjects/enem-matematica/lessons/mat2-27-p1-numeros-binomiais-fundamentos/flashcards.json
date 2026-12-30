@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$\\binom{n}{k} = \\dfrac{n!}{k! \\, (n-k)!}$, para inteiros com $0 \\le k \\le n$.",
+    "front": "Qual é a definição do número binomial $\\binom{n}{k}$?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "Os subconjuntos de $k$ elementos formados a partir de $n$ elementos, sem considerar ordem: as combinações simples.",
+    "front": "O que o número binomial conta?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "Vale $1$, por convenção, para a fórmula do binomial funcionar nos extremos $k=0$ e $k=n$.",
+    "front": "Quanto vale $0!$ e por quê?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "$1$: escolher nenhum elemento só tem um jeito, o conjunto vazio.",
+    "front": "Quanto vale $\\binom{n}{0}$?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "$1$: escolher todos os elementos só tem um jeito.",
+    "front": "Quanto vale $\\binom{n}{n}$?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "$n$: há $n$ escolhas possíveis para o único elemento.",
+    "front": "Quanto vale $\\binom{n}{1}$?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "$n$: escolher $n-1$ equivale a deixar um de fora, e há $n$ escolhas para quem sai.",
+    "front": "Quanto vale $\\binom{n}{n-1}$?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\binom{n}{k} = \\binom{n}{n-k}$: escolher quem fica é escolher quem sai.",
+    "front": "Qual é a simetria dos complementares?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "Pela simetria, $\\binom{10}{2} = \\frac{10 \\cdot 9}{2} = 45$.",
+    "front": "Como calcular $\\binom{10}{8}$ de forma rápida?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "Aplicar a simetria se preciso, escrever $k$ fatores decrescentes a partir de $n$, dividir por $k!$ cancelando antes de multiplicar.",
+    "front": "Qual é o roteiro de cálculo eficiente de um binomial?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\frac{10 \\cdot 9 \\cdot 8}{3 \\cdot 2 \\cdot 1} = 120$ comissões de três entre dez.",
+    "front": "Quanto vale $\\binom{10}{3}$?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\frac{5 \\cdot 4}{2} = 10$ subconjuntos de dois elementos entre cinco.",
+    "front": "Quanto vale $\\binom{5}{2}$?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "Quando a ordem importa, como pódios e cargos distintos: não se divide por $k!$.",
+    "front": "Quando usar arranjo em vez de binomial?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "Trocar a ordem dos escolhidos gera um caso novo? Se sim, arranjo; se é o mesmo caso, binomial.",
+    "front": "Qual é a pergunta que decide entre arranjo e binomial?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: ele conta subconjuntos e é sempre inteiro; fração indica erro de conta.",
+    "front": "O resultado de um binomial pode ser fracionário?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "Fixá-lo e escolher o restante: $n$ e $k$ diminuem ao mesmo tempo.",
+    "front": "Como tratar um membro obrigatório numa comissão?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\binom{12}{5} = 792$ escolhas, sem considerar ordem nem posições.",
+    "front": "Doze jogadores, cinco em quadra sem posições: quantas maneiras?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\binom{11}{4} = 330$: quatro vagas restantes entre os outros onze jogadores.",
+    "front": "Com um jogador garantido entre os cinco, quantas maneiras?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque os $k$ membros podem ser ordenados de $k!$ maneiras, e todas representam a mesma comissão.",
+    "front": "Por que cada comissão aparece $k!$ vezes entre as sequências?",
+    "id": "mat2-27-p1-numeros-binomiais-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-27-p1-numeros-binomiais-fundamentos"
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "5×4/2 = 10 subconjuntos de dois entre cinco. O 20 seria o arranjo, contando a ordem.",
+    "id": "q-1",
+    "options": [
+      "$20$",
+      "$10$",
+      "$5$",
+      "$25$",
+      "$2$"
+    ],
+    "question": "O número binomial $\\binom{5}{2}$ vale:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "É a combinação simples: escolher quem entra, sem importar a ordem dos escolhidos.",
+    "id": "q-2",
+    "options": [
+      "sequências ordenadas de $k$ elementos",
+      "permutações de $n$ elementos",
+      "subconjuntos de $k$ elementos entre $n$, sem ordem",
+      "subconjuntos de $n$ elementos entre $k$",
+      "arranjos com repetição"
+    ],
+    "question": "O número binomial $\\binom{n}{k}$ conta:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Escolher nenhum elemento só tem um jeito, o conjunto vazio, com 0! = 1 na fórmula.",
+    "id": "q-3",
+    "options": [
+      "$1$",
+      "$0$",
+      "$7$",
+      "$49$",
+      "$5040$"
+    ],
+    "question": "Quanto vale $\\binom{7}{0}$?",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Pela simetria, 10 sobre 8 é 10 sobre 2: 10×9/2 = 45.",
+    "id": "q-4",
+    "options": [
+      "$90$",
+      "$80$",
+      "$720$",
+      "$45$",
+      "$10$"
+    ],
+    "question": "Quanto vale $\\binom{10}{8}$?",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "10×9×8 dividido por 3! = 720/6 = 120. O 720 conta cada comissão seis vezes.",
+    "id": "q-5",
+    "options": [
+      "$720$",
+      "$30$",
+      "$1000$",
+      "$60$",
+      "$120$"
+    ],
+    "question": "Comissões de três alunos entre dez podem ser formadas de quantas maneiras?",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Escolher quem fica equivale a escolher quem sai: trocar k por n−k não muda o valor.",
+    "id": "q-6",
+    "options": [
+      "$\\binom{k}{n}$",
+      "$\\binom{n}{k+1}$",
+      "$\\binom{n}{n-k}$",
+      "$n-k$",
+      "$\\binom{n-1}{k}$"
+    ],
+    "question": "A simetria dos complementares afirma que $\\binom{n}{k}$ é igual a:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Cargos distintos fazem da ordem um caso novo: 10×9×8, sem dividir por 3!.",
+    "id": "q-7",
+    "options": [
+      "binomial de dez, três a três",
+      "arranjo, pois os cargos distinguem a ordem",
+      "dez ao cubo",
+      "fatorial de dez",
+      "binomial dividido por seis"
+    ],
+    "question": "Numa comissão com presidente, vice e secretário escolhidos entre dez pessoas, a contagem correta é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "12×11×10×9 dividido por 24 = 495, cancelando antes de multiplicar para manter números pequenos.",
+    "id": "q-8",
+    "options": [
+      "$11880$",
+      "$48$",
+      "$220$",
+      "$990$",
+      "$495$"
+    ],
+    "question": "Quanto vale $\\binom{12}{4}$?",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "12 sobre 5 = 792. O 330 seria com um jogador já garantido entre os cinco.",
+    "id": "q-9",
+    "options": [
+      "$792$",
+      "$95040$",
+      "$60$",
+      "$330$",
+      "$144$"
+    ],
+    "question": "Equipe de cinco entre doze jogadores, sem posições, pode ser escolhida de quantas maneiras?",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Fixado o obrigatório, restam quatro vagas entre onze: 11 sobre 4 = 330.",
+    "id": "q-10",
+    "options": [
+      "$792$",
+      "$462$",
+      "$11$",
+      "$330$",
+      "$55$"
+    ],
+    "question": "Com um jogador garantido entre os cinco de doze, as maneiras são:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Binomial é contagem de subconjuntos, sempre inteiro; fração denuncia cancelamento ou fórmula errados.",
+    "id": "q-11",
+    "options": [
+      "o denominador é maior que o numerador, normalmente",
+      "a ordem importava",
+      "houve erro de conta, pois binomial conta subconjuntos",
+      "o resultado deve ser arredondado",
+      "k é maior que a metade de n"
+    ],
+    "question": "Se um cálculo de binomial resultou em fração, conclui-se que:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Pela simetria, 9 sobre 7 é 9 sobre 2: 9×8/2 = 36.",
+    "id": "q-12",
+    "options": [
+      "$72$",
+      "$63$",
+      "$504$",
+      "$9$",
+      "$36$"
+    ],
+    "question": "Quanto vale $\\binom{9}{7}$?",
+    "topic": "Números Binomiais"
+  }
+]

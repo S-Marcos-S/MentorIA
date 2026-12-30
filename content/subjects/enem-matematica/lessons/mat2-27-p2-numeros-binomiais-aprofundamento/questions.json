@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Soma da linha n é 2^n: 2^6 = 64. O 32 seria a linha cinco, erro de índice clássico.",
+    "id": "q-1",
+    "options": [
+      "$32$",
+      "$64$",
+      "$36$",
+      "$128$",
+      "$21$"
+    ],
+    "question": "A soma dos elementos da linha seis do triângulo de Pascal é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Vizinhos de mesmo numerador somam o binomial da linha seguinte: 8 sobre 4, que vale 70.",
+    "id": "q-2",
+    "options": [
+      "$\\binom{8}{3}$",
+      "$\\binom{7}{7}$",
+      "$\\binom{8}{4}$",
+      "$\\binom{14}{7}$",
+      "$\\binom{8}{7}$"
+    ],
+    "question": "Pela relação de Stifel, $\\binom{7}{3} + \\binom{7}{4}$ é igual a:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A linha n tem n+1 elementos, do denominador zero ao nove: dez números.",
+    "id": "q-3",
+    "options": [
+      "$10$",
+      "$9$",
+      "$11$",
+      "$512$",
+      "$45$"
+    ],
+    "question": "Quantos elementos tem a linha nove do triângulo de Pascal?",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Denominadores iguais: x=3. Complementares: x+2x−3=12, x=5. Esquecer um caso perde uma solução.",
+    "id": "q-4",
+    "options": [
+      "apenas $3$",
+      "apenas $5$",
+      "$4$ e $6$",
+      "$3$ e $5$",
+      "$2$ e $10$"
+    ],
+    "question": "Se $\\binom{12}{x} = \\binom{12}{2x-3}$, os valores possíveis de $x$ são:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Soma de coluna: é 6 sobre 3, igual a 20. Potência de dois seria soma de linha, não de coluna.",
+    "id": "q-5",
+    "options": [
+      "$16$",
+      "$10$",
+      "$32$",
+      "$15$",
+      "$20$"
+    ],
+    "question": "Quanto é $\\binom{2}{2}+\\binom{3}{2}+\\binom{4}{2}+\\binom{5}{2}$?",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Linha de primo tem interiores divisíveis pelo primo, e a linha é simétrica: 1, 5, 10, 10, 5, 1.",
+    "id": "q-6",
+    "options": [
+      "$5, 10, 5$, sem simetria",
+      "$1, 5, 10, 10, 5, 1$, incluindo bordas como interiores",
+      "$5, 10, 10, 5$, todos múltiplos de cinco",
+      "$4, 6, 4$, como na linha quatro",
+      "$5, 15, 15, 5$"
+    ],
+    "question": "Na linha cinco do triângulo, os elementos interiores são:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Casos: x=4, válido; 4x=18, x=4,5, descartado por não ser natural. O domínio decide.",
+    "id": "q-7",
+    "options": [
+      "$x = 4{,}5$",
+      "$x = 4$",
+      "$x = 4$ e $x = 4{,}5$",
+      "$x = 8$",
+      "nenhuma"
+    ],
+    "question": "A equação $\\binom{10}{x} = \\binom{10}{3x-8}$ tem como solução válida:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Por Stifel, é 9 sobre 4: 9×8×7×6/24 = 126, sem calcular cada parcela.",
+    "id": "q-8",
+    "options": [
+      "$56$",
+      "$70$",
+      "$112$",
+      "$252$",
+      "$126$"
+    ],
+    "question": "Quanto é $\\binom{8}{3} + \\binom{8}{4}$?",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "É a soma da linha oito: 2^8 = 256 subconjuntos no total.",
+    "id": "q-9",
+    "options": [
+      "$256$",
+      "$64$",
+      "$128$",
+      "$36$",
+      "$512$"
+    ],
+    "question": "A soma de todos os subconjuntos de um conjunto de oito elementos, agrupados por tamanho, é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Bordas valem um e a linha é palindrômica; a linha seis correta termina em um e soma 64.",
+    "id": "q-10",
+    "options": [
+      "o elemento central deveria ser dez",
+      "a linha deveria ter seis elementos",
+      "quinze deveria ser doze",
+      "a última borda deveria ser um, e a linha deve ser simétrica",
+      "a soma deveria ser potência de três"
+    ],
+    "question": "Uma linha do triângulo foi montada como $1, 6, 15, 20, 15, 6, 2$. O erro está em:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Denominadores diferentes e binomiais iguais implicam complementares: 3+7 = n = 10.",
+    "id": "q-11",
+    "options": [
+      "$21$",
+      "$4$",
+      "$10$",
+      "$7$",
+      "$3$"
+    ],
+    "question": "Se $\\binom{n}{3} = \\binom{n}{7}$ com denominadores diferentes, então $n$ vale:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Contando a borda 9 sobre 0 como primeiro, o denominador quatro é o quinto elemento da linha.",
+    "id": "q-12",
+    "options": [
+      "quarto",
+      "nono",
+      "décimo",
+      "sexto",
+      "quinto"
+    ],
+    "question": "O elemento $\\binom{9}{4}$ é, na linha nove, o de ordem a partir da esquerda:",
+    "topic": "Números Binomiais"
+  }
+]

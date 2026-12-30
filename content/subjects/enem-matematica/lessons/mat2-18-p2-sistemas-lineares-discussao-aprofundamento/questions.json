@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$D=k-3$; SPD exige $D\\ne0$, ou seja, $k\\ne3$. Com $k=3$ a segunda equação é o triplo da primeira e o sistema é SPI.",
+    "id": "q-1",
+    "options": [
+      "$k=3$",
+      "$k\\ne3$",
+      "$k\\ne4$",
+      "$k=0$",
+      "para todo $k$"
+    ],
+    "question": "No sistema $x+y=4$ e $3x+ky=12$, o sistema é SPD quando:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Com $k=3$, os coeficientes triplicam, mas $10\\ne3\\cdot4=12$: retas paralelas distintas, SI. SPI exigiria termo independente igual a $12$.",
+    "id": "q-2",
+    "options": [
+      "SPI",
+      "SPD",
+      "SI",
+      "homogêneo",
+      "possível e determinado"
+    ],
+    "question": "No sistema $x+y=4$ e $3x+ky=10$, para $k=3$ o sistema é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "$0=5$ é contradição: nenhuma solução satisfaz o sistema, que é impossível, SI. $0=0$ indicaria SPI.",
+    "id": "q-3",
+    "options": [
+      "SI",
+      "SPI",
+      "SPD",
+      "homogêneo",
+      "determinado"
+    ],
+    "question": "Ao escalonar um sistema, surge a equação $0=5$. O sistema é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Posto $p=2<n=3$ e sem contradição: SPI com grau de liberdade $n-p=1$. SPD exigiria três pivôs e SI exigiria contradição.",
+    "id": "q-4",
+    "options": [
+      "SI",
+      "SPD",
+      "SPI, com dois graus de liberdade",
+      "SPI, com um grau de liberdade",
+      "impossível"
+    ],
+    "question": "Ao escalonar um sistema de três incógnitas, surge $0=0$ e restam dois pivôs. O sistema é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Postos diferentes, $p\\ne p'$, indicam contradição no escalonamento: sistema impossível, SI. SPI e SPD exigem $p=p'$.",
+    "id": "q-5",
+    "options": [
+      "SPI",
+      "SPD",
+      "homogêneo",
+      "determinado",
+      "SI"
+    ],
+    "question": "Se $p=2$, $p'=3$ e $n=3$, pelo teorema de Rouché-Capelli o sistema é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$D=k^2-1=(k-1)(k+1)$; os valores críticos são as raízes $k=1$ e $k=-1$, cada uma a estudar separadamente.",
+    "id": "q-6",
+    "options": [
+      "apenas $k=1$",
+      "$k=1$ e $k=-1$",
+      "apenas $k=-1$",
+      "$k=0$ e $k=1$",
+      "nenhum valor"
+    ],
+    "question": "No sistema $kx+y=1$ e $x+ky=1$, os valores críticos de $k$ são:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Com $k=1$, as duas equações viram $x+y=1$: coincidentes, infinitas soluções, SPI. Para $k=-1$ seria SI, mostrando que críticos distintos dão casos distintos.",
+    "id": "q-7",
+    "options": [
+      "SI",
+      "SPD",
+      "impossível",
+      "SPI",
+      "homogêneo"
+    ],
+    "question": "No sistema $kx+y=1$ e $x+ky=1$, para $k=1$ o sistema é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Com $k=-1$: $-x+y=1$ e $x-y=1$, ou seja, $x-y=-1$ e $x-y=1$, contradição: SI. É o outro valor crítico, com caso oposto ao de $k=1$.",
+    "id": "q-8",
+    "options": [
+      "SI",
+      "SPI",
+      "SPD",
+      "possível e indeterminado",
+      "determinado"
+    ],
+    "question": "No sistema $kx+y=1$ e $x+ky=1$, para $k=-1$ o sistema é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Como $D\\ne0$ para todo valor, há solução única sempre: SPD. Sem valor crítico, não há caso SPI nem SI.",
+    "id": "q-9",
+    "options": [
+      "SPI para um valor crítico",
+      "SI para um valor crítico",
+      "SPD para todo valor do parâmetro",
+      "depende do termo independente",
+      "impossível"
+    ],
+    "question": "O parâmetro aparece só no termo independente e $D=4$ sempre. A discussão é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "$D=2-m$; o único crítico é $m=2$, que gera $2x+2y=4$, o dobro da segunda equação: SPI. Logo SI nunca ocorre.",
+    "id": "q-10",
+    "options": [
+      "$m=2$",
+      "$m=0$",
+      "$m=4$",
+      "$m=1$",
+      "não existe valor de $m$ que torne o sistema SI"
+    ],
+    "question": "Para que o sistema $2x+my=4$ e $x+y=2$ seja SI, o valor de $m$ é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Postos iguais e menores que $n$: SPI, com grau de liberdade $n-p=4-2=2$ parâmetros livres na solução geral.",
+    "id": "q-11",
+    "options": [
+      "SPD",
+      "SPI, com grau de liberdade $2$",
+      "SI",
+      "SPI, com grau de liberdade $1$",
+      "impossível"
+    ],
+    "question": "Um sistema com $p=p'=2$ e $n=4$ é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A divisão pressupõe $k\\ne3$; sem registrar, o valor crítico $k=3$, que pode dar SPI ou SI, some da análise.",
+    "id": "q-12",
+    "options": [
+      "transformar SI em SPD",
+      "mudar o determinante principal",
+      "apagar o caso crítico $k=3$ da discussão",
+      "tornar o sistema homogêneo",
+      "criar uma solução a mais"
+    ],
+    "question": "Durante o escalonamento, dividir uma equação por $(k-3)$ sem registrar hipótese pode:",
+    "topic": "Sistemas Lineares: Discussão"
+  }
+]

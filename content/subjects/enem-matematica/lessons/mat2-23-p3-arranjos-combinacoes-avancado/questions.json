@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Combinação completa: $C_{5+3-1,3} = C_{7,3} = 35$ pedidos. O distrator $125$ seria $5^3$, com ordem importando.",
+    "id": "q-1",
+    "options": [
+      "$10$",
+      "$20$",
+      "$35$",
+      "$60$",
+      "$125$"
+    ],
+    "question": "De quantas maneiras é possível comprar 3 sorvetes numa loja com 5 sabores, podendo repetir sabor?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Estrelas e barras: $C_{10+2,2} = C_{12,2} = 66$ soluções.",
+    "id": "q-2",
+    "options": [
+      "$66$",
+      "$36$",
+      "$55$",
+      "$120$",
+      "$1000$"
+    ],
+    "question": "O número de soluções inteiras não negativas de $x + y + z = 10$ é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "A linha $n$ soma $2^n$: para $n = 6$, $64$.",
+    "id": "q-3",
+    "options": [
+      "$32$",
+      "$36$",
+      "$128$",
+      "$720$",
+      "$64$"
+    ],
+    "question": "A soma dos números da linha 6 do triângulo de Pascal é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Cada elemento pode estar dentro ou fora: $2^7 = 128$ subconjuntos.",
+    "id": "q-4",
+    "options": [
+      "$49$",
+      "$128$",
+      "$64$",
+      "$5040$",
+      "$21$"
+    ],
+    "question": "Um conjunto com 7 elementos tem quantos subconjuntos?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Estrelas e barras: $C_{5+2,2} = C_{7,2} = 21$ distribuições.",
+    "id": "q-5",
+    "options": [
+      "$15$",
+      "$35$",
+      "$60$",
+      "$21$",
+      "$243$"
+    ],
+    "question": "De quantas maneiras 5 balas idênticas podem ser distribuídas entre 3 crianças, podendo alguma ficar sem bala?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Escolhemos em quais 2 fatores entra o termo 2: $C_{5,2} \\cdot 2^2 = 10 \\cdot 4 = 40$.",
+    "id": "q-6",
+    "options": [
+      "$10$",
+      "$20$",
+      "$80$",
+      "$40$",
+      "$160$"
+    ],
+    "question": "O coeficiente de $x^3$ no desenvolvimento de $(x+2)^5$ é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Entregando 1 a cada variável, restam 7 unidades livres: $C_{9,2} = 36$ soluções.",
+    "id": "q-7",
+    "options": [
+      "$28$",
+      "$36$",
+      "$45$",
+      "$66$",
+      "$120$"
+    ],
+    "question": "O número de soluções inteiras de $x + y + z = 10$ com $x, y, z \\ge 1$ é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Entregando um livro a cada aluno, restam 4 livres entre 4 alunos: $C_{7,3} = 35$ maneiras.",
+    "id": "q-8",
+    "options": [
+      "$35$",
+      "$20$",
+      "$56$",
+      "$165$",
+      "$330$"
+    ],
+    "question": "De quantas maneiras 8 livros idênticos podem ser distribuídos entre 4 alunos, cada um recebendo pelo menos um livro?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Stifel: $C_{n,p} = C_{n-1,p-1} + C_{n-1,p}$, ou seja, $C_{10,4} = C_{9,3} + C_{9,4}$.",
+    "id": "q-9",
+    "options": [
+      "$C_{9,4} + C_{9,5}$",
+      "$C_{10,3} + C_{10,5}$",
+      "$2 \\cdot C_{9,4}$",
+      "$C_{9,3} \\cdot C_{9,4}$",
+      "$C_{9,3} + C_{9,4}$"
+    ],
+    "question": "Pela relação de Stifel, $C_{10,4}$ é igual a:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Letras: $A_{26,3} = 15600$. Dígitos: $A_{10,2} = 90$. Multiplicando as etapas: $1404000$ senhas.",
+    "id": "q-10",
+    "options": [
+      "$15600$",
+      "$140400$",
+      "$1404000$",
+      "$17576000$",
+      "$234000$"
+    ],
+    "question": "Uma senha é formada por 3 letras distintas seguidas de 2 dígitos distintos. O número de senhas possíveis é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Entregando um objeto a cada caixa, restam 2 livres entre 4 caixas: $C_{5,3} = 10$ maneiras.",
+    "id": "q-11",
+    "options": [
+      "$15$",
+      "$20$",
+      "$35$",
+      "$84$",
+      "$10$"
+    ],
+    "question": "De quantas maneiras 6 objetos idênticos podem ser distribuídos entre 4 caixas, com pelo menos um objeto em cada caixa?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "O termo geral é $C_{6,p} x^{6-2p}$; o expoente zera com $p = 3$, e o coeficiente é $C_{6,3} = 20$.",
+    "id": "q-12",
+    "options": [
+      "$6$",
+      "$15$",
+      "$20$",
+      "$30$",
+      "$64$"
+    ],
+    "question": "O termo independente de $x$ no desenvolvimento de $\\left(x + \\dfrac{1}{x}\\right)^6$ é:",
+    "topic": "Arranjos e Combinações"
+  }
+]

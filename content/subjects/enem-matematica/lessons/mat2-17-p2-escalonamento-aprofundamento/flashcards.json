@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Sistema impossível: nenhuma escolha das incógnitas satisfaz a igualdade falsa.",
+    "front": "O que indica a linha $0 = c$, com $c \\ne 0$?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Possível e determinado, com solução única.",
+    "front": "Sem contradição e pivôs iguais às incógnitas, o sistema é:",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Possível e indeterminado, com infinitas soluções e variáveis livres.",
+    "front": "Sem contradição e pivôs a menos que incógnitas, o sistema é:",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Incógnita sem pivô, que assume qualquer valor, com as demais expressas em função dela.",
+    "front": "O que é uma variável livre?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Equação redundante, sem informação nova; pode ser descartada.",
+    "front": "O que significa a linha $0 = 0$?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "O número de pivôs da forma escalonada.",
+    "front": "O que é o posto da matriz dos coeficientes?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "O número de incógnitas menos o posto.",
+    "front": "Quantas variáveis livres há, sem contradição?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Trocar linhas; se a coluna restante é toda nula, a incógnita é livre.",
+    "front": "Como tratar pivô nulo?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: as extras podem ser redundantes e a solução pode ser única.",
+    "front": "Mais equações que incógnitas implica impossível?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não necessariamente: pode haver contradição entre as equações.",
+    "front": "Menos equações que incógnitas implica infinitas soluções?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Aquela em que cada pivô vale um e é o único não nulo da coluna, com zeros acima e abaixo.",
+    "front": "O que é a forma escalonada reduzida?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "A descrição de todas as soluções em função das variáveis livres, com parâmetro.",
+    "front": "No caso indeterminado, qual é a resposta completa?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Uma: o parâmetro $t$, pois são dois pivôs para três incógnitas.",
+    "front": "No sistema da aula com soluções $(t, 3-2t, t)$, quantas variáveis livres há?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Sim, sem mudança alguma; é o método geral de discussão.",
+    "front": "O escalonamento vale para sistema não quadrado?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não dividir por expressão no parâmetro sem separar o caso em que ela se anula.",
+    "front": "Com parâmetro, qual cuidado ao escalonar?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: é preciso contar os pivôs restantes contra o número de incógnitas.",
+    "front": "Descartar a linha $0=0$ garante solução única?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Substituindo um valor do parâmetro e conferindo a solução nas equações originais.",
+    "front": "Como validar uma parametrização?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "A forma escalonada: contradição, número de pivôs e incógnitas sem pivô.",
+    "front": "O que decide a classificação com segurança?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  },
+  {
+    "back": "Trazer um pivô não nulo para a posição esperada, sem alterar o conjunto solução.",
+    "front": "Qual é o papel da troca de linhas?",
+    "id": "mat2-17-p2-escalonamento-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-17-p2-escalonamento-aprofundamento"
+    ]
+  }
+]

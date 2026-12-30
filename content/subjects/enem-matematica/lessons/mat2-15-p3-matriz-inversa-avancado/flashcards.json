@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Transformar $[A \\mid I]$ em $[I \\mid A^{-1}]$ com operações elementares nas linhas inteiras.",
+    "front": "Qual é a ideia do método de Gauss-Jordan?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Que a matriz é singular e não possui inversa.",
+    "front": "O que indica uma linha de zeros no bloco esquerdo?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Porque o bloco da direita registra a sequência de operações que constrói a inversa.",
+    "front": "Por que as operações valem na linha inteira?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Pelo determinante: a matriz é invertível exatamente quando $\\det A \\ne 0$.",
+    "front": "Como discutir invertibilidade com parâmetro?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Para $m \\ne 1$ e $m \\ne -1$, pois o determinante é $m^2 - 1$.",
+    "front": "Para quais $m$ a matriz $\\begin{bmatrix} m & 1 \\\\ 1 & m \\end{bmatrix}$ é invertível?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "$(A^{-1})^2$, que também é $(A^2)^{-1}$, para $A$ invertível.",
+    "front": "O que é $A^{-2}$?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "$(\\det A)^{-n}$, combinando Binet com o determinante da inversa.",
+    "front": "Quanto vale $\\det(A^{-n})$?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Resolver vários sistemas com a mesma matriz de coeficientes por multiplicação $X = A^{-1}B$.",
+    "front": "Qual é a vantagem de calcular a inversa uma vez?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "A mensagem numérica é multiplicada por uma matriz chave invertível; a decodificação multiplica pela inversa.",
+    "front": "Como funciona a codificação por matrizes?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "A sua transposta, pois $A^tA = I$ por definição.",
+    "front": "Qual é a inversa de uma matriz ortogonal?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Aplicar a operação só no bloco esquerdo e esquecer de atualizar o bloco da identidade.",
+    "front": "Qual é o erro mais comum no Gauss-Jordan?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Não em geral: a inversa não se distribui sobre a soma.",
+    "front": "Vale $(A+B)^{-1} = A^{-1} + B^{-1}$?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Para $m \\ne 2$ e $m \\ne -2$, pois o determinante é $m^2 - 4$.",
+    "front": "Para quais $m$ a matriz $\\begin{bmatrix} m & 2 \\\\ 2 & m \\end{bmatrix}$ é invertível?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "A fórmula fechada de trocar a diagonal principal, os sinais da secundária e dividir pelo determinante.",
+    "front": "Qual método usar em ordem dois?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Gauss-Jordan, evitando os dezesseis determinantes de ordem três do método dos cofatores.",
+    "front": "Qual método usar em ordem quatro?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Os valores proibidos, raízes do determinante, fora dos quais a inversa existe.",
+    "front": "O que registrar ao dar a inversa com parâmetro?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "A sua transposta.",
+    "front": "A inversa de matriz de permutação é qual?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "Verificando o produto com a matriz original e obtendo a identidade.",
+    "front": "Como fechar qualquer cálculo de inversa?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  },
+  {
+    "back": "A estrutura: diagonal, triangular, ordem dois ou parâmetro decidem o caminho mais curto.",
+    "front": "O que escolher primeiro: método ou estrutura?",
+    "id": "mat2-15-p3-matriz-inversa-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-15-p3-matriz-inversa-avancado"
+    ]
+  }
+]

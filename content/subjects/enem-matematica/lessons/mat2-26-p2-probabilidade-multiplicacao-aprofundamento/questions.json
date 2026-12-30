@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Universo restrito {4,5,6}, pares {4,6}: 2/3. O 2/6 é a interseção sobre o total, sem restringir a base.",
+    "id": "q-1",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{6}$",
+      "$\\frac{3}{6}$"
+    ],
+    "question": "Num dado, sabendo que saiu número maior que três, a probabilidade de ser par é:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Interseção dividida pela probabilidade da condição. Dividir por P(B) daria a condicional invertida.",
+    "id": "q-2",
+    "options": [
+      "$\\frac{P(A \\cap B)}{P(B)}$",
+      "$P(A) \\cdot P(B)$",
+      "$\\frac{P(A \\cap B)}{P(A)}$",
+      "$P(A) + P(B)$",
+      "$\\frac{P(B)}{P(A)}$"
+    ],
+    "question": "A probabilidade condicional $P(B \\mid A)$ é definida por:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "0,18/0,40 = 0,45. O 18% é a interseção no total e o 60% é a condicional invertida.",
+    "id": "q-3",
+    "options": [
+      "$45\\\\%$",
+      "$18\\\\%$",
+      "$30\\\\%$",
+      "$60\\\\%$",
+      "$72\\\\%$"
+    ],
+    "question": "Numa escola, 40% fazem inglês, 30% espanhol e 18% os dois. Sabendo que um aluno faz inglês, a probabilidade de fazer espanhol é:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "0,18/0,30 = 0,60. Mesma interseção, base menor, condicional maior: a condicional não é simétrica.",
+    "id": "q-4",
+    "options": [
+      "$45\\\\%$",
+      "$18\\\\%$",
+      "$40\\\\%$",
+      "$60\\\\%$",
+      "$30\\\\%$"
+    ],
+    "question": "Na mesma escola, sabendo que o aluno faz espanhol, a probabilidade de fazer inglês é:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Três sequências possíveis, cada uma com 1/8: 3/8. O 1/8 esquece o fator combinatório.",
+    "id": "q-5",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{8}$"
+    ],
+    "question": "Exatamente duas caras em três lançamentos de moeda têm probabilidade:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O produto 0,4×0,3 = 0,12 iguala a interseção: independência. Exclusivos teriam interseção zero.",
+    "id": "q-6",
+    "options": [
+      "mutuamente exclusivos",
+      "complementares",
+      "independentes",
+      "impossíveis de coexistir",
+      "sempre simultâneos"
+    ],
+    "question": "Se $P(A)=0{,}4$, $P(B)=0{,}3$ e $P(A \\cap B)=0{,}12$, os eventos são:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Complementar de boa e boa: 1 − 3/4×2/3 = 1 − 1/2 = 1/2.",
+    "id": "q-7",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{7}{16}$",
+      "$\\frac{1}{3}$"
+    ],
+    "question": "Uma caixa tem 3 peças boas e 1 defeituosa. Retirando duas sem reposição, a probabilidade de pelo menos uma defeituosa é:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Produto com ajuste condicional, válido sempre. O produto simples só vale sob independência.",
+    "id": "q-8",
+    "options": [
+      "$P(A) + P(B \\mid A)$",
+      "$P(A) \\cdot P(B)$, sempre",
+      "$\\frac{P(B \\mid A)}{P(A)}$",
+      "$P(B \\mid A) - P(A)$",
+      "$P(A) \\cdot P(B \\mid A)$"
+    ],
+    "question": "A regra geral da multiplicação afirma que $P(A \\cap B)$ é igual a:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Porcentagem dentro do grupo de inglês é a condicional com essa base, não a interseção sobre o total.",
+    "id": "q-9",
+    "options": [
+      "$P(\\text{espanhol} \\mid \\text{inglês})$",
+      "$P(\\text{inglês} \\cap \\text{espanhol})$ no total",
+      "$P(\\text{inglês} \\mid \\text{espanhol})$",
+      "a porcentagem de espanhol na escola",
+      "a união dos dois cursos"
+    ],
+    "question": "Dentre os alunos que fazem inglês, 30% também fazem espanhol. Esse número representa:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Ordem fixada é uma sequência única: (1/2)³ = 1/8, sem fator combinatório. O 3/8 seria exatamente dois sucessos em qualquer ordem.",
+    "id": "q-10",
+    "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{3}{4}$"
+    ],
+    "question": "Sucesso nas duas primeiras tentativas e fracasso na terceira, com $p=0{,}5$ por tentativa independente, tem probabilidade:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Condicional igual à probabilidade original é a definição operacional de independência.",
+    "id": "q-11",
+    "options": [
+      "$A$ e $B$ são exclusivos",
+      "$B$ é impossível",
+      "a informação de $A$ não atualiza $B$: independência",
+      "$A$ contém $B$",
+      "a interseção é zero"
+    ],
+    "question": "Se $P(B \\mid A) = P(B)$, então:",
+    "topic": "Probabilidade: Multiplicação"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Condicional fica entre zero e um; acima disso, o denominador não era o grupo da condição.",
+    "id": "q-12",
+    "options": [
+      "usar o complementar",
+      "somar caminhos da árvore",
+      "aplicar o fator combinatório",
+      "assumir reposição",
+      "trocar a base, dividindo por um grupo menor que a interseção"
+    ],
+    "question": "Um aluno calculou uma probabilidade condicional e obteve $1{,}4$. O erro provável foi:",
+    "topic": "Probabilidade: Multiplicação"
+  }
+]

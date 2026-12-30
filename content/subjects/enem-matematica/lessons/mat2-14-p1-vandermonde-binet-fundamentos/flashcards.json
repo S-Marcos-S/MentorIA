@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Matriz quadrada cuja primeira linha é de uns, a segunda traz os elementos característicos e as seguintes trazem suas potências crescentes; cada coluna é uma progressão geométrica.",
+    "front": "O que é uma matriz de Vandermonde?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "Primeira linha só de uns e, abaixo de cada característico, suas potências sucessivas: quadrado, cubo, até a potência $n-1$ na ordem $n$.",
+    "front": "Como se reconhece uma Vandermonde visualmente?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "Com característicos $a$, $b$ e $c$, vale $(b-a)(c-a)(c-b)$: o produto de todas as diferenças posterior menos anterior.",
+    "front": "Qual é o determinante de Vandermonde em ordem três?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "Com característicos $a$ e $b$, vale $b-a$, conferindo com $1 \\cdot b - 1 \\cdot a$.",
+    "front": "Qual é o determinante de Vandermonde em ordem dois?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "Uma diferença se anula e o determinante é zero; na matriz, duas colunas ficam iguais.",
+    "front": "O que acontece se dois característicos forem iguais?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "$(2-1)(3-1)(3-2) = 2$.",
+    "front": "Quanto vale a Vandermonde de característicos 1, 2 e 3?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "$(3-2)(5-2)(5-3) = 1 \\cdot 3 \\cdot 2 = 6$.",
+    "front": "Quanto vale a Vandermonde de característicos 2, 3 e 5?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "Para matrizes quadradas de mesma ordem, $\\det(AB) = \\det A \\cdot \\det B$, sem precisar multiplicar as matrizes.",
+    "front": "O que afirma o Teorema de Binet?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "$15$, por Binet; $\\det(BA)$ também vale $15$.",
+    "front": "Se $\\det A = 5$ e $\\det B = 3$, quanto vale $\\det(AB)$?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\det(A^n) = (\\det A)^n$, aplicando Binet repetidas vezes.",
+    "front": "Quanto vale $\\det(A^n)$ em função de $\\det A$?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\det(A^2) = 4$ e $\\det(A^3) = -8$.",
+    "front": "Se $\\det A = -2$, quanto valem $\\det(A^2)$ e $\\det(A^3)$?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "É zero para qualquer $B$ quadrada da mesma ordem, por Binet.",
+    "front": "Se $\\det A = 0$, o que se sabe de $\\det(AB)$?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "Não em geral. Com $A = B = I_2$, $\\det(A+B) = 4$ e $\\det A + \\det B = 2$.",
+    "front": "Vale $\\det(A+B) = \\det A + \\det B$?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\det(kA) = k^n \\det A$; o expoente é a ordem da matriz.",
+    "front": "Quanto vale $\\det(kA)$ para $A$ de ordem $n$?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "Três, uma para cada par de característicos.",
+    "front": "Quantas diferenças entram na Vandermonde de ordem três?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "Posterior menos anterior, seguindo a ordem dos característicos nas colunas; inverter um fator troca o sinal.",
+    "front": "Qual é a ordem de cada diferença em Vandermonde?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "Não nesta forma: exige matrizes quadradas de mesma ordem.",
+    "front": "Binet vale para matrizes de ordens diferentes?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\det A \\cdot \\det B$, pois $\\det(A^t) = \\det A$ e vale Binet.",
+    "front": "Quanto vale $\\det(A^t B)$ em função dos determinantes?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  },
+  {
+    "back": "A varredura estrutural: potências em coluna indicam Vandermonde; produto ou potência indica Binet, antes de Sarrus ou Laplace.",
+    "front": "Qual é o primeiro passo diante de um determinante em prova?",
+    "id": "mat2-14-p1-vandermonde-binet-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-14-p1-vandermonde-binet-fundamentos"
+    ]
+  }
+]

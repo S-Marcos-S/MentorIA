@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Igualdade falsa não é satisfeita por nenhuma escolha das incógnitas: sistema impossível.",
+    "id": "q-1",
+    "options": [
+      "determinado",
+      "impossível",
+      "indeterminado",
+      "homogêneo",
+      "de Cramer"
+    ],
+    "question": "Uma linha $0 = 5$ na forma escalonada indica sistema:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Cada incógnita tem pivô e a substituição regressiva entrega uma única solução.",
+    "id": "q-2",
+    "options": [
+      "impossível",
+      "indeterminado",
+      "possível e determinado",
+      "homogêneo",
+      "sem solução"
+    ],
+    "question": "Sem contradição e com pivôs em número igual ao de incógnitas, o sistema é:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Sem pivô, ela parametriza as soluções, com as demais incógnitas expressas em função dela.",
+    "id": "q-3",
+    "options": [
+      "sem pivô, que assume qualquer valor",
+      "que vale zero",
+      "da primeira equação",
+      "com maior coeficiente",
+      "do termo independente"
+    ],
+    "question": "Variável livre é a incógnita:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "É uma equação que não acrescenta informação e pode ser descartada, reduzindo as equações efetivas.",
+    "id": "q-4",
+    "options": [
+      "sistema impossível",
+      "variável livre nula",
+      "solução única",
+      "equação redundante, sem informação nova",
+      "erro de conta sempre"
+    ],
+    "question": "A linha $0 = 0$ significa:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Posto é a contagem de pivôs, e as variáveis livres são as incógnitas menos o posto, sem contradição.",
+    "id": "q-5",
+    "options": [
+      "o número de equações",
+      "o maior coeficiente",
+      "o determinante",
+      "o número de incógnitas",
+      "o número de pivôs da forma escalonada"
+    ],
+    "question": "O posto da matriz dos coeficientes é:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "As equações extras podem ser redundantes ou contraditórias; só a forma escalonada decide.",
+    "id": "q-6",
+    "options": [
+      "sistema impossível sempre",
+      "solução única sempre",
+      "nada sozinho: é preciso escalonar e ler a forma",
+      "infinitas soluções sempre",
+      "sistema homogêneo"
+    ],
+    "question": "Mais equações do que incógnitas implica:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Um parâmetro livre gera infinitas soluções: sistema possível e indeterminado.",
+    "id": "q-7",
+    "options": [
+      "determinado",
+      "indeterminado, com uma variável livre",
+      "impossível",
+      "homogêneo apenas",
+      "sem solução"
+    ],
+    "question": "As soluções $(t, 3-2t, t)$, com $t$ real, descrevem um sistema:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Sem pivô disponível na coluna, a incógnita fica livre e o processo segue para a próxima coluna.",
+    "id": "q-8",
+    "options": [
+      "o pivô principal",
+      "o termo independente",
+      "igual a zero necessariamente",
+      "a causa de impossibilidade",
+      "variável livre"
+    ],
+    "question": "Se a coluna restante de uma incógnita é toda nula no escalonamento, ela é:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "É preciso parametrizar o conjunto solução; uma solução particular não descreve todas.",
+    "id": "q-9",
+    "options": [
+      "uma solução particular qualquer",
+      "a solução trivial",
+      "dizer apenas que há infinitas soluções",
+      "a descrição de todas as soluções em função das variáveis livres",
+      "o determinante do sistema"
+    ],
+    "question": "No caso indeterminado, a resposta completa é:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Os valores que anulam um pivô são os casos especiais da discussão e não podem ser perdidos na divisão.",
+    "id": "q-10",
+    "options": [
+      "não dividir por expressão no parâmetro sem separar o caso nulo",
+      "dividir pelo parâmetro livremente",
+      "supor o parâmetro positivo",
+      "eliminar o parâmetro primeiro",
+      "trocar o parâmetro por zero"
+    ],
+    "question": "Com parâmetro, ao escalonar deve-se:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Com pivôs unitários e colunas limpas, cada incógnita com pivô já aparece expressa em função das livres.",
+    "id": "q-11",
+    "options": [
+      "dispensar operações",
+      "mudar o conjunto solução",
+      "permitir ler a solução diretamente das linhas",
+      "eliminar variáveis livres",
+      "tornar o sistema quadrado"
+    ],
+    "question": "A forma escalonada reduzida tem a vantagem de:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "A classificação exige comparar pivôs e incógnitas depois de descartar redundâncias.",
+    "id": "q-12",
+    "options": [
+      "o procedimento correto",
+      "um erro: a redundância pode ter gerado variável livre",
+      "válido apenas em ordem dois",
+      "equivalente a Cramer",
+      "necessário para classificar"
+    ],
+    "question": "Descartar a linha $0=0$ e concluir solução única sem contar pivôs é:",
+    "topic": "Método de Escalonamento"
+  }
+]

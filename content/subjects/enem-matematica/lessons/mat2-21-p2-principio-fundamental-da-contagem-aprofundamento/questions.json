@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Sem repetição: $10\\cdot9\\cdot8=720$ senhas. Com repetição seriam $1000$.",
+    "id": "q-1",
+    "options": [
+      "$1000$",
+      "$720$",
+      "$504$",
+      "$729$",
+      "$120$"
+    ],
+    "question": "Uma senha de $3$ dígitos distintos tem quantas possibilidades?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Primeiro algarismo com $9$ opções, segundo com $9$ e terceiro com $8$: $9\\cdot9\\cdot8=648$.",
+    "id": "q-2",
+    "options": [
+      "$720$",
+      "$900$",
+      "$648$",
+      "$504$",
+      "$1000$"
+    ],
+    "question": "O número de números de $3$ algarismos distintos é:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Sem repetição de letras: $26\\cdot25=650$ códigos. Com repetição seriam $676$.",
+    "id": "q-3",
+    "options": [
+      "$650$",
+      "$676$",
+      "$52$",
+      "$325$",
+      "$1300$"
+    ],
+    "question": "Um código com duas letras distintas, entre $26$, tem quantas possibilidades?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Complementar: total $100$ menos só ímpares $5\\cdot5=25$, resultando $75$ senhas.",
+    "id": "q-4",
+    "options": [
+      "$25$",
+      "$50$",
+      "$100$",
+      "$75$",
+      "$90$"
+    ],
+    "question": "Senhas de $2$ dígitos com pelo menos um dígito par são:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Cada objeto escolhe entre $4$ caixas: $4^3=64$ distribuições. Inverter daria $3^4=81$, o erro clássico.",
+    "id": "q-5",
+    "options": [
+      "$81$",
+      "$12$",
+      "$24$",
+      "$7$",
+      "$64$"
+    ],
+    "question": "De quantas maneiras $3$ objetos distintos podem ser colocados em $4$ caixas, podendo repetir caixa?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Último zero: $9$ números. Último par não nulo: $4\\cdot8=32$. Somando os casos, $41$ números.",
+    "id": "q-6",
+    "options": [
+      "$45$",
+      "$41$",
+      "$40$",
+      "$50$",
+      "$36$"
+    ],
+    "question": "Números pares de $2$ algarismos distintos são:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "$26^2\\cdot10^2=676\\cdot100=67600$ placas, cada posição com suas opções.",
+    "id": "q-7",
+    "options": [
+      "$6760$",
+      "$2600$",
+      "$676000$",
+      "$67600$",
+      "$5200$"
+    ],
+    "question": "Uma placa com $2$ letras e $2$ algarismos, com repetição permitida, tem quantas possibilidades?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Primeiro algarismo com $9$ opções e os demais com $10$: $9\\cdot10^3=9000$ números.",
+    "id": "q-8",
+    "options": [
+      "$9000$",
+      "$10000$",
+      "$4536$",
+      "$9999$",
+      "$6480$"
+    ],
+    "question": "O número de números de $4$ algarismos, podendo repetir, é:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Sem repetição: $4\\cdot3\\cdot2=24$ números com os algarismos dados.",
+    "id": "q-9",
+    "options": [
+      "$64$",
+      "$12$",
+      "$24$",
+      "$36$",
+      "$4$"
+    ],
+    "question": "Com os algarismos $1,2,3,4$, quantos números de $3$ algarismos distintos podem ser formados?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "$9\\cdot9\\cdot8\\cdot7=4536$, como nos números de quatro algarismos distintos.",
+    "id": "q-10",
+    "options": [
+      "$5040$",
+      "$9000$",
+      "$6561$",
+      "$3024$",
+      "$4536$"
+    ],
+    "question": "Uma senha de $4$ dígitos distintos, com o primeiro diferente de zero, tem quantas possibilidades?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Começar pela etapa restrita mantém as demais contagens simples e uniformes, evitando casos desnecessários.",
+    "id": "q-11",
+    "options": [
+      "contar primeiro a posição livre",
+      "contar primeiro a etapa mais restrita, a última posição",
+      "somar as opções de todas as posições",
+      "ignorar a restrição e ajustar no fim",
+      "usar apenas o princípio aditivo"
+    ],
+    "question": "Para contar números com a última posição par, a estratégia correta é:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Complementar: total $2^5=32$ menos o gabarito todo falso, resultando $31$ gabaritos.",
+    "id": "q-12",
+    "options": [
+      "$32$",
+      "$16$",
+      "$31$",
+      "$5$",
+      "$30$"
+    ],
+    "question": "Gabaritos de $5$ questões verdadeiro ou falso, com pelo menos uma resposta verdadeira, são:",
+    "topic": "Princípio Fundamental da Contagem"
+  }
+]

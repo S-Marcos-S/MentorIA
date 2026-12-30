@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A primeira linha é só de uns; os característicos vêm na segunda linha e os quadrados na terceira, sem zeros nem progressão aritmética obrigatória.",
+    "id": "q-1",
+    "options": [
+      "os característicos",
+      "uns",
+      "os quadrados dos característicos",
+      "zeros",
+      "uma progressão aritmética qualquer"
+    ],
+    "question": "Numa matriz de Vandermonde de ordem três, a primeira linha é formada por:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "São três diferenças posterior menos anterior: $(b-a)(c-a)(c-b)$. As demais opções erram o sinal, esquecem um fator ou trocam diferenças por somas e produto.",
+    "id": "q-2",
+    "options": [
+      "$(a-b)(a-c)(b-c)$",
+      "$(b-a)(c-b)$",
+      "$(b-a)(c-a)(c-b)$",
+      "$(a+b)(a+c)(b+c)$",
+      "$abc$"
+    ],
+    "question": "Com característicos $a$, $b$ e $c$, nessa ordem, o determinante de Vandermonde vale:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "$(2-1)(3-1)(3-2) = 1 \\cdot 2 \\cdot 1 = 2$. Os outros valores viriam de somar diferenças, trocar sinais ou multiplicar os característicos.",
+    "id": "q-3",
+    "options": [
+      "$2$",
+      "$6$",
+      "$0$",
+      "$-2$",
+      "$12$"
+    ],
+    "question": "O determinante da Vandermonde de característicos $1$, $2$ e $3$ é:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Uma das diferenças se anula e duas colunas ficam iguais, logo o determinante é zero, e não um valor dependente dos demais característicos.",
+    "id": "q-4",
+    "options": [
+      "$1$",
+      "$-1$",
+      "o produto dos demais",
+      "$0$",
+      "impossível de determinar"
+    ],
+    "question": "Se dois característicos de uma Vandermonde são iguais, o determinante é:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Binet trata do produto: $\\det(AB) = \\det A \\cdot \\det B$. Não vale para a soma nem implica comutatividade das matrizes.",
+    "id": "q-5",
+    "options": [
+      "$\\det(A+B) = \\det A + \\det B$",
+      "$\\det(AB) = \\det A + \\det B$",
+      "$AB = BA$",
+      "$\\det(AB) = \\det(A^t)$",
+      "$\\det(AB) = \\det A \\cdot \\det B$"
+    ],
+    "question": "O Teorema de Binet afirma que, para matrizes quadradas de mesma ordem:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Por Binet, $5 \\cdot (-2) = -10$. Somar os determinantes daria $3$, que é o erro clássico de confundir produto com soma.",
+    "id": "q-6",
+    "options": [
+      "$3$",
+      "$-10$",
+      "$10$",
+      "$-7$",
+      "$25$"
+    ],
+    "question": "Se $\\det A = 5$ e $\\det B = -2$, então $\\det(AB)$ vale:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "$\\det(A^n) = (\\det A)^n$: $(-3)^2 = 9$ e $(-3)^3 = -27$. Multiplicar o determinante pelo expoente seria o erro das opções com $6$ e $9$.",
+    "id": "q-7",
+    "options": [
+      "$9$ e $-27$",
+      "$-6$ e $-9$",
+      "$6$ e $9$",
+      "$-9$ e $27$",
+      "$9$ e $27$"
+    ],
+    "question": "Se $\\det A = -3$, então $\\det(A^2)$ e $\\det(A^3)$ valem, respectivamente:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$(3-2)(5-2)(5-3) = 1 \\cdot 3 \\cdot 2 = 6$. O valor $30$ seria o produto dos característicos, e $-6$ viria de inverter uma diferença.",
+    "id": "q-8",
+    "options": [
+      "$30$",
+      "$10$",
+      "$6$",
+      "$2$",
+      "$-6$"
+    ],
+    "question": "O determinante da Vandermonde de característicos $2$, $3$ e $5$ é:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "$\\det(2A) = 2^3 \\cdot 4 = 32$, com o expoente igual à ordem. Usar só o fator $2$ daria $8$, a pegadinha mais comum.",
+    "id": "q-9",
+    "options": [
+      "$8$",
+      "$16$",
+      "$64$",
+      "$32$",
+      "$12$"
+    ],
+    "question": "Se $A$ é de ordem três e $\\det A = 4$, então $\\det(2A)$ vale:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Por Binet, $\\det(AB) = 0 \\cdot \\det B = 0$, qualquer que seja $B$. Não é preciso conhecer o determinante de $B$.",
+    "id": "q-10",
+    "options": [
+      "$\\det B$",
+      "$1$",
+      "impossível de saber",
+      "$-\\det B$",
+      "$0$"
+    ],
+    "question": "Sabendo que $\\det A = 0$ e $B$ é quadrada da mesma ordem, $\\det(AB)$ é:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "$(1-0)(3-0)(3-1) = 1 \\cdot 3 \\cdot 2 = 6$. O zero entre os característicos não anula o determinante; só a repetição anula.",
+    "id": "q-11",
+    "options": [
+      "$6$",
+      "$3$",
+      "$0$",
+      "$4$",
+      "$-6$"
+    ],
+    "question": "A Vandermonde de característicos $0$, $1$ e $3$ tem determinante:",
+    "topic": "Vandermonde e Binet"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Por Binet, $6 \\cdot (-3) = -18$. Somar daria $3$ e ignorar o sinal daria $18$, os dois erros típicos.",
+    "id": "q-12",
+    "options": [
+      "$3$",
+      "$-18$",
+      "$18$",
+      "$-9$",
+      "$2$"
+    ],
+    "question": "Se $\\det V = 6$ para uma Vandermonde $V$ de ordem três e $\\det A = -3$, então $\\det(VA)$ vale:",
+    "topic": "Vandermonde e Binet"
+  }
+]

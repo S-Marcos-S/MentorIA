@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A solução trivial sempre existe; a discussão é entre ela ser única ou haver infinitas soluções.",
+    "id": "q-1",
+    "options": [
+      "pode ser impossível",
+      "sempre admite a solução trivial",
+      "nunca tem solução",
+      "só tem solução se $D = 0$",
+      "é sempre indeterminado"
+    ],
+    "question": "Um sistema homogêneo quadrado:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Solução diferente da trivial equivale a determinante principal zero, com infinitas soluções.",
+    "id": "q-2",
+    "options": [
+      "$D \\ne 0$",
+      "os auxiliares são não nulos",
+      "$D = 0$",
+      "o sistema é triangular",
+      "há parâmetro"
+    ],
+    "question": "Há solução não trivial no homogêneo exatamente quando:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "São o principal e um auxiliar por incógnita, custo que inviabiliza ordens grandes.",
+    "id": "q-3",
+    "options": [
+      "$n+1$ determinantes de ordem $n$",
+      "$n$ determinantes",
+      "um único determinante",
+      "$n^2$ determinantes",
+      "dois determinantes"
+    ],
+    "question": "Em ordem $n$, Cramer pede:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "O escalonamento resolve com muito menos operações do que os $n+1$ determinantes de Cramer.",
+    "id": "q-4",
+    "options": [
+      "Cramer com expansão",
+      "substituição uma a uma",
+      "Sarrus repetido",
+      "escalonamento",
+      "adjunta completa"
+    ],
+    "question": "Para sistemas grandes, o método eficiente é:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A razão $y = D_y/D$ usa só dois determinantes, sem calcular as outras incógnitas.",
+    "id": "q-5",
+    "options": [
+      "os quatro determinantes",
+      "a inversa inteira",
+      "apenas $D_y$",
+      "$D_x$ e $D_z$",
+      "$D$ e $D_y$"
+    ],
+    "question": "Se só o valor de $y$ é pedido em ordem três, bastam:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Auxiliar nulo com principal não nulo é informação sobre a incógnita: ela vale zero.",
+    "id": "q-6",
+    "options": [
+      "o sistema é degenerado",
+      "não há solução",
+      "$x = 0$ na solução única",
+      "há infinitas soluções",
+      "$D$ também é zero"
+    ],
+    "question": "Se $D \\ne 0$ e $D_x = 0$, conclui-se que:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "$D = 1 - m^2 = 0$ exatamente em $m = 1$ ou $m = -1$.",
+    "id": "q-7",
+    "options": [
+      "$m = 0$",
+      "$m = 1$ ou $m = -1$",
+      "$m \\ne 1$",
+      "para todo $m$",
+      "nunca"
+    ],
+    "question": "No homogêneo $x+my=0$, $mx+y=0$, há solução não trivial quando:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "As equações viram $x - y = 0$ e $-x + y = 0$, equivalentes, com $y = x$ para $x$ qualquer.",
+    "id": "q-8",
+    "options": [
+      "$y = -x$",
+      "sem solução",
+      "$x = y = 0$ apenas",
+      "$y = 1$",
+      "$y = x$"
+    ],
+    "question": "Nesse sistema com $m = -1$, as soluções são da forma:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "O caso nulo é justamente o caso especial da discussão e não pode ser perdido na divisão.",
+    "id": "q-9",
+    "options": [
+      "ignorar o caso nulo",
+      "trocar o sinal",
+      "supor o parâmetro positivo",
+      "separar o caso em que ela se anula",
+      "elevar ao quadrado"
+    ],
+    "question": "Ao dividir por uma expressão no parâmetro, deve-se:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A estrutura triangular entrega as incógnitas de baixo para cima, sem determinantes.",
+    "id": "q-10",
+    "options": [
+      "substituição regressiva",
+      "Cramer completo",
+      "adjunta",
+      "determinantes auxiliares",
+      "inversa por cofatores"
+    ],
+    "question": "Sistema triangular se resolve melhor por:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A inversa não se distribui sobre a soma; ela respeita o produto, com ordem invertida.",
+    "id": "q-11",
+    "options": [
+      "vale sempre",
+      "vale em ordem dois",
+      "não vale em geral",
+      "vale se $D \\ne 0$",
+      "vale no homogêneo"
+    ],
+    "question": "A igualdade $(A+B)^{-1} = A^{-1} + B^{-1}$:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Fórmula fechada e análise de casos em sistemas pequenos são o uso avançado e seletivo da regra.",
+    "id": "q-12",
+    "options": [
+      "sistemas grandes",
+      "sistemas pequenos, discussão e homogêneos",
+      "sistemas não quadrados",
+      "matrizes triangulares grandes",
+      "sistemas sem solução"
+    ],
+    "question": "O território ideal da Regra de Cramer é:",
+    "topic": "Regra de Cramer"
+  }
+]

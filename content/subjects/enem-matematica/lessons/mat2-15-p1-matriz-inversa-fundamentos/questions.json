@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A definição é o produto, dos dois lados, igual à identidade. Soma, oposta e matriz nula são confusões clássicas.",
+    "id": "q-1",
+    "options": [
+      "$AA^{-1} = A^{-1}A = I$",
+      "$A + A^{-1} = I$",
+      "$AA^{-1} = A$",
+      "$A^{-1} = -A$",
+      "$AA^{-1} = 0$"
+    ],
+    "question": "A matriz inversa de $A$, quando existe, satisfaz:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "A condição é $\\det A \\ne 0$. Simetria, forma triangular e elementos não nulos não garantem nem impedem a inversa.",
+    "id": "q-2",
+    "options": [
+      "é simétrica",
+      "tem diagonal de uns",
+      "todos os elementos são diferentes de zero",
+      "é triangular",
+      "seu determinante é diferente de zero"
+    ],
+    "question": "Uma matriz quadrada é invertível se, e somente se:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "O determinante vale $1$; trocando a diagonal principal e os sinais da secundária, obtemos $\\begin{bmatrix} 1 & -1 \\\\ -1 & 2 \\end{bmatrix}$, cujo produto com $A$ é a identidade.",
+    "id": "q-3",
+    "options": [
+      "$\\begin{bmatrix} 1 & -1 \\\\ -1 & 2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 2 & -1 \\\\ -1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 1 \\\\ 1 & 2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} -2 & -1 \\\\ -1 & -1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1/2 & 1 \\\\ 1 & 1 \\end{bmatrix}$"
+    ],
+    "question": "A inversa de $\\begin{bmatrix} 2 & 1 \\\\ 1 & 1 \\end{bmatrix}$ é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "A diagonal principal troca de lugar e a secundária troca de sinal, antes da divisão pelo determinante.",
+    "id": "q-4",
+    "options": [
+      "a diagonal secundária",
+      "a primeira linha",
+      "nenhuma diagonal",
+      "a primeira coluna",
+      "a diagonal principal"
+    ],
+    "question": "Na fórmula da inversa de ordem dois, quem troca de lugar é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "As linhas são proporcionais e o determinante é $12 - 12 = 0$; matriz singular não possui inversa.",
+    "id": "q-5",
+    "options": [
+      "tem inversa igual à transposta",
+      "é a própria inversa",
+      "tem inversa com determinante zero",
+      "não tem inversa, pois é singular",
+      "tem inversa igual à identidade"
+    ],
+    "question": "A matriz $\\begin{bmatrix} 2 & 4 \\\\ 3 & 6 \\end{bmatrix}$:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Matriz diagonal se inverte trocando cada elemento da diagonal pelo seu inverso, mantendo os zeros fora dela.",
+    "id": "q-6",
+    "options": [
+      "$\\begin{bmatrix} -4 & 0 \\\\ 0 & -2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1/4 & 0 \\\\ 0 & 1/2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 2 & 0 \\\\ 0 & 4 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 4 & 0 \\\\ 0 & 2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 0 & 1/4 \\\\ 1/2 & 0 \\end{bmatrix}$"
+    ],
+    "question": "A inversa de $\\begin{bmatrix} 4 & 0 \\\\ 0 & 2 \\end{bmatrix}$ é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A inversa da inversa devolve a matriz original, pois $A$ satisfaz a definição de inversa de $A^{-1}$.",
+    "id": "q-7",
+    "options": [
+      "$B$",
+      "$I$",
+      "$-A$",
+      "$A$",
+      "a matriz nula"
+    ],
+    "question": "Se $B$ é a inversa de $A$, então $(A^{-1})^{-1}$ é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "O determinante é $6 - 5 = 1$; trocando a diagonal principal e os sinais da secundária, a inversa é $\\begin{bmatrix} 2 & -5 \\\\ -1 & 3 \\end{bmatrix}$.",
+    "id": "q-8",
+    "options": [
+      "$\\begin{bmatrix} 2 & -5 \\\\ -1 & 3 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 3 & -5 \\\\ -1 & 2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 2 & 5 \\\\ 1 & 3 \\end{bmatrix}$",
+      "$\\begin{bmatrix} -3 & 5 \\\\ 1 & -2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1/3 & 1/5 \\\\ 1 & 1/2 \\end{bmatrix}$"
+    ],
+    "question": "A inversa de $\\begin{bmatrix} 3 & 5 \\\\ 1 & 2 \\end{bmatrix}$ é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "O critério é o produto igual à identidade; soma, determinantes iguais e simetria não garantem a inversa.",
+    "id": "q-9",
+    "options": [
+      "$A + B = I$",
+      "$AB = I$",
+      "$\\det B = \\det A$",
+      "$B$ é simétrica",
+      "$A = B^t$"
+    ],
+    "question": "Para verificar se uma candidata $B$ é a inversa de $A$, basta conferir se:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "O determinante é $m - 1$, diferente de zero exatamente quando $m \\ne 1$.",
+    "id": "q-10",
+    "options": [
+      "$m = 1$",
+      "$m \\ne 0$",
+      "$m \\ne 1$",
+      "para todo $m$",
+      "$m \\ne -1$"
+    ],
+    "question": "A matriz $\\begin{bmatrix} m & 1 \\\\ 1 & 1 \\end{bmatrix}$ é invertível quando:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A inversa é a adjunta dividida pelo determinante; esquecer a divisão é a pegadinha clássica.",
+    "id": "q-11",
+    "options": [
+      "multiplicados por $10$",
+      "divididos por $10$",
+      "somados a $10$",
+      "sem alteração",
+      "com sinais trocados"
+    ],
+    "question": "Se $\\det A = 10$ em ordem dois, os elementos da inversa são os da adjunta:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Inversa exige matriz quadrada e determinante diferente de zero; recíprocos, oposta e simetria são confusões frequentes.",
+    "id": "q-12",
+    "options": [
+      "É a matriz dos recíprocos dos elementos",
+      "É a matriz oposta",
+      "Só existe para matriz quadrada com determinante diferente de zero",
+      "Existe para qualquer matriz",
+      "É sempre simétrica"
+    ],
+    "question": "Qual afirmação sobre a inversa está correta?",
+    "topic": "Matriz Inversa"
+  }
+]

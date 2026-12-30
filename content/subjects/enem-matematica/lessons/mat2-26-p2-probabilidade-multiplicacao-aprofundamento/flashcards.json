@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$P(B \\mid A) = \\dfrac{P(A \\cap B)}{P(A)}$, com $P(A) > 0$: a interseção medida dentro do universo restrito a $A$.",
+    "front": "Qual é a definição de probabilidade condicional?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Restringe o universo ao evento da condição; o denominador passa a ser esse grupo, não o total.",
+    "front": "O que a condição faz com o espaço amostral?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "$P(A \\cap B) = P(A) \\cdot P(B \\mid A)$, válida para quaisquer eventos, independentes ou não.",
+    "front": "Qual é a regra geral da multiplicação?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando os eventos são independentes: $P(B \\mid A) = P(B)$ e a informação não atualiza nada.",
+    "front": "Quando a regra geral vira produto simples?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Universo restrito $\\{4,5,6\\}$, pares $\\{4,6\\}$: $\\frac{2}{3}$, maior que o $\\frac{1}{2}$ sem informação.",
+    "front": "Num dado, $P(\\text{par} \\mid \\text{maior que três})$ vale?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: a condicional tem base no grupo da condição; a interseção tem base no total geral.",
+    "front": "Condicional e interseção são a mesma coisa?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: $P(B \\mid A)$ e $P(A \\mid B)$ têm bases diferentes e, em geral, valores diferentes.",
+    "front": "A probabilidade condicional é simétrica?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "É $P(\\text{espanhol} \\mid \\text{inglês})$, porcentagem dentro do grupo, não da escola toda.",
+    "front": "Como se lê 30% entre os que fazem inglês?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\binom{n}{k} p^k (1-p)^{n-k}$: probabilidade de uma sequência vezes o número de sequências possíveis.",
+    "front": "Qual é a fórmula de exatamente $k$ sucessos em $n$ tentativas?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\binom{3}{2} \\left(\\frac{1}{2}\\right)^3 = 3 \\cdot \\frac{1}{8} = \\frac{3}{8}$.",
+    "front": "Exatamente duas caras em três lançamentos de moeda?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Esquecer o fator combinatório e calcular só uma sequência, ou aplicá-lo com a ordem já fixada.",
+    "front": "Qual é o erro clássico na probabilidade binomial?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Comparar $P(A \\cap B)$ com $P(A) \\cdot P(B)$: igualdade indica independência naquela população.",
+    "front": "Como testar independência com dados de pesquisa?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: o produto seria $0{,}12$, diferente de $0{,}18$; há associação entre os eventos.",
+    "front": "Se $P(A)=0{,}4$, $P(B)=0{,}3$ e $P(A\\cap B)=0{,}18$, são independentes?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\frac{0{,}18}{0{,}40} = 0{,}45$, ou 45%, acima dos 30% de $B$ no total.",
+    "front": "No mesmo exemplo, $P(B \\mid A)$ vale?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\frac{0{,}18}{0{,}30} = 0{,}60$, ou 60%: mesma interseção, base menor, condicional maior.",
+    "front": "E $P(A \\mid B)$ no mesmo exemplo?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Dentre os que, sabendo que, considerando apenas, dos alunos que: o denominador vira o grupo da condição.",
+    "front": "Que expressões sinalizam condição no enunciado?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "As probabilidades dos ramos mudam conforme o caminho, pois cada etapa é condicional às anteriores.",
+    "front": "Na árvore com dependência, o que muda nos ramos?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Complementar de boa e boa: $1 - \\frac{3}{4}\\cdot\\frac{2}{3} = \\frac{1}{2}$.",
+    "front": "Caixa com 3 boas e 1 defeituosa, duas retiradas sem reposição: pelo menos uma defeituosa?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: como a interseção não supera a condição, a condicional fica entre zero e um; acima disso, a base foi trocada.",
+    "front": "Condicional pode passar de um?",
+    "id": "mat2-26-p2-probabilidade-multiplicacao-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-26-p2-probabilidade-multiplicacao-aprofundamento"
+    ]
+  }
+]

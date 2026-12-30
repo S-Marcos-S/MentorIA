@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "De $x=y$ e $z=0$, com $x=t$ livre: $(t,t,0)$. As demais falham em $x-y=0$ ou em $z=0$, e há soluções não triviais.",
+    "id": "q-1",
+    "options": [
+      "$(t,-t,0)$",
+      "$(t,t,0)$",
+      "$(0,0,t)$",
+      "apenas $(0,0,0)$",
+      "$(t,t,t)$"
+    ],
+    "question": "A solução geral do sistema homogêneo $x-y=0$ e $z=0$ é:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Grau de liberdade é $n-p=5-3=2$ parâmetros livres na solução geral.",
+    "id": "q-2",
+    "options": [
+      "$3$",
+      "$5$",
+      "$2$",
+      "$8$",
+      "$0$"
+    ],
+    "question": "Um sistema homogêneo com $n=5$ incógnitas e posto $p=3$ tem grau de liberdade:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Com $n>m$, sobra incógnita livre após o escalonamento, gerando solução não trivial. Homogêneo nunca é impossível.",
+    "id": "q-3",
+    "options": [
+      "admite solução não trivial",
+      "é impossível",
+      "tem só a solução trivial",
+      "é SPD",
+      "não tem solução"
+    ],
+    "question": "Todo sistema homogêneo com mais incógnitas que equações:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Com $y=t$, $x=-2t$: soluções $(-2t,t)$. As demais não satisfazem $x+2y=0$ para $t\\ne0$.",
+    "id": "q-4",
+    "options": [
+      "$(2t,t)$",
+      "$(t,2t)$",
+      "apenas $(0,0)$",
+      "$(-2t,t)$",
+      "$(t,-2t)$"
+    ],
+    "question": "A solução geral de $x+2y=0$ é:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Posto $2<n=3$ implica incógnita livre: SPI com grau de liberdade $3-2=1$, mesmo havendo equações sobrando.",
+    "id": "q-5",
+    "options": [
+      "tem só a solução trivial",
+      "é impossível",
+      "tem grau de liberdade $2$",
+      "é SPD",
+      "admite soluções não triviais, com grau de liberdade $1$"
+    ],
+    "question": "Um sistema homogêneo de $4$ equações e $3$ incógnitas com posto $2$:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Com $y=0$ e $z=-x$: $(t,0,-t)$, reta pela origem com grau de liberdade um. Plano exigiria grau dois.",
+    "id": "q-6",
+    "options": [
+      "apenas a origem",
+      "uma reta pela origem, $(t,0,-t)$",
+      "um plano pela origem",
+      "uma reta que não passa pela origem",
+      "o espaço inteiro"
+    ],
+    "question": "As soluções de $x+y+z=0$, $y=0$ formam:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Há dois parâmetros livres, $s$ e $t$: grau de liberdade dois, soluções sobre um plano pela origem.",
+    "id": "q-7",
+    "options": [
+      "$1$",
+      "$3$",
+      "$0$",
+      "$2$",
+      "$4$"
+    ],
+    "question": "Se a solução geral de um homogêneo é $(s-t,s,t)$, o grau de liberdade é:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "As três equações são múltiplas uma da outra: posto $1$ e, com $n=2$, grau de liberdade $1$. Equações redundantes não aumentam o posto.",
+    "id": "q-8",
+    "options": [
+      "$p=1$ e grau $1$",
+      "$p=3$ e grau $0$",
+      "$p=2$ e grau $0$",
+      "$p=1$ e grau $2$",
+      "$p=0$ e grau $2$"
+    ],
+    "question": "O sistema homogêneo $x+y=0$, $2x+2y=0$, $3x+3y=0$ tem posto e grau de liberdade:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Grau $n-p=2$ com $n=3$ dá $p=1$: apenas um pivô, duas incógnitas livres.",
+    "id": "q-9",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$0$",
+      "$5$"
+    ],
+    "question": "Para que um homogêneo de $3$ incógnitas tenha grau de liberdade $2$, o posto deve ser:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Um único parâmetro livre gera uma reta, e $t=0$ dá a origem: reta pela origem, grau de liberdade um.",
+    "id": "q-10",
+    "options": [
+      "um plano pela origem",
+      "apenas a origem",
+      "uma reta fora da origem",
+      "dois pontos",
+      "uma reta pela origem"
+    ],
+    "question": "A solução geral $(2t,-t,t)$ corresponde a um sistema cujo conjunto-solução é:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$n-p=4-2=2$ parâmetros livres. Mais incógnitas que equações já garantia pelo menos $4-2=2$.",
+    "id": "q-11",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$4$",
+      "$6$"
+    ],
+    "question": "Um homogêneo $2$ por $4$ de posto $2$ tem grau de liberdade:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "$t+t-2t=0$ é identidade em $t$: toda a família satisfaz a equação, como deve ser na solução geral.",
+    "id": "q-12",
+    "options": [
+      "$t=0$ como única possibilidade",
+      "$4t=0$, logo só a trivial",
+      "$0=0$ para todo $t$, confirmando a descrição",
+      "uma contradição",
+      "$t$ deve ser positivo"
+    ],
+    "question": "Ao conferir a solução geral $(t,t,-2t)$ no sistema $x+y+z=0$, obtém-se:",
+    "topic": "Sistema Linear Homogêneo"
+  }
+]

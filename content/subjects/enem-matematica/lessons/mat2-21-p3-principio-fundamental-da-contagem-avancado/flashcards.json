@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Formar um bloco, ordenar o bloco com os demais e multiplicar pelas permutações internas.",
+    "front": "Como contar elementos juntos numa fila?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "4!·2! = 48 filas.",
+    "front": "5 pessoas, 2 específicas juntas: quantas filas?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Pelo complementar: total 5! menos os juntos, 120 − 48 = 72.",
+    "front": "Como contar os dois separados (não vizinhos)?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Esquecer as permutações internas dos elementos juntos.",
+    "front": "Qual a pegadinha do bloco?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Ordenar os demais e encaixar os separados nos espaços entre eles.",
+    "front": "O que é a técnica da intercalação?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Casos A ou B: somar os dois e subtrair a interseção contada duas vezes.",
+    "front": "O que diz a inclusão-exclusão elementar?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "45 + 18 − 9 = 54, subtraindo os múltiplos de 10.",
+    "front": "Pares ou múltiplos de 5 entre números de 2 algarismos?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Produto decrescente completo: n! ordenações de n elementos distintos.",
+    "front": "O que é permutação em termos de PFC?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Produto de k fatores decrescentes a partir de n, com a ordem importando.",
+    "front": "O que é arranjo em termos de PFC?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Porque cada grupo foi contado k! vezes, uma por ordem interna que não gera resultado novo.",
+    "front": "Por que a combinação divide por k!?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "6·5 = 30, arranjo, pois os cargos são diferentes.",
+    "front": "Presidente e vice entre 6 pessoas: quantas maneiras?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "6·5/2! = 15 comissões, pois a ordem não importa.",
+    "front": "Comissão de 2 entre 6 pessoas: quantas?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Trocar a ordem dos escolhidos gera resultado novo? Se sim, arranjo; se não, combinação.",
+    "front": "Qual pergunta decide arranjo ou combinação?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Quando separados é exatamente a negação de juntos.",
+    "front": "Quando o complementar direto funciona para separados?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Ele deve respeitar as condições gerais; só a condição especial é subtraída.",
+    "front": "Qual o cuidado com o total no complementar?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Dupla contagem e total inflado.",
+    "front": "Somar casos sobrepostos sem subtrair a interseção gera o quê?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "3!·2! = 12 filas.",
+    "front": "4 pessoas em fila, 2 específicas juntas: quantas?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "4! − 12 = 12 filas, pelo complementar.",
+    "front": "4 pessoas em fila, 2 específicas separadas: quantas?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  },
+  {
+    "back": "Não: são o PFC aplicado a escolhas ordenadas, com ou sem importância da ordem.",
+    "front": "Arranjos e combinações são assuntos novos?",
+    "id": "mat2-21-p3-principio-fundamental-da-contagem-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-21-p3-principio-fundamental-da-contagem-avancado"
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$5!=5\\cdot4\\cdot3\\cdot2\\cdot1=120$. $720$ é $6!$ e $25$ seria $5^2$, confusão comum com potência.",
+    "id": "q-1",
+    "options": [
+      "$60$",
+      "$120$",
+      "$25$",
+      "$720$",
+      "$15$"
+    ],
+    "question": "Calculando o fatorial de cinco, o valor de $5!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Por definição, $0!=1$, valor que mantém a recorrência e as fórmulas de contagem nos casos-limite.",
+    "id": "q-2",
+    "options": [
+      "$0$",
+      "indefinido",
+      "$1$",
+      "$-1$",
+      "$10$"
+    ],
+    "question": "Pela definição adotada para o caso especial, o valor de $0!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "$7!/5!=7\\cdot6=42$, cancelando o $5!$ comum. Calcular $5040$ por extenso é desnecessário.",
+    "id": "q-3",
+    "options": [
+      "$42$",
+      "$7$",
+      "$35$",
+      "$5040$",
+      "$12$"
+    ],
+    "question": "A razão $7!/5!$ vale:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Quatro letras distintas geram $4!=24$ anagramas, incluindo a própria palavra AMOR.",
+    "id": "q-4",
+    "options": [
+      "$12$",
+      "$16$",
+      "$120$",
+      "$24$",
+      "$4$"
+    ],
+    "question": "O número de anagramas da palavra AMOR, com letras distintas, é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "A recorrência diz $n!=n\\cdot(n-1)!$; para $n=8$, $8!=8\\cdot7!$. Soma e potência não têm relação com o fatorial.",
+    "id": "q-5",
+    "options": [
+      "$8+7!$",
+      "$7\\cdot8!$",
+      "$8^7$",
+      "$56!$",
+      "$8\\cdot7!$"
+    ],
+    "question": "Usando a recorrência, $8!$ pode ser escrito como:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$4!=24$ e $3!=6$, somando $30$. Não existe distributiva que transforme a soma em $7!$.",
+    "id": "q-6",
+    "options": [
+      "$7!$",
+      "$30$",
+      "$5040$",
+      "$36$",
+      "$12$"
+    ],
+    "question": "O valor de $4!+3!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Ordenações de $6$ elementos distintos: $6!=720$. $120$ seria $5!$ e $5040$, $7!$.",
+    "id": "q-7",
+    "options": [
+      "$120$",
+      "$36$",
+      "$5040$",
+      "$720$",
+      "$60$"
+    ],
+    "question": "De quantas maneiras $6$ livros distintos podem ser arrumados numa prateleira?",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "$9!/7!=9\\cdot8=72$ e, dividindo por $2!=2$, obtemos $36$. Esquecer o $2!$ daria $72$.",
+    "id": "q-8",
+    "options": [
+      "$36$",
+      "$72$",
+      "$18$",
+      "$9$",
+      "$504$"
+    ],
+    "question": "A razão $9!/(7!\\cdot2!)$ vale:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$5!=120$; como o fatorial é estritamente crescente nos naturais, $n=5$ é o único valor.",
+    "id": "q-9",
+    "options": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$10$",
+      "$24$"
+    ],
+    "question": "Se $n!=120$, então $n$ vale:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "$3!=6$ e $(3!)!=6!=720$. Não confundir com $3\\cdot3!$ nem com $(3!)^2=36$.",
+    "id": "q-10",
+    "options": [
+      "$36$",
+      "$120$",
+      "$6$",
+      "$5040$",
+      "$720$"
+    ],
+    "question": "O valor de $(3!)!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$10!=3628800$, mais de três milhões, portanto maior que um milhão. Os distratores erram a ordem de grandeza.",
+    "id": "q-11",
+    "options": [
+      "menor, pois vale $362880$",
+      "maior, pois vale $3628800$",
+      "igual a um milhão",
+      "menor, pois vale $100000$",
+      "maior, pois vale $36288000$"
+    ],
+    "question": "Comparando $10!$ com um milhão, conclui-se que $10!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Pela recorrência, $5!=5\\cdot4!$. Multiplicar os argumentos, gerando $20!$, é o erro clássico.",
+    "id": "q-12",
+    "options": [
+      "$20!$",
+      "$9!$",
+      "$5!$",
+      "$120!$",
+      "$4!$"
+    ],
+    "question": "A expressão $5\\cdot4!$ é igual a:",
+    "topic": "Fatorial"
+  }
+]

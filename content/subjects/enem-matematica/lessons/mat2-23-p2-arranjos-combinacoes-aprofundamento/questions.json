@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Fixado o aluno, escolhemos 3 entre os 11 restantes: $C_{11,3} = 165$.",
+    "id": "q-1",
+    "options": [
+      "$120$",
+      "$165$",
+      "$330$",
+      "$495$",
+      "$792$"
+    ],
+    "question": "Numa turma de 12 alunos, o número de comissões de 4 alunos que incluem um aluno específico é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Pela fórmula $\\dfrac{n(n-3)}{2}$ com $n = 8$: $20$ diagonais.",
+    "id": "q-2",
+    "options": [
+      "$16$",
+      "$24$",
+      "$28$",
+      "$40$",
+      "$20$"
+    ],
+    "question": "O número de diagonais de um octógono é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Cada trio de pontos forma um triângulo: $C_{8,3} = 56$.",
+    "id": "q-3",
+    "options": [
+      "$24$",
+      "$112$",
+      "$336$",
+      "$56$",
+      "$512$"
+    ],
+    "question": "Quantos triângulos podem ser formados com 8 pontos, três a três não colineares?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Arranjo com repetição: $10^4 = 10000$ senhas.",
+    "id": "q-4",
+    "options": [
+      "$10000$",
+      "$5040$",
+      "$40000$",
+      "$100000$",
+      "$256$"
+    ],
+    "question": "Uma senha de 4 dígitos, com repetição permitida, pode ser formada de quantas maneiras?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Escolhas independentes multiplicam: $C_{5,2} \\cdot C_{7,2} = 10 \\cdot 21 = 210$.",
+    "id": "q-5",
+    "options": [
+      "$100$",
+      "$150$",
+      "$210$",
+      "$285$",
+      "$495$"
+    ],
+    "question": "Numa turma com 7 meninos e 5 meninas, o número de comissões de 4 alunos com exatamente 2 meninas é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Pelo complementar: total $C_{12,4} = 495$ menos comissões só de meninos, $C_{7,4} = 35$: resultado $460$.",
+    "id": "q-6",
+    "options": [
+      "$285$",
+      "$350$",
+      "$460$",
+      "$420$",
+      "$495$"
+    ],
+    "question": "Na mesma turma, o número de comissões de 4 alunos com pelo menos uma menina é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Primeira posição com 4 opções pares, depois 8 e 7 opções: $4 \\cdot 8 \\cdot 7 = 224$.",
+    "id": "q-7",
+    "options": [
+      "$224$",
+      "$168$",
+      "$280$",
+      "$336$",
+      "$504$"
+    ],
+    "question": "Quantos números de 3 algarismos distintos podem ser formados com os dígitos de 1 a 9, começando com algarismo par?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Resolvendo $\\dfrac{n(n-3)}{2} = 35$, obtemos $n = 10$ lados.",
+    "id": "q-8",
+    "options": [
+      "$8$",
+      "$9$",
+      "$11$",
+      "$12$",
+      "$10$"
+    ],
+    "question": "Um polígono convexo tem 35 diagonais. O número de lados desse polígono é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Ana fixada dentro e Bruno fora: escolhemos 3 entre os 10 restantes, $C_{10,3} = 120$.",
+    "id": "q-9",
+    "options": [
+      "$84$",
+      "$165$",
+      "$210$",
+      "$120$",
+      "$330$"
+    ],
+    "question": "Numa turma de 12 alunos, o número de comissões de 4 que incluem Ana e excluem Bruno é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Somando os casos com 3, 4 e 5 meninas: $560 + 120 + 6 = 686$ comissões.",
+    "id": "q-10",
+    "options": [
+      "$560$",
+      "$686$",
+      "$620$",
+      "$840$",
+      "$2002$"
+    ],
+    "question": "Uma turma tem 8 meninos e 6 meninas. O número de comissões de 5 alunos com pelo menos 3 meninas é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "A primeira posição tem 9 opções, sem o zero; a segunda, 9; a terceira, 8: $9 \\cdot 9 \\cdot 8 = 648$.",
+    "id": "q-11",
+    "options": [
+      "$504$",
+      "$720$",
+      "$900$",
+      "$648$",
+      "$1000$"
+    ],
+    "question": "Quantos números de 3 algarismos distintos podem ser formados com os dígitos de 0 a 9?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Total de trios $C_{10,3} = 120$ menos os trios alinhados entre os 4 colineares, $C_{4,3} = 4$: resultado $116$.",
+    "id": "q-12",
+    "options": [
+      "$120$",
+      "$116$",
+      "$124$",
+      "$96$",
+      "$84$"
+    ],
+    "question": "Num conjunto de 10 pontos, com 4 deles colineares e os demais em posição geral, o número de triângulos formados é:",
+    "topic": "Arranjos e Combinações"
+  }
+]

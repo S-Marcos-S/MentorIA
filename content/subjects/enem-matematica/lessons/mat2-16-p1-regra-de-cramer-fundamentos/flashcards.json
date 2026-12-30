@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Sistemas quadrados, com o mesmo número de equações e de incógnitas, e determinante principal diferente de zero.",
+    "front": "Para quais sistemas vale a Regra de Cramer?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "O determinante da matriz dos coeficientes das incógnitas.",
+    "front": "O que é o determinante principal $D$?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "Trocando, na matriz dos coeficientes, a coluna do $x$ pela coluna dos termos independentes.",
+    "front": "Como se obtém $D_x$?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "$x = D_x/D$ e $y = D_y/D$, se $D \\ne 0$.",
+    "front": "Qual é a fórmula da solução em ordem dois?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "Sistema quadrado com $D \\ne 0$; ele é possível e determinado, com solução única.",
+    "front": "O que é um sistema de Cramer?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "Não há solução única e a regra não se aplica; o sistema é impossível ou indeterminado.",
+    "front": "Se $D = 0$, o que se conclui de imediato?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "$D = 2 \\cdot 3 - 1 \\cdot 1 = 5$.",
+    "front": "No sistema $2x+y=5$, $x+3y=10$, quanto vale $D$?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "$D_x = 5$ e $D_y = 15$, donde $x = 1$ e $y = 3$.",
+    "front": "Nesse sistema, quanto valem $D_x$ e $D_y$?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "As colunas das outras incógnitas; só a coluna do $x$ é trocada.",
+    "front": "O que permanece intacto em $D_x$?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "Para montar a matriz dos coeficientes sem misturar colunas, mesmo se uma equação vier escrita em outra ordem.",
+    "front": "Por que organizar as incógnitas na mesma ordem?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "$D \\ne 0$ significa matriz dos coeficientes invertível, e a solução também é $X = A^{-1}B$.",
+    "front": "Qual é a ligação de Cramer com a matriz inversa?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: a regra exige sistema quadrado; fora disso, usa-se escalonamento.",
+    "front": "Cramer vale para sistema com mais equações que incógnitas?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "Trocar a coluna errada ou trocar uma linha em vez da coluna do $y$.",
+    "front": "Qual é o erro mais comum ao montar $D_y$?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "Substituindo nas equações originais; erro de sinal em determinante contamina a razão.",
+    "front": "Como conferir a solução obtida?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "$D = -3 - 2 = -5$, diferente de zero, logo há solução única.",
+    "front": "No sistema $3x+2y=12$, $x-y=1$, quanto vale $D$?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "$x = 2{,}8$ e $y = 1{,}8$, com os sinais negativos se cancelando nas razões.",
+    "front": "Nesse sistema, qual é a solução?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "Sim: todas as incógnitas são divididas pelo determinante principal $D$.",
+    "front": "O denominador das razões é sempre o mesmo?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "Em sistemas pequenos e quando só uma incógnita é pedida, dispensando as demais.",
+    "front": "Quando Cramer é especialmente vantajoso?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  },
+  {
+    "back": "As retas das equações são concorrentes, com um único ponto comum.",
+    "front": "O que significa $D \\ne 0$ geometricamente em ordem dois?",
+    "id": "mat2-16-p1-regra-de-cramer-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-16-p1-regra-de-cramer-fundamentos"
+    ]
+  }
+]

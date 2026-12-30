@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Bloco com as duas: $4!$ ordenações vezes $2!$ internas, total $48$ filas. Esquecer a permutação interna daria $24$.",
+    "id": "q-1",
+    "options": [
+      "$24$",
+      "$48$",
+      "$120$",
+      "$72$",
+      "$60$"
+    ],
+    "question": "Cinco pessoas em fila, com duas específicas sempre juntas, podem se organizar de quantas maneiras?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Complementar: total $5!=120$ menos juntos $48$, resultando $72$ filas com os dois separados.",
+    "id": "q-2",
+    "options": [
+      "$48$",
+      "$120$",
+      "$72$",
+      "$96$",
+      "$36$"
+    ],
+    "question": "Cinco pessoas em fila, com duas específicas nunca vizinhas, podem se organizar de quantas maneiras?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Cargos diferentes, ordem importa: $7\\cdot6=42$ escolhas, um arranjo de $7$ tomados $2$ a $2$.",
+    "id": "q-3",
+    "options": [
+      "$42$",
+      "$21$",
+      "$49$",
+      "$14$",
+      "$5040$"
+    ],
+    "question": "Escolher um presidente e um vice-presidente distintos entre $7$ pessoas pode ser feito de quantas maneiras?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "A ordem não importa: $7\\cdot6/2!=21$ comissões. Sem dividir, cada comissão seria contada duas vezes.",
+    "id": "q-4",
+    "options": [
+      "$42$",
+      "$14$",
+      "$49$",
+      "$21$",
+      "$7$"
+    ],
+    "question": "Escolher uma comissão de $2$ pessoas entre $7$ pode ser feito de quantas maneiras?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Inclusão-exclusão: $45$ pares mais $18$ múltiplos de $5$ menos $9$ múltiplos de $10$, total $54$.",
+    "id": "q-5",
+    "options": [
+      "$63$",
+      "$45$",
+      "$18$",
+      "$36$",
+      "$54$"
+    ],
+    "question": "Números de dois algarismos que são pares ou múltiplos de $5$ são:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Bloco mais duas pessoas: $3!$ ordenações vezes $2!$ internas, total $12$ filas.",
+    "id": "q-6",
+    "options": [
+      "$6$",
+      "$12$",
+      "$24$",
+      "$8$",
+      "$18$"
+    ],
+    "question": "Quatro pessoas em fila, com duas específicas juntas, têm quantas organizações?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Bloco das vogais A e O mais M e R: $3!$ ordenações vezes $2!$ internas, total $12$ anagramas.",
+    "id": "q-7",
+    "options": [
+      "$6$",
+      "$24$",
+      "$8$",
+      "$12$",
+      "$4$"
+    ],
+    "question": "Anagramas da palavra AMOR com as vogais juntas são:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Total $4!=24$ menos vogais juntas $12$, resultando $12$ anagramas com vogais separadas.",
+    "id": "q-8",
+    "options": [
+      "$12$",
+      "$24$",
+      "$6$",
+      "$18$",
+      "$8$"
+    ],
+    "question": "Anagramas da palavra AMOR com as vogais separadas são:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Prêmios diferentes, ordem importa: $5\\cdot4\\cdot3=60$ distribuições, arranjo de $5$ tomados $3$ a $3$.",
+    "id": "q-9",
+    "options": [
+      "$10$",
+      "$125$",
+      "$60$",
+      "$20$",
+      "$120$"
+    ],
+    "question": "De quantas maneiras $3$ prêmios diferentes podem ser distribuídos a $5$ pessoas, sem repetir premiado?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A ordem não importa: $5\\cdot4\\cdot3/3!=10$ grupos. Sem dividir, cada grupo seria contado $6$ vezes.",
+    "id": "q-10",
+    "options": [
+      "$60$",
+      "$20$",
+      "$15$",
+      "$5$",
+      "$10$"
+    ],
+    "question": "De quantas maneiras $3$ pessoas podem ser escolhidas entre $5$ para formar um grupo?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Ordem importando caracteriza o arranjo; se não importasse, seria combinação, com divisão pelo fatorial do grupo.",
+    "id": "q-11",
+    "options": [
+      "combinação",
+      "arranjo",
+      "permutação com repetição",
+      "princípio aditivo",
+      "inclusão-exclusão"
+    ],
+    "question": "Se trocar a ordem dos escolhidos gera resultado novo, a contagem é de:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Bloco de três mais três pessoas: $4!$ ordenações vezes $3!$ internas, total $24\\cdot6=144$ filas.",
+    "id": "q-12",
+    "options": [
+      "$24$",
+      "$720$",
+      "$144$",
+      "$48$",
+      "$120$"
+    ],
+    "question": "Seis pessoas em fila, com três específicas sempre juntas em bloco, têm quantas organizações?",
+    "topic": "Princípio Fundamental da Contagem"
+  }
+]

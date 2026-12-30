@@ -1,0 +1,173 @@
+[
+  {
+    "back": "As potências crescem ao longo das linhas, com a primeira coluna de uns e cada linha da forma $1, a, a^2$ para o seu característico.",
+    "front": "Como é a Vandermonde transposta?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: $\\det(A^t) = \\det A$, e a fórmula segue o produto das diferenças na ordem dos característicos.",
+    "front": "O determinante muda na Vandermonde transposta?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Seis, uma para cada par de característicos: $(b-a)(c-a)(d-a)(c-b)(d-b)(d-c)$.",
+    "front": "Quantas diferenças tem a Vandermonde de ordem quatro?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "$1 \\cdot 2 \\cdot 3 \\cdot 1 \\cdot 2 \\cdot 1 = 12$.",
+    "front": "Quanto vale a Vandermonde de característicos 1, 2, 3 e 4?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Extrair o fator comum das filas correspondentes; cada fila contribui uma vez multiplicando o determinante.",
+    "front": "O que fazer se a primeira linha é toda igual a 2?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Extrair o característico de cada coluna como fator comum e voltar à Vandermonde clássica; o determinante ganha o fator $abc$ em ordem três.",
+    "front": "Como tratar potências deslocadas, sem a linha de uns?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\det A \\cdot \\det B \\cdot \\det C$, para matrizes quadradas de mesma ordem, por Binet repetido.",
+    "front": "Quanto vale $\\det(ABC)$?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "$1/\\det A$, pois $\\det A \\cdot \\det(A^{-1}) = \\det I = 1$ por Binet.",
+    "front": "Quanto vale $\\det(A^{-1})$?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Se fosse zero, o produto com a inversa teria determinante zero, e não $1$, como exige a identidade.",
+    "front": "Por que matriz invertível tem determinante diferente de zero?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Sim, sempre, pois ambos são $\\det A \\cdot \\det B$, mesmo quando $AB \\ne BA$.",
+    "front": "Vale $\\det(AB) = \\det(BA)$?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando $x = 1$ ou $x = 2$, pois o determinante é $(x-1)(x-2)$.",
+    "front": "Característicos 1, 2 e $x$: quando o determinante zera?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "O sinal do determinante inverte, como em qualquer troca de filas paralelas.",
+    "front": "O que acontece ao trocar duas colunas de uma Vandermonde?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "$2^3 \\det A \\cdot \\det B = 8 \\det A \\cdot \\det B$: o escalar entra elevado à ordem.",
+    "front": "Quanto vale $\\det(2A^tB)$ em ordem três?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não diretamente: as potências precisam ser sucessivas, sem pular expoente.",
+    "front": "A fórmula de Vandermonde vale com expoentes 0, 1 e 3?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Esquecer de multiplicar o determinante pelo fator, ou tratá-lo como fator da matriz inteira.",
+    "front": "Qual é o erro ao extrair fator comum de uma fila?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "$1/4$, sem calcular a inversa.",
+    "front": "Se $\\det A = 4$, quanto vale $\\det(A^{-1})$?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não; por isso $\\det(A^{-1})$ nem se define nesse caso.",
+    "front": "Existe inversa de matriz com determinante zero?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "Na ordem em que aparecem, da esquerda para a direita ou de cima para baixo, para montar as diferenças com o sinal certo.",
+    "front": "Como anotar os característicos antes de calcular?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(1-3)(2-3)(2-1) = (-2)(-1)(1) = 2$.",
+    "front": "Quanto vale a Vandermonde de característicos 3, 1 e 2, nessa ordem?",
+    "id": "mat2-14-p2-vandermonde-binet-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-14-p2-vandermonde-binet-aprofundamento"
+    ]
+  }
+]

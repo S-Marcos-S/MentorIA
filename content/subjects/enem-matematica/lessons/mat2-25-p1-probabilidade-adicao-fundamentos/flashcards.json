@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$: soma-se a probabilidade de cada evento e subtrai-se a da interseção, contada duas vezes.",
+    "front": "Qual é a fórmula da regra da adição de probabilidades?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "É a união: ocorre $A$, ocorre $B$ ou ocorrem os dois. É o evento lido como A ou B, com ou inclusivo.",
+    "front": "O que significa o evento $A \\cup B$?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "É a interseção: $A$ e $B$ ocorrem ao mesmo tempo, com resultados comuns aos dois eventos.",
+    "front": "O que significa o evento $A \\cap B$?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Quando não podem ocorrer juntos: $A \\cap B = \\varnothing$ e $P(A \\cap B) = 0$, como sair dois ou sair cinco num único lançamento de dado.",
+    "front": "Quando dois eventos são mutuamente exclusivos?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Simplifica para $P(A \\cup B) = P(A) + P(B)$, pois a interseção tem probabilidade zero.",
+    "front": "Como fica a regra da adição para eventos mutuamente exclusivos?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque ao somar $P(A)$ com $P(B)$ os resultados comuns entram duas vezes; subtrair $P(A \\cap B)$ uma vez corrige a contagem dupla.",
+    "front": "Por que subtraímos a interseção na regra da adição?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "$P(\\bar{A}) = 1 - P(A)$: o que não acontece completa o que acontece até um.",
+    "front": "Qual é a probabilidade do evento complementar?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Pelo complementar: um menos a probabilidade de nenhum sucesso.",
+    "front": "Como calcular a probabilidade de pelo menos um sucesso?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\frac{3}{6} + \\frac{3}{6} - \\frac{2}{6} = \\frac{4}{6} = \\frac{2}{3}$, pois a interseção é $\\{4, 6\\}$.",
+    "front": "Num dado, qual é $P(\\text{par ou maior que três})$?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\frac{4}{52} + \\frac{13}{52} - \\frac{1}{52} = \\frac{16}{52} = \\frac{4}{13}$, descontando o rei de copas.",
+    "front": "Num baralho de 52 cartas, qual é $P(\\text{rei ou copas})$?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "$0{,}4 + 0{,}3 - 0{,}6 = 0{,}1$: a interseção sai rearranjando a regra da adição.",
+    "front": "Se $P(A) = 0{,}4$, $P(B) = 0{,}3$ e $P(A \\cup B) = 0{,}6$, quanto vale $P(A \\cap B)$?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "É o complementar da união: $1 - P(A \\cup B)$.",
+    "front": "Qual é a probabilidade de nenhum dos dois eventos ocorrer?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Sim, é inclusivo: A ou B significa pelo menos um dos dois. Exatamente um é um pedido diferente.",
+    "front": "O ou matemático inclui a ocorrência dos dois eventos?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "$P(A) + P(B) - 2P(A \\cap B)$: desconta-se a interseção das duas somas, restando só as partes exclusivas.",
+    "front": "Como calcular a probabilidade de exatamente um dos eventos?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Estar entre zero e um; a união é pelo menos tão provável quanto cada evento, e a interseção no máximo tão provável quanto o menor deles.",
+    "front": "Que limites toda probabilidade deve respeitar?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque a regra da adição exige eventos do mesmo espaço amostral, medidos sobre o mesmo total; bases diferentes não se somam.",
+    "front": "Por que não se somam porcentagens de grupos diferentes?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: o rei de copas realiza os dois ao mesmo tempo, logo há interseção para descontar.",
+    "front": "Ser rei e ser de copas são eventos exclusivos?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Sim: uma carta não pode ser rei e dama ao mesmo tempo, então as probabilidades apenas se somam.",
+    "front": "Ser rei e ser dama, numa única carta, são exclusivos?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Os eventos podem ocorrer juntos? Se podem, há interseção a subtrair; se não podem, basta somar.",
+    "front": "Qual é a primeira pergunta diante de um ou numa questão?",
+    "id": "mat2-25-p1-probabilidade-adicao-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-25-p1-probabilidade-adicao-fundamentos"
+    ]
+  }
+]

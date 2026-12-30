@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "São o principal e um auxiliar por incógnita: quatro determinantes de ordem três.",
+    "id": "q-1",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$9$",
+      "$2$"
+    ],
+    "question": "Em ordem três, a Regra de Cramer pede quantos determinantes?",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A razão exigiria dividir número não nulo por zero: sistema impossível.",
+    "id": "q-2",
+    "options": [
+      "indeterminado",
+      "determinado",
+      "impossível",
+      "homogêneo",
+      "de Cramer"
+    ],
+    "question": "Se $D = 0$ e $D_x \\ne 0$, o sistema é:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Com tudo nulo, pode ser indeterminado ou impossível, como mostram retas coincidentes e planos contraditórios.",
+    "id": "q-3",
+    "options": [
+      "Cramer não decide; é preciso escalonar",
+      "o sistema é certamente impossível",
+      "o sistema é certamente indeterminado",
+      "a solução é única",
+      "a solução é trivial"
+    ],
+    "question": "Se $D = 0$ e todos os auxiliares são zero, então:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Determinante zero elimina a solução única, mas a classificação completa exige auxiliares ou escalonamento.",
+    "id": "q-4",
+    "options": [
+      "implica sistema impossível",
+      "implica infinitas soluções",
+      "implica solução trivial",
+      "descarta a solução única, sem decidir o caso",
+      "só ocorre em sistema homogêneo"
+    ],
+    "question": "A afirmação correta sobre $D = 0$ é:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "$D = 7$ e os auxiliares são $7$, $14$ e $21$, donde $x = 1$, $y = 2$ e $z = 3$.",
+    "id": "q-5",
+    "options": [
+      "$x=3$, $y=2$, $z=1$",
+      "sem solução",
+      "$x=6$, $y=3$, $z=2$",
+      "$x=0$, $y=0$, $z=6$",
+      "$x=1$, $y=2$, $z=3$"
+    ],
+    "question": "No sistema $x+y+z=6$, $2x-y+z=3$, $x+2y-z=2$, a solução é:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Como $y = D_y/D$, segue $D_y = yD$: o auxiliar carrega a incógnita multiplicada pelo principal.",
+    "id": "q-6",
+    "options": [
+      "$D_y = y + D$",
+      "$D_y = D/y$ sempre",
+      "$D_y = yD$",
+      "$D_y = y - D$",
+      "$D_y = D^y$"
+    ],
+    "question": "A relação entre $D_y$, $y$ e $D$ é:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "$D = 0$ e os auxiliares só se anulam em $k = 6$; fora disso, retas paralelas distintas, sistema impossível.",
+    "id": "q-7",
+    "options": [
+      "$k = 6$",
+      "$k \\ne 6$",
+      "$k = 0$",
+      "para todo $k$",
+      "nunca"
+    ],
+    "question": "No sistema $x+2y=3$, $2x+4y=k$, ele é impossível quando:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A segunda equação é o dobro da primeira, as retas coincidem e há infinitas soluções.",
+    "id": "q-8",
+    "options": [
+      "determinado",
+      "impossível",
+      "de Cramer",
+      "homogêneo",
+      "indeterminado, com infinitas soluções"
+    ],
+    "question": "Nesse mesmo sistema, com $k = 6$, ele é:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Paralelismo é a leitura geométrica de $D = 0$; distinta é o caso impossível e coincidente, o indeterminado.",
+    "id": "q-9",
+    "options": [
+      "retas concorrentes",
+      "um único ponto",
+      "retas perpendiculares",
+      "retas paralelas, distintas ou coincidentes",
+      "nenhuma solução sempre"
+    ],
+    "question": "Geometricamente, $D = 0$ em ordem dois indica:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Se $D = 0$, a solução única já está descartada e boa parte do trabalho pode ser poupada.",
+    "id": "q-10",
+    "options": [
+      "se $D = 0$, os auxiliares podem ser desnecessários",
+      "$D$ é sempre o maior",
+      "os auxiliares dependem do sinal de $D$ apenas",
+      "Sarrus exige essa ordem",
+      "evita frações"
+    ],
+    "question": "Calcular $D$ antes dos auxiliares é recomendável porque:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Fora das raízes de $D$ há solução única; em cada raiz, a análise é separada.",
+    "id": "q-11",
+    "options": [
+      "todos os valores",
+      "os valores que anulam os auxiliares apenas",
+      "os valores que anulam $D$",
+      "nenhum valor",
+      "os valores positivos"
+    ],
+    "question": "Com parâmetro, os casos especiais da discussão são:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Cada coordenada de $A^{-1}B$, com a adjunta, é exatamente a razão de Cramer correspondente.",
+    "id": "q-12",
+    "options": [
+      "escalonamento de linhas",
+      "inversa via adjunta, lida coordenada a coordenada",
+      "regra de Sarrus apenas",
+      "substituição de variáveis",
+      "progressões"
+    ],
+    "question": "A origem da fórmula de Cramer está em:",
+    "topic": "Regra de Cramer"
+  }
+]

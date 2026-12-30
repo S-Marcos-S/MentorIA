@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$P(A) + P(B) - P(A)P(B)$, pois a interseção de independentes é o produto das probabilidades.",
+    "front": "Qual é $P(A \\cup B)$ para eventos independentes?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "$1 - (1-P(A))(1-P(B))$: pelo menos um é um menos nenhum, e nenhum é o produto dos complementares.",
+    "front": "Como escrever a união de independentes pelo complementar?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "$1 - 0{,}2 \\cdot 0{,}3 = 0{,}94$, ou 94%.",
+    "front": "Sensores independentes de 80% e 70%: probabilidade de pelo menos um detectar?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "Não, são dependentes: se um ocorreu, o outro certamente não ocorreu, o oposto da independência.",
+    "front": "Eventos exclusivos com probabilidade positiva são independentes?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "O complementar da união é a interseção dos complementares: nem A nem B é não A e não B.",
+    "front": "O que diz a lei de De Morgan para a união?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "Pelo menos um falha: é a união dos complementares, bem mais provável que nenhum dos dois.",
+    "front": "O que significa não ambos, por De Morgan?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "Entre o maior dos eventos e o menor valor entre um e a soma: $\\max(P(A),P(B)) \\le P(A\\cup B) \\le \\min(1, P(A)+P(B))$.",
+    "front": "Quais são os limites da união sem conhecer a interseção?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "$0{,}7 + 0{,}6 - 1 = 0{,}3$: a soma acima do todo força sobreposição de pelo menos 30%.",
+    "front": "Se $P(A)=0{,}7$ e $P(B)=0{,}6$, qual é a interseção mínima?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "$1 - (1-p)^n$: um menos a probabilidade de todas falharem.",
+    "front": "Qual é a probabilidade de pelo menos um sucesso em $n$ tentativas independentes com chance $p$?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "$1 - 0{,}9^{10} \\approx 65\\%$, pelo acúmulo de chances pequenas.",
+    "front": "Com $p=0{,}1$ e dez tentativas, pelo menos um sucesso vale cerca de?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "Não: sem reposição as probabilidades mudam a cada retirada e as tentativas deixam de ser independentes.",
+    "front": "A fórmula $1-(1-p)^n$ vale sem reposição numa urna pequena?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "Achar que falhas passadas aumentam a chance da próxima tentativa independente, que permanece a mesma.",
+    "front": "O que é a falácia do jogador nesse contexto?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "Sinais alternados: soma individuais, subtrai pares, soma trios, subtrai quádruplos, e assim por diante.",
+    "front": "Como a inclusão-exclusão continua para muitos eventos?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "A soma dos individuais é teto da união; a soma menos os pares é piso, os limites de Bonferroni.",
+    "front": "Que limites os primeiros termos da inclusão-exclusão fornecem?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "Porque se sobrepõem: cada pessoa pode marcar várias opções e entra em várias categorias ao mesmo tempo.",
+    "front": "Por que categorias de pesquisa podem somar mais de 100%?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "$1 - 0{,}1 \\cdot 0{,}2 = 0{,}98$, ou 98%.",
+    "front": "Testes independentes de 90% e 80%: pelo menos um detecta com que probabilidade?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "União menos interseção: $0{,}98 - 0{,}72 = 0{,}26$, ou 26%.",
+    "front": "Nos mesmos testes, exatamente um detecta com que probabilidade?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "Porque a falha conjunta exige que todos falhem ao mesmo tempo, evento raro quando as falhas são independentes.",
+    "front": "Por que a redundância de sensores independentes funciona?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  },
+  {
+    "back": "$0{,}6 + 0{,}5 - 0{,}3 = 0{,}8$, descontando o produto $0{,}6 \\cdot 0{,}5 = 0{,}3$.",
+    "front": "Se $P(A)=0{,}6$, $P(B)=0{,}5$ e são independentes, qual é a união?",
+    "id": "mat2-25-p3-probabilidade-adicao-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-25-p3-probabilidade-adicao-avancado"
+    ]
+  }
+]

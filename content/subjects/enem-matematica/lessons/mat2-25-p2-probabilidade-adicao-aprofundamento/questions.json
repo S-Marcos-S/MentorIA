@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Inclusão-exclusão: 0,5+0,4+0,3 −0,2−0,1−0,1 +0,05 = 0,85. Esquecer o centro dá 0,80; não descontar pares passa de um.",
+    "id": "q-1",
+    "options": [
+      "$0{,}80$",
+      "$0{,}85$",
+      "$1{,}20$",
+      "$0{,}75$",
+      "$0{,}90$"
+    ],
+    "question": "Com $P(A)=0{,}5$, $P(B)=0{,}4$, $P(C)=0{,}3$, interseções de pares $0{,}2$, $0{,}1$ e $0{,}1$ e interseção tripla $0{,}05$, $P(A \\cup B \\cup C)$ vale:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Começa-se pela interseção tripla, depois pares sem o centro, depois eventos sem o já colocado e o exterior por diferença. Outra ordem gera contagem dupla.",
+    "id": "q-2",
+    "options": [
+      "de fora para dentro",
+      "pelos eventos maiores primeiro",
+      "do centro para fora",
+      "pelo exterior primeiro",
+      "em qualquer ordem, sem descontos"
+    ],
+    "question": "Num diagrama de Venn de três conjuntos, a ordem segura de preenchimento é:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "40+35+30 −15−12−10 +5 = 73. O 68 esquece o centro; o 78 o soma duas vezes.",
+    "id": "q-3",
+    "options": [
+      "$73$",
+      "$105$",
+      "$68$",
+      "$78$",
+      "$100$"
+    ],
+    "question": "Numa pesquisa, 40 fazem robótica, 35 teatro, 30 música, pares 15, 12 e 10 e 5 fazem as três. Quantos fazem pelo menos uma oficina?",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Complementar: 100 − 73 = 27 alunos fora dos três conjuntos.",
+    "id": "q-4",
+    "options": [
+      "$73$",
+      "$5$",
+      "$32$",
+      "$27$",
+      "$22$"
+    ],
+    "question": "No exemplo anterior, com 100 alunos no total, quantos não fazem nenhuma oficina?",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Sem apenas ou somente, a interseção de pares inclui o centro. Ler como região exclusiva é a pegadinha clássica.",
+    "id": "q-5",
+    "options": [
+      "apenas quem faz só essas duas",
+      "quem não faz música, necessariamente",
+      "somente quem faz teatro",
+      "ninguém que faça robótica",
+      "também quem faz as três oficinas"
+    ],
+    "question": "A frase fazem robótica e teatro, num enunciado comum, inclui:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Exatamente duas soma só os pares sem o centro: 10+7+5 = 22. Incluir o centro daria pelo menos duas, 27.",
+    "id": "q-6",
+    "options": [
+      "$27$",
+      "$37$",
+      "$22$",
+      "$46$",
+      "$73$"
+    ],
+    "question": "Com regiões exclusivas 18, 15 e 13, pares sem centro 10, 7 e 5 e centro 5, quantos fazem exatamente duas oficinas?",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "União: 90+80+70 −40−35−30 +20 = 155; 155/200 = 77,5%. O 22,5% é nenhum produto.",
+    "id": "q-7",
+    "options": [
+      "$67{,}5\\\\%$",
+      "$77{,}5\\\\%$",
+      "$120\\\\%$",
+      "$87{,}5\\\\%$",
+      "$22{,}5\\\\%$"
+    ],
+    "question": "Duzentos consumidores: 90 usam A, 80 B, 70 C, pares 40, 35 e 30, centro 20. A probabilidade de usar pelo menos um produto é:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Nenhum é o complementar: 200 − 155 = 45 consumidores, 45/200 = 22,5%.",
+    "id": "q-8",
+    "options": [
+      "$77{,}5\\\\%$",
+      "$10\\\\%$",
+      "$45\\\\%$",
+      "$0\\\\%$",
+      "$22{,}5\\\\%$"
+    ],
+    "question": "Na questão anterior, a probabilidade de não usar nenhum produto é:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Porcentagens de bases diferentes não se somam nem se mediam sem ponderar pelos tamanhos dos grupos.",
+    "id": "q-9",
+    "options": [
+      "não pode ser obtida somando 60% com 40%",
+      "é 100%",
+      "é 50%, a média simples",
+      "é 24%",
+      "é 20%"
+    ],
+    "question": "Numa tabela, 60% dos homens e 40% das mulheres aprovam uma proposta. Sem saber a proporção de homens e mulheres, a aprovação geral:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Interseções nulas: a união é a soma simples 0,2+0,3+0,1 = 0,6. Multiplicar seria tratar como interseção de independentes.",
+    "id": "q-10",
+    "options": [
+      "$0{,}006$",
+      "$0{,}5$",
+      "$1{,}0$",
+      "$0{,}6$",
+      "$0{,}3$"
+    ],
+    "question": "Se três eventos são dois a dois exclusivos, com probabilidades $0{,}2$, $0{,}3$ e $0{,}1$, a probabilidade da união é:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Região é contagem de pessoas e não pode ser negativa; o erro típico é não descontar o centro das interseções de pares.",
+    "id": "q-11",
+    "options": [
+      "que a probabilidade é negativa",
+      "que os eventos são exclusivos",
+      "leitura errada dos dados, como incluir o centro num par",
+      "que falta o complementar",
+      "que o total está errado, sempre"
+    ],
+    "question": "Uma região do diagrama de Venn resultou negativa ao preencher. Isso indica:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Exatamente um: 35+30+25 = 90 consumidores; 90/200 = 45%.",
+    "id": "q-12",
+    "options": [
+      "$22{,}5\\\\%$",
+      "$77{,}5\\\\%$",
+      "$90\\\\%$",
+      "$35\\\\%$",
+      "$45\\\\%$"
+    ],
+    "question": "Com regiões exclusivas 35, 30 e 25, pares sem centro 20, 15 e 10, centro 20 e exterior 45, num total de 200, a probabilidade de exatamente um produto é:",
+    "topic": "Probabilidade: Adição"
+  }
+]

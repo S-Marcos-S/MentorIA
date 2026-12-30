@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Fatores $5$: $25/5=5$ mais $25/25=1$, total $6$ zeros. Esquecer o extra do $25$ dá o distrator $5$.",
+    "id": "q-1",
+    "options": [
+      "$5$",
+      "$6$",
+      "$4$",
+      "$7$",
+      "$25$"
+    ],
+    "question": "O número de zeros finais de $25!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Legendre: $100/5+100/25=20+4=24$ fatores $5$, logo $24$ zeros finais.",
+    "id": "q-2",
+    "options": [
+      "$20$",
+      "$25$",
+      "$24$",
+      "$10$",
+      "$4$"
+    ],
+    "question": "O número de zeros finais de $100!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Pela soma telescópica até $4$: $5!-1=120-1=119$.",
+    "id": "q-3",
+    "options": [
+      "$119$",
+      "$120$",
+      "$24$",
+      "$96$",
+      "$600$"
+    ],
+    "question": "A soma $1\\cdot1!+2\\cdot2!+3\\cdot3!+4\\cdot4!$ vale:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Cada fator de $6!$ é no máximo $6$ e vários são menores, logo $6!=720$ é bem menor que $6^6=46656$.",
+    "id": "q-4",
+    "options": [
+      "$6!>6^6$",
+      "$6!=6^6$",
+      "não é possível comparar",
+      "$6!<6^6$",
+      "$6!$ é o dobro de $6^6$"
+    ],
+    "question": "Comparando $6!$ com $6^6$, conclui-se que:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Legendre: $9/3+9/9=3+1=4$ fatores $3$ em $9!$.",
+    "id": "q-5",
+    "options": [
+      "$3$",
+      "$2$",
+      "$6$",
+      "$9$",
+      "$4$"
+    ],
+    "question": "O expoente do primo $3$ na fatoração de $9!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$42=6\\cdot7$ está dentro do produto $7!$. Primos maiores que $7$ não aparecem e $49=7^2$ exigiria dois fatores $7$.",
+    "id": "q-6",
+    "options": [
+      "$11$",
+      "$42$",
+      "$13$",
+      "$49$",
+      "$64$"
+    ],
+    "question": "Qual número certamente divide $7!$?",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Fatores $5$ em $10!$: vindos do $5$ e do $10$, total $2$ zeros finais.",
+    "id": "q-7",
+    "options": [
+      "$1$",
+      "$3$",
+      "$0$",
+      "$2$",
+      "$10$"
+    ],
+    "question": "O número de zeros finais de $10!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Soma telescópica: $6!-1=720-1=719$.",
+    "id": "q-8",
+    "options": [
+      "$719$",
+      "$720$",
+      "$600$",
+      "$120$",
+      "$5040$"
+    ],
+    "question": "A soma de $k\\cdot k!$ para $k$ de $1$ até $5$ vale:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Stirling é aproximação assintótica de tamanho, não igualdade exata nem ferramenta de zeros finais.",
+    "id": "q-9",
+    "options": [
+      "calcular $n!$ exatamente para $n$ pequeno",
+      "contar zeros finais de $n!$",
+      "estimar a ordem de grandeza de $n!$ com $n$ grande",
+      "provar que $0!=1$",
+      "simplificar razões de fatoriais"
+    ],
+    "question": "A aproximação de Stirling é usada para:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Legendre: $8/2+8/4+8/8=4+2+1=7$ fatores $2$ em $8!$.",
+    "id": "q-10",
+    "options": [
+      "$4$",
+      "$8$",
+      "$6$",
+      "$3$",
+      "$7$"
+    ],
+    "question": "O expoente do primo $2$ em $8!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Os fatores de $n!$ crescem com $n$, superando qualquer exponencial de base fixa para $n$ grande.",
+    "id": "q-11",
+    "options": [
+      "$n!<2^n$ sempre",
+      "$n!>2^n$",
+      "$n!=2^n$",
+      "$n!$ cresce como $n^2$",
+      "$2^n$ supera qualquer fatorial"
+    ],
+    "question": "Para $n$ suficientemente grande, a comparação correta é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Legendre: $200/5+200/25+200/125=40+8+1=49$ fatores $5$, logo $49$ zeros.",
+    "id": "q-12",
+    "options": [
+      "$40$",
+      "$48$",
+      "$49$",
+      "$50$",
+      "$44$"
+    ],
+    "question": "O número de zeros finais de $200!$ é:",
+    "topic": "Fatorial"
+  }
+]

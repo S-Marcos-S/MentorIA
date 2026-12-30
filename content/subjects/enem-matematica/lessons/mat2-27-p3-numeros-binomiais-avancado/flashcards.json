@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$(a+b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k$, com $n+1$ termos e expoentes somando $n$ em cada termo.",
+    "front": "Qual é o enunciado do binômio de Newton?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "Cada termo escolhe $y$ em $k$ dos $n$ fatores; o número de maneiras dessa escolha é $\\binom{n}{k}$.",
+    "front": "Por que os coeficientes são números binomiais?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "$T_{k+1} = \\binom{n}{k} a^{n-k} b^k$, o termo de ordem $k+1$, com denominador $k$ no binomial.",
+    "front": "Qual é o termo geral do desenvolvimento?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "$n+1$ termos, de $k=0$ até $k=n$.",
+    "front": "Quantos termos tem $(a+b)^n$?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "Não: constantes dentro de $a$ e $b$, elevadas aos expoentes, e o sinal também fazem parte do coeficiente.",
+    "front": "O coeficiente de um termo é só o binomial?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "$k=2$: $\\binom{6}{2} x^4 \\cdot 2^2 = 60x^4$.",
+    "front": "Termo em $x^4$ de $(x+2)^6$: qual é?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "Substituindo as variáveis por um; em polinômio de $x$, avaliando em $x=1$, sem expandir.",
+    "front": "Como somar os coeficientes de um desenvolvimento?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "Valor em $x=1$: $(3-2)^4 = 1$.",
+    "front": "Soma dos coeficientes de $(3x-2)^4$?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "O termo com expoente zero em $x$, encontrado resolvendo a equação do expoente para o índice $k$.",
+    "front": "O que é o termo independente de $x$?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "Expoente $6-2k=0$ dá $k=3$: $\\binom{6}{3} = 20$.",
+    "front": "Termo independente de $\\left(x + \\frac{1}{x}\\right)^6$?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "O desenvolvimento não tem termo independente de $x$; essa é a conclusão correta.",
+    "front": "E se $k$ não sair inteiro no termo independente?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "Alternam com a paridade de $k$, pois o segundo termo é $-b$ e entra elevado a $k$.",
+    "front": "Como os sinais se comportam em $(a-b)^n$?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "$\\binom{4}{2} (2x)^2 \\cdot 3^2 = 216x^2$, com constantes dos dois termos incluídas.",
+    "front": "Termo em $x^2$ de $(2x+3)^4$: qual é?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "Exatamente $k$ sucessos em $n$ tentativas é o termo $\\binom{n}{k} p^k (1-p)^{n-k}$ de $(p + (1-p))^n = 1$.",
+    "front": "Qual é a ligação do binômio com a probabilidade?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "Zero, para $n \\ge 1$: pares e ímpares somam o mesmo, $2^{n-1}$ cada grupo.",
+    "front": "Quanto vale a soma alternada dos binomiais da linha $n$?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "No centro: $\\binom{n}{n/2}$ para $n$ par, e os dois centrais empatados para $n$ ímpar.",
+    "front": "Onde fica o maior coeficiente da linha $n$?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "O termo de ordem $k+1$ usa binomial de denominador $k$; confundir os dois desloca a resposta.",
+    "front": "Qual é o deslocamento entre ordem do termo e $k$?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "$k=3$: $\\binom{6}{3} \\cdot 2^3 \\cdot (-1)^3 = -160$, com sinal negativo.",
+    "front": "Termo independente de $\\left(2x - \\frac{1}{x}\\right)^6$?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  },
+  {
+    "back": "Número de termos igual a $n+1$ e expoentes de cada termo somando $n$.",
+    "front": "Que invariantes conferem um desenvolvimento?",
+    "id": "mat2-27-p3-numeros-binomiais-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-27-p3-numeros-binomiais-avancado"
+    ]
+  }
+]

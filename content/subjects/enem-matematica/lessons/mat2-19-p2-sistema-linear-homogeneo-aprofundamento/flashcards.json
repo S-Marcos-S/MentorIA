@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Expressão com parâmetros livres que gera todas as soluções, incluindo a trivial.",
+    "front": "O que é a solução geral de um homogêneo?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Escalonando: livres viram parâmetros e principais são expressas em função deles.",
+    "front": "Como obter a solução geral?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "A incógnita do pivô numa equação do sistema escalonado.",
+    "front": "O que é incógnita principal?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Incógnita sem pivô, que recebe um parâmetro na solução geral.",
+    "front": "O que é incógnita livre?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "n − p: número de incógnitas menos o posto da matriz dos coeficientes.",
+    "front": "Como calcular o grau de liberdade?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Apenas a solução trivial.",
+    "front": "Grau de liberdade zero significa o quê?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Soluções sobre uma reta pela origem, com um parâmetro.",
+    "front": "Grau de liberdade um significa o quê?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Soluções sobre um plano pela origem, com dois parâmetros.",
+    "front": "Grau de liberdade dois significa o quê?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Solução não trivial, com grau de liberdade pelo menos n − m.",
+    "front": "Mais incógnitas que equações num homogêneo garante o quê?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Há no máximo m pivôs; se n > m, sobra incógnita livre para valor não nulo.",
+    "front": "Por que mais incógnitas garante não trivial?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: equações redundantes podem manter o posto menor que n.",
+    "front": "Mais equações que incógnitas garante só a trivial?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "(t, t, −2t), com t real; grau de liberdade um.",
+    "front": "Descreva as soluções de x+y+z=0 e x−y=0.",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "(t−2s, s, t); posto um, grau de liberdade dois.",
+    "front": "Descreva as soluções de x+2y−z=0 e 2x+4y−2z=0.",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Nos parâmetros iguais a zero; ela faz parte da descrição.",
+    "front": "Onde está a solução trivial na solução geral?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Substituindo a expressão paramétrica nas equações: deve virar identidade.",
+    "front": "Como conferir a solução geral?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: quem conta é o posto, e redundância não aumenta o posto.",
+    "front": "Equação redundante altera o grau de liberdade?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Exibir uma solução não trivial e parar, sem descrever todas.",
+    "front": "Qual a pegadinha de descrição mais comum?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "Sim, sempre: mais incógnitas que equações garante incógnita livre.",
+    "front": "Sistema homogêneo 2 por 3 tem solução não trivial?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  },
+  {
+    "back": "O número de pivôs, ou de linhas não nulas da matriz escalonada.",
+    "front": "O que o posto representa no escalonamento?",
+    "id": "mat2-19-p2-sistema-linear-homogeneo-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-19-p2-sistema-linear-homogeneo-aprofundamento"
+    ]
+  }
+]

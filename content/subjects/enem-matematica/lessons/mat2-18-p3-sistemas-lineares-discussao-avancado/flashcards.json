@@ -1,0 +1,173 @@
+[
+  {
+    "back": "O determinante D(k) pode ser quadrático ou cúbico, com vários valores críticos.",
+    "front": "O que muda quando o parâmetro está em vários lugares?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Estudar cada raiz separadamente, substituindo no sistema original.",
+    "front": "Como tratar várias raízes de D(k)?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Sim: uma pode dar SPI e outra SI, como em kx+y=1 e x+ky=1.",
+    "front": "Raízes diferentes podem dar casos diferentes?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Um único valor crítico, que costuma gerar sistema degenerado com maior grau de liberdade.",
+    "front": "O que é uma raiz repetida de D(k)?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Não; a discussão é por escalonamento e comparação de postos.",
+    "front": "Sistema não quadrado tem determinante principal?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "SPI, com grau de liberdade pelo menos n − m.",
+    "front": "Mais incógnitas que equações e sistema compatível: qual o caso?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Não: contradição entre equações ainda pode gerar SI.",
+    "front": "Mais incógnitas que equações garante solução?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "SI, salvo quando as equações extras são combinações das demais.",
+    "front": "Mais equações que incógnitas: tendência do sistema?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "p ≠ p' é SI; p = p' = n é SPD; p = p' < n é SPI.",
+    "front": "Qual é o critério completo dos postos?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Resolver cada condição separadamente e intersectar os conjuntos, conferindo o caso suposto.",
+    "front": "Como resolver condições simultâneas sobre k?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "É mais rápido e seguro que expandir por Sarrus, sobretudo com k na diagonal.",
+    "front": "Por que fatorar D(k) com propriedades de determinantes?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "D = (k−1)²: SPD se k ≠ 1, solução (1,0,0); SPI se k = 1, grau de liberdade 2.",
+    "front": "Discuta x+y+z=1, x+ky+z=1, x+y+kz=1.",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "SPD para todo valor do parâmetro, sem valores críticos.",
+    "front": "O que acontece se D(k) é constante não nula?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Criar soluções falsas nos valores críticos, onde a simplificação não vale.",
+    "front": "Qual o risco de simplificar frações com parâmetro?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "SPD se k ≠ ±1; SPI se k = 1; SI se k = −1.",
+    "front": "Em kx+y=1 e x+ky=1, quais os casos?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Se cresce em relação ao posto dos coeficientes, há contradição: SI.",
+    "front": "O que o posto da matriz ampliada revela?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Duas incógnitas livres; a solução geral depende de dois parâmetros.",
+    "front": "Grau de liberdade dois significa o quê?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "Perder uma raiz e declarar SPD num valor que é crítico.",
+    "front": "Qual a pegadinha ao fatorar D(k)?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  },
+  {
+    "back": "O determinante D(k) fatorado, ou os postos, se o sistema não for quadrado.",
+    "front": "Antes de especular sobre os casos, o que calcular?",
+    "id": "mat2-18-p3-sistemas-lineares-discussao-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-18-p3-sistemas-lineares-discussao-avancado"
+    ]
+  }
+]

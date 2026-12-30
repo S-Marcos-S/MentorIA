@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Pivôs unitários com zeros acima e abaixo permitem ler a solução diretamente.",
+    "id": "q-1",
+    "options": [
+      "é o maior coeficiente",
+      "vale um e é o único não nulo da coluna",
+      "está na diagonal sempre",
+      "é igual ao termo independente",
+      "vale zero"
+    ],
+    "question": "Na forma escalonada reduzida, cada pivô:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Posto maior na ampliada significa contradição na forma escalonada: sistema impossível.",
+    "id": "q-2",
+    "options": [
+      "determinado",
+      "indeterminado",
+      "impossível",
+      "homogêneo",
+      "de Cramer"
+    ],
+    "question": "Se o posto da ampliada é maior que o posto dos coeficientes, o sistema é:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Postos iguais entre si e iguais ao número de incógnitas caracterizam a solução única.",
+    "id": "q-3",
+    "options": [
+      "os postos são iguais ao número de incógnitas",
+      "o posto é zero",
+      "há variável livre",
+      "o sistema é homogêneo",
+      "o posto é menor que as incógnitas"
+    ],
+    "question": "A solução é única, em termos de posto, quando:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A trivial sempre existe; a discussão é entre ela ser única ou haver infinitas soluções.",
+    "id": "q-4",
+    "options": [
+      "pode ser impossível",
+      "só tem solução se for quadrado",
+      "nunca tem solução não trivial",
+      "sempre admite a solução trivial",
+      "é sempre determinado"
+    ],
+    "question": "Sobre um sistema linear homogêneo qualquer, é correto afirmar que ele:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Determinante zero equivale a posto menor que a ordem e a variáveis livres no homogêneo.",
+    "id": "q-5",
+    "options": [
+      "o determinante é diferente de zero",
+      "a matriz é triangular",
+      "o posto é máximo",
+      "não há parâmetro",
+      "o determinante é zero"
+    ],
+    "question": "No homogêneo quadrado, há solução não trivial exatamente quando:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A variável livre assume qualquer valor; fixá-la escolhe uma solução entre infinitas.",
+    "id": "q-6",
+    "options": [
+      "o conjunto solução",
+      "a classificação",
+      "apenas uma solução particular",
+      "o posto",
+      "a forma reduzida"
+    ],
+    "question": "Variável livre fixada em zero entrega:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Subtraindo as equações, $(m-1)y = 0$; fora de $m = 1$, $y = 0$ e $x = 2$.",
+    "id": "q-7",
+    "options": [
+      "$m = 1$",
+      "$m \\ne 1$",
+      "$m = 0$ apenas",
+      "para todo $m$",
+      "nunca"
+    ],
+    "question": "No sistema $x+y=2$, $x+my=2$, há solução única quando:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Pivôs maiores em módulo reduzem a amplificação de erros de arredondamento no cálculo numérico.",
+    "id": "q-8",
+    "options": [
+      "mudar as soluções",
+      "evitar trocas de linhas",
+      "eliminar variáveis livres",
+      "tornar o sistema homogêneo",
+      "estabilidade numérica, usando o maior pivô em módulo"
+    ],
+    "question": "O pivotamento parcial serve para:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Fixando a variável livre no menor valor conveniente, obtém-se a solução inteira do homogêneo.",
+    "id": "q-9",
+    "options": [
+      "Regra de Cramer",
+      "matriz inversa apenas",
+      "determinante principal",
+      "solução inteira de um sistema homogêneo",
+      "progressão geométrica"
+    ],
+    "question": "No balanceamento de reações químicas, os coeficientes vêm de:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "É preciso comparar os dois postos: a ampliada pode revelar contradição e impossibilidade.",
+    "id": "q-10",
+    "options": [
+      "Não sem verificar contradição pelo posto da ampliada",
+      "Sim, sempre",
+      "Sim, se for homogêneo apenas",
+      "Sim, em ordem três",
+      "Nunca há infinitas soluções"
+    ],
+    "question": "Posto menor que o número de equações implica infinitas soluções?",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Cada linha isola a incógnita do pivô em função das livres e do termo independente.",
+    "id": "q-11",
+    "options": [
+      "das outras incógnitas com pivô",
+      "do determinante",
+      "das variáveis livres",
+      "do posto",
+      "de si mesma"
+    ],
+    "question": "Incógnita com pivô, na forma reduzida, se expressa em função:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "As equações são compatíveis para todo $m$: solução única fora de $m = 1$ e infinitas nesse valor.",
+    "id": "q-12",
+    "options": [
+      "quando $m = 1$",
+      "para nenhum valor de $m$",
+      "quando $m \\ne 1$",
+      "quando $m = 0$",
+      "sempre"
+    ],
+    "question": "No sistema em ordem três com parâmetro $m$ da aula, ele é impossível:",
+    "topic": "Método de Escalonamento"
+  }
+]

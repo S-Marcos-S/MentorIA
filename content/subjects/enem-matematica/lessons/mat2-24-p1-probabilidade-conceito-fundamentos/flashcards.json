@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Um processo cujo resultado não pode ser previsto com certeza, embora os resultados possíveis sejam conhecidos.",
+    "front": "O que é um experimento aleatório?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "O conjunto de todos os resultados possíveis do experimento, denotado por $\\Omega$.",
+    "front": "O que é o espaço amostral?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "Qualquer subconjunto do espaço amostral, reunindo os resultados que nos interessam.",
+    "front": "O que é um evento?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "Aquele em que todos os resultados elementares têm a mesma probabilidade, como num dado honesto.",
+    "front": "O que é um espaço amostral equiprovável?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "$P(A) = \\dfrac{n(A)}{n(\\Omega)}$, casos favoráveis divididos pelos casos possíveis, em espaço equiprovável.",
+    "front": "Qual é a definição clássica de Laplace?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\dfrac{3}{6} = \\dfrac{1}{2}$, pois os pares são 2, 4 e 6.",
+    "front": "Qual é a probabilidade de sair número par num dado honesto?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\dfrac{2}{6} = \\dfrac{1}{3}$, com os resultados 5 e 6.",
+    "front": "Qual é a probabilidade de sair número maior que 4 num dado?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "Entre 0 e 1: $0 \\le P(A) \\le 1$.",
+    "front": "Entre quais valores fica toda probabilidade?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "O certo tem probabilidade 1 e o impossível, probabilidade 0.",
+    "front": "Qual é a probabilidade do evento certo e do impossível?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "O conjunto dos resultados que não estão no evento; sua probabilidade é $1 - P(A)$.",
+    "front": "O que é o evento complementar?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "Trinta por cento, pelo complementar: $1 - 0{,}7 = 0{,}3$.",
+    "front": "Se a probabilidade de chover é 70%, qual é a de não chover?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\dfrac{4}{10} = \\dfrac{2}{5}$, contando as bolas individuais equiprováveis.",
+    "front": "Numa urna com 4 bolas vermelhas e 6 azuis, qual é a probabilidade de retirar uma vermelha?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque os grupos têm tamanhos diferentes; a equiprobabilidade vale para as bolas individuais.",
+    "front": "Por que tratar vermelha e azul como igualmente prováveis estaria errado nessa urna?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\dfrac{4}{52} = \\dfrac{1}{13}$, pois há 4 ases.",
+    "front": "Qual é a probabilidade de sortear um ás num baralho de 52 cartas?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\dfrac{13}{52} = \\dfrac{1}{4}$.",
+    "front": "Qual é a probabilidade de sortear uma carta de copas?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: garante apenas que a proporção tende a ficar perto de um meio em muitos lançamentos.",
+    "front": "Probabilidade de um meio garante 5 caras em 10 lançamentos?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "Contar como possíveis elementos que não participam do sorteio, ou excluir quem participa.",
+    "front": "Qual é a pegadinha mais comum de denominador?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: a soma 7 tem muito mais maneiras de ocorrer que a soma 2.",
+    "front": "As somas de dois dados são equiprováveis?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  },
+  {
+    "back": "Verificar se está entre 0 e 1 e se a fração não foi invertida.",
+    "front": "Como conferir uma probabilidade calculada?",
+    "id": "mat2-24-p1-probabilidade-conceito-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-24-p1-probabilidade-conceito-fundamentos"
+    ]
+  }
+]

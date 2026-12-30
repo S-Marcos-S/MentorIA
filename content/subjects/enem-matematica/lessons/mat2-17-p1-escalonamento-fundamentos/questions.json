@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "São as três operações reversíveis que preservam o conjunto solução; multiplicar por zero e trocar colunas não são permitidos.",
+    "id": "q-1",
+    "options": [
+      "somar equações e multiplicar por zero",
+      "trocar equações, multiplicar por número não nulo e somar múltiplo de outra",
+      "trocar incógnitas de coluna",
+      "elevar equações ao quadrado",
+      "substituir variáveis livremente"
+    ],
+    "question": "As operações elementares do escalonamento são:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Equivalência é igualdade do conjunto solução, e é isso que as operações elementares preservam.",
+    "id": "q-2",
+    "options": [
+      "têm o mesmo número de equações",
+      "têm os mesmos coeficientes",
+      "têm o mesmo conjunto solução",
+      "são ambos quadrados",
+      "têm o mesmo determinante"
+    ],
+    "question": "Dois sistemas são equivalentes quando:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Linha é equação completa e coluna é incógnita, com a última coluna para os termos independentes.",
+    "id": "q-3",
+    "options": [
+      "uma equação, com coeficientes e termo independente",
+      "uma incógnita",
+      "um pivô",
+      "uma operação",
+      "uma solução"
+    ],
+    "question": "Na matriz ampliada, cada linha representa:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A forma de escada, com pivôs avançando para a direita, é o destino do escalonamento.",
+    "id": "q-4",
+    "options": [
+      "todas as equações têm todas as incógnitas",
+      "não há termos independentes",
+      "a diagonal é de uns",
+      "os zeros formam uma escada e os pivôs avançam à direita",
+      "as equações estão em ordem alfabética"
+    ],
+    "question": "Um sistema está escalonado quando:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A última equação entrega uma incógnita e as demais sobem a escada por substituição.",
+    "id": "q-5",
+    "options": [
+      "Regra de Cramer obrigatoriamente",
+      "inversa da matriz",
+      "determinantes auxiliares",
+      "tentativa e erro",
+      "substituição regressiva, de baixo para cima"
+    ],
+    "question": "A solução do sistema escalonado sai por:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Multiplicar por zero não é reversível e altera o conjunto solução; o fator deve ser diferente de zero.",
+    "id": "q-6",
+    "options": [
+      "é operação elementar válida",
+      "equivale a trocar linhas",
+      "não é permitido, pois destrói informação",
+      "só vale no homogêneo",
+      "torna o sistema determinado"
+    ],
+    "question": "Multiplicar uma equação por zero:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A linha inteira participa da operação; esquecer o termo independente é o erro mais comum.",
+    "id": "q-7",
+    "options": [
+      "só nos coeficientes",
+      "na linha inteira, incluindo o termo independente",
+      "só no termo independente",
+      "apenas na diagonal",
+      "nas colunas"
+    ],
+    "question": "Ao somar um múltiplo de uma equação a outra, deve-se operar:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "$z = 3$, $y = 2$ e $x = 1$ por substituição regressiva.",
+    "id": "q-8",
+    "options": [
+      "sem solução",
+      "$(3,2,1)$",
+      "$(6,8,6)$",
+      "$(0,0,3)$",
+      "$(1,2,3)$"
+    ],
+    "question": "No sistema escalonado $x+y+z=6$, $y+2z=8$, $2z=6$, a solução é:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "A troca de linhas traz um pivô não nulo sem alterar as soluções; só há problema se a coluna restante é toda nula.",
+    "id": "q-9",
+    "options": [
+      "encerrar o escalonamento",
+      "trocar as colunas de lugar",
+      "multiplicar a linha por zero",
+      "trocar a linha por outra abaixo com coeficiente não nulo na coluna",
+      "declarar sistema impossível"
+    ],
+    "question": "Se o pivô esperado é zero, o procedimento é:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Pivôs unitários simplificam as operações e reduzem erros com frações, sem alterar as soluções.",
+    "id": "q-10",
+    "options": [
+      "manter as contas inteiras e reduzir frações",
+      "mudar o conjunto solução",
+      "evitar a conferência",
+      "tornar o sistema homogêneo",
+      "dispensar operações"
+    ],
+    "question": "Preferir pivôs iguais a um serve para:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "É o método geral: não exige sistema quadrado nem determinante diferente de zero.",
+    "id": "q-11",
+    "options": [
+      "apenas quadrados",
+      "apenas homogêneos",
+      "quaisquer sistemas lineares, quadrados ou não",
+      "apenas com determinante não nulo",
+      "apenas de ordem dois"
+    ],
+    "question": "O escalonamento se aplica a sistemas:",
+    "topic": "Método de Escalonamento"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "O registro permite voltar operação por operação até a linha em que um erro entrou.",
+    "id": "q-12",
+    "options": [
+      "enfeitar a conta",
+      "revisar e localizar erros sem refazer tudo",
+      "mudar a ordem das incógnitas",
+      "evitar a substituição regressiva",
+      "calcular determinantes"
+    ],
+    "question": "Registrar cada operação ao lado da linha serve para:",
+    "topic": "Método de Escalonamento"
+  }
+]

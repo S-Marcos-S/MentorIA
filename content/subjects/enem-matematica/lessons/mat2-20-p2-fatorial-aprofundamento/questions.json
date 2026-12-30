@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$(n+1)!=(n+1)n!$; cancelando $n!$, resta $n+1$. Tratar como soma é o erro clássico.",
+    "id": "q-1",
+    "options": [
+      "$n$",
+      "$n+1$",
+      "$n!+1$",
+      "$(n+1)!$",
+      "$1$"
+    ],
+    "question": "A razão $(n+1)!/n!$ é igual a:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Abrindo dois passos, $(n+2)!=(n+2)(n+1)n!$ e o cancelamento deixa $(n+2)(n+1)$.",
+    "id": "q-2",
+    "options": [
+      "$n+2$",
+      "$2n+3$",
+      "$(n+2)(n+1)$",
+      "$(n+2)!$",
+      "$n^2+2$"
+    ],
+    "question": "A expressão $(n+2)!/n!$ simplifica para:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "$(n+1)!=(n+1)n!$, logo a soma é $n!(1+n+1)=n!(n+2)$, com o menor fatorial em evidência.",
+    "id": "q-3",
+    "options": [
+      "$n!(n+2)$",
+      "$(2n+1)!$",
+      "$n!(n+1)$",
+      "$(n+1)!(n+2)$",
+      "$2\\cdot n!$"
+    ],
+    "question": "Fatorando $n!+(n+1)!$, obtemos:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Cancelando $(n-1)!$, $(n+1)n=20$, raízes $4$ e $-5$; o domínio natural fica com $n=4$.",
+    "id": "q-4",
+    "options": [
+      "$n=5$",
+      "$n=-5$",
+      "$n=20$",
+      "$n=4$",
+      "não há solução"
+    ],
+    "question": "A solução natural de $(n+1)!=20(n-1)!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "$5!(6+1)=120\\cdot7=840$, conferindo com $720+120$. Somar argumentos geraria $11!$, erro clássico.",
+    "id": "q-5",
+    "options": [
+      "$11!$",
+      "$720$",
+      "$600$",
+      "$1320$",
+      "$840$"
+    ],
+    "question": "O valor de $6!+5!$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$7!=5040$; como o fatorial cresce estritamente, essa é a única solução natural.",
+    "id": "q-6",
+    "options": [
+      "$n=6$",
+      "$n=7$",
+      "$n=8$",
+      "não tem solução natural",
+      "$n=5040$"
+    ],
+    "question": "A equação $n!=5040$ tem solução:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "$n!=n(n-1)!$; cancelando $(n-1)!$, resta $n$.",
+    "id": "q-7",
+    "options": [
+      "$n-1$",
+      "$1$",
+      "$n!$",
+      "$n$",
+      "$2n-1$"
+    ],
+    "question": "Simplificando $n!/(n-1)!$, obtemos:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "$(n+2)(n+1)=56$ dá $n^2+3n-54=0$, raízes $6$ e $-9$; fica $n=6$, e $8\\cdot7=56$ confere.",
+    "id": "q-8",
+    "options": [
+      "$n=6$",
+      "$n=7$",
+      "$n=-9$",
+      "$n=8$",
+      "não há solução"
+    ],
+    "question": "A solução natural de $(n+2)!/n!=56$ é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$n!=n(n-1)!$, logo a diferença é $(n-1)!(n-1)$, com o menor fatorial em evidência.",
+    "id": "q-9",
+    "options": [
+      "$(n-1)!$",
+      "$n!(n-1)$",
+      "$(n-1)!(n-1)$",
+      "$(2n-1)!$",
+      "$1$"
+    ],
+    "question": "A expressão $n!-(n-1)!$ fatorada é:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "O argumento do fatorial deve ser natural: $n-3\\ge0$, ou seja, $n\\ge3$, incluindo $0!=1$ quando $n=3$.",
+    "id": "q-10",
+    "options": [
+      "$n\\ge0$",
+      "$n>3$",
+      "$n\\ne3$",
+      "nenhuma condição",
+      "$n\\ge3$"
+    ],
+    "question": "Se $(n-3)!$ aparece numa expressão, o domínio exige:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Fatorando, $n!(n+2)=8n!$ e, cancelando $n!$, $n+2=8$, logo $n=6$.",
+    "id": "q-11",
+    "options": [
+      "$n=7$",
+      "$n=6$",
+      "$n=8$",
+      "não há solução",
+      "$n=0$"
+    ],
+    "question": "A equação $n!+(n+1)!=8n!$ tem solução:",
+    "topic": "Fatorial"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "$2!=2$, $(2!)!=2!=2$ e $3!=6$, somando $8$. Confundir a ordem dos fatoriais gera os distratores.",
+    "id": "q-12",
+    "options": [
+      "$12$",
+      "$36$",
+      "$8$",
+      "$720$",
+      "$10$"
+    ],
+    "question": "O valor de $(2!)!+3!$ é:",
+    "topic": "Fatorial"
+  }
+]

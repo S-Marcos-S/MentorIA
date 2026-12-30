@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A ordem do pódio importa: $A_{10,3} = 10 \\cdot 9 \\cdot 8 = 720$. O distrator $120$ seria a combinação, sem ordem.",
+    "id": "q-1",
+    "options": [
+      "$720$",
+      "$120$",
+      "$360$",
+      "$1000$",
+      "$5040$"
+    ],
+    "question": "Dez atletas disputam uma final. O número de pódios possíveis, com ouro, prata e bronze, é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Sem ordem, é combinação: $C_{10,3} = 120$ grupos.",
+    "id": "q-2",
+    "options": [
+      "$30$",
+      "$360$",
+      "$720$",
+      "$120$",
+      "$1000$"
+    ],
+    "question": "Entre 10 atletas, o número de grupos de 3 representantes, sem cargos, é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Arranjo é produto de 3 fatores decrescentes: $8 \\cdot 7 \\cdot 6 = 336$.",
+    "id": "q-3",
+    "options": [
+      "$56$",
+      "$168$",
+      "$336$",
+      "$512$",
+      "$40320$"
+    ],
+    "question": "O valor de $A_{8,3}$ é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "$C_{9,2} = \\dfrac{9 \\cdot 8}{2} = 36$.",
+    "id": "q-4",
+    "options": [
+      "$18$",
+      "$72$",
+      "$81$",
+      "$144$",
+      "$36$"
+    ],
+    "question": "O valor de $C_{9,2}$ é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Cada posição tem 10 opções independentes: $10^3 = 1000$ senhas.",
+    "id": "q-5",
+    "options": [
+      "$120$",
+      "$1000$",
+      "$720$",
+      "$900$",
+      "$3000$"
+    ],
+    "question": "Uma senha de 3 dígitos, com algarismos podendo se repetir, pode ser formada de quantas maneiras?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$C_{12,10} = C_{12,2} = 66$, escolhendo quem fica de fora.",
+    "id": "q-6",
+    "options": [
+      "$22$",
+      "$66$",
+      "$120$",
+      "$220$",
+      "$495$"
+    ],
+    "question": "Pela simetria da combinação, $C_{12,10}$ é igual a:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Os cargos são distintos, então é arranjo: $A_{12,2} = 12 \\cdot 11 = 132$.",
+    "id": "q-7",
+    "options": [
+      "$66$",
+      "$110$",
+      "$144$",
+      "$220$",
+      "$132$"
+    ],
+    "question": "De quantas maneiras podem ser escolhidos um presidente e um vice-presidente entre 12 pessoas?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Cada aperto corresponde a um par sem ordem: $C_{15,2} = 105$.",
+    "id": "q-8",
+    "options": [
+      "$120$",
+      "$210$",
+      "$225$",
+      "$105$",
+      "$420$"
+    ],
+    "question": "Quantos apertos de mão ocorrem numa reunião com 15 pessoas, se cada par se cumprimenta uma única vez?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Escolha o grupo, $C_{10,3} = 120$, e o capitão entre os três: $120 \\cdot 3 = 360$.",
+    "id": "q-9",
+    "options": [
+      "$120$",
+      "$240$",
+      "$360$",
+      "$720$",
+      "$1000$"
+    ],
+    "question": "Uma equipe de 3 jogadores será formada entre 10, com um deles designado capitão. O número de equipes com capitão é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Total $C_{9,5} = 126$ menos as comissões com as duas juntas, $C_{7,3} = 35$: resultado $91$.",
+    "id": "q-10",
+    "options": [
+      "$91$",
+      "$56$",
+      "$84$",
+      "$105$",
+      "$126$"
+    ],
+    "question": "De quantas maneiras 5 pessoas podem ser escolhidas entre 9 para uma comissão, sabendo que duas pessoas específicas não podem participar juntas da comissão?",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Mandante e visitante distinguem os jogos: $A_{8,2} = 8 \\cdot 7 = 56$ jogos.",
+    "id": "q-11",
+    "options": [
+      "$28$",
+      "$64$",
+      "$56$",
+      "$112$",
+      "$128$"
+    ],
+    "question": "Um torneio tem 8 times e cada time enfrenta cada outro em turno e returno, com mandante e visitante. O número total de jogos é:",
+    "topic": "Arranjos e Combinações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Comissão $C_{12,4} = 495$ e cargos $4 \\cdot 3 = 12$ distribuições: $495 \\cdot 12 = 5940$.",
+    "id": "q-12",
+    "options": [
+      "$5940$",
+      "$495$",
+      "$1980$",
+      "$2970$",
+      "$11880$"
+    ],
+    "question": "De quantas maneiras uma comissão de 4 alunos pode ser escolhida entre 12, com presidente e secretário designados entre os membros?",
+    "topic": "Arranjos e Combinações"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$D=k^2-1$, cujas raízes são $k=1$ e $k=-1$. Cada uma deve ser estudada separadamente no sistema original.",
+    "id": "q-1",
+    "options": [
+      "apenas $1$",
+      "$1$ e $-1$",
+      "apenas $-1$",
+      "$2$ e $-2$",
+      "$0$ e $1$"
+    ],
+    "question": "No sistema $kx+y=2$ e $x+ky=2$, os valores críticos de $k$ são:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Com $k=-1$: $-x+y=2$ e $x-y=2$, isto é, $x-y=-2$ e $x-y=2$, contradição: SI. Para $k=1$ seria SPI.",
+    "id": "q-2",
+    "options": [
+      "SPI",
+      "SPD",
+      "SI",
+      "homogêneo",
+      "determinado"
+    ],
+    "question": "No sistema $kx+y=2$ e $x+ky=2$, para $k=-1$ o sistema é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "O posto máximo é $2<4$; sendo compatível, é SPI com grau de liberdade $n-p\\ge4-2=2$. SPD exigiria posto $4$.",
+    "id": "q-3",
+    "options": [
+      "SPI, com grau de liberdade pelo menos $2$",
+      "SPD",
+      "SI",
+      "SPI, com grau de liberdade $1$",
+      "homogêneo"
+    ],
+    "question": "Um sistema compatível com $2$ equações e $4$ incógnitas é necessariamente:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Postos diferentes indicam contradição: SI. A equação extra não é combinação das demais e aumenta o posto da ampliada.",
+    "id": "q-4",
+    "options": [
+      "SPI",
+      "SPD",
+      "determinado",
+      "SI",
+      "homogêneo"
+    ],
+    "question": "Um sistema com $3$ equações e $2$ incógnitas, com $p=2$ e $p'=3$, é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Subtraindo a primeira linha das demais por Jacobi, restam fatores $(k-1)$ em duas linhas: $D=(k-1)^2$, com raiz dupla $k=1$.",
+    "id": "q-5",
+    "options": [
+      "$k-1$",
+      "$(k+1)^2$",
+      "$k^2-1$",
+      "$0$ para todo $k$",
+      "$(k-1)^2$"
+    ],
+    "question": "No sistema $x+y+z=1$, $x+ky+z=1$, $x+y+kz=1$, o determinante principal é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Com $k=1$, as três equações coincidem em $x+y+z=1$: posto $1$, grau de liberdade $3-1=2$, sistema SPI.",
+    "id": "q-6",
+    "options": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$3$",
+      "não há solução"
+    ],
+    "question": "No sistema da questão anterior, para $k=1$ o grau de liberdade é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "$k^2-5k+6=(k-2)(k-3)$, raízes $2$ e $3$. Fora delas, SPD; cada raiz é estudada no sistema original.",
+    "id": "q-7",
+    "options": [
+      "$-2$ e $-3$",
+      "$1$ e $6$",
+      "apenas $2$",
+      "$2$ e $3$",
+      "$5$ e $6$"
+    ],
+    "question": "Se $D(k)=k^2-5k+6$, os valores críticos são:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Mais incógnitas só garante indeterminação se houver solução; contradição entre equações, $p\\ne p'$, ainda gera SI.",
+    "id": "q-8",
+    "options": [
+      "as equações se contradizem, com $p\\ne p'$",
+      "há incógnita livre",
+      "o posto é máximo",
+      "o sistema é homogêneo",
+      "nunca pode ser SI"
+    ],
+    "question": "Um sistema com mais incógnitas que equações pode ser SI quando:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Condições simultâneas pedem interseção, com conferência de que o valor pertence ao caso suposto na dedução de cada condição.",
+    "id": "q-9",
+    "options": [
+      "somar os valores encontrados",
+      "usar apenas a condição extra",
+      "resolver as duas condições e intersectar os conjuntos, conferindo o caso",
+      "supor SPD e aplicar Cramer",
+      "ignorar os valores críticos"
+    ],
+    "question": "Para o sistema ser SPI e satisfazer uma condição extra sobre $k$, o procedimento correto é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Determinante constante e não nulo significa solução única para todo valor do parâmetro, sem valores críticos.",
+    "id": "q-10",
+    "options": [
+      "há um valor crítico escondido",
+      "o sistema é SPI",
+      "o sistema é SI",
+      "depende dos termos independentes",
+      "o sistema é SPD para todo $k$"
+    ],
+    "question": "Se, mesmo com $k$ em vários coeficientes, $D(k)=7$ para todo $k$, então:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Com $k=1$, as três equações viram $x+y+z=0$: posto $1$, SPI com grau de liberdade $2$. Sistema homogêneo nunca é SI.",
+    "id": "q-11",
+    "options": [
+      "SI",
+      "SPI, com grau de liberdade $2$",
+      "SPD",
+      "SPI, com grau de liberdade $1$",
+      "impossível"
+    ],
+    "question": "No sistema $kx+y+z=0$, $x+ky+z=0$, $x+y+kz=0$, para $k=1$ o sistema é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Raiz repetida é um só valor do parâmetro; ele é crítico e seu caso, SPI ou SI, só aparece substituindo no sistema original.",
+    "id": "q-12",
+    "options": [
+      "há dois valores críticos iguais a estudar em dobro",
+      "o sistema é SPD nesse valor",
+      "há um único valor crítico, a estudar no sistema original",
+      "o sistema é SI nesse valor",
+      "a raiz dupla pode ser ignorada"
+    ],
+    "question": "Ao fatorar $D(k)$ e encontrar raiz dupla, a conclusão correta é:",
+    "topic": "Sistemas Lineares: Discussão"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$D=1\\cdot(-1)-1\\cdot1=-2\\ne0$, logo SPD; somando as equações, $2x=8$, $x=4$ e $y=2$. SPI e SI exigiriam $D=0$, e $(2,4)$ não satisfaz $x-y=2$.",
+    "id": "q-1",
+    "options": [
+      "SPI, com infinitas soluções",
+      "SPD, com solução única $(4,2)$",
+      "SI, sem solução",
+      "SPD, com solução única $(2,4)$",
+      "SPI, pois $D=0$"
+    ],
+    "question": "O sistema $x+y=6$ e $x-y=2$ é classificado como:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "SPI é possível e indeterminado: infinitas soluções, como retas coincidentes. Uma única solução é SPD, nenhuma é SI, e $D\\ne0$ caracteriza SPD.",
+    "id": "q-2",
+    "options": [
+      "admite uma única solução",
+      "não admite solução",
+      "admite infinitas soluções",
+      "tem determinante principal diferente de zero",
+      "tem mais equações que incógnitas"
+    ],
+    "question": "Um sistema linear é chamado de SPI quando:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "$D\\ne0$ garante solução única, ou seja, SPD. SPI e SI ocorrem somente com $D=0$, e homogeneidade depende dos termos independentes, não de $D$.",
+    "id": "q-3",
+    "options": [
+      "é SPD",
+      "é SPI",
+      "é SI",
+      "pode ser SPI ou SI",
+      "é homogêneo"
+    ],
+    "question": "Se o determinante principal de um sistema quadrado é diferente de zero, então o sistema:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A segunda equação é o dobro da primeira, inclusive no termo independente: retas coincidentes, infinitas soluções, SPI. Não é homogêneo porque os termos independentes não são nulos.",
+    "id": "q-4",
+    "options": [
+      "SPD",
+      "SI",
+      "impossível e determinado",
+      "SPI",
+      "homogêneo"
+    ],
+    "question": "O sistema $2x+y=3$ e $4x+2y=6$ é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Os coeficientes dobraram, mas o termo independente não: $7\\ne2\\cdot3$. Retas paralelas distintas, nenhuma solução, SI. SPI exigiria o dobro também no termo independente.",
+    "id": "q-5",
+    "options": [
+      "SPI",
+      "SPD",
+      "possível e determinado",
+      "possível e indeterminado",
+      "SI"
+    ],
+    "question": "O sistema $2x+y=3$ e $4x+2y=7$ é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$D=3\\cdot(-1)-1\\cdot2=-3-2=-5$. Como $D\\ne0$, o sistema é SPD. Os demais valores trocam sinais ou usam os termos independentes no lugar dos coeficientes.",
+    "id": "q-6",
+    "options": [
+      "$5$",
+      "$-5$",
+      "$-1$",
+      "$1$",
+      "$-7$"
+    ],
+    "question": "Para o sistema $3x+2y=7$ e $x-y=1$, o determinante principal $D$ vale:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Sem ponto comum, as retas são paralelas distintas. Concorrentes dão SPD e coincidentes dão SPI; planos são a leitura em três incógnitas.",
+    "id": "q-7",
+    "options": [
+      "duas retas concorrentes",
+      "duas retas coincidentes",
+      "uma reta e um ponto",
+      "duas retas paralelas distintas",
+      "dois planos paralelos"
+    ],
+    "question": "Geometricamente, um sistema 2 por 2 do tipo SI corresponde a:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "A segunda equação é o triplo da primeira nos coeficientes, logo o termo independente também deve triplicar: $k=3\\cdot5=15$. Com outro valor, o sistema seria SI.",
+    "id": "q-8",
+    "options": [
+      "$15$",
+      "$5$",
+      "$10$",
+      "$8$",
+      "qualquer valor diferente de $15$"
+    ],
+    "question": "No sistema $x+2y=5$ e $3x+6y=k$, para que ele seja SPI, o valor de $k$ deve ser:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$D=2\\cdot(-1)-1\\cdot1=-3$ e $D_x=5\\cdot(-1)-1\\cdot1=-6$, logo $x=D_x/D=2$ e $y=1$. Os distratores trocam $x$ com $y$ ou erram o sinal de $D$.",
+    "id": "q-9",
+    "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$-2$",
+      "$5/3$"
+    ],
+    "question": "Usando Cramer no sistema $2x+y=5$ e $x-y=1$, o valor de $x$ é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Com $D=0$ e secundários nulos, as equações são proporcionais por inteiro: infinitas soluções, SPI. Se algum secundário fosse diferente de zero, seria SI; SPD exigiria $D\\ne0$.",
+    "id": "q-10",
+    "options": [
+      "SI",
+      "SPD",
+      "homogêneo",
+      "impossível",
+      "SPI"
+    ],
+    "question": "Um sistema com $D=0$, $D_x=0$ e $D_y=0$, sem coeficientes nulos degenerados, é em geral:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "De $z=1$ e $x=y$, a primeira equação dá $2x+1=3$, $x=y=1$: solução única $(1,1,1)$, SPD. $(3,0,0)$ não satisfaz $x-y=0$ nem $z=1$.",
+    "id": "q-11",
+    "options": [
+      "SPI, com infinitas soluções",
+      "SPD, com solução $(1,1,1)$",
+      "SI, sem solução",
+      "SPD, com solução $(3,0,0)$",
+      "SI, pois há três incógnitas"
+    ],
+    "question": "O sistema $x+y+z=3$, $x-y=0$ e $z=1$ é:",
+    "topic": "Sistemas Lineares: Discussão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "$D=a\\cdot1-1\\cdot1=a-1$; SPD exige $D\\ne0$, ou seja, $a\\ne1$. Com $a=1$ as retas seriam paralelas distintas e o sistema, SI.",
+    "id": "q-12",
+    "options": [
+      "$a=1$",
+      "$a=0$",
+      "$a\\ne1$",
+      "$a\\ne0$",
+      "$a=2$"
+    ],
+    "question": "Para que o sistema $ax+y=2$ e $x+y=1$ seja SPD, é necessário e suficiente que:",
+    "topic": "Sistemas Lineares: Discussão"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Cᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ",
+        "Adjunta: cofatores transpostos",
+        "Inversa: adjunta sobre det",
+        "Transposição é obrigatória"
+      ],
+      "title": "Cofatores"
+    },
+    {
+      "points": [
+        "(A⁻¹)⁻¹ = A",
+        "(AB)⁻¹ = B⁻¹A⁻¹",
+        "Transposta comuta com inversa",
+        "(kA)⁻¹ = (1/k)A⁻¹"
+      ],
+      "title": "Propriedades"
+    },
+    {
+      "points": [
+        "det(A⁻¹) = 1/det A",
+        "Produto: recíproco do produto",
+        "Sem conhecer os elementos",
+        "Binet por trás"
+      ],
+      "title": "Determinante"
+    },
+    {
+      "points": [
+        "AX = B ⇒ X = A⁻¹B",
+        "XA = B ⇒ X = BA⁻¹",
+        "Solução única",
+        "Lado certo da inversa"
+      ],
+      "title": "Sistemas"
+    },
+    {
+      "points": [
+        "Triangular: inversa triangular",
+        "Diagonal: inversos",
+        "Um elemento: um cofator",
+        "Adjunta ≠ inversa"
+      ],
+      "title": "Estrutura"
+    },
+    {
+      "points": [
+        "Ordem do produto invertida",
+        "Lado errado ao isolar X",
+        "Esquecer a divisão pelo det",
+        "Escalar zero: sem inversa"
+      ],
+      "title": "Pegadinhas"
+    }
+  ],
+  "center": "Matriz Inversa"
+}

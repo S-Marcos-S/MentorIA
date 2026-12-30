@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Abrir (n+1)! = (n+1)·n! e cancelar: resulta n+1.",
+    "front": "Como simplificar (n+1)!/n!?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "(n+2)(n+1), abrindo dois passos da recorrência.",
+    "front": "Como simplificar (n+2)!/n!?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "n(n−1), cancelando o (n−2)! comum.",
+    "front": "Como simplificar n!/(n−2)!?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "n!(n+2), colocando o menor fatorial em evidência.",
+    "front": "Como fatorar n! + (n+1)!?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "4!(5+1) = 24·6 = 144.",
+    "front": "Quanto vale 5! + 4! fatorando?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Identificar o menor fatorial e abrir os maiores até ele.",
+    "front": "Qual o primeiro gesto numa expressão com fatoriais?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Cancelar o menor fatorial, resolver o polinômio e filtrar pelo domínio natural.",
+    "front": "Como resolver equação com fatorial?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "(n+1)n = 20, raízes 4 e −5; solução natural n = 4.",
+    "front": "Resolva (n+1)! = 20·(n−1)!.",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque o fatorial, aqui, só está definido para naturais.",
+    "front": "Por que descartar raiz negativa em equação fatorial?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "n ≥ 2, para o argumento não ser negativo.",
+    "front": "Que condição (n−2)! impõe a n?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: é produto de naturais positivos, ou 0! = 1; nunca zero.",
+    "front": "Fatorial pode valer zero?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: (n+1)! = (n+1)·n!, produto, não soma.",
+    "front": "(n+1)! é igual a n! + 1?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Por reconhecimento: 6! = 720, logo n = 6.",
+    "front": "Como resolver n! = 720?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: 100 não é fatorial de nenhum natural.",
+    "front": "n! = 100 tem solução natural?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "(n−1)!(n−1), fatorando o menor fatorial.",
+    "front": "Simplifique n! − (n−1)!.",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "6! = 720: primeiro o fatorial interno, depois o externo.",
+    "front": "O que é (3!)!?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Dividindo por n!: 1 + (n+1) = 8, logo n = 6.",
+    "front": "Resolva n! + (n+1)! = 8·n!.",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: só se cancelam fatores, não parcelas de soma.",
+    "front": "Cancelar parcela em (n!+5)/n! é válido?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  },
+  {
+    "back": "Domínio, abertura até o menor, cancelamento, polinômio e filtro das raízes.",
+    "front": "Qual a ordem segura de resolução?",
+    "id": "mat2-20-p2-fatorial-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-20-p2-fatorial-aprofundamento"
+    ]
+  }
+]

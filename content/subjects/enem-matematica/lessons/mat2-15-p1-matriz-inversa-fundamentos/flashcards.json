@@ -1,0 +1,173 @@
+[
+  {
+    "back": "A matriz $A^{-1}$, da mesma ordem, tal que $AA^{-1} = A^{-1}A = I$; ela desfaz o produto por $A$.",
+    "front": "O que é a matriz inversa de $A$?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "É o elemento neutro da multiplicação: $AI = IA = A$, com uns na diagonal principal e zeros fora dela.",
+    "front": "Qual é o papel da matriz identidade?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Se, e somente se, $\\det A \\ne 0$.",
+    "front": "Quando uma matriz quadrada é invertível?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Matriz quadrada com determinante zero; ela não possui inversa.",
+    "front": "O que é uma matriz singular?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Sim: se $B$ e $C$ fossem inversas de $A$, então $B = B(AC) = (BA)C = C$.",
+    "front": "A inversa, quando existe, é única?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "$A^{-1} = \\frac{1}{ad-bc} \\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}$, para $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$.",
+    "front": "Qual é a fórmula da inversa em ordem dois?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Trocar a diagonal principal de lugar, trocar os sinais da secundária e dividir tudo pelo determinante.",
+    "front": "Quais são os três movimentos da fórmula de ordem dois?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\begin{bmatrix} 1 & -1 \\\\ -1 & 2 \\end{bmatrix}$, pois o determinante vale $1$.",
+    "front": "Qual é a inversa de $\\begin{bmatrix} 2 & 1 \\\\ 1 & 1 \\end{bmatrix}$?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Multiplicando $A$ pela candidata: o produto deve ser a matriz identidade.",
+    "front": "Como verificar uma candidata a inversa?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Outra diagonal com os inversos dos elementos da diagonal, desde que nenhum seja zero.",
+    "front": "Qual é a inversa de uma matriz diagonal?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Ela mesma: $I^{-1} = I$.",
+    "front": "Qual é a inversa da identidade?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "A própria matriz $A$.",
+    "front": "Quanto vale $(A^{-1})^{-1}$?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: a oposta $-A$ desfaz a soma; a inversa desfaz o produto.",
+    "front": "Inversa é o mesmo que matriz oposta?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: em geral, nenhum elemento da inversa é simplesmente o recíproco do elemento correspondente.",
+    "front": "A inversa é formada pelos recíprocos dos elementos?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Não neste sentido: inversa é conceito de matriz quadrada.",
+    "front": "Matriz não quadrada tem inversa?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque o determinante se anula, e a fórmula esbarraria na divisão por zero.",
+    "front": "Por que linhas proporcionais impedem a inversa?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Calcular o determinante e confirmar que é diferente de zero.",
+    "front": "Qual é o primeiro passo ao calcular uma inversa?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\begin{bmatrix} 2 & -5 \\\\ -1 & 3 \\end{bmatrix}$, pois o determinante vale $1$.",
+    "front": "Qual é a inversa de $\\begin{bmatrix} 3 & 5 \\\\ 1 & 2 \\end{bmatrix}$?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: quando o determinante não é um nem menos um, frações são o resultado normal da divisão.",
+    "front": "Elementos fracionários na inversa indicam erro?",
+    "id": "mat2-15-p1-matriz-inversa-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-15-p1-matriz-inversa-fundamentos"
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A regra exige sistema quadrado e $D \\ne 0$; fora disso, as razões nem estão definidas e o caminho é o escalonamento.",
+    "id": "q-1",
+    "options": [
+      "com mais equações que incógnitas",
+      "quadrados, com determinante principal diferente de zero",
+      "homogêneos apenas",
+      "com determinante principal zero",
+      "de qualquer formato"
+    ],
+    "question": "A Regra de Cramer se aplica a sistemas:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "$D$ é o determinante da matriz dos coeficientes das incógnitas, denominador comum de todas as razões.",
+    "id": "q-2",
+    "options": [
+      "da matriz dos termos independentes",
+      "da matriz ampliada",
+      "da matriz dos coeficientes",
+      "da transposta dos coeficientes apenas",
+      "da matriz identidade"
+    ],
+    "question": "O determinante principal $D$ é o determinante:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Sai a coluna do $x$ e entra a dos termos independentes, na mesma posição, mantendo as demais colunas intactas.",
+    "id": "q-3",
+    "options": [
+      "a coluna do $x$ pela coluna dos termos independentes",
+      "a primeira linha pelos termos independentes",
+      "a coluna do $y$ pela coluna do $x$",
+      "a diagonal principal",
+      "todas as colunas"
+    ],
+    "question": "Para obter $D_x$, troca-se na matriz dos coeficientes:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "$D = 2 \\cdot 3 - 1 \\cdot 1 = 5$, diferente de zero, logo há solução única.",
+    "id": "q-4",
+    "options": [
+      "$6$",
+      "$7$",
+      "$1$",
+      "$5$",
+      "$-5$"
+    ],
+    "question": "No sistema $2x+y=5$, $x+3y=10$, o determinante principal vale:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "$D_x = 5$ e $D_y = 15$, donde $x = 1$ e $y = 3$, que satisfazem as duas equações.",
+    "id": "q-5",
+    "options": [
+      "$x=3$, $y=1$",
+      "$x=5$, $y=10$",
+      "sem solução",
+      "$x=0$, $y=5$",
+      "$x=1$, $y=3$"
+    ],
+    "question": "Nesse mesmo sistema, a solução é:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Determinante principal zero descarta a solução única, mas não decide entre impossível e indeterminado.",
+    "id": "q-6",
+    "options": [
+      "o sistema é impossível",
+      "o sistema é indeterminado",
+      "não há solução única",
+      "a solução é trivial",
+      "$x = y = 0$"
+    ],
+    "question": "Se $D = 0$, pode-se concluir de imediato que:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Sistema quadrado com $D \\ne 0$ tem solução única, ou seja, é possível e determinado.",
+    "id": "q-7",
+    "options": [
+      "homogêneo",
+      "possível e determinado",
+      "impossível",
+      "indeterminado",
+      "não quadrado"
+    ],
+    "question": "Um sistema de Cramer é, necessariamente:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "$D = 3 \\cdot (-1) - 2 \\cdot 1 = -5$; o valor $-14$ é o auxiliar $D_x$, não o principal.",
+    "id": "q-8",
+    "options": [
+      "$5$",
+      "$-1$",
+      "$-14$",
+      "$1$",
+      "$-5$"
+    ],
+    "question": "No sistema $3x+2y=12$, $x-y=1$, o valor de $D$ é:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "$x = (-14)/(-5) = 2{,}8$ e $y = (-9)/(-5) = 1{,}8$, com os sinais se cancelando nas razões.",
+    "id": "q-9",
+    "options": [
+      "$x=1$, $y=0$",
+      "$x=-2{,}8$, $y=-1{,}8$",
+      "$x=14$, $y=9$",
+      "$x=2{,}8$, $y=1{,}8$",
+      "sem solução"
+    ],
+    "question": "Nesse sistema, a solução é:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "As colunas correspondem às incógnitas em ordem fixa; a ordem de escrita dos termos em cada equação não muda as colunas.",
+    "id": "q-10",
+    "options": [
+      "manter as incógnitas sempre na mesma ordem",
+      "seguir a ordem em que os termos foram escritos em cada equação",
+      "colocar os termos independentes na diagonal",
+      "ordenar por tamanho dos coeficientes",
+      "trocar linhas por colunas"
+    ],
+    "question": "Ao montar a matriz dos coeficientes, deve-se:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Determinante principal não nulo equivale a retas concorrentes, com um único ponto comum, sem exigir perpendicularidade.",
+    "id": "q-11",
+    "options": [
+      "retas paralelas",
+      "retas coincidentes",
+      "retas concorrentes",
+      "retas perpendiculares sempre",
+      "nenhuma reta"
+    ],
+    "question": "Geometricamente, $D \\ne 0$ em ordem dois significa:",
+    "topic": "Regra de Cramer"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "A condição é a mesma da inversa, e a solução também se escreve $X = A^{-1}B$.",
+    "id": "q-12",
+    "options": [
+      "Cramer dispensa determinantes",
+      "$D \\ne 0$ equivale à invertibilidade da matriz dos coeficientes",
+      "a inversa é a matriz dos coeficientes",
+      "só vale para matrizes simétricas",
+      "$D$ é o determinante da inversa"
+    ],
+    "question": "A ligação entre Cramer e matriz inversa é que:",
+    "topic": "Regra de Cramer"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+        "Ou inclusivo: pelo menos um",
+        "Interseção subtraída uma vez",
+        "Corrige a contagem dupla"
+      ],
+      "title": "A regra"
+    },
+    {
+      "points": [
+        "Não ocorrem juntos",
+        "Interseção vazia, probabilidade zero",
+        "Regra vira soma simples",
+        "Exemplo: dois ou cinco no dado"
+      ],
+      "title": "Exclusivos"
+    },
+    {
+      "points": [
+        "P(não A) = 1 − P(A)",
+        "Pelo menos um = 1 − nenhum",
+        "Nenhum = 1 − união",
+        "Atalho para negações"
+      ],
+      "title": "Complementar"
+    },
+    {
+      "points": [
+        "Dado: par ou maior que três, 2/3",
+        "Baralho: rei ou copas, 4/13",
+        "Pesquisa: 40 + 30 − 10 = 60%",
+        "Exatamente um desconta duas vezes"
+      ],
+      "title": "Exemplos"
+    },
+    {
+      "points": [
+        "Somar sem subtrair a interseção",
+        "Confundir ou com e",
+        "Porcentagens de bases diferentes",
+        "Resultado acima de 100%"
+      ],
+      "title": "Pegadinhas"
+    },
+    {
+      "points": [
+        "Probabilidade entre 0 e 1",
+        "União ≥ cada evento",
+        "Interseção ≤ menor evento",
+        "Conferir por contagem direta"
+      ],
+      "title": "Testes de sanidade"
+    }
+  ],
+  "center": "Probabilidade: Adição"
+}

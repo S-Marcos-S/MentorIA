@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Ordenar as 6 pessoas distintas é permutação simples: $6! = 720$. O distrator $120$ é $5!$, e $36$ seria multiplicar $6 \\cdot 6$.",
+    "id": "q-1",
+    "options": [
+      "$36$",
+      "$120$",
+      "$720$",
+      "$5040$",
+      "$46656$"
+    ],
+    "question": "De quantas maneiras diferentes 6 pessoas podem se sentar em fila, uma ao lado da outra?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "São 5 letras distintas, todas usadas: $5! = 120$ anagramas.",
+    "id": "q-2",
+    "options": [
+      "$120$",
+      "$25$",
+      "$60$",
+      "$100$",
+      "$720$"
+    ],
+    "question": "Quantos anagramas podem ser formados com as letras da palavra LIVRO?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Por convenção, $0! = 1$, o que mantém as fórmulas da combinatória válidas nos casos extremos.",
+    "id": "q-3",
+    "options": [
+      "$0$",
+      "indefinido",
+      "$-1$",
+      "$10$",
+      "$1$"
+    ],
+    "question": "Na análise combinatória, o valor de $0!$ (zero fatorial) é igual a:",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Fixado o E na primeira posição, restam 5 letras distintas: $5! = 120$.",
+    "id": "q-4",
+    "options": [
+      "$24$",
+      "$120$",
+      "$60$",
+      "$360$",
+      "$720$"
+    ],
+    "question": "Quantos anagramas da palavra ESCOLA começam com a letra E?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Cancelando o $7!$, resta $9 \\cdot 8 = 72$.",
+    "id": "q-5",
+    "options": [
+      "$2$",
+      "$9$",
+      "$56$",
+      "$72$",
+      "$504$"
+    ],
+    "question": "O valor de $\\dfrac{9!}{7!}$ é:",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Procuramos $n$ com $n! = 5040$: como $7! = 5040$, são 7 pessoas.",
+    "id": "q-6",
+    "options": [
+      "$5$",
+      "$6$",
+      "$8$",
+      "$7$",
+      "$10$"
+    ],
+    "question": "Uma fila de pessoas admite 5040 ordens diferentes. O número de pessoas na fila é:",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Há 3 consoantes para a primeira posição e $4! = 24$ ordens do restante: $3 \\cdot 24 = 72$.",
+    "id": "q-7",
+    "options": [
+      "$24$",
+      "$72$",
+      "$48$",
+      "$60$",
+      "$96$"
+    ],
+    "question": "Quantos anagramas da palavra LIVRO começam com consoante?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "O casal vira um bloco: 5 unidades ordenadas de $5! = 120$ maneiras, vezes $2!$ ordens internas, total $240$.",
+    "id": "q-8",
+    "options": [
+      "$240$",
+      "$120$",
+      "$360$",
+      "$480$",
+      "$720$"
+    ],
+    "question": "Numa fila com 6 pessoas, de quantas maneiras um casal específico pode ficar junto, lado a lado?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Fixado o primeiro trabalho, restam 6 para ordenar: $6! = 720$.",
+    "id": "q-9",
+    "options": [
+      "$120$",
+      "$360$",
+      "$1440$",
+      "$5040$",
+      "$720$"
+    ],
+    "question": "De quantas maneiras 7 trabalhos podem ser ordenados para apresentação, sabendo que um trabalho específico deve ser o primeiro?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "ESCOLA tem 3 vogais: 3 opções para o início, 2 para o fim e $4! = 24$ ordens do meio: $3 \\cdot 2 \\cdot 24 = 144$.",
+    "id": "q-10",
+    "options": [
+      "$48$",
+      "$72$",
+      "$144$",
+      "$96$",
+      "$240$"
+    ],
+    "question": "Quantos anagramas da palavra ESCOLA começam e terminam com vogal?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Os dois livros formam um bloco: 7 unidades, $7! = 5040$ ordens, vezes $2!$ internas: $10080$.",
+    "id": "q-11",
+    "options": [
+      "$5040$",
+      "$20160$",
+      "$40320$",
+      "$720$",
+      "$10080$"
+    ],
+    "question": "Numa prateleira com 8 livros distintos, de quantas maneiras eles podem ser ordenados de modo que dois livros específicos fiquem juntos?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "O último algarismo deve ser par: 2 opções, 2 ou 4. Os outros 4 algarismos se ordenam de $4! = 24$ maneiras: $2 \\cdot 24 = 48$.",
+    "id": "q-12",
+    "options": [
+      "$24$",
+      "$60$",
+      "$48$",
+      "$72$",
+      "$120$"
+    ],
+    "question": "Quantos números de 5 algarismos distintos podem ser formados usando todos os algarismos 1, 2, 3, 4 e 5, de modo que o número seja par?",
+    "topic": "Permutações"
+  }
+]

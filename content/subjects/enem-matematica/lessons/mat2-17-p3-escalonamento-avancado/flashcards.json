@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Cada pivô vale um e é o único não nulo da coluna; a solução é lida diretamente.",
+    "front": "O que é a forma escalonada reduzida?",
+    "id": "mat2-17-p3-escalonamento-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Não: o número de pivôs é o mesmo em qualquer escalonamento da matriz.",
+    "front": "O posto depende das operações escolhidas?",
+    "id": "mat2-17-p3-escalonamento-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Posto da ampliada maior que o dos coeficientes indica impossibilidade; postos iguais indicam solução.",
+    "front": "O que diz o teorema de Rouché-Capelli?",
+    "id": "mat2-17-p3-escalonamento-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Quando os postos são iguais ao número de incógnitas.",
+    "front": "Quando a solução é única, em termos de posto?",
+    "id": "mat2-17-p3-escalonamento-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Não: a solução trivial sempre existe; ou ela é única, ou há infinitas soluções.",
+    "front": "Sistema homogêneo pode ser impossível?",
+    "id": "mat2-17-p3-escalonamento-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Determinante zero, ou seja, posto menor que a ordem.",
+    "front": "No homogêneo quadrado, solução não trivial equivale a:",
+    "id": "mat2-17-p3-escalonamento-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Escalonar sem dividir pelo parâmetro e separar os valores que anulam um pivô.",
+    "front": "Como discutir sistema com parâmetro?",
+    "id": "mat2-17-p3-escalonamento-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Trazer para o pivô a linha com maior coeficiente em módulo na coluna, por estabilidade numérica.",
+    "front": "O que é pivotamento parcial?",
+    "id": "mat2-17-p3-escalonamento-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Não: assume qualquer valor; fixá-la em zero dá só uma solução particular.",
+    "front": "Variável livre vale zero?",
+    "id": "mat2-17-p3-escalonamento-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "À escolha de um fluxo de referência, com os demais fluxos expressos em função dele.",
+    "front": "No fluxo em redes, a variável livre corresponde a:",
+    "id": "mat2-17-p3-escalonamento-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "A solução inteira de um sistema homogêneo, fixando a variável livre no menor valor conveniente.",
+    "front": "No balanceamento de reações, os coeficientes são:",
+    "id": "mat2-17-p3-escalonamento-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Não sem verificar contradição: o posto da ampliada pode ser maior e o sistema, impossível.",
+    "front": "Posto menor que o número de equações implica infinitas soluções?",
+    "id": "mat2-17-p3-escalonamento-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Quando $m \\ne 1$, com $x = 2$ e $y = 0$; em $m = 1$, infinitas soluções.",
+    "front": "No sistema $x+y=2$, $x+my=2$, quando há solução única?",
+    "id": "mat2-17-p3-escalonamento-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Quando $m = 1$, com as três equações coincidindo em $x + y + z = 1$.",
+    "front": "No sistema em ordem três da aula, quando ele é indeterminado?",
+    "id": "mat2-17-p3-escalonamento-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Não: as equações são compatíveis para todo $m$; ou solução única, ou infinitas.",
+    "front": "Esse sistema pode ser impossível para algum $m$?",
+    "id": "mat2-17-p3-escalonamento-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Preferir pivôs unitários ou inteiros simples, mantendo as contas exatas.",
+    "front": "Qual é o análogo manual do pivotamento parcial?",
+    "id": "mat2-17-p3-escalonamento-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Das variáveis livres, e não o contrário.",
+    "front": "Incógnita com pivô se expressa em função de quais?",
+    "id": "mat2-17-p3-escalonamento-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Postos classificam, forma reduzida entrega a solução e parâmetro pede casos separados.",
+    "front": "Qual é a leitura final do método?",
+    "id": "mat2-17-p3-escalonamento-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  },
+  {
+    "back": "Porque decide existência, unicidade e descrição das soluções de qualquer sistema linear.",
+    "front": "Por que o escalonamento sustenta a álgebra linear?",
+    "id": "mat2-17-p3-escalonamento-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-17-p3-escalonamento-avancado"
+    ]
+  }
+]

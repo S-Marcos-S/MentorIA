@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Eventos exclusivos somam: $\\dfrac{4}{52} + \\dfrac{4}{52} = \\dfrac{2}{13}$.",
+    "id": "q-1",
+    "options": [
+      "$\\dfrac{1}{13}$",
+      "$\\dfrac{4}{13}$",
+      "$\\dfrac{8}{13}$",
+      "$\\dfrac{1}{26}$",
+      "$\\dfrac{2}{13}$"
+    ],
+    "question": "Ao sortear uma carta de um baralho de 52 cartas, a probabilidade de sair um ás ou um rei é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "São 6 pares favoráveis entre 36 pares ordenados: $\\dfrac{6}{36} = \\dfrac{1}{6}$.",
+    "id": "q-2",
+    "options": [
+      "$\\dfrac{1}{11}$",
+      "$\\dfrac{1}{12}$",
+      "$\\dfrac{1}{6}$",
+      "$\\dfrac{7}{36}$",
+      "$\\dfrac{1}{36}$"
+    ],
+    "question": "Lançando dois dados honestos, a probabilidade de a soma ser 7 é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Pelo complementar: $1 - \\dfrac{1}{8} = \\dfrac{7}{8}$, pois só uma sequência não tem cara.",
+    "id": "q-3",
+    "options": [
+      "$\\dfrac{1}{8}$",
+      "$\\dfrac{7}{8}$",
+      "$\\dfrac{3}{8}$",
+      "$\\dfrac{1}{2}$",
+      "$1$"
+    ],
+    "question": "Lançando uma moeda honesta 3 vezes, a probabilidade de sair pelo menos uma cara é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "União com interseção: $\\dfrac{4 + 13 - 1}{52} = \\dfrac{16}{52} = \\dfrac{4}{13}$.",
+    "id": "q-4",
+    "options": [
+      "$\\dfrac{17}{52}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{4}{13}$",
+      "$\\dfrac{13}{52}$"
+    ],
+    "question": "Ao sortear uma carta do baralho, a probabilidade de sair um ás ou uma carta de copas é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Pares favoráveis $C_{5,2} = 10$ entre $C_{10,2} = 45$ pares: $\\dfrac{10}{45} = \\dfrac{2}{9}$.",
+    "id": "q-5",
+    "options": [
+      "$\\dfrac{2}{9}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{5}{9}$",
+      "$\\dfrac{1}{9}$"
+    ],
+    "question": "Uma urna tem 5 bolas vermelhas e 5 azuis. Retirando 2 bolas simultaneamente, a probabilidade de as duas serem vermelhas é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Apenas o par $(1,1)$ entre 36 pares ordenados: $\\dfrac{1}{36}$.",
+    "id": "q-6",
+    "options": [
+      "$\\dfrac{1}{36}$",
+      "$\\dfrac{1}{11}$",
+      "$\\dfrac{1}{18}$",
+      "$\\dfrac{1}{6}$",
+      "$\\dfrac{2}{36}$"
+    ],
+    "question": "Lançando dois dados, a probabilidade de a soma ser 2 é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Pares mistos: $6 \\cdot 4 = 24$ entre $C_{10,2} = 45$ pares: $\\dfrac{24}{45} = \\dfrac{8}{15}$.",
+    "id": "q-7",
+    "options": [
+      "$\\dfrac{7}{15}$",
+      "$\\dfrac{2}{5}$",
+      "$\\dfrac{3}{5}$",
+      "$\\dfrac{8}{15}$",
+      "$\\dfrac{24}{100}$"
+    ],
+    "question": "Uma urna tem 6 bolas brancas e 4 pretas. Retirando 2 bolas simultaneamente, a probabilidade de cores diferentes é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Comissões favoráveis $C_{4,2} \\cdot C_{6,1} = 36$ entre $C_{10,3} = 120$: $\\dfrac{36}{120} = \\dfrac{3}{10}$.",
+    "id": "q-8",
+    "options": [
+      "$\\dfrac{1}{5}$",
+      "$\\dfrac{2}{5}$",
+      "$\\dfrac{3}{10}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{36}{100}$"
+    ],
+    "question": "Escolhendo 3 alunos ao acaso entre 10, dos quais 4 são meninas, a probabilidade de a comissão ter exatamente 2 meninas é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Etapas independentes multiplicam: $\\dfrac{1}{6} \\cdot \\dfrac{1}{6} = \\dfrac{1}{36}$.",
+    "id": "q-9",
+    "options": [
+      "$\\dfrac{1}{6}$",
+      "$\\dfrac{1}{36}$",
+      "$\\dfrac{1}{12}$",
+      "$\\dfrac{2}{6}$",
+      "$\\dfrac{1}{3}$"
+    ],
+    "question": "Lançando um dado honesto duas vezes, a probabilidade de sair o número 6 nas duas vezes é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Somas 10, 11 e 12 têm 3, 2 e 1 pares: $\\dfrac{6}{36} = \\dfrac{1}{6}$.",
+    "id": "q-10",
+    "options": [
+      "$\\dfrac{1}{12}$",
+      "$\\dfrac{5}{36}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{10}{36}$",
+      "$\\dfrac{1}{6}$"
+    ],
+    "question": "Lançando dois dados, a probabilidade de a soma ser maior que 9 é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Sequencialmente: $\\dfrac{4}{10} \\cdot \\dfrac{3}{9} = \\dfrac{12}{90} = \\dfrac{2}{15}$, pois a urna muda após a primeira retirada.",
+    "id": "q-11",
+    "options": [
+      "$\\dfrac{4}{25}$",
+      "$\\dfrac{2}{15}$",
+      "$\\dfrac{1}{5}$",
+      "$\\dfrac{2}{9}$",
+      "$\\dfrac{8}{45}$"
+    ],
+    "question": "Uma urna tem 4 bolas vermelhas e 6 azuis. Retirando 2 bolas sem reposição, uma após a outra, a probabilidade de as duas serem vermelhas é:",
+    "topic": "Probabilidade: Conceito"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Pelo complementar: $1 - \\dfrac{1}{16} = \\dfrac{15}{16}$, pois só uma sequência não tem coroa.",
+    "id": "q-12",
+    "options": [
+      "$\\dfrac{1}{16}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{7}{8}$",
+      "$\\dfrac{4}{16}$",
+      "$\\dfrac{15}{16}$"
+    ],
+    "question": "Lançando uma moeda honesta 4 vezes, a probabilidade de sair pelo menos uma coroa é:",
+    "topic": "Probabilidade: Conceito"
+  }
+]

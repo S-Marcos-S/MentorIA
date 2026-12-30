@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$P(B) = \\sum_i P(B \\mid A_i) P(A_i)$: soma dos caminhos que produzem $B$, sobre cenários que se excluem e cobrem tudo.",
+    "front": "Qual é a lei da probabilidade total?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "$P(A_i \\mid B) = \\dfrac{P(B \\mid A_i) P(A_i)}{P(B)}$: caminho de interesse dividido pelo total da evidência.",
+    "front": "Qual é o teorema de Bayes?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Priori é a probabilidade inicial do cenário; posteriori é a atualizada depois de observar a evidência.",
+    "front": "O que são probabilidade a priori e a posteriori?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "A frequência inicial de cada cenário, como a prevalência de uma doença; ela pondera a inversão da condicional.",
+    "front": "O que é a taxa base?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Ignorar a prevalência e responder a condicional direta, como a sensibilidade, no lugar da invertida.",
+    "front": "O que é a falácia da taxa base?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Não: sensibilidade é positivo dado doente; valor preditivo é doente dado positivo, calculado por Bayes.",
+    "front": "Sensibilidade e valor preditivo são a mesma coisa?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Cerca de 9%: os falsos positivos dominam porque a doença é muito rara.",
+    "front": "Teste com sensibilidade 99%, falso positivo 1% e prevalência 0,1%: doente dado positivo?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Traduzem porcentagens em contagens numa população imaginada, tornando os caminhos visíveis e a fração óbvia.",
+    "front": "Como as frequências naturais ajudam em Bayes?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "$0{,}6 \\cdot 0{,}02 + 0{,}4 \\cdot 0{,}05 = 0{,}032$, ou 3,2%.",
+    "front": "Máquinas de 60% e 40% com defeitos de 2% e 5%: probabilidade total de defeito?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "$\\frac{0{,}020}{0{,}032} = 0{,}625$, ou 62,5%: maioria dos defeitos, apesar de produzir menos.",
+    "front": "Sabendo do defeito, probabilidade de vir da segunda máquina?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Montar caminhos, multiplicar ao longo deles, somar os que produzem a evidência e dividir o caminho de interesse pela soma.",
+    "front": "Qual é o roteiro de cálculo de Bayes na árvore?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Um: são frações do mesmo total da evidência; se não fecharem, algum caminho foi esquecido.",
+    "front": "As posteriori de todos os cenários somam quanto?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Em cadeia: a posteriori de uma etapa vira a priori da seguinte, atualizando a cada nova evidência.",
+    "front": "Como evidências em sequência são tratadas?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Porque dois falsos positivos independentes seguidos são muito mais raros que um, e a atualização composta é forte.",
+    "front": "Por que repetir um exame positivo muda tanto o quadro?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "$\\frac{0{,}3 \\cdot 0{,}8}{0{,}3 \\cdot 0{,}8 + 0{,}7 \\cdot 0{,}3} = \\frac{0{,}24}{0{,}45} \\approx 53{,}3\\%$.",
+    "front": "Urna um com 30% e 80% de brancas, urna dois com 70% e 30%: branca veio da um com que probabilidade?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Cenários de tamanhos diferentes são tratados como iguais, e a posteriori sai errada, sobretudo com taxas base distintas.",
+    "front": "O que acontece se esquecer de ponderar os cenários pelas priori?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Falsos: com taxa base baixíssima, mesmo alarmes precisos geram mais falsos positivos que detecções reais.",
+    "front": "Alarmes de eventos raros tendem a ser, em maioria, o quê?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Da regra da multiplicação: cada caminho é priori vezes condicional, e a total soma esses produtos.",
+    "front": "Bayes depende de qual regra elementar em cada caminho?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  },
+  {
+    "back": "Quando as taxas base dos cenários são parecidas e a evidência é muito mais provável num deles; com raridade extrema, elas divergem.",
+    "front": "Quando a condicional invertida fica perto da direta?",
+    "id": "mat2-26-p3-probabilidade-multiplicacao-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-26-p3-probabilidade-multiplicacao-avancado"
+    ]
+  }
+]

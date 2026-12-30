@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$D=-1-1=-2\\ne0$, logo SPD e, sendo homogêneo, a única solução é a trivial $(0,0)$. Homogêneo nunca é SI e $(1,1)$ não satisfaz $x+y=0$.",
+    "id": "q-1",
+    "options": [
+      "SPI, com infinitas soluções",
+      "SPD, com única solução $(0,0)$",
+      "SI, sem solução",
+      "SPD, com solução $(1,1)$",
+      "homogêneo e impossível"
+    ],
+    "question": "O sistema $x+y=0$ e $x-y=0$ é:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A solução trivial sempre existe, logo o sistema é sempre possível: SPD ou SPI, nunca SI, que é o caso impossível.",
+    "id": "q-2",
+    "options": [
+      "SPD",
+      "SPI",
+      "SI",
+      "possível",
+      "determinado"
+    ],
+    "question": "Um sistema linear homogêneo nunca pode ser:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "$D=2\\cdot1-1\\cdot2=0$: SPI, com soluções $(t,-t)$, incluindo $(1,-1)$. Sistema linear nunca tem exatamente duas soluções.",
+    "id": "q-3",
+    "options": [
+      "infinitas soluções, como $(1,-1)$",
+      "apenas a solução trivial",
+      "nenhuma solução",
+      "apenas a solução $(1,1)$",
+      "exatamente duas soluções"
+    ],
+    "question": "O sistema $2x+2y=0$ e $x+y=0$ admite:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Solução não trivial exige $D=k^2-1=0$, ou seja, $k=1$ ou $k=-1$. Nos dois casos o sistema é SPI, pois homogêneo nunca é SI.",
+    "id": "q-4",
+    "options": [
+      "apenas $k=1$",
+      "apenas $k=-1$",
+      "$k=0$",
+      "$k=1$ ou $k=-1$",
+      "nenhum valor de $k$"
+    ],
+    "question": "Para que o sistema homogêneo $kx+y=0$ e $x+ky=0$ admita solução não trivial, deve-se ter:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "$D\\ne0$ implica SPD; como a trivial sempre é solução, ela é a única. Infinitas soluções exigiriam $D=0$.",
+    "id": "q-5",
+    "options": [
+      "há infinitas soluções",
+      "não há solução",
+      "há solução não trivial",
+      "o sistema é SPI",
+      "a única solução é a trivial"
+    ],
+    "question": "Se um sistema homogêneo quadrado tem $D\\ne0$, então:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$(1,1,-2)$ satisfaz $1+1-2=0$ e $1-1=0$, com incógnitas não nulas. $(0,0,0)$ é a trivial e as demais falham em alguma equação.",
+    "id": "q-6",
+    "options": [
+      "$(0,0,0)$",
+      "$(1,1,-2)$",
+      "$(1,0,0)$",
+      "$(1,-1,0)$",
+      "$(2,1,-3)$"
+    ],
+    "question": "Qual das ternas é solução não trivial de $x+y+z=0$ e $x-y=0$?",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A segunda equação é o triplo da primeira e $D=0$: infinitas soluções, SPI. Homogêneo nunca é SI.",
+    "id": "q-7",
+    "options": [
+      "SPD",
+      "SI",
+      "impossível",
+      "SPI",
+      "determinado"
+    ],
+    "question": "O sistema $x+2y=0$ e $3x+6y=0$ é classificado como:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "$D=4-2m$; apenas a trivial exige $D\\ne0$, ou seja, $m\\ne2$. Com $m=2$ haveria infinitas soluções.",
+    "id": "q-8",
+    "options": [
+      "$m\\ne2$",
+      "$m=2$",
+      "$m=0$",
+      "$m=4$",
+      "isso é impossível"
+    ],
+    "question": "Para que $x+my=0$ e $2x+4y=0$ tenha apenas a solução trivial, é necessário que:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Múltiplos de uma solução do homogêneo também são soluções: o dobro de $(2,-1,3)$ é $(4,-2,6)$. As demais não são múltiplos dela.",
+    "id": "q-9",
+    "options": [
+      "$(2,-1,4)$",
+      "$(1,0,0)$",
+      "$(4,-2,6)$",
+      "$(0,0,1)$",
+      "$(-2,-1,3)$"
+    ],
+    "question": "Se $(2,-1,3)$ é solução de um sistema homogêneo, também é solução:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "A segunda equação é o dobro da primeira e $x=y$; de $2t+z=0$, $z=-2t$: soluções $(t,t,-2t)$, infinitas, SPI.",
+    "id": "q-10",
+    "options": [
+      "SPD, só com a trivial",
+      "SI",
+      "SPI, com soluções $(t,-t,0)$",
+      "impossível",
+      "SPI, com soluções $(t,t,-2t)$"
+    ],
+    "question": "O sistema homogêneo $x+y+z=0$, $2x+2y+2z=0$, $x-y=0$ é:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$D=0$ num homogêneo implica SPI, com infinitas soluções, incluindo não triviais. Só a trivial corresponderia a $D\\ne0$.",
+    "id": "q-11",
+    "options": [
+      "é impossível",
+      "admite solução não trivial",
+      "tem só a solução trivial",
+      "tem exatamente três soluções",
+      "é SPD"
+    ],
+    "question": "Um sistema homogêneo com $D=0$ e três incógnitas:",
+    "topic": "Sistema Linear Homogêneo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "$D=k^2-4$; apenas a trivial exige $D\\ne0$, isto é, $k\\ne\\pm2$. Com $k=\\pm2$ haveria soluções não triviais.",
+    "id": "q-12",
+    "options": [
+      "$k=2$ ou $k=-2$",
+      "$k\\ne0$",
+      "$k\\ne2$ e $k\\ne-2$",
+      "$k=0$",
+      "para todo $k$"
+    ],
+    "question": "Para que $kx+2y=0$ e $2x+ky=0$ tenha apenas a solução trivial, deve-se ter:",
+    "topic": "Sistema Linear Homogêneo"
+  }
+]

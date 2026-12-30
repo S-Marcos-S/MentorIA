@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Etapas sucessivas ligadas pelo e: $4\\cdot3=12$ conjuntos. Somar daria o princípio aditivo, que não se aplica aqui.",
+    "id": "q-1",
+    "options": [
+      "$7$",
+      "$12$",
+      "$24$",
+      "$4$",
+      "$81$"
+    ],
+    "question": "Com $4$ camisetas e $3$ calças, o número de conjuntos diferentes é:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Casos alternativos ligados pelo ou somam: $4+3=7$ opções de presente.",
+    "id": "q-2",
+    "options": [
+      "$12$ opções",
+      "$24$ opções",
+      "$7$ opções",
+      "$1$ opção",
+      "$81$ opções"
+    ],
+    "question": "Para presentear com uma camiseta ou uma calça, havendo $4$ camisetas e $3$ calças, há:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Produto das etapas: $3\\cdot4\\cdot2=24$ refeições, escolhendo um item de cada tipo.",
+    "id": "q-3",
+    "options": [
+      "$24$",
+      "$9$",
+      "$12$",
+      "$36$",
+      "$64$"
+    ],
+    "question": "Um cardápio com $3$ entradas, $4$ pratos e $2$ sobremesas oferece quantas refeições completas?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Cada posição tem $10$ opções: $10^4=10000$ senhas possíveis.",
+    "id": "q-4",
+    "options": [
+      "$40$",
+      "$1000$",
+      "$5040$",
+      "$10000$",
+      "$256$"
+    ],
+    "question": "Uma senha de $4$ dígitos, com repetição permitida, tem quantas possibilidades?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Duas etapas com $26$ opções cada: $26\\cdot26=676$ códigos.",
+    "id": "q-5",
+    "options": [
+      "$52$",
+      "$325$",
+      "$260$",
+      "$1352$",
+      "$676$"
+    ],
+    "question": "Um código com duas letras, entre $26$, podendo repetir, tem quantas possibilidades?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Etapas sucessivas: $3\\cdot4=12$ rotas completas, combinando cada estrada do primeiro trecho com cada uma do segundo.",
+    "id": "q-6",
+    "options": [
+      "$7$",
+      "$12$",
+      "$24$",
+      "$81$",
+      "$1$"
+    ],
+    "question": "De uma cidade a outra há $3$ estradas, e da segunda a uma terceira há $4$ estradas. As rotas completas são:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Cada lançamento tem $6$ resultados: $6\\cdot6=36$ pares ordenados possíveis.",
+    "id": "q-7",
+    "options": [
+      "$12$",
+      "$6$",
+      "$72$",
+      "$36$",
+      "$18$"
+    ],
+    "question": "Um dado comum é lançado duas vezes. O número de resultados possíveis é:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Duas etapas com $5$ opções cada, repetição permitida: $5\\cdot5=25$ casquinhas ordenadas.",
+    "id": "q-8",
+    "options": [
+      "$25$ possibilidades",
+      "$10$ possibilidades",
+      "$20$ possibilidades",
+      "$32$ possibilidades",
+      "$5$ possibilidades"
+    ],
+    "question": "Com $5$ sabores de sorvete, uma casquinha de duas bolas, podendo repetir o sabor e importando a ordem, tem:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Cinco vogais e cinco algarismos pares: $5\\cdot5=25$ códigos.",
+    "id": "q-9",
+    "options": [
+      "$50$",
+      "$15$",
+      "$25$",
+      "$10$",
+      "$5$"
+    ],
+    "question": "Um código formado por uma vogal seguida de um algarismo par, de $0$ a $9$, tem quantas possibilidades?",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Cada questão tem $2$ respostas: $2^{10}=1024$ gabaritos possíveis.",
+    "id": "q-10",
+    "options": [
+      "$20$",
+      "$100$",
+      "$512$",
+      "$10$",
+      "$1024$"
+    ],
+    "question": "Uma prova tem $10$ questões de verdadeiro ou falso. O número de gabaritos possíveis é:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Seis opções para presidente e cinco restantes para vice: $6\\cdot5=30$ escolhas ordenadas de cargos distintos.",
+    "id": "q-11",
+    "options": [
+      "$36$",
+      "$30$",
+      "$15$",
+      "$12$",
+      "$720$"
+    ],
+    "question": "Com $6$ pessoas, o número de maneiras de escolher um presidente e um vice-presidente distintos é:",
+    "topic": "Princípio Fundamental da Contagem"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Primeiro algarismo com $9$ opções e segundo com $10$: $9\\cdot10=90$ números, de $10$ a $99$.",
+    "id": "q-12",
+    "options": [
+      "$100$",
+      "$81$",
+      "$90$",
+      "$99$",
+      "$18$"
+    ],
+    "question": "Um número de dois algarismos, com o primeiro diferente de zero e podendo repetir, pode ser formado de quantas maneiras?",
+    "topic": "Princípio Fundamental da Contagem"
+  }
+]

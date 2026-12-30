@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "União: 0,8+0,7−0,8×0,7 = 0,94. O 0,56 é os dois juntos e o 0,06 é nenhum dos dois.",
+    "id": "q-1",
+    "options": [
+      "$1{,}5$",
+      "$0{,}94$",
+      "$0{,}56$",
+      "$0{,}86$",
+      "$0{,}06$"
+    ],
+    "question": "Sensores independentes detectam uma falha com probabilidades $0{,}8$ e $0{,}7$. A probabilidade de pelo menos um detectar é:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Se um ocorreu, o outro tem probabilidade zero, logo há dependência máxima. Independência exigiria interseção igual ao produto, positiva.",
+    "id": "q-2",
+    "options": [
+      "independentes",
+      "complementares, sempre",
+      "dependentes, pois um exclui o outro",
+      "impossíveis",
+      "equiprováveis"
+    ],
+    "question": "Eventos mutuamente exclusivos com probabilidade positiva são:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "O complementar da união é a interseção dos complementares. Não A ou não B seria não ambos, outra coisa.",
+    "id": "q-3",
+    "options": [
+      "não $A$ e não $B$",
+      "não $A$ ou não $B$",
+      "$A$ e $B$",
+      "pelo menos um dos dois",
+      "não ambos"
+    ],
+    "question": "Por De Morgan, nem $A$ nem $B$ equivale a:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "A união não passa de um: interseção = 0,7+0,6−união ≥ 0,3. A soma acima do todo força sobreposição.",
+    "id": "q-4",
+    "options": [
+      "$0$",
+      "$0{,}1$",
+      "$0{,}6$",
+      "$0{,}3$",
+      "$1{,}3$"
+    ],
+    "question": "Se $P(A)=0{,}7$ e $P(B)=0{,}6$, a interseção é pelo menos:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "1 − 0,9^10 ≈ 1 − 0,349 = 0,651. O 35% é nenhum sucesso; somar dez vezes daria 100%, a contagem dupla.",
+    "id": "q-5",
+    "options": [
+      "$10\\\\%$",
+      "$100\\\\%$",
+      "$35\\\\%$",
+      "$1\\\\%$",
+      "$65\\\\%$"
+    ],
+    "question": "Em dez tentativas independentes com sucesso de $10\\%$ em cada uma, a probabilidade de pelo menos um sucesso é aproximadamente:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Só o primeiro: 0,9×0,2=0,18. Só o segundo: 0,1×0,8=0,08. Soma: 0,26. O 98% é pelo menos um e o 72% são os dois.",
+    "id": "q-6",
+    "options": [
+      "$98\\\\%$",
+      "$72\\\\%$",
+      "$26\\\\%$",
+      "$2\\\\%$",
+      "$170\\\\%$"
+    ],
+    "question": "Testes independentes detectam com $90\\%$ e $80\\%$. Exatamente um detecta com probabilidade:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Por De Morgan, o complementar da interseção é a união dos complementares: pelo menos uma falha, incluindo as duas.",
+    "id": "q-7",
+    "options": [
+      "nenhum deles ocorre",
+      "pelo menos um deles falha",
+      "os dois ocorrem",
+      "exatamente um ocorre, sempre",
+      "o complementar de cada um, separadamente"
+    ],
+    "question": "Não ambos ocorrerem significa:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "0,6+0,5−0,6×0,5 = 1,1−0,3 = 0,8. Somar sem descontar o produto passa de um.",
+    "id": "q-8",
+    "options": [
+      "$1{,}1$",
+      "$0{,}3$",
+      "$0{,}6$",
+      "$0{,}2$",
+      "$0{,}8$"
+    ],
+    "question": "Com $P(A)=0{,}6$ e $P(B)=0{,}5$ independentes, $P(A \\cup B)$ vale:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Cada respondente pode marcar vários motivos e entra em várias categorias; o total acima de cem é legítimo e não representa fatias exclusivas.",
+    "id": "q-9",
+    "options": [
+      "possível, pois as categorias se sobrepõem",
+      "impossível, pois passa de 100%",
+      "erro de arredondamento",
+      "sinal de eventos exclusivos",
+      "prova de que a amostra é pequena"
+    ],
+    "question": "Numa pesquisa de múltipla marcação, as porcentagens dos motivos somam 180%. Isso é:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Independência não tem memória: a próxima tentativa mantém os 10%. O 65% valia para pelo menos um em dez tentativas futuras.",
+    "id": "q-10",
+    "options": [
+      "maior que $10\\\\%$, pois está na hora",
+      "$100\\\\%$",
+      "$1\\\\%$",
+      "$10\\\\%$",
+      "$65\\\\%$"
+    ],
+    "question": "Após nove falhas seguidas numa tentativa independente de $10\\%$, a probabilidade de sucesso na próxima é:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Limites: pelo menos o maior evento, 0,4, e no máximo a soma, 0,7, atingida se forem exclusivos.",
+    "id": "q-11",
+    "options": [
+      "$0$ e $0{,}12$",
+      "$0{,}7$ e $1$",
+      "$0{,}4$ e $0{,}7$",
+      "$0{,}12$ e $0{,}4$",
+      "$0{,}3$ e $0{,}4$"
+    ],
+    "question": "Se $P(A)=0{,}4$ e $P(B)=0{,}3$, sem mais informações, $P(A \\cup B)$ está entre:",
+    "topic": "Probabilidade: Adição"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Todos falham: 0,1×0,2×0,3 = 0,006. Pelo menos um funciona: 1 − 0,006 = 0,994.",
+    "id": "q-12",
+    "options": [
+      "$0{,}006$",
+      "$0{,}4$",
+      "$1{,}4$",
+      "$0{,}6$",
+      "$0{,}994$"
+    ],
+    "question": "Três alarmes independentes falham com probabilidades $0{,}1$, $0{,}2$ e $0{,}3$. A probabilidade de pelo menos um funcionar é:",
+    "topic": "Probabilidade: Adição"
+  }
+]

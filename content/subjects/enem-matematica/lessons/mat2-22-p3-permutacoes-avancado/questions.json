@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Bloco NN mais B e três As idênticos: $\\dfrac{5!}{3!} = 20$ anagramas.",
+    "id": "q-1",
+    "options": [
+      "$10$",
+      "$30$",
+      "$40$",
+      "$60$",
+      "$20$"
+    ],
+    "question": "Quantos anagramas da palavra BANANA têm as duas letras N juntas?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "É o desarranjo de 4 elementos: $D_4 = 9$ sorteios válidos.",
+    "id": "q-2",
+    "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$12$",
+      "$24$"
+    ],
+    "question": "Num amigo secreto com 4 pessoas, de quantas maneiras os nomes podem ser sorteados sem que ninguém tire o próprio nome?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Dois padrões possíveis, cada grupo ordenado de $4!$ maneiras: $2 \\cdot 24 \\cdot 24 = 1152$.",
+    "id": "q-3",
+    "options": [
+      "$576$",
+      "$1152$",
+      "$2304$",
+      "$40320$",
+      "$288$"
+    ],
+    "question": "Quatro homens e quatro mulheres vão se sentar em fila alternando os sexos. O número de filas é:",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Casos A...B, com miolo AANN, 6 maneiras, e A...N, com miolo AABN, 12 maneiras: total 18.",
+    "id": "q-4",
+    "options": [
+      "$12$",
+      "$24$",
+      "$30$",
+      "$18$",
+      "$36$"
+    ],
+    "question": "Quantos anagramas de BANANA começam com vogal e terminam com consoante?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Quatro blocos em círculo: $(4-1)! = 6$, vezes $2!^4 = 16$ ordens internas: $96$.",
+    "id": "q-5",
+    "options": [
+      "$96$",
+      "$48$",
+      "$192$",
+      "$384$",
+      "$5040$"
+    ],
+    "question": "Quatro casais sentam-se ao redor de uma mesa redonda de modo que cada casal fique junto. O número de disposições é:",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Desarranjo de 5 elementos: $D_5 = 44$.",
+    "id": "q-6",
+    "options": [
+      "$44$",
+      "$24$",
+      "$36$",
+      "$60$",
+      "$120$"
+    ],
+    "question": "Num amigo secreto com 5 pessoas, o número de sorteios em que ninguém tira o próprio nome é:",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Inclusão-exclusão: total $120$, menos $3 \\cdot 48$ com um casal junto, mais $3 \\cdot 24$ com dois, menos $16$ com os três: $32$.",
+    "id": "q-7",
+    "options": [
+      "$16$",
+      "$24$",
+      "$48$",
+      "$32$",
+      "$72$"
+    ],
+    "question": "Três casais sentam-se ao redor de uma mesa redonda. De quantas maneiras nenhum casal fica junto?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Bloco AAA mais B, N, N: $\\dfrac{4!}{2!} = 12$ anagramas.",
+    "id": "q-8",
+    "options": [
+      "$6$",
+      "$20$",
+      "$12$",
+      "$24$",
+      "$60$"
+    ],
+    "question": "Quantos anagramas da palavra BANANA têm as três letras A juntas?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "O padrão é único, com homens nas posições ímpares: $5! \\cdot 4! = 120 \\cdot 24 = 2880$ filas.",
+    "id": "q-9",
+    "options": [
+      "$1440$",
+      "$2880$",
+      "$5760$",
+      "$362880$",
+      "$720$"
+    ],
+    "question": "Cinco homens e quatro mulheres sentam-se em fila alternando os sexos, começando e terminando com homem. O número de filas é:",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "As duas pessoas ocupam as extremidades de $2!$ maneiras e as outras 4 se ordenam no meio de $4!$ maneiras: $2 \\cdot 24 = 48$.",
+    "id": "q-10",
+    "options": [
+      "$24$",
+      "$120$",
+      "$240$",
+      "$720$",
+      "$48$"
+    ],
+    "question": "De quantas maneiras 6 pessoas podem se sentar em fila de modo que duas pessoas específicas fiquem nas extremidades, em qualquer ordem?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Fixados A no início e A no fim, restam A, R, R no meio: $\\dfrac{3!}{2!} = 3$ anagramas.",
+    "id": "q-11",
+    "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$6$",
+      "$10$"
+    ],
+    "question": "Quantos anagramas da palavra ARARA começam e terminam com a letra A?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Fixada a primeira pessoa como referência, a segunda tem uma posição determinada a duas cadeiras no sentido horário, e as outras 4 se ordenam livremente: $4! = 24$ disposições.",
+    "id": "q-12",
+    "options": [
+      "$48$",
+      "$72$",
+      "$96$",
+      "$120$",
+      "$24$"
+    ],
+    "question": "Numa mesa redonda com 6 pessoas, de quantas maneiras duas pessoas específicas ficam separadas por exatamente uma pessoa de um dos lados, isto é, com uma pessoa entre elas no sentido horário a partir da primeira?",
+    "topic": "Permutações"
+  }
+]

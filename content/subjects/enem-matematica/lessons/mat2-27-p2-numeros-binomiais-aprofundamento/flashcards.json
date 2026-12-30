@@ -1,0 +1,173 @@
+[
+  {
+    "back": "O arranjo dos binomiais em linhas: na linha $n$, de $\\binom{n}{0}$ a $\\binom{n}{n}$, cada elemento sendo a soma dos dois acima.",
+    "front": "O que é o triângulo de Pascal?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "$n+1$ elementos, do denominador zero ao denominador $n$.",
+    "front": "Quantos elementos tem a linha $n$ do triângulo?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\binom{n}{k} + \\binom{n}{k+1} = \\binom{n+1}{k+1}$: vizinhos de uma linha somam o elemento abaixo, entre eles.",
+    "front": "Qual é a relação de Stifel?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "$10 + 10 = 20 = \\binom{6}{3}$, pela relação de Stifel.",
+    "front": "Quanto é $\\binom{5}{2} + \\binom{5}{3}$?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "$2^n$: conta todos os subconjuntos de um conjunto de $n$ elementos, agrupados pelo tamanho.",
+    "front": "Qual é a soma dos elementos da linha $n$?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "$1+4+6+4+1 = 16 = 2^4$.",
+    "front": "Quanto soma a linha quatro do triângulo?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\binom{r}{r} + \\binom{r+1}{r} + \\cdots + \\binom{n}{r} = \\binom{n+1}{r+1}$, a identidade do taco de hóquei.",
+    "front": "Qual é a soma de uma coluna do triângulo?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "$1+3+6+10 = 20 = \\binom{6}{3}$, pela soma de coluna.",
+    "front": "Quanto é $\\binom{2}{2}+\\binom{3}{2}+\\binom{4}{2}+\\binom{5}{2}$?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando $a = b$ ou $a + b = n$, denominadores iguais ou complementares.",
+    "front": "Quando $\\binom{n}{a} = \\binom{n}{b}$ com mesmo numerador?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "Dois casos: $x = 2x-3$ dá $x=3$; $x + 2x - 3 = 12$ dá $x=5$. Ambos no domínio.",
+    "front": "Como resolver $\\binom{12}{x} = \\binom{12}{2x-3}$?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "O denominador é número natural entre zero e $n$; candidato fora do domínio não é solução.",
+    "front": "Por que descartar solução fracionária numa equação binomial?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "Todos os binomiais interiores são divisíveis por $p$, como $5, 10, 10, 5$ na linha cinco.",
+    "front": "O que acontece na linha de um número primo $p$?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "Por Stifel, é $\\binom{9}{4} = 126$, sem calcular cada parcela.",
+    "front": "Como simplificar $\\binom{8}{3} + \\binom{8}{4}$?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "Um único um, a linha zero: $\\binom{0}{0} = 1$, somando $2^0 = 1$.",
+    "front": "Qual é a primeira linha do triângulo e seu índice?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "Sim, pela simetria dos complementares: $\\binom{n}{k} = \\binom{n}{n-k}$ espelha a linha.",
+    "front": "A linha do triângulo é simétrica? Por quê?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "Subconjuntos que contêm um elemento fixado mais os que não contêm somam todos os subconjuntos do tamanho pedido.",
+    "front": "Qual é a leitura por contagem da relação de Stifel?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: potência de dois é a soma da linha; a coluna soma o binomial seguinte ao último termo.",
+    "front": "Soma de coluna é potência de dois?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "É o elemento de ordem $k+1$, contando a borda $\\binom{n}{0}$ como primeiro.",
+    "front": "Na linha $n$, qual é a posição de $\\binom{n}{k}$ a partir da esquerda?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  },
+  {
+    "back": "$2^{10} = 1024$, todos os subconjuntos de dez elementos.",
+    "front": "Quanto soma a linha dez do triângulo?",
+    "id": "mat2-27-p2-numeros-binomiais-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-27-p2-numeros-binomiais-aprofundamento"
+    ]
+  }
+]

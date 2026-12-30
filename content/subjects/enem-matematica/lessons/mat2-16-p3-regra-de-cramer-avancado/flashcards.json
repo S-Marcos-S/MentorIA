@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Aquele em que todos os termos independentes são zero; ele sempre admite a solução trivial.",
+    "front": "O que é um sistema homogêneo?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Não: a solução trivial sempre existe; a discussão é entre única e infinitas soluções.",
+    "front": "Sistema homogêneo pode ser impossível?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Exatamente quando $D = 0$.",
+    "front": "Quando o homogêneo tem solução não trivial?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Apenas a trivial, pois os auxiliares têm coluna de zeros e valem zero.",
+    "front": "Se $D \\ne 0$ no homogêneo, qual é a solução?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "$n+1$ determinantes de ordem $n$, custo que cresce fatorialmente na expansão.",
+    "front": "Quantos determinantes Cramer pede em ordem $n$?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Pelo custo: o escalonamento resolve sistemas grandes com muito menos operações.",
+    "front": "Por que computadores evitam Cramer?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Obter uma única incógnita com apenas $D$ e o auxiliar correspondente.",
+    "front": "Qual é a vantagem fina de Cramer?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Da inversa via adjunta: cada coordenada de $A^{-1}B$ é a razão de Cramer correspondente.",
+    "front": "De onde vem a fórmula de Cramer?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Separar o caso em que a expressão no parâmetro se anula, que é o caso especial da discussão.",
+    "front": "Com parâmetro, qual cuidado ao dividir?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Apenas que aquela incógnita vale zero na solução única, sem degeneração do sistema.",
+    "front": "Auxiliar nulo com $D \\ne 0$ significa o quê?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Não: a substituição regressiva resolve em segundos, sem determinantes.",
+    "front": "Sistema triangular pede Cramer?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Quando $D = 1 - m^2 = 0$, ou seja, $m = 1$ ou $m = -1$.",
+    "front": "No homogêneo $x+my=0$, $mx+y=0$, quando há solução não trivial?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Infinitas, da forma $y = -x$, pois as equações coincidem.",
+    "front": "Nesse sistema com $m = 1$, quais são as soluções?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Infinitas, da forma $y = x$, pois as equações são equivalentes.",
+    "front": "Nesse sistema com $m = -1$, quais são as soluções?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Circuitos pequenos, equilíbrio de forças e ajustes com poucos parâmetros.",
+    "front": "Onde Cramer aparece em aplicações?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Não resolve sistemas não quadrados, não decide sozinho auxiliares nulos e não escala para ordens grandes.",
+    "front": "O que Cramer não faz?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Quando $m \\ne 1$; em $m = 1$ as equações coincidem e há infinitas soluções.",
+    "front": "No sistema com parâmetro $m$ em ordem três da aula, quando há solução única?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Sistemas pequenos, uma incógnita pedida, discussão teórica e sistemas homogêneos.",
+    "front": "Qual é o território ideal de Cramer?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  },
+  {
+    "back": "Pelo tamanho e pela estrutura do sistema e pelo número de incógnitas pedidas.",
+    "front": "Como escolher entre Cramer e escalonamento?",
+    "id": "mat2-16-p3-regra-de-cramer-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-16-p3-regra-de-cramer-avancado"
+    ]
+  }
+]

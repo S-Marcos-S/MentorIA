@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Adjunta é cofatores transpostos; sem a transposição, os elementos fora da diagonal ficam trocados na inversa.",
+    "id": "q-1",
+    "options": [
+      "a transposta da matriz dos cofatores",
+      "a matriz dos cofatores",
+      "a inversa multiplicada por $2$",
+      "a transposta de $A$",
+      "a matriz dos menores sem sinal"
+    ],
+    "question": "A matriz adjunta de $A$ é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A inversa é a adjunta dividida pelo determinante, em qualquer ordem, desde que ele seja diferente de zero.",
+    "id": "q-2",
+    "options": [
+      "$A^{-1} = \\det A \\cdot \\operatorname{adj}(A)$",
+      "$A^{-1} = \\operatorname{adj}(A)$",
+      "$A^{-1} = \\frac{1}{\\det A} \\operatorname{adj}(A)$",
+      "$A^{-1} = A^t / \\det A$",
+      "$A^{-1} = \\operatorname{adj}(A^t)$"
+    ],
+    "question": "A fórmula geral da inversa é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A inversa do produto inverte a ordem dos fatores: $(AB)^{-1} = B^{-1}A^{-1}$, sem exigir comutatividade.",
+    "id": "q-3",
+    "options": [
+      "$A^{-1}B^{-1}$",
+      "$-(AB)$",
+      "$(BA)^{-1}$ apenas se comutam",
+      "$A^{-1} + B^{-1}$",
+      "$B^{-1}A^{-1}$"
+    ],
+    "question": "Quanto vale $(AB)^{-1}$?",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Por Binet em $AA^{-1} = I$, o determinante da inversa é o recíproco do determinante original.",
+    "id": "q-4",
+    "options": [
+      "$-4$",
+      "$4$",
+      "$16$",
+      "$1/4$",
+      "$0$"
+    ],
+    "question": "Se $\\det A = 4$, então $\\det(A^{-1})$ vale:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Multiplicando à esquerda por $A^{-1}$, obtemos $X = A^{-1}B$; o lado da multiplicação importa porque matrizes não comutam.",
+    "id": "q-5",
+    "options": [
+      "$X = BA^{-1}$",
+      "$X = A B^{-1}$",
+      "$X = B/A$",
+      "$X = A^{-1}B$",
+      "$X = B - A$"
+    ],
+    "question": "De $AX = B$, com $A$ invertível, conclui-se que:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Aqui a inversa multiplica à direita: $X = BA^{-1}$, desfazendo o fator do lado em que ele aparece.",
+    "id": "q-6",
+    "options": [
+      "$X = A^{-1}B$",
+      "$X = B/A$",
+      "$X = BA^{-1}$",
+      "$X = AB^{-1}$",
+      "$X = A - B$"
+    ],
+    "question": "De $XA = B$, com $A$ invertível, conclui-se que:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "O escalar sai invertido: $(kA)^{-1} = \\frac{1}{k}A^{-1}$, e não multiplicando a inversa.",
+    "id": "q-7",
+    "options": [
+      "$kA^{-1}$",
+      "$\\frac{1}{k}A^{-1}$",
+      "$A^{-1}$",
+      "$-kA^{-1}$",
+      "$(kA)^t$"
+    ],
+    "question": "Quanto vale $(kA)^{-1}$, para $k \\ne 0$?",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "A inversa mantém o tipo triangular, com a diagonal formada pelos inversos da diagonal original.",
+    "id": "q-8",
+    "options": [
+      "triangular inferior",
+      "diagonal",
+      "simétrica",
+      "triangular superior",
+      "a própria matriz"
+    ],
+    "question": "A inversa de uma matriz triangular superior invertível é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "É o recíproco de $\\det(AB) = -10$, ou seja, $-1/10$, combinando Binet com o determinante da inversa.",
+    "id": "q-9",
+    "options": [
+      "$-10$",
+      "$10$",
+      "$-1/10$",
+      "$1/10$",
+      "$-3$"
+    ],
+    "question": "Se $\\det A = 2$ e $\\det B = -5$, então $\\det((AB)^{-1})$ vale:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Com $\\det A = 5$, $X = A^{-1}B$ fornece $x = 1$ e $y = 3$, que satisfazem as duas equações.",
+    "id": "q-10",
+    "options": [
+      "$x = 3$, $y = 1$",
+      "sem solução",
+      "$x = 5$, $y = 10$",
+      "$x = 0$, $y = 5$",
+      "$x = 1$, $y = 3$"
+    ],
+    "question": "O sistema $2x + y = 5$, $x + 3y = 10$ tem solução:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Como a inversa é a adjunta dividida pelo determinante, elas coincidem exatamente quando ele vale um.",
+    "id": "q-11",
+    "options": [
+      "o determinante vale um",
+      "a matriz é simétrica",
+      "a matriz é triangular",
+      "a ordem é dois",
+      "a matriz é diagonal"
+    ],
+    "question": "Adjunta e inversa coincidem quando:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Cada elemento da inversa é um cofator correspondente, já na posição transposta, dividido pelo determinante.",
+    "id": "q-12",
+    "options": [
+      "calcular a inversa inteira",
+      "um cofator, transposto, dividido pelo determinante",
+      "o determinante apenas",
+      "a transposta da matriz",
+      "somar os cofatores da linha"
+    ],
+    "question": "Para obter um único elemento da inversa em ordem três, basta:",
+    "topic": "Matriz Inversa"
+  }
+]

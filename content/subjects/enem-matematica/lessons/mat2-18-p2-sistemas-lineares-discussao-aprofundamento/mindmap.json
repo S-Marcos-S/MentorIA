@@ -1,0 +1,50 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Calcular D com parâmetro",
+        "D ≠ 0: SPD",
+        "Valores críticos: D = 0",
+        "Substituir no original"
+      ],
+      "title": "Roteiro"
+    },
+    {
+      "points": [
+        "Um a um, separadamente",
+        "Cada um: SPI ou SI",
+        "Nunca usar Cramer neles",
+        "Quadrático: duas raízes"
+      ],
+      "title": "Valores críticos"
+    },
+    {
+      "points": [
+        "0 = 0 indica SPI",
+        "0 = c ≠ 0 indica SI",
+        "Pivô por incógnita: SPD",
+        "Incógnita livre: parâmetro"
+      ],
+      "title": "Escalonamento"
+    },
+    {
+      "points": [
+        "p: coeficientes",
+        "p': matriz ampliada",
+        "p ≠ p': SI",
+        "Grau de liberdade n − p"
+      ],
+      "title": "Postos"
+    },
+    {
+      "points": [
+        "Parar no D = 0",
+        "Dividir sem hipótese",
+        "Esquecer uma raiz",
+        "Responder além do pedido"
+      ],
+      "title": "Pegadinhas"
+    }
+  ],
+  "center": "Sistemas Lineares: Discussão"
+}

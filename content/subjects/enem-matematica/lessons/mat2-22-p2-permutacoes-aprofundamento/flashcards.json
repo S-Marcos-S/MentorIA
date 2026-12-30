@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$P_n^{a,b,\\ldots} = \\dfrac{n!}{a!\\,b!\\cdots}$, dividindo pelo fatorial de cada quantidade repetida.",
+    "front": "Qual é a fórmula da permutação com repetição?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\dfrac{6!}{3!\\,2!} = 60$, com A repetido 3 vezes e N repetido 2.",
+    "front": "Quantos anagramas tem BANANA?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\dfrac{5!}{3!\\,2!} = 10$, com três As e dois Rs.",
+    "front": "Quantos anagramas tem ARARA?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque trocar cópias iguais não muda a sequência visível; cada sequência foi contada $a!\\,b!\\cdots$ vezes no $n!$.",
+    "front": "Por que dividimos pelos fatoriais das repetições?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Fixado o B, restam 3 As e 2 Ns: $\\dfrac{5!}{3!\\,2!} = 10$.",
+    "front": "Quantos anagramas de BANANA começam com B?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Fixado um A, restam B, A, A, N, N: $\\dfrac{5!}{2!\\,2!} = 30$.",
+    "front": "Quantos anagramas de BANANA começam com A?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\dfrac{5!}{3!\\,2!} = 10$ sinais.",
+    "front": "Com 3 bandeiras vermelhas idênticas e 2 azuis idênticas em fila, quantos sinais distintos há?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Método do bloco: permutar as unidades e multiplicar pela ordem interna do casal.",
+    "front": "Como contar filas em que um casal fica junto?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Contagem complementar: total de filas menos as filas com o casal junto.",
+    "front": "Como contar filas em que um casal não fica junto?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Permutar primeiro os demais elementos e inserir os elementos separados nos espaços entre eles, no máximo um por lacuna.",
+    "front": "O que é o método das lacunas?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$PC_n = (n-1)!$, fixando um elemento como referência e permutando os demais ao redor.",
+    "front": "Qual é a fórmula da permutação circular?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(5-1)! = 24$ maneiras, pois rotações da mesma disposição contam uma só vez.",
+    "front": "De quantas maneiras 5 pessoas se sentam ao redor de uma mesa redonda?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando há lugar marcado, como cabeceira ou cadeira de frente para a porta, ou cadeiras numeradas.",
+    "front": "Quando a mesa redonda volta a ser contada por $n!$?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Bloco mais 4 pessoas: $5! \\cdot 2! = 240$ filas.",
+    "front": "Numa fila de 6 pessoas, quantas filas têm um casal específico junto?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$6! - 240 = 480$ filas, pelo complementar.",
+    "front": "Numa fila de 6 pessoas, quantas filas não têm esse casal junto?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\dfrac{6!}{2!\\,3!} = 60$ números.",
+    "front": "Quantos números de 6 algarismos usam todos os algarismos 1, 1, 2, 3, 3, 3?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Bloco mais 4 pessoas em círculo: $(5-1)! \\cdot 2! = 48$ disposições.",
+    "front": "De quantas maneiras 6 pessoas se sentam numa mesa redonda com um casal junto?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Ignorar a repetição dos Ns: o resultado seria 120, o dobro dos 60 anagramas corretos.",
+    "front": "Qual é o erro de dividir BANANA apenas por $3!$?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Somar os casos de cada letra inicial recalculando as repetições; a soma deve reproduzir o total.",
+    "front": "Como conferir anagramas por letra inicial?",
+    "id": "mat2-22-p2-permutacoes-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-22-p2-permutacoes-aprofundamento"
+    ]
+  }
+]

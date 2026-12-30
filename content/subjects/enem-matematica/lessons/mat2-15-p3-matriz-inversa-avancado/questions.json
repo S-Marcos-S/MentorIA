@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Escreve-se a identidade à direita de $A$ e transforma-se o bloco esquerdo na identidade; o direito vira a inversa.",
+    "id": "q-1",
+    "options": [
+      "$[I \\mid A]$",
+      "$[A \\mid 0]$",
+      "$[A \\mid A]$",
+      "$[A^t \\mid I]$",
+      "$[A \\mid I]$"
+    ],
+    "question": "No método de Gauss-Jordan, parte-se da matriz ampliada:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Linha nula no bloco esquerdo indica determinante zero: matriz singular, sem inversa.",
+    "id": "q-2",
+    "options": [
+      "é a identidade",
+      "é simétrica",
+      "é singular e não tem inversa",
+      "tem inversa nula",
+      "é triangular"
+    ],
+    "question": "Se no Gauss-Jordan surge uma linha de zeros no bloco esquerdo, a matriz:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "O bloco direito registra as operações; aplicá-las só à esquerda destrói a correspondência do método.",
+    "id": "q-3",
+    "options": [
+      "só no bloco esquerdo",
+      "só no bloco direito",
+      "na diagonal",
+      "apenas nas colunas",
+      "na linha inteira, incluindo os dois blocos"
+    ],
+    "question": "As operações elementares no Gauss-Jordan devem ser aplicadas:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "O determinante é $m^2 - 1$, diferente de zero exatamente fora de $m = 1$ e $m = -1$.",
+    "id": "q-4",
+    "options": [
+      "$m \\ne 0$",
+      "$m \\ne 1$ e $m \\ne -1$",
+      "$m = 1$ ou $m = -1$",
+      "para todo $m$",
+      "$m > 0$"
+    ],
+    "question": "A matriz $\\begin{bmatrix} m & 1 \\\\ 1 & m \\end{bmatrix}$ é invertível quando:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$\\det(A^{-2}) = (\\det A)^{-2} = 1/4$, combinando potência e determinante da inversa.",
+    "id": "q-5",
+    "options": [
+      "$4$",
+      "$-4$",
+      "$1/4$",
+      "$-1/2$",
+      "$2$"
+    ],
+    "question": "Se $\\det A = 2$, então $\\det(A^{-2})$ vale:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "A igualdade é falsa em geral; a inversa respeita o produto, com ordem invertida, mas não a soma.",
+    "id": "q-6",
+    "options": [
+      "Não, a inversa não se distribui sobre a soma",
+      "Sim, em ordem dois",
+      "Sim, sempre",
+      "Sim, se $A$ e $B$ são diagonais apenas",
+      "Sim, se os determinantes são iguais"
+    ],
+    "question": "Vale, em geral, $(A+B)^{-1} = A^{-1} + B^{-1}$?",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Com a inversa pronta, cada novo termo independente vira uma multiplicação $X = A^{-1}B$.",
+    "id": "q-7",
+    "options": [
+      "resolver vários sistemas com a mesma matriz por multiplicação",
+      "evitar o determinante",
+      "tornar a matriz simétrica",
+      "eliminar o escalonamento para sempre",
+      "dispensar a verificação"
+    ],
+    "question": "A vantagem de calcular $A^{-1}$ uma única vez é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Por definição $A^tA = I$, logo a transposta satisfaz o papel de inversa.",
+    "id": "q-8",
+    "options": [
+      "ela mesma",
+      "a sua transposta",
+      "a matriz nula",
+      "o seu dobro",
+      "a adjunta"
+    ],
+    "question": "A inversa de uma matriz ortogonal é:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Singular é determinante zero: $m^2 - 4 = 0$ dá $m = 2$ ou $m = -2$, o complementar dos valores de invertibilidade.",
+    "id": "q-9",
+    "options": [
+      "$m = 0$",
+      "nenhum valor",
+      "$m \\ne 2$",
+      "$m = 2$ ou $m = -2$",
+      "$m = 4$"
+    ],
+    "question": "Para quais $m$ a matriz $\\begin{bmatrix} m & 2 \\\\ 2 & m \\end{bmatrix}$ é singular?",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "São dezesseis cofatores, um para cada elemento, razão pela qual o Gauss-Jordan é preferido em ordens maiores.",
+    "id": "q-10",
+    "options": [
+      "$4$",
+      "$8$",
+      "$12$",
+      "$16$",
+      "$24$"
+    ],
+    "question": "Em ordem quatro, o método dos cofatores exige quantos determinantes de ordem três?",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A inversa desfaz a transformação da codificação, recuperando a mensagem numérica original.",
+    "id": "q-11",
+    "options": [
+      "a matriz chave",
+      "a transposta da chave",
+      "a inversa da chave",
+      "o determinante da chave",
+      "a identidade"
+    ],
+    "question": "Na codificação por matrizes, a decodificação é feita multiplicando por:",
+    "topic": "Matriz Inversa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "A inversa só existe fora dos valores que anulam o determinante, e esse domínio faz parte da resposta.",
+    "id": "q-12",
+    "options": [
+      "apenas a fórmula",
+      "os valores proibidos, raízes do determinante",
+      "o determinante da inversa",
+      "a transposta",
+      "os cofatores"
+    ],
+    "question": "Ao apresentar a inversa em função de um parâmetro, deve-se registrar:",
+    "topic": "Matriz Inversa"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Classificá-lo quanto ao número de soluções: uma única (SPD), infinitas (SPI) ou nenhuma (SI).",
+    "front": "O que significa discutir um sistema linear?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Possível e determinado: admite exatamente uma solução; em duas incógnitas, retas concorrentes.",
+    "front": "O que é um sistema SPD?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Possível e indeterminado: admite infinitas soluções; em duas incógnitas, retas coincidentes.",
+    "front": "O que é um sistema SPI?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Impossível: não admite solução alguma; em duas incógnitas, retas paralelas distintas.",
+    "front": "O que é um sistema SI?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "D é o determinante dos coeficientes das incógnitas: para a1x+b1y=c1 e a2x+b2y=c2, D = a1·b2 − a2·b1.",
+    "front": "Como se calcula o determinante principal D de um sistema 2 por 2?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "SPD: há uma única solução, dada pela regra de Cramer.",
+    "front": "Se D é diferente de zero, qual é a classificação?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "O sistema é SPI ou SI; é preciso comparar as equações completas para decidir.",
+    "front": "Se D é igual a zero, o que se pode concluir?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Se uma equação é múltiplo da outra inclusive no termo independente, é SPI; se a proporção quebra no termo independente, é SI.",
+    "front": "Como decidir entre SPI e SI quando D = 0?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Determinantes secundários: trocam a coluna dos coeficientes de x, ou de y, pela coluna dos termos independentes.",
+    "front": "O que são Dx e Dy na regra de Cramer?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "$x=D_x/D$ e $y=D_y/D$.",
+    "front": "Qual é a solução por Cramer quando D ≠ 0?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "SPD, com solução única (3, 2); D = −2 ≠ 0.",
+    "front": "Classifique: x+y=5 e x−y=1.",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "SPI: a segunda equação é o dobro da primeira, inclusive no termo independente.",
+    "front": "Classifique: x+y=5 e 2x+2y=10.",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "SI: mesma soma com valores diferentes; retas paralelas distintas.",
+    "front": "Classifique: x+y=5 e x+y=7.",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Que existe pelo menos uma solução; SPD e SPI são possíveis.",
+    "front": "O que significa o sistema ser possível?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Que a solução é única; só o SPD é determinado.",
+    "front": "O que significa o sistema ser determinado?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Todas as equações ao mesmo tempo; satisfazer uma só não basta.",
+    "front": "Uma solução do sistema precisa satisfazer o quê?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Um plano no espaço; D ≠ 0 continua garantindo SPD.",
+    "front": "Em três incógnitas, o que cada equação representa?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Concluir SPI automaticamente, esquecendo que SI também tem D = 0.",
+    "front": "Qual é a pegadinha clássica com D = 0?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque são eles que separam retas coincidentes (SPI) de paralelas distintas (SI).",
+    "front": "Por que olhar os termos independentes na comparação?",
+    "id": "mat2-18-p1-sistemas-lineares-discussao-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-18-p1-sistemas-lineares-discussao-fundamentos"
+    ]
+  }
+]

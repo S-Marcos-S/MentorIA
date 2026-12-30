@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "São n+1 termos, de k=0 até k=5: seis termos, com coeficientes da linha cinco de Pascal.",
+    "id": "q-1",
+    "options": [
+      "$5$",
+      "$6$",
+      "$10$",
+      "$32$",
+      "$4$"
+    ],
+    "question": "O desenvolvimento de $(x+y)^5$ tem quantos termos?",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "k=2: binomial 15 vezes 2² = 60. Responder só o binomial, 15, esquece a constante elevada.",
+    "id": "q-2",
+    "options": [
+      "$15$",
+      "$30$",
+      "$60$",
+      "$120$",
+      "$20$"
+    ],
+    "question": "O coeficiente de $x^4$ em $(x+2)^6$ é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Avaliar em x=1: (3−2)⁴ = 1, sem expandir o polinômio inteiro.",
+    "id": "q-3",
+    "options": [
+      "$1$",
+      "$81$",
+      "$625$",
+      "$-1$",
+      "$16$"
+    ],
+    "question": "A soma dos coeficientes de $(3x-2)^4$ é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Expoente 6−2k=0 dá k=3 e o termo é o binomial 6 sobre 3, igual a 20.",
+    "id": "q-4",
+    "options": [
+      "$6$",
+      "$15$",
+      "$1$",
+      "$20$",
+      "$0$"
+    ],
+    "question": "O termo independente de $\\left(x + \\frac{1}{x}\\right)^6$ é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Ordem k+1 usa denominador k, expoentes somando n: a elevado a n−k e b elevado a k.",
+    "id": "q-5",
+    "options": [
+      "$\\binom{n}{k+1} a^{n-k} b^k$",
+      "$\\binom{k}{n} a^k b^{n-k}$",
+      "$a^{n-k} b^k$, sem coeficiente",
+      "$\\binom{n}{k} a^k b^k$",
+      "$\\binom{n}{k} a^{n-k} b^k$"
+    ],
+    "question": "O termo geral de $(a+b)^n$, de ordem $k+1$, é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Binomial 6 vezes (2x)² vezes 3²: 6×4×9 = 216. Esquecer constantes dos dois lados reduz o valor.",
+    "id": "q-6",
+    "options": [
+      "$6x^2$",
+      "$54x^2$",
+      "$216x^2$",
+      "$108x^2$",
+      "$36x^2$"
+    ],
+    "question": "O termo em $x^2$ de $(2x+3)^4$ é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "O segundo termo é −b elevado a k; com k=3, ímpar, o sinal do termo é negativo.",
+    "id": "q-7",
+    "options": [
+      "positivo, pois os sinais não alternam",
+      "negativo, pois $(-b)^3$ é negativo",
+      "negativo apenas se $a$ for negativo",
+      "positivo, pois três é ímpar",
+      "indefinido sem valores de $a$ e $b$"
+    ],
+    "question": "Em $(a-b)^5$, o sinal do termo com $b^3$ é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "É o termo do binômio: sequências contadas pelo binomial, sucesso elevado a k e fracasso a n−k.",
+    "id": "q-8",
+    "options": [
+      "$p^k (1-p)^{n-k}$, sem binomial",
+      "$\\binom{n}{k} p^{n-k} (1-p)^k$",
+      "$\\\\binom{k}{n} p^k$",
+      "$np$",
+      "$\\binom{n}{k} p^k (1-p)^{n-k}$"
+    ],
+    "question": "Exatamente $k$ sucessos em $n$ tentativas independentes com chance $p$ tem probabilidade:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "É o desenvolvimento de (1−1)^n = 0; pares e ímpares somam o mesmo valor, 2^(n−1) cada.",
+    "id": "q-9",
+    "options": [
+      "$0$",
+      "$2^n$",
+      "$1$",
+      "$2^{n-1}$",
+      "$-1$"
+    ],
+    "question": "A soma alternada $\\binom{n}{0} - \\binom{n}{1} + \\binom{n}{2} - \\cdots$, para $n \\ge 1$, vale:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "k=3: binomial 20 vezes 2³ vezes (−1)³ = −160. O sinal negativo vem do segundo termo elevado a três.",
+    "id": "q-10",
+    "options": [
+      "$160$",
+      "$20$",
+      "$-20$",
+      "$-160$",
+      "$64$"
+    ],
+    "question": "O termo independente de $\\left(2x - \\frac{1}{x}\\right)^6$ é:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "k precisa ser inteiro entre zero e n; sem solução válida, não há termo independente.",
+    "id": "q-11",
+    "options": [
+      "o termo independente é o de ordem três",
+      "deve-se arredondar $k$ para três",
+      "o desenvolvimento não tem termo independente de $x$",
+      "o termo independente vale zero, necessariamente",
+      "houve erro no termo geral, sempre"
+    ],
+    "question": "Se a equação do expoente para o termo independente der $k = 2{,}5$, conclui-se que:",
+    "topic": "Números Binomiais"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "É a linha quatro do triângulo de Pascal, simétrica e somando 16.",
+    "id": "q-12",
+    "options": [
+      "$1, 3, 3, 1$",
+      "$1, 4, 4, 4, 1$",
+      "$4, 6, 4$",
+      "$1, 5, 10, 10, 5, 1$",
+      "$1, 4, 6, 4, 1$"
+    ],
+    "question": "Os coeficientes de $(x+y)^4$ são:",
+    "topic": "Números Binomiais"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "São 5 letras, com A repetido 3 vezes e R repetido 2: $\\dfrac{5!}{3!\\,2!} = 10$.",
+    "id": "q-1",
+    "options": [
+      "$5$",
+      "$20$",
+      "$60$",
+      "$10$",
+      "$120$"
+    ],
+    "question": "Quantos anagramas podem ser formados com as letras da palavra ARARA?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Seis letras, A repetido 3 vezes e N repetido 2: $\\dfrac{6!}{3!\\,2!} = 60$.",
+    "id": "q-2",
+    "options": [
+      "$30$",
+      "$60$",
+      "$120$",
+      "$360$",
+      "$720$"
+    ],
+    "question": "Quantos anagramas tem a palavra BANANA?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Permutação circular: $(6-1)! = 120$ disposições.",
+    "id": "q-3",
+    "options": [
+      "$120$",
+      "$24$",
+      "$60$",
+      "$360$",
+      "$720$"
+    ],
+    "question": "De quantas maneiras 6 pessoas podem se sentar ao redor de uma mesa redonda, sem lugares marcados?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Fixado o B, restam 3 As e 2 Ns: $\\dfrac{5!}{3!\\,2!} = 10$.",
+    "id": "q-4",
+    "options": [
+      "$6$",
+      "$20$",
+      "$10$",
+      "$30$",
+      "$60$"
+    ],
+    "question": "Quantos anagramas de BANANA começam com a letra B?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Permutação com repetição: $\\dfrac{7!}{4!\\,3!} = 35$ sinais.",
+    "id": "q-5",
+    "options": [
+      "$12$",
+      "$70$",
+      "$210$",
+      "$5040$",
+      "$35$"
+    ],
+    "question": "Com 4 bandeiras vermelhas idênticas e 3 azuis idênticas enfileiradas, o número de sinais distintos é:",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "O casal vira bloco: 6 unidades, $6! = 720$ ordens, vezes $2!$ internas: $1440$.",
+    "id": "q-6",
+    "options": [
+      "$720$",
+      "$2520$",
+      "$5040$",
+      "$360$",
+      "$1440$"
+    ],
+    "question": "Numa fila com 7 pessoas, de quantas maneiras um casal específico fica junto?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Total $7! = 5040$ menos as $1440$ com o casal junto: $3600$ filas.",
+    "id": "q-7",
+    "options": [
+      "$1440$",
+      "$2520$",
+      "$3600$",
+      "$5040$",
+      "$720$"
+    ],
+    "question": "Numa fila com 7 pessoas, de quantas maneiras um casal específico não fica junto?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A única vogal é A: fixado um A, restam B, A, A, N, N, com $\\dfrac{5!}{2!\\,2!} = 30$ anagramas.",
+    "id": "q-8",
+    "options": [
+      "$10$",
+      "$30$",
+      "$20$",
+      "$40$",
+      "$50$"
+    ],
+    "question": "Quantos anagramas de BANANA começam com vogal?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Ordenando os meninos, $3! = 6$, surgem 4 lacunas para as meninas: $4 \\cdot 3 = 12$ posicionamentos. Total $6 \\cdot 12 = 72$.",
+    "id": "q-9",
+    "options": [
+      "$72$",
+      "$36$",
+      "$48$",
+      "$96$",
+      "$120$"
+    ],
+    "question": "Três meninos e duas meninas vão se sentar em fila de modo que as meninas não fiquem juntas. O número de filas é:",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Total circular $(6-1)! = 120$; juntos, bloco em círculo: $(5-1)! \\cdot 2! = 48$. Pelo complementar, $120 - 48 = 72$.",
+    "id": "q-10",
+    "options": [
+      "$48$",
+      "$60$",
+      "$96$",
+      "$72$",
+      "$120$"
+    ],
+    "question": "Seis pessoas, entre elas Ana e Bruno, sentam-se ao redor de uma mesa redonda. De quantas maneiras Ana e Bruno não ficam lado a lado?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Permutação com repetição: $\\dfrac{6!}{2!\\,2!\\,2!} = 90$ números.",
+    "id": "q-11",
+    "options": [
+      "$90$",
+      "$30$",
+      "$60$",
+      "$180$",
+      "$720$"
+    ],
+    "question": "Quantos números de 6 algarismos podem ser formados usando todos os algarismos 1, 1, 2, 2, 3, 3?",
+    "topic": "Permutações"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "O casal vira bloco: 7 unidades em círculo, $(7-1)! = 720$ disposições, vezes $2!$ internas: $1440$.",
+    "id": "q-12",
+    "options": [
+      "$720$",
+      "$5040$",
+      "$10080$",
+      "$1440$",
+      "$40320$"
+    ],
+    "question": "Oito pessoas sentam-se ao redor de uma mesa redonda. De quantas maneiras um casal específico fica junto?",
+    "topic": "Permutações"
+  }
+]
