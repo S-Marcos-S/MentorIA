@@ -12,6 +12,7 @@ import com.mss.mimesis.data.model.ExamQuestion
 import com.mss.mimesis.data.model.FlashcardItem
 import com.mss.mimesis.data.model.LessonBundle
 import com.mss.mimesis.data.model.LessonItem
+import com.mss.mimesis.data.model.TimingsData
 import com.mss.mimesis.data.model.MindMapData
 import com.mss.mimesis.data.model.OfflineIndex
 import com.mss.mimesis.data.model.QuestionItem
@@ -249,6 +250,12 @@ class StudyRepository(
             val flashcardsRaw = loadTextAsset(lesson.id, "flashcards.json", lesson.flashcardsFile, isOffline)
             val questionsRaw = loadTextAsset(lesson.id, "questions.json", lesson.questionsFile, isOffline)
             val videosRaw = loadTextAsset(lesson.id, "videos.json", lesson.videosFile, isOffline)
+            val timingsRaw = loadTextAsset(lesson.id, "timings.json", lesson.timingsFile, isOffline)
+            val paragraphStartSeconds = timingsRaw?.let {
+                runCatching {
+                    json.decodeFromString<TimingsData>(it).paragraphStartSeconds
+                }.getOrDefault(emptyList())
+            } ?: emptyList()
 
             val mindMap = mindMapRaw?.let {
                 runCatching { json.decodeFromString<MindMapData>(it) }.getOrNull()
@@ -294,6 +301,7 @@ class StudyRepository(
                 lesson = lesson,
                 writtenMarkdown = textMd,
                 voiceTranscript = voiceMd,
+                paragraphStartSeconds = paragraphStartSeconds,
                 localAudioPath = localAudio,
                 remoteAudioUrl = remoteAudio,
                 remoteAudioFallbackUrl = remoteAudioFallback,
@@ -320,6 +328,7 @@ class StudyRepository(
                 lesson.flashcardsFile?.let { add("flashcards.json" to it) }
                 lesson.questionsFile?.let { add("questions.json" to it) }
                 lesson.videosFile?.let { add("videos.json" to it) }
+                lesson.timingsFile?.let { add("timings.json" to it) }
             }
             val audioSource = lesson.audioUrl?.takeIf { it.isNotBlank() } ?: lesson.audioFile?.takeIf { it.isNotBlank() }
             val totalSteps = (textTasks.size + lesson.imageFiles.size + if (audioSource != null) 1 else 0).coerceAtLeast(1)

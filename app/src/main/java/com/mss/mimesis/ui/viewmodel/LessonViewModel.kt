@@ -260,6 +260,8 @@ class LessonViewModel(
             remoteAudioFallbackUrl = bundle.remoteAudioFallbackUrl,
             transcriptText = bundle.voiceTranscript,
             fallbackMarkdown = bundle.writtenMarkdown,
+            paragraphStartSeconds = bundle.paragraphStartSeconds,
+            measuredDurationSeconds = bundle.lesson.audioDurationSeconds?.toDouble(),
             onCompleted = {
                 viewModelScope.launch {
                     container.progressStore.markAudioCompleted(subjectId, lessonId)

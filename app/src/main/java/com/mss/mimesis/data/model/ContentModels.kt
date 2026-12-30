@@ -50,6 +50,7 @@ data class LessonItem(
     val tags: List<String> = emptyList(),
     val textFile: String? = null,
     val voiceFile: String? = null,
+    val timingsFile: String? = null,
     val audioFile: String? = null,
     val audioUrl: String? = null,
     val mindMapFile: String? = null,
@@ -83,6 +84,19 @@ fun SubjectItem.displayTitle(lesson: LessonItem): String {
     val theme = lesson.title.replace(Regex("""^\d+(\.\d+)?\s*[-–—:]\s*"""), "").trim()
     return if (index >= 0) "Aula ${index + 1} · $theme" else theme
 }
+
+/**
+ * Measured transcript timing for a lesson audio: start second of each
+ * voice.md paragraph, derived by aligning the real audio. Published as
+ * timings.json beside voice.md; absent on older lessons, where the app
+ * falls back to estimating from the text.
+ */
+@Serializable
+data class TimingsData(
+    val lessonId: String = "",
+    val durationSeconds: Double = 0.0,
+    val paragraphStartSeconds: List<Double> = emptyList(),
+)
 
 @Serializable
 data class VideoItem(
@@ -206,6 +220,7 @@ data class LessonBundle(
     val lesson: LessonItem,
     val writtenMarkdown: String?,
     val voiceTranscript: String?,
+    val paragraphStartSeconds: List<Double> = emptyList(),
     val localAudioPath: String?,
     val remoteAudioUrl: String?,
     val remoteAudioFallbackUrl: String? = null,

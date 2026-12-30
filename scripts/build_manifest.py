@@ -152,6 +152,12 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                             image_files.append(f"{rel_base}/images/{img.name}")
                             total_bytes += img.stat().st_size
 
+                timings_path = lesson_dir / "timings.json"
+                timings_file = None
+                if timings_path.is_file():
+                    timings_file = f"{rel_base}/timings.json"
+                    total_bytes += timings_path.stat().st_size
+
                 videos_path = lesson_dir / "videos.json"
                 videos_file = None
                 video_count = 0
@@ -174,6 +180,7 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                     "tags": meta.get("tags", []),
                     "textFile": text_file,
                     "voiceFile": voice_file,
+                    "timingsFile": timings_file,
                     "audioFile": audio_file,
                     "audioUrl": audio_url,
                     "mindMapFile": mindmap_file,

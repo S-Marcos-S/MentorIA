@@ -120,3 +120,7 @@ Sempre que houver mudanças na estrutura do projeto — como criação, remoçã
 ## Fórmulas — LaTeX é o formato oficial (29/12/2026, decisão do Marcos)
 - Conteúdo usa LaTeX `$...$` inline e `$$...$$` em bloco; o app DEVE renderizar a matemática em todos os textos do aluno (aula, flashcards, questões, mapa mental). Não converter fórmulas para texto puro.
 - Fórmula inválida cai para texto legível, nunca trava a tela.
+
+## Transcrição sincronizada — timings medidos do áudio (30/12/2026)
+- O destaque da transcrição segue `timings.json` (início de cada parágrafo do voice.md medido do áudio real por alinhamento forçado, `scripts/align_transcript_timings.py`), apontado por `timingsFile` no manifesto. Estimativa por peso de texto é só fallback — ela adiantava segundos em relação à voz.
+- Nenhuma aula nova/revisada é publicada sem timings validados (`align_transcript_timings.py --check <id>`): contagem = parágrafos, monotônico, dentro da duração, desvio ≤8s da estimativa.

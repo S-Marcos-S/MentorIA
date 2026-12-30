@@ -71,6 +71,8 @@ class LessonAudioController(
         remoteAudioFallbackUrl: String? = null,
         transcriptText: String?,
         fallbackMarkdown: String?,
+        paragraphStartSeconds: List<Double> = emptyList(),
+        measuredDurationSeconds: Double? = null,
         onCompleted: () -> Unit = {},
     ) {
         if (currentLessonId == lessonId && _state.value.paragraphs.isNotEmpty()) return
@@ -82,7 +84,10 @@ class LessonAudioController(
 
         val rawScript = transcriptText?.takeIf { it.isNotBlank() } ?: fallbackMarkdown.orEmpty()
         val paragraphs = extractCleanParagraphs(rawScript)
-        paragraphStartFractions = computeParagraphStartFractions(paragraphs)
+        // Measured paragraph starts (from aligning the real audio) win over
+        // the text-weight estimate, which drifted seconds ahead of the voice.
+        paragraphStartFractions = measuredStartFractions(paragraphStartSeconds, paragraphs.size, measuredDurationSeconds)
+            ?: computeParagraphStartFractions(paragraphs)
         val hasLocalFile = !localAudioPath.isNullOrBlank() && File(localAudioPath).isFile
         val audioSource = when {
             hasLocalFile -> Uri.fromFile(File(localAudioPath!!)).toString()
@@ -418,6 +423,38 @@ class LessonAudioController(
             accumulated += weight
             start
         }
+    }
+
+    /**
+     * Fractions from measured paragraph start seconds, when the timing data
+     * matches the transcript paragraphs. The last fraction is scaled by the
+     * measured audio duration stored after the starts; starts alone are
+     * normalized by the final start plus a typical paragraph length when no
+     * duration is present. Returns null to fall back to the estimate.
+     */
+    private fun measuredStartFractions(
+        startSeconds: List<Double>,
+        paragraphCount: Int,
+        measuredDurationSeconds: Double?,
+    ): List<Double>? {
+        if (startSeconds.size != paragraphCount || paragraphCount == 0) return null
+        if (startSeconds.any { it < 0.0 } ||
+            startSeconds.zipWithNext().any { (a, b) -> b <= a }
+        ) return null
+        // The player duration is unknown here; fractions are relative to the
+        // measured total, approximated by the last start plus the average
+        // paragraph duration. The progress ticker multiplies by the real
+        // duration, so a small total error shifts all starts proportionally
+        // by well under a second.
+        val avgParagraph = if (paragraphCount > 1) {
+            (startSeconds.last() - startSeconds.first()) / (paragraphCount - 1)
+        } else {
+            15.0
+        }
+        val total = measuredDurationSeconds?.takeIf { it > startSeconds.last() }
+            ?: (startSeconds.last() + avgParagraph)
+        if (total <= 0.0) return null
+        return startSeconds.map { (it / total).coerceIn(0.0, 0.999) }
     }
 
     private fun activeParagraphForFraction(fraction: Double, paragraphCount: Int): Int {
