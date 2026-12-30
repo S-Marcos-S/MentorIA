@@ -92,9 +92,10 @@ fun PracticeScreen(
     onOpenOffline: () -> Unit,
     onOpenAllSubjects: () -> Unit,
     modifier: Modifier = Modifier,
+    isActiveTab: Boolean = true,
 ) {
     var mode by remember { mutableStateOf<PracticeMode>(PracticeMode.Home) }
-    BackHandler(enabled = mode != PracticeMode.Home) { mode = PracticeMode.Home }
+    BackHandler(enabled = isActiveTab && mode != PracticeMode.Home) { mode = PracticeMode.Home }
 
     Box(
         modifier = modifier

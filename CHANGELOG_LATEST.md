@@ -1,5 +1,5 @@
-# Novidades da versão 0.1.85
+# Novidades da versão 0.1.86
 
-- **Numeração simples das aulas**: cada matéria numera suas aulas como Aula 1, Aula 2, Aula 3… na ordem de estudo, sem códigos internos nos títulos.
-- **Desafio unificado no inglês**: um só desafio após cada aula, com transcrição ao vivo e opção de traduzir.
-- **Títulos completos nos cards de aula**: o título quebra em quantas linhas forem necessárias, sem cortar.
+- **Navegação por gesto em todas as telas internas**: agora é possível deslizar lateralmente entre as abas Início, Praticar, Progresso e Perfil mesmo estando dentro de uma trilha, matéria ou mapa de inglês.
+- **Transição fluida entre Início e Praticar**: corrigida a animação duplicada ao deslizar de volta para a aba Início, preservando sua tela atual sem piscar ou repetir o movimento.
+- **Voltar mais previsível entre abas**: o gesto de voltar respeita cada aba de forma independente e retorna à tela anterior sem interferir nas outras abas.

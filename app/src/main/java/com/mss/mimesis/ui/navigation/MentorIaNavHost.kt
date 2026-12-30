@@ -2,7 +2,10 @@ package com.mss.mimesis.ui.navigation
 
 import android.net.Uri
 import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedContentTransitionScope
+import androidx.compose.animation.ContentTransform
+import androidx.compose.animation.SizeTransform
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -14,23 +17,24 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.FitnessCenter
 import androidx.compose.material.icons.rounded.BarChart
+import androidx.compose.material.icons.rounded.FitnessCenter
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.setValue
-import androidx.compose.runtime.getValue
 import androidx.compose.runtime.DisposableEffect
-import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.ui.graphics.rememberGraphicsLayer
+import androidx.compose.runtime.saveable.SaveableStateHolder
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.rememberGraphicsLayer
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -43,38 +47,37 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.mss.mimesis.AppContainer
 import com.mss.mimesis.data.model.LessonTab
-import com.mss.mimesis.ui.components.NewLessonsBanner
 import com.mss.mimesis.ui.components.GlassNavDestination
+import com.mss.mimesis.ui.components.NewLessonsBanner
 import com.mss.mimesis.ui.components.SoftGlassBottomBar
 import com.mss.mimesis.ui.components.recordBackdrop
 import com.mss.mimesis.ui.screens.HomeScreen
 import com.mss.mimesis.ui.screens.HubScreen
+import com.mss.mimesis.ui.screens.LessonHubScreen
+import com.mss.mimesis.ui.screens.OfflineScreen
 import com.mss.mimesis.ui.screens.OnboardingScreen
 import com.mss.mimesis.ui.screens.PracticeScreen
 import com.mss.mimesis.ui.screens.ProfileScreen
 import com.mss.mimesis.ui.screens.ProgressScreen
-import com.mss.mimesis.ui.screens.TrackScreen
-import com.mss.mimesis.ui.screens.LessonHubScreen
-import com.mss.mimesis.ui.screens.OfflineScreen
 import com.mss.mimesis.ui.screens.ReviewScreen
 import com.mss.mimesis.ui.screens.SettingsScreen
-import com.mss.mimesis.ui.screens.auth.AuthScreen
 import com.mss.mimesis.ui.screens.SubjectDetailScreen
+import com.mss.mimesis.ui.screens.TrackScreen
+import com.mss.mimesis.ui.screens.auth.AuthScreen
 import com.mss.mimesis.ui.screens.english.EnglishBandScreen
 import com.mss.mimesis.ui.screens.english.EnglishChallengeScreen
 import com.mss.mimesis.ui.screens.english.EnglishDictationScreen
 import com.mss.mimesis.ui.screens.english.EnglishExamScreen
-import com.mss.mimesis.ui.screens.english.EnglishReviewScreen
-import com.mss.mimesis.ui.screens.english.EnglishVideoScreen
 import com.mss.mimesis.ui.screens.english.EnglishHomeScreen
 import com.mss.mimesis.ui.screens.english.EnglishLessonScreen
 import com.mss.mimesis.ui.screens.english.EnglishLevelMapScreen
 import com.mss.mimesis.ui.screens.english.EnglishMinigameScreen
 import com.mss.mimesis.ui.screens.english.EnglishPlacementScreen
 import com.mss.mimesis.ui.screens.english.EnglishPodcastScreen
+import com.mss.mimesis.ui.screens.english.EnglishReviewScreen
+import com.mss.mimesis.ui.screens.english.EnglishVideoScreen
 import com.mss.mimesis.ui.viewmodel.LessonViewModel
 import com.mss.mimesis.ui.viewmodel.MainViewModel
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 private object Routes {
@@ -82,28 +85,14 @@ private object Routes {
     const val ONBOARDING = "onboarding"
     const val AUTH = "auth"
     const val PERSONALIZE = "personalize"
-    const val TRACK = "track/{pathId}"
-    const val REVIEW = "review"
-    const val OFFLINE = "offline"
     const val SETTINGS = "settings"
-    const val ALL_SUBJECTS = "all_subjects"
-
-    fun track(pathId: String) = "track/${Uri.encode(pathId)}"
-    const val ENGLISH_HOME = "english"
     const val ENGLISH_PLACEMENT = "english/placement"
-    const val ENGLISH_REVIEW = "english/review"
-    const val ENGLISH_BAND = "english/band/{bandId}"
-    const val ENGLISH_LEVEL = "english/level/{levelNumber}"
     const val ENGLISH_NODE = "english/node/{levelNumber}/{nodeId}"
-
-    fun englishBand(bandId: String) = "english/band/${Uri.encode(bandId)}"
-    fun englishLevel(levelNumber: Int) = "english/level/$levelNumber"
-    fun englishNode(levelNumber: Int, nodeId: String) =
-        "english/node/$levelNumber/${Uri.encode(nodeId)}"
-    const val SUBJECT = "subject/{subjectId}"
     const val LESSON = "lesson/{subjectId}/{lessonId}?tab={tab}"
 
-    fun subject(subjectId: String) = "subject/${Uri.encode(subjectId)}"
+    fun englishNode(levelNumber: Int, nodeId: String) =
+        "english/node/$levelNumber/${Uri.encode(nodeId)}"
+
     fun lesson(subjectId: String, lessonId: String, tab: LessonTab? = null): String {
         val tabParam = tab?.name.orEmpty()
         return "lesson/${Uri.encode(subjectId)}/${Uri.encode(lessonId)}?tab=$tabParam"
@@ -126,19 +115,10 @@ fun MentorIaNavHost(
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
-    val showGlassBar = currentRoute == Routes.HOME ||
-        currentRoute == Routes.TRACK ||
-        currentRoute == Routes.SUBJECT ||
-        currentRoute == Routes.ENGLISH_HOME ||
-        currentRoute == Routes.ENGLISH_BAND ||
-        currentRoute == Routes.ENGLISH_LEVEL ||
-        // Inside an English trail block (lesson, video, minigame,
-        // dictation, exam, challenge) the bottom menu hides so the
-        // content gets the full screen; it returns on the trail/home.
-        currentRoute == Routes.ENGLISH_REVIEW ||
-        currentRoute == Routes.REVIEW ||
-        currentRoute == Routes.OFFLINE ||
-        currentRoute == Routes.ALL_SUBJECTS
+    // The floating glass bar belongs exclusively to the 4-tab pager shell;
+    // full-screen destinations (lessons, English trail nodes, auth, settings,
+    // onboarding/personalization) occupy the full viewport above it.
+    val showGlassBar = currentRoute == Routes.HOME
     val newLessonsNotification by mainViewModel.newLessonsNotification.collectAsState()
     val lifecycleOwner = LocalLifecycleOwner.current
     val backdropLayer = rememberGraphicsLayer()
@@ -157,81 +137,46 @@ fun MentorIaNavHost(
         }
     }
 
-    val pagerState = rememberPagerState(initialPage = 0) { 4 }
+    val pagerState = rememberPagerState(initialPage = 0) { TopLevelDestinations.size }
     val coroutineScope = rememberCoroutineScope()
+    val tabStateHolder = rememberSaveableStateHolder()
 
-    // True while an Aulas stack (track/subject/lesson/English screen) is
-    // saved after leaving it for another tab. Every way back to Início --
-    // bottom-bar button, sideways swipe across the pager, or the system
-    // back gesture -- must restore that exact page, never the generic hub.
-    var aulasStackSaved by remember { mutableStateOf(false) }
+    // Each tab with nested screens owns an independent back stack inside the
+    // HorizontalPager. This guarantees horizontal swipe gestures work on every
+    // screen inside Início/Praticar/Progresso and eliminates duplicate restore
+    // animations when swiping between Início and Praticar.
+    var inicioStack by remember { mutableStateOf(TabBackStack.root<InicioPage>(InicioPage.Hub)) }
+    var practiceStack by remember { mutableStateOf(TabBackStack.root<PracticePage>(PracticePage.Home)) }
+    var progressStack by remember { mutableStateOf(TabBackStack.root<ProgressPage>(ProgressPage.Home)) }
 
-    // Restoring the saved Aulas stack is a navigate() call, but for the
-    // student it is going BACK to the leftmost Início tab: the restored
-    // internal screen must slide in from the left (same direction as the
-    // pager returning to page 0), never from the right like a forward
-    // navigation. This flag flips the transition direction for that one
-    // restore; it clears itself after the animation.
-    var returningToInicio by remember { mutableStateOf(false) }
-
-    // Leaving the Aulas stack for another bottom tab is also a navigate()
-    // call (to HOME, saving the stack), but the sideways motion there is
-    // owned by the pager animating to the tapped page. Sliding HOME in
-    // from the right on top of that made the whole move look reversed, so
-    // this one transition is fade-only and the pager sets the direction.
-    var leavingAulasToTab by remember { mutableStateOf(false) }
-
-    // Every ordinary forward navigation (Início -> internal screen, or
-    // deeper) resets both special-direction flags BEFORE navigating, so a
-    // restore/tab-leave flag can never leak into the next screen and flip
-    // its entry side. Forward always enters from the right (Start).
-    fun navigateForward(route: String) {
-        returningToInicio = false
-        leavingAulasToTab = false
-        navController.navigate(route)
+    fun pushInicio(page: InicioPage) {
+        inicioStack = inicioStack.push(page)
     }
 
-    fun restoreAulasStack() {
-        if (!aulasStackSaved) return
-        aulasStackSaved = false
-        leavingAulasToTab = false
-        returningToInicio = true
-        navController.navigate(Routes.HOME) {
-            launchSingleTop = true
-            restoreState = true
-        }
-        coroutineScope.launch {
-            delay(400)
-            returningToInicio = false
-        }
+    fun popInicio() {
+        val (next, removed) = inicioStack.pop()
+        inicioStack = next
+        if (removed != null) tabStateHolder.removeState("inicio_${removed.id}")
     }
 
-    // Sideways swipe across the pager landing on Início restores the
-    // preserved Aulas page, exactly like tapping the Início button.
-    // Only on a real page transition into 0, so leaving the stack for
-    // another tab (pager still momentarily on page 0) never bounces back.
-    var previousPagerPage by remember { mutableStateOf(0) }
-    LaunchedEffect(pagerState.currentPage, currentRoute) {
-        val page = pagerState.currentPage
-        if (currentRoute == Routes.HOME && page == 0 && previousPagerPage != 0) {
-            restoreAulasStack()
-        }
-        previousPagerPage = page
+    fun pushPractice(page: PracticePage) {
+        practiceStack = practiceStack.push(page)
     }
 
-    // On any tab other than Início, the back gesture returns to the
-    // preserved Aulas page when one is saved, otherwise to Início.
-    BackHandler(enabled = currentRoute == Routes.HOME && pagerState.currentPage != 0) {
-        if (aulasStackSaved) {
-            coroutineScope.launch {
-                pagerState.scrollToPage(0)
-            }
-            restoreAulasStack()
-        } else {
-            coroutineScope.launch {
-                pagerState.animateScrollToPage(0)
-            }
-        }
+    fun popPractice() {
+        val (next, removed) = practiceStack.pop()
+        practiceStack = next
+        if (removed != null) tabStateHolder.removeState("practice_${removed.id}")
+    }
+
+    fun pushProgress(page: ProgressPage) {
+        progressStack = progressStack.push(page)
+    }
+
+    fun popProgress() {
+        val (next, removed) = progressStack.pop()
+        progressStack = next
+        if (removed != null) tabStateHolder.removeState("progress_${removed.id}")
     }
 
     // Refresh catalog whenever the user returns to the app after time away.
@@ -265,40 +210,17 @@ fun MentorIaNavHost(
                 startDestination = startDestination,
                 modifier = Modifier.fillMaxSize(),
                 enterTransition = {
-                    if (leavingAulasToTab) {
-                        // Tab leave: the pager owns the sideways motion.
-                        fadeIn(tween(220))
-                    } else if (returningToInicio) {
-                        // Back to Início: the preserved internal screen
-                        // enters from the left, matching the pager
-                        // returning to page 0.
-                        slideIntoContainer(
-                            towards = AnimatedContentTransitionScope.SlideDirection.End,
-                            animationSpec = tween(280, easing = FastOutSlowInEasing),
-                        ) + fadeIn(tween(220))
-                    } else {
-                        slideIntoContainer(
-                            towards = AnimatedContentTransitionScope.SlideDirection.Start,
-                            animationSpec = tween(280, easing = FastOutSlowInEasing),
-                        ) + fadeIn(tween(220))
-                    }
+                    slideIntoContainer(
+                        towards = AnimatedContentTransitionScope.SlideDirection.Start,
+                        animationSpec = tween(280, easing = FastOutSlowInEasing),
+                    ) + fadeIn(tween(220))
                 },
                 exitTransition = {
-                    if (leavingAulasToTab) {
-                        fadeOut(tween(180))
-                    } else if (returningToInicio) {
-                        slideOutOfContainer(
-                            towards = AnimatedContentTransitionScope.SlideDirection.End,
-                            animationSpec = tween(280, easing = FastOutSlowInEasing),
-                            targetOffset = { it / 3 },
-                        ) + fadeOut(tween(180))
-                    } else {
-                        slideOutOfContainer(
-                            towards = AnimatedContentTransitionScope.SlideDirection.Start,
-                            animationSpec = tween(280, easing = FastOutSlowInEasing),
-                            targetOffset = { it / 3 },
-                        ) + fadeOut(tween(180))
-                    }
+                    slideOutOfContainer(
+                        towards = AnimatedContentTransitionScope.SlideDirection.Start,
+                        animationSpec = tween(280, easing = FastOutSlowInEasing),
+                        targetOffset = { it / 3 },
+                    ) + fadeOut(tween(180))
                 },
                 popEnterTransition = {
                     slideIntoContainer(
@@ -335,54 +257,215 @@ fun MentorIaNavHost(
                     )
                 }
 
-                composable(
-                    route = Routes.HOME,
-                ) {
+                composable(route = Routes.HOME) {
+                    val backAction = resolveTabBackAction(
+                        currentPage = pagerState.currentPage,
+                        inicioCanPop = inicioStack.canPop,
+                        practiceCanPop = practiceStack.canPop,
+                        progressCanPop = progressStack.canPop,
+                    )
+                    // Registered before HorizontalPager so active inner handlers
+                    // (e.g. PracticeScreen's Flashcard/Simulado mode) take priority
+                    // when their page is active, while this handles every tab stack
+                    // pop and cross-tab return to Início cleanly.
+                    BackHandler(enabled = backAction != TabBackAction.EXIT_APP) {
+                        when (backAction) {
+                            TabBackAction.POP_INICIO -> popInicio()
+                            TabBackAction.POP_PRACTICE -> popPractice()
+                            TabBackAction.POP_PROGRESS -> popProgress()
+                            TabBackAction.SCROLL_TO_INICIO -> coroutineScope.launch {
+                                pagerState.animateScrollToPage(0)
+                            }
+                            TabBackAction.EXIT_APP -> Unit
+                        }
+                    }
+
                     HorizontalPager(
                         state = pagerState,
+                        beyondViewportPageCount = TopLevelDestinations.size - 1,
                         modifier = Modifier.fillMaxSize(),
                     ) { page ->
                         when (page) {
-                            0 -> HubScreen(
-                                viewModel = mainViewModel,
-                                onOpenPath = { pathId ->
-                                    if (pathId == "ingles") {
-                                        navigateForward(Routes.ENGLISH_HOME)
-                                    } else {
-                                        navigateForward(Routes.track(pathId))
-                                    }
-                                },
-                                onOpenLesson = { subjectId, lessonId ->
-                                    navigateForward(Routes.lesson(subjectId, lessonId))
-                                },
-                                onPersonalize = {
-                                    navigateForward(Routes.PERSONALIZE)
-                                },
-                                modifier = Modifier.statusBarsPadding(),
-                            )
-                            1 -> PracticeScreen(
-                                viewModel = mainViewModel,
-                                onOpenReview = { navigateForward(Routes.REVIEW) },
-                                onOpenOffline = { navigateForward(Routes.OFFLINE) },
-                                onOpenAllSubjects = {
-                                    navigateForward(Routes.ALL_SUBJECTS)
-                                },
-                                modifier = Modifier.statusBarsPadding(),
-                            )
-                            2 -> ProgressScreen(
-                                viewModel = mainViewModel,
-                                onOpenReview = { navigateForward(Routes.REVIEW) },
-                                onOpenOffline = { navigateForward(Routes.OFFLINE) },
-                                modifier = Modifier.statusBarsPadding(),
-                            )
+                            0 -> TabStackHost(
+                                stack = inicioStack,
+                                stateHolder = tabStateHolder,
+                                keyPrefix = "inicio",
+                            ) { inicioPage ->
+                                when (inicioPage) {
+                                    InicioPage.Hub -> HubScreen(
+                                        viewModel = mainViewModel,
+                                        onOpenPath = { pathId ->
+                                            if (pathId == "ingles") {
+                                                pushInicio(InicioPage.EnglishHome)
+                                            } else {
+                                                pushInicio(InicioPage.Track(pathId))
+                                            }
+                                        },
+                                        onOpenLesson = { subjectId, lessonId ->
+                                            navController.navigate(Routes.lesson(subjectId, lessonId))
+                                        },
+                                        onPersonalize = {
+                                            navController.navigate(Routes.PERSONALIZE)
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    is InicioPage.Track -> TrackScreen(
+                                        pathId = inicioPage.pathId,
+                                        viewModel = mainViewModel,
+                                        onBack = { popInicio() },
+                                        onOpenSubject = { subjectId ->
+                                            pushInicio(InicioPage.Subject(subjectId))
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    is InicioPage.Subject -> SubjectDetailScreen(
+                                        subjectId = inicioPage.subjectId,
+                                        viewModel = mainViewModel,
+                                        onBack = { popInicio() },
+                                        onOpenLesson = { sId, lId ->
+                                            navController.navigate(Routes.lesson(sId, lId))
+                                        },
+                                    )
+                                    InicioPage.EnglishHome -> EnglishHomeScreen(
+                                        viewModel = mainViewModel,
+                                        onBack = { popInicio() },
+                                        onOpenBand = { bandId ->
+                                            pushInicio(InicioPage.EnglishBand(bandId))
+                                        },
+                                        onOpenNode = { levelNumber, nodeId ->
+                                            navController.navigate(
+                                                Routes.englishNode(levelNumber, nodeId),
+                                            )
+                                        },
+                                        onOpenPlacement = {
+                                            navController.navigate(Routes.ENGLISH_PLACEMENT)
+                                        },
+                                        onOpenReview = {
+                                            pushInicio(InicioPage.EnglishReview)
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    is InicioPage.EnglishBand -> EnglishBandScreen(
+                                        bandId = inicioPage.bandId,
+                                        viewModel = mainViewModel,
+                                        onBack = { popInicio() },
+                                        onOpenLevel = { levelNumber ->
+                                            pushInicio(InicioPage.EnglishLevel(levelNumber))
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    is InicioPage.EnglishLevel -> EnglishLevelMapScreen(
+                                        levelNumber = inicioPage.levelNumber,
+                                        viewModel = mainViewModel,
+                                        onBack = { popInicio() },
+                                        onOpenNode = { number, nodeId ->
+                                            navController.navigate(
+                                                Routes.englishNode(number, nodeId),
+                                            )
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    InicioPage.EnglishReview -> EnglishReviewScreen(
+                                        viewModel = mainViewModel,
+                                        onBack = { popInicio() },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                }
+                            }
+                            1 -> TabStackHost(
+                                stack = practiceStack,
+                                stateHolder = tabStateHolder,
+                                keyPrefix = "practice",
+                            ) { practicePage ->
+                                when (practicePage) {
+                                    PracticePage.Home -> PracticeScreen(
+                                        viewModel = mainViewModel,
+                                        onOpenReview = { pushPractice(PracticePage.Review) },
+                                        onOpenOffline = { pushPractice(PracticePage.Offline) },
+                                        onOpenAllSubjects = {
+                                            pushPractice(PracticePage.AllSubjects)
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                        isActiveTab = pagerState.currentPage == 1,
+                                    )
+                                    PracticePage.AllSubjects -> HomeScreen(
+                                        viewModel = mainViewModel,
+                                        isDarkTheme = isDarkTheme,
+                                        onOpenSubject = { subjectId ->
+                                            pushPractice(PracticePage.Subject(subjectId))
+                                        },
+                                        onOpenLesson = { subjectId, lessonId ->
+                                            navController.navigate(Routes.lesson(subjectId, lessonId))
+                                        },
+                                        onOpenSettings = {
+                                            navController.navigate(Routes.SETTINGS)
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    is PracticePage.Subject -> SubjectDetailScreen(
+                                        subjectId = practicePage.subjectId,
+                                        viewModel = mainViewModel,
+                                        onBack = { popPractice() },
+                                        onOpenLesson = { sId, lId ->
+                                            navController.navigate(Routes.lesson(sId, lId))
+                                        },
+                                    )
+                                    PracticePage.Review -> ReviewScreen(
+                                        viewModel = mainViewModel,
+                                        onOpenLessonWithTab = { subjectId, lessonId, tab ->
+                                            navController.navigate(
+                                                Routes.lesson(subjectId, lessonId, tab),
+                                            )
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    PracticePage.Offline -> OfflineScreen(
+                                        viewModel = mainViewModel,
+                                        onOpenLesson = { subjectId, lessonId ->
+                                            navController.navigate(Routes.lesson(subjectId, lessonId))
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                }
+                            }
+                            2 -> TabStackHost(
+                                stack = progressStack,
+                                stateHolder = tabStateHolder,
+                                keyPrefix = "progress",
+                            ) { progressPage ->
+                                when (progressPage) {
+                                    ProgressPage.Home -> ProgressScreen(
+                                        viewModel = mainViewModel,
+                                        onOpenReview = { pushProgress(ProgressPage.Review) },
+                                        onOpenOffline = { pushProgress(ProgressPage.Offline) },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    ProgressPage.Review -> ReviewScreen(
+                                        viewModel = mainViewModel,
+                                        onOpenLessonWithTab = { subjectId, lessonId, tab ->
+                                            navController.navigate(
+                                                Routes.lesson(subjectId, lessonId, tab),
+                                            )
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    ProgressPage.Offline -> OfflineScreen(
+                                        viewModel = mainViewModel,
+                                        onOpenLesson = { subjectId, lessonId ->
+                                            navController.navigate(Routes.lesson(subjectId, lessonId))
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                }
+                            }
                             3 -> ProfileScreen(
                                 viewModel = mainViewModel,
                                 auth = container.authRepository,
                                 onOpenAuth = {
-                                    navigateForward(Routes.AUTH)
+                                    navController.navigate(Routes.AUTH)
                                 },
                                 onRedoOnboarding = {
-                                    navigateForward(Routes.PERSONALIZE)
+                                    navController.navigate(Routes.PERSONALIZE)
                                 },
                                 modifier = Modifier.statusBarsPadding(),
                             )
@@ -399,88 +482,10 @@ fun MentorIaNavHost(
                     )
                 }
 
-                composable(
-                    route = Routes.TRACK,
-                    arguments = listOf(navArgument("pathId") { type = NavType.StringType }),
-                ) { entry ->
-                    val pathId = Uri.decode(entry.arguments?.getString("pathId").orEmpty())
-                    TrackScreen(
-                        pathId = pathId,
-                        viewModel = mainViewModel,
-                        onBack = { navController.popBackStack() },
-                        onOpenSubject = { subjectId ->
-                            navigateForward(Routes.subject(subjectId))
-                        },
-                        modifier = Modifier.statusBarsPadding(),
-                    )
-                }
-
-                composable(route = Routes.ENGLISH_HOME) {
-                    EnglishHomeScreen(
-                        viewModel = mainViewModel,
-                        onBack = { navController.popBackStack() },
-                        onOpenBand = { bandId ->
-                            navigateForward(Routes.englishBand(bandId))
-                        },
-                        onOpenNode = { levelNumber, nodeId ->
-                            navigateForward(Routes.englishNode(levelNumber, nodeId))
-                        },
-                        onOpenPlacement = {
-                            navigateForward(Routes.ENGLISH_PLACEMENT)
-                        },
-                        onOpenReview = {
-                            navigateForward(Routes.ENGLISH_REVIEW)
-                        },
-                        modifier = Modifier.statusBarsPadding(),
-                    )
-                }
-
-                composable(route = Routes.ENGLISH_REVIEW) {
-                    EnglishReviewScreen(
-                        viewModel = mainViewModel,
-                        onBack = { navController.popBackStack() },
-                        modifier = Modifier.statusBarsPadding(),
-                    )
-                }
-
                 composable(route = Routes.ENGLISH_PLACEMENT) {
                     EnglishPlacementScreen(
                         viewModel = mainViewModel,
                         onBack = { navController.popBackStack() },
-                        modifier = Modifier.statusBarsPadding(),
-                    )
-                }
-
-                composable(
-                    route = Routes.ENGLISH_BAND,
-                    arguments = listOf(navArgument("bandId") { type = NavType.StringType }),
-                ) { entry ->
-                    val bandId = Uri.decode(entry.arguments?.getString("bandId").orEmpty())
-                    EnglishBandScreen(
-                        bandId = bandId,
-                        viewModel = mainViewModel,
-                        onBack = { navController.popBackStack() },
-                        onOpenLevel = { levelNumber ->
-                            navigateForward(Routes.englishLevel(levelNumber))
-                        },
-                        modifier = Modifier.statusBarsPadding(),
-                    )
-                }
-
-                composable(
-                    route = Routes.ENGLISH_LEVEL,
-                    arguments = listOf(
-                        navArgument("levelNumber") { type = NavType.IntType },
-                    ),
-                ) { entry ->
-                    val levelNumber = entry.arguments?.getInt("levelNumber") ?: 0
-                    EnglishLevelMapScreen(
-                        levelNumber = levelNumber,
-                        viewModel = mainViewModel,
-                        onBack = { navController.popBackStack() },
-                        onOpenNode = { number, nodeId ->
-                            navigateForward(Routes.englishNode(number, nodeId))
-                        },
                         modifier = Modifier.statusBarsPadding(),
                     )
                 }
@@ -547,62 +552,10 @@ fun MentorIaNavHost(
                     }
                 }
 
-                composable(route = Routes.REVIEW) {
-                    ReviewScreen(
-                        viewModel = mainViewModel,
-                        onOpenLessonWithTab = { subjectId, lessonId, tab ->
-                            navigateForward(Routes.lesson(subjectId, lessonId, tab))
-                        },
-                        modifier = Modifier.statusBarsPadding(),
-                    )
-                }
-
-                composable(route = Routes.OFFLINE) {
-                    OfflineScreen(
-                        viewModel = mainViewModel,
-                        onOpenLesson = { subjectId, lessonId ->
-                            navigateForward(Routes.lesson(subjectId, lessonId))
-                        },
-                        modifier = Modifier.statusBarsPadding(),
-                    )
-                }
-
-                composable(route = Routes.ALL_SUBJECTS) {
-                    HomeScreen(
-                        viewModel = mainViewModel,
-                        isDarkTheme = isDarkTheme,
-                        onOpenSubject = { subjectId ->
-                            navigateForward(Routes.subject(subjectId))
-                        },
-                        onOpenLesson = { subjectId, lessonId ->
-                            navigateForward(Routes.lesson(subjectId, lessonId))
-                        },
-                        onOpenSettings = {
-                            navigateForward(Routes.SETTINGS)
-                        },
-                        modifier = Modifier.statusBarsPadding(),
-                    )
-                }
-
                 composable(route = Routes.SETTINGS) {
                     SettingsScreen(
                         viewModel = mainViewModel,
                         onBack = { navController.popBackStack() },
-                    )
-                }
-
-                composable(
-                    route = Routes.SUBJECT,
-                    arguments = listOf(navArgument("subjectId") { type = NavType.StringType }),
-                ) { entry ->
-                    val subjectId = Uri.decode(entry.arguments?.getString("subjectId").orEmpty())
-                    SubjectDetailScreen(
-                        subjectId = subjectId,
-                        viewModel = mainViewModel,
-                        onBack = { navController.popBackStack() },
-                        onOpenLesson = { sId, lId ->
-                            navigateForward(Routes.lesson(sId, lId))
-                        },
                     )
                 }
 
@@ -635,7 +588,7 @@ fun MentorIaNavHost(
                         viewModel = lessonViewModel,
                         onBack = { navController.popBackStack() },
                         onOpenLesson = { sId, lId ->
-                            navigateForward(Routes.lesson(sId, lId))
+                            navController.navigate(Routes.lesson(sId, lId))
                         },
                     )
                 }
@@ -645,40 +598,26 @@ fun MentorIaNavHost(
         if (showGlassBar) {
             SoftGlassBottomBar(
                 destinations = TopLevelDestinations,
-                selectedIndex = when (currentRoute) {
-                    Routes.TRACK, Routes.SUBJECT, Routes.ENGLISH_HOME,
-                    Routes.ENGLISH_BAND, Routes.ENGLISH_LEVEL,
-                    Routes.ENGLISH_NODE, Routes.ENGLISH_REVIEW -> 0
-                    Routes.REVIEW, Routes.OFFLINE -> 2
-                    Routes.ALL_SUBJECTS -> 1
-                    else -> pagerState.currentPage
-                },
+                selectedIndex = pagerState.currentPage,
                 onSelect = { pageIndex ->
-                    // Preserve the Início/Aulas stack exactly as left:
-                    // leaving for another tab saves it, tapping Início
-                    // restores it (same screen, same scroll position).
-                    if (pageIndex == 0) {
-                        if (currentRoute == Routes.HOME) {
-                            coroutineScope.launch {
-                                pagerState.animateScrollToPage(0)
-                            }
-                            restoreAulasStack()
-                        }
-                        // Already inside the Aulas stack: stay where you are.
-                    } else {
-                        if (currentRoute != Routes.HOME) {
-                            aulasStackSaved = true
-                            returningToInicio = false
-                            leavingAulasToTab = true
-                            navController.navigate(Routes.HOME) {
-                                popUpTo(Routes.HOME) { saveState = true }
-                                launchSingleTop = true
-                            }
-                        }
+                    if (pageIndex != pagerState.currentPage) {
                         coroutineScope.launch {
                             pagerState.animateScrollToPage(pageIndex)
-                            delay(400)
-                            leavingAulasToTab = false
+                        }
+                    } else {
+                        // Re-selecting Praticar or Progresso returns from sub-screens
+                        // that lack a top back arrow. Início preserves its active stack.
+                        when (pageIndex) {
+                            1 -> {
+                                val (next, removed) = practiceStack.popToRoot()
+                                practiceStack = next
+                                removed.forEach { tabStateHolder.removeState("practice_${it.id}") }
+                            }
+                            2 -> {
+                                val (next, removed) = progressStack.popToRoot()
+                                progressStack = next
+                                removed.forEach { tabStateHolder.removeState("progress_${it.id}") }
+                            }
                         }
                     }
                 },
@@ -693,11 +632,67 @@ fun MentorIaNavHost(
                 mainViewModel.dismissNewLessonsNotification()
                 val subjectId = note.firstSubjectId
                 if (!subjectId.isNullOrBlank()) {
-                    navigateForward(Routes.subject(subjectId))
+                    if (currentRoute != Routes.HOME) {
+                        navController.popBackStack(Routes.HOME, inclusive = false)
+                    }
+                    pushInicio(InicioPage.Subject(subjectId))
+                    coroutineScope.launch {
+                        pagerState.animateScrollToPage(0)
+                    }
                 }
             },
             onDismiss = { mainViewModel.dismissNewLessonsNotification() },
             modifier = Modifier.align(Alignment.TopCenter),
         )
+    }
+}
+
+@Composable
+private fun <T> TabStackHost(
+    stack: TabBackStack<T>,
+    stateHolder: SaveableStateHolder,
+    keyPrefix: String,
+    content: @Composable (T) -> Unit,
+) {
+    AnimatedContent(
+        targetState = stack.current,
+        modifier = Modifier.fillMaxSize(),
+        transitionSpec = {
+            if (targetState.id >= initialState.id) {
+                ContentTransform(
+                    targetContentEnter = slideIntoContainer(
+                        towards = AnimatedContentTransitionScope.SlideDirection.Start,
+                        animationSpec = tween(280, easing = FastOutSlowInEasing),
+                    ) + fadeIn(tween(220)),
+                    initialContentExit = slideOutOfContainer(
+                        towards = AnimatedContentTransitionScope.SlideDirection.Start,
+                        animationSpec = tween(280, easing = FastOutSlowInEasing),
+                        targetOffset = { it / 3 },
+                    ) + fadeOut(tween(180)),
+                    targetContentZIndex = targetState.id.toFloat(),
+                    sizeTransform = SizeTransform(clip = false),
+                )
+            } else {
+                ContentTransform(
+                    targetContentEnter = slideIntoContainer(
+                        towards = AnimatedContentTransitionScope.SlideDirection.End,
+                        animationSpec = tween(280, easing = FastOutSlowInEasing),
+                        initialOffset = { it / 3 },
+                    ) + fadeIn(tween(220)),
+                    initialContentExit = slideOutOfContainer(
+                        towards = AnimatedContentTransitionScope.SlideDirection.End,
+                        animationSpec = tween(280, easing = FastOutSlowInEasing),
+                    ) + fadeOut(tween(180)),
+                    targetContentZIndex = targetState.id.toFloat(),
+                    sizeTransform = SizeTransform(clip = false),
+                )
+            }
+        },
+        contentKey = { it.id },
+        label = "${keyPrefix}TabStack",
+    ) { entry ->
+        stateHolder.SaveableStateProvider(key = "${keyPrefix}_${entry.id}") {
+            content(entry.page)
+        }
     }
 }

@@ -49,7 +49,8 @@ app/src/main/java/com/mss/mimesis/
     │   ├── PathCards.kt               # Caminhos de estudo (ENEM, Fundamental, Médio, CNH, Concursos, Matérias) e cards com foto à direita
     │   └── SoftGlassBottomBar.kt      # Menu inferior flutuante com efeito Liquid Glass real (AGSL RuntimeShader API 33+ com refração SDF, dispersão cromática e borda Fresnel; fallback BlurEffect API 31-32 e vidro translúcido API 26-30)
     ├── navigation/
-    │   └── MentorIaNavHost.kt         # Grafo de navegação + HorizontalPager (Início/Praticar/Progresso/Perfil) + menu soft glass + onboarding e personalização de trilhas
+    │   ├── MentorIaNavHost.kt         # Grafo raiz + HorizontalPager (Início/Praticar/Progresso/Perfil) com pilhas independentes por aba, menu soft glass e rotas em tela cheia
+    │   └── TabNavigationState.kt      # Pilhas imutáveis por aba (TabBackStack) e resolução determinística do botão voltar entre abas
     ├── screens/
     │   ├── HubScreen.kt               # Início personalizado (somente trilhas escolhidas, progresso, próxima aula e Personalizar no topo; catálogo completo sem escolha) e tela de trilha
     │   ├── OnboardingScreen.kt        # Primeira entrada e personalização: escolha de caminhos, nível das trilhas novas, matérias já sabidas, provinha de nivelamento e resumo
