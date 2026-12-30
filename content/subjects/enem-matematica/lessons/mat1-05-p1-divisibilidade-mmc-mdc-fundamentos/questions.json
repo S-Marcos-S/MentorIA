@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Considere a descrição a seguir: múltiplos são os resultados de multiplicar o número por inteiros, formando uma sequência infinita nos dois sentidos. O conceito descrito é:",
+    "options": [
+      "Múltiplos de um número",
+      "Divisores de um número",
+      "Números primos",
+      "Critérios de divisibilidade",
+      "Fatoração em primos"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a múltiplos de um número: múltiplos são os resultados de multiplicar o número por inteiros, formando uma sequência infinita nos dois sentidos. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: divisores de um número refere-se a divisores são os inteiros que dividem o número sem deixar resto, em quantidade finita para número não nulo.; números primos refere-se a primo é o natural maior que um cujos únicos divisores são um e ele mesmo. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Entre os números 135, 246, 357, 469, 579, o único divisível por 2 é:",
+    "options": [
+      "579",
+      "246",
+      "135",
+      "357",
+      "469"
+    ],
+    "answerIndex": 1,
+    "explanation": "Aplicando o critério de divisibilidade por 2, apenas 246 deixa resto zero nessa divisão. Os demais deixam resto diferente de zero.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Um estudante afirmou que um é número primo, pois só é divisível por um e por ele mesmo. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que número par maior que dois pode ser primo.",
+      "O tema não tem relação com múltiplos de um número.",
+      "Primo exige exatamente dois divisores distintos; um tem apenas um divisor.",
+      "Um é número primo, pois só é divisível por um e por ele mesmo.",
+      "É correto afirmar que zero não é múltiplo de número algum."
+    ],
+    "answerIndex": 2,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: primo exige exatamente dois divisores distintos; um tem apenas um divisor. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Considere a descrição a seguir: primo é o natural maior que um cujos únicos divisores são um e ele mesmo. O conceito descrito é:",
+    "options": [
+      "Divisores de um número",
+      "Critérios de divisibilidade",
+      "Fatoração em primos",
+      "Números primos",
+      "Múltiplos de um número"
+    ],
+    "answerIndex": 3,
+    "explanation": "A descrição corresponde a números primos: primo é o natural maior que um cujos únicos divisores são um e ele mesmo. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: múltiplos de um número refere-se a múltiplos são os resultados de multiplicar o número por inteiros, formando uma sequência infinita nos dois sentidos.; divisores de um número refere-se a divisores são os inteiros que dividem o número sem deixar resto, em quantidade finita para número não nulo. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "O mínimo múltiplo comum de 12 e 18, isto é, $\\mathrm{mmc}(12, 18)$, é:",
+    "options": [
+      "24",
+      "48",
+      "18",
+      "54",
+      "36"
+    ],
+    "answerIndex": 4,
+    "explanation": "Pela fatoração, o mmc usa os fatores primos com os maiores expoentes e vale $36$. Conferindo, 36 é múltiplo de 12 e de 18, e nenhum múltiplo comum positivo menor existe.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Um estudante afirmou que zero não é múltiplo de número algum. A correção adequada dessa afirmação é:",
+    "options": [
+      "Zero é múltiplo de qualquer número, pois é o produto dele por zero.",
+      "Zero não é múltiplo de número algum.",
+      "É correto afirmar que um é número primo, pois só é divisível por um e por ele mesmo.",
+      "É correto afirmar que número par maior que dois pode ser primo.",
+      "O tema não tem relação com divisores de um número."
+    ],
+    "answerIndex": 0,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: zero é múltiplo de qualquer número, pois é o produto dele por zero. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Considere a descrição a seguir: todo inteiro maior que um se escreve como produto de primos de maneira única, a menos da ordem. O conceito descrito é:",
+    "options": [
+      "Critérios de divisibilidade",
+      "Fatoração em primos",
+      "Múltiplos de um número",
+      "Divisores de um número",
+      "Números primos"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a fatoração em primos: todo inteiro maior que um se escreve como produto de primos de maneira única, a menos da ordem. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: múltiplos de um número refere-se a múltiplos são os resultados de multiplicar o número por inteiros, formando uma sequência infinita nos dois sentidos.; divisores de um número refere-se a divisores são os inteiros que dividem o número sem deixar resto, em quantidade finita para número não nulo. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "O máximo divisor comum de 8 e 12, isto é, $\\mathrm{mdc}(8, 12)$, é:",
+    "options": [
+      "12",
+      "0",
+      "4",
+      "5",
+      "3"
+    ],
+    "answerIndex": 2,
+    "explanation": "Os divisores comuns de 8 e 12 têm como maior elemento 4, pois 8 dividido por 4 e 12 dividido por 4 são divisões exatas e nenhum divisor comum maior existe.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Um estudante afirmou que número par maior que dois pode ser primo. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que um é número primo, pois só é divisível por um e por ele mesmo.",
+      "É correto afirmar que zero não é múltiplo de número algum.",
+      "O tema não tem relação com números primos.",
+      "Todo par maior que dois é divisível por dois, logo composto.",
+      "Número par maior que dois pode ser primo."
+    ],
+    "answerIndex": 3,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: todo par maior que dois é divisível por dois, logo composto. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "A quantidade de divisores naturais de 360 é:",
+    "options": [
+      "20",
+      "28",
+      "16",
+      "32",
+      "24"
+    ],
+    "answerIndex": 4,
+    "explanation": "Fatorando 360 em primos e somando um a cada expoente, o produto dessas somas dá a quantidade de divisores: 24. Esquecer o mais um em algum expoente gera os distratores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Dois ônibus passam por um ponto a cada 6 minutos e a cada 8 minutos. Se passaram juntos agora, passarão juntos novamente daqui a:",
+    "options": [
+      "24 minutos",
+      "18 minutos",
+      "30 minutos",
+      "16 minutos",
+      "32 minutos"
+    ],
+    "answerIndex": 0,
+    "explanation": "Encontros periódicos pedem o mínimo múltiplo comum dos intervalos: $\\mathrm{mmc}(6, 8) = 24$ minutos.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Duas cordas de 48 cm e 36 cm serão cortadas em pedaços iguais, do maior tamanho possível, sem sobras. Cada pedaço medirá:",
+    "options": [
+      "6 cm",
+      "12 cm",
+      "13 cm",
+      "11 cm",
+      "18 cm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cortar em pedaços iguais máximos pede o máximo divisor comum dos comprimentos: $\\mathrm{mdc}(48, 36) = 12$ centímetros.",
+    "difficulty": "dificil"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Considere a descrição a seguir: quando um número deixa o mesmo resto ao ser dividido por vários divisores, ele é um múltiplo comum desses divisores mais o resto. O conceito descrito é:",
+    "options": [
+      "Problemas com resto",
+      "Calendários e ciclos",
+      "Denominador comum de frações",
+      "Simplificação pelo MDC",
+      "Algoritmo de Euclides"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a problemas com resto: quando um número deixa o mesmo resto ao ser dividido por vários divisores, ele é um múltiplo comum desses divisores mais o resto. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: calendários e ciclos refere-se a dias da semana, fases e escalas de plantão repetem-se em ciclos cujos reencontros são MMCs dos períodos.; denominador comum de frações refere-se a somar frações pede denominador comum, e o menor deles é o MMC dos denominadores. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Entre os números 123, 234, 345, 456, 567, o único divisível por 5 é:",
+    "options": [
+      "567",
+      "345",
+      "123",
+      "234",
+      "456"
+    ],
+    "answerIndex": 1,
+    "explanation": "Aplicando o critério de divisibilidade por 5, apenas 345 deixa resto zero nessa divisão. Os demais deixam resto diferente de zero.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Um estudante afirmou que o menor número que deixa resto dois ao dividir por três e por cinco é o MMC de três e cinco. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que o algoritmo de Euclides exige fatorar os números antes.",
+      "O tema não tem relação com problemas com resto.",
+      "É o MMC mais o resto: quinze mais dois, igual a dezessete.",
+      "O menor número que deixa resto dois ao dividir por três e por cinco é o MMC de três e cinco.",
+      "É correto afirmar que simplificar fração pelo MDC pode passar do ponto e mudar o valor."
+    ],
+    "answerIndex": 2,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: é o MMC mais o resto: quinze mais dois, igual a dezessete. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Considere a descrição a seguir: somar frações pede denominador comum, e o menor deles é o MMC dos denominadores. O conceito descrito é:",
+    "options": [
+      "Calendários e ciclos",
+      "Simplificação pelo MDC",
+      "Algoritmo de Euclides",
+      "Denominador comum de frações",
+      "Problemas com resto"
+    ],
+    "answerIndex": 3,
+    "explanation": "A descrição corresponde a denominador comum de frações: somar frações pede denominador comum, e o menor deles é o MMC dos denominadores. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: problemas com resto refere-se a quando um número deixa o mesmo resto ao ser dividido por vários divisores, ele é um múltiplo comum desses divisores mais o resto.; calendários e ciclos refere-se a dias da semana, fases e escalas de plantão repetem-se em ciclos cujos reencontros são MMCs dos períodos. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "O mínimo múltiplo comum de 45 e 60, isto é, $\\mathrm{mmc}(45, 60)$, é:",
+    "options": [
+      "135",
+      "225",
+      "120",
+      "240",
+      "180"
+    ],
+    "answerIndex": 4,
+    "explanation": "Pela fatoração, o mmc usa os fatores primos com os maiores expoentes e vale $180$. Conferindo, 180 é múltiplo de 45 e de 60, e nenhum múltiplo comum positivo menor existe.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Um estudante afirmou que simplificar fração pelo MDC pode passar do ponto e mudar o valor. A correção adequada dessa afirmação é:",
+    "options": [
+      "Dividir os dois termos pelo mesmo número nunca muda o valor da fração.",
+      "Simplificar fração pelo MDC pode passar do ponto e mudar o valor.",
+      "É correto afirmar que o menor número que deixa resto dois ao dividir por três e por cinco é o MMC de três e cinco.",
+      "É correto afirmar que o algoritmo de Euclides exige fatorar os números antes.",
+      "O tema não tem relação com calendários e ciclos."
+    ],
+    "answerIndex": 0,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: dividir os dois termos pelo mesmo número nunca muda o valor da fração. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Considere a descrição a seguir: dividir repetidamente pelo resto até ele zerar encontra o MDC de números grandes sem fatorar. O conceito descrito é:",
+    "options": [
+      "Simplificação pelo MDC",
+      "Algoritmo de Euclides",
+      "Problemas com resto",
+      "Calendários e ciclos",
+      "Denominador comum de frações"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a algoritmo de euclides: dividir repetidamente pelo resto até ele zerar encontra o MDC de números grandes sem fatorar. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: problemas com resto refere-se a quando um número deixa o mesmo resto ao ser dividido por vários divisores, ele é um múltiplo comum desses divisores mais o resto.; calendários e ciclos refere-se a dias da semana, fases e escalas de plantão repetem-se em ciclos cujos reencontros são MMCs dos períodos. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "O máximo divisor comum de 36 e 48, isto é, $\\mathrm{mdc}(36, 48)$, é:",
+    "options": [
+      "48",
+      "0",
+      "12",
+      "13",
+      "11"
+    ],
+    "answerIndex": 2,
+    "explanation": "Os divisores comuns de 36 e 48 têm como maior elemento 12, pois 36 dividido por 12 e 48 dividido por 12 são divisões exatas e nenhum divisor comum maior existe.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Um estudante afirmou que o algoritmo de Euclides exige fatorar os números antes. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que o menor número que deixa resto dois ao dividir por três e por cinco é o MMC de três e cinco.",
+      "É correto afirmar que simplificar fração pelo MDC pode passar do ponto e mudar o valor.",
+      "O tema não tem relação com denominador comum de frações.",
+      "Ele usa apenas divisões sucessivas pelos restos, sem fatoração.",
+      "O algoritmo de Euclides exige fatorar os números antes."
+    ],
+    "answerIndex": 3,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: ele usa apenas divisões sucessivas pelos restos, sem fatoração. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "A quantidade de divisores naturais de 1260 é:",
+    "options": [
+      "32",
+      "40",
+      "28",
+      "44",
+      "36"
+    ],
+    "answerIndex": 4,
+    "explanation": "Fatorando 1260 em primos e somando um a cada expoente, o produto dessas somas dá a quantidade de divisores: 36. Esquecer o mais um em algum expoente gera os distratores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Dois ônibus passam por um ponto a cada 12 minutos e a cada 18 minutos. Se passaram juntos agora, passarão juntos novamente daqui a:",
+    "options": [
+      "36 minutos",
+      "24 minutos",
+      "48 minutos",
+      "18 minutos",
+      "54 minutos"
+    ],
+    "answerIndex": 0,
+    "explanation": "Encontros periódicos pedem o mínimo múltiplo comum dos intervalos: $\\mathrm{mmc}(12, 18) = 36$ minutos.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Duas cordas de 90 cm e 75 cm serão cortadas em pedaços iguais, do maior tamanho possível, sem sobras. Cada pedaço medirá:",
+    "options": [
+      "9 cm",
+      "15 cm",
+      "16 cm",
+      "14 cm",
+      "21 cm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cortar em pedaços iguais máximos pede o máximo divisor comum dos comprimentos: $\\mathrm{mdc}(90, 75) = 15$ centímetros.",
+    "difficulty": "dificil"
+  }
+]

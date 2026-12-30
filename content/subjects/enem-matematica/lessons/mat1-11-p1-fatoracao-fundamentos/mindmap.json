@@ -1,0 +1,65 @@
+{
+  "center": "Fatoração",
+  "branches": [
+    {
+      "title": "O que é fatorar",
+      "points": [
+        "fatorar é reescrever uma expressão como produto de fatores mais simples, sem mudar seu valor",
+        "É o movimento inverso da expansão",
+        "Forma fatorada expõe raízes e fatores canceláveis que a forma expandida esconde",
+        "Pegadinha: fatorar uma expressão muda o seu valor",
+        "Correção: fatoração reescreve sem mudar valor; expandir de volta confere"
+      ]
+    },
+    {
+      "title": "Fator comum em evidência",
+      "points": [
+        "quando todos os termos compartilham um fator, ele sai do parêntese dividindo cada termo",
+        "Coeficientes contribuem com o MDC e letras com o menor expoente comum",
+        "Evidência completa não deixa fator comum dentro do parêntese",
+        "Pegadinha: evidência parcial, deixando fator comum dentro, está completa",
+        "Correção: a evidência deve retirar o maior fator comum de todos os termos"
+      ]
+    },
+    {
+      "title": "Agrupamento",
+      "points": [
+        "em expressões de quatro termos, agrupam-se pares com fator comum até surgir um parêntese comum aos dois grupos",
+        "Esse parêntese vira um dos fatores finais",
+        "Agrupar bem é enxergar a estrutura escondida da soma",
+        "Pegadinha: agrupamento funciona com qualquer agrupamento de termos",
+        "Correção: os grupos precisam gerar um parêntese comum; agrupar errado trava o processo"
+      ]
+    },
+    {
+      "title": "Fatoração de números",
+      "points": [
+        "escrever um inteiro como produto de primos é a fatoração aritmética que sustenta divisibilidade, MMC e MDC",
+        "A ideia é a mesma da álgebra: decompor em blocos multiplicativos",
+        "Primos são os fatores que não se decompõem mais",
+        "Pegadinha: fatorar uma expressão muda o seu valor",
+        "Correção: fatoração reescreve sem mudar valor; expandir de volta confere"
+      ]
+    },
+    {
+      "title": "Conferência da fatoração",
+      "points": [
+        "expandir o produto obtido deve devolver exatamente a expressão original",
+        "Essa conferência rápida valida qualquer fatoração",
+        "Se a expansão difere, algum termo foi dividido errado ao sair do parêntese",
+        "Pegadinha: evidência parcial, deixando fator comum dentro, está completa",
+        "Correção: a evidência deve retirar o maior fator comum de todos os termos"
+      ]
+    },
+    {
+      "title": "Primeiro passo sempre",
+      "points": [
+        "antes de qualquer caso especial, procure o fator comum a todos os termos e coloque-o em evidência",
+        "Muitas expressões só revelam o caso seguinte depois desse passo",
+        "Fator comum primeiro é a regra de ouro da fatoração",
+        "Pegadinha: agrupamento funciona com qualquer agrupamento de termos",
+        "Correção: os grupos precisam gerar um parêntese comum; agrupar errado trava o processo"
+      ]
+    }
+  ]
+}

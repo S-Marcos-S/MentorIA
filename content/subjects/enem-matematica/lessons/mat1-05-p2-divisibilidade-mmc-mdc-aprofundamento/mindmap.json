@@ -1,0 +1,65 @@
+{
+  "center": "Divisibilidade, MMC e MDC",
+  "branches": [
+    {
+      "title": "Mínimo múltiplo comum",
+      "points": [
+        "o MMC de dois ou mais números é o menor múltiplo positivo comum a todos eles",
+        "Ele marca o primeiro reencontro de ciclos com períodos diferentes",
+        "Zero é múltiplo comum, mas o mínimo considerado é o positivo",
+        "Pegadinha: problemas de corte em pedaços iguais pedem MMC",
+        "Correção: pedaço igual máximo pede MDC; MMC é para reencontro de ciclos"
+      ]
+    },
+    {
+      "title": "Máximo divisor comum",
+      "points": [
+        "o MDC é o maior divisor que divide todos os números ao mesmo tempo",
+        "Ele marca o maior tamanho de pedaço ou grupo igual possível",
+        "Quando o MDC é um, os números são primos entre si",
+        "Pegadinha: o MMC de dois números é sempre o produto deles",
+        "Correção: só quando são primos entre si; fatores comuns são contados uma vez só"
+      ]
+    },
+    {
+      "title": "Cálculo por fatoração",
+      "points": [
+        "na fatoração em primos, o MMC usa cada primo com o maior expoente e o MDC usa só os primos comuns com o menor expoente",
+        "Um método só resolve os dois problemas",
+        "Maior expoente para múltiplo, menor para divisor",
+        "Pegadinha: MDC igual a um significa que os números são primos",
+        "Correção: significa primos entre si, sem divisor comum além de um, mesmo sendo compostos"
+      ]
+    },
+    {
+      "title": "Problemas de encontro",
+      "points": [
+        "eventos que se repetem em intervalos diferentes voltam a coincidir no MMC dos intervalos",
+        "Ônibus, remédios, engrenagens e calendários seguem essa lógica",
+        "A pergunta quando de novo denuncia o MMC",
+        "Pegadinha: problemas de corte em pedaços iguais pedem MMC",
+        "Correção: pedaço igual máximo pede MDC; MMC é para reencontro de ciclos"
+      ]
+    },
+    {
+      "title": "Problemas de corte e agrupamento",
+      "points": [
+        "cortar em pedaços iguais máximos ou formar grupos iguais maiores pede o MDC das quantidades",
+        "Cordas, tábuas, turmas e kits seguem essa lógica",
+        "A pergunta maior tamanho possível denuncia o MDC",
+        "Pegadinha: o MMC de dois números é sempre o produto deles",
+        "Correção: só quando são primos entre si; fatores comuns são contados uma vez só"
+      ]
+    },
+    {
+      "title": "Relação entre MMC e MDC",
+      "points": [
+        "para dois números, o produto do MMC pelo MDC é igual ao produto dos próprios números",
+        "Essa identidade confere cálculos e encontra um deles a partir do outro",
+        "Ela vale para pares, não diretamente para trios",
+        "Pegadinha: MDC igual a um significa que os números são primos",
+        "Correção: significa primos entre si, sem divisor comum além de um, mesmo sendo compostos"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Considere a descrição a seguir: o MMC de dois ou mais números é o menor múltiplo positivo comum a todos eles. O conceito descrito é:",
+    "options": [
+      "Mínimo múltiplo comum",
+      "Máximo divisor comum",
+      "Cálculo por fatoração",
+      "Problemas de encontro",
+      "Problemas de corte e agrupamento"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a mínimo múltiplo comum: o MMC de dois ou mais números é o menor múltiplo positivo comum a todos eles. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: máximo divisor comum refere-se a o MDC é o maior divisor que divide todos os números ao mesmo tempo.; cálculo por fatoração refere-se a na fatoração em primos, o MMC usa cada primo com o maior expoente e o MDC usa só os primos comuns com o menor expoente. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Entre os números 124, 235, 345, 457, 568, o único divisível por 3 é:",
+    "options": [
+      "568",
+      "345",
+      "124",
+      "235",
+      "457"
+    ],
+    "answerIndex": 1,
+    "explanation": "Aplicando o critério de divisibilidade por 3, apenas 345 deixa resto zero nessa divisão. Os demais deixam resto diferente de zero.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Um estudante afirmou que problemas de corte em pedaços iguais pedem MMC. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que MDC igual a um significa que os números são primos.",
+      "O tema não tem relação com mínimo múltiplo comum.",
+      "Pedaço igual máximo pede MDC; MMC é para reencontro de ciclos.",
+      "Problemas de corte em pedaços iguais pedem MMC.",
+      "É correto afirmar que o MMC de dois números é sempre o produto deles."
+    ],
+    "answerIndex": 2,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: pedaço igual máximo pede MDC; MMC é para reencontro de ciclos. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Considere a descrição a seguir: na fatoração em primos, o MMC usa cada primo com o maior expoente e o MDC usa só os primos comuns com o menor expoente. O conceito descrito é:",
+    "options": [
+      "Máximo divisor comum",
+      "Problemas de encontro",
+      "Problemas de corte e agrupamento",
+      "Cálculo por fatoração",
+      "Mínimo múltiplo comum"
+    ],
+    "answerIndex": 3,
+    "explanation": "A descrição corresponde a cálculo por fatoração: na fatoração em primos, o MMC usa cada primo com o maior expoente e o MDC usa só os primos comuns com o menor expoente. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: mínimo múltiplo comum refere-se a o MMC de dois ou mais números é o menor múltiplo positivo comum a todos eles.; máximo divisor comum refere-se a o MDC é o maior divisor que divide todos os números ao mesmo tempo. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "O mínimo múltiplo comum de 24 e 36, isto é, $\\mathrm{mmc}(24, 36)$, é:",
+    "options": [
+      "48",
+      "96",
+      "36",
+      "108",
+      "72"
+    ],
+    "answerIndex": 4,
+    "explanation": "Pela fatoração, o mmc usa os fatores primos com os maiores expoentes e vale $72$. Conferindo, 72 é múltiplo de 24 e de 36, e nenhum múltiplo comum positivo menor existe.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Um estudante afirmou que o MMC de dois números é sempre o produto deles. A correção adequada dessa afirmação é:",
+    "options": [
+      "Só quando são primos entre si; fatores comuns são contados uma vez só.",
+      "O MMC de dois números é sempre o produto deles.",
+      "É correto afirmar que problemas de corte em pedaços iguais pedem MMC.",
+      "É correto afirmar que MDC igual a um significa que os números são primos.",
+      "O tema não tem relação com máximo divisor comum."
+    ],
+    "answerIndex": 0,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: só quando são primos entre si; fatores comuns são contados uma vez só. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Considere a descrição a seguir: cortar em pedaços iguais máximos ou formar grupos iguais maiores pede o MDC das quantidades. O conceito descrito é:",
+    "options": [
+      "Problemas de encontro",
+      "Problemas de corte e agrupamento",
+      "Mínimo múltiplo comum",
+      "Máximo divisor comum",
+      "Cálculo por fatoração"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a problemas de corte e agrupamento: cortar em pedaços iguais máximos ou formar grupos iguais maiores pede o MDC das quantidades. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: mínimo múltiplo comum refere-se a o MMC de dois ou mais números é o menor múltiplo positivo comum a todos eles.; máximo divisor comum refere-se a o MDC é o maior divisor que divide todos os números ao mesmo tempo. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "O máximo divisor comum de 18 e 27, isto é, $\\mathrm{mdc}(18, 27)$, é:",
+    "options": [
+      "27",
+      "0",
+      "9",
+      "10",
+      "8"
+    ],
+    "answerIndex": 2,
+    "explanation": "Os divisores comuns de 18 e 27 têm como maior elemento 9, pois 18 dividido por 9 e 27 dividido por 9 são divisões exatas e nenhum divisor comum maior existe.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Um estudante afirmou que MDC igual a um significa que os números são primos. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que problemas de corte em pedaços iguais pedem MMC.",
+      "É correto afirmar que o MMC de dois números é sempre o produto deles.",
+      "O tema não tem relação com cálculo por fatoração.",
+      "Significa primos entre si, sem divisor comum além de um, mesmo sendo compostos.",
+      "MDC igual a um significa que os números são primos."
+    ],
+    "answerIndex": 3,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: significa primos entre si, sem divisor comum além de um, mesmo sendo compostos. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "A quantidade de divisores naturais de 720 é:",
+    "options": [
+      "26",
+      "34",
+      "22",
+      "38",
+      "30"
+    ],
+    "answerIndex": 4,
+    "explanation": "Fatorando 720 em primos e somando um a cada expoente, o produto dessas somas dá a quantidade de divisores: 30. Esquecer o mais um em algum expoente gera os distratores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Dois ônibus passam por um ponto a cada 9 minutos e a cada 12 minutos. Se passaram juntos agora, passarão juntos novamente daqui a:",
+    "options": [
+      "36 minutos",
+      "27 minutos",
+      "45 minutos",
+      "24 minutos",
+      "48 minutos"
+    ],
+    "answerIndex": 0,
+    "explanation": "Encontros periódicos pedem o mínimo múltiplo comum dos intervalos: $\\mathrm{mmc}(9, 12) = 36$ minutos.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Divisibilidade, MMC e MDC",
+    "question": "Duas cordas de 72 cm e 54 cm serão cortadas em pedaços iguais, do maior tamanho possível, sem sobras. Cada pedaço medirá:",
+    "options": [
+      "12 cm",
+      "18 cm",
+      "19 cm",
+      "17 cm",
+      "24 cm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cortar em pedaços iguais máximos pede o máximo divisor comum dos comprimentos: $\\mathrm{mdc}(72, 54) = 18$ centímetros.",
+    "difficulty": "dificil"
+  }
+]

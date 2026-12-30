@@ -1,0 +1,65 @@
+{
+  "center": "Divisibilidade, MMC e MDC",
+  "branches": [
+    {
+      "title": "Múltiplos de um número",
+      "points": [
+        "múltiplos são os resultados de multiplicar o número por inteiros, formando uma sequência infinita nos dois sentidos",
+        "Zero é múltiplo de qualquer número",
+        "A tabuada é a lista dos primeiros múltiplos naturais",
+        "Pegadinha: um é número primo, pois só é divisível por um e por ele mesmo",
+        "Correção: primo exige exatamente dois divisores distintos; um tem apenas um divisor"
+      ]
+    },
+    {
+      "title": "Divisores de um número",
+      "points": [
+        "divisores são os inteiros que dividem o número sem deixar resto, em quantidade finita para número não nulo",
+        "Um e o próprio número sempre são divisores",
+        "Divisores vêm em pares que se multiplicam até o número",
+        "Pegadinha: zero não é múltiplo de número algum",
+        "Correção: zero é múltiplo de qualquer número, pois é o produto dele por zero"
+      ]
+    },
+    {
+      "title": "Números primos",
+      "points": [
+        "primo é o natural maior que um cujos únicos divisores são um e ele mesmo",
+        "Dois é o único primo par, e um não é primo nem composto",
+        "Primos são os átomos a partir dos quais os inteiros se constroem",
+        "Pegadinha: número par maior que dois pode ser primo",
+        "Correção: todo par maior que dois é divisível por dois, logo composto"
+      ]
+    },
+    {
+      "title": "Critérios de divisibilidade",
+      "points": [
+        "regras rápidas testam divisibilidade por dois, três, cinco, nove e dez olhando algarismos e somas de algarismos",
+        "Por três e por nove, olha-se a soma dos algarismos",
+        "Critério certo evita divisão longa desnecessária",
+        "Pegadinha: um é número primo, pois só é divisível por um e por ele mesmo",
+        "Correção: primo exige exatamente dois divisores distintos; um tem apenas um divisor"
+      ]
+    },
+    {
+      "title": "Fatoração em primos",
+      "points": [
+        "todo inteiro maior que um se escreve como produto de primos de maneira única, a menos da ordem",
+        "Essa decomposição é a impressão digital do número",
+        "Dela saem divisores, MMC e MDC com um só método",
+        "Pegadinha: zero não é múltiplo de número algum",
+        "Correção: zero é múltiplo de qualquer número, pois é o produto dele por zero"
+      ]
+    },
+    {
+      "title": "Quantidade de divisores",
+      "points": [
+        "somando um a cada expoente da fatoração e multiplicando os resultados, obtém-se quantos divisores o número tem",
+        "O mais um conta a opção de não usar aquele primo",
+        "É combinatória escondida dentro da aritmética",
+        "Pegadinha: número par maior que dois pode ser primo",
+        "Correção: todo par maior que dois é divisível por dois, logo composto"
+      ]
+    }
+  ]
+}

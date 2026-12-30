@@ -1,0 +1,65 @@
+{
+  "center": "Divisibilidade, MMC e MDC",
+  "branches": [
+    {
+      "title": "Problemas com resto",
+      "points": [
+        "quando um número deixa o mesmo resto ao ser dividido por vários divisores, ele é um múltiplo comum desses divisores mais o resto",
+        "O menor candidato é o MMC mais o resto",
+        "Ajustar pelo resto é o coração desses problemas clássicos",
+        "Pegadinha: o menor número que deixa resto dois ao dividir por três e por cinco é o MMC de três e cinco",
+        "Correção: é o MMC mais o resto: quinze mais dois, igual a dezessete"
+      ]
+    },
+    {
+      "title": "Calendários e ciclos",
+      "points": [
+        "dias da semana, fases e escalas de plantão repetem-se em ciclos cujos reencontros são MMCs dos períodos",
+        "Somar o ciclo ao ponto de partida dá a próxima coincidência",
+        "Data é aritmética modular disfarçada de calendário",
+        "Pegadinha: simplificar fração pelo MDC pode passar do ponto e mudar o valor",
+        "Correção: dividir os dois termos pelo mesmo número nunca muda o valor da fração"
+      ]
+    },
+    {
+      "title": "Denominador comum de frações",
+      "points": [
+        "somar frações pede denominador comum, e o menor deles é o MMC dos denominadores",
+        "Usar o MMC mantém os números pequenos e a conta limpa",
+        "Divisibilidade serve diretamente às frações",
+        "Pegadinha: o algoritmo de Euclides exige fatorar os números antes",
+        "Correção: ele usa apenas divisões sucessivas pelos restos, sem fatoração"
+      ]
+    },
+    {
+      "title": "Simplificação pelo MDC",
+      "points": [
+        "dividir numerador e denominador pelo MDC deles simplifica a fração de uma só vez até a forma irredutível",
+        "É o atalho que substitui simplificações repetidas",
+        "Fração irredutível tem numerador e denominador primos entre si",
+        "Pegadinha: o menor número que deixa resto dois ao dividir por três e por cinco é o MMC de três e cinco",
+        "Correção: é o MMC mais o resto: quinze mais dois, igual a dezessete"
+      ]
+    },
+    {
+      "title": "Algoritmo de Euclides",
+      "points": [
+        "dividir repetidamente pelo resto até ele zerar encontra o MDC de números grandes sem fatorar",
+        "O último resto não nulo é o MDC",
+        "É um dos algoritmos mais antigos e eficientes da matemática",
+        "Pegadinha: simplificar fração pelo MDC pode passar do ponto e mudar o valor",
+        "Correção: dividir os dois termos pelo mesmo número nunca muda o valor da fração"
+      ]
+    },
+    {
+      "title": "Escolher a ferramenta",
+      "points": [
+        "perguntas de quando de novo e de menor quantidade que satisfaz várias divisões pedem MMC",
+        "Perguntas de maior pedaço, maior grupo e simplificação máxima pedem MDC",
+        "Traduzir a pergunta antes de calcular decide o problema",
+        "Pegadinha: o algoritmo de Euclides exige fatorar os números antes",
+        "Correção: ele usa apenas divisões sucessivas pelos restos, sem fatoração"
+      ]
+    }
+  ]
+}
