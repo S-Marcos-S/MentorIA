@@ -1,0 +1,65 @@
+{
+  "center": "Diluição e Misturas de Soluções",
+  "branches": [
+    {
+      "title": "Diluições seriadas",
+      "points": [
+        "são diluições sucessivas em que cada etapa dilui a anterior por um fator conhecido, como dez vezes",
+        "O fator total é o produto dos fatores de cada etapa",
+        "Permitem alcançar concentrações minúsculas com volumes pipetáveis",
+        "Pegadinha: três diluições de dez vezes diluem trinta vezes no total",
+        "Correção: os fatores se multiplicam: dez vezes dez vezes dez é mil vezes"
+      ]
+    },
+    {
+      "title": "Contagem por diluição",
+      "points": [
+        "em microbiologia, diluir a amostra até colônias contáveis e multiplicar pelo fator inverso estima a concentração original de microrganismos",
+        "O mesmo raciocínio vale para poluentes e partículas",
+        "A matemática é a da conservação do soluto",
+        "Pegadinha: o reagente de maior concentração é sempre o limitante",
+        "Correção: o limitante depende da quantidade total, concentração vezes volume, e da estequiometria"
+      ]
+    },
+    {
+      "title": "Reagente limitante em solução",
+      "points": [
+        "ao misturar soluções que reagem, o reagente em menor quantidade estequiométrica limita o produto formado",
+        "Calculam-se as quantidades a partir de concentração e volume de cada solução",
+        "O excesso permanece dissolvido",
+        "Pegadinha: íon espectador desaparece da solução após a reação",
+        "Correção: ele continua dissolvido, apenas diluído no volume final"
+      ]
+    },
+    {
+      "title": "Íons espectadores na mistura",
+      "points": [
+        "íons que não participam da reação apenas se diluem no volume final",
+        "Sua concentração final é a quantidade inicial dividida pelo volume total",
+        "Eles importam para condutividade e força iônica, não para a estequiometria",
+        "Pegadinha: três diluições de dez vezes diluem trinta vezes no total",
+        "Correção: os fatores se multiplicam: dez vezes dez vezes dez é mil vezes"
+      ]
+    },
+    {
+      "title": "Erro de pipetagem propagado",
+      "points": [
+        "um pequeno erro de volume numa diluição se propaga proporcionalmente à concentração final",
+        "Em diluições seriadas, os erros de cada etapa se acumulam",
+        "Por isso pipetas calibradas e técnica consistente são essenciais",
+        "Pegadinha: o reagente de maior concentração é sempre o limitante",
+        "Correção: o limitante depende da quantidade total, concentração vezes volume, e da estequiometria"
+      ]
+    },
+    {
+      "title": "Mistura em processo contínuo",
+      "points": [
+        "em plantas industriais, correntes de concentrações e vazões diferentes se misturam continuamente",
+        "A concentração de saída é a média ponderada pelas vazões",
+        "É a mesma média ponderada do laboratório, em escala de toneladas",
+        "Pegadinha: íon espectador desaparece da solução após a reação",
+        "Correção: ele continua dissolvido, apenas diluído no volume final"
+      ]
+    }
+  ]
+}
