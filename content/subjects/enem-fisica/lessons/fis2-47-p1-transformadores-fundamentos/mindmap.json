@@ -1,0 +1,65 @@
+{
+  "center": "Transformadores",
+  "branches": [
+    {
+      "title": "Estrutura do transformador",
+      "points": [
+        "um transformador tem duas bobinas, primário e secundário, enroladas num núcleo comum de ferro laminado, sem ligação elétrica entre elas",
+        "A energia atravessa pelo campo magnético do núcleo",
+        "O núcleo concentra e guia o fluxo entre as bobinas",
+        "Pegadinha: transformador funciona com corrente contínua estacionária",
+        "Correção: sem variação de fluxo não há indução no secundário"
+      ]
+    },
+    {
+      "title": "Princípio de funcionamento",
+      "points": [
+        "corrente alternada no primário cria fluxo magnético variável no núcleo, que induz tensão alternada no secundário pela lei de Faraday",
+        "Sem variação de fluxo, não há indução",
+        "Por isso transformador só funciona com corrente alternada",
+        "Pegadinha: o transformador muda a frequência da tensão",
+        "Correção: a frequência do secundário é a mesma do primário"
+      ]
+    },
+    {
+      "title": "Relação de espiras e tensões",
+      "points": [
+        "a razão entre as tensões do secundário e do primário é igual à razão entre os números de espiras",
+        "Mais espiras no secundário elevam a tensão; menos espiras reduzem",
+        "A frequência da tensão não muda no transformador",
+        "Pegadinha: primário e secundário são ligados por fios dentro do transformador",
+        "Correção: não há ligação elétrica; a energia passa pelo campo magnético"
+      ]
+    },
+    {
+      "title": "Transformador elevador e abaixador",
+      "points": [
+        "elevador tem mais espiras no secundário e aumenta a tensão, usado na saída das usinas para transmissão",
+        "Abaixador tem menos espiras e reduz a tensão, usado na distribuição até as casas",
+        "O mesmo aparelho pode funcionar nos dois sentidos",
+        "Pegadinha: transformador funciona com corrente contínua estacionária",
+        "Correção: sem variação de fluxo não há indução no secundário"
+      ]
+    },
+    {
+      "title": "Isolamento elétrico",
+      "points": [
+        "primário e secundário não têm contato elétrico, o que isola os circuitos e aumenta a segurança em muitos equipamentos",
+        "A energia passa só pelo campo magnético",
+        "Fontes de aparelhos usam esse isolamento",
+        "Pegadinha: o transformador muda a frequência da tensão",
+        "Correção: a frequência do secundário é a mesma do primário"
+      ]
+    },
+    {
+      "title": "Por que não funciona com contínua",
+      "points": [
+        "ligado a uma fonte contínua estacionária, o fluxo fica constante após o instante inicial e a indução cessa, além de a corrente no primário poder ficar excessiva e queimar a bobina",
+        "Transformador exige fluxo variável",
+        "Pulsos de contínua só induzem nos instantes de ligar e desligar",
+        "Pegadinha: primário e secundário são ligados por fios dentro do transformador",
+        "Correção: não há ligação elétrica; a energia passa pelo campo magnético"
+      ]
+    }
+  ]
+}

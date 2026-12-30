@@ -1,0 +1,65 @@
+{
+  "center": "Capacitores",
+  "branches": [
+    {
+      "title": "Associação em paralelo",
+      "points": [
+        "em paralelo, todos os capacitores ficam sob a mesma tensão e as cargas se somam, de modo que a capacitância equivalente é a soma das capacitâncias",
+        "É como aumentar a área das placas",
+        "Bancos de capacitores usam paralelo para somar capacitância e energia",
+        "Pegadinha: capacitores em série somam as capacitâncias como resistores",
+        "Correção: em série somam os inversos, e a equivalente é menor que a menor capacitância"
+      ]
+    },
+    {
+      "title": "Associação em série",
+      "points": [
+        "em série, a carga é a mesma em todos os capacitores e as tensões se somam, de modo que os inversos das capacitâncias se somam",
+        "A equivalente é menor que a menor capacitância da associação",
+        "Para dois capacitores, vale o produto dividido pela soma",
+        "Pegadinha: em série, o maior capacitor fica com a maior tensão",
+        "Correção: com carga comum, o menor capacitor fica com a maior tensão"
+      ]
+    },
+    {
+      "title": "Por que inverte em relação a resistores",
+      "points": [
+        "resistores em série somam porque a tensão se divide com corrente comum; capacitores em série dividem a tensão com carga comum, gerando soma de inversos",
+        "A lógica vem de carga e tensão, não de decoreba",
+        "Quem entende a origem não troca as regras",
+        "Pegadinha: em paralelo, as cargas são iguais em todos",
+        "Correção: em paralelo a tensão é igual e a carga é maior no maior capacitor"
+      ]
+    },
+    {
+      "title": "Associação mista",
+      "points": [
+        "associações mistas se resolvem por etapas, reduzindo primeiro os trechos em série ou em paralelo mais simples",
+        "Redesenhar o circuito a cada redução evita erros",
+        "No fim, um único capacitor equivalente representa o conjunto",
+        "Pegadinha: capacitores em série somam as capacitâncias como resistores",
+        "Correção: em série somam os inversos, e a equivalente é menor que a menor capacitância"
+      ]
+    },
+    {
+      "title": "Tensão e carga em cada capacitor",
+      "points": [
+        "conhecida a equivalente e a tensão total, acha-se a carga total e depois distribui-se conforme o tipo de associação",
+        "Em série, carga igual e tensão maior no menor capacitor",
+        "Em paralelo, tensão igual e carga maior no maior capacitor",
+        "Pegadinha: em série, o maior capacitor fica com a maior tensão",
+        "Correção: com carga comum, o menor capacitor fica com a maior tensão"
+      ]
+    },
+    {
+      "title": "Energia total da associação",
+      "points": [
+        "a energia total é a soma das energias de cada capacitor, ou metade da equivalente vezes o quadrado da tensão total",
+        "Os dois caminhos devem concordar",
+        "Conferir pelos dois métodos pega erros de distribuição",
+        "Pegadinha: em paralelo, as cargas são iguais em todos",
+        "Correção: em paralelo a tensão é igual e a carga é maior no maior capacitor"
+      ]
+    }
+  ]
+}

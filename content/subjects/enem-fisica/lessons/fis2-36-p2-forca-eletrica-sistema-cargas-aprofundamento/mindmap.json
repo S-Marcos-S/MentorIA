@@ -1,0 +1,65 @@
+{
+  "center": "Força Elétrica: Sistema de Cargas",
+  "branches": [
+    {
+      "title": "Forças nos vértices de um quadrado",
+      "points": [
+        "num quadrado, a carga de um vértice sente forças dos dois vizinhos ao longo dos lados e da carga oposta ao longo da diagonal",
+        "A distância da diagonal é o lado vezes raiz de dois",
+        "As componentes ao longo da diagonal se somam por simetria",
+        "Pegadinha: a distância entre vértices opostos do quadrado é o dobro do lado",
+        "Correção: a diagonal vale o lado vezes raiz de dois, e a força nela usa essa distância ao quadrado"
+      ]
+    },
+    {
+      "title": "Forças em triângulo equilátero",
+      "points": [
+        "em triângulo equilátero, as três distâncias são iguais e os ângulos entre forças são de sessenta graus",
+        "A resultante sobre um vértice pode ser obtida decompondo uma das forças",
+        "Cargas iguais nos três vértices geram resultante ao longo da bissetriz",
+        "Pegadinha: componente horizontal sempre usa cosseno",
+        "Correção: depende do ângulo de referência: cosseno acompanha o cateto adjacente ao ângulo marcado"
+      ]
+    },
+    {
+      "title": "Decomposição em eixos",
+      "points": [
+        "qualquer força inclinada pode ser separada em componentes horizontal e vertical usando seno e cosseno do ângulo com o eixo",
+        "Somam-se todas as componentes horizontais e todas as verticais separadamente",
+        "No fim, Pitágoras recompõe o módulo resultante",
+        "Pegadinha: retirar uma carga de um arranjo simétrico mantém a resultante nula",
+        "Correção: sem a carga retirada, sobra resultante igual e oposta à força que ela exercia"
+      ]
+    },
+    {
+      "title": "Ângulos notáveis nas questões",
+      "points": [
+        "trinta, quarenta e cinco e sessenta graus são os ângulos que aparecem nos arranjos clássicos, com senos e cossenos conhecidos",
+        "Reconhecer o ângulo certo no desenho vale mais que decorar a fórmula",
+        "O erro típico é trocar seno por cosseno na componente",
+        "Pegadinha: a distância entre vértices opostos do quadrado é o dobro do lado",
+        "Correção: a diagonal vale o lado vezes raiz de dois, e a força nela usa essa distância ao quadrado"
+      ]
+    },
+    {
+      "title": "Resultante sobre a carga central",
+      "points": [
+        "cargas dispostas em círculo ao redor de uma carga central podem se cancelar aos pares quando são iguais e opostas",
+        "Retirar uma carga do arranjo simétrico deixa resultante igual e oposta à força da carga retirada",
+        "Esse truque resolve questões aparentemente longas",
+        "Pegadinha: componente horizontal sempre usa cosseno",
+        "Correção: depende do ângulo de referência: cosseno acompanha o cateto adjacente ao ângulo marcado"
+      ]
+    },
+    {
+      "title": "Ordem de grandeza e conferência",
+      "points": [
+        "forças entre microcoulombs a dezenas de centímetros ficam na casa dos décimos de newton",
+        "Conferir a ordem de grandeza pega erros de potência de dez, os mais comuns com micro e nano",
+        "Unidades de distância sempre em metros na lei de Coulomb",
+        "Pegadinha: retirar uma carga de um arranjo simétrico mantém a resultante nula",
+        "Correção: sem a carga retirada, sobra resultante igual e oposta à força que ela exercia"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Transformadores",
+  "branches": [
+    {
+      "title": "Fontes e carregadores",
+      "points": [
+        "carregadores antigos usavam transformador para baixar a tensão da rede e depois retificar para contínua",
+        "Fontes modernas chaveadas trabalham com frequências altas e transformadores bem menores",
+        "Nos dois casos, o isolamento elétrico protege o usuário",
+        "Pegadinha: autotransformador isola eletricamente a carga da rede",
+        "Correção: ele compartilha parte da bobina e não oferece isolamento"
+      ]
+    },
+    {
+      "title": "Autotransformador",
+      "points": [
+        "o autotransformador usa uma única bobina com derivação, servindo parte dela como primário e secundário ao mesmo tempo",
+        "É menor e mais barato, mas não isola eletricamente os circuitos",
+        "Conversores de cento e dez para duzentos e vinte volts costumam ser autotransformadores",
+        "Pegadinha: transformador pode trabalhar acima da potência nominal sem problema",
+        "Correção: sobrecarga aquece e pode queimar bobinas e isolamento"
+      ]
+    },
+    {
+      "title": "Transformador de corrente e de potencial",
+      "points": [
+        "em instalações elétricas, transformadores especiais reduzem correntes e tensões altas a valores seguros para medidores e relés de proteção",
+        "Eles permitem medir sem expor instrumentos à rede principal",
+        "Segurança e precisão andam juntas nessas aplicações",
+        "Pegadinha: carregamento sem fio é mais eficiente que por cabo",
+        "Correção: o acoplamento pelo ar perde mais energia que a ligação direta"
+      ]
+    },
+    {
+      "title": "Sobrecarga e aquecimento",
+      "points": [
+        "ligar carga acima da potência nominal aquece bobinas e núcleo, degradando o isolamento e podendo queimar o transformador",
+        "A potência em volt-ampères na etiqueta indica o limite",
+        "Ventilação e óleo isolante ajudam a resfriar grandes transformadores",
+        "Pegadinha: autotransformador isola eletricamente a carga da rede",
+        "Correção: ele compartilha parte da bobina e não oferece isolamento"
+      ]
+    },
+    {
+      "title": "Carregamento sem fio",
+      "points": [
+        "carregadores sem fio usam duas bobinas acopladas por indução mútua, como um transformador sem núcleo comum e com ar no meio",
+        "A eficiência é menor que a do cabo, mas a conveniência compensa",
+        "Alinhar as bobinas melhora a transferência",
+        "Pegadinha: transformador pode trabalhar acima da potência nominal sem problema",
+        "Correção: sobrecarga aquece e pode queimar bobinas e isolamento"
+      ]
+    },
+    {
+      "title": "Segurança com transformadores",
+      "points": [
+        "mesmo abaixando a tensão, transformadores ligados à rede exigem isolamento íntegro e proteção por fusíveis",
+        "Autotransformadores não isolam e pedem cuidado redobrado",
+        "Nunca se deve abrir equipamentos ligados à tomada sem conhecimento técnico",
+        "Pegadinha: carregamento sem fio é mais eficiente que por cabo",
+        "Correção: o acoplamento pelo ar perde mais energia que a ligação direta"
+      ]
+    }
+  ]
+}

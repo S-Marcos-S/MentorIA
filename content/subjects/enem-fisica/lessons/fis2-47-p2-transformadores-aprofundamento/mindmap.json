@@ -1,0 +1,65 @@
+{
+  "center": "Transformadores",
+  "branches": [
+    {
+      "title": "Relação entre correntes",
+      "points": [
+        "num transformador ideal, a potência do secundário iguala a do primário, de modo que elevar a tensão reduz a corrente na mesma proporção",
+        "A razão entre correntes é inversa à razão entre espiras",
+        "Quem ganha em tensão perde em corrente",
+        "Pegadinha: transformador elevador aumenta também a potência disponível",
+        "Correção: a potência se conserva; tensão maior vem com corrente menor"
+      ]
+    },
+    {
+      "title": "Conservação de potência",
+      "points": [
+        "o transformador não cria energia: a potência entregue ao secundário vem do primário, descontadas pequenas perdas",
+        "Tensão maior no secundário significa corrente menor disponível",
+        "Essa troca é o coração das contas de transformadores",
+        "Pegadinha: transmitir em baixa tensão reduz perdas nos fios",
+        "Correção: perdas crescem com o quadrado da corrente, e tensão alta reduz a corrente"
+      ]
+    },
+    {
+      "title": "Transmissão em alta tensão",
+      "points": [
+        "transmitir energia com tensão alta e corrente baixa reduz as perdas por efeito Joule nos fios, que crescem com o quadrado da corrente",
+        "Por isso usinas elevam a tensão para centenas de quilovolts nas linhas",
+        "Perto das cidades, transformadores abaixam em etapas até a tensão doméstica",
+        "Pegadinha: sem carga no secundário, o primário consome corrente máxima",
+        "Correção: sem carga, o consumo do primário é mínimo, só a magnetização do núcleo"
+      ]
+    },
+    {
+      "title": "Perdas no transformador real",
+      "points": [
+        "transformadores reais perdem energia por efeito Joule nos fios das bobinas e por correntes parasitas e histerese no núcleo",
+        "Núcleos laminados e fios grossos reduzem essas perdas",
+        "Rendimentos acima de noventa e cinco por cento são comuns em grandes transformadores",
+        "Pegadinha: transformador elevador aumenta também a potência disponível",
+        "Correção: a potência se conserva; tensão maior vem com corrente menor"
+      ]
+    },
+    {
+      "title": "Corrente no primário com carga",
+      "points": [
+        "ao ligar uma carga no secundário, a corrente no primário aumenta para fornecer a potência pedida",
+        "Sem carga no secundário, o primário consome só uma pequena corrente de magnetização",
+        "A fonte sente a demanda através do transformador",
+        "Pegadinha: transmitir em baixa tensão reduz perdas nos fios",
+        "Correção: perdas crescem com o quadrado da corrente, e tensão alta reduz a corrente"
+      ]
+    },
+    {
+      "title": "Distribuição até a residência",
+      "points": [
+        "a energia chega ao bairro em tensão de alguns quilovolts e o transformador do poste reduz para cento e vinte e sete ou duzentos e vinte volts",
+        "Fusíveis e disjuntores protegem os dois lados",
+        "Cada etapa de abaixamento aproxima a tensão do uso final",
+        "Pegadinha: sem carga no secundário, o primário consome corrente máxima",
+        "Correção: sem carga, o consumo do primário é mínimo, só a magnetização do núcleo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Capacitores",
+  "branches": [
+    {
+      "title": "Efeito do dielétrico",
+      "points": [
+        "inserir um dielétrico entre as placas aumenta a capacitância pelo fator da constante dielétrica do material",
+        "Com o capacitor ligado à fonte, entra mais carga; desligado, a tensão cai",
+        "O dielétrico polariza e enfraquece o campo interno",
+        "Pegadinha: ao ligar dois capacitores, a energia eletrostática se conserva",
+        "Correção: a carga se conserva, mas parte da energia se perde na redistribuição"
+      ]
+    },
+    {
+      "title": "Ligar capacitor carregado a outro descarregado",
+      "points": [
+        "ao ligar dois capacitores entre si, a carga total se conserva e se redistribui até igualar as tensões",
+        "A energia final é menor que a inicial, pois parte se perde em calor e radiação na ligação",
+        "Carga se conserva, energia eletrostática não",
+        "Pegadinha: dielétrico diminui a capacitância",
+        "Correção: o dielétrico aumenta a capacitância pelo fator de sua constante dielétrica"
+      ]
+    },
+    {
+      "title": "Capacitor em circuitos de corrente alternada",
+      "points": [
+        "em corrente alternada, o capacitor carrega e descarrega continuamente, permitindo passagem de corrente alternada e bloqueando a contínua",
+        "Por isso ele separa sinais e filtra fontes",
+        "Sua oposição à corrente alternada cai com a frequência",
+        "Pegadinha: capacitor desligado da fonte está sempre seguro",
+        "Correção: capacitores podem manter carga e energia perigosas por muito tempo"
+      ]
+    },
+    {
+      "title": "Telas sensíveis ao toque capacitivas",
+      "points": [
+        "telas capacitivas detectam o dedo porque o corpo altera a capacitância local da grade de eletrodos transparentes",
+        "A mudança é medida eletronicamente e vira posição do toque",
+        "É eletrostática aplicada ao celular",
+        "Pegadinha: ao ligar dois capacitores, a energia eletrostática se conserva",
+        "Correção: a carga se conserva, mas parte da energia se perde na redistribuição"
+      ]
+    },
+    {
+      "title": "Desfibrilador e flash fotográfico",
+      "points": [
+        "desfibriladores carregam capacitores a milhares de volts para liberar um pulso de energia controlada no coração",
+        "Flashes fazem o mesmo em escala menor para a lâmpada",
+        "Nos dois, a energia guardada é metade de C vezes U ao quadrado",
+        "Pegadinha: dielétrico diminui a capacitância",
+        "Correção: o dielétrico aumenta a capacitância pelo fator de sua constante dielétrica"
+      ]
+    },
+    {
+      "title": "Ruptura dielétrica e segurança",
+      "points": [
+        "tensão excessiva rompe o dielétrico e pode explodir o capacitor, e capacitores grandes mantêm carga perigosa mesmo desligados",
+        "Técnicos descarregam capacitores antes de manusear circuitos",
+        "A energia guardada exige respeito",
+        "Pegadinha: capacitor desligado da fonte está sempre seguro",
+        "Correção: capacitores podem manter carga e energia perigosas por muito tempo"
+      ]
+    }
+  ]
+}
