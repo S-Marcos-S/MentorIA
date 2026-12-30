@@ -53,6 +53,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -65,8 +66,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.painterResource
@@ -87,20 +90,98 @@ import com.mss.mimesis.ui.components.parseHexColor
 import com.mss.mimesis.ui.components.subjectsForChoice
 import com.mss.mimesis.ui.components.subjectsForPath
 import com.mss.mimesis.ui.screens.english.EnglishPlacementScreen
+import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
 
-// Approved welcome flow palette (Stitch screens, 30/12/2026): light gray-blue
-// background, white rounded cards, single blue accent. The flow always uses
-// this light palette, independent of the app theme, exactly as approved.
-private val ObBackground = Color(0xFFE9ECF1)
-private val ObCard = Color.White
-private val ObBlue = Color(0xFF2563EB)
-private val ObBlueTint = Color(0xFFEFF4FF)
-private val ObIconChip = Color(0xFFE3E9FB)
-private val ObInk = Color(0xFF111827)
-private val ObMuted = Color(0xFF6B7280)
-private val ObTrack = Color(0xFFD8DDE6)
-private val ObChipGray = Color(0xFFE5E7EB)
+// Approved welcome flow palette (Stitch screens, 30/12/2026), theme-aware:
+// the light palette is exactly the approved one (gray-blue background, white
+// rounded cards, single blue accent); the dark palette is the approved dark
+// variant (near-black background, dark cards with a subtle border, button
+// blue kept, lighter blue for selected borders and icons). Which one applies
+// follows the app theme (Sistema/Claro/Escuro), resolved by MentorIaTheme and
+// exposed through MentorIaThemeDefaults, like the other screens.
+@Immutable
+private data class OnboardingPalette(
+    val background: Color,
+    val card: Color,
+    // Card outline: invisible in light (cards have no border there), the
+    // subtle dark border in dark. Transparent keeps the light layout intact.
+    val cardBorder: Color,
+    // Solid button blue, same in both themes.
+    val blue: Color,
+    // Accent for icons, selected borders and text links: the button blue in
+    // light, a lighter step in dark for contrast on near-black.
+    val accent: Color,
+    // Check drawn on the accent-filled selection circle.
+    val onAccent: Color,
+    val blueTint: Color,
+    val iconChip: Color,
+    val ink: Color,
+    val muted: Color,
+    val track: Color,
+    val chipGray: Color,
+    val checkboxUnchecked: Color,
+    val cursor: Color,
+    // "Começar por aqui" highlight card of the summary: solid blue in light,
+    // selected-card tint with an accent border in dark.
+    val highlightCard: Color,
+    val highlightBorder: Color,
+    val highlightChip: Color,
+    val highlightChipText: Color,
+    val highlightPlay: Color,
+)
+
+private val LightOnboardingPalette = OnboardingPalette(
+    background = Color(0xFFE9ECF1),
+    card = Color.White,
+    cardBorder = Color.Transparent,
+    blue = Color(0xFF2563EB),
+    accent = Color(0xFF2563EB),
+    onAccent = Color.White,
+    blueTint = Color(0xFFEFF4FF),
+    iconChip = Color(0xFFE3E9FB),
+    ink = Color(0xFF111827),
+    muted = Color(0xFF6B7280),
+    track = Color(0xFFD8DDE6),
+    chipGray = Color(0xFFE5E7EB),
+    checkboxUnchecked = Color.White,
+    cursor = Color.Black,
+    highlightCard = Color(0xFF2563EB),
+    highlightBorder = Color.Transparent,
+    highlightChip = Color.White.copy(alpha = 0.22f),
+    highlightChipText = Color.White,
+    highlightPlay = Color.White.copy(alpha = 0.22f),
+)
+
+private val DarkOnboardingPalette = OnboardingPalette(
+    background = Color(0xFF0A0A0C),
+    card = Color(0xFF17181C),
+    cardBorder = Color(0xFF26282E),
+    blue = Color(0xFF2563EB),
+    accent = Color(0xFF6EA8FF),
+    onAccent = Color(0xFF0A0A0C),
+    blueTint = Color(0xFF16233F),
+    iconChip = Color(0xFF16233F),
+    ink = Color(0xFFF2F3F5),
+    muted = Color(0xFF9BA1AB),
+    track = Color(0xFF26282E),
+    chipGray = Color(0xFF26282E),
+    checkboxUnchecked = Color(0xFF0A0A0C),
+    cursor = Color(0xFF6EA8FF),
+    highlightCard = Color(0xFF16233F),
+    highlightBorder = Color(0xFF6EA8FF),
+    highlightChip = Color(0xFF6EA8FF).copy(alpha = 0.18f),
+    highlightChipText = Color(0xFF6EA8FF),
+    highlightPlay = Color(0xFF2563EB),
+)
+
+private val obPalette: OnboardingPalette
+    @Composable
+    get() = if (MentorIaThemeDefaults.extended.isPureBlackDark) {
+        DarkOnboardingPalette
+    } else {
+        LightOnboardingPalette
+    }
 
 internal enum class OnboardingStep {
     WELCOME,
@@ -272,6 +353,7 @@ fun OnboardingScreen(
 ) {
     val manifest by viewModel.manifest.collectAsState()
     val progress by viewModel.progress.collectAsState()
+    val palette = obPalette
 
     val savedChoices = remember {
         progress.studyPaths.associateBy { it.pathId }
@@ -428,7 +510,7 @@ fun OnboardingScreen(
     Column(
         modifier = modifier
             .fillMaxSize()
-            .background(ObBackground)
+            .background(palette.background)
             .navigationBarsPadding(),
     ) {
         when (step) {
@@ -607,6 +689,7 @@ fun OnboardingScreen(
 
 @Composable
 private fun WelcomeStep(onStart: () -> Unit, onSkip: (() -> Unit)?) {
+    val palette = obPalette
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -634,7 +717,7 @@ private fun WelcomeStep(onStart: () -> Unit, onSkip: (() -> Unit)?) {
         Spacer(modifier = Modifier.height(28.dp))
         Text(
             text = "Bem-vindo ao Mimesis",
-            color = ObInk,
+            color = palette.ink,
             fontSize = 28.sp,
             fontWeight = FontWeight.Bold,
             textAlign = TextAlign.Center,
@@ -642,7 +725,7 @@ private fun WelcomeStep(onStart: () -> Unit, onSkip: (() -> Unit)?) {
         Spacer(modifier = Modifier.height(6.dp))
         Text(
             text = "Aprenda imitando quem já sabe.",
-            color = ObMuted,
+            color = palette.muted,
             fontSize = 15.sp,
             textAlign = TextAlign.Center,
         )
@@ -657,7 +740,7 @@ private fun WelcomeStep(onStart: () -> Unit, onSkip: (() -> Unit)?) {
         Spacer(modifier = Modifier.height(14.dp))
         Text(
             text = "Sem cadastro para começar",
-            color = ObMuted,
+            color = palette.muted,
             fontSize = 13.sp,
             textAlign = TextAlign.Center,
         )
@@ -665,7 +748,7 @@ private fun WelcomeStep(onStart: () -> Unit, onSkip: (() -> Unit)?) {
             TextButton(onClick = onSkip) {
                 Text(
                     text = "Pular por enquanto",
-                    color = ObBlue,
+                    color = palette.accent,
                     fontSize = 14.sp,
                     maxLines = 1,
                     softWrap = false,
@@ -678,11 +761,13 @@ private fun WelcomeStep(onStart: () -> Unit, onSkip: (() -> Unit)?) {
 
 @Composable
 private fun WelcomeFeatureCard(icon: ImageVector, label: String) {
+    val palette = obPalette
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(16.dp))
-            .background(ObCard)
+            .background(palette.card)
+            .border(1.dp, palette.cardBorder, RoundedCornerShape(16.dp))
             .padding(horizontal = 16.dp, vertical = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -690,7 +775,7 @@ private fun WelcomeFeatureCard(icon: ImageVector, label: String) {
         Spacer(modifier = Modifier.width(14.dp))
         Text(
             text = label,
-            color = ObInk,
+            color = palette.ink,
             fontSize = 16.sp,
             fontWeight = FontWeight.Medium,
             maxLines = 1,
@@ -743,6 +828,7 @@ private fun ColumnScope.EnemConfigStep(
     onContinue: () -> Unit,
     onSkip: () -> Unit,
 ) {
+    val palette = obPalette
     StepHeader(step = 2, onBack = onBack)
     StepTitle(title = "Seu ENEM, do seu jeito", subtitle = null)
     LazyColumn(
@@ -753,7 +839,7 @@ private fun ColumnScope.EnemConfigStep(
         item(key = "year_label") {
             Text(
                 text = "Quando é a sua prova?",
-                color = ObInk,
+                color = palette.ink,
                 fontSize = 14.sp,
                 fontWeight = FontWeight.Medium,
             )
@@ -769,7 +855,7 @@ private fun ColumnScope.EnemConfigStep(
             Spacer(modifier = Modifier.height(8.dp))
             Text(
                 text = "Como está seu nível hoje?",
-                color = ObInk,
+                color = palette.ink,
                 fontSize = 14.sp,
                 fontWeight = FontWeight.Medium,
             )
@@ -854,6 +940,7 @@ private fun ColumnScope.ConcursosConfigStep(
     onContinue: () -> Unit,
     onSkip: () -> Unit,
 ) {
+    val palette = obPalette
     var query by remember { mutableStateOf("") }
     val visible = remember(subjects, query) {
         val normalized = query.trim().lowercase()
@@ -884,7 +971,7 @@ private fun ColumnScope.ConcursosConfigStep(
             item(key = "empty") {
                 Text(
                     text = "Nenhum concurso encontrado.",
-                    color = ObMuted,
+                    color = palette.muted,
                     fontSize = 14.sp,
                 )
             }
@@ -927,6 +1014,7 @@ private fun ColumnScope.CustomizeStep(
     onContinue: () -> Unit,
     onSkipNothing: () -> Unit,
 ) {
+    val palette = obPalette
     var query by remember { mutableStateOf("") }
     val visible = remember(subjects, query) {
         val normalized = query.trim().lowercase()
@@ -963,7 +1051,7 @@ private fun ColumnScope.CustomizeStep(
             item(key = "empty") {
                 Text(
                     text = "Nenhuma matéria encontrada.",
-                    color = ObMuted,
+                    color = palette.muted,
                     fontSize = 14.sp,
                 )
             }
@@ -974,7 +1062,8 @@ private fun ColumnScope.CustomizeStep(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(16.dp))
-                    .background(ObCard)
+                    .background(palette.card)
+                    .border(1.dp, palette.cardBorder, RoundedCornerShape(16.dp))
                     .clickable { onOpenSubject(subject.id) }
                     .padding(horizontal = 16.dp, vertical = 16.dp),
                 verticalAlignment = Alignment.CenterVertically,
@@ -990,7 +1079,7 @@ private fun ColumnScope.CustomizeStep(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
                         text = subject.name,
-                        color = ObInk,
+                        color = palette.ink,
                         fontSize = 16.sp,
                         fontWeight = FontWeight.SemiBold,
                         maxLines = 1,
@@ -998,7 +1087,7 @@ private fun ColumnScope.CustomizeStep(
                     )
                     Text(
                         text = "${subject.lessons.size} aulas",
-                        color = ObMuted,
+                        color = palette.muted,
                         fontSize = 13.sp,
                         maxLines = 1,
                         softWrap = false,
@@ -1011,7 +1100,7 @@ private fun ColumnScope.CustomizeStep(
                 Icon(
                     imageVector = Icons.Rounded.ChevronRight,
                     contentDescription = null,
-                    tint = ObMuted,
+                    tint = palette.muted,
                     modifier = Modifier.size(22.dp),
                 )
             }
@@ -1020,13 +1109,21 @@ private fun ColumnScope.CustomizeStep(
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .background(ObCard)
+            .background(palette.card)
+            .drawBehind {
+                drawLine(
+                    color = palette.cardBorder,
+                    start = Offset.Zero,
+                    end = Offset(size.width, 0f),
+                    strokeWidth = 1.dp.toPx(),
+                )
+            }
             .padding(horizontal = 20.dp, vertical = 14.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Text(
             text = "$totalSkipped aulas puladas · sua trilha fica mais curta",
-            color = ObMuted,
+            color = palette.muted,
             fontSize = 13.sp,
             textAlign = TextAlign.Center,
         )
@@ -1035,7 +1132,7 @@ private fun ColumnScope.CustomizeStep(
         TextButton(onClick = onSkipNothing) {
             Text(
                 text = "Não pular nada",
-                color = ObBlue,
+                color = palette.accent,
                 fontSize = 14.sp,
                 maxLines = 1,
                 softWrap = false,
@@ -1053,6 +1150,7 @@ private fun ColumnScope.CustomizeSubjectStep(
     onBack: () -> Unit,
     onDone: () -> Unit,
 ) {
+    val palette = obPalette
     val lessons = remember(subject) { subject.lessons.sortedBy { it.order } }
     val skippedCount = lessons.count { skipped[it.id] == true }
     val allSkipped = lessons.isNotEmpty() && skippedCount == lessons.size
@@ -1062,7 +1160,8 @@ private fun ColumnScope.CustomizeSubjectStep(
             .fillMaxWidth()
             .padding(horizontal = 20.dp, vertical = 6.dp)
             .clip(RoundedCornerShape(16.dp))
-            .background(ObCard)
+            .background(palette.card)
+            .border(1.dp, palette.cardBorder, RoundedCornerShape(16.dp))
             .padding(18.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -1086,13 +1185,13 @@ private fun ColumnScope.CustomizeSubjectStep(
         Spacer(modifier = Modifier.height(8.dp))
         Text(
             text = subject.name,
-            color = ObInk,
+            color = palette.ink,
             fontSize = 24.sp,
             fontWeight = FontWeight.Bold,
         )
         Text(
             text = "${lessons.size} aulas · marque o que você já sabe",
-            color = ObMuted,
+            color = palette.muted,
             fontSize = 13.sp,
         )
     }
@@ -1107,7 +1206,7 @@ private fun ColumnScope.CustomizeSubjectStep(
         Spacer(modifier = Modifier.width(12.dp))
         Text(
             text = "Marcar matéria inteira como já sei",
-            color = ObInk,
+            color = palette.ink,
             fontSize = 14.sp,
             modifier = Modifier.weight(1f),
         )
@@ -1129,7 +1228,8 @@ private fun ColumnScope.CustomizeSubjectStep(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(14.dp))
-                    .background(ObCard)
+                    .background(palette.card)
+                    .border(1.dp, palette.cardBorder, RoundedCornerShape(14.dp))
                     .clickable { onToggleLesson(lesson.id) }
                     .padding(horizontal = 16.dp, vertical = 14.dp),
                 verticalAlignment = Alignment.CenterVertically,
@@ -1139,7 +1239,7 @@ private fun ColumnScope.CustomizeSubjectStep(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
                         text = number,
-                        color = ObBlue,
+                        color = palette.accent,
                         fontSize = 12.sp,
                         fontWeight = FontWeight.Medium,
                         maxLines = 1,
@@ -1147,7 +1247,7 @@ private fun ColumnScope.CustomizeSubjectStep(
                     )
                     Text(
                         text = theme,
-                        color = if (isSkipped) ObMuted else ObInk,
+                        color = if (isSkipped) palette.muted else palette.ink,
                         fontSize = 15.sp,
                         textDecoration = if (isSkipped) {
                             TextDecoration.LineThrough
@@ -1166,13 +1266,21 @@ private fun ColumnScope.CustomizeSubjectStep(
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .background(ObCard)
+            .background(palette.card)
+            .drawBehind {
+                drawLine(
+                    color = palette.cardBorder,
+                    start = Offset.Zero,
+                    end = Offset(size.width, 0f),
+                    strokeWidth = 1.dp.toPx(),
+                )
+            }
             .padding(horizontal = 20.dp, vertical = 14.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Text(
             text = "$skippedCount de ${lessons.size} aulas puladas",
-            color = ObMuted,
+            color = palette.muted,
             fontSize = 13.sp,
             textAlign = TextAlign.Center,
         )
@@ -1181,7 +1289,7 @@ private fun ColumnScope.CustomizeSubjectStep(
         Spacer(modifier = Modifier.height(10.dp))
         Text(
             text = "Dá para desfazer depois, na trilha.",
-            color = ObMuted,
+            color = palette.muted,
             fontSize = 13.sp,
             textAlign = TextAlign.Center,
         )
@@ -1201,6 +1309,7 @@ private fun ColumnScope.SummaryStep(
     onFinish: () -> Unit,
     onSkip: () -> Unit,
 ) {
+    val palette = obPalette
     val manifest = remember(manifestSubjects) {
         com.mss.mimesis.data.model.ContentManifest(subjects = manifestSubjects)
     }
@@ -1328,20 +1437,20 @@ private fun ColumnScope.SummaryStep(
                     modifier = Modifier
                         .size(76.dp)
                         .clip(CircleShape)
-                        .background(ObIconChip),
+                        .background(palette.iconChip),
                     contentAlignment = Alignment.Center,
                 ) {
                     Icon(
                         imageVector = Icons.Rounded.Check,
                         contentDescription = null,
-                        tint = ObBlue,
+                        tint = palette.accent,
                         modifier = Modifier.size(36.dp),
                     )
                 }
                 Spacer(modifier = Modifier.height(18.dp))
                 Text(
                     text = "Sua trilha está pronta!",
-                    color = ObInk,
+                    color = palette.ink,
                     fontSize = 26.sp,
                     fontWeight = FontWeight.Bold,
                     textAlign = TextAlign.Center,
@@ -1349,7 +1458,7 @@ private fun ColumnScope.SummaryStep(
                 Spacer(modifier = Modifier.height(6.dp))
                 Text(
                     text = "Montamos tudo do seu jeito.",
-                    color = ObMuted,
+                    color = palette.muted,
                     fontSize = 15.sp,
                     textAlign = TextAlign.Center,
                 )
@@ -1360,7 +1469,8 @@ private fun ColumnScope.SummaryStep(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(16.dp))
-                    .background(ObCard)
+                    .background(palette.card)
+                    .border(1.dp, palette.cardBorder, RoundedCornerShape(16.dp))
                     .padding(horizontal = 16.dp, vertical = 8.dp),
             ) {
                 rows.forEach { row ->
@@ -1374,7 +1484,7 @@ private fun ColumnScope.SummaryStep(
                         Spacer(modifier = Modifier.width(14.dp))
                         Text(
                             text = row.text,
-                            color = ObInk,
+                            color = palette.ink,
                             fontSize = 15.sp,
                             modifier = Modifier.weight(1f),
                         )
@@ -1386,7 +1496,7 @@ private fun ColumnScope.SummaryStep(
             item(key = "preview_label") {
                 Text(
                     text = "Prévia da sua trilha",
-                    color = ObMuted,
+                    color = palette.muted,
                     fontSize = 13.sp,
                     fontWeight = FontWeight.Medium,
                 )
@@ -1397,21 +1507,22 @@ private fun ColumnScope.SummaryStep(
                     modifier = Modifier
                         .fillMaxWidth()
                         .clip(RoundedCornerShape(16.dp))
-                        .background(ObBlue)
+                        .background(palette.highlightCard)
+                        .border(1.5.dp, palette.highlightBorder, RoundedCornerShape(16.dp))
                         .padding(horizontal = 18.dp, vertical = 16.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
                             text = "Começar por aqui",
-                            color = Color.White,
+                            color = palette.highlightChipText,
                             fontSize = 11.sp,
                             fontWeight = FontWeight.Medium,
                             maxLines = 1,
                             softWrap = false,
                             modifier = Modifier
                                 .clip(CircleShape)
-                                .background(Color.White.copy(alpha = 0.22f))
+                                .background(palette.highlightChip)
                                 .padding(horizontal = 10.dp, vertical = 3.dp),
                         )
                         Spacer(modifier = Modifier.height(8.dp))
@@ -1428,7 +1539,7 @@ private fun ColumnScope.SummaryStep(
                         modifier = Modifier
                             .size(42.dp)
                             .clip(CircleShape)
-                            .background(Color.White.copy(alpha = 0.22f)),
+                            .background(palette.highlightPlay),
                         contentAlignment = Alignment.Center,
                     ) {
                         Icon(
@@ -1445,7 +1556,8 @@ private fun ColumnScope.SummaryStep(
                     modifier = Modifier
                         .fillMaxWidth()
                         .clip(RoundedCornerShape(14.dp))
-                        .background(ObCard)
+                        .background(palette.card)
+                        .border(1.dp, palette.cardBorder, RoundedCornerShape(14.dp))
                         .padding(horizontal = 16.dp, vertical = 14.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
@@ -1453,12 +1565,12 @@ private fun ColumnScope.SummaryStep(
                         modifier = Modifier
                             .size(7.dp)
                             .clip(CircleShape)
-                            .background(ObTrack),
+                            .background(palette.track),
                     )
                     Spacer(modifier = Modifier.width(12.dp))
                     Text(
                         text = "${preview.first} · ${preview.second}",
-                        color = ObInk,
+                        color = palette.ink,
                         fontSize = 14.sp,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
@@ -1467,7 +1579,7 @@ private fun ColumnScope.SummaryStep(
                     Icon(
                         imageVector = Icons.Rounded.ChevronRight,
                         contentDescription = null,
-                        tint = ObMuted,
+                        tint = palette.muted,
                         modifier = Modifier.size(20.dp),
                     )
                 }
@@ -1484,14 +1596,14 @@ private fun ColumnScope.SummaryStep(
         Spacer(modifier = Modifier.height(12.dp))
         Text(
             text = "Você pode mudar tudo depois, no seu perfil.",
-            color = ObMuted,
+            color = palette.muted,
             fontSize = 13.sp,
             textAlign = TextAlign.Center,
         )
         TextButton(onClick = onSkip) {
             Text(
                 text = "Pular por enquanto",
-                color = ObBlue,
+                color = palette.accent,
                 fontSize = 14.sp,
                 maxLines = 1,
                 softWrap = false,
@@ -1512,6 +1624,7 @@ private fun ColumnScope.EnemPlacementStep(
     onDone: (knownSubjectIds: List<String>) -> Unit,
     onSkip: () -> Unit,
 ) {
+    val palette = obPalette
     val manifest by viewModel.manifest.collectAsState()
     var questions by remember {
         mutableStateOf<List<Pair<SubjectItem, QuestionItem>>?>(null)
@@ -1542,7 +1655,7 @@ private fun ColumnScope.EnemPlacementStep(
                     .weight(1f),
                 contentAlignment = Alignment.Center,
             ) {
-                CircularProgressIndicator(color = ObBlue)
+                CircularProgressIndicator(color = palette.accent)
             }
             StepFooter(
                 primaryLabel = "Continuar",
@@ -1580,7 +1693,7 @@ private fun ColumnScope.EnemPlacementStep(
                 item(key = "question") {
                     Text(
                         text = question.question,
-                        color = ObInk,
+                        color = palette.ink,
                         fontSize = 17.sp,
                         fontWeight = FontWeight.SemiBold,
                     )
@@ -1624,6 +1737,7 @@ private fun ColumnScope.EnemPlacementStep(
 
 @Composable
 private fun StepHeader(step: Int, onBack: () -> Unit) {
+    val palette = obPalette
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -1634,7 +1748,7 @@ private fun StepHeader(step: Int, onBack: () -> Unit) {
             Icon(
                 imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
                 contentDescription = "Voltar",
-                tint = ObInk,
+                tint = palette.ink,
             )
         }
         Box(
@@ -1642,20 +1756,20 @@ private fun StepHeader(step: Int, onBack: () -> Unit) {
                 .weight(1f)
                 .height(5.dp)
                 .clip(CircleShape)
-                .background(ObTrack),
+                .background(palette.track),
         ) {
             Box(
                 modifier = Modifier
                     .fillMaxWidth(step / 5f)
                     .height(5.dp)
                     .clip(CircleShape)
-                    .background(ObBlue),
+                    .background(palette.accent),
             )
         }
         Spacer(modifier = Modifier.width(14.dp))
         Text(
             text = "Passo $step de 5",
-            color = ObMuted,
+            color = palette.muted,
             fontSize = 12.sp,
             maxLines = 1,
             softWrap = false,
@@ -1665,6 +1779,7 @@ private fun StepHeader(step: Int, onBack: () -> Unit) {
 
 @Composable
 private fun StepTitle(title: String, subtitle: String?) {
+    val palette = obPalette
     Column(
         modifier = Modifier
             .fillMaxWidth()
@@ -1672,7 +1787,7 @@ private fun StepTitle(title: String, subtitle: String?) {
     ) {
         Text(
             text = title,
-            color = ObInk,
+            color = palette.ink,
             fontSize = 27.sp,
             fontWeight = FontWeight.Bold,
         )
@@ -1680,7 +1795,7 @@ private fun StepTitle(title: String, subtitle: String?) {
             Spacer(modifier = Modifier.height(5.dp))
             Text(
                 text = subtitle,
-                color = ObMuted,
+                color = palette.muted,
                 fontSize = 14.sp,
             )
         }
@@ -1694,6 +1809,7 @@ private fun StepFooter(
     onPrimary: () -> Unit,
     onSkip: () -> Unit,
 ) {
+    val palette = obPalette
     Column(
         modifier = Modifier
             .fillMaxWidth()
@@ -1704,7 +1820,7 @@ private fun StepFooter(
         TextButton(onClick = onSkip) {
             Text(
                 text = "Pular por enquanto",
-                color = ObBlue,
+                color = palette.accent,
                 fontSize = 14.sp,
                 maxLines = 1,
                 softWrap = false,
@@ -1715,6 +1831,7 @@ private fun StepFooter(
 
 @Composable
 private fun PrimaryButton(label: String, enabled: Boolean, onClick: () -> Unit) {
+    val palette = obPalette
     Button(
         onClick = onClick,
         enabled = enabled,
@@ -1723,9 +1840,9 @@ private fun PrimaryButton(label: String, enabled: Boolean, onClick: () -> Unit) 
             .height(56.dp),
         shape = RoundedCornerShape(14.dp),
         colors = ButtonDefaults.buttonColors(
-            containerColor = ObBlue,
+            containerColor = palette.blue,
             contentColor = Color.White,
-            disabledContainerColor = ObBlue.copy(alpha = 0.35f),
+            disabledContainerColor = palette.blue.copy(alpha = 0.35f),
             disabledContentColor = Color.White,
         ),
     ) {
@@ -1741,17 +1858,18 @@ private fun PrimaryButton(label: String, enabled: Boolean, onClick: () -> Unit) 
 
 @Composable
 private fun IconChip(icon: ImageVector, small: Boolean = false) {
+    val palette = obPalette
     Box(
         modifier = Modifier
             .size(if (small) 36.dp else 44.dp)
             .clip(RoundedCornerShape(if (small) 10.dp else 12.dp))
-            .background(ObIconChip),
+            .background(palette.iconChip),
         contentAlignment = Alignment.Center,
     ) {
         Icon(
             imageVector = icon,
             contentDescription = null,
-            tint = ObBlue,
+            tint = palette.accent,
             modifier = Modifier.size(if (small) 19.dp else 22.dp),
         )
     }
@@ -1759,18 +1877,19 @@ private fun IconChip(icon: ImageVector, small: Boolean = false) {
 
 @Composable
 private fun SelectionCircle(selected: Boolean) {
+    val palette = obPalette
     if (selected) {
         Box(
             modifier = Modifier
                 .size(26.dp)
                 .clip(CircleShape)
-                .background(ObBlue),
+                .background(palette.accent),
             contentAlignment = Alignment.Center,
         ) {
             Icon(
                 imageVector = Icons.Rounded.Check,
                 contentDescription = "Selecionado",
-                tint = Color.White,
+                tint = palette.onAccent,
                 modifier = Modifier.size(16.dp),
             )
         }
@@ -1779,7 +1898,7 @@ private fun SelectionCircle(selected: Boolean) {
             modifier = Modifier
                 .size(26.dp)
                 .clip(CircleShape)
-                .border(1.5.dp, ObTrack, CircleShape),
+                .border(1.5.dp, palette.track, CircleShape),
         )
     }
 }
@@ -1794,14 +1913,15 @@ private fun SelectCard(
     statusChip: String? = null,
     statusChipBlue: Boolean = false,
 ) {
+    val palette = obPalette
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(16.dp))
-            .background(if (selected) ObBlueTint else ObCard)
+            .background(if (selected) palette.blueTint else palette.card)
             .border(
                 width = if (selected) 1.5.dp else 1.dp,
-                color = if (selected) ObBlue else Color.Transparent,
+                color = if (selected) palette.accent else palette.cardBorder,
                 shape = RoundedCornerShape(16.dp),
             )
             .clickable { onClick() }
@@ -1816,7 +1936,7 @@ private fun SelectCard(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     text = title,
-                    color = ObInk,
+                    color = palette.ink,
                     fontSize = 16.sp,
                     fontWeight = FontWeight.SemiBold,
                     modifier = Modifier.weight(1f, fill = false),
@@ -1830,7 +1950,7 @@ private fun SelectCard(
                 Spacer(modifier = Modifier.height(2.dp))
                 Text(
                     text = subtitle,
-                    color = ObMuted,
+                    color = palette.muted,
                     fontSize = 13.sp,
                 )
             }
@@ -1847,14 +1967,15 @@ private fun DashedCard(
     onClick: () -> Unit,
     showIcon: Boolean = true,
 ) {
+    val palette = obPalette
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(16.dp))
-            .background(ObCard.copy(alpha = 0.55f))
+            .background(palette.card.copy(alpha = 0.55f))
             .drawBehind {
                 drawRoundRect(
-                    color = ObBlue,
+                    color = palette.accent,
                     cornerRadius = CornerRadius(16.dp.toPx(), 16.dp.toPx()),
                     style = Stroke(
                         width = 1.5.dp.toPx(),
@@ -1874,13 +1995,13 @@ private fun DashedCard(
                 modifier = Modifier
                     .size(44.dp)
                     .clip(RoundedCornerShape(12.dp))
-                    .background(ObCard),
+                    .background(palette.card),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
                     imageVector = Icons.Rounded.Tune,
                     contentDescription = null,
-                    tint = ObBlue,
+                    tint = palette.accent,
                     modifier = Modifier.size(22.dp),
                 )
             }
@@ -1889,14 +2010,14 @@ private fun DashedCard(
         Column(modifier = Modifier.weight(1f)) {
             Text(
                 text = title,
-                color = ObBlue,
+                color = palette.accent,
                 fontSize = 16.sp,
                 fontWeight = FontWeight.SemiBold,
             )
             Spacer(modifier = Modifier.height(2.dp))
             Text(
                 text = subtitle,
-                color = ObMuted,
+                color = palette.muted,
                 fontSize = 13.sp,
             )
         }
@@ -1904,7 +2025,7 @@ private fun DashedCard(
         Icon(
             imageVector = Icons.Rounded.ChevronRight,
             contentDescription = null,
-            tint = ObBlue,
+            tint = palette.accent,
             modifier = Modifier.size(22.dp),
         )
     }
@@ -1912,16 +2033,22 @@ private fun DashedCard(
 
 @Composable
 private fun YearChip(label: String, selected: Boolean, onClick: () -> Unit) {
+    val palette = obPalette
     Text(
         text = label,
-        color = if (selected) Color.White else ObInk,
+        color = if (selected) Color.White else palette.ink,
         fontSize = 14.sp,
         fontWeight = FontWeight.Medium,
         maxLines = 1,
         softWrap = false,
         modifier = Modifier
             .clip(CircleShape)
-            .background(if (selected) ObBlue else ObCard)
+            .background(if (selected) palette.blue else palette.card)
+            .border(
+                width = 1.dp,
+                color = if (selected) Color.Transparent else palette.cardBorder,
+                shape = CircleShape,
+            )
             .clickable { onClick() }
             .padding(horizontal = 18.dp, vertical = 10.dp),
     )
@@ -1929,30 +2056,32 @@ private fun YearChip(label: String, selected: Boolean, onClick: () -> Unit) {
 
 @Composable
 private fun StatusChip(text: String, blue: Boolean) {
+    val palette = obPalette
     Text(
         text = text,
-        color = if (blue) ObBlue else ObMuted,
+        color = if (blue) palette.accent else palette.muted,
         fontSize = 11.sp,
         fontWeight = FontWeight.Medium,
         maxLines = 1,
         softWrap = false,
         modifier = Modifier
             .clip(CircleShape)
-            .background(if (blue) ObIconChip else ObChipGray)
+            .background(if (blue) palette.iconChip else palette.chipGray)
             .padding(horizontal = 10.dp, vertical = 4.dp),
     )
 }
 
 @Composable
 private fun SquareCheckbox(checked: Boolean) {
+    val palette = obPalette
     Box(
         modifier = Modifier
             .size(24.dp)
             .clip(RoundedCornerShape(6.dp))
-            .background(if (checked) ObBlue else ObCard)
+            .background(if (checked) palette.blue else palette.checkboxUnchecked)
             .border(
                 width = 1.5.dp,
-                color = if (checked) ObBlue else ObTrack,
+                color = if (checked) palette.blue else palette.track,
                 shape = RoundedCornerShape(6.dp),
             ),
         contentAlignment = Alignment.Center,
@@ -1974,18 +2103,20 @@ private fun SearchField(
     onValueChange: (String) -> Unit,
     placeholder: String,
 ) {
+    val palette = obPalette
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(12.dp))
-            .background(ObCard)
+            .background(palette.card)
+            .border(1.dp, palette.cardBorder, RoundedCornerShape(12.dp))
             .padding(horizontal = 14.dp, vertical = 13.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(
             imageVector = Icons.Rounded.Search,
             contentDescription = null,
-            tint = ObMuted,
+            tint = palette.muted,
             modifier = Modifier.size(20.dp),
         )
         Spacer(modifier = Modifier.width(10.dp))
@@ -1993,7 +2124,7 @@ private fun SearchField(
             if (value.isEmpty()) {
                 Text(
                     text = placeholder,
-                    color = ObMuted,
+                    color = palette.muted,
                     fontSize = 14.sp,
                     maxLines = 1,
                     softWrap = false,
@@ -2003,7 +2134,8 @@ private fun SearchField(
                 value = value,
                 onValueChange = onValueChange,
                 singleLine = true,
-                textStyle = TextStyle(color = ObInk, fontSize = 14.sp),
+                textStyle = TextStyle(color = palette.ink, fontSize = 14.sp),
+                cursorBrush = SolidColor(palette.cursor),
                 modifier = Modifier.fillMaxWidth(),
             )
         }

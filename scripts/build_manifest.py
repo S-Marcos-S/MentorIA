@@ -148,7 +148,7 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                 images_dir = lesson_dir / "images"
                 if images_dir.is_dir():
                     for img in sorted(images_dir.iterdir()):
-                        if img.is_file() and img.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp"):
+                        if img.is_file() and img.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".svg"):
                             image_files.append(f"{rel_base}/images/{img.name}")
                             total_bytes += img.stat().st_size
 

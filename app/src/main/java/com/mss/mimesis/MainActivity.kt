@@ -7,13 +7,18 @@ import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.mss.mimesis.data.model.ThemeMode
 import com.mss.mimesis.ui.navigation.MentorIaNavHost
 import com.mss.mimesis.ui.theme.MentorIaTheme
+import coil.ImageLoader
+import coil.compose.LocalImageLoader
+import coil.decode.SvgDecoder
 import com.mss.mimesis.ui.viewmodel.MainViewModel
 
 class MainActivity : ComponentActivity() {
@@ -58,12 +63,21 @@ class MainActivity : ComponentActivity() {
                 }
             }
 
+            // Lesson diagrams are SVG; Coil needs the SVG decoder or they
+            // render blank.
+            val imageLoader = remember {
+                ImageLoader.Builder(this)
+                    .components { add(SvgDecoder.Factory()) }
+                    .build()
+            }
+            CompositionLocalProvider(LocalImageLoader provides imageLoader) {
             MentorIaTheme(darkTheme = darkTheme) {
                 MentorIaNavHost(
                     container = container,
                     mainViewModel = mainViewModel,
                     isDarkTheme = darkTheme,
                 )
+            }
             }
         }
     }

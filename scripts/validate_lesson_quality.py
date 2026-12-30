@@ -5,8 +5,10 @@ guards before committing:
   - Valid JSON across meta.json, mindmap.json, flashcards.json, questions.json, videos.json
   - Every question has >= 4 non-empty unique options, valid answerIndex in range,
     and a substantive explanation (>= 30 chars)
-  - voice.md contains a valid 2-host Podcast dialogue (Clara & Lucas)
-  - All embedded image paths in lesson.md exist on disk
+  - voice.md is single-voice narration: no "podcast", no speaker names
+    (Clara/Lucas) anywhere; meta.voice likewise
+  - All embedded image paths in lesson.md exist on disk, and the lesson
+    has at least one diagram image referenced (image published = ready)
   - LaTeX formulas ($...$ inline, $$...$$ display) are well-formed in
     lesson.md, flashcards, questions and mind map: delimiters closed,
     braces balanced. Prices such as R$ 100,00 are not math and pass.
@@ -138,21 +140,45 @@ def validate_lesson(lesson_dir: Path) -> list[str]:
         md_text = lesson_md.read_text(encoding="utf-8")
         if len(md_text.split()) < 800:
             errors.append(f"lesson.md too short ({len(md_text.split())} words; expected >= 800)")
-        for rel_img in IMG_REF_RE.findall(md_text):
+        img_refs = IMG_REF_RE.findall(md_text)
+        if not img_refs:
+            errors.append("lesson.md has no diagram image reference (images/...): lesson is not ready without a published image")
+        for rel_img in img_refs:
             if not (lesson_dir / rel_img).is_file():
                 errors.append(f"Broken image reference in lesson.md: {rel_img}")
         errors.extend(_latex_errors(md_text, "lesson.md"))
 
-    # 3. voice.md (2-host podcast check)
+    # 3. voice.md (single-voice narration; never a podcast, no speaker names)
     voice_md = lesson_dir / "voice.md"
     if not voice_md.is_file():
         errors.append("Missing voice.md")
     else:
         vtxt = voice_md.read_text(encoding="utf-8")
-        speakers = {m.group(1).lower() for m in SPEAKER_RE.finditer(vtxt)}
-        turns = list(SPEAKER_RE.finditer(vtxt))
-        if speakers != {"clara", "lucas"} or len(turns) < 10:
-            errors.append(f"voice.md must contain a 2-host Clara & Lucas dialogue (>=10 turns; got {len(turns)})")
+        # Lessons whose subject matter is the podcast genre / a work titled
+        # with a speaker name are exempt from the wording check.
+        topic_exempt = lesson_dir.name in {
+            "generos-02-p1-generos-digitais-fundamentos",
+            "generos-02-p2-generos-digitais-aprofundamento",
+            "tipo-11-p1-tipologia-textual-fundamentos",
+            "gen2-10-p1-genero-textual-ii-fundamentos",
+            "fl-1g3ox4l-pre-modernismo-vanguardas",
+        }
+        if "podcast" in vtxt.lower() and not topic_exempt:
+            errors.append("voice.md must not mention podcast: it is a single-voice narrated lesson")
+        if (SPEAKER_RE.search(vtxt) or "clara" in vtxt.lower() or "lucas" in vtxt.lower()) and not topic_exempt:
+            errors.append("voice.md must not name speakers (Clara/Lucas): single-voice narration only")
+        body = vtxt.split("## Roteiro", 1)[-1]
+        paragraphs = [p for p in body.split("\n\n") if len(p.split()) >= 5]
+        if len(paragraphs) < 10:
+            errors.append(f"voice.md needs >=10 narration paragraphs (got {len(paragraphs)})")
+    meta_path = lesson_dir / "meta.json"
+    if meta_path.is_file():
+        try:
+            voice_label = str(json.loads(meta_path.read_text(encoding="utf-8")).get("voice") or "")
+            if "podcast" in voice_label.lower() or "clara" in voice_label.lower() or "lucas" in voice_label.lower():
+                errors.append(f"meta.voice must not mention podcast/speakers (got {voice_label!r})")
+        except Exception:
+            pass
 
     # 4. questions.json strict structural & answerIndex check
     q_path = lesson_dir / "questions.json"

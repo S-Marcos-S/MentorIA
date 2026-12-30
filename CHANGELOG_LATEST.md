@@ -1,6 +1,5 @@
-# Novidades da versão 0.1.91
+# Novidades da versão 0.1.92
 
-- **Novas boas-vindas do Mimesis**: ao abrir o app pela primeira vez, você escolhe seus objetivos (ENEM, vestibular, concursos, inglês ou conhecimentos), personaliza cada um e já entra com a trilha montada do seu jeito — sem precisar de cadastro.
-- **Monte do seu jeito**: marque as aulas que você já sabe para pulá-las na trilha. Elas continuam visíveis, riscadas e com o selo "Pulada", e dá para desfazer quando quiser tocando no selo.
-- **Concursos com edital aberto**: IBGE e SEEDF aparecem destacados nas boas-vindas, e você pode escolher mais de um concurso para acompanhar.
-- **Refazer quando quiser**: no seu perfil, "Refazer boas-vindas" reabre o fluxo com suas escolhas atuais para ajustar objetivos, níveis e aulas puladas.
+- **Boas-vindas em tema escuro**: o fluxo de boas-vindas agora acompanha o tema do app — quem usa o tema escuro vê as 8 telas em fundo escuro, com os mesmos cartões e o azul do Mimesis.
+- **Transcrição limpa da aula em voz**: a aula em voz é narrada por uma única voz, e a transcrição agora mostra só o texto, sem nomes de apresentadores e sem chamar a aula de podcast.
+- **Diagramas das aulas aparecem**: corrigida a exibição das imagens das aulas novas, que podiam abrir em branco.
