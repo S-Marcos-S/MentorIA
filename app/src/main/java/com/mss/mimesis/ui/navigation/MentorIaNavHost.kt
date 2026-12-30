@@ -301,6 +301,9 @@ fun MentorIaNavHost(
                                                 pushInicio(InicioPage.Track(pathId))
                                             }
                                         },
+                                        onOpenSubject = { subjectId ->
+                                            pushInicio(InicioPage.Subject(subjectId))
+                                        },
                                         onOpenLesson = { subjectId, lessonId ->
                                             navController.navigate(Routes.lesson(subjectId, lessonId))
                                         },

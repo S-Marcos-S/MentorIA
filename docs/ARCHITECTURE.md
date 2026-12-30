@@ -54,8 +54,8 @@ app/src/main/java/com/mss/mimesis/
     │   ├── MentorIaNavHost.kt         # Grafo raiz + HorizontalPager (Início/Praticar/Progresso/Perfil) com pilhas independentes por aba, menu soft glass e rotas em tela cheia
     │   └── TabNavigationState.kt      # Pilhas imutáveis por aba (TabBackStack) e resolução determinística do botão voltar entre abas
     ├── screens/
-    │   ├── HubScreen.kt               # Início personalizado (somente trilhas escolhidas, progresso, próxima aula e Personalizar no topo; catálogo completo sem escolha) e tela de trilha
-    │   ├── OnboardingScreen.kt        # Primeira entrada e personalização: escolha de caminhos, nível das trilhas novas, matérias já sabidas, provinha de nivelamento e resumo
+    │   ├── HubScreen.kt               # Início personalizado (trilhas escolhidas e matérias individuais selecionadas sob Matérias, com progresso, próxima aula e Personalizar no topo) e tela de trilha
+    │   ├── OnboardingScreen.kt        # Primeira entrada e personalização: escolha de caminhos, seleção direta de matérias individuais para "Matérias" (sem etapa de dificuldade), nível/provinha para demais trilhas e resumo
     │   ├── ProgressProfileScreen.kt   # Aba Progresso (estatísticas reais + Revisar/Offline) e aba Perfil (trilhas + configurações)
     │   ├── HomeScreen.kt              # Aba Aulas: Continuar, busca, filtros de categoria, matérias com fotos e pull-to-refresh
     │   ├── SubjectDetailScreen.kt     # Lista de aulas com botão de download da matéria no cabeçalho superior e pull-to-refresh

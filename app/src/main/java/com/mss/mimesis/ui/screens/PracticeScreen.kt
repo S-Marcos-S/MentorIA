@@ -60,6 +60,7 @@ import com.mss.mimesis.data.model.SubjectScore
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.components.PhotoPathCard
 import com.mss.mimesis.ui.components.formatCompactCount
+import com.mss.mimesis.ui.components.isActivePracticeTrack
 import com.mss.mimesis.ui.components.studyPathById
 import com.mss.mimesis.ui.components.subjectsForPath
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
@@ -159,12 +160,13 @@ private fun PracticeHome(
     val progress by viewModel.progress.collectAsState()
     val extended = MentorIaThemeDefaults.extended
 
-    val chosenPathIds = progress.studyPaths.map { it.pathId }
-        .filter { it != "materias" }
+    val chosenPathIds = progress.studyPaths
+        .filter { it.isActivePracticeTrack() }
+        .map { it.pathId }
     val pathIds = chosenPathIds.ifEmpty { listOf("enem", "cnh", "concursos") }
     val paths = pathIds.mapNotNull { studyPathById(it) }
 
-    fun subjectsOf(pathId: String) = subjectsForPath(manifest, pathId)
+    fun subjectsOf(pathId: String) = subjectsForPath(manifest, pathId, progress.studyPaths)
     fun totalCards(pathId: String) = subjectsOf(pathId).sumOf { it.flashcardCount }
     fun reviewedCards(pathId: String): Int {
         val lessonIds = subjectsOf(pathId).flatMap { s -> s.lessons.map { it.id } }.toSet()
@@ -480,11 +482,13 @@ private fun FlashcardSession(
 
     LaunchedEffect(pathId) {
         val subjects = if (pathId == null) {
-            val chosen = progress.studyPaths.map { it.pathId }.filter { it != "materias" }
+            val chosen = progress.studyPaths
+                .filter { it.isActivePracticeTrack() }
+                .map { it.pathId }
                 .ifEmpty { listOf("enem", "cnh", "concursos") }
-            chosen.flatMap { subjectsForPath(manifest, it) }.distinctBy { it.id }
+            chosen.flatMap { subjectsForPath(manifest, it, progress.studyPaths) }.distinctBy { it.id }
         } else {
-            subjectsForPath(manifest, pathId)
+            subjectsForPath(manifest, pathId, progress.studyPaths)
         }
         cards = viewModel.loadPracticeCards(subjects, limit = 20)
     }
@@ -608,8 +612,9 @@ private fun SubjectPicker(
     onExit: () -> Unit,
 ) {
     val manifest by viewModel.manifest.collectAsState()
+    val progress by viewModel.progress.collectAsState()
     val path = studyPathById(pathId)
-    val subjects = subjectsForPath(manifest, pathId).filter { it.questionCount > 0 }
+    val subjects = subjectsForPath(manifest, pathId, progress.studyPaths).filter { it.questionCount > 0 }
     Column(modifier = Modifier.fillMaxSize()) {
         SessionHeader(
             title = "Por matéria",
@@ -903,6 +908,7 @@ private fun SimuladoSession(
     onExit: () -> Unit,
 ) {
     val manifest by viewModel.manifest.collectAsState()
+    val progress by viewModel.progress.collectAsState()
     val path = studyPathById(pathId)
     var difficulty by remember { mutableStateOf<SimuladoDifficulty?>(null) }
     var examTypeChosen by remember { mutableStateOf(pathId != "enem") }
@@ -918,7 +924,7 @@ private fun SimuladoSession(
     LaunchedEffect(pathId, difficulty) {
         val chosen = difficulty ?: return@LaunchedEffect
         val draw = viewModel.loadSimuladoQuestions(
-            subjectsForPath(manifest, pathId),
+            subjectsForPath(manifest, pathId, progress.studyPaths),
             limit = simuladoTarget(pathId),
             difficulty = chosen,
             quotas = if (pathId == "cnh") CnhExamFormat.quotas else null,
@@ -1269,9 +1275,11 @@ private fun QuickSession(
         val subjects: List<SubjectItem> = if (subjectId != null) {
             manifest.subjects.filter { it.id == subjectId }
         } else {
-            val chosen = progress.studyPaths.map { it.pathId }.filter { it != "materias" }
+            val chosen = progress.studyPaths
+                .filter { it.isActivePracticeTrack() }
+                .map { it.pathId }
                 .ifEmpty { listOf("enem", "cnh", "concursos") }
-            chosen.flatMap { subjectsForPath(manifest, it) }.distinctBy { it.id }
+            chosen.flatMap { subjectsForPath(manifest, it, progress.studyPaths) }.distinctBy { it.id }
         }
         questions = viewModel.loadPracticeQuestions(subjects, limit = 10)
     }

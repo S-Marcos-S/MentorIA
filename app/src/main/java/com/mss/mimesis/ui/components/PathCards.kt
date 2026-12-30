@@ -29,6 +29,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
 import com.mss.mimesis.data.model.ContentManifest
+import com.mss.mimesis.data.model.StudyPathChoice
 import com.mss.mimesis.data.model.SubjectItem
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 
@@ -51,7 +52,7 @@ val StudyPaths: List<StudyPath> = listOf(
     StudyPath("cnh", "CNH", "Prova teórica", "cnh"),
     StudyPath("concursos", "Concursos", "IBGE, Português e mais", "concursos-ibge-censo"),
     StudyPath("ingles", "Inglês", "Do zero à conversação", "enem-ingles"),
-    StudyPath("materias", "Matérias", "Escolha uma matéria", "enem-matematica"),
+    StudyPath("materias", "Matérias", "Escolha suas matérias", "enem-matematica"),
 )
 
 fun studyPathById(pathId: String): StudyPath? = StudyPaths.firstOrNull { it.id == pathId }
@@ -79,6 +80,44 @@ fun subjectsForPath(manifest: ContentManifest, pathId: String): List<SubjectItem
         "materias" -> manifest.subjects
         else -> emptyList()
     }.distinctBy { it.id }
+
+/**
+ * Resolves the subjects belonging to a saved [StudyPathChoice]. For the free
+ * "materias" path, returns only the individually selected subjects (falling
+ * back to all subjects if a legacy choice has an empty selection list).
+ */
+fun subjectsForChoice(manifest: ContentManifest, choice: StudyPathChoice): List<SubjectItem> {
+    if (choice.pathId == "materias" && choice.selectedSubjectIds.isNotEmpty()) {
+        val byId = manifest.subjects.associateBy { it.id }
+        return choice.selectedSubjectIds.distinct().mapNotNull { byId[it] }
+    }
+    return subjectsForPath(manifest, choice.pathId)
+}
+
+/**
+ * Resolves subjects for [pathId] taking the student's saved [choices] into
+ * account (filtering "materias" to selected subjects when present).
+ */
+fun subjectsForPath(
+    manifest: ContentManifest,
+    pathId: String,
+    choices: List<StudyPathChoice>,
+): List<SubjectItem> {
+    val choice = choices.firstOrNull { it.pathId == pathId }
+    return if (choice != null) {
+        subjectsForChoice(manifest, choice)
+    } else {
+        subjectsForPath(manifest, pathId)
+    }
+}
+
+/**
+ * Returns whether [choice] should be treated as an active practice/progress
+ * track: every non-"materias" track is active, and "materias" is active once
+ * at least one individual subject has been selected.
+ */
+fun StudyPathChoice.isActivePracticeTrack(): Boolean =
+    pathId != "materias" || selectedSubjectIds.isNotEmpty()
 
 /**
  * Planned subjects for tracks whose content does not exist yet. Content

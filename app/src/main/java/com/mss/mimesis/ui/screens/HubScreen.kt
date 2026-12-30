@@ -38,15 +38,19 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.mss.mimesis.data.model.LessonItem
+import com.mss.mimesis.data.model.StudyPathChoice
 import com.mss.mimesis.data.model.SubjectItem
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.components.PhotoPathCard
 import com.mss.mimesis.ui.components.SingleLinePill
+import com.mss.mimesis.ui.components.StudyPath
 import com.mss.mimesis.ui.components.StudyPaths
+import com.mss.mimesis.ui.components.SubjectImageIds
 import com.mss.mimesis.ui.components.SubjectPhotoCard
 import com.mss.mimesis.ui.components.gradesForPath
 import com.mss.mimesis.ui.components.plannedSubjectsForPath
 import com.mss.mimesis.ui.components.studyPathById
+import com.mss.mimesis.ui.components.subjectsForChoice
 import com.mss.mimesis.ui.components.subjectsForPath
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
@@ -56,16 +60,35 @@ import java.time.LocalTime
 /** Bottom space so list content can scroll behind the floating glass bar. */
 val GlassBarBottomPadding = 116.dp
 
+private sealed interface HubTrailItem {
+    val key: String
+
+    data class PathTrail(
+        val path: StudyPath,
+        val choice: StudyPathChoice?,
+    ) : HubTrailItem {
+        override val key: String get() = "path_${path.id}"
+    }
+
+    data class SubjectTrail(
+        val subject: SubjectItem,
+    ) : HubTrailItem {
+        override val key: String get() = "subj_${subject.id}"
+    }
+}
+
 /**
  * Home hub. Students who already chose study paths see only those paths,
- * with real progress and the next suggested lesson. Students who skipped
- * onboarding see the full catalog. Personalization lives only in the
+ * with real progress and the next suggested lesson. Individual subjects
+ * selected under "Matérias" appear directly in "Suas trilhas". Students who
+ * skipped onboarding see the full catalog. Personalization lives only in the
  * top-right button.
  */
 @Composable
 fun HubScreen(
     viewModel: MainViewModel,
     onOpenPath: (String) -> Unit,
+    onOpenSubject: (String) -> Unit,
     onOpenLesson: (subjectId: String, lessonId: String) -> Unit,
     onPersonalize: () -> Unit,
     modifier: Modifier = Modifier,
@@ -80,7 +103,30 @@ fun HubScreen(
             .distinctBy { it.id }
     }
     val hasChosenPaths = chosenPaths.isNotEmpty()
-    val visiblePaths = if (hasChosenPaths) chosenPaths else StudyPaths
+    val trailItems: List<HubTrailItem> = remember(manifest, progress.studyPaths, chosenPaths) {
+        if (!hasChosenPaths) {
+            StudyPaths.map { HubTrailItem.PathTrail(path = it, choice = null) }
+        } else {
+            buildList {
+                for (path in chosenPaths) {
+                    val choice = progress.studyPaths.firstOrNull { it.pathId == path.id }
+                    if (path.id == "materias" &&
+                        choice != null &&
+                        choice.selectedSubjectIds.isNotEmpty()
+                    ) {
+                        val subjects = subjectsForChoice(manifest, choice)
+                        if (subjects.isNotEmpty()) {
+                            subjects.forEach { add(HubTrailItem.SubjectTrail(it)) }
+                        } else {
+                            add(HubTrailItem.PathTrail(path = path, choice = choice))
+                        }
+                    } else {
+                        add(HubTrailItem.PathTrail(path = path, choice = choice))
+                    }
+                }
+            }
+        }
+    }
     val greeting = remember {
         when (LocalTime.now().hour) {
             in 5..11 -> "Bom dia"
@@ -95,7 +141,7 @@ fun HubScreen(
                 null
             } else {
                 progress.studyPaths
-                    .flatMap { choice -> subjectsForPath(manifest, choice.pathId) }
+                    .flatMap { choice -> subjectsForChoice(manifest, choice) }
                     .map { it.id }
                     .toSet()
             }
@@ -112,7 +158,7 @@ fun HubScreen(
             // No usable progress yet: first lesson of the first chosen path
             // with content, skipping subjects the student already knows.
             for (choice in progress.studyPaths) {
-                val subjects = subjectsForPath(manifest, choice.pathId)
+                val subjects = subjectsForChoice(manifest, choice)
                     .filterNot { it.id in choice.knownSubjectIds }
                 val subject = subjects.firstOrNull { it.lessons.isNotEmpty() } ?: continue
                 return@remember subject to subject.lessons.first()
@@ -264,56 +310,97 @@ fun HubScreen(
             }
         }
 
-        items(visiblePaths, key = { it.id }) { path ->
-            if (!hasChosenPaths) {
-                PhotoPathCard(
-                    title = path.title,
-                    subtitle = path.subtitle,
-                    imageId = path.imageId,
-                    onClick = { onOpenPath(path.id) },
-                )
-            } else {
-                val choice = progress.studyPaths.firstOrNull { it.pathId == path.id }
-                val subjects = subjectsForPath(manifest, path.id)
-                val lessons = subjects.flatMap { subject ->
-                    subject.lessons.map { lesson -> subject to lesson }
+        items(trailItems, key = { it.key }) { item ->
+            when (item) {
+                is HubTrailItem.SubjectTrail -> {
+                    val subject = item.subject
+                    val totalLessons = subject.lessons.size
+                    val completedLessons = subject.lessons.count { lesson ->
+                        progress.lessons[lesson.id]?.manuallyCompleted == true
+                    }
+                    val nextLesson = subject.lessons.firstOrNull { lesson ->
+                        (progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f) < 1f
+                    }
+                    PhotoPathCard(
+                        title = subject.name,
+                        subtitle = subject.category,
+                        imageId = subject.id.takeIf { it in SubjectImageIds },
+                        progressFraction = if (totalLessons > 0) {
+                            completedLessons.toFloat() / totalLessons
+                        } else {
+                            0f
+                        },
+                        progressLabel = if (totalLessons > 0) {
+                            "$completedLessons de $totalLessons aulas concluídas"
+                        } else {
+                            "Em breve"
+                        },
+                        nextLessonLabel = when {
+                            nextLesson != null ->
+                                "Próxima: ${subject.displayTitle(nextLesson)}"
+                            totalLessons > 0 -> "Matéria concluída · revise quando quiser"
+                            else -> "Aulas em preparação"
+                        },
+                        onClick = { onOpenSubject(subject.id) },
+                    )
                 }
-                val totalLessons = lessons.size
-                val completedLessons = lessons.count { (_, lesson) ->
-                    progress.lessons[lesson.id]?.manuallyCompleted == true
-                }
-                val nextPair = subjects
-                    .filterNot { it.id in (choice?.knownSubjectIds ?: emptyList()) }
-                    .firstNotNullOfOrNull { subject ->
-                        subject.lessons.firstOrNull { lesson ->
-                            (progress.lessons[lesson.id]
-                                ?.completionRatio(lesson) ?: 0f) < 1f
-                        }?.let { lesson -> subject to lesson }
-                    } ?: lessons.firstOrNull { (_, lesson) ->
-                    (progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f) < 1f
-                }
-                PhotoPathCard(
-                    title = path.title,
-                    subtitle = path.subtitle,
-                    imageId = path.imageId,
-                    progressFraction = if (totalLessons > 0) {
-                        completedLessons.toFloat() / totalLessons
+                is HubTrailItem.PathTrail -> {
+                    val path = item.path
+                    if (!hasChosenPaths) {
+                        PhotoPathCard(
+                            title = path.title,
+                            subtitle = path.subtitle,
+                            imageId = path.imageId,
+                            onClick = { onOpenPath(path.id) },
+                        )
                     } else {
-                        0f
-                    },
-                    progressLabel = if (totalLessons > 0) {
-                        "$completedLessons de $totalLessons aulas concluídas"
-                    } else {
-                        "Em breve"
-                    },
-                    nextLessonLabel = when {
-                        nextPair != null ->
-                            "Próxima: ${nextPair.first.name} · ${nextPair.first.displayTitle(nextPair.second)}"
-                        totalLessons > 0 -> "Trilha concluída · revise quando quiser"
-                        else -> "Aulas em preparação"
-                    },
-                    onClick = { onOpenPath(path.id) },
-                )
+                        val choice = item.choice
+                        val subjects = if (choice != null) {
+                            subjectsForChoice(manifest, choice)
+                        } else {
+                            subjectsForPath(manifest, path.id)
+                        }
+                        val lessons = subjects.flatMap { subject ->
+                            subject.lessons.map { lesson -> subject to lesson }
+                        }
+                        val totalLessons = lessons.size
+                        val completedLessons = lessons.count { (_, lesson) ->
+                            progress.lessons[lesson.id]?.manuallyCompleted == true
+                        }
+                        val nextPair = subjects
+                            .filterNot { it.id in (choice?.knownSubjectIds ?: emptyList()) }
+                            .firstNotNullOfOrNull { subject ->
+                                subject.lessons.firstOrNull { lesson ->
+                                    (progress.lessons[lesson.id]
+                                        ?.completionRatio(lesson) ?: 0f) < 1f
+                                }?.let { lesson -> subject to lesson }
+                            } ?: lessons.firstOrNull { (_, lesson) ->
+                            (progress.lessons[lesson.id]?.completionRatio(lesson) ?: 0f) < 1f
+                        }
+                        PhotoPathCard(
+                            title = path.title,
+                            subtitle = path.subtitle,
+                            imageId = path.imageId,
+                            progressFraction = if (totalLessons > 0) {
+                                completedLessons.toFloat() / totalLessons
+                            } else {
+                                0f
+                            },
+                            progressLabel = if (totalLessons > 0) {
+                                "$completedLessons de $totalLessons aulas concluídas"
+                            } else {
+                                "Em breve"
+                            },
+                            nextLessonLabel = when {
+                                nextPair != null ->
+                                    "Próxima: ${nextPair.first.name} · ${nextPair.first.displayTitle(nextPair.second)}"
+                                totalLessons > 0 -> "Trilha concluída · revise quando quiser"
+                                else -> "Aulas em preparação"
+                            },
+                            onClick = { onOpenPath(path.id) },
+                        )
+                    }
+                }
             }
         }
     }
@@ -335,7 +422,9 @@ fun TrackScreen(
     val manifest by viewModel.manifest.collectAsState()
     val progress by viewModel.progress.collectAsState()
     val path = studyPathById(pathId)
-    val subjects = remember(manifest, pathId) { subjectsForPath(manifest, pathId) }
+    val subjects = remember(manifest, pathId, progress.studyPaths) {
+        subjectsForPath(manifest, pathId, progress.studyPaths)
+    }
     val planned = remember(manifest, pathId) { plannedSubjectsForPath(manifest, pathId) }
     val grades = remember(pathId) { gradesForPath(pathId) }
     val isSchoolTrack = grades.isNotEmpty()

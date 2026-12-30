@@ -85,6 +85,7 @@ import com.mss.mimesis.ui.components.SingleLinePill
 import com.mss.mimesis.ui.components.formatByteSize
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.components.studyPathById
+import com.mss.mimesis.ui.components.subjectsForChoice
 import com.mss.mimesis.ui.viewmodel.MainViewModel
 import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
@@ -113,6 +114,7 @@ fun ProfileScreen(
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
+    val manifest by viewModel.manifest.collectAsState()
     val progress by viewModel.progress.collectAsState()
     val updateState by viewModel.updateState.collectAsState()
     val isSyncingContent by viewModel.isSyncing.collectAsState()
@@ -805,8 +807,14 @@ fun ProfileScreen(
     }
 
     if (showMyPaths) {
-        val titles = progress.studyPaths
-            .mapNotNull { studyPathById(it.pathId)?.title }
+        val titles = progress.studyPaths.flatMap { choice ->
+            if (choice.pathId == "materias" && choice.selectedSubjectIds.isNotEmpty()) {
+                val chosen = subjectsForChoice(manifest, choice).map { it.name }
+                chosen.ifEmpty { listOfNotNull(studyPathById(choice.pathId)?.title) }
+            } else {
+                listOfNotNull(studyPathById(choice.pathId)?.title)
+            }
+        }
         AlertDialog(
             onDismissRequest = { showMyPaths = false },
             title = { Text("Minhas trilhas") },

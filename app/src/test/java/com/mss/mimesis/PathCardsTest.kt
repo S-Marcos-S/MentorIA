@@ -1,9 +1,15 @@
 package com.mss.mimesis
 
 import com.mss.mimesis.data.model.ContentManifest
+import com.mss.mimesis.data.model.StudyPathChoice
 import com.mss.mimesis.data.model.SubjectItem
+import com.mss.mimesis.ui.components.isActivePracticeTrack
 import com.mss.mimesis.ui.components.plannedSubjectsForPath
+import com.mss.mimesis.ui.components.subjectsForChoice
 import com.mss.mimesis.ui.components.subjectsForPath
+import com.mss.mimesis.ui.screens.OnboardingStep
+import com.mss.mimesis.ui.screens.initialOnboardingStepForPath
+import com.mss.mimesis.ui.screens.shouldConfigurePathInOnboarding
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -60,5 +66,54 @@ class PathCardsTest {
         assertEquals(5, subjectsForPath(manifest, "cnh").size)
         assertTrue(plannedSubjectsForPath(manifest, "cnh").isEmpty())
         assertFalse(plannedSubjectsForPath(manifest, "fundamental").isEmpty())
+    }
+
+    @Test
+    fun materiasChoiceReturnsOnlySelectedIndividualSubjects() {
+        val manifest = ContentManifest(
+            subjects = listOf(
+                subject("enem-matematica", "Matemática", "ENEM"),
+                subject("enem-fisica", "Física", "ENEM"),
+                subject("enem-biologia", "Biologia", "ENEM"),
+                subject("cnh-legislacao-transito", "Legislação de Trânsito", "CNH"),
+            ),
+        )
+        val choice = StudyPathChoice(
+            pathId = "materias",
+            selectedSubjectIds = listOf("enem-fisica", "cnh-legislacao-transito", "enem-fisica", "missing-id"),
+        )
+        val resolved = subjectsForChoice(manifest, choice)
+        assertEquals(listOf("enem-fisica", "cnh-legislacao-transito"), resolved.map { it.id })
+        assertEquals(
+            listOf("enem-fisica", "cnh-legislacao-transito"),
+            subjectsForPath(manifest, "materias", listOf(choice)).map { it.id },
+        )
+        assertTrue(choice.isActivePracticeTrack())
+    }
+
+    @Test
+    fun legacyMateriasChoiceWithoutSelectionsFallsBackToAllSubjects() {
+        val manifest = ContentManifest(
+            subjects = listOf(
+                subject("enem-matematica", "Matemática", "ENEM"),
+                subject("cnh-legislacao-transito", "Legislação de Trânsito", "CNH"),
+            ),
+        )
+        val legacyChoice = StudyPathChoice(pathId = "materias")
+        assertEquals(2, subjectsForChoice(manifest, legacyChoice).size)
+        assertFalse(legacyChoice.isActivePracticeTrack())
+    }
+
+    @Test
+    fun materiasSkipsDifficultyAndAlwaysOpensSubjectPickerInOnboarding() {
+        assertEquals(OnboardingStep.PICK_SUBJECTS, initialOnboardingStepForPath("materias"))
+        assertEquals(OnboardingStep.LEVEL, initialOnboardingStepForPath("enem"))
+        assertEquals(OnboardingStep.LEVEL, initialOnboardingStepForPath("cnh"))
+
+        val existing = setOf("enem", "materias")
+        assertFalse(shouldConfigurePathInOnboarding("enem", personalize = true, existingPathIds = existing))
+        assertTrue(shouldConfigurePathInOnboarding("materias", personalize = true, existingPathIds = existing))
+        assertTrue(shouldConfigurePathInOnboarding("cnh", personalize = true, existingPathIds = existing))
+        assertTrue(shouldConfigurePathInOnboarding("enem", personalize = false, existingPathIds = existing))
     }
 }

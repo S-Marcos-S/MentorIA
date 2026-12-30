@@ -47,6 +47,7 @@ import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.components.SingleLinePill
 import com.mss.mimesis.ui.components.formatCompactCount
 import com.mss.mimesis.ui.components.studyPathById
+import com.mss.mimesis.ui.components.isActivePracticeTrack
 import com.mss.mimesis.ui.components.subjectsForPath
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
@@ -92,7 +93,9 @@ fun ProgressScreen(
         null
     }
 
-    val chosenPathIds = progress.studyPaths.map { it.pathId }.filter { it != "materias" }
+    val chosenPathIds = progress.studyPaths
+        .filter { it.isActivePracticeTrack() }
+        .map { it.pathId }
     val pathIds = (chosenPathIds + simulados.map { it.pathId }).distinct()
         .ifEmpty { listOf("enem", "cnh") }
     var selectedPathId by remember(pathIds) { mutableStateOf(pathIds.first()) }
@@ -186,7 +189,7 @@ fun ProgressScreen(
             }
         }
         items(pathIds, key = { "lesson_path_$it" }) { pathId ->
-            val subjects = subjectsForPath(manifest, pathId)
+            val subjects = subjectsForPath(manifest, pathId, progress.studyPaths)
             val total = subjects.sumOf { it.lessons.size }
             val done = subjects.flatMap { it.lessons }.count { lesson ->
                 progress.lessons[lesson.id]?.manuallyCompleted == true
@@ -212,7 +215,7 @@ fun ProgressScreen(
             }
         }
         items(pathIds, key = { "card_path_$it" }) { pathId ->
-            val subjects = subjectsForPath(manifest, pathId)
+            val subjects = subjectsForPath(manifest, pathId, progress.studyPaths)
             val totalCards = subjects.sumOf { it.flashcardCount }
             val lessonIds = subjects.flatMap { s -> s.lessons.map { it.id } }.toSet()
             val reviewed = progress.lessons.values

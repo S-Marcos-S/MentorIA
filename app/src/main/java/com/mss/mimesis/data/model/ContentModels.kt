@@ -320,6 +320,7 @@ data class StudyPathChoice(
     val pathId: String,
     val level: StudyPathLevel = StudyPathLevel.UNDECIDED,
     val knownSubjectIds: List<String> = emptyList(),
+    val selectedSubjectIds: List<String> = emptyList(),
 )
 
 @Serializable
