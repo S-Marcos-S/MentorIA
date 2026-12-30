@@ -61,7 +61,7 @@ class MathTextParserTest {
 
     @Test
     fun unclosedMathStaysLiteral() {
-        val segments = parseInlineSegments("Valor $x sem fechar")
+        val segments = parseInlineSegments("Valor \$x sem fechar")
         assertTrue(segments.none { it is InlineSegment.Math })
     }
 
