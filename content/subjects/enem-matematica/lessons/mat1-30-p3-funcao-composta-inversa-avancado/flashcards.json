@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c01",
+    "front": "Qual é a inversa da composta $g \\circ f$?",
+    "back": "$(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$. Inverte-se cada função e também a ordem: desfaz-se primeiro a última etapa.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c02",
+    "front": "Por que a ordem se inverte ao inverter uma composta?",
+    "back": "Porque o caminho $x \\to f(x) \\to g(f(x))$ só se desfaz de trás para frente: primeiro $g^{-1}$, depois $f^{-1}$, como tirar os sapatos antes das meias.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c03",
+    "front": "Qual é a inversa de $h \\circ g \\circ f$?",
+    "back": "$f^{-1} \\circ g^{-1} \\circ h^{-1}$: inverte-se cada função e lê-se a composição ao contrário.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c04",
+    "front": "O que vale $f^{-1}(f(x))$ e $f(f^{-1}(x))$?",
+    "back": "Ambas valem $x$, a identidade, mas cada uma no seu domínio: a primeira para $x$ no domínio de $f$, a segunda para $x$ na imagem de $f$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c05",
+    "front": "Qual é o domínio de $f^{-1}$?",
+    "back": "É a imagem de $f$. E a imagem de $f^{-1}$ é o domínio de $f$: domínio e imagem trocam de papel.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c06",
+    "front": "$f^{-1}(x)$ é o mesmo que $\\dfrac{1}{f(x)}$?",
+    "back": "Não. O expoente $-1$ no nome da função indica inversão, não recíproco. Para $f(x) = 2x + 1$, a inversa é $\\dfrac{x - 1}{2}$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c07",
+    "front": "O que é $(f^{-1})^{-1}$?",
+    "back": "É a própria $f$: inverter duas vezes devolve a função original.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c08",
+    "front": "Quando uma função tem inversa?",
+    "back": "Quando é bijetora no domínio considerado: injetora e sobrejetora. Sem isso, só restringindo o domínio, como $x^2$ com $x \\geq 0$, cuja inversa é $\\sqrt{x}$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c09",
+    "front": "Como são os gráficos de $f$ e de $f^{-1}$?",
+    "back": "Simétricos em relação à reta $y = x$: cada ponto $(a, b)$ de $f$ corresponde ao ponto $(b, a)$ da inversa.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c10",
+    "front": "Se $f$ é crescente, como resolver $f(x) = f^{-1}(x)$?",
+    "back": "Equivale a resolver $f(x) = x$, os pontos fixos, porque os encontros dos gráficos ficam sobre a reta $y = x$. Não é preciso calcular a inversa.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c11",
+    "front": "Por que função crescente não encontra a inversa fora de $y = x$?",
+    "back": "Se $f(a) = b$ e $f(b) = a$ com $a < b$, a monotonicidade daria $f(a) < f(b)$, isto é, $b < a$, contradição.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c12",
+    "front": "O atalho do ponto fixo vale para função decrescente?",
+    "back": "Não. Função decrescente pode encontrar a inversa fora da reta $y = x$, e o atalho pode perder soluções.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c13",
+    "front": "O que é uma função involutiva?",
+    "back": "É a função igual à própria inversa, $f^{-1} = f$. Exemplos: $f(x) = -x + b$ e $f(x) = \\dfrac{1}{x}$ para $x > 0$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c14",
+    "front": "Para $f(x) = 4 - x$, quais são as soluções de $f(x) = f^{-1}(x)$?",
+    "back": "Todos os números reais, porque $f$ é involutiva. Já $f(x) = x$ só vale em $x = 2$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c15",
+    "front": "Se $f(x) = \\sqrt{x - 1}$, quanto vale $f^{-1}(-2)$?",
+    "back": "Não está definido: $-2$ não pertence à imagem de $f$, que é $y \\geq 0$. A fórmula $x^2 + 1$ só vale para $x \\geq 0$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c16",
+    "front": "Com $f(x) = 3x - 2$ e $g(x) = x + 4$, qual é $(g \\circ f)^{-1}$?",
+    "back": "$(g \\circ f)(x) = 3x + 2$, logo a inversa é $\\dfrac{x - 2}{3}$, que também sai de $f^{-1} \\circ g^{-1}$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c17",
+    "front": "Um preço sofre desconto e depois frete, e a questão pede o preço original. Como resolver?",
+    "back": "Aplique a inversa da composta: desfaça primeiro o frete, última etapa, e depois o desconto.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c18",
+    "front": "Como conferir se uma candidata é mesmo a inversa?",
+    "back": "Componha a candidata com a função original nos dois sentidos e verifique se o resultado é a identidade, respeitados os domínios.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  },
+  {
+    "id": "mat1-30-p3-funcao-composta-inversa-avancado-c19",
+    "front": "Para $f(x) = x^3 + x$, quantas soluções tem $f(x) = f^{-1}(x)$?",
+    "back": "Uma só: $f$ é crescente, então a equação equivale a $x^3 + x = x$, ou seja, $x = 0$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p3-funcao-composta-inversa-avancado"
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O conjunto solução da inequação $x^2-5x+6<0$ é:",
+    "options": [
+      "$x<2$ ou $x>3$",
+      "$2<x<3$",
+      "$2\\leq x\\leq 3$",
+      "$x<2$ ou $x\\geq 3$",
+      "$-3<x<-2$"
+    ],
+    "answerIndex": 1,
+    "explanation": "As raízes de $x^2-5x+6=0$ são $2$ e $3$. Como $a=1>0$, a parábola abre para cima e a expressão é negativa entre as raízes. A desigualdade é estrita, então as raízes ficam de fora: $2<x<3$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O conjunto solução da inequação $x^2-4\\geq 0$ é:",
+    "options": [
+      "$-2\\leq x\\leq 2$",
+      "$x\\geq 2$",
+      "$x\\leq -2$ ou $x\\geq 2$",
+      "$x<-2$ ou $x>2$",
+      "$-2<x<2$"
+    ],
+    "answerIndex": 2,
+    "explanation": "As raízes são $-2$ e $2$ e $a>0$, logo a expressão é positiva fora das raízes. Como a desigualdade é não estrita, as raízes entram: $x\\leq -2$ ou $x\\geq 2$. Concluir apenas $x\\geq 2$ seria o erro de tirar raiz quadrada e perder metade da solução.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O conjunto solução da inequação $-x^2+2x+3>0$ é:",
+    "options": [
+      "$x<-1$ ou $x>3$",
+      "$-1\\leq x\\leq 3$",
+      "$x<-3$ ou $x>1$",
+      "$-1<x<3$",
+      "$-3<x<1$"
+    ],
+    "answerIndex": 3,
+    "explanation": "As raízes de $-x^2+2x+3=0$ são $-1$ e $3$. Como $a=-1<0$, a concavidade é para baixo e a expressão é positiva entre as raízes. A desigualdade é estrita, então $-1<x<3$, sem incluir os extremos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O conjunto solução da inequação $x^2+2x+5<0$ é:",
+    "options": [
+      "$\\emptyset$",
+      "$\\mathbb{R}$",
+      "$-5<x<-2$",
+      "$x<-2$ ou $x>-5$",
+      "$\\{-1\\}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "O discriminante é $\\Delta=4-20=-16<0$, portanto não há raízes reais e o sinal é constante, igual ao sinal de $a=1$, ou seja, sempre positivo. A expressão nunca é negativa, e o conjunto solução é vazio.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O conjunto solução da inequação $x^2-6x+9\\leq 0$ é:",
+    "options": [
+      "$\\emptyset$",
+      "$\\mathbb{R}$",
+      "$x\\leq 3$",
+      "$x\\geq 3$",
+      "$\\{3\\}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "Como $x^2-6x+9=(x-3)^2$ e um quadrado nunca é negativo, a desigualdade só se cumpre na igualdade, quando $x=3$. É o caso $\\Delta=0$, de raiz dupla, com solução única.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O conjunto solução da inequação $x^2-6x+9>0$ é:",
+    "options": [
+      "$x>3$",
+      "$x\\neq 3$",
+      "$\\mathbb{R}$",
+      "$x<3$",
+      "$\\emptyset$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A expressão é $(x-3)^2$, positiva para todo $x$ diferente de $3$ e nula em $x=3$. Como a desigualdade é estrita, exclui-se apenas a raiz dupla: $x\\neq 3$. O sinal não troca ao passar pela raiz dupla.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "Para que a expressão $x^2-2x+m$ seja positiva para todo $x$ real, deve-se ter:",
+    "options": [
+      "$m<1$",
+      "$m\\geq 1$",
+      "$m>1$",
+      "$m>0$",
+      "$m\\leq 1$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A concavidade já é para cima. Para a parábola nunca tocar o eixo x, é preciso $\\Delta=4-4m<0$, ou seja, $m>1$. Com $m=1$ ela tocaria o eixo em $x=1$, onde a expressão valeria zero, e não seria positiva para todo x.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O domínio da função $f(x)=\\sqrt{x^2-3x-4}$ é:",
+    "options": [
+      "$-1\\leq x\\leq 4$",
+      "$x\\geq 4$",
+      "$-4\\leq x\\leq 1$",
+      "$x\\leq -1$ ou $x\\geq 4$",
+      "$x<-1$ ou $x>4$"
+    ],
+    "answerIndex": 3,
+    "explanation": "O radicando deve ser maior ou igual a zero. As raízes de $x^2-3x-4=0$ são $-1$ e $4$, e com $a>0$ a expressão é positiva ou nula fora das raízes, incluindo os extremos: $x\\leq -1$ ou $x\\geq 4$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O lucro diário de uma fábrica, em milhares de reais, é $L(x)=-x^2+10x-16$, com $x$ em centenas de peças. O lucro é positivo quando a produção diária está:",
+    "options": [
+      "abaixo de $200$ peças",
+      "entre $200$ e $800$ peças",
+      "acima de $800$ peças",
+      "entre $200$ e $800$ peças, incluindo os extremos",
+      "em qualquer quantidade"
+    ],
+    "answerIndex": 1,
+    "explanation": "As raízes de $-x^2+10x-16=0$ são $2$ e $8$. Com concavidade para baixo, o lucro é positivo entre as raízes, sem incluir os extremos, onde ele é zero: mais de $200$ e menos de $800$ peças por dia.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O conjunto solução da inequação $-x^2+4x-3\\geq 0$ é:",
+    "options": [
+      "$x\\leq 1$ ou $x\\geq 3$",
+      "$1<x<3$",
+      "$1\\leq x\\leq 3$",
+      "$-3\\leq x\\leq -1$",
+      "$x\\leq -3$ ou $x\\geq -1$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Multiplicando por $-1$ e invertendo a desigualdade, obtém-se $x^2-4x+3\\leq 0$, de raízes $1$ e $3$. Com $a>0$, a expressão é negativa ou nula entre as raízes, incluindo os extremos: $1\\leq x\\leq 3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "Os valores de $x$ que satisfazem simultaneamente $x^2-5x+6<0$ e $x>2{,}5$ são:",
+    "options": [
+      "$2<x<3$",
+      "$2{,}5<x<3$",
+      "$x>2{,}5$",
+      "$2<x<2{,}5$",
+      "nenhum valor real"
+    ],
+    "answerIndex": 1,
+    "explanation": "A primeira inequação tem solução $2<x<3$, pois as raízes são $2$ e $3$ e a expressão é negativa entre elas. A interseção com $x>2{,}5$ é $2{,}5<x<3$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "Uma função quadrática tem $a<0$ e raízes $-2$ e $6$. Os valores de $x$ para os quais $f(x)<0$ são:",
+    "options": [
+      "$-2<x<6$",
+      "$-6<x<2$",
+      "$x<-2$ ou $x>6$",
+      "$x\\leq -2$ ou $x\\geq 6$",
+      "$-2\\leq x\\leq 6$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com concavidade para baixo, a função é positiva entre as raízes e negativa fora delas. Como a desigualdade é estrita, as raízes ficam de fora: $x<-2$ ou $x>6$.",
+    "difficulty": "facil"
+  }
+]

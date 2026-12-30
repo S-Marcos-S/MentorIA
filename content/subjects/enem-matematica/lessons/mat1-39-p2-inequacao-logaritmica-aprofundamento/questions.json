@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_2 (x - 1) < 3$ é:",
+    "options": [
+      "$x < 9$",
+      "$1 < x < 9$",
+      "$1 \\leq x < 9$",
+      "$x > 9$",
+      "$1 < x \\leq 9$"
+    ],
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "O domínio é $x > 1$. Como $3 = \\log_2 8$ e a base é maior que um, $x - 1 < 8$, ou seja, $x < 9$; intersectando com o domínio, $1 < x < 9$."
+  },
+  {
+    "id": "q-2",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_{\\frac{1}{2}} x \\geq 2$ é:",
+    "options": [
+      "$x \\geq \\frac{1}{4}$",
+      "$0 < x < \\frac{1}{4}$",
+      "$0 < x \\leq \\frac{1}{4}$",
+      "$x \\leq \\frac{1}{4}$",
+      "$0 < x \\leq 4$"
+    ],
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O domínio é $x > 0$. A base entre zero e um inverte o sentido: $x \\leq \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$, logo $0 < x \\leq \\frac{1}{4}$, com o extremo $\\frac{1}{4}$ incluído pelo sinal de igual."
+  },
+  {
+    "id": "q-3",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $(\\log x)^2 - 3\\log x + 2 < 0$ é:",
+    "options": [
+      "$1 < x < 2$",
+      "$10 \\leq x \\leq 100$",
+      "$x < 10$ ou $x > 100$",
+      "$10 < x < 100$",
+      "$0 < x < 100$"
+    ],
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Com $y = \\log x$, $y^2 - 3y + 2 < 0$ dá $1 < y < 2$; voltando, $10 < x < 100$. Parar em $1 < x < 2$ é esquecer a volta da substituição."
+  },
+  {
+    "id": "q-4",
+    "topic": "Inequação Logarítmica",
+    "question": "O domínio da expressão $\\log_2 (x - 2) + \\log_2 (x + 2)$ é:",
+    "options": [
+      "$x > -2$",
+      "$x > 2$",
+      "$x \\neq 2$ e $x \\neq -2$",
+      "$-2 < x < 2$",
+      "$x \\geq 2$"
+    ],
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Cada logaritmando precisa ser positivo: $x - 2 > 0$ e $x + 2 > 0$. A interseção das duas condições é $x > 2$; igualdade não serve, pois logaritmo de zero não existe."
+  },
+  {
+    "id": "q-5",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_2 x + \\log_2 (x - 2) > 3$ é:",
+    "options": [
+      "$x < -2$ ou $x > 4$",
+      "$x > 2$",
+      "$x > 4$",
+      "$2 < x < 4$",
+      "$x \\geq 4$"
+    ],
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "O domínio é $x > 2$. Juntando os logs, $x(x - 2) > 8$ dá $x < -2$ ou $x > 4$; o ramo $x < -2$ é impostor, pois $\\log_2 x$ não existe ali. Resta $x > 4$."
+  },
+  {
+    "id": "q-6",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $(\\log_2 x)^2 - \\log_2 x - 2 \\geq 0$ é:",
+    "options": [
+      "$x \\geq 4$",
+      "$0 < x \\leq \\frac{1}{2}$ ou $x \\geq 4$",
+      "$x \\leq \\frac{1}{2}$ ou $x \\geq 4$",
+      "$\\frac{1}{2} \\leq x \\leq 4$",
+      "$0 < x < \\frac{1}{2}$ ou $x > 4$"
+    ],
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Com $y = \\log_2 x$, $y^2 - y - 2 \\geq 0$ dá $y \\leq -1$ ou $y \\geq 2$; voltando, $0 < x \\leq \\frac{1}{2}$ ou $x \\geq 4$. O ramo com $y$ negativo é válido e corresponde a $x$ entre zero e um."
+  },
+  {
+    "id": "q-7",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_2 x - \\log_4 x \\leq 1$ é:",
+    "options": [
+      "$0 < x \\leq 2$",
+      "$x \\leq 4$",
+      "$0 < x < 4$",
+      "$0 < x \\leq 4$",
+      "$x \\geq 4$"
+    ],
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Como $\\log_4 x = \\frac{1}{2}\\log_2 x$, com $y = \\log_2 x$ a inequação vira $\\frac{y}{2} \\leq 1$, ou seja, $y \\leq 2$; com o domínio $x > 0$, resulta $0 < x \\leq 4$."
+  },
+  {
+    "id": "q-8",
+    "topic": "Inequação Logarítmica",
+    "question": "A solução do sistema formado por $\\log_2 (x - 1) \\leq 2$ e $\\log_{\\frac{1}{2}} x > -2$ é:",
+    "options": [
+      "$1 < x \\leq 5$",
+      "$0 < x < 4$",
+      "$1 < x < 4$",
+      "$1 < x \\leq 4$",
+      "$4 < x \\leq 5$"
+    ],
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A primeira inequação dá $1 < x \\leq 5$. A segunda tem base entre zero e um, inverte o sentido e dá $0 < x < 4$. O sistema pede a interseção: $1 < x < 4$."
+  },
+  {
+    "id": "q-9",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_2 (x^2) \\leq 4$ é:",
+    "options": [
+      "$0 < x \\leq 4$",
+      "$-4 \\leq x \\leq 4$",
+      "$[-4, 0) \\cup (0, 4]$",
+      "$x \\leq -4$ ou $x \\geq 4$",
+      "$[-2, 0) \\cup (0, 2]$"
+    ],
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "O domínio é $x \\neq 0$ e a inequação dá $x^2 \\leq 16$, ou seja, $-4 \\leq x \\leq 4$ sem o zero: $[-4, 0) \\cup (0, 4]$. Reescrever como $2\\log_2 x \\leq 4$ perderia todo o ramo negativo."
+  },
+  {
+    "id": "q-10",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_2 \\left(\\frac{x - 1}{x + 2}\\right) \\geq 0$ é:",
+    "options": [
+      "$x > 1$",
+      "$x < -2$",
+      "$x < -2$ ou $x > 1$",
+      "$-2 < x < 1$",
+      "$x \\leq -2$"
+    ],
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "O domínio pede $\\frac{x - 1}{x + 2} > 0$, isto é, $x < -2$ ou $x > 1$. A inequação pede $\\frac{x - 1}{x + 2} \\geq 1$, o que só ocorre para $x < -2$. Separar o log do quociente restringiria o domínio a $x > 1$ e perderia a solução."
+  },
+  {
+    "id": "q-11",
+    "topic": "Inequação Logarítmica",
+    "question": "Se $\\log x + \\log y = 2$ e $\\log x - \\log y > 0$, então necessariamente:",
+    "options": [
+      "$x > 10$ e $0 < y < 10$, com $xy = 100$",
+      "$x < 10$ e $y > 10$, com $xy = 100$",
+      "$x > 100$ e $y > 1$",
+      "$x = y = 10$",
+      "$x > 10$ e $y > 10$"
+    ],
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Com $u = \\log x$ e $v = \\log y$, temos $u + v = 2$ e $u > v$, donde $u > 1$ e $v < 1$. Portanto $x > 10$, $0 < y < 10$ e o vínculo $xy = 100$ continua valendo."
+  },
+  {
+    "id": "q-12",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_3 (x - 2) + \\log_3 (x + 2) \\leq 1$ é:",
+    "options": [
+      "$2 < x \\leq \\sqrt{7}$",
+      "$-\\sqrt{7} \\leq x \\leq \\sqrt{7}$",
+      "$2 \\leq x \\leq \\sqrt{7}$",
+      "$2 < x < \\sqrt{7}$",
+      "$x > 2$"
+    ],
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "O domínio é $x > 2$. Juntando os logs, $(x - 2)(x + 2) \\leq 3$, ou seja, $x^2 \\leq 7$ e $-\\sqrt{7} \\leq x \\leq \\sqrt{7}$. Intersectando com o domínio, $2 < x \\leq \\sqrt{7}$: o $2$ fica fora pelo domínio e o $\\sqrt{7}$ entra pelo sinal de igual."
+  }
+]

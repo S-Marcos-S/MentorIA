@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c01",
+    "front": "O que são variância e desvio padrão?",
+    "back": "Variância é a média dos quadrados dos desvios em relação à média; desvio padrão é a raiz quadrada da variância, na unidade original dos dados.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c02",
+    "front": "Somar uma constante a todos os dados muda o quê?",
+    "back": "A média aumenta pela constante; variância e desvio padrão não mudam, pois as distâncias internas ficam iguais.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c03",
+    "front": "Multiplicar todos os dados por $a$ muda o quê?",
+    "back": "A média multiplica por $a$, o desvio padrão por $|a|$ e a variância por $a^2$.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c04",
+    "front": "Numa transformação $y=ax+b$, qual é a nova média e o novo desvio padrão?",
+    "back": "$\\bar{y}=a\\bar{x}+b$ e $\\sigma_y=|a|\\sigma_x$; a constante $b$ não afeta a dispersão.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c05",
+    "front": "Todos os salários sobem $10\\%$. O que acontece com média, desvio padrão e variância?",
+    "back": "Média e desvio padrão sobem $10\\%$; a variância é multiplicada por $1{,}21$, alta de $21\\%$.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c06",
+    "front": "Um bônus fixo igual para todos muda o desvio padrão? E o coeficiente de variação?",
+    "back": "O desvio padrão não muda; o coeficiente de variação diminui, pois a média cresce.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c07",
+    "front": "O que é o coeficiente de variação e para que serve?",
+    "back": "É $CV=\\sigma/\\bar{x}$, geralmente em porcentagem; compara a dispersão relativa de grupos com médias diferentes.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c08",
+    "front": "Multiplicar todos os dados por constante positiva muda o coeficiente de variação?",
+    "back": "Não: numerador e denominador são multiplicados pelo mesmo fator, e a razão fica igual.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c09",
+    "front": "Como recuperar a soma e a soma dos quadrados a partir de $n$, média e variância?",
+    "back": "$\\sum x_i=n\\bar{x}$ e $\\sum x_i^2=n(\\text{Var}+\\bar{x}^2)$.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c10",
+    "front": "Qual é a identidade alternativa da variância?",
+    "back": "$\\text{Var}=\\dfrac{\\sum x_i^2}{n}-\\bar{x}^2$: média dos quadrados menos quadrado da média.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c11",
+    "front": "Acrescentar um valor igual à média faz o quê com a variância?",
+    "back": "Diminui: a média não muda e a mesma soma de quadrados de desvios é dividida por mais dados.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c12",
+    "front": "Retirar um valor igual à média faz o quê com a variância?",
+    "back": "Aumenta: a média não muda e a mesma soma de quadrados de desvios é dividida por menos dados.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c13",
+    "front": "A variância de dois grupos reunidos é a média das variâncias?",
+    "back": "Não: além da dispersão interna, entra o afastamento entre as médias dos grupos; médias distantes inflam a variância total.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c14",
+    "front": "Como calcular a média de dois grupos reunidos?",
+    "back": "Média ponderada das médias dos grupos, com pesos iguais aos tamanhos de cada grupo.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c15",
+    "front": "Converter os dados de metros para centímetros muda a dispersão como?",
+    "back": "O desvio padrão multiplica por $100$ e a variância por $10\\,000$, sem mudar a dispersão real.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c16",
+    "front": "Em $y=50-x$, o que acontece com o desvio padrão?",
+    "back": "Continua igual ao original e positivo, pois o fator $-1$ entra em módulo: $\\sigma_y=|-1|\\sigma_x$.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c17",
+    "front": "Desvio padrão zero significa o quê?",
+    "back": "Todos os valores são iguais entre si, não necessariamente nulos.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c18",
+    "front": "Por que um valor extremo pesa tanto na variância?",
+    "back": "Porque os desvios são elevados ao quadrado: um desvio de $20$ contribui com $400$, o quádruplo de um desvio de $10$.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  },
+  {
+    "id": "mat2-03-p3-variancia-desvio-padrao-avancado-c19",
+    "front": "Numa tabela de frequências, como entra cada valor na variância?",
+    "back": "O quadrado do desvio de cada valor é multiplicado pela sua frequência, e o denominador é a soma das frequências.",
+    "tags": [
+      "matemática",
+      "mat2-03-p3-variancia-desvio-padrao-avancado"
+    ]
+  }
+]

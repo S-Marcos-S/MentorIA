@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Função Exponencial",
+    "question": "Para $P(t) = 200 \\cdot 3^{t}$, o valor de $P(2)$ é:",
+    "options": [
+      "600",
+      "1200",
+      "1800",
+      "400",
+      "900"
+    ],
+    "answerIndex": 2,
+    "explanation": "$P(2) = 200 \\cdot 3^{2} = 200 \\cdot 9 = 1800$. O expoente conta os períodos, não multiplica a base.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Função Exponencial",
+    "question": "Uma grandeza aumenta $20\\%$ a cada período. O fator de multiplicação por período é:",
+    "options": [
+      "0,20",
+      "1,20",
+      "20",
+      "0,80",
+      "2,0"
+    ],
+    "answerIndex": 1,
+    "explanation": "Aumento de $20\\%$ corresponde ao fator $1 + 0{,}20 = 1{,}20$. Usar $0{,}20$ seria ficar só com o acréscimo.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Função Exponencial",
+    "question": "Uma grandeza reduz $15\\%$ a cada período. O fator de multiplicação por período é:",
+    "options": [
+      "0,15",
+      "1,15",
+      "0,85",
+      "-0,15",
+      "0,95"
+    ],
+    "answerIndex": 2,
+    "explanation": "Redução de $15\\%$ corresponde ao fator $1 - 0{,}15 = 0{,}85$, entre zero e um, como pede um decaimento.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Função Exponencial",
+    "question": "Uma amostra de $80$ g tem meia-vida de $5$ horas. Após $15$ horas, restam:",
+    "options": [
+      "40 g",
+      "20 g",
+      "0 g",
+      "10 g",
+      "5 g"
+    ],
+    "answerIndex": 3,
+    "explanation": "São três meias-vidas: $80 \\cdot \\left(\\frac{1}{2}\\right)^{3} = 80 \\div 8 = 10$ g. A quantidade não zera.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Função Exponencial",
+    "question": "Um capital de $1000$ reais é aplicado a juros compostos de $10\\%$ ao mês. Após $2$ meses, o montante é:",
+    "options": [
+      "1200 reais",
+      "1210 reais",
+      "1100 reais",
+      "1020 reais",
+      "1331 reais"
+    ],
+    "answerIndex": 1,
+    "explanation": "$M = 1000 \\cdot 1{,}1^{2} = 1000 \\cdot 1{,}21 = 1210$ reais. Os $1200$ seriam juros simples.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Função Exponencial",
+    "question": "Uma cidade tem $1000$ habitantes no instante inicial e cresce $10\\%$ ao ano. A população após $t$ anos é:",
+    "options": [
+      "$1000 \\cdot 0{,}1^{t}$",
+      "$1000 + 100t$",
+      "$1000 \\cdot 1{,}1^{t - 1}$",
+      "$1000 \\cdot 1{,}1^{t}$",
+      "$1100 \\cdot 1{,}1^{t}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Valor inicial $1000$ e fator $1{,}1$ por ano: $P(t) = 1000 \\cdot 1{,}1^{t}$. Em $t = 0$ a fórmula devolve $1000$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Função Exponencial",
+    "question": "Uma cultura com $300$ bactérias dobra a cada $4$ horas. Após $12$ horas, haverá:",
+    "options": [
+      "900 bactérias",
+      "1200 bactérias",
+      "3600 bactérias",
+      "600 bactérias",
+      "2400 bactérias"
+    ],
+    "answerIndex": 4,
+    "explanation": "Em $12$ horas há três duplicações: $300 \\cdot 2^{\\frac{12}{4}} = 300 \\cdot 8 = 2400$ bactérias.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Função Exponencial",
+    "question": "Para $f(x) = 2^{x - 3} + 5$, a assíntota horizontal do gráfico é a reta:",
+    "options": [
+      "$y = 0$",
+      "$y = 5$",
+      "$y = -3$",
+      "$y = 3$",
+      "$y = -5$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A constante fora do expoente desloca o gráfico na vertical: a assíntota passa de $y = 0$ para $y = 5$, e a imagem é $y > 5$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Função Exponencial",
+    "question": "A função $g(x) = 2^{x + 2}$ pode ser reescrita como:",
+    "options": [
+      "$2 \\cdot 2^{x}$",
+      "$2^{x} + 4$",
+      "$4 \\cdot 2^{x}$",
+      "$2^{x} + 2$",
+      "$\\frac{1}{4} \\cdot 2^{x}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$2^{x + 2} = 2^{2} \\cdot 2^{x} = 4 \\cdot 2^{x}$. Deslocar para a esquerda equivale a multiplicar por constante.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Função Exponencial",
+    "question": "A solução da equação $2^{x + 1} = 32$ é:",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "4",
+      "16"
+    ],
+    "answerIndex": 3,
+    "explanation": "Igualando as bases, $2^{x + 1} = 2^{5}$, logo $x + 1 = 5$ e $x = 4$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Função Exponencial",
+    "question": "Um medicamento de $200$ mg tem meia-vida de $6$ horas. Após $18$ horas, o percentual restante do valor inicial é:",
+    "options": [
+      "50%",
+      "25%",
+      "12,5%",
+      "87,5%",
+      "0%"
+    ],
+    "answerIndex": 2,
+    "explanation": "São três meias-vidas: resta $\\left(\\frac{1}{2}\\right)^{3} = \\frac{1}{8} = 12{,}5\\%$ do inicial, ou seja, $25$ mg.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Função Exponencial",
+    "question": "A função $f(x) = A \\cdot 2^{x}$ passa pelo ponto $(0, 3)$. O valor de $f(2)$ é:",
+    "options": [
+      "6",
+      "9",
+      "24",
+      "12",
+      "18"
+    ],
+    "answerIndex": 3,
+    "explanation": "Em $x = 0$, $f(0) = A = 3$. Logo $f(2) = 3 \\cdot 2^{2} = 3 \\cdot 4 = 12$.",
+    "difficulty": "dificil"
+  }
+]

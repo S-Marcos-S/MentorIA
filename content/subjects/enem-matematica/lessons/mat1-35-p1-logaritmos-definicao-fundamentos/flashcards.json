@@ -1,0 +1,173 @@
+[
+  {
+    "back": "É o expoente x tal que a^x = b. Escreve-se log_a b = x se, e somente se, a^x = b.",
+    "front": "O que é o logaritmo de b na base a?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "a é a base, b é o logaritmando e x é o logaritmo, isto é, o expoente procurado.",
+    "front": "Na expressão log_a b = x, como se chamam a, b e x?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Base positiva e diferente de 1 (a > 0 e a ≠ 1) e logaritmando positivo (b > 0).",
+    "front": "Quais são as condições de existência de um logaritmo?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque a^x > 0 para toda base válida e todo x real: nenhuma potência produz zero ou número negativo.",
+    "front": "Por que o logaritmando precisa ser positivo?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque 1^x = 1 para todo x: não haveria um expoente único, e o logaritmo não seria bem definido.",
+    "front": "Por que a base não pode ser 1?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque potências como (-2)^(1/2) não existem nos reais, e o logaritmo deixaria de estar definido para todo logaritmando positivo.",
+    "front": "Por que a base não pode ser negativa?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Vale 5, pois 2^5 = 32.",
+    "front": "Quanto vale log_2 32?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Vale 4, pois 3^4 = 81.",
+    "front": "Quanto vale log_3 81?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Vale 0, pois a^0 = 1 em qualquer base válida.",
+    "front": "Quanto vale log_a 1, para qualquer base válida?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Vale 1, pois a^1 = a em qualquer base válida.",
+    "front": "Quanto vale log_a a, para qualquer base válida?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Sim. log_2 (1/8) = -3, porque 2^(-3) = 1/8. O sinal negativo indica expoente negativo, não problema de existência.",
+    "front": "O logaritmo pode ser negativo? Dê um exemplo.",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Sim. log_4 8 = 3/2, porque 4^(3/2) = 8.",
+    "front": "O logaritmo pode ser fracionário? Dê um exemplo.",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "É o logaritmo de base 10, escrito simplesmente como log b, sem indicar a base. Exemplo: log 1000 = 3.",
+    "front": "O que é o logaritmo decimal e como ele se escreve?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "É o logaritmo de base e ≈ 2,718, escrito como ln b. Exemplo: ln e = 1.",
+    "front": "O que é o logaritmo neperiano e como ele se escreve?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Vale -2, pois 10^(-2) = 0,01.",
+    "front": "Quanto vale log 0,01?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Vale 5, pois o logaritmo neperiano procura o expoente de e, e e^5 já está na forma de potência.",
+    "front": "Quanto vale ln e^5?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Para x > 4, pois o logaritmando precisa ser positivo: x - 4 > 0.",
+    "front": "Para quais valores de x existe log_3 (x - 4)?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Para x > 1 e x ≠ 2, pois a base precisa ser positiva e diferente de 1: x - 1 > 0 e x - 1 ≠ 1.",
+    "front": "Para quais valores de x existe log_(x-1) 8?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  },
+  {
+    "back": "Não. O logaritmando precisa ser positivo, e nenhuma potência de base 2 resulta em número negativo.",
+    "front": "Existe log_2 (-8) nos números reais? Por quê?",
+    "id": "mat1-35-p1-logaritmos-definicao-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat1-35-p1-logaritmos-definicao-fundamentos"
+    ]
+  }
+]

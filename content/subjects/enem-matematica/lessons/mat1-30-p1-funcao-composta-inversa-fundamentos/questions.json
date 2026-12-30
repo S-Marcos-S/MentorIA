@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Função Composta e Inversa",
+    "question": "Sejam $f(x)=2x+1$ e $g(x)=x^2$. O valor de $(f\\circ g)(3)$ é:",
+    "options": [
+      "19",
+      "49",
+      "63",
+      "10",
+      "36"
+    ],
+    "answerIndex": 0,
+    "explanation": "Primeiro a interna: $g(3)=9$. Depois a externa: $f(9)=2\\cdot9+1=19$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Função Composta e Inversa",
+    "question": "Sejam $f(x)=2x+1$ e $g(x)=x^2$. A lei de $(f\\circ g)(x)$ é:",
+    "options": [
+      "$4x^2+4x+1$",
+      "$2x^2+1$",
+      "$2x^3+x^2$",
+      "$x^2+2x+1$",
+      "$2x+1$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Substitui-se o $x$ de $f$ por $g(x)=x^2$: $(f\\circ g)(x)=2x^2+1$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Função Composta e Inversa",
+    "question": "Sejam $f(x)=2x+1$ e $g(x)=x^2$. A lei de $(g\\circ f)(x)$ é:",
+    "options": [
+      "$2x^2+1$",
+      "$4x^2+1$",
+      "$4x^2+4x+1$",
+      "$2x^2+4x+1$",
+      "$x^2+2x+1$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$(g\\circ f)(x)=g(2x+1)=(2x+1)^2=4x^2+4x+1$, diferente de $(f\\circ g)(x)$: a ordem importa.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Função Composta e Inversa",
+    "question": "Em $(f\\circ g)(x)=f(g(x))$, a função aplicada primeiro é:",
+    "options": [
+      "$f$, pois aparece primeiro na escrita",
+      "as duas ao mesmo tempo",
+      "nenhuma, é uma multiplicação",
+      "$g$, a função interna",
+      "a de maior grau"
+    ],
+    "answerIndex": 3,
+    "explanation": "Quem está colado no $x$ age primeiro: calcula-se $g(x)$ e depois $f$ sobre esse resultado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(x)=3x-2$ e $g(x)=x+4$, o valor de $f(g(2))$ é:",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answerIndex": 4,
+    "explanation": "$g(2)=6$ e $f(6)=18-2=16$. Quem inverte a ordem obtém $g(f(2))=8$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(t)=3t^2-2t+1$ e $g(x)=x-2$, então $(f\\circ g)(x)$ é igual a:",
+    "options": [
+      "$3x^2-14x+17$",
+      "$3x^2-2x+1$",
+      "$3x^2-8x+9$",
+      "$3x^2-14x+9$",
+      "$9x^2-14x+17$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Substituindo $t$ por $x-2$ em todas as ocorrências: $3(x-2)^2-2(x-2)+1=3x^2-14x+17$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Função Composta e Inversa",
+    "question": "Sejam $f(x)=\\sqrt{x}$ e $g(x)=x-4$. O domínio de $f\\circ g$ é:",
+    "options": [
+      "$\\mathbb{R}$",
+      "$[4,+\\infty)$",
+      "$[0,+\\infty)$",
+      "$(-\\infty,4]$",
+      "$\\mathbb{R}\\setminus\\{4\\}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$(f\\circ g)(x)=\\sqrt{x-4}$ exige $x-4\\geq0$, isto é, $x\\geq4$: a restrição recai sobre o valor intermediário.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Função Composta e Inversa",
+    "question": "Sejam $f(x)=\\dfrac{1}{x-1}$ e $g(x)=x^2$. O domínio de $f\\circ g$ é:",
+    "options": [
+      "$\\mathbb{R}$",
+      "$\\mathbb{R}\\setminus\\{1\\}$",
+      "$\\mathbb{R}\\setminus\\{-1,1\\}$",
+      "$\\mathbb{R}\\setminus\\{0\\}$",
+      "$[0,+\\infty)$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$(f\\circ g)(x)=\\dfrac{1}{x^2-1}$ exige $x^2-1\\neq0$, ou seja, $x\\neq1$ e $x\\neq-1$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Função Composta e Inversa",
+    "question": "Uma fábrica produz $q(t)=40t$ peças em $t$ horas, e o custo diário é $C(q)=3q+500$ reais. O custo em função do tempo é:",
+    "options": [
+      "$43t+500$",
+      "$120t$",
+      "$3t+540$",
+      "$120t+500$",
+      "$40t+500$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A composta $C\\circ q$ substitui $q$ por $40t$: $C(40t)=3\\cdot40t+500=120t+500$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Função Composta e Inversa",
+    "question": "Ainda na fábrica da questão anterior, o custo de um dia com $6$ horas de funcionamento é:",
+    "options": [
+      "$740$ reais",
+      "$720$ reais",
+      "$1000$ reais",
+      "$1500$ reais",
+      "$1220$ reais"
+    ],
+    "answerIndex": 4,
+    "explanation": "$q(6)=240$ peças e $C(240)=720+500=1220$ reais; pela lei da composta, $120\\cdot6+500=1220$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(x)=x+3$, o valor de $(f\\circ f)(1)$ é:",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "10",
+      "13"
+    ],
+    "answerIndex": 0,
+    "explanation": "$(f\\circ f)(1)=f(f(1))=f(4)=7$: compor com ela mesma aplica a regra duas vezes.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Função Composta e Inversa",
+    "question": "Sobre o domínio da função composta $f\\circ g$, é correto afirmar que:",
+    "options": [
+      "basta $x$ pertencer ao domínio de $f$",
+      "é preciso $x\\in D_g$ e $g(x)\\in D_f$ ao mesmo tempo",
+      "é sempre a interseção dos domínios de $f$ e $g$",
+      "simplificar a fórmula pode recuperar valores excluídos",
+      "é sempre igual ao domínio de $g$"
+    ],
+    "answerIndex": 1,
+    "explanation": "As duas etapas precisam funcionar: $x$ aceito pela interna e o resultado intermediário $g(x)$ aceito pela externa.",
+    "difficulty": "medio"
+  }
+]

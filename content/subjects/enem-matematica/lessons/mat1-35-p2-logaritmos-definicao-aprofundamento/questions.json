@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Logaritmos",
+    "question": "O valor de $\\log_7 1$ é:",
+    "options": [
+      "1",
+      "7",
+      "0",
+      "-1",
+      "$\\frac{1}{7}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Em qualquer base válida, $\\log_a 1 = 0$, porque $a^0 = 1$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Logaritmos",
+    "question": "O valor de $\\log_5 5$ é:",
+    "options": [
+      "0",
+      "5",
+      "25",
+      "1",
+      "-1"
+    ],
+    "answerIndex": 3,
+    "explanation": "O logaritmo da própria base vale um, pois $5^1 = 5$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Logaritmos",
+    "question": "O valor de $2^{\\log_2 13}$ é:",
+    "options": [
+      "26",
+      "13",
+      "$\\log_2 26$",
+      "8",
+      "$\\frac{13}{2}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela identidade $a^{\\log_a b} = b$, o resultado é o próprio logaritmando, treze.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Logaritmos",
+    "question": "O valor de $\\log_3 3^{-2}$ é:",
+    "options": [
+      "2",
+      "9",
+      "$\\frac{1}{9}$",
+      "-2",
+      "0"
+    ],
+    "answerIndex": 3,
+    "explanation": "O logaritmo de potência da base devolve o expoente: $\\log_3 3^{-2} = -2$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Logaritmos",
+    "question": "Entre quais inteiros consecutivos está $\\log_2 20$?",
+    "options": [
+      "Entre 2 e 3",
+      "Entre 3 e 4",
+      "Entre 4 e 5",
+      "Entre 5 e 6",
+      "Entre 9 e 10"
+    ],
+    "answerIndex": 2,
+    "explanation": "Como $2^4 = 16 < 20 < 32 = 2^5$, o logaritmo está entre quatro e cinco.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Logaritmos",
+    "question": "Pela mudança de base, $\\log_2 20$ é igual a:",
+    "options": [
+      "$\\frac{\\log 2}{\\log 20}$",
+      "$\\frac{\\log 20}{\\log 2}$",
+      "$\\log 20 - \\log 2$",
+      "$\\frac{20}{2}$",
+      "$\\log 10$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O logaritmando original vai ao numerador e a base original ao denominador: $\\frac{\\log 20}{\\log 2}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Logaritmos",
+    "question": "Sabendo que $\\log 2 \\approx 0{,}30$, o valor aproximado de $\\log_2 10$ é:",
+    "options": [
+      "0,30",
+      "3,0",
+      "3,33",
+      "10",
+      "0,03"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\log_2 10 = \\frac{\\log 10}{\\log 2} \\approx \\frac{1}{0{,}30} \\approx 3{,}33$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Logaritmos",
+    "question": "O valor de $\\log_9 3$ é:",
+    "options": [
+      "2",
+      "3",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "-2"
+    ],
+    "answerIndex": 3,
+    "explanation": "Como $9^{\\frac{1}{2}} = 3$, o logaritmo vale meio; também é o inverso de $\\log_3 9 = 2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Logaritmos",
+    "question": "O valor de $\\log_{27} 9$ é:",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{2}{3}$",
+      "3",
+      "$\\frac{1}{3}$",
+      "2"
+    ],
+    "answerIndex": 1,
+    "explanation": "Em potências de três, $(3^3)^x = 3^2$ implica $3x = 2$, logo $x = \\frac{2}{3}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Logaritmos",
+    "question": "O valor de $3^{2 + \\log_3 5}$ é:",
+    "options": [
+      "15",
+      "30",
+      "45",
+      "25",
+      "$3^{\\log_3 7}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Separando o expoente: $3^2 \\cdot 3^{\\log_3 5} = 9 \\cdot 5 = 45$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Logaritmos",
+    "question": "Uma cultura dobra a cada hora. Usando $\\log 2 \\approx 0{,}30$, o tempo para a quantidade ficar cem vezes a inicial é, aproximadamente:",
+    "options": [
+      "3,33 horas",
+      "5 horas",
+      "6,67 horas",
+      "10 horas",
+      "33,3 horas"
+    ],
+    "answerIndex": 2,
+    "explanation": "O tempo é $\\log_2 100 = \\frac{\\log 100}{\\log 2} \\approx \\frac{2}{0{,}30} \\approx 6{,}67$ horas, entre seis e sete duplicações.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Logaritmos",
+    "question": "Se $\\log_2 x = \\log_2 9$ e $x > 0$, então $x$ vale:",
+    "options": [
+      "3",
+      "81",
+      "9",
+      "$\\frac{9}{2}$",
+      "18"
+    ],
+    "answerIndex": 2,
+    "explanation": "Logaritmos iguais de mesma base têm logaritmandos iguais, logo $x = 9$, que satisfaz a existência.",
+    "difficulty": "dificil"
+  }
+]

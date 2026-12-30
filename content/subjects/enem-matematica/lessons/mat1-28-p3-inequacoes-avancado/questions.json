@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O conjunto-solução do sistema formado por $2x - 6 > 0$ e $x + 1 \\leq 10$ é:",
+    "options": [
+      "$x > 3$",
+      "$3 < x \\leq 9$",
+      "$3 \\leq x \\leq 9$",
+      "$x \\leq 9$",
+      "$3 < x < 9$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Da primeira, $x > 3$; da segunda, $x \\leq 9$. A interseção é $3 < x \\leq 9$, com o $3$ fora e o $9$ dentro.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "A inequação simultânea $-3 \\leq 2x - 1 < 7$ tem como solução:",
+    "options": [
+      "$-2 \\leq x < 8$",
+      "$-1 < x \\leq 4$",
+      "$-1 \\leq x < 4$",
+      "$-1 \\leq x \\leq 4$",
+      "$1 \\leq x < 4$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Somando $1$ aos três membros: $-2 \\leq 2x < 8$. Dividindo por $2$: $-1 \\leq x < 4$, preservando qual extremo é fechado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O sistema formado por $x^2 - 5x + 6 \\leq 0$ e $x > 2$ tem solução:",
+    "options": [
+      "$[2, 3]$",
+      "$(2, 3)$",
+      "$[2, 3)$",
+      "$(2, 3]$",
+      "$x > 2$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A quadrática, de raízes $2$ e $3$ e concavidade para cima, dá $[2, 3]$. Intersectando com $x > 2$, o extremo $2$ sai: $(2, 3]$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "A solução de $-8 \\leq x^2 - 2x - 8 \\leq 0$ é:",
+    "options": [
+      "$[-2, 4]$",
+      "$[-2, 0] \\cup [2, 4]$",
+      "$[0, 2]$",
+      "$(-2, 0) \\cup (2, 4)$",
+      "$[-2, 0] \\cap [2, 4]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Decompondo: $x^2 - 2x \\geq 0$ dá $x \\leq 0$ ou $x \\geq 2$; $x^2 - 2x - 8 \\leq 0$ dá $[-2, 4]$. A interseção é $[-2, 0] \\cup [2, 4]$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O conjunto-solução de $(x - 1)(x + 3) < 0$ é:",
+    "options": [
+      "$x < -3$ ou $x > 1$",
+      "$-3 \\leq x \\leq 1$",
+      "$-3 < x < 1$",
+      "$1 < x < 3$",
+      "$x > 1$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Produto negativo exige fatores de sinais opostos, o que ocorre entre as raízes $-3$ e $1$: $-3 < x < 1$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "A solução de $\\frac{x - 2}{x + 1} \\geq 0$ é:",
+    "options": [
+      "$-1 \\leq x \\leq 2$",
+      "$x \\leq -1$ ou $x \\geq 2$",
+      "$-1 < x \\leq 2$",
+      "$x < -1$ ou $x \\geq 2$",
+      "$x \\geq 2$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pelo quadro de sinais, o quociente é não negativo para $x < -1$ ou $x \\geq 2$. O $-1$ fica fora porque anula o denominador.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O sistema formado por $x > 5$ e $x \\leq 3$ tem como solução:",
+    "options": [
+      "$3 < x \\leq 5$",
+      "$x > 5$",
+      "$x \\leq 3$",
+      "todos os reais",
+      "conjunto vazio"
+    ],
+    "answerIndex": 4,
+    "explanation": "Não há valor que seja ao mesmo tempo maior que $5$ e menor ou igual a $3$: as soluções não se sobrepõem e o conjunto-solução é vazio.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "A quantidade de números inteiros que satisfazem $2 < 3x - 1 \\leq 11$ é:",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 1,
+    "explanation": "Somando $1$ e dividindo por $3$: $1 < x \\leq 4$. Os inteiros são $2$, $3$ e $4$: três valores, com o extremo fechado incluído.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "Uma fábrica tem lucro $L(x) = -x^2 + 10x - 16$, com $x$ em centenas de unidades, e contrato que limita a produção a $600$ unidades. O lucro é positivo dentro do contrato para:",
+    "options": [
+      "$2 < x < 8$",
+      "$2 \\leq x \\leq 6$",
+      "$2 < x \\leq 6$",
+      "$0 < x \\leq 6$",
+      "$6 \\leq x < 8$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Lucro positivo entre as raízes $2$ e $8$; o contrato impõe $x \\leq 6$. Intersectando: $2 < x \\leq 6$, com lucro zero em $x = 2$ fora da resposta.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "A inequação simultânea $-6 < -2x \\leq 4$ equivale a:",
+    "options": [
+      "$3 < x \\leq -2$",
+      "$-2 \\leq x < 3$",
+      "$-2 < x \\leq 3$",
+      "$3 \\leq x < -2$",
+      "$-3 < x \\leq 2$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dividindo os três membros por $-2$, os dois sinais se invertem: $3 > x \\geq -2$, ou seja, $-2 \\leq x < 3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O domínio da função $f(x) = \\frac{\\sqrt{x - 2}}{\\sqrt{5 - x}}$ é:",
+    "options": [
+      "$[2, 5]$",
+      "$(2, 5)$",
+      "$[2, 5)$",
+      "$(2, 5]$",
+      "$x \\geq 2$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O radicando do numerador exige $x \\geq 2$; o denominador exige $5 - x > 0$, isto é, $x < 5$. Intersectando: $[2, 5)$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Inequações do Primeiro e Segundo Grau",
+    "question": "O sistema formado por $x^2 - 4 < 0$ e $x^2 - 3x \\geq 0$ tem solução:",
+    "options": [
+      "$(-2, 0]$",
+      "$(-2, 2)$",
+      "$[0, 2)$",
+      "$(-2, 0)$",
+      "$x \\leq 0$ ou $x \\geq 3$"
+    ],
+    "answerIndex": 0,
+    "explanation": "A primeira dá $-2 < x < 2$; a segunda, $x(x - 3) \\geq 0$, dá $x \\leq 0$ ou $x \\geq 3$. A interseção é $(-2, 0]$, com o $0$ incluído.",
+    "difficulty": "dificil"
+  }
+]

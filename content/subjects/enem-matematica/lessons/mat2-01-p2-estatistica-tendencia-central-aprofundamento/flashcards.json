@@ -1,0 +1,182 @@
+[
+  {
+    "back": "$\\bar{x}_p = \\frac{p_1 x_1 + p_2 x_2 + \\cdots + p_k x_k}{p_1 + p_2 + \\cdots + p_k}$: soma dos produtos valor vezes peso, dividida pela soma dos pesos.",
+    "front": "Qual é a fórmula da média ponderada?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "Pela soma dos pesos. Dividir pela quantidade de valores é o erro clássico e só acerta se todos os pesos forem iguais a um.",
+    "front": "Na média ponderada, divide-se por quê: quantidade de valores ou soma dos pesos?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\frac{3 \\cdot 7 + 2 \\cdot 9}{5} = \\frac{39}{5} = 7{,}8$, puxada para perto do 7, que tem peso maior.",
+    "front": "Nota 7 com peso 3 e nota 9 com peso 2: qual é a média ponderada?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "Como peso: multiplica-se cada valor pela sua frequência, soma-se tudo e divide-se pelo total de observações.",
+    "front": "Como a frequência de uma tabela entra no cálculo da média?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\frac{20 \\cdot 6 + 30 \\cdot 8}{50} = 7{,}2$. O tamanho de cada grupo é o peso; média de médias daria 7, errado.",
+    "front": "Turma de 20 alunos com média 6 e turma de 30 com média 8: média conjunta?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "Somente quando os grupos têm o mesmo tamanho, pois aí os pesos são iguais.",
+    "front": "Quando a média de médias de grupos está correta?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "Cada classe entra pelo seu ponto médio, com peso igual à frequência: soma de frequência vezes ponto médio, dividida por $n$.",
+    "front": "Como se estima a média de dados agrupados em classes?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "Classe modal é a classe de maior frequência; a moda bruta é a estimativa dada pelo ponto médio dessa classe.",
+    "front": "O que é a classe modal e a moda bruta?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\frac{n}{2}$, e não $\\frac{n+1}{2}$, porque a classe é tratada como um contínuo.",
+    "front": "Qual é a posição central usada na mediana de dados agrupados?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "É a primeira classe cuja frequência acumulada alcança ou ultrapassa $\\frac{n}{2}$ (ou 50 por cento, se a tabela for percentual).",
+    "front": "Como se encontra a classe mediana?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "$Md = L + \\frac{\\frac{n}{2} - F_{ant}}{f_{Md}} \\cdot h$, com $L$ limite inferior da classe mediana, $F_{ant}$ acumulada anterior, $f_{Md}$ frequência da classe e $h$ amplitude.",
+    "front": "Qual é a fórmula da mediana em dados agrupados?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "A frequência acumulada até a classe anterior à classe mediana, e não a frequência simples da classe anterior.",
+    "front": "Na fórmula da mediana agrupada, o que é $F_{ant}$?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "$n = 30$, posição 15, classe mediana de 10 a 20: $Md = 10 + \\frac{15 - 5}{15} \\cdot 10 \\approx 16{,}7$.",
+    "front": "Classes 0 a 10, 10 a 20 e 20 a 30 com frequências 5, 15 e 10: qual é a mediana estimada?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "Moda menor que mediana menor que média: a cauda de valores altos puxa a média para a direita.",
+    "front": "Numa distribuição com cauda à direita, qual é a ordem de moda, mediana e média?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "Assimetria com cauda à esquerda, como notas de prova fácil com teto: valores baixos puxam a média para baixo.",
+    "front": "Média abaixo da mediana indica o quê?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "A moda, a única medida de tendência central que faz sentido para categorias.",
+    "front": "Qual medida usar para dados qualitativos, como meio de transporte mais usado?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "A mediana, porque depende só da posição central e resiste a valores extremos; a média é puxada pelo outlier.",
+    "front": "Qual medida representa melhor o salário típico numa empresa com um salário altíssimo?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando a pergunta envolve o total ou a soma, pois $\\text{soma} = \\bar{x} \\cdot n$ recupera o total a partir da média.",
+    "front": "Quando a média é a medida certa mesmo com valores extremos?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "As três também aumentam 10 por cento: multiplicar todos os valores por uma constante multiplica as três medidas por ela.",
+    "front": "Se todos os dados aumentam 10 por cento, o que acontece com média, mediana e moda?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\frac{2 \\cdot 6 + 3x}{5} = 7{,}5$ dá $3x = 25{,}5$, ou seja, $x = 8{,}5$.",
+    "front": "Pesos 2 e 3, primeira nota 6 e meta de média 7,5: qual nota falta?",
+    "id": "mat2-01-p2-estatistica-tendencia-central-aprofundamento-c20",
+    "tags": [
+      "matemática",
+      "mat2-01-p2-estatistica-tendencia-central-aprofundamento"
+    ]
+  }
+]

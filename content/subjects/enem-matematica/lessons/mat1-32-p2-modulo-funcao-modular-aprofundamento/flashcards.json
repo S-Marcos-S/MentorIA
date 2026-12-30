@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c01",
+    "front": "O que $|x - 3| = 5$ pergunta, em linguagem de distância?",
+    "back": "Quais pontos estão a $5$ unidades do ponto $3$: $x = 8$ à direita e $x = -2$ à esquerda.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c02",
+    "front": "Qual é o primeiro passo antes de abrir os casos de uma equação modular?",
+    "back": "Isolar o módulo de um lado da igualdade, como em $|2x + 1| - 4 = 3$, que vira $|2x + 1| = 7$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c03",
+    "front": "Como se resolve $|A| = k$ com $k > 0$?",
+    "back": "Abrindo dois casos: $A = k$ ou $A = -k$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c04",
+    "front": "Quantas soluções tem $|A| = 0$ e $|A| = -2$?",
+    "back": "$|A| = 0$ tem uma, $A = 0$. $|A| = -2$ não tem nenhuma, pois módulo nunca é negativo.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c05",
+    "front": "Resolva $|2x + 1| = 7$.",
+    "back": "$2x + 1 = 7$ dá $x = 3$; $2x + 1 = -7$ dá $x = -4$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c06",
+    "front": "Por que $|4x - 8| = x + 1$ exige $x \\geq -1$?",
+    "back": "Porque o lado direito está igualado a um módulo, que é maior ou igual a zero: $x + 1 \\geq 0$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c07",
+    "front": "Quais são as soluções de $|4x - 8| = x + 1$?",
+    "back": "$x = 3$ e $x = \\frac{7}{5}$, ambos satisfazendo a condição $x \\geq -1$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c08",
+    "front": "Por que $|2x - 3| = x - 4$ não tem solução?",
+    "back": "Os casos dão $x = -1$ e $x = \\frac{7}{3}$, mas a condição exige $x \\geq 4$; nenhum candidato serve.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c09",
+    "front": "Como resolver $|A| = |B|$?",
+    "back": "Com $A = B$ ou $A = -B$; por distância, procura-se o ponto equidistante dos dois centros.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c10",
+    "front": "Resolva $|x + 1| = |x - 3|$.",
+    "back": "O ponto equidistante de $-1$ e $3$ é o ponto médio $x = 1$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c11",
+    "front": "Quantas soluções tem $|x^2 - 5x + 6| = 2$?",
+    "back": "Duas: o caso $x^2 - 5x + 4 = 0$ dá $1$ e $4$; o caso $x^2 - 5x + 8 = 0$ não tem raízes reais.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c12",
+    "front": "O que são pontos críticos numa equação com dois módulos?",
+    "back": "Os valores que zeram cada expressão interna; eles dividem a reta em intervalos onde cada módulo tem sinal definido.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c13",
+    "front": "Resolva $|x - 1| + |x + 2| = 5$.",
+    "back": "$x = -3$ e $x = 2$, um em cada intervalo externo; no intervalo do meio a soma vale $3$, não $5$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c14",
+    "front": "Qual é o vértice e o valor mínimo de $f(x) = |x - 2| + 1$?",
+    "back": "Vértice $(2, 1)$ e valor mínimo $1$, com imagem $y \\geq 1$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c15",
+    "front": "Como ler o vértice de $f(x) = |x - a| + b$?",
+    "back": "O vértice é $(a, b)$: dentro do módulo desloca na horizontal, fora desloca na vertical.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c16",
+    "front": "O que descreve $|x - 3| < 2$?",
+    "back": "Os pontos a menos de $2$ unidades do $3$: o intervalo aberto de $1$ a $5$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c17",
+    "front": "O que descreve $|x - 3| \\geq 2$?",
+    "back": "Os pontos a pelo menos $2$ unidades do $3$: $x \\leq 1$ ou $x \\geq 5$, união de regiões externas.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c18",
+    "front": "Quanto vale $\\sqrt{(x - 5)^2}$?",
+    "back": "$|x - 5|$, pois a raiz quadrada devolve sempre um valor não negativo.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-32-p2-modulo-funcao-modular-aprofundamento-c19",
+    "front": "Quais propriedades operatórias do módulo mais caem em prova?",
+    "back": "$|a \\cdot b| = |a| \\cdot |b|$, módulo do quociente e a desigualdade triangular $|a + b| \\leq |a| + |b|$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p2-modulo-funcao-modular-aprofundamento"
+    ]
+  }
+]

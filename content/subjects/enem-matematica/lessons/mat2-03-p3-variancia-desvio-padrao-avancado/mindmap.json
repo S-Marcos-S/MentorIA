@@ -1,0 +1,65 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Variância é a média dos quadrados dos desvios",
+        "Desvio padrão é a raiz da variância, na unidade dos dados",
+        "Ambos são zero só com todos os valores iguais",
+        "Pegadinha: responder a variância quando pedem o desvio",
+        "Correção: confira a unidade antes de marcar"
+      ],
+      "title": "Definição e unidade"
+    },
+    {
+      "points": [
+        "A média sobe junto com a constante",
+        "Variância e desvio padrão não mudam",
+        "Bônus fixo igual para todos é deslocamento",
+        "Pegadinha: achar que salários maiores dispersam mais",
+        "Correção: as distâncias internas ficam iguais"
+      ],
+      "title": "Somar constante"
+    },
+    {
+      "points": [
+        "Desvio padrão multiplica por $|a|$",
+        "Variância multiplica por $a^2$",
+        "Reajuste percentual e troca de unidade são multiplicações",
+        "Pegadinha: triplicar a variância ao triplicar os dados",
+        "Correção: variância sente o quadrado do fator"
+      ],
+      "title": "Multiplicar por fator"
+    },
+    {
+      "points": [
+        "$CV=\\sigma/\\bar{x}$, em porcentagem",
+        "Decide regularidade relativa entre médias diferentes",
+        "Multiplicar todos os dados não muda o $CV$",
+        "Somar constante positiva diminui o $CV$",
+        "Pegadinha: comparar só o desvio padrão absoluto"
+      ],
+      "title": "Coeficiente de variação"
+    },
+    {
+      "points": [
+        "Recupere a soma: $\\sum x_i=n\\bar{x}$",
+        "Recupere os quadrados: $\\sum x_i^2=n(\\text{Var}+\\bar{x}^2)$",
+        "Atualize as somas e reaplique a identidade",
+        "Valor igual à média entrando diminui a variância",
+        "Valor igual à média saindo aumenta a variância"
+      ],
+      "title": "Entrar, sair e corrigir"
+    },
+    {
+      "points": [
+        "Média total é média ponderada das médias",
+        "Variância total não é a média das variâncias",
+        "Médias de grupo distantes inflam a variância total",
+        "Um valor extremo pesa ao quadrado na variância",
+        "Amplitude só enxerga os dois extremos"
+      ],
+      "title": "Reunir grupos e extremos"
+    }
+  ],
+  "center": "Variância e Desvio Padrão"
+}

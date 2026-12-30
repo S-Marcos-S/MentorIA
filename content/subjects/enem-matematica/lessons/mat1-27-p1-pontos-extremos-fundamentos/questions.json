@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Para $f(x)=x^2-6x+5$, o valor de $x$ em que a função atinge seu valor mínimo é:",
+    "options": [
+      "3",
+      "-3",
+      "6",
+      "-6",
+      "5"
+    ],
+    "answerIndex": 0,
+    "explanation": "Como $a=1>0$, o mínimo ocorre no vértice: $x_v=-\\dfrac{-6}{2\\cdot1}=3$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Para $f(x)=-x^2+8x-7$, o valor máximo da função é:",
+    "options": [
+      "7",
+      "9",
+      "16",
+      "4",
+      "-7"
+    ],
+    "answerIndex": 1,
+    "explanation": "$x_v=-\\dfrac{8}{2\\cdot(-1)}=4$ e $f(4)=-16+32-7=9$, que é o valor máximo, pois $a<0$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Em uma função quadrática com $a>0$, o vértice da parábola é:",
+    "options": [
+      "ponto de máximo",
+      "uma das raízes",
+      "ponto de mínimo",
+      "o corte com o eixo vertical",
+      "o ponto médio das raízes em $y$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com $a>0$, a concavidade é voltada para cima e o vértice é o ponto mais baixo do gráfico, ou seja, ponto de mínimo.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "O $x$ do vértice de $f(x)=2x^2+4x+1$ é:",
+    "options": [
+      "1",
+      "2",
+      "-2",
+      "-1",
+      "0"
+    ],
+    "answerIndex": 3,
+    "explanation": "$x_v=-\\dfrac{b}{2a}=-\\dfrac{4}{2\\cdot2}=-1$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "A altura de um objeto, em metros, é $h(t)=-2t^2+12t$, com $t$ em segundos. A altura máxima atingida é:",
+    "options": [
+      "6 m",
+      "12 m",
+      "3 m",
+      "36 m",
+      "18 m"
+    ],
+    "answerIndex": 4,
+    "explanation": "$t_v=-\\dfrac{12}{2\\cdot(-2)}=3$ s e $h(3)=-18+36=18$ m, que é a altura máxima.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "O lucro mensal de uma loja é $L(x)=-x^2+40x-300$, em reais, com $x$ unidades vendidas. O lucro é máximo quando $x$ vale:",
+    "options": [
+      "20",
+      "40",
+      "10",
+      "-20",
+      "300"
+    ],
+    "answerIndex": 0,
+    "explanation": "$x_v=-\\dfrac{40}{2\\cdot(-1)}=20$ unidades; a pergunta pede onde o máximo ocorre, isto é, $x_v$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Ainda para $L(x)=-x^2+40x-300$, o lucro máximo mensal, em reais, é:",
+    "options": [
+      "20",
+      "100",
+      "300",
+      "400",
+      "-100"
+    ],
+    "answerIndex": 1,
+    "explanation": "O máximo ocorre em $x_v=20$ e vale $L(20)=-400+800-300=100$ reais.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "O valor mínimo de $f(x)=x^2+2x+5$ é:",
+    "options": [
+      "5",
+      "1",
+      "4",
+      "-1",
+      "2"
+    ],
+    "answerIndex": 2,
+    "explanation": "$x_v=-\\dfrac{2}{2}=-1$ e $f(-1)=1-2+5=4$. Mesmo sem raízes reais, a função tem mínimo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Uma parábola cruza o eixo horizontal em $x=2$ e $x=10$. A abscissa do vértice é:",
+    "options": [
+      "12",
+      "8",
+      "5",
+      "6",
+      "20"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pela simetria, $x_v$ é a média das raízes: $\\dfrac{2+10}{2}=6$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "O valor máximo de $f(x)=-3x^2+6x+9$ é:",
+    "options": [
+      "9",
+      "6",
+      "3",
+      "1",
+      "12"
+    ],
+    "answerIndex": 4,
+    "explanation": "$x_v=-\\dfrac{6}{2\\cdot(-3)}=1$ e $f(1)=-3+6+9=12$, valor máximo pois $a<0$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Uma função quadrática com $a<0$ tem $y_v=7$. Seu conjunto imagem é:",
+    "options": [
+      "$y\\leq7$",
+      "$y\\geq7$",
+      "$y<7$",
+      "$y>7$",
+      "todos os reais"
+    ],
+    "answerIndex": 0,
+    "explanation": "Com $a<0$, o máximo é $y_v=7$ e a função assume todos os valores menores ou iguais a 7.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "O custo de produção é $C(x)=x^2-10x+40$, em reais. O custo mínimo é:",
+    "options": [
+      "25 reais",
+      "15 reais",
+      "40 reais",
+      "5 reais",
+      "-10 reais"
+    ],
+    "answerIndex": 1,
+    "explanation": "$x_v=-\\dfrac{-10}{2}=5$ e $C(5)=25-50+40=15$ reais, o custo mínimo.",
+    "difficulty": "medio"
+  }
+]

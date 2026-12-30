@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c01",
+    "front": "Como contar os dígitos de um inteiro positivo $N$ usando logaritmo?",
+    "back": "Dígitos $= \\lfloor \\log N \\rfloor + 1$: a parte inteira de $\\log N$ é o número de dígitos menos um, pois $10^{d-1} \\leq N < 10^d$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c02",
+    "front": "Quantos dígitos tem $2^{100}$, dado $\\log 2 \\approx 0{,}301$?",
+    "back": "$\\log (2^{100}) = 100 \\cdot 0{,}301 = 30{,}1$; parte inteira $30$, logo $31$ dígitos.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c03",
+    "front": "O que a mantissa de $\\log N$ revela?",
+    "back": "Os primeiros algarismos de $N$: se $\\log N = m + f$, então $N \\approx 10^f \\cdot 10^m$, e $10^f$, entre $1$ e $10$, é o começo do número.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c04",
+    "front": "Como comparar $a^p$ com $b^q$ sem calcular as potências?",
+    "back": "Compare $p \\cdot \\log a$ com $q \\cdot \\log b$: como $\\log$ é crescente, o maior logaritmo indica a maior potência.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c05",
+    "front": "Qual é maior, $2^{60}$ ou $3^{40}$?",
+    "back": "$3^{40}$: os logaritmos são $60 \\cdot 0{,}301 \\approx 18{,}06$ e $40 \\cdot 0{,}477 \\approx 19{,}08$. Atalho: $2^3 = 8 < 9 = 3^2$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c06",
+    "front": "Por que usar $\\log 3 \\approx 0{,}48$ pode errar os dígitos de $3^{50}$?",
+    "back": "O erro cresce com o expoente: $50 \\cdot 0{,}48 = 24{,}0$ sugere $25$ dígitos, mas $50 \\cdot 0{,}477 \\approx 23{,}86$ dá $24$ dígitos.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c07",
+    "front": "O que fazer quando o logaritmo calculado cai colado num inteiro?",
+    "back": "Desconfiar da aproximação e verificar por outro caminho, como comparar com a potência de dez vizinha, pois o erro pode ter cruzado a fronteira.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c08",
+    "front": "Como obter $\\log 5$ a partir de $\\log 2$?",
+    "back": "$\\log 5 = \\log (10/2) = 1 - \\log 2 \\approx 0{,}699$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c09",
+    "front": "Quanto vale $\\log 6$ com $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$?",
+    "back": "$\\log 6 = \\log 2 + \\log 3 \\approx 0{,}78$, pois dentro do logaritmo há um produto, $2 \\cdot 3$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c10",
+    "front": "Qual é a pegadinha de $\\log (a + b)$?",
+    "back": "Não existe propriedade para soma dentro do logaritmo: $\\log (2 + 3) = \\log 5 \\approx 0{,}70$, e não $\\log 2 + \\log 3 \\approx 0{,}78$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c11",
+    "front": "Qual a diferença entre $\\log a / \\log b$ e $\\log (a/b)$?",
+    "back": "O quociente de logaritmos é mudança de base, $\\log_b a$; já $\\log (a/b) = \\log a - \\log b$ é diferença de logaritmos.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c12",
+    "front": "Qual a diferença entre $\\log_2 (16^3)$ e $(\\log_2 16)^3$?",
+    "back": "O primeiro vale $3 \\cdot 4 = 12$, pois o expoente do logaritmando desce multiplicando; o segundo vale $4^3 = 64$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c13",
+    "front": "Quanto vale $\\log_{\\sqrt{3}} 27$?",
+    "back": "$6$: expoente na base vira divisor, $\\log_{a^k} b = (1/k) \\cdot \\log_a b$; aqui, $3 \\log 3 / (0{,}5 \\log 3) = 6$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c14",
+    "front": "O que acontece com desigualdades em base entre zero e um?",
+    "back": "O sentido inverte: $\\log_{1/2} 8 = -3$, e logaritmo maior nessa base corresponde a logaritmando menor.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c15",
+    "front": "Na escala Richter, o que significam dois pontos a mais de magnitude?",
+    "back": "Amplitude $100$ vezes maior e energia cerca de $10^{1{,}5 \\cdot 2} = 1000$ vezes maior: somar na escala é multiplicar na grandeza real.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c16",
+    "front": "No pH, o que significa cair uma unidade?",
+    "back": "A concentração $[H^+]$ multiplica por dez, pois $\\text{pH} = -\\log [H^+]$; o sinal negativo faz pH menor ser solução mais ácida.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c17",
+    "front": "Como achar a posição do primeiro algarismo não nulo de um número menor que um?",
+    "back": "Pelo logaritmo negativo: se $\\log N \\approx -13{,}98$, então $10^{-14} \\leq N < 10^{-13}$ e o primeiro algarismo não nulo está na décima quarta casa decimal.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c18",
+    "front": "Qual o passo final obrigatório numa equação logarítmica?",
+    "back": "Conferir a condição de existência, logaritmando positivo e base positiva diferente de um, descartando raízes estranhas.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  },
+  {
+    "id": "mat1-36-p3-logaritmos-propriedades-avancado-c19",
+    "front": "Qual é o primeiro algarismo de $6^{50}$, dado $\\log (6^{50}) \\approx 38{,}91$?",
+    "back": "$8$: a mantissa $0{,}91$ dá $10^{0{,}91} \\approx 8{,}1$, logo $6^{50} \\approx 8{,}1 \\cdot 10^{38}$, com $39$ dígitos.",
+    "tags": [
+      "matemática",
+      "mat1-36-p3-logaritmos-propriedades-avancado"
+    ]
+  }
+]

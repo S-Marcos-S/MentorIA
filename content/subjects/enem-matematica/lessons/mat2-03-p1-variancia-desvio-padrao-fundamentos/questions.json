@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Desvio padrão pequeno indica pouca dispersão: os valores se afastam pouco da média e o conjunto é regular.",
+    "id": "q-1",
+    "options": [
+      "muito afastados da média",
+      "concentrados perto da média",
+      "todos acima da média",
+      "todos iguais à mediana",
+      "igualmente distribuídos entre mínimo e máximo"
+    ],
+    "question": "Um conjunto de dados tem desvio padrão pequeno. Isso significa que os valores estão:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A média é $4$ e os desvios são $-2$, $0$ e $2$. Os quadrados somam $4+0+4=8$ e a variância é $8 \\div 3 \\approx 2{,}67$.",
+    "id": "q-2",
+    "options": [
+      "$2$",
+      "$2{,}67$",
+      "$4$",
+      "$8$",
+      "$1{,}63$"
+    ],
+    "question": "A variância do conjunto $2$, $4$ e $6$ é, aproximadamente:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O desvio padrão é a raiz quadrada da variância: $\\sqrt{25} = 5$, na unidade original, centímetros.",
+    "id": "q-3",
+    "options": [
+      "$25$ cm",
+      "$12{,}5$ cm",
+      "$5$ cm",
+      "$625$ cm",
+      "$5$ cm²"
+    ],
+    "question": "Se a variância de um conjunto de alturas é $25$ cm², o desvio padrão é:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Todos os desvios em relação à média $7$ são zero, logo a variância é zero e o desvio padrão também.",
+    "id": "q-4",
+    "options": [
+      "$7$ e $7$",
+      "$0$ e $0$",
+      "$49$ e $7$",
+      "$1$ e $1$",
+      "$0$ e $7$"
+    ],
+    "question": "Em um conjunto em que todos os valores são iguais a $7$, a variância e o desvio padrão valem:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "media",
+    "explanation": "A média é $8$ e os desvios são $-2$, $-1$, $0$, $1$ e $2$. Os quadrados somam $10$, a variância é $10 \\div 5 = 2$ e o desvio padrão é $\\sqrt{2} \\approx 1{,}41$.",
+    "id": "q-5",
+    "options": [
+      "$2$",
+      "$1{,}41$",
+      "$4$",
+      "$0{,}5$",
+      "$2{,}83$"
+    ],
+    "question": "As notas de um aluno foram $6$, $7$, $8$, $9$ e $10$. O desvio padrão dessas notas é, aproximadamente:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A variância é média de quadrados de desvios, por isso sua unidade é a unidade dos dados ao quadrado: cm². O desvio padrão volta a centímetros.",
+    "id": "q-6",
+    "options": [
+      "centímetros",
+      "centímetros quadrados",
+      "raiz de centímetro",
+      "porcentagem",
+      "sem unidade"
+    ],
+    "question": "Se os dados de um conjunto estão em centímetros, a variância está em:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "media",
+    "explanation": "Os desvios positivos cancelam exatamente os negativos, por isso a soma é zero. É por isso que a variância eleva os desvios ao quadrado antes de tirar a média.",
+    "id": "q-7",
+    "options": [
+      "igual à variância",
+      "igual ao desvio padrão",
+      "zero",
+      "positiva",
+      "igual à amplitude"
+    ],
+    "question": "A soma dos desvios de todos os valores de um conjunto em relação à sua média é sempre:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "media",
+    "explanation": "Com médias iguais, decide a dispersão: menor desvio padrão significa valores mais concentrados em torno da média, ou seja, maior regularidade. É o atleta A.",
+    "id": "q-8",
+    "options": [
+      "o B, pois varia mais",
+      "o A, pois tem menor dispersão",
+      "nenhum, pois as médias são iguais",
+      "o B, pois tem maior desvio padrão",
+      "impossível saber sem os valores"
+    ],
+    "question": "Dois atletas têm a mesma média de pontos por partida. O atleta A tem desvio padrão $0{,}7$ e o atleta B, desvio padrão $3$. O atleta mais regular é:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "media",
+    "explanation": "A média é $4$ e os desvios são $-3$, $-1$, $1$ e $3$. Os quadrados são $9$, $1$, $1$ e $9$, somando $20$; a variância é $20 \\div 4 = 5$.",
+    "id": "q-9",
+    "options": [
+      "$4$",
+      "$5$",
+      "$20$",
+      "$2{,}24$",
+      "$6$"
+    ],
+    "question": "A variância do conjunto $1$, $3$, $5$ e $7$ é:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "media",
+    "explanation": "A média é $11$ e os desvios são $-1$, $-1$, $-1$ e $3$. Os quadrados somam $1+1+1+9=12$, a variância é $12 \\div 4 = 3$ e o desvio padrão é $\\sqrt{3} \\approx 1{,}73$ minuto.",
+    "id": "q-10",
+    "options": [
+      "$3$",
+      "$1{,}73$",
+      "$4$",
+      "$2$",
+      "$1$"
+    ],
+    "question": "Os tempos, em minutos, de quatro entregas foram $10$, $10$, $10$ e $14$. O desvio padrão é, aproximadamente:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "A média é $7$ e os desvios são $-2$, $-2$, $-2$, $-2$ e $8$. Os quadrados somam $4+4+4+4+64=80$; a variância é $80 \\div 5 = 16$ e o desvio padrão é $\\sqrt{16} = 4$. O valor afastado domina a soma.",
+    "id": "q-11",
+    "options": [
+      "$10$ e $\\sqrt{10}$",
+      "$16$ e $4$",
+      "$80$ e $\\sqrt{80}$",
+      "$4$ e $2$",
+      "$20$ e $\\sqrt{20}$"
+    ],
+    "question": "Um conjunto tem valores $5$, $5$, $5$, $5$ e $15$. Sua variância e seu desvio padrão são, respectivamente:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "O desvio padrão indica o afastamento típico em relação à média, cerca de $2$ unidades, sem garantir que todos os valores estejam entre $6$ e $10$. A variância é $2^2 = 4$.",
+    "id": "q-12",
+    "options": [
+      "todos os valores estão entre $6$ e $10$",
+      "o afastamento típico em relação à média é de cerca de $2$ unidades",
+      "a variância é $2$",
+      "o maior valor é $10$",
+      "metade dos valores é igual a $8$"
+    ],
+    "question": "Um conjunto tem média $8$ e desvio padrão $2$. Sobre os valores desse conjunto, é correto afirmar que:",
+    "topic": "Variância e Desvio Padrão"
+  }
+]

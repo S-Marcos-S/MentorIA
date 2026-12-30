@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução da equação $2^{x+1}=32$ é:",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answerIndex": 1,
+    "explanation": "$32=2^{5}$, logo $x+1=5$ e $x=4$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução da equação $3^{2x-1}=27$ é:",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4",
+      "$\\dfrac{3}{2}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$27=3^{3}$, logo $2x-1=3$, $2x=4$ e $x=2$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução da inequação $2^{x}>8$ é:",
+    "options": [
+      "$x<3$",
+      "$x>8$",
+      "$x\\geq3$",
+      "$x>3$",
+      "$x<8$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$8=2^{3}$ e a base $2>1$ mantém o sinal: $x>3$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução da inequação $\\left(\\dfrac{1}{2}\\right)^{x}>8$ é:",
+    "options": [
+      "$x>-3$",
+      "$x<3$",
+      "$x>3$",
+      "$x\\leq-3$",
+      "$x<-3$"
+    ],
+    "answerIndex": 4,
+    "explanation": "$8=\\left(\\dfrac{1}{2}\\right)^{-3}$ e a base entre $0$ e $1$ inverte o sinal: $x<-3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução da equação $4^{x+1}=8^{x}$ é:",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4",
+      "$\\dfrac{1}{2}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Na base $2$: $2^{2x+2}=2^{3x}$, logo $2x+2=3x$ e $x=2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução da equação $5^{x}=\\dfrac{1}{25}$ é:",
+    "options": [
+      "2",
+      "-2",
+      "$\\dfrac{1}{2}$",
+      "-5",
+      "0"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\dfrac{1}{25}=5^{-2}$, logo $x=-2$; o expoente negativo inverte a base.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução da equação $2^{x+1}+2^{x}=24$ é:",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5",
+      "1"
+    ],
+    "answerIndex": 2,
+    "explanation": "Colocando $2^{x}$ em evidência: $3\\cdot2^{x}=24$, $2^{x}=8=2^{3}$ e $x=3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução da inequação $\\left(\\dfrac{1}{3}\\right)^{x-2}\\leq1$ é:",
+    "options": [
+      "$x\\leq2$",
+      "$x<2$",
+      "$x>2$",
+      "$x\\geq2$",
+      "$x\\geq0$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$1=\\left(\\dfrac{1}{3}\\right)^{0}$ e a base entre $0$ e $1$ inverte: $x-2\\geq0$, ou seja, $x\\geq2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "Uma cultura de bactérias dobra a cada hora e começa com $1000$ bactérias, segundo $N(t)=1000\\cdot2^{t}$, com $t$ em horas. O tempo para atingir $64000$ bactérias é:",
+    "options": [
+      "5 horas",
+      "7 horas",
+      "64 horas",
+      "8 horas",
+      "6 horas"
+    ],
+    "answerIndex": 4,
+    "explanation": "$1000\\cdot2^{t}=64000$ dá $2^{t}=64=2^{6}$, logo $t=6$ horas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução da equação $9^{x}=\\sqrt{3}$ é:",
+    "options": [
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{2}$",
+      "2",
+      "$\\dfrac{1}{3}$",
+      "4"
+    ],
+    "answerIndex": 0,
+    "explanation": "$9^{x}=3^{2x}$ e $\\sqrt{3}=3^{\\frac{1}{2}}$, logo $2x=\\dfrac{1}{2}$ e $x=\\dfrac{1}{4}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução da inequação $3^{2x-1}\\geq81$ é:",
+    "options": [
+      "$x\\geq2$",
+      "$x\\geq\\dfrac{5}{2}$",
+      "$x\\leq\\dfrac{5}{2}$",
+      "$x>\\dfrac{5}{2}$",
+      "$x\\geq4$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$81=3^{4}$ e a base $3>1$ mantém o sinal: $2x-1\\geq4$, $2x\\geq5$ e $x\\geq\\dfrac{5}{2}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "Uma substância tem massa $M(t)=160\\cdot\\left(\\dfrac{1}{2}\\right)^{\\frac{t}{5}}$ gramas após $t$ anos. A massa fica menor que $10$ gramas quando:",
+    "options": [
+      "$t>10$ anos",
+      "$t<20$ anos",
+      "$t>20$ anos",
+      "$t\\geq20$ anos",
+      "$t>40$ anos"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\left(\\dfrac{1}{2}\\right)^{\\frac{t}{5}}<\\dfrac{1}{16}=\\left(\\dfrac{1}{2}\\right)^{4}$; a base entre $0$ e $1$ inverte: $\\dfrac{t}{5}>4$, ou seja, $t>20$ anos.",
+    "difficulty": "medio"
+  }
+]

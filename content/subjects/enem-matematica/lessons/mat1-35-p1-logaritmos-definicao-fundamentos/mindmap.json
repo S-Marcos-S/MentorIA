@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "log_a b = x se, e somente se, a^x = b",
+        "O logaritmo é o expoente procurado",
+        "a é a base, b é o logaritmando, x é o logaritmo",
+        "Exemplo: log_2 8 = 3, pois 2^3 = 8"
+      ],
+      "title": "Definição"
+    },
+    {
+      "points": [
+        "Base: a > 0 e a ≠ 1",
+        "Logaritmando: b > 0",
+        "Não existe logaritmo de zero nem de número negativo",
+        "Base 1, zero ou negativa também é proibida"
+      ],
+      "title": "Condições de existência"
+    },
+    {
+      "points": [
+        "a^x > 0 sempre, logo b precisa ser positivo",
+        "Base 1 daria 1^x = 1, sem expoente único",
+        "Base negativa falha nos reais, como (-2)^(1/2)",
+        "Com as condições, o expoente existe e é único"
+      ],
+      "title": "Por que as restrições"
+    },
+    {
+      "points": [
+        "log_a 1 = 0, pois a^0 = 1",
+        "log_a a = 1, pois a^1 = a",
+        "Resultado pode ser negativo: log_2 (1/8) = -3",
+        "Resultado pode ser fracionário: log_4 8 = 3/2"
+      ],
+      "title": "Consequências imediatas"
+    },
+    {
+      "points": [
+        "Decimal: base 10, escreve-se log b, como log 1000 = 3",
+        "Neperiano: base e ≈ 2,718, escreve-se ln b",
+        "ln e = 1 e ln 1 = 0",
+        "Escalas: pH, decibéis e terremotos usam base 10"
+      ],
+      "title": "Decimal e neperiano"
+    },
+    {
+      "points": [
+        "Traduza a fórmula da escala para potência a^x = b",
+        "Com incógnita, imponha as condições antes de calcular",
+        "log sem base indicada é base 10 no ENEM",
+        "Logaritmando entre 0 e 1 com base maior que 1 dá resultado negativo"
+      ],
+      "title": "ENEM e pegadinhas"
+    }
+  ],
+  "center": "Logaritmos: Definição e Existência"
+}

@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "f(x) = logₐ x, com a > 0 e a ≠ 1",
+        "O valor é o expoente: logₐ x = y equivale a a^y = x",
+        "Base omitida é base 10; ln x é base e",
+        "f(1) = 0 e f(a) = 1 em qualquer base"
+      ],
+      "title": "Definição"
+    },
+    {
+      "points": [
+        "Domínio: reais positivos, x > 0",
+        "Logaritmando composto deve ser positivo",
+        "Imagem: todos os reais",
+        "Troca com a exponencial: domínio e imagem invertidos"
+      ],
+      "title": "Domínio e imagem"
+    },
+    {
+      "points": [
+        "Vive nos quadrantes I e IV",
+        "Cruza o eixo x em (1, 0)",
+        "Eixo y é assíntota vertical: nunca toca",
+        "Cresce cada vez mais devagar, sem limite"
+      ],
+      "title": "Gráfico"
+    },
+    {
+      "points": [
+        "a > 1: função crescente",
+        "0 < a < 1: função decrescente",
+        "Para a > 1: negativo em 0 < x < 1, positivo em x > 1",
+        "Ganhar 1 no valor exige multiplicar x pela base"
+      ],
+      "title": "Base e comportamento"
+    },
+    {
+      "points": [
+        "Inversa de g(x) = a^x é f(x) = logₐ x",
+        "a elevado a logₐ x é igual a x, para x > 0",
+        "logₐ(a^x) = x para todo x real",
+        "Gráficos simétricos em relação à reta y = x"
+      ],
+      "title": "Inversa da exponencial"
+    },
+    {
+      "points": [
+        "Contextos: pH, decibéis, escala Richter",
+        "Escala log transforma multiplicação em soma",
+        "Resultado negativo é permitido; logaritmando negativo, não",
+        "Gráfico à esquerda do eixo y é impossível"
+      ],
+      "title": "ENEM e pegadinhas"
+    }
+  ],
+  "center": "Funções Logarítmicas"
+}

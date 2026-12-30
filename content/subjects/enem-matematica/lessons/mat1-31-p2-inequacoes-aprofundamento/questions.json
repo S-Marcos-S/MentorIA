@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Inequações",
+    "question": "O domínio da função $f(x)=\\sqrt{x^2-5x+6}$ é:",
+    "options": [
+      "$2\\leq x\\leq 3$",
+      "$x<2$ ou $x>3$",
+      "$x\\leq 2$ ou $x\\geq 3$",
+      "$x\\geq 3$",
+      "$\\mathbb{R}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O radicando deve ser não negativo: $x^2-5x+6\\geq 0$. As raízes são $2$ e $3$ e $a>0$, logo a expressão é não negativa fora delas, com extremos incluídos: $x\\leq 2$ ou $x\\geq 3$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Inequações",
+    "question": "O domínio da função $g(x)=\\log_2(x^2-5x+6)$ é:",
+    "options": [
+      "$x\\leq 2$ ou $x\\geq 3$",
+      "$x<2$ ou $x>3$",
+      "$2<x<3$",
+      "$x>3$",
+      "$x\\neq 2$ e $x\\neq 3$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O logaritmando deve ser positivo: $x^2-5x+6>0$. Com raízes $2$ e $3$ e $a>0$, a expressão é positiva fora delas, sem os extremos: $x<2$ ou $x>3$. É a versão estrita do domínio com raiz.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Inequações",
+    "question": "O domínio da função $f(x)=\\sqrt{9-x^2}$ é:",
+    "options": [
+      "$x\\leq 3$",
+      "$-3<x<3$",
+      "$x\\leq -3$ ou $x\\geq 3$",
+      "$-3\\leq x\\leq 3$",
+      "$0\\leq x\\leq 3$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A condição $9-x^2\\geq 0$ equivale a $x^2\\leq 9$, ou seja, $-3\\leq x\\leq 3$. Concluir apenas $x\\leq 3$ perde o trecho negativo, e os extremos entram porque a raiz aceita o zero.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Inequações",
+    "question": "O domínio da função $f(x)=\\dfrac{1}{\\sqrt{x^2-4}}$ é:",
+    "options": [
+      "$x\\leq -2$ ou $x\\geq 2$",
+      "$-2<x<2$",
+      "$x<-2$ ou $x>2$",
+      "$x>2$",
+      "$x\\neq -2$ e $x\\neq 2$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A raiz no denominador impõe condição estrita: $x^2-4>0$, pois o radicando não pode ser negativo nem zero. Com raízes $-2$ e $2$ e $a>0$, a solução é $x<-2$ ou $x>2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Inequações",
+    "question": "O domínio da função $f(x)=\\dfrac{\\ln(x-1)}{\\sqrt{5-x}}$ é:",
+    "options": [
+      "$1\\leq x\\leq 5$",
+      "$1<x<5$",
+      "$x>1$",
+      "$x<5$",
+      "$1<x\\leq 5$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O logaritmo exige $x-1>0$, ou seja, $x>1$. A raiz no denominador exige $5-x>0$, ou seja, $x<5$. Intersectando as condições, o domínio é $1<x<5$, aberto dos dois lados.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Inequações",
+    "question": "Para que $x^2-4x+m>0$ para todo $x$ real, deve-se ter:",
+    "options": [
+      "$m>4$",
+      "$m\\geq 4$",
+      "$m<4$",
+      "$m>0$",
+      "$m\\leq 4$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Como $a=1>0$, a parábola abre para cima; para ficar sempre acima do eixo, é preciso $\\Delta=16-4m<0$, ou seja, $m>4$. Com $m=4$ a expressão toca o zero em $x=2$, o que viola a desigualdade estrita.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Inequações",
+    "question": "Para que $x^2-4x+m\\geq 0$ para todo $x$ real, deve-se ter:",
+    "options": [
+      "$m>4$",
+      "$m\\geq 4$",
+      "$m<4$",
+      "$m\\geq 0$",
+      "$m=4$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Com $a=1>0$ e exigência não estrita, o toque no eixo é permitido: $\\Delta=16-4m\\leq 0$, logo $m\\geq 4$. Com $m=4$, a expressão é $(x-2)^2\\geq 0$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Inequações",
+    "question": "Para que $-x^2+2x+m<0$ para todo $x$ real, deve-se ter:",
+    "options": [
+      "$m<-1$",
+      "$m\\leq -1$",
+      "$m>-1$",
+      "$m<1$",
+      "$m\\geq -1$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Como $a=-1<0$, a parábola abre para baixo; para ficar sempre abaixo do eixo, é preciso $\\Delta=4+4m<0$, ou seja, $m<-1$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Inequações",
+    "question": "Para que $(k-1)x^2+2x+1>0$ para todo $x$ real, deve-se ter:",
+    "options": [
+      "$k>1$",
+      "$k\\geq 2$",
+      "$k>2$",
+      "$k<2$",
+      "$k\\neq 1$"
+    ],
+    "answerIndex": 2,
+    "explanation": "É preciso concavidade para cima, $k-1>0$, e $\\Delta=4-4(k-1)<0$, ou seja, $k>2$. Com $k=1$ a expressão vira $2x+1$, que assume valores negativos, e com $k=2$ ela toca o zero.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Inequações",
+    "question": "A função $f(x)=\\sqrt{x^2-2x+m}$ está definida para todo $x$ real se, e somente se:",
+    "options": [
+      "$m>1$",
+      "$m\\geq 1$",
+      "$m<1$",
+      "$m\\geq 0$",
+      "$m=1$"
+    ],
+    "answerIndex": 1,
+    "explanation": "É preciso $x^2-2x+m\\geq 0$ para todo $x$. Com $a=1>0$, impõe-se $\\Delta=4-4m\\leq 0$, logo $m\\geq 1$. O extremo entra porque a raiz aceita radicando zero.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Inequações",
+    "question": "A função $g(x)=\\log(x^2-2x+m)$ está definida para todo $x$ real se, e somente se:",
+    "options": [
+      "$m\\geq 1$",
+      "$m>0$",
+      "$m>1$",
+      "$m<1$",
+      "$m\\geq 2$"
+    ],
+    "answerIndex": 2,
+    "explanation": "É preciso $x^2-2x+m>0$ para todo $x$, com desigualdade estrita por ser logaritmo. Com $a=1>0$, impõe-se $\\Delta=4-4m<0$, logo $m>1$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Inequações",
+    "question": "O domínio da função $f(x)=\\log_x(5-x)$ é:",
+    "options": [
+      "$0<x<5$",
+      "$x<5$",
+      "$0<x<5$ e $x\\neq 1$",
+      "$1<x<5$",
+      "$x>0$ e $x\\neq 1$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Valem três condições: logaritmando positivo, $5-x>0$; base positiva, $x>0$; e base diferente de um, $x\\neq 1$. O domínio é $0<x<5$, com $x\\neq 1$.",
+    "difficulty": "dificil"
+  }
+]

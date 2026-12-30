@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c01",
+    "front": "Qual é a fórmula do tempo para atingir a meta $M$ partindo de $Q_0$ com fator $b$ por período?",
+    "back": "$t=\\log(M/Q_0)/\\log b$. Só importa a razão entre meta e valor inicial, não a diferença.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c02",
+    "front": "Por que o tempo para dobrar um capital não depende do capital?",
+    "back": "Dobrar fixa a razão $M/Q_0=2$, logo $t=\\log2/\\log(1+i)$, qualquer que seja o valor inicial.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c03",
+    "front": "O que fazer antes de aplicar logaritmo em $a\\cdot b^t+c=M$?",
+    "back": "Isolar a potência: subtrair $c$ e dividir por $a$, obtendo $b^t=(M-c)/a$. Logaritmo não separa soma.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c04",
+    "front": "Quando uma meta é impossível num modelo com assíntota $y=c$?",
+    "back": "Quando $(M-c)/a\\leq0$, isto é, meta igual à assíntota ou do outro lado dela: nenhum tempo a atinge.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c05",
+    "front": "Como traduzir crescer $5\\%$ ao mês e perder $10\\%$ por hora em fatores?",
+    "back": "Crescer $5\\%$ ao mês: $b=1{,}05$. Perder $10\\%$ por hora: $b=0{,}90$. Nunca use só o percentual decimal.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c06",
+    "front": "No decaimento, por que o tempo calculado sai positivo?",
+    "back": "Se $0<b<1$ e a meta é menor que o inicial, $\\log b$ e $\\log(M/Q_0)$ são negativos e o quociente é positivo.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c07",
+    "front": "Como escrever o modelo de algo que dobra a cada $T$ unidades de tempo?",
+    "back": "$Q(t)=Q_0\\cdot2^{t/T}$. O expoente $t/T$ conta quantos períodos de duplicação cabem no tempo.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c08",
+    "front": "Como escrever o modelo de meia-vida $T$ e achar o tempo até um oitavo do inicial?",
+    "back": "$Q(t)=Q_0\\cdot(1/2)^{t/T}$. Um oitavo são três meias-vidas, logo $t=3T$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c09",
+    "front": "Com $\\log2\\approx0{,}30$ e $\\log3\\approx0{,}48$, quanto vale $\\log12$?",
+    "back": "$\\log12=\\log3+2\\log2\\approx0{,}48+0{,}60=1{,}08$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c10",
+    "front": "Com $\\log2\\approx0{,}30$, quanto vale $\\log0{,}8$?",
+    "back": "$\\log0{,}8=\\log8-\\log10=3\\log2-1\\approx-0{,}10$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c11",
+    "front": "Qual é o erro em escrever $\\log(a+b)=\\log a+\\log b$?",
+    "back": "Logaritmo de soma não se separa. O que vira soma é o logaritmo do produto: $\\log(a\\cdot b)=\\log a+\\log b$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c12",
+    "front": "Se $t\\approx14{,}3$ meses, qual é o primeiro mês inteiro em que a meta já foi atingida?",
+    "back": "O décimo quinto mês: arredonda-se para cima, pois em quatorze meses a meta ainda não foi alcançada.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c13",
+    "front": "Se $t\\approx14{,}3$ meses, por quantos meses inteiros completos a meta ainda não foi atingida?",
+    "back": "Quatorze meses completos: aqui vale o piso, e não o teto nem o inteiro mais próximo.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c14",
+    "front": "Quais são as condições de existência de $\\log_b a$?",
+    "back": "Logaritmando positivo, $a>0$, e base positiva e diferente de um, $b>0$ e $b\\neq1$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c15",
+    "front": "Por que $x=-2$ não é solução de $\\log_2x+\\log_2(x-2)=3$?",
+    "back": "O domínio exige $x>2$. O candidato $-2$ vem de juntar os logaritmos, mas anula a existência dos logaritmandos.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c16",
+    "front": "Como resolver uma equação com $\\log x$ e $(\\log x)^2$?",
+    "back": "Substitua $y=\\log x$, resolva a equação em $y$ e volte com $x=10^y$ para cada valor encontrado.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c17",
+    "front": "Qual é a relação correta entre $\\log(x^2)$ e $\\log x$?",
+    "back": "$\\log(x^2)=2\\log|x|$. Escrever $2\\log x$ apaga as soluções negativas de $x$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c18",
+    "front": "O pH cai de $5$ para $2$. Por qual fator a concentração de íons $H^+$ é multiplicada?",
+    "back": "Diferença de três unidades no logaritmo significa fator $10^3=1000$ na concentração.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  },
+  {
+    "id": "mat1-37-p3-equacoes-logaritmicas-avancado-c19",
+    "front": "Em inequação logarítmica de base entre zero e um, o que muda?",
+    "back": "O sentido da desigualdade se inverte ao comparar os logaritmandos, e o domínio continua obrigatório.",
+    "tags": [
+      "matemática",
+      "mat1-37-p3-equacoes-logaritmicas-avancado"
+    ]
+  }
+]

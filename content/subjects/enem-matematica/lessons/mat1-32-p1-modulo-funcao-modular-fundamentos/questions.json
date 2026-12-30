@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Módulo e Função Modular",
+    "question": "O valor de $|-9|$ é:",
+    "options": [
+      "9",
+      "-9",
+      "0",
+      "81",
+      "1/9"
+    ],
+    "answerIndex": 0,
+    "explanation": "O módulo é a distância até o zero: $|-9|=-(-9)=9$, pois o conteúdo das barras é negativo.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Módulo e Função Modular",
+    "question": "O valor de $|3-8|$ é:",
+    "options": [
+      "-5",
+      "5",
+      "11",
+      "-11",
+      "0"
+    ],
+    "answerIndex": 1,
+    "explanation": "Primeiro a subtração dentro das barras: $|3-8|=|-5|=5$, resultado sempre não negativo.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Módulo e Função Modular",
+    "question": "A expressão $|x-4|$ representa:",
+    "options": [
+      "o oposto de $x-4$",
+      "o quadrado da diferença",
+      "a distância entre $x$ e $4$ na reta",
+      "a soma de $x$ com $4$",
+      "o inverso de $x-4$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Módulo de uma diferença mede distância: $|x-4|$ é a distância entre os pontos $x$ e $4$ na reta numérica.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Módulo e Função Modular",
+    "question": "O vértice do gráfico de $f(x)=|x|$ é o ponto:",
+    "options": [
+      "(1, 1)",
+      "(0, 1)",
+      "(1, 0)",
+      "(0, 0)",
+      "(-1, 1)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Os ramos $y=-x$ e $y=x$ se encontram na origem, formando o V com vértice em $(0,0)$, ponto mais baixo.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Módulo e Função Modular",
+    "question": "A imagem da função $f(x)=|x|$ é:",
+    "options": [
+      "todos os reais",
+      "$y\\leq0$",
+      "$y>0$",
+      "$y<0$",
+      "$y\\geq0$"
+    ],
+    "answerIndex": 4,
+    "explanation": "A saída é um módulo, sempre não negativa, e todo valor não negativo é atingido: imagem $[0,+\\infty)$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Módulo e Função Modular",
+    "question": "O valor de $-|-4|$ é:",
+    "options": [
+      "-4",
+      "4",
+      "0",
+      "16",
+      "-16"
+    ],
+    "answerIndex": 0,
+    "explanation": "Primeiro o módulo: $|-4|=4$. Depois o sinal de fora: $-|-4|=-4$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Módulo e Função Modular",
+    "question": "Para $f(x)=|x-2|$, o vértice do gráfico é:",
+    "options": [
+      "(0, 2)",
+      "(2, 0)",
+      "(-2, 0)",
+      "(0, -2)",
+      "(2, 2)"
+    ],
+    "answerIndex": 1,
+    "explanation": "O conteúdo das barras se anula em $x=2$, logo o V se desloca à direita e o vértice é $(2,0)$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Módulo e Função Modular",
+    "question": "O valor de $\\sqrt{(-6)^2}$ é:",
+    "options": [
+      "-6",
+      "36",
+      "6",
+      "0",
+      "-36"
+    ],
+    "answerIndex": 2,
+    "explanation": "Vale a identidade $\\sqrt{x^2}=|x|$, portanto $\\sqrt{(-6)^2}=|-6|=6$, nunca negativo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Módulo e Função Modular",
+    "question": "Se $f(x)=|x-25|+2$, o valor mínimo de $f$ é:",
+    "options": [
+      "25",
+      "0",
+      "27",
+      "2",
+      "-2"
+    ],
+    "answerIndex": 3,
+    "explanation": "A distância $|x-25|$ é mínima e vale zero em $x=25$; então $f(25)=0+2=2$, o valor mínimo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Módulo e Função Modular",
+    "question": "Ainda para $f(x)=|x-25|+2$, os valores $f(21)$ e $f(29)$ são, respectivamente:",
+    "options": [
+      "-2 e 6",
+      "6 e -2",
+      "2 e 2",
+      "-6 e 6",
+      "6 e 6"
+    ],
+    "answerIndex": 4,
+    "explanation": "$f(21)=|-4|+2=6$ e $f(29)=|4|+2=6$: mesma distância até 25 gera o mesmo desvio, pela simetria do V.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Módulo e Função Modular",
+    "question": "Qual igualdade é verdadeira para todo $x$ real?",
+    "options": [
+      "$|-x|=|x|$",
+      "$|x|=-x$",
+      "$|x+1|=|x|+1$",
+      "$\\sqrt{x^2}=x$",
+      "$|x|<0$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Opostos estão à mesma distância do zero, logo $|-x|=|x|$; as demais falham para valores negativos ou na soma.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Módulo e Função Modular",
+    "question": "A imagem da função $h(x)=|x|+1$ é:",
+    "options": [
+      "$y\\geq0$",
+      "$y\\geq1$",
+      "$y\\leq1$",
+      "todos os reais",
+      "$y>1$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O V de $|x|$ sobe uma unidade, com vértice em $(0,1)$; a imagem é $[1,+\\infty)$, ou seja, $y\\geq1$.",
+    "difficulty": "medio"
+  }
+]

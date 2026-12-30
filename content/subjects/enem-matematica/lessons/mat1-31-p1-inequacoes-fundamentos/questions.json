@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Inequações",
+    "question": "A solução da inequação $-4x+8\\geq 0$ é:",
+    "options": [
+      "$x\\geq 2$",
+      "$x\\leq 2$",
+      "$x\\leq -2$",
+      "$x<2$",
+      "$x\\geq -2$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Passando o $8$, $-4x\\geq -8$; dividindo por $-4$ e invertendo o sentido, $x\\leq 2$, com o extremo incluído porque o sinal tem igual.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Inequações",
+    "question": "A solução da inequação $x^2-5x+6<0$ é:",
+    "options": [
+      "$x<2$ ou $x>3$",
+      "$2\\leq x\\leq 3$",
+      "$2<x<3$",
+      "$x<3$",
+      "$-3<x<-2$"
+    ],
+    "answerIndex": 2,
+    "explanation": "As raízes são $2$ e $3$ e o coeficiente é positivo, logo a expressão é negativa entre as raízes: $2<x<3$, sem os extremos, pois o sinal é estrito.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Inequações",
+    "question": "A solução da inequação $-x^2+5x-6<0$ é:",
+    "options": [
+      "$2<x<3$",
+      "$x<2$ ou $x>3$",
+      "$2\\leq x\\leq 3$",
+      "$x>2$",
+      "conjunto vazio"
+    ],
+    "answerIndex": 1,
+    "explanation": "As raízes são $2$ e $3$ e o coeficiente é negativo, logo a expressão é negativa fora das raízes: $x<2$ ou $x>3$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Inequações",
+    "question": "O intervalo $]-\\infty,2]\\ \\cup\\ [5,+\\infty[$ corresponde a:",
+    "options": [
+      "$2\\leq x\\leq 5$",
+      "$x\\leq 2$ e $x\\geq 5$",
+      "$x<2$ ou $x>5$",
+      "$x\\leq 2$ ou $x\\geq 5$",
+      "$2<x<5$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A união reúne duas regiões separadas: valores menores ou iguais a $2$ ou maiores ou iguais a $5$, com os dois extremos incluídos.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Inequações",
+    "question": "Para $f(x)=x^2-4$, os valores de $x$ com $f(x)>0$ são:",
+    "options": [
+      "$-2<x<2$",
+      "$x<-2$ ou $x>2$",
+      "$x>2$",
+      "$-2\\leq x\\leq 2$",
+      "todos os reais"
+    ],
+    "answerIndex": 1,
+    "explanation": "As raízes são $-2$ e $2$ e o coeficiente é positivo, portanto a função é positiva fora das raízes: $x<-2$ ou $x>2$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Inequações",
+    "question": "Na estratégia de resolução, o primeiro passo diante de $x^2>3x-2$ é:",
+    "options": [
+      "tirar a raiz quadrada dos dois lados",
+      "dividir os dois lados por $x$",
+      "escrever $x^2-3x+2>0$ e estudar o sinal",
+      "passar o $3x$ dividindo",
+      "cancelar o termo $x^2$ com o $x$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Normaliza-se comparando com zero: $x^2-3x+2>0$, com raízes $1$ e $2$. Dividir por $x$, de sinal desconhecido, destruiria soluções.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Inequações",
+    "question": "A solução da inequação $x^2-3x+2>0$ é:",
+    "options": [
+      "$1<x<2$",
+      "$x<1$ ou $x>2$",
+      "$1\\leq x\\leq 2$",
+      "$x>2$",
+      "conjunto vazio"
+    ],
+    "answerIndex": 1,
+    "explanation": "As raízes são $1$ e $2$ e o coeficiente é positivo, logo a expressão é positiva fora das raízes: $x<1$ ou $x>2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Inequações",
+    "question": "Sobre $x^2+2x+5>0$, é correto afirmar que a solução é:",
+    "options": [
+      "o conjunto vazio",
+      "apenas $x=-1$",
+      "$x>-1$",
+      "todos os números reais",
+      "$x<-1$ ou $x>1$"
+    ],
+    "answerIndex": 3,
+    "explanation": "O discriminante é $4-20=-16<0$, sem raízes reais, e o coeficiente é positivo; a expressão é sempre positiva, logo a solução é todos os reais.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Inequações",
+    "question": "A solução da inequação $-2x^2+8\\geq 0$ é:",
+    "options": [
+      "$x\\leq -2$ ou $x\\geq 2$",
+      "$-2\\leq x\\leq 2$",
+      "$-2<x<2$",
+      "$x\\geq 2$",
+      "todos os reais"
+    ],
+    "answerIndex": 1,
+    "explanation": "As raízes são $-2$ e $2$ e o coeficiente é negativo, logo a expressão é positiva ou nula entre as raízes: $-2\\leq x\\leq 2$, extremos incluídos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Inequações",
+    "question": "Um objeto tem altura $h(t)=-t^2+6t$ metros após $t$ segundos. Ele fica acima de $5$ metros para:",
+    "options": [
+      "$t<1$ ou $t>5$",
+      "$1\\leq t\\leq 5$",
+      "$1<t<5$",
+      "$0<t<6$",
+      "$t>3$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A condição $-t^2+6t>5$ normaliza para $-t^2+6t-5>0$, com raízes $1$ e $5$ e parábola para baixo: positiva entre elas, $1<t<5$, sem os extremos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Inequações",
+    "question": "Um estudante resolveu $-x^2+5x-6<0$ multiplicando por $-1$ e obteve $x^2-5x+6<0$, concluindo $2<x<3$. O erro foi:",
+    "options": [
+      "errar as raízes da equação",
+      "não inverter o sentido ao multiplicar por $-1$",
+      "incluir os extremos na solução",
+      "usar união em vez de interseção",
+      "trocar o sinal do termo independente"
+    ],
+    "answerIndex": 1,
+    "explanation": "Multiplicar por número negativo inverte a desigualdade: o correto é $x^2-5x+6>0$, com solução fora das raízes, $x<2$ ou $x>3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Inequações",
+    "question": "A interseção da solução de $x^2-5x+6\\leq 0$ com a condição $x\\geq 2{,}5$ é:",
+    "options": [
+      "$[2,3]$",
+      "$[2{,}5,3]$",
+      "$]2{,}5,3[$",
+      "$[2,2{,}5]$",
+      "conjunto vazio"
+    ],
+    "answerIndex": 1,
+    "explanation": "A inequação tem solução $[2,3]$, entre as raízes com extremos incluídos; intersectando com $x\\geq 2{,}5$, restam os valores comuns: $[2{,}5,3]$.",
+    "difficulty": "medio"
+  }
+]

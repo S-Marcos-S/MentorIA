@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "Para $f(x)=x^2-6x+5$ no intervalo $[4,7]$, o valor mínimo de $f$ é:",
+    "options": [
+      "$-4$",
+      "$-3$",
+      "$5$",
+      "$12$",
+      "$0$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O vértice fica em $x_v=3$, fora do intervalo, à esquerda. Como a concavidade é para cima, a função cresce em $[4,7]$ e o mínimo está na ponta mais próxima do vértice: $f(4)=16-24+5=-3$. O valor $-4$ é o mínimo global no vértice inviável.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "Para $f(x)=-x^2+8x-7$ no intervalo $[0,3]$, o valor máximo de $f$ é:",
+    "options": [
+      "$9$",
+      "$-7$",
+      "$8$",
+      "$0$",
+      "$5$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O vértice fica em $x_v=4$, fora do intervalo, à direita. Com concavidade para baixo, a função ainda cresce em $[0,3]$, e o máximo está na ponta direita: $f(3)=-9+24-7=8$. O valor $9$ seria o máximo global, fora do domínio.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "Para $f(x)=2x^2-12x+7$ no intervalo $[1,5]$, o valor máximo de $f$ é:",
+    "options": [
+      "$-11$",
+      "$7$",
+      "$-3$",
+      "$1$",
+      "$-5$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O vértice fica em $x_v=3$, dentro do intervalo, e entrega o mínimo $f(3)=-11$. O máximo fica numa ponta: $f(1)=-3$ e $f(5)=-3$, logo o máximo é $-3$, atingido nas duas pontas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "O lucro de uma empresa é $L(x)=-x^2+40x-300$, em reais, com $x$ unidades vendidas. Se a capacidade máxima é de 15 unidades, o lucro máximo atingível, em reais, é:",
+    "options": [
+      "$100$",
+      "$75$",
+      "$300$",
+      "$40$",
+      "$15$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O vértice fica em $x_v=20$, acima da capacidade. A função cresce até lá, então o ótimo viável está em $x=15$: $L(15)=-225+600-300=75$ reais. Os $100$ reais do vértice exigiriam 20 unidades, o que é inviável.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "Sabendo que o valor mínimo de $f(x)=x^2-4x+k$ é $3$, o valor de $k$ é:",
+    "options": [
+      "$3$",
+      "$-1$",
+      "$7$",
+      "$4$",
+      "$11$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O vértice fica em $x_v=2$ e o valor mínimo é $f(2)=4-8+k=k-4$. Igualando a $3$, obtemos $k=7$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "Um retângulo tem perímetro de 40 metros. A maior área possível desse retângulo, em metros quadrados, é:",
+    "options": [
+      "$80$",
+      "$100$",
+      "$160$",
+      "$400$",
+      "$90$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Se um lado mede $x$, o outro mede $20-x$ e a área é $A(x)=x(20-x)=-x^2+20x$. O vértice fica em $x=10$, dentro do domínio, e a área máxima é $10\\cdot10=100$ metros quadrados, o quadrado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "Para $f(x)=-3x^2+18x+5$ com $x\\geq5$, o valor máximo de $f$ é:",
+    "options": [
+      "$32$",
+      "$5$",
+      "$20$",
+      "$26$",
+      "$14$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O vértice fica em $x_v=3$, fora do domínio $x\\geq5$. Com concavidade para baixo, a função já decresce a partir de $x=5$, e o máximo está na ponta mais próxima do vértice: $f(5)=-75+90+5=20$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "A altura de um projétil, em metros, é $h(t)=-5t^2+20t+25$, com $t$ em segundos. Observando apenas o intervalo de $0$ a $3$ segundos, a altura máxima atingida, em metros, é:",
+    "options": [
+      "$25$",
+      "$40$",
+      "$45$",
+      "$50$",
+      "$20$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O vértice fica em $t_v=2$ segundos, dentro do intervalo observado. A altura máxima é $h(2)=-20+40+25=45$ metros. Repare que $2$ é o onde, em segundos, e $45$ é o quanto, em metros.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "A imagem de $f(x)=x^2-10x+21$ no intervalo $[0,4]$ é:",
+    "options": [
+      "$[-4,21]$",
+      "$[-3,21]$",
+      "$[-4,5]$",
+      "$[5,21]$",
+      "$[-3,5]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O vértice fica em $x_v=5$, fora do intervalo, à direita. A função decresce em $[0,4]$, do máximo $f(0)=21$ ao mínimo $f(4)=-3$. A imagem restrita é $[-3,21]$, e não a imagem global, que começaria em $-4$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "O custo de produção é $C(x)=x^2-30x+500$, em reais, e um contrato exige produzir pelo menos 20 unidades. O custo mínimo, em reais, é:",
+    "options": [
+      "$275$",
+      "$500$",
+      "$300$",
+      "$350$",
+      "$200$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O vértice fica em $x_v=15$, abaixo do mínimo exigido. Com concavidade para cima, o custo cresce a partir de $x=20$, e o mínimo viável é $C(20)=400-600+500=300$ reais.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "Sabendo que o valor máximo de $f(x)=-x^2+bx-4$ é $5$, os possíveis valores de $b$ são:",
+    "options": [
+      "$b=6$ apenas",
+      "$b=-6$ apenas",
+      "$b=6$ ou $b=-6$",
+      "$b=3$ ou $b=-3$",
+      "$b=5$ ou $b=-5$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O valor máximo é $y_v=-\\Delta/(4a)$, com $\\Delta=b^2-16$ e $a=-1$, ou seja, $y_v=(b^2-16)/4$. Igualando a $5$, vem $b^2=36$ e, portanto, $b=6$ ou $b=-6$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Pontos Extremos da Função Quadrática",
+    "question": "Um produto é vendido ao preço de $100-2x$ reais quando $x$ unidades são vendidas, e o custo total é $20x+600$ reais. Com capacidade máxima de 15 unidades, o lucro máximo atingível, em reais, é:",
+    "options": [
+      "$200$",
+      "$150$",
+      "$600$",
+      "$100$",
+      "$175$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O lucro é $L(x)=x(100-2x)-(20x+600)=-2x^2+80x-600$, com vértice em $x_v=20$ e lucro global de $200$ reais. Como a capacidade é de 15 unidades, o ótimo viável está na ponta: $L(15)=-450+1200-600=150$ reais.",
+    "difficulty": "dificil"
+  }
+]

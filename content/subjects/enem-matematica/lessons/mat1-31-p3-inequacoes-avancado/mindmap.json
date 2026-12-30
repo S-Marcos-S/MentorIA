@@ -1,0 +1,71 @@
+{
+  "center": "Inequações no ENEM",
+  "branches": [
+    {
+      "title": "Tradução das restrições",
+      "points": [
+        "cada frase do enunciado vira uma desigualdade com extremo aberto ou fechado",
+        "No máximo e pelo menos incluem o extremo",
+        "Mais de e menos de excluem o extremo",
+        "Defina a incógnita com sua unidade",
+        "Pegadinha: mais de $250$ e pelo menos $250$ pedem o mesmo",
+        "Correção: se o valor exato é atingível, a desigualdade estrita exige passar dele"
+      ]
+    },
+    {
+      "title": "Modelagem",
+      "points": [
+        "custo fixo mais variável, média, lucro e pacotes viram expressões comparadas a um limite",
+        "Custo total é $F + vx$ comparado ao orçamento",
+        "Média mínima vira inequação sobre a nota que falta",
+        "Lucro positivo é quadrática maior que zero",
+        "Pegadinha: montar a inequação sem definir a unidade da incógnita",
+        "Correção: a unidade decide inteiro ou decimal e evita misturar escalas"
+      ]
+    },
+    {
+      "title": "Resposta inteira",
+      "points": [
+        "o intervalo real é etapa intermediária; a resposta conta unidades completas",
+        "Maior inteiro viável arredonda para baixo",
+        "Menor inteiro viável arredonda para cima",
+        "Teste os vizinhos na frase original",
+        "Pegadinha: arredondar para o inteiro mais próximo",
+        "Correção: viabilidade manda; quem viola a restrição fica fora mesmo estando perto"
+      ]
+    },
+    {
+      "title": "Contagem de possibilidades",
+      "points": [
+        "inteiros de uma faixa se contam do primeiro ao último, inclusive",
+        "Use último menos primeiro mais um",
+        "Extremo aberto desloca o primeiro inteiro",
+        "Conte só depois de intersectar as condições",
+        "Pegadinha: subtrair o primeiro do último e parar aí",
+        "Correção: os dois extremos da lista contam, por isso o mais um"
+      ]
+    },
+    {
+      "title": "Restrições combinadas",
+      "points": [
+        "lucro com teto, nota com limite e orçamento duplo formam sistemas silenciosos",
+        "A resposta é a interseção de todas as condições",
+        "Domínio físico funciona como condição extra",
+        "Simultânea se resolve nos três membros ou decompondo",
+        "Pegadinha: resolver só a inequação mais difícil do enunciado",
+        "Correção: todas as restrições contam; ignorar uma alarga a resposta"
+      ]
+    },
+    {
+      "title": "Pegadinhas do ENEM",
+      "points": [
+        "as alternativas nascem dos erros previsíveis de extremo e arredondamento",
+        "Decimal sem arredondar é distrator clássico",
+        "Empate não conta como vantagem em comparação de planos",
+        "Dividir por negativo inverte o sinal também no contexto",
+        "Pegadinha: entregar o intervalo quando a pergunta pede a quantidade",
+        "Correção: confira se a resposta tem a natureza do comando: valor, quantidade ou faixa"
+      ]
+    }
+  ]
+}

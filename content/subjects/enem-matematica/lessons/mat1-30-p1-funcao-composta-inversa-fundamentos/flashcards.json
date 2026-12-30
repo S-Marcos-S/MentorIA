@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c01",
+    "front": "O que é a função composta f∘g?",
+    "back": "É o encadeamento de duas funções: (f∘g)(x) = f(g(x)). Primeiro aplica-se g a x e depois f ao resultado.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c02",
+    "front": "Em f(g(x)), qual função age primeiro?",
+    "back": "A função interna g, que está colada no x. A leitura da composição é de dentro para fora.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c03",
+    "front": "Como se lê (f∘g)(x)?",
+    "back": "Lê-se f composta com g aplicada a x, ou f de g de x.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c04",
+    "front": "Se f(x)=2x+1 e g(x)=x², quanto vale (f∘g)(3)?",
+    "back": "g(3)=9 e f(9)=19, logo (f∘g)(3)=19. Cadeia: 3 → 9 → 19.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c05",
+    "front": "Como obter a lei de (f∘g)(x)?",
+    "back": "Substituindo a variável da função externa pela lei inteira da interna, entre parênteses e em todas as ocorrências.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c06",
+    "front": "Se f(x)=2x+1 e g(x)=x², qual é (f∘g)(x)?",
+    "back": "(f∘g)(x)=f(x²)=2x²+1.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c07",
+    "front": "Se f(x)=2x+1 e g(x)=x², qual é (g∘f)(x)?",
+    "back": "(g∘f)(x)=g(2x+1)=(2x+1)²=4x²+4x+1.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c08",
+    "front": "A composição de funções é comutativa?",
+    "back": "Não, em geral. f∘g e g∘f costumam ser funções diferentes; a ordem das etapas importa.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c09",
+    "front": "Composição é o mesmo que multiplicação de funções?",
+    "back": "Não. (f∘g)(x)=f(g(x)) é encadeamento em sequência; f(x)·g(x) aplica as duas ao mesmo x, em paralelo.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c10",
+    "front": "Quais são as duas condições do domínio de f∘g?",
+    "back": "x deve pertencer ao domínio de g e o resultado g(x) deve pertencer ao domínio de f, ao mesmo tempo.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c11",
+    "front": "Por que não basta intersectar os domínios de f e g?",
+    "back": "Porque a função externa recebe o valor intermediário g(x), e não o x original; é g(x) que precisa ser aceito por f.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c12",
+    "front": "Se f(x)=√x e g(x)=x−4, qual é o domínio de f∘g?",
+    "back": "(f∘g)(x)=√(x−4) exige x−4≥0, ou seja, domínio [4, +∞).",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c13",
+    "front": "Se f(x)=1/(x−1) e g(x)=x², qual é o domínio de f∘g?",
+    "back": "(f∘g)(x)=1/(x²−1) exige x²−1≠0, ou seja, x≠1 e x≠−1.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c14",
+    "front": "Simplificar a fórmula da composta pode ampliar o domínio?",
+    "back": "Não. Valores excluídos em alguma etapa continuam fora do domínio, mesmo após simplificação algébrica.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c15",
+    "front": "O que é (f∘f)(x)?",
+    "back": "É compor f com ela mesma: (f∘f)(x)=f(f(x)), como aplicar a mesma regra duas vezes seguidas.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c16",
+    "front": "Como calcular (f∘g∘h)(x)?",
+    "back": "De dentro para fora: primeiro h(x), depois g sobre esse resultado e por fim f.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c17",
+    "front": "Se a questão pede só (f∘g)(2), qual é o caminho mais seguro?",
+    "back": "Seguir a cadeia de setas: calcular g(2) e depois f sobre esse valor, sem montar a lei completa.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c18",
+    "front": "Qual erro os parênteses evitam na substituição?",
+    "back": "Erros como (2x+1)²=4x²+1, esquecendo o termo do meio; a lei interna inteira deve ser elevada ou multiplicada.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-30-p1-funcao-composta-inversa-fundamentos-c19",
+    "front": "Como a composta aparece no ENEM?",
+    "back": "Disfarçada em situações de duas etapas encadeadas, como custo que depende da quantidade, que depende do tempo.",
+    "tags": [
+      "matemática",
+      "mat1-30-p1-funcao-composta-inversa-fundamentos"
+    ]
+  }
+]

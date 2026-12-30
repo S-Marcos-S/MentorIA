@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c01",
+    "front": "O que é o módulo de um número real x?",
+    "back": "É a distância de x até o zero na reta numérica, indicada por |x|. Por ser distância, nunca é negativa.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c02",
+    "front": "Qual é a definição por partes do módulo?",
+    "back": "|x| = x se x ≥ 0 e |x| = -x se x < 0. O sinal só é trocado quando o conteúdo das barras é negativo.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c03",
+    "front": "Quanto vale |-7|?",
+    "back": "|-7| = -(-7) = 7, pois o -7 está a 7 unidades do zero.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c04",
+    "front": "O que a expressão |x - a| representa?",
+    "back": "A distância entre os pontos x e a na reta numérica, tradução de afastamento, desvio ou erro.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c05",
+    "front": "Quanto vale |2 - 7| e por quê?",
+    "back": "|2 - 7| = |-5| = 5, pois a distância entre 2 e 7 é 5, em qualquer ordem de subtração.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c06",
+    "front": "Quando o módulo de um número vale zero?",
+    "back": "Somente quando o próprio número é zero: |x| = 0 apenas se x = 0.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c07",
+    "front": "Qual a relação entre |-x| e |x|?",
+    "back": "São iguais: números opostos estão à mesma distância do zero, logo têm o mesmo módulo.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c08",
+    "front": "Quanto vale a raiz quadrada de (-6)²?",
+    "back": "Vale |-6| = 6, pois a raiz quadrada de x² é |x|, sempre não negativa.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c09",
+    "front": "O módulo se distribui sobre a soma?",
+    "back": "Não. Por exemplo, |-3 + 2| = 1, enquanto |-3| + |2| = 5.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c10",
+    "front": "Qual é o domínio de f(x) = |x|?",
+    "back": "Todos os números reais, pois qualquer número pode entrar nas barras do módulo.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c11",
+    "front": "Qual é a imagem de f(x) = |x|?",
+    "back": "O intervalo [0, +∞): a saída é um módulo, sempre não negativa.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c12",
+    "front": "Por que f(x) = |x| é uma função par?",
+    "back": "Porque f(-x) = |-x| = |x| = f(x), com gráfico simétrico em relação ao eixo vertical.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c13",
+    "front": "Como é o gráfico de f(x) = |x|?",
+    "back": "Um V com vértice na origem (0, 0): ramo y = -x à esquerda e ramo y = x à direita.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c14",
+    "front": "Onde f(x) = |x| decresce e onde cresce?",
+    "back": "Decresce para x < 0 e cresce para x > 0, mudando de sentido no vértice.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c15",
+    "front": "Qual é o vértice de g(x) = |x - 2|?",
+    "back": "O ponto (2, 0), pois o conteúdo das barras se anula em x = 2 e o V se desloca à direita.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c16",
+    "front": "Qual é a imagem de h(x) = |x| + 1?",
+    "back": "O intervalo [1, +∞), pois o V sobe uma unidade e o vértice vai para (0, 1).",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c17",
+    "front": "Como é o gráfico de p(x) = -|x|?",
+    "back": "Um V invertido com valor máximo 0 na origem, pois o menos fora das barras vira o gráfico.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c18",
+    "front": "Quanto vale -|-4|?",
+    "back": "Vale -4: primeiro o módulo dá 4 e depois o sinal de fora é aplicado.",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-32-p1-modulo-funcao-modular-fundamentos-c19",
+    "front": "Para f(x) = |x - 25| + 2, qual é o valor mínimo?",
+    "back": "É 2, atingido em x = 25, onde a distância |x - 25| vale zero; o vértice é (25, 2).",
+    "tags": [
+      "matemática",
+      "mat1-32-p1-modulo-funcao-modular-fundamentos"
+    ]
+  }
+]

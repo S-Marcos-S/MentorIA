@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c01",
+    "front": "Como traduzir “pelo menos”, “no máximo” e “superar” em símbolos?",
+    "back": "“Pelo menos” é $\\geq$; “no máximo” é $\\leq$; “superar” e “ficar abaixo de” são estritos, $>$ e $<$, sem igualdade.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c02",
+    "front": "O que é o limiar numa aplicação exponencial?",
+    "back": "É a fronteira onde vale a igualdade com a meta; a inequação seleciona os tempos de um dos lados dessa fronteira.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c03",
+    "front": "Em $\\log_b u<\\log_b v$ com $b>1$, o que acontece com a ordem?",
+    "back": "A função é crescente e a ordem se mantém: equivale a $u<v$, com $u,v>0$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c04",
+    "front": "Em $\\log_b u<\\log_b v$ com $0<b<1$, o que acontece com a ordem?",
+    "back": "A função é decrescente e a ordem se inverte: equivale a $u>v$, com $u,v>0$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c05",
+    "front": "Qual é o primeiro passo antes de resolver qualquer inequação logarítmica?",
+    "back": "Impor o domínio: logaritmando positivo, base positiva e diferente de um; no fim, intersectar com o resultado.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c06",
+    "front": "Com $b>1$, como resolver $b^t\\geq r$?",
+    "back": "Aplicando logaritmo e dividindo por $\\log b>0$, o sentido se mantém: $t\\geq\\log r/\\log b$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c07",
+    "front": "Com $0<b<1$, como resolver $b^t<r$ e por que o sinal muda?",
+    "back": "$t>\\log r/\\log b$: ao dividir por $\\log b$, que é negativo, o sentido da desigualdade se inverte.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c08",
+    "front": "Como conferir rapidamente o sentido de um limiar de decaimento?",
+    "back": "Teste $t=0$: se no início a condição é falsa, zero não pode estar no intervalo solução encontrado.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c09",
+    "front": "A fronteira é $14{,}3$ meses. Qual é o primeiro mês inteiro em que a meta já foi atingida?",
+    "back": "Quinze meses: é o teto da fronteira, e não o inteiro mais próximo.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c10",
+    "front": "A fronteira é $14{,}3$ meses. Quantos meses inteiros completos passam sem atingir a meta?",
+    "back": "Quatorze meses: é o piso da fronteira, o maior inteiro ainda antes dela.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c11",
+    "front": "Uma substância vale exatamente $100$ em $12$ horas e deve ficar abaixo de $100$. Em horas inteiras, quando isso ocorre?",
+    "back": "Em $13$ horas: a desigualdade é estrita, então a fronteira inteira não serve e a resposta avança um inteiro.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c12",
+    "front": "Quantos inteiros satisfazem $2<x<16$?",
+    "back": "Os inteiros de $3$ a $15$: são $15-3+1=13$ inteiros, excluindo os extremos abertos.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c13",
+    "front": "Como contar os inteiros de um intervalo solução?",
+    "back": "Identifique o menor e o maior inteiro válidos e calcule maior menos menor mais um.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c14",
+    "front": "O que significa $\\text{pH}\\leq3$ para a concentração $[H^+]$?",
+    "back": "Como $\\text{pH}=-\\log[H^+]$, resulta $[H^+]\\geq10^{-3}$: pH menor significa concentração maior.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c15",
+    "front": "Se $N=10\\log(I/I_0)\\geq80$, o que vale para $I/I_0$?",
+    "back": "$\\log(I/I_0)\\geq8$, logo $I/I_0\\geq10^8$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c16",
+    "front": "Qual é a solução de $\\log_3x+\\log_3(x-2)<1$?",
+    "back": "O domínio exige $x>2$ e $x(x-2)<3$ dá $-1<x<3$; a interseção é $2<x<3$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c17",
+    "front": "Como resolver $(\\log x)^2-3\\log x+2\\leq0$?",
+    "back": "Com $y=\\log x$, vem $1\\leq y\\leq2$, ou seja, $10\\leq x\\leq100$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c18",
+    "front": "Qual é a solução de $\\log_x16>2$?",
+    "back": "Se $x>1$, $16>x^2$ dá $1<x<4$; se $0<x<1$, seria $16<x^2$, impossível. Solução: $1<x<4$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  },
+  {
+    "id": "mat1-39-p3-inequacao-logaritmica-avancado-c19",
+    "front": "A fronteira calculada com aproximações ficou perto de um inteiro. O que fazer?",
+    "back": "Substituir o inteiro candidato no modelo original e conferir diretamente se ele satisfaz a condição.",
+    "tags": [
+      "matemática",
+      "mat1-39-p3-inequacao-logaritmica-avancado"
+    ]
+  }
+]

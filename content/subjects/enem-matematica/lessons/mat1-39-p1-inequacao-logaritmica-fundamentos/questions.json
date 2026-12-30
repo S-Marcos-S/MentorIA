@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Como $3 = \\log_2 8$ e a base $2$ é maior que $1$, o sinal se mantém: $x > 8$, o que já garante a condição $x > 0$.",
+    "id": "q-1",
+    "options": [
+      "$x > 6$",
+      "$x > 8$",
+      "$0 < x < 8$",
+      "$x > 9$",
+      "$x < 8$"
+    ],
+    "question": "A solução da inequação $\\log_2 x > 3$ é:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A condição é $x+1 > 0$, ou seja, $x > -1$. Comparando com $\\log_2 8$ e mantendo o sinal, $x+1 < 8$, logo $x < 7$. Intersectando, $-1 < x < 7$.",
+    "id": "q-2",
+    "options": [
+      "$x < 7$",
+      "$-1 < x < 7$",
+      "$x > 7$",
+      "$-1 < x < 9$",
+      "$0 < x < 7$"
+    ],
+    "question": "A solução da inequação $\\log_2(x+1) < 3$ é:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Temos $2 = \\log_{\\frac{1}{2}} \\dfrac{1}{4}$. A base está entre $0$ e $1$, então o sinal inverte: $x < \\dfrac{1}{4}$. Com a condição $x > 0$, resulta $0 < x < \\dfrac{1}{4}$.",
+    "id": "q-3",
+    "options": [
+      "$x > \\dfrac{1}{4}$",
+      "$0 < x < \\dfrac{1}{4}$",
+      "$x < \\dfrac{1}{4}$",
+      "$0 < x < 4$",
+      "$x > 4$"
+    ],
+    "question": "A solução da inequação $\\log_{\\frac{1}{2}} x > 2$ é:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "As condições dão $x > \\dfrac{1}{2}$. A base $3$ mantém o sinal: $2x-1 > x+4$, donde $x > 5$, que já respeita as condições.",
+    "id": "q-4",
+    "options": [
+      "$x > \\dfrac{1}{2}$",
+      "$x > 5$",
+      "$x < 5$",
+      "$\\dfrac{1}{2} < x < 5$",
+      "$x > 3$"
+    ],
+    "question": "A solução da inequação $\\log_3(2x-1) > \\log_3(x+4)$ é:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "As condições exigem $x-1 > 0$ e $2x-4 > 0$, ou seja, $x > 2$. A base $\\dfrac{1}{3}$ inverte o sinal: $x-1 > 2x-4$, donde $x < 3$. Intersectando, $2 < x < 3$.",
+    "id": "q-5",
+    "options": [
+      "$x < 3$",
+      "$2 < x < 3$",
+      "$x > 3$",
+      "$1 < x < 3$",
+      "$x > 2$"
+    ],
+    "question": "A solução da inequação $\\log_{\\frac{1}{3}}(x-1) < \\log_{\\frac{1}{3}}(2x-4)$ é:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A condição é $x > 2$. Como $0 = \\log_5 1$ e a base mantém o sinal, $x-2 \\leq 1$, ou seja, $x \\leq 3$. Intersectando, $2 < x \\leq 3$, com o extremo $3$ incluído.",
+    "id": "q-6",
+    "options": [
+      "$x \\leq 3$",
+      "$2 < x \\leq 3$",
+      "$x > 3$",
+      "$2 \\leq x \\leq 3$",
+      "$0 < x \\leq 3$"
+    ],
+    "question": "A solução da inequação $\\log_5(x-2) \\leq 0$ é:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A condição é $x > -1$ e $-2 = \\log_{\\frac{1}{2}} 4$. Invertendo o sinal pela base entre $0$ e $1$, $x+1 < 4$, ou seja, $x < 3$. Intersectando, $-1 < x < 3$.",
+    "id": "q-7",
+    "options": [
+      "$x > 3$",
+      "$-1 < x < 3$",
+      "$x < 3$",
+      "$-1 < x \\leq 3$",
+      "$0 < x < 3$"
+    ],
+    "question": "A solução da inequação $\\log_{\\frac{1}{2}}(x+1) > -2$ é:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Com base entre $0$ e $1$, a função logarítmica é decrescente: entradas maiores geram logaritmos menores, por isso a ordem entre os logaritmandos é oposta à ordem entre os logaritmos.",
+    "id": "q-8",
+    "options": [
+      "mantém-se, pois a função é crescente",
+      "inverte-se, pois a função é decrescente",
+      "desaparece, pois os logaritmandos são iguais",
+      "depende do sinal dos logaritmandos",
+      "inverte-se apenas se os logaritmandos forem maiores que $1$"
+    ],
+    "question": "Ao comparar dois logaritmos de mesma base $a$, com $0 < a < 1$, o sinal da desigualdade entre os logaritmandos:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Base omitida significa base $10$. Como $2 = \\log 100$ e a base mantém o sinal, $x < 100$; a condição de existência exige ainda $x > 0$.",
+    "id": "q-9",
+    "options": [
+      "$x < 100$",
+      "$0 < x < 100$",
+      "$x > 100$",
+      "$0 < x < 20$",
+      "$x < 20$"
+    ],
+    "question": "A solução da inequação $\\log x < 2$, em que a base está omitida, é:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "As condições exigem $x^2-3x > 0$ e $2x-6 > 0$, o que se resume a $x > 3$. Invertendo o sinal, $x^2-3x < 2x-6$, ou seja, $x^2-5x+6 < 0$, donde $2 < x < 3$. A interseção com $x > 3$ é vazia.",
+    "id": "q-10",
+    "options": [
+      "$2 < x < 3$",
+      "$\\varnothing$",
+      "$x > 3$",
+      "$x < 0$ ou $x > 3$",
+      "$0 < x < 3$"
+    ],
+    "question": "A solução da inequação $\\log_{\\frac{1}{2}}(x^2-3x) > \\log_{\\frac{1}{2}}(2x-6)$ é:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Como $4 = \\log_2 16$ e a base $2$ mantém o sinal, $t \\geq 16$; o extremo entra porque a desigualdade admite igualdade e o logaritmando é positivo.",
+    "id": "q-11",
+    "options": [
+      "$t \\geq 8$",
+      "$t \\geq 16$",
+      "$0 < t \\leq 16$",
+      "$t > 16$",
+      "$t \\geq 4$"
+    ],
+    "question": "Uma população, em milhares, após $t$ horas é modelada de modo que ela supera $16$ mil quando $\\log_2 t \\geq 4$, com $t > 0$. Isso ocorre para:",
+    "topic": "Inequação Logarítmica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A condição é $3x-2 > 0$. Como $1 = \\log_4 4$ e a base mantém o sinal, $3x-2 \\geq 4$, donde $3x \\geq 6$ e $x \\geq 2$, que já satisfaz a condição.",
+    "id": "q-12",
+    "options": [
+      "$x \\geq \\dfrac{2}{3}$",
+      "$x \\geq 2$",
+      "$x > 2$",
+      "$\\dfrac{2}{3} < x \\leq 2$",
+      "$x \\geq 6$"
+    ],
+    "question": "A solução da inequação $\\log_4(3x-2) \\geq 1$ é:",
+    "topic": "Inequação Logarítmica"
+  }
+]

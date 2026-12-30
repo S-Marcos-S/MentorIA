@@ -1,0 +1,65 @@
+{
+  "center": "Logaritmos e Propriedades",
+  "branches": [
+    {
+      "title": "Número de dígitos",
+      "points": [
+        "Dígitos de $N$: parte inteira de $\\log N$ mais um",
+        "$10^{d-1} \\leq N < 10^d$ define $d$ dígitos",
+        "$\\log (2^{100}) \\approx 30{,}1$: são $31$ dígitos",
+        "Pegadinha: esquecer o mais um e responder a parte inteira",
+        "Correção: $\\log 1000 = 3$, mas $1000$ tem quatro dígitos"
+      ]
+    },
+    {
+      "title": "Mantissa e primeiro algarismo",
+      "points": [
+        "Parte fracionária de $\\log N$ é a mantissa",
+        "$N \\approx 10^{\\text{mantissa}} \\cdot 10^{\\text{parte inteira}}$",
+        "Mantissa $0{,}301$ indica começo com o algarismo $2$",
+        "Pegadinha: ler a mantissa como quantidade de zeros",
+        "Correção: zeros vêm da parte inteira; começo vem da mantissa"
+      ]
+    },
+    {
+      "title": "Comparação de potências",
+      "points": [
+        "$a^p > b^q$ equivale a $p \\cdot \\log a > q \\cdot \\log b$",
+        "$2^{60}$ contra $3^{40}$: $18{,}06$ contra $19{,}08$",
+        "Atalho: reduzir expoentes, $2^3 = 8 < 9 = 3^2$",
+        "Pegadinha: maior expoente ou maior base sempre vence",
+        "Correção: vence o maior produto expoente vezes log da base"
+      ]
+    },
+    {
+      "title": "Aproximações do ENEM",
+      "points": [
+        "Dados usuais: $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$",
+        "$\\log 5 = 1 - \\log 2$ e $\\log 6 = \\log 2 + \\log 3$",
+        "Erro cresce com o expoente: $3^{50}$ tem $24$ dígitos, não $25$",
+        "Pegadinha: confiar no resultado colado num inteiro",
+        "Correção: verificar com a potência de dez vizinha"
+      ]
+    },
+    {
+      "title": "Escalas logarítmicas",
+      "points": [
+        "Somar na escala é multiplicar na grandeza real",
+        "Richter: dois pontos a mais, energia $1000$ vezes maior",
+        "pH: cair uma unidade multiplica $[H^+]$ por dez",
+        "Pegadinha: diferença de pH é diferença de concentração",
+        "Correção: diferença na escala é razão na concentração"
+      ]
+    },
+    {
+      "title": "Pegadinhas de propriedade",
+      "points": [
+        "$\\log (a + b)$ não se separa: soma dentro não tem propriedade",
+        "$\\log a / \\log b$ é mudança de base, não $\\log (a/b)$",
+        "$\\log (a^k) = k \\cdot \\log a$, mas $(\\log a)^k$ é outra coisa",
+        "Expoente na base vira divisor: $\\log_{\\sqrt{3}} 27 = 6$",
+        "Equação logarítmica termina conferindo a condição de existência"
+      ]
+    }
+  ]
+}

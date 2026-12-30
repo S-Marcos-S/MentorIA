@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A média é $7$ e os quadrados dos desvios são $1$, $0$, $0$ e $1$, somando $2$; a variância é $\\frac{2}{4} = 0{,}5$.",
+    "id": "q-1",
+    "options": [
+      "$0{,}25$",
+      "$0{,}5$",
+      "$1$",
+      "$2$",
+      "$7$"
+    ],
+    "question": "A variância do conjunto $6$, $7$, $7$, $8$ é:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O desvio padrão é a raiz quadrada da variância: $\\sqrt{9} = 3$ pontos, de volta à unidade dos dados.",
+    "id": "q-2",
+    "options": [
+      "$81$ pontos",
+      "$4{,}5$ pontos",
+      "$3$ pontos",
+      "$9$ pontos",
+      "$\\frac{1}{3}$ de ponto"
+    ],
+    "question": "Um conjunto tem variância igual a $9$ pontos ao quadrado. O seu desvio padrão é:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Regularidade é menor dispersão: com médias iguais, o mais regular é o de menor desvio padrão, $0{,}7$ s.",
+    "id": "q-3",
+    "options": [
+      "$3$ s",
+      "$2{,}2$ s",
+      "$1{,}5$ s",
+      "$0{,}7$ s",
+      "todos são igualmente regulares"
+    ],
+    "question": "Quatro atletas têm desvios padrão de tempos iguais a $0{,}7$ s, $3$ s, $1{,}5$ s e $2{,}2$ s, com médias iguais. O mais regular é o de desvio padrão:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "$CV = \\frac{\\sigma}{\\bar{x}} = \\frac{5}{50} = 0{,}10 = 10\\%$.",
+    "id": "q-4",
+    "options": [
+      "$10\\%$",
+      "$5\\%$",
+      "$25\\%$",
+      "$0{,}5\\%$",
+      "$250\\%$"
+    ],
+    "question": "Um conjunto tem média $50$ e desvio padrão $5$. O seu coeficiente de variação é:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "A média é $8$ e os quadrados dos desvios somam $16 + 4 + 1 + 1 + 36 = 58$; a variância é $\\frac{58}{5} = 11{,}6$. O valor $3{,}41$ é o desvio padrão, e $14{,}5$ sairia dividindo por $4$.",
+    "id": "q-5",
+    "options": [
+      "$58$",
+      "$8$",
+      "$3{,}41$",
+      "$11{,}6$",
+      "$14{,}5$"
+    ],
+    "question": "A variância do conjunto $4$, $6$, $7$, $9$, $14$ é:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A média comum é $5$. Em $A$, os quadrados dos desvios somam $25 + 0 + 0 + 25 = 50$, variância $12{,}5$. Em $B$, somam $25 + 25 + 25 + 25 = 100$, variância $25$, o dobro. A amplitude não enxerga os valores do meio.",
+    "id": "q-6",
+    "options": [
+      "são iguais, pois as amplitudes são iguais",
+      "a de $A$ é maior, pois $A$ tem valores no meio",
+      "a de $B$ é o dobro da de $A$",
+      "a de $A$ é o dobro da de $B$",
+      "ambas são zero, pois as médias são iguais"
+    ],
+    "question": "Os conjuntos $A = \\{0, 5, 5, 10\\}$ e $B = \\{0, 0, 10, 10\\}$ têm a mesma média e a mesma amplitude. Sobre as variâncias, é correto afirmar que:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Somar uma constante desloca a média, de $8$ para $18$, mas não altera nenhum desvio em relação a ela, logo o desvio padrão continua $3{,}41$.",
+    "id": "q-7",
+    "options": [
+      "média $18$ e desvio padrão $13{,}41$",
+      "média $8$ e desvio padrão $3{,}41$",
+      "média $18$ e desvio padrão $3{,}41$",
+      "média $80$ e desvio padrão $34{,}1$",
+      "média $18$ e desvio padrão $0$"
+    ],
+    "question": "Somando $10$ a cada valor de um conjunto de média $8$ e desvio padrão $3{,}41$, o novo conjunto terá:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "O CV da massa é $\\frac{5}{50} = 10\\%$ e o da altura é $\\frac{8}{160} = 5\\%$. Menor CV significa maior homogeneidade relativa, apesar do desvio absoluto maior da altura.",
+    "id": "q-8",
+    "options": [
+      "a massa, pois seu desvio padrão é menor",
+      "a altura, pois seu coeficiente de variação é menor",
+      "nenhuma, pois as unidades são diferentes",
+      "a massa, pois sua média é menor",
+      "as duas são igualmente homogêneas"
+    ],
+    "question": "Num grupo, a massa tem média $50$ kg e desvio padrão $5$ kg, enquanto a altura tem média $160$ cm e desvio padrão $8$ cm. Em termos relativos, a grandeza mais homogênea é:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Multiplicar os dados por $k$ multiplica a média e o desvio padrão por $k$ e a variância por $k^2$; aqui, desvio vezes $3$ e variância vezes $9$. Como média e desvio crescem na mesma proporção, o CV não muda.",
+    "id": "q-9",
+    "options": [
+      "variância vezes $3$, desvio vezes $3$, CV vezes $3$",
+      "variância vezes $9$, desvio vezes $3$, CV inalterado",
+      "variância vezes $9$, desvio vezes $9$, CV inalterado",
+      "variância inalterada, desvio vezes $3$, CV dividido por $3$",
+      "variância vezes $3$, desvio vezes $\\sqrt{3}$, CV inalterado"
+    ],
+    "question": "Todos os valores de um conjunto são multiplicados por $3$. O que acontece com a variância, o desvio padrão e o coeficiente de variação?",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Pela fórmula alternativa, a variância é a média dos quadrados menos o quadrado da média: $75{,}6 - 8^2 = 75{,}6 - 64 = 11{,}6$.",
+    "id": "q-10",
+    "options": [
+      "$67{,}6$",
+      "$11{,}6$",
+      "$75{,}6$",
+      "$3{,}41$",
+      "$139{,}6$"
+    ],
+    "question": "Num conjunto, a média dos quadrados dos valores é $75{,}6$ e a média dos valores é $8$. A variância do conjunto é:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Com médias muito diferentes, a comparação é pelo CV: $CV_A = \\frac{4}{20} = 20\\%$ e $CV_B = \\frac{30}{200} = 15\\%$. Menor CV, logo $B$ é relativamente mais regular, apesar do desvio absoluto maior.",
+    "id": "q-11",
+    "options": [
+      "$A$ é mais regular, pois seu desvio padrão é menor",
+      "$B$ é mais regular, pois seu coeficiente de variação é menor",
+      "os dois são igualmente regulares",
+      "não é possível comparar, pois as médias diferem",
+      "$A$ é mais regular, pois sua variância é menor"
+    ],
+    "question": "O conjunto $A$ tem média $20$ e desvio padrão $4$; o conjunto $B$ tem média $200$ e desvio padrão $30$. Comparando a regularidade em termos relativos, conclui-se que:",
+    "topic": "Variância e Desvio Padrão"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A média é $\\frac{2 + 8 + 6}{4} = 4$. Os quadrados dos desvios ponderados pelas frequências somam $1 \\cdot 4 + 2 \\cdot 0 + 1 \\cdot 4 = 8$, e a variância é $\\frac{8}{4} = 2$. O valor $\\sqrt{2}$ seria o desvio padrão.",
+    "id": "q-12",
+    "options": [
+      "$8$",
+      "$4$",
+      "$2$",
+      "$\\sqrt{2}$",
+      "$\\frac{8}{3}$"
+    ],
+    "question": "Numa tabela de frequências, o valor $2$ aparece $1$ vez, o valor $4$ aparece $2$ vezes e o valor $6$ aparece $1$ vez. A variância desse conjunto é:",
+    "topic": "Variância e Desvio Padrão"
+  }
+]

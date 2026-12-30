@@ -1,0 +1,65 @@
+{
+  "center": "Equações Logarítmicas",
+  "branches": [
+    {
+      "title": "Tempo para atingir a meta",
+      "points": [
+        "$Q_0\\cdot b^t=M$ leva a $t=\\log(M/Q_0)/\\log b$",
+        "Só importa a razão meta sobre inicial",
+        "Dobrar: $t=\\log2/\\log(1+i)$, sem o capital",
+        "Pegadinha: usar a diferença entre meta e inicial",
+        "Correção: diferença no logaritmo é razão na grandeza"
+      ]
+    },
+    {
+      "title": "Isolar antes de logaritmar",
+      "points": [
+        "Em $a\\cdot b^t+c=M$, subtraia $c$ e divida por $a$",
+        "É preciso $(M-c)/a>0$ para existir tempo",
+        "Meta do outro lado da assíntota é impossível",
+        "Pegadinha: aplicar logaritmo direto na soma",
+        "Correção: $\\log$ de soma não se separa em parcelas"
+      ]
+    },
+    {
+      "title": "Decaimento e sinais",
+      "points": [
+        "Perder $10\\%$ por período: $b=0{,}90$",
+        "Meta menor: $\\log b$ e $\\log(M/Q_0)$ são negativos",
+        "O quociente dos dois negativos é tempo positivo",
+        "Pegadinha: manter o sinal em inequação com $0<b<1$",
+        "Correção: base entre zero e um inverte a desigualdade"
+      ]
+    },
+    {
+      "title": "Duplicação e meia-vida",
+      "points": [
+        "Dobra a cada $T$: $Q(t)=Q_0\\cdot2^{t/T}$",
+        "Cai à metade a cada $T$: $(1/2)^{t/T}$",
+        "Tempo escala com o logaritmo da razão",
+        "Pegadinha: trocar $t/T$ por $T\\cdot t$",
+        "Correção: o expoente conta quantos períodos cabem no tempo"
+      ]
+    },
+    {
+      "title": "Aproximações e arredondamento",
+      "points": [
+        "$\\log12=\\log3+2\\log2$ a partir dos valores dados",
+        "$\\log0{,}8=3\\log2-1$ e $\\log1{,}5=\\log3-\\log2$",
+        "Primeiro mês inteiro que atinge a meta: teto",
+        "Meses completos sem ultrapassar: piso",
+        "Pegadinha: arredondar sempre para o inteiro mais próximo"
+      ]
+    },
+    {
+      "title": "Domínio e candidatos",
+      "points": [
+        "Logaritmando positivo, base positiva e diferente de um",
+        "Juntar logaritmos pode criar candidato estranho",
+        "$\\log(x^2)=2\\log|x|$, e não $2\\log x$",
+        "Com $(\\log x)^2$, substitua $y=\\log x$ e volte com $10^y$",
+        "Pegadinha: aceitar raiz negativa para a base do logaritmo"
+      ]
+    }
+  ]
+}

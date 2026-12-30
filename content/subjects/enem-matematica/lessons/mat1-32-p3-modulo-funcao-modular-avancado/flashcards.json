@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c01",
+    "front": "O que mede a expressão $|x-a|$?",
+    "back": "A distância entre $x$ e $a$ na reta numérica. Tolerância, desvio e erro de medida se traduzem por essa leitura.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c02",
+    "front": "Para $k>0$, a que equivale $|u|\\leq k$?",
+    "back": "A $-k\\leq u\\leq k$: as duas condições ao mesmo tempo, ligadas pelo e. A solução é um intervalo fechado.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c03",
+    "front": "Para $k>0$, a que equivale $|u|\\geq k$?",
+    "back": "A $u\\leq-k$ ou $u\\geq k$: basta uma condição valer. A solução é a união de duas semirretas.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c04",
+    "front": "Qual é o erro mais comum nas inequações modulares?",
+    "back": "Trocar o e pelo ou: menor que prende dentro do intervalo; maior que expulsa para fora dele.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c05",
+    "front": "Qual é o conjunto solução de $|x-3|<0$?",
+    "back": "O conjunto vazio, pois o módulo nunca é negativo.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c06",
+    "front": "Qual é o conjunto solução de $|x+1|>-2$?",
+    "back": "Todos os números reais, pois qualquer módulo é maior que um número negativo.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c07",
+    "front": "Quando $|u|\\leq0$ tem solução, e qual é?",
+    "back": "Somente $u=0$, porque o módulo é sempre maior ou igual a zero.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c08",
+    "front": "Qual é o valor mínimo de $|x-a|+|x-b|$, com $a<b$, e onde ele ocorre?",
+    "back": "O mínimo é $b-a$, a distância entre as quebras, atingido em todo o platô $[a,b]$, e não num único ponto.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c09",
+    "front": "Por que a soma de distâncias é constante entre as duas quebras?",
+    "back": "Entre $a$ e $b$, aproximar-se de um ponto é afastar-se do outro na mesma medida, e a soma não muda.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c10",
+    "front": "Quantas soluções tem $|x-a|+|x-b|=k$ conforme o valor de $k$?",
+    "back": "Nenhuma se $k<b-a$; infinitas, todo o intervalo $[a,b]$, se $k=b-a$; exatamente duas, simétricas em relação ao ponto médio, se $k>b-a$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c11",
+    "front": "Como funciona o estudo de sinais numa soma de módulos?",
+    "back": "As quebras dividem a reta em intervalos; em cada um, cada módulo abre com sinal fixo e a função vira afim. Resolve-se pedaço a pedaço.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c12",
+    "front": "Qual conferência fecha o estudo de sinais?",
+    "back": "Aceitar cada solução parcial apenas se ela pertencer ao intervalo em que foi encontrada.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c13",
+    "front": "O que diz a desigualdade triangular?",
+    "back": "$|a+b|\\leq|a|+|b|$, com igualdade apenas quando $a$ e $b$ têm o mesmo sinal ou um deles é zero.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c14",
+    "front": "Por que $|a+b|=|a|+|b|$ é falso em geral?",
+    "back": "Com $a=3$ e $b=-7$, o lado esquerdo vale $4$ e o direito vale $10$: sinais opostos se cancelam dentro do módulo.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c15",
+    "front": "Quanto vale $\\sqrt{(x-2)^2}$?",
+    "back": "$|x-2|$, e não simplesmente $x-2$, porque a raiz quadrada nunca entrega valor negativo.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c16",
+    "front": "Como resolver $|f(x)|<|g(x)|$ com segurança?",
+    "back": "Elevando ao quadrado, pois os dois lados são não negativos: equivale a $f(x)^2<g(x)^2$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c17",
+    "front": "Qual é o cuidado em $|f(x)|<g(x)$?",
+    "back": "Usar a equivalência $-g(x)<f(x)<g(x)$; elevar ao quadrado sem garantir o sinal de $g(x)$ cria soluções estranhas.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c18",
+    "front": "Os extremos entram na solução de $|x-2|<3$?",
+    "back": "Não: $-1$ e $5$ estão a distância exatamente $3$ do ponto $2$, e a desigualdade é estrita. A solução é o intervalo aberto $(-1,5)$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  },
+  {
+    "id": "mat1-32-p3-modulo-funcao-modular-avancado-c19",
+    "front": "Como traduzir uma tolerância para inequação modular?",
+    "back": "Desvio de no máximo $t$ em torno da meta $m$ vira $|x-m|\\leq t$, cuja solução é o intervalo $[m-t, m+t]$.",
+    "tags": [
+      "matemática",
+      "mat1-32-p3-modulo-funcao-modular-avancado"
+    ]
+  }
+]

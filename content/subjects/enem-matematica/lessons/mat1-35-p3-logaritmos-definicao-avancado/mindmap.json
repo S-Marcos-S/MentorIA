@@ -1,0 +1,65 @@
+{
+  "center": "Logaritmos e escalas",
+  "branches": [
+    {
+      "title": "Definição e existência",
+      "points": [
+        "$\\log_b a=x$ significa $b^x=a$",
+        "Exige $a>0$, $b>0$ e $b\\neq1$",
+        "Não existe logaritmo de zero ou de negativo",
+        "Pegadinha: aceitar raiz que viola a existência",
+        "Correção: confira o logaritmando antes de concluir"
+      ]
+    },
+    {
+      "title": "Diferença vira razão",
+      "points": [
+        "Somar logaritmos multiplica logaritmandos",
+        "Subtrair logaritmos divide logaritmandos",
+        "$\\log A-\\log B=2$ implica $A/B=100$",
+        "Pegadinha: comparar valores da escala por razão",
+        "Correção: subtraia a escala e potencie a diferença"
+      ]
+    },
+    {
+      "title": "pH",
+      "points": [
+        "$\\text{pH}=-\\log[\\text{H}^+]$",
+        "Uma unidade a menos: concentração vezes dez",
+        "pH menor significa meio mais ácido",
+        "Pegadinha: pH maior é mais ácido",
+        "Correção: o sinal negativo inverte a leitura"
+      ]
+    },
+    {
+      "title": "Escala Richter",
+      "points": [
+        "$R=\\log(A/A_0)$: um ponto, amplitude vezes dez",
+        "Dois pontos: amplitude cem vezes maior",
+        "Energia: $M=\\frac{2}{3}\\log(E/E_0)$",
+        "Pegadinha: magnitude 9 é 28% maior que 7",
+        "Correção: leia o coeficiente da fórmula dada"
+      ]
+    },
+    {
+      "title": "Decibéis",
+      "points": [
+        "$\\beta=10\\log(I/I_0)$",
+        "Dez decibéis a mais: intensidade vezes dez",
+        "Dobrar a intensidade soma cerca de 3 dB",
+        "Pegadinha: somar decibéis como intensidades",
+        "Correção: converta para razão antes de somar"
+      ]
+    },
+    {
+      "title": "Método e intervalos",
+      "points": [
+        "Escreva a fórmula para cada situação",
+        "Subtraia: a referência cancela",
+        "Faixa de pH inverte a ordem da concentração",
+        "Pegadinha: intervalo de pH vira intervalo igual",
+        "Correção: inverta os extremos ao potenciar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução de $4^x - 5 \\cdot 2^x + 4 = 0$ é:",
+    "options": [
+      "$\\{0, 2\\}$",
+      "$\\{1, 4\\}$",
+      "$\\{2\\}$",
+      "$\\{-1, 2\\}$",
+      "$\\{0, 4\\}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Com $y = 2^x$, $y^2 - 5y + 4 = 0$ dá $y = 1$ ou $y = 4$, logo $x = 0$ ou $x = 2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução de $2^{x+1} + 2^x = 24$ é:",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$8$",
+      "$12$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$2^{x+1} = 2 \\cdot 2^x$; com $y = 2^x$, $3y = 24$, $y = 8$ e $x = 3$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução de $\\left(\\frac{1}{2}\\right)^x > \\frac{1}{32}$ é:",
+    "options": [
+      "$x > 5$",
+      "$x < 5$",
+      "$x > -5$",
+      "$x < -5$",
+      "$x > 32$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\frac{1}{32} = \\left(\\frac{1}{2}\\right)^5$; base entre 0 e 1 inverte o sinal: $x < 5$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução de $3^x \\geq 81$ é:",
+    "options": [
+      "$x \\geq 3$",
+      "$x \\leq 4$",
+      "$x \\geq 4$",
+      "$x > 4$",
+      "$x \\geq 27$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$81 = 3^4$ e a base é maior que 1, logo o sinal se mantém: $x \\geq 4$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução de $\\left(\\frac{1}{3}\\right)^x \\leq 9$ é:",
+    "options": [
+      "$x \\leq -2$",
+      "$x \\geq 2$",
+      "$x \\leq 2$",
+      "$x \\geq -2$",
+      "$x > -2$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$9 = \\left(\\frac{1}{3}\\right)^{-2}$; base entre 0 e 1 inverte o sinal: $x \\geq -2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução de $9^x - 4 \\cdot 3^x + 3 = 0$ é:",
+    "options": [
+      "$\\{1, 3\\}$",
+      "$\\{0, 1\\}$",
+      "$\\{0, 3\\}$",
+      "$\\{-1, 0\\}$",
+      "$\\{1\\}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Com $y = 3^x$, $y^2 - 4y + 3 = 0$ dá $y = 1$ ou $y = 3$, logo $x = 0$ ou $x = 1$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "Sobre a equação $2^x = -8$, é correto afirmar que:",
+    "options": [
+      "tem solução $x = -3$",
+      "tem solução $x = 3$",
+      "não tem solução real",
+      "tem solução $x = -4$",
+      "tem duas soluções"
+    ],
+    "answerIndex": 2,
+    "explanation": "$2^x > 0$ para todo $x$ real, logo nunca vale $-8$: não há solução real.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução de $2^{x^2 - 3x} \\leq 16$ é:",
+    "options": [
+      "$x \\leq -1$ ou $x \\geq 4$",
+      "$-1 \\leq x \\leq 4$",
+      "$0 \\leq x \\leq 3$",
+      "$-4 \\leq x \\leq 1$",
+      "$x \\geq 4$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$16 = 2^4$; sinal mantido dá $x^2 - 3x - 4 \\leq 0$, ou seja, $-1 \\leq x \\leq 4$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução de $4^x - 3 \\cdot 2^x + 2 < 0$ é:",
+    "options": [
+      "$1 < x < 2$",
+      "$x < 0$ ou $x > 1$",
+      "$0 < x < 1$",
+      "$-1 < x < 0$",
+      "$x > 1$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com $y = 2^x > 0$, $y^2 - 3y + 2 < 0$ dá $1 < y < 2$, logo $0 < x < 1$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "Uma massa é dada por $M(t) = 80 \\cdot \\left(\\frac{1}{2}\\right)^t$ gramas após $t$ horas. Ela fica menor que 5 gramas quando:",
+    "options": [
+      "$t < 4$",
+      "$t > 4$",
+      "$t > 5$",
+      "$t < 5$",
+      "$t > 16$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\left(\\frac{1}{2}\\right)^t < \\frac{1}{16} = \\left(\\frac{1}{2}\\right)^4$; base entre 0 e 1 inverte: $t > 4$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A solução de $\\left(\\frac{1}{4}\\right)^x = 8$ é:",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$-\\frac{3}{2}$",
+      "$-2$",
+      "$2$",
+      "$-\\frac{2}{3}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\left(\\frac{1}{4}\\right)^x = 2^{-2x}$ e $8 = 2^3$, logo $-2x = 3$ e $x = -\\frac{3}{2}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução de $3^x + \\frac{9}{3^x} = 10$ é:",
+    "options": [
+      "$\\{1, 9\\}$",
+      "$\\{0, 2\\}$",
+      "$\\{2\\}$",
+      "$\\{-2, 0\\}$",
+      "$\\{0, 9\\}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Com $y = 3^x$, $y^2 - 10y + 9 = 0$ dá $y = 1$ ou $y = 9$, logo $x = 0$ ou $x = 2$.",
+    "difficulty": "dificil"
+  }
+]

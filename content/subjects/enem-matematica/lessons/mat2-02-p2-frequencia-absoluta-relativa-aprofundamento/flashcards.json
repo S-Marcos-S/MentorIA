@@ -1,0 +1,182 @@
+[
+  {
+    "back": "É a contagem de observações que caíram naquela classe. A soma de todas as frequências absolutas é o total $n$.",
+    "front": "O que é a frequência absoluta $f_i$ de uma classe?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "Dividindo a frequência absoluta pelo total: $f_{ri} = \\frac{f_i}{n}$. Multiplicada por cem, vira porcentagem, e as relativas somam cem por cento.",
+    "front": "Como se calcula a frequência relativa $f_{ri}$?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "É a soma das frequências absolutas da primeira linha até a linha considerada: $F_i = f_1 + f_2 + \\cdots + f_i$. A última acumulada é o total $n$.",
+    "front": "O que é a frequência absoluta acumulada $F_i$?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "Desfazendo a soma: $f_3 = F_3 - F_2 = 24 - 12 = 12$.",
+    "front": "Numa tabela, as acumuladas são $4, 12, 24, 34, 40$. Qual é a frequência da terceira classe?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "O complemento: $100\\% - 60\\% = 40\\%$. Acima do limiar é cem por cento menos a acumulada até ele.",
+    "front": "Se sessenta por cento estão abaixo de um limiar, quantos por cento estão acima dele?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "Na classe seguinte. O limite inferior é incluído e o superior é excluído, para nenhum valor ser contado duas vezes.",
+    "front": "Na notação de classe $4 \\vdash 6$, onde entra um valor exatamente igual a seis?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "É $35$, a média dos limites. Ele representa a classe no cálculo aproximado da média de dados agrupados.",
+    "front": "Qual é o ponto médio da classe $30 \\vdash 40$ e para que ele serve?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "Para sugerir o número de classes: $k \\approx 1 + 3{,}322 \\log_{10} n$. Para $n = 100$, $k \\approx 7{,}6$, umas oito classes.",
+    "front": "Para que serve a regra de Sturges?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "Dividindo a amplitude total dos dados pelo número de classes e arredondando para cima, para o maior valor caber na última classe.",
+    "front": "Como se obtém a amplitude de cada classe?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "No histograma as barras são encostadas e seguem a ordem dos valores, com largura igual à amplitude da classe; no gráfico de categorias as barras são separadas e podem ser reordenadas.",
+    "front": "Qual é a diferença entre histograma e gráfico de colunas de categorias?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "A área da barra. A altura passa a ser a densidade de frequência, $d_i = \\frac{f_i}{h_i}$.",
+    "front": "Com classes de amplitudes diferentes, o que é proporcional à frequência no histograma?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "A primeira: as densidades são $20/10 = 2$ e $30/20 = 1{,}5$. A segunda classe tem mais famílias, mas é o dobro de larga.",
+    "front": "Classe de zero a dez com vinte famílias e classe de dez a trinta com trinta famílias: qual barra fica mais alta?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "É a classe de maior frequência absoluta. Ela indica a faixa mais frequente, não um valor exato mais repetido.",
+    "front": "O que é a classe modal?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "Procurando a classe em que a acumulada ultrapassa a metade do total; é nela que estão as posições centrais.",
+    "front": "Como a frequência acumulada localiza a mediana em dados agrupados?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "Estimada, porque usa o ponto médio de cada classe no lugar dos valores reais, que o agrupamento apagou.",
+    "front": "A média calculada de dados agrupados é exata ou estimada? Por quê?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "É o gráfico da frequência acumulada: pontos formados pelo limite superior de cada classe e sua acumulada, ligados em ordem. Ela só sobe e termina no total.",
+    "front": "O que é a ogiva?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque cada observação entra várias vezes nessa soma, uma para cada linha a partir da sua. O total é só a última acumulada.",
+    "front": "Por que somar a coluna das frequências acumuladas não dá o total?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "A relativa. Trinta aprovados em cinquenta são sessenta por cento, mais que quarenta aprovados em cem, que são quarenta por cento.",
+    "front": "Para comparar dois grupos com totais diferentes, usa-se frequência absoluta ou relativa?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\frac{12}{40} = 0{,}30$, ou seja, trinta por cento da turma.",
+    "front": "Numa turma de quarenta alunos, doze estão na classe de notas de quatro a seis. Qual é a frequência relativa dessa classe?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  },
+  {
+    "back": "O valor exato de cada observação; sabe-se apenas a faixa em que ela caiu. Em troca, ganha-se a leitura da forma da distribuição.",
+    "front": "O que se perde ao agrupar dados em classes?",
+    "id": "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento-c20",
+    "tags": [
+      "matemática",
+      "mat2-02-p2-frequencia-absoluta-relativa-aprofundamento"
+    ]
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c01",
+    "front": "O que o logaritmo representa?",
+    "back": "Um expoente: log_a b = x significa a^x = b, ou seja, x é o expoente ao qual a base a deve ser elevada para resultar em b.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c02",
+    "front": "Quais são as condições de existência de log_a b?",
+    "back": "Base a > 0 e a ≠ 1, e logaritmando b > 0. Não existe logaritmo real de zero nem de número negativo.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c03",
+    "front": "Qual é a propriedade do logaritmo do produto?",
+    "back": "log_a (x·y) = log_a x + log_a y, para x > 0 e y > 0: multiplicação dentro do logaritmando vira soma fora.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c04",
+    "front": "Qual é a propriedade do logaritmo do quociente?",
+    "back": "log_a (x/y) = log_a x − log_a y: divisão dentro do logaritmando vira diferença, numerador menos denominador.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c05",
+    "front": "Qual é a propriedade do logaritmo da potência?",
+    "back": "log_a (x^k) = k · log_a x: o expoente do logaritmando desce multiplicando o logaritmo.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c06",
+    "front": "Por que o produto vira soma nos logaritmos?",
+    "back": "Porque logaritmo é expoente e multiplicar potências de mesma base soma os expoentes: a^m · a^n = a^(m+n).",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c07",
+    "front": "Sabendo log 2 ≈ 0,30 e log 3 ≈ 0,48, quanto vale log 6?",
+    "back": "log 6 = log 2 + log 3 ≈ 0,30 + 0,48 = 0,78, pois 6 = 2 · 3.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c08",
+    "front": "Sabendo log 2 ≈ 0,30, quanto vale log 5?",
+    "back": "log 5 = log (10/2) = log 10 − log 2 = 1 − 0,30 = 0,70.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c09",
+    "front": "Sabendo log 2 ≈ 0,30 e log 3 ≈ 0,48, quanto vale log 12?",
+    "back": "log 12 = log (2² · 3) = 2 log 2 + log 3 ≈ 0,60 + 0,48 = 1,08.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c10",
+    "front": "Como fica log_a √x usando a propriedade da potência?",
+    "back": "Como √x = x^(1/2), temos log_a √x = (1/2) · log_a x. Em geral, log_a (raiz n-ésima de x) = (1/n) · log_a x.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c11",
+    "front": "Quanto vale log_a (1/x) em função de log_a x?",
+    "back": "log_a (1/x) = log_a (x^(−1)) = −log_a x. Por exemplo, log_2 (1/8) = −3.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c12",
+    "front": "É verdade que log (x + y) = log x + log y?",
+    "back": "Não. As propriedades valem para produto, quociente e potência. Contraexemplo: log_2 (4 + 4) = 3, mas log_2 4 + log_2 4 = 4.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c13",
+    "front": "Como condensar log x + log y em um único logaritmo?",
+    "back": "Se as bases são iguais, log x + log y = log (x·y). Com bases diferentes, não há condensação direta.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c14",
+    "front": "Como condensar 2 log x + log y?",
+    "back": "Primeiro o coeficiente vira expoente: log (x²) + log y = log (x²·y). O 2 nunca vira fator multiplicando o logaritmando.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c15",
+    "front": "Qual a diferença entre log (x²) e (log x)²?",
+    "back": "log (x²) = 2 log x, pois o expoente está no logaritmando. Já (log x)² é o resultado do logaritmo elevado ao quadrado.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c16",
+    "front": "Quanto valem log_a 1 e log_a a?",
+    "back": "log_a 1 = 0, porque a^0 = 1; e log_a a = 1, porque a^1 = a.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c17",
+    "front": "Se log x aumenta em 1 (base 10), o que acontece com x?",
+    "back": "x é multiplicado por 10, pois log (10x) = log 10 + log x = 1 + log x. É a lógica das escalas logarítmicas.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c18",
+    "front": "Sabendo log 2 ≈ 0,30, quanto vale log 0,5?",
+    "back": "log 0,5 = log (1/2) = log 1 − log 2 = −0,30. Logaritmo decimal de número entre 0 e 1 é negativo.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-36-p1-logaritmos-propriedades-fundamentos-c19",
+    "front": "Qual é a estratégia para calcular logaritmos com valores dados no ENEM?",
+    "back": "Fatorar o número em primos, aplicar produto, quociente e potência até restarem os logs conhecidos, substituir no fim e conferir a ordem de grandeza.",
+    "tags": [
+      "matemática",
+      "mat1-36-p1-logaritmos-propriedades-fundamentos"
+    ]
+  }
+]

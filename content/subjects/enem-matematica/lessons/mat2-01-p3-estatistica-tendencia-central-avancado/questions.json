@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Estatística: Tendência Central",
+    "question": "Uma turma de $10$ alunos tem média $6$ e outra, de $30$ alunos, tem média $8$. A média geral das duas turmas juntas é:",
+    "options": [
+      "$6{,}5$",
+      "$7$",
+      "$7{,}5$",
+      "$7{,}8$",
+      "$8$"
+    ],
+    "answerIndex": 2,
+    "explanation": "As somas são $10\\cdot6=60$ e $30\\cdot8=240$, total $300$ para $40$ alunos. A média geral é $300/40=7{,}5$, e não a média simples das médias.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Estatística: Tendência Central",
+    "question": "Numa empresa, nove funcionários recebem $2$ mil reais e o diretor recebe $20$ mil reais. A média, a mediana e a moda dos salários, em mil reais, são respectivamente:",
+    "options": [
+      "$3{,}8$, $2$ e $2$",
+      "$2$, $3{,}8$ e $2$",
+      "$3{,}8$, $3{,}8$ e $2$",
+      "$11$, $2$ e $20$",
+      "$2$, $2$ e $20$"
+    ],
+    "answerIndex": 0,
+    "explanation": "A soma é $9\\cdot2+20=38$ mil reais para dez pessoas, média $3{,}8$ mil. Ordenando, o centro está entre valores de $2$ mil, e esse é também o valor mais frequente: mediana e moda iguais a $2$ mil.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Estatística: Tendência Central",
+    "question": "Nove alunos têm média $6$ numa prova. Um décimo aluno tira nota $10$. A nova média da turma passa a ser:",
+    "options": [
+      "$6{,}2$",
+      "$6{,}4$",
+      "$6{,}5$",
+      "$7$",
+      "$8$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A soma antiga é $9\\cdot6=54$. Com a nova nota, a soma vira $64$ para dez alunos, e a média passa a $6{,}4$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Estatística: Tendência Central",
+    "question": "Uma tabela de frequências registra o valor $1$ com frequência $3$, o valor $2$ com frequência $4$, o valor $3$ com frequência $5$ e o valor $4$ com frequência $3$. A mediana dessa distribuição é:",
+    "options": [
+      "$1$",
+      "$2$",
+      "$2{,}5$",
+      "$3$",
+      "$4$"
+    ],
+    "answerIndex": 3,
+    "explanation": "São $15$ valores, e a mediana é o oitavo na ordem. As frequências acumuladas são $3$, $7$ e $12$, logo o oitavo valor está no grupo do valor $3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Estatística: Tendência Central",
+    "question": "Sobre o conjunto $2, 3, 3, 5, 5, 7$, é correto afirmar que ele é:",
+    "options": [
+      "amodal, com mediana $4$",
+      "bimodal, com modas $3$ e $5$",
+      "bimodal, com modas $2$ e $7$",
+      "unimodal, com moda $3$",
+      "unimodal, com moda $5$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Os valores $3$ e $5$ aparecem duas vezes cada, empatando na maior frequência. O conjunto é bimodal, com modas $3$ e $5$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Estatística: Tendência Central",
+    "question": "Um aluno tirou $8$ com peso $2$, $6$ com peso $3$ e $9$ com peso $1$. Sua média ponderada é aproximadamente:",
+    "options": [
+      "$6{,}50$",
+      "$7{,}00$",
+      "$7{,}17$",
+      "$7{,}67$",
+      "$8{,}60$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A soma ponderada é $8\\cdot2+6\\cdot3+9\\cdot1=43$, e a soma dos pesos é $6$. A média é $43/6$, aproximadamente $7{,}17$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Estatística: Tendência Central",
+    "question": "A média de cinco números é $12$. Quatro deles somam $44$. O quinto número é:",
+    "options": [
+      "$12$",
+      "$14$",
+      "$16$",
+      "$18$",
+      "$20$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A soma total exigida pela média é $5\\cdot12=60$. Subtraindo a soma conhecida, o quinto número é $60-44=16$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Estatística: Tendência Central",
+    "question": "Dez valores têm média $50$. Retirando-se um valor atípico igual a $140$, a média dos nove valores restantes passa a ser:",
+    "options": [
+      "$35$",
+      "$40$",
+      "$45$",
+      "$46$",
+      "$50$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A soma total é $10\\cdot50=500$. Sem o valor atípico, restam $360$ para nove valores, média $40$. O outlier inflava a média em dez unidades.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Estatística: Tendência Central",
+    "question": "Um conjunto tem média $7$, mediana $6$ e moda $5$. Cada valor é multiplicado por $2$ e depois acrescido de $1$. As novas média, mediana e moda são, respectivamente:",
+    "options": [
+      "$15$, $13$ e $11$",
+      "$14$, $12$ e $10$",
+      "$15$, $12$ e $11$",
+      "$8$, $7$ e $6$",
+      "$16$, $14$ e $12$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Multiplicar por $2$ e somar $1$ transforma cada medida do mesmo modo: média $2\\cdot7+1=15$, mediana $2\\cdot6+1=13$ e moda $2\\cdot5+1=11$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Estatística: Tendência Central",
+    "question": "Um carro vai de uma cidade a outra a $60$ km/h e retorna pelo mesmo trajeto a $40$ km/h. A velocidade média de todo o percurso é:",
+    "options": [
+      "$45$ km/h",
+      "$48$ km/h",
+      "$50$ km/h",
+      "$52$ km/h",
+      "$55$ km/h"
+    ],
+    "answerIndex": 1,
+    "explanation": "Em trechos de mesma distância, vale a média harmônica: $2\\cdot60\\cdot40/(60+40)=4800/100=48$ km/h. A média aritmética erraria porque o trecho lento dura mais tempo.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Estatística: Tendência Central",
+    "question": "Considere os valores $9, 1, 8, 2, 7, 3$, nessa ordem. A mediana e a média desse conjunto são, respectivamente:",
+    "options": [
+      "$2$ e $5$",
+      "$5$ e $5$",
+      "$7$ e $5$",
+      "$5$ e $6$",
+      "$4$ e $5$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ordenando, obtemos $1, 2, 3, 7, 8, 9$; a mediana é a média dos termos centrais $3$ e $7$, ou seja, $5$. A soma é $30$ para seis valores, média também $5$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Estatística: Tendência Central",
+    "question": "A turma A tem $20$ alunos com média $6$. A turma B tem média $9$ e, juntando as duas, a média geral é $7$. O número de alunos da turma B é:",
+    "options": [
+      "$5$",
+      "$10$",
+      "$15$",
+      "$20$",
+      "$30$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chamando de $n$ os alunos da turma B, a média geral dá $(20\\cdot6+9n)/(20+n)=7$, ou seja, $120+9n=140+7n$, donde $2n=20$ e $n=10$.",
+    "difficulty": "dificil"
+  }
+]

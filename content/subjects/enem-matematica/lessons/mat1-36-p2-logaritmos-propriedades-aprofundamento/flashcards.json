@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c01",
+    "front": "Qual é a fórmula de mudança de base?",
+    "back": "$\\log_{a} b = \\frac{\\log_{c} b}{\\log_{c} a}$, para qualquer nova base válida $c$: logaritmando no numerador e base original no denominador.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c02",
+    "front": "Como escrever $\\log_{2} 12$ na base dez?",
+    "back": "$\\log_{2} 12 = \\frac{\\log 12}{\\log 2}$. Inverter a fração é o erro mais comum do tema.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c03",
+    "front": "Como conferir se a mudança de base não foi invertida?",
+    "back": "Teste num caso conhecido: $\\log_{2} 8 = 3$ e $\\frac{\\log 8}{\\log 2} \\approx \\frac{0{,}90}{0{,}30} = 3$. A razão invertida daria um terço.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c04",
+    "front": "O que acontece ao permutar base e logaritmando?",
+    "back": "O valor se inverte: $\\log_{a} b = \\frac{1}{\\log_{b} a}$, e portanto $\\log_{a} b \\cdot \\log_{b} a = 1$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c05",
+    "front": "Quanto vale $\\log_{2} 5 \\cdot \\log_{5} 8$?",
+    "back": "Pela cadeia de cancelamentos, vale $\\log_{2} 8 = 3$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c06",
+    "front": "Qual é a regra para base e logaritmando em potência?",
+    "back": "$\\log_{a^{n}} b^{m} = \\frac{m}{n} \\cdot \\log_{a} b$: os expoentes saem como fração.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c07",
+    "front": "Quanto vale $\\log_{4} 8$?",
+    "back": "$\\log_{2^{2}} 2^{3} = \\frac{3}{2}$, pois $4^{\\frac{3}{2}} = 8$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c08",
+    "front": "Quanto vale $\\log_{9} 27$ e qual base simplifica?",
+    "back": "Mudando para a base três: $\\frac{\\log_{3} 27}{\\log_{3} 9} = \\frac{3}{2}$, sem aproximação.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c09",
+    "front": "O que é o cologaritmo de $b$ na base $a$?",
+    "back": "É o oposto do logaritmo: $\\operatorname{colog}_{a} b = -\\log_{a} b = \\log_{a} \\left(\\frac{1}{b}\\right)$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c10",
+    "front": "Quanto vale $\\operatorname{colog}_{2} 8$?",
+    "back": "$-\\log_{2} 8 = -3$, o mesmo que $\\log_{2} \\left(\\frac{1}{8}\\right)$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c11",
+    "front": "O que é o antilogaritmo?",
+    "back": "É a operação que desfaz o logaritmo: se $\\log_{a} b = x$, então $\\operatorname{antilog}_{a} x = b = a^{x}$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c12",
+    "front": "Como o pH se relaciona com o cologaritmo?",
+    "back": "$\\operatorname{pH} = -\\log [\\mathrm{H}^{+}]$ é o cologaritmo decimal da concentração; multiplicá-la por dez diminui o pH de uma unidade.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c13",
+    "front": "Quais aproximações o ENEM costuma fornecer?",
+    "back": "$\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, suficientes para números com fatores dois, três e cinco.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c14",
+    "front": "Como obter $\\log 5$ a partir de $\\log 2$?",
+    "back": "$\\log 5 = \\log 10 - \\log 2 \\approx 1 - 0{,}30 = 0{,}70$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c15",
+    "front": "Com $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, quanto vale $\\log 6$?",
+    "back": "$\\log 6 = \\log 2 + \\log 3 \\approx 0{,}78$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c16",
+    "front": "Quanto vale $\\log 12$ com essas aproximações?",
+    "back": "$\\log 12 = 2\\log 2 + \\log 3 \\approx 0{,}60 + 0{,}48 = 1{,}08$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c17",
+    "front": "Quanto vale $\\log 1{,}5$ com essas aproximações?",
+    "back": "$\\log 1{,}5 = \\log 3 - \\log 2 \\approx 0{,}48 - 0{,}30 = 0{,}18$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c18",
+    "front": "Quanto vale $\\log_{2} 12$ aproximadamente?",
+    "back": "$\\frac{\\log 12}{\\log 2} \\approx \\frac{1{,}08}{0{,}30} = 3{,}6$, entre $2^{3} = 8$ e $2^{4} = 16$.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c19",
+    "front": "O que a parte inteira de $\\log 300 \\approx 2{,}48$ indica?",
+    "back": "A característica dois indica um número de três algarismos: logaritmo entre dois e três corresponde a centenas.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-36-p2-logaritmos-propriedades-aprofundamento-c20",
+    "front": "Por que $\\frac{\\log b}{\\log a}$ não é $\\log \\left(\\frac{b}{a}\\right)$?",
+    "back": "Divisão de logaritmos é mudança de base; logaritmo da divisão é diferença de logaritmos. São operações diferentes.",
+    "tags": [
+      "matemática",
+      "mat1-36-p2-logaritmos-propriedades-aprofundamento"
+    ]
+  }
+]

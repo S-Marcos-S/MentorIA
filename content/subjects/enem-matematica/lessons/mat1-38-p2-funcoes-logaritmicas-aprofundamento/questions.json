@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Funções Logarítmicas",
+    "question": "O domínio da função $f(x) = \\log_5 (3x - 12)$ é:",
+    "options": [
+      "$x > 12$",
+      "$x > 4$",
+      "$x \\geq 4$",
+      "$x > 0$",
+      "$x < 4$"
+    ],
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "O logaritmando precisa ser positivo: $3x - 12 > 0$, ou seja, $x > 4$. A igualdade não serve, pois logaritmo de zero não existe."
+  },
+  {
+    "id": "q-2",
+    "topic": "Funções Logarítmicas",
+    "question": "A assíntota vertical do gráfico de $f(x) = \\log_2 (x + 3)$ é a reta:",
+    "options": [
+      "$x = 3$",
+      "$x = 0$",
+      "$x = -3$",
+      "$y = -3$",
+      "$x = 1$"
+    ],
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A assíntota fica onde o logaritmando zera: $x + 3 = 0$, ou seja, $x = -3$. O gráfico é o de $\\log_2 x$ deslocado três unidades para a esquerda."
+  },
+  {
+    "id": "q-3",
+    "topic": "Funções Logarítmicas",
+    "question": "Em relação ao gráfico de $f(x) = \\log_2 x$, o gráfico de $g(x) = \\log_2 x - 2$ está deslocado:",
+    "options": [
+      "duas unidades para a direita",
+      "duas unidades para a esquerda",
+      "duas unidades para cima",
+      "duas unidades para baixo",
+      "refletido no eixo horizontal"
+    ],
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A constante fora do logaritmo translada na vertical: $-2$ desce o gráfico duas unidades, sem mudar domínio nem assíntota."
+  },
+  {
+    "id": "q-4",
+    "topic": "Funções Logarítmicas",
+    "question": "Para $f(x) = \\log_{\\frac{1}{2}} x$, o valor de $f(8)$ é:",
+    "options": [
+      "$3$",
+      "$-3$",
+      "$\\frac{1}{3}$",
+      "$-\\frac{1}{3}$",
+      "$4$"
+    ],
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Como $\\left(\\frac{1}{2}\\right)^{-3} = 8$, temos $\\log_{\\frac{1}{2}} 8 = -3$. Base entre zero e um dá função decrescente."
+  },
+  {
+    "id": "q-5",
+    "topic": "Funções Logarítmicas",
+    "question": "O zero da função $f(x) = \\log_2 (x - 1) + 3$ é:",
+    "options": [
+      "$x = \\frac{9}{8}$",
+      "$x = 9$",
+      "$x = \\frac{7}{8}$",
+      "$x = 2$",
+      "$x = -7$"
+    ],
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "De $\\log_2 (x - 1) = -3$ vem $x - 1 = 2^{-3} = \\frac{1}{8}$, logo $x = \\frac{9}{8}$, que satisfaz o domínio $x > 1$."
+  },
+  {
+    "id": "q-6",
+    "topic": "Funções Logarítmicas",
+    "question": "O domínio da função $f(x) = \\log_2 (x^2 - 5x + 6)$ é:",
+    "options": [
+      "$2 < x < 3$",
+      "$x > 3$",
+      "$x < 2$ ou $x > 3$",
+      "$x \\neq 2$ e $x \\neq 3$",
+      "todos os reais"
+    ],
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "É preciso $x^2 - 5x + 6 > 0$, isto é, $(x - 2)(x - 3) > 0$, o que ocorre fora das raízes: $x < 2$ ou $x > 3$."
+  },
+  {
+    "id": "q-7",
+    "topic": "Funções Logarítmicas",
+    "question": "O domínio da função $f(x) = \\log (x^2)$ é:",
+    "options": [
+      "$x > 0$",
+      "$x \\geq 0$",
+      "$x \\neq 0$",
+      "todos os reais",
+      "$x < 0$"
+    ],
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Basta $x^2 > 0$, o que vale para todo $x \\neq 0$, incluindo negativos. É maior que o domínio de $2 \\log x$, que exige $x > 0$."
+  },
+  {
+    "id": "q-8",
+    "topic": "Funções Logarítmicas",
+    "question": "Se $f(x) = 2 \\log_3 (x + 1)$, então $f(8)$ vale:",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$6$",
+      "$9$"
+    ],
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Em $x = 8$, o logaritmando é $9$ e $\\log_3 9 = 2$; multiplicando pelo coeficiente, $f(8) = 2 \\cdot 2 = 4$."
+  },
+  {
+    "id": "q-9",
+    "topic": "Funções Logarítmicas",
+    "question": "O domínio da função $f(x) = \\log_2 (\\log_3 x)$ é:",
+    "options": [
+      "$x > 0$",
+      "$x > 1$",
+      "$x > 3$",
+      "$0 < x < 1$",
+      "$x \\geq 1$"
+    ],
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "As condições se empilham: $x > 0$ e $\\log_3 x > 0$. A segunda equivale a $x > 1$, que já contém a primeira."
+  },
+  {
+    "id": "q-10",
+    "topic": "Funções Logarítmicas",
+    "question": "A desigualdade $\\log_{\\frac{1}{2}} x > 2$ equivale a:",
+    "options": [
+      "$x > \\frac{1}{4}$",
+      "$x > 4$",
+      "$0 < x < \\frac{1}{4}$",
+      "$x < \\frac{1}{4}$",
+      "$0 < x < 4$"
+    ],
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Base entre zero e um inverte o sentido: $\\log_{\\frac{1}{2}} x > 2$ significa $0 < x < \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$, mantendo o logaritmando positivo."
+  },
+  {
+    "id": "q-11",
+    "topic": "Funções Logarítmicas",
+    "question": "Uma escala é dada por $N(t) = \\log t$. Quando $t$ passa de $1000$ para $1000000$, o valor de $N$:",
+    "options": [
+      "multiplica por $1000$",
+      "soma $1000$",
+      "soma $3$",
+      "multiplica por $3$",
+      "soma $6$"
+    ],
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "$N(1000) = 3$ e $N(1000000) = 6$: multiplicar a entrada por mil soma apenas três unidades, o crescimento lento do logaritmo."
+  },
+  {
+    "id": "q-12",
+    "topic": "Funções Logarítmicas",
+    "question": "O gráfico de $f(x) = \\log_2 (x - 2) + 1$ passa pelo ponto:",
+    "options": [
+      "$(2, 0)$",
+      "$(3, 1)$",
+      "$(1, 0)$",
+      "$(4, 1)$",
+      "$(0, 1)$"
+    ],
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Em $x = 3$, $f(3) = \\log_2 1 + 1 = 1$. O ponto $(1, 0)$ do gráfico original foi transladado para $(3, 1)$; $x = 2$ é a assíntota, onde a função não existe."
+  }
+]

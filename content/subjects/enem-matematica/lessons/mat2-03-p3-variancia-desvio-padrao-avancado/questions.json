@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Variância e Desvio Padrão",
+    "question": "As notas de uma turma têm média $50$ e desvio padrão $5$. Se todos os alunos ganharem $10$ pontos de bônus, a nova média e o novo desvio padrão serão:",
+    "options": [
+      "$60$ e $15$",
+      "$60$ e $5$",
+      "$50$ e $5$",
+      "$60$ e $50$",
+      "$500$ e $50$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Somar a mesma constante a todos os dados desloca a média de $50$ para $60$, mas não altera as distâncias internas: o desvio padrão continua $5$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Um conjunto de dados tem variância $4$. Se todos os valores forem multiplicados por $3$, a nova variância e o novo desvio padrão serão:",
+    "options": [
+      "$12$ e $6$",
+      "$36$ e $6$",
+      "$12$ e $2\\sqrt{3}$",
+      "$36$ e $12$",
+      "$4$ e $2$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Multiplicar os dados por $3$ multiplica a variância por $3^2=9$, de $4$ para $36$, e o desvio padrão por $3$, de $2$ para $6$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Variância e Desvio Padrão",
+    "question": "O grupo A tem média $200$ e desvio padrão $10$; o grupo B tem média $50$ e desvio padrão $4$. Em termos relativos, o grupo mais regular é:",
+    "options": [
+      "o B, pois seu desvio padrão é menor",
+      "o A, pois seu coeficiente de variação é $5\\%$, contra $8\\%$ do B",
+      "o A, pois sua média é maior",
+      "o B, pois seu coeficiente de variação é $8\\%$",
+      "impossível comparar grupos com médias diferentes"
+    ],
+    "answerIndex": 1,
+    "explanation": "O coeficiente de variação de A é $10/200=5\\%$ e o de B é $4/50=8\\%$. Relativamente, A é mais regular, apesar do desvio padrão absoluto maior.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Os salários de uma empresa têm desvio padrão de $300$ reais. Após um reajuste de $20\\%$ para todos, o novo desvio padrão e o aumento percentual da variância serão:",
+    "options": [
+      "$320$ reais e $20\\%$",
+      "$360$ reais e $44\\%$",
+      "$360$ reais e $20\\%$",
+      "$300$ reais e $44\\%$",
+      "$600$ reais e $40\\%$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reajuste de $20\\%$ é multiplicar por $1{,}2$: o desvio padrão vai a $300\\cdot1{,}2=360$ reais e a variância é multiplicada por $1{,}44$, alta de $44\\%$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Os comprimentos de peças têm desvio padrão de $2$ cm e variância de $4$ cm$^2$. Expressando os comprimentos em milímetros, o desvio padrão e a variância passam a ser:",
+    "options": [
+      "$20$ mm e $40$ mm$^2$",
+      "$2$ mm e $4$ mm$^2$",
+      "$20$ mm e $400$ mm$^2$",
+      "$200$ mm e $400$ mm$^2$",
+      "$20$ mm e $4$ mm$^2$"
+    ],
+    "answerIndex": 2,
+    "explanation": "De centímetros para milímetros multiplica-se por $10$: o desvio padrão vai a $20$ mm e a variância, por $10^2=100$, a $400$ mm$^2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Um conjunto de $8$ valores tem média $10$ e variância $9$. Acrescentando um nono valor igual a $10$, a nova variância será:",
+    "options": [
+      "$9$",
+      "$8$",
+      "$10$",
+      "$7{,}2$",
+      "$81$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A soma dos quadrados dos desvios é $8\\cdot9=72$ e não muda com um valor igual à média, que também não muda. A nova variância é $72/9=8$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Um grupo de $9$ valores tem média $10$ e variância $4$. Um décimo valor, igual a $19$, é acrescentado ao grupo. A nova variância é:",
+    "options": [
+      "$4$",
+      "$10{,}89$",
+      "$12{,}6$",
+      "$8{,}1$",
+      "$21{,}25$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A soma original é $90$ e a soma dos quadrados é $9\\cdot(4+100)=936$. Com o novo valor, a média é $109/10=10{,}9$ e a soma dos quadrados é $936+361=1297$. A variância é $1297/10-10{,}9^2=129{,}7-118{,}81=10{,}89$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Dois grupos com o mesmo número de elementos têm médias $10$ e $20$ e variâncias $4$ e $4$. Reunindo os dois grupos, a variância do conjunto total é:",
+    "options": [
+      "$4$",
+      "$8$",
+      "$29$",
+      "$54$",
+      "$104$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com grupos de mesmo tamanho, a variância total é a média das variâncias internas mais o quadrado de metade da diferença das médias: $(4+4)/2+((20-10)/2)^2=4+25=29$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Os dados $x$ têm média $12$ e desvio padrão $3$. Definindo $y=30-2x$ para cada dado, a média, a variância e o desvio padrão de $y$ são, respectivamente:",
+    "options": [
+      "$6$, $18$ e $-6$",
+      "$6$, $36$ e $6$",
+      "$18$, $36$ e $6$",
+      "$6$, $12$ e $6$",
+      "$54$, $36$ e $-6$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A média acompanha a transformação: $30-2\\cdot12=6$. O desvio padrão multiplica por $|-2|=2$, indo a $6$, e a variância por $(-2)^2=4$, de $9$ para $36$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Um conjunto de $6$ valores tem média $15$ e variância $10$. Retirando um valor igual a $15$, a variância dos $5$ valores restantes será:",
+    "options": [
+      "$10$",
+      "$12$",
+      "$8{,}33$",
+      "$15$",
+      "$60$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A soma dos quadrados dos desvios é $6\\cdot10=60$ e a média não muda ao retirar um valor igual a ela. A nova variância é $60/5=12$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Numa tabela, o valor $2$ aparece $3$ vezes e o valor $6$ aparece $1$ vez. A variância desses $4$ dados é:",
+    "options": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$6$",
+      "$12$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A média é $(3\\cdot2+6)/4=3$. Os quadrados dos desvios pesam pelas frequências: $(3\\cdot1^2+1\\cdot3^2)/4=(3+9)/4=3$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Variância e Desvio Padrão",
+    "question": "Um conjunto de $5$ valores tem média $20$ e variância $40$. Descobre-se que um valor registrado como $30$ era, na verdade, $10$. Corrigido o valor, a nova média e a nova variância serão:",
+    "options": [
+      "$16$ e $24$",
+      "$16$ e $40$",
+      "$20$ e $24$",
+      "$16$ e $8$",
+      "$12$ e $24$"
+    ],
+    "answerIndex": 0,
+    "explanation": "A soma original é $100$ e a soma dos quadrados é $5\\cdot(40+400)=2200$. Corrigindo, a soma vai a $80$, a média a $16$ e a soma dos quadrados a $2200-900+100=1400$. A variância é $1400/5-16^2=280-256=24$.",
+    "difficulty": "dificil"
+  }
+]

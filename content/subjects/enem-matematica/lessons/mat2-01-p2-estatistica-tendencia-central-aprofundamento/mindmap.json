@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Cada valor multiplicado pelo seu peso",
+        "Divide pela soma dos pesos, não pela quantidade de valores",
+        "Fica entre o menor e o maior valor, perto dos pesos maiores",
+        "Pesos iguais recuperam a média simples"
+      ],
+      "title": "Média ponderada"
+    },
+    {
+      "points": [
+        "Frequência em tabela funciona como peso",
+        "Tamanho do grupo é o peso ao juntar médias",
+        "Média de médias só vale com grupos do mesmo tamanho",
+        "Soma total é média vezes quantidade"
+      ],
+      "title": "Frequências e grupos"
+    },
+    {
+      "points": [
+        "Média estimada pelo ponto médio de cada classe",
+        "Classe modal é a de maior frequência",
+        "Moda bruta é o ponto médio da classe modal",
+        "Agrupar perde os valores exatos: tudo vira estimativa"
+      ],
+      "title": "Dados agrupados"
+    },
+    {
+      "points": [
+        "Posição central é n sobre dois, nunca n mais um sobre dois",
+        "Classe mediana é a primeira acumulada que alcança a metade",
+        "Interpole dentro da classe supondo distribuição uniforme",
+        "Subtraia a acumulada anterior e multiplique pela amplitude"
+      ],
+      "title": "Mediana agrupada"
+    },
+    {
+      "points": [
+        "Cauda à direita: moda, mediana e média nesta ordem",
+        "Cauda à esquerda: média abaixo da mediana",
+        "Distribuição simétrica aproxima as três medidas",
+        "Comparar média e mediana revela o sentido da cauda"
+      ],
+      "title": "Assimetria"
+    },
+    {
+      "points": [
+        "Moda para categorias e valor mais comum",
+        "Mediana para o valor típico com outliers ou assimetria",
+        "Média para totais, somas e dados simétricos",
+        "Somar ou multiplicar constante desloca as três medidas"
+      ],
+      "title": "Escolha da medida"
+    }
+  ],
+  "center": "Estatística: Medidas de Tendência Central (Aprofundamento)"
+}

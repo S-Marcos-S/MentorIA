@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $(x^2-5x+6)(x-1) \\geq 0$ é:",
+    "options": [
+      "$(-\\infty,1] \\cup [2,3]$",
+      "$[1,2] \\cup [3,+\\infty)$",
+      "$[2,3]$",
+      "$(-\\infty,1] \\cup [3,+\\infty)$",
+      "$[1,3]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Fatorando, $(x-2)(x-3)(x-1) \\geq 0$, com raízes simples $1$, $2$ e $3$. O sinal é positivo entre $1$ e $2$ e depois de $3$, e as raízes entram pela igualdade: $[1,2] \\cup [3,+\\infty)$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $\\dfrac{x^2-4}{x-1} \\leq 0$ é:",
+    "options": [
+      "$[-2,1) \\cup [2,+\\infty)$",
+      "$(-\\infty,-2] \\cup (1,2]$",
+      "$[-2,2]$",
+      "$(-\\infty,-2] \\cup [1,2]$",
+      "$(1,2]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "As raízes do numerador são $-2$ e $2$ e a do denominador é $1$, proibida. O quociente é negativo antes de $-2$ e entre $1$ e $2$, com $-2$ e $2$ incluídos pela igualdade: $(-\\infty,-2] \\cup (1,2]$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $(x-2)^2(x+1) > 0$ é:",
+    "options": [
+      "$(-1,+\\infty)$",
+      "$(-\\infty,-1)$",
+      "$(-1,2) \\cup (2,+\\infty)$",
+      "$(2,+\\infty)$",
+      "$[-1,2]$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O fator quadrado é positivo exceto em $x=2$, onde zera. O sinal acompanha $x+1$, positivo para $x>-1$, mas $x=2$ fica fora porque o produto zera e a desigualdade é estrita: $(-1,2) \\cup (2,+\\infty)$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $\\dfrac{(x-3)^2}{x+2} \\leq 0$ é:",
+    "options": [
+      "$(-\\infty,-2)$",
+      "$(-\\infty,-2] \\cup \\{3\\}$",
+      "$(-\\infty,-2) \\cup \\{3\\}$",
+      "$[-2,3]$",
+      "$\\{3\\}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O numerador é maior ou igual a zero e zera em $x=3$. O quociente é negativo apenas com denominador negativo, $x<-2$, e vale zero no ponto isolado $x=3$: $(-\\infty,-2) \\cup \\{3\\}$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $(x^2+2x+5)(x-4) < 0$ é:",
+    "options": [
+      "$x>4$",
+      "$-5<x<4$",
+      "$x<4$",
+      "conjunto vazio",
+      "$x<-1$ ou $x>4$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A quadrática tem discriminante $4-20<0$ e coeficiente dominante positivo, logo é sempre positiva. A inequação se reduz a $x-4<0$, ou seja, $x<4$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $\\dfrac{-x^2+3x-2}{x-5} \\geq 0$ é:",
+    "options": [
+      "$[1,2] \\cup (5,+\\infty)$",
+      "$(-\\infty,1] \\cup [2,5)$",
+      "$[2,5)$",
+      "$(-\\infty,1] \\cup (5,+\\infty)$",
+      "$[1,5)$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O numerador é $-(x-1)(x-2)$, positivo entre $1$ e $2$ e negativo fora. Combinando com o denominador, o quociente é positivo antes de $1$ e entre $2$ e $5$, com $1$ e $2$ incluídos e $5$ proibido: $(-\\infty,1] \\cup [2,5)$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $(x^2-6x+9)(x^2-1) \\leq 0$ é:",
+    "options": [
+      "$[-1,1]$",
+      "$[-1,1] \\cup \\{3\\}$",
+      "$(-\\infty,-1] \\cup [1,+\\infty)$",
+      "$[-3,3]$",
+      "$\\{-1,1,3\\}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A expressão é $(x-3)^2(x-1)(x+1)$. O fator quadrado não troca o sinal, que acompanha $x^2-1$, negativo entre $-1$ e $1$. Além disso, em $x=3$ o produto zera, gerando o ponto isolado: $[-1,1] \\cup \\{3\\}$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $\\dfrac{1}{x-2} \\geq 1$ é:",
+    "options": [
+      "$x \\leq 3$",
+      "$2 < x \\leq 3$",
+      "$x < 2$ ou $x \\geq 3$",
+      "$x \\geq 3$",
+      "$2 \\leq x \\leq 3$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Passando tudo para um lado, $\\dfrac{1-(x-2)}{x-2} \\geq 0$, ou seja, $\\dfrac{3-x}{x-2} \\geq 0$. O quociente é positivo entre $2$ e $3$, com $3$ incluído e $2$ proibido: $2<x\\leq 3$. Multiplicar pelo denominador sem discutir o sinal daria a resposta errada $x\\leq 3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $\\dfrac{x^2-x-6}{x^2-4} \\geq 0$ é:",
+    "options": [
+      "$(-\\infty,2) \\cup [3,+\\infty)$",
+      "$(-\\infty,-2) \\cup (-2,2) \\cup [3,+\\infty)$",
+      "$[3,+\\infty)$",
+      "$(-2,2) \\cup [3,+\\infty)$",
+      "$(-\\infty,-2] \\cup [2,3]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Fatorando, $\\dfrac{(x-3)(x+2)}{(x-2)(x+2)} \\geq 0$, com $x \\neq -2$ e $x \\neq 2$. Cancelado o fator comum para o sinal, resta $\\dfrac{x-3}{x-2} \\geq 0$, positivo para $x<2$ ou $x\\geq 3$, mas o furo em $x=-2$ permanece: $(-\\infty,-2) \\cup (-2,2) \\cup [3,+\\infty)$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $(x-1)^3(x+4)^2 \\leq 0$ é:",
+    "options": [
+      "$[-4,1]$",
+      "$(-\\infty,1]$",
+      "$(-\\infty,-4] \\cup \\{-4\\}$",
+      "$[1,+\\infty)$",
+      "$(-\\infty,-4) \\cup (-4,1]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O fator quadrado é maior ou igual a zero e o cubo tem o sinal de $x-1$. O produto é menor ou igual a zero exatamente quando $x-1 \\leq 0$, incluindo $x=-4$, onde ele zera: $(-\\infty,1]$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Inequações Produto e Quociente",
+    "question": "Quantos inteiros $x$ com $-5 \\leq x \\leq 5$ satisfazem $\\dfrac{x^2-9}{x-1} < 0$?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O quociente é negativo para $x<-3$ e para $1<x<3$. Dentro da faixa de $-5$ a $5$, os inteiros são $-5$, $-4$ e $2$: total de $3$ inteiros.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O conjunto solução de $(-x^2-4)(x-2) \\geq 0$ é:",
+    "options": [
+      "$[2,+\\infty)$",
+      "$(-\\infty,2]$",
+      "$[-2,2]$",
+      "conjunto vazio",
+      "$(-\\infty,-2] \\cup [2,+\\infty)$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A quadrática $-x^2-4$ é sempre negativa. Para o produto ser maior ou igual a zero, é preciso $x-2 \\leq 0$, ou seja, $x \\leq 2$.",
+    "difficulty": "medio"
+  }
+]

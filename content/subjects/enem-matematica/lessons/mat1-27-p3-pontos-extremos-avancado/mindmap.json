@@ -1,0 +1,65 @@
+{
+  "center": "Pontos Extremos da Função Quadrática",
+  "branches": [
+    {
+      "title": "Vértice e extremo global",
+      "points": [
+        "$x_v=-b/(2a)$ e $y_v=-\\Delta/(4a)$ localizam o extremo sem restrição",
+        "Concavidade para baixo: máximo; para cima: mínimo",
+        "Global não significa viável no contexto",
+        "Pegadinha: o ótimo é sempre o vértice",
+        "Correção: com restrição, o vértice só vale se pertencer ao domínio"
+      ]
+    },
+    {
+      "title": "Domínio viável",
+      "points": [
+        "Capacidade, tempo, preço e não negatividade limitam a variável",
+        "A restrição pode nascer do contexto, sem a palavra domínio",
+        "Declare o intervalo antes de calcular",
+        "Pegadinha: ignorar o limite escondido no texto",
+        "Correção: traduza o contexto para um intervalo e confira o vértice nele"
+      ]
+    },
+    {
+      "title": "Vértice fora do intervalo",
+      "points": [
+        "A função é monótona em todo o intervalo",
+        "Ótimo na ponta mais próxima do vértice",
+        "Pior valor na ponta mais distante",
+        "Pegadinha: entregar o valor impossível do vértice",
+        "Correção: avalie a ponta viável mais próxima do vértice"
+      ]
+    },
+    {
+      "title": "Vértice dentro do intervalo",
+      "points": [
+        "Um extremo é o vértice",
+        "O outro extremo fica na ponta mais distante",
+        "Candidatos: vértice e as duas pontas",
+        "Pegadinha: esquecer o extremo da ponta",
+        "Correção: avalie os três candidatos e compare"
+      ]
+    },
+    {
+      "title": "Variável inteira e forma canônica",
+      "points": [
+        "Ótimo inteiro é o vizinho mais próximo do vértice",
+        "Empate de distância entrega o mesmo valor",
+        "Forma canônica: $f(x)=a(x-x_v)^2+y_v$",
+        "Pegadinha: arredondar sem conferir o teto de capacidade",
+        "Correção: confira o inteiro escolhido contra todas as restrições"
+      ]
+    },
+    {
+      "title": "Onde, quanto e imagem restrita",
+      "points": [
+        "Onde é o valor da variável; quanto é o valor da função",
+        "Imagem restrita vai do mínimo ao máximo no intervalo",
+        "Confira a unidade pedida no enunciado",
+        "Pegadinha: trocar onde por quanto nas alternativas",
+        "Correção: sublinhe o que a pergunta pede, com a unidade esperada"
+      ]
+    }
+  ]
+}

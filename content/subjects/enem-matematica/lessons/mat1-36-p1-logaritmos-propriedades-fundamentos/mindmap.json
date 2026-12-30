@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "log_a b = x equivale a a^x = b: logaritmo é expoente",
+        "Base a > 0 e a ≠ 1; logaritmando b > 0",
+        "log_a 1 = 0 e log_a a = 1",
+        "Sem base escrita, log é base 10"
+      ],
+      "title": "Definição e condições"
+    },
+    {
+      "points": [
+        "log_a (x·y) = log_a x + log_a y",
+        "Multiplicação dentro vira soma fora",
+        "Exemplo: log 6 = log 2 + log 3",
+        "Inverso: somar logs de mesma base multiplica logaritmandos"
+      ],
+      "title": "Produto"
+    },
+    {
+      "points": [
+        "log_a (x/y) = log_a x − log_a y",
+        "Divisão dentro vira diferença fora",
+        "Numerador menos denominador, nessa ordem",
+        "Exemplo: log 5 = log 10 − log 2 = 1 − log 2"
+      ],
+      "title": "Quociente"
+    },
+    {
+      "points": [
+        "log_a (x^k) = k · log_a x: o expoente desce multiplicando",
+        "Raiz: log_a √x = (1/2) log_a x",
+        "Inverso: log_a (1/x) = −log_a x",
+        "Coeficiente do log volta a ser expoente ao condensar"
+      ],
+      "title": "Potência e raiz"
+    },
+    {
+      "points": [
+        "Expandir: um log vira vários, para usar valores dados",
+        "Condensar: vários logs de mesma base viram um só",
+        "Fatorar em primos antes de aplicar as propriedades",
+        "Bases diferentes não condensam diretamente"
+      ],
+      "title": "Expandir e condensar"
+    },
+    {
+      "points": [
+        "log (x + y) ≠ log x + log y: soma não se separa",
+        "log (x^k) é diferente de (log x)^k",
+        "Escalas: +1 no log decimal significa multiplicar por 10",
+        "Conferir ordem de grandeza: log 72 fica entre 1 e 2"
+      ],
+      "title": "ENEM e pegadinhas"
+    }
+  ],
+  "center": "Logaritmos: Propriedades"
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c01",
+    "front": "Quanto vale $\\log_a 1$ em qualquer base válida?",
+    "back": "$0$, porque $a^0 = 1$: o expoente que produz um é zero.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c02",
+    "front": "Quanto vale $\\log_a a$?",
+    "back": "$1$, porque $a^1 = a$: o expoente que produz a própria base é um.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c03",
+    "front": "Quanto vale $\\log_a a^k$?",
+    "back": "$k$, para qualquer $k$ real. Exemplo: $\\log_3 3^{-2} = -2$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c04",
+    "front": "Quanto vale $a^{\\log_a b}$?",
+    "back": "$b$. O logaritmo é, por definição, o expoente que transforma a base em $b$. Exemplo: $2^{\\log_2 7} = 7$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c05",
+    "front": "Se $\\log_a b = \\log_a c$, o que se conclui?",
+    "back": "$b = c$, desde que os dois lados existam: logaritmandos positivos e base válida.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c06",
+    "front": "Qual é a fórmula da mudança de base?",
+    "back": "$\\log_a b = \\frac{\\log_c b}{\\log_c a}$: logaritmando original no numerador, base original no denominador.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c07",
+    "front": "Como conferir a ordem da mudança de base?",
+    "back": "Teste num caso conhecido: $\\log_2 8 = \\frac{\\log 8}{\\log 2} = 3$. Se der o inverso, a ordem está trocada.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c08",
+    "front": "O que acontece ao trocar base e logaritmando?",
+    "back": "O resultado inverte: $\\log_a b = \\frac{1}{\\log_b a}$. Exemplo: $\\log_9 3 = \\frac{1}{2}$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c09",
+    "front": "Com $\\log 2 \\approx 0{,}30$, quanto vale $\\log_2 10$?",
+    "back": "$\\log_2 10 = \\frac{\\log 10}{\\log 2} \\approx \\frac{1}{0{,}30} \\approx 3{,}33$ duplicações para multiplicar por dez.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c10",
+    "front": "Com $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, quanto vale $\\log_2 3$?",
+    "back": "$\\log_2 3 = \\frac{\\log 3}{\\log 2} \\approx \\frac{0{,}48}{0{,}30} = 1{,}6$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c11",
+    "front": "Entre quais inteiros está $\\log_2 20$?",
+    "back": "Entre $4$ e $5$, pois $2^4 = 16 < 20 < 32 = 2^5$; o valor é cerca de $4{,}32$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c12",
+    "front": "Qual é o sinal de $\\log_2 \\frac{1}{8}$?",
+    "back": "Negativo: vale $-3$, porque $2^{-3} = \\frac{1}{8}$. Base maior que um e logaritmando entre zero e um geram logaritmo negativo.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c13",
+    "front": "Quanto vale $\\log_{\\frac{1}{2}} 8$?",
+    "back": "$-3$, pois $\\left(\\frac{1}{2}\\right)^{-3} = 8$. Com base entre zero e um, o sinal inverte.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c14",
+    "front": "Quanto vale $\\log_{27} 9$?",
+    "back": "$\\frac{2}{3}$: escrevendo em potências de três, $(3^3)^x = 3^2$ dá $3x = 2$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c15",
+    "front": "Quanto vale $3^{2 + \\log_3 5}$?",
+    "back": "$3^2 \\cdot 3^{\\log_3 5} = 9 \\cdot 5 = 45$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c16",
+    "front": "Qual é maior: $\\log_2 100$ ou $\\log_3 100$?",
+    "back": "$\\log_2 100$, que está entre $6$ e $7$; $\\log_3 100$ está entre $4$ e $5$. Base menor exige expoente maior.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c17",
+    "front": "Um número tem $\\log$ decimal entre $5$ e $6$. Quantos dígitos ele tem?",
+    "back": "Seis dígitos: está entre $10^5 = 100000$ e $10^6 = 1000000$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c18",
+    "front": "Quanto vale $\\log 20$ se $\\log 2 \\approx 0{,}30$?",
+    "back": "$\\log 20 = \\log 2 + 1 \\approx 1{,}30$, pois multiplicar por dez soma um ao logaritmo decimal.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-35-p2-logaritmos-definicao-aprofundamento-c19",
+    "front": "Quais são as condições de existência de $\\log_a b$?",
+    "back": "Base $a > 0$ e $a \\neq 1$, e logaritmando $b > 0$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p2-logaritmos-definicao-aprofundamento"
+    ]
+  }
+]

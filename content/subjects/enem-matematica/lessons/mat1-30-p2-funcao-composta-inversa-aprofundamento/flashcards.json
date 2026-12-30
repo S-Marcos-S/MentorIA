@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c01",
+    "front": "Quando uma função admite inversa?",
+    "back": "Somente quando é bijetora: injetora e sobrejetora ao mesmo tempo, de modo que cada saída venha de exatamente uma entrada.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c02",
+    "front": "O que significa uma função ser injetora?",
+    "back": "Entradas diferentes geram saídas diferentes. No gráfico, nenhuma reta horizontal corta a curva mais de uma vez.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c03",
+    "front": "O que significa uma função ser sobrejetora?",
+    "back": "Toda saída do contradomínio é atingida por alguma entrada: a imagem coincide com o contradomínio.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c04",
+    "front": "Qual é a definição de função inversa?",
+    "back": "$f^{-1}(y) = x$ se, e somente se, $f(x) = y$: a inversa recebe a saída e devolve a entrada original.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c05",
+    "front": "$f^{-1}(x)$ é o mesmo que $\\frac{1}{f(x)}$?",
+    "back": "Não. O $-1$ é símbolo de inversão de função, não expoente. Se $f(x) = 2x$, a inversa é $\\frac{x}{2}$ e o recíproco é $\\frac{1}{2x}$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c06",
+    "front": "Quais são os passos para calcular a inversa?",
+    "back": "Escrever $y = f(x)$, trocar $x$ e $y$ de lugar, isolar o novo $y$ e escrever o resultado como $f^{-1}(x)$, declarando o domínio.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c07",
+    "front": "Qual é a inversa de $f(x) = 3x - 6$?",
+    "back": "Trocando as variáveis: $x = 3y - 6$, logo $f^{-1}(x) = \\frac{x + 6}{3}$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c08",
+    "front": "Por que as operações são desfeitas na ordem contrária?",
+    "back": "Porque a última operação aplicada na ida é a primeira a ser desfeita na volta, como desmontar uma pilha.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c09",
+    "front": "Qual é o domínio da função inversa?",
+    "back": "É a imagem da função original. E a imagem da inversa é o domínio da original: os dois trocam de papel.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c10",
+    "front": "Como são os gráficos de $f$ e de $f^{-1}$?",
+    "back": "São simétricos em relação à reta $y = x$: cada ponto $(a, b)$ de $f$ vira o ponto $(b, a)$ da inversa.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c11",
+    "front": "Se $f(2) = 7$, quanto vale $f^{-1}(7)$?",
+    "back": "Vale $2$, direto da definição, sem precisar montar a fórmula da inversa.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c12",
+    "front": "Como conferir se duas funções são inversas?",
+    "back": "Compondo nos dois sentidos: $f(f^{-1}(x)) = x$ e $f^{-1}(f(x)) = x$ nos respectivos domínios.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c13",
+    "front": "A função $f(x) = x^2$ nos reais tem inversa?",
+    "back": "Não, pois não é injetora: $2$ e $-2$ têm a mesma imagem $4$. A reta horizontal $y = 4$ corta a parábola duas vezes.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c14",
+    "front": "Como $x^2$ pode ganhar inversa?",
+    "back": "Restringindo o domínio. Com $x \\geq 0$ e $y \\geq 0$, a inversa é $\\sqrt{x}$; com $x \\leq 0$, a inversa é $-\\sqrt{x}$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c15",
+    "front": "Qual é a inversa de $f(x) = \\frac{x + 2}{x - 1}$?",
+    "back": "Ela mesma: trocando $x$ e $y$ e isolando, obtém-se $f^{-1}(x) = \\frac{x + 2}{x - 1}$, com $x \\neq 1$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c16",
+    "front": "Qual é a inversa de uma função composta?",
+    "back": "$(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$: inverte-se cada função e também a ordem da composição.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c17",
+    "front": "Qual é a inversa de $F(C) = \\frac{9}{5}C + 32$?",
+    "back": "$F^{-1}(x) = \\frac{5}{9}(x - 32)$: subtrai-se $32$ antes de multiplicar por $\\frac{5}{9}$, na ordem contrária da ida.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c18",
+    "front": "Onde os gráficos de uma função crescente e de sua inversa se cruzam?",
+    "back": "Sobre a reta $y = x$, pois pontos dessa reta ficam parados na reflexão que troca as coordenadas.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c19",
+    "front": "Uma função constante tem inversa?",
+    "back": "Não. Ela não é injetora, pois todas as entradas têm a mesma saída, e o caminho de volta seria ambíguo.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-30-p2-funcao-composta-inversa-aprofundamento-c20",
+    "front": "Qual é a inversa de $f(x) = \\frac{x - 1}{2}$?",
+    "back": "Trocando as variáveis: $x = \\frac{y - 1}{2}$, logo $y = 2x + 1$ e $f^{-1}(x) = 2x + 1$.",
+    "tags": [
+      "matemática",
+      "mat1-30-p2-funcao-composta-inversa-aprofundamento"
+    ]
+  }
+]

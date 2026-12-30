@@ -1,0 +1,65 @@
+{
+  "center": "Funções Logarítmicas",
+  "branches": [
+    {
+      "title": "Multiplicar vira somar",
+      "points": [
+        "$f(k\\cdot x)-f(x)=a\\cdot\\log_b k$, sem depender de $x$",
+        "Dobrar o argumento de $\\log_2 x$ soma $1$",
+        "Ganhos iguais exigem razões iguais na entrada",
+        "Pegadinha: ler a escala como linear",
+        "Correção: diferença na escala é razão na grandeza"
+      ]
+    },
+    {
+      "title": "Domínio e assíntota",
+      "points": [
+        "Logaritmando positivo, imagem todos os reais",
+        "Em $\\log_2(x-3)+1$: domínio $x>3$, assíntota $x=3$",
+        "Zero de $\\log_2(x-3)+1$ em $x=7/2$",
+        "$\\log_{10}(x^2-9)$ exige $x<-3$ ou $x>3$",
+        "Pegadinha: trocar deslocamento de dentro pelo de fora"
+      ]
+    },
+    {
+      "title": "Crescimento e base",
+      "points": [
+        "$b>1$ cresce; $0<b<1$ decresce; zero em $x=1$",
+        "$\\log_{1/b}x=-\\log_b x$: gráficos simétricos",
+        "$-\\log_{10}x$ decresce mesmo com base maior que um",
+        "Mesmo logaritmando maior que um: base maior, logaritmo menor",
+        "Pegadinha: manter o sentido da inequação com $0<b<1$"
+      ]
+    },
+    {
+      "title": "Escalas do ENEM",
+      "points": [
+        "pH: $-\\log_{10}[H^+]$, cair $3$ multiplica por $1000$",
+        "Richter: $2$ unidades a mais, amplitude $100$ vezes",
+        "$1{,}5$ a mais: fator $10^{1{,}5}\\approx32$",
+        "Som: $L=10\\log_{10}(I/I_0)$, $+20$ dB é $100$ vezes",
+        "Dobrar a intensidade soma cerca de $3$ dB"
+      ]
+    },
+    {
+      "title": "Comparar modelos",
+      "points": [
+        "$\\log_2(8x)$ fica sempre $3$ acima de $\\log_2 x$",
+        "Fator dentro do logaritmo vira soma constante fora",
+        "Logaritmo perde para reta e exponencial no longo prazo",
+        "Mudança de base: $\\log_b x=\\log x/\\log b$",
+        "Pegadinha: julgar o longo prazo pelo valor inicial"
+      ]
+    },
+    {
+      "title": "Inverter o modelo",
+      "points": [
+        "Isole o logaritmo e exponencie na base certa",
+        "$y=2+\\log_3(x-1)$ leva a $x=1+3^{y-2}$",
+        "Primeiro subtraia o deslocamento, depois divida pelo coeficiente",
+        "Setenta decibéis correspondem a $I=10^{-5}$",
+        "Pegadinha: exponenciar antes de dividir pelo coeficiente"
+      ]
+    }
+  ]
+}

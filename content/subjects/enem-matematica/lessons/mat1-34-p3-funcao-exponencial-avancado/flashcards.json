@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c01",
+    "front": "Qual é a forma geral estudada e o que é $c$?",
+    "back": "$f(x)=a\\cdot b^x+c$. A constante $c$ desloca o gráfico e a reta $y=c$ é a assíntota horizontal.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c02",
+    "front": "Qual é o valor inicial de $f(x)=a\\cdot b^x+c$?",
+    "back": "$f(0)=a+c$, pois $b^0=1$. O coeficiente $a$ sozinho é a distância inicial até a assíntota, com sinal.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c03",
+    "front": "Se $a>0$, de que lado da assíntota fica o gráfico?",
+    "back": "Acima dela: $f(x)>c$ para todo $x$, porque $b^x$ é sempre positivo. Metas menores ou iguais a $c$ são impossíveis.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c04",
+    "front": "Se $a<0$, de que lado da assíntota fica o gráfico?",
+    "back": "Abaixo dela: $f(x)<c$ para todo $x$. Metas maiores ou iguais a $c$ nunca são atingidas em tempo finito.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c05",
+    "front": "O que multiplica pelo fator $b$ a cada período?",
+    "back": "A distância até a assíntota, $f(x)-c=a\\cdot b^x$, e não necessariamente o valor total da função.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c06",
+    "front": "Como traduzir crescimento de 20% por período?",
+    "back": "Pelo fator $b=1{,}20$. Cair 20% por período corresponde ao fator $b=0{,}80$.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c07",
+    "front": "Uma grandeza dobra a cada 3 horas. Qual é o modelo?",
+    "back": "$N(t)=N_0\\cdot2^{t/3}$, porque o expoente conta quantos períodos de 3 horas cabem em $t$ horas.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c08",
+    "front": "O que significa meia-vida de 4 horas?",
+    "back": "A cada 4 horas resta metade do que havia: $Q(t)=Q_0\\cdot(1/2)^{t/4}$. Duas meias-vidas deixam um quarto, não zero.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c09",
+    "front": "Base entre 0 e 1 sempre significa função decrescente?",
+    "back": "Não. Com $a<0$ e $0<b<1$, a função é crescente e se aproxima da assíntota por baixo.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c10",
+    "front": "Como reconhecer modelo linear numa tabela de passos iguais?",
+    "back": "As diferenças entre valores consecutivos são constantes: soma-se sempre o mesmo tanto.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c11",
+    "front": "Como reconhecer modelo exponencial numa tabela de passos iguais?",
+    "back": "As razões entre valores consecutivos são constantes: multiplica-se sempre pelo mesmo fator.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c12",
+    "front": "Quem vence no longo prazo, reta ou exponencial com $b>1$ e $a>0$?",
+    "back": "A exponencial, que ultrapassa qualquer função afim. No curto prazo, porém, a reta pode estar na frente.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c13",
+    "front": "Subir 20% e depois cair 20% volta ao valor original?",
+    "back": "Não: $1{,}20\\cdot0{,}80=0{,}96$, ou seja, o valor final fica 4% menor que o inicial.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c14",
+    "front": "Qual é o primeiro passo para resolver $a\\cdot b^x+c=$ meta?",
+    "back": "Isolar a parte exponencial: subtrair $c$ e dividir por $a$. Só depois igualar as bases ou aplicar logaritmo.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c15",
+    "front": "Por que não aplicar logaritmo direto em $a\\cdot b^x+c$?",
+    "back": "Porque logaritmo não separa uma soma em parcelas. A constante precisa sair antes, por subtração.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c16",
+    "front": "Dobrar a cada 3 horas equivale a crescer um terço por hora?",
+    "back": "Não. O fator horário é a raiz cúbica de 2, cerca de $1{,}26$, ou seja, aproximadamente 26% por hora.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c17",
+    "front": "Num resfriamento, o que cai à metade a cada meia-vida?",
+    "back": "O excesso de temperatura sobre a temperatura ambiente, que é a distância até a assíntota.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c18",
+    "front": "Ao resolver $(1/2)^x<1/8$, o que acontece com a desigualdade?",
+    "back": "Como a base está entre 0 e 1, o sentido se inverte ao comparar expoentes: $(1/2)^x<(1/2)^3$ implica $x>3$.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  },
+  {
+    "id": "mat1-34-p3-funcao-exponencial-avancado-c19",
+    "front": "Quando arredondar o tempo para cima?",
+    "back": "Quando a pergunta pede o primeiro instante em que uma meta é atingida ou superada e a resposta exata cai entre dois inteiros.",
+    "tags": [
+      "matemática",
+      "mat1-34-p3-funcao-exponencial-avancado"
+    ]
+  }
+]

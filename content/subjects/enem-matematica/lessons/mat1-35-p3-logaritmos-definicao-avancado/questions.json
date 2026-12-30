@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Logaritmos",
+    "question": "Um terremoto de magnitude $9{,}0$ e outro de magnitude $7{,}0$ são medidos por $R=\\log(A/A_0)$. A razão entre as amplitudes é:",
+    "options": [
+      "$1{,}28$",
+      "$2$",
+      "$20$",
+      "$100$",
+      "$10^9-10^7$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Subtraindo as equações, $9-7=\\log(A_1/A_2)=2$, logo $A_1/A_2=10^2=100$. A referência $A_0$ cancela.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Logaritmos",
+    "question": "Uma solução tem $[\\text{H}^+]=10^{-3}$ mol/L e outra tem $[\\text{H}^+]=10^{-5}$ mol/L, com $\\text{pH}=-\\log[\\text{H}^+]$. Os pH são, respectivamente:",
+    "options": [
+      "$3$ e $5$",
+      "$-3$ e $-5$",
+      "$5$ e $3$",
+      "$0{,}3$ e $0{,}5$",
+      "$10^{-3}$ e $10^{-5}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "$-\\log(10^{-3})=3$ e $-\\log(10^{-5})=5$. A primeira solução, de menor pH, é a mais ácida.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Logaritmos",
+    "question": "O pH de uma solução caiu de $6$ para $4$. A concentração de íons hidrogênio foi multiplicada por:",
+    "options": [
+      "$2$",
+      "$20$",
+      "$100$",
+      "$1{,}5$",
+      "$10$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cada unidade a menos no pH multiplica a concentração por dez; duas unidades multiplicam por $10^2=100$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Logaritmos",
+    "question": "Para produzir uma flor valorizada, o solo deve ter pH maior que $7$ e menor que $8$, com $\\text{pH}=-\\log x$. A concentração $x$ deve assumir valores:",
+    "options": [
+      "maiores que $7$ e menores que $8$",
+      "maiores que $10^{-7}$",
+      "menores que $10^{-8}$",
+      "maiores que $10^{-8}$ e menores que $10^{-7}$",
+      "maiores que $10^{7}$ e menores que $10^{8}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "De $7<-\\log x<8$ vem $-8<\\log x<-7$, ou seja, $10^{-8}<x<10^{-7}$, com a ordem invertida pelo sinal negativo.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Logaritmos",
+    "question": "Um som passa de $50$ para $80$ decibéis, com $\\beta=10\\log(I/I_0)$. A intensidade foi multiplicada por:",
+    "options": [
+      "$30$",
+      "$1{,}6$",
+      "$100$",
+      "$300$",
+      "$1000$"
+    ],
+    "answerIndex": 4,
+    "explanation": "São $30$ decibéis a mais; cada $10$ decibéis multiplicam a intensidade por dez, logo o fator é $10^3=1000$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Logaritmos",
+    "question": "Dois terremotos têm magnitudes $8$ e $6$ na forma $M=\\frac{2}{3}\\log(E/E_0)$. A razão entre as energias liberadas é:",
+    "options": [
+      "$100$",
+      "$1000$",
+      "$32$",
+      "$10^{4/3}$",
+      "$2$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Subtraindo: $2=\\frac{2}{3}\\log(E_1/E_2)$, logo $\\log(E_1/E_2)=3$ e a razão é $10^3=1000$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Logaritmos",
+    "question": "Sabendo que $\\log 2\\approx0{,}30$, o aumento do nível sonoro ao dobrar a intensidade, em decibéis, é aproximadamente:",
+    "options": [
+      "$0{,}30$",
+      "$30$",
+      "$3$",
+      "$6$",
+      "$20$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O aumento é $10\\log(2I/I)=10\\log 2\\approx10\\cdot0{,}30=3$ decibéis.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Logaritmos",
+    "question": "Para quais valores reais de $x$ existe $\\log_3(x-4)$?",
+    "options": [
+      "$x\\geq4$",
+      "$x>4$",
+      "$x<4$",
+      "$x\\neq4$",
+      "qualquer $x$ real"
+    ],
+    "answerIndex": 1,
+    "explanation": "A base $3$ é válida; o logaritmando deve ser positivo: $x-4>0$, ou seja, $x>4$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Logaritmos",
+    "question": "Uma água neutra tem pH entre $6$ e $7{,}5$, com $\\text{pH}=\\log(1/H)$. Se $H=A/B$ e $A=10^{-7}$, o parâmetro $B$ está entre:",
+    "options": [
+      "$10^{-0{,}5}$ e $10$",
+      "$10^{-1}$ e $10^{0{,}5}$",
+      "$1$ e $10$",
+      "$10^{-7}$ e $10^{-6}$",
+      "$6$ e $7{,}5$"
+    ],
+    "answerIndex": 1,
+    "explanation": "pH entre $6$ e $7{,}5$ significa $H$ entre $10^{-7{,}5}$ e $10^{-6}$. Com $A=10^{-7}$ e $B=A/H$, $B$ fica entre $10^{-7}/10^{-6}=10^{-1}$ e $10^{-7}/10^{-7{,}5}=10^{0{,}5}$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Logaritmos",
+    "question": "Se $\\log_b a=3$ e $\\log_b c=1$, com base válida, então $\\log_b(a/c)$ vale:",
+    "options": [
+      "$3$",
+      "$4$",
+      "$2$",
+      "$1/3$",
+      "$0$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O logaritmo do quociente é a diferença dos logaritmos: $3-1=2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Logaritmos",
+    "question": "Um terremoto tem amplitude $A=2000$ micrômetros e frequência $f=0{,}2$ Hz, com $M_s=3{,}30+\\log(A\\cdot f)$ e $\\log 2\\approx0{,}3$. A magnitude é aproximadamente:",
+    "options": [
+      "$3{,}3$",
+      "$5{,}9$",
+      "$6{,}6$",
+      "$7{,}3$",
+      "$4{,}6$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$A\\cdot f=400=4\\cdot100$, logo $\\log 400=2\\log 2+2\\approx2{,}6$ e $M_s\\approx3{,}30+2{,}6=5{,}9$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Logaritmos",
+    "question": "Qual afirmação sobre escalas logarítmicas está correta?",
+    "options": [
+      "Um som de $80$ dB é o dobro de um de $40$ dB",
+      "pH $8$ é mais ácido que pH $6$",
+      "Magnitude $6$ tem amplitude dez vezes a de magnitude $5$, em $R=\\log(A/A_0)$",
+      "Somar $10$ dB soma dez à intensidade",
+      "Existe logaritmo de número negativo na base $10$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Em $R=\\log(A/A_0)$, um ponto a mais multiplica a amplitude por dez. As demais tratam a escala como linear ou invertem o pH.",
+    "difficulty": "medio"
+  }
+]

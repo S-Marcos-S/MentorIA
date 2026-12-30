@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c01",
+    "front": "Qual é a regra de ouro das potências de mesma base?",
+    "back": "Se $a^u = a^v$, com $a > 0$ e $a \\neq 1$, então $u = v$: potências de mesma base só são iguais quando os expoentes são iguais.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c02",
+    "front": "Por que $2^x = -8$ não tem solução?",
+    "back": "Porque $a^x > 0$ para todo $x$ real quando $a > 0$: nenhuma potência de base positiva resulta em número negativo ou zero.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c03",
+    "front": "Quando usar a substituição $y = a^x$?",
+    "back": "Quando a equação mistura potências que se repetem, como $4^x$, $2^x$ e constante, pois $4^x = (2^x)^2$ e a equação vira uma quadrática em $y$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c04",
+    "front": "Resolva $4^x - 5 \\cdot 2^x + 4 = 0$.",
+    "back": "Com $y = 2^x$: $y^2 - 5y + 4 = 0$, logo $y = 1$ ou $y = 4$, e voltando, $x = 0$ ou $x = 2$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c05",
+    "front": "O que fazer se a quadrática em $y = a^x$ der raiz negativa?",
+    "back": "Descartar: como $y = a^x > 0$, raiz negativa ou nula não gera solução para $x$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c06",
+    "front": "Como escrever $2^{x+1}$ em função de $2^x$?",
+    "back": "$2^{x+1} = 2 \\cdot 2^x$, pela propriedade $a^{u+v} = a^u \\cdot a^v$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c07",
+    "front": "Resolva $2^{x+1} + 2^x = 24$.",
+    "back": "Com $y = 2^x$: $2y + y = 24$, logo $y = 8$ e $x = 3$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c08",
+    "front": "Na inequação com base maior que 1, o que acontece com o sinal?",
+    "back": "O sinal se mantém: se $a > 1$ e $a^u > a^v$, então $u > v$, pois a função é crescente.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c09",
+    "front": "Na inequação com base entre 0 e 1, o que acontece com o sinal?",
+    "back": "O sinal se inverte: se $0 < a < 1$ e $a^u > a^v$, então $u < v$, pois a função é decrescente.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c10",
+    "front": "Resolva $2^x > 32$.",
+    "back": "$32 = 2^5$ e a base é maior que 1, logo o sinal se mantém: $x > 5$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c11",
+    "front": "Resolva $\\left(\\frac{1}{2}\\right)^x > \\frac{1}{32}$.",
+    "back": "$\\frac{1}{32} = \\left(\\frac{1}{2}\\right)^5$ e a base está entre 0 e 1, logo o sinal inverte: $x < 5$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c12",
+    "front": "Qual é o atalho para base fracionária na inequação?",
+    "back": "Reescrever com expoente negativo: $\\left(\\frac{1}{2}\\right)^x = 2^{-x}$, passando a base maior que 1. Não inverta o sinal duas vezes.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c13",
+    "front": "Como escrever $\\frac{1}{9}$ e $\\sqrt{3}$ como potências de 3?",
+    "back": "$\\frac{1}{9} = 3^{-2}$ e $\\sqrt{3} = 3^{\\frac{1}{2}}$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c14",
+    "front": "Qual a diferença entre $(2^x)^2$ e $2^{x^2}$?",
+    "back": "$(2^x)^2 = 2^{2x}$, enquanto $2^{x^2}$ tem o quadrado só no expoente. São expressões diferentes.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c15",
+    "front": "Resolva $2^{x^2 - 3x} \\leq 16$.",
+    "back": "$16 = 2^4$, sinal mantido: $x^2 - 3x - 4 \\leq 0$, raízes $-1$ e $4$, logo $-1 \\leq x \\leq 4$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c16",
+    "front": "Resolva $4^x - 3 \\cdot 2^x + 2 < 0$.",
+    "back": "Com $y = 2^x > 0$: $y^2 - 3y + 2 < 0$ dá $1 < y < 2$, ou seja, $0 < x < 1$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c17",
+    "front": "Resolva $3^x + \\frac{9}{3^x} = 10$.",
+    "back": "Com $y = 3^x$: $y^2 - 10y + 9 = 0$, logo $y = 1$ ou $y = 9$, e $x = 0$ ou $x = 2$.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c18",
+    "front": "Num contexto de crescimento ou decaimento, qual é a forma do modelo?",
+    "back": "$N(t) = N_0 \\cdot a^t$: valor inicial vezes o fator de multiplicação elevado ao tempo.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento-c19",
+    "front": "Como conferir a solução de uma inequação exponencial?",
+    "back": "Testando um valor dentro e um fora do intervalo encontrado na inequação original.",
+    "tags": [
+      "matemática",
+      "mat1-33-p2-equacoes-inequacoes-exponenciais-aprofundamento"
+    ]
+  }
+]

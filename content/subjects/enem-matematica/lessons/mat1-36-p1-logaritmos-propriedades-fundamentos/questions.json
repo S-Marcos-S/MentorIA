@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Logaritmos: Propriedades",
+    "question": "Sabendo que $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, o valor aproximado de $\\log 6$ é:",
+    "options": [
+      "$0{,}18$",
+      "$0{,}78$",
+      "$0{,}144$",
+      "$1{,}44$",
+      "$0{,}90$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Como $6 = 2 \\cdot 3$, pela propriedade do produto $\\log 6 = \\log 2 + \\log 3 \\approx 0{,}30 + 0{,}48 = 0{,}78$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Logaritmos: Propriedades",
+    "question": "A expressão $\\log_2 8 + \\log_2 4$ é igual a:",
+    "options": [
+      "$\\log_2 12$",
+      "$4$",
+      "$5$",
+      "$\\log_2 2$",
+      "$7$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Condensando pela propriedade do produto: $\\log_2 8 + \\log_2 4 = \\log_2 (8 \\cdot 4) = \\log_2 32 = 5$. Também direto: $3 + 2 = 5$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Logaritmos: Propriedades",
+    "question": "Sabendo que $\\log 2 \\approx 0{,}30$, o valor aproximado de $\\log 5$ é:",
+    "options": [
+      "$0{,}50$",
+      "$0{,}60$",
+      "$0{,}70$",
+      "$1{,}30$",
+      "$0{,}15$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Como $5 = \\dfrac{10}{2}$, pela propriedade do quociente $\\log 5 = \\log 10 - \\log 2 = 1 - 0{,}30 = 0{,}70$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Logaritmos: Propriedades",
+    "question": "O valor de $\\log_3 81 - \\log_3 9$ é:",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$9$",
+      "$\\log_3 72$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela propriedade do quociente, $\\log_3 81 - \\log_3 9 = \\log_3 \\left(\\dfrac{81}{9}\\right) = \\log_3 9 = 2$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Logaritmos: Propriedades",
+    "question": "Sabendo que $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, o valor aproximado de $\\log 72$ é:",
+    "options": [
+      "$1{,}56$",
+      "$1{,}86$",
+      "$2{,}16$",
+      "$0{,}78$",
+      "$1{,}26$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Fatorando, $72 = 2^3 \\cdot 3^2$, logo $\\log 72 = 3 \\log 2 + 2 \\log 3 \\approx 0{,}90 + 0{,}96 = 1{,}86$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Logaritmos: Propriedades",
+    "question": "A expressão $2 \\log x + \\log y$, com $x > 0$ e $y > 0$, é igual a:",
+    "options": [
+      "$\\log (2xy)$",
+      "$\\log (x^2 + y)$",
+      "$\\log (x^2 y)$",
+      "$2 \\log (xy)$",
+      "$\\log (2x + y)$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Primeiro o coeficiente vira expoente: $2 \\log x = \\log (x^2)$. Depois a soma vira produto: $\\log (x^2) + \\log y = \\log (x^2 y)$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Logaritmos: Propriedades",
+    "question": "Qual das igualdades abaixo é verdadeira para $x > 0$ e $y > 0$?",
+    "options": [
+      "$\\log (x + y) = \\log x + \\log y$",
+      "$\\log (x - y) = \\log x - \\log y$",
+      "$\\log \\left(\\dfrac{x}{y}\\right) = \\log x - \\log y$",
+      "$\\log (x^2) = (\\log x)^2$",
+      "$\\log (xy) = \\log x \\cdot \\log y$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A propriedade do quociente afirma $\\log \\left(\\dfrac{x}{y}\\right) = \\log x - \\log y$. Soma e diferença dentro do logaritmando não se separam, e $\\log (x^2) = 2 \\log x$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Logaritmos: Propriedades",
+    "question": "Sabendo que $\\log 3 \\approx 0{,}48$, o valor aproximado de $\\log \\sqrt{3}$ é:",
+    "options": [
+      "$0{,}96$",
+      "$0{,}24$",
+      "$0{,}48$",
+      "$1{,}44$",
+      "$0{,}12$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Como $\\sqrt{3} = 3^{1/2}$, pela propriedade da potência $\\log \\sqrt{3} = \\dfrac{1}{2} \\log 3 \\approx 0{,}24$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Logaritmos: Propriedades",
+    "question": "O valor de $\\log_2 \\left(\\dfrac{1}{16}\\right)$ é:",
+    "options": [
+      "$4$",
+      "$-4$",
+      "$\\dfrac{1}{4}$",
+      "$0$",
+      "$-16$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\log_2 \\left(\\dfrac{1}{16}\\right) = \\log_2 (2^{-4}) = -4$, o que combina com $2^{-4} = \\dfrac{1}{16}$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Logaritmos: Propriedades",
+    "question": "Em uma escala definida por $M = \\log A$, com logaritmo decimal, se a grandeza $A$ é multiplicada por $100$, o valor de $M$:",
+    "options": [
+      "é multiplicado por $100$",
+      "aumenta $100$ unidades",
+      "aumenta $2$ unidades",
+      "dobra",
+      "aumenta $1$ unidade"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\log (100A) = \\log 100 + \\log A = 2 + \\log A$. Logo, $M$ aumenta exatamente $2$ unidades, como nas escalas de magnitude.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Logaritmos: Propriedades",
+    "question": "Sabendo que $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, o valor aproximado de $\\log 1{,}5$ é:",
+    "options": [
+      "$0{,}78$",
+      "$0{,}18$",
+      "$0{,}45$",
+      "$-0{,}18$",
+      "$1{,}18$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Como $1{,}5 = \\dfrac{3}{2}$, pela propriedade do quociente $\\log 1{,}5 = \\log 3 - \\log 2 \\approx 0{,}48 - 0{,}30 = 0{,}18$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Logaritmos: Propriedades",
+    "question": "Para $x > 0$, a expressão $\\log (x^3) - \\log x$ simplifica para:",
+    "options": [
+      "$2 \\log x$",
+      "$\\log (x^2)$ apenas se $x = 10$",
+      "$3$",
+      "$\\log 2$",
+      "$(\\log x)^2$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pela potência, $\\log (x^3) = 3 \\log x$. Subtraindo $\\log x$, restam $2 \\log x$, que também é $\\log (x^2)$ para qualquer $x > 0$.",
+    "difficulty": "medio"
+  }
+]

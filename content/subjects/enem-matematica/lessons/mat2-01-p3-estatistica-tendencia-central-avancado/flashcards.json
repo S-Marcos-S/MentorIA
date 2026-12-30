@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c01",
+    "front": "Como combinar a média de dois grupos de tamanhos diferentes?",
+    "back": "Ponderando pelos tamanhos: a média geral é $(n_1\\bar{x}_1+n_2\\bar{x}_2)/(n_1+n_2)$, pois cada soma parcial é tamanho vezes média.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c02",
+    "front": "Turma de $10$ alunos com média $6$ e turma de $30$ com média $8$: qual é a média geral?",
+    "back": "$7{,}5$: as somas são $60$ e $240$, total $300$ para $40$ alunos. A média simples das médias, $7$, está errada.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c03",
+    "front": "Quando a média simples das médias está correta?",
+    "back": "Somente quando os grupos têm o mesmo tamanho; fora isso, o grupo maior deve pesar mais.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c04",
+    "front": "O que é um outlier e qual medida ele mais afeta?",
+    "back": "É um valor muito afastado dos demais. Ele puxa fortemente a média, mas quase não move a mediana e não altera a moda.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c05",
+    "front": "Nove salários de $2$ mil e um de $20$ mil reais: média, mediana e moda?",
+    "back": "Média de $3{,}8$ mil reais, pois a soma é $38$ mil para dez pessoas; mediana e moda de $2$ mil reais, o valor típico.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c06",
+    "front": "Média bem acima da mediana indica o quê?",
+    "back": "Distribuição com cauda longa à direita, com valores extremos altos puxando a média, como acontece com renda.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c07",
+    "front": "Qual é a relação entre média, quantidade e soma total?",
+    "back": "Soma total é quantidade vezes média; é essa soma escondida que resolve inserção, retirada e valor faltante.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c08",
+    "front": "Como inserir um novo valor e achar a nova média?",
+    "back": "Some o valor ao total antigo, que é $n$ vezes a média antiga, e divida pela nova quantidade $n+1$.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c09",
+    "front": "Como retirar um valor e achar a nova média?",
+    "back": "Subtraia o valor do total antigo e divida pela quantidade restante, $n-1$.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c10",
+    "front": "A média de $5$ números é $12$ e quatro deles somam $44$. Qual é o quinto?",
+    "back": "A soma exigida é $5\\cdot12=60$; o quinto número é $60-44=16$.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c11",
+    "front": "Um valor sobe $8$ pontos numa turma de $20$ alunos. Quanto sobe a média?",
+    "back": "Sobe $8/20=0{,}4$ ponto: o aumento da soma se dilui pela quantidade de alunos.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c12",
+    "front": "Qual é o erro clássico ao calcular a mediana?",
+    "back": "Pegar o valor do meio sem ordenar os dados; com quantidade par, esquecer a média dos dois termos centrais.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c13",
+    "front": "Como achar a mediana em tabela de frequências?",
+    "back": "Acumule as frequências até alcançar a posição central; o valor dessa faixa é a mediana, sem escrever a lista inteira.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c14",
+    "front": "Um conjunto pode ter mais de uma moda?",
+    "back": "Sim: bimodal ou multimodal quando valores empatam na maior frequência; amodal quando nenhum se destaca.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c15",
+    "front": "Qual medida usar para cor preferida ou tamanho mais vendido?",
+    "back": "A moda, única medida de tendência central que faz sentido para variáveis qualitativas.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c16",
+    "front": "Na média ponderada, divide-se por quê?",
+    "back": "Pela soma dos pesos, nunca pela quantidade de valores.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c17",
+    "front": "Somar $3$ a todos os dados faz o quê com média, mediana e moda?",
+    "back": "As três aumentam exatamente $3$, sem alterar as distâncias entre elas.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c18",
+    "front": "Multiplicar todos os dados por $1{,}1$ faz o quê com as três medidas?",
+    "back": "Média, mediana e moda são multiplicadas por $1{,}1$, como num reajuste salarial de dez por cento.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  },
+  {
+    "id": "mat2-01-p3-estatistica-tendencia-central-avancado-c19",
+    "front": "Ir a $60$ km/h e voltar a $40$ km/h pelo mesmo trajeto: velocidade média?",
+    "back": "$48$ km/h, a média harmônica $2\\cdot60\\cdot40/(60+40)$; a média aritmética, $50$, está errada porque os tempos diferem.",
+    "tags": [
+      "matemática",
+      "mat2-01-p3-estatistica-tendencia-central-avancado"
+    ]
+  }
+]

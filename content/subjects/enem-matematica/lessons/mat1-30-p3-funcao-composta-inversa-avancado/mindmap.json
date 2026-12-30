@@ -1,0 +1,65 @@
+{
+  "center": "Função Composta e Inversa",
+  "branches": [
+    {
+      "title": "Inversa da composta",
+      "points": [
+        "$(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$: a ordem se inverte",
+        "Desfaz-se primeiro a última etapa, como sapatos e meias",
+        "Para três funções: $(h \\circ g \\circ f)^{-1} = f^{-1} \\circ g^{-1} \\circ h^{-1}$",
+        "Pegadinha: manter a ordem, $g^{-1} \\circ f^{-1}$",
+        "Correção: inverta cada função e também a ordem da composição"
+      ]
+    },
+    {
+      "title": "Identidade e domínios",
+      "points": [
+        "$f^{-1}(f(x)) = x$ para $x$ no domínio de $f$",
+        "$f(f^{-1}(x)) = x$ para $x$ na imagem de $f$",
+        "Domínio da inversa é a imagem da função original",
+        "Pegadinha: usar a fórmula da inversa fora do domínio",
+        "Correção: confira se o valor pertence à imagem antes de substituir"
+      ]
+    },
+    {
+      "title": "Notação e existência",
+      "points": [
+        "$f^{-1}(x)$ é a função inversa, não o recíproco $1/f(x)$",
+        "$(f^{-1})^{-1} = f$: inverter duas vezes volta ao original",
+        "Só função bijetora tem inversa; sem bijeção, restrinja o domínio",
+        "Pegadinha: pedir a inversa de $x^2$ em toda a reta",
+        "Correção: verifique injetividade e sobrejetividade antes de inverter"
+      ]
+    },
+    {
+      "title": "Equação com função crescente",
+      "points": [
+        "Gráficos de $f$ e $f^{-1}$ são simétricos em relação a $y = x$",
+        "Se $f$ é crescente, os encontros ficam sobre a reta $y = x$",
+        "$f(x) = f^{-1}(x)$ equivale a $f(x) = x$, os pontos fixos",
+        "Pegadinha: tentar calcular uma inversa sem fórmula simples",
+        "Correção: resolva $f(x) = x$ diretamente, sem achar $f^{-1}$"
+      ]
+    },
+    {
+      "title": "Decrescente e involutiva",
+      "points": [
+        "Função decrescente pode encontrar a inversa fora da reta $y = x$",
+        "Involutiva: $f^{-1} = f$, como $f(x) = -x + b$ e $f(x) = 1/x$",
+        "Para involutiva, $f(x) = f^{-1}(x)$ vale para todo $x$ do domínio",
+        "Pegadinha: aplicar o atalho do ponto fixo a função decrescente",
+        "Correção: confira o sinal da monotonicidade antes de usar o atalho"
+      ]
+    },
+    {
+      "title": "Processo de duas etapas no ENEM",
+      "points": [
+        "Desconto depois frete, conversão depois preço: é uma composta",
+        "Pedir o valor inicial é aplicar a inversa da composta",
+        "Desfaça as etapas em ordem contrária à do enunciado",
+        "Pegadinha: desfazer na mesma ordem em que foram aplicadas",
+        "Correção: comece pela última etapa e confira recompondo o processo"
+      ]
+    }
+  ]
+}

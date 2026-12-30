@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "No sistema $2^{x+y}=32$ e $2^{x-y}=2$, o valor de $x$ é:",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$1$",
+      "$4$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Igualando expoentes: $x+y=5$ e $x-y=1$. Somando, $2x=6$ e $x=3$ (e $y=2$).",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "A soma das soluções reais de $4^x-5\\cdot 2^x+4=0$ é:",
+    "options": [
+      "$5$",
+      "$4$",
+      "$2$",
+      "$0$",
+      "$6$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com $t=2^x>0$, $t^2-5t+4=0$ dá $t=1$ ou $t=4$, logo $x=0$ ou $x=2$ e a soma é $2$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução de $(1/3)^x \\geq 27$ é:",
+    "options": [
+      "$x\\geq -3$",
+      "$x\\leq 3$",
+      "$x\\geq 3$",
+      "$x\\leq -3$",
+      "$x<-3$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Como $27=(1/3)^{-3}$ e a base está entre 0 e 1, o sinal se inverte: $x\\leq -3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "Uma cultura com 500 bactérias dobra a cada 20 minutos. O tempo para atingir 32 000 bactérias é:",
+    "options": [
+      "60 minutos",
+      "80 minutos",
+      "100 minutos",
+      "6 minutos",
+      "120 minutos"
+    ],
+    "answerIndex": 4,
+    "explanation": "A razão é $32000/500=64=2^6$, ou seja, 6 duplicações de 20 minutos: 120 minutos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "Uma concentração inicial de 800 mg/L cai à metade a cada 6 horas. Ela fica abaixo de 50 mg/L quando o tempo, em horas, é:",
+    "options": [
+      "maior que 24",
+      "igual a 24",
+      "maior que 18",
+      "menor que 24",
+      "maior que 30"
+    ],
+    "answerIndex": 0,
+    "explanation": "$800\\cdot(1/2)^{t/6}<50$ dá $(1/2)^{t/6}<(1/2)^4$; base fracionária inverte: $t/6>4$, isto é, $t>24$ horas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "Sabendo que $3^x+3^y=90$ e $x=y+2$, o valor de $y$ é:",
+    "options": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$1$",
+      "$5$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$3^x=9\\cdot 3^y$, logo $10\\cdot 3^y=90$, $3^y=9$ e $y=2$ (com $x=4$).",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução de $2^{x^2-3x}<16$ é:",
+    "options": [
+      "$x<-1$ ou $x>4$",
+      "$-1<x<4$",
+      "$0<x<3$",
+      "$-4<x<1$",
+      "$x<4$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Base maior que 1 mantém o sinal: $x^2-3x<4$, ou seja, $x^2-3x-4<0$, donde $-1<x<4$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "Um capital de 1 000 reais rende 20% ao ano. O tempo para atingir 1 728 reais é:",
+    "options": [
+      "2 anos",
+      "4 anos",
+      "20 anos",
+      "3 anos",
+      "5 anos"
+    ],
+    "answerIndex": 3,
+    "explanation": "O fator anual é $1{,}2$ e $1000\\cdot 1{,}2^t=1728$ dá $1{,}2^t=1{,}728=1{,}2^3$, logo $t=3$ anos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O produto das soluções reais de $9^x-4\\cdot 3^x+3=0$ é:",
+    "options": [
+      "$3$",
+      "$1$",
+      "$4$",
+      "$0$",
+      "$2$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Com $t=3^x>0$, $t^2-4t+3=0$ dá $t=1$ ou $t=3$, logo $x=0$ ou $x=1$ e o produto é $0$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "Um bem de 50 000 reais deprecia 20% ao ano. Seu valor será 25 600 reais após:",
+    "options": [
+      "2 anos",
+      "3 anos",
+      "4 anos",
+      "5 anos",
+      "20 anos"
+    ],
+    "answerIndex": 1,
+    "explanation": "O fator anual é $0{,}8$ e $50000\\cdot 0{,}8^t=25600$ dá $0{,}8^t=0{,}512=0{,}8^3$, logo $t=3$ anos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "As soluções reais de $(2+\\sqrt{3})^x+(2-\\sqrt{3})^x=4$ são:",
+    "options": [
+      "$x=0$ e $x=2$",
+      "$x=1$ apenas",
+      "$x=-1$ e $x=1$",
+      "$x=-2$ e $x=2$",
+      "nenhuma solução real"
+    ],
+    "answerIndex": 2,
+    "explanation": "Como $(2-\\sqrt{3})=(2+\\sqrt{3})^{-1}$, com $t=(2+\\sqrt{3})^x>0$ tem-se $t+1/t=4$, donde $t=2\\pm\\sqrt{3}$ e $x=\\pm 1$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Equações e Inequações Exponenciais",
+    "question": "O conjunto solução de $4^x-3\\cdot 2^x+2<0$ é:",
+    "options": [
+      "$1<x<2$",
+      "$x<0$ ou $x>1$",
+      "$0<x<1$",
+      "$-1<x<0$",
+      "$x>1$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com $t=2^x>0$, $t^2-3t+2<0$ dá $1<t<2$, ou seja, $2^0<2^x<2^1$ e $0<x<1$.",
+    "difficulty": "dificil"
+  }
+]

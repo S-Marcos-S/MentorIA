@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Pela mudança de base, $\\log_{3} 7$ escrito na base dez é:",
+    "options": [
+      "$\\frac{\\log 3}{\\log 7}$",
+      "$\\log \\left(\\frac{7}{3}\\right)$",
+      "$\\frac{\\log 7}{\\log 3}$",
+      "$\\log 7 - \\log 3$",
+      "$\\log 7 \\cdot \\log 3$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O logaritmando fica no numerador e a base original no denominador: $\\log_{3} 7 = \\frac{\\log 7}{\\log 3}$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Logaritmos e Propriedades",
+    "question": "O valor de $\\operatorname{colog}_{3} 9$ é:",
+    "options": [
+      "2",
+      "-2",
+      "$\\frac{1}{2}$",
+      "-9",
+      "0"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\operatorname{colog}_{3} 9 = -\\log_{3} 9 = -2$, pois $3^{2} = 9$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Sabendo que $\\log 2 \\approx 0{,}30$, o valor aproximado de $\\log 5$ é:",
+    "options": [
+      "0,50",
+      "0,30",
+      "1,30",
+      "0,70",
+      "0,15"
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\log 5 = \\log 10 - \\log 2 \\approx 1 - 0{,}30 = 0{,}70$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Logaritmos e Propriedades",
+    "question": "O valor de $\\log_{4} 8$ é:",
+    "options": [
+      "2",
+      "$\\frac{2}{3}$",
+      "3",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "$\\log_{4} 8 = \\log_{2^{2}} 2^{3} = \\frac{3}{2}$, e de fato $4^{\\frac{3}{2}} = 8$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Com $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, o valor aproximado de $\\log 6$ é:",
+    "options": [
+      "0,78",
+      "0,18",
+      "1,44",
+      "0,90",
+      "2,40"
+    ],
+    "answerIndex": 0,
+    "explanation": "$\\log 6 = \\log 2 + \\log 3 \\approx 0{,}30 + 0{,}48 = 0{,}78$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Com as mesmas aproximações, $\\log 12$ vale aproximadamente:",
+    "options": [
+      "0,78",
+      "1,08",
+      "1,26",
+      "0,96",
+      "1,44"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\log 12 = 2\\log 2 + \\log 3 \\approx 0{,}60 + 0{,}48 = 1{,}08$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Logaritmos e Propriedades",
+    "question": "O produto $\\log_{2} 5 \\cdot \\log_{5} 8$ vale:",
+    "options": [
+      "5",
+      "8",
+      "3",
+      "$\\frac{1}{3}$",
+      "40"
+    ],
+    "answerIndex": 2,
+    "explanation": "Na cadeia, o denominador cancela com o numerador seguinte e resta $\\log_{2} 8 = 3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Se $\\log_{a} b = 4$, então $\\log_{b} a$ vale:",
+    "options": [
+      "-4",
+      "4",
+      "16",
+      "$\\frac{1}{4}$",
+      "0,4"
+    ],
+    "answerIndex": 3,
+    "explanation": "Permutar base e logaritmando inverte o valor: $\\log_{b} a = \\frac{1}{\\log_{a} b} = \\frac{1}{4}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Com $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, o valor aproximado de $\\log_{2} 12$ é:",
+    "options": [
+      "0,28",
+      "2,4",
+      "4,2",
+      "1,08",
+      "3,6"
+    ],
+    "answerIndex": 4,
+    "explanation": "$\\log_{2} 12 = \\frac{\\log 12}{\\log 2} \\approx \\frac{1{,}08}{0{,}30} = 3{,}6$, entre três e quatro como pede o enquadramento.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Uma solução tem concentração de íons hidrogênio $10^{-5}$ mol/L. Seu pH, definido por $-\\log [\\mathrm{H}^{+}]$, é:",
+    "options": [
+      "5",
+      "-5",
+      "0,5",
+      "$10^{5}$",
+      "1"
+    ],
+    "answerIndex": 0,
+    "explanation": "O pH é o cologaritmo decimal da concentração: $-\\log 10^{-5} = 5$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Com $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, o valor aproximado de $\\log 1{,}5$ é:",
+    "options": [
+      "0,78",
+      "0,18",
+      "-0,18",
+      "0,24",
+      "1,18"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\log 1{,}5 = \\log 3 - \\log 2 \\approx 0{,}48 - 0{,}30 = 0{,}18$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Logaritmos e Propriedades",
+    "question": "O valor de $\\log_{25} 125 + \\operatorname{colog}_{2} 4$ é:",
+    "options": [
+      "3,5",
+      "0,5",
+      "-0,5",
+      "-3,5",
+      "2,5"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\log_{25} 125 = \\frac{3}{2}$ pela base cinco e $\\operatorname{colog}_{2} 4 = -2$; a soma é $-0{,}5$.",
+    "difficulty": "dificil"
+  }
+]

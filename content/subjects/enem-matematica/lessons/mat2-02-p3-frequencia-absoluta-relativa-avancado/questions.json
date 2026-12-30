@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "Numa escola com $800$ alunos, $480$ são meninas e $60\\%$ das meninas praticam esporte. O número de meninas que praticam esporte e sua porcentagem em relação a toda a escola são, respectivamente:",
+    "options": [
+      "$480$ e $60\\%$",
+      "$288$ e $36\\%$",
+      "$288$ e $60\\%$",
+      "$320$ e $40\\%$",
+      "$192$ e $24\\%$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O denominador dos $60\\%$ é o grupo das meninas: $0{,}60\\times480=288$. Em relação à escola, $288/800=0{,}36$, ou $36\\%$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "Numa pesquisa, $45$ alunos preferem matemática, o que corresponde a $18\\%$ dos entrevistados. Se $30\\%$ preferem português, o número de alunos que preferem português é:",
+    "options": [
+      "$54$",
+      "$63$",
+      "$75$",
+      "$90$",
+      "$135$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O total é $n=45/0{,}18=250$ alunos. Logo, português tem $0{,}30\\times250=75$ alunos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "A tabela do número de irmãos de $50$ alunos mostra: $0$ irmão, $14$ alunos; $1$ irmão, $20$; $2$ irmãos, $10$; $3$ ou mais, $6$. A porcentagem de alunos com pelo menos $2$ irmãos é:",
+    "options": [
+      "$20\\%$",
+      "$32\\%$",
+      "$44\\%$",
+      "$68\\%$",
+      "$88\\%$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pelo menos $2$ irmãos soma as duas últimas categorias: $10+6=16$ alunos, e $16/50=32\\%$. Os $88\\%$ seriam até $2$ irmãos, o complemento trocado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "As idades de um grupo foram agrupadas em classes $[10,20)$, $[20,30)$ e $[30,40)$, com frequências $12$, $18$ e $10$. Um participante com exatamente $20$ anos foi contado:",
+    "options": [
+      "na primeira classe",
+      "na segunda classe",
+      "na terceira classe",
+      "em duas classes",
+      "em nenhuma classe"
+    ],
+    "answerIndex": 1,
+    "explanation": "A classe $[10,20)$ exclui o $20$; a fronteira pertence à classe seguinte, $[20,30)$, de frequência $18$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "Três candidatos dividiram igualmente os votos válidos de uma eleição. Um jornal publicou $33\\%$ para cada um, somando $99\\%$. A explicação correta é:",
+    "options": [
+      "faltou um quarto candidato com $1\\%$",
+      "houve erro de contagem de $1\\%$ dos votos",
+      "arredondamento de $33{,}33\\ldots\\%$ para $33\\%$ em cada categoria",
+      "$1\\%$ dos eleitores votou em branco",
+      "a soma de porcentagens nunca fecha em $100\\%$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cada candidato teve um terço dos votos, $33{,}33\\ldots\\%$, arredondado para $33\\%$. A soma $99\\%$ é efeito do arredondamento, sem votos faltando.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "Num gráfico de setores com $350$ entrevistados, a fatia de quem usa ônibus tem ângulo central de $72^\\circ$. O número de entrevistados que usam ônibus é:",
+    "options": [
+      "$35$",
+      "$70$",
+      "$72$",
+      "$105$",
+      "$140$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A fatia representa $72/360=20\\%$ do todo, logo $0{,}20\\times350=70$ entrevistados.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "A turma A teve $18$ aprovados entre $30$ alunos e a turma B, $24$ aprovados entre $48$. Comparando os desempenhos relativos, é correto afirmar que:",
+    "options": [
+      "B foi melhor, pois aprovou mais alunos",
+      "A e B empataram, pois a diferença é de $6$ alunos",
+      "A foi melhor, com $60\\%$ contra $50\\%$ de B",
+      "B foi melhor, com $60\\%$ contra $50\\%$ de A",
+      "não é possível comparar turmas de tamanhos diferentes"
+    ],
+    "answerIndex": 2,
+    "explanation": "A aprovou $18/30=60\\%$ e B aprovou $24/48=50\\%$. B tem mais aprovados em número absoluto, mas desempenho relativo menor.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "Numa pesquisa com $200$ pessoas, $130$ gostam de futebol, $90$ gostam de basquete e $40$ gostam dos dois. A porcentagem que gosta de pelo menos um dos dois esportes é:",
+    "options": [
+      "$65\\%$",
+      "$80\\%$",
+      "$90\\%$",
+      "$100\\%$",
+      "$110\\%$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pela inclusão e exclusão: $130+90-40=180$ pessoas, e $180/200=90\\%$. Somar $65\\%$ e $45\\%$ contaria duas vezes quem gosta dos dois.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "Num histograma, a classe $[0,10)$ tem frequência $40$ e a classe $[10,30)$ tem frequência $60$. Sobre a concentração dos dados, é correto afirmar que:",
+    "options": [
+      "a segunda classe é mais concentrada, pois tem frequência maior",
+      "as duas têm a mesma concentração",
+      "a primeira é mais concentrada, com densidade $4$ contra $3$ por unidade",
+      "a primeira tem densidade $40$ e a segunda, $60$",
+      "não se pode falar em concentração com amplitudes diferentes"
+    ],
+    "answerIndex": 2,
+    "explanation": "A densidade da primeira é $40/10=4$ por unidade e a da segunda, $60/20=3$. A segunda tem mais observações, mas espalhadas numa classe duas vezes mais larga.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "Numa escola com $600$ alunos, $40\\%$ foram aprovados e, entre os aprovados, $25\\%$ ganharam bolsa. O número de bolsistas é:",
+    "options": [
+      "$60$",
+      "$90$",
+      "$150$",
+      "$240$",
+      "$390$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Os bolsistas são $0{,}40\\times0{,}25=10\\%$ do total, ou seja, $0{,}10\\times600=60$ alunos. Porcentagem de porcentagem se multiplica.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "Uma tabela mostra os valores $2$, $3$ e $5$ com frequências absolutas $10$, $20$ e $10$, respectivamente. A média dos dados é:",
+    "options": [
+      "$3{,}0$",
+      "$3{,}25$",
+      "$3{,}5$",
+      "$4{,}0$",
+      "$10{,}0$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Média ponderada pelas frequências: $(2\\times10+3\\times20+5\\times10)/40=130/40=3{,}25$. A média simples dos valores, $10/3$, ignora as frequências.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Frequência Absoluta e Relativa",
+    "question": "A taxa de desemprego de uma cidade subiu de $20\\%$ para $25\\%$ em um ano. O aumento foi de:",
+    "options": [
+      "$5\\%$ em termos relativos e $25$ pontos percentuais",
+      "$5$ pontos percentuais e $25\\%$ em termos relativos",
+      "$5$ pontos percentuais e $5\\%$ em termos relativos",
+      "$25$ pontos percentuais e $5\\%$ em termos relativos",
+      "$45\\%$ no total"
+    ],
+    "answerIndex": 1,
+    "explanation": "A diferença é $25-20=5$ pontos percentuais. Em termos relativos, $5/20=25\\%$ de aumento sobre a taxa inicial.",
+    "difficulty": "dificil"
+  }
+]

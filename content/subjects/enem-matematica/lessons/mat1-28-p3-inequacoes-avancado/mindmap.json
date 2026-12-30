@@ -1,0 +1,71 @@
+{
+  "center": "Inequações do Primeiro e Segundo Grau",
+  "branches": [
+    {
+      "title": "Sistema de inequações",
+      "points": [
+        "a solução é a interseção das soluções parciais, pois todas as condições valem ao mesmo tempo",
+        "Resolve-se cada inequação separadamente",
+        "Retas reais alinhadas mostram a sobreposição",
+        "Sem sobreposição, a solução é o conjunto vazio",
+        "Pegadinha: a solução do sistema é a união das soluções parciais",
+        "Correção: união seria satisfazer pelo menos uma condição; sistema exige todas, logo é interseção"
+      ]
+    },
+    {
+      "title": "Inequação simultânea",
+      "points": [
+        "$a < f(x) \\leq b$ reúne duas condições: $f(x) > a$ e $f(x) \\leq b$ ao mesmo tempo",
+        "Com termo do meio linear, opera-se nos três membros",
+        "Com termo quadrático, decompõe-se em duas inequações",
+        "A resposta pode ser união de dois intervalos",
+        "Pegadinha: ao multiplicar por negativo, basta inverter um dos sinais",
+        "Correção: os dois sinais se invertem e a ordem dos membros se espelha"
+      ]
+    },
+    {
+      "title": "Sistema misto",
+      "points": [
+        "uma condição linear corta o intervalo entregue pela inequação quadrática",
+        "A quadrática se resolve pelo estudo do sinal da parábola",
+        "Lucro positivo com teto de produção é o modelo típico",
+        "O corte linear pode aparar um dos lados do intervalo",
+        "Pegadinha: o extremo final herda a bolinha da inequação quadrática",
+        "Correção: o extremo mais restritivo vence: basta uma condição excluir o ponto para ele sair"
+      ]
+    },
+    {
+      "title": "Produto e quociente",
+      "points": [
+        "o quadro de sinais decide onde o produto ou o quociente é positivo ou negativo",
+        "Produto negativo: fatores com sinais opostos, entre as raízes",
+        "Quociente usa o mesmo quadro de sinais",
+        "Nunca multiplicar pelo denominador sem conhecer o sinal dele",
+        "Pegadinha: com sinal de maior ou igual, a raiz do denominador entra na solução",
+        "Correção: onde o denominador se anula a expressão não existe, e ponto inexistente nunca é solução"
+      ]
+    },
+    {
+      "title": "Extremos e contagem",
+      "points": [
+        "bolinha aberta ou fechada decide se o extremo pertence e muda contagens de inteiros",
+        "Audite cada extremo nas inequações originais",
+        "Conte inteiros só depois de intersectar",
+        "Domínio junta radicando não negativo e denominador não nulo",
+        "Pegadinha: sistema sem sobreposição indica erro de cálculo",
+        "Correção: condições contraditórias têm solução vazia, e reconhecer o vazio é parte da resposta"
+      ]
+    },
+    {
+      "title": "Aplicações no ENEM",
+      "points": [
+        "cada frase do enunciado vira uma condição e a resposta é a interseção de todas",
+        "Entre, ao mesmo tempo e sem ultrapassar indicam sistema",
+        "Dose segura, nível do tanque e capacidade são cortes lineares",
+        "Traduza primeiro, resolva depois, intersecte por último",
+        "Pegadinha: basta resolver a inequação mais difícil do enunciado",
+        "Correção: todas as restrições contam; ignorar uma entrega intervalo maior que o correto"
+      ]
+    }
+  ]
+}

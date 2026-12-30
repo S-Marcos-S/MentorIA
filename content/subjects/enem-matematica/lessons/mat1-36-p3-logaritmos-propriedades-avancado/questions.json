@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Usando $\\log 2 \\approx 0{,}301$, o número de dígitos de $2^{50}$ é:",
+    "options": [
+      "$15$",
+      "$16$",
+      "$17$",
+      "$14$",
+      "$50$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\log (2^{50}) = 50 \\cdot 0{,}301 = 15{,}05$. A parte inteira é $15$, logo são $15 + 1 = 16$ dígitos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Usando $\\log 3 \\approx 0{,}477$, o número de dígitos de $3^{30}$ é:",
+    "options": [
+      "$14$",
+      "$30$",
+      "$15$",
+      "$16$",
+      "$13$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\log (3^{30}) = 30 \\cdot 0{,}477 = 14{,}31$. A parte inteira é $14$, logo são $14 + 1 = 15$ dígitos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Dados $\\log 2 \\approx 0{,}301$ e $\\log 3 \\approx 0{,}477$, comparando $2^{60}$ e $3^{40}$, conclui-se que:",
+    "options": [
+      "$2^{60}$ é maior, pois o expoente é maior",
+      "os dois números são iguais",
+      "$3^{40}$ é maior, pois $40 \\cdot \\log 3 > 60 \\cdot \\log 2$",
+      "$2^{60}$ é maior, pois tem mais dígitos",
+      "não é possível comparar sem calculadora"
+    ],
+    "answerIndex": 2,
+    "explanation": "Os logaritmos são $60 \\cdot 0{,}301 \\approx 18{,}06$ e $40 \\cdot 0{,}477 \\approx 19{,}08$. Como $\\log$ é crescente, $3^{40}$ é maior, com $20$ dígitos contra $19$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Sabendo que $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, o valor de $\\log 5$ é aproximadamente:",
+    "options": [
+      "$0{,}78$",
+      "$0{,}18$",
+      "$0{,}70$",
+      "$1{,}30$",
+      "$0{,}52$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\log 5 = \\log (10/2) = 1 - \\log 2 \\approx 0{,}70$. O valor $0{,}78$ é $\\log 6 = \\log 2 + \\log 3$, pegadinha de quem soma os logaritmos como se $5 = 2 + 3$ tivesse propriedade.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Logaritmos e Propriedades",
+    "question": "O valor de $\\log_2 (16^3)$ e o de $(\\log_2 16)^3$ são, respectivamente:",
+    "options": [
+      "$64$ e $12$",
+      "$12$ e $64$",
+      "$12$ e $12$",
+      "$64$ e $64$",
+      "$7$ e $12$"
+    ],
+    "answerIndex": 1,
+    "explanation": "No primeiro, o expoente do logaritmando desce multiplicando: $3 \\cdot \\log_2 16 = 3 \\cdot 4 = 12$. No segundo, eleva-se o resultado do logaritmo: $4^3 = 64$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Logaritmos e Propriedades",
+    "question": "O valor de $\\log_{\\sqrt{3}} 27$ é:",
+    "options": [
+      "$3$",
+      "$3/2$",
+      "$9$",
+      "$6$",
+      "$2$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pela mudança de base, $\\log_{\\sqrt{3}} 27 = \\log 27 / \\log \\sqrt{3} = 3 \\log 3 / (0{,}5 \\log 3) = 6$. Expoente na base vira divisor do resultado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Na escala Richter, a energia liberada cresce com $10^{1{,}5M}$, sendo $M$ a magnitude. Um terremoto de magnitude $7$ libera, em relação a um de magnitude $5$, uma energia aproximadamente:",
+    "options": [
+      "$2$ vezes maior",
+      "$100$ vezes maior",
+      "$31{,}6$ vezes maior",
+      "$1000$ vezes maior",
+      "$1{,}4$ vez maior"
+    ],
+    "answerIndex": 3,
+    "explanation": "A razão das energias é $10^{1{,}5 \\cdot (7-5)} = 10^3 = 1000$. Somar na escala logarítmica é multiplicar na grandeza real; $100$ seria a razão das amplitudes.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Uma solução tem pH igual a $3$ e outra tem pH igual a $5$, com $\\text{pH} = -\\log [H^+]$. A concentração $[H^+]$ da primeira, em relação à da segunda, é:",
+    "options": [
+      "$2$ vezes maior",
+      "$100$ vezes maior",
+      "$100$ vezes menor",
+      "$5/3$ vezes maior",
+      "igual"
+    ],
+    "answerIndex": 1,
+    "explanation": "Diferença de duas unidades de pH significa fator $10^2 = 100$ na concentração. Como o pH menor indica maior concentração, a primeira é $100$ vezes mais concentrada.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Usando $\\log 2 \\approx 0{,}301$, o primeiro algarismo de $2^{20}$ é:",
+    "options": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$5$",
+      "$9$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\log (2^{20}) = 20 \\cdot 0{,}301 = 6{,}02$. A mantissa $0{,}02$ dá $10^{0{,}02} \\approx 1{,}05$, logo $2^{20} \\approx 1{,}05 \\cdot 10^6$ e o primeiro algarismo é $1$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Usando $\\log 5 \\approx 0{,}699$, o primeiro algarismo não nulo de $(1/5)^{20}$ aparece na casa decimal de número:",
+    "options": [
+      "$13$",
+      "$20$",
+      "$14$",
+      "$15$",
+      "$12$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\log ((1/5)^{20}) = -20 \\cdot 0{,}699 = -13{,}98$, entre $-14$ e $-13$. Logo $10^{-14} \\leq (1/5)^{20} < 10^{-13}$ e o primeiro algarismo não nulo está na décima quarta casa decimal, após treze zeros.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Logaritmos e Propriedades",
+    "question": "A solução da equação $\\log_2 (x - 1) + \\log_2 (x + 1) = 3$ é:",
+    "options": [
+      "$x = 3$ ou $x = -3$",
+      "$x = -3$",
+      "$x = 3$",
+      "$x = 9$",
+      "não há solução"
+    ],
+    "answerIndex": 2,
+    "explanation": "Juntando os logaritmos, $x^2 - 1 = 2^3 = 8$, donde $x = 3$ ou $x = -3$. A condição de existência exige $x > 1$, portanto só $x = 3$ serve; $x = -3$ é raiz estranha.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Logaritmos e Propriedades",
+    "question": "Comparando $100^{101}$ e $101^{100}$, é correto afirmar que:",
+    "options": [
+      "$101^{100}$ é maior, pois a base é maior",
+      "$100^{101}$ é maior, pois $101 \\cdot \\log 100 > 100 \\cdot \\log 101$",
+      "os dois são iguais",
+      "$101^{100}$ é maior, pois tem mais dígitos",
+      "não é possível comparar"
+    ],
+    "answerIndex": 1,
+    "explanation": "Os logaritmos são $101 \\cdot \\log 100 = 202$ e $100 \\cdot \\log 101 \\approx 100 \\cdot 2{,}004 = 200{,}4$. Como $202 > 200{,}4$, $100^{101}$ é maior e tem $203$ dígitos, contra $201$.",
+    "difficulty": "dificil"
+  }
+]

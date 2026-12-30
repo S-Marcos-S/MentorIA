@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c01",
+    "front": "O que é uma equação exponencial?",
+    "back": "É uma equação em que a incógnita aparece no expoente de pelo menos uma potência, como em 2^x = 32.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c02",
+    "front": "Quais são as condições da base de uma potência exponencial?",
+    "back": "A base deve ser positiva e diferente de 1: a > 0 e a ≠ 1. Com base 1, toda potência valeria 1.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c03",
+    "front": "Uma potência de base positiva pode ser negativa ou zero?",
+    "back": "Não. Para a > 0, a^x > 0 para todo x real; por isso equações como 2^x = -8 não têm solução real.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c04",
+    "front": "Qual é a regra do produto de potências de mesma base?",
+    "back": "Conserva-se a base e somam-se os expoentes: a^m · a^n = a^(m+n).",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c05",
+    "front": "Qual é a regra do quociente de potências de mesma base?",
+    "back": "Conserva-se a base e subtraem-se os expoentes: a^m / a^n = a^(m-n).",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c06",
+    "front": "Qual é a regra da potência de potência?",
+    "back": "Conserva-se a base e multiplicam-se os expoentes: (a^m)^n = a^(m·n). Não confundir com a soma do produto.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c07",
+    "front": "Quanto vale a⁰ e o que faz o expoente negativo?",
+    "back": "a⁰ = 1, para a ≠ 0. O expoente negativo inverte a base: a^(-n) = 1/a^n.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c08",
+    "front": "Como escrever 32, 27 e 1/16 como potências?",
+    "back": "32 = 2⁵, 27 = 3³ e 1/16 = 2⁻⁴, ou ainda 1/16 = (1/2)⁴.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c09",
+    "front": "Como escrever √2 e 0,25 como potências?",
+    "back": "√2 = 2^(1/2) e 0,25 = (1/2)² = 2⁻².",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c10",
+    "front": "Qual é a ideia central para resolver uma equação exponencial?",
+    "back": "Reduzir os dois lados a potências de mesma base e igualar os expoentes: a^m = a^n equivale a m = n.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c11",
+    "front": "Resolva 2^(x+1) = 32.",
+    "back": "32 = 2⁵, logo x + 1 = 5 e x = 4.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c12",
+    "front": "Resolva 4^(x+1) = 8^x.",
+    "back": "Na base 2: 2^(2x+2) = 2^(3x), logo 2x + 2 = 3x e x = 2.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c13",
+    "front": "Como resolver uma soma de potências, como 2^(x+1) + 2^x = 24?",
+    "back": "Colocar a potência comum em evidência: 2·2^x + 2^x = 3·2^x = 24, logo 2^x = 8 e x = 3.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c14",
+    "front": "Na inequação exponencial com base maior que 1, o que acontece com o sinal?",
+    "back": "O sentido da desigualdade se mantém ao comparar os expoentes, pois a função é crescente.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c15",
+    "front": "Na inequação exponencial com base entre 0 e 1, o que acontece com o sinal?",
+    "back": "O sentido da desigualdade se inverte ao comparar os expoentes, pois a função é decrescente.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c16",
+    "front": "Resolva 2^x > 8.",
+    "back": "8 = 2³ e a base 2 é maior que 1, logo o sinal se mantém: x > 3.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c17",
+    "front": "Resolva (1/2)^x > 8.",
+    "back": "8 = (1/2)⁻³ e a base está entre 0 e 1, logo o sinal inverte: x < -3.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c18",
+    "front": "Como tratar o número 1 em uma inequação exponencial?",
+    "back": "Escrever 1 = a⁰, igualando as bases, e depois comparar os expoentes com a regra da base.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos-c19",
+    "front": "Qual é a resposta de uma inequação exponencial?",
+    "back": "Um conjunto de valores, um intervalo, respeitando se a extremidade entra conforme o sinal inclua ou não a igualdade.",
+    "tags": [
+      "matemática",
+      "mat1-33-p1-equacoes-inequacoes-exponenciais-fundamentos"
+    ]
+  }
+]

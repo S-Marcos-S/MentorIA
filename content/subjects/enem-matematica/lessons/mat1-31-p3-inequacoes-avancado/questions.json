@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Inequações",
+    "question": "Um serviço cobra taxa fixa de $180$ reais mais $35$ reais por unidade, com orçamento de no máximo $1000$ reais. O maior número inteiro de unidades contratáveis é:",
+    "options": [
+      "$22$",
+      "$23$",
+      "$24$",
+      "$25$",
+      "$28$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$180 + 35x \\leq 1000$ dá $35x \\leq 820$, ou seja, $x \\leq 23{,}42$. O maior inteiro viável é $23$; $24$ unidades custariam $1020$ reais.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Inequações",
+    "question": "Um aluno tirou $7$, $8$ e $6$ nas três primeiras provas e precisa de média de pelo menos $7{,}5$ nas quatro provas. A menor nota inteira que ele precisa tirar na última prova é:",
+    "options": [
+      "$7$",
+      "$8$",
+      "$9$",
+      "$10$",
+      "$11$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$(7 + 8 + 6 + x)/4 \\geq 7{,}5$ dá $21 + x \\geq 30$, logo $x \\geq 9$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Inequações",
+    "question": "O lucro de uma produção é $L(x) = -x^2 + 14x - 40$, com $x$ inteiro em centenas de unidades. A quantidade de valores inteiros de $x$ com lucro positivo é:",
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$",
+      "$9$"
+    ],
+    "answerIndex": 1,
+    "explanation": "As raízes são $4$ e $10$ e a concavidade é para baixo, logo o lucro é positivo para $4 < x < 10$: inteiros $5, 6, 7, 8, 9$, cinco valores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Inequações",
+    "question": "Copos são vendidos em pacotes de $6$ unidades. Para atender a um evento com mais de $250$ copos, o menor número de pacotes a comprar é:",
+    "options": [
+      "$40$",
+      "$41$",
+      "$42$",
+      "$43$",
+      "$50$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$6x > 250$ dá $x > 41{,}6$, logo são necessários $42$ pacotes, que entregam $252$ copos. Com $41$ pacotes seriam $246$, insuficientes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Inequações",
+    "question": "O plano A de telefonia custa $40$ reais mais $0{,}50$ real por minuto; o plano B custa $90$ reais fixos. O maior número inteiro de minutos para o qual o plano A é mais barato que o B é:",
+    "options": [
+      "$98$",
+      "$99$",
+      "$100$",
+      "$101$",
+      "$120$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$40 + 0{,}5m < 90$ dá $m < 100$. O maior inteiro é $99$; em $100$ minutos os dois planos custam $90$ reais e empatam.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Inequações",
+    "question": "Um tanque com $900$ litros esvazia a $45$ litros por hora e precisa manter pelo menos $180$ litros. O tempo máximo, em horas inteiras, de esvaziamento permitido é:",
+    "options": [
+      "$12$",
+      "$14$",
+      "$16$",
+      "$18$",
+      "$20$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$900 - 45t \\geq 180$ dá $-45t \\geq -720$; dividindo por número negativo, o sinal inverte: $t \\leq 16$ horas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Inequações",
+    "question": "O gasto com camisetas é $120 + 38x$ reais e deve ser maior que $500$ e no máximo $1000$ reais. A quantidade de valores inteiros de $x$ que atendem às duas condições é:",
+    "options": [
+      "$11$",
+      "$12$",
+      "$13$",
+      "$14$",
+      "$23$"
+    ],
+    "answerIndex": 2,
+    "explanation": "De $500 < 120 + 38x \\leq 1000$ vem $380 < 38x \\leq 880$, ou seja, $10 < x \\leq 23{,}15$. Inteiros de $11$ a $23$: $23 - 11 + 1 = 13$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Inequações",
+    "question": "O lucro é $L(x) = -x^2 + 18x - 65$, com $x$ inteiro, e a capacidade da fábrica limita a produção a $x \\leq 11$. A quantidade de valores inteiros de $x$ com lucro maior ou igual a zero dentro da capacidade é:",
+    "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
+    "answerIndex": 2,
+    "explanation": "As raízes são $5$ e $13$, com lucro não negativo entre elas. Intersectando com $x \\leq 11$, restam os inteiros de $5$ a $11$: sete valores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Inequações",
+    "question": "Um produto com preço $p$ recebe desconto de $20\\%$ e o preço final deve ser maior que $240$ reais, sem que o preço original passe de $400$ reais. Os valores possíveis de $p$ são:",
+    "options": [
+      "$240 < p \\leq 400$",
+      "$300 < p \\leq 400$",
+      "$300 \\leq p \\leq 400$",
+      "$p > 300$",
+      "$192 < p \\leq 400$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O preço final é $0{,}8p > 240$, logo $p > 300$. Com o teto $p \\leq 400$, a faixa é $300 < p \\leq 400$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Inequações",
+    "question": "Uma média ponderada com pesos $2$ e $3$ usa as notas $6$ e $x$, nesta ordem, e deve ser maior que $7{,}2$. Sabendo que a nota máxima é $10$, os valores inteiros possíveis de $x$ são:",
+    "options": [
+      "$8$ e $9$",
+      "$9$ e $10$",
+      "apenas $10$",
+      "$8$, $9$ e $10$",
+      "nenhum"
+    ],
+    "answerIndex": 1,
+    "explanation": "$(2 \\cdot 6 + 3x)/5 > 7{,}2$ dá $12 + 3x > 36$, ou seja, $x > 8$. Com o teto $10$, os inteiros são $9$ e $10$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Inequações",
+    "question": "Uma caixa vazia pesa $12$ kg e cada item pesa $3{,}5$ kg. O peso total não pode ultrapassar $50$ kg. O maior número inteiro de itens na caixa é:",
+    "options": [
+      "$9$",
+      "$10$",
+      "$11$",
+      "$12$",
+      "$14$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$12 + 3{,}5x \\leq 50$ dá $3{,}5x \\leq 38$, ou seja, $x \\leq 10{,}85$. O maior inteiro viável é $10$ itens.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Inequações",
+    "question": "A quantidade inteira $x$ de dias de um evento satisfaz $x^2 - 11x + 24 < 0$ e $x \\geq 5$. A quantidade de valores inteiros possíveis para $x$ é:",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A quadrática de raízes $3$ e $8$ é negativa entre elas: $3 < x < 8$. Intersectando com $x \\geq 5$, restam $5$, $6$ e $7$: três valores.",
+    "difficulty": "dificil"
+  }
+]

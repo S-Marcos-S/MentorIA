@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c01",
+    "front": "Quais são o domínio e a imagem de $f(x) = \\log_a x$?",
+    "back": "Domínio $x > 0$ e imagem todos os reais: só há logaritmo de positivo, mas o resultado pode ser qualquer real.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c02",
+    "front": "Por quais pontos passa sempre o gráfico de $f(x) = \\log_a x$?",
+    "back": "Por $(1, 0)$, pois $\\log_a 1 = 0$, e por $(a, 1)$, pois $\\log_a a = 1$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c03",
+    "front": "Qual é a assíntota vertical de $f(x) = \\log_a x$ e o que ela significa?",
+    "back": "A reta $x = 0$: o gráfico se aproxima dela sem tocar, mergulhando para $-\\infty$ se $a > 1$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c04",
+    "front": "Quando a função logarítmica é crescente e quando é decrescente?",
+    "back": "Crescente se $a > 1$; decrescente se $0 < a < 1$, como $\\log_{\\frac{1}{2}} x$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c05",
+    "front": "Qual é a relação entre $f(x) = \\log_a x$ e $g(x) = a^x$?",
+    "back": "São funções inversas: gráficos simétricos em relação à reta $y = x$, com domínio e imagem trocados.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c06",
+    "front": "O que o $h$ faz em $f(x) = \\log_a (x - h)$?",
+    "back": "Translada o gráfico $h$ unidades na horizontal: domínio $x > h$ e assíntota vertical $x = h$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c07",
+    "front": "Para onde desloca o gráfico de $f(x) = \\log_2 (x + 3)$ em relação a $\\log_2 x$?",
+    "back": "Três unidades para a esquerda, pois $x + 3 = x - (-3)$; domínio $x > -3$ e assíntota $x = -3$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c08",
+    "front": "O que o $v$ faz em $f(x) = \\log_a x + v$?",
+    "back": "Translada o gráfico $v$ unidades na vertical, sem mudar domínio, assíntota nem imagem.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c09",
+    "front": "Por que $\\log_2 (8x) = \\log_2 x + 3$ é uma translação vertical?",
+    "back": "Pela propriedade do produto, $\\log_2 (8x) = \\log_2 8 + \\log_2 x = \\log_2 x + 3$: mesmo domínio, gráfico três unidades acima.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c10",
+    "front": "O que acontece com o gráfico em $f(x) = -\\log_2 x$?",
+    "back": "Reflexão em torno do eixo horizontal: a função vira decrescente, mesmo com base maior que um.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c11",
+    "front": "Qual é o domínio de $f(x) = \\log_2 (-x)$?",
+    "back": "$x < 0$: é o gráfico de $\\log_2 x$ espelhado para a esquerda do eixo vertical, com assíntota $x = 0$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c12",
+    "front": "Como achar o domínio de $f(x) = \\log_a (g(x))$?",
+    "back": "Resolvendo a inequação $g(x) > 0$: o logaritmando inteiro precisa ser positivo, com desigualdade estrita.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c13",
+    "front": "Qual é o domínio de $f(x) = \\log_2 (x^2 - 5x + 6)$?",
+    "back": "$x < 2$ ou $x > 3$, pois $(x - 2)(x - 3) > 0$ fora das raízes; há duas assíntotas, $x = 2$ e $x = 3$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c14",
+    "front": "Qual é o domínio de $f(x) = \\log \\left(\\frac{x - 1}{x + 2}\\right)$?",
+    "back": "$x < -2$ ou $x > 1$: o quociente é positivo quando numerador e denominador têm o mesmo sinal.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c15",
+    "front": "Qual é o domínio de $f(x) = \\log_2 (\\log_3 x)$?",
+    "back": "$x > 1$: é preciso $x > 0$ e $\\log_3 x > 0$, e esta última condição equivale a $x > 1$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c16",
+    "front": "Por que $\\log (x^2)$ e $2 \\log x$ não são a mesma função?",
+    "back": "O domínio de $\\log (x^2)$ é $x \\neq 0$, incluindo negativos; o de $2 \\log x$ é só $x > 0$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c17",
+    "front": "Qual é o zero de $f(x) = \\log_2 (x - 2) + 1$?",
+    "back": "$x = \\frac{5}{2}$: de $\\log_2 (x - 2) = -1$ vem $x - 2 = \\frac{1}{2}$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c18",
+    "front": "O que acontece com $\\log_2 x$ quando a entrada dobra?",
+    "back": "Soma exatamente uma unidade: $\\log_2 (2x) = \\log_2 x + 1$. Passos iguais na saída pedem multiplicações na entrada.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c19",
+    "front": "O que acontece com $\\log x$ quando a entrada é multiplicada por dez?",
+    "back": "Soma uma unidade: $\\log (10x) = \\log x + 1$. É a base das escalas de pH e decibéis.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-38-p2-funcoes-logaritmicas-aprofundamento-c20",
+    "front": "Por que somar um valor fixo à entrada rende cada vez menos no logaritmo?",
+    "back": "O gráfico é côncavo e vai deitando: de $1000$ para $1001$, $\\log x$ sobe só cerca de $0{,}0004$.",
+    "tags": [
+      "matemática",
+      "mat1-38-p2-funcoes-logaritmicas-aprofundamento"
+    ]
+  }
+]

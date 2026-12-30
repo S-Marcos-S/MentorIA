@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Pela definição, $\\log_2 32$ é o expoente de $2$ que resulta em $32$. Como $2^5 = 32$, o valor é $5$.",
+    "id": "q-1",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16",
+      "64"
+    ],
+    "question": "O valor de $\\log_2 32$ é:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Condição: $x+1 > 0$. Pela definição, $x+1 = 3^2 = 9$, logo $x = 8$, que satisfaz a condição.",
+    "id": "q-2",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "question": "A solução da equação $\\log_3(x+1) = 2$ é:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A base deve ser positiva e diferente de $1$: $x-1 > 0$ e $x-1 \\neq 1$, ou seja, $x > 1$ e $x \\neq 2$. O logaritmando $8$ já é positivo.",
+    "id": "q-3",
+    "options": [
+      "$x > 0$",
+      "$x > 1$ e $x \\neq 2$",
+      "$x \\neq 1$",
+      "$x > 2$",
+      "$x \\geq 1$"
+    ],
+    "question": "Para que $\\log_{x-1} 8$ exista, devemos ter:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Mesma base: igualamos os logaritmandos, $3x-2 = x+6$, donde $x = 4$. Os logaritmandos valem $10 > 0$, condição satisfeita.",
+    "id": "q-4",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "question": "A solução da equação $\\log_2(3x-2) = \\log_2(x+6)$ é:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Pela definição, $x^2 = 25$, logo $x = 5$ ou $x = -5$. A base deve ser positiva, então $-5$ é descartado e $S = \\{5\\}$.",
+    "id": "q-5",
+    "options": [
+      "$\\{-5, 5\\}$",
+      "$\\{5\\}$",
+      "$\\{-5\\}$",
+      "$\\{25\\}$",
+      "$\\varnothing$"
+    ],
+    "question": "O conjunto solução de $\\log_x 25 = 2$ é:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Logaritmo igual a zero exige logaritmando igual a $1$: $x-2 = 1$, portanto $x = 3$.",
+    "id": "q-6",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "7",
+      "0"
+    ],
+    "question": "Se $\\log_5(x-2) = 0$, então $x$ vale:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Como $10^{-3} = 0{,}001$, pela definição $\\log_{10} 0{,}001 = -3$. Resultado negativo é permitido.",
+    "id": "q-7",
+    "options": [
+      "3",
+      "-3",
+      "0{,}001",
+      "-2",
+      "1"
+    ],
+    "question": "O valor de $\\log_{10} 0{,}001$ é:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "As condições exigem $x > 3$. Igualando os logaritmandos, $x^2-5x+6 = 0$, candidatos $2$ e $3$, ambos fora do domínio. Logo, $S = \\varnothing$.",
+    "id": "q-8",
+    "options": [
+      "$\\{2, 3\\}$",
+      "$\\{3\\}$",
+      "$\\{2\\}$",
+      "$\\varnothing$",
+      "$\\{1, 6\\}$"
+    ],
+    "question": "A solução da equação $\\log_4(x^2-3x) = \\log_4(2x-6)$ é:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "De $1000 \\cdot 2^t = 8000$ vem $2^t = 8$, ou seja, $t = \\log_2 8 = 3$ horas, pois $2^3 = 8$.",
+    "id": "q-9",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "8",
+      "7"
+    ],
+    "question": "Uma população é dada por $P(t) = 1000 \\cdot 2^t$. O instante $t$, em horas, em que ela atinge $8000$ indivíduos satisfaz $\\log_2 8 = t$ e vale:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$\\log_7 1 = 0$ porque $7^0 = 1$. Logaritmo de zero não existe, base $1$ é proibida e logaritmo não se distribui sobre soma.",
+    "id": "q-10",
+    "options": [
+      "$\\log_2(4+4) = \\log_2 4 + \\log_2 4$",
+      "$\\log_2 8 = \\log_4 8$ implica $2 = 4$",
+      "$\\log_7 1 = 0$",
+      "$\\log_3 0 = 0$",
+      "$\\log_1 5 = 5$"
+    ],
+    "question": "Qual das afirmações abaixo é verdadeira?",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Base omitida é $10$: pela definição, $2x-3 = 10^1 = 10$, logo $2x = 13$ e $x = 6{,}5$, com logaritmando positivo.",
+    "id": "q-11",
+    "options": [
+      "2",
+      "5",
+      "6{,}5",
+      "13",
+      "20"
+    ],
+    "question": "A solução da equação $\\log (2x-3) = 1$, com logaritmo de base $10$, é:",
+    "topic": "Equações Logarítmicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Condições: $x-1 > 0$ e $3-x > 0$, ou seja, $1 < x < 3$. Igualando os logaritmandos, $x-1 = 3-x$, donde $x = 2$, dentro do domínio.",
+    "id": "q-12",
+    "options": [
+      "$\\{1, 3\\}$",
+      "$\\{2\\}$",
+      "$\\{1\\}$",
+      "$\\{3\\}$",
+      "$\\varnothing$"
+    ],
+    "question": "O conjunto solução de $\\log_2(x-1) = \\log_2(3-x)$ é:",
+    "topic": "Equações Logarítmicas"
+  }
+]

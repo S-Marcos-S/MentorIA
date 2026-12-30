@@ -1,0 +1,65 @@
+{
+  "center": "Inequações: parâmetro e domínio",
+  "branches": [
+    {
+      "title": "Domínio com raiz",
+      "points": [
+        "radicando de raiz de índice par deve ser maior ou igual a zero, com extremo incluído",
+        "Com radicando quadrático, resolve-se a inequação pelo estudo do sinal da parábola",
+        "Raiz no denominador impõe condição estrita, pois o denominador não pode ser zero",
+        "Pegadinha: de x ao quadrado menor ou igual a nove concluir apenas x menor ou igual a três",
+        "Correção: a solução é o intervalo de menos três até três, incluindo os negativos"
+      ]
+    },
+    {
+      "title": "Domínio com logaritmo",
+      "points": [
+        "logaritmando deve ser maior que zero, com extremo sempre excluído",
+        "Base do logaritmo deve ser positiva e diferente de um",
+        "A mesma expressão gera domínio aberto no logaritmo e fechado na raiz",
+        "Pegadinha: usar maior ou igual para o logaritmando, incluindo a raiz da expressão",
+        "Correção: no logaritmo a desigualdade é estrita e os extremos ficam de fora"
+      ]
+    },
+    {
+      "title": "Várias restrições juntas",
+      "points": [
+        "todas as condições de existência valem ao mesmo tempo na mesma fórmula",
+        "O domínio final é a interseção dos conjuntos de cada condição",
+        "Conferir cada extremo substituindo na fórmula original denuncia trocas de símbolo",
+        "Pegadinha: unir os conjuntos das condições em vez de intersectá-los",
+        "Correção: o domínio é onde todas as condições se cumprem juntas"
+      ]
+    },
+    {
+      "title": "Sinal constante e parâmetro",
+      "points": [
+        "positiva para todo x real pede concavidade para cima e delta menor que zero",
+        "Não negativa para todo x permite o toque no eixo: delta menor ou igual a zero",
+        "Com concavidade para baixo, o análogo vale para sinal sempre negativo",
+        "Pegadinha: impor só o discriminante e esquecer o sinal da concavidade",
+        "Correção: delta no sinal certo com a concavidade errada dá o sinal contrário"
+      ]
+    },
+    {
+      "title": "Parâmetro no coeficiente a",
+      "points": [
+        "o valor que anula o coeficiente de x ao quadrado deve ser testado separadamente",
+        "Nesse valor a expressão pode deixar de ser quadrática e virar função afim",
+        "Função afim não constante assume valores positivos e negativos",
+        "Pegadinha: aplicar as condições de parábola sem excluir o caso degenerado",
+        "Correção: testar o caso degenerado e só então impor concavidade e discriminante"
+      ]
+    },
+    {
+      "title": "Domínio em toda a reta",
+      "points": [
+        "raiz definida em toda a reta pede radicando não negativo para todo x",
+        "Logaritmo definido em toda a reta pede logaritmando positivo para todo x",
+        "A diferença entre os dois casos é a inclusão do valor extremo do parâmetro",
+        "Pegadinha: responder o mesmo conjunto para raiz e para logaritmo",
+        "Correção: na raiz o extremo do parâmetro entra; no logaritmo, fica de fora"
+      ]
+    }
+  ]
+}

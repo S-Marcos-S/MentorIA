@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Funções Logarítmicas",
+    "question": "Uma solução tem pH $2$ e outra tem pH $5$, com $\\text{pH}=-\\log_{10}[H^+]$. A concentração de íons $H^+$ da primeira, em relação à segunda, é:",
+    "options": [
+      "$3$ vezes maior",
+      "$30$ vezes maior",
+      "$100$ vezes maior",
+      "$1000$ vezes maior",
+      "$1000$ vezes menor"
+    ],
+    "answerIndex": 3,
+    "explanation": "A diferença de pH é três unidades e o sinal negativo faz pH menor significar concentração maior. A razão é $10^3=1000$ vezes maior.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Funções Logarítmicas",
+    "question": "Um terremoto tem magnitude $1{,}5$ maior que outro na escala Richter simplificada, em que a magnitude é o logaritmo decimal da amplitude relativa. A razão entre as amplitudes é aproximadamente:",
+    "options": [
+      "$1{,}5$",
+      "$15$",
+      "$32$",
+      "$150$",
+      "$1000$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Diferença de magnitude vira razão de amplitude: $10^{1{,}5}=10\\cdot\\sqrt{10}\\approx31{,}6$, cerca de $32$ vezes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Funções Logarítmicas",
+    "question": "O nível sonoro é $L=10\\cdot\\log_{10}(I/I_0)$ decibéis. Se o nível de uma fonte aumenta $20$ decibéis, sua intensidade fica multiplicada por:",
+    "options": [
+      "$2$",
+      "$10$",
+      "$20$",
+      "$100$",
+      "$10^{20}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A variação satisfaz $20=10\\cdot\\log_{10}k$, logo $\\log_{10}k=2$ e $k=100$. O coeficiente dez faz parte da tradução da escala.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Funções Logarítmicas",
+    "question": "Para $f(x)=\\log_2(x-3)+1$, o domínio e o zero da função são, respectivamente:",
+    "options": [
+      "$x>3$ e $x=7/2$",
+      "$x>3$ e $x=4$",
+      "$x>-3$ e $x=7/2$",
+      "$x>1$ e $x=3$",
+      "$x>3$ e $x=5/2$"
+    ],
+    "answerIndex": 0,
+    "explanation": "O logaritmando exige $x-3>0$, ou seja, $x>3$. O zero pede $\\log_2(x-3)=-1$, logo $x-3=1/2$ e $x=7/2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Funções Logarítmicas",
+    "question": "Considere $g(x)=2-\\log_3 x$. O valor de $g(27)$ e o comportamento de $g$ são, respectivamente:",
+    "options": [
+      "$5$ e crescente",
+      "$-1$ e decrescente",
+      "$-1$ e crescente",
+      "$1$ e decrescente",
+      "$-25$ e decrescente"
+    ],
+    "answerIndex": 1,
+    "explanation": "Como $\\log_3 27=3$, vem $g(27)=2-3=-1$. O sinal negativo diante do logaritmo de base maior que um torna $g$ decrescente.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Funções Logarítmicas",
+    "question": "A ordem crescente dos números $\\log_2 50$, $\\log_3 50$ e $\\log_{1/2} 50$ é:",
+    "options": [
+      "$\\log_2 50<\\log_3 50<\\log_{1/2} 50$",
+      "$\\log_{1/2} 50<\\log_3 50<\\log_2 50$",
+      "$\\log_3 50<\\log_2 50<\\log_{1/2} 50$",
+      "$\\log_{1/2} 50<\\log_2 50<\\log_3 50$",
+      "$\\log_3 50<\\log_{1/2} 50<\\log_2 50$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Base entre zero e um de número maior que um é negativa. Entre bases maiores que um, base maior dá logaritmo menor, logo $\\log_{1/2}50<\\log_3 50<\\log_2 50$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Funções Logarítmicas",
+    "question": "O conjunto solução de $\\log_{1/2}(4-x)>2$ é:",
+    "options": [
+      "$x<15/4$",
+      "$15/4<x<4$",
+      "$x>15/4$",
+      "$x<4$",
+      "$4<x<17/4$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O logaritmando exige $x<4$ e, com base entre zero e um, a desigualdade inverte: $4-x<(1/2)^2=1/4$, ou seja, $x>15/4$. Juntando, $15/4<x<4$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Funções Logarítmicas",
+    "question": "Um indicador é modelado por $P(t)=10+20\\cdot\\log_{10}(t+1)$, com $t$ em dias. O valor de $t$ para o qual $P(t)=70$ é:",
+    "options": [
+      "$69$ dias",
+      "$99$ dias",
+      "$999$ dias",
+      "$10^3$ dias",
+      "$10^6-1$ dias"
+    ],
+    "answerIndex": 2,
+    "explanation": "Isolando, $20\\cdot\\log_{10}(t+1)=60$, logo $\\log_{10}(t+1)=3$, $t+1=1000$ e $t=999$ dias.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Funções Logarítmicas",
+    "question": "Se $f(x)=5+3\\cdot\\log_2 x$, então $f(2x)-f(x)$, para todo $x>0$, é igual a:",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$6$",
+      "depende de $x$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dobrar o argumento soma $3\\cdot\\log_2 2=3$ ao resultado, independentemente do ponto de partida: $f(2x)-f(x)=3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Funções Logarítmicas",
+    "question": "A função inversa de $f(x)=2+\\log_3(x-1)$ é:",
+    "options": [
+      "$f^{-1}(y)=1+3^{y-2}$",
+      "$f^{-1}(y)=1+3^{y+2}$",
+      "$f^{-1}(y)=3^{y-2}-1$",
+      "$f^{-1}(y)=1+\\log_3(y-2)$",
+      "$f^{-1}(y)=2+3^{y-1}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "De $y=2+\\log_3(x-1)$ vem $\\log_3(x-1)=y-2$ e, exponenciando na base três, $x-1=3^{y-2}$, ou seja, $x=1+3^{y-2}$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Funções Logarítmicas",
+    "question": "O domínio da função $f(x)=\\log_{10}(x^2-9)$ é:",
+    "options": [
+      "$x>3$",
+      "$x>9$",
+      "$-3<x<3$",
+      "$x<-3$ ou $x>3$",
+      "todos os reais"
+    ],
+    "answerIndex": 3,
+    "explanation": "É preciso $x^2-9>0$, isto é, $x^2>9$. Isso ocorre para $x<-3$ ou $x>3$, e não apenas para $x>3$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Funções Logarítmicas",
+    "question": "Se $f(x)=\\log_2 x$ e $g(x)=\\log_2(8x)$, com $x>0$, então $g(x)-f(x)$ é:",
+    "options": [
+      "$8$",
+      "$3$",
+      "$\\log_2 8x$",
+      "$0$",
+      "crescente com $x$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela propriedade do produto, $g(x)=\\log_2 8+\\log_2 x=3+f(x)$. A diferença é constante e igual a três, sem depender de $x$.",
+    "difficulty": "dificil"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "center": "Módulo e Função Modular",
+  "branches": [
+    {
+      "title": "Módulo como distância",
+      "points": [
+        "$|x-a|$ é a distância entre $x$ e $a$ na reta",
+        "Tolerância e desvio viram inequação modular",
+        "$|u|\\geq0$ sempre, e $|u|=0$ só quando $u=0$",
+        "Pegadinha: tratar módulo como simples troca de sinal",
+        "Correção: leia a expressão como distância antes de calcular"
+      ]
+    },
+    {
+      "title": "Inequação dentro do intervalo",
+      "points": [
+        "$|u|\\leq k$ equivale a $-k\\leq u\\leq k$, para $k>0$",
+        "As duas condições valem juntas, ligadas pelo e",
+        "O conjunto solução é um intervalo fechado",
+        "Pegadinha: ligar as condições com ou e entregar a reta inteira",
+        "Correção: menor que prende dentro; desenhe a reta e confira"
+      ]
+    },
+    {
+      "title": "Inequação fora do intervalo",
+      "points": [
+        "$|u|\\geq k$ equivale a $u\\leq-k$ ou $u\\geq k$, para $k>0$",
+        "Basta uma condição valer, ligadas pelo ou",
+        "O conjunto solução é a união de duas semirretas",
+        "Pegadinha: responder só com um dos lados da união",
+        "Correção: maior que expulsa para os dois lados do intervalo"
+      ]
+    },
+    {
+      "title": "Lado direito não positivo",
+      "points": [
+        "$|u|<0$ não tem solução; $|u|\\leq0$ só admite $u=0$",
+        "$|u|>-3$ e $|u|\\geq0$ valem para todo real",
+        "$|u|>0$ exclui apenas o ponto em que $u=0$",
+        "Pegadinha: aplicar a fórmula com $k$ negativo",
+        "Correção: decida pela não negatividade do módulo, sem conta"
+      ]
+    },
+    {
+      "title": "Soma de módulos e platô",
+      "points": [
+        "$|x-a|+|x-b|$ tem mínimo $b-a$ em todo o platô $[a,b]$",
+        "Fora do platô, o gráfico sobe com inclinação $2$ em módulo",
+        "Soma igual a $b-a$ tem infinitas soluções; maior, duas",
+        "Pegadinha: afirmar que o mínimo fica só no ponto médio",
+        "Correção: entre as quebras, aproximar de um é afastar do outro"
+      ]
+    },
+    {
+      "title": "Estudo de sinais e triangular",
+      "points": [
+        "Quebras dividem a reta; em cada pedaço o sinal é fixo",
+        "Solução parcial só vale dentro do próprio pedaço",
+        "$|a+b|\\leq|a|+|b|$ e $\\sqrt{x^2}=|x|$",
+        "Pegadinha: distribuir o módulo sobre a soma",
+        "Correção: confira o pedaço e nunca apague o módulo da raiz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c01",
+    "front": "O que indicam as expressões no máximo e até numa restrição?",
+    "back": "Menor ou igual: o valor do limite está incluído, como em gasto $\\leq 1000$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c02",
+    "front": "O que indicam pelo menos e no mínimo?",
+    "back": "Maior ou igual: o valor de referência já atende à exigência, como em demanda $\\geq 250$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c03",
+    "front": "Qual a diferença entre mais de $250$ e pelo menos $250$?",
+    "back": "Mais de $250$ é estrito e exclui o $250$; pelo menos $250$ inclui o $250$. Se o valor exato é atingível, as respostas diferem.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c04",
+    "front": "Se $x \\leq 23{,}42$ conta unidades, qual o maior valor viável?",
+    "back": "$23$. Arredonda-se para baixo por viabilidade: $24$ unidades violam a restrição, mesmo sendo o inteiro mais próximo.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c05",
+    "front": "Se são necessários $x \\geq 41{,}6$ pacotes, quantos comprar?",
+    "back": "$42$ pacotes: o menor inteiro que atinge a demanda. Com $41$, a demanda fica descoberta.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c06",
+    "front": "Como contar os inteiros de $11$ a $23$ inclusive?",
+    "back": "Último menos primeiro mais um: $23 - 11 + 1 = 13$ valores. Esquecer o mais um é o erro clássico.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c07",
+    "front": "Custo $180 + 35x$ com orçamento de $1000$ reais: máximo de unidades?",
+    "back": "$35x \\leq 820$ dá $x \\leq 23{,}42$, logo no máximo $23$ unidades inteiras.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c08",
+    "front": "Notas $7$, $8$ e $6$ e média mínima $7{,}5$ em quatro provas: nota que falta?",
+    "back": "$(21 + x)/4 \\geq 7{,}5$ dá $x \\geq 9$: é preciso tirar pelo menos $9$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c09",
+    "front": "Lucro $-x^2 + 14x - 40 > 0$: quantos inteiros de $x$ geram lucro?",
+    "back": "Raízes $4$ e $10$, lucro positivo entre elas: inteiros $5$ a $9$, total de cinco.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c10",
+    "front": "Pacotes de $6$ unidades para atender a mais de $250$ unidades: quantos pacotes?",
+    "back": "$6x > 250$ dá $x > 41{,}6$, logo $42$ pacotes, que entregam $252$ unidades.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c11",
+    "front": "Plano A: $40 + 0{,}5m$; plano B: $90$ fixos. Maior inteiro de minutos com A mais barato?",
+    "back": "$40 + 0{,}5m < 90$ dá $m < 100$: o maior inteiro é $99$, pois em $100$ os planos empatam.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c12",
+    "front": "Tanque com $900$ litros esvaziando $45$ por hora, nível mínimo de $180$: tempo máximo?",
+    "back": "$900 - 45t \\geq 180$ dá $-45t \\geq -720$ e, dividindo por negativo, $t \\leq 16$ horas.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c13",
+    "front": "Por que definir a incógnita com unidade antes de montar a inequação?",
+    "back": "A unidade decide se a resposta pode ser decimal ou precisa ser inteira e evita misturar escalas, como unidades e centenas.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c14",
+    "front": "O que é o domínio físico silencioso num problema?",
+    "back": "Limites naturais não escritos como inequação, como nota no máximo $10$ ou quantidade maior ou igual a zero, que funcionam como condições extras.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c15",
+    "front": "Como auditar a resposta inteira de um problema contextualizado?",
+    "back": "Testando o inteiro escolhido e o vizinho na frase original: o escolhido satisfaz a condição e o vizinho falha.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c16",
+    "front": "Gasto $120 + 38x$ maior que $500$ e no máximo $1000$: quantas quantidades inteiras?",
+    "back": "A simultânea dá $10 < x \\leq 23{,}15$: inteiros de $11$ a $23$, total de $13$ possibilidades.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c17",
+    "front": "Por que $10$ camisetas ficam fora no exemplo do gasto maior que $500$?",
+    "back": "Porque o gasto seria exatamente $500$, e mais de $500$ é desigualdade estrita: o extremo não entra.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c18",
+    "front": "Quais são os distratores típicos das questões contextualizadas?",
+    "back": "O decimal sem arredondar, o arredondamento para o lado errado, o extremo aberto incluído e a contagem sem o mais um.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-31-p3-inequacoes-avancado-c19",
+    "front": "Antes de marcar a alternativa, o que conferir no comando da questão?",
+    "back": "Se ela pede um valor extremo, uma quantidade de possibilidades ou uma faixa, e se a resposta tem essa mesma natureza.",
+    "tags": [
+      "matemática",
+      "mat1-31-p3-inequacoes-avancado"
+    ]
+  }
+]

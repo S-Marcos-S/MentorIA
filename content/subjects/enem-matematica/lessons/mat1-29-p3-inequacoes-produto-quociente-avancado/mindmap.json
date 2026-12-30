@@ -1,0 +1,65 @@
+{
+  "center": "Inequações Produto e Quociente",
+  "branches": [
+    {
+      "title": "Preparação e fatoração",
+      "points": [
+        "Um lado zerado e uma fração única antes do quadro",
+        "Fatore a quadrática: $a(x-r_1)(x-r_2)$",
+        "$\\Delta<0$: sinal constante igual ao de $a$, sem raiz no quadro",
+        "Pegadinha: multiplicar pelo denominador sem saber o sinal",
+        "Correção: subtraia, reduza a uma fração e só então estude o sinal"
+      ]
+    },
+    {
+      "title": "Quadro de sinais",
+      "points": [
+        "Sinal do produto e do quociente seguem a mesma regra",
+        "Marque as raízes em ordem e combine os sinais por intervalo",
+        "Confira com um valor teste em cada trecho duvidoso",
+        "Pegadinha: alternar o sinal em todas as raízes sem olhar o expoente",
+        "Correção: troque o sinal só nas raízes de multiplicidade total ímpar"
+      ]
+    },
+    {
+      "title": "Multiplicidade",
+      "points": [
+        "Expoente par: fator sempre maior ou igual a zero, sem troca de sinal",
+        "Expoente ímpar: o sinal acompanha a base e troca na raiz",
+        "Raiz repetida em vários fatores: some as multiplicidades",
+        "Pegadinha: tratar $(x-2)^2$ como fator simples",
+        "Correção: decida a troca pela paridade da soma das multiplicidades"
+      ]
+    },
+    {
+      "title": "Extremidades e domínio",
+      "points": [
+        "Raiz do denominador nunca entra, mesmo com $\\geq$ ou $\\leq$",
+        "Raiz do numerador entra só quando a igualdade é permitida",
+        "Decida extremidade por extremidade, nunca em bloco",
+        "Pegadinha: fechar o intervalo na raiz do denominador",
+        "Correção: denominador sempre aberto; numerador conforme o sinal da desigualdade"
+      ]
+    },
+    {
+      "title": "Ponto isolado e cancelamento",
+      "points": [
+        "Fator quadrado no numerador pode gerar ponto isolado na solução",
+        "Cancelar fator comum simplifica o sinal, não o domínio",
+        "O ponto cancelado vira furo no intervalo da resposta",
+        "Pegadinha: apagar a restrição junto com o fator cancelado",
+        "Correção: anote a restrição antes de cancelar e exclua o ponto no fim"
+      ]
+    },
+    {
+      "title": "Leitura da pergunta",
+      "points": [
+        "Domínio de função e condição viável viram inequação produto ou quociente",
+        "Contagem de inteiros exige conferir se o conjunto é limitado",
+        "Extremidade aberta ou fechada decide a contagem",
+        "Pegadinha: contar inteiros num intervalo infinito ou incluir a ponta aberta",
+        "Correção: escreva a solução em intervalos e só então conte, ponta a ponta"
+      ]
+    }
+  ]
+}

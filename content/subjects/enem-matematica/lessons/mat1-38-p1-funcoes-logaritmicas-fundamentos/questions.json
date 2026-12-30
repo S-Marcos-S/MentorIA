@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$f(32) = \\log_2 32$ é o expoente de $2$ que resulta em $32$. Como $2^5 = 32$, o valor é $5$.",
+    "id": "q-1",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16",
+      "64"
+    ],
+    "question": "Se $f(x) = \\log_2 x$, o valor de $f(32)$ é:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O logaritmando deve ser positivo: $x-4 > 0$, ou seja, $x > 4$.",
+    "id": "q-2",
+    "options": [
+      "$x > 0$",
+      "$x \\geq 4$",
+      "$x > 4$",
+      "$x < 4$",
+      "$x \\neq 4$"
+    ],
+    "question": "O domínio da função $f(x) = \\log_3(x-4)$ é:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Impondo o logaritmando positivo, $2x+6 > 0$, donde $2x > -6$ e $x > -3$.",
+    "id": "q-3",
+    "options": [
+      "$x > -3$",
+      "$x > 3$",
+      "$x > -6$",
+      "$x \\geq -3$",
+      "$x > 0$"
+    ],
+    "question": "O domínio da função $f(x) = \\log_5(2x+6)$ é:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O logaritmo é um expoente, que pode ser qualquer real: a imagem é $\\mathbb{R}$, embora o domínio seja $x > 0$.",
+    "id": "q-4",
+    "options": [
+      "reais positivos",
+      "reais não negativos",
+      "todos os reais",
+      "reais diferentes de zero",
+      "reais maiores que $1$"
+    ],
+    "question": "A imagem da função $f(x) = \\log_2 x$ é:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Base entre $0$ e $1$ torna a função logarítmica decrescente em todo o domínio.",
+    "id": "q-5",
+    "options": [
+      "crescente, pois a base é positiva",
+      "decrescente, pois $0 < \\dfrac{1}{3} < 1$",
+      "constante",
+      "crescente apenas para $x > 1$",
+      "decrescente apenas para $x > 1$"
+    ],
+    "question": "A função $f(x) = \\log_{\\frac{1}{3}} x$ é:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "$f(1) = \\log_a 1 = 0$ em qualquer base, logo o ponto é $(1, 0)$.",
+    "id": "q-6",
+    "options": [
+      "$(0, 0)$",
+      "$(0, 1)$",
+      "$(1, 0)$",
+      "$(a, 0)$",
+      "$(1, 1)$"
+    ],
+    "question": "O gráfico de $f(x) = \\log_a x$, com $a > 1$, cruza o eixo $x$ no ponto:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A assíntota fica onde o logaritmando se anula: $x+1 = 0$, ou seja, $x = -1$, fronteira do domínio $x > -1$.",
+    "id": "q-7",
+    "options": [
+      "$x = 0$",
+      "$x = 1$",
+      "$x = -1$",
+      "$y = 0$",
+      "$y = -1$"
+    ],
+    "question": "A assíntota vertical do gráfico de $f(x) = \\log_2(x+1)$ é a reta:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A inversa da exponencial de base $3$ é a logarítmica de mesma base, $f(x) = \\log_3 x$.",
+    "id": "q-8",
+    "options": [
+      "$f(x) = \\log_3 x$",
+      "$f(x) = 3^{-x}$",
+      "$f(x) = x^3$",
+      "$f(x) = \\dfrac{1}{3^x}$",
+      "$f(x) = \\log_x 3$"
+    ],
+    "question": "A função inversa de $g(x) = 3^x$ é:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Exponencial e logaritmo de mesma base se desfazem: $2^{\\log_2 7} = 7$.",
+    "id": "q-9",
+    "options": [
+      "$2$",
+      "$7$",
+      "$14$",
+      "$\\log_2 7$",
+      "$49$"
+    ],
+    "question": "O valor de $2^{\\log_2 7}$ é:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Pela definição, $x-2 = 3^2 = 9$, logo $x = 11$, que está no domínio $x > 2$.",
+    "id": "q-10",
+    "options": [
+      "$7$",
+      "$9$",
+      "$11$",
+      "$5$",
+      "$27$"
+    ],
+    "question": "Se $f(x) = \\log_3(x-2)$, o valor de $x$ para o qual $f(x) = 2$ é:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Com base maior que $1$, o logaritmo é negativo entre $0$ e $1$, zero em $x = 1$ e positivo para $x > 1$.",
+    "id": "q-11",
+    "options": [
+      "$x < 0$",
+      "$0 < x < 1$",
+      "$x > 1$",
+      "$x = 1$",
+      "$x > 2$"
+    ],
+    "question": "Para $f(x) = \\log_2 x$, é correto afirmar que $f(x) < 0$ quando:",
+    "topic": "Funções Logarítmicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Cada ponto a menos no pH multiplica a concentração por $10$. Dois pontos a menos: $10 \\cdot 10 = 100$ vezes maior.",
+    "id": "q-12",
+    "options": [
+      "$2$ vezes maior",
+      "$20$ vezes maior",
+      "$100$ vezes maior",
+      "$2$ vezes menor",
+      "$100$ vezes menor"
+    ],
+    "question": "Uma solução tem pH $5$ e outra tem pH $3$, com $pH = -\\log[H^+]$. A concentração $[H^+]$ da segunda, em relação à primeira, é:",
+    "topic": "Funções Logarítmicas"
+  }
+]

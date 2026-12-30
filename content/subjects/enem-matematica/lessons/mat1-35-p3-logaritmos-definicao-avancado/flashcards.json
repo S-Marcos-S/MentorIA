@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c01",
+    "front": "O que significa $\\log_b a=x$?",
+    "back": "Significa $b^x=a$: o logaritmo é o expoente ao qual a base $b$ deve ser elevada para resultar em $a$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c02",
+    "front": "Quais são as condições de existência do logaritmo?",
+    "back": "Logaritmando positivo ($a>0$), base positiva ($b>0$) e base diferente de um ($b\\neq1$).",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c03",
+    "front": "Existe logaritmo de zero ou de número negativo?",
+    "back": "Não nos reais: uma potência de base positiva nunca resulta em zero ou em valor negativo.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c04",
+    "front": "Quanto valem $\\log_b 1$ e $\\log_b b$?",
+    "back": "$\\log_b 1=0$, pois $b^0=1$; e $\\log_b b=1$, pois $b^1=b$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c05",
+    "front": "Se $\\log A-\\log B=2$, qual é a razão $A/B$?",
+    "back": "$A/B=10^2=100$: a diferença na escala vira razão na grandeza real.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c06",
+    "front": "Qual é a fórmula do pH?",
+    "back": "$\\text{pH}=-\\log[\\text{H}^+]$, com a concentração de íons hidrogênio em mol por litro.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c07",
+    "front": "O pH caiu de 5 para 3. O que houve com a concentração?",
+    "back": "Ela foi multiplicada por $10^2=100$: cada unidade a menos no pH multiplica a concentração por dez.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c08",
+    "front": "pH maior significa meio mais ácido?",
+    "back": "Não. Pelo sinal negativo da definição, pH menor significa maior concentração de íons hidrogênio e meio mais ácido.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c09",
+    "front": "Qual é o pH de uma concentração $[\\text{H}^+]=10^{-7}$?",
+    "back": "pH $7$, o neutro, pois $-\\log(10^{-7})=7$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c10",
+    "front": "Na escala $R=\\log(A/A_0)$, um ponto a mais significa o quê?",
+    "back": "Amplitude dez vezes maior. Dois pontos a mais significam amplitude cem vezes maior.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c11",
+    "front": "Magnitude 9 contra magnitude 7, em $R=\\log(A/A_0)$: qual a razão das amplitudes?",
+    "back": "$10^{9-7}=100$ vezes, e não cerca de 28% maior como sugeriria a razão $9/7$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c12",
+    "front": "Na magnitude pela energia $M=\\frac{2}{3}\\log(E/E_0)$, dois pontos a mais significam?",
+    "back": "Energia mil vezes maior, pois $\\log(E_1/E_2)=3$ e $10^3=1000$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c13",
+    "front": "Qual é a fórmula do nível sonoro em decibéis?",
+    "back": "$\\beta=10\\log(I/I_0)$, em que $I_0$ é a intensidade de referência, o limiar da audição.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c14",
+    "front": "Subir de 40 para 70 decibéis multiplica a intensidade por quanto?",
+    "back": "Por $10^3=1000$: cada $10$ decibéis a mais multiplicam a intensidade por dez.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c15",
+    "front": "Dobrar a intensidade sonora soma quantos decibéis?",
+    "back": "Cerca de $3$ decibéis, pois $10\\log 2$ é aproximadamente $3$.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c16",
+    "front": "Duas fontes sonoras iguais juntas dobram o nível em decibéis?",
+    "back": "Não. A intensidade dobra, mas o nível sobe apenas cerca de $3$ decibéis.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c17",
+    "front": "Como comparar dois valores de uma escala logarítmica?",
+    "back": "Escreva a fórmula para cada situação e subtraia: a referência cancela e sobra o logaritmo da razão.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c18",
+    "front": "pH entre 7 e 8 corresponde a que concentrações?",
+    "back": "Entre $10^{-8}$ e $10^{-7}$, com a ordem invertida pelo sinal negativo da definição.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  },
+  {
+    "id": "mat1-35-p3-logaritmos-definicao-avancado-c19",
+    "front": "Por que o coeficiente da fórmula importa tanto?",
+    "back": "Porque ele decide o fator de cada passo: dez nos decibéis, $\\frac{2}{3}$ na energia sísmica, menos um no pH.",
+    "tags": [
+      "matemática",
+      "mat1-35-p3-logaritmos-definicao-avancado"
+    ]
+  }
+]

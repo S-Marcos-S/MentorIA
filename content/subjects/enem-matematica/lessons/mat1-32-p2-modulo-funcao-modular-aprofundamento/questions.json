@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Módulo e Função Modular",
+    "question": "As soluções de $|x - 3| = 5$ são:",
+    "options": [
+      "$8$ e $-2$",
+      "$8$ e $2$",
+      "$-8$ e $2$",
+      "$5$ e $-5$",
+      "$8$ apenas"
+    ],
+    "answerIndex": 0,
+    "explanation": "Os pontos a $5$ unidades do $3$ são $3 + 5 = 8$ e $3 - 5 = -2$, um de cada lado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Módulo e Função Modular",
+    "question": "As soluções de $|2x + 1| = 7$ são:",
+    "options": [
+      "$3$ e $4$",
+      "$3$ e $-4$",
+      "$-3$ e $4$",
+      "$6$ e $-8$",
+      "$3$ apenas"
+    ],
+    "answerIndex": 1,
+    "explanation": "$2x + 1 = 7$ dá $x = 3$ e $2x + 1 = -7$ dá $x = -4$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Módulo e Função Modular",
+    "question": "A equação $|x + 4| = -1$ tem:",
+    "options": [
+      "uma solução, $x = -5$",
+      "duas soluções",
+      "nenhuma solução",
+      "uma solução, $x = -3$",
+      "infinitas soluções"
+    ],
+    "answerIndex": 2,
+    "explanation": "Módulo nunca é negativo, logo nenhum valor de $x$ satisfaz $|x + 4| = -1$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Módulo e Função Modular",
+    "question": "O valor mínimo de $f(x) = |x - 2| + 1$ é:",
+    "options": [
+      "$2$",
+      "$0$",
+      "$-1$",
+      "$1$",
+      "$3$"
+    ],
+    "answerIndex": 3,
+    "explanation": "O vértice do V é $(2, 1)$, portanto o menor valor da função é $1$, atingido em $x = 2$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Módulo e Função Modular",
+    "question": "A solução de $|x + 1| = |x - 3|$ é:",
+    "options": [
+      "$x = -1$",
+      "$x = 3$",
+      "$x = 2$",
+      "$x = -2$",
+      "$x = 1$"
+    ],
+    "answerIndex": 4,
+    "explanation": "É o ponto equidistante de $-1$ e $3$, o ponto médio $x = 1$; algebricamente, $x + 1 = -(x - 3)$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Módulo e Função Modular",
+    "question": "As soluções de $|4x - 8| = x + 1$ são:",
+    "options": [
+      "$3$ e $\\frac{7}{5}$",
+      "$3$ apenas",
+      "$\\frac{7}{5}$ apenas",
+      "$3$ e $-\\frac{7}{5}$",
+      "nenhuma"
+    ],
+    "answerIndex": 0,
+    "explanation": "A condição é $x \\geq -1$; os casos dão $x = 3$ e $5x = 7$, isto é, $x = \\frac{7}{5}$, ambos válidos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Módulo e Função Modular",
+    "question": "O conjunto solução de $|x - 3| < 2$ é:",
+    "options": [
+      "$x < 1$ ou $x > 5$",
+      "$1 < x < 5$",
+      "$-5 < x < -1$",
+      "$x > 5$",
+      "$1 \\leq x \\leq 5$"
+    ],
+    "answerIndex": 1,
+    "explanation": "São os pontos a menos de $2$ unidades do $3$, o intervalo aberto de $1$ a $5$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Módulo e Função Modular",
+    "question": "O conjunto solução de $|x - 3| \\geq 2$ é:",
+    "options": [
+      "$1 \\leq x \\leq 5$",
+      "$x \\geq 5$",
+      "$x \\leq 1$ ou $x \\geq 5$",
+      "$x \\leq 1$",
+      "$-1 \\leq x \\leq 5$"
+    ],
+    "answerIndex": 2,
+    "explanation": "São os pontos a pelo menos $2$ unidades do $3$: as regiões externas $x \\leq 1$ ou $x \\geq 5$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Módulo e Função Modular",
+    "question": "O número de soluções reais de $|x^2 - 5x + 6| = 2$ é:",
+    "options": [
+      "$4$",
+      "$3$",
+      "$1$",
+      "$2$",
+      "$0$"
+    ],
+    "answerIndex": 3,
+    "explanation": "O caso $x^2 - 5x + 4 = 0$ dá $1$ e $4$; o caso $x^2 - 5x + 8 = 0$ tem discriminante negativo, sem raízes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Módulo e Função Modular",
+    "question": "As soluções de $|x - 1| + |x + 2| = 5$ são:",
+    "options": [
+      "$-3$ apenas",
+      "$2$ apenas",
+      "$-2$ e $1$",
+      "$-4$ e $3$",
+      "$-3$ e $2$"
+    ],
+    "answerIndex": 4,
+    "explanation": "Nos intervalos externos obtêm-se $x = -3$ e $x = 2$; entre os pontos críticos a soma vale $3$, não $5$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Módulo e Função Modular",
+    "question": "A equação $|2x - 3| = x - 4$ tem:",
+    "options": [
+      "nenhuma solução",
+      "uma solução, $x = -1$",
+      "uma solução, $x = \\frac{7}{3}$",
+      "duas soluções",
+      "uma solução, $x = 4$"
+    ],
+    "answerIndex": 0,
+    "explanation": "A condição exige $x \\geq 4$, mas os casos produzem $x = -1$ e $x = \\frac{7}{3}$, ambos descartados.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Módulo e Função Modular",
+    "question": "Uma peça é aceita se sua medida $p$, em milímetros, satisfaz $|p - 50| \\leq 2$. As medidas aceitas formam o intervalo:",
+    "options": [
+      "$[50, 52]$",
+      "$[48, 52]$",
+      "$[46, 54]$",
+      "$p \\leq 48$ ou $p \\geq 52$",
+      "$[48, 50]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Desvio de no máximo $2$ em torno de $50$ significa $48 \\leq p \\leq 52$, faixa interna fechada.",
+    "difficulty": "dificil"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "center": "Inequação Logarítmica",
+  "branches": [
+    {
+      "title": "Limiar e tradução",
+      "points": [
+        "“Pelo menos” é $\\geq$ e “no máximo” é $\\leq$",
+        "“Superar” e “ficar abaixo” são estritos",
+        "A fronteira é o instante da igualdade",
+        "Pegadinha: trocar o sinal ao traduzir as palavras",
+        "Correção: escreva o símbolo antes de montar a conta"
+      ]
+    },
+    {
+      "title": "Base e monotonicidade",
+      "points": [
+        "Base maior que um mantém a ordem",
+        "Base entre zero e um inverte a ordem",
+        "Escreva a constante como logaritmo na mesma base",
+        "Pegadinha: cancelar logaritmos sem olhar a base",
+        "Correção: decida manter ou inverter antes de cancelar"
+      ]
+    },
+    {
+      "title": "Decaimento e sinal",
+      "points": [
+        "Com $0<b<1$, $\\log b$ é negativo",
+        "Dividir por ele inverte a desigualdade",
+        "Teste $t=0$ para conferir o sentido",
+        "Pegadinha: tempos menores que a fronteira no decaimento",
+        "Correção: abaixo do limite só depois da fronteira"
+      ]
+    },
+    {
+      "title": "Inteiros",
+      "points": [
+        "Primeiro inteiro que atinge: teto da fronteira",
+        "Maior inteiro que ainda não ultrapassa: piso",
+        "Fronteira inteira estrita avança um inteiro",
+        "Pegadinha: arredondar para o inteiro mais próximo",
+        "Correção: responda conforme a pergunta, não a conta"
+      ]
+    },
+    {
+      "title": "Escalas logarítmicas",
+      "points": [
+        "$\\text{pH}\\leq k$ equivale a $[H^+]\\geq10^{-k}$",
+        "$N\\geq80$ equivale a $I/I_0\\geq10^8$",
+        "Cada unidade de Richter multiplica a energia",
+        "Pegadinha: ler pH menor como concentração menor",
+        "Correção: o sinal negativo da definição inverte a leitura"
+      ]
+    },
+    {
+      "title": "Domínio e casos",
+      "points": [
+        "Logaritmando positivo, base positiva e diferente de um",
+        "Intersecte o resultado com o domínio",
+        "Com $(\\log x)^2$, substitua $y=\\log x$",
+        "Base variável exige separar $x>1$ e $0<x<1$",
+        "Pegadinha: aceitar valores que anulam o logaritmando"
+      ]
+    }
+  ]
+}

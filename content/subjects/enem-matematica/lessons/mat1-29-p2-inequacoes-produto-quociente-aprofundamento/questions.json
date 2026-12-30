@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Inequações Produto e Quociente",
+    "question": "A solução de $\\frac{x-2}{x+3} \\geq 0$ é:",
+    "options": [
+      "$[-3, 2]$",
+      "$(-3, 2]$",
+      "$(-\\infty, -3] \\cup [2, +\\infty)$",
+      "$[2, +\\infty)$",
+      "$(-\\infty, -3) \\cup [2, +\\infty)$"
+    ],
+    "answerIndex": 4,
+    "explanation": "As raízes são $2$ no numerador e $-3$ proibida no denominador; a fração é positiva fora do intervalo entre elas e o $2$ entra pela igualdade.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Inequações Produto e Quociente",
+    "question": "Em $\\frac{x+1}{x-4} \\leq 0$, o valor $x = 4$:",
+    "options": [
+      "pertence à solução, com bolinha fechada",
+      "é raiz do numerador",
+      "não pertence à solução, pois anula o denominador",
+      "só entra se a desigualdade for estrita",
+      "é o único elemento da solução"
+    ],
+    "answerIndex": 2,
+    "explanation": "O valor $4$ anula o denominador, logo a fração não existe ali e ele fica fora com bolinha aberta, mesmo havendo igualdade.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Inequações Produto e Quociente",
+    "question": "A solução de $\\frac{x+1}{2-x} > 0$ é:",
+    "options": [
+      "$(-\\infty, -1) \\cup (2, +\\infty)$",
+      "$[-1, 2]$",
+      "$(-1, 2]$",
+      "$(-1, 2)$",
+      "$(-\\infty, 2)$"
+    ],
+    "answerIndex": 3,
+    "explanation": "As raízes são $-1$ e $2$, esta proibida, e o fator $2-x$ decresce; a fração é positiva apenas entre elas, com extremidades abertas.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Inequações Produto e Quociente",
+    "question": "O primeiro passo correto para resolver $\\frac{x+2}{x-1} \\geq 3$ é:",
+    "options": [
+      "passar o $3$ para a esquerda e reduzir a $\\frac{-2x+5}{x-1} \\geq 0$",
+      "multiplicar os dois lados por $x-1$",
+      "cancelar o denominador",
+      "elevar os dois lados ao quadrado",
+      "trocar o sinal da desigualdade"
+    ],
+    "answerIndex": 0,
+    "explanation": "Não se multiplica pelo denominador sem conhecer o sinal dele; o correto é reduzir tudo a uma fração comparada a zero.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Inequações Produto e Quociente",
+    "question": "A solução de $\\frac{1}{x} \\leq \\frac{1}{2}$ é:",
+    "options": [
+      "$[2, +\\infty)$",
+      "$(0, 2]$",
+      "$(-\\infty, 0) \\cup [2, +\\infty)$",
+      "$(-\\infty, 0] \\cup [2, +\\infty)$",
+      "$(-\\infty, 2]$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Reduzindo a zero, $\\frac{2-x}{2x} \\leq 0$ com $x \\neq 0$; os intervalos válidos são $x < 0$ e $x \\geq 2$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Inequações Produto e Quociente",
+    "question": "A solução de $\\frac{(x-1)(x+4)}{x-3} \\leq 0$ é:",
+    "options": [
+      "$[-4, 1] \\cup (3, +\\infty)$",
+      "$(-\\infty, -4] \\cup [1, 3)$",
+      "$(-\\infty, -4) \\cup (1, 3]$",
+      "$[1, 3)$",
+      "$(-\\infty, -4] \\cup [1, 3]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Raízes $-4$ e $1$ no numerador, que entram pela igualdade, e $3$ proibida no denominador; o sinal é negativo ou zero nesses intervalos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Inequações Produto e Quociente",
+    "question": "A solução de $\\frac{x^2-5x+6}{x+1} < 0$ é:",
+    "options": [
+      "$(-1, 2) \\cup (3, +\\infty)$",
+      "$(-\\infty, -1) \\cup (2, 3)$",
+      "$[-1, 2] \\cup [3, +\\infty)$",
+      "$(2, 3)$",
+      "$(-\\infty, -1]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O numerador fatora como $(x-2)(x-3)$ e o denominador proíbe $-1$; com desigualdade estrita, todas as extremidades ficam abertas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Inequações Produto e Quociente",
+    "question": "A solução de $\\frac{3-x}{x+5} \\geq 0$ é:",
+    "options": [
+      "$(-\\infty, -5) \\cup [3, +\\infty)$",
+      "$[-5, 3]$",
+      "$(-5, 3]$",
+      "$[-5, 3)$",
+      "$(3, +\\infty)$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A raiz $3$ do numerador entra pela igualdade e a raiz $-5$ do denominador é proibida; entre elas a fração é positiva.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Inequações Produto e Quociente",
+    "question": "A solução de $\\frac{(x-2)^2}{x+1} \\leq 0$ é:",
+    "options": [
+      "$(-\\infty, -1]$",
+      "$[-1, 2]$",
+      "$(-1, +\\infty)$",
+      "$\\{2\\}$",
+      "$(-\\infty, -1) \\cup \\{2\\}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "O quadrado não troca de sinal: a fração é negativa para $x < -1$, positiva depois, e zero no ponto isolado $x = 2$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Inequações Produto e Quociente",
+    "question": "A solução de $\\frac{(x-2)(x+3)}{x-2} \\geq 0$ é:",
+    "options": [
+      "$[-3, +\\infty)$",
+      "$[-3, 2) \\cup (2, +\\infty)$",
+      "$(-3, 2)$",
+      "$[2, +\\infty)$",
+      "$(-\\infty, -3]$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O cancelamento simplifica para $x+3 \\geq 0$, mas $x = 2$ continua proibido por anular o denominador original.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Inequações Produto e Quociente",
+    "question": "Quantos inteiros satisfazem $\\frac{x-1}{x+2} < 0$ e $x > -4$?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 1,
+    "explanation": "A inequação vale para $-2 < x < 1$; os inteiros nesse intervalo são $-1$ e $0$, totalizando dois valores, e a condição $x > -4$ não exclui nenhum deles.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Inequações Produto e Quociente",
+    "question": "A solução de $\\frac{x^2+1}{x-5} \\geq 0$ é:",
+    "options": [
+      "$(5, +\\infty)$",
+      "$(-\\infty, 5)$",
+      "$[5, +\\infty)$",
+      "todos os reais",
+      "nenhum real"
+    ],
+    "answerIndex": 0,
+    "explanation": "O numerador $x^2+1$ é sempre positivo, então o sinal é o do denominador; é preciso $x > 5$, pois $5$ anula o denominador.",
+    "difficulty": "dificil"
+  }
+]

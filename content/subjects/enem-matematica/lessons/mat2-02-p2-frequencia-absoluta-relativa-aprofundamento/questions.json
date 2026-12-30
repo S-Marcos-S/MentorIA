@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A frequência relativa é a contagem dividida pelo total: $\\frac{12}{40} = 0{,}30$, ou seja, trinta por cento.",
+    "id": "q-1",
+    "options": [
+      "12%",
+      "20%",
+      "30%",
+      "40%",
+      "60%"
+    ],
+    "question": "Numa turma de 40 alunos, as frequências das classes de notas são 4, 8, 12, 10 e 6. A frequência relativa da terceira classe é:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Desfazendo a soma acumulada: $f_3 = F_3 - F_2 = 38 - 20 = 18$.",
+    "id": "q-2",
+    "options": [
+      "18",
+      "20",
+      "38",
+      "13",
+      "12"
+    ],
+    "question": "As frequências acumuladas de uma tabela são 5, 20, 38 e 50. A frequência absoluta da terceira classe é:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Acima do limiar é o complemento da acumulada: $100\\% - 85\\% = 15\\%$.",
+    "id": "q-3",
+    "options": [
+      "85%",
+      "15%",
+      "25%",
+      "7,5%",
+      "Não é possível saber"
+    ],
+    "question": "Se a frequência relativa acumulada até certo valor é de 85%, a porcentagem de observações acima desse valor é:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Na notação $6 \\vdash 8$, o limite inferior entra e o superior fica para a classe seguinte, evitando contagem dupla.",
+    "id": "q-4",
+    "options": [
+      "Essa classe",
+      "Nenhuma classe",
+      "À classe anterior",
+      "À classe seguinte, $8 \\vdash 10$",
+      "Às duas classes"
+    ],
+    "question": "Na classe $6 \\vdash 8$, um valor exatamente igual a 8 pertence a:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Com classes desiguais, a área do retângulo é proporcional à frequência; a altura é a densidade $\\frac{f_i}{h_i}$.",
+    "id": "q-5",
+    "options": [
+      "Altura da barra",
+      "Área da barra",
+      "Largura da barra",
+      "Posição da barra",
+      "Perímetro da barra"
+    ],
+    "question": "Num histograma de classes com amplitudes diferentes, a frequência de cada classe é proporcional a:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Densidade é frequência sobre amplitude: $20/10 = 2$ e $30/20 = 1{,}5$ observações por unidade.",
+    "id": "q-6",
+    "options": [
+      "20 e 30",
+      "0,5 e 0,67",
+      "2 e 1,5",
+      "10 e 20",
+      "1,5 e 2"
+    ],
+    "question": "Uma classe de 0 a 10 tem 20 observações e outra, de 10 a 30, tem 30 observações. As densidades de frequência são, respectivamente:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "$k \\approx 1 + 3{,}322 \\log_{10} 100 = 1 + 3{,}322 \\cdot 2 \\approx 7{,}6$, ou seja, umas oito classes.",
+    "id": "q-7",
+    "options": [
+      "5",
+      "10",
+      "100",
+      "8",
+      "3"
+    ],
+    "question": "Pela regra de Sturges, para $n = 100$ observações, o número sugerido de classes é aproximadamente:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A classe modal é a de maior frequência absoluta; ela indica a faixa mais frequente, não um valor exato.",
+    "id": "q-8",
+    "options": [
+      "A classe do meio da tabela",
+      "A classe de maior frequência",
+      "A classe que contém a média",
+      "A primeira classe",
+      "A classe de maior amplitude"
+    ],
+    "question": "Numa distribuição agrupada, a classe modal é:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Abaixo de trinta minutos estão $5 + 15 = 20$ pedidos, quarenta por cento. O complemento é sessenta por cento, os $18 + 12 = 30$ pedidos das últimas classes.",
+    "id": "q-9",
+    "options": [
+      "36%",
+      "40%",
+      "64%",
+      "60%",
+      "76%"
+    ],
+    "question": "Tempos de entrega de 50 pedidos: classes de 10 a 20, 20 a 30, 30 a 40 e 40 a 50 minutos, com frequências 5, 15, 18 e 12. A porcentagem de entregas com 30 minutos ou mais é:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Pontos médios 1, 3, 5, 7 e 9: $\\bar{x} \\approx \\frac{4 \\cdot 1 + 8 \\cdot 3 + 12 \\cdot 5 + 10 \\cdot 7 + 6 \\cdot 9}{40} = \\frac{212}{40} = 5{,}3$.",
+    "id": "q-10",
+    "options": [
+      "5,0",
+      "5,3",
+      "6,0",
+      "4,8",
+      "5,5"
+    ],
+    "question": "Notas de 40 alunos em classes de 0 a 2, 2 a 4, 4 a 6, 6 a 8 e 8 a 10, com frequências 4, 8, 12, 10 e 6. A média estimada pelos pontos médios é:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "As acumuladas são 4, 12, 24, 34 e 40. As posições centrais, vigésima e vigésima primeira, caem na classe em que a acumulada salta de 12 para 24: a de 4 a 6.",
+    "id": "q-11",
+    "options": [
+      "0 a 2",
+      "2 a 4",
+      "6 a 8",
+      "8 a 10",
+      "4 a 6"
+    ],
+    "question": "Com as frequências 4, 8, 12, 10 e 6 nas classes de notas de 0 a 2 até 8 a 10, a classe que contém a mediana dos 40 alunos é:",
+    "topic": "Frequência Absoluta e Relativa"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A comparação usa frequências relativas: $30/50 = 60\\%$ na turma A e $40/100 = 40\\%$ na turma B. A absoluta maior da turma B vem do total maior.",
+    "id": "q-12",
+    "options": [
+      "A turma B teve melhor desempenho, pois aprovou mais alunos",
+      "As turmas empataram",
+      "A turma A teve melhor desempenho: 60% contra 40% de aprovação",
+      "A turma A teve melhor desempenho: 30% contra 40%",
+      "Não é possível comparar turmas de tamanhos diferentes"
+    ],
+    "question": "Turma A: 30 aprovados em 50 alunos. Turma B: 40 aprovados em 100 alunos. Comparando corretamente, conclui-se que:",
+    "topic": "Frequência Absoluta e Relativa"
+  }
+]

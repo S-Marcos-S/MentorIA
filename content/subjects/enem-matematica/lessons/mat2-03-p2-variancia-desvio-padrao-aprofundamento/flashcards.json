@@ -1,0 +1,182 @@
+[
+  {
+    "back": "O espalhamento dos dados em torno da média: ela é a média dos quadrados dos desvios de cada valor em relação à média.",
+    "front": "O que a variância mede?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Para eliminar o sinal, pois a soma dos desvios é sempre zero, e para dar peso maior aos valores mais distantes da média.",
+    "front": "Por que os desvios são elevados ao quadrado na variância?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\sigma^2 = \\frac{(x_1 - \\bar{x})^2 + (x_2 - \\bar{x})^2 + \\cdots + (x_n - \\bar{x})^2}{n}$.",
+    "front": "Qual é a fórmula da variância de um conjunto com $n$ valores e média $\\bar{x}$?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Tirando a raiz quadrada: $\\sigma = \\sqrt{\\sigma^2}$, o que devolve a medida à unidade original dos dados.",
+    "front": "Como se obtém o desvio padrão a partir da variância?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Em centímetros ao quadrado; já o desvio padrão fica em centímetros, como os dados.",
+    "front": "Em que unidade fica a variância de dados medidos em centímetros?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "A média é $7$; os quadrados dos desvios somam $1 + 0 + 0 + 1 = 2$, logo a variância é $\\frac{2}{4} = 0{,}5$ e o desvio padrão é $\\sqrt{0{,}5} \\approx 0{,}71$.",
+    "front": "Calcule a variância e o desvio padrão de $6$, $7$, $7$ e $8$.",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "A média é $8$; os quadrados dos desvios são $16$, $4$, $1$, $1$ e $36$, somando $58$, logo a variância é $\\frac{58}{5} = 11{,}6$.",
+    "front": "Calcule a variância de $4$, $6$, $7$, $9$ e $14$.",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Média dos quadrados menos o quadrado da média: $\\sigma^2 = \\frac{x_1^2 + \\cdots + x_n^2}{n} - \\bar{x}^2$.",
+    "front": "Qual é a fórmula alternativa da variância?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Somente quando todos os valores são iguais, pois aí todos os desvios em relação à média são zero.",
+    "front": "Quando o desvio padrão de um conjunto é zero?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "O de menor desvio padrão, ou equivalentemente o de menor variância: menor dispersão significa mais regularidade e homogeneidade.",
+    "front": "Entre dois conjuntos, qual é o mais regular?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não. A raiz preserva a ordem, então comparar as variâncias já decide; a raiz só é necessária se pedirem o desvio padrão.",
+    "front": "Para decidir quem é mais regular, é preciso tirar a raiz quadrada das variâncias?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Comparando a soma dos quadrados dos desvios: a menor soma indica o conjunto mais regular, sem dividir nem tirar raiz.",
+    "front": "Dois conjuntos têm o mesmo $n$ e a mesma média. Como comparar a regularidade rapidamente?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque usa só o maior e o menor valor, ignorando todos os valores do meio; conjuntos com a mesma amplitude podem ter dispersões bem diferentes.",
+    "front": "Por que a amplitude é uma medida de dispersão fraca?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "É a dispersão relativa à média: $CV = \\frac{\\sigma}{\\bar{x}}$, geralmente em porcentagem, sem unidade.",
+    "front": "O que é o coeficiente de variação e qual é a sua fórmula?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Ao comparar conjuntos com médias muito diferentes ou unidades diferentes; menor CV indica o conjunto mais homogêneo em termos relativos.",
+    "front": "Quando o coeficiente de variação deve ser usado no lugar do desvio padrão?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "$CV = \\frac{5}{50} = 0{,}10 = 10\\%$.",
+    "front": "Um conjunto tem média $50$ kg e desvio padrão $5$ kg. Qual é o CV?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "A média aumenta de $k$, mas os desvios não mudam, logo variância e desvio padrão ficam iguais; o CV muda, pois a média muda.",
+    "front": "O que acontece com média, variância e desvio padrão ao somar uma constante $k$ a todos os dados?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "A média e o desvio padrão são multiplicados por $k$, a variância por $k^2$ e o coeficiente de variação não muda.",
+    "front": "O que acontece ao multiplicar todos os dados por uma constante positiva $k$?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Dividir por $n$ descreve o conjunto completo; dividir por $n - 1$ é a variância amostral, usada para estimar a dispersão da população. No ENEM, salvo aviso, usa-se $n$.",
+    "front": "Qual é a diferença entre dividir por $n$ e por $n - 1$ na variância?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  },
+  {
+    "back": "Cada quadrado de desvio entra multiplicado pela sua frequência, e o denominador é a soma das frequências.",
+    "front": "Como calcular a variância a partir de uma tabela de frequências?",
+    "id": "mat2-03-p2-variancia-desvio-padrao-aprofundamento-c20",
+    "tags": [
+      "matemática",
+      "mat2-03-p2-variancia-desvio-padrao-aprofundamento"
+    ]
+  }
+]

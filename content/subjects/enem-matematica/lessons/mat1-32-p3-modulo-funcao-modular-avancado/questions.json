@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Módulo e Função Modular",
+    "question": "O conjunto solução da inequação $|2x-3|\\leq5$ é:",
+    "options": [
+      "$[1,4]$",
+      "$x\\leq-1$ ou $x\\geq4$",
+      "$[-1,4]$",
+      "$(-1,4)$",
+      "$[-4,1]$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Como o módulo é menor ou igual a $5$, vale $-5\\leq2x-3\\leq5$, com as duas condições ao mesmo tempo. Somando $3$ e dividindo por $2$, obtemos $-1\\leq x\\leq4$, intervalo fechado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Módulo e Função Modular",
+    "question": "O conjunto solução da inequação $|x+1|>4$ é:",
+    "options": [
+      "$x>3$ apenas",
+      "$x<-5$ ou $x>3$",
+      "$-3<x<5$",
+      "$-5<x<3$",
+      "$x<-5$ apenas"
+    ],
+    "answerIndex": 1,
+    "explanation": "Módulo maior que $4$ expulsa a expressão do intervalo: $x+1<-4$ ou $x+1>4$, ou seja, $x<-5$ ou $x>3$. É a união de duas semirretas, ligada pelo ou.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Módulo e Função Modular",
+    "question": "Para $f(x)=|x-1|+|x-7|$, o valor mínimo de $f$ e o conjunto onde ele é atingido são, respectivamente:",
+    "options": [
+      "$8$, em todo o intervalo $[1,7]$",
+      "$4$, apenas em $x=4$",
+      "$6$, em todo o intervalo $[1,7]$",
+      "$6$, apenas em $x=4$",
+      "$6$, apenas em $x=1$ e $x=7$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A soma das distâncias até $1$ e até $7$ tem mínimo igual à distância entre os pontos, $7-1=6$, atingido em todo o platô $[1,7]$, e não apenas no ponto médio.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Módulo e Função Modular",
+    "question": "Um pacote deve pesar $500$ gramas, com desvio de no máximo $4$ gramas. As massas aceitas, em gramas, são:",
+    "options": [
+      "de $496$ a $504$",
+      "de $492$ a $508$",
+      "de $496$ a $500$",
+      "apenas $496$ e $504$",
+      "de $500$ a $504$"
+    ],
+    "answerIndex": 0,
+    "explanation": "A condição é $|m-500|\\leq4$, que equivale a $-4\\leq m-500\\leq4$, ou seja, $496\\leq m\\leq504$, incluindo as extremidades.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Módulo e Função Modular",
+    "question": "As soluções da equação $|x-1|+|x-5|=6$ são:",
+    "options": [
+      "nenhuma solução real",
+      "todo o intervalo $[1,5]$",
+      "$x=0$ e $x=6$",
+      "$x=1$ e $x=5$",
+      "$x=-1$ e $x=7$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O mínimo da soma é $5-1=4$, no platô $[1,5]$. Como $6>4$, há duas soluções simétricas em relação ao ponto médio $3$: à esquerda, $6-2x=6$ dá $x=0$; à direita, $2x-6=6$ dá $x=6$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Módulo e Função Modular",
+    "question": "O conjunto solução da inequação $|x-3|<0$ é:",
+    "options": [
+      "$x=3$",
+      "$x\\neq3$",
+      "$x<3$",
+      "todos os números reais",
+      "o conjunto vazio"
+    ],
+    "answerIndex": 4,
+    "explanation": "O módulo nunca é negativo, logo nenhum valor de $x$ torna $|x-3|$ menor que zero. O conjunto solução é vazio, sem aplicar fórmula alguma.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Módulo e Função Modular",
+    "question": "O conjunto solução da inequação $|2x-1|<|x+2|$ é:",
+    "options": [
+      "$[-\\frac{1}{3},3]$",
+      "$(-3,\\frac{1}{3})$",
+      "$x<-\\frac{1}{3}$ ou $x>3$",
+      "$x<3$ apenas",
+      "$(-\\frac{1}{3},3)$"
+    ],
+    "answerIndex": 4,
+    "explanation": "Os dois lados são não negativos, então elevar ao quadrado é seguro: $4x^2-4x+1<x^2+4x+4$, ou seja, $3x^2-8x-3<0$, cujas raízes são $-\\frac{1}{3}$ e $3$. A solução é o intervalo aberto entre elas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Módulo e Função Modular",
+    "question": "O valor mínimo da função $f(x)=|x-2|+3$ é:",
+    "options": [
+      "$0$",
+      "$2$",
+      "$-3$",
+      "$3$",
+      "$5$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Como $|x-2|\\geq0$, o menor valor de $f$ ocorre quando o módulo se anula, em $x=2$, e vale $0+3=3$. A imagem da função é $[3,+\\infty)$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Módulo e Função Modular",
+    "question": "O conjunto solução da inequação $|x+1|+|x-5|\\leq10$ é:",
+    "options": [
+      "$[-1,5]$",
+      "$(-3,7)$",
+      "$[-3,7]$",
+      "$[-5,5]$",
+      "$x\\leq-3$ ou $x\\geq7$"
+    ],
+    "answerIndex": 2,
+    "explanation": "As quebras são $-1$ e $5$, com platô de valor $6$. À esquerda, $4-2x\\leq10$ dá $x\\geq-3$; à direita, $2x-4\\leq10$ dá $x\\leq7$. Unindo os pedaços, a solução é o intervalo fechado $[-3,7]$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Módulo e Função Modular",
+    "question": "Quantos números inteiros satisfazem a inequação $|x-2|<3$?",
+    "options": [
+      "$5$",
+      "$4$",
+      "$6$",
+      "infinitos",
+      "$7$"
+    ],
+    "answerIndex": 0,
+    "explanation": "A inequação equivale a $-1<x<5$, intervalo aberto. Os inteiros dentro dele são $0,1,2,3$ e $4$, cinco ao todo; as extremidades $-1$ e $5$ ficam fora.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Módulo e Função Modular",
+    "question": "O conjunto solução da inequação $|x-4|\\geq|x+2|$ é:",
+    "options": [
+      "$x\\geq3$",
+      "$x\\geq1$",
+      "todos os números reais",
+      "$x\\leq-1$",
+      "$x\\leq1$"
+    ],
+    "answerIndex": 4,
+    "explanation": "Elevando ao quadrado os dois lados, não negativos: $x^2-8x+16\\geq x^2+4x+4$, ou seja, $12\\geq12x$ e $x\\leq1$. Geometricamente, são os pontos cuja distância até $4$ é maior ou igual à distância até $-2$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Módulo e Função Modular",
+    "question": "A equação $|x-1|+|x-5|=k$ tem infinitas soluções reais quando $k$ vale:",
+    "options": [
+      "$3$",
+      "$6$",
+      "$0$",
+      "$4$",
+      "$5$"
+    ],
+    "answerIndex": 3,
+    "explanation": "O valor mínimo da soma é a distância entre as quebras, $5-1=4$, atingido em todo o platô $[1,5]$. Com $k=4$, todo esse intervalo é solução: infinitas soluções.",
+    "difficulty": "dificil"
+  }
+]

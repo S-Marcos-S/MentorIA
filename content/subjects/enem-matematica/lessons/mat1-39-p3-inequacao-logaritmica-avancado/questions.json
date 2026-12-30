@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Inequação Logarítmica",
+    "question": "Um capital rende $10\\%$ ao mês. Usando $\\log3\\approx0{,}477$ e $\\log1{,}1\\approx0{,}0414$, o número mínimo de meses inteiros para ele valer pelo menos o triplo do inicial é:",
+    "options": [
+      "$10$ meses",
+      "$11$ meses",
+      "$12$ meses",
+      "$13$ meses",
+      "$30$ meses"
+    ],
+    "answerIndex": 2,
+    "explanation": "Triplicar pede $1{,}1^t\\geq3$, logo $t\\geq\\log3/\\log1{,}1\\approx0{,}477/0{,}0414\\approx11{,}5$ meses. O primeiro mês inteiro que atinge a meta é o décimo segundo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_2(x-1)>3$ é:",
+    "options": [
+      "$x>1$",
+      "$1<x<9$",
+      "$x>9$",
+      "$x>8$",
+      "$x<9$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O domínio exige $x>1$. Como $3=\\log_2 8$ e a base é maior que um, $x-1>8$, ou seja, $x>9$, já dentro do domínio.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_{1/2}x\\geq-2$ é:",
+    "options": [
+      "$x\\geq4$",
+      "$0<x\\leq4$",
+      "$x\\leq4$",
+      "$0<x<4$",
+      "$x>4$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O domínio é $x>0$ e $-2=\\log_{1/2}4$. Com base entre zero e um, a ordem se inverte: $x\\leq4$. Juntando com o domínio, $0<x\\leq4$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Inequação Logarítmica",
+    "question": "Uma solução deve ter $\\text{pH}\\leq3$, sendo $\\text{pH}=-\\log[H^+]$. Isso equivale a exigir:",
+    "options": [
+      "$[H^+]\\leq10^{-3}$",
+      "$[H^+]\\geq10^{-3}$",
+      "$[H^+]\\leq10^{3}$",
+      "$[H^+]\\geq10^{3}$",
+      "$[H^+]=10^{-3}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "De $-\\log[H^+]\\leq3$ vem $\\log[H^+]\\geq-3$, pois multiplicar por menos um inverte o sinal. Logo $[H^+]\\geq10^{-3}$: pH menor significa concentração maior.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Inequação Logarítmica",
+    "question": "Uma substância de $800$ unidades cai à metade a cada $4$ horas. Em horas inteiras, o primeiro instante em que a quantidade fica abaixo de $100$ unidades é:",
+    "options": [
+      "$8$ horas",
+      "$11$ horas",
+      "$12$ horas",
+      "$13$ horas",
+      "$16$ horas"
+    ],
+    "answerIndex": 3,
+    "explanation": "Em $12$ horas restam exatamente $800/8=100$ unidades, o que não é abaixo de $100$. Como a desigualdade é estrita, em horas inteiras são $13$ horas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_3x+\\log_3(x-2)<1$ é:",
+    "options": [
+      "$-1<x<3$",
+      "$0<x<3$",
+      "$2<x<3$",
+      "$x>2$",
+      "$2\\leq x\\leq3$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O domínio exige $x>2$. Juntando os logaritmos, $x(x-2)<3$ dá $-1<x<3$. A interseção com o domínio é $2<x<3$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $(\\log x)^2-3\\log x+2\\leq0$ é:",
+    "options": [
+      "$1\\leq x\\leq2$",
+      "$10\\leq x\\leq100$",
+      "$x\\leq100$",
+      "$2\\leq x\\leq10$",
+      "$x\\geq10$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Com $y=\\log x$, a inequação $y^2-3y+2\\leq0$ dá $1\\leq y\\leq2$. Voltando, $10^1\\leq x\\leq10^2$, isto é, $10\\leq x\\leq100$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_{0{,}5}(x-1)>\\log_{0{,}5}(2x-4)$ é:",
+    "options": [
+      "$x>2$",
+      "$2<x<3$",
+      "$x<3$",
+      "$x>3$",
+      "$1<x<3$"
+    ],
+    "answerIndex": 3,
+    "explanation": "O domínio exige $x>2$. Com base entre zero e um, a ordem se inverte: $x-1<2x-4$, ou seja, $x>3$, que já respeita o domínio.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Inequação Logarítmica",
+    "question": "A temperatura de um corpo é $T(t)=20+60\\cdot(1/2)^{t/2}$, com $t$ em horas. Em horas inteiras, o primeiro instante em que a temperatura fica abaixo de $35$ graus é:",
+    "options": [
+      "$3$ horas",
+      "$4$ horas",
+      "$5$ horas",
+      "$6$ horas",
+      "$8$ horas"
+    ],
+    "answerIndex": 2,
+    "explanation": "Isolando a potência, $60\\cdot(1/2)^{t/2}<15$ dá $(1/2)^{t/2}<1/4$, logo $t>4$. Em $4$ horas a temperatura é exatamente $35$; em horas inteiras, são $5$ horas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Inequação Logarítmica",
+    "question": "A quantidade de números inteiros $x$ que satisfazem $\\log_2x>1$ e $\\log_2x<4$ é:",
+    "options": [
+      "$12$",
+      "$13$",
+      "$14$",
+      "$15$",
+      "$16$"
+    ],
+    "answerIndex": 1,
+    "explanation": "As condições equivalem a $2<x<16$. Os inteiros válidos vão de $3$ a $15$, totalizando $15-3+1=13$ números.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Inequação Logarítmica",
+    "question": "Uma população dobra a cada $6$ anos. O tempo mínimo, em anos inteiros, para ela valer pelo menos oito vezes a população inicial é:",
+    "options": [
+      "$12$ anos",
+      "$16$ anos",
+      "$18$ anos",
+      "$19$ anos",
+      "$24$ anos"
+    ],
+    "answerIndex": 2,
+    "explanation": "O modelo é $2^{t/6}\\geq8=2^3$, logo $t/6\\geq3$ e $t\\geq18$. Como “pelo menos” admite a igualdade, $18$ anos já satisfazem a condição.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Inequação Logarítmica",
+    "question": "O conjunto solução de $\\log_x16>2$ é:",
+    "options": [
+      "$x>4$",
+      "$0<x<4$",
+      "$1<x<4$",
+      "$-4<x<4$",
+      "$x>1$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Se $x>1$, a ordem se mantém e $16>x^2$ dá $1<x<4$. Se $0<x<1$, a ordem se inverte e seria preciso $16<x^2$, impossível. A solução é $1<x<4$.",
+    "difficulty": "dificil"
+  }
+]

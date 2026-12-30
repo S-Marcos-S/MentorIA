@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c01",
+    "front": "Quais são as condições de existência de $\\log_a b$?",
+    "back": "$b > 0$, $a > 0$ e $a \\neq 1$: logaritmando positivo, base positiva e diferente de um.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c02",
+    "front": "Qual é a condição de existência de $\\log_3 (2x - 6)$?",
+    "back": "$2x - 6 > 0$, ou seja, $x > 3$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c03",
+    "front": "Como se resolve $\\log_a f(x) = k$?",
+    "back": "Pela definição: $f(x) = a^k$, conferindo depois a condição de existência.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c04",
+    "front": "Como se resolve $\\log_a f(x) = \\log_a g(x)$?",
+    "back": "Igualando os logaritmandos, $f(x) = g(x)$, pois a função logarítmica é injetora; filtre pelo domínio.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c05",
+    "front": "O que acontece com o domínio ao juntar $\\log_2 x + \\log_2 (x - 2)$ em $\\log_2 [x(x - 2)]$?",
+    "back": "Ele se amplia: a soma exige $x > 2$, mas o log do produto também aceita $x < 0$. Daí nascem raízes estranhas.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c06",
+    "front": "Qual é a técnica para $(\\log x)^2 - 3\\log x + 2 = 0$?",
+    "back": "Substituição $y = \\log x$: $y^2 - 3y + 2 = 0$ dá $y = 1$ ou $y = 2$, logo $x = 10$ ou $x = 100$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c07",
+    "front": "Na substituição $y = \\log x$, o $y$ pode ser negativo?",
+    "back": "Sim. Logaritmo de número entre zero e um é negativo; quem precisa ser positivo é o $x = 10^y$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c08",
+    "front": "Resolva $(\\log_2 x)^2 - \\log_2 x - 2 = 0$.",
+    "back": "Com $y = \\log_2 x$: $y = 2$ ou $y = -1$, logo $x = 4$ ou $x = \\frac{1}{2}$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c09",
+    "front": "Como escrever $\\log_4 x$ em função de $\\log_2 x$?",
+    "back": "$\\log_4 x = \\frac{\\log_2 x}{\\log_2 4} = \\frac{1}{2} \\log_2 x$, pela mudança de base.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c10",
+    "front": "Resolva $\\log_2 x + \\log_4 x = 3$.",
+    "back": "$\\log_4 x = \\frac{1}{2}\\log_2 x$; com $y = \\log_2 x$, $y + \\frac{y}{2} = 3$, $y = 2$ e $x = 4$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c11",
+    "front": "Qual é a relação entre $\\log_x a$ e $\\log_a x$?",
+    "back": "São inversos: $\\log_x a = \\frac{1}{\\log_a x}$, quando ambos existem e são diferentes de zero.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c12",
+    "front": "Resolva o sistema $\\log x + \\log y = 3$ e $\\log x - \\log y = 1$.",
+    "back": "Somando, $2\\log x = 4$, $\\log x = 2$ e $\\log y = 1$: $x = 100$ e $y = 10$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c13",
+    "front": "Que relação $\\log_2 x + \\log_2 y = 3$ esconde?",
+    "back": "O produto: $\\log_2 (xy) = 3$, ou seja, $xy = 8$, com $x > 0$ e $y > 0$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c14",
+    "front": "Resolva $\\log_2 x + \\log_2 y = 3$ com $x + y = 6$.",
+    "back": "$xy = 8$ e $x + y = 6$ dão os pares ordenados $(2, 4)$ e $(4, 2)$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c15",
+    "front": "Por que $x = -2$ é raiz estranha de $\\log_2 x + \\log_2 (x - 2) = 3$?",
+    "back": "Porque viola a condição $x > 2$: $\\log_2 (-2)$ não existe. A solução é só $x = 4$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c16",
+    "front": "Resolva $\\log_x (2x + 3) = 2$.",
+    "back": "$x^2 = 2x + 3$ dá $x = 3$ ou $x = -1$; base negativa não existe, resta $x = 3$.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c17",
+    "front": "Quais são as soluções de $\\log_2 (x^2) = 4$?",
+    "back": "$x^2 = 16$, logo $x = 4$ ou $x = -4$. Reescrever como $2\\log_2 x$ perderia a solução negativa.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c18",
+    "front": "Resolva $\\log_3 (x - 2) + \\log_3 (x + 2) = 1$.",
+    "back": "Domínio $x > 2$; $(x - 2)(x + 2) = 3$ dá $x^2 = 7$ e resta $x = \\sqrt{7}$; $-\\sqrt{7}$ é estranha.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c19",
+    "front": "Quais são as três origens mais comuns de raízes estranhas?",
+    "back": "Juntar logaritmos ampliando o domínio, incógnita na base e elevar ao quadrado ou multiplicar por expressão que pode zerar.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-37-p2-equacoes-logaritmicas-aprofundamento-c20",
+    "front": "Qual é a defesa final contra raízes estranhas?",
+    "back": "Testar cada candidato na equação original, além de registrar o domínio no início.",
+    "tags": [
+      "matemática",
+      "mat1-37-p2-equacoes-logaritmicas-aprofundamento"
+    ]
+  }
+]

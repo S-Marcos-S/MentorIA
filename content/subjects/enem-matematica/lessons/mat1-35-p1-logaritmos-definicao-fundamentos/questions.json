@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Procuramos o expoente $x$ com $2^x=32$. Como $2^5=32$, temos $\\log_2 32=5$.",
+    "id": "q-1",
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$16$",
+      "$64$"
+    ],
+    "question": "O valor de $\\log_2 32$ é:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Pela definição, $\\log_a b = x$ equivale a $a^x = b$. Logo, $\\log_3 81 = 4$ equivale a $3^4 = 81$.",
+    "id": "q-2",
+    "options": [
+      "$3 \\cdot 4 = 81$",
+      "$4^3 = 81$",
+      "$3^4 = 81$",
+      "$81^3 = 4$",
+      "$\\dfrac{81}{3} = 4$"
+    ],
+    "question": "A igualdade $\\log_3 81 = 4$ equivale a:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "O logaritmando precisa ser positivo. Como $-8 < 0$, $\\log_2 (-8)$ não existe nos reais; as demais expressões respeitam as condições de existência.",
+    "id": "q-3",
+    "options": [
+      "$\\log_2 8$",
+      "$\\log_{10} 100$",
+      "$\\log_3 1$",
+      "$\\log_2 (-8)$",
+      "$\\log_5 \\dfrac{1}{25}$"
+    ],
+    "question": "Qual das expressões abaixo não existe nos números reais?",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "O logaritmo decimal tem base $10$. Como $10^3 = 1000$, temos $\\log 1000 = 3$.",
+    "id": "q-4",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$10$",
+      "$100$"
+    ],
+    "question": "O valor de $\\log 1000$, logaritmo decimal, é:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O logaritmo neperiano procura o expoente de $e$. Como a potência já é $e^7$, o resultado é o próprio expoente, $7$.",
+    "id": "q-5",
+    "options": [
+      "$e$",
+      "$1$",
+      "$7$",
+      "$\\ln 7$",
+      "$0$"
+    ],
+    "question": "O valor de $\\ln e^7$ é:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Como $a^0 = 1$, o logaritmo de $1$ é $0$. Como $a^1 = a$, o logaritmo da própria base é $1$.",
+    "id": "q-6",
+    "options": [
+      "$1$ e $0$",
+      "$0$ e $1$",
+      "$0$ e $0$",
+      "$1$ e $1$",
+      "$a$ e $1$"
+    ],
+    "question": "Para qualquer base válida $a$, os valores de $\\log_a 1$ e $\\log_a a$ são, respectivamente:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Procuramos $x$ com $5^x = \\dfrac{1}{25} = 5^{-2}$. Logo, $\\log_5 \\dfrac{1}{25} = -2$: o resultado pode ser negativo.",
+    "id": "q-7",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$\\dfrac{1}{2}$",
+      "$-\\dfrac{1}{2}$",
+      "$5$"
+    ],
+    "question": "O valor de $\\log_5 \\dfrac{1}{25}$ é:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "O logaritmando precisa ser positivo: $x - 4 > 0$, ou seja, $x > 4$. Em $x = 4$ o logaritmando seria zero, o que também é proibido.",
+    "id": "q-8",
+    "options": [
+      "$x > 0$",
+      "$x \\neq 4$",
+      "$x > 4$",
+      "$x < 4$",
+      "$x \\geq 4$"
+    ],
+    "question": "A expressão $\\log_3 (x - 4)$ existe somente para valores de $x$ tais que:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "A base precisa ser positiva e diferente de $1$: $x - 1 > 0$ dá $x > 1$, e $x - 1 \\neq 1$ dá $x \\neq 2$. As duas condições valem ao mesmo tempo.",
+    "id": "q-9",
+    "options": [
+      "$x > 1$",
+      "$x \\neq 2$",
+      "$x > 0$ e $x \\neq 1$",
+      "$x > 1$ e $x \\neq 2$",
+      "$x > 2$"
+    ],
+    "question": "A expressão $\\log_{x-1} 8$ existe somente para valores de $x$ tais que:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Pela definição, $\\log_2 x = 6$ significa $x = 2^6 = 64$. O logaritmando é a potência da base pelo logaritmo.",
+    "id": "q-10",
+    "options": [
+      "$12$",
+      "$36$",
+      "$64$",
+      "$128$",
+      "$3$"
+    ],
+    "question": "Se $\\log_2 x = 6$, então o valor de $x$ é:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Queremos $2^t = 512 = 2^9$, logo $t = 9$ horas, que é exatamente $\\log_2 512$.",
+    "id": "q-11",
+    "options": [
+      "$8$ horas",
+      "$9$ horas",
+      "$10$ horas",
+      "$16$ horas",
+      "$256$ horas"
+    ],
+    "question": "Uma cultura de bactérias dobra a cada hora, com $N(t) = 2^t$ bactérias após $t$ horas, partindo de $1$ indivíduo. O tempo necessário para atingir $512$ bactérias é:",
+    "topic": "Logaritmos: Definição e Existência"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Como $0{,}001 = 10^{-3}$, temos $\\log 0{,}001 = -3$. Logaritmando entre $0$ e $1$ com base maior que $1$ produz resultado negativo.",
+    "id": "q-12",
+    "options": [
+      "$3$",
+      "$-3$",
+      "$0{,}001$",
+      "$-0{,}001$",
+      "$1000$"
+    ],
+    "question": "Sobre o logaritmo decimal de $0{,}001$, é correto afirmar que ele vale:",
+    "topic": "Logaritmos: Definição e Existência"
+  }
+]

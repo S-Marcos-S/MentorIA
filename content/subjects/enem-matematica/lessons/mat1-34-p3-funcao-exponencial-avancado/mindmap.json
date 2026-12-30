@@ -1,0 +1,65 @@
+{
+  "center": "Função Exponencial",
+  "branches": [
+    {
+      "title": "Forma geral e assíntota",
+      "points": [
+        "$f(x)=a\\cdot b^x+c$, com $b>0$ e $b\\neq1$",
+        "A reta $y=c$ é a assíntota horizontal",
+        "Se $a>0$, $f(x)>c$; se $a<0$, $f(x)<c$",
+        "Pegadinha: a função atinge a assíntota com tempo suficiente",
+        "Correção: ela se aproxima, sem atingir em tempo finito"
+      ]
+    },
+    {
+      "title": "Valor inicial e distância",
+      "points": [
+        "Valor inicial é $f(0)=a+c$, e não $a$",
+        "$a$ é a distância inicial até a assíntota, com sinal",
+        "$f(x)-c=a\\cdot b^x$ multiplica por $b$ a cada período",
+        "Pegadinha: aplicar a metade sobre o valor total",
+        "Correção: a metade vale para a distância até a assíntota"
+      ]
+    },
+    {
+      "title": "Fator, taxa e período",
+      "points": [
+        "Crescer 20% por período: $b=1{,}20$; cair 20%: $b=0{,}80$",
+        "Dobra a cada $T$: expoente $t/T$ em $2^{t/T}$",
+        "Meia-vida $T$: $(1/2)^{t/T}$ sobre o que resta",
+        "Pegadinha: trocar $t/3$ por $3t$ ao contar períodos",
+        "Correção: o expoente conta quantos períodos cabem no tempo"
+      ]
+    },
+    {
+      "title": "Monotonicidade e imagem",
+      "points": [
+        "Crescimento depende de $a$ e de $b$ juntos",
+        "$a<0$ e $0<b<1$: função crescente rumo à assíntota",
+        "Imagem é intervalo aberto de um lado de $c$",
+        "Pegadinha: base menor que 1 sempre decresce",
+        "Correção: isso só vale quando $a$ é positivo"
+      ]
+    },
+    {
+      "title": "Linear e exponencial",
+      "points": [
+        "Diferenças constantes: modelo linear",
+        "Razões constantes: modelo exponencial",
+        "No longo prazo, $b>1$ ultrapassa qualquer reta",
+        "Pegadinha: a exponencial é sempre maior que a afim",
+        "Correção: no curto prazo a reta pode liderar; confira o intervalo"
+      ]
+    },
+    {
+      "title": "Resolver e conferir a meta",
+      "points": [
+        "Isole a parte exponencial: subtraia $c$, divida por $a$",
+        "Depois iguale as bases ou aplique logaritmo",
+        "Meta do outro lado da assíntota é impossível",
+        "Pegadinha: aplicar logaritmo direto na soma",
+        "Correção: isole primeiro e confira a viabilidade da meta"
+      ]
+    }
+  ]
+}

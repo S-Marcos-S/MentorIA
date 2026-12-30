@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c01",
+    "front": "Qual é a forma de trabalho de um modelo exponencial aplicado?",
+    "back": "$N(t) = N_0 \\cdot b^{t}$, em que $N_0$ é o valor inicial e $b$ é o fator de multiplicação por período.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c02",
+    "front": "Como um aumento de $20\\%$ por período entra no modelo?",
+    "back": "Como fator $1{,}20$: $N(t) = N_0 \\cdot 1{,}20^{t}$. Usar $0{,}20$ como fator é o erro clássico.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c03",
+    "front": "Qual é o fator de uma redução de $15\\%$ por período?",
+    "back": "$0{,}85$, pois o fator é $1 - 0{,}15$. A grandeza decresce multiplicando-se por $0{,}85$ a cada período.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c04",
+    "front": "O que decide se o modelo cresce ou decresce?",
+    "back": "O fator: $b > 1$ gera crescimento e $0 < b < 1$ gera decaimento, aproximando-se da assíntota sem tocá-la.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c05",
+    "front": "Uma população dobra a cada $4$ horas. Qual é o modelo?",
+    "back": "$N(t) = N_0 \\cdot 2^{\\frac{t}{4}}$, pois o expoente conta quantos intervalos de duplicação se passaram.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c06",
+    "front": "Valor inicial $300$, duplicação a cada $4$ horas: quanto há após $12$ horas?",
+    "back": "Três duplicações: $300 \\cdot 2^{3} = 2400$.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c07",
+    "front": "Cidade com $50000$ habitantes crescendo $2\\%$ ao ano: qual é o modelo?",
+    "back": "$P(t) = 50000 \\cdot 1{,}02^{t}$, com $t$ em anos. Em $10$ anos o fator acumulado é $1{,}02^{10} \\approx 1{,}219$.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c08",
+    "front": "Por que $2\\%$ ao ano por $10$ anos acumula mais que $20\\%$?",
+    "back": "Porque cada aumento incide sobre a população já aumentada: o fator total é $1{,}02^{10} \\approx 1{,}219$, cerca de $21{,}9\\%$.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c09",
+    "front": "Qual é a fórmula dos juros compostos e o que ela representa?",
+    "back": "$M = C \\cdot (1 + i)^{t}$: o montante é uma função exponencial do tempo, com taxa $i$ em decimal.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c10",
+    "front": "Mil reais a $10\\%$ ao mês por $3$ meses: montante composto e simples?",
+    "back": "Composto: $1000 \\cdot 1{,}1^{3} = 1331$ reais. Simples: $1300$ reais. A curva se afasta da reta com o tempo.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c11",
+    "front": "Qual é a regra de unidades nos juros compostos?",
+    "back": "Taxa e tempo na mesma unidade: taxa mensal com tempo em meses, taxa anual com tempo em anos.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c12",
+    "front": "O que é meia-vida e qual é o seu modelo?",
+    "back": "É o tempo $T$ para a quantidade cair à metade: $Q(t) = Q_0 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{t}{T}}$.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c13",
+    "front": "Quanto resta após $1$, $2$ e $3$ meias-vidas?",
+    "back": "$50\\%$, $25\\%$ e $12{,}5\\%$ do inicial, pois cada intervalo corta metade do que ainda existe.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c14",
+    "front": "Medicamento de $160$ mg com meia-vida de $4$ horas: quanto resta após $12$ horas?",
+    "back": "Três meias-vidas: $160 \\cdot \\left(\\frac{1}{2}\\right)^{3} = 20$ mg.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c15",
+    "front": "Restar $12{,}5\\%$ do inicial significa redução de quanto?",
+    "back": "De $87{,}5\\%$. Confundir valor restante com redução percentual é pegadinha comum.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c16",
+    "front": "Em $f(x) = 2^{x} + 5$, qual é a assíntota e a imagem?",
+    "back": "A constante fora do expoente sobe o gráfico: assíntota $y = 5$ e imagem $y > 5$.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c17",
+    "front": "O gráfico de $2^{x - 3}$ é o de $2^{x}$ deslocado para onde?",
+    "back": "Três unidades para a direita. Dentro do expoente, o deslocamento horizontal é ao contrário do sinal.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c18",
+    "front": "Como reescrever $2^{x + 2}$ sem deslocamento?",
+    "back": "$2^{x + 2} = 4 \\cdot 2^{x}$: deslocar para a esquerda equivale a multiplicar a função por uma constante.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c19",
+    "front": "O que faz o coeficiente em $3 \\cdot 2^{x}$?",
+    "back": "Muda o valor inicial para $3$ e estica o gráfico na vertical, sem mudar a assíntota $y = 0$.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-34-p2-funcao-exponencial-aprofundamento-c20",
+    "front": "Cultura de $500$ bactérias dobrando a cada $3$ horas atinge $32000$ quando?",
+    "back": "$500 \\cdot 2^{\\frac{t}{3}} = 32000$ dá $2^{\\frac{t}{3}} = 64 = 2^{6}$, logo $t = 18$ horas.",
+    "tags": [
+      "matemática",
+      "mat1-34-p2-funcao-exponencial-aprofundamento"
+    ]
+  }
+]

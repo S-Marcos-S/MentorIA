@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Função Exponencial",
+    "question": "Para $f(x)=2^x$, o valor de $f(3)$ é:",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "5",
+      "12"
+    ],
+    "answerIndex": 1,
+    "explanation": "Substituindo $x=3$, obtemos $f(3)=2^3=8$. Não confunda com $3^2=9$, em que a variável está na base.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Função Exponencial",
+    "question": "Qual das funções abaixo é crescente?",
+    "options": [
+      "$f(x)=\\left(\\dfrac{3}{4}\\right)^x$",
+      "$f(x)=\\left(\\dfrac{1}{2}\\right)^x$",
+      "$f(x)=5^x$",
+      "$f(x)=\\left(\\dfrac{2}{3}\\right)^x$",
+      "$f(x)=\\left(\\dfrac{9}{10}\\right)^x$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A função exponencial é crescente quando a base é maior que $1$. Entre as opções, apenas a base $5$ satisfaz essa condição.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Função Exponencial",
+    "question": "O domínio e a imagem de $f(x)=3^x$ são, respectivamente:",
+    "options": [
+      "$\\mathbb{R}$ e $\\mathbb{R}$",
+      "$\\mathbb{R}$ e $(0,+\\infty)$",
+      "$(0,+\\infty)$ e $\\mathbb{R}$",
+      "$[0,+\\infty)$ e $(0,+\\infty)$",
+      "$\\mathbb{R}$ e $[0,+\\infty)$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Qualquer número real pode ocupar o expoente, logo o domínio é $\\mathbb{R}$. Como $3^x>0$ sempre, a imagem é $(0,+\\infty)$, sem o zero.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Função Exponencial",
+    "question": "O gráfico de $f(x)=7^x$ corta o eixo vertical no ponto:",
+    "options": [
+      "$(0,7)$",
+      "$(0,0)$",
+      "$(1,7)$",
+      "$(0,1)$",
+      "$(7,0)$"
+    ],
+    "answerIndex": 3,
+    "explanation": "O corte com o eixo vertical ocorre em $x=0$: $f(0)=7^0=1$. Portanto, o ponto é $(0,1)$, como em toda exponencial pura.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Função Exponencial",
+    "question": "Para $f(x)=\\left(\\dfrac{1}{2}\\right)^x$, o valor de $f(-2)$ é:",
+    "options": [
+      "$-4$",
+      "$\\dfrac{1}{4}$",
+      "$4$",
+      "$-\\dfrac{1}{4}$",
+      "$2$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Expoente negativo indica inverso: $f(-2)=\\left(\\dfrac{1}{2}\\right)^{-2}=2^2=4$, um valor positivo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Função Exponencial",
+    "question": "Uma cultura começa com $500$ bactérias e dobra a cada hora, segundo $N(t)=500\\cdot2^t$. Após $3$ horas, a quantidade de bactérias é:",
+    "options": [
+      "$1500$",
+      "$2000$",
+      "$3000$",
+      "$4000$",
+      "$8000$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Substituindo $t=3$: $N(3)=500\\cdot2^3=500\\cdot8=4000$ bactérias. O crescimento é multiplicativo, não um aumento fixo por hora.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Função Exponencial",
+    "question": "A quantidade de um medicamento no organismo, em miligramas, é $M(t)=80\\cdot\\left(\\dfrac{1}{2}\\right)^t$, com $t$ em horas. Após $2$ horas, restam:",
+    "options": [
+      "$40$ mg",
+      "$20$ mg",
+      "$60$ mg",
+      "$10$ mg",
+      "$0$ mg"
+    ],
+    "answerIndex": 1,
+    "explanation": "Substituindo $t=2$: $M(2)=80\\cdot\\left(\\dfrac{1}{2}\\right)^2=80\\cdot\\dfrac{1}{4}=20$ mg. A quantidade cai pela metade a cada hora.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Função Exponencial",
+    "question": "Qual dos números abaixo não pode ser a base de uma função exponencial $f(x)=a^x$?",
+    "options": [
+      "$2$",
+      "$\\dfrac{1}{3}$",
+      "$10$",
+      "$0{,}5$",
+      "$1$"
+    ],
+    "answerIndex": 4,
+    "explanation": "A base deve satisfazer $a>0$ e $a\\neq1$. Com $a=1$, teríamos $1^x=1$ para todo $x$, uma função constante.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Função Exponencial",
+    "question": "Sobre o gráfico de $f(x)=2^x$, é correto afirmar que ele:",
+    "options": [
+      "cruza o eixo horizontal em $(0,0)$",
+      "assume valores negativos para $x$ negativo",
+      "nunca toca o eixo horizontal, que é sua assíntota",
+      "passa pelo ponto $(0,2)$",
+      "é decrescente"
+    ],
+    "answerIndex": 2,
+    "explanation": "Como $2^x>0$ para todo $x$ real, o gráfico fica acima do eixo horizontal e se aproxima dele sem tocá-lo: o eixo é uma assíntota.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Função Exponencial",
+    "question": "Em $f(x)=300\\cdot(1{,}1)^x$, o valor inicial $f(0)$ e o comportamento da função são, respectivamente:",
+    "options": [
+      "$300$ e crescente",
+      "$1{,}1$ e crescente",
+      "$300$ e decrescente",
+      "$0$ e crescente",
+      "$330$ e crescente"
+    ],
+    "answerIndex": 0,
+    "explanation": "Temos $f(0)=300\\cdot(1{,}1)^0=300$. Como a base $1{,}1$ é maior que $1$, a função é crescente.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Função Exponencial",
+    "question": "Para $f(x)=3^x$, o valor de $f(-2)$ é:",
+    "options": [
+      "$-9$",
+      "$\\dfrac{1}{9}$",
+      "$9$",
+      "$-\\dfrac{1}{9}$",
+      "$\\dfrac{1}{6}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Expoente negativo indica o inverso da potência: $f(-2)=3^{-2}=\\dfrac{1}{3^2}=\\dfrac{1}{9}$, valor positivo.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Função Exponencial",
+    "question": "O valor de um veículo, em reais, é dado por $V(t)=40000\\cdot(0{,}8)^t$, com $t$ em anos. Após $1$ ano, o valor do veículo é:",
+    "options": [
+      "$40000$ reais",
+      "$8000$ reais",
+      "$48000$ reais",
+      "$32000$ reais",
+      "$36000$ reais"
+    ],
+    "answerIndex": 3,
+    "explanation": "Substituindo $t=1$: $V(1)=40000\\cdot0{,}8=32000$ reais. Como a base $0{,}8$ está entre $0$ e $1$, o valor decresce a cada ano.",
+    "difficulty": "medio"
+  }
+]

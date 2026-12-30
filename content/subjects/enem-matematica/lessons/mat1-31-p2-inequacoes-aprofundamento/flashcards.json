@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c01",
+    "front": "Qual é a condição de existência de $\\sqrt{g(x)}$?",
+    "back": "O radicando deve ser não negativo: $g(x)\\geq 0$, com o extremo incluído, pois $\\sqrt{0}=0$ existe.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c02",
+    "front": "Qual é a condição de existência de $\\log_a g(x)$?",
+    "back": "O logaritmando deve ser positivo: $g(x)>0$, com o extremo excluído, pois nenhum expoente produz zero.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c03",
+    "front": "Qual é o domínio de $f(x)=\\sqrt{x^2-5x+6}$?",
+    "back": "As raízes são $2$ e $3$ e $a>0$, logo $x^2-5x+6\\geq 0$ fora delas: $x\\leq 2$ ou $x\\geq 3$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c04",
+    "front": "Qual é o domínio de $g(x)=\\log_2(x^2-5x+6)$?",
+    "back": "A condição é estrita, $x^2-5x+6>0$: $x<2$ ou $x>3$, sem os extremos.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c05",
+    "front": "Qual é o domínio de $f(x)=\\sqrt{9-x^2}$?",
+    "back": "De $9-x^2\\geq 0$ vem $x^2\\leq 9$, ou seja, $-3\\leq x\\leq 3$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c06",
+    "front": "Qual é o domínio de $g(x)=\\log(9-x^2)$?",
+    "back": "De $9-x^2>0$ vem $-3<x<3$, intervalo aberto dos dois lados.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c07",
+    "front": "Por que raiz no denominador impõe condição estrita?",
+    "back": "Porque o radicando zero anularia o denominador; em $\\dfrac{1}{\\sqrt{g(x)}}$ é preciso $g(x)>0$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c08",
+    "front": "Qual é o domínio de $f(x)=\\dfrac{1}{\\sqrt{x^2-4}}$?",
+    "back": "É preciso $x^2-4>0$: $x<-2$ ou $x>2$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c09",
+    "front": "Como se combinam várias restrições de domínio?",
+    "back": "Por interseção: o domínio é onde todas as condições valem ao mesmo tempo, nunca a união.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c10",
+    "front": "Quais são as condições para $f$ quadrática ser positiva para todo $x$ real?",
+    "back": "Concavidade para cima e nenhum toque no eixo: $a>0$ e $\\Delta<0$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c11",
+    "front": "Quais são as condições para $f$ quadrática ser não negativa para todo $x$ real?",
+    "back": "$a>0$ e $\\Delta\\leq 0$: o toque no eixo é permitido, pois o zero é aceito.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c12",
+    "front": "Quais são as condições para $f$ quadrática ser negativa para todo $x$ real?",
+    "back": "Concavidade para baixo e nenhum toque no eixo: $a<0$ e $\\Delta<0$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c13",
+    "front": "Para quais $m$ vale $x^2-4x+m>0$ para todo $x$?",
+    "back": "Como $a=1>0$, impõe-se $\\Delta=16-4m<0$, logo $m>4$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c14",
+    "front": "Para quais $m$ vale $x^2-4x+m\\geq 0$ para todo $x$?",
+    "back": "Impõe-se $\\Delta=16-4m\\leq 0$, logo $m\\geq 4$; com $m=4$ a expressão é $(x-2)^2$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c15",
+    "front": "Para quais $m$ vale $-x^2+2x+m<0$ para todo $x$?",
+    "back": "Como $a=-1<0$, impõe-se $\\Delta=4+4m<0$, logo $m<-1$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c16",
+    "front": "O que testar quando o parâmetro está no coeficiente de $x^2$?",
+    "back": "O valor que anula esse coeficiente, separadamente: a expressão pode deixar de ser quadrática e virar função afim.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c17",
+    "front": "Para quais $k$ vale $(k-1)x^2+2x+1>0$ para todo $x$?",
+    "back": "É preciso $k-1>0$ e $\\Delta=4-4(k-1)<0$, logo $k>2$; com $k=1$ sobra $2x+1$, que assume valores negativos.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c18",
+    "front": "Para quais $m$ a função $\\sqrt{x^2-2x+m}$ está definida em toda a reta?",
+    "back": "É preciso $x^2-2x+m\\geq 0$ para todo $x$, ou seja, $\\Delta=4-4m\\leq 0$: $m\\geq 1$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c19",
+    "front": "Para quais $m$ a função $\\log(x^2-2x+m)$ está definida em toda a reta?",
+    "back": "A condição é estrita, $x^2-2x+m>0$ para todo $x$, ou seja, $\\Delta<0$: $m>1$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-31-p2-inequacoes-aprofundamento-c20",
+    "front": "Quais são as condições de existência de $\\log_x(5-x)$?",
+    "back": "Logaritmando positivo ($x<5$), base positiva ($x>0$) e base diferente de um ($x\\neq 1$): domínio $0<x<5$, $x\\neq 1$.",
+    "tags": [
+      "matemática",
+      "mat1-31-p2-inequacoes-aprofundamento"
+    ]
+  }
+]

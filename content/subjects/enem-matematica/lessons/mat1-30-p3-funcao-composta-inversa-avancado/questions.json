@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(x) = 3x - 2$ e $g(x) = x + 4$, a inversa da composta $g \\circ f$ é:",
+    "options": [
+      "$\\dfrac{x - 2}{3}$",
+      "$\\dfrac{x - 10}{3}$",
+      "$\\dfrac{x + 2}{3}$",
+      "$3x + 2$",
+      "$\\dfrac{x + 10}{3}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "A composta é $(g \\circ f)(x) = 3x + 2$, cuja inversa é $\\dfrac{x - 2}{3}$. Pela regra, $(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$, com a ordem invertida; manter a ordem daria $\\dfrac{x - 10}{3}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(x) = 2x + 1$ e $g(x) = \\dfrac{x - 3}{2}$, o valor de $(g \\circ f)^{-1}(4)$ é:",
+    "options": [
+      "$2$",
+      "$5$",
+      "$6$",
+      "$\\dfrac{5}{2}$",
+      "$\\dfrac{7}{2}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A composta é $(g \\circ f)(x) = \\dfrac{2x + 1 - 3}{2} = x - 1$, cuja inversa é $x + 1$. Logo $(g \\circ f)^{-1}(4) = 5$. Pela regra da ordem invertida, $f^{-1} \\circ g^{-1}$ entrega o mesmo resultado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Função Composta e Inversa",
+    "question": "A inversa da função $f(x) = \\dfrac{x + 3}{x - 2}$, com $x \\neq 2$, é:",
+    "options": [
+      "$\\dfrac{x - 2}{x + 3}$",
+      "$\\dfrac{2x + 3}{x - 1}$",
+      "$\\dfrac{x + 3}{x - 2}$",
+      "$\\dfrac{2x - 3}{x + 1}$",
+      "$\\dfrac{x - 3}{x + 2}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Trocando $x$ por $y$: $x = \\dfrac{y + 3}{y - 2}$, donde $x(y - 2) = y + 3$ e $y(x - 1) = 2x + 3$. Logo $f^{-1}(x) = \\dfrac{2x + 3}{x - 1}$. A primeira alternativa é o recíproco, não a inversa.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Função Composta e Inversa",
+    "question": "Para $f(x) = x^3 + x$, o número de soluções reais da equação $f(x) = f^{-1}(x)$ é:",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$",
+      "infinitas"
+    ],
+    "answerIndex": 1,
+    "explanation": "Como $f$ é estritamente crescente, $f(x) = f^{-1}(x)$ equivale a $f(x) = x$, isto é, $x^3 + x = x$, donde $x = 0$. Há uma única solução, sem precisar calcular a inversa.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(x) = -2x + 6$, a solução da equação $f(x) = f^{-1}(x)$ é:",
+    "options": [
+      "$x = 6$",
+      "$x = 0$",
+      "todo $x$ real",
+      "$x = 2$",
+      "$x = 3$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A inversa é $f^{-1}(x) = \\dfrac{6 - x}{2}$. Igualando: $-2x + 6 = \\dfrac{6 - x}{2}$, donde $-4x + 12 = 6 - x$ e $x = 2$. Como $f$ é decrescente, a conta é direta, sem atalho.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Função Composta e Inversa",
+    "question": "Para $f(x) = 4 - x$, o conjunto solução da equação $f(x) = f^{-1}(x)$ é:",
+    "options": [
+      "$\\{2\\}$",
+      "$\\{4\\}$",
+      "o conjunto vazio",
+      "todos os números reais",
+      "$\\{0, 4\\}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A função $f(x) = 4 - x$ é involutiva: sua inversa é ela mesma. Logo a igualdade vale para todo $x$ real. O valor $x = 2$ é apenas o ponto fixo, solução de $f(x) = x$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(x) = \\sqrt{x - 1}$, com $x \\geq 1$, então $f^{-1}(-2)$:",
+    "options": [
+      "vale $5$",
+      "vale $3$",
+      "vale $-1$",
+      "não está definido",
+      "vale $\\sqrt{3}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A imagem de $f$ é $y \\geq 0$, e o domínio da inversa é essa imagem. Como $-2$ não pertence a ela, $f^{-1}(-2)$ não está definido, embora a fórmula $x^2 + 1$ aceitasse a substituição.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Função Composta e Inversa",
+    "question": "Sabendo que $f$ é bijetora e $f(2) = 5$, o valor de $(f^{-1} \\circ f)(7) + f^{-1}(5)$ é:",
+    "options": [
+      "$5$",
+      "$14$",
+      "$9$",
+      "$12$",
+      "$7$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Compor $f$ com sua inversa devolve a identidade: $(f^{-1} \\circ f)(7) = 7$. E $f^{-1}(5) = 2$, pois $f(2) = 5$. A soma é $7 + 2 = 9$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(x) = x^2$ com $x \\geq 0$, as soluções de $f(x) = f^{-1}(x)$ são:",
+    "options": [
+      "todos os $x \\geq 0$",
+      "$x = 0$ e $x = 1$",
+      "apenas $x = 1$",
+      "apenas $x = 0$",
+      "$x = 1$ e $x = -1$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Com o domínio restrito, $f^{-1}(x) = \\sqrt{x}$. A equação $x^2 = \\sqrt{x}$, para $x \\geq 0$, equivale a $x^4 = x$, ou seja, $x(x^3 - 1) = 0$, donde $x = 0$ ou $x = 1$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Função Composta e Inversa",
+    "question": "Para que a função afim $f(x) = ax + b$, com $a \\neq 1$, seja igual à própria inversa, deve-se ter:",
+    "options": [
+      "$a = 1$ e $b = 0$",
+      "$a = 2$ e $b = 0$",
+      "$a = -1$ e $b = 0$",
+      "$a = 0$ e $b$ qualquer",
+      "$a = -1$, com $b$ qualquer"
+    ],
+    "answerIndex": 4,
+    "explanation": "A inversa é $f^{-1}(x) = \\dfrac{x - b}{a}$. Igualar a $ax + b$ exige $a = \\dfrac{1}{a}$, ou seja, $a = 1$ ou $a = -1$. Excluído $a = 1$, resta $a = -1$, e qualquer $b$ funciona: $f(x) = -x + b$ é involutiva.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Função Composta e Inversa",
+    "question": "Uma loja aplica desconto de $10\\%$ sobre o preço e depois acrescenta R$ 20 de frete. Se o cliente pagou R$ 155, o preço original, em reais, era:",
+    "options": [
+      "$155$",
+      "$140$",
+      "$175$",
+      "$150$",
+      "$135$"
+    ],
+    "answerIndex": 3,
+    "explanation": "O processo é a composta $P(x) = 0{,}9x + 20$. Desfazendo em ordem contrária: primeiro retira-se o frete, $155 - 20 = 135$, depois desfaz-se o desconto, $135 \\div 0{,}9 = 150$ reais.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(x) = \\dfrac{1}{x}$ para $x > 0$, sobre a equação $f(x) = f^{-1}(x)$ é correto afirmar que:",
+    "options": [
+      "só vale para $x = 1$",
+      "vale para todo $x > 0$",
+      "não tem solução",
+      "só vale para $x = 0$",
+      "vale apenas para $x > 1$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A função $f(x) = \\dfrac{1}{x}$ é involutiva no domínio $x > 0$: sua inversa é ela mesma. Logo a igualdade vale para todo $x > 0$, e não apenas no ponto fixo $x = 1$.",
+    "difficulty": "dificil"
+  }
+]

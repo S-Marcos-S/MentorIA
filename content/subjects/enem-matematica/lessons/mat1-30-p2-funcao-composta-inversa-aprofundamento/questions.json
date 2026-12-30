@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Função Composta e Inversa",
+    "question": "A função inversa de $f(x) = 3x - 6$, definida nos reais, é:",
+    "options": [
+      "$f^{-1}(x) = \\frac{x + 6}{3}$",
+      "$f^{-1}(x) = \\frac{x - 6}{3}$",
+      "$f^{-1}(x) = 3x + 6$",
+      "$f^{-1}(x) = \\frac{1}{3x - 6}$",
+      "$f^{-1}(x) = \\frac{x}{3} - 6$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trocando $x$ e $y$: $x = 3y - 6$, logo $3y = x + 6$ e $f^{-1}(x) = \\frac{x + 6}{3}$, desfazendo as operações na ordem contrária.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f$ é bijetora e $f(2) = 7$, então $f^{-1}(7)$ vale:",
+    "options": [
+      "$7$",
+      "$2$",
+      "$\\frac{1}{7}$",
+      "$9$",
+      "$5$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela definição de inversa, $f^{-1}(y) = x$ se, e somente se, $f(x) = y$. Como $f(2) = 7$, segue que $f^{-1}(7) = 2$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Função Composta e Inversa",
+    "question": "Qual das funções de $\\mathbb{R}$ em $\\mathbb{R}$ é bijetora e, portanto, admite inversa?",
+    "options": [
+      "$f(x) = x^2$",
+      "$f(x) = |x|$",
+      "$f(x) = x^3$",
+      "$f(x) = 2^x$",
+      "$f(x) = 5$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A função $x^3$ é injetora e sobrejetora nos reais. As demais repetem imagens, não atingem todo o contradomínio ou são constantes.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Função Composta e Inversa",
+    "question": "Os gráficos de uma função bijetora e de sua inversa são simétricos em relação:",
+    "options": [
+      "ao eixo $x$",
+      "ao eixo $y$",
+      "à origem",
+      "à reta $y = x$",
+      "à reta $y = -x$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trocar as coordenadas de cada ponto, de $(a, b)$ para $(b, a)$, é refletir o gráfico em relação à bissetriz $y = x$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Função Composta e Inversa",
+    "question": "A inversa de $f(x) = \\frac{x - 1}{2}$ é:",
+    "options": [
+      "$f^{-1}(x) = \\frac{x + 1}{2}$",
+      "$f^{-1}(x) = 2x - 1$",
+      "$f^{-1}(x) = \\frac{2}{x - 1}$",
+      "$f^{-1}(x) = \\frac{x - 1}{2}$",
+      "$f^{-1}(x) = 2x + 1$"
+    ],
+    "answerIndex": 4,
+    "explanation": "Trocando as variáveis: $x = \\frac{y - 1}{2}$, logo $2x = y - 1$ e $f^{-1}(x) = 2x + 1$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f$ tem domínio $[2, +\\infty)$ e imagem $[5, +\\infty)$ e é bijetora entre esses conjuntos, o domínio de $f^{-1}$ é:",
+    "options": [
+      "$[5, +\\infty)$",
+      "$[2, +\\infty)$",
+      "$\\mathbb{R}$",
+      "$[0, +\\infty)$",
+      "$(-\\infty, 5]$"
+    ],
+    "answerIndex": 0,
+    "explanation": "O domínio da inversa é a imagem da função original, ou seja, $[5, +\\infty)$; os papéis de domínio e imagem trocam.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Função Composta e Inversa",
+    "question": "Restringindo $f(x) = x^2$ ao domínio $x \\geq 0$ e ao contradomínio $y \\geq 0$, sua inversa é:",
+    "options": [
+      "$f^{-1}(x) = x^2$",
+      "$f^{-1}(x) = \\sqrt{x}$",
+      "$f^{-1}(x) = -\\sqrt{x}$",
+      "$f^{-1}(x) = \\frac{1}{x^2}$",
+      "$f^{-1}(x) = 2x$"
+    ],
+    "answerIndex": 1,
+    "explanation": "No ramo não negativo a função é bijetora e desfazer o quadrado é extrair a raiz positiva: $f^{-1}(x) = \\sqrt{x}$, para $x \\geq 0$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Função Composta e Inversa",
+    "question": "Se $f(x) = 2x + 1$, então $f^{-1}(9)$ vale:",
+    "options": [
+      "$19$",
+      "$5$",
+      "$4$",
+      "$\\frac{1}{19}$",
+      "$8$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A inversa é $f^{-1}(x) = \\frac{x - 1}{2}$, logo $f^{-1}(9) = \\frac{8}{2} = 4$. Conferindo: $f(4) = 9$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Função Composta e Inversa",
+    "question": "Sejam $f(x) = x + 3$ e $g(x) = 2x$. A inversa da composta $g \\circ f$ é:",
+    "options": [
+      "$(g \\circ f)^{-1}(x) = 2x + 6$",
+      "$(g \\circ f)^{-1}(x) = \\frac{x}{2} + 3$",
+      "$(g \\circ f)^{-1}(x) = \\frac{x + 6}{2}$",
+      "$(g \\circ f)^{-1}(x) = \\frac{x - 6}{2}$",
+      "$(g \\circ f)^{-1}(x) = x - 6$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A composta é $(g \\circ f)(x) = 2(x + 3) = 2x + 6$. Trocando as variáveis e isolando, a inversa é $\\frac{x - 6}{2}$, desfazendo primeiro a última operação.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Função Composta e Inversa",
+    "question": "A inversa de $f(x) = \\frac{x + 2}{x - 1}$, com $x \\neq 1$, é:",
+    "options": [
+      "$f^{-1}(x) = \\frac{x - 1}{x + 2}$",
+      "$f^{-1}(x) = \\frac{x + 2}{x - 1}$",
+      "$f^{-1}(x) = \\frac{-x - 2}{x - 1}$",
+      "$f^{-1}(x) = \\frac{x + 1}{x - 2}$",
+      "$f^{-1}(x) = \\frac{1}{f(x)}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Trocando $x$ e $y$: $x = \\frac{y + 2}{y - 1}$, donde $xy - x = y + 2$ e $y(x - 1) = x + 2$. A função é a própria inversa.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Função Composta e Inversa",
+    "question": "Uma reta horizontal corta o gráfico de uma função em dois pontos distintos. Sobre essa função, é correto afirmar que ela:",
+    "options": [
+      "é bijetora",
+      "é sobrejetora, com certeza",
+      "não é injetora e não admite inversa em todo o domínio",
+      "é constante",
+      "tem inversa igual ao seu recíproco"
+    ],
+    "answerIndex": 2,
+    "explanation": "Dois pontos com a mesma ordenada significam duas entradas com a mesma saída: a função não é injetora e o caminho de volta seria ambíguo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Função Composta e Inversa",
+    "question": "A conversão de Celsius para Fahrenheit é $F(C) = \\frac{9}{5}C + 32$. Usando a função inversa, $77$ graus Fahrenheit correspondem a:",
+    "options": [
+      "$45$ graus Celsius",
+      "$25$ graus Celsius",
+      "$32$ graus Celsius",
+      "$20$ graus Celsius",
+      "$77$ graus Celsius"
+    ],
+    "answerIndex": 1,
+    "explanation": "A inversa é $F^{-1}(x) = \\frac{5}{9}(x - 32)$. Assim, $F^{-1}(77) = \\frac{5}{9} \\cdot 45 = 25$ graus Celsius.",
+    "difficulty": "medio"
+  }
+]

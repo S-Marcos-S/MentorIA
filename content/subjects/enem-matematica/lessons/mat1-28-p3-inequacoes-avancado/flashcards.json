@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c01",
+    "front": "Como se resolve um sistema de inequações?",
+    "back": "Resolve-se cada inequação separadamente e toma-se a interseção das soluções, pois todas as condições devem valer ao mesmo tempo.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c02",
+    "front": "Sistema de inequações é interseção ou união? Por quê?",
+    "back": "Interseção. União corresponderia a satisfazer pelo menos uma condição; o sistema exige todas simultaneamente.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c03",
+    "front": "O que significa a inequação simultânea $a < f(x) \\leq b$?",
+    "back": "Significa duas condições ao mesmo tempo: $f(x) > a$ e $f(x) \\leq b$. A solução é a interseção das duas.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c04",
+    "front": "Quando operar nos três membros de uma simultânea funciona?",
+    "back": "Quando o termo do meio é linear e as operações isolam a incógnita, como em $-3 \\leq 2x - 1 < 7$, que dá $-1 \\leq x < 4$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c05",
+    "front": "Como resolver $-8 \\leq x^2 - 2x - 8 \\leq 0$?",
+    "back": "Decompondo: $x^2 - 2x \\geq 0$ dá $x \\leq 0$ ou $x \\geq 2$; $x^2 - 2x - 8 \\leq 0$ dá $-2 \\leq x \\leq 4$. Interseção: $[-2, 0] \\cup [2, 4]$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c06",
+    "front": "O que acontece ao multiplicar uma simultânea por número negativo?",
+    "back": "Os dois sinais se invertem e a ordem dos membros se espelha: de $-6 < -2x \\leq 4$ obtém-se $-2 \\leq x < 3$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c07",
+    "front": "Qual é a solução do sistema $x > 5$ e $x \\leq 3$?",
+    "back": "Conjunto vazio: não há sobreposição entre as soluções parciais, e isso é resposta legítima.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c08",
+    "front": "Num sistema misto, quem decide a bolinha do extremo final?",
+    "back": "O extremo mais restritivo vence: basta uma das condições excluir o ponto para ele ficar fora da solução.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c09",
+    "front": "Resolva o sistema $x^2 - 5x + 6 \\leq 0$ e $x > 2$.",
+    "back": "A quadrática dá $[2, 3]$; intersectando com $x > 2$, sobra $(2, 3]$, pois o $2$ é excluído pela condição linear.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c10",
+    "front": "Como resolver $(x - 1)(x + 3) < 0$?",
+    "back": "Pelo quadro de sinais: produto negativo com fatores de sinais opostos, entre as raízes: $-3 < x < 1$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c11",
+    "front": "Resolva $\\frac{x - 2}{x + 1} \\geq 0$.",
+    "back": "Pelo quadro de sinais: $x < -1$ ou $x \\geq 2$. O $-1$ fica fora porque anula o denominador.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c12",
+    "front": "Por que não multiplicar os dois lados pelo denominador?",
+    "back": "Porque o sinal do denominador é desconhecido e multiplicar por negativo inverteria a desigualdade; usa-se o quadro de sinais.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c13",
+    "front": "A raiz do denominador pode entrar na solução do quociente?",
+    "back": "Nunca. Onde o denominador se anula a expressão não existe, qualquer que seja o sinal da desigualdade.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c14",
+    "front": "Como contar os inteiros que satisfazem um sistema?",
+    "back": "Intersecte primeiro e conte os inteiros dentro do intervalo final, conferindo cada extremo: aberto fica fora, fechado entra.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c15",
+    "front": "Quantos inteiros satisfazem $2 < 3x - 1 \\leq 11$?",
+    "back": "De $3 < 3x \\leq 12$ vem $1 < x \\leq 4$: os inteiros são $2$, $3$ e $4$, total de três.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c16",
+    "front": "Como o ENEM disfarça um sistema de inequações?",
+    "back": "Com expressões como ao mesmo tempo, entre, no mínimo e no máximo e sem ultrapassar; cada frase é uma condição.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c17",
+    "front": "Quais condições definem o domínio de $\\frac{\\sqrt{x - 2}}{\\sqrt{5 - x}}$?",
+    "back": "Radicando do numerador não negativo, $x \\geq 2$, e denominador existente e não nulo, $x < 5$: domínio $[2, 5)$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c18",
+    "front": "Lucro $-x^2 + 10x - 16 > 0$ com produção $x \\leq 6$: qual o intervalo?",
+    "back": "Lucro positivo entre as raízes $2$ e $8$; intersectando com $x \\leq 6$, fica $2 < x \\leq 6$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-28-p3-inequacoes-avancado-c19",
+    "front": "Qual o teste rápido para auditar os extremos da resposta?",
+    "back": "Substituir cada extremo nas inequações originais: ele só pertence à solução se satisfazer todas as condições.",
+    "tags": [
+      "matemática",
+      "mat1-28-p3-inequacoes-avancado"
+    ]
+  }
+]

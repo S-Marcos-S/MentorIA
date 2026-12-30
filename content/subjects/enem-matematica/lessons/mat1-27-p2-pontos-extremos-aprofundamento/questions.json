@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Para $f(x) = -x^2 + 10x - 16$, a abscissa do vértice é:",
+    "options": [
+      "5",
+      "10",
+      "-5",
+      "16",
+      "2"
+    ],
+    "answerIndex": 0,
+    "explanation": "$x_v = -\\frac{10}{2 \\cdot (-1)} = 5$, também o meio das raízes $2$ e $8$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "O valor máximo de $f(x) = -x^2 + 6x$ é:",
+    "options": [
+      "6",
+      "9",
+      "3",
+      "36",
+      "0"
+    ],
+    "answerIndex": 1,
+    "explanation": "O vértice fica em $x_v = 3$ e o valor máximo é $f(3) = -9 + 18 = 9$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "O valor mínimo de $f(x) = x^2 - 8x + 20$ é:",
+    "options": [
+      "8",
+      "-4",
+      "4",
+      "20",
+      "0"
+    ],
+    "answerIndex": 2,
+    "explanation": "Como $a > 0$, há mínimo em $x_v = 4$, valendo $f(4) = 16 - 32 + 20 = 4$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Um retângulo de perímetro $40$ m, cercado nos quatro lados, tem área máxima de:",
+    "options": [
+      "80 m²",
+      "90 m²",
+      "40 m²",
+      "100 m²",
+      "120 m²"
+    ],
+    "answerIndex": 3,
+    "explanation": "O ótimo é o quadrado de lado $10$ m, com área $100$ m².",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "O lucro de uma empresa é $L(x) = -2x^2 + 120x - 1000$ reais para $x$ unidades vendidas. A quantidade que maximiza o lucro é:",
+    "options": [
+      "60",
+      "20",
+      "120",
+      "15",
+      "30"
+    ],
+    "answerIndex": 4,
+    "explanation": "$x_v = -\\frac{120}{2 \\cdot (-2)} = 30$ unidades, meio dos pontos de equilíbrio $10$ e $50$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Com $L(x) = -2x^2 + 120x - 1000$, o lucro máximo, em reais, é:",
+    "options": [
+      "800",
+      "1000",
+      "1800",
+      "2600",
+      "600"
+    ],
+    "answerIndex": 0,
+    "explanation": "$L(30) = -1800 + 3600 - 1000 = 800$ reais. Note que $30$ é a quantidade ótima, não o lucro.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "A altura de um projétil é $h(t) = -5t^2 + 30t + 35$ metros. A altura máxima atingida é:",
+    "options": [
+      "75 m",
+      "80 m",
+      "65 m",
+      "90 m",
+      "35 m"
+    ],
+    "answerIndex": 1,
+    "explanation": "O topo ocorre em $t_v = 3$ s e $h(3) = -45 + 90 + 35 = 80$ m.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Com $60$ m de cerca encostada num muro, cercam-se três lados de um retângulo. A área máxima possível é:",
+    "options": [
+      "600 m²",
+      "900 m²",
+      "450 m²",
+      "300 m²",
+      "1200 m²"
+    ],
+    "answerIndex": 2,
+    "explanation": "Com lado perpendicular $x$, $A(x) = x(60 - 2x)$ tem vértice em $x = 15$ m e área máxima $15 \\cdot 30 = 450$ m².",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "O custo de produção é $C(x) = x^2 - 40x + 900$ reais. O custo mínimo é:",
+    "options": [
+      "900 reais",
+      "400 reais",
+      "20 reais",
+      "500 reais",
+      "100 reais"
+    ],
+    "answerIndex": 3,
+    "explanation": "Mínimo em $x_v = 20$ unidades, com $C(20) = 400 - 800 + 900 = 500$ reais.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "A demanda de um produto é $q = 100 - 2p$ unidades ao preço de $p$ reais. A receita máxima diária é:",
+    "options": [
+      "50 reais",
+      "100 reais",
+      "1000 reais",
+      "2000 reais",
+      "1250 reais"
+    ],
+    "answerIndex": 4,
+    "explanation": "$R(p) = p(100 - 2p) = -2p^2 + 100p$ tem vértice em $p = 25$ reais e $R(25) = 1250$ reais.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Para $f(x) = -x^2 + 4x + 5$ restrita ao intervalo $[4, 6]$, o valor máximo de $f$ nesse intervalo é:",
+    "options": [
+      "5",
+      "9",
+      "-7",
+      "1",
+      "13"
+    ],
+    "answerIndex": 0,
+    "explanation": "O vértice fica em $x = 2$, fora do intervalo, onde $f$ já é decrescente; o máximo válido está na borda esquerda, $f(4) = 5$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Função Quadrática: Pontos Extremos",
+    "question": "Dois números reais têm soma $30$. O maior produto possível entre eles é:",
+    "options": [
+      "150",
+      "225",
+      "900",
+      "30",
+      "200"
+    ],
+    "answerIndex": 1,
+    "explanation": "Com números $x$ e $30 - x$, o produto $x(30 - x)$ tem vértice em $x = 15$ e vale $15 \\cdot 15 = 225$.",
+    "difficulty": "dificil"
+  }
+]

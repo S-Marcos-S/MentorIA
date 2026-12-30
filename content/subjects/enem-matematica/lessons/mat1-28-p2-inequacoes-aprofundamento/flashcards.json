@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c01",
+    "front": "Como se resolve uma inequação quadrática?",
+    "back": "Pelo estudo do sinal da função associada: passa-se tudo para um lado, comparando com zero, e descobre-se onde a parábola está acima, abaixo ou sobre o eixo x.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c02",
+    "front": "Por que não se isola o x na inequação do segundo grau?",
+    "back": "Porque a expressão mistura x ao quadrado e x; tirar raiz quadrada dos dois lados perde metade da solução, como o trecho x menor que menos três em x ao quadrado maior que nove.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c03",
+    "front": "Com $\\Delta>0$ e $a>0$, onde a função quadrática é positiva e onde é negativa?",
+    "back": "Positiva fora das raízes ($x<x_1$ ou $x>x_2$) e negativa entre elas ($x_1<x<x_2$).",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c04",
+    "front": "Com $\\Delta>0$ e $a<0$, onde a função quadrática é positiva?",
+    "back": "Entre as raízes. Fora delas ela é negativa: fora vale o sinal de $a$, entre vale o contrário.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c05",
+    "front": "Qual é a solução de $x^2-5x+6<0$?",
+    "back": "As raízes são $2$ e $3$ e $a>0$, logo a expressão é negativa entre elas: $2<x<3$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c06",
+    "front": "Qual é a solução de $x^2-4\\geq 0$?",
+    "back": "As raízes são $-2$ e $2$ e $a>0$, logo a expressão é positiva ou nula fora delas: $x\\leq -2$ ou $x\\geq 2$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c07",
+    "front": "O que acontece com o sinal quando $\\Delta=0$?",
+    "back": "A parábola toca o eixo na raiz dupla e o sinal não troca: vale o sinal de $a$ dos dois lados, com zero apenas na raiz.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c08",
+    "front": "Qual é a solução de $x^2-6x+9\\leq 0$?",
+    "back": "Como $x^2-6x+9=(x-3)^2\\geq 0$, a desigualdade só vale na igualdade: $x=3$, solução única.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c09",
+    "front": "Qual é a solução de $x^2-6x+9>0$?",
+    "back": "Todo $x$ real diferente da raiz dupla: $x\\neq 3$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c10",
+    "front": "O que acontece com o sinal quando $\\Delta<0$?",
+    "back": "Não há raízes reais e o sinal é constante, igual ao sinal de $a$, para todo $x$ real.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c11",
+    "front": "Qual é a solução de $x^2+2x+5>0$?",
+    "back": "$\\Delta=4-20=-16<0$ e $a>0$, logo a expressão é sempre positiva: solução $\\mathbb{R}$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c12",
+    "front": "Qual é a solução de $x^2+2x+5<0$?",
+    "back": "A expressão é sempre positiva, então nunca é negativa: conjunto solução vazio, $\\emptyset$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c13",
+    "front": "As raízes entram na solução de uma inequação quadrática?",
+    "back": "Nas desigualdades estritas ($>$ e $<$), não; nas não estritas ($\\geq$ e $\\leq$), sim, pois nelas a função vale zero.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c14",
+    "front": "O que acontece ao multiplicar uma inequação por $-1$?",
+    "back": "O sentido da desigualdade se inverte: $-x^2+7x-10>0$ equivale a $x^2-7x+10<0$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c15",
+    "front": "Para que $x^2-2x+m$ seja positiva para todo $x$ real, qual é a condição sobre $m$?",
+    "back": "Concavidade para cima e $\\Delta=4-4m<0$, ou seja, $m>1$. Para maior ou igual a zero sempre, basta $m\\geq 1$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c16",
+    "front": "Qual é o domínio de $\\sqrt{x^2-3x-4}$?",
+    "back": "O radicando deve ser maior ou igual a zero; as raízes são $-1$ e $4$, logo $x\\leq -1$ ou $x\\geq 4$.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c17",
+    "front": "Como se resolve uma inequação simultânea como $0<x^2-5x+6<2$?",
+    "back": "Desdobra-se em duas inequações, resolve-se cada uma pelo estudo do sinal e toma-se a interseção dos conjuntos solução.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c18",
+    "front": "Na inequação-quociente, a raiz do denominador entra na solução?",
+    "back": "Nunca, nem em desigualdade não estrita, porque o denominador não pode ser zero.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-28-p2-inequacoes-aprofundamento-c19",
+    "front": "Como conferir rapidamente se a solução trocou o entre pelo fora?",
+    "back": "Testando um valor de cada trecho na inequação original; testar $x=0$, quando pertence a algum trecho, costuma ser a conta mais rápida.",
+    "tags": [
+      "matemática",
+      "mat1-28-p2-inequacoes-aprofundamento"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Forma f(x) = a^x: base fixa, variável no expoente",
+        "Condições da base: a > 0 e a ≠ 1",
+        "Diferente de x², em que a variável está na base",
+        "Nos modelos: f(x) = k·a^x, com k sendo o valor inicial"
+      ],
+      "title": "Definição"
+    },
+    {
+      "points": [
+        "a = 1 daria função constante, pois 1^x = 1",
+        "a = 0 não está definida para x ≤ 0",
+        "Base negativa falha nos reais, como (-2)^(1/2)",
+        "Base válida garante gráfico contínuo em todo ℝ"
+      ],
+      "title": "Condições da base"
+    },
+    {
+      "points": [
+        "a > 1: função crescente, como 2^x",
+        "0 < a < 1: função decrescente, como (1/2)^x",
+        "O critério é comparar a base com 1, não com 0",
+        "Trocar a por 1/a espelha o gráfico no eixo vertical"
+      ],
+      "title": "Gráfico: crescente ou decrescente"
+    },
+    {
+      "points": [
+        "Domínio: todos os números reais, D = ℝ",
+        "Imagem: só os positivos, (0, +∞), sem o zero",
+        "A função nunca vale zero e não tem raiz real",
+        "Eixo horizontal y = 0 é assíntota: aproxima, não toca"
+      ],
+      "title": "Domínio e imagem"
+    },
+    {
+      "points": [
+        "f(0) = 1: o gráfico passa por (0, 1)",
+        "f(1) = a: o gráfico passa por (1, a)",
+        "f(-1) = 1/a: expoente negativo é inverso, não sinal",
+        "Com valor inicial k, o corte no eixo vertical é (0, k)"
+      ],
+      "title": "Pontos notáveis"
+    },
+    {
+      "points": [
+        "Contextos: bactérias, juros compostos, decaimento",
+        "Crescimento exponencial multiplica, não soma fixo",
+        "Base fracionária positiva indica decrescimento",
+        "No contexto, tempo costuma exigir x ≥ 0"
+      ],
+      "title": "ENEM e pegadinhas"
+    }
+  ],
+  "center": "Função Exponencial"
+}

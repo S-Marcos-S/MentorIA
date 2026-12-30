@@ -1,0 +1,65 @@
+{
+  "center": "Equações e Inequações Exponenciais",
+  "branches": [
+    {
+      "title": "Comparação de potências",
+      "points": [
+        "$a^u=a^v$ implica $u=v$, sem inversão",
+        "Base maior que 1 mantém o sinal da inequação",
+        "Base entre 0 e 1 inverte o sinal da inequação",
+        "Pegadinha: cortar bases mantendo o sinal com base fracionária",
+        "Correção: olhe a base antes de comparar expoentes"
+      ]
+    },
+    {
+      "title": "Sistemas exponenciais",
+      "points": [
+        "Mesma base vira sistema linear nos expoentes",
+        "Diferença de expoentes vira fator multiplicativo",
+        "Somar 2 ao expoente de base 3 multiplica por 9",
+        "Pegadinha: somar o expoente ao valor da potência",
+        "Correção: escreva uma potência em função da outra"
+      ]
+    },
+    {
+      "title": "Substituição $t=a^x$",
+      "points": [
+        "Sempre $t>0$, pois a exponencial é positiva",
+        "$4^x=(2^x)^2$ transforma soma em quadrática",
+        "Raiz nula ou negativa de $t$ é descartada",
+        "Pegadinha: contar soluções que não existem",
+        "Correção: filtre as raízes antes de voltar a $x$"
+      ]
+    },
+    {
+      "title": "Crescimento aplicado",
+      "points": [
+        "Modelo $Q(t)=Q_0 \\cdot q^{t/T}$",
+        "Duplicação: fator 2 por período",
+        "Aumento de 20% por período: fator $1{,}2$",
+        "Pegadinha: usar a taxa como fator",
+        "Correção: fator é 1 mais a taxa de aumento"
+      ]
+    },
+    {
+      "title": "Decrescimento e meia-vida",
+      "points": [
+        "Meia-vida: fator $1/2$ por período",
+        "Três meias-vidas deixam $1/8$ do inicial",
+        "Redução de 20% por período: fator $0{,}8$",
+        "Pegadinha: somar reduções percentuais",
+        "Correção: multiplique os fatores de cada período"
+      ]
+    },
+    {
+      "title": "Períodos e limiares",
+      "points": [
+        "O expoente $t/T$ conta períodos, não tempo bruto",
+        "Converta períodos para a unidade pedida",
+        "Abaixo de usa desigualdade estrita",
+        "Pegadinha: entregar o instante da igualdade",
+        "Correção: exclua a igualdade e arredonde na direção certa"
+      ]
+    }
+  ]
+}

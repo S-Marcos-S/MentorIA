@@ -1,0 +1,59 @@
+{
+  "center": "Função Composta e Inversa",
+  "branches": [
+    {
+      "title": "O que é compor",
+      "points": [
+        "Encadear duas funções: a saída de uma vira entrada da outra",
+        "(f∘g)(x) = f(g(x)), lido f composta com g",
+        "Duas máquinas em sequência equivalem a uma máquina única",
+        "Não é multiplicação: f(g(x)) difere de f(x)·g(x)"
+      ]
+    },
+    {
+      "title": "Interna e externa",
+      "points": [
+        "Em f(g(x)), g é a função interna e age primeiro",
+        "f é a função externa e recebe o resultado intermediário",
+        "Leitura de dentro para fora, apesar da escrita f∘g",
+        "Cadeia de setas: x → g(x) → f(g(x))"
+      ]
+    },
+    {
+      "title": "Lei da composta",
+      "points": [
+        "Substituir a variável da externa pela lei inteira da interna",
+        "Sempre entre parênteses e em todas as ocorrências",
+        "Exemplo: f(x)=2x+1, g(x)=x² gera (f∘g)(x)=2x²+1",
+        "Se pedem só um valor, seguir a cadeia sem montar a lei"
+      ]
+    },
+    {
+      "title": "A ordem importa",
+      "points": [
+        "Em geral f∘g é diferente de g∘f",
+        "Exemplo: (g∘f)(x)=(2x+1)²=4x²+4x+1",
+        "Desconto depois frete difere de frete depois desconto",
+        "Alternativas do ENEM incluem a ordem trocada"
+      ]
+    },
+    {
+      "title": "Domínio da composta",
+      "points": [
+        "Exige x no domínio de g e g(x) no domínio de f",
+        "Não basta intersectar os domínios de f e g",
+        "A restrição da externa recai sobre o valor intermediário",
+        "Simplificar a fórmula não devolve valores excluídos"
+      ]
+    },
+    {
+      "title": "ENEM e pegadinhas",
+      "points": [
+        "Contextos de duas etapas: custo, desconto, conversões",
+        "Quem está colado no x age primeiro",
+        "Parênteses evitam erros como (2x+1)²=4x²+1",
+        "Raiz par pede radicando não negativo; fração, denominador não nulo"
+      ]
+    }
+  ]
+}

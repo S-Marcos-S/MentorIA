@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Equações Logarítmicas",
+    "question": "Um capital é aplicado a juros compostos de $2\\%$ ao mês. Usando $\\log2\\approx0{,}30$ e $\\log1{,}02\\approx0{,}0086$, o número mínimo de meses inteiros para o capital dobrar é:",
+    "options": [
+      "$17$ meses",
+      "$34$ meses",
+      "$35$ meses",
+      "$50$ meses",
+      "$70$ meses"
+    ],
+    "answerIndex": 2,
+    "explanation": "Dobrar fixa a razão dois: $1{,}02^t=2$, logo $t=\\log2/\\log1{,}02\\approx0{,}30/0{,}0086\\approx34{,}9$ meses. Em meses inteiros, no mínimo, são $35$ meses.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Equações Logarítmicas",
+    "question": "A quantidade de uma substância é $Q(t)=800\\cdot(1/2)^{t/4}$, com $t$ em horas. O tempo para restarem $100$ unidades é:",
+    "options": [
+      "$3$ horas",
+      "$6$ horas",
+      "$8$ horas",
+      "$12$ horas",
+      "$16$ horas"
+    ],
+    "answerIndex": 3,
+    "explanation": "A razão é $100/800=1/8=(1/2)^3$, logo $t/4=3$ e $t=12$ horas, ou seja, três meias-vidas de quatro horas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Equações Logarítmicas",
+    "question": "O conjunto solução de $\\log_2x+\\log_2(x-2)=3$ é:",
+    "options": [
+      "$\\{-2\\}$",
+      "$\\{2\\}$",
+      "$\\{4\\}$",
+      "$\\{-2,4\\}$",
+      "$\\{8\\}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O domínio exige $x>2$. Juntando os logaritmos, $x(x-2)=8$, com candidatos $4$ e $-2$; só $x=4$ respeita o domínio.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Equações Logarítmicas",
+    "question": "O pH de uma solução cai de $5$ para $2$. A concentração de íons $H^+$ fica multiplicada por:",
+    "options": [
+      "$3$",
+      "$30$",
+      "$100$",
+      "$300$",
+      "$1000$"
+    ],
+    "answerIndex": 4,
+    "explanation": "Cada unidade de pH corresponde a um fator dez na concentração. Diferença de três unidades significa fator $10^3=1000$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Equações Logarítmicas",
+    "question": "A solução de $\\log_x49=2$ é:",
+    "options": [
+      "$-7$",
+      "$7$",
+      "$-7$ ou $7$",
+      "$24{,}5$",
+      "$\\sqrt{2}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela definição, $x^2=49$, mas a base do logaritmo deve ser positiva e diferente de um. Resta apenas $x=7$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Equações Logarítmicas",
+    "question": "Uma cidade tem $50$ mil habitantes e cresce $3\\%$ ao ano. Usando $\\log2\\approx0{,}30$ e $\\log1{,}03\\approx0{,}0128$, o número mínimo de anos inteiros para a população dobrar é:",
+    "options": [
+      "$12$ anos",
+      "$23$ anos",
+      "$24$ anos",
+      "$33$ anos",
+      "$34$ anos"
+    ],
+    "answerIndex": 2,
+    "explanation": "Dobrar dá $1{,}03^t=2$ e $t=\\log2/\\log1{,}03\\approx0{,}30/0{,}0128\\approx23{,}4$ anos. Em anos inteiros, no mínimo, são $24$ anos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Equações Logarítmicas",
+    "question": "A população de um lago segue $N(t)=1000-800\\cdot(1/2)^{t/2}$, com $t$ em anos. O tempo para atingir $975$ peixes é:",
+    "options": [
+      "$5$ anos",
+      "$8$ anos",
+      "$10$ anos",
+      "$12$ anos",
+      "Impossível, pois a meta supera a capacidade"
+    ],
+    "answerIndex": 2,
+    "explanation": "Isolando a potência: $800\\cdot(1/2)^{t/2}=25$, ou seja, $(1/2)^{t/2}=1/32=(1/2)^5$. Logo $t/2=5$ e $t=10$ anos; a meta está abaixo da assíntota $1000$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Equações Logarítmicas",
+    "question": "Uma substância perde $20\\%$ da massa a cada hora. Usando $\\log2\\approx0{,}30$, o tempo aproximado para restar $10\\%$ da massa inicial é:",
+    "options": [
+      "$5$ horas",
+      "$8$ horas",
+      "$10$ horas",
+      "$12$ horas",
+      "$20$ horas"
+    ],
+    "answerIndex": 2,
+    "explanation": "O fator é $0{,}80$ e a razão é $0{,}10$. Como $\\log0{,}8=3\\log2-1\\approx-0{,}10$, vem $t=\\log0{,}1/\\log0{,}8\\approx(-1)/(-0{,}10)=10$ horas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Equações Logarítmicas",
+    "question": "O produto das soluções de $(\\log x)^2-3\\log x+2=0$ é:",
+    "options": [
+      "$3$",
+      "$20$",
+      "$100$",
+      "$1000$",
+      "$10000$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Com $y=\\log x$, vem $y^2-3y+2=0$, logo $y=1$ ou $y=2$ e $x=10$ ou $x=100$. O produto é $1000$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Equações Logarítmicas",
+    "question": "O conjunto solução de $\\log_{1/2}(x-1)\\geq-2$ é:",
+    "options": [
+      "$x\\geq5$",
+      "$1<x\\leq5$",
+      "$x\\leq5$",
+      "$1\\leq x\\leq5$",
+      "$x>1$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O domínio exige $x>1$. Como a base está entre zero e um, o sentido inverte: $x-1\\leq(1/2)^{-2}=4$, ou seja, $x\\leq5$. Intersectando com o domínio, $1<x\\leq5$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Equações Logarítmicas",
+    "question": "O conjunto solução de $\\log_2(x^2)=6$ é:",
+    "options": [
+      "$\\{8\\}$",
+      "$\\{-8,8\\}$",
+      "$\\{32\\}$",
+      "$\\{-32,32\\}$",
+      "$\\{64\\}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela definição, $x^2=2^6=64$, logo $x=8$ ou $x=-8$. Escrever $2\\log_2x$ apagaria a solução negativa, pois o correto é $2\\log_2|x|$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Equações Logarítmicas",
+    "question": "Um corpo resfria segundo $T(t)=25+75\\cdot0{,}9^t$, com $t$ em horas. Usando $\\log5\\approx0{,}699$ e $\\log0{,}9\\approx-0{,}046$, o tempo aproximado para atingir $40$ graus é:",
+    "options": [
+      "$7$ horas",
+      "$10$ horas",
+      "$15{,}2$ horas",
+      "$25$ horas",
+      "Impossível, pois a meta está abaixo do ambiente"
+    ],
+    "answerIndex": 2,
+    "explanation": "Isolando a potência: $75\\cdot0{,}9^t=15$, ou seja, $0{,}9^t=0{,}2=1/5$. Logo $t=\\log(1/5)/\\log0{,}9\\approx(-0{,}699)/(-0{,}046)\\approx15{,}2$ horas.",
+    "difficulty": "dificil"
+  }
+]

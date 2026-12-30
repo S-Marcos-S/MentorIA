@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c01",
+    "front": "Qual é a forma de uma função exponencial?",
+    "back": "f(x) = a^x, com a > 0 e a ≠ 1: a base a é fixa e a variável x está no expoente.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c02",
+    "front": "Por que a base deve ser diferente de 1?",
+    "back": "Porque 1^x = 1 para todo x: a função seria constante, sem crescimento nem decrescimento.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c03",
+    "front": "Por que a base não pode ser negativa?",
+    "back": "Porque muitos valores não existiriam nos reais; por exemplo, (-2)^(1/2) seria a raiz quadrada de -2.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c04",
+    "front": "Qual a diferença entre 2^x e x^2?",
+    "back": "Em 2^x a variável está no expoente e a base é fixa; em x^2 a variável está na base e o expoente é fixo.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c05",
+    "front": "Quando a função exponencial é crescente?",
+    "back": "Quando a base é maior que 1, como em f(x) = 2^x: valores maiores de x produzem valores maiores de f(x).",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c06",
+    "front": "Quando a função exponencial é decrescente?",
+    "back": "Quando a base está entre 0 e 1, como em f(x) = (1/2)^x: valores maiores de x produzem valores menores de f(x).",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c07",
+    "front": "Qual é o domínio de f(x) = a^x?",
+    "back": "Todos os números reais: D = ℝ. Qualquer valor real pode ocupar o expoente.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c08",
+    "front": "Qual é a imagem de f(x) = a^x?",
+    "back": "Somente os números reais positivos: (0, +∞). A função nunca vale zero nem assume valor negativo.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c09",
+    "front": "Por qual ponto passa o gráfico de toda exponencial pura?",
+    "back": "Pelo ponto (0, 1), pois f(0) = a^0 = 1 para qualquer base válida.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c10",
+    "front": "Quanto vale f(1) e f(-1) em f(x) = a^x?",
+    "back": "f(1) = a e f(-1) = 1/a. O gráfico passa por (1, a) e por (-1, 1/a).",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c11",
+    "front": "Expoente negativo gera resultado negativo?",
+    "back": "Não. Expoente negativo indica o inverso: 2^(-3) = 1/8, um número positivo e pequeno.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c12",
+    "front": "A função exponencial tem raiz real?",
+    "back": "Não. Como a^x > 0 para todo x real, a função nunca vale zero e o gráfico não cruza o eixo horizontal.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c13",
+    "front": "O que é a assíntota horizontal da exponencial?",
+    "back": "É a reta y = 0, o eixo horizontal: a curva se aproxima dele sem nunca tocá-lo.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c14",
+    "front": "Na forma f(x) = k·a^x, o que representa k?",
+    "back": "O valor inicial: f(0) = k, e o gráfico corta o eixo vertical no ponto (0, k).",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c15",
+    "front": "Qual a relação entre os gráficos de 2^x e (1/2)^x?",
+    "back": "São simétricos em relação ao eixo vertical, pois (1/2)^x = 2^(-x). Um é crescente e o outro, decrescente.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c16",
+    "front": "Para f(x) = 3^x, quanto vale f(2) e f(-2)?",
+    "back": "f(2) = 9 e f(-2) = 1/9.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c17",
+    "front": "Uma quantidade dobra a cada hora a partir de 500. Qual é o modelo?",
+    "back": "N(t) = 500·2^t, com t em horas: valor inicial 500 e fator de multiplicação 2 por hora.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c18",
+    "front": "Um medicamento cai pela metade a cada hora. Qual é a base do modelo?",
+    "back": "A base é 1/2, pois a cada hora a quantidade é multiplicada por 1/2; a função é decrescente.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  },
+  {
+    "id": "mat1-34-p1-funcao-exponencial-fundamentos-c19",
+    "front": "Por que a exponencial é injetora?",
+    "back": "Porque é sempre crescente ou sempre decrescente, nunca repetindo valores: cada altura positiva é atingida uma única vez.",
+    "tags": [
+      "matemática",
+      "mat1-34-p1-funcao-exponencial-fundamentos"
+    ]
+  }
+]

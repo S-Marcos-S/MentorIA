@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c01",
+    "front": "Quais são as condições de existência de $\\log_a b$?",
+    "back": "$b > 0$, $a > 0$ e $a \\neq 1$: logaritmando positivo, base positiva e diferente de um.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c02",
+    "front": "Qual é o domínio de $\\log_2 (x - 2) + \\log_2 (x + 2)$?",
+    "back": "Precisamos de $x - 2 > 0$ e $x + 2 > 0$; a interseção é $x > 2$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c03",
+    "front": "Ao comparar $\\log_a u < \\log_a v$ com $a > 1$, o que acontece com o sentido?",
+    "back": "O sentido se mantém: dentro do domínio, equivale a $u < v$, pois a função é crescente.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c04",
+    "front": "Ao comparar $\\log_a u < \\log_a v$ com $0 < a < 1$, o que acontece com o sentido?",
+    "back": "O sentido se inverte: dentro do domínio, equivale a $u > v$, pois a função é decrescente.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c05",
+    "front": "Resolva $\\log_2 (x - 1) < 3$.",
+    "back": "Domínio $x > 1$; como $3 = \\log_2 8$ e a base é maior que um, $x - 1 < 8$, logo $1 < x < 9$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c06",
+    "front": "Resolva $\\log_{\\frac{1}{2}} x \\geq 2$.",
+    "back": "Domínio $x > 0$; a base entre zero e um inverte: $x \\leq \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$, logo $0 < x \\leq \\frac{1}{4}$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c07",
+    "front": "O que acontece com o domínio ao juntar $\\log_2 x + \\log_2 (x - 2)$ em $\\log_2 [x(x - 2)]$?",
+    "back": "Ele se amplia: a soma exige $x > 2$, mas o log do produto também aceita $x < 0$. Daí nascem ramos impostores.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c08",
+    "front": "Resolva $\\log_2 x + \\log_2 (x - 2) > 3$.",
+    "back": "Domínio $x > 2$; a álgebra dá $x(x - 2) > 8$, ou seja, $x < -2$ ou $x > 4$. Intersectando com o domínio, resta $x > 4$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c09",
+    "front": "Qual é a técnica para $(\\log x)^2 - 3\\log x + 2 < 0$?",
+    "back": "Substituição $y = \\log x$: $y^2 - 3y + 2 < 0$ dá $1 < y < 2$, logo $10 < x < 100$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c10",
+    "front": "Na substituição $y = \\log x$, o $y$ pode ser negativo numa inequação?",
+    "back": "Sim. O ramo com $y$ negativo corresponde a $x$ entre zero e um; quem precisa ser positivo é o $x$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c11",
+    "front": "Resolva $(\\log_2 x)^2 - \\log_2 x - 2 \\geq 0$.",
+    "back": "Com $y = \\log_2 x$: $y \\leq -1$ ou $y \\geq 2$, logo $0 < x \\leq \\frac{1}{2}$ ou $x \\geq 4$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c12",
+    "front": "Como escrever $\\log_4 x$ em função de $\\log_2 x$?",
+    "back": "$\\log_4 x = \\frac{\\log_2 x}{\\log_2 4} = \\frac{1}{2} \\log_2 x$, pela mudança de base.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c13",
+    "front": "Resolva $\\log_2 x - \\log_4 x \\leq 1$.",
+    "back": "Como $\\log_4 x = \\frac{1}{2}\\log_2 x$, com $y = \\log_2 x$ temos $\\frac{y}{2} \\leq 1$, $y \\leq 2$ e $0 < x \\leq 4$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c14",
+    "front": "Num sistema de inequações, a resposta é união ou interseção dos conjuntos solução?",
+    "back": "Interseção: os valores precisam satisfazer todas as inequações ao mesmo tempo, dentro do domínio.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c15",
+    "front": "Resolva o sistema $\\log_2 (x - 1) \\leq 2$ e $\\log_{\\frac{1}{2}} x > -2$.",
+    "back": "A primeira dá $1 < x \\leq 5$; a segunda, com inversão, dá $0 < x < 4$. A interseção é $1 < x < 4$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c16",
+    "front": "Se $\\log x + \\log y = 2$ e $\\log x - \\log y > 0$, o que se conclui?",
+    "back": "Com $u = \\log x$ e $v = \\log y$, $u + v = 2$ e $u > v$ dão $u > 1$ e $v < 1$: $x > 10$, $0 < y < 10$ e $xy = 100$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c17",
+    "front": "Resolva $\\log_2 (x^2) \\leq 4$.",
+    "back": "Domínio $x \\neq 0$ e $x^2 \\leq 16$: a resposta é $[-4, 0) \\cup (0, 4]$. Reescrever como $2\\log_2 x$ perderia o ramo negativo.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c18",
+    "front": "Resolva $\\log_2 \\left(\\frac{x - 1}{x + 2}\\right) \\geq 0$.",
+    "back": "Domínio $x < -2$ ou $x > 1$; a inequação pede $\\frac{x - 1}{x + 2} \\geq 1$, o que só ocorre para $x < -2$.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c19",
+    "front": "Quando um extremo do intervalo entra na solução?",
+    "back": "Extremo que anula logaritmando nunca entra; extremo que zera a expressão só entra se a inequação tiver sinal de igual.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  },
+  {
+    "id": "mat1-39-p2-inequacao-logaritmica-aprofundamento-c20",
+    "front": "Qual é a defesa final contra ramos impostores?",
+    "back": "Intersectar a solução algébrica com o domínio da expressão original e conferir cada extremo.",
+    "tags": [
+      "matemática",
+      "mat1-39-p2-inequacao-logaritmica-aprofundamento"
+    ]
+  }
+]
