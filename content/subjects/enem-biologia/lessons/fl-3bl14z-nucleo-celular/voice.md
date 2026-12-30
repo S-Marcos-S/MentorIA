@@ -1,39 +1,46 @@
-**Clara**: O núcleo celular é o centro integrado de comando da célula eucariótica, delimitado pela carioteca e responsável por abrigar, proteger, replicar e transcrever com rigor a totalidade do genoma nuclear.
+# Aula em Voz — Núcleo Celular: Carioteca, Cromatina, Nucléolo e Cariótipo
 
-**Lucas**: Essa compartimentação depende do envoltório nuclear, uma estrutura de dupla membrana lipídica concêntrica cuja camada externa se comunica de forma contínua com a rede membranosa do retículo endoplasmático rugoso, apresentando ribossomos aderidos à sua superfície citoplasmática.
+- Matéria: Biologia — ENEM
+- Tema: 08 - Núcleo Celular
+- Formato: Aula em voz narrada (voz única)
+- Duração estimada: 6 minutos
 
-**Clara**: Revestindo a face interna da membrana nuclear interna, localiza-se a lâmina nuclear, uma malha proteica fibrosa composta por filamentos intermediários de lamina que fornece sustentação mecânica, preserva o formato esférico do núcleo e ancora espacialmente as alças de cromatina.
+## Roteiro / transcrição
 
-**Lucas**: A comunicação e a permuta de substâncias entre o nucleoplasma e o citossol ocorrem através dos complexos de poros nucleares, grandes estruturas macromoleculares octaméricas inseridas nos pontos de fusão das duas membranas que realizam transporte seletivo bidirecional.
+O núcleo celular é o centro integrado de comando da célula eucariótica. Delimitado pela carioteca, ele abriga, protege, replica e transcreve com rigor a totalidade do genoma nuclear.
 
-**Clara**: Moléculas hidrofílicas pequenas atravessam os poros por difusão passiva, mas macromoléculas dependem de transporte ativo regulado: proteínas nucleares sintetizadas no citoplasma, como as histonas e as DNA-polimerases, possuem o sinal de localização nuclear reconhecido por importinas, com gasto energético de trifosfato de guanosina catalisado pela proteína Ran.
+Essa compartimentação depende do envoltório nuclear, uma estrutura formada por duas membranas lipídicas concêntricas. A membrana externa comunica-se de forma contínua com a rede membranosa do retículo endoplasmático rugoso e apresenta ribossomos aderidos à sua superfície voltada para o citoplasma.
 
-**Lucas**: No sentido inverso, as moléculas de RNA mensageiro processadas, os RNAs transportadores e as subunidades ribossômicas pré-montadas associam-se a proteínas exportinas para atravessar o complexo do poro rumo ao citoplasma, onde desempenharão suas funções vitais na tradução de proteínas.
+Revestindo a face interna da membrana nuclear interna, localiza-se a lâmina nuclear, uma malha proteica fibrosa composta por filamentos intermediários de lamina. Essa rede fornece sustentação mecânica ao envoltório, preserva o formato do núcleo e ancora espacialmente as alças de cromatina.
 
-**Clara**: No interior do nucleoplasma, o DNA encontra-se densamente associado a proteínas estruturais fundamentais, formando a cromatina; sua unidade estrutural primária é o nucleossomo, constituído por um octâmero de histonas envolto por cerca de cento e quarenta e seis pares de bases nitrogenadas de DNA.
+A comunicação e a troca de substâncias entre o nucleoplasma e o citosol ocorrem através dos complexos de poros nucleares. São grandes estruturas macromoleculares, de simetria octamétrica, inseridas nos pontos de fusão das duas membranas do envoltório, capazes de realizar transporte seletivo nos dois sentidos.
 
-**Lucas**: Esse primeiro nível de empacotamento, comparável a um colar de contas, sofre sucessivos graus de enrolamento com a participação da histona H1 e proteínas não-histônicas, originando a fibra de trinta nanômetros e as alças cromatínicas que organizam o genoma em territórios funcionais bem definidos.
+Moléculas hidrofílicas pequenas atravessam os poros por difusão passiva, mas as macromoléculas dependem de transporte ativo regulado. Proteínas nucleares sintetizadas no citoplasma, como as histonas e as DNA-polimerases, possuem um sinal de localização nuclear reconhecido por proteínas chamadas importinas, num processo que consome energia na forma de trifosfato de guanosina, o GTP, com a participação da proteína Ran.
 
-**Clara**: Ao longo da intérfase, a cromatina apresenta dois estados conformacionais distintos: a eucromatina, correspondente às regiões descondensadas e hiperacetiladas, e a heterocromatina, caracterizada pela hipercondensação e metilação de suas bases e histonas.
+No sentido inverso, as moléculas de RNA mensageiro já processadas, os RNAs transportadores e as subunidades ribossômicas pré-montadas associam-se a proteínas exportinas para atravessar o complexo do poro rumo ao citoplasma. É lá que atuam na tradução, a síntese de proteínas.
 
-**Lucas**: Essa distinção física dita a atividade biológica: na eucromatina, o afrouxamento da atração eletrostática entre histonas e o DNA permite a ancoragem da RNA-polimerase para transcrição ativa, enquanto na heterocromatina a densa compactação impede o acesso da maquinaria celular, mantendo os genes silenciados.
+No interior do nucleoplasma, o DNA encontra-se densamente associado a proteínas estruturais fundamentais, formando a cromatina. Sua unidade estrutural primária é o nucleossomo, constituído por um octâmero de histonas em torno do qual se enrolam cerca de cento e quarenta e seis pares de bases nitrogenadas de DNA.
 
-**Clara**: A heterocromatina pode ser constitutiva, permanecendo condensada em todas as células, como nos centrômeros e telômeros, ou facultativa, quando varia conforme o tipo celular ou no fenômeno da lionização, em que um dos cromossomos X das fêmeas de mamíferos é inativado na forma de corpúsculo de Barr.
+Esse primeiro nível de empacotamento, comparável a um colar de contas, sofre sucessivos graus de enrolamento, com a participação da histona H1 e de proteínas não-histônicas. Formam-se assim a fibra de trinta nanômetros e as alças cromatínicas, que organizam o genoma em territórios funcionais bem definidos dentro do núcleo.
 
-**Lucas**: Essa inativação aleatória do cromossomo X em fêmeas equilibra a dosagem gênica em relação aos machos que possuem apenas um X funcional, tornando a cromatina sexual visível como uma massa densa aderida à periferia do envoltório nuclear em células somáticas femininas.
+Ao longo da intérfase, a cromatina apresenta dois estados conformacionais distintos. A eucromatina corresponde às regiões descondensadas e hiperacetiladas, enquanto a heterocromatina é caracterizada pela hipercondensação e pela metilação de suas bases e histonas, permanecendo fortemente compactada mesmo fora do período de divisão.
 
-**Clara**: Outro componente essencial da arquitetura nuclear é o nucléolo, uma estrutura densa e desprovida de qualquer membrana lipídica envolvente, que atua como uma verdadeira fábrica celular dedicada à síntese do RNA ribossômico e à biogênese dos ribossomos.
+Essa distinção física dita a atividade biológica dos genes. Na eucromatina, o afrouxamento da atração eletrostática entre as histonas e o DNA permite a ancoragem da RNA-polimerase e a transcrição ativa. Na heterocromatina, ao contrário, a densa compactação impede o acesso da maquinaria celular, mantendo os genes ali localizados silenciados.
 
-**Lucas**: Na região organizadora nucleolar, a enzima RNA-polimerase 1 transcreve os precursores de RNA ribossômico, os quais sofrem clivagem e são associados a dezenas de proteínas ribossômicas importadas do citoplasma, gerando as subunidades pré-ribossômicas de quarenta S e sessenta S que saem pelos poros.
+A heterocromatina pode ser constitutiva, quando permanece condensada em todas as células, como ocorre nos centrômeros e nos telômeros, ou facultativa, quando varia conforme o tipo celular. O exemplo clássico de heterocromatina facultativa é a lionização, fenômeno em que um dos cromossomos X das fêmeas de mamíferos é inativado, formando o corpúsculo de Barr.
 
-**Clara**: Na transição da intérfase para a divisão celular, o nucléolo se desfaz na prófase e a cromatina atinge o grau máximo de compactação, individualizando-se nos cromossomos metafásicos, estágio morfológico ideal para a montagem e avaliação do cariótipo da espécie.
+Essa inativação aleatória do cromossomo X nas fêmeas equilibra a dosagem gênica em relação aos machos, que possuem apenas um cromossomo X funcional. A cromatina sexual inativada torna-se visível como uma massa densa aderida à periferia do envoltório nuclear nas células somáticas femininas.
 
-**Lucas**: O cariótipo humano diploide padrão exibe quarenta e seis cromossomos, organizados em vinte e dois pares de autossomos homólogos e um par de cromossomos sexuais, classificados pelo posicionamento do centrômero em metacêntricos, submetacêntricos ou acrocêntricos.
+Outro componente essencial da arquitetura nuclear é o nucléolo, uma estrutura densa e desprovida de qualquer membrana lipídica envolvente. Ele atua como uma verdadeira fábrica celular dedicada à síntese do RNA ribossômico e à biogênese dos ribossomos, as estruturas responsáveis pela produção de proteínas.
 
-**Clara**: Erros ocorridos durante a segregação dos cromossomos na anáfase 1 ou das cromátides na anáfase 2 da meiose provocam não-disjunções meióticas, que originam gametas anormais e geram aneuploidias numéricas amplamente cobradas nas questões do ENEM.
+Na região organizadora nucleolar, a enzima RNA-polimerase um transcreve os precursores do RNA ribossômico. Esses precursores sofrem clivagem e associam-se a dezenas de proteínas ribossômicas importadas do citoplasma, gerando as subunidades pré-ribossômicas de quarenta S e de sessenta S, que depois saem do núcleo pelos poros para completar sua maturação no citoplasma.
 
-**Lucas**: A Síndrome de Down caracteriza-se pela trissomia do autossomo vinte e um, enquanto as principais aneuploidias sexuais viáveis são a Síndrome de Turner, caracterizada pela monossomia quarenta e cinco, X0 em mulheres, e a Síndrome de Klinefelter, com cariótipo quarenta e sete, XXY em homens.
+Na transição da intérfase para a divisão celular, o nucléolo se desfaz durante a prófase e a cromatina atinge o grau máximo de compactação, individualizando-se nos cromossomos metafásicos. Esse é o estágio morfológico ideal para a montagem e a avaliação do cariótipo da espécie.
 
-**Clara**: Nas pegadinhas de prova, lembre-se de que hemácias humanas maduras são anucleadas porque expulsam o núcleo durante a eritropoiese para otimizar o transporte de oxigênio pela hemoglobina, perdendo a capacidade de regeneração proteica e tendo sobrevida de apenas cento e vinte dias.
+O cariótipo humano diploide padrão exibe quarenta e seis cromossomos, organizados em vinte e dois pares de autossomos homólogos e um par de cromossomos sexuais. Os cromossomos são classificados pelo posicionamento do centrômero em metacêntricos, submetacêntricos ou acrocêntricos.
 
-**Lucas**: E não confunda a filogenia celular: bactérias são procariontes e não possuem envoltório nuclear nem nucléolo, e cromatina e cromossomo não são substâncias diferentes, mas sim a mesma molécula de DNA em diferentes estados de espiralização ao longo do ciclo celular.
+Erros ocorridos durante a segregação dos cromossomos homólogos na anáfase um, ou das cromátides-irmãs na anáfase dois da meiose, provocam as não-disjunções meióticas. Esses erros originam gametas com número anormal de cromossomos e geram as aneuploidias numéricas, tema amplamente cobrado nas questões do ENEM sobre genética humana.
+
+A síndrome de Down caracteriza-se pela trissomia do autossomo vinte e um, ou seja, pela presença de três cópias desse cromossomo. Entre as principais aneuploidias sexuais viáveis estão a síndrome de Turner, caracterizada pela monossomia quarenta e cinco, X zero, em mulheres, e a síndrome de Klinefelter, com cariótipo quarenta e sete, XXY, em homens.
+
+Duas observações finais evitam confusões frequentes. As hemácias humanas maduras são anucleadas, porque expulsam o núcleo durante a eritropoiese para otimizar o transporte de oxigênio pela hemoglobina, perdendo com isso a capacidade de regeneração proteica e tendo sobrevida de apenas cerca de cento e vinte dias. E as bactérias, por serem procariontes, não possuem envoltório nuclear nem nucléolo. Por fim, cromatina e cromossomo não são substâncias diferentes: são a mesma molécula de DNA em diferentes estados de espiralização ao longo do ciclo celular.

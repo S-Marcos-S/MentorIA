@@ -1,48 +1,44 @@
-# Podcast da Aula — Proteínas, Enzimas e Vitaminas
+# Aula em Voz — Proteínas, Enzimas e Vitaminas
 
 - Matéria: Biologia — ENEM
 - Tema: Proteínas, Enzimas e Vitaminas
-- Formato: Podcast 2 Apresentadores (Clara & Lucas)
-- Duração estimada: 5 minutos
+- Formato: Aula em voz narrada (voz única)
+- Duração estimada: 6 minutos
 
 ## Roteiro / transcrição
 
-**Clara:** Fala, galera! Bem-vindos ao MentorIA! Hoje vamos dominar um combo campeão do segundo dia do ENEM: proteínas, enzimas e vitaminas!
+Proteínas, enzimas e vitaminas formam um conjunto de temas recorrentes da Bioquímica no ENEM, conectados ao cotidiano: do prato de arroz com feijão ao ovo cozido. Entender como a forma molecular determina a função biológica é a chave de todo esse conteúdo.
 
-**Lucas:** E aí, Clara! Oi, pessoal! Esse assunto conecta tudo com o nosso cotidiano — do arroz com feijão até a clara do ovo cozido e as histórias das Grandes Navegações!
+Os tijolos das proteínas são os aminoácidos. Todo aminoácido possui um carbono central ligado a quatro grupos: um grupo amina, um grupo carboxila, um hidrogênio e um radical R, que é o que diferencia os vinte aminoácidos encontrados nas proteínas dos seres vivos.
 
-**Clara:** Exatamente! Começando pelos tijolos das proteínas: os aminoácidos. Todo aminoácido tem um carbono central ligado a um grupo amina, um grupo carboxila, um hidrogênio e um radical R, que diferencia os vinte aminoácidos da vida.
+O ENEM cobra com frequência a diferença entre aminoácidos naturais e essenciais. Os naturais, ou não essenciais, são produzidos pelo próprio corpo. Os essenciais não são sintetizados pelo organismo e precisam vir da alimentação.
 
-**Lucas:** E no ENEM sempre cai a diferença entre aminoácidos naturais e essenciais, né? Os naturais o corpo produz; os essenciais vêm da comida!
+É por isso que o prato brasileiro de arroz com feijão é tão cobrado: o arroz é pobre em lisina e rico em metionina, enquanto o feijão apresenta o perfil oposto. Consumidos juntos, os dois alimentos se complementam e entregam todos os aminoácidos essenciais de que o corpo necessita.
 
-**Clara:** Perfeito! Por isso o prato brasileiro de arroz com feijão é tão cobrado: o arroz é pobre em lisina e rico em metionina; o feijão faz o oposto. Juntos, entregam todos os aminoácidos essenciais!
+Quando dois aminoácidos se unem pela ligação peptídica, libera-se uma molécula de água, numa síntese por desidratação. Numa cadeia linear com cinquenta aminoácidos, formam-se quarenta e nove ligações peptídicas e liberam-se quarenta e nove moléculas de água.
 
-**Lucas:** Boa! E quando dois aminoácidos se unem pela ligação peptídica, sai uma molécula de água — síntese por desidratação! Numa cadeia linear com cinquenta aminoácidos, temos quarenta e nove ligações e quarenta e nove águas liberadas. Sempre n menos um!
+As proteínas apresentam quatro níveis estruturais. A estrutura primária é a sequência linear de aminoácidos, ditada pelo DNA, e trocar um único aminoácido já pode mudar tudo, como na anemia falciforme, em que a alteração da hemoglobina deforma a hemácia em forma de foice. Na estrutura secundária, a cadeia se dobra em hélice-alfa ou em folha-beta.
 
-**Clara:** Na mosca! Agora atenção aos quatro níveis estruturais das proteínas: a primária é a fila de aminoácidos ditada pelo DNA — e trocar um único aminoácido já muda tudo, como na anemia falciforme, em que a hemoglobina deforma a hemácia em foice! Depois a cadeia dobra em hélice-alfa ou folha-beta na secundária, assume seu formato tridimensional funcional na terciária e pode reunir várias cadeias na quaternária, como na própria hemoglobina e nos anticorpos.
+Na estrutura terciária, a cadeia assume seu formato tridimensional funcional, do qual depende a atividade da proteína. Na estrutura quaternária, várias cadeias se reúnem numa única molécula funcional, como acontece na própria hemoglobina, formada por quatro subunidades, e nos anticorpos.
 
-**Lucas:** E quando a temperatura dispara numa febre acima de quarenta e um graus ou na frigideira do ovo, acontece a desnaturação! Qual é a maior pegadinha do ENEM aqui, Clara?
+Quando a temperatura dispara, numa febre acima de quarenta e um graus ou na frigideira em que o ovo é cozido, ocorre a desnaturação. A maior pegadinha do ENEM nesse ponto é afirmar que a desnaturação quebra a ligação peptídica. Não quebra: ela rompe apenas as interações fracas que mantêm as estruturas secundária, terciária e quaternária.
 
-**Clara:** Dizer que a desnaturação quebra a ligação peptídica! Não quebra! Ela rompe apenas as interações fracas das estruturas secundária, terciária e quaternária. A proteína perde a função biológica, mas a estrutura primária continua intacta — por isso o ovo cozido segue super nutritivo e cheio de aminoácidos prontos para a digestão!
+Com a desnaturação, a proteína perde sua forma e, com ela, a função biológica, mas a estrutura primária permanece intacta. Por isso o ovo cozido continua nutritivo. Forma perdida significa função perdida, mas os aminoácidos permanecem.
 
-**Lucas:** Forma perdida, função perdida — mas os aminoácidos ficam lá! E falando em função, as estrelas da prova são as enzimas, né?
+Entre as funções proteicas, as estrelas da prova são as enzimas, catalisadores biológicos formados quase sempre por proteínas, com exceção das ribozimas, feitas de RNA. As enzimas aceleram as reações ao abaixar a energia de ativação, sem serem consumidas no processo, e se ajustam ao substrato pelo modelo do encaixe induzido.
 
-**Clara:** Com certeza! Enzimas são catalisadores biológicos — quase todas proteínas, exceto as ribozimas de RNA. Elas aceleram reações abaixando a energia de ativação, sem serem gastas, e se ajustam ao substrato pelo modelo do encaixe induzido, evolução da velha chave-fechadura. Além disso, o ENEM também cobra inibição: na competitiva o inibidor disputa o sítio ativo com o substrato; na não competitiva ele se liga a outro ponto da enzima e deforma o sítio ativo.
+O ENEM também cobra os tipos de inibição enzimática. Na inibição competitiva, o inibidor disputa o sítio ativo com o substrato, impedindo a ligação deste. Na inibição não competitiva, o inibidor se liga a outro ponto da enzima e deforma o sítio ativo, de modo que o substrato já não se encaixa adequadamente.
 
-**Lucas:** E os três gráficos clássicos de enzimas no ENEM? Temperatura, pH e substrato! Na temperatura, a velocidade sobe até o ponto ótimo — cerca de trinta e sete graus em humanos — e depois despenca na desnaturação. Já bactérias termófilas de fontes quentes têm enzimas que aguentam mais de setenta graus, como a Taq polimerase do PCR!
+Três gráficos clássicos resumem a ação enzimática: temperatura, pH e concentração de substrato. Com a temperatura, a velocidade da reação sobe até um ponto ótimo, cerca de trinta e sete graus nos humanos, e depois despenca com a desnaturação. Já bactérias termófilas, de fontes quentes, possuem enzimas que suportam mais de setenta graus, como a Taq polimerase usada na técnica de PCR.
 
-**Clara:** Isso! No pH, cada enzima prefere seu órgão: pepsina do estômago em pH ácido, perto de dois; amilase da boca em pH sete; tripsina do intestino em pH oito. Já com excesso de substrato, a velocidade trava num platô — é a saturação de todos os sítios ativos!
+Quanto ao pH, cada enzima prefere o ambiente do seu órgão: a pepsina do estômago atua em pH ácido, perto de dois; a amilase da boca, em pH próximo de sete; e a tripsina do intestino, em pH em torno de oito. Com o excesso de substrato, a velocidade atinge um platô, com todos os sítios ativos saturados.
 
-**Lucas:** Agora conecta tudo com as vitaminas! Por que elas caminham lado a lado com as proteínas?
+As vitaminas caminham ao lado das proteínas porque várias delas atuam como coenzimas, auxiliando as enzimas em seu trabalho catalítico. Uma regra de ouro deve ser guardada: as vitaminas são compostos orgânicos reguladores que não fornecem energia calórica ao organismo.
 
-**Clara:** Porque várias vitaminas atuam como coenzimas, ajudando as enzimas a trabalhar! E anota a regra de ouro: vitaminas são compostos orgânicos reguladores que NÃO fornecem energia calórica.
+As vitaminas se dividem em dois grupos. As lipossolúveis, A, D, E e K, são armazenadas no fígado e no tecido adiposo. As hidrossolúveis, o complexo B e a vitamina C, dissolvem-se em água e, quando em excesso, são eliminadas na urina.
 
-**Lucas:** E dividimos em dois times: lipossolúveis — A, D, E e K — guardadas no fígado e no tecido adiposo; e hidrossolúveis — complexo B e vitamina C — dissolvidas em água e eliminadas na urina quando em excesso.
+Entre as lipossolúveis, a vitamina A, o retinol, atua na visão e nos epitélios, e sua falta gera cegueira noturna e xeroftalmia. A vitamina D, o calciferol, ativada pela luz solar ultravioleta B, ajuda na absorção de cálcio, e sua carência causa raquitismo nas crianças e osteomalácia nos adultos. A vitamina E, o tocoferol, é antioxidante, e a vitamina K atua na coagulação sanguínea, de modo que sua falta provoca hemorragias, inclusive quando antibióticos reduzem a microbiota intestinal que a produz.
 
-**Clara:** Bate-bola rápido das hipovitaminoses para gabaritar o ENEM! Manda as lipossolúveis, Lucas!
+Entre as hidrossolúveis, a vitamina C, o ácido ascórbico, é essencial para a formação do colágeno, e sem ela surge o escorbuto, doença que assolava os marinheiros. No complexo B, a vitamina B1, a tiamina, evita o beribéri; a B3, a niacina, evita a pelagra, marcada pelos três Ds: dermatite, diarreia e demência. A B9, o ácido fólico, previne a anemia megaloblástica e defeitos do tubo neural, e a B12, a cianocobalamina, encontrada apenas em fontes animais, evita anemias e disfunções neurológicas.
 
-**Lucas:** Vitamina A, o retinol: visão e epitélios — falta gera cegueira noturna e xeroftalmia. Vitamina D, o calciferol: ativada pelo sol UV-B, ajuda a absorver cálcio — falta causa raquitismo e osteomalácia. Vitamina E, o tocoferol, é antioxidante. E vitamina K age na coagulação — falta causa hemorragias, inclusive quando antibióticos reduzem a microbiota intestinal!
-
-**Clara:** Fecho com as hidrossolúveis! Vitamina C, ácido ascórbico: essencial para o colágeno — sem ela vem o escorbuto! No complexo B: B1, tiamina, evita o beribéri; B3, niacina, evita a pelagra dos três Ds — dermatite, diarreia e demência; B9, ácido fólico, previne anemia megaloblástica e defeitos do tubo neural; e B12, cianocobalamina, exclusiva de fontes animais, evita anemias e disfunções neurológicas!
-
-**Lucas:** Revisão redondinha! Galera, aproveitem os quarenta e dois flashcards e o quiz de doze questões aqui no MentorIA. Bons estudos e até a próxima!
+Em conjunto, proteínas, enzimas e vitaminas mostram como moléculas pequenas e grandes cooperam no metabolismo: os aminoácidos constroem as proteínas, as enzimas catalisam as reações e as vitaminas, como coenzimas, viabilizam esse trabalho.
