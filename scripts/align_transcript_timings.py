@@ -136,6 +136,24 @@ def measure(model, lesson):
                 if paragraph_index not in starts:
                     starts[paragraph_index] = got[j1 + k][1]
     estimate = estimated_starts(paras, info.duration)
+    # Windowed correction: a global word alignment can skip a paragraph
+    # whose opening words repeat later (measured 16s error on
+    # mat2-23-p2). If a start lands far from the estimate, search the
+    # recognized words near the estimate for the paragraph opening.
+    got_words = [g[0] for g in got]
+    for i in range(1, len(paras)):
+        if i in starts and abs(starts[i] - estimate[i]) <= 8.0:
+            continue
+        opening = norm(spoken(paras[i]))[:4]
+        best = None
+        for j in range(len(got) - len(opening) + 1):
+            if abs(got[j][1] - estimate[i]) > 12.0:
+                continue
+            if got_words[j:j + len(opening)] == opening:
+                if best is None or abs(got[j][1] - estimate[i]) < abs(best - estimate[i]):
+                    best = got[j][1]
+        if best is not None:
+            starts[i] = best
     full = [0.0] + [round(starts.get(i, estimate[i]), 2)
                     for i in range(1, len(paras))]
     for i in range(1, len(full)):
@@ -201,8 +219,12 @@ def main():
     if not ids:
         print(__doc__)
         return 0
+    model_name = "tiny"
+    if ids and ids[0] == "--model":
+        model_name = ids[1]
+        ids = ids[2:]
     from faster_whisper import WhisperModel
-    model = WhisperModel("tiny", device="cpu", compute_type="int8")
+    model = WhisperModel(model_name, device="cpu", compute_type="int8")
     failures = 0
     for lesson_id in ids:
         lesson = by_id[lesson_id]
