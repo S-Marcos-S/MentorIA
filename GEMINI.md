@@ -116,3 +116,7 @@ Sempre que houver mudanças na estrutura do projeto — como criação, remoçã
 ## Ordenação pedagógica das aulas (28/12/2026)
 - O campo `order` do `meta.json` é a **posição pedagógica** da aula dentro da matéria (a ordem em que o aluno deve assistir, do início do conteúdo até o final), em passos de 10 — nunca apenas o número do tópico.
 - Depois de gerar/revisar aulas e **antes** de `build_manifest.py`, rode `python3 scripts/order_lessons.py`: ele posiciona as curriculares pela ordem dos tópicos do cronograma (parte 1 → 2 → 3), ancora as legadas logo depois do tema equivalente e aplica as sequências pedagógicas das matérias só legadas. Aula nova sem âncora em matéria mista deve ganhar entrada em `LEGACY_ANCHORS` no script.
+
+## Fórmulas — LaTeX é o formato oficial (29/12/2026, decisão do Marcos)
+- Conteúdo usa LaTeX `$...$` inline e `$$...$$` em bloco; o app DEVE renderizar a matemática em todos os textos do aluno (aula, flashcards, questões, mapa mental). Não converter fórmulas para texto puro.
+- Fórmula inválida cai para texto legível, nunca trava a tela.

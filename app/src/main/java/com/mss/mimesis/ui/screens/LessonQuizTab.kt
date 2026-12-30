@@ -45,6 +45,7 @@ import androidx.compose.ui.unit.dp
 import com.mss.mimesis.data.model.QuestionItem
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
+import com.mss.mimesis.ui.components.MathText
 
 @Composable
 fun LessonQuizTab(
@@ -159,7 +160,7 @@ fun LessonQuizTab(
                             color = extended.subtleSurface,
                             border = BorderStroke(1.dp, extended.cardBorder),
                         ) {
-                            Text(
+                            MathText(
                                 text = question.topic,
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -169,7 +170,7 @@ fun LessonQuizTab(
                             )
                         }
                     }
-                    Text(
+                    MathText(
                         text = question.question,
                         style = MaterialTheme.typography.bodyLarge,
                         color = MaterialTheme.colorScheme.onBackground,
@@ -237,7 +238,7 @@ fun LessonQuizTab(
                                 softWrap = false,
                             )
                         }
-                        Text(
+                        MathText(
                             text = optionText,
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onBackground,
@@ -296,7 +297,7 @@ fun LessonQuizTab(
                                 softWrap = false,
                             )
                         }
-                        Text(
+                        MathText(
                             text = question.explanation,
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.9f),

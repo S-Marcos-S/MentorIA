@@ -60,6 +60,7 @@ import com.mss.mimesis.data.model.SubjectScore
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
+import com.mss.mimesis.ui.components.MathText
 import kotlinx.coroutines.delay
 import java.util.UUID
 
@@ -307,7 +308,7 @@ private fun PastExamSession(
                     .verticalScroll(rememberScrollState())
                     .padding(start = 20.dp, end = 20.dp, bottom = GlassBarBottomPadding),
             ) {
-                Text(
+                MathText(
                     essay!!.prompt,
                     style = MaterialTheme.typography.bodyLarge,
                     color = MaterialTheme.colorScheme.onBackground,
@@ -500,7 +501,7 @@ private fun PastExamSession(
                             Spacer(modifier = Modifier.height(10.dp))
                         }
                         if (current.statement.isNotBlank()) {
-                            Text(
+                            MathText(
                                 current.statement,
                                 style = MaterialTheme.typography.titleMedium,
                                 color = MaterialTheme.colorScheme.onBackground,
@@ -555,7 +556,7 @@ private fun PastExamSession(
                                             style = MaterialTheme.typography.titleSmall,
                                             color = MaterialTheme.colorScheme.primary,
                                         )
-                                        Text(
+                                        MathText(
                                             option.ifBlank { "Alternativa ${'A' + optionIndex} na imagem" },
                                             style = MaterialTheme.typography.bodyLarge,
                                             color = MaterialTheme.colorScheme.onBackground,

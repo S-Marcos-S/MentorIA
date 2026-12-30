@@ -66,6 +66,7 @@ import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
 import com.mss.mimesis.ui.viewmodel.PracticeCard
 import com.mss.mimesis.ui.viewmodel.PracticeQuestion
+import com.mss.mimesis.ui.components.MathText
 import kotlinx.coroutines.delay
 import java.util.UUID
 
@@ -553,7 +554,7 @@ private fun FlashcardSession(
                                 modifier = Modifier.verticalScroll(rememberScrollState()),
                                 horizontalAlignment = Alignment.CenterHorizontally,
                             ) {
-                                Text(
+                                MathText(
                                     text = if (flipped) current.card.back else current.card.front,
                                     style = MaterialTheme.typography.titleLarge,
                                     color = MaterialTheme.colorScheme.onBackground,
@@ -670,7 +671,7 @@ private fun QuestionOptions(
                         style = MaterialTheme.typography.titleSmall,
                         color = MaterialTheme.colorScheme.primary,
                     )
-                    Text(
+                    MathText(
                         text = option,
                         style = MaterialTheme.typography.bodyLarge,
                         color = MaterialTheme.colorScheme.onBackground,
@@ -1157,7 +1158,7 @@ private fun SimuladoSession(
                             .verticalScroll(rememberScrollState())
                             .padding(vertical = 16.dp),
                     ) {
-                        Text(
+                        MathText(
                             text = current.question.question,
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onBackground,
@@ -1333,7 +1334,7 @@ private fun QuickSession(
                             .verticalScroll(rememberScrollState())
                             .padding(vertical = 16.dp),
                     ) {
-                        Text(
+                        MathText(
                             text = current.question.question,
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onBackground,
@@ -1366,7 +1367,7 @@ private fun QuickSession(
                                         },
                                     )
                                     Spacer(modifier = Modifier.height(6.dp))
-                                    Text(
+                                    MathText(
                                         text = current.question.explanation,
                                         style = MaterialTheme.typography.bodyMedium,
                                         color = MaterialTheme.colorScheme.onBackground,

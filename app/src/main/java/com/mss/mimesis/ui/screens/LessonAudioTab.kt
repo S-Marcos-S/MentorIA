@@ -54,6 +54,7 @@ import com.mss.mimesis.data.audio.AudioEngineMode
 import com.mss.mimesis.data.audio.AudioPlaybackState
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
+import com.mss.mimesis.ui.components.MathText
 import kotlin.math.abs
 import kotlin.math.sin
 
@@ -116,7 +117,7 @@ fun LessonAudioTab(
                         maxLines = 1,
                         softWrap = false,
                     )
-                    Text(
+                    MathText(
                         text = lessonTitle,
                         style = MaterialTheme.typography.titleLarge,
                         color = MaterialTheme.colorScheme.onBackground,
@@ -296,7 +297,7 @@ fun LessonAudioTab(
                                 softWrap = false,
                             )
                         }
-                        Text(
+                        MathText(
                             text = body,
                             style = MaterialTheme.typography.bodyLarge,
                             color = if (isActive) MaterialTheme.colorScheme.onBackground else MaterialTheme.colorScheme.onSurfaceVariant,

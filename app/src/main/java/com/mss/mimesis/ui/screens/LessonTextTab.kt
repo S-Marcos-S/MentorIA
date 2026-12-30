@@ -44,6 +44,7 @@ import com.mss.mimesis.ui.components.MarkdownEditorialContent
 import com.mss.mimesis.ui.components.SingleLinePill
 import com.mss.mimesis.ui.components.parseEditorialMarkdown
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
+import com.mss.mimesis.ui.components.MathText
 
 @Composable
 fun LessonTextTab(
@@ -133,7 +134,7 @@ fun LessonTextTab(
                 }
             }
 
-            Text(
+            MathText(
                 text = displayTitle,
                 style = MaterialTheme.typography.displaySmall,
                 color = MaterialTheme.colorScheme.onBackground,

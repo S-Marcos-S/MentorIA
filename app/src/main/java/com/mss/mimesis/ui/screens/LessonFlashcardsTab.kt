@@ -51,6 +51,7 @@ import com.mss.mimesis.data.model.CardRating
 import com.mss.mimesis.data.model.FlashcardItem
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
+import com.mss.mimesis.ui.components.MathText
 
 @Composable
 fun LessonFlashcardsTab(
@@ -179,7 +180,7 @@ fun LessonFlashcardsTab(
                     )
 
                     val bodyText = if (showingBack) card.back else card.front
-                    Text(
+                    MathText(
                         text = bodyText,
                         style = if (showingBack) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.titleLarge,
                         color = MaterialTheme.colorScheme.onBackground,

@@ -39,6 +39,7 @@ import com.mss.mimesis.ui.components.formatCompactCount
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.MainViewModel
 import com.mss.mimesis.data.model.displayTitle
+import com.mss.mimesis.ui.components.MathText
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -154,7 +155,7 @@ fun ReviewScreen(
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
-                            Text(
+                            MathText(
                                 text = subject.displayTitle(lesson),
                                 style = MaterialTheme.typography.titleSmall,
                                 color = MaterialTheme.colorScheme.onBackground,
@@ -199,7 +200,7 @@ fun ReviewScreen(
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
-                            Text(
+                            MathText(
                                 text = subject.displayTitle(lesson),
                                 style = MaterialTheme.typography.titleSmall,
                                 color = MaterialTheme.colorScheme.onBackground,

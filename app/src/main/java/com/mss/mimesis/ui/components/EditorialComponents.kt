@@ -50,16 +50,8 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.text.AnnotatedString
-import androidx.compose.ui.text.LinkAnnotation
-import androidx.compose.ui.text.SpanStyle
-import androidx.compose.ui.text.TextLinkStyles
-import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.text.withLink
-import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -346,6 +338,7 @@ sealed interface MarkdownBlock {
     data class Bullet(val text: String) : MarkdownBlock
     data class ImageBlock(val caption: String, val path: String) : MarkdownBlock
     data class KeyPointsBox(val title: String, val bullets: List<String>) : MarkdownBlock
+    data class MathBlock(val latex: String) : MarkdownBlock
 }
 
 private val IMAGE_MD_REGEX = Regex("""^!\[(.*?)]\((.+?)\)$""")
@@ -368,9 +361,52 @@ fun parseEditorialMarkdown(raw: String): List<MarkdownBlock> {
         inKeyPoints = false
     }
 
-    for (rawLine in lines) {
-        val line = rawLine.trim()
+    var lineIndex = 0
+    while (lineIndex < lines.size) {
+        val rawLine = lines[lineIndex]
+        lineIndex += 1
+        var line = rawLine.trim()
         if (line.isEmpty()) continue
+        // Horizontal rules are separators, not student-facing text.
+        if (line == "---" || line == "***" || line == "___") continue
+        // Blockquotes render as regular editorial paragraphs.
+        if (line.startsWith("> ")) line = line.removePrefix("> ").trim()
+        if (line.isEmpty()) continue
+
+        // Display math block: $$...$$ on one line or spanning several.
+        if (line.startsWith("$$")) {
+            if (inKeyPoints) flushKeyPoints()
+            val rest = line.removePrefix("$$")
+            val singleLineClose = rest.indexOf("$$")
+            if (singleLineClose >= 0) {
+                val latex = rest.substring(0, singleLineClose).trim()
+                if (latex.isNotEmpty()) blocks.add(MarkdownBlock.MathBlock(latex))
+                val trailing = rest.substring(singleLineClose + 2).trim()
+                if (trailing.isNotEmpty()) blocks.add(MarkdownBlock.Paragraph(trailing))
+            } else {
+                val latexLines = mutableListOf(rest)
+                var closed = false
+                while (lineIndex < lines.size) {
+                    val next = lines[lineIndex].trim()
+                    lineIndex += 1
+                    val closeAt = next.indexOf("$$")
+                    if (closeAt >= 0) {
+                        latexLines.add(next.substring(0, closeAt))
+                        closed = true
+                        break
+                    }
+                    latexLines.add(next)
+                }
+                val latex = latexLines.joinToString("\n").trim()
+                if (closed && latex.isNotEmpty()) {
+                    blocks.add(MarkdownBlock.MathBlock(latex))
+                } else if (latex.isNotEmpty()) {
+                    // Unclosed display math degrades to a readable paragraph.
+                    blocks.add(MarkdownBlock.Paragraph(latexToPlainText(latex)))
+                }
+            }
+            continue
+        }
 
         // Skip metadata header/bullet lines commonly generated at the top of lessons
         val cleanBullet = when {
@@ -437,58 +473,6 @@ fun parseEditorialMarkdown(raw: String): List<MarkdownBlock> {
     return blocks
 }
 
-fun buildInlineFormattedText(
-    raw: String,
-    boldColor: Color,
-    linkColor: Color? = null,
-    isConceptWithLesson: ((String) -> Boolean)? = null,
-    onConceptClick: ((String) -> Unit)? = null,
-): AnnotatedString {
-    return buildAnnotatedString {
-        var idx = 0
-        while (idx < raw.length) {
-            val startBold = raw.indexOf("**", idx)
-            if (startBold == -1) {
-                append(raw.substring(idx))
-                break
-            }
-            if (startBold > idx) {
-                append(raw.substring(idx, startBold))
-            }
-            val endBold = raw.indexOf("**", startBold + 2)
-            if (endBold == -1) {
-                append(raw.substring(startBold + 2))
-                break
-            }
-            val boldContent = raw.substring(startBold + 2, endBold)
-            val hasDedicatedLesson = isConceptWithLesson?.invoke(boldContent) == true
-            if (hasDedicatedLesson && onConceptClick != null) {
-                val link = LinkAnnotation.Clickable(
-                    tag = "CONCEPT_WIKI",
-                    styles = TextLinkStyles(
-                        style = SpanStyle(
-                            color = linkColor ?: boldColor,
-                            fontWeight = FontWeight.Bold,
-                            textDecoration = TextDecoration.Underline,
-                        ),
-                    ),
-                    linkInteractionListener = {
-                        onConceptClick(boldContent)
-                    },
-                )
-                withLink(link) {
-                    append(boldContent)
-                }
-            } else {
-                withStyle(SpanStyle(fontWeight = FontWeight.SemiBold, color = boldColor)) {
-                    append(boldContent)
-                }
-            }
-            idx = endBold + 2
-        }
-    }
-}
-
 @Composable
 fun MarkdownEditorialContent(
     blocks: List<MarkdownBlock>,
@@ -515,7 +499,7 @@ fun MarkdownEditorialContent(
                 is MarkdownBlock.Heading -> {
                     val topSpace = if (block.level <= 2) 10.dp else 6.dp
                     Spacer(modifier = Modifier.height(topSpace))
-                    Text(
+                    MathText(
                         text = block.text,
                         style = when (block.level) {
                             1 -> MaterialTheme.typography.headlineMedium.copy(fontSize = (24f * fontScale).sp)
@@ -527,19 +511,26 @@ fun MarkdownEditorialContent(
                 }
 
                 is MarkdownBlock.Paragraph -> {
-                    Text(
-                        text = buildInlineFormattedText(
-                            raw = block.text,
-                            boldColor = primaryText,
-                            linkColor = conceptLinkColor,
-                            isConceptWithLesson = isConceptWithLesson,
-                            onConceptClick = onConceptClick,
-                        ),
+                    MathText(
+                        text = block.text,
                         style = MaterialTheme.typography.bodyLarge.copy(
                             fontSize = (16f * fontScale).sp,
                             lineHeight = (26f * fontScale).sp,
                         ),
                         color = secondaryText,
+                        boldColor = primaryText,
+                        linkColor = conceptLinkColor,
+                        isConceptWithLesson = isConceptWithLesson,
+                        onConceptClick = onConceptClick,
+                    )
+                }
+
+                is MarkdownBlock.MathBlock -> {
+                    DisplayMath(
+                        latex = block.latex,
+                        fontSizeSp = 16f * fontScale,
+                        color = primaryText,
+                        modifier = Modifier.fillMaxWidth(),
                     )
                 }
 
@@ -556,20 +547,18 @@ fun MarkdownEditorialContent(
                                 .background(accent),
                         )
                         Spacer(modifier = Modifier.width(12.dp))
-                        Text(
-                            text = buildInlineFormattedText(
-                                raw = block.text,
-                                boldColor = primaryText,
-                                linkColor = conceptLinkColor,
-                                isConceptWithLesson = isConceptWithLesson,
-                                onConceptClick = onConceptClick,
-                            ),
+                        MathText(
+                            text = block.text,
                             style = MaterialTheme.typography.bodyLarge.copy(
                                 fontSize = (15.5f * fontScale).sp,
                                 lineHeight = (24.5f * fontScale).sp,
                             ),
                             color = secondaryText,
                             modifier = Modifier.weight(1f),
+                            boldColor = primaryText,
+                            linkColor = conceptLinkColor,
+                            isConceptWithLesson = isConceptWithLesson,
+                            onConceptClick = onConceptClick,
                         )
                     }
                 }
@@ -610,7 +599,7 @@ fun MarkdownEditorialContent(
                                     .clickable { zoomedImage = model to block.caption },
                             )
                             if (block.caption.isNotBlank()) {
-                                Text(
+                                MathText(
                                     text = block.caption,
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -662,19 +651,17 @@ fun MarkdownEditorialContent(
                                     )
                                 }
                                 block.bullets.forEach { bullet ->
-                                    Text(
-                                        text = buildInlineFormattedText(
-                                            raw = "• $bullet",
-                                            boldColor = primaryText,
-                                            linkColor = conceptLinkColor,
-                                            isConceptWithLesson = isConceptWithLesson,
-                                            onConceptClick = onConceptClick,
-                                        ),
+                                    MathText(
+                                        text = "• $bullet",
                                         style = MaterialTheme.typography.bodyMedium.copy(
                                             fontSize = (14.5f * fontScale).sp,
                                             lineHeight = (22f * fontScale).sp,
                                         ),
                                         color = secondaryText,
+                                        boldColor = primaryText,
+                                        linkColor = conceptLinkColor,
+                                        isConceptWithLesson = isConceptWithLesson,
+                                        onConceptClick = onConceptClick,
                                     )
                                 }
                             }
@@ -763,7 +750,7 @@ private fun ZoomableImageDialog(
                 )
             }
             if (caption.isNotBlank()) {
-                Text(
+                MathText(
                     text = caption,
                     style = MaterialTheme.typography.bodySmall,
                     color = Color.White.copy(alpha = 0.85f),

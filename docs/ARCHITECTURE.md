@@ -45,6 +45,8 @@ app/src/main/java/com/mss/mimesis/
     ├── components/
     │   ├── ConceptWikiBottomSheet.kt  # ModalBottomSheet AMOLED com resumo de conceito enciclopédico e atalho para aula
     │   ├── EditorialComponents.kt     # Cartões com borda fina, pills anti-quebra de linha, links wiki via LinkAnnotation e Markdown
+    │   ├── LatexParser.kt             # Parser LaTeX puro ($...$ inline, $$...$$ bloco) tolerante a falhas, com fallback legível
+    │   ├── MathText.kt                # Texto do aluno com matemática nativa em Compose (frações, raízes, scripts, gregas) seguindo tema e fonte
     │   ├── NewLessonsBanner.kt        # Notificação interna flutuante com auto-fechamento informando novas aulas desde a última visita
     │   ├── PathCards.kt               # Caminhos de estudo (ENEM, Fundamental, Médio, CNH, Concursos, Matérias) e cards com foto à direita
     │   └── SoftGlassBottomBar.kt      # Menu inferior flutuante com efeito Liquid Glass real (AGSL RuntimeShader API 33+ com refração SDF, dispersão cromática e borda Fresnel; fallback BlurEffect API 31-32 e vidro translúcido API 26-30)

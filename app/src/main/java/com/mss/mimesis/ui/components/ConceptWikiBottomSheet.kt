@@ -127,7 +127,7 @@ fun ConceptWikiBottomSheet(
 
             // Concept main title
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(
+                MathText(
                     text = concept.term,
                     style = MaterialTheme.typography.headlineSmall.copy(
                         fontWeight = FontWeight.Bold,
@@ -193,7 +193,7 @@ fun ConceptWikiBottomSheet(
                             }
                         }
 
-                        Text(
+                        MathText(
                             text = concept.lessonTitle,
                             style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
                             color = MaterialTheme.colorScheme.onBackground,
@@ -202,7 +202,7 @@ fun ConceptWikiBottomSheet(
                         )
 
                         if (concept.lessonSummary.isNotBlank()) {
-                            Text(
+                            MathText(
                                 text = concept.lessonSummary,
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -280,7 +280,7 @@ fun ConceptWikiBottomSheet(
                             }
                         }
 
-                        Text(
+                        MathText(
                             text = displayText,
                             style = MaterialTheme.typography.bodyMedium.copy(
                                 lineHeight = 22.sp,

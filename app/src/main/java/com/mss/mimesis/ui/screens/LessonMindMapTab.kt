@@ -55,6 +55,7 @@ import androidx.compose.ui.unit.dp
 import com.mss.mimesis.data.model.MindMapData
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
+import com.mss.mimesis.ui.components.MathText
 
 @Composable
 fun LessonMindMapTab(
@@ -145,7 +146,7 @@ fun LessonMindMapTab(
                         maxLines = 1,
                         softWrap = false,
                     )
-                    Text(
+                    MathText(
                         text = mindMap.center,
                         style = MaterialTheme.typography.titleLarge,
                         color = MaterialTheme.colorScheme.onBackground,
@@ -189,7 +190,7 @@ fun LessonMindMapTab(
                                     .clip(CircleShape)
                                     .background(if (isExpanded) accent else MaterialTheme.colorScheme.onSurfaceVariant),
                             )
-                            Text(
+                            MathText(
                                 text = branch.title,
                                 style = MaterialTheme.typography.titleMedium,
                                 color = MaterialTheme.colorScheme.onBackground,
@@ -227,7 +228,7 @@ fun LessonMindMapTab(
                                                 .clip(CircleShape)
                                                 .background(accent),
                                         )
-                                        Text(
+                                        MathText(
                                             text = point,
                                             style = MaterialTheme.typography.bodyMedium,
                                             color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.88f),
