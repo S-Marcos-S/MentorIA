@@ -1,0 +1,65 @@
+{
+  "center": "Efeito Doppler",
+  "branches": [
+    {
+      "title": "Fórmula geral do Doppler sonoro",
+      "points": [
+        "a frequência percebida é a emitida vezes a razão entre velocidade do som mais ou menos velocidade do observador, sobre velocidade do som menos ou mais velocidade da fonte",
+        "Numerador trata do observador; denominador, da fonte",
+        "Os sinais seguem aproximação ou afastamento de cada um",
+        "Pegadinha: fonte e observador se aproximando à mesma velocidade dão o mesmo resultado trocando os papéis",
+        "Correção: no som há assimetria, pois o meio é referencial; as fórmulas diferem"
+      ]
+    },
+    {
+      "title": "Regra dos sinais",
+      "points": [
+        "aproximação deve aumentar a frequência: observador se aproximando entra com sinal positivo no numerador; fonte se aproximando entra com sinal negativo no denominador",
+        "Afastamento inverte os dois",
+        "Conferir pelo efeito esperado antes de calcular evita o sinal trocado",
+        "Pegadinha: na aproximação da fonte, usa-se v mais velocidade da fonte no denominador",
+        "Correção: aproximação da fonte é v menos velocidade da fonte, denominador menor"
+      ]
+    },
+    {
+      "title": "Só fonte móvel",
+      "points": [
+        "com observador parado, a fórmula reduz a f vezes v sobre v menos velocidade da fonte na aproximação",
+        "O denominador menor eleva a frequência",
+        "Na afastamento, v sobre v mais velocidade da fonte reduz",
+        "Pegadinha: a variação de frequência é proporcional ao quadrado da velocidade da fonte",
+        "Correção: para velocidades baixas, é aproximadamente proporcional à velocidade relativa"
+      ]
+    },
+    {
+      "title": "Só observador móvel",
+      "points": [
+        "com fonte parada, vale f vezes v mais velocidade do observador sobre v, na aproximação",
+        "O numerador maior eleva a frequência percebida",
+        "São fórmulas diferentes para o mesmo sinal de efeito, porque os mecanismos diferem",
+        "Pegadinha: fonte e observador se aproximando à mesma velocidade dão o mesmo resultado trocando os papéis",
+        "Correção: no som há assimetria, pois o meio é referencial; as fórmulas diferem"
+      ]
+    },
+    {
+      "title": "Assimetria fonte-observador",
+      "points": [
+        "mover a fonte e mover o observador à mesma velocidade não produzem exatamente a mesma frequência percebida no som, pois o meio define um referencial",
+        "A diferença é pequena em velocidades baixas",
+        "Na luz, a relatividade muda o quadro e só importa o movimento relativo",
+        "Pegadinha: na aproximação da fonte, usa-se v mais velocidade da fonte no denominador",
+        "Correção: aproximação da fonte é v menos velocidade da fonte, denominador menor"
+      ]
+    },
+    {
+      "title": "Estimativas e ordem de grandeza",
+      "points": [
+        "para velocidades muito menores que a do som, a variação fracionária da frequência é aproximadamente a velocidade relativa sobre a velocidade do som",
+        "Carro a trinta e quatro metros por segundo muda a frequência em cerca de dez por cento",
+        "É a conta rápida de prova",
+        "Pegadinha: a variação de frequência é proporcional ao quadrado da velocidade da fonte",
+        "Correção: para velocidades baixas, é aproximadamente proporcional à velocidade relativa"
+      ]
+    }
+  ]
+}
