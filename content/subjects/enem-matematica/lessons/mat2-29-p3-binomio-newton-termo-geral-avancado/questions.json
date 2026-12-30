@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Com $n=6$ par, o central tem $p=3$ e coeficiente $\\binom{6}{3}=20$.",
+    "id": "q-1",
+    "options": [
+      "$15x^3y^3$",
+      "$20x^3y^3$",
+      "$20x^4y^2$",
+      "$6x^3y^3$",
+      "$35x^3y^3$"
+    ],
+    "question": "O termo central de $(x+y)^6$ é:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Com $n$ ímpar, há dois termos centrais de coeficientes iguais.",
+    "id": "q-2",
+    "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$7$",
+      "$0$"
+    ],
+    "question": "O desenvolvimento de $(a+b)^7$ tem quantos termos centrais?",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "É o central $\\binom{8}{4} = 70$.",
+    "id": "q-3",
+    "options": [
+      "$70$",
+      "$56$",
+      "$28$",
+      "$8$",
+      "$256$"
+    ],
+    "question": "O maior coeficiente binomial de $(a+b)^8$ é:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A razão binomial é $(n-p)/(p+1)$ e cada passo troca um $a$ por um $b$.",
+    "id": "q-4",
+    "options": [
+      "$\\frac{p+1}{n-p}\\cdot\\frac{b}{a}$",
+      "$\\frac{n-p}{p+1}\\cdot\\frac{a}{b}$",
+      "$\\frac{b}{a}$",
+      "$\\frac{n-p}{p+1}\\cdot\\frac{b}{a}$",
+      "$\\frac{n}{p}$"
+    ],
+    "question": "A razão $T_{p+2}/T_{p+1}$ em $(a+b)^n$ é:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Com $p=3$ e $p=4$, os coeficientes são $\\binom{7}{3}=\\binom{7}{4}=35$.",
+    "id": "q-5",
+    "options": [
+      "$21x^4y^3$ e $21x^3y^4$",
+      "$35x^5y^2$ e $35x^2y^5$",
+      "$7x^4y^3$ e $7x^3y^4$",
+      "$70x^4y^3$ e $70x^3y^4$",
+      "$35x^4y^3$ e $35x^3y^4$"
+    ],
+    "question": "Os termos centrais de $(x+y)^7$ são:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Índices complementares: $3+4=n$, logo $n=7$.",
+    "id": "q-6",
+    "options": [
+      "$12$",
+      "$4$",
+      "$7$",
+      "$3$",
+      "$10$"
+    ],
+    "question": "Se $\\binom{n}{3}=\\binom{n}{4}$, então $n$ vale:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A razão supera um até $p=5$; $\\binom{7}{5}2^5 = 672$.",
+    "id": "q-7",
+    "options": [
+      "$560$",
+      "$672$",
+      "$448$",
+      "$128$",
+      "$35$"
+    ],
+    "question": "O maior termo do desenvolvimento de $(1+2)^7$ é:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "É o termo central, perto de $nq = 10 \\cdot 0{,}5 = 5$.",
+    "id": "q-8",
+    "options": [
+      "$10$",
+      "$3$",
+      "$7$",
+      "$0$",
+      "$5$"
+    ],
+    "question": "Em $10$ lançamentos de moeda honesta, o número mais provável de caras é:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Com $p=4$: $\\binom{8}{4}(2x)^4(3y)^4 = 90720x^4y^4$.",
+    "id": "q-9",
+    "options": [
+      "$90720x^4y^4$",
+      "$70x^4y^4$",
+      "$90720x^5y^3$",
+      "$45360x^4y^4$",
+      "$1296x^4y^4$"
+    ],
+    "question": "O termo central de $(2x+3y)^8$ é:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "A razão supera um até $p=5$; $\\binom{6}{5}3^5 = 1458$.",
+    "id": "q-10",
+    "options": [
+      "$540$",
+      "$1215$",
+      "$729$",
+      "$1458$",
+      "$243$"
+    ],
+    "question": "O maior termo do desenvolvimento de $(1+3)^6$ é:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Fica perto de $nq = 8$, confirmado pela razão entre termos.",
+    "id": "q-11",
+    "options": [
+      "$5$",
+      "$10$",
+      "$8$",
+      "$2$",
+      "$6$"
+    ],
+    "question": "Numa binomial com $n=10$ e $q=0{,}8$, o número mais provável de sucessos é:",
+    "topic": "Binômio de Newton: Termo Geral"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "É o central $\\binom{10}{5} = 252$.",
+    "id": "q-12",
+    "options": [
+      "$210$",
+      "$252$",
+      "$120$",
+      "$1024$",
+      "$45$"
+    ],
+    "question": "O maior coeficiente de $(1+x)^{10}$ é:",
+    "topic": "Binômio de Newton: Termo Geral"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$T_{p+1} = \\binom{n}{p}a^{n-p}b^p$, com $p$ de $0$ a $n$.",
+    "front": "Qual é a fórmula do termo geral de $(a+b)^n$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "Posição $= p+1$; logo, $p =$ posição $- 1$.",
+    "front": "Qual é a relação entre posição e índice $p$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$p=0$, dando o termo $a^n$.",
+    "front": "Qual $p$ corresponde ao primeiro termo?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$p=n$, dando o termo $b^n$.",
+    "front": "Qual $p$ corresponde ao último termo?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$80x^2$, com $p=3$: $\\binom{5}{3}x^2 2^3$.",
+    "front": "Qual é o quarto termo de $(x+2)^5$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "Igualando $n-p$ ao expoente pedido.",
+    "front": "Como achar $p$ a partir do expoente de $a$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "O expoente de $b$ é o próprio $p$.",
+    "front": "Como achar $p$ a partir do expoente de $b$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$135$, pois $p=2$ e $\\binom{6}{2}3^2 = 135$.",
+    "front": "Qual é o coeficiente de $x^4$ em $(x+3)^6$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$T_{p+1} = \\binom{5}{p}(2x)^{5-p}3^p$.",
+    "front": "Qual é o termo geral de $(2x+3)^5$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$T_{p+1} = \\binom{5}{p}x^{5-p}(-2)^p$, com sinais alternados.",
+    "front": "Qual é o termo geral de $(x-2)^5$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$56x^5y^3$, com $p=3$ e $\\binom{8}{3}=56$.",
+    "front": "Qual é o termo em $x^5y^3$ de $(x+y)^8$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: os expoentes somariam $9$, mas devem somar $8$.",
+    "front": "Existe termo em $x^5y^4$ em $(x+y)^8$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "Termo é a parcela completa; coeficiente é apenas o número que a multiplica.",
+    "front": "Qual é a diferença entre termo e coeficiente?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$280x^3$, com $p=4$.",
+    "front": "Qual é o quinto termo de $(2x-1)^7$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$-560$, com $p=3$.",
+    "front": "Qual é o coeficiente de $x^4$ em $(2x-1)^7$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "Os expoentes de $a$ e $b$ devem somar $n$.",
+    "front": "Que conferência rápida valida um termo calculado?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "O termo pedido não existe no desenvolvimento; o coeficiente é zero.",
+    "front": "O que acontece se $p$ calculado não for inteiro entre $0$ e $n$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$n a^{n-1} b$, com $p=1$ e $\\binom{n}{1}=n$.",
+    "front": "Qual é o segundo termo de $(a+b)^n$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  },
+  {
+    "back": "$n a b^{n-1}$, com $p=n-1$.",
+    "front": "Qual é o penúltimo termo de $(a+b)^n$?",
+    "id": "mat2-29-p1-binomio-newton-termo-geral-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-29-p1-binomio-newton-termo-geral-fundamentos"
+    ]
+  }
+]

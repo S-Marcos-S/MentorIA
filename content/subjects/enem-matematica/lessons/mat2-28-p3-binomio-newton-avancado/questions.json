@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Escolhem-se as posições dos $k$ sucessos e multiplicam-se as probabilidades.",
+    "id": "q-1",
+    "options": [
+      "$q^k(1-q)^{n-k}$",
+      "$\\binom{n}{k}q^k(1-q)^{n-k}$",
+      "$\\binom{n}{k}q^n$",
+      "$nq^k$",
+      "$\\binom{k}{n}q^k(1-q)^{n-k}$"
+    ],
+    "question": "A probabilidade de exatamente $k$ sucessos em $n$ repetições independentes, com sucesso de probabilidade $q$, é:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "É $\\binom{8}{4} = 70$, conferido por $1+16+36+16+1$.",
+    "id": "q-2",
+    "options": [
+      "$16$",
+      "$36$",
+      "$70$",
+      "$256$",
+      "$20$"
+    ],
+    "question": "$\\sum_{p=0}^{4} \\binom{4}{p}^2$ vale:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Para $x$ pequeno, $(1+x)^n \\approx 1+nx = 1{,}10$.",
+    "id": "q-3",
+    "options": [
+      "$1{,}10$",
+      "$1{,}01$",
+      "$1{,}20$",
+      "$2$",
+      "$1{,}001$"
+    ],
+    "question": "A aproximação de $(1{,}01)^{10}$ por $1+10\\cdot 0{,}01$ é:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Expoentes não naturais geram séries infinitas, não desenvolvimento finito.",
+    "id": "q-4",
+    "options": [
+      "fracionário qualquer",
+      "negativo",
+      "real qualquer",
+      "natural",
+      "irracional"
+    ],
+    "question": "O desenvolvimento finito do binômio de Newton vale para expoente:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Derivando $(1+x)^n$ e fazendo $x=1$, obtemos $n2^{n-1}$.",
+    "id": "q-5",
+    "options": [
+      "$2^n$",
+      "$n2^n$",
+      "$n!$",
+      "$\\binom{2n}{n}$",
+      "$n2^{n-1}$"
+    ],
+    "question": "$\\sum_{p=0}^{n} p\\binom{n}{p}$ vale:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "São $\\binom{10}{3}=120$ sequências favoráveis entre $2^{10}=1024$.",
+    "id": "q-6",
+    "options": [
+      "$3/10$",
+      "$1/1024$",
+      "$120/1024$",
+      "$120/1000$",
+      "$45/1024$"
+    ],
+    "question": "Lançando uma moeda honesta $10$ vezes, a probabilidade de exatamente $3$ caras é:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Como $10^{10}=(1+9)^{10}$, todos os termos exceto o primeiro têm fator $9$.",
+    "id": "q-7",
+    "options": [
+      "$0$",
+      "$1$",
+      "$9$",
+      "$10$",
+      "$8$"
+    ],
+    "question": "O resto da divisão de $10^{10}$ por $9$ é:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "É $(3/4)^5 = 243/1024$, errando cada questão com probabilidade três quartos.",
+    "id": "q-8",
+    "options": [
+      "$1/1024$",
+      "$781/1024$",
+      "$3/4$",
+      "$135/512$",
+      "$243/1024$"
+    ],
+    "question": "Chutando $5$ questões de $4$ alternativas, a probabilidade de errar todas é:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Pela identidade, $n2^{n-1} = 6 \\cdot 32 = 192$.",
+    "id": "q-9",
+    "options": [
+      "$192$",
+      "$64$",
+      "$384$",
+      "$720$",
+      "$96$"
+    ],
+    "question": "$\\sum_{p=0}^{6} p\\binom{6}{p}$ vale:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "A soma é $\\binom{2n}{n}$; para $n=5$, $\\binom{10}{5}=252$.",
+    "id": "q-10",
+    "options": [
+      "$4$",
+      "$6$",
+      "$10$",
+      "$5$",
+      "$7$"
+    ],
+    "question": "Se $\\sum \\binom{n}{p}^2 = 252$, então $n$ vale:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "É $\\binom{4}{1}(1/6)(5/6)^3 = 500/1296$.",
+    "id": "q-11",
+    "options": [
+      "$1/6$",
+      "$4/6$",
+      "$500/1296$",
+      "$125/1296$",
+      "$625/1296$"
+    ],
+    "question": "Um dado honesto é lançado $4$ vezes. A probabilidade de sair o número $6$ exatamente uma vez é:",
+    "topic": "Binômio de Newton"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Como $7^{20}=(1+6)^{20}$, os demais termos têm fator $6$ e o resto é $1$.",
+    "id": "q-12",
+    "options": [
+      "$0$",
+      "$1$",
+      "$5$",
+      "$7$",
+      "$2$"
+    ],
+    "question": "O resto da divisão de $7^{20}$ por $6$ é:",
+    "topic": "Binômio de Newton"
+  }
+]

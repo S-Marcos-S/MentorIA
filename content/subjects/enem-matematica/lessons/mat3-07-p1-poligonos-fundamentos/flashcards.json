@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$d = \\dfrac{n(n-3)}{2}$: de cada vértice partem $n-3$, e cada diagonal é contada duas vezes.",
+    "front": "Qual é a fórmula do número de diagonais de um polígono de $n$ lados?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "$n-3$: excluem-se o próprio vértice e os dois vizinhos.",
+    "front": "Quantas diagonais partem de um único vértice?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "$S_i = (n-2) \\cdot 180^\\circ$, pela divisão em $n-2$ triângulos.",
+    "front": "Qual é a soma dos ângulos internos de um polígono convexo?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "Sempre $360^\\circ$, qualquer que seja o número de lados.",
+    "front": "Qual é a soma dos ângulos externos?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "$a_i = \\dfrac{(n-2) \\cdot 180^\\circ}{n}$, a soma dividida pelo número de ângulos.",
+    "front": "Quanto mede cada ângulo interno de um polígono regular?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "$a_e = \\dfrac{360^\\circ}{n}$, e $a_i + a_e = 180^\\circ$.",
+    "front": "Quanto mede cada ângulo externo de um polígono regular?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "Aquele com todos os lados congruentes e todos os ângulos internos congruentes.",
+    "front": "O que é um polígono regular?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: o losango tem lados iguais e ângulos diferentes. É preciso também ângulos iguais.",
+    "front": "Lados iguais garantem regularidade?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: o retângulo tem ângulos iguais e lados diferentes.",
+    "front": "Ângulos iguais garantem regularidade?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "Eneágono tem $9$ lados; dodecágono tem $12$ lados.",
+    "front": "Quantos lados tem um eneágono? E um dodecágono?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\dfrac{8 \\cdot 5}{2} = 20$ diagonais.",
+    "front": "Quantas diagonais tem um octógono?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "$120^\\circ$, pois a soma é $720^\\circ$ dividida por $6$.",
+    "front": "Qual é o ângulo interno do hexágono regular?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "$108^\\circ$, pois a soma é $540^\\circ$ dividida por $5$.",
+    "front": "Qual é o ângulo interno do pentágono regular?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "No convexo todos os ângulos internos são menores que $180^\\circ$; no côncavo algum passa de $180^\\circ$.",
+    "front": "O que diferencia polígono convexo de côncavo?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "Em $n-2$ triângulos, usando as $n-3$ diagonais daquele vértice.",
+    "front": "Em quantos triângulos as diagonais de um vértice dividem o polígono?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "$9$ lados, pois $(n-2) \\cdot 180^\\circ = 1260^\\circ$ dá $n-2=7$.",
+    "front": "Soma interna $1260^\\circ$: quantos lados tem o polígono?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque três ângulos de $120^\\circ$ somam $360^\\circ$ ao redor de um ponto, sem buracos.",
+    "front": "Por que hexágonos regulares ladrilham o plano?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\dfrac{360^\\circ}{n}$, igual ao ângulo externo.",
+    "front": "Quanto mede o ângulo central de um polígono regular?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  },
+  {
+    "back": "Sim, aproximando-se de $180^\\circ$; com muitos lados, a figura se parece com um círculo.",
+    "front": "O ângulo interno do polígono regular cresce com $n$?",
+    "id": "mat3-07-p1-poligonos-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat3-07-p1-poligonos-fundamentos"
+    ]
+  }
+]

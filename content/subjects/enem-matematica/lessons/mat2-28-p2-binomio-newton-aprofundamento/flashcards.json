@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Calculando $P(1)$, pois todas as potências de $1$ valem $1$.",
+    "front": "Como obter a soma dos coeficientes de $P(x)$ sem desenvolver?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(a+b)^n$.",
+    "front": "Qual é a soma dos coeficientes de $(ax+b)^n$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(2+3)^4 = 625$.",
+    "front": "Qual é a soma dos coeficientes de $(2x+3)^4$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(3-2)^{10} = 1$.",
+    "front": "Qual é a soma dos coeficientes de $(3x-2)^{10}$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "$16x^4+96x^3y+216x^2y^2+216xy^3+81y^4$.",
+    "front": "Desenvolva $(2x+3y)^4$.",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque as potências de $2$ e de $3$ pesam diferente em cada termo; a simetria é só dos binomiais.",
+    "front": "Por que os coeficientes finais de $(2x+3y)^4$ não são simétricos?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "A soma alternada dos coeficientes, com sinais conforme os expoentes.",
+    "front": "O que fornece a avaliação $P(-1)$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "Zero, pois é $(1-1)^n$.",
+    "front": "Quanto vale $\\sum_{p=0}^{n} (-1)^p \\binom{n}{p}$ para $n \\ge 1$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "$2^{n-1}$, o mesmo que os de índice ímpar.",
+    "front": "Quanto somam os binomiais de índice par de uma linha $n \\ge 1$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "Somar $P(1)$ e $P(-1)$ e dividir por dois.",
+    "front": "Como isolar a soma dos coeficientes de expoente par?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\binom{n}{p} = \\binom{n-1}{p-1} + \\binom{n-1}{p}$.",
+    "front": "Qual é a relação de Stifel?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\sum_{k=m}^{n} \\binom{k}{m} = \\binom{n+1}{m+1}$: soma de coluna do triângulo.",
+    "front": "O que diz a identidade do taco de hóquei?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "No meio: um termo central se $n$ é par, dois se $n$ é ímpar.",
+    "front": "Onde fica o maior binomial da linha $n$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\binom{6}{3} = 20$.",
+    "front": "Qual é o maior coeficiente binomial de $(a+b)^6$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "A primeira é $2^n$; a segunda é $(a+b)^n$ para $(ax+b)^n$.",
+    "front": "Qual é a diferença entre soma dos binomiais e soma dos coeficientes?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "Trocando o sinal: $(a+b)^n$, com $a, b$ positivos.",
+    "front": "Como calcular a soma dos módulos dos coeficientes de $(ax-b)^n$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "Substituindo as duas variáveis por $1$.",
+    "front": "Em polinômio de duas variáveis, como somar os coeficientes?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(1-1)^n = 0$.",
+    "front": "Qual é a soma dos coeficientes de $(x-1)^n$, $n \\ge 1$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  },
+  {
+    "back": "O resto da divisão de $P(x)$ por $x-1$.",
+    "front": "Que outra pergunta é respondida por $P(1)$?",
+    "id": "mat2-28-p2-binomio-newton-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-28-p2-binomio-newton-aprofundamento"
+    ]
+  }
+]

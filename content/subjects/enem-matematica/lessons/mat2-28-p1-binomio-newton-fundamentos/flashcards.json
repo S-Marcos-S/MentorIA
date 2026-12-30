@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$(a+b)^n = \\sum_{p=0}^{n} \\binom{n}{p} a^{n-p} b^p$, para $n$ natural.",
+    "front": "Qual é a fórmula do binômio de Newton?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$n+1$ termos, pois $p$ varia de $0$ até $n$.",
+    "front": "Quantos termos tem o desenvolvimento de $(a+b)^n$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque ele conta as maneiras de escolher em quais $p$ dos $n$ fatores tomamos o $b$.",
+    "front": "Por que o coeficiente de $a^{n-p}b^p$ é $\\binom{n}{p}$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "O de $a$ desce de $n$ a $0$; o de $b$ sobe de $0$ a $n$; a soma é sempre $n$.",
+    "front": "Como variam os expoentes nos termos?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "Na linha $n$ do triângulo de Pascal.",
+    "front": "Onde ficam os coeficientes binomiais de $(a+b)^n$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$1, 4, 6, 4, 1$.",
+    "front": "Quais são os coeficientes de $(a+b)^4$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$1, 5, 10, 10, 5, 1$.",
+    "front": "Quais são os coeficientes de $(a+b)^5$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$a^2 + 2ab + b^2$.",
+    "front": "Desenvolva $(a+b)^2$.",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$a^3 + 3a^2b + 3ab^2 + b^3$.",
+    "front": "Desenvolva $(a+b)^3$.",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$x^3 + 6x^2 + 12x + 8$.",
+    "front": "Desenvolva $(x+2)^3$.",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "Escrever como $(a+(-b))^n$; os sinais dos termos alternam.",
+    "front": "Como tratar $(a-b)^n$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$x^4 - 4x^3 + 6x^2 - 4x + 1$.",
+    "front": "Desenvolva $(x-1)^4$.",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "Positivo se $n$ é par; negativo se $n$ é ímpar.",
+    "front": "Qual é o sinal do último termo de $(a-b)^n$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$\\binom{n}{p} = \\binom{n}{n-p}$: a linha do triângulo é simétrica.",
+    "front": "O que diz a simetria dos coeficientes?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$2^n$, obtido fazendo $a=b=1$ na fórmula.",
+    "front": "Quanto vale a soma dos coeficientes binomiais de $(a+b)^n$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$a^n$, correspondente a $p=0$.",
+    "front": "Qual é o primeiro termo de $(a+b)^n$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "$b^n$, correspondente a $p=n$.",
+    "front": "Qual é o último termo de $(a+b)^n$?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque falta o termo intermediário $2ab$ do desenvolvimento.",
+    "front": "Por que $(a+b)^2 \\ne a^2+b^2$ em geral?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  },
+  {
+    "back": "O do termo inclui também as potências dos números que acompanham as variáveis e os sinais.",
+    "front": "Qual é a diferença entre coeficiente binomial e coeficiente do termo?",
+    "id": "mat2-28-p1-binomio-newton-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-28-p1-binomio-newton-fundamentos"
+    ]
+  }
+]

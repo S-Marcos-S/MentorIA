@@ -1,0 +1,173 @@
+[
+  {
+    "back": "O termo $a^{n-p}b^p$ surge escolhendo o $b$ em $p$ dos $n$ fatores: $\\binom{n}{p}$ maneiras.",
+    "front": "Como se demonstra o binômio de Newton combinatoriamente?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Multiplicar por $(a+b)$ e agrupar termos; o coeficiente vira soma de Stifel, $\\binom{n+1}{p}$.",
+    "front": "Como funciona a demonstração por indução?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Para expoente natural $n$; expoentes fracionários ou negativos geram séries infinitas.",
+    "front": "Para quais expoentes vale o desenvolvimento finito?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "$n2^{n-1}$, obtido derivando $(1+x)^n$ e fazendo $x=1$.",
+    "front": "Quanto vale $\\sum p\\binom{n}{p}$?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Comitê de qualquer tamanho com presidente: $n$ escolhas do presidente e $2^{n-1}$ do restante.",
+    "front": "Qual é a leitura combinatória de $\\sum p\\binom{n}{p}$?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "$\\binom{2n}{n}$.",
+    "front": "Quanto vale $\\sum \\binom{n}{p}^2$?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "$1+16+36+16+1 = 70 = \\binom{8}{4}$.",
+    "front": "Confira a soma dos quadrados para $n=4$.",
+    "id": "mat2-28-p3-binomio-newton-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "$\\binom{n}{k}q^k(1-q)^{n-k}$, com $q$ a probabilidade de sucesso.",
+    "front": "Qual é a probabilidade de exatamente $k$ sucessos em $n$ repetições?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Porque são os termos de $(q+(1-q))^n = 1^n = 1$.",
+    "front": "Por que as probabilidades binomiais somam um?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "$\\binom{10}{3}/2^{10} = 120/1024$, cerca de $11{,}7\\%$.",
+    "front": "Qual é a probabilidade de exatamente três caras em dez lançamentos?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Em $(a+b)^n$, termos com fator múltiplo do divisor não afetam o resto.",
+    "front": "Como o binômio ajuda em restos de divisão?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Um, pois $10^{10}=(1+9)^{10}$ e os demais termos têm fator $9$.",
+    "front": "Qual é o resto de $10^{10}$ na divisão por $9$?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "$(1+x)^n \\approx 1+nx$, desprezando termos em $x^2$ em diante.",
+    "front": "Qual é a aproximação de $(1+x)^n$ para $x$ pequeno?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Quando $nx$ deixa de ser pequeno; por exemplo, $(1{,}02)^{50} \\approx 2{,}69$, não $2$.",
+    "front": "Quando a aproximação $1+nx$ falha?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Incluindo o termo quadrático $\\binom{n}{2}x^2$.",
+    "front": "Como refinar a aproximação de $(1+x)^n$?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "O desenvolvimento para expoentes fracionários e negativos, como séries infinitas.",
+    "front": "O que Newton generalizou no binômio?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Exatamente é um termo binomial; pelo menos soma vários termos ou usa o complementar.",
+    "front": "Qual é a diferença entre exatamente $k$ e pelo menos $k$ sucessos?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "$1-(3/4)^5 = 781/1024$, cerca de $76{,}3\\%$.",
+    "front": "Probabilidade de pelo menos um acerto chutando cinco questões de quatro alternativas?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  },
+  {
+    "back": "Para escrever cada quadrado como produto de escolhas complementares nos dois grupos.",
+    "front": "Por que $\\binom{n}{p}=\\binom{n}{n-p}$ entra na soma dos quadrados?",
+    "id": "mat2-28-p3-binomio-newton-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-28-p3-binomio-newton-avancado"
+    ]
+  }
+]
