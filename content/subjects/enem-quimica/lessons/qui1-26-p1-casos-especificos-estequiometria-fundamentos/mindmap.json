@@ -1,0 +1,65 @@
+{
+  "center": "Casos Específicos de Estequiometria",
+  "branches": [
+    {
+      "title": "Reagente limitante",
+      "points": [
+        "é o reagente totalmente consumido, que determina a quantidade máxima de produto formado",
+        "Quando ele acaba, a reação para, mesmo havendo outro reagente",
+        "Todo cálculo de produto deve partir dele",
+        "Pegadinha: o reagente em menor massa é sempre o limitante",
+        "Correção: o limitante se decide por mols divididos pelo coeficiente, não pela massa bruta"
+      ]
+    },
+    {
+      "title": "Reagente em excesso",
+      "points": [
+        "é o reagente presente em quantidade maior que a proporção exige, sobrando ao fim da reação",
+        "Sua sobra pode ser calculada subtraindo o consumido do inicial",
+        "Excesso é estratégia comum para garantir consumo total do outro reagente",
+        "Pegadinha: produto se calcula a partir de qualquer reagente",
+        "Correção: só o limitante determina o produto; usar o excesso superestima o resultado"
+      ]
+    },
+    {
+      "title": "Teste do limitante",
+      "points": [
+        "divide-se a quantidade em mols de cada reagente pelo seu coeficiente; o menor quociente indica o limitante",
+        "Comparar massas diretamente engana, porque coeficientes e massas molares diferem",
+        "O teste é sempre em mols por coeficiente",
+        "Pegadinha: reagente em excesso é totalmente consumido",
+        "Correção: ele sobra ao fim; quem se consome por completo é o limitante"
+      ]
+    },
+    {
+      "title": "Produto a partir do limitante",
+      "points": [
+        "identificado o limitante, o cálculo de produto segue o roteiro normal usando só a quantidade dele",
+        "Usar o reagente em excesso superestima o produto",
+        "A sobra do excesso não vira produto",
+        "Pegadinha: o reagente em menor massa é sempre o limitante",
+        "Correção: o limitante se decide por mols divididos pelo coeficiente, não pela massa bruta"
+      ]
+    },
+    {
+      "title": "Sobra do excesso",
+      "points": [
+        "calcula-se quanto do reagente em excesso foi consumido pela proporção com o limitante e subtrai-se do inicial",
+        "A sobra pode ser pedida em mols ou gramas",
+        "Conferir que a sobra é positiva valida a identificação do limitante",
+        "Pegadinha: produto se calcula a partir de qualquer reagente",
+        "Correção: só o limitante determina o produto; usar o excesso superestima o resultado"
+      ]
+    },
+    {
+      "title": "Excesso na indústria",
+      "points": [
+        "usar um reagente barato em excesso garante o consumo completo do reagente caro ou poluente",
+        "Em tratamento de efluentes, o excesso assegura remoção total do contaminante",
+        "É decisão econômica e ambiental, não desperdício",
+        "Pegadinha: reagente em excesso é totalmente consumido",
+        "Correção: ele sobra ao fim; quem se consome por completo é o limitante"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Cálculos Estequiométricos",
+  "branches": [
+    {
+      "title": "Relação volume-volume",
+      "points": [
+        "para gases nas mesmas condições, a proporção em volumes é igual à proporção em mols dos coeficientes, pela hipótese de Avogadro",
+        "É a lei volumétrica de Gay-Lussac",
+        "Vale só para gases e nas mesmas temperatura e pressão",
+        "Pegadinha: proporção em volume vale também para líquidos e sólidos",
+        "Correção: vale para gases nas mesmas condições; líquidos e sólidos não seguem Avogadro"
+      ]
+    },
+    {
+      "title": "Volume fora das CNTP",
+      "points": [
+        "quando o gás não está nas CNTP, Clapeyron converte volume em mols antes de atravessar a equação",
+        "Usar vinte e dois vírgula quatro fora das condições é erro garantido",
+        "Temperatura em kelvin, sempre",
+        "Pegadinha: volume de gás sempre se divide por vinte e dois vírgula quatro",
+        "Correção: só nas CNTP; fora delas, Clapeyron faz a conversão"
+      ]
+    },
+    {
+      "title": "Relação com partículas",
+      "points": [
+        "número de moléculas ou átomos vira mols dividindo pela constante de Avogadro, e o caminho inverso multiplica",
+        "Questões com partículas costumam usar valores redondos de Avogadro",
+        "Cuidado com átomos versus moléculas da mesma substância",
+        "Pegadinha: concentração em mol por litro vezes volume em mililitros dá mols",
+        "Correção: o volume precisa estar em litros; em mililitros, o resultado sai mil vezes maior"
+      ]
+    },
+    {
+      "title": "Relação com soluções",
+      "points": [
+        "quantidade de soluto em solução é concentração em mol por litro vezes volume em litros",
+        "Assim, volumes de soluções de reagentes entram na estequiometria",
+        "É a base dos cálculos de titulação",
+        "Pegadinha: proporção em volume vale também para líquidos e sólidos",
+        "Correção: vale para gases nas mesmas condições; líquidos e sólidos não seguem Avogadro"
+      ]
+    },
+    {
+      "title": "Traduções combinadas",
+      "points": [
+        "problemas avançados pedem, por exemplo, volume de gás a partir de massa de sólido, encadeando duas conversões e a proporção",
+        "O roteiro continua o mesmo, só ganha etapas",
+        "Desenhar o caminho antes de calcular evita se perder",
+        "Pegadinha: volume de gás sempre se divide por vinte e dois vírgula quatro",
+        "Correção: só nas CNTP; fora delas, Clapeyron faz a conversão"
+      ]
+    },
+    {
+      "title": "Unidades no resultado",
+      "points": [
+        "conferir a unidade final é o teste de sanidade do cálculo: gramas, litros ou moléculas devem sair das conversões na ordem certa",
+        "Unidade impossível denuncia conversão invertida",
+        "Dez segundos de conferência salvam a questão",
+        "Pegadinha: concentração em mol por litro vezes volume em mililitros dá mols",
+        "Correção: o volume precisa estar em litros; em mililitros, o resultado sai mil vezes maior"
+      ]
+    }
+  ]
+}
