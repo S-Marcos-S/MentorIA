@@ -1,0 +1,65 @@
+{
+  "center": "Mudança de Variável e Equação Irracional",
+  "branches": [
+    {
+      "title": "Mudança de variável",
+      "points": [
+        "consiste em trocar uma expressão repetida por uma única letra, resolver a equação nova e depois voltar à variável original",
+        "A equação nova costuma ser de segundo grau",
+        "Esquecer de voltar é perder metade da solução",
+        "Pegadinha: achados os valores de t, a equação está resolvida",
+        "Correção: é preciso voltar à variável original; t é apenas um apelido temporário da expressão"
+      ]
+    },
+    {
+      "title": "Equação biquadrada",
+      "points": [
+        "é a equação com x à quarta, x ao quadrado e termo independente",
+        "Fazendo t igual a x ao quadrado, ela vira uma equação de segundo grau em t",
+        "Cada t positivo gera dois valores de x, opostos entre si",
+        "Pegadinha: t igual a x ao quadrado pode assumir valor negativo",
+        "Correção: quadrado de número real nunca é negativo, então t negativo é descartado"
+      ]
+    },
+    {
+      "title": "Restrição da nova variável",
+      "points": [
+        "se t é x ao quadrado ou raiz quadrada de x, então t nunca é negativo",
+        "Raiz negativa da equação em t deve ser descartada antes de voltar",
+        "Essa restrição elimina soluções impossíveis",
+        "Pegadinha: de x ao quadrado igual a nove sai apenas x igual a três",
+        "Correção: saem dois valores opostos, três e menos três, pois ambos têm o mesmo quadrado"
+      ]
+    },
+    {
+      "title": "Raiz dentro e fora",
+      "points": [
+        "em equações com x e raiz quadrada de x, fazer t igual à raiz transforma x em t ao quadrado",
+        "A equação vira quadrática em t, com t não negativo",
+        "Depois, x é o quadrado de cada t aceito",
+        "Pegadinha: achados os valores de t, a equação está resolvida",
+        "Correção: é preciso voltar à variável original; t é apenas um apelido temporário da expressão"
+      ]
+    },
+    {
+      "title": "Dois radicais",
+      "points": [
+        "com dois radicais, isola-se um deles, eleva-se ao quadrado, isola-se o que sobrou e eleva-se de novo",
+        "Cada elevação pode criar raízes estranhas",
+        "A verificação final fica ainda mais importante",
+        "Pegadinha: t igual a x ao quadrado pode assumir valor negativo",
+        "Correção: quadrado de número real nunca é negativo, então t negativo é descartado"
+      ]
+    },
+    {
+      "title": "Voltar à variável original",
+      "points": [
+        "resolver em t é só metade do caminho: é preciso desfazer a substituição para achar x",
+        "Em biquadrada, cada t positivo dá dois x opostos",
+        "A resposta final é sempre na variável do enunciado",
+        "Pegadinha: de x ao quadrado igual a nove sai apenas x igual a três",
+        "Correção: saem dois valores opostos, três e menos três, pois ambos têm o mesmo quadrado"
+      ]
+    }
+  ]
+}

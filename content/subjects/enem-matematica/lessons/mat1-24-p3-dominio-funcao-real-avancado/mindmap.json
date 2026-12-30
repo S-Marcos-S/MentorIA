@@ -1,0 +1,65 @@
+{
+  "center": "Função: Domínio de uma Função Real",
+  "branches": [
+    {
+      "title": "Restrição do logaritmo",
+      "points": [
+        "logaritmo real exige logaritmando maior que zero e base positiva diferente de um",
+        "A condição sobre o logaritmando vira inequação estrita",
+        "É a terceira restrição clássica, ao lado de denominador e radical",
+        "Pegadinha: logaritmando pode ser zero ou negativo em alguns casos",
+        "Correção: nos reais, logaritmando precisa ser estritamente positivo, sem exceção"
+      ]
+    },
+    {
+      "title": "Módulo no domínio",
+      "points": [
+        "módulo está definido para todo real e não restringe por si só, mas pode aparecer dentro de radical ou denominador",
+        "A análise segue a operação que o contém",
+        "Módulo de expressão nunca é negativo, o que pode liberar radicando",
+        "Pegadinha: se a lei aceita um valor, ele pertence ao domínio do problema",
+        "Correção: o contexto pode proibir valores que a lei aceita, como tempo negativo"
+      ]
+    },
+    {
+      "title": "Domínio em contexto",
+      "points": [
+        "em problemas reais, o domínio também respeita o significado da variável: tempo não negativo, quantidade inteira, comprimento positivo",
+        "A lei pode aceitar valores que o contexto proíbe",
+        "O domínio do problema é a interseção dos dois",
+        "Pegadinha: módulo sempre restringe o domínio da função",
+        "Correção: módulo sozinho não restringe; a restrição vem da operação que o contém"
+      ]
+    },
+    {
+      "title": "Domínio discreto e contínuo",
+      "points": [
+        "quantidades contáveis geram domínio discreto, de valores isolados; medidas contínuas geram intervalos",
+        "O gráfico muda de pontos isolados para curva contínua",
+        "Reconhecer o tipo evita interpolar o que não existe",
+        "Pegadinha: logaritmando pode ser zero ou negativo em alguns casos",
+        "Correção: nos reais, logaritmando precisa ser estritamente positivo, sem exceção"
+      ]
+    },
+    {
+      "title": "Imagem a partir do domínio",
+      "points": [
+        "restringir o domínio restringe também a imagem alcançada",
+        "Função quadrática em intervalo fechado tem extremos nas pontas ou no vértice",
+        "Domínio e imagem se analisam juntos",
+        "Pegadinha: se a lei aceita um valor, ele pertence ao domínio do problema",
+        "Correção: o contexto pode proibir valores que a lei aceita, como tempo negativo"
+      ]
+    },
+    {
+      "title": "Estratégia completa",
+      "points": [
+        "liste as operações da lei, anote a condição de cada uma, resolva o sistema e intersecte com o contexto",
+        "Essa rotina resolve qualquer domínio de prova",
+        "Pular a lista de condições é a origem dos erros",
+        "Pegadinha: módulo sempre restringe o domínio da função",
+        "Correção: módulo sozinho não restringe; a restrição vem da operação que o contém"
+      ]
+    }
+  ]
+}

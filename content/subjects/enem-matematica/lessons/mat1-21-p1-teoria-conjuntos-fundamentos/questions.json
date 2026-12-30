@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Considere a descrição a seguir: conjunto é uma coleção bem definida de objetos, chamados elementos. O conceito descrito é:",
+    "options": [
+      "Conjunto e elemento",
+      "Pertinência",
+      "Subconjunto e inclusão",
+      "Representações",
+      "Conjunto vazio e unitário"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a conjunto e elemento: conjunto é uma coleção bem definida de objetos, chamados elementos. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: pertinência refere-se a a relação entre elemento e conjunto é a pertinência, indicada pelo símbolo de pertence.; subconjunto e inclusão refere-se a um conjunto é subconjunto de outro quando todo elemento do primeiro está no segundo. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Se $n(A)=20$, $n(B)=15$ e $n(A\\cap B)=5$, então $n(A\\cup B)$ vale:",
+    "options": [
+      "28",
+      "30",
+      "25",
+      "35",
+      "38"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela inclusão-exclusão, $n(A\\cup B)=20+15-5=30$. Subtrai-se a interseção porque ela foi contada duas vezes.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um estudante afirmou que se um elemento pertence a um conjunto, ele está contido nele. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que listar os elementos em outra ordem muda o conjunto.",
+      "O tema não tem relação com conjunto e elemento.",
+      "Pertinência liga elemento a conjunto; inclusão liga conjunto a conjunto, são símbolos diferentes.",
+      "Se um elemento pertence a um conjunto, ele está contido nele.",
+      "É correto afirmar que o conjunto vazio é igual ao conjunto que contém o vazio."
+    ],
+    "answerIndex": 2,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: pertinência liga elemento a conjunto; inclusão liga conjunto a conjunto, são símbolos diferentes. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Considere a descrição a seguir: um conjunto é subconjunto de outro quando todo elemento do primeiro está no segundo. O conceito descrito é:",
+    "options": [
+      "Pertinência",
+      "Representações",
+      "Conjunto vazio e unitário",
+      "Subconjunto e inclusão",
+      "Conjunto e elemento"
+    ],
+    "answerIndex": 3,
+    "explanation": "A descrição corresponde a subconjunto e inclusão: um conjunto é subconjunto de outro quando todo elemento do primeiro está no segundo. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: conjunto e elemento refere-se a conjunto é uma coleção bem definida de objetos, chamados elementos.; pertinência refere-se a a relação entre elemento e conjunto é a pertinência, indicada pelo símbolo de pertence. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Com $n(A)=20$ e $n(A\\cap B)=5$, o número de elementos que estão só em $A$ é:",
+    "options": [
+      "20",
+      "10",
+      "23",
+      "13",
+      "15"
+    ],
+    "answerIndex": 4,
+    "explanation": "Quem está só em $A$ é o total de $A$ menos a parte comum: $20-5=15$. No diagrama de Venn, é a região de $A$ fora da interseção.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um estudante afirmou que o conjunto vazio é igual ao conjunto que contém o vazio. A correção adequada dessa afirmação é:",
+    "options": [
+      "O primeiro não tem elementos; o segundo tem um elemento, que é o próprio vazio.",
+      "O conjunto vazio é igual ao conjunto que contém o vazio.",
+      "É correto afirmar que se um elemento pertence a um conjunto, ele está contido nele.",
+      "É correto afirmar que listar os elementos em outra ordem muda o conjunto.",
+      "O tema não tem relação com pertinência."
+    ],
+    "answerIndex": 0,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: o primeiro não tem elementos; o segundo tem um elemento, que é o próprio vazio. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Considere a descrição a seguir: o conjunto vazio não tem elemento algum, e o unitário tem exatamente um. O conceito descrito é:",
+    "options": [
+      "Representações",
+      "Conjunto vazio e unitário",
+      "Conjunto e elemento",
+      "Pertinência",
+      "Subconjunto e inclusão"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a conjunto vazio e unitário: o conjunto vazio não tem elemento algum, e o unitário tem exatamente um. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: conjunto e elemento refere-se a conjunto é uma coleção bem definida de objetos, chamados elementos.; pertinência refere-se a a relação entre elemento e conjunto é a pertinência, indicada pelo símbolo de pertence. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um conjunto com $4$ elementos possui quantos subconjuntos?",
+    "options": [
+      "27",
+      "12",
+      "16",
+      "8",
+      "24"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cada elemento pode estar ou não em cada subconjunto, gerando $2^4=16$ subconjuntos, incluindo o vazio e o próprio conjunto.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um estudante afirmou que listar os elementos em outra ordem muda o conjunto. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que se um elemento pertence a um conjunto, ele está contido nele.",
+      "É correto afirmar que o conjunto vazio é igual ao conjunto que contém o vazio.",
+      "O tema não tem relação com subconjunto e inclusão.",
+      "Conjunto não tem ordem: mesmos elementos, mesmo conjunto.",
+      "Listar os elementos em outra ordem muda o conjunto."
+    ],
+    "answerIndex": 3,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: conjunto não tem ordem: mesmos elementos, mesmo conjunto. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Num universo de $35$ elementos, um conjunto $A$ tem $20$ elementos. O complementar de $A$ tem:",
+    "options": [
+      "10",
+      "20",
+      "23",
+      "13",
+      "15"
+    ],
+    "answerIndex": 4,
+    "explanation": "Complementar é o que falta no universo: $35-20=15$ elementos. Complementar só faz sentido em relação a um universo declarado.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Teoria dos Conjuntos",
+    "question": "A relação correta entre um elemento $x$ e um conjunto $A$ que o contém é:",
+    "options": [
+      "$x \\in A$",
+      "$x \\subset A$",
+      "$A \\in x$",
+      "$x \\cup A$",
+      "$x \\cap A$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pertinência liga elemento a conjunto e usa o símbolo de pertence. Inclusão, com o símbolo de contido, liga conjunto a conjunto: trocar os dois é pegadinha clássica.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Se $A$ tem $20$ elementos, $B$ tem $15$ e a união tem $30$, a interseção tem:",
+    "options": [
+      "15",
+      "5",
+      "0",
+      "10",
+      "3"
+    ],
+    "answerIndex": 1,
+    "explanation": "Rearranjando a inclusão-exclusão, a interseção é $20+15-30=5$ elementos. É a mesma fórmula, isolando o termo desconhecido.",
+    "difficulty": "dificil"
+  }
+]

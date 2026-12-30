@@ -1,0 +1,164 @@
+[
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c01",
+    "front": "O que é função composta?",
+    "back": "Compor é aplicar uma função na saída da outra, respeitando a ordem: primeiro a de dentro, depois a de fora. A composta de f com g difere, em geral, da de g com f. Ordem trocada, resultado trocado.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c02",
+    "front": "Qual conceito é descrito assim: compor é aplicar uma função na saída da outra, respeitando a ordem: primeiro a de dentro, depois a de fora.",
+    "back": "Função composta. A composta de f com g difere, em geral, da de g com f.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c03",
+    "front": "Como diferenciar função composta de função injetora?",
+    "back": "Função composta: compor é aplicar uma função na saída da outra, respeitando a ordem: primeiro a de dentro, depois a de fora. Já função injetora: função injetora associa entradas diferentes a saídas diferentes, sem repetir valor.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c04",
+    "front": "O que é função injetora?",
+    "back": "Função injetora associa entradas diferentes a saídas diferentes, sem repetir valor. No gráfico, retas horizontais cortam no máximo uma vez. Injetividade é condição para existir inversa.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c05",
+    "front": "Qual conceito é descrito assim: função injetora associa entradas diferentes a saídas diferentes, sem repetir valor.",
+    "back": "Função injetora. No gráfico, retas horizontais cortam no máximo uma vez.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c06",
+    "front": "Como diferenciar função injetora de função sobrejetora?",
+    "back": "Função injetora: função injetora associa entradas diferentes a saídas diferentes, sem repetir valor. Já função sobrejetora: função sobrejetora atinge todos os elementos do contradomínio, com imagem igual a ele.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c07",
+    "front": "O que é função sobrejetora?",
+    "back": "Função sobrejetora atinge todos os elementos do contradomínio, com imagem igual a ele. Depende do contradomínio declarado. Ajustar o contradomínio pode tornar a função sobrejetora.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c08",
+    "front": "Qual conceito é descrito assim: função sobrejetora atinge todos os elementos do contradomínio, com imagem igual a ele.",
+    "back": "Função sobrejetora. Depende do contradomínio declarado.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c09",
+    "front": "Como diferenciar função sobrejetora de função bijetora e inversa?",
+    "back": "Função sobrejetora: função sobrejetora atinge todos os elementos do contradomínio, com imagem igual a ele. Já função bijetora e inversa: bijetora é injetora e sobrejetora ao mesmo tempo, e só ela possui inversa definida em todo o contradomínio.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c10",
+    "front": "O que é função bijetora e inversa?",
+    "back": "Bijetora é injetora e sobrejetora ao mesmo tempo, e só ela possui inversa definida em todo o contradomínio. A inversa desfaz a regra trocando entrada e saída. Graficamente, os gráficos são simétricos em relação à bissetriz.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c11",
+    "front": "Qual conceito é descrito assim: bijetora é injetora e sobrejetora ao mesmo tempo, e só ela possui inversa definida em todo o contradomínio.",
+    "back": "Função bijetora e inversa. A inversa desfaz a regra trocando entrada e saída.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c12",
+    "front": "Como diferenciar função bijetora e inversa de achar a inversa?",
+    "back": "Função bijetora e inversa: bijetora é injetora e sobrejetora ao mesmo tempo, e só ela possui inversa definida em todo o contradomínio. Já achar a inversa: para inverter, troca-se x por y na lei e isola-se o novo y.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c13",
+    "front": "O que é achar a inversa?",
+    "back": "Para inverter, troca-se x por y na lei e isola-se o novo y. Conferir compondo as duas funções deve devolver a identidade. Se o isolamento gera dois valores, a inversa não é função.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c14",
+    "front": "Qual conceito é descrito assim: para inverter, troca-se x por y na lei e isola-se o novo y.",
+    "back": "Achar a inversa. Conferir compondo as duas funções deve devolver a identidade.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c15",
+    "front": "Como diferenciar achar a inversa de restringir o domínio?",
+    "back": "Achar a inversa: para inverter, troca-se x por y na lei e isola-se o novo y. Já restringir o domínio: funções não injetoras podem ganhar inversa restringindo o domínio a um trecho onde são injetoras.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c16",
+    "front": "O que é restringir o domínio?",
+    "back": "Funções não injetoras podem ganhar inversa restringindo o domínio a um trecho onde são injetoras. É o que se faz com a quadrática para definir a raiz quadrada. A restrição é declarada junto da inversa.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c17",
+    "front": "Qual conceito é descrito assim: funções não injetoras podem ganhar inversa restringindo o domínio a um trecho onde são injetoras.",
+    "back": "Restringir o domínio. É o que se faz com a quadrática para definir a raiz quadrada.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  },
+  {
+    "id": "mat1-23-p3-introducao-funcoes-avancado-c18",
+    "front": "Como diferenciar restringir o domínio de função composta?",
+    "back": "Restringir o domínio: funções não injetoras podem ganhar inversa restringindo o domínio a um trecho onde são injetoras. Já função composta: compor é aplicar uma função na saída da outra, respeitando a ordem: primeiro a de dentro, depois a de fora.",
+    "tags": [
+      "matemática",
+      "mat1-23-p3-introducao-funcoes-avancado"
+    ]
+  }
+]

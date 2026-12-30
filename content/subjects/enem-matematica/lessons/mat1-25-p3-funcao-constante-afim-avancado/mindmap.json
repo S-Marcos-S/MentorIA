@@ -1,0 +1,65 @@
+{
+  "center": "Função Constante e Função Afim",
+  "branches": [
+    {
+      "title": "Função por partes",
+      "points": [
+        "é definida por leis diferentes em intervalos diferentes do domínio, como tarifa por faixa de consumo",
+        "Cada trecho vale só no seu intervalo",
+        "O gráfico é formado por segmentos de reta colados ou não",
+        "Pegadinha: função por partes tem uma única lei para todo o domínio",
+        "Correção: cada intervalo do domínio tem sua própria lei; aplicar a lei errada ao trecho é o erro clássico"
+      ]
+    },
+    {
+      "title": "Continuidade nos encontros",
+      "points": [
+        "nos pontos de troca de trecho, os valores das leis vizinhas podem coincidir ou gerar salto",
+        "Conferir o valor no ponto de fronteira decide a leitura do gráfico",
+        "Salto indica cobrança que muda de patamar",
+        "Pegadinha: gráfico do módulo é uma reta inclinada comum",
+        "Correção: é um V com duas semirretas de inclinações opostas se encontrando no vértice"
+      ]
+    },
+    {
+      "title": "Função modular",
+      "points": [
+        "o módulo de x gera gráfico em forma de V, com duas semirretas de inclinações opostas encontrando-se na origem",
+        "Módulo de a x mais b desloca e inclina esse V",
+        "Distância a um ponto é o contexto natural",
+        "Pegadinha: extrapolar o modelo afim para qualquer valor é sempre válido",
+        "Correção: o modelo vale no intervalo do contexto; fora dele, os valores perdem sentido"
+      ]
+    },
+    {
+      "title": "Modelagem com restrição",
+      "points": [
+        "modelos afins reais valem num intervalo de contexto: quantidade não negativa, capacidade máxima, faixa de tarifa",
+        "Extrapolar a reta além do intervalo gera valores sem sentido",
+        "O domínio do modelo faz parte da resposta",
+        "Pegadinha: função por partes tem uma única lei para todo o domínio",
+        "Correção: cada intervalo do domínio tem sua própria lei; aplicar a lei errada ao trecho é o erro clássico"
+      ]
+    },
+    {
+      "title": "Inversa da afim",
+      "points": [
+        "a inversa de uma função afim também é afim, com coeficiente angular recíproco",
+        "Desfazer custo para achar quantidade é aplicar a inversa",
+        "Graficamente, as retas são simétricas em relação à bissetriz",
+        "Pegadinha: gráfico do módulo é uma reta inclinada comum",
+        "Correção: é um V com duas semirretas de inclinações opostas se encontrando no vértice"
+      ]
+    },
+    {
+      "title": "Leitura de gráfico por trechos",
+      "points": [
+        "em gráfico por partes, identifique cada trecho, sua inclinação e seu intervalo antes de responder",
+        "Perguntas sobre um valor específico caem num único trecho",
+        "Misturar trechos é o erro central do tema",
+        "Pegadinha: extrapolar o modelo afim para qualquer valor é sempre válido",
+        "Correção: o modelo vale no intervalo do contexto; fora dele, os valores perdem sentido"
+      ]
+    }
+  ]
+}

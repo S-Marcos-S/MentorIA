@@ -1,0 +1,65 @@
+{
+  "center": "Teoria dos Conjuntos",
+  "branches": [
+    {
+      "title": "União",
+      "points": [
+        "a união reúne os elementos que estão em pelo menos um dos conjuntos",
+        "Quem está nos dois aparece uma única vez na união",
+        "É o ou inclusivo da linguagem de conjuntos",
+        "Pegadinha: na união, quem está nos dois conjuntos é contado duas vezes",
+        "Correção: na união cada elemento aparece uma vez; a dupla contagem é corrigida subtraindo a interseção"
+      ]
+    },
+    {
+      "title": "Interseção",
+      "points": [
+        "a interseção reúne os elementos comuns aos dois conjuntos",
+        "É a região de sobreposição do diagrama de Venn",
+        "Conjuntos sem elemento comum são disjuntos, com interseção vazia",
+        "Pegadinha: diferença entre conjuntos é comutativa, como a união",
+        "Correção: a ordem importa: quem está só em A é diferente de quem está só em B"
+      ]
+    },
+    {
+      "title": "Diferença",
+      "points": [
+        "a diferença entre A e B reúne quem está em A e não está em B",
+        "É a região de A fora da sobreposição",
+        "A ordem importa: diferença de A para B é diferente da de B para A",
+        "Pegadinha: complementar de um conjunto é absoluto, sem depender de universo",
+        "Correção: complementar é sempre em relação a um universo declarado"
+      ]
+    },
+    {
+      "title": "Complementar",
+      "points": [
+        "o complementar de um conjunto reúne os elementos do universo que não estão nele",
+        "Só faz sentido em relação a um universo declarado",
+        "Mudar o universo muda o complementar",
+        "Pegadinha: na união, quem está nos dois conjuntos é contado duas vezes",
+        "Correção: na união cada elemento aparece uma vez; a dupla contagem é corrigida subtraindo a interseção"
+      ]
+    },
+    {
+      "title": "Inclusão-exclusão",
+      "points": [
+        "o número de elementos da união é a soma dos dois conjuntos menos o da interseção",
+        "Subtrai-se a parte comum porque foi contada duas vezes",
+        "É a fórmula central da contagem com Venn",
+        "Pegadinha: diferença entre conjuntos é comutativa, como a união",
+        "Correção: a ordem importa: quem está só em A é diferente de quem está só em B"
+      ]
+    },
+    {
+      "title": "Regiões do Venn",
+      "points": [
+        "com dois conjuntos, há quatro regiões: só A, só B, ambos e nenhum",
+        "Preencher o diagrama a partir da interseção evita dupla contagem",
+        "Cada pergunta da questão é uma soma de regiões",
+        "Pegadinha: complementar de um conjunto é absoluto, sem depender de universo",
+        "Correção: complementar é sempre em relação a um universo declarado"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Mudança de Variável e Equação Irracional",
+  "branches": [
+    {
+      "title": "Restrições combinadas",
+      "points": [
+        "radicando não negativo, denominador não nulo e membro não negativo podem aparecer ao mesmo tempo",
+        "A solução precisa satisfazer todas as condições simultaneamente",
+        "É uma interseção de restrições, não uma escolha entre elas",
+        "Pegadinha: raiz cúbica de número negativo não existe nos reais",
+        "Correção: índice ímpar aceita radicando negativo; quem não aceita é o índice par"
+      ]
+    },
+    {
+      "title": "Radicais de índices diferentes",
+      "points": [
+        "quando aparecem raiz quadrada e raiz cúbica da mesma incógnita, usa-se t igual à raiz de índice igual ao mínimo múltiplo comum dos índices",
+        "Assim, cada radical vira potência inteira de t",
+        "A equação se torna polinomial",
+        "Pegadinha: se a candidata satisfaz a equação elevada ao quadrado, ela é solução",
+        "Correção: ela precisa satisfazer a equação original; a elevada aceita também o sinal trocado"
+      ]
+    },
+    {
+      "title": "Raiz de índice ímpar",
+      "points": [
+        "raiz cúbica e demais índices ímpares aceitam radicando negativo e têm sinal igual ao do radicando",
+        "Elevar ao cubo não cria raiz estranha de sinal",
+        "A verificação continua recomendada, mas o filtro é mais leve",
+        "Pegadinha: com radicais de índices diferentes, eleva-se tudo ao quadrado primeiro",
+        "Correção: o caminho é a mudança de variável com o índice igual ao mínimo múltiplo comum dos índices"
+      ]
+    },
+    {
+      "title": "Expressão dentro e fora do radical",
+      "points": [
+        "quando a mesma expressão aparece dentro da raiz e fora dela, chamá-la de t simplifica os dois lugares de uma vez",
+        "O termo de fora se reescreve em função de t ao quadrado",
+        "A restrição t não negativo continua valendo",
+        "Pegadinha: raiz cúbica de número negativo não existe nos reais",
+        "Correção: índice ímpar aceita radicando negativo; quem não aceita é o índice par"
+      ]
+    },
+    {
+      "title": "Contagem de soluções",
+      "points": [
+        "antes de resolver, estime quantas soluções são possíveis pelo grau e pelas restrições",
+        "Biquadrada pode ter até quatro, e cada restrição pode cortar candidatas",
+        "Contar antes ajuda a perceber solução esquecida",
+        "Pegadinha: se a candidata satisfaz a equação elevada ao quadrado, ela é solução",
+        "Correção: ela precisa satisfazer a equação original; a elevada aceita também o sinal trocado"
+      ]
+    },
+    {
+      "title": "Estratégia de prova",
+      "points": [
+        "anote as restrições, isole e eleve, resolva a equação resultante e teste cada candidata na original",
+        "Essa ordem evita aceitar raiz estranha e descartar raiz boa",
+        "O ENEM cobra exatamente esse filtro",
+        "Pegadinha: com radicais de índices diferentes, eleva-se tudo ao quadrado primeiro",
+        "Correção: o caminho é a mudança de variável com o índice igual ao mínimo múltiplo comum dos índices"
+      ]
+    }
+  ]
+}

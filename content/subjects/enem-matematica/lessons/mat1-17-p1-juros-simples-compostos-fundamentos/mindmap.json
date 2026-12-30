@@ -1,0 +1,65 @@
+{
+  "center": "Juros Simples e Compostos",
+  "branches": [
+    {
+      "title": "Capital, taxa e tempo",
+      "points": [
+        "capital é o valor inicial, taxa é a porcentagem por período e tempo é o número de períodos",
+        "Taxa e tempo precisam estar na mesma unidade antes da conta",
+        "Taxa mensal com tempo em anos é erro de unidade",
+        "Pegadinha: juros e montante são a mesma coisa",
+        "Correção: montante é capital mais juros; juros é só o rendimento do período"
+      ]
+    },
+    {
+      "title": "Juros simples",
+      "points": [
+        "nos juros simples, a taxa incide sempre sobre o capital inicial, gerando o mesmo valor a cada período",
+        "O montante cresce em linha reta, como uma função afim do tempo",
+        "É o regime de muitos parcelamentos curtos",
+        "Pegadinha: taxa mensal pode ser usada com tempo em anos sem conversão",
+        "Correção: taxa e tempo precisam da mesma unidade; converter um deles é obrigatório"
+      ]
+    },
+    {
+      "title": "Juros compostos",
+      "points": [
+        "nos juros compostos, os juros de cada período se somam ao saldo e passam a render também",
+        "O montante é o capital multiplicado pelo fator um mais taxa elevado ao tempo",
+        "É o regime de investimentos e de dívidas longas",
+        "Pegadinha: juros compostos rendem mais que os simples já no primeiro período",
+        "Correção: no primeiro período os dois coincidem; a vantagem composta aparece do segundo em diante"
+      ]
+    },
+    {
+      "title": "Montante e juros",
+      "points": [
+        "montante é capital mais juros acumulados, e juros é montante menos capital",
+        "Confundir os dois troca a resposta da questão",
+        "Leia se o enunciado pede o rendimento ou o total",
+        "Pegadinha: juros e montante são a mesma coisa",
+        "Correção: montante é capital mais juros; juros é só o rendimento do período"
+      ]
+    },
+    {
+      "title": "Primeiro período igual",
+      "points": [
+        "com um único período, simples e compostos dão o mesmo montante, pois ainda não há juros sobre juros",
+        "A diferença nasce no segundo período e cresce com o tempo",
+        "Em prazos curtos, os regimes quase se confundem",
+        "Pegadinha: taxa mensal pode ser usada com tempo em anos sem conversão",
+        "Correção: taxa e tempo precisam da mesma unidade; converter um deles é obrigatório"
+      ]
+    },
+    {
+      "title": "Taxa em decimal",
+      "points": [
+        "nas fórmulas, a taxa entra em decimal: cinco por cento ao mês vira zero vírgula zero cinco",
+        "Esquecer de converter multiplica o resultado por cem",
+        "É o erro de conta mais frequente do tema",
+        "Pegadinha: juros compostos rendem mais que os simples já no primeiro período",
+        "Correção: no primeiro período os dois coincidem; a vantagem composta aparece do segundo em diante"
+      ]
+    }
+  ]
+}

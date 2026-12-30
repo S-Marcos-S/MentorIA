@@ -1,0 +1,65 @@
+{
+  "center": "Função: Domínio de uma Função Real",
+  "branches": [
+    {
+      "title": "Domínio de função real",
+      "points": [
+        "é o conjunto dos valores reais de x para os quais a lei produz resultado real",
+        "Quando não é declarado, é o maior conjunto possível",
+        "Cada operação da lei impõe suas condições",
+        "Pegadinha: zero da função é valor proibido do domínio",
+        "Correção: zero é entrada permitida que gera saída zero; proibido é o que anula denominador ou negativiza radicando par"
+      ]
+    },
+    {
+      "title": "Restrição do denominador",
+      "points": [
+        "fração exige denominador diferente de zero, pois divisão por zero não existe",
+        "Igualar o denominador a zero acha os valores proibidos",
+        "O domínio é os reais menos esses valores",
+        "Pegadinha: raiz cúbica também exige radicando não negativo",
+        "Correção: índice ímpar aceita radicando negativo sem restrição alguma"
+      ]
+    },
+    {
+      "title": "Restrição do radical par",
+      "points": [
+        "raiz quadrada e demais índices pares exigem radicando maior ou igual a zero",
+        "A condição vira uma inequação para x",
+        "O extremo entra, pois raiz de zero é zero",
+        "Pegadinha: domínio de polinômio exclui suas raízes",
+        "Correção: polinômio aceita todos os reais, inclusive suas raízes, onde vale zero"
+      ]
+    },
+    {
+      "title": "Radical ímpar sem restrição",
+      "points": [
+        "raiz cúbica e índices ímpares aceitam radicando negativo, sem restringir o domínio",
+        "A paridade do índice decide a existência da restrição",
+        "Confundir os casos corta valores válidos",
+        "Pegadinha: zero da função é valor proibido do domínio",
+        "Correção: zero é entrada permitida que gera saída zero; proibido é o que anula denominador ou negativiza radicando par"
+      ]
+    },
+    {
+      "title": "Polinômios sem restrição",
+      "points": [
+        "funções polinomiais aceitam qualquer real, pois só usam somas e produtos",
+        "Seu domínio é todos os reais",
+        "Zeros do polinômio não são valores proibidos",
+        "Pegadinha: raiz cúbica também exige radicando não negativo",
+        "Correção: índice ímpar aceita radicando negativo sem restrição alguma"
+      ]
+    },
+    {
+      "title": "Escrever o domínio",
+      "points": [
+        "o domínio se escreve como conjunto, intervalo ou condição sobre x, conforme o caso",
+        "Reais menos um ponto, intervalo fechado ou união de intervalos são formas usuais",
+        "A escrita precisa excluir exatamente os proibidos",
+        "Pegadinha: domínio de polinômio exclui suas raízes",
+        "Correção: polinômio aceita todos os reais, inclusive suas raízes, onde vale zero"
+      ]
+    }
+  ]
+}

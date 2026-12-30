@@ -1,0 +1,65 @@
+{
+  "center": "Introdução ao Estudo de Funções",
+  "branches": [
+    {
+      "title": "Função composta",
+      "points": [
+        "compor é aplicar uma função na saída da outra, respeitando a ordem: primeiro a de dentro, depois a de fora",
+        "A composta de f com g difere, em geral, da de g com f",
+        "Ordem trocada, resultado trocado",
+        "Pegadinha: compor funções é comutativo, como somar números",
+        "Correção: a ordem da composição importa e geralmente muda o resultado"
+      ]
+    },
+    {
+      "title": "Função injetora",
+      "points": [
+        "função injetora associa entradas diferentes a saídas diferentes, sem repetir valor",
+        "No gráfico, retas horizontais cortam no máximo uma vez",
+        "Injetividade é condição para existir inversa",
+        "Pegadinha: toda função possui função inversa",
+        "Correção: só as bijetoras têm inversa em todo o contradomínio; as demais pedem restrição de domínio"
+      ]
+    },
+    {
+      "title": "Função sobrejetora",
+      "points": [
+        "função sobrejetora atinge todos os elementos do contradomínio, com imagem igual a ele",
+        "Depende do contradomínio declarado",
+        "Ajustar o contradomínio pode tornar a função sobrejetora",
+        "Pegadinha: inversa de uma função é um sobre a função, como fração",
+        "Correção: inversa desfaz a regra trocando entrada e saída; não é o recíproco do valor"
+      ]
+    },
+    {
+      "title": "Função bijetora e inversa",
+      "points": [
+        "bijetora é injetora e sobrejetora ao mesmo tempo, e só ela possui inversa definida em todo o contradomínio",
+        "A inversa desfaz a regra trocando entrada e saída",
+        "Graficamente, os gráficos são simétricos em relação à bissetriz",
+        "Pegadinha: compor funções é comutativo, como somar números",
+        "Correção: a ordem da composição importa e geralmente muda o resultado"
+      ]
+    },
+    {
+      "title": "Achar a inversa",
+      "points": [
+        "para inverter, troca-se x por y na lei e isola-se o novo y",
+        "Conferir compondo as duas funções deve devolver a identidade",
+        "Se o isolamento gera dois valores, a inversa não é função",
+        "Pegadinha: toda função possui função inversa",
+        "Correção: só as bijetoras têm inversa em todo o contradomínio; as demais pedem restrição de domínio"
+      ]
+    },
+    {
+      "title": "Restringir o domínio",
+      "points": [
+        "funções não injetoras podem ganhar inversa restringindo o domínio a um trecho onde são injetoras",
+        "É o que se faz com a quadrática para definir a raiz quadrada",
+        "A restrição é declarada junto da inversa",
+        "Pegadinha: inversa de uma função é um sobre a função, como fração",
+        "Correção: inversa desfaz a regra trocando entrada e saída; não é o recíproco do valor"
+      ]
+    }
+  ]
+}

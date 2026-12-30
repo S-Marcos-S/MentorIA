@@ -1,0 +1,65 @@
+{
+  "center": "Função: Domínio de uma Função Real",
+  "branches": [
+    {
+      "title": "Restrições simultâneas",
+      "points": [
+        "quando a lei tem denominador e radical, as duas condições valem ao mesmo tempo: o domínio é a interseção dos conjuntos permitidos",
+        "Satisfazer uma só não basta",
+        "Cada operação impõe sua exigência",
+        "Pegadinha: radical no denominador aceita radicando igual a zero",
+        "Correção: denominador zero é proibido, então o radicando precisa ser estritamente positivo"
+      ]
+    },
+    {
+      "title": "Radical no denominador",
+      "points": [
+        "raiz quadrada no denominador exige radicando positivo, com desigualdade estrita: não negativo pelo radical e não nulo pelo denominador",
+        "O extremo sai do domínio",
+        "É a combinação mais cobrada em prova",
+        "Pegadinha: satisfazer uma das restrições já garante o domínio",
+        "Correção: todas as condições valem simultaneamente; o domínio é a interseção delas"
+      ]
+    },
+    {
+      "title": "Inequação do radicando",
+      "points": [
+        "radicando quadrático gera inequação de segundo grau, resolvida pelo estudo de sinal da parábola",
+        "O sinal entre as raízes e fora delas decide o intervalo",
+        "Desenhar a parábola organiza a resposta",
+        "Pegadinha: extremo do intervalo sempre pertence ao domínio",
+        "Correção: depende da restrição: radicando zero inclui, denominador zero exclui"
+      ]
+    },
+    {
+      "title": "Produto e quociente no radicando",
+      "points": [
+        "radicando que é produto ou quociente pede quadro de sinais dos fatores",
+        "Cada fator muda de sinal em sua raiz, e o sinal total é o produto dos sinais",
+        "O quadro evita erro de intervalo",
+        "Pegadinha: radical no denominador aceita radicando igual a zero",
+        "Correção: denominador zero é proibido, então o radicando precisa ser estritamente positivo"
+      ]
+    },
+    {
+      "title": "Interseção de intervalos",
+      "points": [
+        "combinar condições é intersectar intervalos na reta numérica",
+        "Desenhar cada condição numa reta e sobrepor mostra o domínio final",
+        "Pontos abertos e fechados precisam ser respeitados",
+        "Pegadinha: satisfazer uma das restrições já garante o domínio",
+        "Correção: todas as condições valem simultaneamente; o domínio é a interseção delas"
+      ]
+    },
+    {
+      "title": "Conferir extremos",
+      "points": [
+        "ao final, teste os extremos do intervalo na lei original: denominador zero exclui, radicando zero inclui se não estiver no denominador",
+        "O extremo é onde a maioria erra",
+        "Um teste de segundos decide",
+        "Pegadinha: extremo do intervalo sempre pertence ao domínio",
+        "Correção: depende da restrição: radicando zero inclui, denominador zero exclui"
+      ]
+    }
+  ]
+}

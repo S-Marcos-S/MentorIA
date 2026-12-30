@@ -1,0 +1,65 @@
+{
+  "center": "Aumentos e Descontos Percentuais",
+  "branches": [
+    {
+      "title": "Variações sucessivas",
+      "points": [
+        "cada variação incide sobre o valor já alterado pela anterior, por isso os fatores se multiplicam",
+        "Somar as taxas ignora a mudança de base",
+        "O fator total é o produto dos fatores individuais",
+        "Pegadinha: dois descontos de dez por cento somam vinte por cento de desconto",
+        "Correção: equivalem a dezenove por cento, pois o segundo incide sobre o preço já descontado"
+      ]
+    },
+    {
+      "title": "Aumento seguido de desconto",
+      "points": [
+        "aumentar vinte por cento e descontar vinte por cento não volta ao original: os fatores um vírgula vinte e zero vírgula oitenta multiplicam para zero vírgula noventa e seis",
+        "Há queda final de quatro por cento",
+        "A ordem dos fatores não altera o produto",
+        "Pegadinha: aumentar e depois descontar a mesma taxa volta ao preço original",
+        "Correção: há queda final, porque o desconto incide sobre a base aumentada"
+      ]
+    },
+    {
+      "title": "Descontos sucessivos",
+      "points": [
+        "dois descontos de dez por cento equivalem a um desconto único de dezenove por cento",
+        "O segundo desconto incide sobre o preço já reduzido",
+        "Lojas anunciam a soma, mas a conta é o produto",
+        "Pegadinha: a ordem entre aumento e desconto muda o resultado final",
+        "Correção: o produto dos fatores é comutativo: o resultado final é o mesmo em qualquer ordem"
+      ]
+    },
+    {
+      "title": "Fator total e taxa equivalente",
+      "points": [
+        "do fator total sai a taxa equivalente: fator um vírgula vinte e um é aumento de vinte e um por cento",
+        "Fator zero vírgula oitenta e um é desconto de dezenove por cento",
+        "Converter fator em taxa é subtrair um",
+        "Pegadinha: dois descontos de dez por cento somam vinte por cento de desconto",
+        "Correção: equivalem a dezenove por cento, pois o segundo incide sobre o preço já descontado"
+      ]
+    },
+    {
+      "title": "Recuperar o original em cadeia",
+      "points": [
+        "com várias variações, divide-se o valor final pelo produto de todos os fatores",
+        "Cada divisão desfaz uma etapa na ordem inversa",
+        "O resultado é o valor antes de qualquer variação",
+        "Pegadinha: aumentar e depois descontar a mesma taxa volta ao preço original",
+        "Correção: há queda final, porque o desconto incide sobre a base aumentada"
+      ]
+    },
+    {
+      "title": "Comparação de ofertas",
+      "points": [
+        "ofertas com descontos em etapas diferentes se comparam pelo fator total, não pela soma anunciada",
+        "Menor fator total é maior desconto real",
+        "É assim que se desmascara a promoção inflada",
+        "Pegadinha: a ordem entre aumento e desconto muda o resultado final",
+        "Correção: o produto dos fatores é comutativo: o resultado final é o mesmo em qualquer ordem"
+      ]
+    }
+  ]
+}

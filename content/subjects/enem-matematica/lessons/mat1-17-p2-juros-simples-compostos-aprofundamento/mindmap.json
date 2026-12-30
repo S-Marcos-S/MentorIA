@@ -1,0 +1,64 @@
+{
+  "center": "Juros Simples e Compostos",
+  "branches": [
+    {
+      "title": "Comparação ao longo do tempo",
+      "points": [
+        "o montante simples cresce somando sempre o mesmo valor, enquanto o composto cresce multiplicando sempre pelo mesmo fator",
+        "Com o tempo, o composto ultrapassa o simples e a distância aumenta",
+        "Graficamente, reta contra curva exponencial",
+        "Pegadinha: dois por cento ao mês equivalem a vinte e quatro por cento ao ano em qualquer regime",
+        "Correção: isso vale nos juros simples; nos compostos, a taxa anual equivalente é maior, cerca de vinte e seis vírgula oito por cento"
+      ]
+    },
+    {
+      "title": "Achar o capital",
+      "points": [
+        "conhecidos montante, taxa e tempo, o capital sai dividindo o montante pelo fator de crescimento",
+        "É o valor presente de um valor futuro",
+        "Serve para saber quanto depositar hoje para uma meta",
+        "Pegadinha: para achar o capital, subtrai-se a taxa do montante",
+        "Correção: divide-se o montante pelo fator de crescimento acumulado no prazo"
+      ]
+    },
+    {
+      "title": "Achar o tempo nos simples",
+      "points": [
+        "nos juros simples, o tempo é os juros divididos pelo produto do capital pela taxa",
+        "A relação é linear e a inversão é direta",
+        "O resultado sai na unidade da taxa",
+        "Pegadinha: a proposta de menor taxa anunciada é sempre a mais barata",
+        "Correção: só comparando taxas no mesmo período e montantes no mesmo prazo a escolha é válida"
+      ]
+    },
+    {
+      "title": "Taxas equivalentes nos simples",
+      "points": [
+        "nos juros simples, taxas proporcionais são equivalentes: dois por cento ao mês equivalem a vinte e quatro por cento ao ano",
+        "Basta multiplicar ou dividir pelo número de períodos",
+        "A linearidade autoriza a proporção direta",
+        "Pegadinha: dois por cento ao mês equivalem a vinte e quatro por cento ao ano em qualquer regime",
+        "Correção: isso vale nos juros simples; nos compostos, a taxa anual equivalente é maior, cerca de vinte e seis vírgula oito por cento"
+      ]
+    },
+    {
+      "title": "Taxas equivalentes nos compostos",
+      "points": [
+        "nos compostos, a equivalência usa potência: dois por cento ao mês equivalem a um vírgula zero dois elevado a doze menos um ao ano, cerca de vinte e seis vírgula oito por cento",
+        "Multiplicar por doze subestima a taxa anual",
+        "Pegadinha: para achar o capital, subtrai-se a taxa do montante",
+        "Correção: divide-se o montante pelo fator de crescimento acumulado no prazo"
+      ]
+    },
+    {
+      "title": "Escolha entre propostas",
+      "points": [
+        "propostas se comparam pelo montante no mesmo capital e no mesmo prazo, ou pela taxa efetiva no mesmo período",
+        "Taxa anunciada em período diferente precisa ser convertida antes",
+        "Comparar taxas de períodos distintos é armadilha clássica",
+        "Pegadinha: a proposta de menor taxa anunciada é sempre a mais barata",
+        "Correção: só comparando taxas no mesmo período e montantes no mesmo prazo a escolha é válida"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Juros Simples e Compostos",
+  "branches": [
+    {
+      "title": "Aportes periódicos",
+      "points": [
+        "guardar o mesmo valor a cada período faz cada aporte render pelo tempo que falta até o fim",
+        "O montante é a soma dos aportes capitalizados",
+        "Quem começa antes ganha mais pelo tempo, não só pelo valor",
+        "Pegadinha: comprar em dez parcelas sem juros é sempre igual ao preço à vista",
+        "Correção: se o preço parcelado embute custo, o total pago supera o à vista; a taxa está escondida no preço"
+      ]
+    },
+    {
+      "title": "Parcelamento e entrada",
+      "points": [
+        "numa compra parcelada, a entrada sai do preço e só o restante é financiado",
+        "A taxa incide sobre o valor financiado, não sobre o preço cheio",
+        "Ignorar a entrada superestima ou subestima a taxa calculada",
+        "Pegadinha: a taxa do parcelamento incide sobre o preço total, mesmo havendo entrada",
+        "Correção: incide sobre o valor financiado, que é o preço menos a entrada"
+      ]
+    },
+    {
+      "title": "Taxa escondida na prestação",
+      "points": [
+        "comparando preço à vista e total parcelado, a diferença é o custo do financiamento",
+        "A taxa mensal se acha igualando o valor financiado ao fluxo das prestações",
+        "Anúncio sem juros costuma embutir o custo no preço",
+        "Pegadinha: guardar o dobro por metade do tempo rende o mesmo em juros compostos",
+        "Correção: o tempo pesa exponencialmente; começar antes rende mais que aportar mais tarde"
+      ]
+    },
+    {
+      "title": "Dívida que cresce",
+      "points": [
+        "dívida em juros compostos cresce multiplicando pelo fator a cada período, mesmo sem novas compras",
+        "Pagar só o mínimo mantém o saldo rendendo contra o devedor",
+        "Tempo é o maior aliado dos juros, para bem e para mal",
+        "Pegadinha: comprar em dez parcelas sem juros é sempre igual ao preço à vista",
+        "Correção: se o preço parcelado embute custo, o total pago supera o à vista; a taxa está escondida no preço"
+      ]
+    },
+    {
+      "title": "Valor presente de parcelas",
+      "points": [
+        "cada parcela futura vale hoje a parcela dividida pelo fator elevado ao seu prazo",
+        "Somar os valores presentes compara ofertas de prazos diferentes",
+        "É a base matemática de qualquer financiamento",
+        "Pegadinha: a taxa do parcelamento incide sobre o preço total, mesmo havendo entrada",
+        "Correção: incide sobre o valor financiado, que é o preço menos a entrada"
+      ]
+    },
+    {
+      "title": "Estratégia de prova",
+      "points": [
+        "monte a linha do tempo com capital, aportes, parcelas e prazos antes de usar fórmula",
+        "Identifique o regime e a unidade da taxa",
+        "A maioria dos erros nasce de fluxo mal montado, não de conta",
+        "Pegadinha: guardar o dobro por metade do tempo rende o mesmo em juros compostos",
+        "Correção: o tempo pesa exponencialmente; começar antes rende mais que aportar mais tarde"
+      ]
+    }
+  ]
+}

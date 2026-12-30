@@ -1,0 +1,65 @@
+{
+  "center": "Teoria dos Conjuntos",
+  "branches": [
+    {
+      "title": "Conjunto das partes",
+      "points": [
+        "o conjunto das partes reúne todos os subconjuntos de um conjunto, incluindo o vazio e o próprio conjunto",
+        "Um conjunto com n elementos tem dois elevado a n subconjuntos",
+        "Cada elemento entra ou não entra em cada subconjunto",
+        "Pegadinha: um conjunto com três elementos tem seis subconjuntos",
+        "Correção: tem oito subconjuntos, dois elevado a três, incluindo vazio e o próprio conjunto"
+      ]
+    },
+    {
+      "title": "Três conjuntos no Venn",
+      "points": [
+        "com três conjuntos, são oito regiões, incluindo a de quem não está em nenhum",
+        "Preenche-se a partir da interseção dos três, depois as interseções de dois, e por fim as regiões de um só",
+        "Essa ordem evita dupla contagem",
+        "Pegadinha: na união de três conjuntos, basta somar os três e subtrair as interseções",
+        "Correção: é preciso somar de volta a interseção tripla, que foi subtraída vezes demais"
+      ]
+    },
+    {
+      "title": "Inclusão-exclusão para três",
+      "points": [
+        "a união de três conjuntos soma os três, subtrai as interseções de dois em dois e soma de volta a interseção tripla",
+        "O sinal alterna a cada nível de sobreposição",
+        "É a generalização da fórmula de dois conjuntos",
+        "Pegadinha: preencher o Venn começando pelas regiões de um só conjunto é mais fácil",
+        "Correção: começa-se pela interseção central e avança-se para fora, evitando dupla contagem"
+      ]
+    },
+    {
+      "title": "Problemas de pesquisa",
+      "points": [
+        "enunciados de pesquisa dão totais por categoria e interseções, e pedem regiões específicas",
+        "Traduzir cada dado para uma região ou soma de regiões monta o sistema",
+        "O diagrama preenchido responde a todas as perguntas",
+        "Pegadinha: um conjunto com três elementos tem seis subconjuntos",
+        "Correção: tem oito subconjuntos, dois elevado a três, incluindo vazio e o próprio conjunto"
+      ]
+    },
+    {
+      "title": "Subconjuntos com condição",
+      "points": [
+        "contar subconjuntos que contêm um elemento fixo ou que evitam outro reduz as escolhas livres",
+        "Fixado um elemento dentro, restam os demais para decidir",
+        "A contagem vira potência de dois menor",
+        "Pegadinha: na união de três conjuntos, basta somar os três e subtrair as interseções",
+        "Correção: é preciso somar de volta a interseção tripla, que foi subtraída vezes demais"
+      ]
+    },
+    {
+      "title": "Estratégia de prova",
+      "points": [
+        "desenhe o Venn, marque a interseção central e avance para fora, conferindo cada total dado",
+        "Ao final, a soma das regiões deve igualar o universo",
+        "Essa conferência fecha o problema",
+        "Pegadinha: preencher o Venn começando pelas regiões de um só conjunto é mais fácil",
+        "Correção: começa-se pela interseção central e avança-se para fora, evitando dupla contagem"
+      ]
+    }
+  ]
+}

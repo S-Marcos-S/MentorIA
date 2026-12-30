@@ -1,0 +1,65 @@
+{
+  "center": "Aumentos e Descontos Percentuais",
+  "branches": [
+    {
+      "title": "Desfazer um aumento",
+      "points": [
+        "para voltar de um valor aumentado ao original, divide-se pelo fator de aumento",
+        "O desconto equivalente é menor que a taxa do aumento, pois incide sobre base maior",
+        "Aumentar vinte e cinco por cento desfaz-se com desconto de vinte por cento",
+        "Pegadinha: desfazer aumento de vinte e cinco por cento pede desconto de vinte e cinco por cento",
+        "Correção: pede desconto de vinte por cento, pois a base do desconto é o valor já aumentado"
+      ]
+    },
+    {
+      "title": "Desfazer um desconto",
+      "points": [
+        "para recuperar o preço antes do desconto, divide-se pelo fator de desconto",
+        "O aumento equivalente é maior que a taxa do desconto",
+        "Descontar vinte por cento desfaz-se com aumento de vinte e cinco por cento",
+        "Pegadinha: inflação acumulada é a soma das inflações mensais",
+        "Correção: é o produto dos fatores mensais menos um; somar subestima o acumulado"
+      ]
+    },
+    {
+      "title": "Inflação acumulada",
+      "points": [
+        "a inflação de vários meses é o produto dos fatores mensais menos um, nunca a soma das taxas",
+        "Doze meses de um por cento acumulam cerca de doze vírgula sete por cento",
+        "É o mesmo mecanismo dos juros compostos",
+        "Pegadinha: ganho real é rendimento nominal menos inflação, exatamente",
+        "Correção: a relação exata divide os fatores; a subtração é só uma aproximação para taxas pequenas"
+      ]
+    },
+    {
+      "title": "Ganho real e nominal",
+      "points": [
+        "o ganho real desconta a inflação do ganho nominal dividindo os fatores",
+        "Rendimento nominal de doze por cento com inflação de dez por cento dá ganho real de cerca de um vírgula oito por cento",
+        "Subtrair as taxas é apenas aproximação",
+        "Pegadinha: desfazer aumento de vinte e cinco por cento pede desconto de vinte e cinco por cento",
+        "Correção: pede desconto de vinte por cento, pois a base do desconto é o valor já aumentado"
+      ]
+    },
+    {
+      "title": "Armadilha do anúncio",
+      "points": [
+        "anúncios somam descontos sucessivos e escondem a base de cada etapa",
+        "O fator total revela o desconto real",
+        "Comparar fatores, e não somas anunciadas, decide a melhor oferta",
+        "Pegadinha: inflação acumulada é a soma das inflações mensais",
+        "Correção: é o produto dos fatores mensais menos um; somar subestima o acumulado"
+      ]
+    },
+    {
+      "title": "Valor fictício de cem",
+      "points": [
+        "quando o valor original não é dado, supor cem transforma porcentagens em valores diretos",
+        "A taxa final encontrada vale para qualquer original",
+        "É a técnica mais rápida para questões só de taxa",
+        "Pegadinha: ganho real é rendimento nominal menos inflação, exatamente",
+        "Correção: a relação exata divide os fatores; a subtração é só uma aproximação para taxas pequenas"
+      ]
+    }
+  ]
+}

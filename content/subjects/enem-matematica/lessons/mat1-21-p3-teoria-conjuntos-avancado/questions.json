@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Considere a descrição a seguir: o conjunto das partes reúne todos os subconjuntos de um conjunto, incluindo o vazio e o próprio conjunto. O conceito descrito é:",
+    "options": [
+      "Conjunto das partes",
+      "Três conjuntos no Venn",
+      "Inclusão-exclusão para três",
+      "Problemas de pesquisa",
+      "Subconjuntos com condição"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a conjunto das partes: o conjunto das partes reúne todos os subconjuntos de um conjunto, incluindo o vazio e o próprio conjunto. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: três conjuntos no venn refere-se a com três conjuntos, são oito regiões, incluindo a de quem não está em nenhum.; inclusão-exclusão para três refere-se a a união de três conjuntos soma os três, subtrai as interseções de dois em dois e soma de volta a interseção tripla. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Se $n(A)=40$, $n(B)=35$ e $n(A\\cap B)=15$, então $n(A\\cup B)$ vale:",
+    "options": [
+      "55",
+      "60",
+      "45",
+      "75",
+      "65"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela inclusão-exclusão, $n(A\\cup B)=40+35-15=60$. Subtrai-se a interseção porque ela foi contada duas vezes.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um estudante afirmou que um conjunto com três elementos tem seis subconjuntos. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que preencher o Venn começando pelas regiões de um só conjunto é mais fácil.",
+      "O tema não tem relação com conjunto das partes.",
+      "Tem oito subconjuntos, dois elevado a três, incluindo vazio e o próprio conjunto.",
+      "Um conjunto com três elementos tem seis subconjuntos.",
+      "É correto afirmar que na união de três conjuntos, basta somar os três e subtrair as interseções."
+    ],
+    "answerIndex": 2,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: tem oito subconjuntos, dois elevado a três, incluindo vazio e o próprio conjunto. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Considere a descrição a seguir: a união de três conjuntos soma os três, subtrai as interseções de dois em dois e soma de volta a interseção tripla. O conceito descrito é:",
+    "options": [
+      "Três conjuntos no Venn",
+      "Problemas de pesquisa",
+      "Subconjuntos com condição",
+      "Inclusão-exclusão para três",
+      "Conjunto das partes"
+    ],
+    "answerIndex": 3,
+    "explanation": "A descrição corresponde a inclusão-exclusão para três: a união de três conjuntos soma os três, subtrai as interseções de dois em dois e soma de volta a interseção tripla. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: conjunto das partes refere-se a o conjunto das partes reúne todos os subconjuntos de um conjunto, incluindo o vazio e o próprio conjunto.; três conjuntos no venn refere-se a com três conjuntos, são oito regiões, incluindo a de quem não está em nenhum. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Com $n(A)=40$ e $n(A\\cap B)=15$, o número de elementos que estão só em $A$ é:",
+    "options": [
+      "40",
+      "10",
+      "30",
+      "20",
+      "25"
+    ],
+    "answerIndex": 4,
+    "explanation": "Quem está só em $A$ é o total de $A$ menos a parte comum: $40-15=25$. No diagrama de Venn, é a região de $A$ fora da interseção.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um estudante afirmou que na união de três conjuntos, basta somar os três e subtrair as interseções. A correção adequada dessa afirmação é:",
+    "options": [
+      "É preciso somar de volta a interseção tripla, que foi subtraída vezes demais.",
+      "Na união de três conjuntos, basta somar os três e subtrair as interseções.",
+      "É correto afirmar que um conjunto com três elementos tem seis subconjuntos.",
+      "É correto afirmar que preencher o Venn começando pelas regiões de um só conjunto é mais fácil.",
+      "O tema não tem relação com três conjuntos no venn."
+    ],
+    "answerIndex": 0,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: é preciso somar de volta a interseção tripla, que foi subtraída vezes demais. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Considere a descrição a seguir: contar subconjuntos que contêm um elemento fixo ou que evitam outro reduz as escolhas livres. O conceito descrito é:",
+    "options": [
+      "Problemas de pesquisa",
+      "Subconjuntos com condição",
+      "Conjunto das partes",
+      "Três conjuntos no Venn",
+      "Inclusão-exclusão para três"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a subconjuntos com condição: contar subconjuntos que contêm um elemento fixo ou que evitam outro reduz as escolhas livres. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: conjunto das partes refere-se a o conjunto das partes reúne todos os subconjuntos de um conjunto, incluindo o vazio e o próprio conjunto.; três conjuntos no venn refere-se a com três conjuntos, são oito regiões, incluindo a de quem não está em nenhum. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um conjunto com $6$ elementos possui quantos subconjuntos?",
+    "options": [
+      "76",
+      "58",
+      "64",
+      "32",
+      "96"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cada elemento pode estar ou não em cada subconjunto, gerando $2^6=64$ subconjuntos, incluindo o vazio e o próprio conjunto.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um estudante afirmou que preencher o Venn começando pelas regiões de um só conjunto é mais fácil. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que um conjunto com três elementos tem seis subconjuntos.",
+      "É correto afirmar que na união de três conjuntos, basta somar os três e subtrair as interseções.",
+      "O tema não tem relação com inclusão-exclusão para três.",
+      "Começa-se pela interseção central e avança-se para fora, evitando dupla contagem.",
+      "Preencher o Venn começando pelas regiões de um só conjunto é mais fácil."
+    ],
+    "answerIndex": 3,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: começa-se pela interseção central e avança-se para fora, evitando dupla contagem. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Num universo de $75$ elementos, um conjunto $A$ tem $40$ elementos. O complementar de $A$ tem:",
+    "options": [
+      "30",
+      "40",
+      "50",
+      "20",
+      "35"
+    ],
+    "answerIndex": 4,
+    "explanation": "Complementar é o que falta no universo: $75-40=35$ elementos. Complementar só faz sentido em relação a um universo declarado.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Teoria dos Conjuntos",
+    "question": "A relação correta entre um elemento $x$ e um conjunto $A$ que o contém é:",
+    "options": [
+      "$x \\in A$",
+      "$x \\subset A$",
+      "$A \\in x$",
+      "$x \\cup A$",
+      "$x \\cap A$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pertinência liga elemento a conjunto e usa o símbolo de pertence. Inclusão, com o símbolo de contido, liga conjunto a conjunto: trocar os dois é pegadinha clássica.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Se $A$ tem $40$ elementos, $B$ tem $35$ e a união tem $60$, a interseção tem:",
+    "options": [
+      "25",
+      "15",
+      "0",
+      "20",
+      "10"
+    ],
+    "answerIndex": 1,
+    "explanation": "Rearranjando a inclusão-exclusão, a interseção é $40+35-60=15$ elementos. É a mesma fórmula, isolando o termo desconhecido.",
+    "difficulty": "dificil"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Considere a descrição a seguir: a união reúne os elementos que estão em pelo menos um dos conjuntos. O conceito descrito é:",
+    "options": [
+      "União",
+      "Interseção",
+      "Diferença",
+      "Complementar",
+      "Inclusão-exclusão"
+    ],
+    "answerIndex": 0,
+    "explanation": "A descrição corresponde a união: a união reúne os elementos que estão em pelo menos um dos conjuntos. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: interseção refere-se a a interseção reúne os elementos comuns aos dois conjuntos.; diferença refere-se a a diferença entre A e B reúne quem está em A e não está em B. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-2",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Se $n(A)=30$, $n(B)=25$ e $n(A\\cap B)=10$, então $n(A\\cup B)$ vale:",
+    "options": [
+      "40",
+      "45",
+      "35",
+      "55",
+      "50"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela inclusão-exclusão, $n(A\\cup B)=30+25-10=45$. Subtrai-se a interseção porque ela foi contada duas vezes.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-3",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um estudante afirmou que na união, quem está nos dois conjuntos é contado duas vezes. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que complementar de um conjunto é absoluto, sem depender de universo.",
+      "O tema não tem relação com união.",
+      "Na união cada elemento aparece uma vez; a dupla contagem é corrigida subtraindo a interseção.",
+      "Na união, quem está nos dois conjuntos é contado duas vezes.",
+      "É correto afirmar que diferença entre conjuntos é comutativa, como a união."
+    ],
+    "answerIndex": 2,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: na união cada elemento aparece uma vez; a dupla contagem é corrigida subtraindo a interseção. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Considere a descrição a seguir: a diferença entre A e B reúne quem está em A e não está em B. O conceito descrito é:",
+    "options": [
+      "Interseção",
+      "Complementar",
+      "Inclusão-exclusão",
+      "Diferença",
+      "União"
+    ],
+    "answerIndex": 3,
+    "explanation": "A descrição corresponde a diferença: a diferença entre A e B reúne quem está em A e não está em B. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: união refere-se a a união reúne os elementos que estão em pelo menos um dos conjuntos.; interseção refere-se a a interseção reúne os elementos comuns aos dois conjuntos. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Com $n(A)=30$ e $n(A\\cap B)=10$, o número de elementos que estão só em $A$ é:",
+    "options": [
+      "30",
+      "10",
+      "25",
+      "15",
+      "20"
+    ],
+    "answerIndex": 4,
+    "explanation": "Quem está só em $A$ é o total de $A$ menos a parte comum: $30-10=20$. No diagrama de Venn, é a região de $A$ fora da interseção.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um estudante afirmou que diferença entre conjuntos é comutativa, como a união. A correção adequada dessa afirmação é:",
+    "options": [
+      "A ordem importa: quem está só em A é diferente de quem está só em B.",
+      "Diferença entre conjuntos é comutativa, como a união.",
+      "É correto afirmar que na união, quem está nos dois conjuntos é contado duas vezes.",
+      "É correto afirmar que complementar de um conjunto é absoluto, sem depender de universo.",
+      "O tema não tem relação com interseção."
+    ],
+    "answerIndex": 0,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: a ordem importa: quem está só em A é diferente de quem está só em B. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Considere a descrição a seguir: o número de elementos da união é a soma dos dois conjuntos menos o da interseção. O conceito descrito é:",
+    "options": [
+      "Complementar",
+      "Inclusão-exclusão",
+      "União",
+      "Interseção",
+      "Diferença"
+    ],
+    "answerIndex": 1,
+    "explanation": "A descrição corresponde a inclusão-exclusão: o número de elementos da união é a soma dos dois conjuntos menos o da interseção. As demais alternativas nomeiam conceitos vizinhos do mesmo tema, mas com mecanismos diferentes: união refere-se a a união reúne os elementos que estão em pelo menos um dos conjuntos.; interseção refere-se a a interseção reúne os elementos comuns aos dois conjuntos. Por isso, só a primeira alternativa descreve o mecanismo apresentado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um conjunto com $5$ elementos possui quantos subconjuntos?",
+    "options": [
+      "42",
+      "27",
+      "32",
+      "16",
+      "48"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cada elemento pode estar ou não em cada subconjunto, gerando $2^5=32$ subconjuntos, incluindo o vazio e o próprio conjunto.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Um estudante afirmou que complementar de um conjunto é absoluto, sem depender de universo. A correção adequada dessa afirmação é:",
+    "options": [
+      "É correto afirmar que na união, quem está nos dois conjuntos é contado duas vezes.",
+      "É correto afirmar que diferença entre conjuntos é comutativa, como a união.",
+      "O tema não tem relação com diferença.",
+      "Complementar é sempre em relação a um universo declarado.",
+      "Complementar de um conjunto é absoluto, sem depender de universo."
+    ],
+    "answerIndex": 3,
+    "explanation": "A afirmação original é uma pegadinha clássica do tema. O correto é: complementar é sempre em relação a um universo declarado. As alternativas que repetem a afirmação errada ou negam a relação com o conceito central devem ser descartadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Num universo de $55$ elementos, um conjunto $A$ tem $30$ elementos. O complementar de $A$ tem:",
+    "options": [
+      "20",
+      "30",
+      "35",
+      "15",
+      "25"
+    ],
+    "answerIndex": 4,
+    "explanation": "Complementar é o que falta no universo: $55-30=25$ elementos. Complementar só faz sentido em relação a um universo declarado.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Teoria dos Conjuntos",
+    "question": "A relação correta entre um elemento $x$ e um conjunto $A$ que o contém é:",
+    "options": [
+      "$x \\in A$",
+      "$x \\subset A$",
+      "$A \\in x$",
+      "$x \\cup A$",
+      "$x \\cap A$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pertinência liga elemento a conjunto e usa o símbolo de pertence. Inclusão, com o símbolo de contido, liga conjunto a conjunto: trocar os dois é pegadinha clássica.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Teoria dos Conjuntos",
+    "question": "Se $A$ tem $30$ elementos, $B$ tem $25$ e a união tem $45$, a interseção tem:",
+    "options": [
+      "20",
+      "10",
+      "0",
+      "15",
+      "5"
+    ],
+    "answerIndex": 1,
+    "explanation": "Rearranjando a inclusão-exclusão, a interseção é $30+25-45=10$ elementos. É a mesma fórmula, isolando o termo desconhecido.",
+    "difficulty": "dificil"
+  }
+]
