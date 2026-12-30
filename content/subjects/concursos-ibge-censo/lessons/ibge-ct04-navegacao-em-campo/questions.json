@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-1",
+    "topic": "Legenda",
+    "question": "Ao encontrar no mapa do setor um símbolo que não conhece, o recenseador deve:",
+    "options": [
+      "Interpretar pelo senso comum, pois os símbolos são universais",
+      "Consultar a legenda antes de interpretar o símbolo",
+      "Perguntar a um morador o significado do símbolo",
+      "Ignorar o símbolo e seguir a coleta",
+      "Redesenhar o mapa sem aquele símbolo"
+    ],
+    "answerIndex": 1,
+    "explanation": "A legenda é o dicionário do mapa e a apostila manda nunca interpretar um símbolo sem consultá-la. Símbolos não são universais, moradores não definem convenções cartográficas e ignorar ou redesenhar o mapa compromete a cobertura do setor.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-2",
+    "topic": "Escala",
+    "question": "Num mapa de setor com escala 1:10.000, uma distância de 5 centímetros medida no mapa corresponde, no terreno, a:",
+    "options": [
+      "50 metros",
+      "5 quilômetros",
+      "100 metros",
+      "500 metros",
+      "10 quilômetros"
+    ],
+    "answerIndex": 3,
+    "explanation": "Em 1:10.000, cada centímetro vale 10.000 cm, ou seja, 100 m; 5 cm valem 500 m. As demais alternativas erram a conversão de centímetros para metros ou a multiplicação pela escala.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-3",
+    "topic": "Escala",
+    "question": "Comparando as escalas 1:5.000 e 1:100.000, é correto afirmar que a primeira:",
+    "options": [
+      "Mostra área menor, com mais detalhe",
+      "Mostra área maior, com menos detalhe",
+      "Mostra a mesma área, apenas com cores diferentes",
+      "É uma escala de ampliação do terreno",
+      "Não permite estimar distâncias reais"
+    ],
+    "answerIndex": 0,
+    "explanation": "Denominador menor significa redução menor: área menor e mais detalhe. A escala 1:100.000 cobre área maior com menos detalhe, e ambas permitem estimar distâncias pela proporção mapa-terreno.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-4",
+    "topic": "Descritivo",
+    "question": "O descritivo do setor, segundo a apostila oficial, é composto por:",
+    "options": [
+      "Três partes: mapa, legenda e escala",
+      "Quatro partes, sem menção a setores excluídos",
+      "Cinco partes, incluindo ponto inicial e final e descrição do perímetro",
+      "Seis partes, incluindo a lista de produtores",
+      "Duas partes: limites e endereços"
+    ],
+    "answerIndex": 2,
+    "explanation": "São cinco partes: ponto inicial e final; descrição do perímetro; setores a serem excluídos; estruturas territoriais não setorizadas; acessibilidade e observações. As demais alternativas erram o número ou o conteúdo.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-5",
+    "topic": "Setores excluídos",
+    "question": "Dentro do seu setor rural existe um povoado listado no descritivo como setor a ser excluído. A conduta correta é:",
+    "options": [
+      "Coletar apenas as casas com produção agropecuária",
+      "Coletar em todo o povoado para não deixar ninguém de fora",
+      "Coletar somente se o outro recenseador faltar",
+      "Ignorar o descritivo e decidir em campo",
+      "Não coletar nesse povoado, pois ele é responsabilidade de outro recenseador"
+    ],
+    "answerIndex": 4,
+    "explanation": "Setor excluído contido no seu setor não é sua área de coleta; coletar ali gera duplicidade. Nem a existência de produção nem a falta do colega autorizam invadir o setor alheio sem orientação da supervisão.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-6",
+    "topic": "Imagem de satélite",
+    "question": "Sobre a imagem de satélite usada na navegação em campo, é correto afirmar que ela:",
+    "options": [
+      "Substitui o descritivo do setor na definição do perímetro",
+      "Complementa o mapa, ajudando a reconhecer rios, estradas, plantações e telhados",
+      "Dispensa a consulta à legenda do mapa",
+      "Define sozinha quais estabelecimentos são recenseáveis",
+      "Só pode ser usada em setores urbanos"
+    ],
+    "answerIndex": 1,
+    "explanation": "A imagem complementa a leitura do mapa por forma, tamanho, localização e cores. Ela não substitui mapa nem descritivo, não dispensa a legenda e não decide recenseabilidade, que depende do questionário de abordagem.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-7",
+    "topic": "Limites",
+    "question": "Um limite de setor descrito como linha seca é aquele que:",
+    "options": [
+      "Segue o leito de um rio em época de seca",
+      "Acompanha uma estrada de terra sem pavimentação",
+      "É formado por cerca de arame farpado",
+      "Coincide sempre com a divisa do município",
+      "Não está materializado no terreno por elemento físico visível"
+    ],
+    "answerIndex": 4,
+    "explanation": "Linha seca é o limite reto sem correspondência física visível, usado quando não há elemento estável no terreno. Rio, estrada e cerca são limites materializados, e a linha seca não coincide necessariamente com divisas municipais.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-8",
+    "topic": "Conduta",
+    "question": "Em campo, o recenseador percebe que um caminho usado como limite do setor desapareceu e não sabe de que lado da linha está uma casa. Ele deve:",
+    "options": [
+      "Redefinir o limite pelo caminho mais lógico",
+      "Coletar a casa nos dois setores para garantir a cobertura",
+      "Comunicar imediatamente a supervisão e seguir a orientação recebida",
+      "Deixar a casa sem coleta e encerrar o setor",
+      "Perguntar ao morador a qual setor ele pertence"
+    ],
+    "answerIndex": 2,
+    "explanation": "Inconsistências de limite vão à supervisão; o perímetro é intocável. Redefinir o limite, duplicar a coleta, omitir a casa ou delegar a decisão ao morador geram omissão ou duplicidade.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-9",
+    "topic": "Descritivo",
+    "question": "O item do descritivo que informa, por exemplo, a necessidade de travessia fluvial para acessar parte do setor é:",
+    "options": [
+      "Acessibilidade e observações",
+      "Ponto inicial e final",
+      "Descrição do perímetro",
+      "Setores a serem excluídos",
+      "Estruturas territoriais não setorizadas"
+    ],
+    "answerIndex": 0,
+    "explanation": "Acessibilidade e observações reúne informações práticas de acesso. Os demais itens tratam do marco inicial, do caminho do limite, dos setores contidos e das estruturas não setorizadas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-10",
+    "topic": "Navegação",
+    "question": "A má leitura do mapa e do descritivo produz, principalmente, dois erros de cobertura:",
+    "options": [
+      "Atraso e cansaço da equipe",
+      "Excesso de entrevistas e falta de questionários",
+      "Erro de digitação e perda do DMC",
+      "Omissão e duplicidade",
+      "Recusa do informante e falta de transporte"
+    ],
+    "answerIndex": 3,
+    "explanation": "Omissão é deixar de recensear quem deveria; duplicidade é recensear duas vezes a mesma unidade. São os erros de cobertura que a delimitação precisa do setor busca evitar; os demais itens são problemas operacionais distintos.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-11",
+    "topic": "Planejamento",
+    "question": "Antes de sair a campo, o planejamento da navegação no setor inclui:",
+    "options": [
+      "Apenas carregar o DMC e seguir a ordem da lista prévia",
+      "Visitar primeiro os estabelecimentos mais distantes, sem rota",
+      "Estudar o mapa, estimar distâncias pela escala, observar a imagem de satélite e definir uma rota sistemática",
+      "Consultar moradores sobre onde termina o setor",
+      "Aguardar a supervisão desenhar a rota diária"
+    ],
+    "answerIndex": 2,
+    "explanation": "O planejamento cruza mapa, escala e imagem de satélite para cobrir todo o setor de forma sistemática. A lista prévia não substitui a rota, moradores não definem limites e a organização do percurso é tarefa do recenseador.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct04-navegacao-em-campo-q-12",
+    "topic": "Limites",
+    "question": "São tipos comuns de limites de setor, EXCETO:",
+    "options": [
+      "Corpos hídricos, como rios e córregos",
+      "O nome do produtor mais antigo da localidade",
+      "Rodovias, estradas e ferrovias",
+      "Caminhos e ramais",
+      "Linhas secas não materializadas"
+    ],
+    "answerIndex": 1,
+    "explanation": "Limites seguem elementos visíveis e estáveis ou linhas secas; nomes de pessoas nunca delimitam setores, inclusive por respeito ao sigilo. As demais alternativas listam os tipos previstos na apostila.",
+    "difficulty": "dificil"
+  }
+]

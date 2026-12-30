@@ -1,8 +1,11 @@
-# 04 - Interpretação de Texto: Tema, Ideia Central e Inferência
+# 12 - Interpretação de Texto: Tema, Ideia Central e Inferência
 
 ## Visão geral da aula
 
 A maior parte dos erros em Língua Portuguesa em provas de concurso não acontece por falta de vocabulário, mas por confundir **o assunto do texto**, **o que se afirma sobre esse assunto**, **os detalhes secundários** e **as conclusões que o texto realmente autoriza**. Nesta aula, você vai aprender um método direto para distinguir **tema**, **ideia central**, **detalhe** e **inferência**, além de um procedimento seguro de leitura para evitar as armadilhas clássicas das bancas.
+
+
+![Diagrama de tema, ideia central, detalhe e inferência válida](images/tema-ideia-inferencia.svg)
 
 ---
 
@@ -68,9 +71,47 @@ Começar a leitura sublinhando um número isolado no meio do parágrafo para cha
 
 ---
 
+## Compreender e interpretar: duas operações diferentes
+
+As bancas costumam separar duas operações de leitura. **Compreender** é recuperar o que o texto diz: quem fez o quê, quando, onde e por quê, segundo o próprio texto. **Interpretar** é concluir o que o texto permite inferir: aquilo que não está escrito com todas as letras, mas decorre das pistas deixadas pelo autor. A diferença importa porque o comando da questão indica a operação esperada. Se a pergunta é “segundo o texto”, a resposta precisa estar ancorada em uma afirmação localizável. Se a pergunta é “infere-se do texto”, a resposta é uma conclusão — mas uma conclusão controlada, que qualquer leitor atento tiraria das mesmas pistas, sem acrescentar informação nova.
+
+O erro nasce quando o candidato interpreta onde deveria apenas compreender, completando o texto com o que ele acha razoável, ou quando procura uma frase literal para uma inferência e rejeita a alternativa correta só porque ela usa palavras diferentes das do texto. Paráfrase fiel continua sendo compreensão; conclusão sem pista continua sendo invenção, mesmo quando parece óbvia.
+
+## Informação explícita, implícita e o teste da pista
+
+Toda alternativa correta tem uma **âncora** no texto: uma palavra, uma expressão ou uma relação que o candidato consegue apontar. Na informação explícita, a âncora é a própria afirmação escrita. Na inferência, a âncora é a pista que sustenta a conclusão: se o texto diz que alunos que não retiravam livros passaram a frequentar a biblioteca depois do clube de leitura, a âncora da inferência “o clube despertou interesse pela biblioteca” está na mudança de comportamento descrita. Já “o clube elevou as notas” não tem âncora nenhuma: notas não aparecem no texto.
+
+Antes de marcar uma alternativa inferencial, faça o teste em voz baixa: **qual pista do texto sustenta esta conclusão?** Se a resposta for um trecho apontável, a inferência é candidata a correta. Se a resposta for “é o que normalmente acontece” ou “faz sentido”, a alternativa é extrapolação disfarçada de bom senso.
+
+## Palavras absolutas e o tamanho da afirmação
+
+Um dos sinais mais confiáveis de alternativa errada é o **exagero de alcance**. O texto fala de “alguns moradores” e a alternativa afirma “todos os moradores”; o texto constata que algo “reduz a atenção” e a alternativa prescreve que “deve ser sempre proibido”; o texto menciona um episódio em uma turma e a alternativa conclui sobre todas as escolas. Termos como *todos, sempre, nunca, nenhum, somente* e *unicamente* aumentam o tamanho da afirmação. Se o texto não usou esse tamanho, a alternativa provavelmente está errada.
+
+O movimento contrário também aparece: a alternativa correta costuma preservar o alcance do texto, usando formulações proporcionais às pistas. Comparar o tamanho da afirmação da alternativa com o tamanho do que o texto realmente disse é um filtro rápido e muito eficaz em questões de interpretação.
+
+## Exemplo resolvido completo
+
+Considere o trecho: “A horta comunitária do bairro passou a abastecer a merenda da escola municipal. No primeiro mês, foram colhidos quarenta quilos de verduras.” O **tema** é a horta comunitária e a merenda escolar — apenas o assunto. A **ideia central** é a afirmação de que a horta passou a abastecer a merenda da escola. O **detalhe** é o dado dos quarenta quilos colhidos no primeiro mês, que ilustra o funcionamento da horta sem resumir o trecho. Uma **inferência válida** seria concluir que a escola passou a receber verduras produzidas no próprio bairro, pois isso decorre diretamente das pistas. Já afirmar que “toda escola deveria ter uma horta” seria prescrição externa, e dizer que “a merenda ficou mais saudável” acrescentaria uma avaliação que o texto não fez.
+
+Repare como cada elemento ocupa um lugar distinto e como as alternativas erradas nascem de trocar esses lugares: promover o detalhe a ideia central, apresentar o tema como se fosse afirmação, ou transformar uma constatação em recomendação absoluta.
+
+## Revisão ativa desta aula
+
+Sem consultar o texto, responda: qual pergunta identifica o tema e qual identifica a ideia central? Por que uma expressão sem afirmação não pode ser ideia central? Onde a ideia central costuma aparecer no parágrafo e onde costumam ficar os detalhes? Qual é o teste rápido para validar uma inferência? Quais palavras denunciam generalização indevida? Se as respostas vierem com exemplos próprios, você já lê como a banca espera — e as próximas aulas de Língua Portuguesa vão apoiar-se exatamente nesse método.
+
+---
+
 ## Pontos-chave
 
 - **Tema:** é o **assunto** do texto; busca-se primeiro no **título** e no **primeiro parágrafo**.
 - **Ideia central:** é **o que se afirma** sobre o tema; costuma aparecer no **início** ou na **conclusão** de cada parágrafo.
 - **Detalhe:** exemplos, episódios pontuais e dados numéricos isolados no meio do parágrafo apenas sustentam a ideia central.
 - **Inferência válida:** conclusão extraída **apenas das pistas do texto**, sem extrapolar, sem generalizar indevidamente e sem introduzir opiniões ou fatos do mundo real ausentes no texto.
+
+---
+
+## Fontes
+
+- Fundação Cesgranrio. *Edital nº 03/2026 — Processo Seletivo Simplificado para Recenseador do 12º Censo Agropecuário, Florestal e Aquícola*, Anexo III (conteúdo programático de Língua Portuguesa: compreensão e interpretação de textos).
+- KOCH, Ingedore Villaça; ELIAS, Vanda Maria. *Ler e compreender: os sentidos do texto*. São Paulo: Contexto.
+- MARCUSCHI, Luiz Antônio. *Produção textual, análise de gêneros e compreensão*. São Paulo: Parábola Editorial.

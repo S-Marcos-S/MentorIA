@@ -7,10 +7,12 @@
       "Não coletá-lo nem alterar o perímetro para abrangê-lo, pois a coleta deve ocorrer somente dentro do seu setor censitário.",
       "Visitá-lo e incluí-lo na lista prévia, pois todos os endereços devem ser visitados, mesmo os que não constam da lista inicial.",
       "Alterar o perímetro apenas naquele trecho para incluí-lo e coletá-lo, pois o setor é a menor unidade territorial de coleta.",
-      "Visitá-lo e coletá-lo sem incluí-lo na lista prévia, mantendo formalmente inalterado o perímetro do seu setor censitário."
+      "Visitá-lo e coletá-lo sem incluí-lo na lista prévia, mantendo formalmente inalterado o perímetro do seu setor censitário.",
+      "Anotar o endereço e coletá-lo ao final, depois de confirmar com o produtor que ele pertence ao município do posto."
     ],
     "answerIndex": 0,
-    "explanation": "A coleta deve restringir-se ao setor do Recenseador, sem coletar fora dele nem alterar seu perímetro. A alternativa de visitar e incluir o estabelecimento é tentadora porque invoca a regra de visitar endereços ausentes da lista prévia, mas essa regra não autoriza ultrapassar o limite do setor."
+    "explanation": "A coleta deve restringir-se ao setor do Recenseador, sem coletar fora dele nem alterar seu perímetro. A alternativa de visitar e incluir o estabelecimento é tentadora porque invoca a regra de visitar endereços ausentes da lista prévia, mas essa regra não autoriza ultrapassar o limite do setor.",
+    "difficulty": "medio"
   },
   {
     "id": "es-3-q-2",
@@ -20,10 +22,12 @@
       "Mapa Municipal Estatístico (MME), Mapa do Setor e Manual do Recenseador.",
       "Descritivo do Setor, Mapa do Setor e DMC (tablet de coleta).",
       "Mapa do Setor, DMC (tablet) e Mapa Municipal Estatístico (MME).",
-      "Mapa do Setor, Mapa Municipal Estatístico (MME) e DMC (tablet)."
+      "Mapa do Setor, Mapa Municipal Estatístico (MME) e DMC (tablet).",
+      "Descritivo do Setor, Mapa Municipal Estatístico (MME) e Manual do Recenseador."
     ],
     "answerIndex": 3,
-    "explanation": "A descrição dos limites consta no verso do Mapa do Setor, o MME reúne todos os setores do município e o DMC é o tablet com mapa digital, lista prévia e questionários. A alternativa iniciada pelo Descritivo do Setor é tentadora pelo nome, mas atribui ao Mapa do Setor a visão de conjunto dos setores, que a aula atribui ao MME."
+    "explanation": "A descrição dos limites consta no verso do Mapa do Setor, o MME reúne todos os setores do município e o DMC é o tablet com mapa digital, lista prévia e questionários. A alternativa iniciada pelo Descritivo do Setor é tentadora pelo nome, mas atribui ao Mapa do Setor a visão de conjunto dos setores, que a aula atribui ao MME.",
+    "difficulty": "facil"
   },
   {
     "id": "es-3-q-3",
@@ -33,9 +37,146 @@
       "Está correto, pois o endereço confirmado deve sair da lista e o não encontrado deve permanecer para uma nova tentativa de localização.",
       "Está incorreto apenas pela inclusão do estabelecimento novo, pois somente endereços da lista inicial devem ser visitados e registrados.",
       "Está parcialmente correto, pois manter o endereço não encontrado está certo, mas o endereço existente confirmado não deveria ser excluído.",
-      "Está incorreto nos dois primeiros casos: não se exclui o existente confirmado, mas exclui-se o não encontrado; incluir o novo está correto."
+      "Está incorreto nos dois primeiros casos: não se exclui o existente confirmado, mas exclui-se o não encontrado; incluir o novo está correto.",
+      "Está incorreto apenas pela exclusão do endereço confirmado, pois o não encontrado deve permanecer na lista para nova tentativa."
     ],
     "answerIndex": 3,
-    "explanation": "A atualização da lista prévia em campo exige confirmar os endereços existentes, excluir os não encontrados e incluir os novos estabelecimentos encontrados. A alternativa que aprova o procedimento é tentadora por tratar a lista como registro de pendências, mas inverte as providências previstas para o endereço confirmado e para o não encontrado."
+    "explanation": "A atualização da lista prévia em campo exige confirmar os endereços existentes, excluir os não encontrados e incluir os novos estabelecimentos encontrados. A alternativa que aprova o procedimento é tentadora por tratar a lista como registro de pendências, mas inverte as providências previstas para o endereço confirmado e para o não encontrado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "es-3-q-4",
+    "topic": "Setor censitário: conceito",
+    "question": "Qual conjunto reúne apenas características do setor censitário apresentadas na aula?",
+    "options": [
+      "Menor área geográfica definida pelo IBGE, unidade territorial de coleta, área de trabalho do Recenseador e perfil prioritariamente rural.",
+      "Maior área geográfica definida pelo IBGE, unidade territorial de coleta e área de trabalho do ACS.",
+      "Menor área geográfica definida pelo IBGE, correspondente a todo o município e ao Posto Censitário.",
+      "Unidade territorial de coleta de perfil prioritariamente urbano, delimitada pelo próprio Recenseador.",
+      "Área de trabalho do Recenseador, definida por ele em campo conforme os estabelecimentos encontrados."
+    ],
+    "answerIndex": 0,
+    "explanation": "O setor censitário é a menor área geográfica definida pelo IBGE, a unidade territorial de coleta, a área de trabalho do Recenseador e tem perfil prioritariamente rural. Ele não é delimitado pelo Recenseador nem corresponde ao município inteiro.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "es-3-q-5",
+    "topic": "Instrumentos de trabalho",
+    "question": "No Posto Censitário, um Recenseador quer enxergar onde fica o seu setor em relação a todos os demais setores do município antes de sair para o campo. O instrumento adequado é:",
+    "options": [
+      "o Mapa do Setor, que traz no verso a descrição dos limites do seu setor censitário.",
+      "o Mapa Municipal Estatístico (MME), disponível no posto, que exibe todos os setores do município.",
+      "o DMC, tablet que reúne mapa digital, lista prévia de endereços e questionários de coleta.",
+      "o Manual do Recenseador, guia de definições e orientações técnicas para a coleta em campo.",
+      "o Descritivo do Setor, documento com as informações descritivas dos limites do seu setor."
+    ],
+    "answerIndex": 1,
+    "explanation": "Quem reúne todos os setores do município e fica no Posto Censitário é o Mapa Municipal Estatístico (MME). Mapa do Setor e Descritivo tratam do setor específico do Recenseador, e o DMC é o tablet de coleta.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "es-3-q-6",
+    "topic": "Instrumentos de trabalho",
+    "question": "Sobre o DMC, é correto afirmar que ele é:",
+    "options": [
+      "o mapa impresso de todos os setores do município, fixado no Posto Censitário para consulta das equipes.",
+      "o documento em papel que descreve, no verso, os limites do setor censitário do Recenseador.",
+      "o tablet de coleta no qual ficam reunidos o mapa digital, a lista prévia de endereços e os questionários.",
+      "o guia oficial de consulta com definições, critérios conceituais e orientações técnicas de coleta.",
+      "o texto que reúne as informações descritivas dos limites e pontos de referência do setor."
+    ],
+    "answerIndex": 2,
+    "explanation": "O DMC (Dispositivo Móvel de Coleta) é o tablet do Recenseador, com mapa digital, lista prévia e questionários. As demais alternativas descrevem o MME, o Mapa do Setor, o Manual e o Descritivo, respectivamente.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "es-3-q-7",
+    "topic": "Lista prévia de endereços",
+    "question": "Ao percorrer o seu setor, o Recenseador encontra um estabelecimento novo, dentro do perímetro, que não constava da lista prévia carregada no DMC. A conduta correta é:",
+    "options": [
+      "ignorá-lo, pois a coleta deve se limitar aos endereços que já constavam da lista prévia inicial.",
+      "anotá-lo para o próximo Censo, sem visitá-lo nesta operação, para não alterar a lista prévia.",
+      "visitá-lo apenas se sobrar tempo depois de concluir todos os endereços da lista prévia inicial.",
+      "visitá-lo somente após alterar o perímetro do setor para incluí-lo formalmente na área de coleta.",
+      "visitá-lo e incluí-lo na lista, pois todos os endereços dentro do setor devem ser visitados, mesmo fora da lista prévia."
+    ],
+    "answerIndex": 4,
+    "explanation": "Dentro do setor, a cobertura é integral: visita-se todo endereço, mesmo fora da lista prévia, e o novo estabelecimento é incluído na atualização em campo. Ignorá-lo ou condicionar a visita ao tempo restante viola a regra de cobertura.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "es-3-q-8",
+    "topic": "Regras obrigatórias de perímetro",
+    "question": "Um Recenseador percebe que um trecho do limite do seu setor parece desatualizado em relação à realidade do campo e considera redesenhar o perímetro para facilitar o percurso. Segundo as regras da aula, ele:",
+    "options": [
+      "não deve alterar o perímetro do setor, pois essa é uma proibição absoluta da coleta censitária.",
+      "pode alterar o perímetro apenas nos trechos sem estabelecimentos, desde que avise o produtor vizinho.",
+      "pode redesenhar o limite se o novo traçado mantiver a mesma área total do setor censitário.",
+      "deve alterar o perímetro e registrar a mudança na lista prévia carregada no DMC de coleta.",
+      "pode coletar fora do setor enquanto não altera formalmente o perímetro desenhado no mapa."
+    ],
+    "answerIndex": 0,
+    "explanation": "Nunca alterar o perímetro do setor é uma das duas proibições absolutas, ao lado de nunca coletar fora dele. Facilidade de percurso, igualdade de área ou registro no DMC não autorizam o redesenho pelo Recenseador.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "es-3-q-9",
+    "topic": "Atualização da lista prévia",
+    "question": "Em um setor, a lista prévia tinha dez endereços. Em campo, o Recenseador confirmou oito, não encontrou dois e descobriu três estabelecimentos novos dentro do perímetro. A atualização correta da lista resulta em:",
+    "options": [
+      "dez endereços: manter os dez iniciais e ignorar os três novos encontrados em campo.",
+      "onze endereços: confirmar os oito existentes, excluir os dois não encontrados e incluir os três novos.",
+      "treze endereços: manter os dez iniciais e acrescentar os três novos encontrados em campo.",
+      "oito endereços: confirmar os oito existentes e excluir tanto os não encontrados quanto os novos.",
+      "cinco endereços: excluir os oito confirmados e manter os dois não encontrados e os três novos."
+    ],
+    "answerIndex": 1,
+    "explanation": "A atualização confirma os existentes (8), exclui os não encontrados (2) e inclui os novos (3), totalizando onze endereços. Manter os não encontrados ou ignorar os novos inverte as regras da lista prévia.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "es-3-q-10",
+    "topic": "Instrumentos de trabalho",
+    "question": "Um Recenseador precisa, nesta ordem: (1) tirar uma dúvida conceitual sobre um critério de coleta; (2) conferir a descrição dos limites do seu setor; (3) acessar a lista prévia e os questionários. Os instrumentos correspondentes são, respectivamente:",
+    "options": [
+      "DMC, Mapa do Setor e Manual do Recenseador.",
+      "Manual do Recenseador, MME e DMC (tablet de coleta).",
+      "Manual do Recenseador, Mapa do Setor e DMC (tablet de coleta).",
+      "Descritivo do Setor, Mapa do Setor e MME do Posto Censitário.",
+      "Manual do Recenseador, Descritivo do Setor e MME do Posto Censitário."
+    ],
+    "answerIndex": 2,
+    "explanation": "Dúvida conceitual se resolve no Manual do Recenseador; a descrição dos limites consta no verso do Mapa do Setor; lista prévia e questionários ficam no DMC. O MME mostra todos os setores do município, não a lista de endereços.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "es-3-q-11",
+    "topic": "Setor censitário e limites de coleta",
+    "question": "Dois estabelecimentos vizinhos ficam um de cada lado do limite entre dois setores. O Recenseador do setor A já concluiu sua área e se oferece para coletar também o estabelecimento do setor B, “para adiantar o trabalho do colega”. Essa conduta:",
+    "options": [
+      "é recomendável, pois a cooperação entre recenseadores vizinhos acelera a cobertura do município.",
+      "é permitida se o estabelecimento estiver ausente da lista prévia do setor B e dentro do município.",
+      "é permitida desde que o Recenseador registre a coleta na lista prévia do seu próprio setor A.",
+      "é permitida apenas quando os dois setores pertencem ao mesmo Posto Censitário municipal.",
+      "não é permitida, pois o Recenseador nunca deve coletar fora do seu setor censitário, ainda que para ajudar."
+    ],
+    "answerIndex": 4,
+    "explanation": "A proibição de coletar fora do próprio setor é absoluta e não admite exceção por cooperação, ausência na lista prévia ou pertencimento ao mesmo posto. Cada estabelecimento é coletado pelo Recenseador do setor onde está localizado.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "es-3-q-12",
+    "topic": "Lista prévia e perímetro",
+    "question": "Considere duas situações: I) estabelecimento dentro do setor, fora da lista prévia; II) estabelecimento fora do setor, fora da lista prévia. A conduta correta do Recenseador é:",
+    "options": [
+      "não coletar o da situação I, por estar fora da lista, e coletar o da situação II, por estar fora do setor.",
+      "visitar e incluir os dois, pois todos os endereços fora da lista prévia devem ser visitados e incluídos.",
+      "não visitar nenhum dos dois, pois a coleta se limita aos endereços que constam da lista prévia inicial.",
+      "visitar e incluir o da situação I; não coletar o da situação II, pois a regra de cobertura vale apenas dentro do setor.",
+      "visitar os dois, mas incluir na lista apenas o da situação II, que está fora do perímetro do setor."
+    ],
+    "answerIndex": 3,
+    "explanation": "A obrigação de visitar endereços fora da lista prévia vale dentro do setor (situação I, visita e inclusão). Fora do perímetro (situação II), vale a proibição absoluta de coletar fora do setor, sem alterar seus limites.",
+    "difficulty": "dificil"
   }
 ]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-1",
+    "topic": "CNEFE",
+    "question": "A sigla CNEFE significa:",
+    "options": [
+      "Cadastro Nacional de Estabelecimentos e Fazendas do Estado",
+      "Cadastro Nacional de Endereços para Fins Estatísticos",
+      "Censo Nacional de Endereços e Famílias Estrangeiras",
+      "Comissão Nacional de Estatística Florestal e Aquícola",
+      "Cadastro de Nomes e Endereços de Funcionários Estaduais"
+    ],
+    "answerIndex": 1,
+    "explanation": "CNEFE é o Cadastro Nacional de Endereços para Fins Estatísticos, base georreferenciada do IBGE. As demais alternativas inventam expansões para a sigla.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-2",
+    "topic": "Regra geral",
+    "question": "Na falta de endereço formal para uma unidade rural, o recenseador deve:",
+    "options": [
+      "Inventar um nome de rua e um número",
+      "Deixar o endereço em branco",
+      "Registrar o nome do morador como endereço",
+      "Usar referências localmente reconhecidas que individualizem a unidade",
+      "Usar o endereço da prefeitura do município"
+    ],
+    "answerIndex": 3,
+    "explanation": "A regra do CNEFE é formal primeiro e referência local reconhecida na falta dele. Inventar endereço, deixar em branco ou usar nome de pessoa violam o padrão e o sigilo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-3",
+    "topic": "Componentes",
+    "question": "São componentes do endereço no padrão CNEFE:",
+    "options": [
+      "Logradouro, localidade, CEP, número e modificador, complemento e ponto de referência",
+      "Nome do produtor, CPF, telefone e e-mail",
+      "Latitude, altitude, fuso horário e CEP",
+      "Bairro, quadra, loteamento e escritura",
+      "Rodovia, quilômetro, pedágio e posto de combustível"
+    ],
+    "answerIndex": 0,
+    "explanation": "Os seis componentes são logradouro, localidade, CEP, número e modificador, complemento e ponto de referência. Dados pessoais e de escritura não fazem parte do endereço estatístico.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-4",
+    "topic": "Logradouro",
+    "question": "O logradouro deve ser registrado:",
+    "options": [
+      "Sempre abreviado, para economizar espaço",
+      "Pelo nome do morador mais antigo da via",
+      "Pelo nome oficial, sem abreviações; sem nome oficial, pelo nome local",
+      "Apenas pelo código do CEP",
+      "Somente quando for rua pavimentada"
+    ],
+    "answerIndex": 2,
+    "explanation": "Nome oficial sem abreviações, ou nome local na falta dele. Abreviar, usar nome de pessoa ou restringir a vias pavimentadas contraria a apostila, e logradouro pode ser até um rio.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-5",
+    "topic": "Localidade",
+    "question": "Ao registrar a localidade de uma unidade rural, o recenseador deve:",
+    "options": [
+      "Usar sempre o nome do distrito-sede",
+      "Escrever apenas zona rural em todos os casos",
+      "Usar o nome da fazenda vizinha mais conhecida",
+      "Deixar o campo vazio quando não houver placa",
+      "Perguntar à população local o nome do lugar e evitar termos genéricos"
+    ],
+    "answerIndex": 4,
+    "explanation": "Localidade é o nome do lugar como a população o conhece, sem termos genéricos. Zona rural genérica e nome de fazenda vizinha não individualizam a unidade.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-6",
+    "topic": "CEP",
+    "question": "O CEP, Código de Endereçamento Postal, possui:",
+    "options": [
+      "Cinco dígitos",
+      "Oito dígitos",
+      "Seis dígitos",
+      "Sete dígitos",
+      "Nove dígitos"
+    ],
+    "answerIndex": 1,
+    "explanation": "O CEP brasileiro tem oito dígitos. As demais alternativas erram o quantitativo previsto na apostila.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-7",
+    "topic": "Ponto de referência",
+    "question": "O ponto de referência é obrigatório quando:",
+    "options": [
+      "O logradouro tem nome oficial",
+      "Há CEP definido para a localidade",
+      "A unidade fica em área urbana",
+      "O produtor solicita por escrito",
+      "O endereço não possui número ou complemento que permita sua localização"
+    ],
+    "answerIndex": 4,
+    "explanation": "A obrigatoriedade nasce da falta de número ou complemento localizador, situação comum no rural. Nome oficial, CEP e área urbana não geram essa obrigação.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-8",
+    "topic": "Sigilo",
+    "question": "Registrar o nome do morador como parte do endereço:",
+    "options": [
+      "É recomendado no meio rural",
+      "É obrigatório quando não há CEP",
+      "É proibido, pois fere o sigilo estatístico",
+      "Só é proibido em área urbana",
+      "É permitido com autorização do vizinho"
+    ],
+    "answerIndex": 2,
+    "explanation": "Identificar pessoas nos componentes do endereço é proibido sempre, por sigilo estatístico. Não há exceção para rural, falta de CEP ou autorização de terceiros.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-9",
+    "topic": "Latitude",
+    "question": "A latitude de um ponto mede sua posição:",
+    "options": [
+      "Norte-sul em relação à linha do Equador, de 0 a 90 graus",
+      "Leste-oeste em relação ao meridiano de Greenwich, de 0 a 180 graus",
+      "Em relação ao nível do mar, em metros",
+      "Em relação ao fuso horário local",
+      "Norte-sul em relação ao polo magnético, sem limite de graus"
+    ],
+    "answerIndex": 0,
+    "explanation": "Latitude é norte-sul a partir do Equador, até 90 graus. Leste-oeste de Greenwich é a longitude, e altitude e fuso são outras medidas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-10",
+    "topic": "Longitude",
+    "question": "A longitude de um ponto mede sua posição:",
+    "options": [
+      "Norte-sul em relação à linha do Equador, de 0 a 90 graus",
+      "Em quilômetros a partir da capital do estado",
+      "Em relação à estrada mais próxima",
+      "Leste-oeste em relação ao meridiano de Greenwich, de 0 a 180 graus",
+      "Leste-oeste em relação ao trópico de Capricórnio"
+    ],
+    "answerIndex": 3,
+    "explanation": "Longitude é leste-oeste a partir de Greenwich, até 180 graus. Norte-sul do Equador é a latitude, e as demais alternativas inventam referências.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-11",
+    "topic": "Coordenadas na coleta",
+    "question": "As coordenadas captadas pelo DMC no endereço visitado servem, principalmente, para:",
+    "options": [
+      "Substituir o questionário do estabelecimento",
+      "Identificar o produtor pelo nome",
+      "Georreferenciar a unidade e conferir cobertura e qualidade da coleta",
+      "Calcular o imposto sobre a propriedade",
+      "Definir o preço da produção agrícola"
+    ],
+    "answerIndex": 2,
+    "explanation": "Coordenadas amarram o registro ao território e permitem conferência de cobertura e qualidade. Elas não substituem o questionário nem servem a fins fiscais ou comerciais.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct07-endereco-cnefe-coordenadas-q-12",
+    "topic": "Atualização",
+    "question": "Ao atualizar endereços em campo junto à lista prévia, o recenseador deve:",
+    "options": [
+      "Manter a lista intacta, sem alterações",
+      "Confirmar os existentes, incluir os novos no padrão CNEFE e excluir os não encontrados",
+      "Apagar todos os endereços e recomeçar do zero",
+      "Incluir apenas endereços com CEP",
+      "Excluir endereços sem número"
+    ],
+    "answerIndex": 1,
+    "explanation": "O procedimento é confirmar, incluir e excluir, mantendo o CNEFE fiel ao território. Endereço sem número ou sem CEP também é registrado, com ponto de referência quando necessário.",
+    "difficulty": "dificil"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-1",
+    "topic": "Conjuntos numéricos",
+    "question": "Em um setor censitário, foram contados 132 estabelecimentos, um saldo de estoque de -15 sacas e uma área média de 2,5 hectares por estabelecimento. Sobre esses três valores, é correto afirmar que:",
+    "options": [
+      "132 é racional, -15 é natural e 2,5 é inteiro",
+      "os três são números naturais",
+      "132 é natural, -15 é inteiro e 2,5 é racional",
+      "-15 é racional, mas 132 não é racional",
+      "2,5 é inteiro porque representa uma medida de área"
+    ],
+    "answerIndex": 2,
+    "explanation": "132 é número de contagem, logo natural; -15 é inteiro negativo; 2,5 = 5/2 é racional. Todo natural também é inteiro e racional, mas -15 não é natural e 2,5 não é inteiro.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-2",
+    "topic": "Inteiros e reta numérica",
+    "question": "Quatro comunidades registraram variações de estoque de -9, -4, 0 e 3 sacas. A maior variação, no sentido da reta numérica, é:",
+    "options": [
+      "3 sacas",
+      "-4 sacas",
+      "0 sacas",
+      "todas são iguais em módulo",
+      "-9 sacas"
+    ],
+    "answerIndex": 0,
+    "explanation": "Na reta numérica, o maior é o que está mais à direita: 3 > 0 > -4 > -9. O módulo de -9 é o maior em distância do zero, mas isso não o torna o maior número.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-3",
+    "topic": "Operações com sinais",
+    "question": "Um estoque tinha 20 sacas, saíram 35 e depois entraram 10. O saldo final é:",
+    "options": [
+      "15 sacas",
+      "65 sacas",
+      "-25 sacas",
+      "-5 sacas",
+      "5 sacas"
+    ],
+    "answerIndex": 3,
+    "explanation": "20 - 35 = -15; depois -15 + 10 = -5. Somar as saídas como se fossem entradas daria valores positivos incorretos.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-4",
+    "topic": "Frações",
+    "question": "Um produtor destinou 1/2 da área ao milho e 1/3 ao feijão. A fração da área ocupada pelas duas culturas é:",
+    "options": [
+      "1/5",
+      "5/6",
+      "2/5",
+      "1/6",
+      "2/6"
+    ],
+    "answerIndex": 1,
+    "explanation": "Igualando os denominadores pelo MMC 6: 1/2 = 3/6 e 1/3 = 2/6; somando, 5/6. Somar numeradores e denominadores daria 2/5, que é o erro clássico.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-5",
+    "topic": "Múltiplos e divisores",
+    "question": "Sobre múltiplos e divisores de 12, é correto afirmar que:",
+    "options": [
+      "os divisores de 12 são infinitos",
+      "36 é divisor de 12",
+      "0 não é múltiplo de 12",
+      "12 é múltiplo de 5",
+      "4 é divisor de 12 e 36 é múltiplo de 12"
+    ],
+    "answerIndex": 4,
+    "explanation": "Divisores de 12: 1, 2, 3, 4, 6, 12 (lista finita). Múltiplos de 12: 0, 12, 24, 36, ... (lista infinita, incluindo o zero).",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-6",
+    "topic": "Divisibilidade",
+    "question": "Qual dos números abaixo é divisível por 3?",
+    "options": [
+      "470",
+      "469",
+      "471",
+      "4681",
+      "472"
+    ],
+    "answerIndex": 2,
+    "explanation": "471: 4 + 7 + 1 = 12, múltiplo de 3. Nos demais, as somas são 13, 11, 19 e 19, que não são múltiplos de 3.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-7",
+    "topic": "MDC",
+    "question": "Um supervisor quer dividir 48 estabelecimentos de um lado do rio e 60 do outro em equipes com o mesmo número de estabelecimentos, sem sobra, usando o maior tamanho de equipe possível. Cada equipe terá:",
+    "options": [
+      "12 estabelecimentos",
+      "10 estabelecimentos",
+      "24 estabelecimentos",
+      "6 estabelecimentos",
+      "8 estabelecimentos"
+    ],
+    "answerIndex": 0,
+    "explanation": "48 = 2⁴ × 3 e 60 = 2² × 3 × 5. O MDC usa os primos comuns com menor expoente: 2² × 3 = 12. Formam-se 4 + 5 = 9 equipes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-8",
+    "topic": "MMC",
+    "question": "Duas rotas de revisita passam por uma comunidade a cada 12 dias e a cada 18 dias. Se hoje as duas coincidem, voltarão a coincidir daqui a:",
+    "options": [
+      "216 dias",
+      "6 dias",
+      "30 dias",
+      "72 dias",
+      "36 dias"
+    ],
+    "answerIndex": 4,
+    "explanation": "O MMC de 12 e 18 é 36: múltiplos de 12 são 12, 24, 36... e de 18 são 18, 36... O 6 é o MDC, e 216 é o produto, não o menor múltiplo comum.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-9",
+    "topic": "Simplificação de fração",
+    "question": "A fração 48/60, simplificada até ficar irredutível, é igual a:",
+    "options": [
+      "8/10",
+      "4/5",
+      "12/15",
+      "6/8",
+      "24/30"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dividindo numerador e denominador pelo MDC 12: 48 ÷ 12 = 4 e 60 ÷ 12 = 5, resultando em 4/5. As demais ainda podem ser simplificadas ou não são equivalentes.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-10",
+    "topic": "Fatoração",
+    "question": "A fatoração completa de 360 em primos é:",
+    "options": [
+      "2³ × 3 × 5²",
+      "2⁴ × 3² × 5",
+      "2³ × 3³ × 5",
+      "2³ × 3² × 5",
+      "2² × 3² × 5"
+    ],
+    "answerIndex": 3,
+    "explanation": "360 = 36 × 10 = (2² × 3²) × (2 × 5) = 2³ × 3² × 5. Conferindo: 8 × 9 × 5 = 360.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-11",
+    "topic": "MDC aplicado",
+    "question": "Uma cooperativa tem 72 sacas de milho e 96 de feijão e quer montar pacotes separados por produto, todos com o mesmo número de sacas, usando todas e com o maior número de sacas por pacote. O total de pacotes será:",
+    "options": [
+      "12",
+      "14",
+      "6",
+      "8",
+      "7"
+    ],
+    "answerIndex": 4,
+    "explanation": "MDC(72, 96) = 24 sacas por pacote. Milho: 72 ÷ 24 = 3 pacotes; feijão: 96 ÷ 24 = 4 pacotes; total 7 pacotes.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-mt01-numeros-mdc-mmc-q-12",
+    "topic": "Relação MDC e MMC",
+    "question": "Dois números têm MDC igual a 12 e MMC igual a 240. Se um deles é 48, o outro é:",
+    "options": [
+      "60",
+      "120",
+      "36",
+      "72",
+      "96"
+    ],
+    "answerIndex": 0,
+    "explanation": "Vale MDC × MMC = produto dos dois: 12 × 240 = 2.880; dividindo por 48, obtemos 60. Conferindo: MDC(48, 60) = 12 e MMC(48, 60) = 240.",
+    "difficulty": "dificil"
+  }
+]

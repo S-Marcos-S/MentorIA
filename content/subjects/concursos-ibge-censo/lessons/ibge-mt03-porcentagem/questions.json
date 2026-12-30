@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ibge-mt03-porcentagem-q-1",
+    "topic": "Porcentagem de um valor",
+    "question": "Em um setor de 400 estabelecimentos, 35% já foram visitados. O número de estabelecimentos visitados é:",
+    "options": [
+      "120",
+      "130",
+      "140",
+      "150",
+      "175"
+    ],
+    "answerIndex": 2,
+    "explanation": "0,35 × 400 = 140 estabelecimentos visitados.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-2",
+    "topic": "Parte e todo",
+    "question": "De 240 estabelecimentos de um setor, 36 têm produção de leite. Os produtores de leite representam:",
+    "options": [
+      "15% do setor",
+      "18% do setor",
+      "20% do setor",
+      "36% do setor",
+      "12% do setor"
+    ],
+    "answerIndex": 0,
+    "explanation": "36 ÷ 240 = 0,15 = 15% do setor.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-3",
+    "topic": "Achar o todo",
+    "question": "Em um município, 36 estabelecimentos com irrigação correspondem a 15% do total. O total de estabelecimentos é:",
+    "options": [
+      "260",
+      "300",
+      "200",
+      "240",
+      "220"
+    ],
+    "answerIndex": 3,
+    "explanation": "Total = parte ÷ percentual = 36 ÷ 0,15 = 240 estabelecimentos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-4",
+    "topic": "Desconto pelo fator",
+    "question": "Uma saca de milho de 200 reais sofreu desconto de 20%. O novo preço é:",
+    "options": [
+      "140 reais",
+      "160 reais",
+      "180 reais",
+      "170 reais",
+      "150 reais"
+    ],
+    "answerIndex": 1,
+    "explanation": "Desconto de 20% é multiplicar por 0,80: 200 × 0,80 = 160 reais.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-5",
+    "topic": "Aumento pelo fator",
+    "question": "Um rebanho de 80 mil cabeças cresceu 15%. O novo tamanho do rebanho é:",
+    "options": [
+      "88 mil cabeças",
+      "90 mil cabeças",
+      "95 mil cabeças",
+      "100 mil cabeças",
+      "92 mil cabeças"
+    ],
+    "answerIndex": 4,
+    "explanation": "Aumento de 15% é multiplicar por 1,15: 80.000 × 1,15 = 92.000 cabeças.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-6",
+    "topic": "Descontos sucessivos",
+    "question": "Um produto de 200 reais teve desconto de 20% e, depois, novo desconto de 10% sobre o preço já reduzido. O preço final é:",
+    "options": [
+      "150 reais",
+      "160 reais",
+      "144 reais",
+      "170 reais",
+      "140 reais"
+    ],
+    "answerIndex": 2,
+    "explanation": "200 × 0,80 × 0,90 = 144 reais. O desconto total é de 28%, e não de 30%, porque os fatores se multiplicam.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-7",
+    "topic": "Voltar ao original",
+    "question": "Após um desconto de 20%, um equipamento passou a custar 160 reais. Antes do desconto, custava:",
+    "options": [
+      "200 reais",
+      "208 reais",
+      "220 reais",
+      "192 reais",
+      "196 reais"
+    ],
+    "answerIndex": 0,
+    "explanation": "Para voltar, divide-se pelo fator: 160 ÷ 0,80 = 200 reais. Somar 20% de 160 daria 192, que está errado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-8",
+    "topic": "Variação percentual",
+    "question": "O preço da saca subiu de 80 para 92 reais. O aumento percentual foi de:",
+    "options": [
+      "20%",
+      "12%",
+      "13%",
+      "18%",
+      "15%"
+    ],
+    "answerIndex": 4,
+    "explanation": "Variação sobre o valor inicial: 12 ÷ 80 = 0,15 = 15% de aumento.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-9",
+    "topic": "Assimetria da variação",
+    "question": "Um preço que estava em 92 reais voltou para 80 reais. A queda percentual foi de aproximadamente:",
+    "options": [
+      "15%",
+      "13%",
+      "14%",
+      "12%",
+      "10%"
+    ],
+    "answerIndex": 1,
+    "explanation": "A base agora é 92: 12 ÷ 92 ≈ 0,13, queda de aproximadamente 13%, e não de 15%.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-10",
+    "topic": "Aumento e desconto iguais",
+    "question": "Um valor de 200 reais sofreu aumento de 10% e, em seguida, desconto de 10%. O valor final é:",
+    "options": [
+      "199 reais",
+      "195 reais",
+      "190 reais",
+      "198 reais",
+      "200 reais"
+    ],
+    "answerIndex": 3,
+    "explanation": "200 × 1,10 × 0,90 = 198 reais. O desconto incide sobre o valor já aumentado, por isso não volta ao original.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-11",
+    "topic": "Ponto percentual",
+    "question": "A participação da agricultura familiar passou de 40% para 50% dos estabelecimentos. É correto afirmar que ela:",
+    "options": [
+      "caiu 10 pontos percentuais",
+      "subiu 50% em relação ao valor inicial",
+      "subiu 10%, o que é o mesmo que 10 pontos percentuais",
+      "subiu 25 pontos percentuais",
+      "subiu 10 pontos percentuais, um aumento relativo de 25%"
+    ],
+    "answerIndex": 4,
+    "explanation": "De 40% para 50% são 10 pontos percentuais a mais; em termos relativos, 10 ÷ 40 = 25% de aumento.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-mt03-porcentagem-q-12",
+    "topic": "Bases sucessivas",
+    "question": "Um setor tem 400 estabelecimentos. Na primeira semana foram visitados 35% deles e, na segunda, 50% dos que restavam. Ainda faltam visitar:",
+    "options": [
+      "130 estabelecimentos",
+      "200 estabelecimentos",
+      "60 estabelecimentos",
+      "100 estabelecimentos",
+      "170 estabelecimentos"
+    ],
+    "answerIndex": 0,
+    "explanation": "Primeira semana: 0,35 × 400 = 140 visitados, restam 260. Segunda: 0,50 × 260 = 130. Faltam 400 − 140 − 130 = 130 estabelecimentos.",
+    "difficulty": "dificil"
+  }
+]

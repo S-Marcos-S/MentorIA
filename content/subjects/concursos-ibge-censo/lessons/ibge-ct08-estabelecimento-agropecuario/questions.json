@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-1",
+    "topic": "Definição",
+    "question": "Estabelecimento agropecuário é definido como:",
+    "options": [
+      "Apenas propriedades rurais com mais de 100 hectares",
+      "Toda unidade de produção dedicada, total ou parcialmente, a atividades agropecuárias, florestais e aquícolas",
+      "Somente empresas registradas com CNPJ agropecuário",
+      "Unidades urbanas de comércio de produtos agrícolas",
+      "Propriedades com produção exclusivamente para exportação"
+    ],
+    "answerIndex": 1,
+    "explanation": "A definição abrange toda unidade de produção total ou parcial nas atividades do Censo. Tamanho mínimo, CNPJ, comércio e exportação são restrições que a apostila não impõe.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-2",
+    "topic": "Independentemente",
+    "question": "A definição de estabelecimento agropecuário vale independentemente de:",
+    "options": [
+      "Existência de atividade agropecuária",
+      "Produção para venda ou subsistência",
+      "Respostas ao questionário de abordagem",
+      "Tamanho, forma jurídica, localização e valor da produção",
+      "Atividade florestal ou aquícola"
+    ],
+    "answerIndex": 3,
+    "explanation": "Os quatro independentemente são tamanho, forma jurídica, localização e valor da produção. Sem atividade agropecuária, florestal ou aquícola, não há estabelecimento.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-3",
+    "topic": "Subsistência",
+    "question": "Uma família que cultiva para o próprio consumo, dependendo dessa produção, sem vender nada:",
+    "options": [
+      "É estabelecimento agropecuário recenseável, por produção de subsistência",
+      "Não é recenseável, pois só entra produção comercial",
+      "Só é recenseável se tiver empregados",
+      "É classificada como unidade de deleite",
+      "Depende de autorização da prefeitura"
+    ],
+    "answerIndex": 0,
+    "explanation": "Venda ou subsistência: ambos os objetivos recenseiam. Deleite é passatempo sem dependência, situação oposta à da família que depende da produção.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-4",
+    "topic": "Localização",
+    "question": "Um lote urbano com produção de hortaliças para venda na feira:",
+    "options": [
+      "Não é recenseável, porque o Censo Agro é só rural",
+      "Só entra se for transferido para a zona rural",
+      "É estabelecimento agropecuário, pois a localização não importa",
+      "É recenseado apenas no Censo Demográfico",
+      "Precisa de mais de 50 domicílios para entrar"
+    ],
+    "answerIndex": 2,
+    "explanation": "Localização rural ou urbana é um dos quatro independentemente. As demais alternativas criam barreiras inexistentes na definição.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-5",
+    "topic": "Deleite",
+    "question": "Casa com horta e galinhas mantidas como passatempo, sem dependência alimentar da família:",
+    "options": [
+      "É estabelecimento de subsistência",
+      "É produtor sem área",
+      "É agrovila urbana",
+      "É estabelecimento florestal",
+      "Não é unidade recenseável, por ser produção de lazer e deleite"
+    ],
+    "answerIndex": 4,
+    "explanation": "Produção de lazer e deleite está expressamente fora. Subsistência exige dependência, e produtor sem área e agrovila são outros conceitos da apostila.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-6",
+    "topic": "Não recenseável",
+    "question": "Não é unidade recenseável:",
+    "options": [
+      "Piscicultura para venda",
+      "Criação de cães, gatos e pássaros como animais de estimação",
+      "Extrativismo de castanha para subsistência",
+      "Plantio de mandioca para consumo da família",
+      "Criação de bovinos para corte"
+    ],
+    "answerIndex": 1,
+    "explanation": "Animais de estimação não configuram atividade recenseável. Piscicultura, extrativismo, plantio de subsistência e pecuária de corte são atividades do Censo.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-7",
+    "topic": "Não recenseável",
+    "question": "Animais destinados a laboratório e à produção de soros e vacinas:",
+    "options": [
+      "Formam estabelecimento pecuário especial",
+      "Entram como produção aquícola",
+      "São contados como rebanho comercial",
+      "Dependem do tamanho do laboratório",
+      "Não configuram unidade recenseável"
+    ],
+    "answerIndex": 4,
+    "explanation": "A apostila exclui expressamente animais de laboratório, soros e vacinas. Tamanho e finalidade comercial não revertem a exclusão.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-8",
+    "topic": "Comércio",
+    "question": "Uma loja que vende ração e ferramentas agrícolas, sem produzir nada:",
+    "options": [
+      "É estabelecimento comercial agropecuário",
+      "É produtor sem área",
+      "Não é estabelecimento agropecuário recenseável",
+      "Entra como unidade aquícola",
+      "É recenseada pelo valor das vendas"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sem atividade de produção, não há estabelecimento, ainda que o comércio seja de insumos agrícolas. Produtor sem área é quem produz sem área própria, não quem vende insumos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-9",
+    "topic": "Classificação",
+    "question": "Quem define se uma unidade é recenseável é:",
+    "options": [
+      "O questionário de abordagem inicial, a partir das respostas do informante",
+      "O recenseador, observando a propriedade da cerca",
+      "O vizinho mais antigo da localidade",
+      "O supervisor, por telefone, sem visita",
+      "O tamanho da área, medido no mapa"
+    ],
+    "answerIndex": 0,
+    "explanation": "A classificação resulta do instrumento de abordagem, não de impressão visual. Vizinho, telefone e tamanho não substituem as perguntas sistemáticas a cada unidade.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-10",
+    "topic": "Conduta",
+    "question": "Diante de uma unidade aparentemente sem produção, o recenseador deve:",
+    "options": [
+      "Pular a unidade sem registrar nada",
+      "Presumir que é unidade de deleite",
+      "Aplicar o questionário completo sem perguntar",
+      "Perguntar sempre se há atividade de exploração agropecuária, florestal ou aquícola",
+      "Registrar como estabelecimento por precaução"
+    ],
+    "answerIndex": 3,
+    "explanation": "A conduta é sempre perguntar, sem decidir pela aparência. Pular, presumir ou forçar classificação geram omissão ou inclusão indevida.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-11",
+    "topic": "Referência",
+    "question": "Data de referência e período de referência significam, respectivamente:",
+    "options": [
+      "O dia da visita e o prazo do contrato do recenseador",
+      "O ano da coleta e o ano do censo anterior",
+      "O momento ao qual as informações se referem e o intervalo de tempo considerado",
+      "A data de nascimento do produtor e sua idade",
+      "O início e o fim da coleta no setor"
+    ],
+    "answerIndex": 2,
+    "explanation": "Data é o retrato instantâneo; período é o intervalo das informações de fluxo. As demais alternativas confundem referência com coleta, contrato ou dados pessoais.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-ct08-estabelecimento-agropecuario-q-12",
+    "topic": "Forma jurídica",
+    "question": "Uma cooperativa que explora área de produção agropecuária:",
+    "options": [
+      "Não entra, porque só pessoa física é recenseável",
+      "Pode ser estabelecimento agropecuário, pois a forma jurídica não importa",
+      "Só entra se cada cooperado for recenseado separadamente como empresa",
+      "É classificada como unidade não recenseável",
+      "Depende de registro na junta comercial do estado"
+    ],
+    "answerIndex": 1,
+    "explanation": "Forma jurídica é um dos quatro independentemente: pessoa física, empresa e cooperativa entram igualmente quando há unidade de produção.",
+    "difficulty": "dificil"
+  }
+]

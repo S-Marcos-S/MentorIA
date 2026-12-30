@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-1",
+    "topic": "Equação básica",
+    "question": "A solução da equação 3x + 5 = 20 é:",
+    "options": [
+      "x = 3",
+      "x = 4",
+      "x = 5",
+      "x = 6",
+      "x = 15"
+    ],
+    "answerIndex": 2,
+    "explanation": "3x = 20 − 5 = 15, logo x = 5. Conferindo: 3 × 5 + 5 = 20.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-2",
+    "topic": "Parênteses",
+    "question": "A solução da equação 2(x + 3) = 16 é:",
+    "options": [
+      "x = 5",
+      "x = 6",
+      "x = 8",
+      "x = 11",
+      "x = 4"
+    ],
+    "answerIndex": 0,
+    "explanation": "Distribuindo: 2x + 6 = 16, 2x = 10, x = 5.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-3",
+    "topic": "x dos dois lados",
+    "question": "A solução da equação 5x − 3 = 2x + 9 é:",
+    "options": [
+      "x = 6",
+      "x = 12",
+      "x = 2",
+      "x = 4",
+      "x = 3"
+    ],
+    "answerIndex": 3,
+    "explanation": "5x − 2x = 9 + 3, ou seja, 3x = 12 e x = 4.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-4",
+    "topic": "Tradução de enunciado",
+    "question": "A soma de um número com o seu dobro é 36. Esse número é:",
+    "options": [
+      "36",
+      "12",
+      "9",
+      "18",
+      "24"
+    ],
+    "answerIndex": 1,
+    "explanation": "x + 2x = 36, ou seja, 3x = 36 e x = 12. O dobro é 24 e 12 + 24 = 36.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-5",
+    "topic": "Frações na equação",
+    "question": "A solução da equação x/2 + x/3 = 10 é:",
+    "options": [
+      "x = 5",
+      "x = 6",
+      "x = 10",
+      "x = 30",
+      "x = 12"
+    ],
+    "answerIndex": 4,
+    "explanation": "Multiplicando por 6: 3x + 2x = 60, 5x = 60, x = 12. Conferindo: 6 + 4 = 10.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-6",
+    "topic": "Valor da função",
+    "question": "Um recenseador recebe f(x) = 2x + 100 reais, sendo x o número de visitas. Visitando 50 estabelecimentos, ele recebe:",
+    "options": [
+      "180 reais",
+      "250 reais",
+      "200 reais",
+      "300 reais",
+      "150 reais"
+    ],
+    "answerIndex": 2,
+    "explanation": "f(50) = 2 × 50 + 100 = 200 reais.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-7",
+    "topic": "Coeficientes",
+    "question": "Na função f(x) = 500 − 25x, que descreve um tanque esvaziando, a taxa de variação e o valor inicial são, respectivamente:",
+    "options": [
+      "−25 e 500",
+      "−500 e 25",
+      "500 e 25",
+      "500 e −25",
+      "25 e 500"
+    ],
+    "answerIndex": 0,
+    "explanation": "A taxa é o coeficiente de x, −25 litros por dia; o valor inicial é 500 litros, mesmo com a ordem trocada na escrita.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-8",
+    "topic": "Raiz da função",
+    "question": "Um tanque com 500 litros perde 25 litros por dia. Ele estará vazio em:",
+    "options": [
+      "50 dias",
+      "10 dias",
+      "15 dias",
+      "25 dias",
+      "20 dias"
+    ],
+    "answerIndex": 4,
+    "explanation": "500 − 25x = 0 dá 25x = 500 e x = 20 dias.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-9",
+    "topic": "Equação a partir do total",
+    "question": "Um recenseador recebe 100 reais fixos mais 2 reais por visita. Se em um dia recebeu 176 reais, o número de visitas foi:",
+    "options": [
+      "28",
+      "38",
+      "33",
+      "43",
+      "76"
+    ],
+    "answerIndex": 1,
+    "explanation": "2x + 100 = 176, 2x = 76, x = 38 visitas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-10",
+    "topic": "Função por dois pontos",
+    "question": "Um serviço custa 130 reais para 10 hectares e 190 reais para 20 hectares, com custo da forma f(x) = ax + b. Para 30 hectares, o custo será:",
+    "options": [
+      "240 reais",
+      "270 reais",
+      "300 reais",
+      "250 reais",
+      "220 reais"
+    ],
+    "answerIndex": 3,
+    "explanation": "Taxa: (190 − 130) ÷ (20 − 10) = 6 reais por hectare. Valor inicial: 130 − 60 = 70. Logo f(30) = 6 × 30 + 70 = 250 reais.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-11",
+    "topic": "Comparação de planos",
+    "question": "O plano A cobra 50 reais fixos mais 3 reais por unidade; o plano B cobra 20 reais fixos mais 5 reais por unidade. Os dois custam o mesmo para:",
+    "options": [
+      "20 unidades",
+      "30 unidades",
+      "10 unidades",
+      "12 unidades",
+      "15 unidades"
+    ],
+    "answerIndex": 4,
+    "explanation": "50 + 3x = 20 + 5x dá 30 = 2x, ou seja, x = 15 unidades. Abaixo disso compensa B; acima, A.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ibge-mt04-equacoes-funcao-primeiro-grau-q-12",
+    "topic": "Problema com incógnita",
+    "question": "Em um setor, o número de estabelecimentos com gado é o triplo do número de estabelecimentos só com lavoura. Se o total é 160 estabelecimentos, os que têm gado são:",
+    "options": [
+      "120",
+      "140",
+      "40",
+      "80",
+      "100"
+    ],
+    "answerIndex": 0,
+    "explanation": "Chamando de x os só com lavoura: x + 3x = 160, 4x = 160, x = 40. Com gado: 3 × 40 = 120 estabelecimentos.",
+    "difficulty": "dificil"
+  }
+]
