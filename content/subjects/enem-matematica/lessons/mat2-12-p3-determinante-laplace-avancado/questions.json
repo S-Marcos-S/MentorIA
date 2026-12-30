@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Eliminando a linha dois e a coluna três, sobra a matriz de linhas $(2, 1)$ e $(-1, 2)$, cujo determinante é $2\\cdot2-1\\cdot(-1)=5$. O valor $-5$ seria o cofator, que ainda recebe o sinal da posição.",
+    "id": "q-1",
+    "options": [
+      "$-5$",
+      "$5$",
+      "$0$",
+      "$9$",
+      "$-9$"
+    ],
+    "question": "Numa matriz $A$ de linhas $(2, 1, 3)$, $(0, 4, 5)$ e $(-1, 2, 1)$, o menor complementar $M_{23}$ vale:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Eliminando a linha três e a coluna dois, sobra a matriz de linhas $(2, 3)$ e $(0, 5)$, de determinante $10$. Como $3+2$ é ímpar, o cofator troca o sinal: $C_{32}=-10$.",
+    "id": "q-2",
+    "options": [
+      "$10$",
+      "$-5$",
+      "$-10$",
+      "$5$",
+      "$0$"
+    ],
+    "question": "Numa matriz $A$ de linhas $(2, 1, 3)$, $(0, 4, 5)$ e $(-1, 2, 1)$, o cofator $C_{32}$ vale:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "O sinal é $(-1)^{i+j}$: com $i+j=3+4=7$, ímpar, o cofator é o oposto do menor complementar. O tabuleiro alterna a cada passo a partir do $+$ inicial.",
+    "id": "q-3",
+    "options": [
+      "positivo, pois a posição está na metade direita",
+      "negativo, pois $3+4$ é ímpar",
+      "positivo, pois $3+4$ é maior que a ordem",
+      "negativo, pois toda a terceira linha é negativa",
+      "positivo, pois o tabuleiro começa com $+$"
+    ],
+    "question": "Na expansão de Laplace de uma matriz de ordem quatro, o sinal que acompanha o menor complementar do elemento da terceira linha e quarta coluna é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Expandindo pela primeira linha, que tem dois zeros, resta $3$ vezes o determinante de linhas $(2, 4)$ e $(1, 3)$, ou seja, $3\\cdot(6-4)=6$.",
+    "id": "q-4",
+    "options": [
+      "$0$",
+      "$-6$",
+      "$3$",
+      "$6$",
+      "$18$"
+    ],
+    "question": "O determinante da matriz de linhas $(3, 0, 0)$, $(1, 2, 4)$ e $(5, 1, 3)$ vale:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A matriz é triangular inferior, logo o determinante é o produto da diagonal principal: $2\\cdot3\\cdot1\\cdot2=12$. Expandir sucessivamente pelas filas com zeros mostra o mesmo.",
+    "id": "q-5",
+    "options": [
+      "$0$",
+      "$8$",
+      "$12$",
+      "$24$",
+      "$-12$"
+    ],
+    "question": "O determinante da matriz de linhas $(2, 0, 0, 0)$, $(1, 3, 0, 0)$, $(4, 5, 1, 0)$ e $(0, 2, 3, 2)$ vale:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A troca de linhas multiplica o determinante por $-1$ e multiplicar uma linha por $3$ multiplica por $3$: o resultado é $7\\cdot(-1)\\cdot3=-21$.",
+    "id": "q-6",
+    "options": [
+      "$21$",
+      "$-21$",
+      "$-7$",
+      "$7$",
+      "$-63$"
+    ],
+    "question": "Uma matriz $A$ tem determinante igual a $7$. Trocando duas linhas de posição e, em seguida, multiplicando uma linha por $3$, o determinante da nova matriz passa a ser:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Multiplicar a matriz inteira por $2$ multiplica cada uma das três linhas por $2$, logo $\\det(2A)=2^{3}\\cdot5=40$. O valor $10$ corresponderia a multiplicar uma única linha.",
+    "id": "q-7",
+    "options": [
+      "$10$",
+      "$20$",
+      "$40$",
+      "$5$",
+      "$80$"
+    ],
+    "question": "Se $A$ é uma matriz de ordem três com $\\det A=5$, então $\\det(2A)$ vale:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Expandindo pela primeira linha: $x\\cdot(3\\cdot2-1\\cdot1)-1\\cdot(2\\cdot2-1\\cdot0)=5x-4$. Igualando a $11$, vem $5x=15$ e $x=3$.",
+    "id": "q-8",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "question": "O determinante da matriz de linhas $(x, 1, 0)$, $(2, 3, 1)$ e $(0, 1, 2)$ é igual a $11$. O valor de $x$ é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Somando à segunda linha o múltiplo $-2$ da primeira, o determinante não muda e a matriz fica com linhas $(1, 2, 3)$, $(0, 0, -5)$ e $(3, 1, 2)$. Expandindo pela segunda linha, obtém-se $-25$.",
+    "id": "q-9",
+    "options": [
+      "$25$",
+      "$-25$",
+      "$0$",
+      "$-15$",
+      "$15$"
+    ],
+    "question": "O determinante da matriz de linhas $(1, 2, 3)$, $(2, 4, 1)$ e $(3, 1, 2)$ vale:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Vale $\\det(2A^{-1}B)=2^{3}\\cdot\\det(A^{-1})\\cdot\\det B=8\\cdot\\frac{1}{2}\\cdot(-3)=-12$. O escalar entra com o expoente da ordem e a inversa inverte o determinante.",
+    "id": "q-10",
+    "options": [
+      "$-6$",
+      "$6$",
+      "$-12$",
+      "$12$",
+      "$-24$"
+    ],
+    "question": "Sejam $A$ e $B$ matrizes de ordem três com $\\det A=2$ e $\\det B=-3$. O valor de $\\det(2A^{-1}B)$ é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Essa soma é a expansão de Laplace de uma matriz com a primeira linha repetida no lugar da segunda, cujo determinante é zero. São os cofatores alienígenas.",
+    "id": "q-11",
+    "options": [
+      "$\\det A$",
+      "$-\\det A$",
+      "$1$",
+      "$0$",
+      "ao produto da diagonal principal"
+    ],
+    "question": "Numa matriz quadrada $A$, a soma dos produtos dos elementos da primeira linha pelos cofatores correspondentes da segunda linha é sempre igual a:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "A segunda coluna só tem o elemento $3$ na posição $(2,2)$, de sinal positivo. O menor correspondente, de linhas $(1, 2, 0)$, $(2, 1, 1)$ e $(0, 3, 1)$, vale $-6$. Logo o determinante é $3\\cdot(-6)=-18$.",
+    "id": "q-12",
+    "options": [
+      "$18$",
+      "$-6$",
+      "$6$",
+      "$-18$",
+      "$0$"
+    ],
+    "question": "O determinante da matriz de linhas $(1, 0, 2, 0)$, $(0, 3, 1, 2)$, $(2, 0, 1, 1)$ e $(0, 0, 3, 1)$ vale:",
+    "topic": "Determinante: Teorema de Laplace"
+  }
+]

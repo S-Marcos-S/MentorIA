@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Em $AB$ as dimensões internas coincidem ($2=2$) e o resultado fica com as de fora: $3 \\times 4$. Em $BA$, $B$ tem $4$ colunas e $A$ tem $3$ linhas, logo o produto não existe.",
+    "id": "q-1",
+    "options": [
+      "ambos existem e são $3 \\times 4$",
+      "só $AB$ existe e é $3 \\times 4$",
+      "só $BA$ existe e é $4 \\times 3$",
+      "ambos existem: $AB$ é $3 \\times 4$ e $BA$ é $4 \\times 3$",
+      "nenhum dos dois existe"
+    ],
+    "question": "Se $A$ é $3 \\times 2$ e $B$ é $2 \\times 4$, sobre os produtos $AB$ e $BA$ é correto afirmar que:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Esse elemento combina a segunda linha de $A$ com a primeira coluna de $B$: $3 \\cdot 5 + 4 \\cdot (-2) = 15-8=7$. O valor $15$ pararia no primeiro produto parcial.",
+    "id": "q-2",
+    "options": [
+      "$15$",
+      "$7$",
+      "$23$",
+      "$-8$",
+      "$12$"
+    ],
+    "question": "Sejam $A$ de linhas $(2, -1)$ e $(3, 4)$ e $B$ de linhas $(5, 0)$ e $(-2, 6)$. O elemento da segunda linha e primeira coluna de $AB$ vale:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "A segunda linha de quantidades vezes a coluna de preços: $10 \\cdot 15 + 40 \\cdot 25 = 150+1000=1150$ reais. Somar as quantidades daria $50$ unidades, não faturamento.",
+    "id": "q-3",
+    "options": [
+      "$1150$",
+      "$1450$",
+      "$50$",
+      "$1000$",
+      "$850$"
+    ],
+    "question": "Uma loja vende dois produtos. As quantidades vendidas por duas filiais formam a matriz de linhas $(30, 20)$ e $(10, 40)$, e os preços são $15$ e $25$ reais. O faturamento da segunda filial, em reais, é:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Primeira linha de $A$ com segunda coluna de $B$: $1 \\cdot 6 + 2 \\cdot 8 = 6+16=22$. O valor $12$ viria de multiplicar posição com posição, o que não é o produto matricial.",
+    "id": "q-4",
+    "options": [
+      "$12$",
+      "$19$",
+      "$22$",
+      "$43$",
+      "$50$"
+    ],
+    "question": "Sejam $A$ de linhas $(1, 2)$ e $(3, 4)$ e $B$ de linhas $(5, 6)$ e $(7, 8)$. O elemento da primeira linha e segunda coluna de $AB$ vale:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "À direita, a identidade precisa ter $3$ linhas para encontrar as $3$ colunas de $A$; à esquerda, precisa ter $2$ colunas para encontrar as $2$ linhas de $A$. Nos dois casos o resultado é a própria $A$, de ordem $2 \\times 3$.",
+    "id": "q-5",
+    "options": [
+      "$AI=A$ com $I$ de ordem $2 \\times 2$",
+      "$IA=A$ com $I$ de ordem $3 \\times 3$",
+      "$AI=A$ com $I$ de ordem $3 \\times 3$ e $IA=A$ com $I$ de ordem $2 \\times 2$",
+      "a identidade não pode multiplicar matriz não quadrada",
+      "$AI$ e $IA$ têm ordens diferentes entre si"
+    ],
+    "question": "Se $A$ é uma matriz $2 \\times 3$, é correto afirmar que:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$AB$ é $2 \\times 4$, logo sua transposta é $4 \\times 2$. E a transposta do produto inverte os fatores: $(AB)^{T}=B^{T}A^{T}$, que de fato é $4 \\times 3$ vezes $3 \\times 2$.",
+    "id": "q-6",
+    "options": [
+      "$2 \\times 4$ e $(AB)^{T}=A^{T}B^{T}$",
+      "$4 \\times 2$ e $(AB)^{T}=B^{T}A^{T}$",
+      "$4 \\times 2$ e $(AB)^{T}=A^{T}B^{T}$",
+      "$2 \\times 4$ e $(AB)^{T}=B^{T}A^{T}$",
+      "$3 \\times 3$ e $(AB)^{T}=B^{T}A^{T}$"
+    ],
+    "question": "Se $A$ é $2 \\times 3$ e $B$ é $3 \\times 4$, a ordem de $(AB)^{T}$ e a igualdade correta são:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "A linha de notas vezes a coluna de pesos dá a soma ponderada $8 \\cdot 2 + 6 \\cdot 3 + 9 \\cdot 5 = 16+18+45=79$. A média divide pela soma dos pesos, $10$: $79/10=7{,}9$. Responder $79$ é esquecer a divisão.",
+    "id": "q-7",
+    "options": [
+      "$7{,}9$",
+      "$79$",
+      "$7{,}7$",
+      "$23$",
+      "$8{,}3$"
+    ],
+    "question": "Um aluno tirou notas $8$, $6$ e $9$ em avaliações de pesos $2$, $3$ e $5$. Sua média ponderada é:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "$AB$ tem linhas $(1, 0)$ e $(0, 0)$, enquanto $BA$ tem linhas $(0, 0)$ e $(0, 1)$: os produtos diferem, confirmando que não há comutatividade. Na posição $(1,1)$, $AB-BA$ vale $1-0=1$.",
+    "id": "q-8",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$2$",
+      "$\\frac{1}{2}$"
+    ],
+    "question": "Sejam $A$ de linhas $(0, 1)$ e $(0, 0)$ e $B$ de linhas $(0, 0)$ e $(1, 0)$. O elemento da primeira linha e primeira coluna de $AB-BA$ vale:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "$A^{2}=AA$ tem linhas $(1, 2)$ e $(0, 1)$; em geral $A^{n}$ tem linhas $(1, n)$ e $(0, 1)$. Para $n=3$, o elemento pedido vale $3$. Elevar cada elemento ao cubo daria $1$, a pegadinha da potência elemento a elemento.",
+    "id": "q-9",
+    "options": [
+      "$1$",
+      "$3$",
+      "$8$",
+      "$2$",
+      "$6$"
+    ],
+    "question": "Se $A$ é a matriz de linhas $(1, 1)$ e $(0, 1)$, o elemento da primeira linha e segunda coluna de $A^{3}$ vale:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Cancelamento, produto nulo só com fator nulo e comutatividade valem para números, não para matrizes. Existem fatores não nulos com produto nulo, e $A^{2}=AA$ cruza linhas com colunas.",
+    "id": "q-10",
+    "options": [
+      "de $AB=AC$ conclui-se $B=C$",
+      "se $AB$ é a matriz nula, então $A$ ou $B$ é nula",
+      "$AB=BA$ sempre que os dois produtos existem",
+      "existem matrizes não nulas cujo produto é a matriz nula",
+      "$A^{2}$ eleva cada elemento de $A$ ao quadrado"
+    ],
+    "question": "Sobre produtos de matrizes, é correto afirmar que:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "É o elemento $(1,1)$ de $A^{2}$: primeira linha com primeira coluna, $0 \\cdot 0 + 1 \\cdot 1 + 1 \\cdot 1 = 2$. São os caminhos que vão a uma das outras duas cidades e voltam.",
+    "id": "q-11",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "question": "Três cidades têm ligações diretas registradas na matriz $A$ de linhas $(0, 1, 1)$, $(1, 0, 1)$ e $(1, 1, 0)$, em que $1$ indica ligação. O número de caminhos de duas etapas da cidade $1$ até ela mesma é:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "O produto gera o sistema $2x+y=7$ e $x-y=2$. Somando as equações, $3x=9$, logo $x=3$ e $y=1$. Portanto $x+y=4$.",
+    "id": "q-12",
+    "options": [
+      "$9$",
+      "$5$",
+      "$4$",
+      "$3$",
+      "$1$"
+    ],
+    "question": "A matriz $A$ de linhas $(2, 1)$ e $(1, -1)$ multiplicada pela coluna de incógnitas $(x, y)$ resulta na coluna $(7, 2)$. O valor de $x+y$ é:",
+    "topic": "Matriz: Produto"
+  }
+]

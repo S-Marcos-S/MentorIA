@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c01",
+    "front": "Qual é a fórmula do termo geral de uma PA e por que aparece $n-1$?",
+    "back": "$a_n=a_1+(n-1)r$, porque do primeiro ao enésimo termo há $n-1$ saltos de tamanho $r$, e não $n$.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c02",
+    "front": "De janeiro a dezembro, quantos aumentos mensais uma PA de vendas sofre?",
+    "back": "Onze saltos. Somar a razão doze vezes é a pegadinha clássica do salto a mais.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c03",
+    "front": "Como achar a razão conhecendo $a_3$ e $a_7$?",
+    "back": "Dividindo a diferença pelos quatro saltos entre eles: $r=(a_7-a_3)/4$.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c04",
+    "front": "Qual é a forma flexível do termo geral, partindo de $a_k$?",
+    "back": "$a_n=a_k+(n-k)r$: contam-se os $n-k$ saltos entre as posições $k$ e $n$.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c05",
+    "front": "Se $a_5=17$ e $a_{12}=45$, qual é a razão?",
+    "back": "$r=(45-17)/7=4$, pois entre as posições $5$ e $12$ há sete saltos.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c06",
+    "front": "O que afirma a propriedade do termo médio?",
+    "back": "Em três termos consecutivos de PA, o do meio é a média dos vizinhos: $2y=x+z$ para $x$, $y$, $z$ em PA.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c07",
+    "front": "Como interpolar $k$ meios aritméticos entre $a$ e $b$?",
+    "back": "A razão é $(b-a)/(k+1)$, pois $k$ meios inseridos criam $k+1$ intervalos.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c08",
+    "front": "Interpolando $4$ meios entre $3$ e $28$, qual é a razão e quais são os meios?",
+    "back": "Razão $5$, pois $(28-3)/5=5$; os meios são $8$, $13$, $18$ e $23$.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c09",
+    "front": "Estrada de $2$ km com postes a cada $50$ m, incluindo os extremos: quantos postes?",
+    "back": "$41$ postes: são $40$ intervalos, e a contagem inclusiva soma um.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c10",
+    "front": "Como decidir se um valor pertence a uma PA?",
+    "back": "Isole $n$ no termo geral; o valor pertence somente se $n$ for inteiro e positivo.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c11",
+    "front": "Quantos múltiplos de $7$ há entre $100$ e $500$?",
+    "back": "$57$: o primeiro é $105$, o último é $497$, e $(497-105)/7+1=57$.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c12",
+    "front": "Qual é a notação simétrica para três termos desconhecidos em PA?",
+    "back": "$x-r$, $x$ e $x+r$; a soma elimina a razão e entrega o termo central.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c13",
+    "front": "Na notação simétrica de quatro termos $x-3r$, $x-r$, $x+r$, $x+3r$, qual é a razão da PA?",
+    "back": "A razão verdadeira é $2r$, detalhe que costuma derrubar na hora de responder.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c14",
+    "front": "PA com $a_1=100$ e $r=-6$: qual é o primeiro termo negativo?",
+    "back": "O décimo oitavo: $100-6(n-1)<0$ exige $n>17{,}66$, e $a_{18}=-2$.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c15",
+    "front": "Aumento percentual constante forma PA?",
+    "back": "Não: percentual constante sobre o valor anterior forma progressão geométrica. PA exige acréscimo constante em valor absoluto.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c16",
+    "front": "Se $a_3+a_{11}=40$ numa PA, quanto vale $a_7$?",
+    "back": "$20$: $a_3$ e $a_{11}$ são equidistantes de $a_7$, logo a soma é o dobro dele.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c17",
+    "front": "Valor de $2020$ é o primeiro termo e a pergunta é por $2030$: qual é a posição?",
+    "back": "Décima primeira posição, pois são dez saltos anuais a partir do primeiro termo.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c18",
+    "front": "Três termos em PA somam $30$ e o produto é $750$: quais são eles?",
+    "back": "$5$, $10$ e $15$: o termo central é $10$ e a razão é $5$.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  },
+  {
+    "id": "mat2-04-p3-progressao-aritmetica-avancado-c19",
+    "front": "Qual é o ritual de defesa contra as pegadinhas de PA?",
+    "back": "Identificar a razão, marcar as posições dos dados, contar saltos em vez de termos e testar num termo pequeno conhecido.",
+    "tags": [
+      "matemática",
+      "mat2-04-p3-progressao-aritmetica-avancado"
+    ]
+  }
+]

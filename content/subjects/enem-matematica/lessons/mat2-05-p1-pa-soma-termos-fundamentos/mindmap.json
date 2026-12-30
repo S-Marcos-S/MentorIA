@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Termos equidistantes somam a₁ + aₙ",
+        "Exemplo: 3 + 23 = 7 + 19 = 26",
+        "Gauss: 1 + 100 = 2 + 99 = 101",
+        "Termo central é a média dos extremos"
+      ],
+      "title": "Pareamento"
+    },
+    {
+      "points": [
+        "Sₙ = (a₁ + aₙ) · n ÷ 2",
+        "Leitura: média dos extremos vezes n",
+        "Exemplo: (3 + 23) · 6 ÷ 2 = 78",
+        "Vale para PA crescente, decrescente e constante"
+      ],
+      "title": "Fórmula da soma"
+    },
+    {
+      "points": [
+        "Usar o termo geral aₙ = a₁ + (n − 1) · r",
+        "Exemplo: a₁₀ = 2 + 9 · 3 = 29",
+        "Forma alternativa: Sₙ = n ÷ 2 · [2a₁ + (n − 1) · r]",
+        "São n − 1 saltos até o último termo"
+      ],
+      "title": "Quando falta aₙ"
+    },
+    {
+      "points": [
+        "n = (aₙ − a₁) ÷ r + 1",
+        "O +1 transforma saltos em termos",
+        "Exemplo: (64 − 4) ÷ 5 + 1 = 13 termos",
+        "Trecho também conta de forma inclusiva"
+      ],
+      "title": "Quando falta n"
+    },
+    {
+      "points": [
+        "Primeiro termo do trecho vira novo a₁",
+        "Contar os termos do trecho com +1",
+        "Exemplo: do 5º ao 12º são 8 termos",
+        "Equidistantes: a₃ + a₁₂ = a₁ + a₁₄"
+      ],
+      "title": "Soma de um trecho"
+    },
+    {
+      "points": [
+        "Distinguir aₙ, uma etapa, de Sₙ, o acumulado",
+        "Esquecer o ÷ 2 dobra o resultado",
+        "Porcentagem a cada etapa é PG, não PA",
+        "Conferir pela média dos extremos"
+      ],
+      "title": "ENEM e pegadinhas"
+    }
+  ],
+  "center": "PA: Soma dos Termos"
+}

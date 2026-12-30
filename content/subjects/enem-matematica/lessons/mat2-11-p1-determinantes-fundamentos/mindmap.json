@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Número associado à matriz quadrada",
+        "Matriz retangular não tem determinante",
+        "Notação: det A ou barras verticais",
+        "Barras não são valor absoluto"
+      ],
+      "title": "O que é"
+    },
+    {
+      "points": [
+        "Ordem 1: o próprio elemento",
+        "det [−7] = −7, sinal preservado",
+        "Ordem 2: ad − bc",
+        "Principal menos secundária, nessa ordem"
+      ],
+      "title": "Ordem 1 e 2"
+    },
+    {
+      "points": [
+        "[[5, −2], [3, 4]] dá 20 − (−6) = 26",
+        "Esquecer o sinal gera o erro 14",
+        "Identidade: determinante igual a 1",
+        "Linha múltipla de outra: determinante 0"
+      ],
+      "title": "Sinais na ordem 2"
+    },
+    {
+      "points": [
+        "Só para a ordem 3",
+        "Repetir as duas primeiras colunas",
+        "Três descendentes com sinal positivo",
+        "Três ascendentes subtraídas em bloco"
+      ],
+      "title": "Regra de Sarrus"
+    },
+    {
+      "points": [
+        "Descendentes 40, ascendentes 39: det 1",
+        "Descendentes −5, ascendentes 64: det −69",
+        "Zero anula o produto que o contém",
+        "Triangular: produto da diagonal principal"
+      ],
+      "title": "Exemplos 3 × 3"
+    },
+    {
+      "points": [
+        "Sarrus não vale para 4 × 4",
+        "Incógnita na matriz vira equação",
+        "Área, alinhamento e sistemas usam det",
+        "Somar os blocos antes de subtrair"
+      ],
+      "title": "Pegadinhas e ENEM"
+    }
+  ],
+  "center": "Determinantes: Definição e Cálculo"
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Tabela retangular de números em linhas e colunas; m × n indica m linhas e n colunas, nessa ordem.",
+    "front": "O que é uma matriz e o que significa ordem m × n?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "São 6 elementos; a₂₃ é o da linha 2, coluna 3. Em A = [[3, −2, 0], [5, 1, 4]], a₂₃ = 4.",
+    "front": "Numa matriz 2 × 3, quantos elementos há e o que é a₂₃?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "a₁₂ fica na linha 1, coluna 2; a₂₁, na linha 2, coluna 1. Trocar os índices muda o elemento.",
+    "front": "Qual é a diferença entre a₁₂ e a₂₁?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Linha (1 × n), coluna (m × 1), quadrada (n × n), nula (só zeros), diagonal e identidade (1 na diagonal principal, 0 no resto).",
+    "front": "Quais são os tipos básicos de matriz?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Numa quadrada, a principal reúne i = j; a secundária reúne i + j = n + 1.",
+    "front": "O que são diagonal principal e secundária?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Quando têm a mesma ordem e todos os elementos correspondentes, nas mesmas posições, são iguais.",
+    "front": "Quando duas matrizes são iguais?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Comparando posições: x + 1 = 5, logo x = 4, e y = −4.",
+    "front": "Se [[x + 1, 2], [3, y]] = [[5, 2], [3, −4]], quanto valem x e y?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "C = [[3, 4], [5, 6]], substituindo linha e coluna de cada posição na regra.",
+    "front": "Qual é a matriz C = (cᵢⱼ)₂ₓ₂ com cᵢⱼ = 2i + j?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "A matriz obtida trocando linhas por colunas; se A é m × n, Aᵗ é n × m, sem mudar os números.",
+    "front": "O que é a matriz transposta Aᵗ?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Aᵗ = [[3, 5], [−2, 1], [0, 4]], de ordem 3 × 2.",
+    "front": "Qual é a transposta de A = [[3, −2, 0], [5, 1, 4]]?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Matriz quadrada igual à própria transposta, A = Aᵗ, com elementos espelhados na diagonal principal iguais.",
+    "front": "O que é uma matriz simétrica?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "A transposta muda as posições e inverte a ordem; a oposta −A mantém a ordem e troca todos os sinais.",
+    "front": "Qual é a diferença entre transposta e oposta?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Somente se tiverem a mesma ordem; a soma é elemento a elemento e conserva essa ordem.",
+    "front": "Quando é possível somar duas matrizes?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "A + B = [[4, 2, −3], [7, −4, 10]], somando os correspondentes.",
+    "front": "Com A = [[3, −2, 0], [5, 1, 4]] e B = [[1, 4, −3], [2, −5, 6]], qual é A + B?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "A − B = [[2, −6, 3], [3, 6, −2]], subtraindo os correspondentes, ou somando a oposta de B.",
+    "front": "Com os mesmos A e B, qual é A − B?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Todos os elementos são multiplicados pelo número, inclusive negativos e zeros, e a ordem não muda.",
+    "front": "O que acontece ao multiplicar uma matriz por um escalar?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "2A = [[6, −4, 0], [10, 2, 8]].",
+    "front": "Quanto vale 2A para A = [[3, −2, 0], [5, 1, 4]]?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Primeiro o escalar: 2A − B = [[5, −8, 3], [8, 7, 2]].",
+    "front": "Com A e B dos cartões anteriores, quanto vale 2A − B?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque as ordens diferem e não há correspondência posição a posição; a operação não está definida.",
+    "front": "Por que não se soma uma matriz 2 × 3 com uma 3 × 2?",
+    "id": "mat2-09-p1-matriz-conceito-operacoes-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-09-p1-matriz-conceito-operacoes-fundamentos"
+    ]
+  }
+]

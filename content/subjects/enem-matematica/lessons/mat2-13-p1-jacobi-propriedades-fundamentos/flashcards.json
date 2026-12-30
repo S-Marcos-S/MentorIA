@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Somar a uma fila um múltiplo de outra fila paralela não altera o determinante: Lᵢ ← Lᵢ + kLⱼ, com i ≠ j, e o mesmo para colunas.",
+    "front": "O que afirma o Teorema de Jacobi?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "Fila é qualquer linha ou coluna; são paralelas quando ambas são linhas ou ambas são colunas.",
+    "front": "O que é uma fila e quando duas filas são paralelas?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "Para criar zeros e triangularizar a matriz sem mudar o determinante, reduzindo o cálculo ao produto da diagonal principal.",
+    "front": "Para que serve o Teorema de Jacobi na prática?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "Continua 1: a nova matriz é [[0, 1], [−1, 2]], de determinante 0 − (−1) = 1.",
+    "front": "Qual é o determinante de [[3, 1], [5, 2]] após C₁ ← C₁ − 3C₂?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "Com fila nula, duas filas paralelas iguais ou proporcionais, ou uma fila como combinação linear de outras filas paralelas.",
+    "front": "Quando o determinante é zero de imediato?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque a segunda linha é uma vez e meia a primeira: filas proporcionais anulam o determinante; 12 − 12 = 0.",
+    "front": "Por que det [[2, 4], [3, 6]] = 0?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "O determinante troca de sinal; trocar duas vezes devolve o sinal original.",
+    "front": "O que acontece ao trocar duas filas paralelas de posição?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "−5, pois cada troca de filas paralelas inverte o sinal.",
+    "front": "Se det A = 5, quanto vale o determinante após trocar as linhas de A?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "O determinante fica multiplicado por k; por exemplo, uma fila por 3 leva det 5 a 15.",
+    "front": "O que acontece ao multiplicar uma única fila por k?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "det(2A) = 2³ · (−6) = −48, pois o escalar multiplica as três filas.",
+    "front": "Se A é de ordem 3 e det A = −6, quanto vale det(2A)?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "São iguais: det(Aᵗ) = det A, e por isso propriedades de linhas valem para colunas.",
+    "front": "Qual é a relação entre det(Aᵗ) e det A?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "O produto dos elementos da diagonal principal; por exemplo, diagonal 2, 3, −1 dá determinante −6.",
+    "front": "Qual é o determinante de uma matriz triangular?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "Para quadradas de mesma ordem, det(AB) = det A · det B; não há regra análoga para det(A + B).",
+    "front": "O que diz o Teorema de Binet?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "det(AB) = 4 · (−3) = −12, pelo Teorema de Binet.",
+    "front": "Se det A = 4 e det B = −3, quanto vale det(AB)?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque a fila alvo entrou multiplicada por 2; o determinante fica multiplicado por 2. Em Jacobi, o coeficiente da fila alterada é 1.",
+    "front": "Por que L₂ ← 2L₂ − L₁ não é Jacobi puro?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: as filas precisam ser paralelas, linha com linha ou coluna com coluna.",
+    "front": "Pode-se somar uma linha com uma coluna usando Jacobi?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "L₂ ← L₂ − 2L₁ e L₃ ← L₃ − 3L₁, gerando [[1, 2, 3], [0, 1, −2], [0, −2, −2]], com o mesmo determinante.",
+    "front": "No exemplo da aula, quais operações zeraram a primeira coluna?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "−6: por Jacobi chega-se à triangular de diagonal 1, 1, −6, cujo produto é −6.",
+    "front": "Qual é o determinante de [[1, 2, 3], [2, 5, 4], [3, 4, 7]]?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  },
+  {
+    "back": "É zero, pois uma fila é combinação linear de outras filas paralelas; Jacobi geraria uma fila nula.",
+    "front": "Se L₃ = 2L₁ − L₂, o que se conclui sobre o determinante?",
+    "id": "mat2-13-p1-jacobi-propriedades-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-13-p1-jacobi-propriedades-fundamentos"
+    ]
+  }
+]

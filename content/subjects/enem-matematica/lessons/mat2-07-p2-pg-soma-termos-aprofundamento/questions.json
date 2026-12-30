@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$S_5 = \\frac{2 (2^{5} - 1)}{2 - 1} = 2 \\cdot 31 = 62$, conferindo com $2 + 4 + 8 + 16 + 32$.",
+    "id": "q-1",
+    "options": [
+      "$32$",
+      "$62$",
+      "$64$",
+      "$30$",
+      "$126$"
+    ],
+    "question": "A soma dos cinco primeiros termos da PG $2$, $4$, $8$, $16$, $\\ldots$ é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A razão é $q = \\frac{1}{3}$, com $|q| < 1$, e $S_{\\infty} = \\frac{9}{1 - 1/3} = \\frac{9}{2/3} = 13{,}5$.",
+    "id": "q-2",
+    "options": [
+      "$12$",
+      "$27$",
+      "$13{,}5$",
+      "$18$",
+      "$9$"
+    ],
+    "question": "A soma infinita da PG $9$, $3$, $1$, $\\frac{1}{3}$, $\\ldots$ é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A condição é sobre o módulo: $|q| < 1$. Com $q = -2$, por exemplo, $q < 1$ mas a soma diverge.",
+    "id": "q-3",
+    "options": [
+      "$q < 1$",
+      "$q > 0$",
+      "$0 < q < 1$",
+      "$-1 < q < 1$",
+      "$q \\neq 1$"
+    ],
+    "question": "A soma infinita de uma PG converge somente quando a razão $q$ satisfaz:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Com $q = 1$, todos os termos valem $7$ e $S_{10} = 10 \\cdot 7 = 70$.",
+    "id": "q-4",
+    "options": [
+      "$70$",
+      "$7$",
+      "$49$",
+      "$77$",
+      "$17$"
+    ],
+    "question": "Numa PG constante de primeiro termo $7$, a soma dos dez primeiros termos é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$121 = \\frac{3^{n} - 1}{3 - 1}$ dá $3^{n} = 243 = 3^{5}$, logo $n = 5$.",
+    "id": "q-5",
+    "options": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$3$",
+      "$7$"
+    ],
+    "question": "Na PG $1$, $3$, $9$, $27$, $\\ldots$, a soma dos primeiros termos é $121$. O número de termos somados é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "É a PG de $a_1 = 0{,}12$ e $q = 0{,}01$: $S_{\\infty} = \\frac{0{,}12}{0{,}99} = \\frac{12}{99} = \\frac{4}{33}$.",
+    "id": "q-6",
+    "options": [
+      "$\\frac{12}{90}$",
+      "$\\frac{4}{33}$",
+      "$\\frac{12}{100}$",
+      "$\\frac{2}{15}$",
+      "$\\frac{121}{999}$"
+    ],
+    "question": "A fração geratriz de $0{,}121212\\ldots$ é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "A queda inicial conta uma vez e as alturas seguintes, duas: $12 + 2 \\cdot \\frac{4}{1 - 1/3} = 12 + 2 \\cdot 6 = 24$ m.",
+    "id": "q-7",
+    "options": [
+      "$18$ m",
+      "$36$ m",
+      "$16$ m",
+      "$24$ m",
+      "$20$ m"
+    ],
+    "question": "Uma bola é solta de $12$ m e, a cada quique, sobe um terço da altura anterior. A distância total percorrida até parar é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "$20 = \\frac{a_1}{1 - 1/4} = \\frac{a_1}{3/4}$, logo $a_1 = 20 \\cdot \\frac{3}{4} = 15$.",
+    "id": "q-8",
+    "options": [
+      "$5$",
+      "$16$",
+      "$25$",
+      "$80$",
+      "$15$"
+    ],
+    "question": "A soma infinita de uma PG de razão $\\frac{1}{4}$ vale $20$. O primeiro termo é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "$q = -\\frac{1}{2}$ tem módulo menor que $1$, logo converge: $S_{\\infty} = \\frac{8}{1 - (-1/2)} = \\frac{16}{3}$.",
+    "id": "q-9",
+    "options": [
+      "$\\frac{16}{3}$",
+      "$16$",
+      "$\\frac{8}{3}$",
+      "$5$",
+      "não converge"
+    ],
+    "question": "A soma infinita da PG $8$, $-4$, $2$, $-1$, $\\ldots$ é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Os termos são $32$, $64$, $128$ e $256$, somando $480$; também é $S_8 - S_4 = 510 - 30$.",
+    "id": "q-10",
+    "options": [
+      "$240$",
+      "$510$",
+      "$480$",
+      "$256$",
+      "$448$"
+    ],
+    "question": "Numa PG de $a_1 = 2$ e $q = 2$, a soma dos termos do quinto ao oitavo é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "A razão das áreas é $(1/2)^{2} = 1/4$, e $S_{\\infty} = \\frac{80}{1 - 1/4} = \\frac{320}{3}$ cm². Usar razão $1/2$ daria os $160$ cm² da primeira alternativa.",
+    "id": "q-11",
+    "options": [
+      "$160$ cm²",
+      "$\\frac{320}{3}$ cm²",
+      "$120$ cm²",
+      "$\\frac{240}{3}$ cm²",
+      "$240$ cm²"
+    ],
+    "question": "Quadrados têm o lado reduzido à metade a cada etapa, e o primeiro tem área $80$ cm². A soma das áreas de todos os quadrados é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "De $a_1 = \\frac{8}{q}$ e $36 = \\frac{8/q}{1 - q}$ vem $9q^{2} - 9q + 2 = 0$, com raízes $q = \\frac{1}{3}$ e $q = \\frac{2}{3}$, ambas com módulo menor que $1$.",
+    "id": "q-12",
+    "options": [
+      "apenas $\\frac{1}{3}$",
+      "apenas $\\frac{2}{3}$",
+      "$\\frac{1}{2}$ ou $\\frac{1}{4}$",
+      "$\\frac{1}{3}$ ou $\\frac{2}{3}$",
+      "$\\frac{2}{9}$ ou $\\frac{7}{9}$"
+    ],
+    "question": "Uma PG infinita convergente tem soma $36$ e segundo termo $8$. Os valores possíveis da razão são:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  }
+]

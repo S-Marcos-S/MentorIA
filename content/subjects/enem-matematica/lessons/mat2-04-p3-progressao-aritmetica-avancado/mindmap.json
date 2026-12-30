@@ -1,0 +1,65 @@
+{
+  "center": "PA Avançada: Termo Geral",
+  "branches": [
+    {
+      "title": "Contar saltos",
+      "points": [
+        "Do primeiro ao enésimo termo há $n-1$ saltos",
+        "Janeiro a dezembro são onze aumentos, não doze",
+        "Entre as posições $k$ e $n$ há $n-k$ saltos",
+        "Pergunte quantas vezes a razão foi somada",
+        "Testar num termo pequeno confirma a conta"
+      ]
+    },
+    {
+      "title": "Termo geral flexível",
+      "points": [
+        "$a_n=a_1+(n-1)r$ a partir do primeiro termo",
+        "$a_n=a_k+(n-k)r$ a partir de qualquer termo",
+        "Razão entre distantes: $r=(a_n-a_k)/(n-k)$",
+        "Dividir pela distância entre posições, não pelos termos",
+        "Índice deslocado: ano inicial pode ser o primeiro termo"
+      ]
+    },
+    {
+      "title": "Termo médio e equidistantes",
+      "points": [
+        "Três termos em PA: $2y=x+z$",
+        "O termo do meio é a média dos vizinhos",
+        "Equidistantes de um centro somam o dobro dele",
+        "Soma de equidistantes dos extremos é constante",
+        "Resolve incógnitas sem montar a sequência"
+      ]
+    },
+    {
+      "title": "Interpolação",
+      "points": [
+        "Inserir $k$ meios cria $k+1$ intervalos",
+        "Razão da interpolação é $(b-a)/(k+1)$",
+        "Dividir por $k$ é a pegadinha clássica",
+        "Extremos dados viram primeiro e último termos",
+        "Confira contando os termos da sequência final"
+      ]
+    },
+    {
+      "title": "Contagem inclusiva",
+      "points": [
+        "Quantidade de termos é saltos mais um",
+        "Postes nos extremos: intervalos mais um",
+        "Múltiplos num intervalo pedem primeiro e último",
+        "Esquecer o mais um decide a alternativa errada",
+        "Vale para páginas, fileiras e prestações"
+      ]
+    },
+    {
+      "title": "Pertencimento e limiares",
+      "points": [
+        "Valor pertence só com posição inteira e positiva",
+        "Posição fracionária significa valor ausente da PA",
+        "Limiar vira inequação na posição $n$",
+        "Tome o primeiro inteiro válido e teste os vizinhos",
+        "Razão negativa exige cuidado com o sinal"
+      ]
+    }
+  ]
+}

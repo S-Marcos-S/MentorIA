@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Cada termo, a partir do segundo, é o anterior multiplicado por uma constante $q$, a razão: $a_{n+1} = a_n \\cdot q$.",
+    "front": "O que define uma progressão geométrica?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Dividindo um termo pelo anterior: $q = \\frac{a_{n+1}}{a_n}$, e o resultado precisa ser o mesmo em todos os pares consecutivos.",
+    "front": "Como se obtém a razão de uma PG a partir de dois termos consecutivos?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$q = \\frac{15}{5} = 3$, confirmado por $\\frac{45}{15} = 3$ e $\\frac{135}{45} = 3$.",
+    "front": "Qual é a razão da PG $5$, $15$, $45$, $135$?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Na PA, as diferenças entre termos consecutivos são constantes; na PG, os quocientes entre termos consecutivos são constantes.",
+    "front": "Como diferenciar PA de PG numa sequência dada?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_n = a_1 \\cdot q^{n-1}$, em que o expoente $n - 1$ conta os saltos do primeiro até o enésimo termo.",
+    "front": "Qual é a fórmula do termo geral de uma PG?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque entre $a_1$ e $a_n$ há $n - 1$ multiplicações por $q$; com $n = 1$, $a_1 \\cdot q^{0} = a_1$, como deve ser.",
+    "front": "Por que o expoente do termo geral é $n - 1$, e não $n$?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_{10} = 3 \\cdot 2^{9} = 3 \\cdot 512 = 1\\,536$.",
+    "front": "Calcule o décimo termo da PG de $a_1 = 3$ e $q = 2$.",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Decrescente: os termos diminuem e se aproximam de zero, sem nunca atingi-lo, como $80$, $40$, $20$, $10$.",
+    "front": "Como classificar uma PG com $a_1 > 0$ e $0 < q < 1$?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Eles alternam a cada termo: a PG é alternante ou oscilante, como $3$, $-6$, $12$, $-24$ para $q = -2$.",
+    "front": "O que acontece com os sinais numa PG de razão negativa?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Crescente, pois cada termo é maior que o anterior, embora os módulos diminuam; a classificação depende de $q$ e do sinal de $a_1$ juntos.",
+    "front": "A PG $-100$, $-50$, $-25$, $\\ldots$ é crescente ou decrescente?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_m = a_k \\cdot q^{m-k}$: para ir da posição $k$ à $m$, multiplica-se por $q$ um total de $m - k$ vezes.",
+    "front": "Qual é a relação entre dois termos quaisquer $a_k$ e $a_m$ de uma PG?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$96 = 12 \\cdot q^{3}$, logo $q^{3} = 8$ e $q = 2$; daí $a_1 = \\frac{12}{2^{2}} = 3$.",
+    "front": "Numa PG, $a_3 = 12$ e $a_6 = 96$. Qual é a razão?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$q^{2} = \\frac{54}{6} = 9$, logo $q = 3$ ou $q = -3$; sem imposição de termos positivos, as duas PGs valem.",
+    "front": "Se $a_2 = 6$ e $a_4 = 54$ numa PG, quais são os valores possíveis de $q$?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "De $1\\,944 = 8 \\cdot 3^{n-1}$ vem $3^{n-1} = 243 = 3^{5}$, logo $n = 6$.",
+    "front": "Em que posição da PG $8$, $24$, $72$, $\\ldots$ está o termo $1\\,944$?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Ele é a média geométrica dos vizinhos: $a_k^{2} = a_{k-1} \\cdot a_{k+1}$. Entre $4$ e $36$, o termo do meio é $12$ ou $-12$.",
+    "front": "Qual é a propriedade do termo do meio entre dois vizinhos numa PG?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "O produto deles é constante e igual ao produto dos extremos; numa PG de nove termos, $a_2 \\cdot a_8 = a_5^{2}$.",
+    "front": "O que vale para termos equidistantes dos extremos numa PG finita?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Como $\\frac{x}{q}$, $x$ e $xq$: o produto dos três é $x^{3}$, o que resolve de imediato problemas com produto dado.",
+    "front": "Como escrever três termos consecutivos de uma PG de forma conveniente?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$q = 1{,}20$: crescer a uma taxa $i$ é multiplicar por $1 + i$; perder a uma taxa $i$ é multiplicar por $1 - i$.",
+    "front": "Um valor cresce $20\\%$ ao ano. Qual é a razão da PG correspondente?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quatro saltos: os três meios mais os dois extremos formam uma PG de cinco termos, e o expoente usado é $4$.",
+    "front": "Quantos saltos há ao inserir três meios geométricos entre dois valores?",
+    "id": "mat2-06-p2-progressao-geometrica-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-06-p2-progressao-geometrica-aprofundamento"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Cada termo é o anterior multiplicado por q",
+        "q é a razão, constante em toda a PG",
+        "Exemplo: 2, 6, 18, 54, com q = 3",
+        "Variação proporcional ao valor atual"
+      ],
+      "title": "Definição"
+    },
+    {
+      "points": [
+        "Dividir um termo pelo anterior",
+        "Todos os quocientes devem ser iguais",
+        "2, 4, 8, 15 não é PG",
+        "q = a(n+1) dividido por a(n)"
+      ],
+      "title": "Reconhecer e achar q"
+    },
+    {
+      "points": [
+        "a1 positivo e q maior que 1: crescente",
+        "a1 positivo e q entre 0 e 1: decrescente",
+        "q = 1: constante",
+        "q negativo: oscilante, sinais alternam"
+      ],
+      "title": "Classificação"
+    },
+    {
+      "points": [
+        "a_n = a_1 vezes q elevado a n menos 1",
+        "Expoente conta os saltos entre posições",
+        "a_10 de 3, 6, 12... é 1536",
+        "Não é q elevado a n"
+      ],
+      "title": "Termo geral"
+    },
+    {
+      "points": [
+        "a_n = a_k vezes q elevado a n menos k",
+        "Dois termos afastados revelam q",
+        "Retroceder é dividir por q",
+        "Posição: somar 1 ao expoente achado"
+      ],
+      "title": "A partir de outro termo"
+    },
+    {
+      "points": [
+        "População, juros compostos, dobraduras",
+        "Aumento de 20% significa q = 1,20",
+        "Cuidado com o instante inicial",
+        "PA soma; PG multiplica"
+      ],
+      "title": "ENEM e pegadinhas"
+    }
+  ],
+  "center": "Progressão Geométrica: Definição e Termo Geral"
+}

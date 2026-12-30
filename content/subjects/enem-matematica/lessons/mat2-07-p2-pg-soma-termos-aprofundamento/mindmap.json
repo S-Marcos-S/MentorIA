@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "S_n é a soma dos n primeiros termos da PG",
+        "Para q diferente de um, S_n é a_1 vezes um menos q elevado a n, sobre um menos q",
+        "Na soma o expoente é n; no termo geral, é n menos um",
+        "Com q igual a um, a soma é n vezes a_1"
+      ],
+      "title": "Soma finita"
+    },
+    {
+      "points": [
+        "Multiplicar a soma por q desloca a lista de uma posição",
+        "Subtrair as duas listas cancela todos os termos intermediários",
+        "Sobram apenas as pontas: a_1 menos a_1 vezes q elevado a n",
+        "Testar com n igual a um devolve o próprio a_1"
+      ],
+      "title": "Dedução"
+    },
+    {
+      "points": [
+        "Um termo é a diferença de duas somas vizinhas: a_n igual a S_n menos S_{n-1}",
+        "A soma de um trecho é a acumulada até o fim menos a acumulada antes dele",
+        "Para achar n, isole a potência q elevado a n na fórmula da soma",
+        "Termo isolado não é total acumulado: leia o que a pergunta pede"
+      ],
+      "title": "Trechos e termos"
+    },
+    {
+      "points": [
+        "Só existe se o módulo de q é menor que um",
+        "Nesse caso q elevado a n tende a zero e S infinito é a_1 sobre um menos q",
+        "As somas parciais se aproximam do limite sem ultrapassá-lo, se os termos são positivos",
+        "Com módulo de q maior ou igual a um, a PG é divergente"
+      ],
+      "title": "Soma infinita"
+    },
+    {
+      "points": [
+        "q negativo com módulo menor que um também converge",
+        "As somas parciais oscilam em torno do limite",
+        "Em um menos q, razão negativa transforma a subtração em soma",
+        "q igual a menos um faz a soma alternar, sem limite"
+      ],
+      "title": "Razão negativa"
+    },
+    {
+      "points": [
+        "No quique da bola, a queda inicial conta uma vez e as alturas seguintes, duas",
+        "Se o lado é multiplicado por q, a área é multiplicada por q ao quadrado",
+        "Dízima periódica é soma infinita de PG de razão potência de um décimo",
+        "Processo que se repete indefinidamente pede a soma infinita convergente"
+      ],
+      "title": "Contextos"
+    }
+  ],
+  "center": "Progressão Geométrica: Soma dos Termos e Convergente Infinita"
+}

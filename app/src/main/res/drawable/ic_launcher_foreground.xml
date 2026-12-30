@@ -4,35 +4,26 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Livro-M: open book pages form the letter M of Mimesis.
-         Book spans ~72% of the visible mask width, inside the safe zone. -->
+    <!-- Origami M: folded paper ribbon facets (white / light blue)
+         with the gold underside fold at the center valley.
+         Approved concept 2; M scaled into the adaptive safe zone. -->
+    <path
+        android:fillColor="#0F172A"
+        android:fillAlpha="0.22"
+        android:pathData="M26.2,80.3 L32.1,35.6 L40.6,35.6 L54.0,57.5 L67.4,35.6 L75.9,35.6 L81.8,80.3 L70.9,80.3 L66.9,53.5 L54.0,73.4 L41.1,53.5 L37.1,80.3 Z" />
+    <path
+        android:fillColor="#EDF2F7"
+        android:pathData="M25.7,77.3 L32.1,31.1 L42.1,31.1 L36.1,77.3 Z" />
+    <path
+        android:fillColor="#7FB8FB"
+        android:pathData="M32.1,31.1 L42.1,31.1 L54.0,52.0 L54.0,67.9 Z" />
+    <path
+        android:fillColor="#F2B705"
+        android:pathData="M54.0,52.0 L54.0,67.9 L62.9,53.5 L58.5,44.6 Z" />
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M36,34 Q33,34 32.5,38 L28,72 Q41,67 54,76 L54,50 L38.5,35.5 Q37.5,34 36,34 Z" />
+        android:pathData="M54.0,52.0 L65.9,31.1 L75.9,31.1 L61.0,57.5 Z" />
     <path
-        android:fillColor="#E8EEF9"
-        android:pathData="M72,34 Q75,34 75.5,38 L80,72 Q67,67 54,76 L54,50 L69.5,35.5 Q70.5,34 72,34 Z" />
-    <path
-        android:fillColor="#1E3A8A"
-        android:pathData="M52.2,50 L55.8,50 L55.8,74.5 Q54,76 52.2,74.5 Z" />
-    <path
-        android:strokeColor="#7FB0FF"
-        android:strokeWidth="3.4"
-        android:strokeLineCap="round"
-        android:pathData="M36,48 Q42,49 47,53" />
-    <path
-        android:strokeColor="#7FB0FF"
-        android:strokeWidth="3.4"
-        android:strokeLineCap="round"
-        android:pathData="M35.5,57 Q41.5,58 46.5,62" />
-    <path
-        android:strokeColor="#7FB0FF"
-        android:strokeWidth="3.4"
-        android:strokeLineCap="round"
-        android:pathData="M72,48 Q66,49 61,53" />
-    <path
-        android:strokeColor="#7FB0FF"
-        android:strokeWidth="3.4"
-        android:strokeLineCap="round"
-        android:pathData="M72.5,57 Q66.5,58 61.5,62" />
+        android:fillColor="#7FB8FB"
+        android:pathData="M65.9,31.1 L75.9,31.1 L82.3,77.3 L71.9,77.3 Z" />
 </vector>

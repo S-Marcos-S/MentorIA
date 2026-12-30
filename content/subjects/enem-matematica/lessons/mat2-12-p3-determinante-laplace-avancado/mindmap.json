@@ -1,0 +1,65 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Menor $M_{ij}$ elimina a linha $i$ e a coluna $j$",
+        "Cofator $C_{ij}=(-1)^{i+j}M_{ij}$",
+        "Sinal positivo se $i+j$ é par",
+        "Tabuleiro começa com $+$ no canto superior esquerdo",
+        "Pegadinha: trocar menor por cofator"
+      ],
+      "title": "Menor e cofator"
+    },
+    {
+      "points": [
+        "Some elemento vezes cofator numa fila completa",
+        "Qualquer linha ou coluna serve",
+        "O resultado não depende da fila escolhida",
+        "Vale para qualquer ordem, não só a terceira",
+        "Pegadinha: Sarrus em ordem quatro"
+      ],
+      "title": "Expansão de Laplace"
+    },
+    {
+      "points": [
+        "Prefira a fila com mais zeros",
+        "Zero anula o termo e dispensa o cofator",
+        "Dois zeros na ordem quatro deixam dois termos",
+        "Conte os zeros antes de começar a conta",
+        "Pegadinha: expandir sempre pela primeira linha"
+      ],
+      "title": "Escolha da fila"
+    },
+    {
+      "points": [
+        "Somar múltiplo de outra fila não altera o determinante",
+        "Pivô $1$ ou $-1$ facilita zerar a fila",
+        "Trocar duas filas muda o sinal",
+        "Multiplicar uma fila por $k$ multiplica por $k$",
+        "Pegadinha: transformar sem registrar o efeito"
+      ],
+      "title": "Criar zeros"
+    },
+    {
+      "points": [
+        "Triangular: produto da diagonal principal",
+        "Fila nula dá determinante zero",
+        "Filas iguais ou proporcionais dão zero",
+        "Chió reduz a ordem a partir de um pivô $1$",
+        "Pegadinha: conta longa com zero escondido"
+      ],
+      "title": "Estruturas prontas"
+    },
+    {
+      "points": [
+        "$\\det(kA)=k^{n}\\det A$ na ordem $n$",
+        "$\\det(AB)=\\det A\\cdot\\det B$",
+        "$\\det(A^{T})=\\det A$",
+        "$\\det(A^{-1})=1/\\det A$ se a inversa existe",
+        "Pegadinha: $\\det(A+B)$ não é soma de determinantes"
+      ],
+      "title": "Propriedades"
+    }
+  ],
+  "center": "Determinante: Teorema de Laplace"
+}

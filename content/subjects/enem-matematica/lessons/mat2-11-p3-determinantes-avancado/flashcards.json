@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Só para matrizes quadradas, e é um número associado à matriz, não outra matriz.",
+    "front": "Para quais matrizes o determinante existe e o que ele é?",
+    "id": "mat2-11-p3-determinantes-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "$ad-bc$: produto da diagonal principal menos produto da diagonal secundária.",
+    "front": "Qual é o determinante de uma matriz de ordem $2$ de linhas $(a,b)$ e $(c,d)$?",
+    "id": "mat2-11-p3-determinantes-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "Repete as duas primeiras colunas, soma os produtos das diagonais paralelas à principal e subtrai os das paralelas à secundária. Vale somente para a ordem $3$.",
+    "front": "Como funciona a regra de Sarrus e onde ela vale?",
+    "id": "mat2-11-p3-determinantes-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "É $(-1)^{i+j}$ vezes o determinante da matriz que sobra ao eliminar a linha $i$ e a coluna $j$.",
+    "front": "O que é o cofator de $a_{ij}$?",
+    "id": "mat2-11-p3-determinantes-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "O determinante é a soma dos produtos dos elementos de qualquer fila pelos seus cofatores; escolhe-se a fila com mais zeros.",
+    "front": "O que afirma o teorema de Laplace?",
+    "id": "mat2-11-p3-determinantes-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "Porque cada elemento nulo anula o seu cofator inteiro, reduzindo o número de determinantes menores a calcular.",
+    "front": "Por que desenvolver por uma fila com zeros?",
+    "id": "mat2-11-p3-determinantes-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "Nada: $\\det(A^{T})=\\det A$. Linhas e colunas têm o mesmo papel.",
+    "front": "O que acontece com o determinante ao transpor a matriz?",
+    "id": "mat2-11-p3-determinantes-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "O determinante troca de sinal.",
+    "front": "O que acontece ao trocar duas filas de posição?",
+    "id": "mat2-11-p3-determinantes-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "O determinante é multiplicado por $k$, uma única vez.",
+    "front": "O que acontece ao multiplicar uma única fila por $k$?",
+    "id": "mat2-11-p3-determinantes-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "$2^{3} \\cdot 5 = 40$, pois as três filas foram multiplicadas por $2$. Não é $10$.",
+    "front": "Se $A$ é de ordem $3$ e $\\det A=5$, quanto vale $\\det(2A)$?",
+    "id": "mat2-11-p3-determinantes-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "Somar a uma fila um múltiplo de outra fila; é assim que se fabricam zeros para Laplace.",
+    "front": "Qual operação sobre filas não altera o determinante?",
+    "id": "mat2-11-p3-determinantes-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "Quando há fila nula, duas filas iguais ou duas filas proporcionais.",
+    "front": "Quando o determinante é zero por inspeção?",
+    "id": "mat2-11-p3-determinantes-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "O produto dos elementos da diagonal principal.",
+    "front": "Qual é o determinante de uma matriz triangular?",
+    "id": "mat2-11-p3-determinantes-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "$\\det(AB)=\\det A \\cdot \\det B$ e $\\det(A^{-1})=\\dfrac{1}{\\det A}$, quando a inversa existe.",
+    "front": "Quanto valem $\\det(AB)$ e $\\det(A^{-1})$?",
+    "id": "mat2-11-p3-determinantes-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "Não, em geral isso é falso: o determinante não se distribui sobre a soma de matrizes.",
+    "front": "É verdade que $\\det(A+B)=\\det A+\\det B$?",
+    "id": "mat2-11-p3-determinantes-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "Ela não tem inversa, suas filas são dependentes e a figura associada tem área ou volume nulo.",
+    "front": "O que $\\det A=0$ significa para a matriz?",
+    "id": "mat2-11-p3-determinantes-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "Monte a matriz com as coordenadas e uma coluna de uns: a área é metade do módulo do determinante.",
+    "front": "Como calcular a área de um triângulo de coordenadas conhecidas?",
+    "id": "mat2-11-p3-determinantes-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "O determinante da matriz das coordenadas com coluna de uns ser igual a zero.",
+    "front": "Qual é a condição de três pontos estarem alinhados?",
+    "id": "mat2-11-p3-determinantes-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  },
+  {
+    "back": "Para reduzir a ordem da matriz usando um elemento igual a $1$ como pivô, facilitando o cálculo do determinante.",
+    "front": "Para que serve a regra de Chió?",
+    "id": "mat2-11-p3-determinantes-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-11-p3-determinantes-avancado"
+    ]
+  }
+]

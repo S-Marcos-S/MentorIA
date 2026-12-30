@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Sarrus só vale na ordem 3",
+        "Ordem 4 ou maior pede outro método",
+        "Laplace reduz n para n − 1",
+        "Repetir até ordem 2 ou 3"
+      ],
+      "title": "O problema"
+    },
+    {
+      "points": [
+        "Apagar linha i e coluna j",
+        "Sobra matriz de ordem n − 1",
+        "Dᵢⱼ é o determinante do que sobra",
+        "Exemplo: D₁₂ = −5"
+      ],
+      "title": "Menor complementar"
+    },
+    {
+      "points": [
+        "Cᵢⱼ = (−1)ⁱ⁺ʲ · Dᵢⱼ",
+        "i + j par: sinal +",
+        "i + j ímpar: sinal −",
+        "Tabuleiro começa com + em (1,1)"
+      ],
+      "title": "Cofator e sinal"
+    },
+    {
+      "points": [
+        "Escolher qualquer linha ou coluna",
+        "Somar elemento × cofator",
+        "A fila não muda o resultado",
+        "Exemplo 3×3: det = −59"
+      ],
+      "title": "O teorema"
+    },
+    {
+      "points": [
+        "Zero anula o termo inteiro",
+        "Escolher a fila com mais zeros",
+        "Empate: preferir 1 ou −1",
+        "Exemplo 4×4: det = 27"
+      ],
+      "title": "Estratégia dos zeros"
+    },
+    {
+      "points": [
+        "Esquecer o sinal do cofator",
+        "Apagar linha e coluna trocadas",
+        "Sarrus em 4×4 não vale",
+        "Somar cofatores sem os elementos"
+      ],
+      "title": "Pegadinhas"
+    }
+  ],
+  "center": "Determinante: Teorema de Laplace"
+}

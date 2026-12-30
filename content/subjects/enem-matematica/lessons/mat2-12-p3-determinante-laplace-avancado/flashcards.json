@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Apenas para matrizes quadradas. Na ordem um, o determinante é o próprio elemento, com o sinal preservado, sem tomar módulo.",
+    "front": "Para quais matrizes o determinante é definido?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "É o determinante da matriz que sobra ao eliminar a linha $i$ e a coluna $j$ do elemento $a_{ij}$.",
+    "front": "O que é o menor complementar $M_{ij}$ de um elemento?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Multiplicando pelo sinal da posição: $C_{ij}=(-1)^{i+j}M_{ij}$, positivo se $i+j$ é par e negativo se é ímpar.",
+    "front": "Como se obtém o cofator a partir do menor complementar?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Negativo, pois $3+4=7$ é ímpar. O tabuleiro de sinais começa com $+$ no canto superior esquerdo e alterna a cada passo.",
+    "front": "Qual é o sinal do cofator na posição $(3,4)$?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "O determinante é a soma dos produtos dos elementos de uma fila completa, linha ou coluna, pelos seus respectivos cofatores.",
+    "front": "O que afirma o teorema de Laplace?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Não. Qualquer linha ou coluna completa dá o mesmo determinante; a escolha só muda o trabalho de cálculo.",
+    "front": "A escolha da fila na expansão de Laplace muda o resultado?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "A com mais zeros: cada elemento nulo anula seu termo e dispensa o cálculo do cofator correspondente.",
+    "front": "Qual fila escolher para expandir por Laplace?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Somando a uma fila um múltiplo de outra fila paralela, pelo teorema de Jacobi. Um pivô igual a $1$ ou $-1$ facilita a operação.",
+    "front": "Como criar zeros sem alterar o determinante?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "O determinante muda de sinal: é multiplicado por $-1$. Esquecer esse registro é pegadinha frequente.",
+    "front": "O que acontece ao trocar duas linhas de posição?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "O determinante é multiplicado por $k$, uma única vez, pois só uma fila foi alterada.",
+    "front": "O que acontece ao multiplicar uma única linha por $k$?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Vale $k^{n}\\det A$, porque multiplicar a matriz inteira multiplica cada uma das $n$ linhas por $k$.",
+    "front": "Quanto vale $\\det(kA)$ se $A$ tem ordem $n$?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "O produto dos elementos da diagonal principal, seja ela triangular superior ou inferior.",
+    "front": "Qual é o determinante de uma matriz triangular?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Quando há fila nula, duas filas iguais ou proporcionais, ou uma fila que é combinação linear das outras.",
+    "front": "Quando o determinante é zero sem precisar calcular?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Para reduzir a ordem da matriz a partir de um elemento igual a $1$, zerando o restante da sua coluna e calculando o determinante da submatriz restante.",
+    "front": "Para que serve a regra de Chió?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Vale $\\det A\\cdot\\det B$: o determinante do produto é o produto dos determinantes.",
+    "front": "Quanto vale $\\det(AB)$ em função de $\\det A$ e $\\det B$?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Não: $\\det(A^{T})=\\det A$. Linhas e colunas têm o mesmo papel no cálculo.",
+    "front": "Transpor a matriz altera o determinante?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Não, em geral. Não existe regra de soma para determinantes, ao contrário do produto.",
+    "front": "Vale $\\det(A+B)=\\det A+\\det B$?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Não. Sarrus só vale na ordem três; em ordens maiores usam-se Laplace, Chió e as propriedades.",
+    "front": "A regra de Sarrus vale para matrizes de ordem quatro?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  },
+  {
+    "back": "Zero. É como expandir o determinante de uma matriz com duas linhas iguais, os chamados cofatores alienígenas.",
+    "front": "O que a soma dos elementos de uma linha pelos cofatores de outra linha produz?",
+    "id": "mat2-12-p3-determinante-laplace-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-12-p3-determinante-laplace-avancado"
+    ]
+  }
+]

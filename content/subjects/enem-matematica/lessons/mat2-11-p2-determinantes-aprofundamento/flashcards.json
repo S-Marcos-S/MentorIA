@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Apenas as quadradas: o determinante é um número real associado a uma matriz com o mesmo número de linhas e colunas.",
+    "front": "Quais matrizes têm determinante?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "O próprio elemento: $\\det \\begin{pmatrix} -7 \\end{pmatrix} = -7$.",
+    "front": "Quanto vale o determinante de uma matriz de ordem um?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\det \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = ad - bc$: produto da diagonal principal menos o da secundária.",
+    "front": "Qual é a fórmula do determinante de ordem dois?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Repita as duas primeiras colunas à direita, some os produtos das diagonais descendentes e subtraia os das ascendentes.",
+    "front": "Como funciona a regra de Sarrus?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Somente para a ordem três; na ordem quatro faltariam produtos na soma.",
+    "front": "Para quais ordens a regra de Sarrus vale?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$C_{ij} = (-1)^{i+j} \\det M_{ij}$, em que $M_{ij}$ apaga a linha $i$ e a coluna $j$ da matriz.",
+    "front": "O que é o cofator de $a_{ij}$?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "A linha ou coluna com mais zeros, pois cada zero anula um termo inteiro da expansão.",
+    "front": "Qual fila escolher na expansão de Laplace?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Negativo: $(-1)^{2+3} = -1$, pelo tabuleiro de sinais que começa positivo em $(1, 1)$.",
+    "front": "Qual é o sinal do cofator na posição $(2, 3)$?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando uma linha ou coluna é toda nula, o determinante é zero.",
+    "front": "Quando uma fila anula o determinante de imediato?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "O determinante é zero, assim como quando as duas filas são iguais.",
+    "front": "E se duas filas paralelas forem proporcionais?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "O produto dos elementos da diagonal principal, sem importar os demais valores.",
+    "front": "Quanto vale o determinante de uma matriz triangular?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Um: a identidade é diagonal com uns na diagonal principal.",
+    "front": "Quanto vale $\\det I_n$?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "O determinante troca de sinal, mantendo o mesmo módulo.",
+    "front": "O que acontece ao trocar duas filas de lugar?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Nada muda: o determinante permanece o mesmo, o que permite criar zeros antes de expandir.",
+    "front": "E ao somar a uma fila um múltiplo de outra?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Multiplica o determinante por $k$, uma única vez.",
+    "front": "Multiplicar uma fila por $k$ faz o quê com o determinante?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\det(kA) = k^n \\det A$, com o expoente igual à ordem $n$ da matriz.",
+    "front": "E multiplicar a matriz inteira por $k$?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: $\\det A^t = \\det A$.",
+    "front": "O determinante da transposta muda?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\det(AB) = \\det A \\cdot \\det B$ para matrizes quadradas de mesma ordem; para a soma, isso não vale.",
+    "front": "O que diz o teorema de Binet?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  },
+  {
+    "back": "A matriz é singular: não tem inversa e o sistema associado não tem solução única; geometricamente, houve achatamento total.",
+    "front": "O que significa $\\det A = 0$?",
+    "id": "mat2-11-p2-determinantes-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-11-p2-determinantes-aprofundamento"
+    ]
+  }
+]

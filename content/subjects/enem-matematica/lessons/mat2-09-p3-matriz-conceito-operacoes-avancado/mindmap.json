@@ -1,0 +1,65 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Ordem $m \\times n$: linhas por colunas",
+        "$a_{ij}$ é linha $i$, coluna $j$",
+        "Somar linha e somar coluna são perguntas diferentes",
+        "Média divide pelo número de parcelas da soma",
+        "Pegadinha: trocar $a_{23}$ por $a_{32}$"
+      ],
+      "title": "Ordem e leitura"
+    },
+    {
+      "points": [
+        "Cada elemento nasce da sua linha e coluna",
+        "Diagonal principal: $i=j$",
+        "Diagonal secundária: $i+j=n+1$",
+        "Condições com $i>j$ e $i<j$ descrevem triângulos",
+        "Pegadinha: somar a diagonal errada"
+      ],
+      "title": "Lei de formação"
+    },
+    {
+      "points": [
+        "Soma e subtração exigem a mesma ordem",
+        "Operação elemento a elemento, posição com posição",
+        "Escalar multiplica todos os elementos",
+        "Transposta troca linhas por colunas e inverte a ordem",
+        "Pegadinha: alinhar categorias em ordem trocada"
+      ],
+      "title": "Soma, escalar e transposta"
+    },
+    {
+      "points": [
+        "Existe se colunas de $A$ igualam linhas de $B$",
+        "Resultado fica com as dimensões de fora",
+        "Elemento é linha de $A$ combinada com coluna de $B$",
+        "Nunca é multiplicação posição com posição",
+        "Pegadinha: ordem do resultado impossível"
+      ],
+      "title": "Produto matricial"
+    },
+    {
+      "points": [
+        "Quantidades vezes preços dão faturamento",
+        "Notas vezes pesos dão média ponderada",
+        "Unidades coerentes confirmam a ordem dos fatores",
+        "Transpor a tabela pode viabilizar o produto",
+        "Pegadinha: somar peças e responder faturamento"
+      ],
+      "title": "Produto no contexto"
+    },
+    {
+      "points": [
+        "Em geral $AB \\neq BA$: não é comutativo",
+        "$(AB)^{T}=B^{T}A^{T}$ inverte os fatores",
+        "Identidade é neutra e nula anula o produto",
+        "De $AB=AC$ não segue $B=C$",
+        "Pegadinha: cancelar matriz como se fosse número"
+      ],
+      "title": "Propriedades e limites"
+    }
+  ],
+  "center": "Matriz: Conceito e Operações"
+}

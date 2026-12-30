@@ -1,0 +1,65 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Existe se colunas de $A$ igualam linhas de $B$",
+        "$A_{m \\times n} \\cdot B_{n \\times p}=(AB)_{m \\times p}$",
+        "Dimensões internas coincidem e desaparecem",
+        "Resultado fica com as dimensões de fora",
+        "Pegadinha: alternativa com ordem impossível"
+      ],
+      "title": "Existência e ordem"
+    },
+    {
+      "points": [
+        "$c_{ij}$ combina linha $i$ de $A$ com coluna $j$ de $B$",
+        "Soma dos produtos correspondentes, um a um",
+        "Nunca é multiplicação posição com posição",
+        "Calcule só a linha e a coluna pedidas",
+        "Pegadinha: parar no primeiro produto parcial"
+      ],
+      "title": "Elemento do produto"
+    },
+    {
+      "points": [
+        "Em geral $AB \\neq BA$: não é comutativo",
+        "Às vezes só um dos dois produtos existe",
+        "Unidades coerentes confirmam a montagem",
+        "Transpor uma tabela pode viabilizar o produto",
+        "Pegadinha: trocar fatores e manter a resposta"
+      ],
+      "title": "Ordem dos fatores"
+    },
+    {
+      "points": [
+        "Associativa: $(AB)C=A(BC)$",
+        "Distributiva: $A(B+C)=AB+AC$",
+        "Transposta inverte: $(AB)^{T}=B^{T}A^{T}$",
+        "Identidade é neutra: $AI=IA=A$",
+        "Escalar atravessa: $(kA)B=k(AB)$"
+      ],
+      "title": "Propriedades que valem"
+    },
+    {
+      "points": [
+        "De $AB=AC$ não segue $B=C$",
+        "Produto nulo pode ter fatores não nulos",
+        "$A^{2}=AA$, nunca elemento a elemento",
+        "Padrões em $A^{n}$ dispensam contas longas",
+        "Pegadinha: cancelar matriz como número"
+      ],
+      "title": "Limites e potências"
+    },
+    {
+      "points": [
+        "Quantidades vezes preços dão faturamento",
+        "Notas vezes pesos pedem divisão pela soma dos pesos",
+        "$A^{2}$ conta caminhos de duas etapas",
+        "Cada produto consome a categoria comum",
+        "Pegadinha: somar peças e responder faturamento"
+      ],
+      "title": "Produto no contexto"
+    }
+  ],
+  "center": "Matriz: Produto"
+}

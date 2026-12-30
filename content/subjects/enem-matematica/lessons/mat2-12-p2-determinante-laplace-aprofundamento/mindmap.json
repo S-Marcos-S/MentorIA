@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Sarrus só vale na ordem três",
+        "Laplace reduz a ordem passo a passo",
+        "Ordem quatro vira determinantes de ordem três",
+        "Qualquer fila pode ser escolhida"
+      ],
+      "title": "Por que Laplace"
+    },
+    {
+      "points": [
+        "Apague a linha e a coluna do elemento",
+        "O que resta tem ordem n menos um",
+        "Mantenha a ordem dos demais elementos",
+        "O menor é o determinante do que restou"
+      ],
+      "title": "Menor complementar"
+    },
+    {
+      "points": [
+        "Cofator é o menor com sinal da posição",
+        "Soma de índices par mantém o menor",
+        "Soma de índices ímpar troca o sinal",
+        "Sinais alternam como tabuleiro de xadrez"
+      ],
+      "title": "Cofator e sinais"
+    },
+    {
+      "points": [
+        "Some elemento vezes cofator da mesma posição",
+        "Linha ou coluna, o resultado é o mesmo",
+        "Cada zero da fila elimina um termo",
+        "Prefira também elementos um e menos um"
+      ],
+      "title": "Expansão e estratégia"
+    },
+    {
+      "points": [
+        "Jacobi cria zeros sem mudar o determinante",
+        "Trocar duas filas inverte o sinal",
+        "Triangular: produto da diagonal principal",
+        "Fila nula ou repetida: determinante zero"
+      ],
+      "title": "Atalhos e propriedades"
+    },
+    {
+      "points": [
+        "Cofatores de outra fila somam zero",
+        "Matriz dos cofatores reúne todos os C i j",
+        "Adjunta é a transposta dos cofatores",
+        "Adjunta é a ponte para a matriz inversa"
+      ],
+      "title": "Adjunta e inversa"
+    }
+  ],
+  "center": "Determinante — Teorema de Laplace"
+}

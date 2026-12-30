@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Somar a uma fila um múltiplo de outra fila paralela não altera o determinante: $L_i \\leftarrow L_i+kL_j$, com $i\\neq j$, preserva o valor.",
+    "front": "O que afirma o teorema de Jacobi?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Só muda a fila que recebe a soma, $L_i$; a fila de base, $L_j$, permanece exatamente como estava.",
+    "front": "Na operação de Jacobi, qual fila muda e qual permanece?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Para criar zeros estrategicamente e até triangularizar a matriz, encurtando a expansão de Laplace ou dispensando-a.",
+    "front": "Para que Jacobi é usado na prática?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Ele troca de sinal: o novo determinante é o oposto do original. Duas trocas restauram o sinal.",
+    "front": "O que acontece com o determinante ao trocar duas filas paralelas?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Multiplica o determinante por $k$, uma única vez.",
+    "front": "Multiplicar uma única fila por $k$ faz o que com o determinante?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "$\\det(kA)=k^{n}\\det(A)$, porque multiplicar a matriz inteira multiplica todas as $n$ filas.",
+    "front": "Quanto vale $\\det(kA)$ para $A$ de ordem $n$?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "$\\det(2A)=2^{3}\\cdot5=40$, e não $10$.",
+    "front": "Se $A$ tem ordem $3$ e $\\det(A)=5$, quanto vale $\\det(2A)$?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Quando há fila nula, filas paralelas iguais ou proporcionais, ou uma fila que é combinação linear de outras filas paralelas.",
+    "front": "Quando o determinante é zero por causa das filas?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Por Jacobi, subtrair a combinação dessa fila produz uma fila nula sem mudar o determinante, logo ele é zero.",
+    "front": "Por que uma fila em combinação linear das outras anula o determinante?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "$\\det(A^{T})=\\det(A)$: transpor não altera o determinante, e regras de linhas valem para colunas.",
+    "front": "Quanto vale $\\det(A^{T})$ em função de $\\det(A)$?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Para matrizes quadradas da mesma ordem, $\\det(AB)=\\det(A)\\det(B)$: o determinante do produto é o produto dos determinantes.",
+    "front": "O que diz o teorema de Binet?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "$\\det(A^{2})=(\\det A)^{2}$, por Binet aplicado a $A\\cdot A$.",
+    "front": "Quanto vale $\\det(A^{2})$ em função de $\\det(A)$?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "$\\det(A^{-1})=\\dfrac{1}{\\det A}$, válido quando $A$ é invertível, isto é, $\\det A\\neq0$.",
+    "front": "Quanto vale $\\det(A^{-1})$?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Não, em geral. Binet vale para produto de matrizes, não para soma.",
+    "front": "Vale $\\det(A+B)=\\det(A)+\\det(B)$?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "O produto dos elementos da diagonal principal.",
+    "front": "Qual é o determinante de uma matriz triangular?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "A troca inverte o sinal e o fator multiplica: $-5\\cdot6=-30$.",
+    "front": "Se $\\det(A)=6$ e trocamos duas linhas e multiplicamos uma linha por $5$, qual é o novo determinante?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Duas vezes, uma por fila: o determinante fica multiplicado pelo fator ao quadrado.",
+    "front": "Um fator comum a todos os elementos de duas filas pode sair do determinante quantas vezes?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Deslizar um lado do paralelogramo paralelamente à base: a forma muda, mas a área, e portanto o determinante, não.",
+    "front": "Qual é a interpretação geométrica de Jacobi?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  },
+  {
+    "back": "Proporcionalidade ou combinação linear entre filas paralelas, que anulam o determinante sem conta, e zeros criáveis por Jacobi.",
+    "front": "Antes de expandir um determinante, o que procurar nas filas?",
+    "id": "mat2-13-p3-jacobi-propriedades-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-13-p3-jacobi-propriedades-avancado"
+    ]
+  }
+]

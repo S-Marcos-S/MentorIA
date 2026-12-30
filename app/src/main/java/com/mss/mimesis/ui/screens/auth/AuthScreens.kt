@@ -76,7 +76,7 @@ private enum class AuthStep { ENTRY, LOGIN, REGISTER, RESET, RESET_CODE }
 private val BrandBlue = Color(0xFF2563EB)
 
 /** Entry, email login, registration and password reset, following the
- * approved Stitch layout: black background, Livro-M brand, white Google
+ * approved Stitch layout: black background, Origami M brand, white Google
  * button, blue email button and outlined guest button. */
 @Composable
 fun AuthScreen(
@@ -113,7 +113,7 @@ fun AuthScreen(
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Spacer(Modifier.height(72.dp))
-        // Official Livro-M brand, same vectors as the launcher icon.
+        // Official Origami M brand, same vectors as the launcher icon.
         Box(
             modifier = Modifier
                 .size(112.dp)

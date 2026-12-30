@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$a_n = a_1 + (n - 1) \\cdot r$. Do primeiro termo ao de posição $n$ há $n - 1$ saltos de tamanho $r$, e não $n$.",
+    "front": "Qual é a fórmula do termo geral de uma PA e por que aparece $n - 1$?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_{10} = 12 + 9 \\cdot 3 = 39$. São nove saltos a partir do primeiro termo.",
+    "front": "Numa PA de primeiro termo 12 e razão 3, qual é o décimo termo?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$r = \\frac{a_n - a_k}{n - k}$: variação total dividida pelo número de saltos entre as posições.",
+    "front": "Como achar a razão a partir de dois termos quaisquer $a_k$ e $a_n$?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$r = \\frac{45 - 17}{12 - 5} = \\frac{28}{7} = 4$. Divide-se pelos 7 saltos, não pelas posições.",
+    "front": "Se $a_5 = 17$ e $a_{12} = 45$, qual é a razão?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_n = a_k + (n - k) \\cdot r$. Saltos para a frente se $n > k$ e para trás se $n < k$.",
+    "front": "Qual é a forma generalizada do termo geral, partindo de $a_k$?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$n = \\frac{a_n - a_1}{r} + 1$. O mais um corrige o fato de o primeiro termo não receber salto.",
+    "front": "Como encontrar a posição de um valor conhecido na PA?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Calcula-se a posição por $n = \\frac{a_n - a_1}{r} + 1$; o valor pertence somente se $n$ for inteiro positivo.",
+    "front": "Como saber se um valor pertence a uma PA?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "51 aparece na posição $\\frac{51 - 12}{3} + 1 = 14$. Já 50 não aparece, pois $\\frac{50 - 12}{3}$ não é inteiro.",
+    "front": "Na PA 12, 15, 18, ..., o valor 50 aparece? E 51?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Cada termo é a média aritmética dos vizinhos: $a_n = \\frac{a_{n-1} + a_{n+1}}{2}$.",
+    "front": "Qual é a propriedade do termo médio entre vizinhos?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "É a média dos extremos: $\\frac{9 + 25}{2} = 17$, sem precisar da razão.",
+    "front": "Três números em PA têm extremos 9 e 25. Qual é o do meio?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Somam o mesmo valor: numa PA de dez termos, $a_1 + a_{10} = a_2 + a_9 = a_3 + a_8$.",
+    "front": "O que vale para termos equidistantes dos extremos?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Como $3 + 12 = 5 + 10$, tem-se $a_5 + a_{10} = 50$, logo $a_{10} = 32$.",
+    "front": "Se $a_3 + a_{12} = 50$ e $a_5 = 18$, quanto vale $a_{10}$?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$x - r$, $x$ e $x + r$, com $x$ sendo o termo do meio e $r$ a razão.",
+    "front": "Como representar três termos em PA de forma simétrica?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "A razão é $2r$, e não $r$: cada passo soma $2r$. É a pegadinha da representação de quatro termos.",
+    "front": "Na escrita $x - 3r$, $x - r$, $x + r$, $x + 3r$, qual é a razão da PA?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$r = \\frac{b - a}{k + 1}$, pois $k$ meios criam $k + 1$ intervalos entre os extremos.",
+    "front": "Qual é a fórmula da razão ao interpolar $k$ meios entre $a$ e $b$?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$r = \\frac{35 - 3}{8} = 4$; os meios são 7, 11, 15, 19, 23, 27 e 31.",
+    "front": "Interpole 7 meios aritméticos entre 3 e 35.",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "$r = \\frac{2 - 50}{6} = -8$; os meios são 42, 34, 26, 18 e 10, em PA decrescente.",
+    "front": "Interpole 5 meios aritméticos entre 50 e 2.",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "Do primeiro, 105, ao último, 497: $\\frac{497 - 105}{7} + 1 = 57$. Contam-se os intervalos e soma-se um.",
+    "front": "Quantos múltiplos de 7 há entre 100 e 500?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  },
+  {
+    "back": "O termo geral $a_n = r \\cdot n + (a_1 - r)$ é afim na posição; os pontos $(n, a_n)$ ficam sobre uma reta de inclinação $r$.",
+    "front": "Qual é a relação entre PA e função afim?",
+    "id": "mat2-04-p2-progressao-aritmetica-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-04-p2-progressao-aritmetica-aprofundamento"
+    ]
+  }
+]

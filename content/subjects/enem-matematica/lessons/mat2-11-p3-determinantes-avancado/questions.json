@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Diagonal principal menos secundária: $3 \\cdot 4 - (-2) \\cdot 5 = 12+10 = 22$. O valor $2$ viria de errar o sinal do produto $(-2) \\cdot 5$.",
+    "id": "q-1",
+    "options": [
+      "$2$",
+      "$22$",
+      "$-22$",
+      "$7$",
+      "$12$"
+    ],
+    "question": "O determinante da matriz de linhas $(3,-2)$ e $(5,4)$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Diagonais paralelas à principal: $1+0+0=1$. Paralelas à secundária: $0+4+6=10$. O determinante é $1-10=-9$; trocar a ordem da subtração daria $9$.",
+    "id": "q-2",
+    "options": [
+      "$9$",
+      "$1$",
+      "$-9$",
+      "$-1$",
+      "$11$"
+    ],
+    "question": "Pela regra de Sarrus, o determinante da matriz de linhas $(1,2,0)$, $(3,1,2)$ e $(0,2,1)$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Multiplicar a matriz por $2$ multiplica as três filas por $2$, logo $\\det(2A)=2^{3} \\cdot 5=40$. O valor $10$ esquece o expoente igual à ordem.",
+    "id": "q-3",
+    "options": [
+      "$10$",
+      "$15$",
+      "$20$",
+      "$40$",
+      "$5$"
+    ],
+    "question": "Se $A$ é uma matriz de ordem $3$ com $\\det A=5$, então $\\det(2A)$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Trocar duas filas inverte o sinal, logo $\\det B=-7$. A transposta preserva o determinante, logo $\\det C=7$.",
+    "id": "q-4",
+    "options": [
+      "$7$ e $7$",
+      "$-7$ e $-7$",
+      "$7$ e $-7$",
+      "$-7$ e $7$",
+      "$0$ e $7$"
+    ],
+    "question": "Se $\\det A=7$, $B$ é obtida de $A$ trocando duas linhas de posição e $C=A^{T}$, então $\\det B$ e $\\det C$ valem, respectivamente:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Em matriz triangular, o determinante é o produto da diagonal principal: $2 \\cdot (-1) \\cdot 3 \\cdot 2 = -12$.",
+    "id": "q-5",
+    "options": [
+      "$12$",
+      "$-12$",
+      "$6$",
+      "$-6$",
+      "$0$"
+    ],
+    "question": "Uma matriz triangular de ordem $4$ tem diagonal principal $2$, $-1$, $3$ e $2$. Seu determinante vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A primeira linha é o dobro da segunda: filas proporcionais implicam determinante zero, sem nenhuma expansão.",
+    "id": "q-6",
+    "options": [
+      "$30$",
+      "$-30$",
+      "$12$",
+      "$6$",
+      "$0$"
+    ],
+    "question": "O determinante da matriz de linhas $(2,4,6)$, $(1,2,3)$ e $(5,1,0)$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Só dois cofatores sobrevivem: o do $1$, que vale $3$, e o do $2$ na posição $(1,3)$, de sinal positivo e menor $12$. Logo $1 \\cdot 3 + 2 \\cdot 12 = 27$. Os valores $3$ e $24$ são cada parcela isolada.",
+    "id": "q-7",
+    "options": [
+      "$3$",
+      "$24$",
+      "$27$",
+      "$-27$",
+      "$15$"
+    ],
+    "question": "O determinante da matriz de linhas $(1,0,2,0)$, $(3,1,0,2)$, $(0,2,1,1)$ e $(2,0,0,3)$, desenvolvido pela primeira linha, vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "O determinante é $x(x-1)-6=x^{2}-x-6=(x-3)(x+2)$. Ele se anula para $x=3$ ou $x=-2$; o maior é $3$.",
+    "id": "q-8",
+    "options": [
+      "$-2$",
+      "$2$",
+      "$3$",
+      "$6$",
+      "$-3$"
+    ],
+    "question": "O maior valor de $x$ para o qual o determinante da matriz de linhas $(x,2)$ e $(3,x-1)$ é nulo é:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "O determinante da matriz de linhas $(0,1,1)$, $(5,3,1)$ e $(2,7,1)$ vale $26$. A área é metade do módulo: $13$. O valor $26$ esquece o fator $\\dfrac{1}{2}$.",
+    "id": "q-9",
+    "options": [
+      "$26$",
+      "$-13$",
+      "$13$",
+      "$\\dfrac{13}{2}$",
+      "$52$"
+    ],
+    "question": "A área do triângulo de vértices $(0,1)$, $(5,3)$ e $(2,7)$, em unidades de área, é:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Primeiro $\\det(AB)=4 \\cdot (-3)=-12$. Depois o escalar entra com o expoente da ordem: $\\det(2AB)=2^{3} \\cdot (-12)=-96$.",
+    "id": "q-10",
+    "options": [
+      "$-24$",
+      "$96$",
+      "$-48$",
+      "$-96$",
+      "$24$"
+    ],
+    "question": "Se $A$ e $B$ são matrizes de ordem $3$ com $\\det A=4$ e $\\det B=-3$, então $\\det(2AB)$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Somar múltiplo de outra linha não altera o determinante. Multiplicar uma única linha por $2$ dobra o determinante: $\\det B=12$.",
+    "id": "q-11",
+    "options": [
+      "$6$",
+      "$12$",
+      "$18$",
+      "$36$",
+      "$-12$"
+    ],
+    "question": "Uma matriz $A$ de ordem $3$ tem $\\det A=6$. A matriz $B$ é obtida somando três vezes a primeira linha à segunda e, em seguida, multiplicando a terceira linha por $2$. Então $\\det B$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Alinhamento equivale a determinante nulo na matriz de linhas $(1,2,1)$, $(3,5,1)$ e $(x,8,1)$, cujo determinante é $15-3x$. Logo $15-3x=0$ e $x=5$.",
+    "id": "q-12",
+    "options": [
+      "$4$",
+      "$6$",
+      "$7$",
+      "$5$",
+      "$3$"
+    ],
+    "question": "Os pontos $(1,2)$, $(3,5)$ e $(x,8)$ estão alinhados. O valor de $x$ é:",
+    "topic": "Determinantes: Definição e Cálculo"
+  }
+]

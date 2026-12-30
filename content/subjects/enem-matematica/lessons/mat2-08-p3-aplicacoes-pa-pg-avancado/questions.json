@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Aplicações de PA",
+    "question": "Uma fábrica produziu $120$ peças em janeiro e aumentou a produção em $15$ peças a cada mês. Em dezembro, produziu:",
+    "options": [
+      "$270$",
+      "$285$",
+      "$300$",
+      "$315$",
+      "$255$"
+    ],
+    "answerIndex": 1,
+    "explanation": "De janeiro a dezembro há onze aumentos: $120+11\\cdot15=285$ peças.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Aplicações de PG",
+    "question": "Uma cultura com $200$ bactérias dobra de quantidade a cada $3$ horas. Após $12$ horas, a quantidade de bactérias é:",
+    "options": [
+      "$1600$",
+      "$2400$",
+      "$3200$",
+      "$6400$",
+      "$800$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Doze horas são quatro duplicações: $200\\cdot2^4=200\\cdot16=3200$ bactérias.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Aplicações de PA",
+    "question": "Um atleta corre $5$ km no primeiro dia e aumenta $2$ km a cada dia. Nos $10$ primeiros dias, o total corrido é:",
+    "options": [
+      "$105$ km",
+      "$120$ km",
+      "$140$ km",
+      "$150$ km",
+      "$230$ km"
+    ],
+    "answerIndex": 2,
+    "explanation": "No décimo dia corre $5+9\\cdot2=23$ km. O total é a soma $S_{10}=\\frac{10(5+23)}{2}=140$ km.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Aplicações de PG",
+    "question": "Numa mensagem, as etapas têm $3$, $6$, $12$ figuras, dobrando a cada etapa. Somando as $6$ primeiras etapas, o total de figuras é:",
+    "options": [
+      "$96$",
+      "$128$",
+      "$189$",
+      "$192$",
+      "$381$"
+    ],
+    "answerIndex": 2,
+    "explanation": "É a soma de uma PG: $S_6=3\\cdot\\frac{2^6-1}{2-1}=3\\cdot63=189$ figuras. A última etapa sozinha teria $96$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Aplicações de PA e PG",
+    "question": "Um capital de R\\$ $1000$ rende $2\\%$ ao mês. Após $3$ meses, a diferença entre o montante a juros compostos e o montante a juros simples é, aproximadamente:",
+    "options": [
+      "R\\$ $0$",
+      "R\\$ $1{,}21$",
+      "R\\$ $6{,}12$",
+      "R\\$ $12{,}10$",
+      "R\\$ $61{,}21$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Compostos formam PG: $1000\\cdot1{,}02^3\\approx1061{,}21$. Simples formam PA: $1000+3\\cdot20=1060$. A diferença é cerca de R\\$ $1{,}21$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Aplicações de PG",
+    "question": "Um medicamento tem $500$ mg no corpo e perde $20\\%$ da quantidade a cada hora. Após $3$ horas, restam:",
+    "options": [
+      "$200$ mg",
+      "$256$ mg",
+      "$300$ mg",
+      "$320$ mg",
+      "$400$ mg"
+    ],
+    "answerIndex": 1,
+    "explanation": "Perder $20\\%$ é multiplicar por $0{,}8$ sobre o que restou: $500\\cdot0{,}8^3=500\\cdot0{,}512=256$ mg.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Aplicações de PA e PG",
+    "question": "Uma PA e uma PG começam ambas em $2$. A PA tem razão $3$ e a PG tem razão $2$. O primeiro termo em que a PG supera a PA é o:",
+    "options": [
+      "$2^{\\circ}$",
+      "$3^{\\circ}$",
+      "$4^{\\circ}$",
+      "$5^{\\circ}$",
+      "$6^{\\circ}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "PA: $2$, $5$, $8$, $11$. PG: $2$, $4$, $8$, $16$. No terceiro termo empatam; no quarto, $16$ supera $11$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Aplicações de PG",
+    "question": "Uma bola cai de $12$ m e, a cada quique, sobe $3/4$ da altura anterior, repetindo indefinidamente. A distância total percorrida é:",
+    "options": [
+      "$36$ m",
+      "$48$ m",
+      "$72$ m",
+      "$84$ m",
+      "$96$ m"
+    ],
+    "answerIndex": 3,
+    "explanation": "As subidas formam PG de primeiro termo $9$ e razão $3/4$, somando $9/(1-3/4)=36$ m. Total: $12+2\\cdot36=84$ m.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Aplicações de PG",
+    "question": "Três números positivos em PG têm soma $14$ e produto $64$. O maior deles é:",
+    "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$10$",
+      "$12$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Escrevendo $a/q$, $a$, $aq$, o produto é $a^3=64$, logo $a=4$. Da soma, $4/q+4q=10$, o que dá $q=2$ ou $q=1/2$; os números são $2$, $4$ e $8$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Aplicações de PA",
+    "question": "Um estudante resolve $10$ questões no primeiro dia e $4$ a mais a cada dia. Para acumular pelo menos $240$ questões, ele precisa de, no mínimo:",
+    "options": [
+      "$8$ dias",
+      "$9$ dias",
+      "$10$ dias",
+      "$11$ dias",
+      "$12$ dias"
+    ],
+    "answerIndex": 2,
+    "explanation": "A soma em $n$ dias é $S_n=\\frac{n(20+4(n-1))}{2}=2n^2+8n$. Com $9$ dias, $234$; com $10$ dias, $280$. Logo, $10$ dias.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Aplicações de PG",
+    "question": "Quadrados encaixados têm lado igual à metade do anterior. Se o primeiro tem área $64$ cm$^2$, a soma das áreas de todos os quadrados, indefinidamente, é:",
+    "options": [
+      "$80$ cm$^2$",
+      "$85{,}33$ cm$^2$",
+      "$96$ cm$^2$",
+      "$128$ cm$^2$",
+      "$256$ cm$^2$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O lado cai à metade, mas a área cai a um quarto: PG de razão $1/4$. Soma infinita: $64/(1-1/4)=256/3\\approx85{,}33$ cm$^2$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Aplicações de PA e PG",
+    "question": "Uma sequência começa em $3$ e cada termo seguinte é o dobro do anterior mais $1$: $3$, $7$, $15$, $31$, ... O sexto termo é:",
+    "options": [
+      "$63$",
+      "$95$",
+      "$127$",
+      "$159$",
+      "$255$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Não é PA nem PG. Aplicando a regra: o quinto termo é $2\\cdot31+1=63$ e o sexto é $2\\cdot63+1=127$.",
+    "difficulty": "dificil"
+  }
+]

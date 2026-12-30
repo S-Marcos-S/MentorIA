@@ -1,0 +1,65 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Cada termo é o anterior multiplicado por $q$",
+        "Razão é o quociente entre termos consecutivos",
+        "Na PA soma-se; na PG multiplica-se",
+        "Pegadinha: procurar diferença constante na PG",
+        "Correção: teste se o quociente se mantém em todos os saltos"
+      ],
+      "title": "Definição e razão"
+    },
+    {
+      "points": [
+        "$a_n=a_1\\cdot q^{n-1}$",
+        "O expoente conta saltos, não a posição",
+        "Décimo termo usa nove multiplicações",
+        "Pegadinha: usar $q^n$ e achar o termo seguinte",
+        "Correção: conte os saltos desde o primeiro termo"
+      ],
+      "title": "Termo geral"
+    },
+    {
+      "points": [
+        "$a_n=a_k\\cdot q^{n-k}$",
+        "Diferença de índices vira expoente",
+        "Raiz de expoente par admite $q$ positivo e negativo",
+        "Pegadinha: descartar a razão negativa sem motivo",
+        "Correção: só elimine um sinal se o enunciado mandar"
+      ],
+      "title": "Dois termos e sinal de q"
+    },
+    {
+      "points": [
+        "$a_k^2=a_{k-1}\\cdot a_{k+1}$",
+        "Três termos consecutivos: $x/q$, $x$, $xq$",
+        "Produto de equidistantes é o quadrado do centro",
+        "Pegadinha: usar a média aritmética dos vizinhos",
+        "Correção: entre $4$ e $36$, o centro positivo é $12$"
+      ],
+      "title": "Média geométrica"
+    },
+    {
+      "points": [
+        "Crescer taxa $i$ por período: $q=1+i$",
+        "Perder taxa $i$ por período: $q=1-i$",
+        "Valor no tempo zero após $t$ períodos usa $q^t$",
+        "Pegadinha: aumentar $20\\%$ com $q=0{,}20$",
+        "Correção: o fator é $1{,}20$; perda de $20\\%$ usa $0{,}80$"
+      ],
+      "title": "Porcentagem e tempo zero"
+    },
+    {
+      "points": [
+        "$q>1$ e $a_1>0$: crescente e acelerando",
+        "$0<q<1$ e $a_1<0$: crescente rumo a zero",
+        "$q<0$: oscilante, sinais alternados",
+        "Lado por $k$ implica área por $k^2$ e volume por $k^3$",
+        "Pegadinha: metade do lado, área com razão $1/2$"
+      ],
+      "title": "Classificação e escala"
+    }
+  ],
+  "center": "Progressão Geométrica"
+}

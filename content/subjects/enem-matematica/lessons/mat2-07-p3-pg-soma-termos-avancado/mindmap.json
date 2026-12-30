@@ -1,0 +1,65 @@
+{
+  "branches": [
+    {
+      "points": [
+        "$S_n=a_1\\cdot\\frac{q^n-1}{q-1}$, para $q\\neq1$",
+        "O expoente é $n$, não $n-1$",
+        "As duas formas trocam sinais em pares",
+        "Pegadinha: misturar numerador e denominador",
+        "Correção: confira com três termos somados à mão"
+      ],
+      "title": "Soma finita"
+    },
+    {
+      "points": [
+        "$q=1$: $S_n=n\\cdot a_1$",
+        "$a_n=S_n-S_{n-1}$",
+        "Soma dada em função de $n$ revela os termos",
+        "Pegadinha: aplicar a fórmula com $q=1$",
+        "Correção: PG constante soma por multiplicação"
+      ],
+      "title": "Casos e recuperação"
+    },
+    {
+      "points": [
+        "Trecho: $S_7-S_3$ ou PG nova a partir de $a_4$",
+        "Do quarto ao sétimo são quatro termos",
+        "Contagem do trecho pede mais um",
+        "Pegadinha: subtrair $S_4$ e apagar um termo",
+        "Correção: subtraia a soma até o termo anterior"
+      ],
+      "title": "Soma de trecho"
+    },
+    {
+      "points": [
+        "Converge só para $-1<q<1$",
+        "$S_\\infty=\\frac{a_1}{1-q}$",
+        "$q=1$ cresce; $q=-1$ oscila",
+        "Pegadinha: aplicar a fórmula fora do intervalo",
+        "Correção: teste a razão antes de somar"
+      ],
+      "title": "Soma infinita"
+    },
+    {
+      "points": [
+        "Cauda após $n$ termos: $\\frac{a_{n+1}}{1-q}$",
+        "Dízima periódica é soma infinita de razão $0{,}01$",
+        "$0{,}2727\\ldots=\\frac{3}{11}$",
+        "Pegadinha: razão negativa aumenta o denominador",
+        "Correção: $1-q$ com $q$ negativo passa de um"
+      ],
+      "title": "Cauda e dízima"
+    },
+    {
+      "points": [
+        "Bola: primeira queda uma vez, resto em dobro",
+        "Áreas encaixadas têm razão $k^2$",
+        "Depósitos: cuidado com o primeiro rendimento",
+        "Meta de soma: menor inteiro que ultrapassa",
+        "Pegadinha: somar áreas com a razão do lado"
+      ],
+      "title": "Aplicações ENEM"
+    }
+  ],
+  "center": "Soma dos Termos da PG"
+}

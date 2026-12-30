@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Linha: uma só linha, ordem um por n",
+        "Coluna: uma só coluna, ordem m por um",
+        "Nula: todos os elementos iguais a zero",
+        "Quadrada: linhas e colunas em igual número"
+      ],
+      "title": "Tipos pela forma"
+    },
+    {
+      "points": [
+        "Principal: linha igual à coluna",
+        "Secundária: soma dos índices é n mais um",
+        "O centro da ordem três está nas duas",
+        "Diagonal e triangular se leem pelos zeros"
+      ],
+      "title": "Diagonais da quadrada"
+    },
+    {
+      "points": [
+        "Diagonal: zeros fora da diagonal principal",
+        "Identidade: diagonal de uns, resto zero",
+        "Triangular superior: zeros abaixo da diagonal",
+        "Os tipos se sobrepõem, liste todos"
+      ],
+      "title": "Diagonal, identidade e triangular"
+    },
+    {
+      "points": [
+        "Linhas viram colunas, na mesma ordem",
+        "A ordem m por n vira n por m",
+        "A posição i, j vai para a posição j, i",
+        "Transpor duas vezes devolve a original"
+      ],
+      "title": "Transposta"
+    },
+    {
+      "points": [
+        "Simétrica: transposta igual à matriz",
+        "Espelhados na diagonal se repetem",
+        "Antissimétrica: transposta igual à oposta",
+        "Antissimétrica tem diagonal principal nula"
+      ],
+      "title": "Simetria e antissimetria"
+    },
+    {
+      "points": [
+        "Mesma ordem é condição obrigatória",
+        "Elementos correspondentes todos iguais",
+        "Cada posição igualada gera uma equação",
+        "Equações de sobra servem de conferência"
+      ],
+      "title": "Igualdade de matrizes"
+    }
+  ],
+  "center": "Matrizes — Tipos, Transposta e Igualdade"
+}

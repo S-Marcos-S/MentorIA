@@ -1,0 +1,65 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Só existe para matriz quadrada e é um número",
+        "Ordem $2$: $ad-bc$, principal menos secundária",
+        "Ordem $3$: regra de Sarrus, só nela",
+        "$\\det A=0$: sem inversa, filas dependentes",
+        "Pegadinha: Sarrus numa matriz $4 \\times 4$"
+      ],
+      "title": "Definição e ordens"
+    },
+    {
+      "points": [
+        "Cofator é $(-1)^{i+j}$ vezes o menor complementar",
+        "Desenvolva pela fila com mais zeros",
+        "Cada zero elimina um cofator inteiro",
+        "Crie zeros somando múltiplo de outra fila",
+        "Pegadinha: ignorar o sinal do tabuleiro"
+      ],
+      "title": "Laplace e cofatores"
+    },
+    {
+      "points": [
+        "Transposta preserva: $\\det(A^{T})=\\det A$",
+        "Trocar duas filas inverte o sinal",
+        "Multiplicar uma fila por $k$ multiplica o det por $k$",
+        "Somar múltiplo de outra fila não altera o det",
+        "Pegadinha: trocar filas sem trocar o sinal"
+      ],
+      "title": "Propriedades de fila"
+    },
+    {
+      "points": [
+        "$\\det(kA)=k^{n}\\det A$ na ordem $n$",
+        "$\\det(AB)=\\det A \\cdot \\det B$",
+        "$\\det(A^{-1})=\\dfrac{1}{\\det A}$",
+        "Triangular: produto da diagonal principal",
+        "Pegadinha: distribuir sobre $\\det(A+B)$"
+      ],
+      "title": "Escala e produto"
+    },
+    {
+      "points": [
+        "Fila nula implica determinante zero",
+        "Filas iguais implicam determinante zero",
+        "Filas proporcionais implicam determinante zero",
+        "Reconheça antes de multiplicar qualquer coisa",
+        "Pegadinha: expandir tudo sem inspecionar"
+      ],
+      "title": "Determinante zero"
+    },
+    {
+      "points": [
+        "Área do triângulo é $\\dfrac{1}{2}|\\det M|$",
+        "Matriz $M$ leva coordenadas e coluna de uns",
+        "O sinal indica orientação, a área usa módulo",
+        "$\\det M=0$ é a condição de alinhamento",
+        "Pegadinha: esquecer o módulo ou o fator meio"
+      ],
+      "title": "Geometria"
+    }
+  ],
+  "center": "Determinantes: Definição e Cálculo"
+}

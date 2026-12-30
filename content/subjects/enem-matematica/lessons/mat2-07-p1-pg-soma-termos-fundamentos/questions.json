@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "$S_5 = \\dfrac{2^5 - 1}{2 - 1} = 32 - 1 = 31$.",
+    "id": "q-1",
+    "options": [
+      "$15$",
+      "$16$",
+      "$31$",
+      "$32$",
+      "$63$"
+    ],
+    "question": "A soma dos $5$ primeiros termos da PG $1$, $2$, $4$, $8$, $\\ldots$ é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "$S_4 = 3 \\cdot \\dfrac{2^4 - 1}{2 - 1} = 3 \\cdot 15 = 45$.",
+    "id": "q-2",
+    "options": [
+      "$45$",
+      "$24$",
+      "$30$",
+      "$48$",
+      "$93$"
+    ],
+    "question": "Em uma PG com $a_1 = 3$ e $q = 2$, a soma dos $4$ primeiros termos é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "$a_1 = 8$ e $q = \\dfrac{1}{2}$: $S_\\infty = \\dfrac{8}{1 - \\frac{1}{2}} = 16$.",
+    "id": "q-3",
+    "options": [
+      "$12$",
+      "$14$",
+      "$15$",
+      "$16$",
+      "$20$"
+    ],
+    "question": "A soma infinita da PG $8$, $4$, $2$, $1$, $\\ldots$ é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Na soma usa-se $q^n$, com $n$ igual ao número de termos; $n - 1$ é o expoente do termo geral.",
+    "id": "q-4",
+    "options": [
+      "$n - 1$",
+      "$n$",
+      "$n + 1$",
+      "$2n$",
+      "$1$"
+    ],
+    "question": "Na fórmula da soma dos $n$ primeiros termos de uma PG, o expoente da razão $q$ é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Com $q = 1$, todos os termos valem $6$: $S_7 = 7 \\cdot 6 = 42$.",
+    "id": "q-5",
+    "options": [
+      "$6$",
+      "$13$",
+      "$36$",
+      "$48$",
+      "$42$"
+    ],
+    "question": "A soma dos $7$ primeiros termos de uma PG constante de razão $q = 1$ e $a_1 = 6$ é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "media",
+    "explanation": "$S_6 = 2 \\cdot \\dfrac{3^6 - 1}{3 - 1} = 729 - 1 = 728$.",
+    "id": "q-6",
+    "options": [
+      "$486$",
+      "$729$",
+      "$728$",
+      "$1456$",
+      "$2186$"
+    ],
+    "question": "Em uma PG com $a_1 = 2$ e $q = 3$, a soma dos $6$ primeiros termos é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "media",
+    "explanation": "$a_1 = 90$ e $q = \\dfrac{1}{3}$: $S_\\infty = \\dfrac{90}{1 - \\frac{1}{3}} = \\dfrac{90}{2/3} = 135$.",
+    "id": "q-7",
+    "options": [
+      "$135$",
+      "$120$",
+      "$130$",
+      "$150$",
+      "$180$"
+    ],
+    "question": "A soma infinita da PG $90$, $30$, $10$, $\\ldots$ é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "media",
+    "explanation": "$5 \\cdot (2^n - 1) = 155$, logo $2^n = 32$ e $n = 5$.",
+    "id": "q-8",
+    "options": [
+      "$4$",
+      "$6$",
+      "$7$",
+      "$5$",
+      "$8$"
+    ],
+    "question": "Em uma PG com $a_1 = 5$ e $q = 2$, a soma dos primeiros termos é $155$. O número de termos somados é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "media",
+    "explanation": "Só converge quem tem $-1 < q < 1$; em $16$, $8$, $4$, $2$, a razão é $q = \\dfrac{1}{2}$.",
+    "id": "q-9",
+    "options": [
+      "$1$, $2$, $4$, $8$, $\\ldots$",
+      "$16$, $8$, $4$, $2$, $\\ldots$",
+      "$3$, $3$, $3$, $3$, $\\ldots$",
+      "$2$, $-4$, $8$, $-16$, $\\ldots$",
+      "$5$, $10$, $20$, $40$, $\\ldots$"
+    ],
+    "question": "Qual das PGs infinitas abaixo é convergente?",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "media",
+    "explanation": "$0{,}444\\ldots = \\dfrac{4}{10} + \\dfrac{4}{100} + \\ldots$, com $a_1 = \\dfrac{4}{10}$ e $q = \\dfrac{1}{10}$: soma $= \\dfrac{4/10}{9/10} = \\dfrac{4}{9}$.",
+    "id": "q-10",
+    "options": [
+      "$\\dfrac{4}{10}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{9}{4}$",
+      "$\\dfrac{4}{11}$",
+      "$\\dfrac{4}{9}$"
+    ],
+    "question": "A dízima periódica $0{,}444\\ldots$, vista como soma de uma PG infinita, vale:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A primeira queda, $12$ m, ocorre uma vez; cada quique seguinte soma subida e descida: $2 \\cdot (6 + 3 + 1{,}5 + \\ldots) = 2 \\cdot \\dfrac{6}{1 - 1/2} = 24$ m. Total: $12 + 24 = 36$ m.",
+    "id": "q-11",
+    "options": [
+      "$24$ m",
+      "$30$ m",
+      "$36$ m",
+      "$42$ m",
+      "$48$ m"
+    ],
+    "question": "Uma bola cai de uma altura de $12$ m e, a cada quique, sobe até metade da altura anterior, repetindo o processo indefinidamente. A distância total percorrida pela bola é:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "$4 \\cdot \\dfrac{q^5 - 1}{q - 1} = 124$ dá $\\dfrac{q^5 - 1}{q - 1} = 31 = 1 + q + q^2 + q^3 + q^4$, satisfeita por $q = 2$: $1 + 2 + 4 + 8 + 16 = 31$.",
+    "id": "q-12",
+    "options": [
+      "$2$",
+      "$\\dfrac{1}{2}$",
+      "$\\sqrt{2}$",
+      "$3$",
+      "$4$"
+    ],
+    "question": "Em uma PG, $a_1 = 4$ e a soma dos $5$ primeiros termos é $124$. A razão $q$, positiva, vale:",
+    "topic": "Progressão Geométrica: Soma dos Termos"
+  }
+]

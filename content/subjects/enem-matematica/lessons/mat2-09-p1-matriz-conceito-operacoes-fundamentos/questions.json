@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A ordem é linhas por colunas: $2 \\times 3$, com $6$ elementos.",
+    "id": "q-1",
+    "options": [
+      "$3 \\times 2$",
+      "$2 \\times 3$",
+      "$6 \\times 1$",
+      "$2 \\times 2$",
+      "$3 \\times 3$"
+    ],
+    "question": "Uma matriz com $2$ linhas e $3$ colunas tem ordem:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "$a_{23}$ fica na linha $2$, coluna $3$: é o $4$.",
+    "id": "q-2",
+    "options": [
+      "$-2$",
+      "$0$",
+      "$1$",
+      "$4$",
+      "$5$"
+    ],
+    "question": "Na matriz $A = \\begin{bmatrix} 3 & -2 & 0 \\\\ 5 & 1 & 4 \\end{bmatrix}$, o elemento $a_{23}$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A identidade tem $1$ na diagonal principal e $0$ nas demais posições.",
+    "id": "q-3",
+    "options": [
+      "$\\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 2 & 0 \\\\ 0 & 2 \\end{bmatrix}$"
+    ],
+    "question": "A matriz identidade $I_2$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A adição exige a mesma ordem, para haver correspondência posição a posição; ter só o mesmo total de elementos não basta.",
+    "id": "q-4",
+    "options": [
+      "são quadradas",
+      "têm os mesmos elementos",
+      "uma é transposta da outra",
+      "têm a mesma ordem",
+      "têm o mesmo número de elementos"
+    ],
+    "question": "Duas matrizes só podem ser somadas quando:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Comparando posições, $x + 1 = 5$, logo $x = 4$, e $y = -4$; portanto $x + y = 0$.",
+    "id": "q-5",
+    "options": [
+      "$0$",
+      "$8$",
+      "$-1$",
+      "$1$",
+      "$9$"
+    ],
+    "question": "Se $\\begin{bmatrix} x + 1 & 2 \\\\ 3 & y \\end{bmatrix} = \\begin{bmatrix} 5 & 2 \\\\ 3 & -4 \\end{bmatrix}$, então $x + y$ vale:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$c_{11} = 3$, $c_{12} = 4$, $c_{21} = 5$ e $c_{22} = 6$, substituindo linha e coluna sem trocar os índices.",
+    "id": "q-6",
+    "options": [
+      "$\\begin{bmatrix} 3 & 5 \\\\ 4 & 6 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 2 & 4 \\\\ 3 & 6 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 3 & 4 \\\\ 5 & 6 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 4 & 3 \\\\ 6 & 5 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 3 & 4 \\\\ 6 & 5 \\end{bmatrix}$"
+    ],
+    "question": "A matriz $C = (c_{ij})_{2 \\times 2}$ definida por $c_{ij} = 2i + j$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "$A^t = \\begin{bmatrix} 3 & 5 \\\\ -2 & 1 \\\\ 0 & 4 \\end{bmatrix}$, de ordem $3 \\times 2$, e o elemento $(3, 1)$ é $0$.",
+    "id": "q-7",
+    "options": [
+      "$2 \\times 3$ e $0$",
+      "$3 \\times 2$ e $5$",
+      "$3 \\times 2$ e $4$",
+      "$2 \\times 3$ e $4$",
+      "$3 \\times 2$ e $0$"
+    ],
+    "question": "A transposta de $A = \\begin{bmatrix} 3 & -2 & 0 \\\\ 5 & 1 & 4 \\end{bmatrix}$ tem ordem e elemento $(3, 1)$ iguais a:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Somando os correspondentes: $3 + 1 = 4$, $-2 + 4 = 2$, $5 + 2 = 7$ e $1 + (-5) = -4$.",
+    "id": "q-8",
+    "options": [
+      "$\\begin{bmatrix} 4 & 2 \\\\ 7 & -4 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 2 & -6 \\\\ 3 & 6 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 4 & -6 \\\\ 7 & 6 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 3 & -8 \\\\ 10 & -5 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 4 & 2 \\\\ 3 & -4 \\end{bmatrix}$"
+    ],
+    "question": "Com $A = \\begin{bmatrix} 3 & -2 \\\\ 5 & 1 \\end{bmatrix}$ e $B = \\begin{bmatrix} 1 & 4 \\\\ 2 & -5 \\end{bmatrix}$, a soma $A + B$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Primeiro o escalar: $2A = \\begin{bmatrix} 6 & -4 & 0 \\\\ 10 & 2 & 8 \\end{bmatrix}$; subtraindo $B$ posição a posição, resulta $\\begin{bmatrix} 5 & -8 & 3 \\\\ 8 & 7 & 2 \\end{bmatrix}$.",
+    "id": "q-9",
+    "options": [
+      "$\\begin{bmatrix} 5 & -8 & -3 \\\\ 8 & 7 & 2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 7 & 0 & -3 \\\\ 12 & -3 & 14 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 5 & -8 & 3 \\\\ 8 & 7 & 2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 4 & -6 & 3 \\\\ 7 & 6 & -2 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 5 & 8 & 3 \\\\ 8 & -7 & 2 \\end{bmatrix}$"
+    ],
+    "question": "Com $A = \\begin{bmatrix} 3 & -2 & 0 \\\\ 5 & 1 & 4 \\end{bmatrix}$ e $B = \\begin{bmatrix} 1 & 4 & -3 \\\\ 2 & -5 & 6 \\end{bmatrix}$, a matriz $2A - B$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "É a posição $(2, 2)$ de $M + T$: $10 + 5 = 15$ unidades.",
+    "id": "q-10",
+    "options": [
+      "$5$ unidades",
+      "$10$ unidades",
+      "$14$ unidades",
+      "$15$ unidades",
+      "$21$ unidades"
+    ],
+    "question": "Uma loja registra vendas da manhã $M = \\begin{bmatrix} 12 & 8 & 5 \\\\ 7 & 10 & 6 \\end{bmatrix}$ e da tarde $T = \\begin{bmatrix} 9 & 6 & 4 \\\\ 11 & 5 & 8 \\end{bmatrix}$, com linhas sendo lojas e colunas produtos. No dia inteiro, a segunda loja vendeu do produto dois:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Na simétrica, os elementos espelhados na diagonal principal são iguais; transpor duas vezes devolve $A$, e a oposta mantém a ordem.",
+    "id": "q-11",
+    "options": [
+      "a oposta de uma matriz $2 \\times 3$ é $3 \\times 2$",
+      "a transposta troca os sinais dos elementos",
+      "matriz simétrica é a que só tem zeros fora da diagonal",
+      "$(A^t)^t$ é a oposta de $A$",
+      "se $A = A^t$, então $a_{ij} = a_{ji}$ para todos $i, j$"
+    ],
+    "question": "Sobre transposta, oposta e simetria, é correto afirmar que:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "$A$ e $B$ têm ordens diferentes, logo $A + B$ não está definida; $A^t$ é $3 \\times 2$, mesma ordem de $B$, portanto $A^t + B$ existe.",
+    "id": "q-12",
+    "options": [
+      "ambas existem e são $2 \\times 3$",
+      "$A + B$ não existe, mas $A^t + B$ existe e é $3 \\times 2$",
+      "$A + B$ existe, mas $A^t + B$ não",
+      "nenhuma das duas existe",
+      "ambas existem e são $3 \\times 2$"
+    ],
+    "question": "Se $A$ é $2 \\times 3$ e $B$ é $3 \\times 2$, então, sobre $A + B$ e $A^t + B$, é correto dizer que:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  }
+]

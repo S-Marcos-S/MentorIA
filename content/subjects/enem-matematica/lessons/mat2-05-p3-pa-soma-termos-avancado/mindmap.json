@@ -1,0 +1,65 @@
+{
+  "branches": [
+    {
+      "points": [
+        "$S_n=\\frac{n(a_1+a_n)}{2}$ pelo pareamento de Gauss",
+        "Soma é quantidade de termos vezes a média",
+        "Média da PA é a média dos extremos",
+        "Com $n$ ímpar, soma é $n$ vezes o termo central",
+        "Pegadinha: responder o último termo no lugar da soma"
+      ],
+      "title": "Fórmula e média"
+    },
+    {
+      "points": [
+        "$n=\\frac{a_n-a_1}{r}+1$: intervalos mais um",
+        "De 2012 a 2021 inclusive são 10 anos",
+        "Múltiplos num intervalo incluem os extremos múltiplos",
+        "Interpolar $k$ meios cria $k+2$ termos",
+        "Pegadinha: esquecer o mais um da contagem"
+      ],
+      "title": "Contagem inclusiva"
+    },
+    {
+      "points": [
+        "Soma do trecho é $S_m-S_k$",
+        "Termo isolado é $a_n=S_n-S_{n-1}$",
+        "$S_n$ quadrática em $n$ esconde a PA nas diferenças",
+        "Recomeçar no trecho muda o primeiro termo somado",
+        "Pegadinha: contar um termo a menos no trecho"
+      ],
+      "title": "Trechos e acumuladas"
+    },
+    {
+      "points": [
+        "$a_p+a_q=a_1+a_n$ se $p+q=n+1$",
+        "Um par conhecido basta para a soma total",
+        "Não precisa descobrir $a_1$ nem $r$",
+        "Termo central é metade da soma de um par",
+        "Pegadinha: montar sistema desnecessário"
+      ],
+      "title": "Pares equidistantes"
+    },
+    {
+      "points": [
+        "$S_n$ é quadrática em $n$, sem termo constante",
+        "Descartar raiz negativa ou fracionária",
+        "“Pelo menos” pede inequação e arredondar para cima",
+        "Conferir o total com $n$ e com $n-1$",
+        "Pegadinha: arredondar para o inteiro mais próximo"
+      ],
+      "title": "Meta e equação em n"
+    },
+    {
+      "points": [
+        "Termos positivos fazem a soma acumulada crescer",
+        "Termos negativos fazem a soma diminuir",
+        "Soma máxima soma só os termos positivos",
+        "Termo nulo não altera o total",
+        "Pegadinha: incluir o primeiro termo negativo"
+      ],
+      "title": "PA decrescente"
+    }
+  ],
+  "center": "PA: Soma dos Termos"
+}

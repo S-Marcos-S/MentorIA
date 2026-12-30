@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "O aumento é uma quantidade fixa somada a cada mês, logo é uma PA de razão $r = 30$.",
+    "id": "q-1",
+    "options": [
+      "uma PG de razão $30$",
+      "uma PA de razão $30$",
+      "uma PG de razão $1{,}30$",
+      "uma PA de razão $200$",
+      "uma função exponencial"
+    ],
+    "question": "Uma fábrica produz $200$ unidades no primeiro mês e aumenta a produção em $30$ unidades a cada mês. Esse crescimento é modelado por:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Dobrar é multiplicar por $2$ a cada passo, portanto $q = 2$.",
+    "id": "q-2",
+    "options": [
+      "$0{,}5$",
+      "$1$",
+      "$2$",
+      "$10$",
+      "$100$"
+    ],
+    "question": "Uma quantidade que dobra a cada hora forma uma PG de razão:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "É uma PA com $a_1 = 18$ e $r = 2$: $a_{10} = 18 + 9 \\cdot 2 = 36$.",
+    "id": "q-3",
+    "options": [
+      "$34$",
+      "$38$",
+      "$40$",
+      "$36$",
+      "$28$"
+    ],
+    "question": "Em um teatro, a primeira fileira tem $18$ cadeiras e cada fileira seguinte tem $2$ cadeiras a mais que a anterior. O número de cadeiras da décima fileira é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Houve quatro duplicações a partir do instante inicial: $200 \\cdot 2^4 = 200 \\cdot 16 = 3\\,200$.",
+    "id": "q-4",
+    "options": [
+      "$1\\,600$",
+      "$800$",
+      "$3\\,200$",
+      "$6\\,400$",
+      "$1\\,000$"
+    ],
+    "question": "Uma cultura começa com $200$ bactérias e a quantidade dobra a cada hora. Após $4$ horas, o número de bactérias é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "O juro mensal é $5\\%$ de $2\\,000$, ou seja, $100$ reais; em $6$ meses são $600$ reais de juros e montante de $2\\,600$ reais.",
+    "id": "q-5",
+    "options": [
+      "$2\\,300$ reais",
+      "$2\\,600$ reais",
+      "$2\\,500$ reais",
+      "$3\\,200$ reais",
+      "$2\\,060$ reais"
+    ],
+    "question": "Um capital de $2\\,000$ reais é aplicado a juros simples de $5\\%$ ao mês. O montante após $6$ meses é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Nos juros compostos, $M = 1\\,000 \\cdot 1{,}10^2 = 1\\,000 \\cdot 1{,}21 = 1\\,210$ reais.",
+    "id": "q-6",
+    "options": [
+      "$1\\,200$ reais",
+      "$1\\,100$ reais",
+      "$1\\,210$ reais",
+      "$1\\,331$ reais",
+      "$1\\,020$ reais"
+    ],
+    "question": "Um capital de $1\\,000$ reais é aplicado a juros compostos de $10\\%$ ao mês. O montante após $2$ meses é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Perder $20\\%$ é multiplicar por $0{,}80$: $50\\,000 \\cdot 0{,}80^2 = 50\\,000 \\cdot 0{,}64 = 32\\,000$ reais.",
+    "id": "q-7",
+    "options": [
+      "$30\\,000$ reais",
+      "$40\\,000$ reais",
+      "$20\\,000$ reais",
+      "$32\\,000$ reais",
+      "$36\\,000$ reais"
+    ],
+    "question": "Um carro de $50\\,000$ reais perde $20\\%$ do seu valor a cada ano. Após $2$ anos, seu valor é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "No décimo dia são $5 + 9 \\cdot 2 = 23$ quilômetros; o total é a soma da PA: $\\dfrac{10 \\cdot (5 + 23)}{2} = 140$ quilômetros.",
+    "id": "q-8",
+    "options": [
+      "$23$ quilômetros",
+      "$140$ quilômetros",
+      "$95$ quilômetros",
+      "$150$ quilômetros",
+      "$230$ quilômetros"
+    ],
+    "question": "Um corredor corre $5$ quilômetros no primeiro dia de treino e aumenta $2$ quilômetros a cada dia. O total corrido nos $10$ primeiros dias é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "É a soma de uma PG com $a_1 = 3$ e $q = 3$: $S_6 = 3 \\cdot \\dfrac{3^6 - 1}{3 - 1} = 3 \\cdot 364 = 1\\,092$.",
+    "id": "q-9",
+    "options": [
+      "$729$",
+      "$1\\,092$",
+      "$364$",
+      "$2\\,187$",
+      "$1\\,089$"
+    ],
+    "question": "Em uma corrente de mensagens, $3$ pessoas compartilham na primeira rodada e o número de compartilhamentos triplica a cada rodada. O total de compartilhamentos nas $6$ primeiras rodadas é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Crescimento percentual é PG de razão $1{,}10$: $10\\,000 \\cdot 1{,}10^3 = 10\\,000 \\cdot 1{,}331 = 13\\,310$ habitantes.",
+    "id": "q-10",
+    "options": [
+      "$13\\,000$ habitantes",
+      "$13\\,310$ habitantes",
+      "$11\\,000$ habitantes",
+      "$14\\,641$ habitantes",
+      "$12\\,100$ habitantes"
+    ],
+    "question": "Uma cidade com $10\\,000$ habitantes cresce $10\\%$ ao ano. Após $3$ anos, sua população será de:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A perda é uma PA decrescente: $900 - 50t = 0$ implica $t = \\dfrac{900}{50} = 18$ dias.",
+    "id": "q-11",
+    "options": [
+      "$17$ dias",
+      "$19$ dias",
+      "$18$ dias",
+      "$45$ dias",
+      "$9$ dias"
+    ],
+    "question": "Um tanque com $900$ litros perde $50$ litros por dia, a ritmo constante. O tanque esvazia após:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Em $18$ horas há três reduções à metade: $80 \\cdot 0{,}5^3 = 80 \\cdot 0{,}125 = 10$ miligramas.",
+    "id": "q-12",
+    "options": [
+      "$20$ miligramas",
+      "$40$ miligramas",
+      "$5$ miligramas",
+      "$10$ miligramas",
+      "$0$ miligrama"
+    ],
+    "question": "Um medicamento de $80$ miligramas reduz-se à metade a cada $6$ horas no organismo. Após $18$ horas, restam:",
+    "topic": "Aplicações de PA e PG"
+  }
+]

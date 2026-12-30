@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Quando o número de colunas de A é igual ao número de linhas de B. Sem esse casamento, o produto não está definido.",
+    "front": "Quando o produto AB de duas matrizes existe?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "m × p: linhas da primeira e colunas da segunda. O número interno n casa e desaparece.",
+    "front": "Se A é m × n e B é n × p, qual é a ordem de AB?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Com a 3 × 2, sim, e o produto é 2 × 2. Com outra 2 × 3, não: 3 colunas não casam com 2 linhas.",
+    "front": "Uma matriz 2 × 3 pode multiplicar uma 3 × 2? E uma 2 × 3?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Cruzando a linha i de A com a coluna j de B: multiplicam-se os correspondentes, na ordem, e somam-se todos os produtos.",
+    "front": "Como se calcula o elemento cᵢⱼ do produto AB?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Não. Cada elemento do produto resume a soma de vários produtos de uma linha por uma coluna; elemento a elemento é o padrão da adição.",
+    "front": "Produto de matrizes é multiplicação elemento a elemento?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Linha 1 de A com coluna 1 de B: 1·2 + 2·0 + 3·5 = 17.",
+    "front": "Com A = [[1, 2, 3], [4, 0, −1]] e B = [[2, 1], [0, 3], [5, −2]], quanto é c₁₁ de AB?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Linha 2 de A com coluna 1 de B: 4·2 + 0·0 + (−1)·5 = 3.",
+    "front": "Nas mesmas matrizes A e B, quanto é c₂₁ de AB?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "AB = [[17, 1], [3, 6]], de ordem 2 × 2.",
+    "front": "Nas mesmas matrizes, qual é o produto AB completo?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Não em geral: AB e BA são problemas diferentes e podem ter ordens e valores distintos. Só se troca com garantia do enunciado.",
+    "front": "O produto de matrizes é comutativo?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "B é 3 × 2 e A é 2 × 3, logo BA é 3 × 3, enquanto AB é 2 × 2.",
+    "front": "Nas matrizes do exemplo, por que BA difere de AB já na ordem?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Associatividade, distributividade sobre a adição e saída do escalar, sempre mantendo a ordem dos fatores e a compatibilidade das ordens.",
+    "front": "Quais propriedades do produto valem como nos números?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "A matriz identidade, com tamanho ajustado ao lado: para A 2 × 3, vale AI₃ = A e I₂A = A.",
+    "front": "Qual é o elemento neutro do produto de matrizes?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "O resultado é uma matriz nula, com ordem dada pelas dimensões externas do produto.",
+    "front": "O que acontece ao multiplicar por uma matriz nula compatível?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Uma matriz coluna em que cada elemento cruza uma linha da primeira com a coluna; é a forma matricial de um sistema de equações.",
+    "front": "O que gera o produto de uma matriz por uma matriz coluna?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Um único número: 2·10 + 1·5 + 3·8 = 49, como a conta de um cliente a partir de quantidades e preços.",
+    "front": "Quanto dá [2, 1, 3] multiplicando a coluna [10, 5, 8]?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Quantidades por cliente e produto multiplicam preços por produto e fornecedor, gerando os custos totais já rotulados por cliente e fornecedor.",
+    "front": "Como o produto aparece em problemas de custo no ENEM?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Escrever as ordens, confirmar o casamento interno, prever a ordem do resultado e só então cruzar linha com coluna.",
+    "front": "Qual é o roteiro seguro antes de calcular um produto?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Não: cᵢⱼ depende só da linha i de A e da coluna j de B.",
+    "front": "Precisa calcular AB inteiro para obter um único elemento?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  },
+  {
+    "back": "Multiplicar fora de ordem ou esquecer uma parcela da soma; escrever as parcelas em sequência, incluindo os negativos, evita o deslize.",
+    "front": "Qual erro de pareamento é mais comum no cálculo?",
+    "id": "mat2-10-p1-matriz-produto-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-10-p1-matriz-produto-fundamentos"
+    ]
+  }
+]

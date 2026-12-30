@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "S_n é a soma dos n primeiros termos",
+        "S_n = a_1 vezes (q^n menos 1) dividido por (q menos 1)",
+        "Expoente é n, não n menos 1",
+        "Exemplo: 1+2+4+...+512 = 1023"
+      ],
+      "title": "Soma finita"
+    },
+    {
+      "points": [
+        "Multiplicar a soma por q",
+        "Subtrair: quase tudo cancela",
+        "Sobram a_1 e o termo seguinte ao último",
+        "Dividir por 1 menos q"
+      ],
+      "title": "Dedução"
+    },
+    {
+      "points": [
+        "q = 1: S_n = n vezes a_1",
+        "Com último termo: (a_n q menos a_1) dividido por (q menos 1)",
+        "Isolar q^n revela o número de termos",
+        "q maior que 1: forma com q^n menos 1"
+      ],
+      "title": "Casos e atalhos"
+    },
+    {
+      "points": [
+        "Só quando -1 é menor que q e q é menor que 1",
+        "S infinito = a_1 dividido por (1 menos q)",
+        "8, 4, 2, 1... soma 16",
+        "Dízima 0,333... é PG de razão 1/10"
+      ],
+      "title": "PG infinita convergente"
+    },
+    {
+      "points": [
+        "Módulo de q maior ou igual a 1: sem soma finita",
+        "Termos não encolhem",
+        "Verificar a condição antes da fórmula",
+        "Resultado absurdo denuncia o erro"
+      ],
+      "title": "Quando não converge"
+    },
+    {
+      "points": [
+        "Total acumulado: grãos, produção, distância, fractal",
+        "Contar os termos sem errar por um",
+        "Crescimento de 10% significa q = 1,10",
+        "Quique da bola conta subida e descida"
+      ],
+      "title": "ENEM e pegadinhas"
+    }
+  ],
+  "center": "Progressão Geométrica: Soma dos Termos"
+}

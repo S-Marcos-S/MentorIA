@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "O determinante é um número real associado somente a matrizes quadradas e pode ser negativo.",
+    "id": "q-1",
+    "options": [
+      "existe para qualquer matriz retangular",
+      "é um número associado a uma matriz quadrada",
+      "é sempre um número positivo",
+      "é outra matriz de mesma ordem",
+      "é a soma de todos os elementos"
+    ],
+    "question": "Sobre o determinante de uma matriz, é correto afirmar que ele:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Produto da principal menos produto da secundária: $3 \\cdot 4 - 2 \\cdot 1 = 12 - 2 = 10$.",
+    "id": "q-2",
+    "options": [
+      "$2$",
+      "$14$",
+      "$10$",
+      "$-10$",
+      "$12$"
+    ],
+    "question": "O determinante $\\begin{vmatrix} 3 & 2 \\\\ 1 & 4 \\end{vmatrix}$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Na ordem $1$, o determinante é o próprio elemento, com o sinal preservado: $-7$.",
+    "id": "q-3",
+    "options": [
+      "$7$",
+      "$0$",
+      "$1$",
+      "$-7$",
+      "$49$"
+    ],
+    "question": "O determinante da matriz de ordem $1$ dada por $\\begin{bmatrix} -7 \\end{bmatrix}$ é:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A regra de Sarrus vale somente para a ordem $3$; ordens maiores pedem outros métodos.",
+    "id": "q-4",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "qualquer ordem"
+    ],
+    "question": "A regra de Sarrus pode ser aplicada para calcular determinantes de ordem:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$5 \\cdot 4 - (-2) \\cdot 3 = 20 - (-6) = 26$; esquecer o sinal do $-2$ daria $14$.",
+    "id": "q-5",
+    "options": [
+      "$14$",
+      "$26$",
+      "$-26$",
+      "$20$",
+      "$6$"
+    ],
+    "question": "O determinante $\\begin{vmatrix} 5 & -2 \\\\ 3 & 4 \\end{vmatrix}$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "$2 \\cdot 2 - 4 \\cdot 1 = 4 - 4 = 0$, pois a primeira linha é o dobro da segunda.",
+    "id": "q-6",
+    "options": [
+      "$8$",
+      "$4$",
+      "$-4$",
+      "$0$",
+      "$2$"
+    ],
+    "question": "O determinante $\\begin{vmatrix} 2 & 4 \\\\ 1 & 2 \\end{vmatrix}$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "O determinante é $4x - 6 = 10$, logo $4x = 16$ e $x = 4$.",
+    "id": "q-7",
+    "options": [
+      "$1$",
+      "$4$",
+      "$16$",
+      "$-4$",
+      "$2$"
+    ],
+    "question": "Se $\\begin{vmatrix} x & 2 \\\\ 3 & 4 \\end{vmatrix} = 10$, então $x$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "As diagonais descendentes somam $0 + 40 + 0 = 40$ e as ascendentes, $15 + 24 + 0 = 39$; logo, $40 - 39 = 1$.",
+    "id": "q-8",
+    "options": [
+      "$79$",
+      "$-1$",
+      "$40$",
+      "$39$",
+      "$1$"
+    ],
+    "question": "Por Sarrus, o determinante $\\begin{vmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 5 & 6 & 0 \\end{vmatrix}$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Descendentes: $0 - 5 + 0 = -5$. Ascendentes: $60 + 4 + 0 = 64$. O determinante é $-5 - 64 = -69$.",
+    "id": "q-9",
+    "options": [
+      "$59$",
+      "$-59$",
+      "$-69$",
+      "$69$",
+      "$-5$"
+    ],
+    "question": "O determinante $\\begin{vmatrix} 2 & -1 & 3 \\\\ 0 & 4 & 1 \\\\ 5 & 2 & 0 \\end{vmatrix}$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Por Sarrus, o determinante é $6x - (x + 4) = 5x - 4 = 11$, logo $5x = 15$ e $x = 3$.",
+    "id": "q-10",
+    "options": [
+      "$3$",
+      "$-3$",
+      "$15$",
+      "$5$",
+      "$11$"
+    ],
+    "question": "Se $\\begin{vmatrix} x & 1 & 0 \\\\ 2 & 3 & 1 \\\\ 0 & 1 & 2 \\end{vmatrix} = 11$, então $x$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Todos os produtos de Sarrus contêm um zero, exceto o da diagonal principal: $2 \\cdot (-3) \\cdot 4 = -24$.",
+    "id": "q-11",
+    "options": [
+      "$24$",
+      "$-24$",
+      "$0$",
+      "$-12$",
+      "$36$"
+    ],
+    "question": "O determinante da matriz triangular $\\begin{vmatrix} 2 & 7 & 9 \\\\ 0 & -3 & 5 \\\\ 0 & 0 & 4 \\end{vmatrix}$ vale:",
+    "topic": "Determinantes: Definição e Cálculo"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "O determinante é $3 \\cdot 4 - 1 \\cdot 1 = 12 - 1 = 11$, e a área é o seu valor absoluto, $11$.",
+    "id": "q-12",
+    "options": [
+      "$13$",
+      "$7$",
+      "$12$",
+      "$11$",
+      "$5$"
+    ],
+    "question": "Dois vetores $u = (3, 1)$ e $v = (1, 4)$ formam um paralelogramo cuja área é o valor absoluto de $\\begin{vmatrix} 3 & 1 \\\\ 1 & 4 \\end{vmatrix}$. Essa área, em unidades de área, é:",
+    "topic": "Determinantes: Definição e Cálculo"
+  }
+]

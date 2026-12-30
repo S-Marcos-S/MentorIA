@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Jacobi é $L_i \\leftarrow L_i + kL_j$, com filas paralelas e coeficiente um na fila alterada.",
+    "id": "q-1",
+    "options": [
+      "trocamos duas filas paralelas de posição",
+      "somamos a uma fila um múltiplo de outra fila paralela",
+      "multiplicamos uma fila por um número qualquer",
+      "somamos uma linha com uma coluna",
+      "multiplicamos a matriz inteira por dois"
+    ],
+    "question": "O Teorema de Jacobi afirma que o determinante não se altera quando:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Por Jacobi o valor não muda: $3 \\cdot 2 - 1 \\cdot 5 = 1$, e a nova matriz é $\\begin{bmatrix} 0 & 1 \\\\ -1 & 2 \\end{bmatrix}$.",
+    "id": "q-2",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$3$",
+      "$6$"
+    ],
+    "question": "Aplicando $C_1 \\leftarrow C_1 - 3C_2$ em $\\begin{bmatrix} 3 & 1 \\\\ 5 & 2 \\end{bmatrix}$, o determinante da nova matriz é:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Cada troca de filas paralelas inverte o sinal do determinante.",
+    "id": "q-3",
+    "options": [
+      "$-7$",
+      "$7$",
+      "$0$",
+      "$14$",
+      "$49$"
+    ],
+    "question": "Se $\\det A = 7$ e trocarmos duas linhas de $A$ de posição, o novo determinante será:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Filas paralelas iguais ou proporcionais anulam o determinante, assim como fila nula.",
+    "id": "q-4",
+    "options": [
+      "diagonal principal com um zero",
+      "elementos negativos",
+      "uma fila com elementos iguais entre si",
+      "duas filas paralelas proporcionais",
+      "ordem maior que três"
+    ],
+    "question": "O determinante é necessariamente zero quando a matriz tem:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Multiplicar uma fila por $k$ multiplica o determinante por $k$: $-2 \\cdot 5 = -10$.",
+    "id": "q-5",
+    "options": [
+      "$5$",
+      "$-5$",
+      "$10$",
+      "$25$",
+      "$-10$"
+    ],
+    "question": "Se $\\det A = 5$ e multiplicarmos uma única linha de $A$ por $-2$, o novo determinante será:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "$\\det(kA) = k^n \\det A = 3^3 \\cdot 2 = 54$, pois o escalar atinge as três filas.",
+    "id": "q-6",
+    "options": [
+      "$6$",
+      "$18$",
+      "$27$",
+      "$54$",
+      "$8$"
+    ],
+    "question": "Se $A$ é de ordem $3$ e $\\det A = 2$, então $\\det(3A)$ vale:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A transposta mantém o determinante: $\\det(A^t) = \\det A = -4$.",
+    "id": "q-7",
+    "options": [
+      "$4$",
+      "$0$",
+      "$-4$",
+      "$16$",
+      "$\\frac{1}{4}$"
+    ],
+    "question": "Se $\\det A = -4$, então $\\det(A^t)$ é igual a:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Matriz triangular: produto da diagonal principal, $2 \\cdot 3 \\cdot (-1) = -6$.",
+    "id": "q-8",
+    "options": [
+      "$6$",
+      "$-6$",
+      "$0$",
+      "$18$",
+      "$-18$"
+    ],
+    "question": "O determinante de $\\begin{bmatrix} 2 & 5 & 9 \\\\ 0 & 3 & 4 \\\\ 0 & 0 & -1 \\end{bmatrix}$ é:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Pelo Teorema de Binet, $\\det(AB) = \\det A \\cdot \\det B = 4 \\cdot (-3) = -12$.",
+    "id": "q-9",
+    "options": [
+      "$-12$",
+      "$1$",
+      "$7$",
+      "$12$",
+      "$-1$"
+    ],
+    "question": "Se $\\det A = 4$ e $\\det B = -3$, com $A$ e $B$ quadradas de mesma ordem, $\\det(AB)$ vale:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "$L_2 \\leftarrow L_2 - 2L_1$, $L_3 \\leftarrow L_3 - 3L_1$ e $L_3 \\leftarrow L_3 + 2L_2$ levam à triangular de diagonal $1, 1, -6$, de determinante $-6$.",
+    "id": "q-10",
+    "options": [
+      "$6$",
+      "$0$",
+      "$12$",
+      "$-12$",
+      "$-6$"
+    ],
+    "question": "Usando Jacobi, o determinante de $\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 5 & 4 \\\\ 3 & 4 & 7 \\end{bmatrix}$ é:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Em $2L_2 - L_1$ a fila alvo é multiplicada por dois, logo o determinante dobra; Jacobi exige coeficiente um.",
+    "id": "q-11",
+    "options": [
+      "$L_2 \\leftarrow L_2 + 3L_1$",
+      "$C_3 \\leftarrow C_3 - C_1$",
+      "transpor a matriz",
+      "$L_2 \\leftarrow 2L_2 - L_1$",
+      "trocar duas filas e depois trocá-las de volta"
+    ],
+    "question": "Qual operação NÃO preserva necessariamente o determinante?",
+    "topic": "Teorema de Jacobi e Propriedades"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "As linhas ficam proporcionais quando $x = 3$, pois a segunda linha vira o triplo da primeira; conferindo, $6 - 2x = 0$ dá $x = 3$.",
+    "id": "q-12",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$6$",
+      "$12$"
+    ],
+    "question": "O valor de $x$ para que $\\det \\begin{bmatrix} 1 & 2 \\\\ x & 6 \\end{bmatrix} = 0$ é:",
+    "topic": "Teorema de Jacobi e Propriedades"
+  }
+]

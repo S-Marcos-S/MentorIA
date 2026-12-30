@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Pela fórmula, $S_5 = \\dfrac{(3 + 19) \\cdot 5}{2} = 55$.",
+    "id": "q-1",
+    "options": [
+      "$44$",
+      "$50$",
+      "$55$",
+      "$60$",
+      "$66$"
+    ],
+    "question": "A soma dos termos da PA $(3, 7, 11, 15, 19)$ é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "É uma PA com $a_1 = 1$, $a_{20} = 20$ e $n = 20$: $S_{20} = \\dfrac{(1 + 20) \\cdot 20}{2} = 210$.",
+    "id": "q-2",
+    "options": [
+      "$180$",
+      "$190$",
+      "$200$",
+      "$210$",
+      "$420$"
+    ],
+    "question": "A soma dos números inteiros de $1$ até $20$ é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Como $S_n = \\dfrac{a_1 + a_n}{2} \\cdot n$, a soma é a média dos extremos multiplicada pela quantidade de termos.",
+    "id": "q-3",
+    "options": [
+      "o último termo multiplicado pela razão",
+      "a média entre o primeiro e o último termo multiplicada por $n$",
+      "o primeiro termo somado $n$ vezes à razão",
+      "a diferença entre o último e o primeiro termo multiplicada por $n$",
+      "o produto do primeiro pelo último termo dividido por $2$"
+    ],
+    "question": "A soma dos $n$ primeiros termos de uma PA pode ser interpretada como:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "O décimo termo é $a_{10} = 2 + 9 \\cdot 3 = 29$, e $S_{10} = \\dfrac{(2 + 29) \\cdot 10}{2} = 155$.",
+    "id": "q-4",
+    "options": [
+      "$145$",
+      "$150$",
+      "$155$",
+      "$160$",
+      "$310$"
+    ],
+    "question": "A soma dos $10$ primeiros termos da PA $(2, 5, 8, \\ldots)$ é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "O oitavo depósito é $a_8 = 100 + 7 \\cdot 30 = 310$ reais, e o total é $S_8 = \\dfrac{(100 + 310) \\cdot 8}{2} = 1\\,640$ reais.",
+    "id": "q-5",
+    "options": [
+      "R$ $310$",
+      "R$ $1\\,240$",
+      "R$ $1\\,500$",
+      "R$ $1\\,640$",
+      "R$ $3\\,280$"
+    ],
+    "question": "Uma pessoa deposita R$ $100$ no primeiro mês e aumenta o depósito em R$ $30$ a cada mês. O total depositado em $8$ meses é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "São $n = \\dfrac{64 - 4}{5} + 1 = 13$ termos, e $S_{13} = \\dfrac{(4 + 64) \\cdot 13}{2} = 442$.",
+    "id": "q-6",
+    "options": [
+      "$408$",
+      "$442$",
+      "$476$",
+      "$510$",
+      "$884$"
+    ],
+    "question": "A soma de todos os termos da PA $(4, 9, 14, \\ldots, 64)$ é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Temos $a_5 = 19$, $a_{12} = 47$ e $12 - 5 + 1 = 8$ termos no trecho, logo a soma é $\\dfrac{(19 + 47) \\cdot 8}{2} = 264$.",
+    "id": "q-7",
+    "options": [
+      "$231$",
+      "$247$",
+      "$264$",
+      "$297$",
+      "$528$"
+    ],
+    "question": "Na PA $(3, 7, 11, 15, \\ldots)$, a soma do quinto ao décimo segundo termo é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Por equidistância, $a_1 + a_{14} = a_3 + a_{12} = 50$, e $S_{14} = \\dfrac{50 \\cdot 14}{2} = 350$.",
+    "id": "q-8",
+    "options": [
+      "$175$",
+      "$250$",
+      "$300$",
+      "$350$",
+      "$700$"
+    ],
+    "question": "Em uma PA de $14$ termos, sabe-se que $a_3 + a_{12} = 50$. A soma de todos os termos é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "São $20$ ímpares, de $1$ a $39$: $S_{20} = \\dfrac{(1 + 39) \\cdot 20}{2} = 400$.",
+    "id": "q-9",
+    "options": [
+      "$380$",
+      "$400$",
+      "$420$",
+      "$780$",
+      "$800$"
+    ],
+    "question": "A soma dos números ímpares de $1$ até $39$ é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "São $n = \\dfrac{5 - 50}{-5} + 1 = 10$ termos, e $S_{10} = \\dfrac{(50 + 5) \\cdot 10}{2} = 275$.",
+    "id": "q-10",
+    "options": [
+      "$250$",
+      "$260$",
+      "$275$",
+      "$300$",
+      "$550$"
+    ],
+    "question": "A soma dos termos da PA decrescente $(50, 45, 40, \\ldots, 5)$ é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Pela forma alternativa, $215 = \\dfrac{10}{2} \\cdot \\left[2a_1 + 9 \\cdot 3\\right]$, ou seja, $2a_1 + 27 = 43$ e $a_1 = 8$.",
+    "id": "q-11",
+    "options": [
+      "$5$",
+      "$6$",
+      "$8$",
+      "$11$",
+      "$14$"
+    ],
+    "question": "Uma PA de razão $3$ tem $10$ termos e soma $215$. O primeiro termo dessa PA é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "No décimo segundo dia são $a_{12} = 20 + 11 \\cdot 5 = 75$ minutos, e o total acumulado é $S_{12} = \\dfrac{(20 + 75) \\cdot 12}{2} = 570$ minutos.",
+    "id": "q-12",
+    "options": [
+      "$75$ minutos",
+      "$450$ minutos",
+      "$525$ minutos",
+      "$570$ minutos",
+      "$1\\,140$ minutos"
+    ],
+    "question": "Um atleta treina $20$ minutos no primeiro dia e aumenta $5$ minutos a cada dia, durante $12$ dias. O tempo total de treino nesses $12$ dias é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  }
+]

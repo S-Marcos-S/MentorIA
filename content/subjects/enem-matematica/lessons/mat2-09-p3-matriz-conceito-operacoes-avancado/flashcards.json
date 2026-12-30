@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$m$ é o número de linhas e $n$ o de colunas, sempre nessa ordem: primeiro linhas, depois colunas.",
+    "front": "Numa matriz de ordem $m \\times n$, o que $m$ e $n$ representam?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "$a_{23}$ fica na linha $2$, coluna $3$; $a_{32}$ fica na linha $3$, coluna $2$. O primeiro índice é sempre a linha.",
+    "front": "Onde fica o elemento $a_{23}$? E o $a_{32}$?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "A linha soma as vendas de um produto em todas as lojas; a coluna soma as vendas de uma loja em todos os produtos.",
+    "front": "Numa tabela com produtos nas linhas e lojas nas colunas, o que soma uma linha? E uma coluna?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Some a linha e divida pelo número de colunas, que é o número de parcelas da soma.",
+    "front": "Como calcular a média dos elementos de uma linha?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Quando têm a mesma ordem e elementos correspondentes iguais, posição por posição; cada posição gera uma equação.",
+    "front": "Quando duas matrizes são iguais?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Troca linhas por colunas: $A$ de ordem $m \\times n$ vira $A^{T}$ de ordem $n \\times m$, e $a_{ij}$ vai para a posição $ji$.",
+    "front": "O que a transposta faz com a ordem e com os elementos?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Só entre matrizes da mesma ordem, somando elementos de posições correspondentes.",
+    "front": "Quando a soma de duas matrizes existe e como é calculada?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Todos os elementos são multiplicados por $k$, sem exceção, e a ordem não muda.",
+    "front": "O que acontece ao multiplicar uma matriz por um escalar $k$?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Multiplicar por $1{,}1$. Multiplicar por $0{,}1$ daria só o valor do aumento, não o preço reajustado.",
+    "front": "Um reajuste de dez por cento numa tabela de preços corresponde a qual escalar?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Existe quando as colunas de $A$ igualam as linhas de $B$. Se $A$ é $m \\times n$ e $B$ é $n \\times p$, então $AB$ é $m \\times p$.",
+    "front": "Quando o produto $AB$ existe e qual é a ordem do resultado?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Combinando a linha $i$ de $A$ com a coluna $j$ de $B$: somam-se os produtos dos elementos correspondentes dessa linha e dessa coluna.",
+    "front": "Como se calcula o elemento $(AB)_{ij}$?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Não. Isso seria o erro clássico: o produto cruza linha com coluna e soma os produtos parciais.",
+    "front": "O produto de matrizes é multiplicação posição com posição?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Não: em geral $AB \\neq BA$, e às vezes só um dos dois produtos existe.",
+    "front": "O produto de matrizes é comutativo?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "A principal reúne os elementos com $i=j$; a secundária, os com $i+j=n+1$.",
+    "front": "Numa matriz quadrada de ordem $n$, quais elementos formam as diagonais?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Substituindo a linha e a coluna de cada posição: por exemplo, $a_{23}=2 \\cdot 2-3=1$.",
+    "front": "Como construir uma matriz dada pela lei $a_{ij}=2i-j$?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Um faturamento: cada elemento do resultado soma quantidade vezes preço de cada produto.",
+    "front": "O que representa multiplicar quantidades por uma coluna de preços?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Uma linha de notas vezes uma coluna de pesos, dividida pela soma dos pesos.",
+    "front": "Como a média ponderada aparece como produto matricial?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "$(AB)^{T}=B^{T}A^{T}$: transpõe cada fator e inverte a ordem deles.",
+    "front": "Qual é a transposta do produto $AB$?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  },
+  {
+    "back": "Não. Matriz não se cancela como número; o produto pode até ser nulo com fatores não nulos.",
+    "front": "De $AB=AC$ pode-se concluir que $B=C$?",
+    "id": "mat2-09-p3-matriz-conceito-operacoes-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-09-p3-matriz-conceito-operacoes-avancado"
+    ]
+  }
+]

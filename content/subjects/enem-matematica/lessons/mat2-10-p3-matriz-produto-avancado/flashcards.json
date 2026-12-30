@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Quando o número de colunas de $A$ é igual ao número de linhas de $B$: as dimensões internas precisam coincidir.",
+    "front": "Quando o produto $AB$ existe?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "$AB$ é $3 \\times 4$, pelas dimensões de fora. $BA$ não existe: $B$ tem $4$ colunas e $A$ tem $3$ linhas.",
+    "front": "Se $A$ é $3 \\times 2$ e $B$ é $2 \\times 4$, qual é a ordem de $AB$? E $BA$ existe?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Somando os produtos da linha $i$ de $A$ pelos elementos correspondentes da coluna $j$ de $B$: $c_{ij}=\\sum_{t} a_{it} \\cdot b_{tj}$.",
+    "front": "Como se calcula o elemento $c_{ij}$ de $C=AB$?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Não. Posição com posição é a soma; o produto cruza uma linha inteira de $A$ com uma coluna inteira de $B$ e soma os produtos parciais.",
+    "front": "O produto de matrizes é multiplicação posição com posição?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Não: em geral $AB \\neq BA$, e às vezes só um dos dois produtos existe. Trocar os fatores muda o problema.",
+    "front": "O produto de matrizes é comutativo?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Associatividade, $(AB)C=A(BC)$, e distributividade sobre a soma, $A(B+C)=AB+AC$ e $(A+B)C=AC+BC$.",
+    "front": "Quais propriedades do produto valem sempre?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "$(AB)^{T}=B^{T}A^{T}$: transpõe cada fator e inverte a ordem deles.",
+    "front": "Qual é a transposta de um produto?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "É o elemento neutro: $AI=IA=A$, com a ordem da identidade compatível com cada lado.",
+    "front": "Qual é o papel da matriz identidade no produto?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Não. O cancelamento vale para números, não para matrizes; essa é uma pegadinha clássica de nível avançado.",
+    "front": "De $AB=AC$ pode-se concluir $B=C$?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Sim. Existem matrizes não nulas cujo produto é a matriz nula, ao contrário do que acontece com números reais.",
+    "front": "Um produto pode ser nulo com fatores não nulos?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "É o produto $AA$, cruzando linhas com colunas da própria matriz, e não cada elemento elevado ao quadrado.",
+    "front": "O que é $A^{2}$?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Um faturamento por filial: cada linha de quantidades combinada com a coluna de preços soma quantidade vezes preço de cada produto.",
+    "front": "Numa tabela filiais por produtos vezes uma coluna de preços, o que o resultado representa?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "A linha de notas vezes a coluna de pesos dá a soma ponderada; a média exige ainda dividir pela soma dos pesos.",
+    "front": "Como a média ponderada aparece como produto de matrizes?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "O elemento $(i,j)$ de $A^{2}$ conta os caminhos de duas etapas da cidade $i$ até a cidade $j$, somando sobre as cidades intermediárias.",
+    "front": "Se $A$ registra ligações diretas entre cidades, o que $A^{2}$ conta?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Porque $c_{ij}$ usa apenas a linha $i$ de $A$ e a coluna $j$ de $B$; montar a matriz inteira é desnecessário quando a questão pede um valor só.",
+    "front": "Por que calcular só um elemento do produto economiza tempo?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "A categoria comum às duas tabelas, como os produtos que ligam quantidades a preços; ela desaparece da ordem do resultado.",
+    "front": "O que o índice interno $t$ em $c_{ij}=\\sum_{t} a_{it}b_{tj}$ representa no contexto?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Ele atravessa os fatores: $(kA)B=k(AB)=A(kB)$, multiplicando o resultado inteiro por $k$.",
+    "front": "Como o escalar $k$ interage com o produto?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Unidades vezes reais por unidade resultam em reais; unidades incompatíveis denunciam fatores em ordem errada antes de qualquer conta.",
+    "front": "Como as unidades ajudam a montar o produto certo?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  },
+  {
+    "back": "Anotar a ordem de cada matriz, conferir o encontro das dimensões internas e prever a ordem e o significado do resultado.",
+    "front": "Qual é o primeiro passo diante de uma questão de produto de matrizes?",
+    "id": "mat2-10-p3-matriz-produto-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-10-p3-matriz-produto-avancado"
+    ]
+  }
+]

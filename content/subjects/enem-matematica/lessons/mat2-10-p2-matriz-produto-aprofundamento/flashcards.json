@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Somente quando o número de colunas de $A$ é igual ao número de linhas de $B$.",
+    "front": "Quando o produto $AB$ existe?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "$2 \\times 4$: os números internos se encontram e os externos formam a ordem do resultado.",
+    "front": "Se $A$ é $2 \\times 3$ e $B$ é $3 \\times 4$, qual é a ordem de $AB$?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Somando os produtos da linha $i$ de $A$ pelos elementos correspondentes da coluna $j$ de $B$.",
+    "front": "Como se calcula o elemento $c_{ij}$ de $C = AB$?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não, em geral $AB \\neq BA$; os produtos podem ter ordens diferentes, e um pode existir sem o outro.",
+    "front": "O produto de matrizes é comutativo?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(AB)C = A(BC)$, sempre que as ordens forem compatíveis: pode-se agrupar como for mais econômico.",
+    "front": "Qual é a propriedade associativa do produto?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "$A(B + C) = AB + AC$ e $(A + B)C = AC + BC$, respeitadas as compatibilidades de ordem.",
+    "front": "Quais são as distributivas do produto sobre a soma?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "$I_2 A = A$ à esquerda e $A I_3 = A$ à direita: cada lado pede o seu tamanho.",
+    "front": "Para $A$ de ordem $2 \\times 3$, quais identidades são neutras à esquerda e à direita?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(AB)^t = B^t A^t$: a transposição inverte a ordem dos fatores.",
+    "front": "Qual é a transposta do produto $AB$?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "$A^2 = AA$, $A^3 = A^2 A$ e, por convenção, $A^0 = I$.",
+    "front": "O que significam $A^2$, $A^3$ e $A^0$ para uma matriz quadrada?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "$A^n = \\begin{pmatrix} 1 & n \\\\ 0 & 1 \\end{pmatrix}$: cada multiplicação soma um ao elemento acima da diagonal.",
+    "front": "Se $A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$, quanto vale $A^n$?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(A + B)^2 = A^2 + AB + BA + B^2$; só vira $A^2 + 2AB + B^2$ se $A$ e $B$ comutarem.",
+    "front": "Como se expande $(A + B)^2$ em matrizes?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: por exemplo, $\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & -1 \\\\ -1 & 1 \\end{pmatrix}$ é nula sem fator nulo.",
+    "front": "Se $AB$ é a matriz nula, algum fator precisa ser nulo?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: não se cancela fator comum em produto de matrizes, justamente porque produto nulo não exige fator nulo.",
+    "front": "De $AB = AC$ pode-se concluir que $B = C$?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Multiplica cada linha de $A$ pelo elemento correspondente da diagonal de $D$.",
+    "front": "O que faz o produto $DA$, com $D$ diagonal, sobre as linhas de $A$?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Multiplica cada coluna de $A$ pelo elemento correspondente da diagonal de $D$.",
+    "front": "E o produto $AD$, com $D$ diagonal, sobre as colunas de $A$?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Um único número: a soma dos produtos dos elementos correspondentes, como num total de compra.",
+    "front": "Quanto vale o produto de uma matriz linha $1 \\times n$ por uma matriz coluna $n \\times 1$?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Uma matriz $m \\times p$ em que cada elemento é o produto de um elemento da coluna por um da linha.",
+    "front": "E o produto de uma coluna $m \\times 1$ por uma linha $1 \\times p$?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Matriz dos coeficientes vezes a coluna das incógnitas igual à coluna dos termos independentes.",
+    "front": "Como um sistema linear se escreve com produto de matrizes?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  },
+  {
+    "back": "Uma matriz diagonal cujas entradas são os produtos das entradas correspondentes das diagonais.",
+    "front": "Qual é o produto de duas matrizes diagonais de mesma ordem?",
+    "id": "mat2-10-p2-matriz-produto-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-10-p2-matriz-produto-aprofundamento"
+    ]
+  }
+]

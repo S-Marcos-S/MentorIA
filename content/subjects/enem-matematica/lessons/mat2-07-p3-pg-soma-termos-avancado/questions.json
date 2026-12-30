@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$S_8=3\\cdot\\frac{2^8-1}{2-1}=3\\cdot255=765$. O expoente da soma é $n=8$, não $7$.",
+    "id": "q-1",
+    "options": [
+      "$381$",
+      "$765$",
+      "$768$",
+      "$1530$",
+      "$255$"
+    ],
+    "question": "A soma dos $8$ primeiros termos da PG de primeiro termo $3$ e razão $2$ é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A razão é $\\frac{1}{2}$, dentro do intervalo de convergência: $S_\\infty=\\frac{12}{1-\\frac{1}{2}}=24$.",
+    "id": "q-2",
+    "options": [
+      "$18$",
+      "$21$",
+      "$24$",
+      "$36$",
+      "$48$"
+    ],
+    "question": "A soma infinita da PG $12, 6, 3, \\ldots$ é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Com $q=1$, todos os termos valem $7$ e $S_{15}=15\\cdot7=105$; a fórmula geral não se aplica.",
+    "id": "q-3",
+    "options": [
+      "$22$",
+      "$49$",
+      "$98$",
+      "$105$",
+      "$225$"
+    ],
+    "question": "Numa PG constante de primeiro termo $7$, a soma dos $15$ primeiros termos é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "É a soma infinita de $0{,}27+0{,}0027+\\ldots$, PG de razão $0{,}01$: $\\frac{0{,}27}{1-0{,}01}=\\frac{27}{99}=\\frac{3}{11}$.",
+    "id": "q-4",
+    "options": [
+      "$\\frac{27}{100}$",
+      "$\\frac{3}{11}$",
+      "$\\frac{27}{90}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{9}{33}$"
+    ],
+    "question": "A fração geratriz da dízima $0{,}2727\\ldots$ é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$a_5=S_5-S_4=(2^5-1)-(2^4-1)=31-15=16$.",
+    "id": "q-5",
+    "options": [
+      "$8$",
+      "$15$",
+      "$16$",
+      "$31$",
+      "$32$"
+    ],
+    "question": "Numa PG, a soma dos $n$ primeiros termos é $S_n=2^n-1$. O quinto termo vale:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Os termos são $18$, $54$ e $162$, cuja soma é $234$. O trecho tem três termos: $5-3+1$.",
+    "id": "q-6",
+    "options": [
+      "$162$",
+      "$216$",
+      "$234$",
+      "$242$",
+      "$486$"
+    ],
+    "question": "Na PG $2, 6, 18, \\ldots$, a soma do terceiro ao quinto termo é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "As subidas somam $\\frac{10}{1-\\frac{1}{2}}=20$ m; o total é a primeira queda mais o dobro das subidas: $20+2\\cdot20=60$ m.",
+    "id": "q-7",
+    "options": [
+      "$30$ m",
+      "$40$ m",
+      "$50$ m",
+      "$60$ m",
+      "$80$ m"
+    ],
+    "question": "Uma bola é solta de $20$ m de altura e, a cada quique, sobe até metade da altura de onde caiu. A distância total percorrida até parar, no modelo ideal, é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "A razão é $-\\frac{1}{2}$ e o denominador fica $1-(-\\frac{1}{2})=\\frac{3}{2}$: $S_\\infty=8\\div\\frac{3}{2}=\\frac{16}{3}$.",
+    "id": "q-8",
+    "options": [
+      "$4$",
+      "$\\frac{16}{3}$",
+      "$\\frac{8}{3}$",
+      "$16$",
+      "$\\frac{24}{5}$"
+    ],
+    "question": "A soma infinita da PG $8, -4, 2, \\ldots$ é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "$S_n=2^n-1=1023$ dá $2^n=1024=2^{10}$, logo $n=10$.",
+    "id": "q-9",
+    "options": [
+      "$8$",
+      "$9$",
+      "$10$",
+      "$11$",
+      "$1023$"
+    ],
+    "question": "Na PG de primeiro termo $1$ e razão $2$, o número de termos cuja soma é $1023$ é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Os termos do trecho são $81$, $243$, $729$ e $2187$, somando $3240$; são quatro termos, não três.",
+    "id": "q-10",
+    "options": [
+      "$2187$",
+      "$3240$",
+      "$3279$",
+      "$3640$",
+      "$6561$"
+    ],
+    "question": "Na PG de primeiro termo $3$ e razão $3$, a soma do quarto ao sétimo termo é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "A cauda começa no quarto termo, $2$, com razão $\\frac{1}{2}$: $\\frac{2}{1-\\frac{1}{2}}=4$. O total é $32$ e $S_3=28$.",
+    "id": "q-11",
+    "options": [
+      "$2$",
+      "$4$",
+      "$8$",
+      "$28$",
+      "$32$"
+    ],
+    "question": "Na PG infinita $16, 8, 4, \\ldots$, quanto ainda falta somar depois dos três primeiros termos para atingir a soma total?",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A razão das áreas é o quadrado de $\\frac{1}{2}$, ou seja, $\\frac{1}{4}$: $S_\\infty=\\frac{64}{1-\\frac{1}{4}}=\\frac{256}{3}$.",
+    "id": "q-12",
+    "options": [
+      "$96$",
+      "$128$",
+      "$\\frac{256}{3}$",
+      "$\\frac{192}{3}$",
+      "$85$"
+    ],
+    "question": "Quadrados são desenhados em sequência, cada um com lado igual à metade do lado do anterior. Se o primeiro quadrado tem área $64$, a soma das áreas de todos os quadrados, no limite, é:",
+    "topic": "Progressão Geométrica"
+  }
+]

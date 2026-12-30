@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Somar a uma fila um múltiplo de outra fila paralela não altera o determinante: $L_i \\leftarrow L_i + kL_j$, com $i \\neq j$.",
+    "front": "O que afirma o Teorema de Jacobi?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "A fila de origem $L_j$; só a fila de destino $L_i$ muda.",
+    "front": "Na operação de Jacobi, qual fila permanece intacta?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "Pela linearidade na fila, sobra o determinante original mais $k$ vezes um determinante com duas filas iguais, que vale zero.",
+    "front": "Por que Jacobi não altera o determinante?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "Ele inverte o sinal: o novo determinante é o oposto do original.",
+    "front": "O que acontece com o determinante ao trocar duas filas paralelas?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "Multiplica o determinante por $k$.",
+    "front": "Multiplicar uma única fila por $k$ faz o que com o determinante?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\det(kA) = k^n \\det(A)$, pois cada uma das $n$ filas ganha o fator $k$.",
+    "front": "Quanto vale $\\det(kA)$ se $A$ tem ordem $n$?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "$2^3 \\cdot 5 = 40$.",
+    "front": "Se $A$ é de ordem $3$ e $\\det(A) = 5$, quanto vale $\\det(2A)$?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "O produto dos elementos da diagonal principal.",
+    "front": "Qual é o determinante de uma matriz triangular?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "É igual: $\\det(A^t) = \\det(A)$.",
+    "front": "Quanto vale $\\det(A^t)$ em relação a $\\det(A)$?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "Fila nula; duas filas paralelas iguais ou proporcionais; uma fila como combinação linear das outras.",
+    "front": "Cite três situações em que o determinante é zero.",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "Zero: $L_3 \\leftarrow L_3 - 2L_1 + L_2$ cria uma fila nula sem alterar o determinante.",
+    "front": "Se $L_3 = 2L_1 - L_2$, quanto vale o determinante?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\det(AB) = \\det(A) \\cdot \\det(B)$ para matrizes quadradas de mesma ordem.",
+    "front": "O que diz o Teorema de Binet?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "$\\dfrac{1}{\\det(A)}$, desde que $A$ seja invertível, isto é, $\\det(A) \\neq 0$.",
+    "front": "Quanto vale $\\det(A^{-1})$?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: o determinante não distribui sobre a soma de matrizes.",
+    "front": "Existe fórmula para $\\det(A + B)$ a partir de $\\det(A)$ e $\\det(B)$?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: o coeficiente da fila de destino é $2$, então o determinante dobra.",
+    "front": "A operação $L_2 \\leftarrow 2L_2 - L_1$ conserva o determinante?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "É multiplicar a fila por $4$, logo o determinante fica multiplicado por $4$.",
+    "front": "E a operação $L_2 \\leftarrow L_2 + 3L_2$?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "Para criar zeros em posições escolhidas e triangularizar a matriz, reduzindo a conta ao produto da diagonal.",
+    "front": "Para que serve Jacobi no cálculo de determinantes?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "Cada troca de filas, que inverte o sinal, e cada multiplicação de fila, que entra como fator.",
+    "front": "O que registrar no livro-caixa durante a triangularização?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  },
+  {
+    "back": "O cisalhamento: deslizar um lado do paralelogramo paralelamente à base preserva base, altura e área.",
+    "front": "Qual é a imagem geométrica de Jacobi?",
+    "id": "mat2-13-p2-jacobi-propriedades-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-13-p2-jacobi-propriedades-aprofundamento"
+    ]
+  }
+]

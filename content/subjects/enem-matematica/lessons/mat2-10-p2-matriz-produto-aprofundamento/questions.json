@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A condição é colunas de $A$ iguais às linhas de $B$: como $A$ tem quatro colunas, $B$ precisa ter quatro linhas.",
+    "id": "q-1",
+    "options": [
+      "2 linhas",
+      "4 linhas",
+      "2 colunas",
+      "4 colunas",
+      "ordem $2 \\times 4$"
+    ],
+    "question": "Para que o produto $AB$ exista, sendo $A$ de ordem $2 \\times 4$, a matriz $B$ deve ter:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Os números internos, ambos iguais a dois, se encontram; os externos formam a ordem $3 \\times 5$.",
+    "id": "q-2",
+    "options": [
+      "$2 \\times 2$",
+      "$2 \\times 5$",
+      "$5 \\times 3$",
+      "$3 \\times 2$",
+      "$3 \\times 5$"
+    ],
+    "question": "Se $A$ tem ordem $3 \\times 2$ e $B$ tem ordem $2 \\times 5$, a ordem do produto $AB$ é:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A primeira linha de $A$ cruzada com a primeira coluna de $B$ dá $2 \\cdot 5 + 3 \\cdot 2 = 16$.",
+    "id": "q-3",
+    "options": [
+      "10",
+      "6",
+      "16",
+      "15",
+      "12"
+    ],
+    "question": "Sendo $A = \\begin{pmatrix} 2 & 3 \\\\ 1 & 4 \\end{pmatrix}$ e $B = \\begin{pmatrix} 5 & 0 \\\\ 2 & 6 \\end{pmatrix}$, o elemento $c_{11}$ de $C = AB$ vale:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "À direita, a identidade precisa combinar com as três colunas de $A$: é $I_3$, e $A I_3 = A$.",
+    "id": "q-4",
+    "options": [
+      "$3 \\times 3$",
+      "$2 \\times 2$",
+      "$2 \\times 3$",
+      "$3 \\times 2$",
+      "qualquer ordem"
+    ],
+    "question": "Para $A$ de ordem $2 \\times 3$, a igualdade $A I = A$ vale com a identidade de ordem:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Linha por coluna: $c_{11} = 1 \\cdot 0 + 2 \\cdot 1 = 2$, $c_{12} = 1$, $c_{21} = 4$ e $c_{22} = 3$, logo $AB = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$.",
+    "id": "q-5",
+    "options": [
+      "$\\begin{pmatrix} 3 & 4 \\\\ 1 & 2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 0 & 2 \\\\ 3 & 0 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 4 & 3 \\\\ 2 & 1 \\end{pmatrix}$"
+    ],
+    "question": "Sendo $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ e $B = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$, o produto $AB$ é:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Cada multiplicação por $A$ soma um ao elemento acima da diagonal: $A^n = \\begin{pmatrix} 1 & n \\\\ 0 & 1 \\end{pmatrix}$, e para $n = 3$ esse elemento vale três.",
+    "id": "q-6",
+    "options": [
+      "$\\begin{pmatrix} 1 & 3 \\\\ 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 1 \\\\ 0 & 3 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 3 & 3 \\\\ 0 & 3 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 3 & 1 \\\\ 0 & 1 \\end{pmatrix}$"
+    ],
+    "question": "Se $A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$, a potência $A^3$ é:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A transposta do produto inverte os fatores, $(AB)^t = B^t A^t$, e a ordem $2 \\times 4$ de $AB$ vira $4 \\times 2$.",
+    "id": "q-7",
+    "options": [
+      "$A^t B^t$, de ordem $2 \\times 4$",
+      "$B^t A^t$, de ordem $4 \\times 2$",
+      "$A^t B^t$, de ordem $4 \\times 2$",
+      "$B^t A^t$, de ordem $2 \\times 4$",
+      "$AB$, de ordem $2 \\times 4$"
+    ],
+    "question": "Se $A$ é $2 \\times 3$ e $B$ é $3 \\times 4$, a transposta $(AB)^t$ é igual a:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "O total é a soma dos produtos correspondentes: $4 \\cdot 10 + 3 \\cdot 5 + 2 \\cdot 7 = 40 + 15 + 14 = 69$.",
+    "id": "q-8",
+    "options": [
+      "59",
+      "64",
+      "79",
+      "74",
+      "69"
+    ],
+    "question": "Uma compra de quatro unidades a dez reais, três a cinco reais e duas a sete reais tem total, em reais, igual a:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Produto nulo não exige fator nulo: $\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & -1 \\\\ -1 & 1 \\end{pmatrix}$ é a matriz nula.",
+    "id": "q-9",
+    "options": [
+      "$A$ é nula",
+      "$B$ é nula",
+      "$A$ e $B$ são nulas",
+      "nenhum dos fatores precisa ser nulo",
+      "$A = B$"
+    ],
+    "question": "Se $AB$ é a matriz nula, é correto concluir que:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Multiplicar por diagonal à direita escala as colunas: a segunda coluna de $A$ é multiplicada por três, e $4 \\cdot 3 = 12$.",
+    "id": "q-10",
+    "options": [
+      "8",
+      "12",
+      "4",
+      "18",
+      "24"
+    ],
+    "question": "Sendo $D = \\begin{pmatrix} 2 & 0 \\\\ 0 & 3 \\end{pmatrix}$ e $A = \\begin{pmatrix} 1 & 4 \\\\ 5 & 6 \\end{pmatrix}$, o elemento da primeira linha e segunda coluna de $AD$ vale:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Distribuindo, $(A + B)(A + B) = A^2 + AB + BA + B^2$; juntar $AB$ com $BA$ exigiria comutatividade, que não vale em geral.",
+    "id": "q-11",
+    "options": [
+      "$A^2 + 2AB + B^2$",
+      "$A^2 + B^2$",
+      "$A^2 + 2BA + B^2$",
+      "$A^2 + AB + BA + B^2$",
+      "$(AB)^2$"
+    ],
+    "question": "Para matrizes quadradas $A$ e $B$ de mesma ordem, a expansão correta de $(A + B)^2$ é:",
+    "topic": "Matriz: Produto"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "O produto é $AB = \\begin{pmatrix} 2x & x + 3 \\\\ 4 & 2 \\end{pmatrix}$; a simetria exige $x + 3 = 4$, logo $x = 1$.",
+    "id": "q-12",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "question": "Para que $AB$ seja simétrica, sendo $A = \\begin{pmatrix} x & 1 \\\\ 2 & 0 \\end{pmatrix}$ e $B = \\begin{pmatrix} 2 & 1 \\\\ 0 & 3 \\end{pmatrix}$, o valor de $x$ é:",
+    "topic": "Matriz: Produto"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$S_n = \\frac{n \\cdot (a_1 + a_n)}{2}$: a média dos extremos multiplicada pela quantidade de termos.",
+    "front": "Qual é a fórmula da soma dos $n$ primeiros termos de uma PA?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "Termos equidistantes dos extremos têm soma constante, $a_1 + a_n = a_2 + a_{n-1} = \\cdots$, porque avançar ganha $r$ e recuar perde $r$.",
+    "front": "Por que o pareamento de Gauss funciona numa PA?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "Calcule $a_n = a_1 + (n - 1) \\cdot r$ antes, ou use $S_n = \\frac{n}{2} \\cdot \\left[2a_1 + (n - 1) \\cdot r\\right]$.",
+    "front": "Como somar quando o último termo não é dado?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "$n = \\frac{77 - 5}{4} + 1 = 19$ termos e $S_{19} = \\frac{19 \\cdot (5 + 77)}{2} = 779$.",
+    "front": "Quantos termos tem a PA $(5, 9, 13, \\ldots, 77)$ e qual é a soma deles?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "Esquecer o mais um: entre o primeiro e o último há $n - 1$ saltos, logo $n = \\frac{a_n - a_1}{r} + 1$.",
+    "front": "Qual é o erro clássico ao contar termos entre os extremos?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "$9 \\cdot 30 = 270$. Com quantidade ímpar, a soma é $n$ vezes o termo central, que é a média dos extremos.",
+    "front": "Uma PA de nove termos tem termo central trinta. Qual é a soma?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "Trate o trecho como PA menor, com seus extremos e $t - k + 1$ termos, ou faça a diferença $S_t - S_{k-1}$.",
+    "front": "Como somar apenas um trecho do meio da PA?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_6 = 19$ e $a_{15} = 46$, dez termos: $\\frac{10 \\cdot (19 + 46)}{2} = 325$.",
+    "front": "Na PA de $a_1 = 4$ e razão três, qual é a soma do sexto ao décimo quinto termo?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "Pela diferença de somas vizinhas: $a_n = S_n - S_{n-1}$.",
+    "front": "Como recuperar um termo a partir das somas parciais?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_n = S_n - S_{n-1} = 4n + 1$, logo $a_1 = 5$ e a razão é quatro.",
+    "front": "Se $S_n = 2n^2 + 3n$, quais são $a_1$ e a razão da PA?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque $a_n$ é do primeiro grau em $n$ e a soma acumula esse crescimento; o coeficiente de $n^2$ é $\\frac{r}{2}$.",
+    "front": "Por que $S_n$ é uma função do segundo grau em $n$?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "A equação $n^2 + 2n - 168 = 0$ dá $n = 12$ ou $n = -14$; descarta-se a raiz negativa, são doze termos.",
+    "front": "Com $a_1 = 6$, razão quatro e soma $336$, quantos termos foram somados?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "$1 + 2 + \\cdots + n = \\frac{n(n + 1)}{2}$.",
+    "front": "Qual é a soma dos $n$ primeiros números naturais?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "Os $n$ primeiros ímpares somam $n^2$; para $n = 20$, a soma é quatrocentos.",
+    "front": "Qual é a soma dos vinte primeiros números ímpares?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "Até o último termo positivo; somar termos negativos passa a diminuir o total. Com $a_1 = 50$ e $r = -4$, o máximo é $S_{13} = 338$.",
+    "front": "Numa PA decrescente, quando a soma parcial é máxima?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_{10}$ é a produção do décimo ano isolado; $S_{10}$ é o total acumulado nos dez anos.",
+    "front": "Qual a diferença entre pedir $a_{10}$ e pedir $S_{10}$ num contexto de produção?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "É a média dos extremos, $\\frac{a_1 + a_n}{2}$, e também o termo central quando a quantidade é ímpar.",
+    "front": "A média dos termos de uma PA pode ser obtida de que forma rápida?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não. Acréscimo proporcional é progressão geométrica; PA exige acréscimo constante em valor absoluto.",
+    "front": "Crescimento de dez por cento ao ano forma uma PA?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  },
+  {
+    "back": "A média calculada deve estar entre os extremos, e a soma deve ficar entre $n$ vezes o menor termo e $n$ vezes o maior.",
+    "front": "Como conferir rapidamente se uma soma de PA está plausível?",
+    "id": "mat2-05-p2-pa-soma-termos-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-05-p2-pa-soma-termos-aprofundamento"
+    ]
+  }
+]

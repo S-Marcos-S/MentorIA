@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$C_{23} = (-1)^{2+3} M_{23} = -M_{23}$, porque a soma dos índices é ímpar.",
+    "id": "q-1",
+    "options": [
+      "positivo, pois $2 + 3$ é par",
+      "negativo, pois $2 + 3$ é ímpar",
+      "sempre positivo",
+      "sempre negativo",
+      "depende do valor do elemento"
+    ],
+    "question": "O sinal do cofator $C_{23}$ em relação ao menor complementar $M_{23}$ é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Apaga-se a linha e a coluna que se cruzam no elemento; o menor é o determinante da matriz de ordem $n - 1$ restante.",
+    "id": "q-2",
+    "options": [
+      "apagando apenas o elemento $a_{ij}$",
+      "apagando a linha $i$ e a coluna $j$ e calculando o determinante do que resta",
+      "multiplicando a linha $i$ pela coluna $j$",
+      "somando os elementos da linha $i$",
+      "trocando a linha $i$ com a coluna $j$"
+    ],
+    "question": "O menor complementar de um elemento $a_{ij}$ é obtido:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Numa triangular, o determinante é o produto da diagonal principal: $2 \\cdot 3 \\cdot 5 = 30$.",
+    "id": "q-3",
+    "options": [
+      "10",
+      "15",
+      "30",
+      "35",
+      "70"
+    ],
+    "question": "O determinante da matriz triangular $\\begin{pmatrix} 2 & 7 & 1 \\\\ 0 & 3 & 5 \\\\ 0 & 0 & 5 \\end{pmatrix}$ é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "$1 \\cdot C_{11} + 2 \\cdot C_{12} = 1 \\cdot 4 + 2 \\cdot (-3) = 4 - 6 = -2$, o mesmo que $ad - bc$.",
+    "id": "q-4",
+    "options": [
+      "10",
+      "2",
+      "-2",
+      "-10",
+      "7"
+    ],
+    "question": "Expandindo $\\det \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ pela primeira linha, o resultado é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$M_{12} = \\det \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix} = -5$ e, com $1 + 2$ ímpar, $C_{12} = -(-5) = 5$.",
+    "id": "q-5",
+    "options": [
+      "-5",
+      "5",
+      "11",
+      "-11",
+      "2"
+    ],
+    "question": "Para $B = \\begin{pmatrix} 3 & 2 & 1 \\\\ 1 & 0 & 4 \\\\ 2 & 5 & 3 \\end{pmatrix}$, o cofator $C_{12}$ vale:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$\\det A = 4 \\cdot C_{22} + 5 \\cdot C_{23} = 4 \\cdot 1 + 5 \\cdot 1 = 9$; o zero elimina o primeiro termo.",
+    "id": "q-6",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "11",
+      "-9"
+    ],
+    "question": "O determinante de $A = \\begin{pmatrix} 2 & 1 & 3 \\\\ 0 & 4 & 5 \\\\ 1 & 0 & 2 \\end{pmatrix}$, expandindo pela segunda linha, é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Expandindo pela terceira coluna: $2 \\cdot \\det \\begin{pmatrix} x & 2 \\\\ 1 & 3 \\end{pmatrix} = 2(3x - 2) = 6x - 4 = 20$, logo $x = 4$.",
+    "id": "q-7",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "question": "Se $\\det \\begin{pmatrix} x & 2 & 0 \\\\ 1 & 3 & 0 \\\\ 4 & 5 & 2 \\end{pmatrix} = 20$, o valor de $x$ é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Expandindo pela quarta coluna, resta $3 \\cdot \\det \\begin{pmatrix} 2 & 0 & 1 \\\\ 1 & 3 & 0 \\\\ 0 & 0 & 4 \\end{pmatrix} = 3 \\cdot 4 \\cdot 6 = 72$.",
+    "id": "q-8",
+    "options": [
+      "24",
+      "36",
+      "48",
+      "72",
+      "-72"
+    ],
+    "question": "O determinante de $\\begin{pmatrix} 2 & 0 & 1 & 0 \\\\ 1 & 3 & 0 & 0 \\\\ 0 & 0 & 4 & 0 \\\\ 5 & 1 & 2 & 3 \\end{pmatrix}$ é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Só sobrevivem $2 \\cdot C_{22} + 1 \\cdot C_{42} = 2 \\cdot (-23) + (-5) = -51$.",
+    "id": "q-9",
+    "options": [
+      "-46",
+      "-51",
+      "-41",
+      "51",
+      "-5"
+    ],
+    "question": "O determinante de $\\begin{pmatrix} 3 & 0 & 1 & 2 \\\\ 1 & 2 & 0 & 1 \\\\ 0 & 0 & 4 & 1 \\\\ 2 & 1 & 3 & 0 \\end{pmatrix}$, expandindo pela segunda coluna, é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "É a expansão de um determinante com duas linhas iguais: elementos de uma fila com cofatores de outra somam zero.",
+    "id": "q-10",
+    "options": [
+      "o determinante da matriz",
+      "o oposto do determinante",
+      "zero",
+      "um",
+      "o produto dos elementos da diagonal"
+    ],
+    "question": "Numa matriz quadrada, a soma dos produtos dos elementos de uma linha pelos cofatores de outra linha é sempre:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Expandindo pela segunda linha: $2 \\cdot 3 \\cdot (2x - 1) = 12x - 6 = 30$, logo $x = 3$.",
+    "id": "q-11",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "question": "Se $\\det \\begin{pmatrix} x & 0 & 0 & 1 \\\\ 0 & 2 & 0 & 0 \\\\ 0 & 0 & 3 & 0 \\\\ 1 & 0 & 0 & 2 \\end{pmatrix} = 30$, o valor de $x$ é:",
+    "topic": "Determinante: Teorema de Laplace"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "A troca de linhas inverte o sinal e a soma de múltiplo de outra linha não altera o determinante: $\\det B = 12$.",
+    "id": "q-12",
+    "options": [
+      "-36",
+      "-12",
+      "0",
+      "12",
+      "36"
+    ],
+    "question": "Uma matriz $B$ é obtida de $A$, com $\\det A = -12$, trocando duas linhas de lugar e somando a uma linha o triplo de outra. O determinante de $B$ é:",
+    "topic": "Determinante: Teorema de Laplace"
+  }
+]

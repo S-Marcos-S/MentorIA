@@ -1,0 +1,173 @@
+[
+  {
+    "back": "O determinante é a soma dos produtos dos elementos de qualquer linha ou coluna pelos respectivos cofatores.",
+    "front": "O que afirma o teorema de Laplace?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "O determinante da submatriz que sobra ao apagar a linha i e a coluna j; ela tem ordem n − 1.",
+    "front": "O que é o menor complementar Dᵢⱼ de um elemento aᵢⱼ?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Cᵢⱼ = (−1)ⁱ⁺ʲ · Dᵢⱼ: o menor complementar com o sinal da posição.",
+    "front": "Qual é a fórmula do cofator Cᵢⱼ?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Quando i + j é par, pois (−1)ⁱ⁺ʲ = 1.",
+    "front": "Quando o cofator é igual ao menor complementar?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Quando i + j é ímpar, pois (−1)ⁱ⁺ʲ = −1.",
+    "front": "Quando o cofator é o oposto do menor complementar?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Em (1,1), positivo; em (1,2), negativo. O tabuleiro alterna a cada passo.",
+    "front": "Qual é o sinal do cofator na posição (1,1)? E em (1,2)?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Apagando linha 1 e coluna 2, sobra [[0, 1], [5, 0]], de determinante −5.",
+    "front": "Em A = [[2, 1, 3], [0, 4, 1], [5, 2, 0]], qual é o menor complementar D₁₂?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "C₁₂ = (−1)³ · (−5) = 5, pois 1 + 2 é ímpar.",
+    "front": "Na mesma matriz A, qual é o cofator C₁₂?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "2·(−2) + 1·5 + 3·(−20) = −59.",
+    "front": "Na mesma matriz A, quanto vale det A pela primeira linha?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Porque elemento zero anula o termo, e o cofator correspondente nem precisa ser calculado.",
+    "front": "Por que escolher a fila com mais zeros para expandir?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Não. Qualquer fila fornece o mesmo resultado; a escolha só muda o trabalho.",
+    "front": "A escolha da linha ou coluna altera o determinante?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Para qualquer matriz quadrada de ordem n ≥ 2; ele reduz o cálculo à ordem n − 1.",
+    "front": "Para quais ordens o teorema de Laplace vale?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Não. Sarrus só vale na ordem 3; para ordem 4 usa-se Laplace (ou Chió).",
+    "front": "A regra de Sarrus pode ser usada numa matriz 4×4?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Zero: todos os termos da expansão por essa linha se anulam.",
+    "front": "Se uma linha inteira da matriz é nula, quanto vale o determinante?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Ela tem dois zeros, então só dois cofatores precisam ser calculados: det B = 1·7 + 2·10 = 27.",
+    "front": "Em B = [[1, 0, 2, 0], [3, 1, 0, 2], [0, 2, 1, 0], [2, 0, 1, 3]], por que expandir pela primeira linha?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "O teorema soma os produtos elemento × cofator, não os cofatores isolados.",
+    "front": "Qual é o erro de somar apenas os cofatores de uma linha?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "det A = a₁ⱼC₁ⱼ + a₂ⱼC₂ⱼ + ... + aₙⱼCₙⱼ, somando sobre as linhas da coluna j.",
+    "front": "Expandindo por uma coluna, qual é a fórmula do determinante?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "Cinco, um para cada elemento da fila escolhida; cada um pode ser expandido de novo.",
+    "front": "Numa matriz 5×5 sem zeros, quantos determinantes 4×4 a expansão gera?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  },
+  {
+    "back": "O menor é o determinante da submatriz; o cofator é esse valor multiplicado por (−1)ⁱ⁺ʲ.",
+    "front": "Qual é a diferença entre menor complementar e cofator?",
+    "id": "mat2-12-p1-determinante-laplace-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat2-12-p1-determinante-laplace-fundamentos"
+    ]
+  }
+]

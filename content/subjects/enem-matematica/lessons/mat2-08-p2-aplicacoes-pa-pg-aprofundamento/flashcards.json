@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Porque cada período acrescenta a mesma quantia $C \\cdot i$, calculada sempre sobre o capital inicial: acréscimo constante é razão de PA.",
+    "front": "Por que os juros simples formam uma PA?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "$J = C \\cdot i \\cdot t$ e $M = C \\cdot (1 + i \\cdot t)$, com a taxa em forma decimal e o tempo na unidade da taxa.",
+    "front": "Quais são as fórmulas dos juros simples?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque cada período multiplica o montante pelo mesmo fator $1 + i$: multiplicação constante é razão de PG, com $q = 1 + i$.",
+    "front": "Por que os juros compostos formam uma PG?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "$M = C \\cdot (1 + i)^t$; os juros são a diferença $J = M - C$, pois a fórmula entrega o montante.",
+    "front": "Qual é a fórmula do montante composto e como achar só os juros?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "$M = 2.000 \\cdot (1 + 0{,}10 \\cdot 3) = 2.600$ reais, com acréscimos iguais de 200 reais por mês.",
+    "front": "Capital de 2.000 reais a 10% ao mês, juros simples: montante em 3 meses?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "$M = 2.000 \\cdot (1{,}1)^3 = 2.662$ reais, acima dos 2.600 reais do regime simples.",
+    "front": "Capital de 2.000 reais a 10% ao mês, juros compostos: montante em 3 meses?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "Em $t = 0$, sem rendimento, e em $t = 1$, após um único período; para $t$ maior que 1, o composto vence sempre.",
+    "front": "Em que momentos os regimes simples e composto empatam, com mesmo capital e taxa?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "É o termo de posição $t + 1$, pois o capital corresponde a $t = 0$ e ainda não rendeu nada.",
+    "front": "Se o capital é o primeiro termo da PG, qual é a posição do montante após $t$ períodos?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "As taxas são proporcionais: multiplica-se ou divide-se pelo número de períodos, como 1% ao mês equivalendo a 12% ao ano.",
+    "front": "Como converter taxas nos juros simples?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "As taxas são equivalentes por potência: $(1 + i_{anual}) = (1 + i_{mensal})^{12}$; 1% ao mês vira cerca de 12,68% ao ano.",
+    "front": "Como converter taxas nos juros compostos?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "21%, pois os fatores se multiplicam: $1{,}1 \\cdot 1{,}1 = 1{,}21$. Percentuais sucessivos não se somam.",
+    "front": "Dois aumentos sucessivos de 10% totalizam quanto?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "É a soma de uma PG: depósito vezes $\\frac{(1 + i)^n - 1}{i}$, para depósitos ao fim de cada período.",
+    "front": "Como calcular o montante de depósitos mensais iguais?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "Cada depósito rende um período a mais, então o montante final é multiplicado por $1 + i$.",
+    "front": "Depósito no início do mês muda o quê em relação ao depósito no fim?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "É uma PG de razão $0{,}9$: a cada ano o bem conserva 90% do valor anterior, como em $M = C \\cdot (0{,}9)^t$.",
+    "front": "Um bem desvaloriza 10% ao ano. Qual é o modelo e o fator anual?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "$80.000 \\cdot (0{,}9)^3 = 58.320$ reais.",
+    "front": "Carro de 80.000 reais desvalorizando 10% ao ano: valor após 3 anos?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "Por logaritmo: $t = \\frac{\\log 2}{\\log (1 + i)}$, resolvendo $(1 + i)^t = 2$.",
+    "front": "Como achar o tempo para o capital dobrar nos juros compostos?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "O tempo aproximado para dobrar o capital é 72 dividido pela taxa percentual do período; a 10% ao mês, cerca de 7,2 meses.",
+    "front": "O que diz a regra dos 72?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "Em 10 meses, pois cada mês rende 10% apenas do capital inicial: $1 + 0{,}10 \\cdot t = 2$ dá $t = 10$.",
+    "front": "Em quanto tempo o capital dobra a 10% ao mês nos juros simples?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  },
+  {
+    "back": "Taxa e tempo na mesma unidade, e taxa em forma decimal na fórmula: 10% entra como $i = 0{,}10$, nunca como 10.",
+    "front": "Quais são os dois cuidados de unidade e formato da taxa?",
+    "id": "mat2-08-p2-aplicacoes-pa-pg-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-08-p2-aplicacoes-pa-pg-aprofundamento"
+    ]
+  }
+]

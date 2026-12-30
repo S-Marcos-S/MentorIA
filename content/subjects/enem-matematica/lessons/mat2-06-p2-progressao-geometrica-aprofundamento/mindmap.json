@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Cada termo é o anterior multiplicado pela razão constante q",
+        "A razão é o quociente de um termo pelo anterior, igual em todos os pares",
+        "Na PA a diferença é constante; na PG, o quociente é constante",
+        "Um único par com quociente diferente já descaracteriza a PG"
+      ],
+      "title": "Definição e razão"
+    },
+    {
+      "points": [
+        "a_n é a_1 vezes q elevado a n menos um",
+        "O expoente conta os saltos entre o primeiro e o enésimo termo",
+        "Conferir com n igual a um devolve o próprio a_1",
+        "A fórmula também acha a posição de um valor dado"
+      ],
+      "title": "Termo geral"
+    },
+    {
+      "points": [
+        "a_1 positivo e q maior que um: PG crescente",
+        "a_1 positivo e q entre zero e um: decrescente, aproximando-se de zero",
+        "q igual a um: PG constante",
+        "q negativo: PG alternante, com sinais trocando a cada termo"
+      ],
+      "title": "Classificação"
+    },
+    {
+      "points": [
+        "a_m é a_k vezes q elevado a m menos k",
+        "Dividir os termos dados elimina a_1 e isola a potência de q",
+        "Potência par gera duas raízes possíveis para q, positiva e negativa",
+        "Potência ímpar tem raiz real única, com o sinal do resultado"
+      ],
+      "title": "Dois termos quaisquer"
+    },
+    {
+      "points": [
+        "Cada termo é a média geométrica dos vizinhos",
+        "O quadrado de um termo é o produto do anterior pelo seguinte",
+        "Produto de termos equidistantes dos extremos é constante",
+        "Três termos consecutivos: x sobre q, x e x vezes q"
+      ],
+      "title": "Propriedades"
+    },
+    {
+      "points": [
+        "Crescer a uma taxa i por período é razão um mais i",
+        "Perder a uma taxa i por período é razão um menos i",
+        "O valor inicial é anterior ao primeiro período: conte os saltos",
+        "Inserir k meios geométricos cria k mais um saltos"
+      ],
+      "title": "Contextos e taxas"
+    }
+  ],
+  "center": "Progressão Geométrica: Definição, Razão e Termo Geral"
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c01",
+    "front": "Qual é a fórmula da soma dos $n$ primeiros termos de uma PA?",
+    "back": "$S_n=\\frac{n(a_1+a_n)}{2}$: quantidade de termos vezes a média dos extremos, pelo pareamento de Gauss.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c02",
+    "front": "Como escrever a soma usando a razão, sem conhecer o último termo?",
+    "back": "$S_n=\\frac{n}{2}[2a_1+(n-1)r]$, substituindo $a_n=a_1+(n-1)r$ na fórmula da soma.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c03",
+    "front": "Por que o termo geral tem $n-1$ e não $n$?",
+    "back": "Para ir do primeiro termo ao de posição $n$ são $n-1$ saltos de tamanho $r$: $a_n=a_1+(n-1)r$.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c04",
+    "front": "Como contar quantos termos há entre o primeiro e o último, inclusive?",
+    "back": "$n=\\frac{a_n-a_1}{r}+1$. O mais um devolve o termo inicial: intervalos mais um.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c05",
+    "front": "De 2012 a 2021, inclusive, quantos anos são?",
+    "back": "$2021-2012+1=10$ anos. A diferença conta os intervalos, não os anos.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c06",
+    "front": "Qual é a média dos termos de uma PA?",
+    "back": "A média dos extremos, $\\frac{a_1+a_n}{2}$, e a soma é $n$ vezes essa média.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c07",
+    "front": "Numa PA com quantidade ímpar de termos, como somar pelo termo central?",
+    "back": "O termo central é a média da PA: a soma de $9$ termos é $9$ vezes o quinto termo.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c08",
+    "front": "O que são termos equidistantes e quanto somam?",
+    "back": "Termos à mesma distância dos extremos, como $a_2$ e $a_{n-1}$; cada par soma $a_1+a_n$.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c09",
+    "front": "Numa PA de $14$ termos, $a_3+a_{12}=50$. Qual é a soma total?",
+    "back": "Pares equidistantes somam o mesmo: $a_3+a_{12}=a_1+a_{14}=50$, logo $S_{14}=7\\times50=350$, sem descobrir $a_1$ nem $r$.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c10",
+    "front": "Como somar um trecho do meio, do termo $k+1$ ao termo $m$?",
+    "back": "Por diferença de acumuladas, $S_m-S_k$, ou recomeçando a PA no primeiro termo do trecho com $m-k$ termos.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c11",
+    "front": "Como recuperar um termo a partir das somas acumuladas?",
+    "back": "$a_n=S_n-S_{n-1}$: o termo é o que a soma acumulada ganhou naquela etapa.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c12",
+    "front": "Se $S_n=3n^2+5n$, qual é o décimo termo?",
+    "back": "$a_{10}=S_{10}-S_9=350-288=62$. A PA escondida tem $a_1=8$ e razão $6$.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c13",
+    "front": "Qual é a soma dos múltiplos de $7$ de $49$ a $203$, inclusive?",
+    "back": "São $n=\\frac{203-49}{7}+1=23$ termos e $S=23\\times\\frac{49+203}{2}=2898$. Excluir os extremos é a pegadinha.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c14",
+    "front": "Ao interpolar $8$ meios aritméticos entre dois extremos, quantos termos e intervalos há?",
+    "back": "$10$ termos e $9$ intervalos; a razão é a diferença entre os extremos dividida por $9$.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c15",
+    "front": "Por que descobrir $n$ a partir da soma cai numa equação do segundo grau?",
+    "back": "Porque $S_n$ é quadrática em $n$, sem termo constante; a raiz negativa ou fracionária deve ser descartada.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c16",
+    "front": "Como resolver uma meta de “pelo menos” certo total acumulado?",
+    "back": "Monte a inequação, arredonde $n$ para cima e confira o total real com $n$ e com $n-1$; o inteiro mais próximo pode ficar abaixo da meta.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c17",
+    "front": "Numa PA decrescente, quando a soma acumulada é máxima?",
+    "back": "Somando apenas os termos positivos; o termo nulo não altera o total e os negativos fazem a soma diminuir.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c18",
+    "front": "Qual é a soma dos $n$ primeiros números ímpares?",
+    "back": "$n^2$: os ímpares formam PA de razão $2$ com média $n$, como $1+3+5+7=16=4^2$.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  },
+  {
+    "id": "mat2-05-p3-pa-soma-termos-avancado-c19",
+    "front": "Qual é a diferença entre o termo da etapa e o total acumulado?",
+    "back": "O termo é o valor daquela etapa, como a produção do décimo ano; a soma acumula todas as etapas do período. Sublinhe o que a pergunta pede.",
+    "tags": [
+      "matemática",
+      "mat2-05-p3-pa-soma-termos-avancado"
+    ]
+  }
+]

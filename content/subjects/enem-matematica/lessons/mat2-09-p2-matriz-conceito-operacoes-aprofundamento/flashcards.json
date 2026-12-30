@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$5 \\times 3$: a transposta inverte linhas e colunas, e a ordem $m \\times n$ vira $n \\times m$.",
+    "front": "Qual é a ordem da transposta de uma matriz $3 \\times 5$?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "É quadrada e tem zeros fora da diagonal principal: $a_{ij} = 0$ sempre que $i \\neq j$.",
+    "front": "Como reconhecer uma matriz diagonal?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "A matriz diagonal de ordem $n$ com uns na diagonal principal e zeros nas demais posições.",
+    "front": "O que é a matriz identidade $I_n$?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_{ij} = 0$ quando $i > j$: os zeros ficam abaixo da diagonal principal.",
+    "front": "Qual é a condição de índices da triangular superior?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$a_{ij} = 0$ quando $i < j$: os zeros ficam acima da diagonal principal.",
+    "front": "E a da triangular inferior?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Os de índices com $i + j = n + 1$, do canto superior direito ao inferior esquerdo.",
+    "front": "Quais elementos formam a diagonal secundária de uma quadrada de ordem $n$?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$A^t = \\begin{pmatrix} 2 & 4 \\\\ 5 & 0 \\\\ 1 & 3 \\end{pmatrix}$: cada linha de $A$ vira uma coluna de $A^t$.",
+    "front": "Qual é a transposta de $A = \\begin{pmatrix} 2 & 5 & 1 \\\\ 4 & 0 & 3 \\end{pmatrix}$?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Para a posição $(j, i)$ da transposta, com o mesmo valor.",
+    "front": "Para onde vai o elemento da posição $(i, j)$ ao transpor?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "A própria matriz $A$: transpor duas vezes devolve a original.",
+    "front": "Quanto vale $(A^t)^t$?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(A + B)^t = A^t + B^t$ e $(kA)^t = kA^t$: soma e número real atravessam a transposição.",
+    "front": "Qual é a transposta de uma soma e de um múltiplo?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "$(AB)^t = B^t A^t$: no produto, a ordem dos fatores se inverte.",
+    "front": "Qual é a transposta de um produto $AB$?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "A transposta $A^t$ troca posições mantendo valores; a oposta $-A$ troca sinais mantendo posições e ordem.",
+    "front": "Qual é a diferença entre transposta e oposta?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando $A^t = A$, isto é, $a_{ij} = a_{ji}$: os elementos espelhados na diagonal principal se repetem.",
+    "front": "Quando uma matriz é simétrica?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando $A^t = -A$, com $a_{ij} = -a_{ji}$; a diagonal principal é toda nula.",
+    "front": "Quando uma matriz é antissimétrica e o que ocorre na diagonal?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque só na quadrada $A$ e $A^t$ têm a mesma ordem e podem ser comparadas por igualdade.",
+    "front": "Por que simetria exige matriz quadrada?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Mesma ordem e elementos correspondentes todos iguais, posição a posição.",
+    "front": "Quais são as duas condições da igualdade de matrizes?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Do sistema $x + y = 5$ e $x - y = 1$, vem $x = 3$ e $y = 2$.",
+    "front": "Se $\\begin{pmatrix} x + y & 2 \\\\ 3 & x - y \\end{pmatrix} = \\begin{pmatrix} 5 & 2 \\\\ 3 & 1 \\end{pmatrix}$, quanto valem $x$ e $y$?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não: a transposta é $3 \\times 2$, e ordens diferentes impedem a igualdade.",
+    "front": "Uma matriz $2 \\times 3$ pode ser igual à sua transposta?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  },
+  {
+    "back": "A matriz nula: cada elemento satisfaz $a_{ij} = a_{ji}$ e $a_{ij} = -a_{ji}$, logo é zero.",
+    "front": "Qual é a única matriz simétrica e antissimétrica ao mesmo tempo?",
+    "id": "mat2-09-p2-matriz-conceito-operacoes-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-09-p2-matriz-conceito-operacoes-aprofundamento"
+    ]
+  }
+]

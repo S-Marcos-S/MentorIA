@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A transposta troca linhas por colunas, então a ordem $m \\times n$ vira $n \\times m$: de $3 \\times 5$ para $5 \\times 3$.",
+    "id": "q-1",
+    "options": [
+      "$3 \\times 5$",
+      "$5 \\times 3$",
+      "$15 \\times 1$",
+      "$1 \\times 15$",
+      "$5 \\times 5$"
+    ],
+    "question": "Se $A$ é uma matriz de ordem $3 \\times 5$, a ordem da sua transposta $A^t$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A identidade tem uns na diagonal principal e zeros nas demais posições: $I_2 = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$.",
+    "id": "q-2",
+    "options": [
+      "$\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}$"
+    ],
+    "question": "A matriz identidade $I_2$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Na triangular superior os zeros ficam abaixo da diagonal principal, ou seja, $a_{ij} = 0$ quando $i > j$.",
+    "id": "q-3",
+    "options": [
+      "$a_{ij} = 0$ sempre que $i < j$",
+      "$a_{ij} = 0$ sempre que $i = j$",
+      "$a_{ij} = 1$ sempre que $i > j$",
+      "$a_{ij} = 0$ sempre que $i > j$",
+      "todos os elementos acima da diagonal são nulos"
+    ],
+    "question": "Uma matriz quadrada é triangular superior quando:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Igualando a posição $(1, 1)$, tem-se $x + 2 = 7$, logo $x = 5$; as demais posições já coincidem.",
+    "id": "q-4",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "2",
+      "4"
+    ],
+    "question": "Se $\\begin{pmatrix} x + 2 & 5 \\\\ 1 & 4 \\end{pmatrix} = \\begin{pmatrix} 7 & 5 \\\\ 1 & 4 \\end{pmatrix}$, o valor de $x$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "$A^t = \\begin{pmatrix} 2 & 0 \\\\ -1 & 3 \\\\ 4 & 5 \\end{pmatrix}$, pois as linhas de $A$ viram colunas; a posição $(3, 2)$ vale cinco.",
+    "id": "q-5",
+    "options": [
+      "4",
+      "0",
+      "3",
+      "-1",
+      "5"
+    ],
+    "question": "Sendo $A = \\begin{pmatrix} 2 & -1 & 4 \\\\ 0 & 3 & 5 \\end{pmatrix}$, o elemento da terceira linha e segunda coluna de $A^t$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Espelhados iguais: $x + 1 = 3$ dá $x = 2$, e $y - 2 = 7$ dá $y = 9$; o par $4 = 4$ confirma a consistência.",
+    "id": "q-6",
+    "options": [
+      "$x = 4$ e $y = 5$",
+      "$x = 2$ e $y = 9$",
+      "$x = 2$ e $y = 5$",
+      "$x = 4$ e $y = 9$",
+      "$x = 3$ e $y = 7$"
+    ],
+    "question": "Para que $A = \\begin{pmatrix} 2 & x + 1 & 4 \\\\ 3 & 5 & y - 2 \\\\ 4 & 7 & 6 \\end{pmatrix}$ seja simétrica, os valores de $x$ e $y$ são:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Do sistema $x + y = 5$ e $x - y = 1$ vem $x = 3$ e $y = 2$, cujo produto é seis.",
+    "id": "q-7",
+    "options": [
+      "5",
+      "2",
+      "6",
+      "3",
+      "10"
+    ],
+    "question": "Se $\\begin{pmatrix} x + y & 2 \\\\ 3 & x - y \\end{pmatrix} = \\begin{pmatrix} 5 & 2 \\\\ 3 & 1 \\end{pmatrix}$, o produto $x \\cdot y$ vale:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Na antissimétrica $a_{ij} = -a_{ji}$; na diagonal, cada elemento seria igual ao próprio oposto, logo é zero.",
+    "id": "q-8",
+    "options": [
+      "formada só por uns",
+      "igual à diagonal secundária",
+      "formada por valores opostos dois a dois",
+      "toda nula",
+      "igual à primeira linha"
+    ],
+    "question": "Numa matriz antissimétrica de ordem três, a diagonal principal é necessariamente:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Os tipos se sobrepõem: $I_n$ tem zeros fora da diagonal, é triangular superior e inferior e satisfaz $I_n^t = I_n$.",
+    "id": "q-9",
+    "options": [
+      "A identidade é diagonal, triangular dos dois lados e simétrica.",
+      "Toda matriz diagonal tem zeros também na diagonal principal.",
+      "Matriz triangular superior tem zeros acima da diagonal principal.",
+      "Matriz simétrica pode ter qualquer ordem.",
+      "A matriz nula não pode ser quadrada."
+    ],
+    "question": "Sobre tipos de matrizes, a afirmação correta é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "No produto a ordem dos fatores se inverte ao transpor: $(AB)^t = B^t A^t$, e não $A^t B^t$.",
+    "id": "q-10",
+    "options": [
+      "$A^t B^t$",
+      "$B^t A^t$",
+      "$(BA)^t$ apenas se $A$ for quadrada",
+      "$A B$",
+      "$-B^t A^t$"
+    ],
+    "question": "A transposta do produto $AB$, quando o produto existe, é igual a:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Igualdade exige mesma ordem e elementos correspondentes iguais; ordens $2 \\times 3$ e $3 \\times 2$ já impedem a igualdade.",
+    "id": "q-11",
+    "options": [
+      "São iguais, pois têm os mesmos elementos.",
+      "São iguais se $B = A^t$.",
+      "Não podem ser iguais, pois têm ordens diferentes.",
+      "São iguais se a soma dos elementos coincidir.",
+      "A igualdade depende apenas da diagonal principal."
+    ],
+    "question": "Uma matriz $A$ de ordem $2 \\times 3$ e uma matriz $B$ de ordem $3 \\times 2$ contêm exatamente os mesmos seis números. Sobre a igualdade entre elas, é correto afirmar que:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Valem $a_{ij} = a_{ji}$ e $a_{ij} = -a_{ji}$ ao mesmo tempo, o que força cada elemento a ser zero: é a matriz nula.",
+    "id": "q-12",
+    "options": [
+      "a matriz identidade",
+      "uma matriz diagonal de uns e zeros",
+      "uma matriz triangular superior qualquer",
+      "a matriz nula",
+      "impossível de classificar"
+    ],
+    "question": "Se uma matriz quadrada é simétrica e antissimétrica ao mesmo tempo, ela é necessariamente:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  }
+]

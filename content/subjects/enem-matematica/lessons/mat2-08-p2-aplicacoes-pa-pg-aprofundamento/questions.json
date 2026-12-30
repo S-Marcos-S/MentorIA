@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$J = 1.500 \\cdot 0{,}04 \\cdot 5 = 300$ reais e $M = 1.500 + 300 = 1.800$ reais. Os acréscimos mensais são iguais, como numa PA.",
+    "id": "q-1",
+    "options": [
+      "R$ 1.700,00",
+      "R$ 1.800,00",
+      "R$ 1.560,00",
+      "R$ 1.950,00",
+      "R$ 1.620,00"
+    ],
+    "question": "Um capital de 1.500 reais é aplicado a juros simples de 4% ao mês durante 5 meses. O montante ao final é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "$M = 1.000 \\cdot (1{,}1)^2 = 1.210$ reais. No segundo mês os juros incidem sobre 1.100 reais, e não sobre o capital inicial.",
+    "id": "q-2",
+    "options": [
+      "R$ 1.200,00",
+      "R$ 1.100,00",
+      "R$ 1.210,00",
+      "R$ 1.020,00",
+      "R$ 1.331,00"
+    ],
+    "question": "Um capital de 1.000 reais é aplicado a juros compostos de 10% ao mês. Após 2 meses, o montante é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Acréscimo fixo em reais é razão de PA, como nos juros simples; acréscimo percentual fixo multiplica pelo fator $1 + i$, razão de PG, como nos juros compostos.",
+    "id": "q-3",
+    "options": [
+      "uma PG e uma PA",
+      "uma PA e uma PG",
+      "duas PA",
+      "duas PG",
+      "uma PA e uma sequência constante"
+    ],
+    "question": "Um saldo que aumenta sempre o mesmo valor em reais a cada mês, e outro que aumenta sempre o mesmo percentual a cada mês, formam, respectivamente:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Cada mês o saldo é multiplicado por $1 + i = 1 + 0{,}03 = 1{,}03$, que é a razão da PG.",
+    "id": "q-4",
+    "options": [
+      "0,03",
+      "3",
+      "1,3",
+      "1,03",
+      "0,97"
+    ],
+    "question": "Nos juros compostos de 3% ao mês, os montantes mensais formam uma PG de razão:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Dobrar significa $1 + 0{,}05 \\cdot t = 2$, logo $t = \\frac{1}{0{,}05} = 20$ meses, pois cada mês rende 5% só do capital inicial.",
+    "id": "q-5",
+    "options": [
+      "10 meses",
+      "15 meses",
+      "20 meses",
+      "25 meses",
+      "14 meses"
+    ],
+    "question": "A juros simples de 5% ao mês, um capital leva quanto tempo para dobrar?",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$(1{,}01)^{12} - 1 \\approx 0{,}1268$, ou seja, cerca de 12,68% ao ano. Nos juros compostos as taxas são equivalentes por potência, não proporcionais.",
+    "id": "q-6",
+    "options": [
+      "12,00%",
+      "12,68%",
+      "11,35%",
+      "13,50%",
+      "10,47%"
+    ],
+    "question": "Uma taxa de juros compostos de 1% ao mês equivale, ao ano, a aproximadamente:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$80.000 \\cdot (0{,}9)^3 = 80.000 \\cdot 0{,}729 = 58.320$ reais. A perda percentual constante forma uma PG de razão $0{,}9$.",
+    "id": "q-7",
+    "options": [
+      "R$ 56.000,00",
+      "R$ 64.800,00",
+      "R$ 58.320,00",
+      "R$ 60.000,00",
+      "R$ 52.488,00"
+    ],
+    "question": "Um carro comprado por 80.000 reais desvaloriza 10% ao ano sobre o valor do ano anterior. Após 3 anos, seu valor é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Os depósitos valem, no fim, 121, 110 e 100 reais, somando 331 reais: é a soma de uma PG de razão $1{,}1$.",
+    "id": "q-8",
+    "options": [
+      "R$ 300,00",
+      "R$ 321,00",
+      "R$ 331,00",
+      "R$ 364,10",
+      "R$ 310,00"
+    ],
+    "question": "Uma pessoa deposita 100 reais ao fim de cada mês numa aplicação de 10% ao mês. Logo após o terceiro depósito, o saldo é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "$t = \\frac{\\log 3}{\\log 1{,}1} \\approx \\frac{0{,}477}{0{,}0414} \\approx 11{,}5$ meses, logo o capital passa do triplo no décimo segundo mês.",
+    "id": "q-9",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "30"
+    ],
+    "question": "Usando log 3 = 0,477 e log 1,1 = 0,0414, o menor número inteiro de meses para um capital triplicar a juros compostos de 10% ao mês é:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Simples: $10.000 \\cdot (1 + 0{,}12 \\cdot 5) = 16.000$ reais. Composto: $10.000 \\cdot 1{,}6105 \\approx 16.105$ reais. A curva da PG já cruzou a reta da PA nesse prazo.",
+    "id": "q-10",
+    "options": [
+      "o simples rende mais, com montante de 16.000 reais contra 16.105 reais do composto",
+      "o composto rende mais, com montante de aproximadamente 16.105 reais contra 16.000 reais do simples",
+      "os montantes são iguais, pois as taxas se compensam no prazo",
+      "o simples rende mais, com montante de 22.000 reais",
+      "o composto rende mais, com montante de 15.000 reais"
+    ],
+    "question": "Dois capitais de 10.000 reais são aplicados por 5 meses: um a juros simples de 12% ao mês e outro a juros compostos de 10% ao mês. Sabendo que $(1{,}1)^5 \\approx 1{,}6105$, é correto afirmar que:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "$(1 + i)^2 = 1{,}21$ dá $1 + i = 1{,}1$, ou seja, 10% ao trimestre. Dividir 21% por 2 seria tratar as taxas como proporcionais, o que só vale nos juros simples.",
+    "id": "q-11",
+    "options": [
+      "10,5%",
+      "10%",
+      "21%",
+      "7%",
+      "11%"
+    ],
+    "question": "Uma taxa de juros compostos de 21% ao semestre equivale, ao trimestre, a:",
+    "topic": "Aplicações de PA e PG"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A última prestação é $1.000 - 9 \\cdot 50 = 550$ reais. A soma da PA é $\\frac{10 \\cdot (1.000 + 550)}{2} = 7.750$ reais.",
+    "id": "q-12",
+    "options": [
+      "R$ 8.500,00",
+      "R$ 7.500,00",
+      "R$ 7.750,00",
+      "R$ 8.000,00",
+      "R$ 7.250,00"
+    ],
+    "question": "As prestações de um financiamento caem em PA: a primeira é de 1.000 reais, cada seguinte é 50 reais menor, e são 10 prestações. O total pago é:",
+    "topic": "Aplicações de PA e PG"
+  }
+]

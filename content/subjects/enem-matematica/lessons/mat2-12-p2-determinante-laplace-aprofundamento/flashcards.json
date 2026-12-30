@@ -1,0 +1,173 @@
+[
+  {
+    "back": "O determinante da matriz de ordem $n - 1$ obtida ao apagar a linha $i$ e a coluna $j$ da matriz original.",
+    "front": "O que é o menor complementar $M_{ij}$ de um elemento $a_{ij}$?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "$C_{ij} = (-1)^{i+j} M_{ij}$: o menor complementar com o sinal dado pela paridade de $i + j$.",
+    "front": "Qual é a fórmula do cofator $C_{ij}$?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "Quando $i + j$ é par; se a soma é ímpar, o cofator é o oposto do menor.",
+    "front": "Quando o cofator é igual ao menor complementar?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "Com sinal positivo no canto superior esquerdo, alternando a cada passo: $+ - +$, $- + -$, $+ - +$ na ordem três.",
+    "front": "Como começa o tabuleiro de sinais dos cofatores?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "O determinante é a soma dos produtos dos elementos de uma fila qualquer, linha ou coluna, pelos respectivos cofatores.",
+    "front": "O que afirma o teorema de Laplace?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "A que tiver mais zeros: cada zero elimina um termo da soma e dispensa o cálculo do cofator correspondente.",
+    "front": "Qual fila escolher para expandir por Laplace?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "Apagando a primeira linha e a segunda coluna, $M_{12} = \\det \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix} = 3 - 8 = -5$.",
+    "front": "Para $B = \\begin{pmatrix} 3 & 2 & 1 \\\\ 1 & 0 & 4 \\\\ 2 & 5 & 3 \\end{pmatrix}$, quanto vale $M_{12}$?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "$C_{12} = (-1)^{1+2} M_{12} = -(-5) = 5$, pois a soma dos índices é ímpar.",
+    "front": "Na mesma matriz $B$, quanto vale $C_{12}$?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "$M_{23} = \\det \\begin{pmatrix} 3 & 2 \\\\ 2 & 5 \\end{pmatrix} = 11$ e $2 + 3$ é ímpar, logo $C_{23} = -11$.",
+    "front": "Na mesma matriz $B$, quanto vale $C_{23}$?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "Não. Sarrus só vale na ordem três; da ordem quatro em diante, usa-se Laplace ou propriedades dos determinantes.",
+    "front": "A regra de Sarrus vale para matrizes de ordem quatro?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "O produto dos elementos da diagonal principal, como se vê expandindo pela fila com um único elemento não nulo.",
+    "front": "Qual é o determinante de uma matriz triangular?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "Ele é zero: expandindo por essa fila, todos os termos da soma são nulos.",
+    "front": "O que acontece com o determinante se uma fila é toda nula?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "Pelo teorema de Jacobi: somar a uma fila um múltiplo de outra fila paralela não altera o determinante.",
+    "front": "Como criar zeros numa matriz sem alterar o determinante?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "O determinante troca de sinal; por isso, ao criar zeros, evite trocas ou registre a inversão.",
+    "front": "O que acontece ao trocar duas filas paralelas de lugar?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "Zero. Só na mesma fila, posição a posição, a soma reproduz o determinante.",
+    "front": "Quanto vale a soma dos elementos de uma fila vezes os cofatores de outra fila paralela?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "A transposta da matriz formada por todos os cofatores $C_{ij}$ de $A$, nas suas posições.",
+    "front": "O que é a matriz adjunta de $A$?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "$A \\cdot \\text{adj}(A) = (\\det A) I$, de onde sai a fórmula da inversa quando $\\det A \\neq 0$.",
+    "front": "Qual relação liga $A$, sua adjunta e seu determinante?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "$4 \\cdot C_{22} + 5 \\cdot C_{23} = 4 \\cdot 1 + 5 \\cdot 1 = 9$; o zero elimina o termo de $C_{21}$.",
+    "front": "Expandindo $A = \\begin{pmatrix} 2 & 1 & 3 \\\\ 0 & 4 & 5 \\\\ 1 & 0 & 2 \\end{pmatrix}$ pela segunda linha, quais termos sobrevivem?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  },
+  {
+    "back": "Um único termo: o elemento não nulo vezes o seu cofator, que é um determinante de ordem três com sinal.",
+    "front": "Numa expansão de ordem quatro, a fila escolhida tem três zeros. O que resta?",
+    "id": "mat2-12-p2-determinante-laplace-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat2-12-p2-determinante-laplace-aprofundamento"
+    ]
+  }
+]

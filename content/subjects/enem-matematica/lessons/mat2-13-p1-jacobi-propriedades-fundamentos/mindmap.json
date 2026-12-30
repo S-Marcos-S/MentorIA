@@ -1,0 +1,59 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Fila é linha ou coluna",
+        "Paralelas: linha com linha, coluna com coluna",
+        "Lᵢ ← Lᵢ + kLⱼ mantém o determinante",
+        "Fila de referência fica intacta"
+      ],
+      "title": "Teorema de Jacobi"
+    },
+    {
+      "points": [
+        "Criar zeros na primeira coluna",
+        "Triangularizar sem corrigir sinal",
+        "Exemplo: diagonal 1, 1, −6",
+        "Determinante final: −6"
+      ],
+      "title": "Uso prático"
+    },
+    {
+      "points": [
+        "Fila nula: determinante zero",
+        "Filas iguais ou proporcionais: zero",
+        "Combinação linear de filas: zero",
+        "Exemplo: [[2, 4], [3, 6]] vale 0"
+      ],
+      "title": "Quando zera"
+    },
+    {
+      "points": [
+        "Trocar filas inverte o sinal",
+        "Duas trocas devolvem o sinal",
+        "Uma fila por k: determinante por k",
+        "Matriz toda: det(kA) = kⁿ det A"
+      ],
+      "title": "Sinal e escalar"
+    },
+    {
+      "points": [
+        "Transposta: det(Aᵗ) = det A",
+        "Triangular: produto da diagonal",
+        "Binet: det(AB) = det A · det B",
+        "Soma não tem regra análoga"
+      ],
+      "title": "Mantém e produto"
+    },
+    {
+      "points": [
+        "2L₂ − L₁ não é Jacobi puro",
+        "Linha com coluna não pode",
+        "Expoente do escalar é a ordem",
+        "Sarrus só em ordem três"
+      ],
+      "title": "Pegadinhas"
+    }
+  ],
+  "center": "Jacobi e Propriedades"
+}

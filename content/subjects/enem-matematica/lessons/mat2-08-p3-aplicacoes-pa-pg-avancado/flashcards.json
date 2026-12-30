@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c01",
+    "front": "Como decidir se uma história é PA ou PG?",
+    "back": "Calcule diferenças e quocientes entre valores consecutivos: diferença constante é PA; quociente constante é PG.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c02",
+    "front": "Aumento de $10\\%$ ao mês sobre o valor do mês anterior é PA ou PG?",
+    "back": "PG de razão $1{,}10$, porque cada mês multiplica o valor anterior por esse fator.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c03",
+    "front": "Aumento de $10\\%$ do valor inicial, todo mês, é PA ou PG?",
+    "back": "PA, porque o acréscimo em reais é sempre o mesmo, calculado sobre uma base fixa.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c04",
+    "front": "Qual é a diferença entre pedir um termo e pedir uma soma?",
+    "back": "Termo é o valor num instante; soma é o total acumulado. Trocar um pelo outro é a pegadinha central das aplicações.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c05",
+    "front": "Bactérias dobram a cada $3$ horas. Em $12$ horas, multiplicam por quanto?",
+    "back": "Por $2^4=16$: são quatro duplicações. O expoente conta aplicações da razão, não contagens.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c06",
+    "front": "Se o instante inicial é a etapa zero, qual é o valor após $n$ aplicações numa PG?",
+    "back": "$a_0\\cdot q^n$. Se o inicial é a primeira etapa, o expoente vira $n-1$. Misturar as escritas gera um fator $q$ de erro.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c07",
+    "front": "Perder $20\\%$ a cada etapa significa multiplicar por quanto?",
+    "back": "Por $0{,}8$ a cada etapa, sempre sobre o valor que restou. É uma PG decrescente, não uma subtração fixa.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c08",
+    "front": "Quais são termo geral e soma da PA?",
+    "back": "$a_n=a_1+(n-1)r$ e $S_n=\\frac{n(a_1+a_n)}{2}$, a quantidade de termos vezes a média dos extremos.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c09",
+    "front": "Quais são termo geral e soma finita da PG?",
+    "back": "$a_n=a_1\\cdot q^{n-1}$ e $S_n=a_1\\cdot\\frac{q^n-1}{q-1}$, para $q$ diferente de um.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c10",
+    "front": "Quando vale a soma infinita da PG e qual é a fórmula?",
+    "back": "Quando $-1<q<1$: $S_{\\infty}=\\frac{a_1}{1-q}$, com $a_1$ sendo o primeiro termo somado.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c11",
+    "front": "Uma bola cai de $12$ m e quica $3/4$ da altura anterior. Distância total?",
+    "back": "Subidas somam $9/(1-3/4)=36$ m; total $12+2\\cdot36=84$ m, contando queda inicial, subidas e descidas.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c12",
+    "front": "Se o lado de quadrados encaixados cai à metade, o que acontece com a área?",
+    "back": "A área cai a um quarto a cada passo: lado e perímetro são PG de razão $1/2$; área é PG de razão $1/4$.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c13",
+    "front": "Juros simples e compostos geram quais progressões?",
+    "back": "Simples geram PA, pois o juro incide sobre o capital inicial; compostos geram PG, pois incide sobre o montante acumulado.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c14",
+    "front": "Como resolver um limiar numa PG no ENEM?",
+    "back": "Testando potências inteiras até cruzar o limite e conferindo o passo anterior: a resposta é o primeiro inteiro válido.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c15",
+    "front": "A sequência $3$, $7$, $15$, $31$ é PA ou PG?",
+    "back": "Nenhuma das duas: cada termo é o dobro do anterior mais um. Somando um a cada termo, obtém-se uma PG.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c16",
+    "front": "Como comparar uma PA e uma PG que partem juntas?",
+    "back": "Montando as duas listas lado a lado até a virada, respeitando os instantes de contagem, sem igualar fórmulas de naturezas distintas.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c17",
+    "front": "Três termos em PG escritos como $a/q$, $a$, $aq$: o que o produto entrega?",
+    "back": "O produto é $a^3$, logo o termo central sai direto da raiz cúbica do produto.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c18",
+    "front": "Quatro aplicações da razão geram quantas contagens, incluindo a inicial?",
+    "back": "Cinco contagens. Esquecer a inicial na soma é o erro de contagem inclusiva clássico.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  },
+  {
+    "id": "mat2-08-p3-aplicacoes-pa-pg-avancado-c19",
+    "front": "Qual é o ritual de defesa em aplicações de PA e PG?",
+    "back": "Traduzir a história, marcar o termo inicial e as aplicações, decidir entre termo e soma e testar nos dois primeiros valores.",
+    "tags": [
+      "matemática",
+      "mat2-08-p3-aplicacoes-pa-pg-avancado"
+    ]
+  }
+]

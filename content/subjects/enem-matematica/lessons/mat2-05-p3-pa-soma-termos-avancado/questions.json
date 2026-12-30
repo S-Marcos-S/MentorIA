@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "Numa PA de $14$ termos, sabe-se que $a_3+a_{12}=50$. A soma de todos os termos é:",
+    "options": [
+      "$375$",
+      "$700$",
+      "$350$",
+      "$300$",
+      "$325$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pares equidistantes somam o mesmo: $a_3+a_{12}=a_1+a_{14}=50$. Logo $S_{14}=\\frac{14\\times50}{2}=350$, sem precisar de $a_1$ nem de $r$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "A soma de todos os múltiplos de $7$ de $49$ a $203$, inclusive, é:",
+    "options": [
+      "$2898$",
+      "$2646$",
+      "$2772$",
+      "$3024$",
+      "$5796$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Os extremos são múltiplos e entram: $n=\\frac{203-49}{7}+1=23$ termos. A soma é $23\\times\\frac{49+203}{2}=23\\times126=2898$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "A produção de uma fazenda foi de $80$ toneladas em $2015$ e cresceu $6$ toneladas por ano até $2024$, inclusive. A produção total no período foi de:",
+    "options": [
+      "$134$ toneladas",
+      "$936$ toneladas",
+      "$1000$ toneladas",
+      "$1070$ toneladas",
+      "$1140$ toneladas"
+    ],
+    "answerIndex": 3,
+    "explanation": "São $2024-2015+1=10$ anos, e não $9$. O último ano produziu $80+9\\times6=134$ toneladas, e o total é $\\frac{10(80+134)}{2}=1070$ toneladas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "Numa PA, a soma dos $n$ primeiros termos é $S_n=3n^2+5n$. O décimo termo vale:",
+    "options": [
+      "$56$",
+      "$62$",
+      "$68$",
+      "$350$",
+      "$35$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Um termo é a diferença entre somas acumuladas: $a_{10}=S_{10}-S_9=350-288=62$. Os $350$ seriam a soma dos dez primeiros, não o décimo termo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "A PA $(50, 46, 42, \\ldots)$ é somada apenas enquanto os termos são positivos. Essa soma máxima vale:",
+    "options": [
+      "$312$",
+      "$336$",
+      "$340$",
+      "$364$",
+      "$338$"
+    ],
+    "answerIndex": 4,
+    "explanation": "Os termos positivos vão até $a_{13}=50-12\\times4=2$. Somando $13$ termos: $S_{13}=\\frac{13(50+2)}{2}=338$. Incluir o próximo termo, negativo, diminuiria o total.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "Na PA de primeiro termo $4$ e razão $3$, a soma do sexto ao décimo quinto termo, inclusive, é:",
+    "options": [
+      "$342$",
+      "$375$",
+      "$325$",
+      "$280$",
+      "$306$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O trecho tem $10$ termos, de $a_6=19$ até $a_{15}=46$: $\\frac{10(19+46)}{2}=325$. Contar $9$ termos ou responder $S_{15}=375$ são as pegadinhas.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "Inserindo $8$ meios aritméticos entre $5$ e $95$, a soma de todos os termos da PA formada é:",
+    "options": [
+      "$500$",
+      "$400$",
+      "$450$",
+      "$550$",
+      "$1000$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Com $8$ meios, a PA tem $10$ termos, incluindo os extremos. A soma é $\\frac{10(5+95)}{2}=500$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "Um depósito inicial de $200$ reais é seguido de depósitos mensais que aumentam $30$ reais a cada mês em relação ao anterior. O número mínimo de depósitos para o total guardado atingir pelo menos $5000$ reais é:",
+    "options": [
+      "$17$",
+      "$12$",
+      "$13$",
+      "$14$",
+      "$15$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A soma é $S_n=15n^2+185n$. Com $13$ depósitos, $S_{13}=4940$, ainda abaixo da meta; com $14$, $S_{14}=5530$. Como a meta é pelo menos $5000$, são $14$ depósitos.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "Numa PA, $S_{10}=230$ e $S_{20}=860$. O décimo quinto termo vale:",
+    "options": [
+      "$57$",
+      "$61$",
+      "$65$",
+      "$86$",
+      "$46$"
+    ],
+    "answerIndex": 1,
+    "explanation": "De $S_{10}$ sai $2a_1+9r=46$ e de $S_{20}$ sai $2a_1+19r=86$, logo $r=4$ e $a_1=5$. Assim $a_{15}=5+14\\times4=61$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "Três números crescentes em PA somam $36$ e o produto dos extremos é $128$. O maior deles é:",
+    "options": [
+      "$12$",
+      "$14$",
+      "$18$",
+      "$20$",
+      "$16$"
+    ],
+    "answerIndex": 4,
+    "explanation": "Escrevendo a PA como $(x-r, x, x+r)$, a soma dá $3x=36$, ou seja, $x=12$. O produto dos extremos é $144-r^2=128$, logo $r=4$ e o maior termo é $16$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "Na PA $(60, 56, 52, \\ldots)$, o menor número de termos, maior que $1$, para que a soma acumulada volte a ser zero é:",
+    "options": [
+      "$30$",
+      "$32$",
+      "$31$",
+      "$15$",
+      "$16$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A soma é $S_n=62n-2n^2=2n(31-n)$, que se anula em $n=31$, quando o último termo é $-60$. O termo nulo é o décimo sexto, mas ali a soma ainda é máxima, e não zero.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Progressão Aritmética: Soma dos Termos",
+    "question": "Um estudante resolve $12$ questões no primeiro dia e aumenta $3$ questões por dia. Ao completar $495$ questões acumuladas, o número de dias de estudo e as questões do último dia são, respectivamente:",
+    "options": [
+      "$15$ dias e $495$ questões",
+      "$15$ dias e $54$ questões",
+      "$16$ dias e $57$ questões",
+      "$33$ dias e $12$ questões",
+      "$14$ dias e $51$ questões"
+    ],
+    "answerIndex": 1,
+    "explanation": "A soma é $S_n=\\frac{n}{2}[24+(n-1)3]=495$, que leva a $n^2+7n-330=0$ e $n=15$. No último dia são $12+14\\times3=54$ questões; $495$ é o acumulado, não o termo.",
+    "difficulty": "dificil"
+  }
+]

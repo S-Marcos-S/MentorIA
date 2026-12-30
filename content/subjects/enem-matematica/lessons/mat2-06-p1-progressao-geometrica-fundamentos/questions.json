@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Dividindo um termo pelo anterior: $12 \\div 3 = 4$ e $48 \\div 12 = 4$. Logo, $q = 4$.",
+    "id": "q-1",
+    "options": [
+      "$3$",
+      "$4$",
+      "$9$",
+      "$12$",
+      "$16$"
+    ],
+    "question": "A razão da progressão geométrica $3$, $12$, $48$, $192$ é:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Pelo termo geral, $a_5 = 2 \\cdot 3^{4} = 2 \\cdot 81 = 162$.",
+    "id": "q-2",
+    "options": [
+      "$54$",
+      "$81$",
+      "$162$",
+      "$243$",
+      "$486$"
+    ],
+    "question": "Em uma PG com $a_1 = 2$ e $q = 3$, o quinto termo é:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Em $5$, $10$, $20$, $40$, todos os quocientes entre termos consecutivos valem $2$. Nas demais, os quocientes variam.",
+    "id": "q-3",
+    "options": [
+      "$5$, $10$, $20$, $40$",
+      "$5$, $10$, $15$, $20$",
+      "$2$, $4$, $8$, $15$",
+      "$1$, $3$, $6$, $10$",
+      "$10$, $9$, $7$, $4$"
+    ],
+    "question": "Qual das sequências é uma progressão geométrica?",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "$a_4 = 64 \\cdot \\left(\\dfrac{1}{2}\\right)^{3} = 64 \\div 8 = 8$.",
+    "id": "q-4",
+    "options": [
+      "$32$",
+      "$16$",
+      "$12$",
+      "$8$",
+      "$4$"
+    ],
+    "question": "Em uma PG com $a_1 = 64$ e $q = \\dfrac{1}{2}$, o quarto termo é:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Aumentar $20\\%$ significa passar a $120\\%$ do valor anterior, ou seja, multiplicar por $1{,}20$.",
+    "id": "q-5",
+    "options": [
+      "$0{,}20$",
+      "$1{,}20$",
+      "$20$",
+      "$0{,}80$",
+      "$2{,}0$"
+    ],
+    "question": "Um preço aumenta $20\\%$ a cada mês, formando uma PG. A razão dessa progressão é:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "media",
+    "explanation": "Do segundo ao quinto termo são três saltos: $48 = 6 \\cdot q^3$, logo $q^3 = 8$ e $q = 2$.",
+    "id": "q-6",
+    "options": [
+      "$\\dfrac{1}{2}$",
+      "$\\sqrt{2}$",
+      "$2$",
+      "$3$",
+      "$8$"
+    ],
+    "question": "Em uma PG, $a_2 = 6$ e $a_5 = 48$. A razão $q$ vale:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "media",
+    "explanation": "São três saltos do quarto ao sétimo termo: $a_7 = 24 \\cdot 2^{3} = 24 \\cdot 8 = 192$.",
+    "id": "q-7",
+    "options": [
+      "$96$",
+      "$144$",
+      "$168$",
+      "$192$",
+      "$384$"
+    ],
+    "question": "Em uma PG com $a_4 = 24$ e $q = 2$, o sétimo termo é:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "media",
+    "explanation": "$5 \\cdot 3^{n-1} = 3645$ implica $3^{n-1} = 729 = 3^6$. Logo, $n - 1 = 6$ e $n = 7$.",
+    "id": "q-8",
+    "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
+    "question": "Na PG $5$, $15$, $45$, $135$, $\\ldots$, o número $3645$ ocupa a posição:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "media",
+    "explanation": "A razão é $q = -2$. Assim, $a_6 = 4 \\cdot (-2)^{5} = 4 \\cdot (-32) = -128$.",
+    "id": "q-9",
+    "options": [
+      "$128$",
+      "$-128$",
+      "$64$",
+      "$-64$",
+      "$256$"
+    ],
+    "question": "O sexto termo da PG $4$, $-8$, $16$, $-32$, $\\ldots$ é:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "media",
+    "explanation": "Após $t$ horas são $200 \\cdot 2^t$ bactérias. Para $t = 5$: $200 \\cdot 32 = 6400$.",
+    "id": "q-10",
+    "options": [
+      "$1000$",
+      "$3200$",
+      "$6400$",
+      "$12800$",
+      "$200 \\cdot 5^2$"
+    ],
+    "question": "Uma cultura tem $200$ bactérias no instante inicial e o número dobra a cada hora. Após $5$ horas, o número de bactérias será:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Do terceiro ao sexto termo: $96 = 12 \\cdot q^3$, logo $q = 2$. Então $a_3 = a_1 \\cdot 2^2 = 12$, o que dá $a_1 = 3$.",
+    "id": "q-11",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "question": "Em uma PG, $a_3 = 12$ e $a_6 = 96$. O primeiro termo é:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "O quadrado do termo do meio é o produto dos vizinhos: $x^2 = 2 \\cdot 18 = 36$, logo $x = 6$ ou $x = -6$, com razões $3$ e $-3$, respectivamente.",
+    "id": "q-12",
+    "options": [
+      "apenas $6$",
+      "apenas $-6$",
+      "$6$ ou $-6$",
+      "$10$ ou $-10$",
+      "$9$ ou $-9$"
+    ],
+    "question": "Os números $2$, $x$ e $18$, nessa ordem, são termos consecutivos de uma PG. Os valores possíveis de $x$ são:",
+    "topic": "Progressão Geométrica: Definição e Termo Geral"
+  }
+]

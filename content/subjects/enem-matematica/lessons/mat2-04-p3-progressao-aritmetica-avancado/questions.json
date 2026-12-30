@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-1",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Numa PA, $a_5=17$ e $a_{12}=45$. A razão dessa PA é:",
+    "options": [
+      "$3$",
+      "$3{,}5$",
+      "$4$",
+      "$4{,}5$",
+      "$28$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Entre as posições $5$ e $12$ há sete saltos: $r=(45-17)/7=28/7=4$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-2",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Interpolando $4$ meios aritméticos entre $3$ e $28$, o terceiro meio inserido é:",
+    "options": [
+      "$13$",
+      "$15$",
+      "$18$",
+      "$20$",
+      "$23$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Quatro meios criam cinco intervalos, logo $r=(28-3)/5=5$ e os meios são $8$, $13$, $18$ e $23$. O terceiro é $18$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-3",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Uma empresa vendeu $33$ mil passagens em janeiro e aumentou as vendas em $1{,}5$ mil a cada mês. Em dezembro, vendeu, em mil passagens:",
+    "options": [
+      "$48$",
+      "$49{,}5$",
+      "$51$",
+      "$52{,}5$",
+      "$45$"
+    ],
+    "answerIndex": 1,
+    "explanation": "De janeiro a dezembro há onze saltos: $33+11\\cdot1{,}5=49{,}5$ mil passagens.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Se $x-2$, $x+3$ e $2x-1$ estão em PA, nessa ordem, o valor de $x$ é:",
+    "options": [
+      "$5$",
+      "$7$",
+      "$9$",
+      "$11$",
+      "$13$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O dobro do termo médio é a soma dos vizinhos: $2(x+3)=(x-2)+(2x-1)$, ou seja, $2x+6=3x-3$ e $x=9$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Numa PA, $a_3=10$ e $a_7=26$. O vigésimo termo é:",
+    "options": [
+      "$70$",
+      "$74$",
+      "$78$",
+      "$82$",
+      "$86$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A razão é $(26-10)/4=4$ e $a_1=10-2\\cdot4=2$. Logo $a_{20}=2+19\\cdot4=78$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Um teatro tem fileiras com $4$ assentos a mais que a anterior. Se a quinta fileira tem $38$ assentos, a primeira fileira tem:",
+    "options": [
+      "$18$",
+      "$20$",
+      "$22$",
+      "$24$",
+      "$26$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Da primeira à quinta fileira há quatro saltos: $a_1=38-4\\cdot4=22$ assentos.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Numa PA, $a_3+a_{11}=40$. O valor de $a_7$ é:",
+    "options": [
+      "$10$",
+      "$15$",
+      "$20$",
+      "$25$",
+      "$40$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$a_3$ e $a_{11}$ são equidistantes de $a_7$, um abaixo e outro acima pelo mesmo tanto. A soma é o dobro de $a_7$, logo $a_7=20$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Três termos em PA somam $30$ e têm produto $750$. O maior deles é:",
+    "options": [
+      "$12$",
+      "$14$",
+      "$15$",
+      "$18$",
+      "$20$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Escrevendo $x-r$, $x$ e $x+r$, a soma dá $3x=30$, ou seja, $x=10$. O produto $10(100-r^2)=750$ dá $r^2=25$ e $r=5$. Os termos são $5$, $10$ e $15$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "A quantidade de múltiplos de $7$ entre $100$ e $500$ é:",
+    "options": [
+      "$55$",
+      "$56$",
+      "$57$",
+      "$58$",
+      "$60$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O primeiro múltiplo é $105$ e o último é $497$. A quantidade é $(497-105)/7+1=56+1=57$, com o mais um da contagem inclusiva.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Na PA de primeiro termo $5$ e razão $3$, sobre o número $201$ é correto afirmar que:",
+    "options": [
+      "é o termo de posição $66$",
+      "é o termo de posição $67$",
+      "é o termo de posição $65$",
+      "não pertence à PA",
+      "é o termo de posição $70$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Isolando $n$: $201=5+(n-1)\\cdot3$ dá $n-1=196/3$, que não é inteiro. Logo $201$ não pertence à PA.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Postes serão colocados ao longo de uma estrada de $2$ km, um a cada $50$ m, incluindo um no início e um no fim. A quantidade de postes é:",
+    "options": [
+      "$39$",
+      "$40$",
+      "$41$",
+      "$42$",
+      "$50$"
+    ],
+    "answerIndex": 2,
+    "explanation": "São $2000/50=40$ intervalos entre postes. Com postes nos dois extremos, a contagem inclusiva dá $40+1=41$ postes.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Progressão Aritmética: Termo Geral",
+    "question": "Um estoque começa com $100$ unidades e diminui $6$ unidades por semana, em PA. A primeira semana em que o estoque fica negativo é a:",
+    "options": [
+      "$16ª$",
+      "$17ª$",
+      "$18ª$",
+      "$19ª$",
+      "$20ª$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Queremos $100-6(n-1)<0$, ou seja, $n>17{,}66$. O primeiro inteiro válido é $n=18$, com $a_{18}=-2$; na semana $17$ ainda restam $4$ unidades.",
+    "difficulty": "dificil"
+  }
+]

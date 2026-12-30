@@ -1,0 +1,173 @@
+[
+  {
+    "back": "S_n = a_1 vezes (q elevado a n menos um) dividido por (q menos um), válida para q diferente de um. O expoente é n, não n menos um.",
+    "front": "Qual é a fórmula da soma dos n primeiros termos de uma PG e quando ela vale?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "No cancelamento ao subtrair q vezes S_n de S_n, sobra a_1 vezes q elevado a n, um passo além do último termo somado. O n menos um é do termo geral.",
+    "front": "Por que o expoente da soma é n e não n menos um?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "(q^n menos um)/(q menos um) e (um menos q^n)/(um menos q). Numerador e denominador trocam de sinal juntos; misturar as metades inverte o resultado.",
+    "front": "Quais são as duas formas da soma finita e qual é a pegadinha de sinal?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "A PG é constante e S_n = n vezes a_1. A fórmula geral quebra por divisão por zero.",
+    "front": "Quanto vale a soma de uma PG de razão um?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "a_n = S_n menos S_{n-1}: a diferença entre somas consecutivas é o termo que entrou.",
+    "front": "Como recuperar um termo a partir das somas parciais?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Subtraia as somas desde o início, como S_7 menos S_3, ou recomece a PG no primeiro termo do trecho com a mesma razão.",
+    "front": "Como somar um trecho que não começa no primeiro termo?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Quatro termos: a diferença dos índices mais um. Contar três é a pegadinha clássica.",
+    "front": "Do quarto ao sétimo termo, quantos termos há no trecho?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Só quando a razão está entre menos um e um. Nesse caso, S infinito = a_1 dividido por (um menos q).",
+    "front": "Quando a soma infinita de uma PG converge e quanto vale?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Com q = 1 ela cresce sem parar; com q = menos um ela oscila entre dois valores. Nenhuma das duas converge.",
+    "front": "O que acontece com a soma infinita se q = 1 ou q = menos um?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Razão um meio: 12 dividido por (um menos um meio) = 24, o dobro do primeiro termo.",
+    "front": "Qual é a soma infinita de 12, 6, 3, ...?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Razão menos um meio: denominador um menos (menos um meio) = um e meio, e 8 dividido por um e meio = 16/3, menor que o primeiro termo.",
+    "front": "Qual é a soma infinita de 8, menos 4, 2, ...?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "É o que falta somar depois de n termos: uma PG infinita que começa em a_{n+1}, valendo a_{n+1} dividido por (um menos q).",
+    "front": "O que é a cauda de uma soma infinita e quanto ela vale?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "É 0,27 mais 0,0027 mais ..., PG de razão 0,01: 0,27 dividido por 0,99 = 27/99 = 3/11.",
+    "front": "Como a dízima 0,2727... vira fração pela soma da PG?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Ela desce da altura inicial uma única vez; só as subidas seguintes têm descidas correspondentes de mesmo tamanho.",
+    "front": "Numa bola que quica, por que a primeira queda não é dobrada?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Subidas somam 10 dividido por um meio = 20; total = 20 mais duas vezes 20 = 60 metros.",
+    "front": "Bola cai de 20 m e sobe metade a cada quique. Distância total?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Um quarto: a área sente o quadrado do fator do lado. Somar áreas com razão um meio é a pegadinha.",
+    "front": "Se o lado cai à metade a cada etapa, qual é a razão das áreas?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "Monte a inequação com S_n, isole q elevado a n e tome o menor inteiro que satisfaz a desigualdade.",
+    "front": "Como achar em quantos períodos a soma ultrapassa uma meta?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "O sinal de q elevado a n depende de n ser par ou ímpar, mudando o sinal e o comportamento do total.",
+    "front": "Numa PG de razão negativa, por que a paridade de n importa na soma?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  },
+  {
+    "back": "3 vezes (256 menos um) dividido por um = 765. Usar expoente sete daria 381, a pegadinha.",
+    "front": "Qual é a soma dos 8 primeiros termos da PG de a_1 = 3 e q = 2?",
+    "id": "mat2-07-p3-pg-soma-termos-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat2-07-p3-pg-soma-termos-avancado"
+    ]
+  }
+]

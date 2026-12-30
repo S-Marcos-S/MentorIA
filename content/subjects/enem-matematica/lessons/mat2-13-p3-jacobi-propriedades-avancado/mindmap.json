@@ -1,0 +1,65 @@
+{
+  "branches": [
+    {
+      "points": [
+        "Somar a uma fila múltiplo de outra paralela não muda o $\\det$",
+        "$L_i \\leftarrow L_i+kL_j$, com $i\\neq j$",
+        "A fila de base $L_j$ não muda",
+        "Serve para criar zeros e triangularizar",
+        "Pegadinha: alterar as duas filas ao mesmo tempo"
+      ],
+      "title": "Teorema de Jacobi"
+    },
+    {
+      "points": [
+        "Fila nula implica $\\det=0$",
+        "Filas paralelas iguais implicam $\\det=0$",
+        "Filas proporcionais implicam $\\det=0$",
+        "Fila em combinação linear das outras implica $\\det=0$",
+        "Pegadinha: expandir sem olhar as filas"
+      ],
+      "title": "Determinante nulo"
+    },
+    {
+      "points": [
+        "Trocar duas filas inverte o sinal",
+        "Duas trocas restauram o sinal",
+        "$\\det(A^{T})=\\det(A)$",
+        "Regra de linhas vale para colunas",
+        "Pegadinha: esquecer uma troca no escalonamento"
+      ],
+      "title": "Sinal e transposta"
+    },
+    {
+      "points": [
+        "Uma fila vezes $k$: $\\det$ vezes $k$",
+        "Matriz inteira vezes $k$: $\\det(kA)=k^{n}\\det(A)$",
+        "$n$ é a ordem da matriz",
+        "Fator comum sai uma vez por fila",
+        "Pegadinha: responder $k\\det(A)$ para $\\det(kA)$"
+      ],
+      "title": "Fatores"
+    },
+    {
+      "points": [
+        "$\\det(AB)=\\det(A)\\det(B)$",
+        "$\\det(A^{2})=(\\det A)^{2}$",
+        "$\\det(A^{-1})=\\dfrac{1}{\\det A}$",
+        "Invertível somente se $\\det A\\neq0$",
+        "Pegadinha: supor $\\det(A+B)=\\det A+\\det B$"
+      ],
+      "title": "Binet e inversa"
+    },
+    {
+      "points": [
+        "Comparar filas antes de expandir",
+        "Criar zeros com Jacobi",
+        "Anotar troca e fator de cada operação",
+        "Triangular: $\\det$ é o produto da diagonal",
+        "Pegadinha: fator retirado e não compensado"
+      ],
+      "title": "Estratégia de prova"
+    }
+  ],
+  "center": "Teorema de Jacobi e Propriedades"
+}

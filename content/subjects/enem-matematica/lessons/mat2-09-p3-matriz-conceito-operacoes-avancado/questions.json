@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "O primeiro índice é a linha e o segundo é a coluna: $a_{23}$ está na segunda linha, terceira coluna, e vale $11$. O valor $3$ seria $a_{32}$, a posição trocada.",
+    "id": "q-1",
+    "options": [
+      "$5$",
+      "$3$",
+      "$11$",
+      "$9$",
+      "$2$"
+    ],
+    "question": "Numa matriz $A$ cujas linhas são, nesta ordem, $(4, 7, 9)$, $(2, 5, 11)$ e $(8, 3, 6)$, o elemento $a_{23}$ vale:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A transposta troca linhas por colunas, logo $A^{T}$ é $5 \\times 3$. O número de elementos é $3 \\cdot 5=15$, e não a soma $3+5=8$.",
+    "id": "q-2",
+    "options": [
+      "$3 \\times 5$ e $8$",
+      "$5 \\times 3$ e $15$",
+      "$3 \\times 5$ e $15$",
+      "$5 \\times 3$ e $8$",
+      "$15 \\times 1$ e $15$"
+    ],
+    "question": "Se $A$ é uma matriz de ordem $3 \\times 5$, a ordem de $A^{T}$ e o número de elementos de $A$ são, respectivamente:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "O escalar multiplica todos os elementos: $2A$ tem linhas $(4,-2)$ e $(0,6)$. Subtraindo $B$ posição a posição, obtemos $(3,-6)$ e $(2,1)$.",
+    "id": "q-3",
+    "options": [
+      "$(3, -6)$ e $(2, 1)$",
+      "$(3, 6)$ e $(-2, 1)$",
+      "$(5, 2)$ e $(-2, 11)$",
+      "$(1, -5)$ e $(2, -2)$",
+      "$(4, -2)$ e $(0, 6)$"
+    ],
+    "question": "Sejam $A$ de linhas $(2, -1)$ e $(0, 3)$ e $B$ de linhas $(1, 4)$ e $(-2, 5)$. A matriz $2A-B$ tem linhas:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "As linhas de $A$ são $(1, 0, -1)$ e $(3, 2, 1)$, cuja soma é $6$. Trocar os papéis de $i$ e $j$ na lei daria outra matriz, de soma $15$.",
+    "id": "q-4",
+    "options": [
+      "$15$",
+      "$9$",
+      "$3$",
+      "$6$",
+      "$12$"
+    ],
+    "question": "A matriz $A$, de ordem $2 \\times 3$, é definida por $a_{ij}=2i-j$. A soma de todos os elementos de $A$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "As dimensões internas coincidem nos dois sentidos, mas o resultado fica com as dimensões de fora: $AB$ é $2 \\times 2$ e $BA$ é $3 \\times 3$. Ordens diferentes, matrizes diferentes.",
+    "id": "q-5",
+    "options": [
+      "nenhum dos dois existe",
+      "só $AB$ existe e é $2 \\times 2$",
+      "só $BA$ existe e é $3 \\times 3$",
+      "ambos existem e têm a mesma ordem",
+      "ambos existem: $AB$ é $2 \\times 2$ e $BA$ é $3 \\times 3$"
+    ],
+    "question": "Se $A$ é $2 \\times 3$ e $B$ é $3 \\times 2$, sobre os produtos $AB$ e $BA$ é correto afirmar que:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Esse elemento combina a segunda linha de $A$ com a primeira coluna de $B$: $3 \\cdot 5 + 4 \\cdot 7 = 15+28=43$. O valor $21$ viria de multiplicar posição com posição, o que não é o produto matricial.",
+    "id": "q-6",
+    "options": [
+      "$21$",
+      "$43$",
+      "$22$",
+      "$50$",
+      "$19$"
+    ],
+    "question": "Sejam $A$ de linhas $(1, 2)$ e $(3, 4)$ e $B$ de linhas $(5, 6)$ e $(7, 8)$. O elemento da segunda linha e primeira coluna de $AB$ vale:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "O produto ocupa uma coluna, então somam-se os valores da coluna: $90+60+150=300$, e divide-se pelo número de lojas, três. A média é $100$ unidades; $300$ é o total, não a média.",
+    "id": "q-7",
+    "options": [
+      "$300$ unidades",
+      "$150$ unidades",
+      "$60$ unidades",
+      "$100$ unidades",
+      "$75$ unidades"
+    ],
+    "question": "Uma tabela de vendas tem lojas nas linhas e produtos nas colunas. As vendas do produto da segunda coluna, nas três lojas, foram $90$, $60$ e $150$ unidades. A média de vendas desse produto por loja é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Igualdade de matrizes gera uma equação por posição: $x+y=7$ e $x-y=1$, donde $x=4$ e $y=3$. Logo $x^{2}+y=16+3=19$.",
+    "id": "q-8",
+    "options": [
+      "$16$",
+      "$25$",
+      "$19$",
+      "$13$",
+      "$7$"
+    ],
+    "question": "A matriz de linhas $(x+y, 2)$ e $(3, x-y)$ é igual à matriz de linhas $(7, 2)$ e $(3, 1)$. O valor de $x^{2}+y$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Na diagonal secundária de uma matriz $4 \\times 4$, vale $i+j=5$: os elementos são $1 \\cdot 4$, $2 \\cdot 3$, $3 \\cdot 2$ e $4 \\cdot 1$, isto é, $4+6+6+4=20$. O valor $30$ seria a soma da diagonal principal.",
+    "id": "q-9",
+    "options": [
+      "$30$",
+      "$20$",
+      "$16$",
+      "$24$",
+      "$40$"
+    ],
+    "question": "A matriz $A$, de ordem $4 \\times 4$, é definida por $a_{ij}=i \\cdot j$. A soma dos elementos da diagonal secundária de $A$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Em $AB$, esse elemento é $1 \\cdot 1 + 2 \\cdot 3 = 7$; em $BA$, é $1 \\cdot 1 + 0 \\cdot 0 = 1$. A diferença é $6$, mostrando que o produto não é comutativo.",
+    "id": "q-10",
+    "options": [
+      "$0$",
+      "$-6$",
+      "$6$",
+      "$4$",
+      "$8$"
+    ],
+    "question": "Sejam $A$ de linhas $(1, 2)$ e $(0, 1)$ e $B$ de linhas $(1, 0)$ e $(3, 1)$. A diferença entre o elemento da primeira linha e primeira coluna de $AB$ e o elemento correspondente de $BA$ é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "O faturamento da segunda loja combina a segunda linha de quantidades com a coluna de preços: $8 \\cdot 20 + 12 \\cdot 30 = 160+360=520$ reais. O valor $350$ seria o faturamento da primeira loja.",
+    "id": "q-11",
+    "options": [
+      "$350$",
+      "$400$",
+      "$600$",
+      "$520$",
+      "$870$"
+    ],
+    "question": "As quantidades vendidas por duas lojas, de dois produtos, formam a matriz de linhas $(10, 5)$ e $(8, 12)$, com lojas nas linhas. Os preços dos produtos são $20$ e $30$ reais. O faturamento da segunda loja, em reais, é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A linha de notas vezes a coluna de pesos dá $8 \\cdot 2 + 6 \\cdot 3 + 9 \\cdot 5 = 79$, que ainda precisa ser dividido pela soma dos pesos, $10$: a média é $7{,}9$. O valor $7{,}7$ seria a média simples, ignorando os pesos.",
+    "id": "q-12",
+    "options": [
+      "$7{,}7$",
+      "$79$",
+      "$7{,}9$",
+      "$8{,}0$",
+      "$7{,}5$"
+    ],
+    "question": "Um aluno obteve notas $8$, $6$ e $9$ em três avaliações com pesos $2$, $3$ e $5$, respectivamente. A média ponderada desse aluno é:",
+    "topic": "Matriz: Conceito e Operações Básicas"
+  }
+]

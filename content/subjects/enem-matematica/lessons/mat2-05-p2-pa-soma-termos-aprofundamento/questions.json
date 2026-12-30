@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Pares equidistantes somam trinta: três pares dão $S_6 = \\frac{6 \\cdot (5 + 25)}{2} = 90$.",
+    "id": "q-1",
+    "options": [
+      "80",
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "question": "A soma dos termos da PA $(5, 9, 13, 17, 21, 25)$ é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "$n = \\frac{77 - 5}{4} + 1 = 18 + 1 = 19$ termos, sem esquecer o mais um.",
+    "id": "q-2",
+    "options": [
+      "17",
+      "19",
+      "18",
+      "20",
+      "21"
+    ],
+    "question": "Quantos termos tem a PA $(5, 9, 13, \\ldots, 77)$?",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Os $n$ primeiros ímpares somam $n^2$; para $n = 20$, são quatrocentos.",
+    "id": "q-3",
+    "options": [
+      "200",
+      "380",
+      "420",
+      "400",
+      "800"
+    ],
+    "question": "A soma dos vinte primeiros números ímpares é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Com quantidade ímpar, a soma é $n$ vezes o termo central: $9 \\cdot 30 = 270$.",
+    "id": "q-4",
+    "options": [
+      "270",
+      "240",
+      "255",
+      "285",
+      "300"
+    ],
+    "question": "Uma PA de nove termos tem termo central igual a trinta. A soma dos nove termos é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "$a_6 = 19$, $a_{15} = 46$ e são dez termos: $\\frac{10 \\cdot (19 + 46)}{2} = 325$.",
+    "id": "q-5",
+    "options": [
+      "300",
+      "312",
+      "340",
+      "375",
+      "325"
+    ],
+    "question": "Na PA de primeiro termo quatro e razão três, a soma do sexto ao décimo quinto termo é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$a_{20} = 24 + 19 \\cdot 3 = 81$ e $S_{20} = \\frac{20 \\cdot (24 + 81)}{2} = 1050$.",
+    "id": "q-6",
+    "options": [
+      "975",
+      "1020",
+      "1050",
+      "1080",
+      "1110"
+    ],
+    "question": "Um anfiteatro tem vinte fileiras, vinte e quatro assentos na primeira e três a mais a cada fileira. O total de assentos é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$S_{20} - S_{10} = 1050 - 375 = 675$, pois $S_{10} = \\frac{10 \\cdot (24 + 51)}{2} = 375$.",
+    "id": "q-7",
+    "options": [
+      "600",
+      "675",
+      "645",
+      "705",
+      "750"
+    ],
+    "question": "No anfiteatro da questão anterior, quantos assentos há da décima primeira à vigésima fileira?",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "$a_n = S_n - S_{n-1} = 4n + 1$; a razão é o coeficiente de $n$, ou seja, quatro.",
+    "id": "q-8",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "question": "Se a soma dos $n$ primeiros termos de uma PA é $S_n = 2n^2 + 3n$, a razão dessa PA é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "$\\frac{n}{2} \\cdot \\left[12 + 4(n - 1)\\right] = 336$ leva a $n^2 + 2n - 168 = 0$, com raízes $12$ e $-14$; vale $n = 12$.",
+    "id": "q-9",
+    "options": [
+      "12",
+      "10",
+      "11",
+      "13",
+      "14"
+    ],
+    "question": "Com primeiro termo seis, razão quatro e soma total $336$, o número de termos somados é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Os termos positivos vão até $a_{13} = 2$; a soma máxima é $S_{13} = \\frac{13 \\cdot (50 + 2)}{2} = 338$.",
+    "id": "q-10",
+    "options": [
+      "300",
+      "325",
+      "350",
+      "364",
+      "338"
+    ],
+    "question": "Na PA decrescente de primeiro termo cinquenta e razão $-4$, a maior soma parcial possível é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$a_{10} = 50 + 9 \\cdot 2 = 68$ e $S_{10} = \\frac{10 \\cdot (50 + 68)}{2} = 590$ toneladas.",
+    "id": "q-11",
+    "options": [
+      "560 t",
+      "580 t",
+      "590 t",
+      "600 t",
+      "620 t"
+    ],
+    "question": "Uma produção cresce de forma constante: cinquenta toneladas no primeiro ano e duas a mais a cada ano. O total produzido nos dez primeiros anos é:",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "O pareamento constante dos equidistantes é a propriedade que sustenta a fórmula da soma; as demais afirmações violam a contagem, a definição ou o contexto.",
+    "id": "q-12",
+    "options": [
+      "A média dos termos é sempre o primeiro termo.",
+      "Termos equidistantes dos extremos têm soma constante.",
+      "A soma de um trecho dispensa contar os termos do trecho.",
+      "Crescimento percentual constante também é PA.",
+      "A raiz negativa de $n$ pode ser aceita em contextos de meses."
+    ],
+    "question": "Qual afirmação sobre a soma de uma PA está correta?",
+    "topic": "Progressão Aritmética: Soma dos Termos"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Dividindo um termo pelo anterior: $q = \\frac{15}{5} = 3$, confirmado nos demais pares.",
+    "id": "q-1",
+    "options": [
+      "$10$",
+      "$3$",
+      "$\\frac{1}{3}$",
+      "$5$",
+      "$15$"
+    ],
+    "question": "A razão da PG $5$, $15$, $45$, $135$, $\\ldots$ é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "$a_6 = 2 \\cdot 3^{5} = 2 \\cdot 243 = 486$. O valor $1\\,458$ sairia usando expoente $6$ em vez de $5$.",
+    "id": "q-2",
+    "options": [
+      "$162$",
+      "$729$",
+      "$486$",
+      "$1\\,458$",
+      "$54$"
+    ],
+    "question": "O sexto termo da PG de primeiro termo $2$ e razão $3$ é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A razão é $q = \\frac{40}{80} = 0{,}5$, entre $0$ e $1$, com $a_1 > 0$: os termos diminuem e se aproximam de zero.",
+    "id": "q-3",
+    "options": [
+      "crescente",
+      "constante",
+      "alternante",
+      "decrescente",
+      "oscilante"
+    ],
+    "question": "A PG $80$, $40$, $20$, $10$, $\\ldots$ é classificada como:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Multiplicando por $-2$ a cada passo: $3$, $-6$, $12$, $-24$, uma PG alternante.",
+    "id": "q-4",
+    "options": [
+      "$3$, $-6$, $12$, $-24$",
+      "$3$, $1$, $-1$, $-3$",
+      "$3$, $6$, $12$, $24$",
+      "$-3$, $6$, $-12$, $24$",
+      "$3$, $-1$, $-5$, $-9$"
+    ],
+    "question": "Uma PG tem razão $q = -2$ e primeiro termo $3$. Os seus quatro primeiros termos são:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "$96 = 12 \\cdot q^{3}$ dá $q^{3} = 8$ e $q = 2$; então $a_1 = \\frac{12}{2^{2}} = 3$.",
+    "id": "q-5",
+    "options": [
+      "$6$",
+      "$4$",
+      "$2$",
+      "$3$",
+      "$1{,}5$"
+    ],
+    "question": "Numa PG, $a_3 = 12$ e $a_6 = 96$. O primeiro termo é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$768 = 3 \\cdot 2^{n-1}$ dá $2^{n-1} = 256 = 2^{8}$, logo $n - 1 = 8$ e $n = 9$.",
+    "id": "q-6",
+    "options": [
+      "$8$",
+      "$10$",
+      "$9$",
+      "$7$",
+      "$11$"
+    ],
+    "question": "Na PG $3$, $6$, $12$, $24$, $\\ldots$, o termo $768$ ocupa a posição:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Crescer $20\\%$ é multiplicar por $1{,}2$; após três anos, $5\\,000 \\cdot 1{,}2^{3} = 5\\,000 \\cdot 1{,}728 = 8\\,640$ reais. Somar R\\$ $1\\,000$ por ano daria os R\\$ $8\\,000$ da alternativa de PA.",
+    "id": "q-7",
+    "options": [
+      "R\\$ $8\\,000$",
+      "R\\$ $8\\,640$",
+      "R\\$ $7\\,200$",
+      "R\\$ $10\\,368$",
+      "R\\$ $6\\,000$"
+    ],
+    "question": "Um capital de R\\$ $5\\,000$ rende $20\\%$ ao ano, em juros compostos. Após três anos, o montante é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "O termo do meio é a média geométrica dos vizinhos: $x^{2} = 4 \\cdot 36 = 144$, logo $x = 12$ ou $x = -12$.",
+    "id": "q-8",
+    "options": [
+      "apenas $12$",
+      "apenas $20$",
+      "$12$ ou $-12$",
+      "apenas $-12$",
+      "$18$ ou $-18$"
+    ],
+    "question": "Os números $4$, $x$ e $36$ estão, nessa ordem, em PG. Os valores possíveis de $x$ são:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "$-384 = 48 \\cdot q^{3}$ dá $q^{3} = -8$ e $q = -2$; de $a_5 = a_1 \\cdot 16 = 48$ vem $a_1 = 3$, e $a_{10} = 3 \\cdot (-2)^{9} = -1\\,536$.",
+    "id": "q-9",
+    "options": [
+      "$1\\,536$",
+      "$-768$",
+      "$768$",
+      "$-1\\,536$",
+      "$-3\\,072$"
+    ],
+    "question": "Numa PG, $a_5 = 48$ e $a_8 = -384$. O décimo termo é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Termos equidistantes têm produto constante: $a_2 \\cdot a_8 = a_5^{2} = 144$; como os termos são positivos, $a_5 = 12$.",
+    "id": "q-10",
+    "options": [
+      "$72$",
+      "$12$",
+      "$24$",
+      "$144$",
+      "$36$"
+    ],
+    "question": "Numa PG finita de nove termos positivos, $a_2 \\cdot a_8 = 144$. O quinto termo é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Três meios geram quatro saltos: $162 = 2 \\cdot q^{4}$, logo $q^{4} = 81$ e, com meios positivos, $q = 3$.",
+    "id": "q-11",
+    "options": [
+      "$9$",
+      "$\\sqrt{3}$",
+      "$81$",
+      "$3$",
+      "$\\frac{3}{2}$"
+    ],
+    "question": "Inserindo três meios geométricos positivos entre $2$ e $162$, a razão da PG obtida é:",
+    "topic": "Progressão Geométrica"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Após $t$ horas há $100 \\cdot 2^{t}$ bactérias; $2^{t} > 100$ exige $t = 7$, pois $2^{6} = 64$ dá $6\\,400$ e $2^{7} = 128$ dá $12\\,800$.",
+    "id": "q-12",
+    "options": [
+      "$6$ horas",
+      "$7$ horas",
+      "$8$ horas",
+      "$5$ horas",
+      "$10$ horas"
+    ],
+    "question": "Uma cultura começa com $100$ bactérias e dobra a cada hora. O número de bactérias ultrapassa $10\\,000$ pela primeira vez após:",
+    "topic": "Progressão Geométrica"
+  }
+]
