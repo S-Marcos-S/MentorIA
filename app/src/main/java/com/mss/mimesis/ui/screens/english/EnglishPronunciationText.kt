@@ -132,7 +132,7 @@ private object EnglishPronunciationStore {
  * Re-checks the server on resume, like rememberEnglishCourse.
  */
 @Composable
-fun rememberEnglishPronunciation(): EnglishPronunciationMatcher? {
+internal fun rememberEnglishPronunciation(): EnglishPronunciationMatcher? {
     val context = LocalContext.current
     val lifecycleOwner = LocalLifecycleOwner.current
     val matcher by EnglishPronunciationStore.matcher.collectAsState()
@@ -185,7 +185,7 @@ private fun parseStrikeMarkup(text: String): Pair<String, List<IntRange>> {
  * is itself tappable English).
  */
 @Composable
-fun TappablePronunciationText(
+internal fun TappablePronunciationText(
     text: String,
     matcher: EnglishPronunciationMatcher?,
     audio: EnglishAudioPlayer,
@@ -272,7 +272,7 @@ fun TappablePronunciationText(
  * the affordance. Blank audio renders plain text, as before.
  */
 @Composable
-fun TappableEnglishText(
+internal fun TappableEnglishText(
     text: String,
     audioPath: String,
     audio: EnglishAudioPlayer,
