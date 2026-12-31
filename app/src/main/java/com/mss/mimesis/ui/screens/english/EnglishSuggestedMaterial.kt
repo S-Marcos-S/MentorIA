@@ -288,7 +288,6 @@ private fun SuggestedVideoRow(
     }
 }
 
-@Composable
 /**
  * Glossary of one suggested video: each word with pronunciation,
  * translation and its audio, presented above the player.
