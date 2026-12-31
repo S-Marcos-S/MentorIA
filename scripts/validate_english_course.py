@@ -21,17 +21,20 @@ Rejeita (erro = não publica):
 
 Pronúncia tocável (regra do Marcos, 31/12/2026; protocolo, seção 15):
 toda palavra solta e toda frase em inglês nas explicações são tocáveis
-na voz robotizada padrão, com áudios deduplicados no registro
+em TTS simples estilo Google Tradutor (Piper en_US-amy-medium;
+proibido humanizar/processar -- rejeição do Marcos em 31/12/2026),
+com áudios deduplicados no registro
 content/english/pronunciation.json (gerado em lotes por nível por
 scripts/build_english_pronunciation.py). Como o registro ainda está
 sendo gerado em lotes, essa checagem NÃO reprova por padrão: sem flag
 ela é só um aviso resumido do que falta no escopo validado. Com
 --pronunciation ela vira erro (portão de publicação de nível cujo lote
 já foi gerado): registro ausente/inválido, voice diferente de
-avocado_v2:MAI_01, palavra de card (words[].en) fora de words, frase
+piper:en_US-amy-medium, palavra de card (words[].en) fora de words, frase
 estruturada (explanationSection.rows[].en, explanationSection.example.en
-e words[].example) fora de phrases, ou entrada sem áudio existente no
-repo. A chave é a mesma normalização do gerador: minúsculas, apóstrofo
+e words[].example) fora de phrases, ou entrada sem áudio no caminho
+R2 pron2/ (áudio de pronúncia mora só no R2/Cloudflare, nunca no
+repositório Git -- decisão do Marcos, 31/12/2026). A chave é a mesma normalização do gerador: minúsculas, apóstrofo
 tipográfico -> ', espaços colapsados, pontuação das bordas removida.
 
 Uso:
@@ -65,7 +68,7 @@ MIN_CAUTION = 150
 MIN_ROWS = 4
 MIN_REPEAT_PAUSE = 2.0
 MAX_REPEAT_PAUSE = 5.0
-PRONUNCIATION_VOICE = "avocado_v2:MAI_01"  # voz robotizada padrão
+PRONUNCIATION_VOICE = "piper:en_US-amy-medium"  # TTS simples estilo Google Tradutor
 PRONUNCIATION_REGISTRY = "content/english/pronunciation.json"
 YOUTUBE_ID = re.compile(r"^[A-Za-z0-9_-]{6,20}$")
 
@@ -242,9 +245,9 @@ def validate_pronunciation(course, levels, repo, registry_path, strict,
                             f"({registry_path}): esperado objeto JSON")
             registry = {}
     if registry:
-        if registry.get("version") != 1:
+        if registry.get("version") != 2:
             problems.append(f"pronunciation.json version = "
-                            f"{registry.get('version')!r} (esperado 1)")
+                            f"{registry.get('version')!r} (esperado 2)")
         if registry.get("voice") != PRONUNCIATION_VOICE:
             problems.append(f"pronunciation.json voice = "
                             f"{registry.get('voice')!r} (esperado "
@@ -276,9 +279,13 @@ def validate_pronunciation(course, levels, repo, registry_path, strict,
                 elif not isinstance(entry, dict) or not entry.get("audio"):
                     reason = (f"entrada {kind}[{key!r}] do registro de "
                               f"pronúncia sem áudio")
-                elif not (repo / entry["audio"]).is_file():
-                    reason = (f"áudio de pronúncia ausente no repo: "
-                              f"{entry['audio']} ({kind}[{key!r}])")
+                elif not entry["audio"].startswith(
+                        "content/english/audio/pron2/"):
+                    # Pronunciation audio lives ONLY on R2 (Marcos,
+                    # 2026-12-31); the registry path is the R2 key and
+                    # the MP3 must never be committed to the repo.
+                    reason = (f"áudio de pronúncia fora do caminho R2 "
+                              f"pron2/: {entry['audio']} ({kind}[{key!r}])")
                 else:
                     continue
                 missing_unique[kind].add(key)

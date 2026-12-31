@@ -3,14 +3,17 @@
 
 Rule (Marcos, 2026-12-31): every standalone English word and every English
 phrase inside English-lesson explanations is tappable to hear its
-pronunciation, in the standard robotic voice; dialogues keep the human
+pronunciation, in simple standard TTS (Google-Translate style,
+Piper en_US-amy-medium; Marcos rejected the humanized v0.1.97 audios
+on 2026-12-31 -- never humanize/process these audios); dialogues keep
+the human
 voices. The same word anywhere reuses the SAME server audio (never
 regenerated); each distinct phrase is read as a phrase and saved on the
 server (identical phrases deduplicated too).
 
 Registry: content/english/pronunciation.json
-  {"version":1,"voice":"avocado_v2:MAI_01",
-   "words":{norm:{"text":...,"audio":"content/english/audio/pron/word-<sha1>.mp3"}},
+  {"version":2,"voice":"piper:en_US-amy-medium",
+   "words":{norm:{"text":...,"audio":"content/english/audio/pron2/word-<sha1>.mp3"}},
    "phrases":{norm:{... "phrase-<sha1>.mp3"}}}
 Normalization: lowercase, curly apostrophe -> ', collapsed spaces, edge
 punctuation stripped (phrases keep internal punctuation, lose final .!?).
@@ -26,7 +29,14 @@ Extraction (retroactive, Levels in --levels):
             a word inside a matched phrase plays the phrase, a
             standalone word plays the word.
 
-Generation is resumable: existing pron/*.mp3 files are never regenerated.
+Generation is resumable: existing staged pron2/*.mp3 files are never
+regenerated. After generating, upload new files to R2 (same
+content/english/audio/pron2/ keys) and commit ONLY pronunciation.json
++ scripts -- never the MP3s.
+Piper model/packages live in ~/workspace/mentoria-audioaulas/pron-tts/
+(en_US-amy-medium.onnx + pkgs/); only minimal handling is allowed:
+trim lead/trail silence to a small pad, fixed -2 dB headroom, 64 kbps
+mono. No loudnorm, no context-sentence trimming, no humanization.
 pronunciation.json only lists entries whose audio exists on disk, so a
 partial batch is publishable and later batches extend it.
 
@@ -48,8 +58,12 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 COURSE = REPO / "content" / "english" / "course.json"
 REGISTRY = REPO / "content" / "english" / "pronunciation.json"
-PRON_DIR = REPO / "content" / "english" / "audio" / "pron"
-VOICE = "avocado_v2:MAI_01"  # standard robotic voice (Aria, American)
+# Pronunciation MP3s live ONLY on R2 (Marcos, 2026-12-31), never in Git:
+# generation stages them outside the repo and they are uploaded to the
+# bucket under content/english/audio/pron2/<file> keys.
+PRON_DIR = (Path.home() / "workspace" / "mentoria-audioaulas" /
+            "pron-tts" / "pron2")
+VOICE = "piper:en_US-amy-medium"  # simple standard TTS, Google-Translate style
 FUNC = set("the is are was were be been being to of in on at for with and or "
            "but if you he she it we they i my your his her our their this "
            "that these those not does did have has had will would can could "
@@ -133,61 +147,52 @@ def valid_mp3(path):
         return False
 
 
+_piper_voice = None
+PIPER_HOME = Path.home() / "workspace" / "mentoria-audioaulas" / "pron-tts"
+
+
+def _tts_text(text):
+    t = text.replace("\u2019", "'")
+    t = t.replace("->", ", ").replace("\u2014", ", ").replace("\u2013", ", ")
+    t = t.replace(" / ", ", ").replace("/", ", ")
+    t = t.replace("(", "").replace(")", "")
+    t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r",\s*,", ",", t)
+    if t and t[-1] not in ".!?":
+        t += "."
+    return t
+
+
 def synth(job):
+    """Simple standard TTS (Piper en_US-amy-medium), no humanization,
+    no loudnorm, no context trimming (Marcos, 2026-12-31)."""
+    global _piper_voice
+    import io
+    import wave
     kind, key, text = job
     dest = PRON_DIR / fname(kind, key)
     if valid_mp3(dest):
         return job, "skip"
-    # Isolated words the language detector rejects fall back to a context
-    # sentence trimmed to the final word(s) at the last silence gap.
-    variants = [text] if kind == "phrase" else [text, f"{text}!",
-                                                 f"Say {text}.",
-                                                 f"Yesterday I {text}.",
-                                                 f"Time to {text}."]
-    last = ""
-    for variant in variants:
-        for attempt in range(2):
-            with tempfile.TemporaryDirectory() as td:
-                raw = Path(td) / "raw.mp3"
-                r = subprocess.run(
-                    ["/opt/hatch/bin/tts", "speak", "--voice", VOICE,
-                     "--language", "en", "--format", "mp3",
-                     "--output", str(raw), "--text-stdin",
-                     "--timeout-secs", "300"],
-                    input=variant.encode(), capture_output=True)
-                if r.returncode != 0 or not raw.is_file():
-                    last = (r.stdout + r.stderr).decode(errors="replace")[-200:]
-                    time.sleep(3 * (attempt + 1))
-                    continue
-                af = "loudnorm=I=-16:TP=-1.5:LRA=11"
-                if kind == "word" and variant.startswith(("Say ", "Yesterday ", "Time to ")):
-                    det = subprocess.run(
-                        ["ffmpeg", "-i", str(raw), "-af",
-                         "silencedetect=noise=-50dB:d=0.07", "-f", "null", "-"],
-                        capture_output=True, text=True)
-                    ends = [float(m) for m in
-                            re.findall(r"silence_end: ([\d.]+)", det.stderr)]
-                    dur = float(subprocess.check_output(
-                        ["ffprobe", "-v", "error", "-show_entries",
-                         "format=duration", "-of", "csv=p=0", str(raw)],
-                        text=True).strip())
-                    internal = [e for e in ends if 0.3 < e < dur - 0.25]
-                    if not internal:
-                        last = "no internal silence gap to trim at"
-                        continue
-                    af = (f"atrim=start={max(0.0, internal[-1]-0.05):.3f},"
-                          f"asetpts=PTS-STARTPTS,{af}")
-                tmp_out = Path(td) / "final.mp3"
-                subprocess.run(
-                    ["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-af",
-                     af, "-ac", "1",
-                     "-codec:a", "libmp3lame", "-b:a", "64k", str(tmp_out)],
-                    check=True)
-                PRON_DIR.mkdir(parents=True, exist_ok=True)
-                shutil.move(str(tmp_out), str(dest))
-                return job, "done"
-    return job, f"FAIL {last}"
-
+    if _piper_voice is None:
+        sys.path.insert(0, str(PIPER_HOME / "pkgs"))
+        from piper import PiperVoice
+        _piper_voice = PiperVoice.load(str(PIPER_HOME / "en_US-amy-medium.onnx"))
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        _piper_voice.synthesize_wav(_tts_text(text), w)
+    af = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,"
+          "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,"
+          "areverse,volume=-2dB")
+    PRON_DIR.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(".tmp.mp3")
+    r = subprocess.run(
+        ["ffmpeg", "-y", "-v", "error", "-i", "pipe:0", "-af", af,
+         "-ac", "1", "-codec:a", "libmp3lame", "-b:a", "64k", str(tmp)],
+        input=buf.getvalue(), capture_output=True)
+    if r.returncode != 0 or not tmp.is_file() or tmp.stat().st_size <= 512:
+        return job, f"FAIL {r.stderr.decode(errors='replace')[-200:]}"
+    tmp.rename(dest)
+    return job, "done"
 
 def main():
     ap = argparse.ArgumentParser()
@@ -219,16 +224,18 @@ def main():
                 print(f"[{n}/{len(missing)}] ok", flush=True)
     # Registry lists only entries whose audio exists (partial = publishable),
     # merged with any previous registry so earlier batches are kept.
-    registry = {"version": 1, "voice": VOICE, "words": {}, "phrases": {}}
+    registry = {"version": 2, "voice": VOICE, "words": {}, "phrases": {}}
     if REGISTRY.is_file():
         registry = json.loads(REGISTRY.read_text(encoding="utf-8"))
+        registry["version"] = 2
+        registry["voice"] = VOICE
     for kind, table in (("word", words), ("phrase", phrases)):
         bucket = registry["words" if kind == "word" else "phrases"]
         for key, text in table.items():
             name = fname(kind, key)
             if valid_mp3(PRON_DIR / name):
                 bucket[key] = {"text": text,
-                               "audio": f"content/english/audio/pron/{name}"}
+                               "audio": f"content/english/audio/pron2/{name}"}
     REGISTRY.write_text(json.dumps(registry, ensure_ascii=False, indent=1,
                                    sort_keys=True), encoding="utf-8")
     print(f"registry: words={len(registry['words'])} "
