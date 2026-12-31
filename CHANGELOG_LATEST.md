@@ -1,6 +1,5 @@
-# Novidades da versão 0.1.94
+# Novidades da versão 0.1.96
 
-- **Desafio de cenas no inglês**: cenas reais de séries e filmes em cada aula do Nível 0 — assista sem legenda, escreva o que entendeu e compare com a transcrição.
-- **Material sugerido**: ao final da aula, vídeos do conteúdo que você estudou, com glossário antes de assistir.
-- **Inglês A2 completo**: níveis 5 a 8 com todos os áudios.
-- **Janela de atualização**: quando houver versão nova, o Mimesis avisa com as novidades e o botão para atualizar.
+- **Inglês**: dentro de uma aula ou desafio, o botão de voltar do celular agora pergunta se você quer sair antes de fechar a tela. Tocando em Continuar, você segue exatamente de onde parou.
+- **Inglês**: correções dos Níveis 5 a 7, com aulas expandidas, explicação de cada palavra, desafio de cenas e material sugerido.
+- **Inglês**: cenas que não tocavam no Brasil foram substituídas por cenas verificadas.

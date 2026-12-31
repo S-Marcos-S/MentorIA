@@ -67,6 +67,7 @@ import androidx.compose.material.icons.rounded.SlowMotionVideo
 import androidx.compose.material.icons.rounded.Replay5
 import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.VolumeUp
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
@@ -79,6 +80,7 @@ import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
@@ -419,6 +421,46 @@ fun PronunciationText(
         fontSize = fontSize,
         color = color,
     )
+}
+
+
+/**
+ * System back inside an English lesson/challenge never exits silently
+ * (Marcos, 31/12/2026): it asks first, and staying preserves the exact
+ * state/progress on screen because nothing is popped or reset.
+ */
+@Composable
+private fun EnglishExitConfirmation(
+    kind: String,
+    onExit: () -> Unit,
+) {
+    var confirming by remember { mutableStateOf(false) }
+    androidx.activity.compose.BackHandler { confirming = true }
+    if (confirming) {
+        AlertDialog(
+            onDismissRequest = { confirming = false },
+            title = { Text("Sair $kind?") },
+            text = {
+                Text(
+                    "Você quer sair $kind agora? " +
+                        "Se ficar, continua exatamente de onde parou.",
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        confirming = false
+                        onExit()
+                    },
+                ) { Text("Sair") }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirming = false }) {
+                    Text("Continuar")
+                }
+            },
+        )
+    }
 }
 
 @Composable
@@ -1398,9 +1440,7 @@ fun EnglishLessonScreen(
     } else {
         scores.size.toFloat() / lesson.words.size
     }
-    androidx.activity.compose.BackHandler(enabled = hasSteps && step > 0) {
-        step--
-    }
+    EnglishExitConfirmation(kind = "da aula", onExit = onBack)
 
     Box(
         modifier = modifier
@@ -2397,6 +2437,7 @@ fun EnglishChallengeScreen(
     val node = level?.nodes?.firstOrNull { it.id == nodeId }
     var answer by remember { mutableStateOf("") }
     var revealed by remember { mutableStateOf(false) }
+    EnglishExitConfirmation(kind = "do desafio", onExit = onBack)
 
     LazyColumn(
         modifier = modifier
@@ -3091,6 +3132,7 @@ fun EnglishDictationScreen(
     var wrongWordsText by remember { mutableStateOf("") }
     var finished by remember { mutableStateOf(false) }
     var savedWords by remember { mutableStateOf<List<String>>(emptyList()) }
+    EnglishExitConfirmation(kind = "do desafio", onExit = onBack)
 
     // Full player over the dictation audio, downloaded from the server
     // (R2 primary, GitHub fallback) and cached on device.
@@ -4573,7 +4615,7 @@ fun EnglishSceneChallengeScreen(
             else -> onBack()
         }
     }
-    androidx.activity.compose.BackHandler(enabled = phase != 0) { back() }
+    EnglishExitConfirmation(kind = "do desafio", onExit = onBack)
 
     Column(
         modifier = modifier
