@@ -70,6 +70,12 @@ data class EnglishSceneChallenge(
     /** Lesson the scenes draw from, e.g. "Minha vida"; shown on entry. */
     val lessonTitle: String = "",
     val scenes: List<EnglishScene> = emptyList(),
+    /**
+     * Why this challenge has 3-4 scenes instead of the target of 5
+     * (rule of 31/12/2026: several scenes per lesson, minimum 3 with a
+     * recorded reason). Curation record, not shown to the student.
+     */
+    val belowTargetReason: String = "",
 )
 
 /**
@@ -375,6 +381,12 @@ data class EnglishWord(
     val examplePronunciation: String,
     val exampleTranslation: String,
     val mouthTip: String = "",
+    /**
+     * Per-word explanation in Portuguese (uso, contexto, diferença, erro
+     * comum do brasileiro), shown on the word card. Empty on older
+     * course.json, which stays valid as-is. ~~wrong~~ marks a wrong form.
+     */
+    val usageNote: String = "",
     val audio: String,
     val exampleAudio: String,
 )

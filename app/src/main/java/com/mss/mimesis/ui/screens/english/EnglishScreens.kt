@@ -373,6 +373,22 @@ fun rememberEnglishAudio(): EnglishAudioPlayer {
     return player
 }
 
+/** Text with ~~wrong form~~ segments struck through (marked errors). */
+private fun strikeAnnotated(text: String) = buildAnnotatedString {
+    var rest = text
+    while (true) {
+        val start = rest.indexOf("~~")
+        if (start < 0) { append(rest); break }
+        append(rest.substring(0, start))
+        val end = rest.indexOf("~~", start + 2)
+        if (end < 0) { append(rest.substring(start + 2)); break }
+        withStyle(SpanStyle(textDecoration = TextDecoration.LineThrough)) {
+            append(rest.substring(start + 2, end))
+        }
+        rest = rest.substring(end + 2)
+    }
+}
+
 /** Pronunciation with [x] segments underlined (complex sounds). */
 @Composable
 fun PronunciationText(
@@ -1944,6 +1960,16 @@ private fun LessonWordCard(
                         color = palette.textVariant,
                     )
                 }
+            }
+
+            // Per-word explanation (uso, contexto, diferença, erro comum).
+            if (word.usageNote.isNotBlank()) {
+                Text(
+                    strikeAnnotated(word.usageNote),
+                    fontSize = 13.sp,
+                    lineHeight = 19.sp,
+                    color = palette.textVariant,
+                )
             }
 
             // Example sentence inside the card, small audio button beside it.
