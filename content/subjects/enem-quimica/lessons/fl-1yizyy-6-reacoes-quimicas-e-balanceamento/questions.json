@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "6 - Classificação das reações",
-    "question": "Considere I) Fe + CuSO₄ → Cu + FeSO₄ e II) FeS + 2HCl → FeCl₂ + H₂S. Um aluno classificou ambas como permutação apenas porque há troca entre os reagentes. A classificação correta, pelas substâncias participantes e pelos sinônimos da aula, é:",
+    "topic": "Reações químicas e balanceamento",
+    "question": "Considere I) $\\mathrm{Fe + CuSO_4 \\rightarrow Cu + FeSO_4}$ e II) $\\mathrm{FeS + 2HCl \\rightarrow FeCl_2 + H_2S}$. A classificação correta das duas reações é:",
     "options": [
-      "I e II são permutação (dupla troca), pois nas duas reações duas substâncias compostas trocam componentes entre si.",
-      "I é deslocamento (simples troca) e II é permutação (dupla troca), pois em I há simples + composta e em II há duas compostas.",
-      "I é simples troca (permutação) e II é dupla troca (deslocamento), pois em I há simples + composta e em II há duas compostas.",
-      "I é permutação (dupla troca) e II é deslocamento (simples troca), pois só em II uma substância simples reage com uma composta."
+      "I e II são permutação, pois nas duas há troca entre substâncias compostas.",
+      "I é deslocamento e II é permutação, pois em I há simples mais composta e em II há duas compostas.",
+      "I é simples troca e II é dupla troca, mas os sinônimos são permutação e deslocamento, respectivamente.",
+      "I é permutação e II é deslocamento, pois só em II uma substância simples reage com uma composta.",
+      "I é síntese e II é decomposição, pois I forma um sal e II libera um gás."
     ],
     "answerIndex": 1,
-    "explanation": "Em I, Fe simples reage com CuSO₄ composta, caracterizando simples troca ou deslocamento; em II, FeS e HCl são compostas, caracterizando dupla troca ou permutação. A alternativa D acerta os tipos e as substâncias, mas inverte os sinônimos, erro típico de quem confunde deslocamento com permutação."
+    "explanation": "Em I, o ferro simples reage com o sulfato de cobre composto: simples troca, ou deslocamento. Em II, sulfeto de ferro e ácido clorídrico são compostos: dupla troca, ou permutação. A alternativa C acerta os tipos, mas inverte os sinônimos; as demais trocam o padrão das substâncias.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "6 - Balanceamento e conservação da massa",
-    "question": "Ao balancear NH₃ + O₂ → NO + H₂O sem alterar as fórmulas, busca-se o conjunto de coeficientes que conserve simultaneamente N, H e O, conforme a conservação da massa de Lavoisier. Esse conjunto é:",
+    "topic": "Reações químicas e balanceamento",
+    "question": "Ao balancear $\\mathrm{NH_3 + O_2 \\rightarrow NO + H_2O}$ sem alterar as fórmulas, o conjunto de coeficientes que conserva N, H e O é:",
     "options": [
-      "4NH₃ + 3O₂ → 4NO + 6H₂O",
-      "4NH₃ + 5O₂ → 4NO + 4H₂O",
-      "4NH₃ + 5O₂ → 4NO + 6H₂O",
-      "2NH₃ + 5O₂ → 2NO + 3H₂O"
+      "4, 3, 4 e 6",
+      "4, 5, 4 e 4",
+      "2, 5, 2 e 3",
+      "4, 5, 4 e 6",
+      "1, 1, 1 e 1"
     ],
-    "answerIndex": 2,
-    "explanation": "Com 4, 5, 4 e 6, há 4 átomos de N, 12 de H e 10 de O em cada lado da equação. A alternativa B é tentadora porque iguala N e H, mas fornece apenas 6 átomos de O nos reagentes contra 10 nos produtos."
+    "answerIndex": 3,
+    "explanation": "Com 4, 5, 4 e 6 há 4 átomos de nitrogênio, 12 de hidrogênio e 10 de oxigênio de cada lado. As alternativas A e B desequilibram o oxigênio ou o hidrogênio, e a C não iguala o hidrogênio.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "6 - Balanceamento redox e Nox",
-    "question": "Num balanceamento redox, após determinar o Nox de todos os elementos, um aluno destacou os que mudaram: um elemento perdeu elétrons e teve o Nox aumentado; outro ganhou elétrons e teve o Nox diminuído. Para prosseguir conforme a sequência da aula, ele deve:",
+    "topic": "Reações químicas e balanceamento",
+    "question": "Num balanceamento redox, um elemento perdeu elétrons e teve o Nox aumentado, enquanto outro ganhou elétrons e teve o Nox diminuído. O procedimento correto é:",
     "options": [
-      "tratar quem perdeu elétrons como redutor e usar o ΔNox do redutor no coeficiente do próprio redutor, concluindo os demais coeficientes pelas tentativas.",
-      "tratar quem perdeu elétrons como redutor e usar o ΔNox do redutor no coeficiente do oxidante, e vice-versa, concluindo os demais coeficientes pelas tentativas.",
-      "tratar quem ganhou elétrons como redutor e usar o ΔNox do redutor no coeficiente do oxidante, concluindo os demais coeficientes pelas tentativas.",
-      "tratar quem perdeu elétrons como oxidante e usar o ΔNox do redutor no coeficiente do próprio redutor, concluindo os demais coeficientes pelas tentativas."
+      "Tratar quem perdeu elétrons como redutor e cruzar as variações de Nox entre redutor e oxidante antes de concluir pelas tentativas.",
+      "Tratar quem perdeu elétrons como oxidante e usar a variação do oxidante no coeficiente do próprio oxidante.",
+      "Tratar quem ganhou elétrons como redutor, pois ele reduz o próprio Nox.",
+      "Ignorar o Nox e alterar os índices até os átomos fecharem.",
+      "Igualar apenas os oxigênios, pois os elétrons não precisam se conservar."
+    ],
+    "answerIndex": 0,
+    "explanation": "Quem perde elétrons se oxida e atua como agente redutor; quem ganha se reduz e atua como oxidante. As variações totais de Nox são cruzadas entre os dois para igualar elétrons perdidos e ganhos. Alterar índices muda as substâncias, e os elétrons precisam se conservar.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Reações químicas e balanceamento",
+    "question": "Uma reação que absorve calor do ambiente e na qual a energia dos reagentes é menor que a dos produtos é classificada como:",
+    "options": [
+      "Exotérmica",
+      "De síntese",
+      "Endotérmica",
+      "De deslocamento",
+      "Irreversível"
+    ],
+    "answerIndex": 2,
+    "explanation": "Endotérmica é a reação que absorve energia, guardando-a nos produtos, como a fotossíntese. Exotérmica faz o contrário e libera calor; síntese, deslocamento e irreversível classificam outros aspectos da reação.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Reações químicas e balanceamento",
+    "question": "A decomposição de uma substância provocada pela luz, como a da água na fotossíntese, recebe o nome de:",
+    "options": [
+      "Pirólise",
+      "Eletrólise",
+      "Permutação",
+      "Fotólise",
+      "Deslocamento"
+    ],
+    "answerIndex": 3,
+    "explanation": "Fotólise é a decomposição pela luz. Pirólise é pelo calor e eletrólise é pela corrente elétrica; permutação e deslocamento são tipos de troca, não de decomposição.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Reações químicas e balanceamento",
+    "question": "Na reação $\\mathrm{Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu}$, o zinco passa do Nox zero para mais dois e o cobre passa de mais dois para zero. É correto afirmar que:",
+    "options": [
+      "O zinco é o agente oxidante, pois seu Nox aumentou.",
+      "O cobre é o agente redutor, pois foi reduzido.",
+      "O zinco se oxidou e atuou como agente redutor, enquanto o cobre se reduziu.",
+      "Não há oxirredução, pois o sulfato não muda de Nox.",
+      "O zinco ganhou elétrons, pois seu Nox ficou positivo."
+    ],
+    "answerIndex": 2,
+    "explanation": "Nox aumentando indica perda de elétrons: o zinco se oxidou e, por ceder elétrons, é o agente redutor. O cobre ganhou elétrons e se reduziu. O sulfato ser espectador não elimina a oxirredução entre zinco e cobre.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Reações químicas e balanceamento",
+    "question": "Um estudante balanceou a combustão do metano escrevendo $\\mathrm{CH_4 + O_2 \\rightarrow CO_2 + H_4O}$ para igualar os hidrogênios. O erro dele foi:",
+    "options": [
+      "Usar coeficiente fracionário no oxigênio.",
+      "Alterar o índice do hidrogênio na água, mudando a substância, em vez de ajustar coeficientes.",
+      "Classificar a combustão como endotérmica.",
+      "Esquecer o catalisador da reação.",
+      "Trocar reagentes por produtos."
     ],
     "answerIndex": 1,
-    "explanation": "Quem perde elétrons oxida, aumenta o Nox e atua como redutor; quem ganha elétrons reduz e atua como oxidante. Na sequência da aula, os valores de ΔNox são cruzados entre redutor e oxidante antes das tentativas, por isso a alternativa B erra ao aplicar o ΔNox do redutor no próprio coeficiente."
+    "explanation": "Balancear ajusta coeficientes, nunca índices: $\\mathrm{H_4O}$ não é água. O correto é $\\mathrm{CH_4 + 2O_2 \\rightarrow CO_2 + 2H_2O}$. As demais alternativas não descrevem o erro cometido.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Reações químicas e balanceamento",
+    "question": "Os menores coeficientes inteiros para $\\mathrm{C_3H_8 + O_2 \\rightarrow CO_2 + H_2O}$ são, nessa ordem:",
+    "options": [
+      "1, 3, 3 e 4",
+      "1, 5, 3 e 4",
+      "2, 5, 6 e 8",
+      "1, 4, 3 e 4",
+      "3, 5, 3 e 4"
+    ],
+    "answerIndex": 1,
+    "explanation": "Com 1, 5, 3 e 4 há 3 carbonos, 8 hidrogênios e 10 oxigênios de cada lado. A alternativa C também balanceia, mas não traz os menores inteiros, pois pode ser dividida por dois; as demais desequilibram o oxigênio ou o carbono.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Reações químicas e balanceamento",
+    "question": "O Nox de um elemento em uma substância simples, como o oxigênio gasoso ou o ferro metálico, é sempre:",
+    "options": [
+      "Mais um",
+      "Menos dois",
+      "Zero",
+      "Igual ao número de átomos da fórmula",
+      "Positivo nos metais e negativo nos ametais"
+    ],
+    "answerIndex": 2,
+    "explanation": "Em substância simples não há transferência de elétrons entre elementos diferentes, e o Nox é zero por definição. As demais alternativas confundem o Nox com cargas de íons ou com índices da fórmula.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Reações químicas e balanceamento",
+    "question": "Na equação iônica $\\mathrm{Fe^{2+} + Cr_2O_7^{2-} + H^+ \\rightarrow Fe^{3+} + Cr^{3+} + H_2O}$, além de igualar os átomos de cada elemento, o balanceamento precisa garantir que:",
+    "options": [
+      "O número de íons seja igual dos dois lados.",
+      "A carga elétrica total seja igual nos reagentes e nos produtos.",
+      "Todos os coeficientes sejam pares.",
+      "O hidrogênio apareça só nos produtos.",
+      "O Nox do cromo permaneça inalterado."
+    ],
+    "answerIndex": 1,
+    "explanation": "Em equações iônicas, átomos e carga total se conservam. O número de íons pode mudar, os coeficientes não precisam ser pares e o cromo muda de Nox, pois a reação é redox.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Reações químicas e balanceamento",
+    "question": "Um metal comum colocado em ácido clorídrico libera gás hidrogênio, mas um anel de ouro não reage com o mesmo ácido. Isso ocorre porque:",
+    "options": [
+      "O ouro é um metal alcalino, muito reativo.",
+      "O deslocamento exige que o metal seja mais reativo que o hidrogênio, e o ouro, metal nobre, é menos reativo que ele.",
+      "Ácidos só reagem com substâncias compostas.",
+      "O hidrogênio é um metal nobre.",
+      "A reação com ouro seria endotérmica demais para ocorrer."
+    ],
+    "answerIndex": 1,
+    "explanation": "Na ordem de reatividade, metais comuns estão acima do hidrogênio e o deslocam do ácido; metais nobres, como o ouro, estão abaixo e não o deslocam. As demais alternativas invertem a ordem ou o tipo de reação.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Reações químicas e balanceamento",
+    "question": "A soma dos Nox de todos os átomos do íon sulfato, $\\mathrm{SO_4^{2-}}$, sabendo que o oxigênio vale menos dois, permite concluir que o Nox do enxofre é:",
+    "options": [
+      "Mais dois",
+      "Mais quatro",
+      "Mais seis",
+      "Menos dois",
+      "Zero"
+    ],
+    "answerIndex": 2,
+    "explanation": "A soma dos Nox é igual à carga do íon: Nox do enxofre mais quatro vezes menos dois é igual a menos dois, logo o enxofre vale mais seis. As demais alternativas não fecham a soma com a carga do sulfato.",
+    "difficulty": "dificil"
   }
 ]

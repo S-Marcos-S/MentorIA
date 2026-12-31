@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Numa equação química, o que pode ser alterado para fazer o balanceamento?",
+      "options": [
+        "Os índices das fórmulas",
+        "Os coeficientes antes das fórmulas",
+        "Os símbolos dos elementos",
+        "A posição da seta"
+      ],
+      "answerIndex": 1,
+      "explanation": "Balancear ajusta os coeficientes, que indicam a proporção entre as substâncias. Alterar índices mudaria a identidade das substâncias."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada tipo de reação com o seu padrão.",
+      "pairs": [
+        {
+          "term": "Síntese",
+          "meaning": "Duas ou mais substâncias formam um produto único"
+        },
+        {
+          "term": "Decomposição",
+          "meaning": "Uma substância gera dois ou mais produtos"
+        },
+        {
+          "term": "Simples troca",
+          "meaning": "Substância simples mais composta geram outra simples e outra composta"
+        },
+        {
+          "term": "Dupla troca",
+          "meaning": "Duas substâncias compostas trocam componentes entre si"
+        },
+        {
+          "term": "Exotérmica",
+          "meaning": "Reação que libera calor para o ambiente"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na redução, o Nox diminui porque o elemento ganha elétrons.",
+          "isTrue": true,
+          "explanation": "Ganhar elétrons é reduzir, e o Nox diminui."
+        },
+        {
+          "text": "O agente oxidante é a espécie que sofre oxidação.",
+          "isTrue": false,
+          "explanation": "O agente oxidante sofre redução; quem se oxida é o agente redutor."
+        },
+        {
+          "text": "A pirólise é a decomposição provocada pela luz.",
+          "isTrue": false,
+          "explanation": "Pirólise é decomposição pelo calor; pela luz é fotólise."
+        },
+        {
+          "text": "Em substância simples, o Nox do elemento é zero.",
+          "isTrue": true,
+          "explanation": "Sem transferência de elétrons entre elementos diferentes, o Nox é zero."
+        }
+      ]
+    }
+  ]
+}

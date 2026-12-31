@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"most of the students in my class\", o quantificador indica:",
+      "options": [
+        "Os estudantes em geral",
+        "A maioria de um grupo específico, os alunos da turma",
+        "Todos os estudantes da escola",
+        "Poucos alunos da turma"
+      ],
+      "answerIndex": 1,
+      "explanation": "Most of com determinante recorta um grupo conhecido: os alunos da turma. Em geral, seria most students, sem of."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada expressão com o seu sentido.",
+      "pairs": [
+        {
+          "term": "a number of",
+          "meaning": "Vários, com verbo no plural"
+        },
+        {
+          "term": "the number of",
+          "meaning": "O número de, o dado, com verbo no singular"
+        },
+        {
+          "term": "at least",
+          "meaning": "Pelo menos, o piso"
+        },
+        {
+          "term": "up to",
+          "meaning": "Até, o teto"
+        },
+        {
+          "term": "hardly any",
+          "meaning": "Quase nenhum"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Almost half significa exatamente metade.",
+          "isTrue": false,
+          "explanation": "Almost half é quase metade, ainda abaixo da metade."
+        },
+        {
+          "text": "Everyone leva verbo no singular.",
+          "isTrue": true,
+          "explanation": "Everyone, everybody e nothing são tratados como singular."
+        },
+        {
+          "text": "Half of the students are está com a concordância correta.",
+          "isTrue": true,
+          "explanation": "O verbo concorda com students, no plural."
+        },
+        {
+          "text": "Most of people é a forma correta para a maioria das pessoas em geral.",
+          "isTrue": false,
+          "explanation": "Em geral é most people; most of exige determinante e recorta um grupo."
+        }
+      ]
+    }
+  ]
+}

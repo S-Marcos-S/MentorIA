@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"prices rose\", o verbo indica que os preços:",
+      "options": [
+        "Foram aumentados pela empresa",
+        "Subiram por si só, sem agente apontado",
+        "Foram levantados fisicamente",
+        "Caíram durante o ano"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rise é subir sem objeto e sem agente. Com agente aumentando algo, o verbo seria raise."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conector com o que vem depois dele.",
+      "pairs": [
+        {
+          "term": "although",
+          "meaning": "Oração completa, com sujeito e verbo"
+        },
+        {
+          "term": "despite",
+          "meaning": "Substantivo ou verbo em ing, sem of"
+        },
+        {
+          "term": "in spite of",
+          "meaning": "Substantivo ou verbo em ing, com of"
+        },
+        {
+          "term": "however",
+          "meaning": "Frase nova ou ponto e vírgula, com vírgula depois"
+        },
+        {
+          "term": "while",
+          "meaning": "Oração completa de tempo ou contraste"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "I am boring significa estou entediado.",
+          "isTrue": false,
+          "explanation": "I am boring é eu sou chato; estou entediado é I am bored."
+        },
+        {
+          "text": "Despite não leva of.",
+          "isTrue": true,
+          "explanation": "Quem leva of é in spite of; despite vai direto ao substantivo."
+        },
+        {
+          "text": "O passado de lie, deitar-se, é lay.",
+          "isTrue": true,
+          "explanation": "Lie, lay, lain. Laid é o passado de lay, colocar algo."
+        },
+        {
+          "text": "Win leva o adversário como objeto.",
+          "isTrue": false,
+          "explanation": "Win leva a disputa ou o prêmio; quem leva o adversário é beat."
+        }
+      ]
+    }
+  ]
+}
