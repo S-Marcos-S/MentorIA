@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Ao dissolver um soluto não volátil em água, o que acontece com a pressão máxima de vapor e com a temperatura de ebulição da solução, em comparação com a água pura?",
+      "options": [
+        "A pressão de vapor aumenta e a temperatura de ebulição diminui.",
+        "A pressão de vapor diminui e a temperatura de ebulição aumenta.",
+        "Ambas aumentam.",
+        "Ambas diminuem."
+      ],
+      "answerIndex": 1,
+      "explanation": "É a tonoscopia seguida da ebulioscopia: as partículas dissolvidas dificultam a evaporação, abaixando a pressão de vapor; para essa pressão igualar a pressão externa, é preciso aquecer mais, e a temperatura de ebulição sobe."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com o seu significado.",
+      "pairs": [
+        {
+          "term": "Tonoscopia",
+          "meaning": "Abaixamento da pressão máxima de vapor do solvente"
+        },
+        {
+          "term": "Ebulioscopia",
+          "meaning": "Elevação da temperatura de ebulição da solução"
+        },
+        {
+          "term": "Crioscopia",
+          "meaning": "Abaixamento da temperatura de congelamento da solução"
+        },
+        {
+          "term": "Osmose",
+          "meaning": "Passagem do solvente por membrana semipermeável rumo ao meio mais concentrado"
+        },
+        {
+          "term": "Fator de van't Hoff",
+          "meaning": "Correção que conta as partículas geradas pela dissociação do soluto"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O efeito coligativo depende da natureza química do soluto, e não do número de partículas dissolvidas.",
+          "isTrue": false,
+          "explanation": "Depende do número de partículas dissolvidas; a natureza do soluto não volátil não determina a intensidade do efeito."
+        },
+        {
+          "text": "Uma solução de CaCl2 a 0,10 mol/L tem, idealmente, 0,30 mol/L de partículas dissolvidas.",
+          "isTrue": true,
+          "explanation": "O CaCl2 se dissocia em três íons, com fator de van't Hoff igual a 3; 0,10 vezes 3 resulta em 0,30 mol/L de partículas."
+        },
+        {
+          "text": "Na osmose, o solvente se desloca do meio mais concentrado para o menos concentrado.",
+          "isTrue": false,
+          "explanation": "O deslocamento espontâneo é do meio menos concentrado para o mais concentrado; o sentido contrário exige pressão maior que a osmótica, na osmose reversa."
+        },
+        {
+          "text": "O sal espalhado sobre o gelo o derrete porque a solução formada congela a uma temperatura menor.",
+          "isTrue": true,
+          "explanation": "É a crioscopia: a temperatura de congelamento da solução salina fica abaixo da temperatura ambiente, e o gelo derrete."
+        }
+      ]
+    }
+  ]
+}

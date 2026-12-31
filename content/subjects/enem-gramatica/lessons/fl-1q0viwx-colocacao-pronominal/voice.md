@@ -1,49 +1,46 @@
-# Podcast da Aula — Colocação pronominal
+# Aula em Voz — Colocação pronominal
 
 - Matéria: Gramática
 - Tema: Colocação pronominal
-- Formato: Podcast 2 Apresentadores (Clara & Lucas)
+- Formato: Aula em voz narrada (voz única)
 - Duração estimada: 6 minutos
 
 ## Roteiro / transcrição
 
-**Clara:** Me empresta o livro? É assim que a gente fala em casa. Empresta-me o livro é a forma da escrita formal. E não me empreste mostra o pronome antes do verbo, depois do não. A colocação pronominal vive nessa tensão entre a fala brasileira, que prefere o pronome antes do verbo, e a norma culta escrita, que distribui o pronome por três posições reguladas.
+Me empresta o livro? É assim que se fala em casa, no português brasileiro do dia a dia. Empresta-me o livro é a forma esperada na escrita formal. E não me empreste mostra o pronome antes do verbo, depois do não. A colocação pronominal vive nessa tensão entre a fala brasileira, que prefere o pronome antes do verbo, e a norma culta escrita, que distribui o pronome por três posições reguladas.
 
-**Lucas:** Então a colocação pronominal é a posição desses pronomes pequeninos, me, te, se, lhe, nos, em relação ao verbo. São três posições, certo, Clara?
+A colocação pronominal é o estudo da posição dos pronomes oblíquos átonos, como me, te, se, lhe e nos, em relação ao verbo. São três as posições possíveis, e cada uma recebe um nome próprio conforme o pronome apareça antes, depois ou no meio da forma verbal.
 
-**Clara:** Três. Próclise é antes do verbo: não me disseram. Ênclise é depois, com hífen: disseram-me. Mesóclise é no meio da forma verbal: dir-me-ão. E duas proibições valem sempre.
+A próclise é a colocação do pronome antes do verbo, como em "não me disseram". A ênclise é a colocação depois do verbo, ligada a ele por hífen, como em "disseram-me". A mesóclise é a colocação no meio da forma verbal, como em "dir-me-ão", forma restrita e característica da escrita mais formal.
 
-**Lucas:** Pronome átono nunca inicia frase na norma culta, e nunca vem depois de particípio. Tinha entregado-nos está errado; o certo é tinha-nos entregado.
+Duas proibições valem sempre na norma culta. O pronome átono nunca inicia a frase. E o pronome nunca vem depois de particípio: "tinha entregado-nos" está errado, sendo a forma correta "tinha-nos entregado", com o pronome junto ao verbo auxiliar.
 
-**Clara:** Exatamente. A intuição que organiza tudo é a da atração: certas palavras funcionam como ímãs e puxam o pronome para antes do verbo. Quando há ímã, próclise. Os pronomes átonos não têm força própria na pronúncia e precisam se apoiar no verbo, como uma sílaba a mais dele, e é por isso que a posição deles é tão regulada.
+A intuição que organiza todo o sistema é a da atração: certas palavras funcionam como ímãs e puxam o pronome para antes do verbo. Quando há palavra atrativa, ocorre próclise. Os pronomes átonos não têm força própria na pronúncia e precisam se apoiar no verbo, como uma sílaba a mais dele.
 
-**Lucas:** Os ímãs são as palavras negativas, como não, nunca e ninguém. As conjunções subordinativas, como quando, que e embora. E os pronomes relativos, demonstrativos e indefinidos.
+Os principais ímãs são as palavras negativas, como não, nunca e ninguém; as conjunções subordinativas, como quando, que e embora; e os pronomes relativos, demonstrativos e indefinidos. Todos esses elementos, quando precedem o verbo, atraem o pronome átono para a posição anterior a ele.
 
-**Clara:** Isso: a pessoa que me ligou, isso me traz alegria, alguém me chamou. Também atraem os advérbios sem pausa, como aqui se tem paz e já lhe contei, e os interrogativos.
+Os exemplos confirmam a regra: "a pessoa que me ligou", com o relativo que atraindo o pronome; "isso me traz alegria", com o demonstrativo isso; "alguém me chamou", com o indefinido alguém. Também atraem o pronome os advérbios sem pausa, como em "aqui se tem paz" e "já lhe contei", e as palavras interrogativas.
 
-**Lucas:** Quem me chamou? Quanto me cobrará? E o em antes de gerúndio: em se tratando de beleza, ele é campeão. São seis grupos de atratores no total.
+Em "Quem me chamou?" e "Quanto me cobrará?", os interrogativos quem e quanto exercem a atração. O mesmo ocorre com a preposição em antes de gerúndio, como em "em se tratando de beleza, ele é campeão".
 
-**Clara:** E a mesóclise só aparece no futuro do presente e no futuro do pretérito, e só quando não há atrator: convidar-me-ão para a festa, dir-lhe-ei a verdade.
+A mesóclise só aparece no futuro do presente e no futuro do pretérito do indicativo, e somente quando não há palavra atrativa na frase. São os casos de "convidar-me-ão para a festa" e "dir-lhe-ei a verdade", em que o pronome se encaixa entre o radical do verbo e a desinência de futuro.
 
-**Lucas:** Se aparecer um não, a mesóclise some: não me convidarão. A próclise sempre vence a mesóclise. E ênclise com futuro não existe: entregarei-lhe está errado.
+Se aparecer uma palavra negativa, a mesóclise desaparece: diz-se "não me convidarão", com próclise, e nunca a forma mesoclítica depois do não. A próclise sempre vence a mesóclise. E a ênclise com verbos no futuro não existe na norma culta: "entregarei-lhe" é forma incorreta.
 
-**Clara:** A ênclise é o padrão quando nada atrai o pronome. Ela é obrigatória com o verbo no início da frase: entregaram-me as roupas. E no imperativo afirmativo: diga-me a verdade. Na prática brasileira, a mesóclise é rara fora de textos muito formais, mas a prova continua cobrando o reconhecimento dela, sobretudo combinada com palavra atrativa na mesma frase.
+A ênclise é a colocação padrão quando nada atrai o pronome. Ela é obrigatória com o verbo no início da frase, como em "entregaram-me as roupas", e no imperativo afirmativo, como em "diga-me a verdade". A mesóclise é rara fora de textos muito formais, mas continua cobrada em prova.
 
-**Lucas:** Mas no imperativo negativo manda a próclise: não me diga isso, não se preocupe. E com gerúndio sem atrator, ênclise: saiu deixando-nos a sós.
+No imperativo negativo, porém, manda a próclise, por causa da palavra negativa: "não me diga isso", "não se preocupe". E com o gerúndio sem palavra atrativa, usa-se a ênclise, como em "saiu deixando-nos a sós", em que o pronome se liga ao gerúndio deixando.
 
-**Clara:** Nas locuções verbais há mais liberdade. Sem atrator, quero-lhe dizer ou quero dizer-lhe, os dois valem. Com atrator, não lhe quero dizer ou não quero dizer-lhe.
+Nas locuções verbais, há mais liberdade de colocação. Sem palavra atrativa, tanto "quero-lhe dizer" quanto "quero dizer-lhe" são aceitáveis. Com palavra atrativa, valem "não lhe quero dizer" e "não quero dizer-lhe", com o pronome junto ao auxiliar ou junto ao verbo principal.
 
-**Lucas:** Com particípio, o pronome fica junto do auxiliar: havia-lhe contado a verdade. Com atrator, não lhe havia contado. Depois do particípio, nunca.
+Com particípio, o pronome fica sempre junto do verbo auxiliar: "havia-lhe contado a verdade" e, com atrator, "não lhe havia contado". Depois do particípio, o pronome nunca pode aparecer.
 
-**Clara:** E as transformações gráficas: entregar mais o vira entregá-lo, porque depois de r, s e z o pronome vira lo, la, los, las. Viram mais o vira viram-no, depois de som nasal.
+Há ainda as transformações gráficas do pronome conforme a terminação do verbo. Entregar mais o vira entregá-lo, porque depois de r, s e z o pronome assume as formas lo, la, los, las, e o verbo perde a consoante final. Viram mais o vira viram-no, pois depois de som nasal o pronome assume as formas no, na, nos, nas.
 
-**Lucas:** Também há casos facultativos: ele me disse e ele disse-me são os dois aceitáveis. Começou a me dizer e começou a dizer-me também. Nem tudo é proibição.
+Nem tudo é proibição: existem casos facultativos, em que mais de uma colocação é aceitável. "Ele me disse" e "ele disse-me" são ambos corretos, assim como "começou a me dizer" e "começou a dizer-me".
 
-**Clara:** Para fechar, o método em três perguntas: há palavra atrativa antes do verbo? Então próclise. Não há, e o verbo está no futuro? Mesóclise. Não há atrator nem futuro? Ênclise. Quem domina essas três perguntas escreve com segurança em qualquer registro, do e-mail formal à redação do ENEM, sem tropeçar na herança da fala coloquial do dia a dia.
+Um caso que costuma confundir é o do atrator escondido no meio da frase: em "o livro que me emprestaram é ótimo", o pronome relativo que atrai o pronome átono onde quer que ele esteja, mesmo longe do início da frase.
 
-**Lucas:** Antes de fechar, um caso que sempre me confunde: o livro que me emprestaram é ótimo. O atrator está no meio da frase, longe do começo, e mesmo assim manda na colocação.
-**Clara:** Manda sim. O pronome relativo que atrai o pronome átono onde quer que ele esteja. É a pegadinha do atrator escondido: quem só olha o início da frase erra essa questão.
-**Lucas:** E com advérbio seguido de vírgula a atração enfraquece: aqui se tem paz, sem pausa, é próclise; aqui, tem-se paz, com pausa, admite ênclise. A pontuação muda a regra.
-**Clara:** Isso mesmo. A colocação pronominal responde à estrutura da frase inteira: atratores, pausas, tempos verbais. Por isso o método das três perguntas funciona melhor que decorar exemplos soltos.
+A pontuação também interfere na regra. Com advérbio seguido de vírgula, a atração enfraquece: "aqui se tem paz", sem pausa, é próclise; "aqui, tem-se paz", com pausa marcada pela vírgula, admite a ênclise. A colocação pronominal responde, portanto, à estrutura completa da frase: atratores, pausas e tempos verbais.
 
-**Lucas:** Atrator, futuro ou padrão. Com essas três perguntas eu resolvo a colocação sem decorar lista nenhuma. Na redação, nada de começar frase com me, prometo.
+O método final resume-se em três perguntas. Há palavra atrativa antes do verbo? Então, próclise. Não há atrator, e o verbo está no futuro? Mesóclise. Não há atrator nem futuro? Ênclise. Quem domina essas três perguntas escreve com segurança em qualquer registro, do e-mail formal à redação do ENEM, sem tropeçar na herança da fala coloquial.

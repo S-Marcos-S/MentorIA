@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Numa equação biquadrada, a substituição $y=x^2$ levou a $y=4$. Quais valores de $x$ isso gera?",
+      "options": [
+        "Apenas $x=2$",
+        "$x=2$ e $x=-2$",
+        "Apenas $x=4$",
+        "$x=4$ e $x=-4$"
+      ],
+      "answerIndex": 1,
+      "explanation": "Voltando da substituição, $x^2=4$ tem duas soluções reais opostas: $x=\\pm2$. Esquecer o $\\pm$ é o erro clássico."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Teorema fundamental da álgebra",
+          "meaning": "Grau $n$ tem exatamente $n$ raízes complexas, contadas com multiplicidade"
+        },
+        {
+          "term": "Decomposição",
+          "meaning": "Escrever $P(x)=a_n(x-r_1)(x-r_2)\\cdots(x-r_n)$"
+        },
+        {
+          "term": "Multiplicidade",
+          "meaning": "Quantas vezes a mesma raiz se repete na lista de raízes"
+        },
+        {
+          "term": "Equação biquadrada",
+          "meaning": "Forma $ax^4+bx^2+c=0$, resolvida com a substituição $y=x^2$"
+        },
+        {
+          "term": "Produto igual a zero",
+          "meaning": "Só acontece quando pelo menos um dos fatores é zero"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Toda equação de grau quatro tem quatro raízes reais.",
+          "isTrue": false,
+          "explanation": "Ela tem quatro raízes complexas contadas com multiplicidade; nem todas precisam ser reais."
+        },
+        {
+          "text": "Toda equação polinomial de grau ímpar tem pelo menos uma raiz real.",
+          "isTrue": true,
+          "explanation": "O gráfico vem de um infinito e vai para o outro, cruzando o eixo $x$."
+        },
+        {
+          "text": "Dividir os dois lados de uma equação por $x$ pode eliminar a raiz $x=0$.",
+          "isTrue": true,
+          "explanation": "Dividir por uma expressão que se anula pode apagar raízes verdadeiras."
+        },
+        {
+          "text": "Uma raiz dupla conta duas vezes no total de raízes complexas.",
+          "isTrue": true,
+          "explanation": "A contagem do teorema fundamental é feita com multiplicidade."
+        },
+        {
+          "text": "A equação $x^2+1=0$ não tem solução nem nos complexos.",
+          "isTrue": false,
+          "explanation": "Nos complexos, suas soluções são $i$ e $-i$; ela só não tem solução real."
+        }
+      ]
+    }
+  ]
+}

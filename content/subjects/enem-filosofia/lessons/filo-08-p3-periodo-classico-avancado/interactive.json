@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual é a diferença entre doxa e episteme na epistemologia clássica?",
+      "options": [
+        "Doxa é conhecimento fundamentado; episteme, palpite",
+        "Ambas são opinião, sem diferença de fundamento",
+        "Doxa é opinião que pode acertar por acaso; episteme é conhecimento com fundamento e razões",
+        "Episteme é persuasão retórica; doxa, ciência"
+      ],
+      "answerIndex": 2,
+      "explanation": "Opinião muda com a persuasão; conhecimento tem estabilidade e capacidade de dar razões."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Timocracia",
+          "meaning": "Regime platônico governado pela honra"
+        },
+        {
+          "term": "Demagogo",
+          "meaning": "Quem promete tudo ao povo e pode tornar-se tirano, na crítica platônica"
+        },
+        {
+          "term": "Politeia",
+          "meaning": "Mistura de oligarquia e democracia com classe média forte, em Aristóteles"
+        },
+        {
+          "term": "Animal político",
+          "meaning": "Ser humano dotado de logos, feito para viver na pólis"
+        },
+        {
+          "term": "Bem comum",
+          "meaning": "Critério aristotélico das formas retas de governo, contra o interesse particular"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Platão defende a democracia ateniense como melhor regime.",
+          "isTrue": false,
+          "explanation": "Ele a critica por entregar o governo à opinião e à retórica, abrindo caminho à tirania."
+        },
+        {
+          "text": "Opinião verdadeira por acaso já é conhecimento, sem precisar de fundamento.",
+          "isTrue": false,
+          "explanation": "Distinção do Menon: acertar não basta, é preciso saber por quê."
+        },
+        {
+          "text": "Platão admite mulheres guardiãs e governantes na cidade ideal.",
+          "isTrue": true,
+          "explanation": "Gesto incomum para a época, embora restrinja funções por natureza."
+        },
+        {
+          "text": "Aristóteles defende a escravidão como natural para alguns, tese hoje rejeitada.",
+          "isTrue": true,
+          "explanation": "Reconhecer avanços e limites dentro do contexto é leitura histórica sem absolvição automática."
+        }
+      ]
+    }
+  ]
+}

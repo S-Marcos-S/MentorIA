@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Se $P$ tem grau $3$ e $Q$ tem grau $2$, qual é o grau do produto $P\\cdot Q$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$1$",
+        "$5$"
+      ],
+      "answerIndex": 3,
+      "explanation": "O grau do produto é a soma dos graus dos fatores: $3+2=5$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Fator comum",
+          "meaning": "Extrair o maior divisor dos coeficientes e a menor potência de $x$"
+        },
+        {
+          "term": "Agrupamento",
+          "meaning": "Juntar termos em grupos com fator comum para fatorar por partes"
+        },
+        {
+          "term": "Diferença de quadrados",
+          "meaning": "Fatoração $x^2-4=(x-2)(x+2)$"
+        },
+        {
+          "term": "Trinômio pelas raízes",
+          "meaning": "Escrever $ax^2+bx+c=a(x-r_1)(x-r_2)$"
+        },
+        {
+          "term": "Raízes de um produto",
+          "meaning": "São a união das raízes de cada fator"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "$(x+3)^2=x^2+9$.",
+          "isTrue": false,
+          "explanation": "Falta o termo do meio: $(x+3)^2=x^2+6x+9$."
+        },
+        {
+          "text": "O grau da soma de dois polinômios é sempre o maior dos graus.",
+          "isTrue": false,
+          "explanation": "Ele é no máximo o maior grau e pode cair se os termos dominantes se cancelarem."
+        },
+        {
+          "text": "O grau do produto é a soma dos graus dos fatores.",
+          "isTrue": true,
+          "explanation": "Vale sem exceção para polinômios não nulos."
+        },
+        {
+          "text": "Na subtração de polinômios, invertem-se os sinais de todos os termos do segundo.",
+          "isTrue": true,
+          "explanation": "Trocar só o primeiro sinal é o erro clássico dessa operação."
+        },
+        {
+          "text": "Parar a fatoração no fator comum sempre entrega a fatoração completa.",
+          "isTrue": false,
+          "explanation": "Dentro dos parênteses ainda pode haver diferença de quadrados ou outro fator."
+        }
+      ]
+    }
+  ]
+}

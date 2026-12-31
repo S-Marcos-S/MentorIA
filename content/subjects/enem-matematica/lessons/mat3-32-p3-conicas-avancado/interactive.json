@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que representa a equação $\\frac{x^2}{9}+\\frac{y^2}{4}=0$?",
+      "options": [
+        "Uma elipse de semieixos $3$ e $2$",
+        "O conjunto vazio",
+        "Apenas o ponto $(0,0)$",
+        "As retas $y=\\pm\\frac{2}{3}x$"
+      ],
+      "answerIndex": 2,
+      "explanation": "Uma soma de quadrados só vale zero quando cada parcela é zero, ou seja, $x=0$ e $y=0$: é um caso degenerado, um único ponto."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Discriminante positivo",
+          "meaning": "A reta corta a cônica em dois pontos"
+        },
+        {
+          "term": "Discriminante zero",
+          "meaning": "Tangência: um único ponto comum, com multiplicidade dois"
+        },
+        {
+          "term": "Discriminante negativo",
+          "meaning": "A reta não encontra a cônica em ponto real"
+        },
+        {
+          "term": "Termo $Bxy$",
+          "meaning": "Indica eixos de simetria inclinados em relação aos eixos coordenados"
+        },
+        {
+          "term": "Reta paralela a uma assíntota",
+          "meaning": "Corta a hipérbole em um único ponto, mas não é tangente"
+        },
+        {
+          "term": "Caso degenerado",
+          "meaning": "A equação se reduz a um ponto, ao conjunto vazio ou a um par de retas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Raios paralelos ao eixo de uma parábola refletem para o foco.",
+          "isTrue": true,
+          "explanation": "É a propriedade reflexiva da parábola, usada em antenas e faróis."
+        },
+        {
+          "text": "Numa elipse, um raio que sai de um foco reflete para o outro foco.",
+          "isTrue": true,
+          "explanation": "É a propriedade por trás da sala elíptica de sussurros."
+        },
+        {
+          "text": "Toda reta que corta uma hipérbole em um único ponto é tangente a ela.",
+          "isTrue": false,
+          "explanation": "Uma reta paralela a uma assíntota corta num ponto só, mas não é tangente."
+        },
+        {
+          "text": "Sem o termo $xy$, se $A=C$ na equação geral, a cônica é uma circunferência.",
+          "isTrue": true,
+          "explanation": "Coeficientes quadráticos iguais e de mesmo sinal indicam circunferência."
+        },
+        {
+          "text": "A menor distância de um planeta ao Sol, num foco da órbita elíptica, é $a+c$.",
+          "isTrue": false,
+          "explanation": "O vértice mais próximo do foco está a $a-c$; $a+c$ é a maior distância."
+        }
+      ]
+    }
+  ]
+}

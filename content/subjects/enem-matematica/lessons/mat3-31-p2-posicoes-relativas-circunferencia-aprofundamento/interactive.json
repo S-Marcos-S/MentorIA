@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma secante a distância $d = 3$ do centro corta uma circunferência de raio $r = 5$. Qual é o comprimento da corda?",
+      "options": [
+        "$4$",
+        "$8$",
+        "$10$",
+        "$6$"
+      ],
+      "answerIndex": 1,
+      "explanation": "A corda mede $2\\sqrt{r^2 - d^2} = 2\\sqrt{25 - 9} = 2 \\cdot 4 = 8$; $4$ seria só a metade dela."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Pontos de interseção",
+          "meaning": "Soluções do sistema reta-circunferência: cada raiz dá um ponto completo, com as duas coordenadas"
+        },
+        {
+          "term": "Tangente num ponto $T$ da curva",
+          "meaning": "Reta por $T$ perpendicular ao raio $CT$"
+        },
+        {
+          "term": "Tangentes de um ponto exterior",
+          "meaning": "São duas, simétricas, com comprimento $\\sqrt{PC^2 - r^2}$"
+        },
+        {
+          "term": "Ponto interior",
+          "meaning": "Nenhuma tangente passa por ele: toda reta por ele é secante"
+        },
+        {
+          "term": "Ponto sobre a curva",
+          "meaning": "Exatamente uma tangente, a perpendicular ao raio naquele ponto"
+        },
+        {
+          "term": "Ângulo entre as tangentes",
+          "meaning": "O seno de metade dele é $\\dfrac{r}{PC}$"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A metade da corda já é o comprimento da corda.",
+          "isTrue": false,
+          "explanation": "É preciso dobrar a raiz: a corda mede $2\\sqrt{r^2 - d^2}$."
+        },
+        {
+          "text": "Impor um coeficiente angular desconhecido $m$ encontra sempre todas as tangentes, inclusive a vertical.",
+          "isTrue": false,
+          "explanation": "A possível tangente vertical pelo ponto precisa ser lembrada à parte, pois não tem coeficiente angular."
+        },
+        {
+          "text": "Nenhuma corda pode superar o diâmetro.",
+          "isTrue": true,
+          "explanation": "A corda máxima é o próprio diâmetro, quando a secante passa pelo centro."
+        },
+        {
+          "text": "Os dois segmentos tangentes de um ponto exterior têm o mesmo comprimento.",
+          "isTrue": true,
+          "explanation": "Ambos medem $\\sqrt{PC^2 - r^2}$, por Pitágoras no triângulo de hipotenusa $PC$."
+        }
+      ]
+    }
+  ]
+}

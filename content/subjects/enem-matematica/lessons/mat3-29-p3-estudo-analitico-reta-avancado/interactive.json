@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quais são os interceptos da reta de equação segmentária $\\dfrac{x}{4} + \\dfrac{y}{3} = 1$?",
+      "options": [
+        "$(3, 0)$ e $(0, 4)$",
+        "$(4, 0)$ e $(0, 3)$",
+        "$(4, 3)$ e $(0, 0)$",
+        "$(-4, 0)$ e $(0, -3)$"
+      ],
+      "answerIndex": 1,
+      "explanation": "Na forma $\\dfrac{x}{p} + \\dfrac{y}{q} = 1$, os interceptos são $(p, 0) = (4, 0)$ e $(0, q) = (0, 3)$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Equação paramétrica",
+          "meaning": "Ponto inicial mais $t$ vezes o vetor diretor: $x = x_0 + at$, $y = y_0 + bt$"
+        },
+        {
+          "term": "Feixe de retas por um ponto",
+          "meaning": "Família $y - y_0 = m(x - x_0)$ com $m$ variando, mais a vertical $x = x_0$"
+        },
+        {
+          "term": "Semiplano",
+          "meaning": "Região de um dos lados da reta, descrita por uma inequação como $ax + by + c > 0$"
+        },
+        {
+          "term": "Bissetrizes",
+          "meaning": "Lugar dos pontos equidistantes de duas retas concorrentes; são duas, perpendiculares entre si"
+        },
+        {
+          "term": "Mediatriz de $AB$",
+          "meaning": "Lugar dos pontos equidistantes de $A$ e $B$: perpendicular ao segmento pelo ponto médio"
+        },
+        {
+          "term": "Ponto simétrico $P'$",
+          "meaning": "Reflexão de $P$ na reta: $P' = 2H - P$, sendo $H$ a projeção ortogonal de $P$"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A forma segmentária serve para uma reta que passa pela origem.",
+          "isTrue": false,
+          "explanation": "Nela os interceptos $p$ e $q$ precisam ser não nulos; pela origem, um intercepto é zero."
+        },
+        {
+          "text": "Variar $m$ em $y - y_0 = m(x - x_0)$ gera todas as retas do feixe, inclusive a vertical.",
+          "isTrue": false,
+          "explanation": "A vertical $x = x_0$ não tem coeficiente angular e precisa ser acrescentada à parte."
+        },
+        {
+          "text": "Refletir um ponto na reta do rio resolve o problema do menor caminho com parada nela.",
+          "isTrue": true,
+          "explanation": "O caminho quebrado tem o mesmo comprimento do segmento até o refletido, e o segmento reto é o menor caminho."
+        },
+        {
+          "text": "Na paramétrica $x = x_0 + at$, o parâmetro $t$ é a abscissa do ponto.",
+          "isTrue": false,
+          "explanation": "$t$ não é a abscissa: para achar uma posição, resolve-se a equação paramétrica e substitui-se $t$ na outra coordenada."
+        }
+      ]
+    }
+  ]
+}

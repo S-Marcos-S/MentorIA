@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma cônica de dois focos tem excentricidade $e = \\dfrac{c}{a}$ maior que $1$. Qual é ela?",
+      "options": [
+        "Elipse",
+        "Parábola",
+        "Hipérbole",
+        "Circunferência"
+      ],
+      "answerIndex": 2,
+      "explanation": "Na elipse $e < 1$, na parábola $e = 1$ e na hipérbole $e > 1$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Elipse",
+          "meaning": "Soma das distâncias aos focos igual a $2a$, com $a^2 = b^2 + c^2$"
+        },
+        {
+          "term": "Hipérbole",
+          "meaning": "Módulo da diferença das distâncias aos focos igual a $2a$, com $c^2 = a^2 + b^2$"
+        },
+        {
+          "term": "Parábola",
+          "meaning": "Pontos equidistantes de um foco e de uma reta diretriz"
+        },
+        {
+          "term": "Excentricidade $e = \\dfrac{c}{a}$",
+          "meaning": "Classifica a cônica: menor que um elipse, igual a um parábola, maior hipérbole"
+        },
+        {
+          "term": "Maior denominador da elipse",
+          "meaning": "Indica a direção do eixo maior e onde estão os focos"
+        },
+        {
+          "term": "Termo positivo da hipérbole",
+          "meaning": "Indica a direção dos ramos e dos focos; $a$ fica sob esse termo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na elipse, vale a relação $c^2 = a^2 + b^2$.",
+          "isTrue": false,
+          "explanation": "Na elipse $a$ é o maior e $a^2 = b^2 + c^2$; $c^2 = a^2 + b^2$ é a relação da hipérbole."
+        },
+        {
+          "text": "Se o denominador sob $x^2$ é $25$, então $a = 25$.",
+          "isTrue": false,
+          "explanation": "Os denominadores são quadrados: $a^2 = 25$ dá $a = 5$."
+        },
+        {
+          "text": "Numa órbita elíptica, o Sol ocupa um dos focos, não o centro.",
+          "isTrue": true,
+          "explanation": "As distâncias máxima e mínima ao Sol são $a + c$ e $a - c$."
+        },
+        {
+          "text": "O foco de uma parábola é o seu vértice.",
+          "isTrue": false,
+          "explanation": "O foco é um ponto deslocado do vértice ao longo do eixo; é onde fica o receptor de uma antena."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Numa referência como DK 22 B 91, o que a letra B indica?",
+      "options": [
+        "Que se trata de um testemunho sobre a vida do filósofo.",
+        "Que se trata de um fragmento considerado citação literal do filósofo.",
+        "Que o texto foi escrito no século II d.C.",
+        "Que a atribuição é falsa e deve ser descartada."
+      ],
+      "answerIndex": 1,
+      "explanation": "Na edição Diels-Kranz, A reúne testemunhos e B reúne fragmentos considerados citações literais; 22 é o número de Heráclito."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Doxografia",
+          "meaning": "Tradição que resume as opiniões dos filósofos antigos, remontando a Teofrasto"
+        },
+        {
+          "term": "Testemunho (DK A)",
+          "meaning": "Relato posterior sobre a vida e a doutrina de um pensador"
+        },
+        {
+          "term": "Milagre grego",
+          "meaning": "Simplificação de que a razão teria surgido do nada numa cultura isolada"
+        },
+        {
+          "term": "Anacronismo vocabular",
+          "meaning": "Projetar sobre um autor antigo conceitos posteriores, como chamar Anaximandro de evolucionista"
+        },
+        {
+          "term": "Teogonia",
+          "meaning": "Relato, como os de Hesíodo, que organiza o nascimento dos deuses em genealogias"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O uso corrente do termo pré-socrático consolidou-se no início do século XX, com a coletânea de Diels.",
+          "isTrue": true,
+          "explanation": "O rótulo é posterior e agrupa pensadores muito diferentes, sugerindo uma fronteira mais nítida do que a história permite."
+        },
+        {
+          "text": "Aristóteles é uma testemunha neutra, que apenas transcreve os antecessores sem interpretá-los.",
+          "isTrue": false,
+          "explanation": "Ele os organiza segundo sua própria teoria das causas, o que ilumina, mas também deforma os antigos."
+        },
+        {
+          "text": "Mito e lógos coexistem e se contaminam; o que muda é o critério de validade da explicação.",
+          "isTrue": true,
+          "explanation": "Hesíodo já buscava ordem, Xenófanes criticava os deuses em versos e Platão usaria mitos filosóficos."
+        },
+        {
+          "text": "Mileto era uma cultura isolada, sem contato com outros povos.",
+          "isTrue": false,
+          "explanation": "Era um porto em contato com Egito, Fenícia, Lídia e Babilônia, de onde vieram astronomia, técnicas de medida e o alfabeto."
+        }
+      ]
+    }
+  ]
+}

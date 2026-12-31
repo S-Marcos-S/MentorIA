@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Na soma de senos, o fator principal é o seno da meia soma, multiplicado pelo cosseno da meia diferença, com o fator $2$.",
+    "id": "q-1",
+    "options": [
+      "$2 \\cos \\frac{p+q}{2} \\operatorname{sen} \\frac{p-q}{2}$",
+      "$2 \\operatorname{sen} \\frac{p+q}{2} \\cos \\frac{p-q}{2}$",
+      "$\\operatorname{sen} \\frac{p+q}{2} \\cos \\frac{p-q}{2}$",
+      "$2 \\operatorname{sen} (p+q) \\cos (p-q)$",
+      "$2 \\cos \\frac{p+q}{2} \\cos \\frac{p-q}{2}$"
+    ],
+    "question": "A expressão $\\operatorname{sen} p + \\operatorname{sen} q$ é igual a:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Fatorando, $2 \\operatorname{sen} 45^\\circ \\cos 30^\\circ = 2 \\cdot \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{6}}{2}$.",
+    "id": "q-2",
+    "options": [
+      "$1$",
+      "$\\sqrt{2}$",
+      "$\\frac{\\sqrt{6}}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{6}}{4}$"
+    ],
+    "question": "O valor de $\\operatorname{sen} 75^\\circ + \\operatorname{sen} 15^\\circ$ é:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A diferença de cossenos é a única das quatro fórmulas com sinal negativo na frente do produto.",
+    "id": "q-3",
+    "options": [
+      "$-2 \\operatorname{sen} \\frac{p+q}{2} \\operatorname{sen} \\frac{p-q}{2}$",
+      "$2 \\cos \\frac{p+q}{2} \\cos \\frac{p-q}{2}$",
+      "$2 \\operatorname{sen} \\frac{p+q}{2} \\operatorname{sen} \\frac{p-q}{2}$",
+      "$-2 \\cos \\frac{p+q}{2} \\operatorname{sen} \\frac{p-q}{2}$",
+      "$2 \\operatorname{sen} \\frac{p-q}{2} \\cos \\frac{p+q}{2}$"
+    ],
+    "question": "A fatoração de $\\cos p - \\cos q$ é:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Pela fórmula, $-2 \\operatorname{sen} 45^\\circ \\operatorname{sen} 30^\\circ = -\\frac{\\sqrt{2}}{2}$, negativo como pede a ordem dos cossenos.",
+    "id": "q-4",
+    "options": [
+      "$\\frac{\\sqrt{2}}{2}$",
+      "$-\\frac{1}{2}$",
+      "$0$",
+      "$-\\frac{\\sqrt{2}}{2}$",
+      "$\\frac{\\sqrt{6}}{2}$"
+    ],
+    "question": "O valor de $\\cos 75^\\circ - \\cos 15^\\circ$ é:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Somando as frações $\\frac{\\operatorname{sen} p}{\\cos p} + \\frac{\\operatorname{sen} q}{\\cos q}$, o numerador vira $\\operatorname{sen}(p+q)$.",
+    "id": "q-5",
+    "options": [
+      "$\\frac{\\operatorname{sen}(p-q)}{\\cos p \\cos q}$",
+      "$\\operatorname{tg}(p+q)$",
+      "$\\frac{\\cos(p+q)}{\\cos p \\cos q}$",
+      "$\\frac{\\operatorname{sen} p + \\operatorname{sen} q}{\\cos p + \\cos q}$",
+      "$\\frac{\\operatorname{sen}(p+q)}{\\cos p \\cos q}$"
+    ],
+    "question": "A soma $\\operatorname{tg} p + \\operatorname{tg} q$, com cossenos não nulos, é igual a:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A meia soma de $5x$ e $x$ é $3x$ e a meia diferença é $2x$, logo o produto é $2 \\operatorname{sen} 3x \\cos 2x$.",
+    "id": "q-6",
+    "options": [
+      "$\\operatorname{sen} 6x$",
+      "$2 \\operatorname{sen} 2x \\cos 3x$",
+      "$2 \\operatorname{sen} 3x \\cos 2x$",
+      "$2 \\cos 3x \\operatorname{sen} 2x$",
+      "$2 \\operatorname{sen} 3x \\cos x$"
+    ],
+    "question": "Fatorando $\\operatorname{sen} 5x + \\operatorname{sen} x$, obtém-se:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "Fatorando em $2 \\operatorname{sen} 2x \\cos x = 0$, as soluções são $0$, $\\frac{\\pi}{2}$, $\\pi$ e $\\frac{3\\pi}{2}$: quatro ao todo.",
+    "id": "q-7",
+    "options": [
+      "$2$",
+      "$4$",
+      "$3$",
+      "$6$",
+      "$8$"
+    ],
+    "question": "As soluções de $\\operatorname{sen} 3x + \\operatorname{sen} x = 0$ em $[0, 2\\pi)$ são em número de:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "O fator envelope é o cosseno da metade da diferença das frequências, que modula a amplitude do som resultante.",
+    "id": "q-8",
+    "options": [
+      "$f_1 + f_2$",
+      "$\\frac{f_1 + f_2}{2}$",
+      "$f_1 \\cdot f_2$",
+      "$2 f_1$",
+      "$\\frac{|f_1 - f_2|}{2}$ no envelope"
+    ],
+    "question": "No batimento entre frequências $f_1$ e $f_2$ próximas, a pulsação da intensidade tem frequência ligada a:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Emparelhando $\\cos 20^\\circ + \\cos 140^\\circ = \\cos 80^\\circ$ e somando $\\cos 100^\\circ$, a nova fatoração dá $2 \\cos 90^\\circ \\cos 10^\\circ = 0$.",
+    "id": "q-9",
+    "options": [
+      "$1$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{2}$",
+      "$0$",
+      "$\\sqrt{3}$"
+    ],
+    "question": "O valor de $\\cos 20^\\circ + \\cos 100^\\circ + \\cos 140^\\circ$ é:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Numerador e denominador fatoram com o mesmo $\\cos x$: sobra $\\frac{\\operatorname{sen} 2x}{\\cos 2x} = \\operatorname{tg} 2x$.",
+    "id": "q-10",
+    "options": [
+      "$\\operatorname{tg} x$",
+      "$\\operatorname{tg} 3x$",
+      "$\\operatorname{tg} 2x$",
+      "$1$",
+      "$\\cotg 2x$"
+    ],
+    "question": "A fração $\\frac{\\operatorname{sen} 3x + \\operatorname{sen} x}{\\cos 3x + \\cos x}$, onde está definida, simplifica para:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "As fórmulas valem para funções iguais; escrever $\\cos q = \\operatorname{sen}(90^\\circ - q)$ reduz o caso à soma de senos.",
+    "id": "q-11",
+    "options": [
+      "converter $\\cos q$ em seno do complementar",
+      "usar a fórmula da soma de cossenos",
+      "elevar ao quadrado",
+      "dividir por $\\cos q$",
+      "trocar $q$ por $-q$"
+    ],
+    "question": "Para aplicar a prostaferese a $\\operatorname{sen} p + \\cos q$, o primeiro passo é:",
+    "topic": "Função Soma e Fatoração"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Com arcos iguais, a meia soma é $p$ e a meia diferença é zero, restando $2 \\operatorname{sen} p \\cos 0 = 2 \\operatorname{sen} p$.",
+    "id": "q-12",
+    "options": [
+      "$0$",
+      "$\\operatorname{sen} 2p$",
+      "$2 \\cos p$",
+      "$\\cos p$",
+      "$2 \\operatorname{sen} p$"
+    ],
+    "question": "Se $p = q$, a fórmula de $\\operatorname{sen} p + \\operatorname{sen} q$ fornece:",
+    "topic": "Função Soma e Fatoração"
+  }
+]

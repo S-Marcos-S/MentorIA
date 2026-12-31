@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na elipse $\\frac{(x+2)^2}{25}+\\frac{(y-1)^2}{9}=1$, quais são o centro e os focos?",
+      "options": [
+        "Centro $(2,1)$ e focos $(-2,1)$ e $(6,1)$",
+        "Centro $(-2,1)$ e focos $(-6,1)$ e $(2,1)$",
+        "Centro $(-2,1)$ e focos $(-2,-3)$ e $(-2,5)$",
+        "Centro $(2,-1)$ e focos $(-2,-1)$ e $(6,-1)$"
+      ],
+      "answerIndex": 1,
+      "explanation": "O centro é $(-2,1)$, pois $x+2=x-(-2)$. Como $a=5$, $b=3$ e $c^2=a^2-b^2=16$, tem-se $c=4$; o denominador maior está em $x$, logo os focos são $(-2\\pm4,1)$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Translação",
+          "meaning": "Deslocamento da curva sem mudar sua forma, trocando $x$ por $x-h$ e $y$ por $y-k$"
+        },
+        {
+          "term": "Excentricidade",
+          "meaning": "Razão $e=c/a$ que mede o quanto a cônica se afasta de uma circunferência"
+        },
+        {
+          "term": "Assíntotas da hipérbole",
+          "meaning": "Retas pelo centro das quais os ramos se aproximam sem jamais tocá-las"
+        },
+        {
+          "term": "Completar quadrados",
+          "meaning": "Procedimento que transforma a equação expandida na forma reduzida e revela o centro"
+        },
+        {
+          "term": "Propriedade focal da elipse",
+          "meaning": "A soma das distâncias de um ponto da curva aos dois focos vale $2a$"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na elipse, a excentricidade satisfaz $0\\le e<1$.",
+          "isTrue": true,
+          "explanation": "Como $c<a$ na elipse, $e=c/a$ fica entre $0$ e $1$; $e=0$ é a circunferência."
+        },
+        {
+          "text": "Na hipérbole, vale a relação $a^2=b^2+c^2$.",
+          "isTrue": false,
+          "explanation": "Essa é a relação da elipse. Na hipérbole, $c^2=a^2+b^2$."
+        },
+        {
+          "text": "Na parábola $y^2=8x$, o foco é $(8,0)$.",
+          "isTrue": false,
+          "explanation": "Comparando com $y^2=4px$, tem-se $4p=8$, logo $p=2$ e o foco é $(2,0)$."
+        },
+        {
+          "text": "O termo $(x+2)^2$ indica centro ou vértice com $h=-2$.",
+          "isTrue": true,
+          "explanation": "Pois $x+2=x-(-2)$; o sinal dentro do parêntese é o oposto da coordenada."
+        },
+        {
+          "text": "O eixo maior de uma elipse mede $2a$, e não $a$.",
+          "isTrue": true,
+          "explanation": "$a$ é o semieixo; o comprimento total do eixo maior é o dobro, $2a$."
+        }
+      ]
+    }
+  ]
+}

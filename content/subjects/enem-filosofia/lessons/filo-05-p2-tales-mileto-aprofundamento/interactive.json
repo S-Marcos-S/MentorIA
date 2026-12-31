@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual é o ponto fraco da proposta de Tales, que empurrou seus sucessores?",
+      "options": [
+        "Ele não escolheu um princípio natural, e sim um deus pessoal.",
+        "Ele não ofereceu um mecanismo de como a água se torna pedra seca, fogo quente ou ar invisível.",
+        "Ele defendeu vários princípios eternos em vez de um só.",
+        "Ele negou que os fenômenos pudessem ser observados e discutidos."
+      ],
+      "answerIndex": 1,
+      "explanation": "Faltava a teoria da transformação: Anaximandro recusou um elemento determinado e Anaxímenes construiu o mecanismo que faltava."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Monismo material",
+          "meaning": "Redução da variedade dos fenômenos a transformações de um único princípio material"
+        },
+        {
+          "term": "Hilozoísmo",
+          "meaning": "Princípio vivo por dentro, fonte de movimento e geração sem motor externo"
+        },
+        {
+          "term": "Modelo do terremoto",
+          "meaning": "A terra boia como madeira e balança com as ondas: modelo criticável, em vez de vontade divina"
+        },
+        {
+          "term": "Prensas de azeitona",
+          "meaning": "Episódio em que Tales, prevendo a colheita, arrendou as prensas e lucrou com a safra"
+        },
+        {
+          "term": "Medição pela sombra",
+          "meaning": "Comparar a sombra do objeto inacessível com a de um bastão conhecido, usando proporcionalidade"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Tales negava completamente qualquer referência ao divino.",
+          "isTrue": false,
+          "explanation": "A frase tudo cheio de deuses, relatada por Aristóteles, desmente essa leitura."
+        },
+        {
+          "text": "Tales era um cientista moderno antes do tempo, com método experimental e laboratório.",
+          "isTrue": false,
+          "explanation": "Ele observava, media e argumentava, mas sem instrumentos de precisão nem comunidade científica organizada."
+        },
+        {
+          "text": "Na moral de Aristóteles sobre as prensas, os filósofos poderiam enriquecer se quisessem, mas se ocupam de outras coisas.",
+          "isTrue": true,
+          "explanation": "A anedota fixa a imagem do sábio que une conhecimento da natureza e inteligência prática."
+        },
+        {
+          "text": "No hilozoísmo, a matéria morta precisa de um deus pessoal para ser posta em movimento.",
+          "isTrue": false,
+          "explanation": "Se o princípio já carrega vida e alma, o mundo não precisa de motor externo."
+        }
+      ]
+    }
+  ]
+}

@@ -45,11 +45,32 @@ def find_audio_file(lesson_dir: Path) -> Path | None:
     return None
 
 
+def load_curriculum_topic_titles(content_dir: Path) -> dict[str, str]:
+    """Map cronograma topic id -> full topic title, for the Temas view."""
+    cronograma_path = content_dir / "curriculum" / "cronograma_enem.json"
+    if not cronograma_path.is_file():
+        return {}
+    try:
+        cronograma = json.loads(cronograma_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    titles: dict[str, str] = {}
+    for subject in cronograma.get("subjects", []):
+        for topic in subject.get("topics", []):
+            topic_id = topic.get("id")
+            title = topic.get("title")
+            if topic_id and title:
+                titles[topic_id] = title
+    return titles
+
+
 def build_manifest(repo_root: Path) -> dict[str, Any]:
     content_dir = repo_root / "content"
     subjects_dir = content_dir / "subjects"
     if not subjects_dir.is_dir():
         raise FileNotFoundError(f"Missing subjects directory: {subjects_dir}")
+
+    curriculum_topic_titles = load_curriculum_topic_titles(content_dir)
 
     subjects_out: list[dict[str, Any]] = []
     total_lessons = 0
@@ -158,6 +179,12 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                     timings_file = f"{rel_base}/timings.json"
                     total_bytes += timings_path.stat().st_size
 
+                interactive_path = lesson_dir / "interactive.json"
+                interactive_file = None
+                if interactive_path.is_file():
+                    interactive_file = f"{rel_base}/interactive.json"
+                    total_bytes += interactive_path.stat().st_size
+
                 videos_path = lesson_dir / "videos.json"
                 videos_file = None
                 video_count = 0
@@ -169,12 +196,20 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                         videos_file = f"{rel_base}/videos.json"
                         total_bytes += videos_path.stat().st_size
 
+                curriculum_topic_id = meta.get("curriculumTopicId") or meta.get("topicId")
+
                 lesson_entry = {
                     "id": meta["id"],
                     "subjectId": subject_meta["id"],
                     "title": meta["title"],
                     "summary": meta.get("summary", ""),
                     "order": meta.get("order", 999),
+                    "curriculumTopicId": curriculum_topic_id,
+                    "curriculumTopicTitle": (
+                        curriculum_topic_titles.get(curriculum_topic_id)
+                        if curriculum_topic_id
+                        else None
+                    ),
                     "durationMinutes": duration_minutes or 5,
                     "audioDurationSeconds": audio_duration_sec,
                     "tags": meta.get("tags", []),
@@ -187,6 +222,7 @@ def build_manifest(repo_root: Path) -> dict[str, Any]:
                     "flashcardsFile": flashcards_file,
                     "questionsFile": questions_file,
                     "videosFile": videos_file,
+                    "interactiveFile": interactive_file,
                     "imageFiles": image_files,
                     "mindMapBranchCount": mindmap_branches,
                     "flashcardCount": flashcard_count,

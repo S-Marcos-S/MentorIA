@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Pelo teorema do resto, o resto é $P(2)=8-8+7=7$.",
+    "id": "q-1",
+    "options": [
+      "$0$",
+      "$7$",
+      "$3$",
+      "$-1$",
+      "$15$"
+    ],
+    "question": "O resto da divisão de $P(x)=x^3-4x+7$ por $x-2$ é:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O resto é $P(-1)=1-3-5=-7$. Confira o sinal e os coeficientes antes de entregar a resposta.",
+    "id": "q-2",
+    "options": [
+      "$-1$",
+      "$3$",
+      "$-7$",
+      "$-5$",
+      "$7$"
+    ],
+    "question": "O resto da divisão de $P(x)=x^2+3x-5$ por $x+1$ é:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "O grau do quociente é a diferença dos graus: $6-4=2$.",
+    "id": "q-3",
+    "options": [
+      "$2$",
+      "$10$",
+      "$4$",
+      "$1$",
+      "$6$"
+    ],
+    "question": "Dividindo um polinômio de grau $6$ por um de grau $4$, o quociente tem grau:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "$P(3)=9+3k+6=0$ dá $3k=-15$, logo $k=-5$. Confira o sinal e os coeficientes antes de entregar a resposta.",
+    "id": "q-4",
+    "options": [
+      "$5$",
+      "$-2$",
+      "$2$",
+      "$-5$",
+      "$-3$"
+    ],
+    "question": "Para que $x-3$ divida $P(x)=x^2+kx+6$, o valor de $k$ é:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "$(x-3)(x^2+x-2)=x^3-2x^2-5x+6$, conferindo pela expansão.",
+    "id": "q-5",
+    "options": [
+      "$x^2-x-2$",
+      "$x^2+x+2$",
+      "$x^2-5x+6$",
+      "$x^2+5x-2$",
+      "$x^2+x-2$"
+    ],
+    "question": "O quociente da divisão de $x^3-2x^2-5x+6$ por $x-3$ é:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Pelo teorema do resto, o resto é o valor $P(5)$, que vale $4$.",
+    "id": "q-6",
+    "options": [
+      "$P(4)=5$",
+      "$5$ é raiz de $P$",
+      "$P(5)=4$",
+      "$P(5)=0$",
+      "o grau de $P$ é $4$"
+    ],
+    "question": "Se o resto da divisão de $P$ por $x-5$ é $4$, então:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "O grau do resto é menor que o grau do divisor, que é $2$; logo no máximo $1$.",
+    "id": "q-7",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$3$",
+      "igual ao do dividendo"
+    ],
+    "question": "O resto da divisão de um polinômio por $(x-1)(x+2)$ tem, no máximo, grau:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Resto $mx+n$ com $m+n=3$ e $2m+n=5$ dá $m=2$ e $n=1$.",
+    "id": "q-8",
+    "options": [
+      "$x+2$",
+      "$2x-1$",
+      "$3x$",
+      "$5$",
+      "$2x+1$"
+    ],
+    "question": "Sabendo que $P(1)=3$ e $P(2)=5$, o resto da divisão de $P$ por $(x-1)(x-2)$ é:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "O grau do dividendo é menor que o do divisor: quociente zero e resto igual ao dividendo.",
+    "id": "q-9",
+    "options": [
+      "quociente $1$ e resto $0$",
+      "quociente $x$ e resto $1$",
+      "quociente $0$ e resto $0$",
+      "quociente $0$ e resto $x^2+1$",
+      "é impossível dividir"
+    ],
+    "question": "A divisão de $x^2+1$ por $x^3+x$ tem quociente e resto:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Substituindo $x=-2$, o primeiro termo se anula e $P(-2)=3$, o resto da divisão por $x+2$.",
+    "id": "q-10",
+    "options": [
+      "$0$",
+      "$-2$",
+      "$3$",
+      "$2$",
+      "não dá para saber"
+    ],
+    "question": "Se $P(x)=(x+2)Q(x)+3$, então $P(-2)$ vale:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "$P(1)=P(2)=P(3)=0$, logo os três binômios dividem $P$ por D'Alembert.",
+    "id": "q-11",
+    "options": [
+      "$x-1$, $x-2$ e $x-3$",
+      "apenas $x-1$",
+      "$x+1$, $x+2$ e $x+3$",
+      "nenhum binômio $x-a$ com $a$ inteiro",
+      "apenas $x-6$"
+    ],
+    "question": "O polinômio $x^3-6x^2+11x-6$ é divisível por:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Sem o zero no grau ausente, as colunas desalinham e a subtração desloca os termos.",
+    "id": "q-12",
+    "options": [
+      "escrever os polinômios completos",
+      "prever o grau do quociente",
+      "conferir expandindo $D\\cdot Q+R$",
+      "parar com resto de grau menor que o divisor",
+      "omitir o coeficiente zero de um grau ausente"
+    ],
+    "question": "Na divisão pelo método da chave, um erro comum é:",
+    "topic": "Polinômios 2"
+  }
+]

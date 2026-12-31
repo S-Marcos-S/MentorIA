@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que a arché de Tales é a água significa que:",
+      "options": [
+        "Tudo começou na água um dia, mas hoje nada mais tem relação com ela.",
+        "Apenas os seres vivos têm origem na água.",
+        "A água é aquilo de que as coisas são feitas, o fundo permanente sob suas transformações, e aquilo a que retornam.",
+        "Um deus das águas criou o mundo e governa os fenômenos."
+      ],
+      "answerIndex": 2,
+      "explanation": "É uma afirmação sobre a constituição do mundo inteiro, não só sobre a origem passada ou sobre os seres vivos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Terra sobre a água",
+          "meaning": "Imagem de que a terra flutua como uma madeira boiando, explicando os terremotos pelo movimento das águas"
+        },
+        {
+          "term": "Eclipse de 585 a.C.",
+          "meaning": "Eclipse solar que Heródoto atribui a uma previsão de Tales, durante uma batalha entre lídios e medos"
+        },
+        {
+          "term": "Sete Sábios",
+          "meaning": "Figuras lendárias de sabedoria prática entre as quais a tradição inclui Tales"
+        },
+        {
+          "term": "Hilozoísmo",
+          "meaning": "Ideia de uma natureza viva e animada por dentro, sem separação rígida entre matéria morta e vida"
+        },
+        {
+          "term": "Pedra-ímã com alma",
+          "meaning": "Afirmação relatada por Aristóteles: o ímã teria alma porque move o ferro"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A tese de Tales é apenas uma história de origem: tudo veio da água no passado.",
+          "isTrue": false,
+          "explanation": "A arché é princípio constitutivo e permanente: as coisas são, no fundo, água transformada, e a ela retornam."
+        },
+        {
+          "text": "Aristóteles usa a palavra talvez ao explicar os motivos de Tales, porque está conjecturando, não citando.",
+          "isTrue": true,
+          "explanation": "Alimento úmido, calor nascido do úmido e sementes úmidas são razões reconstruídas por Aristóteles."
+        },
+        {
+          "text": "O teorema de Tales da geometria escolar e a tese filosófica da água são o mesmo legado.",
+          "isTrue": false,
+          "explanation": "São legados diferentes ligados ao mesmo nome: proporcionalidade de segmentos, de um lado; a arché, do outro."
+        },
+        {
+          "text": "A queda de Tales no poço ao olhar as estrelas é um fato documentado da época dele.",
+          "isTrue": false,
+          "explanation": "É uma anedota contada por Platão, autor posterior, com função exemplar."
+        }
+      ]
+    }
+  ]
+}

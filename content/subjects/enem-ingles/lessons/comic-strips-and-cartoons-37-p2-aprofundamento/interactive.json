@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um personagem diz, diante de uma conta altíssima no restaurante: \"That dinner cost an arm and a leg!\" O que ele quer dizer?",
+      "options": [
+        "Que alguém se machucou durante o jantar",
+        "Que o jantar custou muito caro",
+        "Que o restaurante serve pratos exóticos",
+        "Que ele pagou a conta com o cartão de outra pessoa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cost an arm and a leg é um idiom: custar muito caro. A tradução literal, com braço e perna, é a pegadinha."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "give up",
+          "meaning": "desistir"
+        },
+        {
+          "term": "put off",
+          "meaning": "adiar, deixar para depois"
+        },
+        {
+          "term": "break the ice",
+          "meaning": "quebrar o gelo e iniciar uma conversa"
+        },
+        {
+          "term": "under the weather",
+          "meaning": "sentir-se mal, indisposto"
+        },
+        {
+          "term": "pun",
+          "meaning": "trocadilho com palavra de duplo sentido"
+        },
+        {
+          "term": "embarrassed",
+          "meaning": "envergonhado, constrangido"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Phrasal verbs e idioms devem ser traduzidos palavra por palavra.",
+          "isTrue": false,
+          "explanation": "O sentido nasce do conjunto e do contexto; a tradução literal costuma produzir um absurdo, que é o distrator da questão."
+        },
+        {
+          "text": "Um elogio exagerado numa situação ruim é pista de ironia.",
+          "isTrue": true,
+          "explanation": "Se o resultado é péssimo e o elogio é grande, o personagem diz o contrário do que pensa."
+        },
+        {
+          "text": "Na crítica social de uma tirinha, o alvo é sempre o personagem que sofre a situação.",
+          "isTrue": false,
+          "explanation": "O alvo é o comportamento ou a situação ridicularizada; trocar o alvo é a pegadinha mais comum."
+        },
+        {
+          "text": "Pronomes como it e that podem apontar para algo mostrado no desenho.",
+          "isTrue": true,
+          "explanation": "É a referência pronominal: o referente pode estar na imagem ou no quadro anterior."
+        }
+      ]
+    }
+  ]
+}

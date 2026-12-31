@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Numa tirinha, um personagem diz que vai sentar na bank para pescar, e o desenho mostra a margem de um rio, enquanto o outro personagem imagina um banco financeiro. O humor nasce principalmente de quê?",
+      "options": [
+        "Da polissemia de bank, com dois sentidos ativados ao mesmo tempo",
+        "Do registro formal da fala dos personagens",
+        "Da referência a um slogan publicitário conhecido",
+        "Da ausência de legenda no último quadro"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bank significa banco financeiro e margem de rio. A cena ativa os dois sentidos, e cada personagem entende um deles: é o trocadilho por polissemia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada recurso com seu significado.",
+      "pairs": [
+        {
+          "term": "Modalização",
+          "meaning": "Marcas de certeza, obrigação ou avaliação, como might e obviously"
+        },
+        {
+          "term": "Metáfora visual",
+          "meaning": "Ideia abstrata representada por imagem concreta, como ponte de papel"
+        },
+        {
+          "term": "Caricatura",
+          "meaning": "Traços exagerados que identificam a pessoa e já carregam julgamento"
+        },
+        {
+          "term": "Intertextualidade",
+          "meaning": "Conversa da tirinha com outro texto, slogan ou discurso conhecido"
+        },
+        {
+          "term": "Registro",
+          "meaning": "Nível de formalidade da linguagem, do informal ao cerimonioso"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Se a fala do personagem é positiva e solene, o autor necessariamente concorda com ela.",
+          "isTrue": false,
+          "explanation": "A voz do personagem não é a voz do autor; a imagem pode desmentir a fala e criar ironia."
+        },
+        {
+          "text": "O distrator de sentido único resolve o trocadilho por apenas um dos sentidos da palavra.",
+          "isTrue": true,
+          "explanation": "É o padrão clássico: a alternativa certa reconhece os dois sentidos ativados pela polissemia."
+        },
+        {
+          "text": "Ampliar a conclusão para toda uma sociedade, quando a sátira mira um comportamento específico, é leitura fiel do texto.",
+          "isTrue": false,
+          "explanation": "Isso é o distrator de generalização; a conclusão correta mantém o alcance que o texto sustenta."
+        },
+        {
+          "text": "Antes das alternativas, vale formular alvo, recurso, afirmação da imagem e conclusão sustentada.",
+          "isTrue": true,
+          "explanation": "Esse protocolo transforma as alternativas em conferência e reduz a tentação dos distratores."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Substitua $t = \\operatorname{sen} x$, resolva a quadrática e volte às equações fundamentais, filtrando $|t| \\le 1$.",
+    "front": "Como resolver $2 \\operatorname{sen}^2 x - \\operatorname{sen} x - 1 = 0$?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c01",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque seno e cosseno só assumem valores em $[-1, 1]$; nenhum arco realiza $t = 2$, por exemplo.",
+    "front": "Por que descartar raiz de substituição maior que $1$?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c02",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Desdobre o arco duplo e fatore: $\\operatorname{sen} x (2 \\cos x - 1) = 0$, gerando duas famílias.",
+    "front": "Como resolver $\\operatorname{sen} 2x = \\operatorname{sen} x$ sem perder soluções?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c03",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Apagar as soluções em que esse fator é zero; o correto é fatorar e igualar cada fator a zero.",
+    "front": "Qual o perigo de cancelar um fator numa equação?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c04",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Pelas famílias: $3x = x + 2k\\pi$ ou $3x = \\pi - x + 2k\\pi$, resolvendo as equações lineares em $x$.",
+    "front": "Como resolver $\\operatorname{sen} 3x = \\operatorname{sen} x$?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c05",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Somente se $|C| \\le \\sqrt{A^2 + B^2}$, a amplitude da senoide resultante.",
+    "front": "Quando $A \\operatorname{sen} x + B \\cos x = C$ tem solução?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c06",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "$0$ e $\\frac{\\pi}{2}$, conferíveis por substituição direta.",
+    "front": "Quais são as soluções de $\\operatorname{sen} x + \\cos x = 1$ em $[0, 2\\pi)$?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c07",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Dividindo por $\\cos^2 x$ para obter quadrática em $\\operatorname{tg} x$, após verificar o caso $\\cos x = 0$.",
+    "front": "Como resolver equação homogênea em seno e cosseno?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c08",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Criar soluções estranhas; cada candidato precisa ser testado na equação original.",
+    "front": "Qual o risco de elevar uma equação ao quadrado?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c09",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Os arcos onde denominadores se anulam, como $\\frac{\\pi}{2} + k\\pi$ para a tangente.",
+    "front": "O que filtrar em equações com tangente ou frações?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c10",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Listando cada família, selecionando os representantes do intervalo e unindo sem repetir.",
+    "front": "Como contar soluções de várias famílias num intervalo?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c11",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Chegar a uma única função de um único arco, usando identidades, e então aplicar o caso fundamental.",
+    "front": "Qual é o princípio de redução das equações trigonométricas?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c12",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Três: $0$, $\\frac{2\\pi}{3}$ e $\\frac{4\\pi}{3}$.",
+    "front": "Se $\\cos x = 1$ ou $\\cos x = -\\frac{1}{2}$, quantas soluções em $[0, 2\\pi)$?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c13",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Num único arco por volta, $x = \\frac{\\pi}{4} + 2k\\pi$, o pico da senoide de amplitude $\\sqrt{2}$.",
+    "front": "Quando $\\operatorname{sen} x + \\cos x = \\sqrt{2}$?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c14",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Pela relação fundamental: $\\operatorname{sen}^2 x = 1 - \\cos^2 x$, unificando a função.",
+    "front": "Como trocar $\\operatorname{sen}^2 x$ por cosseno numa equação?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c15",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Discutir separadamente o caso $\\cos x = 0$, que pode conter soluções perdidas na divisão.",
+    "front": "O que fazer ao dividir uma equação por $\\cos x$?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c16",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "$5$, pois $\\sqrt{3^2 + 4^2} = 5$; a equação igual a $6$ não teria solução.",
+    "front": "Qual é a amplitude de $3 \\operatorname{sen} x + 4 \\cos x$?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c17",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Porque a resposta pedida são os arcos ou instantes, não o valor intermediário $t$ da função.",
+    "front": "Por que parar na substituição é erro?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c18",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  },
+  {
+    "back": "Pelas famílias do cosseno: $2x = x + 2k\\pi$ ou $2x = -x + 2k\\pi$.",
+    "front": "Como resolver $\\cos 2x = \\cos x$?",
+    "id": "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento-c19",
+    "tags": [
+      "matemática",
+      "mat3-27-p2-equacoes-inequacoes-trigonometricas-aprofundamento"
+    ]
+  }
+]

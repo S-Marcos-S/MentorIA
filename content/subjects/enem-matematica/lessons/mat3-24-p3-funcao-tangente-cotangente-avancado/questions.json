@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Ao cruzar uma assíntota, a tangente salta de valores grandes positivos para grandes negativos.",
+    "id": "q-1",
+    "options": [
+      "Crescente em todo o domínio",
+      "Crescente em cada ramo, mas não no domínio inteiro",
+      "Decrescente em cada ramo",
+      "Constante entre assíntotas",
+      "Crescente apenas no primeiro quadrante"
+    ],
+    "question": "Sobre a função tangente, é correto afirmar que ela é:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Em cada ramo, a tangente passa de um entre pi sobre quatro e a assíntota, repetindo com período pi.",
+    "id": "q-2",
+    "options": [
+      "$x > \\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{4} + 2k\\pi < x < \\dfrac{\\pi}{2} + 2k\\pi$, com $k$ inteiro",
+      "$\\dfrac{\\pi}{4} + k\\pi < x < \\dfrac{\\pi}{2} + k\\pi$, com $k$ inteiro",
+      "$k\\pi < x < \\dfrac{\\pi}{4} + k\\pi$, com $k$ inteiro",
+      "$\\dfrac{\\pi}{2} + k\\pi < x < \\dfrac{3\\pi}{4} + k\\pi$, com $k$ inteiro"
+    ],
+    "question": "A solução geral da inequação $\\operatorname{tg} x > 1$ é:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Logo após a assíntota, o ramo recomeça de valores muito negativos.",
+    "id": "q-3",
+    "options": [
+      "$-\\infty$",
+      "$+\\infty$",
+      "$0$",
+      "$1$",
+      "Não tende a valor algum, pois oscila"
+    ],
+    "question": "Quando $x$ se aproxima de $\\dfrac{\\pi}{2}$ pela direita, $\\operatorname{tg} x$ tende a:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A cotangente é decrescente no ramo e vale um em pi sobre quatro, ficando acima de um antes desse ponto.",
+    "id": "q-4",
+    "options": [
+      "$\\dfrac{\\pi}{4} < x < \\pi$",
+      "$\\dfrac{\\pi}{4} < x < \\dfrac{\\pi}{2}$",
+      "$0 < x < \\dfrac{\\pi}{2}$",
+      "$0 < x < \\dfrac{\\pi}{4}$",
+      "Não há solução"
+    ],
+    "question": "A solução de $\\operatorname{cotg} x > 1$ no intervalo $(0, \\pi)$ é:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "O argumento seno de x varia entre menos um e um e nunca alcança a assíntota pi sobre dois.",
+    "id": "q-5",
+    "options": [
+      "$\\mathbb{R}$ menos os múltiplos de $\\pi$",
+      "$\\mathbb{R}$ menos $\\dfrac{\\pi}{2} + k\\pi$",
+      "$[-1,1]$",
+      "$\\mathbb{R}$ menos o zero",
+      "Todo o conjunto $\\mathbb{R}$"
+    ],
+    "question": "O domínio da função $f(x) = \\operatorname{tg}(\\operatorname{sen} x)$ é:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Os zeros são os múltiplos de pi dentro do intervalo, incluindo as duas extremidades.",
+    "id": "q-6",
+    "options": [
+      "Três",
+      "Duas",
+      "Quatro",
+      "Cinco",
+      "Seis"
+    ],
+    "question": "Quantas soluções tem a equação $\\operatorname{tg} x = 0$ no intervalo $[0, 3\\pi]$?",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A tangente é positiva nos quadrantes um e três.",
+    "id": "q-7",
+    "options": [
+      "$\\left(0, \\pi\\right)$",
+      "$\\left(0, \\dfrac{\\pi}{2}\\right) \\cup \\left(\\pi, \\dfrac{3\\pi}{2}\\right)$",
+      "$\\left(\\dfrac{\\pi}{2}, \\dfrac{3\\pi}{2}\\right)$",
+      "$\\left(0, \\dfrac{\\pi}{2}\\right) \\cup \\left(\\dfrac{3\\pi}{2}, 2\\pi\\right)$",
+      "Todo o intervalo, exceto as assíntotas"
+    ],
+    "question": "A solução de $\\operatorname{tg} x > 0$ em $[0, 2\\pi)$ é:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A assíntota em noventa graus separa os ramos: antes dela a tangente é positiva, depois é negativa.",
+    "id": "q-8",
+    "options": [
+      "$\\operatorname{tg} 100^{\\circ} > \\operatorname{tg} 80^{\\circ}$, pois o arco é maior",
+      "Elas são iguais, por simetria",
+      "$\\operatorname{tg} 100^{\\circ}$ não existe",
+      "Ambas são negativas",
+      "$\\operatorname{tg} 80^{\\circ} > \\operatorname{tg} 100^{\\circ}$, pois a primeira é positiva e a segunda, negativa"
+    ],
+    "question": "Comparando $\\operatorname{tg} 80^{\\circ}$ e $\\operatorname{tg} 100^{\\circ}$, conclui-se que:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Pela identidade derivada, a equação vira tangente ao quadrado menos tangente igual a zero.",
+    "id": "q-9",
+    "options": [
+      "$\\operatorname{tg} x = 1$ apenas",
+      "$\\operatorname{tg} x = -1$ ou $\\operatorname{tg} x = 0$",
+      "$\\sec x = 1$ apenas",
+      "$\\operatorname{tg} x = 0$ ou $\\operatorname{tg} x = 1$",
+      "Não tem solução"
+    ],
+    "question": "A equação $\\sec^{2} x - \\operatorname{tg} x = 1$, no domínio comum, equivale a:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "O argumento varia entre menos um e um, trecho em que a tangente é crescente e limitada.",
+    "id": "q-10",
+    "options": [
+      "$\\mathbb{R}$",
+      "$[-1,1]$",
+      "$[\\operatorname{tg}(-1), \\operatorname{tg}(1)]$",
+      "$[0, \\operatorname{tg}(1)]$",
+      "$(-\\infty, -1] \\cup [1, \\infty)$"
+    ],
+    "question": "A imagem da função $f(x) = \\operatorname{tg}(\\cos x)$ é:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "O argumento varia entre menos dois e dois e atinge pi sobre dois, onde a função dispara para os dois infinitos.",
+    "id": "q-11",
+    "options": [
+      "$\\mathbb{R}$, pois o argumento alcança as assíntotas da tangente",
+      "$[\\operatorname{tg}(-2), \\operatorname{tg}(2)]$",
+      "$[-1,1]$",
+      "$[0, \\infty)$",
+      "Vazia, pois o domínio é vazio"
+    ],
+    "question": "A função $g(x) = \\operatorname{tg}(2 \\cdot \\operatorname{sen} x)$ tem imagem:",
+    "topic": "Função Tangente e Cotangente"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "No ramo central, a tangente é crescente, negativa antes da origem e zero na origem.",
+    "id": "q-12",
+    "options": [
+      "$0 \\leq x < \\dfrac{\\pi}{2}$",
+      "$-\\dfrac{\\pi}{2} < x < \\dfrac{\\pi}{2}$",
+      "Apenas $x = 0$",
+      "Não há solução",
+      "$-\\dfrac{\\pi}{2} < x \\leq 0$"
+    ],
+    "question": "A solução de $\\operatorname{tg} x \\leq 0$ em $\\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$ é:",
+    "topic": "Função Tangente e Cotangente"
+  }
+]

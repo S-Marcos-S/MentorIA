@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "São três condições para centro e raio; o centro é a interseção das mediatrizes dos pares.",
+    "id": "q-1",
+    "options": [
+      "infinitas circunferências",
+      "uma única circunferência",
+      "nenhuma circunferência",
+      "uma reta",
+      "dois discos"
+    ],
+    "question": "Três pontos não colineares determinam:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "As mediatrizes são $x = 2$ e $y = 2$, cuja interseção é o centro $(2, 2)$.",
+    "id": "q-2",
+    "options": [
+      "$(0, 0)$",
+      "$(2, 0)$",
+      "$(2, 2)$",
+      "$(1, 1)$",
+      "$(4, 4)$"
+    ],
+    "question": "O centro da circunferência por $(0, 0)$, $(4, 0)$ e $(0, 4)$ é:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A paramétrica é centro mais raio vezes cosseno e seno: centro $(1, 2)$, raio $3$.",
+    "id": "q-3",
+    "options": [
+      "centro $(1, 2)$ e raio $3$",
+      "centro $(0, 0)$ e raio $3$",
+      "centro $(2, 1)$ e raio $3$",
+      "centro $(3, 3)$ e raio $1$",
+      "centro $(1, 2)$ e raio $9$"
+    ],
+    "question": "Na forma paramétrica $x = 1 + 3\\cos t$, $y = 2 + 3\\sen t$, o centro e o raio são:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Concêntricas compartilham o centro e formam anéis com raios distintos entre si.",
+    "id": "q-4",
+    "options": [
+      "a mesma equação",
+      "o raio, com centros diferentes",
+      "todos os pontos",
+      "o centro, com raios diferentes",
+      "um único ponto"
+    ],
+    "question": "Circunferências concêntricas têm em comum:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Nenhuma curva de raio finito passa por três pontos de uma mesma reta do plano.",
+    "id": "q-5",
+    "options": [
+      "é única e de raio zero",
+      "tem centro num dos pontos",
+      "é o disco de raio infinito escrito como equação",
+      "passa só por dois deles",
+      "não existe, pois as mediatrizes são paralelas"
+    ],
+    "question": "Se três pontos dados forem colineares, a circunferência por eles:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "O par é o diâmetro: a distância é $10$ e o raio é metade dela, ou seja, $5$.",
+    "id": "q-6",
+    "options": [
+      "$7$",
+      "$\\sqrt{7}$",
+      "$5$",
+      "$14$",
+      "$10$"
+    ],
+    "question": "A menor circunferência que contém os pontos $(0, 0)$ e $(6, 8)$ tem raio:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Tangência ao eixo horizontal exige $|k| = 3$, com centro acima ou abaixo do eixo.",
+    "id": "q-7",
+    "options": [
+      "$0$",
+      "$3$ ou $-3$",
+      "$6$ ou $-6$",
+      "$3$ apenas",
+      "$2$ ou $-2$"
+    ],
+    "question": "Uma circunferência de centro $(2, k)$ e raio $3$ tangente ao eixo $x$ tem $k$ igual a:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "O triângulo é retângulo na origem; a hipotenusa é diâmetro e seu ponto médio é $(3, 4)$.",
+    "id": "q-8",
+    "options": [
+      "$(2, 2)$",
+      "$(6, 8)$",
+      "$(0, 0)$",
+      "$(3, 0)$",
+      "$(3, 4)$"
+    ],
+    "question": "O centro da circunferência circunscrita ao triângulo de vértices $(0, 0)$, $(6, 0)$ e $(0, 8)$ é:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Na forma geral, os coeficientes desconhecidos aparecem em primeiro grau, sistema linear.",
+    "id": "q-9",
+    "options": [
+      "quadrático nas incógnitas do centro",
+      "sem solução sempre",
+      "de uma única equação",
+      "linear nas incógnitas $D$, $E$ e $F$",
+      "com infinitas incógnitas"
+    ],
+    "question": "Substituir três pontos na forma geral da circunferência gera um sistema:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Diferença das áreas dos discos: $\\pi(25 - 9) = 16\\pi$, a região do anel entre elas.",
+    "id": "q-10",
+    "options": [
+      "$34\\pi$",
+      "$4\\pi$",
+      "$16\\pi$",
+      "$25\\pi$",
+      "$8\\pi$"
+    ],
+    "question": "A área da coroa entre circunferências concêntricas de raios $5$ e $3$ é:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Todo ponto do eixo $x$ equidista de $(0, 3)$ e $(0, -3)$; a mediatriz coincide com a reta do centro, gerando infinitas curvas.",
+    "id": "q-11",
+    "options": [
+      "infinitas, com centro $(k, 0)$ e raio $\\sqrt{k^2 + 9}$",
+      "duas, de centros $(3, 0)$ e $(-3, 0)$",
+      "uma única, de raio $6$",
+      "uma única, de centro na origem",
+      "nenhuma, pois os pontos são opostos"
+    ],
+    "question": "Centro sobre o eixo $x$ e passando por $(0, 3)$ e $(0, -3)$, as circunferências possíveis são:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "A distância do centro à reta vertical é $|k - 5| = 2$, donde $k = 3$ ou $k = 7$.",
+    "id": "q-12",
+    "options": [
+      "$1$ ou $9$",
+      "$5$ apenas",
+      "$3$ apenas",
+      "$7$ apenas",
+      "$3$ ou $7$"
+    ],
+    "question": "Uma circunferência de raio $2$ com centro $(k, 1)$ tangente à reta $x = 5$ tem $k$ igual a:",
+    "topic": "Circunferência"
+  }
+]

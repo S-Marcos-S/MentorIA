@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A distância do centro de uma circunferência de raio $5$ a uma reta é $d = 3$. Qual é a posição da reta?",
+      "options": [
+        "Tangente, com um ponto comum",
+        "Externa, sem ponto comum",
+        "Secante, com dois pontos comuns",
+        "Passa pelo centro"
+      ],
+      "answerIndex": 2,
+      "explanation": "Como $d = 3 < 5 = r$, a reta é secante: corta a circunferência em dois pontos distintos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Reta secante",
+          "meaning": "$d < r$: corta a circunferência em dois pontos distintos"
+        },
+        {
+          "term": "Reta tangente",
+          "meaning": "$d = r$: um único ponto comum, o ponto de tangência"
+        },
+        {
+          "term": "Reta externa",
+          "meaning": "$d > r$: nenhum ponto comum com a circunferência"
+        },
+        {
+          "term": "Discriminante positivo no sistema",
+          "meaning": "Duas soluções: a reta é secante"
+        },
+        {
+          "term": "Corda",
+          "meaning": "Segmento entre os dois pontos de interseção de uma secante"
+        },
+        {
+          "term": "Reta pelo centro",
+          "meaning": "Secante de corda máxima: corta a curva nas extremidades de um diâmetro"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Para classificar a reta, compara-se a distância do centro a ela com o diâmetro.",
+          "isTrue": false,
+          "explanation": "A comparação é com o raio: $d < r$ secante, $d = r$ tangente, $d > r$ externa."
+        },
+        {
+          "text": "A reta tangente é perpendicular ao raio traçado até o ponto de tangência.",
+          "isTrue": true,
+          "explanation": "É a propriedade geométrica decisiva da tangente."
+        },
+        {
+          "text": "Uma reta pode ter três pontos comuns com uma circunferência.",
+          "isTrue": false,
+          "explanation": "São zero, um ou dois pontos comuns, nunca três."
+        },
+        {
+          "text": "Um ponto sobre a borda satisfaz $PC = r$.",
+          "isTrue": true,
+          "explanation": "Interior é $PC < r$ e exterior, $PC > r$."
+        }
+      ]
+    }
+  ]
+}

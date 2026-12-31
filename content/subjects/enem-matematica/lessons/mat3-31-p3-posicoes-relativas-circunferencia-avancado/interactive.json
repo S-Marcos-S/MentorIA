@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Duas circunferências têm raios $R = 5$ e $r = 3$, com distância entre centros $d = 8$. Qual é a posição relativa?",
+      "options": [
+        "Secantes",
+        "Externas, sem ponto comum",
+        "Tangentes externamente",
+        "Tangentes internamente"
+      ],
+      "answerIndex": 2,
+      "explanation": "Como $d = 8 = 5 + 3 = R + r$, elas são tangentes externamente, tocando-se num único ponto."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Circunferências externas",
+          "meaning": "$d > R + r$: separadas, sem ponto comum"
+        },
+        {
+          "term": "Circunferências secantes",
+          "meaning": "$|R - r| < d < R + r$: cruzam-se em dois pontos"
+        },
+        {
+          "term": "Tangência interna",
+          "meaning": "$d = |R - r|$: a menor dentro da maior, tocando-a por dentro"
+        },
+        {
+          "term": "Eixo radical",
+          "meaning": "Reta obtida subtraindo as equações gerais; lugar dos pontos de igual potência"
+        },
+        {
+          "term": "Potência de um ponto",
+          "meaning": "$PC^2 - r^2$: negativa no interior, zero sobre a curva, positiva no exterior"
+        },
+        {
+          "term": "Tangentes comuns a duas externas",
+          "meaning": "São quatro: duas externas e duas internas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Comparar a distância entre centros só com a soma dos raios basta para classificar duas circunferências.",
+          "isTrue": false,
+          "explanation": "Também é preciso comparar com a diferença $|R - r|$, senão uma curva dentro da outra é confundida com secantes."
+        },
+        {
+          "text": "Nas secantes, o eixo radical é a reta da corda comum.",
+          "isTrue": true,
+          "explanation": "Ele passa pelos dois pontos de interseção das curvas."
+        },
+        {
+          "text": "Potência negativa indica ponto exterior.",
+          "isTrue": false,
+          "explanation": "Potência negativa indica ponto interior; positiva, exterior."
+        },
+        {
+          "text": "Duas circunferências distintas podem ter três pontos comuns.",
+          "isTrue": false,
+          "explanation": "São zero, um ou dois pontos comuns; subtrair as equações deixa uma reta, que encontra cada curva em no máximo dois pontos."
+        }
+      ]
+    }
+  ]
+}

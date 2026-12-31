@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O resto da divisão de $P(x)$ por $x+2$ é igual a:",
+      "options": [
+        "$P(2)$",
+        "$P(-2)$",
+        "$P(0)$",
+        "$-P(2)$"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pelo teorema do resto, o resto é o valor de $P$ na raiz do divisor; a raiz de $x+2$ é $-2$, logo o resto é $P(-2)$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Divisão euclidiana",
+          "meaning": "Escrever $P=D\\cdot Q+R$ com grau de $R$ menor que o grau de $D$"
+        },
+        {
+          "term": "Teorema do resto",
+          "meaning": "O resto da divisão por $x-a$ é o valor $P(a)$"
+        },
+        {
+          "term": "Teorema de D'Alembert",
+          "meaning": "$x-a$ divide $P$ se, e somente se, $a$ é raiz de $P$"
+        },
+        {
+          "term": "Resto por divisor quadrático",
+          "meaning": "Tem a forma $mx+n$, pois seu grau é menor que dois"
+        },
+        {
+          "term": "Grau do quociente",
+          "meaning": "É a diferença entre os graus do dividendo e do divisor"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O grau do resto é sempre menor que o grau do divisor.",
+          "isTrue": true,
+          "explanation": "É a condição que define a divisão euclidiana, junto com a identidade $P=D\\cdot Q+R$."
+        },
+        {
+          "text": "$P$ é divisível por $x-a$ se, e somente se, $P(a)=0$.",
+          "isTrue": true,
+          "explanation": "É o teorema de D'Alembert: resto zero equivale a $a$ ser raiz."
+        },
+        {
+          "text": "O resto de uma divisão de polinômios é sempre uma constante.",
+          "isTrue": false,
+          "explanation": "Só quando o divisor tem grau um; por um quadrático, o resto pode ser $mx+n$."
+        },
+        {
+          "text": "Se o grau de $P$ é menor que o grau de $D$, o quociente é zero e o resto é o próprio $P$.",
+          "isTrue": true,
+          "explanation": "Não há termo do quociente para escrever, e a identidade fica $P=D\\cdot0+P$."
+        },
+        {
+          "text": "O resto da divisão por $x+a$ é $P(a)$.",
+          "isTrue": false,
+          "explanation": "A raiz do divisor é $-a$, então o resto é $P(-a)$"
+        }
+      ]
+    }
+  ]
+}

@@ -1,45 +1,45 @@
-# Podcast da Aula — 12.3 - Influência da Mídia no Corpo: Indústria Cultural, Regulação e Resistências (Avançado)
+# Aula em Voz — 12.3 - Influência da Mídia no Corpo: Indústria Cultural, Regulação e Resistências (Avançado)
 
 - Matéria: Educação Física e Tecnologia da Informação e Comunicação
 - Tema: Mídia, poder e corpo
-- Formato: Podcast 2 Apresentadores (Clara & Lucas)
+- Formato: Aula em voz narrada (voz única)
 - Duração estimada: 6 minutos
 
 ## Roteiro / transcrição
 
-**Clara:** Uma campanha publicitária mostra corpos diversos, mas vende o mesmo creme como solução para a insegurança de todas. Outra plataforma remove um conteúdo de transtorno alimentar, enquanto seu algoritmo continua recomendando dietas extremas para adolescentes.
+Uma campanha publicitária mostra corpos diversos, mas vende o mesmo creme como solução para a insegurança de todas. Outra plataforma remove um conteúdo de transtorno alimentar, enquanto seu algoritmo continua recomendando dietas extremas para adolescentes.
 
-**Lucas:** Esse ponto aparece quando falamos de indústria cultural. Conceito de Adorno e Horkheimer para a produção padronizada de bens culturais voltada ao lucro, que tende a conformar gostos e desejos. Aplicado ao corpo, explica a repetição de ideais vendáveis em filmes, anúncios e redes. O padrão corporal aparece como escolha livre, mas é produzido em escala industrial.
+Esse ponto aparece quando falamos de indústria cultural. Conceito de Adorno e Horkheimer para a produção padronizada de bens culturais voltada ao lucro, que tende a conformar gostos e desejos. Aplicado ao corpo, explica a repetição de ideais vendáveis em filmes, anúncios e redes. O padrão corporal aparece como escolha livre, mas é produzido em escala industrial.
 
-**Clara:** Aqui entra um conceito central: biopoder e disciplina do corpo. Para Foucault, poderes modernos governam corpos por normas de saúde, beleza e desempenho, internalizadas como autocontrole. Dietas, treinos e vigilância de si podem expressar disciplina social, não só cuidado.
+Aqui entra um conceito central: biopoder e disciplina do corpo. Para Foucault, poderes modernos governam corpos por normas de saúde, beleza e desempenho, internalizadas como autocontrole. Dietas, treinos e vigilância de si podem expressar disciplina social, não só cuidado.
 
-**Lucas:** Para não confundir, vale separar capital corporal. Na leitura de Bourdieu, o corpo pode funcionar como capital: aparência, forma física e estilo rendem prestígio, oportunidades e distinção social. Investir no corpo vira estratégia em mercados de trabalho e de relações. Quem não pode investir tempo e dinheiro no corpo parte em desvantagem nessa disputa.
+Para não confundir, vale separar capital corporal. Na leitura de Bourdieu, o corpo pode funcionar como capital: aparência, forma física e estilo rendem prestígio, oportunidades e distinção social. Investir no corpo vira estratégia em mercados de trabalho e de relações. Quem não pode investir tempo e dinheiro no corpo parte em desvantagem nessa disputa.
 
-**Clara:** Outro elemento decisivo é medicalização da aparência. Características comuns, como envelhecer, ter celulite ou variar de peso, passam a ser tratadas como problemas médicos ou defeitos a corrigir com produtos e procedimentos. A fronteira entre cuidado e mercado se apaga.
+Outro elemento decisivo é medicalização da aparência. Características comuns, como envelhecer, ter celulite ou variar de peso, passam a ser tratadas como problemas médicos ou defeitos a corrigir com produtos e procedimentos. A fronteira entre cuidado e mercado se apaga.
 
-**Lucas:** Isso se conecta diretamente com transtornos alimentares e mídia. Anorexia, bulimia e transtorno de compulsão alimentar são condições graves e multifatoriais. A mídia não é causa única, mas a exposição a ideais de magreza e a conteúdos pró-transtorno pode agravar riscos em pessoas vulneráveis. Explicação séria combina fatores biológicos, psicológicos, familiares e socioculturais.
+Isso se conecta diretamente com transtornos alimentares e mídia. Anorexia, bulimia e transtorno de compulsão alimentar são condições graves e multifatoriais. A mídia não é causa única, mas a exposição a ideais de magreza e a conteúdos pró-transtorno pode agravar riscos em pessoas vulneráveis. Explicação séria combina fatores biológicos, psicológicos, familiares e socioculturais.
 
-**Clara:** Também precisamos olhar para vigorexia e ideal muscular. A preocupação excessiva com musculatura, associada ao ideal de corpo grande e definido, pode levar a treinos compulsivos, dietas rígidas e uso de anabolizantes. O sofrimento masculino com o corpo é frequentemente invisibilizado.
+Também precisamos olhar para vigorexia e ideal muscular. A preocupação excessiva com musculatura, associada ao ideal de corpo grande e definido, pode levar a treinos compulsivos, dietas rígidas e uso de anabolizantes. O sofrimento masculino com o corpo é frequentemente invisibilizado.
 
-**Lucas:** Esse ponto aparece quando falamos de regulação da publicidade infantil. A Resolução n cem e sessenta e três, de dois mil e catorze, do Conanda considera abusiva a publicidade dirigida a crianças que explora sua inexperiência. O Código de Defesa do Consumidor também veda publicidade enganosa ou abusiva. Proteger crianças da pressão comercial sobre o corpo é dever do Estado, das empresas e das famílias.
+Esse ponto aparece quando falamos de regulação da publicidade infantil. A Resolução n cem e sessenta e três, de dois mil e catorze, do Conanda considera abusiva a publicidade dirigida a crianças que explora sua inexperiência. O Código de Defesa do Consumidor também veda publicidade enganosa ou abusiva. Proteger crianças da pressão comercial sobre o corpo é dever do Estado, das empresas e das famílias.
 
-**Clara:** Aqui entra um conceito central: publicidade de procedimentos e medicamentos. Anúncios de cirurgias, procedimentos estéticos e medicamentos têm regras de conselhos profissionais e da Anvisa para evitar promessas enganosas. Antes e depois e garantias de resultado são práticas restringidas.
+Aqui entra um conceito central: publicidade de procedimentos e medicamentos. Anúncios de cirurgias, procedimentos estéticos e medicamentos têm regras de conselhos profissionais e da Anvisa para evitar promessas enganosas. Antes e depois e garantias de resultado são práticas restringidas.
 
-**Lucas:** Para não confundir, vale separar responsabilidade das plataformas. Plataformas lucram com engajamento e, por isso, são pressionadas a moderar conteúdos perigosos, identificar publicidade e proteger adolescentes. O debate envolve liberdade de expressão, segurança e transparência dos algoritmos. Não basta remover postagens: é preciso discutir o desenho que recomenda o conteúdo nocivo.
+Para não confundir, vale separar responsabilidade das plataformas. Plataformas lucram com engajamento e, por isso, são pressionadas a moderar conteúdos perigosos, identificar publicidade e proteger adolescentes. O debate envolve liberdade de expressão, segurança e transparência dos algoritmos. Não basta remover postagens: é preciso discutir o desenho que recomenda o conteúdo nocivo.
 
-**Clara:** Outro elemento decisivo é imagens sintéticas e inteligência artificial. Modelos gerados por inteligência artificial exibem corpos sem poros, assimetrias ou envelhecimento, reforçando ideais impossíveis. Influenciadores virtuais também vendem produtos sem ter corpo real.
+Outro elemento decisivo é imagens sintéticas e inteligência artificial. Modelos gerados por inteligência artificial exibem corpos sem poros, assimetrias ou envelhecimento, reforçando ideais impossíveis. Influenciadores virtuais também vendem produtos sem ter corpo real.
 
-**Lucas:** Isso se conecta diretamente com dados do corpo e vigilância. Aplicativos de treino, relógios e balanças coletam dados de sono, ciclo menstrual, localização e saúde. Esses dados podem ser usados para publicidade, precificação e perfilamento, exigindo proteção pela LGPD. O corpo conectado produz dados valiosos; privacidade faz parte da discussão sobre mídia e corpo.
+Isso se conecta diretamente com dados do corpo e vigilância. Aplicativos de treino, relógios e balanças coletam dados de sono, ciclo menstrual, localização e saúde. Esses dados podem ser usados para publicidade, precificação e perfilamento, exigindo proteção pela LGPD. O corpo conectado produz dados valiosos; privacidade faz parte da discussão sobre mídia e corpo.
 
-**Clara:** Também precisamos olhar para contranarrativas e cultura corporal. Coletivos, artistas, atletas e educadores produzem outras imagens do corpo: esporte adaptado, danças populares, lutas tradicionais e corpos diversos em movimento. Essas narrativas disputam o imaginário dominante.
+Também precisamos olhar para contranarrativas e cultura corporal. Coletivos, artistas, atletas e educadores produzem outras imagens do corpo: esporte adaptado, danças populares, lutas tradicionais e corpos diversos em movimento. Essas narrativas disputam o imaginário dominante.
 
-**Lucas:** Esse ponto aparece quando falamos de educação Física escolar como resistência. Na escola, vivenciar práticas corporais variadas, sem seleção pelo desempenho ou pela aparência, pode reconstruir a relação dos estudantes com o corpo. A BNCC orienta valorizar diversidade e protagonismo. A aula de Educação Física pode ser o lugar onde o corpo é experimentado, não apenas julgado.
+Esse ponto aparece quando falamos de educação Física escolar como resistência. Na escola, vivenciar práticas corporais variadas, sem seleção pelo desempenho ou pela aparência, pode reconstruir a relação dos estudantes com o corpo. A BNCC orienta valorizar diversidade e protagonismo. A aula de Educação Física pode ser o lugar onde o corpo é experimentado, não apenas julgado.
 
-**Clara:** Aqui entra um conceito central: ambivalência do discurso da aceitação. Campanhas de aceitação corporal ampliam representatividade, mas podem converter insegurança em mercado, vendendo produtos para todos os corpos. É preciso avaliar práticas concretas, não só slogans.
+Aqui entra um conceito central: ambivalência do discurso da aceitação. Campanhas de aceitação corporal ampliam representatividade, mas podem converter insegurança em mercado, vendendo produtos para todos os corpos. É preciso avaliar práticas concretas, não só slogans.
 
-**Lucas:** Para não confundir, vale separar interseccionalidade da pressão estética. Pressões sobre o corpo se combinam com raça, classe, gênero, idade e deficiência, produzindo experiências diferentes de exclusão. Uma mulher negra, idosa e pobre enfrenta cobranças que não se somam de forma simples. Analisar só gênero ou só mídia empobrece a compreensão do fenômeno.
+Para não confundir, vale separar interseccionalidade da pressão estética. Pressões sobre o corpo se combinam com raça, classe, gênero, idade e deficiência, produzindo experiências diferentes de exclusão. Uma mulher negra, idosa e pobre enfrenta cobranças que não se somam de forma simples. Analisar só gênero ou só mídia empobrece a compreensão do fenômeno.
 
-**Clara:** Outro elemento decisivo é regulação, educação e autonomia. Enfrentar a influência nociva da mídia combina regulação da publicidade, transparência das plataformas, educação midiática e fortalecimento da autonomia. Nenhuma medida isolada resolve um problema estrutural.
+Outro elemento decisivo é regulação, educação e autonomia. Enfrentar a influência nociva da mídia combina regulação da publicidade, transparência das plataformas, educação midiática e fortalecimento da autonomia. Nenhuma medida isolada resolve um problema estrutural.
 
-**Lucas:** No fim, a leitura mais forte é a que junta conceito, contexto e consequência, sem transformar um fator isolado em explicação para tudo. A resposta madura recusa tanto o moralismo contra a mídia quanto a ingenuidade diante do mercado.
+No fim, a leitura mais forte é a que junta conceito, contexto e consequência, sem transformar um fator isolado em explicação para tudo. A resposta madura recusa tanto o moralismo contra a mídia quanto a ingenuidade diante do mercado.
 

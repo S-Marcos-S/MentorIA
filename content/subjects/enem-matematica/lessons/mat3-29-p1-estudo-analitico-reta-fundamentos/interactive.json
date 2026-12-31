@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual é o coeficiente angular da reta que passa por $(1, 2)$ e $(3, 8)$?",
+      "options": [
+        "$\\dfrac{1}{3}$",
+        "$3$",
+        "$-3$",
+        "$6$"
+      ],
+      "answerIndex": 1,
+      "explanation": "$m = \\dfrac{\\Delta y}{\\Delta x} = \\dfrac{8-2}{3-1} = \\dfrac{6}{2} = 3$: $y$ avança 3 unidades para cada unidade de $x$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Coeficiente angular $m$",
+          "meaning": "Razão $\\dfrac{\\Delta y}{\\Delta x}$, igual a $\\tan\\theta$; mede a inclinação da reta"
+        },
+        {
+          "term": "Coeficiente linear $n$",
+          "meaning": "Valor de $y$ quando $x = 0$, ou seja, onde a reta cruza o eixo $y$"
+        },
+        {
+          "term": "Equação fundamental",
+          "meaning": "$y - y_0 = m(x - x_0)$, montada a partir de um ponto e da inclinação"
+        },
+        {
+          "term": "Reta vertical $x = k$",
+          "meaning": "Todos os pontos com a mesma abscissa; não tem coeficiente angular definido"
+        },
+        {
+          "term": "Vetor $(a, b)$ da forma geral",
+          "meaning": "Direção perpendicular à reta $ax + by + c = 0$"
+        },
+        {
+          "term": "Intercepto com o eixo $x$",
+          "meaning": "Ponto em que a reta cruza o eixo $x$, achado fazendo $y = 0$"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A reta $x = 3$ é horizontal.",
+          "isTrue": false,
+          "explanation": "$x = 3$ é vertical: todos os pontos têm abscissa 3. Horizontal seria $y = 3$."
+        },
+        {
+          "text": "Multiplicar a equação geral por um número não nulo não muda a reta.",
+          "isTrue": true,
+          "explanation": "$2x + 4y - 6 = 0$ e $x + 2y - 3 = 0$ descrevem o mesmo conjunto de pontos."
+        },
+        {
+          "text": "O coeficiente linear $n$ é o intercepto da reta com o eixo $x$.",
+          "isTrue": false,
+          "explanation": "$n$ é o intercepto com o eixo $y$: é o valor de $y$ quando $x = 0$."
+        },
+        {
+          "text": "Se $m > 0$, a reta é crescente.",
+          "isTrue": true,
+          "explanation": "Coeficiente angular positivo significa que $y$ aumenta quando $x$ avança."
+        }
+      ]
+    }
+  ]
+}

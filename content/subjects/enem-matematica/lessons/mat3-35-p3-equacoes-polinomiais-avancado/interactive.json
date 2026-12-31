@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Se $r_1$ e $r_2$ são as raízes de $ax^2+bx+c=0$, qual equação tem raízes $1/r_1$ e $1/r_2$?",
+      "options": [
+        "$ax^2-bx+c=0$",
+        "$cx^2+bx+a=0$",
+        "$cx^2-bx+a=0$",
+        "$ax^2+bx-c=0$"
+      ],
+      "answerIndex": 1,
+      "explanation": "A equação dos inversos das raízes tem os coeficientes espelhados: $cx^2+bx+a=0$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Raiz dupla com parâmetro",
+          "meaning": "Exige duas condições: anular o polinômio e também o quociente da primeira divisão"
+        },
+        {
+          "term": "Transformar raízes",
+          "meaning": "Calcular a nova soma e o novo produto por Girard e remontar a equação"
+        },
+        {
+          "term": "Soma de potências das raízes",
+          "meaning": "Obtida por recorrência, somando a equação satisfeita por cada raiz"
+        },
+        {
+          "term": "Estudo de sinal",
+          "meaning": "O sinal só troca nas raízes reais de multiplicidade ímpar"
+        },
+        {
+          "term": "Raízes em progressão geométrica",
+          "meaning": "O cubo da raiz do meio é o produto das três raízes"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Uma troca de sinal de $P$ num intervalo garante que há exatamente uma raiz nele.",
+          "isTrue": false,
+          "explanation": "O teorema garante existência, não unicidade; pode haver três raízes no intervalo."
+        },
+        {
+          "text": "Raiz de multiplicidade par troca o sinal da função ao ser atravessada.",
+          "isTrue": false,
+          "explanation": "Só raízes de multiplicidade ímpar trocam o sinal; as pares apenas tocam o eixo."
+        },
+        {
+          "text": "Raízes reais e positivas numa quadrática exigem discriminante não negativo, soma positiva e produto positivo.",
+          "isTrue": true,
+          "explanation": "Cada condição geométrica vira uma desigualdade; esquecer o discriminante é o erro frequente."
+        },
+        {
+          "text": "As raízes entram na solução de $P(x)\\ge0$, mas não na de $P(x)>0$.",
+          "isTrue": true,
+          "explanation": "Na raiz, $P$ vale zero: satisfaz a desigualdade não estrita, mas não a estrita."
+        },
+        {
+          "text": "Soma $S$ e produto $P$ das raízes geram a equação $x^2+Sx+P=0$.",
+          "isTrue": false,
+          "explanation": "A equação correta é $x^2-Sx+P=0$, com o sinal da soma trocado."
+        }
+      ]
+    }
+  ]
+}

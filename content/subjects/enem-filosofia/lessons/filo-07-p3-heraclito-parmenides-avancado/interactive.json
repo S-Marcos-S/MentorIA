@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No Sofista, o que é o chamado 'parricídio de Parmênides'?",
+      "options": [
+        "Um crime histórico cometido contra Parmênides",
+        "Admitir que o não-ser, como diferença, em certo sentido é",
+        "Defender o fluxo universal como verdade última",
+        "Negar o princípio de não contradição"
+      ],
+      "answerIndex": 1,
+      "explanation": "Para falar de imagem, erro e discurso falso, Platão revisa a proibição eleata: o não-ser é como diferença em relação a outra coisa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Mundo sensível",
+          "meaning": "Plano que flui, objeto de opinião, em Platão"
+        },
+        {
+          "term": "Mundo inteligível",
+          "meaning": "Plano das ideias permanentes, objeto de conhecimento"
+        },
+        {
+          "term": "Não contradição",
+          "meaning": "O mesmo atributo não pode pertencer e não pertencer ao mesmo sujeito, ao mesmo tempo e sob o mesmo aspecto"
+        },
+        {
+          "term": "Ato e potência",
+          "meaning": "Realização presente e capacidade de vir a ser, em Aristóteles"
+        },
+        {
+          "term": "Navio de Teseu",
+          "meaning": "Problema da identidade ao longo do tempo quando todas as partes mudam"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Platão defende o fluxo universal como fundamento do conhecimento.",
+          "isTrue": false,
+          "explanation": "Ele limita o fluxo ao sensível e o critica: conhecer exige algo estável, as ideias."
+        },
+        {
+          "text": "Ato e potência são ideias separadas das coisas, em Aristóteles.",
+          "isTrue": false,
+          "explanation": "São princípios da substância concreta: a semente é árvore em potência e semente em ato."
+        },
+        {
+          "text": "Heráclito antecipou literalmente a física moderna.",
+          "isTrue": false,
+          "explanation": "Evitar anacronismos: ele formulou estruturas reutilizáveis, não previsões científicas."
+        },
+        {
+          "text": "Devir com medida não é relativismo, pois o logos impõe critério ao fluxo.",
+          "isTrue": true,
+          "explanation": "Que as coisas mudem não implica que qualquer descrição valha."
+        }
+      ]
+    }
+  ]
+}

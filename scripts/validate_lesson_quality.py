@@ -5,6 +5,8 @@ guards before committing:
   - Valid JSON across meta.json, mindmap.json, flashcards.json, questions.json, videos.json
   - Every question has >= 4 non-empty unique options, valid answerIndex in range,
     and a substantive explanation (>= 30 chars)
+  - interactive.json, when present, is valid and its markers match
+    lesson.md (docs/INTERACTIVE_LESSON_BLOCKS.md); legacy lessons pass
   - voice.md is single-voice narration: no "podcast", no speaker names
     (Clara/Lucas) anywhere; meta.voice likewise
   - All embedded image paths in lesson.md exist on disk, and the lesson
@@ -235,6 +237,39 @@ def validate_lesson(lesson_dir: Path) -> list[str]:
         except Exception as exc:
             errors.append(f"Invalid {fname}: {exc}")
 
+
+    # 6. interactive.json (optional for legacy lessons; required by the
+    # generation rules for new lessons, validated whenever present)
+    int_path = lesson_dir / "interactive.json"
+    markers = re.findall(r"^\[\[interactive:([\w-]+)\]\]\s*$", md_text, re.MULTILINE) if lesson_md.is_file() else []
+    if int_path.is_file():
+        try:
+            data = json.loads(int_path.read_text(encoding="utf-8"))
+            blocks = data.get("blocks", [])
+            ids = [b.get("id") for b in blocks]
+            if len(ids) != len(set(ids)):
+                errors.append("interactive.json: duplicate block ids")
+            if set(ids) != set(markers):
+                errors.append(f"interactive markers {markers} do not match blocks {ids}")
+            for b in blocks:
+                t = b.get("type")
+                if t == "quick_question":
+                    opts = b.get("options", [])
+                    if len(opts) < 3 or not isinstance(b.get("answerIndex"), int) or not (0 <= b["answerIndex"] < len(opts)):
+                        errors.append(f"interactive {b.get('id')}: invalid quick_question options/answerIndex")
+                elif t == "match_terms":
+                    if not (4 <= len(b.get("pairs", [])) <= 6):
+                        errors.append(f"interactive {b.get('id')}: match_terms needs 4-6 pairs")
+                elif t == "true_false":
+                    if not (3 <= len(b.get("statements", [])) <= 5):
+                        errors.append(f"interactive {b.get('id')}: true_false needs 3-5 statements")
+                else:
+                    errors.append(f"interactive {b.get('id')}: unknown type {t!r}")
+            _walk_strings(blocks, "interactive.json", errors)
+        except Exception as exc:
+            errors.append(f"Invalid interactive.json: {exc}")
+    elif markers:
+        errors.append("lesson.md has interactive markers but no interactive.json")
     return errors
 
 

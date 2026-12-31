@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Ao dividir um polinômio por $x+2$ usando Briot-Ruffini, qual número deve ficar à esquerda do dispositivo?",
+      "options": [
+        "$2$",
+        "$0$",
+        "$-2$",
+        "$\\frac{1}{2}$"
+      ],
+      "answerIndex": 2,
+      "explanation": "O dispositivo usa o $a$ de $x-a$; como $x+2=x-(-2)$, o número à esquerda é $-2$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Dispositivo de Briot-Ruffini",
+          "meaning": "Divisão por $x-a$ trabalhando só com os coeficientes, multiplicando por $a$ e somando"
+        },
+        {
+          "term": "Último número do dispositivo",
+          "meaning": "É o resto da divisão, igual a $P(a)$"
+        },
+        {
+          "term": "Multiplicidade",
+          "meaning": "Número de vezes que o fator se repete na fatoração completa"
+        },
+        {
+          "term": "Divisor $kx-a$",
+          "meaning": "Divide-se por $x-a/k$ e depois divide-se o quociente por $k$, mantendo o resto"
+        },
+        {
+          "term": "Método de Horner",
+          "meaning": "Usar o dispositivo para calcular $P(a)$ só com multiplicações e somas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Raiz de multiplicidade par faz o gráfico cruzar o eixo $x$.",
+          "isTrue": false,
+          "explanation": "Multiplicidade par faz o gráfico tocar o eixo e voltar, sem trocar de sinal."
+        },
+        {
+          "text": "Raiz de multiplicidade ímpar faz o gráfico cruzar o eixo $x$.",
+          "isTrue": true,
+          "explanation": "É nesse caso que o sinal da função troca ao passar pela raiz."
+        },
+        {
+          "text": "Esquecer o coeficiente zero de um grau ausente desloca toda a linha do dispositivo.",
+          "isTrue": true,
+          "explanation": "Os coeficientes precisam estar em ordem decrescente de grau, completos com zeros."
+        },
+        {
+          "text": "Na adaptação para o divisor $kx-a$, o resto continua sendo $P(a/k)$.",
+          "isTrue": true,
+          "explanation": "O resto é o valor de $P$ na raiz do divisor, e só o quociente é dividido por $k$."
+        },
+        {
+          "text": "Um único resto zero em Briot-Ruffini já garante que a raiz é dupla.",
+          "isTrue": false,
+          "explanation": "Raiz dupla exige resto zero também na segunda divisão sucessiva pelo mesmo binômio."
+        }
+      ]
+    }
+  ]
+}

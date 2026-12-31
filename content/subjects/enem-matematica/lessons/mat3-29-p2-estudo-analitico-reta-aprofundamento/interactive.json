@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma reta $s$ é perpendicular a $r: y = 2x + 1$. Qual é o coeficiente angular de $s$?",
+      "options": [
+        "$2$",
+        "$-2$",
+        "$\\dfrac{1}{2}$",
+        "$-\\dfrac{1}{2}$"
+      ],
+      "answerIndex": 3,
+      "explanation": "Na perpendicularidade, $m_1 \\cdot m_2 = -1$, logo $m_2 = -\\dfrac{1}{m_1} = -\\dfrac{1}{2}$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Retas paralelas distintas",
+          "meaning": "Mesmo coeficiente angular e coeficientes lineares diferentes; nenhum ponto comum"
+        },
+        {
+          "term": "Retas coincidentes",
+          "meaning": "Mesmos coeficientes angular e linear: a mesma reta escrita de dois jeitos"
+        },
+        {
+          "term": "Retas concorrentes",
+          "meaning": "Coeficientes angulares diferentes; cruzam-se em um único ponto"
+        },
+        {
+          "term": "Retas perpendiculares",
+          "meaning": "Produto dos coeficientes angulares igual a $-1$"
+        },
+        {
+          "term": "Distância de ponto a reta",
+          "meaning": "$d = \\dfrac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$, com a reta na forma geral"
+        },
+        {
+          "term": "Projeção ortogonal",
+          "meaning": "Pé da perpendicular do ponto sobre a reta, o ponto dela mais próximo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Coeficientes angulares iguais bastam para afirmar que duas retas são paralelas distintas.",
+          "isTrue": false,
+          "explanation": "É preciso comparar também o coeficiente linear: se ele também for igual, as retas são coincidentes."
+        },
+        {
+          "text": "A distância de um ponto a uma reta pode ser negativa.",
+          "isTrue": false,
+          "explanation": "O módulo na fórmula garante distância não negativa."
+        },
+        {
+          "text": "Uma reta horizontal só é perpendicular a uma reta vertical.",
+          "isTrue": true,
+          "explanation": "Esse par foge da regra do produto, pois a vertical não tem coeficiente angular."
+        },
+        {
+          "text": "A distância entre retas paralelas é a distância entre dois pontos quaisquer, um de cada reta.",
+          "isTrue": false,
+          "explanation": "O correto é a distância de um ponto de uma delas até a outra; um segmento inclinado é maior que a distância verdadeira."
+        }
+      ]
+    }
+  ]
+}

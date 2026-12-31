@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Distância menor que o raio significa ponto dentro da curva, no interior do disco.",
+    "id": "q-1",
+    "options": [
+      "exterior à circunferência",
+      "interior à circunferência",
+      "pertencente à circunferência",
+      "o próprio centro necessariamente",
+      "um ponto de tangência"
+    ],
+    "question": "Um ponto cuja distância ao centro é menor que o raio é:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "A tangente toca a curva num único ponto, o ponto de tangência, sem cortá-la.",
+    "id": "q-2",
+    "options": [
+      "nenhum ponto comum",
+      "infinitos pontos comuns",
+      "exatamente um ponto comum",
+      "o centro em comum",
+      "dois pontos comuns"
+    ],
+    "question": "Uma reta tangente a uma circunferência tem com ela:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Com $d > r$, a reta passa ao largo e não encontra a curva em ponto algum.",
+    "id": "q-3",
+    "options": [
+      "externa à circunferência",
+      "um diâmetro da circunferência",
+      "uma corda da circunferência",
+      "secante à circunferência",
+      "tangente à circunferência"
+    ],
+    "question": "Se a distância do centro a uma reta é maior que o raio, a reta é:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "A distância da origem à reta horizontal é $3$, igual ao raio, logo há tangência.",
+    "id": "q-4",
+    "options": [
+      "a própria circunferência",
+      "secante em dois pontos",
+      "externa à curva",
+      "tangente, no ponto $(0, 3)$",
+      "um diâmetro"
+    ],
+    "question": "A reta $y = 3$ em relação à circunferência $x^2 + y^2 = 9$ é:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Sem soluções reais para o sistema, não há ponto comum entre reta e circunferência.",
+    "id": "q-5",
+    "options": [
+      "secante, com dois pontos",
+      "tangente, com um ponto",
+      "coincidente com a curva",
+      "passando pelo centro",
+      "externa, sem pontos comuns"
+    ],
+    "question": "No sistema reta-circunferência, discriminante negativo indica reta:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Como $d = 2 < 5 = r$, a reta corta a circunferência em dois pontos distintos.",
+    "id": "q-6",
+    "options": [
+      "externa à circunferência",
+      "um diâmetro",
+      "secante à circunferência",
+      "sem relação com a curva",
+      "tangente à circunferência"
+    ],
+    "question": "A distância do centro $(0, 0)$ à reta $3x + 4y - 10 = 0$ é $2$. Para raio $5$, a reta é:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A distância da origem é $\\dfrac{6}{\\sqrt{2}} = 3\\sqrt{2} = \\sqrt{18}$, igual ao raio: tangência.",
+    "id": "q-7",
+    "options": [
+      "um diâmetro",
+      "tangente à circunferência",
+      "uma corda máxima",
+      "secante à circunferência",
+      "externa à circunferência"
+    ],
+    "question": "A reta $x + y - 6 = 0$ em relação a $x^2 + y^2 = 18$ é:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A distância do centro $(2, 1)$ à reta horizontal é $|k - 1| = 3$, donde $k = 4$ ou $k = -2$.",
+    "id": "q-8",
+    "options": [
+      "$2$ e $-4$",
+      "$4$ apenas",
+      "$3$ e $-3$",
+      "$1$ e $9$",
+      "$4$ e $-2$"
+    ],
+    "question": "Para que a reta $y = k$ seja tangente a $(x - 2)^2 + (y - 1)^2 = 9$, os valores de $k$ são:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Substituindo: $(4 - 1)^2 + 0 = 9 = r^2$, igualdade verificada, ponto sobre a curva.",
+    "id": "q-9",
+    "options": [
+      "interior à circunferência",
+      "exterior à circunferência",
+      "o centro da circunferência",
+      "pertencente à circunferência",
+      "um ponto de tangência de reta alguma"
+    ],
+    "question": "O ponto $(4, 1)$ em relação à circunferência $(x - 1)^2 + (y - 1)^2 = 9$ é:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A distância do centro a ela é zero, menor que o raio, logo há dois pontos comuns.",
+    "id": "q-10",
+    "options": [
+      "externa à curva",
+      "perpendicular a todos os raios",
+      "secante, cortando-a nas extremidades de um diâmetro",
+      "sem pontos comuns com ela",
+      "tangente à curva"
+    ],
+    "question": "Uma reta que passa pelo centro de uma circunferência é necessariamente:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "A distância é $\\dfrac{|4 - 6 + 5|}{5} = \\dfrac{3}{5} < 1$, menor que o raio, portanto a reta corta a curva em dois pontos.",
+    "id": "q-11",
+    "options": [
+      "secante, pois a distância do centro a ela é $\\dfrac{3}{5}$, menor que o raio",
+      "um diâmetro da circunferência",
+      "coincidente com um raio",
+      "tangente à circunferência",
+      "externa à circunferência"
+    ],
+    "question": "A reta $4x - 3y + 5 = 0$ em relação à circunferência de centro $(1, 2)$ e raio $1$ é:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "A equação é $(x - 2)^2 = 0$, raiz dupla, discriminante zero: tangência num único ponto.",
+    "id": "q-12",
+    "options": [
+      "sem relação com a curva",
+      "secante em $x = 0$ e $x = 4$",
+      "externa à curva",
+      "um diâmetro",
+      "tangente, com ponto comum de abscissa $2$"
+    ],
+    "question": "Se o sistema de uma reta com uma circunferência gera $x^2 - 4x + 4 = 0$, a reta é:",
+    "topic": "Posições Relativas à Circunferência"
+  }
+]

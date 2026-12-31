@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em que consiste a maiêutica socrática?",
+      "options": [
+        "Escrever tratados sistemáticos sobre a natureza",
+        "Cobrar pelo ensino de retórica nos tribunais",
+        "Fazer o interlocutor dar à luz as próprias ideias por perguntas encadeadas",
+        "Defender que a mudança é a essência do real"
+      ],
+      "answerIndex": 2,
+      "explanation": "Combinada à ironia que desmonta falsas certezas, a maiêutica conduz o interlocutor a articular o que pensava."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Virada antropológica",
+          "meaning": "A pergunta gira do cosmos para o ser humano: justiça, virtude, como viver"
+        },
+        {
+          "term": "Ironia socrática",
+          "meaning": "Desmonta falsas certezas de quem julga saber"
+        },
+        {
+          "term": "Teoria das ideias",
+          "meaning": "Mundo sensível mutável (opinião) e mundo inteligível permanente (conhecimento)"
+        },
+        {
+          "term": "Eudaimonia",
+          "meaning": "Felicidade como atividade da alma segundo a virtude, ao longo da vida"
+        },
+        {
+          "term": "Democracia ateniense",
+          "meaning": "Direta, mas restrita a cidadãos homens livres, com exclusões"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Sócrates escreveu várias obras que chegaram até nós.",
+          "isTrue": false,
+          "explanation": "Ele nada escreveu; conhecemo-lo por Platão, Xenofonte e Aristófanes."
+        },
+        {
+          "text": "A Academia foi fundada por Platão e o Liceu, por Aristóteles.",
+          "isTrue": true,
+          "explanation": "São as escolas dos dois discípulos, em sucessão a Sócrates."
+        },
+        {
+          "text": "A democracia ateniense incluía mulheres, escravizados e estrangeiros residentes.",
+          "isTrue": false,
+          "explanation": "Participavam apenas cidadãos homens livres; os demais eram excluídos."
+        },
+        {
+          "text": "Para Sócrates, ninguém erra voluntariamente: quem conhece o bem, age bem.",
+          "isTrue": true,
+          "explanation": "Conhecimento, virtude e felicidade se ligam nos três clássicos."
+        }
+      ]
+    }
+  ]
+}

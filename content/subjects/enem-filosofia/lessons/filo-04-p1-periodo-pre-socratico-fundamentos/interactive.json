@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que significa arché para um pré-socrático?",
+      "options": [
+        "Apenas o primeiro dia em que o mundo começou, como numa história de origem.",
+        "O princípio de que todas as coisas provêm, de que são feitas e a que retornam, presente agora em tudo.",
+        "O deus pessoal que intervém nos fenômenos por vontade própria.",
+        "A cidade onde cada filósofo nasceu e fundou sua escola."
+      ],
+      "answerIndex": 1,
+      "explanation": "A arché não é só um começo no tempo: é um fundamento permanente, presente em tudo o que existe."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Physis",
+          "meaning": "A natureza que nasce, cresce e se desenvolve por si, e a constituição íntima de cada coisa"
+        },
+        {
+          "term": "Lógos",
+          "meaning": "Explicação por razões que qualquer pessoa pode examinar, criticar e tentar refutar"
+        },
+        {
+          "term": "Mito",
+          "meaning": "Relato em que o mundo nasce de genealogias de deuses, com amores, guerras e vinganças"
+        },
+        {
+          "term": "Fragmento",
+          "meaning": "Citação literal de um autor antigo preservada em autores posteriores"
+        },
+        {
+          "term": "Testemunho",
+          "meaning": "Resumo ou comentário de um autor posterior sobre o que um filósofo teria afirmado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Demócrito foi contemporâneo de Sócrates, mas continua no grupo dos pré-socráticos.",
+          "isTrue": true,
+          "explanation": "O nome é uma etiqueta posterior e imperfeita: o que une o grupo é a pergunta pela natureza, não viver estritamente antes de Sócrates."
+        },
+        {
+          "text": "Os pré-socráticos formavam uma escola única e harmoniosa, com uma doutrina comum.",
+          "isTrue": false,
+          "explanation": "Eles discordavam intensamente entre si; o que compartilhavam era um problema: de que é feito o mundo e o que permanece sob a mudança."
+        },
+        {
+          "text": "As obras completas dos pré-socráticos chegaram até nós.",
+          "isTrue": false,
+          "explanation": "Nenhuma obra chegou completa: conhecemos o período por fragmentos e testemunhos de autores posteriores."
+        },
+        {
+          "text": "Vários pré-socráticos chamavam seu princípio de divino, mas como parte da natureza.",
+          "isTrue": true,
+          "explanation": "O divino, neles, não é um deus pessoal que intervém por vontade, e sim o próprio princípio natural."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que a passagem do mythos ao logos significa, segundo a aula?",
+      "options": [
+        "Trocar histórias falsas por verdades científicas prontas.",
+        "Mudar o critério de explicação: vale pelas razões e pela coerência, não pela autoridade de quem conta.",
+        "Abolir a religião grega de uma só vez.",
+        "Copiar os mitos egípcios sem nenhuma mudança."
+      ],
+      "answerIndex": 1,
+      "explanation": "Logos é discurso fundamentado; a explicação passa a ser discutível e corrigível publicamente."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Philosophía",
+          "meaning": "Amor ou busca da sabedoria"
+        },
+        {
+          "term": "Mythos",
+          "meaning": "Narrativa tradicional e sagrada das origens"
+        },
+        {
+          "term": "Logos",
+          "meaning": "Razão, discurso fundamentado que dá conta de si mesmo"
+        },
+        {
+          "term": "Arché",
+          "meaning": "Princípio originário do qual tudo provém e pelo qual tudo se explica"
+        },
+        {
+          "term": "Physis",
+          "meaning": "Natureza que nasce, cresce e se transforma por si mesma"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A filosofia nasceu em Atenas clássica, séculos depois de Mileto.",
+          "isTrue": false,
+          "explanation": "Ela surgiu na Jônia, em Mileto, no século VI a.C., e só depois se deslocou para Atenas."
+        },
+        {
+          "text": "Comércio, escrita alfabética, moeda e debate nas póleis foram condições do surgimento.",
+          "isTrue": true,
+          "explanation": "É o conjunto de condições históricas apresentado, sem causa única."
+        },
+        {
+          "text": "Os primeiros filósofos provaram suas teorias com experimentos modernos.",
+          "isTrue": false,
+          "explanation": "Eles propuseram princípios naturais discutíveis, sem ciência experimental moderna."
+        },
+        {
+          "text": "A transição do mito ao logos foi gradual e houve coexistência por séculos.",
+          "isTrue": true,
+          "explanation": "Platão, por exemplo, ainda usa mitos como recurso filosófico."
+        }
+      ]
+    }
+  ]
+}

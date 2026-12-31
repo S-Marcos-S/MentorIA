@@ -1,43 +1,40 @@
-# 22 - Artigo
+# Aula em Voz — Artigo
+
+- Matéria: Gramática
+- Tema: Artigo
+- Formato: Aula em voz narrada (voz única)
+- Duração estimada: 6 minutos
 
 ## Roteiro / transcrição
 
-**Clara:** Comprei uma casa e comprei a casa. Duas frases quase iguais, Lucas, mas com sentidos bem diferentes. Consegue perceber onde está a diferença?
+Comprei uma casa e comprei a casa. Duas frases quase iguais, mas com sentidos bem diferentes. A diferença está no uma e no a: na primeira frase, a casa é uma qualquer, uma novidade ainda não identificada; na segunda, é uma casa específica, que os interlocutores já conhecem. Essa palavrinha responsável pela diferença é o artigo.
 
-**Lucas:** Está no uma e no a. Na primeira, a casa é uma qualquer, uma novidade. Na segunda, parece que é uma casa específica, que os dois já conhecem.
+O artigo é a palavra que se antepõe ao substantivo para determiná-lo ou indeterminá-lo, indicando também o gênero e o número desse substantivo. Os artigos definidos são o, a, os, as. Os artigos indefinidos são um, uma, uns, umas.
 
-**Clara:** Exatamente. Essa palavrinha é o artigo, a palavra que se antepõe ao substantivo para determiná-lo ou indeterminá-lo, indicando também gênero e número. Os definidos são o, a, os, as. Os indefinidos são um, uma, uns, umas.
+A ideia central é simples: o artigo definido mostra algo conhecido, já identificado, e o indefinido mostra algo vago ou novo no texto. Num exemplo típico, "um jovem foi visto na praça" apresenta o jovem com artigo indefinido, porque ele é novidade; em seguida, "o jovem carregava uma mochila" retoma o mesmo jovem com artigo definido, porque já se sabe de quem se fala. Esse movimento é a coesão referencial, muito cobrada no ENEM.
 
-**Clara:** Resumindo a ideia central: o definido mostra algo conhecido, e o indefinido mostra algo vago ou novo no texto. Pensa num texto: um jovem foi visto na praça, o jovem carregava uma mochila. O jovem entra com indefinido, porque é novidade, e depois é retomado com definido, porque já sabemos de quem se fala. Isso é coesão referencial, e o ENEM adora cobrar esse movimento.
+O artigo também concorda com o substantivo em gênero e número: o livro, a mesa, os livros, as mesas. Essa concordância revela até o gênero de palavras traiçoeiras. Muita gente fala "o alface", mas o correto é a alface. Também se diz o dó, a foto, o mapa e a tribo. Quem entrega o gênero da palavra é o artigo, e não a última letra do substantivo.
 
-**Clara:** O artigo também concorda com o substantivo: o livro, a mesa, os livros, as mesas. E essa concordância revela até o gênero de palavras traiçoeiras. Muita gente fala o alface, mas o correto é a alface. Também é o dó, a foto, o mapa, a tribo. Quem entrega o gênero é o artigo, não a última letra da palavra.
+Quando o substantivo tem a mesma forma para o masculino e o feminino, como estudante, é o artigo que faz a diferença: o estudante, a estudante, o gerente, a gerente. Já em a vítima e a criança, o artigo é sempre o mesmo, porque são substantivos sobrecomuns, que designam pessoas de qualquer sexo com um único gênero gramatical.
 
-**Clara:** E quando o substantivo é igual para masculino e feminino, tipo estudante, aí o artigo faz a diferença: o estudante, a estudante, o gerente, a gerente. Já em a vítima e a criança, o artigo é sempre o mesmo, porque são substantivos sobrecomuns.
+Nas contrações, o artigo se junta às preposições, formando palavras como do, na e pelo. De mais o vira do, de mais a vira da. Em mais o vira no, em mais a vira na. Por mais o vira pelo, por mais a vira pela. E a mais o vira ao.
 
-**Clara:** Agora as contrações, que confundem muita gente com do, na e pelo. É simples: o artigo se junta às preposições. De mais o vira do, de mais a vira da. Em mais o vira no, em mais a vira na. Por mais o vira pelo, por mais a vira pela. E a mais o vira ao.
+A crase, representada pelo à com acento grave, entra exatamente aí: ela é a fusão da preposição a com o artigo definido a. Em "vou à escola", há vou a mais a escola, com preposição e artigo fundidos. Já em "vou a pé" não há crase, porque depois do a não existe artigo feminino. Entender o artigo escondido na contração resolve metade das questões de crase.
 
-**Clara:** E a crase, o à com acento grave, entra exatamente aí. A crase é a fusão da preposição a com o artigo definido a. Vou à escola é vou a mais a escola. Já vou a pé não tem crase, porque depois do a não há artigo feminino. Entender o artigo escondido na contração resolve metade das questões de crase.
+O artigo tem ainda o poder de transformar qualquer palavra em substantivo, fenômeno chamado substantivação. Em "o não você já tem", o advérbio não vira nome. Em "o cantar dos pássaros", o verbo cantar vira substantivo. Em "o azul do céu", o adjetivo azul vira o nome da cor. Basta colocar o artigo antes da palavra para que ela passe a funcionar como substantivo.
 
-**Lucas:** Tem também aquele truque de transformar qualquer palavra em substantivo, né?
+Distinguir o artigo do pronome é outra exigência frequente, porque o e a também podem ser pronomes. O teste é o da companhia: se o o ou o a vem antes de um substantivo e o determina, é artigo, como em "o aluno chegou" e "vi a prova". Se ele substitui o substantivo junto ao verbo, é pronome oblíquo, como em "eu o vi ontem" e "ela a entregou ao professor".
 
-**Clara:** Tem, é a substantivação. O não você já tem: o advérbio não vira nome. O cantar dos pássaros: o verbo cantar vira substantivo. O azul do céu: o adjetivo vira nome da cor. Basta colocar o artigo antes.
+Existe ainda o o demonstrativo, com valor de aquilo, como em "o que você disse é verdade", em que o equivale a aquilo que. Nesse caso, a palavra não acompanha substantivo nenhum e funciona como pronome demonstrativo, devendo ser diferenciada tanto do artigo quanto do pronome oblíquo.
 
-**Lucas:** E como eu diferencio o artigo do pronome? Porque o e a também são pronomes.
+O um também exige distinção entre artigo e numeral. Quando apenas indetermina, é artigo: "chegou um homem", um qualquer, sem quantidade precisa. Quando indica quantidade exata, em oposição a dois ou três, é numeral: "comprei um livro, e não dois". Se a frase admite a leitura de apenas um ou só um, trata-se de numeral.
 
-**Clara:** Pelo teste da companhia. Se o o ou o a vem antes de um substantivo e o determina, é artigo: o aluno chegou, vi a prova. Se ele substitui o substantivo junto ao verbo, é pronome oblíquo: eu o vi ontem, ela a entregou ao professor. E tem ainda o o demonstrativo, com valor de aquilo, como em o que você disse é verdade.
+O artigo definido nem sempre particulariza, e essa é uma pegadinha clássica. Em "o cachorro é o melhor amigo do homem", o definido generaliza, falando da espécie inteira, e não de um cachorro específico. Da mesma forma, "um professor precisa de paciência" generaliza com artigo indefinido. Quem decide entre generalização e particularização é o contexto da frase.
 
-**Lucas:** E o um? Quando é artigo e quando é numeral?
+A ausência de artigo também muda o sentido. "Não tenho tempo" fala de tempo em geral, nenhum tempo; "não tenho o tempo" sugere um tempo específico, esperado para alguma tarefa. Em manchetes e provérbios, a ausência do artigo confere concisão e generalidade ao enunciado.
 
-**Clara:** Quando apenas indetermina, é artigo: chegou um homem, um qualquer. Quando indica quantidade exata, em oposição a dois ou três, é numeral: comprei um livro, e não dois. Se dá para dizer apenas um ou só um, é numeral.
+Com nomes próprios, o uso varia: diz-se o Brasil e a Bahia, com artigo, mas moro em São Paulo, sem artigo. Na fala cotidiana, "a Maria chegou" expressa familiaridade, mas em texto formal o nome de pessoa costuma vir sem artigo.
 
-**Lucas:** Uma coisa que me intriga: o artigo definido sempre particulariza?
+Em resumo, o artigo indefinido apresenta o elemento novo no texto, e o definido retoma o que já é conhecido; as contrações escondem o artigo junto às preposições, e a crase é a fusão da preposição a com o artigo a.
 
-**Clara:** Nem sempre, e essa é uma pegadinha clássica. Em o cachorro é o melhor amigo do homem, o definido generaliza, fala da espécie inteira. E um professor precisa de paciência também generaliza, com indefinido. Quem decide entre generalização e particularização é o contexto.
-
-**Lucas:** E quando não tem artigo nenhum? Isso também muda o sentido?
-
-**Clara:** Muda. Não tenho tempo é tempo em geral, nenhum tempo. Não tenho o tempo sugere um tempo específico, esperado. Em manchetes e provérbios, a ausência do artigo dá concisão e generalidade. E com nomes próprios varia: o Brasil, a Bahia, mas moro em São Paulo, sem artigo. Na fala, a Maria chegou expressa familiaridade, mas em texto formal o nome de pessoa costuma vir sem artigo.
-
-**Lucas:** Então, resumindo para a prova: o indefinido apresenta o elemento novo, o definido retoma o que já é conhecido, as contrações escondem o artigo, e a crase é preposição a mais artigo a.
-
-**Clara:** Perfeito. E guarda os pontos-chave: definido é o, a, os, as; indefinido é um, uma, uns, umas; o artigo concorda em gênero e número, substantiva qualquer palavra, pode generalizar ou particularizar, e não deve ser confundido com pronome oblíquo, pronome demonstrativo nem com o numeral um. Quem domina essa palavrinha lê o texto com muito mais precisão.
+Os pontos-chave ficam assim: definido é o, a, os, as; indefinido é um, uma, uns, umas; o artigo concorda em gênero e número com o substantivo, substantiva qualquer palavra, pode generalizar ou particularizar conforme o contexto e não deve ser confundido com pronome oblíquo, pronome demonstrativo nem com o numeral um. Dominar essa palavrinha é ler o texto com muito mais precisão.

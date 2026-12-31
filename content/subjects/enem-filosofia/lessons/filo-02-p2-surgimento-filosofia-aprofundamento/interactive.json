@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que Anaximandro propôs o ápeiron em vez de um elemento como a água?",
+      "options": [
+        "Porque a água era considerada sagrada demais para ser princípio.",
+        "Porque um elemento determinado não explicaria seu oposto, como o fogo; o princípio deveria ser ilimitado e indefinido.",
+        "Porque ele negava qualquer princípio originário.",
+        "Porque o ápeiron era uma partícula indivisível no vazio."
+      ],
+      "answerIndex": 1,
+      "explanation": "O ápeiron, ilimitado e eterno, é do qual todas as coisas surgem e ao qual retornam."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Tales",
+          "meaning": "A água como princípio de todas as coisas"
+        },
+        {
+          "term": "Anaxímenes",
+          "meaning": "O ar, com transformações por rarefação e condensação"
+        },
+        {
+          "term": "Pitágoras",
+          "meaning": "O número como estrutura profunda do cosmos"
+        },
+        {
+          "term": "Heráclito",
+          "meaning": "Tudo flui: devir e tensão de opostos sob o logos"
+        },
+        {
+          "term": "Parmênides",
+          "meaning": "O ser é uno, eterno e imóvel; os sentidos enganam"
+        },
+        {
+          "term": "Demócrito",
+          "meaning": "Átomos indivisíveis que se combinam no vazio"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As obras completas dos pré-socráticos chegaram até nós.",
+          "isTrue": false,
+          "explanation": "Conhecemos esses pensadores por fragmentos e relatos de autores posteriores."
+        },
+        {
+          "text": "Para Heráclito, o devir é caos sem ordem, governado pelo acaso cego.",
+          "isTrue": false,
+          "explanation": "O devir é governado por um logos, razão comum que a maioria não escuta."
+        },
+        {
+          "text": "Empédocles, Anaxágoras e Demócrito são pluralistas.",
+          "isTrue": true,
+          "explanation": "Eles admitem vários princípios: raízes, sementes e átomos."
+        },
+        {
+          "text": "Os pré-socráticos eram ateus militantes que negavam qualquer divino.",
+          "isTrue": false,
+          "explanation": "Muitos falavam do divino; a novidade era explicar por princípios internos à natureza, com argumentos públicos."
+        }
+      ]
+    }
+  ]
+}

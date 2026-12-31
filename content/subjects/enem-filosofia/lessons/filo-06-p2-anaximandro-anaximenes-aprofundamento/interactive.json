@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Como interpretar o fragmento em que as coisas pagam pena e expiação pela injustiça, segundo a ordem do tempo?",
+      "options": [
+        "Como doutrina moral sobre a culpa pessoal de cada ser humano.",
+        "Como defesa dos tribunais e das leis da cidade.",
+        "Como equilíbrio dinâmico dos opostos: cada um avança sobre o outro por um tempo e depois recua, compensando o excesso.",
+        "Como ritual religioso de expiação praticado em Mileto."
+      ],
+      "answerIndex": 2,
+      "explanation": "A linguagem é jurídica, mas a tese é física: os excessos dos opostos se compensam ao longo do tempo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Anéis de fogo",
+          "meaning": "Astros de Anaximandro: anéis envoltos em névoa, com aberturas por onde a luz escapa"
+        },
+        {
+          "term": "Síntese de Anaxímenes",
+          "meaning": "Ar infinito como o ápeiron e determinado como a água de Tales"
+        },
+        {
+          "term": "Argumento de indiferença",
+          "meaning": "No centro, à mesma distância de tudo, a Terra não tem razão para cair para lado algum"
+        },
+        {
+          "term": "Terra como folha",
+          "meaning": "Terra plana de Anaxímenes, flutuando sobre o ar pela pressão sob ela"
+        },
+        {
+          "term": "Raio em Anaxímenes",
+          "meaning": "Brilho do ar violentamente rasgado nas nuvens, sem deus pessoal"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O fragmento da justiça cósmica é uma doutrina sobre culpa moral humana.",
+          "isTrue": false,
+          "explanation": "Ele fala do cosmos e do equilíbrio dos opostos, ainda que com palavras da pólis."
+        },
+        {
+          "text": "A Terra plana sobre o ar é a cosmologia de Anaximandro.",
+          "isTrue": false,
+          "explanation": "É a de Anaxímenes; a de Anaximandro fica imóvel no centro, sem apoio."
+        },
+        {
+          "text": "Anaxímenes combina duas exigências: infinito como o ápeiron, determinado como a água.",
+          "isTrue": true,
+          "explanation": "É por isso que ele pode ser lido como síntese dos dois antecessores."
+        },
+        {
+          "text": "Nos dois sistemas, raio, arco-íris e terremoto são explicados pela vontade de deuses pessoais.",
+          "isTrue": false,
+          "explanation": "Cada fenômeno ganha uma causa física específica, derivada do mesmo princípio."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na oposição physis e nomos, o que cada termo designa?",
+      "options": [
+        "Physis é convenção da cidade; nomos, natureza universal",
+        "Physis é o que vale por natureza; nomos, o que vale por convenção, lei ou costume",
+        "Ambos significam lei escrita",
+        "Physis é retórica; nomos, gramática"
+      ],
+      "answerIndex": 1,
+      "explanation": "Leis variam entre cidades e podem contrariar a natureza, que fez os homens semelhantes em necessidades básicas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Antilogias",
+          "meaning": "Dois discursos opostos sobre cada coisa, em Protágoras"
+        },
+        {
+          "term": "Utilidade",
+          "meaning": "Critério prático: opiniões mais úteis e saudáveis, sem verdade absoluta"
+        },
+        {
+          "term": "Trasímaco",
+          "meaning": "Justiça como vantagem do mais forte"
+        },
+        {
+          "term": "Elogio de Helena",
+          "meaning": "Discurso de Górgias: a palavra age sobre a alma como droga sobre o corpo"
+        },
+        {
+          "term": "Sobre o Não-Ser",
+          "meaning": "Nada existe; se existisse, não seria conhecido nem comunicado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Trasímaco é o porta-voz da doutrina de Platão sobre a justiça.",
+          "isTrue": false,
+          "explanation": "É personagem refutado por Sócrates no livro primeiro da República."
+        },
+        {
+          "text": "O relativismo de Protágoras impede qualquer preferência prática entre opiniões.",
+          "isTrue": false,
+          "explanation": "Há opiniões mais úteis e saudáveis, como as do médico, embora não mais verdadeiras em absoluto."
+        },
+        {
+          "text": "A tese 'nada existe' é de Górgias, não de Protágoras.",
+          "isTrue": true,
+          "explanation": "É a primeira das três teses encadeadas de Sobre o Não-Ser."
+        },
+        {
+          "text": "Physis e nomos significam sempre natureza boa e lei má.",
+          "isTrue": false,
+          "explanation": "A oposição serve a usos variados, inclusive justificar o domínio do mais forte."
+        }
+      ]
+    }
+  ]
+}

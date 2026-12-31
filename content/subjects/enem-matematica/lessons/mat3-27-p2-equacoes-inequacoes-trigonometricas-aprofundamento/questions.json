@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Com $t = \\operatorname{sen} x$, vem $t = 1$ ou $t = -\\frac{1}{2}$: um arco do primeiro caso e dois do segundo, total três.",
+    "id": "q-1",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$1$",
+      "$6$"
+    ],
+    "question": "As soluções de $2 \\operatorname{sen}^2 x - \\operatorname{sen} x - 1 = 0$ em $[0, 2\\pi)$ são em número de:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Fatorando, $\\operatorname{sen} x (2 \\cos x - 1) = 0$; cancelar o primeiro fator apaga as soluções de $\\operatorname{sen} x = 0$.",
+    "id": "q-2",
+    "options": [
+      "$\\cos x = \\frac{1}{2}$",
+      "$\\operatorname{sen} x = 1$",
+      "$\\operatorname{sen} x = 0$",
+      "$\\cos x = 0$",
+      "nenhuma, cancelar é seguro"
+    ],
+    "question": "Ao resolver $\\operatorname{sen} 2x = \\operatorname{sen} x$ cancelando $\\operatorname{sen} x$, perde-se a família:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "A amplitude do lado esquerdo é $\\sqrt{3^2 + 4^2} = 5$, menor que $6$; nenhum arco atinge esse valor.",
+    "id": "q-3",
+    "options": [
+      "não tem solução",
+      "tem uma solução por volta",
+      "tem duas soluções por volta",
+      "tem infinitas soluções por volta",
+      "só tem solução em graus"
+    ],
+    "question": "A equação $3 \\operatorname{sen} x + 4 \\cos x = 6$:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Substituindo, $x = 0$ dá $0 + 1 = 1$ e $x = \\frac{\\pi}{2}$ dá $1 + 0 = 1$; são os dois arcos da volta.",
+    "id": "q-4",
+    "options": [
+      "$0$ apenas",
+      "$\\frac{\\pi}{4}$ apenas",
+      "$\\pi$ e $\\frac{3\\pi}{2}$",
+      "$0$ e $\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{2}$ e $\\pi$"
+    ],
+    "question": "As soluções de $\\operatorname{sen} x + \\cos x = 1$ em $[0, 2\\pi)$ são:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Nenhum arco tem cosseno $2$, já que a imagem do cosseno é $[-1, 1]$; a raiz é descartada.",
+    "id": "q-5",
+    "options": [
+      "aceita, gerando dois arcos",
+      "usada como arco em radianos",
+      "convertida em $t = \\frac{1}{2}$",
+      "aceita apenas em graus",
+      "descartada, pois está fora da imagem do cosseno"
+    ],
+    "question": "Na substituição $t = \\cos x$, uma raiz $t = 2$ deve ser:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "De $\\operatorname{sen} x = 0$ vêm $0$ e $\\pi$; de $\\cos x = \\frac{1}{2}$ vêm $\\frac{\\pi}{3}$ e $\\frac{5\\pi}{3}$: quatro soluções.",
+    "id": "q-6",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "question": "O número de soluções de $\\operatorname{sen} x (2 \\cos x - 1) = 0$ em $[0, 2\\pi)$ é:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "O quadrado não distingue $1$ de $-1$; arcos com soma $-1$ satisfazem a equação quadrada, mas não a original.",
+    "id": "q-7",
+    "options": [
+      "$\\operatorname{sen} x = \\cos x$",
+      "$\\operatorname{sen} x + \\cos x = -1$",
+      "$\\operatorname{sen} 2x = 1$",
+      "$\\cos x = 0$ apenas",
+      "nenhuma equação estranha"
+    ],
+    "question": "Elevar $\\operatorname{sen} x + \\cos x = 1$ ao quadrado pode introduzir soluções de:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Das famílias $2x = x + 2k\\pi$ e $2x = -x + 2k\\pi$ vêm $0$, $\\frac{2\\pi}{3}$ e $\\frac{4\\pi}{3}$: três soluções.",
+    "id": "q-8",
+    "options": [
+      "$2$",
+      "$6$",
+      "$4$",
+      "$1$",
+      "$3$"
+    ],
+    "question": "As soluções de $\\cos 2x = \\cos x$ em $[0, 2\\pi)$ são em número de:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "É homogênea de grau dois; dividindo por $\\cos^2 x$ surge quadrática em tangente, e o caso $\\cos x = 0$ é impossível aqui.",
+    "id": "q-9",
+    "options": [
+      "substituir $t = \\operatorname{sen} x$ apenas",
+      "cancelar $\\cos x$",
+      "elevar ao quadrado",
+      "dividir por $\\cos^2 x$ e resolver em $\\operatorname{tg} x$, checando $\\cos x = 0$",
+      "usar amplitude-fase"
+    ],
+    "question": "Para resolver $\\operatorname{sen}^2 x - 3 \\operatorname{sen} x \\cos x + 2 \\cos^2 x = 0$, o caminho é:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "É o valor máximo da senoide de amplitude $\\sqrt{2}$, atingido quando seno e cosseno valem $\\frac{\\sqrt{2}}{2}$: $x = \\frac{\\pi}{4}$.",
+    "id": "q-10",
+    "options": [
+      "$x = 0$",
+      "$x = \\frac{\\pi}{2}$",
+      "$x = \\frac{\\pi}{4}$",
+      "$x = \\frac{3\\pi}{4}$",
+      "nenhuma"
+    ],
+    "question": "A equação $\\operatorname{sen} x + \\cos x = \\sqrt{2}$ em $[0, 2\\pi)$ tem solução:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Fatorando, $(\\operatorname{tg} x - 1)(\\operatorname{tg} x - 2) = 0$, logo a tangente vale $1$ ou $2$.",
+    "id": "q-11",
+    "options": [
+      "$1$ ou $2$",
+      "$-1$ ou $-2$",
+      "$3$ ou $2$",
+      "$1$ apenas",
+      "$0$ ou $3$"
+    ],
+    "question": "Se $\\operatorname{tg}^2 x - 3 \\operatorname{tg} x + 2 = 0$, então $\\operatorname{tg} x$ vale:",
+    "topic": "Equações e Inequações Trigonométricas"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Nesses arcos o cosseno se anula e a tangente não está definida, portanto eles estão fora do domínio.",
+    "id": "q-12",
+    "options": [
+      "são sempre soluções",
+      "são soluções em graus apenas",
+      "são soluções se o outro lado for zero",
+      "dependem do quadrante",
+      "nunca são soluções, pois a tangente não existe neles"
+    ],
+    "question": "Em equações com $\\operatorname{tg} x$, os arcos $\\frac{\\pi}{2} + k\\pi$:",
+    "topic": "Equações e Inequações Trigonométricas"
+  }
+]

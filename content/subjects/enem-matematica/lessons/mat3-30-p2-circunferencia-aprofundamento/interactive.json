@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual é o centro da circunferência $x^2 + y^2 - 4x + 6y - 3 = 0$?",
+      "options": [
+        "$(-2, 3)$",
+        "$(2, -3)$",
+        "$(-4, 6)$",
+        "$(4, -6)$"
+      ],
+      "answerIndex": 1,
+      "explanation": "Na forma geral, o centro é $\\left(-\\dfrac{D}{2}, -\\dfrac{E}{2}\\right) = \\left(-\\dfrac{-4}{2}, -\\dfrac{6}{2}\\right) = (2, -3)$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Completar quadrados",
+          "meaning": "Somar o quadrado da metade do coeficiente linear aos dois lados da igualdade"
+        },
+        {
+          "term": "Termo independente $F = 0$",
+          "meaning": "A circunferência passa pela origem"
+        },
+        {
+          "term": "Tangente ao eixo $x$",
+          "meaning": "O raio é igual a $|b|$, a distância do centro a esse eixo"
+        },
+        {
+          "term": "Tangente ao eixo $y$",
+          "meaning": "O raio é igual a $|a|$, a distância do centro a esse eixo"
+        },
+        {
+          "term": "$r^2 = 0$",
+          "meaning": "Circunferência degenerada: um único ponto, de raio zero"
+        },
+        {
+          "term": "Sinal da substituição na forma geral",
+          "meaning": "Zero sobre a curva, negativo no interior e positivo no exterior"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Se os coeficientes de $x^2$ e $y^2$ forem diferentes, a equação ainda pode ser de uma circunferência.",
+          "isTrue": false,
+          "explanation": "Para ser circunferência, os coeficientes quadráticos devem ser iguais e não nulos, sem termo em $xy$."
+        },
+        {
+          "text": "Se $r^2 < 0$, não há ponto real algum.",
+          "isTrue": true,
+          "explanation": "Uma soma de quadrados não pode ser negativa; o conjunto é vazio."
+        },
+        {
+          "text": "O centro da forma geral é $\\left(\\dfrac{D}{2}, \\dfrac{E}{2}\\right)$.",
+          "isTrue": false,
+          "explanation": "Os sinais trocam: o centro é $\\left(-\\dfrac{D}{2}, -\\dfrac{E}{2}\\right)$."
+        },
+        {
+          "text": "Se os coeficientes de $x^2$ e $y^2$ forem iguais mas diferentes de um, divide-se a equação antes de aplicar as fórmulas.",
+          "isTrue": true,
+          "explanation": "As fórmulas diretas valem para a forma geral com coeficientes quadráticos iguais a um."
+        }
+      ]
+    }
+  ]
+}

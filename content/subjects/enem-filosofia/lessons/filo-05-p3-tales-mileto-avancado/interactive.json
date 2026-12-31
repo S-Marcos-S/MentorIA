@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que prever o eclipse de 585 a.C. poderia significar, com rigor histórico?",
+      "options": [
+        "Calcular dia, hora e lugar exatos, como um astrônomo atual.",
+        "Indicar o ano ou um período de risco, talvez com registros babilônios de ciclos de eclipses.",
+        "Adivinhar o futuro por meio de um ritual religioso.",
+        "Nada: o relato é pura invenção, sem nenhum fundo."
+      ],
+      "answerIndex": 1,
+      "explanation": "Um eclipse real em 585 a.C. ancora a história, e ciclos como o de Saros permitiam indicar períodos de risco, sem cálculo exato."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Ciclo de Saros",
+          "meaning": "Ciclo babilônio de cerca de dezoito anos, útil para saber que um eclipse era possível num período"
+        },
+        {
+          "term": "Proclo e Eudemo",
+          "meaning": "Autores posteriores por quem chegam as atribuições geométricas a Tales"
+        },
+        {
+          "term": "Diels-Kranz nº 11",
+          "meaning": "Posição de Tales na edição de referência, apenas com testemunhos, sem fragmentos autênticos"
+        },
+        {
+          "term": "Tudo é água",
+          "meaning": "Formulação escolar que simplifica a tese do princípio constitutivo"
+        },
+        {
+          "term": "Camada lendária",
+          "meaning": "Máximas, anedotas e listas de feitos de valor sobretudo simbólico"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Sobreviveu pelo menos um fragmento seguro, escrito pelo próprio Tales.",
+          "isTrue": false,
+          "explanation": "Nenhuma linha escrita por ele sobreviveu com segurança; conhecemos a tese por testemunhos posteriores."
+        },
+        {
+          "text": "Astrônomos modernos identificam um eclipse solar visível na região em 28 de maio de 585 a.C.",
+          "isTrue": true,
+          "explanation": "Isso ancora o relato de Heródoto numa data real."
+        },
+        {
+          "text": "O teorema escolar das paralelas e transversais carrega o nome de Tales por documento da época dele.",
+          "isTrue": false,
+          "explanation": "Carrega o nome por tradição posterior, não por documento da época."
+        },
+        {
+          "text": "O legado de Tales é melhor formulado como a invenção de uma pergunta e de um modo de respondê-la.",
+          "isTrue": true,
+          "explanation": "Um princípio natural único, exposto à crítica e ligado a medição e previsão — não a ciência moderna pronta."
+        }
+      ]
+    }
+  ]
+}

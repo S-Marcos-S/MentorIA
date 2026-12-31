@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Para a cúbica $x^3-6x^2+11x-6=0$, quais são a soma e o produto das três raízes?",
+      "options": [
+        "Soma $-6$ e produto $-6$",
+        "Soma $6$ e produto $-6$",
+        "Soma $6$ e produto $6$",
+        "Soma $11$ e produto $6$"
+      ],
+      "answerIndex": 2,
+      "explanation": "Por Girard, a soma é $-b/a=6$ e o produto das três raízes é $-d/a=-(-6)=6$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Relações de Girard",
+          "meaning": "Ligam somas e produtos das raízes diretamente aos coeficientes"
+        },
+        {
+          "term": "Numerador da raiz racional $p/q$",
+          "meaning": "Divide o termo independente do polinômio"
+        },
+        {
+          "term": "Denominador da raiz racional $p/q$",
+          "meaning": "Divide o coeficiente dominante do polinômio"
+        },
+        {
+          "term": "Raiz complexa conjugada",
+          "meaning": "Se $a+bi$ é raiz de polinômio real, $a-bi$ também é, com a mesma multiplicidade"
+        },
+        {
+          "term": "Quadrático real associado",
+          "meaning": "Produto $(x-z)(x-\\bar{z})$, de coeficientes reais"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na cúbica $ax^3+bx^2+cx+d=0$, o produto das três raízes é $-d/a$.",
+          "isTrue": true,
+          "explanation": "Os sinais das relações de Girard alternam; o produto da cúbica leva o sinal trocado."
+        },
+        {
+          "text": "O denominador de uma raiz racional divide o termo independente.",
+          "isTrue": false,
+          "explanation": "Quem divide o termo independente é o numerador; o denominador divide o coeficiente dominante."
+        },
+        {
+          "text": "Se nenhuma candidata racional funciona, a cúbica não tem raiz real.",
+          "isTrue": false,
+          "explanation": "A cúbica sempre tem raiz real; ela apenas pode ser irracional."
+        },
+        {
+          "text": "Raízes complexas de polinômio com coeficientes reais vêm em pares conjugados.",
+          "isTrue": true,
+          "explanation": "Conhecer uma raiz complexa entrega duas de uma vez, com a mesma multiplicidade."
+        },
+        {
+          "text": "As relações de Girard valem também com raízes complexas e multiplicidades.",
+          "isTrue": true,
+          "explanation": "Elas vêm da decomposição e da comparação de coeficientes, sem exceção."
+        }
+      ]
+    }
+  ]
+}

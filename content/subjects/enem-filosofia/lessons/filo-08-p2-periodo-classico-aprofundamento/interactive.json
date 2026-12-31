@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que é a aporia no método socrático?",
+      "options": [
+        "A derrota final de Sócrates no debate",
+        "A perplexidade reconhecida de quem já não sabe o que julgava saber",
+        "Uma definição perfeita e definitiva da justiça",
+        "A arte de persuadir multidões sem provas"
+      ],
+      "answerIndex": 1,
+      "explanation": "A aporia é progresso: quem reconhece a ignorância pode começar a buscar."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Elenchos",
+          "meaning": "Exame refutativo que encontra contradição nas crenças do interlocutor"
+        },
+        {
+          "term": "Alma tripartida",
+          "meaning": "Racional, irascível e apetitiva, em harmonia sob comando da razão"
+        },
+        {
+          "term": "Matéria e forma",
+          "meaning": "Aquilo de que a coisa é feita e aquilo que ela é"
+        },
+        {
+          "term": "Quatro causas",
+          "meaning": "Material, formal, eficiente e final: quatro modos de responder por quê"
+        },
+        {
+          "term": "Meio-termo",
+          "meaning": "Virtude como medida certa entre excesso e falta, determinada pela prudência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O prisioneiro libertado da caverna deve permanecer fora e nunca retornar.",
+          "isTrue": false,
+          "explanation": "A alegoria inclui o retorno responsável à cidade, mesmo sob ridículo e risco."
+        },
+        {
+          "text": "A ideia platônica é apenas um pensamento subjetivo na cabeça de alguém.",
+          "isTrue": false,
+          "explanation": "Ideias são realidades inteligíveis independentes, das quais as coisas sensíveis participam."
+        },
+        {
+          "text": "O meio-termo aristotélico é a média aritmética entre dois extremos.",
+          "isTrue": false,
+          "explanation": "É a medida certa para a pessoa e a situação, calibrada pela phronesis (prudência)."
+        },
+        {
+          "text": "No silogismo, a conclusão se deduz necessariamente das premissas.",
+          "isTrue": true,
+          "explanation": "Exemplo: todo homem é mortal; Sócrates é homem; logo, Sócrates é mortal."
+        }
+      ]
+    }
+  ]
+}

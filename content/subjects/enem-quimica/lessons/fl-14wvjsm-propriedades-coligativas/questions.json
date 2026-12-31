@@ -4,38 +4,179 @@
     "topic": "Concentração e efeitos coligativos",
     "question": "Em laboratório, duas soluções preparadas com o mesmo solvente diferem apenas pela concentração de partículas dissolvidas: a solução X é mais concentrada que a solução Y. Mantidas as demais condições, a comparação correta entre X e Y é:",
     "options": [
-      "X tem menor pressão de vapor, maior TE e maior TF que Y.",
-      "X tem menor pressão de vapor, maior TE e menor TF que Y.",
-      "X tem menor pressão de vapor, menor TE e maior TF que Y.",
-      "X tem maior pressão de vapor, maior TE e menor TF que Y."
+      "X tem menor pressão de vapor, maior temperatura de ebulição e maior temperatura de congelamento que Y.",
+      "X tem menor pressão de vapor, maior temperatura de ebulição e menor temperatura de congelamento que Y.",
+      "X tem menor pressão de vapor, menor temperatura de ebulição e maior temperatura de congelamento que Y.",
+      "X tem maior pressão de vapor, maior temperatura de ebulição e menor temperatura de congelamento que Y.",
+      "X e Y têm as mesmas propriedades, pois o solvente é o mesmo."
     ],
     "answerIndex": 1,
-    "explanation": "Como X é mais concentrada, ela apresenta menor pressão de vapor, maior TE e menor TF que Y. A alternativa mais tentadora eleva também a TF, mas o efeito do aumento da concentração sobre a TF é o seu abaixamento, e não o seu aumento."
+    "explanation": "Mais partículas dissolvidas significam menor pressão de vapor (tonoscopia), maior temperatura de ebulição (ebulioscopia) e menor temperatura de congelamento (crioscopia). A primeira alternativa erra ao elevar também a temperatura de congelamento; a terceira inverte ebulição e congelamento; a quarta eleva a pressão de vapor, que na verdade diminui; e a quinta ignora que a concentração de partículas é diferente.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
     "topic": "Tonoscopia, ebulioscopia e crioscopia",
-    "question": "Um técnico aumenta a concentração de partículas dissolvidas em um solvente e registra três alterações: (I) abaixamento da pressão de vapor; (II) aumento da TE; (III) abaixamento da TF. A correspondência correta desses efeitos, na ordem I, II e III, é:",
+    "question": "Um técnico aumenta a concentração de partículas dissolvidas em um solvente e registra três alterações: (I) abaixamento da pressão de vapor; (II) aumento da temperatura de ebulição; (III) abaixamento da temperatura de congelamento. A correspondência correta desses efeitos, na ordem I, II e III, é:",
     "options": [
       "ebulioscopia, tonoscopia e crioscopia.",
       "crioscopia, ebulioscopia e tonoscopia.",
       "tonoscopia, ebulioscopia e crioscopia.",
-      "tonoscopia, crioscopia e ebulioscopia."
+      "tonoscopia, crioscopia e ebulioscopia.",
+      "osmose, ebulioscopia e tonoscopia."
     ],
     "answerIndex": 2,
-    "explanation": "O abaixamento da pressão de vapor é a tonoscopia, o aumento da TE é a ebulioscopia e o abaixamento da TF é a crioscopia. Trocar tonoscopia por crioscopia é o erro mais provável porque ambos envolvem abaixamento, mas um se refere à pressão de vapor e o outro, à TF."
+    "explanation": "O abaixamento da pressão de vapor é a tonoscopia, o aumento da temperatura de ebulição é a ebulioscopia e o abaixamento da temperatura de congelamento é a crioscopia. As demais alternativas trocam os nomes entre si ou incluem a osmose, que envolve membrana semipermeável e não corresponde a nenhum dos três registros.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Pressão atmosférica e TE",
+    "topic": "Pressão atmosférica e ebulição",
     "question": "Uma mesma solução é aquecida em dois locais: no local P, a pressão atmosférica é menor que no local Q. Comparando a ebulição nos dois locais, é correto afirmar que, em P, a solução:",
     "options": [
-      "entra em ebulição a menor TE, quando sua pressão de vapor iguala a pressão externa local.",
-      "entra em ebulição a maior TE, quando sua pressão de vapor iguala a pressão externa local.",
-      "entra em ebulição a menor TE, quando sua pressão de vapor supera a pressão externa local.",
-      "entra em ebulição a maior TE, quando sua pressão de vapor permanece abaixo da pressão externa local."
+      "entra em ebulição a menor temperatura, quando sua pressão de vapor iguala a pressão externa local.",
+      "entra em ebulição a maior temperatura, quando sua pressão de vapor iguala a pressão externa local.",
+      "entra em ebulição a menor temperatura, quando sua pressão de vapor supera a pressão externa local.",
+      "entra em ebulição a maior temperatura, quando sua pressão de vapor permanece abaixo da pressão externa local.",
+      "não entra em ebulição, pois a pressão externa é insuficiente."
     ],
     "answerIndex": 0,
-    "explanation": "Quanto menor a pressão atmosférica, menor a TE, e a ebulição ocorre quando a pressão de vapor se iguala à pressão externa. A alternativa que fala em superar a pressão externa acerta a redução da TE, mas erra a condição de ebulição, que é a igualdade entre as pressões."
+    "explanation": "Quanto menor a pressão atmosférica, menor a temperatura de ebulição, e a ebulição ocorre quando a pressão de vapor se iguala à pressão externa. A terceira alternativa acerta a redução da temperatura, mas erra a condição, que é a igualdade entre as pressões; as demais invertem o efeito da pressão ou negam a ebulição, que sempre ocorre ao atingir a igualdade.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Crioscopia aplicada",
+    "question": "Em regiões de inverno rigoroso, espalha-se sal sobre estradas cobertas de gelo para derretê-lo. O fenômeno que explica a eficácia dessa prática é:",
+    "options": [
+      "a osmose, pois o sal atravessa a membrana do gelo.",
+      "a sublimação do gelo provocada pelo calor liberado pelo sal.",
+      "a ebulioscopia, pois o sal eleva a temperatura de ebulição da água.",
+      "a tonoscopia, pois o sal reduz a pressão de vapor do gelo.",
+      "a crioscopia, pois a solução formada congela a uma temperatura menor que a da água pura."
+    ],
+    "answerIndex": 4,
+    "explanation": "O sal se dissolve na fina camada de água sobre o gelo e forma uma solução cuja temperatura de congelamento é menor que a ambiente, de modo que o gelo derrete: é a crioscopia. Ebulioscopia e tonoscopia descrevem outros efeitos, a osmose exige membrana semipermeável e não há liberação de calor capaz de sublimar o gelo nesse processo.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Osmose no cotidiano",
+    "question": "Uma salada de folhas verdes temperada apenas com sal murcha após alguns minutos, liberando água no fundo da tigela. Isso ocorre porque:",
+    "options": [
+      "as células absorvem sal e aumentam de volume até se romper.",
+      "a temperatura das folhas diminui e a água condensa fora delas.",
+      "o sal penetra nas células e expulsa a água por pressão mecânica.",
+      "a água sai das células, meio menos concentrado, para o meio externo mais concentrado, por osmose.",
+      "o sal evapora a água das folhas ao reagir com ela."
+    ],
+    "answerIndex": 3,
+    "explanation": "O sal cria um meio externo hipertônico, mais concentrado que o interior das células; por osmose, a água atravessa as membranas celulares do meio menos concentrado para o mais concentrado, e as folhas murcham. Não há reação que evapore a água, nem aumento de volume celular, nem condensação envolvida.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Fator de van't Hoff",
+    "question": "Quatro soluções aquosas têm a mesma concentração molar de soluto. Considerando dissociação completa dos sais, aquela com maior efeito coligativo é a solução de:",
+    "options": [
+      "glicose, soluto molecular.",
+      "cloreto de sódio, NaCl.",
+      "cloreto de cálcio, CaCl2.",
+      "ureia, soluto molecular.",
+      "sacarose, soluto molecular."
+    ],
+    "answerIndex": 2,
+    "explanation": "O efeito coligativo depende do número de partículas. Glicose, ureia e sacarose são moleculares, com fator de van't Hoff igual a 1; o NaCl gera dois íons, fator 2; o CaCl2 gera três íons, fator 3. Logo, na mesma concentração molar, a solução de CaCl2 tem mais partículas e o maior efeito.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Soro fisiológico",
+    "question": "O soro fisiológico aplicado em pacientes é uma solução de cloreto de sódio a 0,9% em massa, isotônica em relação ao sangue. Se fosse aplicado um soro muito mais concentrado, as hemácias tenderiam a:",
+    "options": [
+      "inchar e se romper, pois absorveriam água do meio hipertônico.",
+      "perder água e murchar, pois o meio externo hipertônico atrai o solvente por osmose.",
+      "permanecer inalteradas, pois a concentração do soro não afeta as células.",
+      "absorver íons de sódio até igualar as concentrações, sem troca de água.",
+      "congelar a uma temperatura menor, por crioscopia."
+    ],
+    "answerIndex": 1,
+    "explanation": "Em meio hipertônico, mais concentrado que o interior da célula, a água sai da hemácia por osmose, do meio menos concentrado para o mais concentrado, e a célula murcha. Inchar e romper ocorreria em meio hipotônico; a membrana não iguala concentrações por absorção de íons nesse contexto, e a crioscopia não descreve o efeito sobre a célula.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Anticongelante",
+    "question": "O líquido de arrefecimento de automóveis mistura água e etilenoglicol. Além de proteger o motor no inverno, essa mistura também é vantajosa no verão porque o soluto dissolvido:",
+    "options": [
+      "aumenta a pressão de vapor da água, acelerando a circulação.",
+      "torna a água isotônica em relação ao metal do radiador.",
+      "impede a osmose entre o radiador e o motor.",
+      "diminui a temperatura de ebulição, facilitando a evaporação do calor.",
+      "eleva a temperatura de ebulição e abaixa a de congelamento da água."
+    ],
+    "answerIndex": 4,
+    "explanation": "O etilenoglicol é um soluto não volátil: por crioscopia, abaixa a temperatura de congelamento, protegendo no inverno; por ebulioscopia, eleva a temperatura de ebulição, dando margem de segurança no verão. Ele não diminui a temperatura de ebulição nem aumenta a pressão de vapor, que na verdade diminui, e isotonia e osmose não se aplicam ao radiador.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Pressão osmótica e cálculo",
+    "question": "Uma solução aquosa de glicose a 0,10 mol/L está a 300 K. Adotando R = 0,082 atm·L/(mol·K) e fator de van't Hoff igual a 1, a pressão osmótica aproximada dessa solução é:",
+    "options": [
+      "0,082 atm.",
+      "0,25 atm.",
+      "2,46 atm.",
+      "24,6 atm.",
+      "246 atm."
+    ],
+    "answerIndex": 2,
+    "explanation": "A pressão osmótica é dada por pi = M·R·T·i. Substituindo: 0,10 · 0,082 · 300 · 1 = 2,46 atm. Os demais valores resultam de erros de casa decimal ou de omitir algum fator da fórmula, como a concentração ou a temperatura absoluta.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Osmose reversa",
+    "question": "Usinas de dessalinização produzem água potável a partir da água do mar aplicando, sobre ela, uma pressão maior que a sua pressão osmótica, com o auxílio de membranas semipermeáveis. Nesse processo, chamado de osmose reversa:",
+    "options": [
+      "a água atravessa a membrana do meio mais concentrado para o menos concentrado, deixando o sal retido.",
+      "a água evapora e condensa do outro lado da membrana.",
+      "o sal se dissocia em gases que escapam pela membrana.",
+      "a pressão aplicada abaixa a temperatura de congelamento da água do mar.",
+      "o sal atravessa a membrana e a água permanece concentrada."
+    ],
+    "answerIndex": 0,
+    "explanation": "Na osmose comum, a água iria do meio menos concentrado para o mais concentrado. Aplicando pressão superior à pressão osmótica sobre a água do mar, inverte-se o fluxo: a água pura atravessa a membrana e os sais ficam retidos. Não há evaporação, formação de gases nem relação com congelamento nesse processo.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Comparação de soluções",
+    "question": "Considere soluções aquosas de mesma concentração molar, 0,10 mol/L, de glicose (i = 1), NaCl (i = 2) e CaCl2 (i = 3), todas à mesma temperatura. A ordem crescente de pressão osmótica é:",
+    "options": [
+      "glicose, CaCl2, NaCl.",
+      "todas iguais, pois a concentração molar é a mesma.",
+      "CaCl2, NaCl, glicose.",
+      "glicose, NaCl, CaCl2.",
+      "NaCl, glicose, CaCl2."
+    ],
+    "answerIndex": 3,
+    "explanation": "A pressão osmótica é proporcional à concentração de partículas, dada pelo produto da concentração molar pelo fator de van't Hoff: glicose, 0,10 mol/L de partículas; NaCl, 0,20 mol/L; CaCl2, 0,30 mol/L. Portanto, a ordem crescente é glicose, NaCl e CaCl2. A última alternativa erra ao ignorar a dissociação dos sais.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Natureza do soluto",
+    "question": "Dois frascos contêm, respectivamente, soluções aquosas de sacarose e de ureia, ambas com a mesma molalidade e solutos moleculares não voláteis. Comparando os efeitos coligativos das duas soluções, espera-se que eles sejam:",
+    "options": [
+      "maiores na de ureia, cuja molécula é menor.",
+      "praticamente iguais, pois dependem do número de partículas, e não da natureza do soluto.",
+      "nulos nas duas, pois solutos moleculares não produzem efeito coligativo.",
+      "opostos: uma eleva e a outra abaixa a temperatura de ebulição.",
+      "maiores na de sacarose, cuja molécula é mais pesada."
+    ],
+    "answerIndex": 1,
+    "explanation": "As propriedades coligativas dependem da quantidade de partículas dissolvidas, e não da massa, do tamanho ou da natureza química do soluto. Com a mesma molalidade e fator de van't Hoff igual a 1 nos dois casos, os efeitos são praticamente iguais. Solutos moleculares produzem efeito coligativo normalmente, e ambas as soluções elevam a temperatura de ebulição.",
+    "difficulty": "dificil"
   }
 ]

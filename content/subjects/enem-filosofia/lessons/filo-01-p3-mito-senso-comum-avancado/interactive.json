@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Para Roland Barthes, em Mitologias, o mito moderno é uma fala que...",
+      "options": [
+        "Explica fenômenos naturais por meio de deuses.",
+        "Transforma história em natureza, apresentando como óbvio e eterno o que foi construído.",
+        "Comprova cientificamente promessas da publicidade.",
+        "Elimina qualquer significado ideológico dos objetos cotidianos."
+      ],
+      "answerIndex": 1,
+      "explanation": "Barthes mostra objetos e discursos carregando significados ideológicos disfarçados de natureza."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Mito moderno (Barthes)",
+          "meaning": "Fala que transforma história e interesses em natureza aparente"
+        },
+        {
+          "term": "Viés de confirmação",
+          "meaning": "Aceitar uma manchete porque ela confirma o que já se pensava"
+        },
+        {
+          "term": "Pluralidade de saberes",
+          "meaning": "Reconhecer modos distintos de conhecer, com critério de adequação"
+        },
+        {
+          "term": "Despolitização da fala mítica",
+          "meaning": "Esconder escolhas e conflitos ao apresentar o construído como natural"
+        },
+        {
+          "term": "Repertório produtivo",
+          "meaning": "Conceito certo aplicado ao problema certo, com consequência no argumento"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Pluralidade de saberes significa que todas as afirmações valem o mesmo em qualquer contexto.",
+          "isTrue": false,
+          "explanation": "Ela exige respeito às tradições e critério de método; não é relativismo total."
+        },
+        {
+          "text": "A repetição nas plataformas pode produzir familiaridade confundida com verdade.",
+          "isTrue": true,
+          "explanation": "É um mecanismo central da desinformação descrito na aula."
+        },
+        {
+          "text": "Um mesmo médico pode usar ciência, repetir senso comum e emocionar-se com mitos.",
+          "isTrue": true,
+          "explanation": "Os modos de conhecer coexistem na mesma sociedade e na mesma pessoa."
+        },
+        {
+          "text": "Saberes tradicionais indígenas e quilombolas nunca têm reconhecimento da ciência.",
+          "isTrue": false,
+          "explanation": "Saberes sobre plantas, solos e climas têm sido reconhecidos e estudados pela ciência contemporânea."
+        }
+      ]
+    }
+  ]
+}

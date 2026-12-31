@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Segundo Heráclito, por que o rio continua sendo rio mesmo com águas sempre outras?",
+      "options": [
+        "Porque sua identidade está no processo de fluir, não na imobilidade",
+        "Porque as águas permanecem as mesmas sob a superfície",
+        "Porque o rio é uno, indivisível e imóvel como uma esfera",
+        "Porque quem entra nele nunca muda"
+      ],
+      "answerIndex": 0,
+      "explanation": "Para Heráclito, o devir é a essência do real: o rio é rio justamente porque flui, e quem entra também já mudou."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Devir",
+          "meaning": "Vir-a-ser permanente: transformação contínua de todas as coisas"
+        },
+        {
+          "term": "Logos",
+          "meaning": "Razão ou medida comum que ordena a transformação"
+        },
+        {
+          "term": "Polemos",
+          "meaning": "Conflito ou tensão entre opostos, pai de todas as coisas"
+        },
+        {
+          "term": "Via da verdade",
+          "meaning": "Caminho da razão em Parmênides: o ser é uno e imóvel"
+        },
+        {
+          "term": "Via da opinião",
+          "meaning": "Caminho dos sentidos: pluralidade e movimento aparentes"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Para Heráclito, o devir é um caos sem nenhuma ordem.",
+          "isTrue": false,
+          "explanation": "O fluxo é governado pelo logos, medida comum que organiza a transformação."
+        },
+        {
+          "text": "Para Parmênides, o não-ser não pode ser pensado nem dito.",
+          "isTrue": true,
+          "explanation": "Pensar o nada seria não pensar coisa alguma; logo, o ser é e o não-ser não é."
+        },
+        {
+          "text": "A frase 'tudo flui' (panta rhei) aparece literalmente nos fragmentos conservados de Heráclito.",
+          "isTrue": false,
+          "explanation": "É uma síntese posterior, associada à leitura de Platão, embora resuma bem a tese."
+        },
+        {
+          "text": "Parmênides nega realidade verdadeira à mudança e à pluralidade, relegando-as à opinião.",
+          "isTrue": true,
+          "explanation": "Ele não nega simplesmente que o mundo apareça; nega verdade plena ao que muda e se multiplica."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No Górgias platônico, a retórica sem conhecimento da justiça é comparada a quê?",
+      "options": [
+        "À medicina, que cura mesmo sendo amarga",
+        "À culinária, adulação que agrada ao paladar sem cuidar da saúde",
+        "À dialética, busca comum da verdade",
+        "Ao silogismo, dedução necessária"
+      ],
+      "answerIndex": 1,
+      "explanation": "Persuadir sem saber o que é justo dá sucesso imediato e dano a longo prazo, como cozinhar para crianças."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Dialética",
+          "meaning": "Busca da verdade por perguntas e respostas com compromisso comum"
+        },
+        {
+          "term": "Erística",
+          "meaning": "Busca de vencer a disputa a qualquer custo, explorando ambiguidades"
+        },
+        {
+          "term": "Ethos",
+          "meaning": "Caráter e credibilidade percebida do orador"
+        },
+        {
+          "term": "Pathos",
+          "meaning": "Emoções e disposição do público"
+        },
+        {
+          "term": "Autorrefutação",
+          "meaning": "Se toda opinião é verdadeira, também a de que o relativismo é falso"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Aristóteles condena toda retórica como ilegítima.",
+          "isTrue": false,
+          "explanation": "Ele a sistematiza como arte legítima com ethos, pathos e logos; sofisma é o argumento falacioso."
+        },
+        {
+          "text": "A reabilitação historiográfica significa que Platão inventou tudo sobre os sofistas.",
+          "isTrue": false,
+          "explanation": "Significa restituir complexidade a um movimento conhecido por fontes hostis."
+        },
+        {
+          "text": "Um bom orador com provas verificáveis faz retórica legítima, não sofística no sentido crítico.",
+          "isTrue": true,
+          "explanation": "Sofística crítica exige persuasão desligada de verdade e sucesso como critério."
+        },
+        {
+          "text": "Relativismo descritivo e relativismo normativo são a mesma coisa.",
+          "isTrue": false,
+          "explanation": "O primeiro constata variação de costumes; o segundo proíbe julgar práticas e enfrenta a autorrefutação."
+        }
+      ]
+    }
+  ]
+}

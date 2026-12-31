@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Euleriano é definido pela relação de Euler com valor $2$.",
+    "id": "q-1",
+    "options": [
+      "$V + A + F = 2$",
+      "$V - A + F = 2$",
+      "$V - A - F = 2$",
+      "$A - V + F = 0$",
+      "$V + F = A$"
+    ],
+    "question": "Um poliedro euleriano é aquele que satisfaz:",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Com gênero $g = 1$, $V - A + F = 2 - 2g = 0$.",
+    "id": "q-2",
+    "options": [
+      "$V - A + F = 2$",
+      "$V - A + F = 1$",
+      "$V - A + F = 0$",
+      "$V - A + F = -2$",
+      "$V - A + F = 4$"
+    ],
+    "question": "Um sólido poliédrico com um túnel que o atravessa satisfaz:",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "São $6$ octógonos das faces originais e $8$ triângulos novos: $14$ faces.",
+    "id": "q-3",
+    "options": [
+      "$14$",
+      "$6$",
+      "$8$",
+      "$12$",
+      "$20$"
+    ],
+    "question": "Truncar todos os vértices de um cubo produz um sólido com quantas faces?",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Faces regulares de dois tipos e vértices iguais definem o arquimediano; é o icosaedro truncado.",
+    "id": "q-4",
+    "options": [
+      "de Platão",
+      "regular",
+      "não euleriano",
+      "arquimediano",
+      "com furo"
+    ],
+    "question": "A bola de futebol, com pentágonos e hexágonos regulares e vértices iguais, é um sólido:",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Com $g = 1$: $16 - A + 16 = 0$, logo $A = 32$.",
+    "id": "q-5",
+    "options": [
+      "$30$",
+      "$34$",
+      "$28$",
+      "$36$",
+      "$32$"
+    ],
+    "question": "Um sólido em forma de moldura, com um furo, tem $16$ vértices e $16$ faces. O número de arestas é:",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Graus dão $A = 18$, Euler dá $F = 8$ e o sistema fornece $t = -4$: impossível.",
+    "id": "q-6",
+    "options": [
+      "ele tem $8$ faces triangulares",
+      "ele é o cubo truncado",
+      "ele não existe, pois o sistema fornece quantidade negativa de faces",
+      "ele tem $18$ faces",
+      "ele é um sólido de Platão"
+    ],
+    "question": "Um poliedro convexo tem faces triangulares e quadrangulares, $3$ arestas por vértice e $12$ vértices. Sobre esse sólido, é correto afirmar que:",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Com $V = 6$: $\\dfrac{6 \\cdot 5}{2} = 15$ pares de vértices.",
+    "id": "q-7",
+    "options": [
+      "$12$",
+      "$15$",
+      "$18$",
+      "$9$",
+      "$20$"
+    ],
+    "question": "O número de segmentos ligando pares de vértices de um octaedro regular, incluindo arestas e diagonais, é:",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "$180t + 540p = 4320$ com $t + p = 12$ fornece $p = 6$.",
+    "id": "q-8",
+    "options": [
+      "$4$",
+      "$8$",
+      "$10$",
+      "$2$",
+      "$6$"
+    ],
+    "question": "Um poliedro convexo tem faces triangulares e pentagonais, $12$ faces ao todo, e soma dos ângulos das faces igual a $4320^\\circ$. O número de faces pentagonais é:",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "São $11$ redes do cubo; fileira de $5$ e cruz dupla não fecham.",
+    "id": "q-9",
+    "options": [
+      "$11$",
+      "$6$",
+      "$8$",
+      "$20$",
+      "$35$"
+    ],
+    "question": "Quantas planificações distintas, formadas por $6$ quadrados, fecham um cubo?",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "$4 \\cdot 180^\\circ + 4 \\cdot 360^\\circ = 720^\\circ + 1440^\\circ = 2160^\\circ$.",
+    "id": "q-10",
+    "options": [
+      "$1440^\\circ$",
+      "$2880^\\circ$",
+      "$1800^\\circ$",
+      "$2160^\\circ$",
+      "$2520^\\circ$"
+    ],
+    "question": "Um poliedro convexo tem faces triangulares e quadrangulares, $4$ faces de cada tipo. A soma dos ângulos de todas as faces é:",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "Com $g = 2$: $V - A + F = -2$, logo $A = 20 + 24 + 2 = 46$.",
+    "id": "q-11",
+    "options": [
+      "$42$",
+      "$44$",
+      "$46$",
+      "$48$",
+      "$40$"
+    ],
+    "question": "Um sólido poliédrico com dois furos tem $20$ vértices e $24$ faces. O número de arestas é:",
+    "topic": "Poliedros"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Graus: $A = 36$; Euler: $F = 14$; com $4q + 6h = 72$ e $q + h = 14$, resulta $h = 8$.",
+    "id": "q-12",
+    "options": [
+      "$6$",
+      "$12$",
+      "$4$",
+      "$10$",
+      "$8$"
+    ],
+    "question": "Um poliedro convexo tem faces quadrangulares e hexagonais, $3$ arestas por vértice e $24$ vértices. O número de faces hexagonais é:",
+    "topic": "Poliedros"
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quais são os dois sentidos que a palavra ápeiron pode ter?",
+      "options": [
+        "Quente e frio, os dois opostos fundamentais.",
+        "Ilimitado em extensão e indeterminado em qualidade.",
+        "Alma e respiração, como no ar de Anaxímenes.",
+        "Justiça e expiação, como no fragmento transmitido por Simplício."
+      ],
+      "answerIndex": 1,
+      "explanation": "Ápeiron junta a negação a péras, limite: sem limites externos e sem qualidades determinadas como quente ou frio."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Péras",
+          "meaning": "Limite ou fronteira, termo negado no prefixo de ápeiron"
+        },
+        {
+          "term": "Simplício",
+          "meaning": "Comentador do século VI d.C. em cujo texto vem embutido o fragmento de Anaximandro"
+        },
+        {
+          "term": "Regresso dos apoios",
+          "meaning": "Pergunta sobre o que se apoia o apoio da Terra, que Anaximandro corta com o argumento de simetria"
+        },
+        {
+          "term": "Sopro quente e frio",
+          "meaning": "Observação relatada por Plutarco ligando condensação do ar e temperatura"
+        },
+        {
+          "term": "Antecipação formal",
+          "meaning": "Semelhança de forma com explicações posteriores, sem identidade com a teoria moderna"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O fragmento de Anaximandro chega embutido no comentário de Simplício, mais de mil anos depois.",
+          "isTrue": true,
+          "explanation": "É o único fragmento considerado citação, e mesmo ele vem mediado por essa transmissão."
+        },
+        {
+          "text": "A Terra sem apoio de Anaximandro é a gravitação moderna, com órbita ao redor do Sol.",
+          "isTrue": false,
+          "explanation": "Não há força de atração nem órbita: a Terra continua imóvel no centro, sem direção privilegiada de queda."
+        },
+        {
+          "text": "Anaximandro foi um evolucionista darwiniano antes de Darwin.",
+          "isTrue": false,
+          "explanation": "Há percepção aguda sobre a vida vinda do úmido, mas sem variação herdável, seleção natural nem tempo geológico."
+        },
+        {
+          "text": "Há alta confiança de que Anaximandro propôs o ápeiron e Anaxímenes, o ar com condensação e rarefação.",
+          "isTrue": true,
+          "explanation": "São teses bem atestadas por convergência de testemunhos, ao contrário dos detalhes cosmológicos."
+        }
+      ]
+    }
+  ]
+}

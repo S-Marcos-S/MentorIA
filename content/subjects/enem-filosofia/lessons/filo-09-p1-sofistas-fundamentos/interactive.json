@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual é a novidade dos sofistas quanto à areté?",
+      "options": [
+        "Ligá-la ainda mais ao nascimento aristocrático",
+        "Tratá-la como excelência política ensinável a quem pagar e se dedicar",
+        "Negar que a palavra tenha poder na pólis",
+        "Reservá-la aos heróis guerreiros"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eles democratizam e profissionalizam a areté: saber deliberar, falar e agir pode ser ensinado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Homem-medida",
+          "meaning": "Sentença de Protágoras: o que parece a cada um, para esse um é"
+        },
+        {
+          "term": "Retórica",
+          "meaning": "Arte de persuadir almas pela palavra, em Górgias"
+        },
+        {
+          "term": "Antilogias",
+          "meaning": "Defender os dois lados de uma questão como treino argumentativo"
+        },
+        {
+          "term": "Virada antropológica",
+          "meaning": "Perguntar por linguagem, lei, educação e poder, não pela arché do cosmos"
+        },
+        {
+          "term": "Sophos",
+          "meaning": "Sábio ou especialista; origem de 'sofista', inicialmente sem insulto"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Sofista sempre foi sinônimo de mentiroso, desde a origem da palavra.",
+          "isTrue": false,
+          "explanation": "O sentido pejorativo consolidou-se pela crítica de Platão e Aristóteles."
+        },
+        {
+          "text": "A tese de que nada existe é de Protágoras.",
+          "isTrue": false,
+          "explanation": "Ela é associada a Górgias; Protágoras é o do homem como medida."
+        },
+        {
+          "text": "Sócrates e os sofistas diferem também pela cobrança: Sócrates nada cobrava.",
+          "isTrue": true,
+          "explanation": "E ele buscava definições estáveis, submetendo a persuasão à verdade."
+        },
+        {
+          "text": "Os sofistas formavam uma escola única, com doutrina fechada.",
+          "isTrue": false,
+          "explanation": "Eram um movimento de mestres itinerantes com temas comuns."
+        }
+      ]
+    }
+  ]
+}

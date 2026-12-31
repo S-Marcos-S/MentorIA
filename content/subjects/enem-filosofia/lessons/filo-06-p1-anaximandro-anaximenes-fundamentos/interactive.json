@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual é a objeção de Anaximandro à água de Tales?",
+      "options": [
+        "A água é invisível demais para ser observada.",
+        "A água é um elemento determinado, frio e úmido: como surgiria dela seu contrário, o quente e seco, sem que ela dominasse os demais?",
+        "A água só existe nos rios e mares, não no interior dos seres vivos.",
+        "A água muda de estado, logo não pode ser conhecida."
+      ],
+      "answerIndex": 1,
+      "explanation": "Um princípio que é um dos lados do par de opostos não pode gerar o outro lado nem deixar de dominar: o princípio deve ser indeterminado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Ápeiron",
+          "meaning": "O ilimitado e indeterminado, eterno e indestrutível, do qual os opostos se separam"
+        },
+        {
+          "term": "Terra sem apoio",
+          "meaning": "Terra imóvel no centro, à mesma distância de tudo, sem razão para se mover para lado algum"
+        },
+        {
+          "term": "Gnômon",
+          "meaning": "Haste que projeta sombra para marcar horas e estações, atribuída a Anaximandro"
+        },
+        {
+          "term": "Rarefação",
+          "meaning": "Processo pelo qual o ar se dilata, fica mais fino e vira fogo"
+        },
+        {
+          "term": "Condensação",
+          "meaning": "Processo pelo qual o ar se comprime e vira, em graus, vento, nuvem, água, terra e pedra"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O ápeiron é um quinto elemento ao lado de água, ar, terra e fogo.",
+          "isTrue": false,
+          "explanation": "O ponto é o contrário: o princípio não pode ser nenhum elemento determinado."
+        },
+        {
+          "text": "Anaxímenes é um simples retrocesso a Tales, por voltar a um elemento visível.",
+          "isTrue": false,
+          "explanation": "O avanço está no mecanismo: ele explica como o ar vira tudo, por graus de densidade."
+        },
+        {
+          "text": "Para Anaxímenes, assim como a alma, que é ar, nos mantém unidos, o ar envolve todo o cosmos.",
+          "isTrue": true,
+          "explanation": "É a analogia entre microcosmo e macrocosmo: corpo humano e universo."
+        },
+        {
+          "text": "Anaximandro propôs variação e seleção natural para explicar a origem dos humanos.",
+          "isTrue": false,
+          "explanation": "Falta qualquer mecanismo de variação e seleção; a semelhança com ideias evolutivas não deve ser exagerada."
+        }
+      ]
+    }
+  ]
+}

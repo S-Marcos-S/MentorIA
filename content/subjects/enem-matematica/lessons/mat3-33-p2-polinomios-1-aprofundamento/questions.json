@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Invertendo os sinais de $Q$: $(3-1)x^2+(-2-4)x+(5+1)=2x^2-6x+6$.",
+    "id": "q-1",
+    "options": [
+      "$2x^2+2x+4$",
+      "$2x^2-6x+6$",
+      "$4x^2+2x+4$",
+      "$2x^2-6x+4$",
+      "$2x^2+6x+6$"
+    ],
+    "question": "Se $P(x)=3x^2-2x+5$ e $Q(x)=x^2+4x-1$, então $P(x)-Q(x)$ é:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O grau do produto é a soma dos graus: $3+2=5$.",
+    "id": "q-2",
+    "options": [
+      "$6$",
+      "$3$",
+      "$5$",
+      "$2$",
+      "$1$"
+    ],
+    "question": "O grau do produto $(x^3-2x)(x^2+5)$ é:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Quadrado da diferença: $x^2-2\\cdot4x+16=x^2-8x+16$.",
+    "id": "q-3",
+    "options": [
+      "$x^2-8x+16$",
+      "$x^2-16$",
+      "$x^2+8x+16$",
+      "$x^2-4x+16$",
+      "$x^2-8x-16$"
+    ],
+    "question": "Expandindo $(x-4)^2$, obtém-se:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Fator comum $2x$ e depois diferença de quadrados: $2x(x-2)(x+2)$.",
+    "id": "q-4",
+    "options": [
+      "$2x(x^2-4)$",
+      "$2(x^3-4x)$",
+      "$x(2x^2-8)$",
+      "$2x(x-2)(x+2)$",
+      "$2x(x-4)(x+1)$"
+    ],
+    "question": "A fatoração completa de $2x^3-8x$ é:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A queda de grau na soma só ocorre por cancelamento dos coeficientes dominantes.",
+    "id": "q-5",
+    "options": [
+      "um dos polinômios é nulo",
+      "o grau da soma é sempre menor",
+      "$P$ e $Q$ são iguais",
+      "o produto $PQ$ tem grau $2$",
+      "os termos dominantes se cancelaram"
+    ],
+    "question": "Se $P$ e $Q$ têm grau $3$ e $P+Q$ tem grau $2$, isso significa que:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "É a soma de cubos fatorada: $(x+1)(x^2-x+1)=x^3+1$.",
+    "id": "q-6",
+    "options": [
+      "$x^3-1$",
+      "$x^3+x+1$",
+      "$x^3+1$",
+      "$x^2+1$",
+      "$x^3+3x+1$"
+    ],
+    "question": "O produto $(x+1)(x^2-x+1)$ é igual a:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "$a+b=-5$ e $ab=6$ dão $a$ e $b$ iguais a $-2$ e $-3$.",
+    "id": "q-7",
+    "options": [
+      "$\\{2,3\\}$",
+      "$\\{-2,-3\\}$",
+      "$\\{-1,-6\\}$",
+      "$\\{1,6\\}$",
+      "$\\{-5,6\\}$"
+    ],
+    "question": "Se $(x+a)(x+b)=x^2-5x+6$ para todo $x$, então $\\{a,b\\}$ é:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Os termos em $x^2$ são $x^2\\cdot(-2)=-2x^2$ e $3x\\cdot x=3x^2$; somando, o coeficiente é $1$.",
+    "id": "q-8",
+    "options": [
+      "$-7$",
+      "$-1$",
+      "$5$",
+      "$-5$",
+      "$1$"
+    ],
+    "question": "O coeficiente de $x^2$ em $(x^2+3x-1)(x-2)$ é:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "$(x+5)(x-2)=x^2+3x-10$ pela distributiva. Confira o sinal e os coeficientes antes de entregar a resposta.",
+    "id": "q-9",
+    "options": [
+      "$x^2-3x-10$",
+      "$x^2+3x+10$",
+      "$2x+3$",
+      "$x^2+3x-10$",
+      "$x^2-10$"
+    ],
+    "question": "A área de um retângulo de lados $(x+5)$ e $(x-2)$ é o polinômio:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "$x^2(x+1)-4(x+1)=(x+1)(x^2-4)=(x+1)(x-2)(x+2)$, fatoração completa.",
+    "id": "q-10",
+    "options": [
+      "$(x+1)(x^2-4)$ apenas, sem fatorar mais",
+      "$(x-1)(x^2+4)$",
+      "$(x+1)(x-2)(x+2)$",
+      "$x(x^2+x-4)-4$",
+      "$(x+4)(x^2-1)$"
+    ],
+    "question": "Fatorando $x^3+x^2-4x-4$ por agrupamento, obtém-se:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Raízes de $P$: $\\pm3$; raiz de $Q$: $-3$; a união é $\\{-3,3\\}$.",
+    "id": "q-11",
+    "options": [
+      "$-3$ e $3$",
+      "apenas $3$",
+      "apenas $-3$",
+      "$-3$, $3$ e $9$",
+      "nenhuma real"
+    ],
+    "question": "Se $P(x)=x^2-9$ e $Q(x)=x+3$, as raízes de $P\\cdot Q$ são:",
+    "topic": "Polinômios 1"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "É o produto dos termos independentes: $4\\cdot(-2)=-8$.",
+    "id": "q-12",
+    "options": [
+      "$8$",
+      "$-2$",
+      "$4$",
+      "$2$",
+      "$-8$"
+    ],
+    "question": "O termo independente do produto $(2x^2-3x+4)(x^3+5x-2)$ é:",
+    "topic": "Polinômios 1"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "back": "$R \\cdot \\operatorname{sen}(x + \\varphi)$, com $R = \\sqrt{a^{2} + b^{2}}$, $\\cos \\varphi = \\dfrac{a}{R}$ e $\\operatorname{sen} \\varphi = \\dfrac{b}{R}$.",
+    "front": "Como reescrever $a \\cdot \\operatorname{sen} x + b \\cdot \\cos x$ como uma onda só?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c01",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$5$, pois $\\sqrt{3^{2} + 4^{2}} = 5$.",
+    "front": "Qual é o máximo de $3 \\cdot \\operatorname{sen} x + 4 \\cdot \\cos x$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c02",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "Porque seno e cosseno não atingem o máximo no mesmo arco; estão defasados de um quarto de período.",
+    "front": "Por que o máximo de $3 \\cdot \\operatorname{sen} x + 4 \\cdot \\cos x$ não é $7$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c03",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "Testando $x = 0$: deve valer $R \\cdot \\operatorname{sen} \\varphi = b$.",
+    "front": "Como conferir a fase $\\varphi$ da soma de ondas?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c04",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$\\dfrac{\\pi}{6} < x < \\dfrac{5\\pi}{6}$, a faixa de cima do ciclo.",
+    "front": "Qual é a solução de $\\operatorname{sen} x > \\dfrac{1}{2}$ na primeira volta?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c05",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$\\dfrac{3\\pi}{4} \\leq x \\leq \\dfrac{5\\pi}{4}$, a faixa da esquerda do ciclo.",
+    "front": "Qual é a solução de $\\cos x \\leq -\\dfrac{\\sqrt{2}}{2}$ na primeira volta?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c06",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$\\pi$, pois $\\operatorname{sen}^{2} x = \\dfrac{1 - \\cos(2x)}{2}$.",
+    "front": "Qual é o período de $\\operatorname{sen}^{2} x$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c07",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "Período $\\pi$ e imagem $[0,1]$.",
+    "front": "Qual é o período de $|\\operatorname{sen} x|$ e sua imagem?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c08",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$[-\\operatorname{sen} 1, \\operatorname{sen} 1]$, pois o argumento interno varia entre $-1$ e $1$ radiano.",
+    "front": "Qual é a imagem de $f(x) = \\operatorname{sen}(\\cos x)$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c09",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$[\\cos 1, 1]$, pois o argumento varia entre $-1$ e $1$ e o cosseno é par.",
+    "front": "Qual é a imagem de $g(x) = \\cos(\\operatorname{sen} x)$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c10",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "Dez: duas por período, em cinco períodos completos, sem soluções nas extremidades.",
+    "front": "Quantas soluções tem $\\operatorname{sen} x = \\dfrac{1}{2}$ em $[0, 10\\pi]$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c11",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$\\operatorname{sen} x$: arcos suplementares têm o mesmo seno.",
+    "front": "Quanto vale $\\operatorname{sen}(\\pi - x)$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c12",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$-\\cos x$: arcos suplementares têm cossenos opostos.",
+    "front": "Quanto vale $\\cos(\\pi - x)$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c13",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "Ambos trocam de sinal: $-\\operatorname{sen} x$ e $-\\cos x$.",
+    "front": "Quanto valem $\\operatorname{sen}(\\pi + x)$ e $\\cos(\\pi + x)$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c14",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$\\sqrt{2}$, pela identidade da soma com $a = b = 1$.",
+    "front": "Qual é a amplitude de $\\operatorname{sen} x + \\cos x$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c15",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "Porque o seno não é monótono no período inteiro; a solução é um arco do ciclo, com dois arcos de fronteira.",
+    "front": "Por que não se resolve $\\operatorname{sen} x > k$ isolando $x$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c16",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$2\\pi$, o mesmo das parcelas, pois a soma é uma onda de mesma frequência.",
+    "front": "Qual é o período de $\\operatorname{sen} x + \\cos x$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c17",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "Se as extremidades são soluções, contando cada uma uma única vez.",
+    "front": "O que conferir ao contar soluções num intervalo fechado?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c18",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  },
+  {
+    "back": "$-R$, com $R = \\sqrt{a^{2} + b^{2}}$.",
+    "front": "Qual é o mínimo de $a \\cdot \\operatorname{sen} x + b \\cdot \\cos x$?",
+    "id": "mat3-23-p3-funcao-seno-cosseno-avancado-c19",
+    "tags": [
+      "matemática",
+      "mat3-23-p3-funcao-seno-cosseno-avancado"
+    ]
+  }
+]

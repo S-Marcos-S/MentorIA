@@ -1,0 +1,173 @@
+[
+  {
+    "back": "Sólido limitado por um número finito de polígonos planos, as faces, cada lado comum a exatamente dois polígonos.",
+    "front": "O que é um poliedro?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c01",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Faces (polígonos), arestas (lados comuns a duas faces) e vértices (encontro de pelo menos três arestas).",
+    "front": "Quais são os elementos de um poliedro?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c02",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Quando o segmento entre quaisquer dois pontos do sólido está contido nele; o plano de cada face deixa o sólido de um só lado.",
+    "front": "Quando um poliedro é convexo?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c03",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Para poliedro convexo, $V - A + F = 2$, com $V$ vértices, $A$ arestas e $F$ faces.",
+    "front": "Qual é a relação de Euler?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c04",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Some os lados de todas as faces e divida por $2$, pois cada aresta pertence a duas faces: $A = \\dfrac{S}{2}$.",
+    "front": "Como contar arestas a partir das faces?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c05",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Tetraedro: $4$ faces. Octaedro: $8$ faces. O nome indica só o número de faces.",
+    "front": "Quantas faces tem um tetraedro? E um octaedro?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c06",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "$V = 8$, $A = 12$, $F = 6$; confira: $8 - 12 + 6 = 2$.",
+    "front": "Vértices, arestas e faces do cubo?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c07",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "$V = 4$, $A = 6$, $F = 4$; confira: $4 - 6 + 4 = 2$.",
+    "front": "Vértices, arestas e faces do tetraedro?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c08",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "$V = 6$, $A = 12$, $F = 8$; confira: $6 - 12 + 8 = 2$.",
+    "front": "Vértices, arestas e faces do octaedro regular?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c09",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "$V = A - F + 2 = 30 - 20 + 2 = 12$ vértices.",
+    "front": "Um poliedro tem $20$ faces e $30$ arestas. Quantos vértices?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c10",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "$S = 12 \\cdot 5 + 20 \\cdot 6 = 180$, logo $A = 90$ arestas.",
+    "front": "Poliedro com $12$ faces pentagonais e $20$ hexagonais: arestas?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c11",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Somar as arestas que partem de cada vértice conta cada aresta duas vezes; se partem $3$ por vértice, $3V = 2A$.",
+    "front": "O que é a dupla contagem dos graus?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c12",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Não. Hexaedro é qualquer poliedro de $6$ faces; cubo, paralelepípedo e pirâmide de base pentagonal são exemplos.",
+    "front": "Todo hexaedro é um cubo?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c13",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Pelo menos $3$ arestas e $3$ faces se encontram em cada vértice de um poliedro.",
+    "front": "Quantas arestas partem, no mínimo, de cada vértice?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c14",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "A abertura do sólido sobre o plano, cortando arestas; vértices separados no papel podem coincidir ao dobrar.",
+    "front": "O que é a planificação de um poliedro?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c15",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "$V = 6$, $A = 9$, $F = 5$; confira: $6 - 9 + 5 = 2$.",
+    "front": "Prisma triangular: vértices, arestas e faces?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c16",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "$V = 5$, $A = 8$, $F = 5$; confira: $5 - 8 + 5 = 2$.",
+    "front": "Pirâmide de base quadrada: vértices, arestas e faces?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c17",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Esquecer de dividir por $2$: cada aresta foi contada duas vezes, uma por face vizinha.",
+    "front": "Erro clássico ao somar lados das faces?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c18",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  },
+  {
+    "back": "Vale para poliedros convexos e eulerianos; sólidos com furo têm relação diferente.",
+    "front": "A relação de Euler vale para qualquer sólido?",
+    "id": "mat3-14-p1-poliedros-fundamentos-c19",
+    "tags": [
+      "matemática",
+      "mat3-14-p1-poliedros-fundamentos"
+    ]
+  }
+]

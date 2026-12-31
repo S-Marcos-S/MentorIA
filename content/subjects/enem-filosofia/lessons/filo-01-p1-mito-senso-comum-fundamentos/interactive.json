@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Segundo a aula, o que distingue principalmente o mito do senso comum?",
+      "options": [
+        "O mito é sempre falso e o senso comum é sempre verdadeiro.",
+        "O mito é uma narrativa sagrada das origens, enquanto o senso comum é um repertório disperso de crenças e receitas práticas do cotidiano.",
+        "O senso comum tem personagens divinos e o mito, não.",
+        "O mito surge da experiência cotidiana e o senso comum, da inspiração dos poetas."
+      ],
+      "answerIndex": 1,
+      "explanation": "O mito narra as origens com deuses e heróis e pretende explicar a totalidade; o senso comum reúne crenças práticas sobre situações concretas, sem narrativa única."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Mito",
+          "meaning": "Narrativa tradicional e sagrada que explica as origens e orienta a conduta"
+        },
+        {
+          "term": "Senso comum",
+          "meaning": "Saber prático e espontâneo nascido da experiência cotidiana de um grupo"
+        },
+        {
+          "term": "Cosmogonia",
+          "meaning": "Narrativa mítica sobre a origem do universo"
+        },
+        {
+          "term": "Teogonia",
+          "meaning": "Narrativa mítica sobre a origem e o nascimento dos deuses"
+        },
+        {
+          "term": "Atitude filosófica",
+          "meaning": "Espanto, pergunta renovada, exigência de razões e abertura à revisão"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Para Marilena Chauí, o senso comum é subjetivo, espontâneo, imediato, superficial e acrítico.",
+          "isTrue": true,
+          "explanation": "São exatamente as características apresentadas na aula."
+        },
+        {
+          "text": "O problema do senso comum é ser sempre falso.",
+          "isTrue": false,
+          "explanation": "Ele guarda saberes práticos eficazes; o problema é não distinguir, por si só, observação confiável de preconceito repetido."
+        },
+        {
+          "text": "Reduzir o mito a uma mentira inventada para enganar é uma leitura correta.",
+          "isTrue": false,
+          "explanation": "Para quem o conta, o mito é verdade fundadora que organiza ritos, identidade e normas; o ENEM pune essa caricatura."
+        },
+        {
+          "text": "A filosofia valida suas afirmações pelo argumento racional aberto à crítica.",
+          "isTrue": true,
+          "explanation": "É o método que a distingue da tradição do mito e da repetição prática do senso comum."
+        }
+      ]
+    }
+  ]
+}

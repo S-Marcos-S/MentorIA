@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Coeficientes $1,-6,11,-6$ com $a=1$ geram $1,-5,6,0$: quociente $x^2-5x+6$ e resto $0$.",
+    "id": "q-1",
+    "options": [
+      "$x^2-7x+18$",
+      "$x^2-5x+6$",
+      "$x^2-5x-6$",
+      "$x^2+5x+6$",
+      "$x^3-5x^2+6x$"
+    ],
+    "question": "Dividindo $P(x)=x^3-6x^2+11x-6$ por $x-1$ pelo dispositivo, o quociente é:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O resto é $P(-1)=1-4+3=0$; logo $-1$ é raiz. Confira o sinal e os coeficientes antes de entregar a resposta.",
+    "id": "q-2",
+    "options": [
+      "$8$",
+      "$3$",
+      "$0$",
+      "$-2$",
+      "$1$"
+    ],
+    "question": "Ao dividir $P(x)=x^2+4x+3$ por $x+1$, o resto é:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Só divisores da forma $x-a$ entram diretamente no dispositivo.",
+    "id": "q-3",
+    "options": [
+      "$x-5$",
+      "$2x-5$",
+      "$x^2-5$",
+      "$5-x^2$",
+      "$x^2+x-5$"
+    ],
+    "question": "O dispositivo de Briot-Ruffini se aplica diretamente a qual divisor?",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Dois restos zero sucessivos significam fator $(x-2)^2$ em $P$.",
+    "id": "q-4",
+    "options": [
+      "$2$ não é raiz de $P$",
+      "$P$ tem grau $2$",
+      "o gráfico cruza o eixo em $x=2$ necessariamente",
+      "$2$ é raiz de multiplicidade pelo menos $2$",
+      "$(x+2)^2$ divide $P$"
+    ],
+    "question": "Se $P$ dividido por $x-2$ tem resto $0$ e o quociente dividido por $x-2$ também, então:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Coeficientes $2,-3,-11,6$ com $a=3$: $2$, $3$, $-2$, resto $0$.",
+    "id": "q-5",
+    "options": [
+      "$2x^2-3x-2$",
+      "$x^2+3x-2$",
+      "$2x^2+3x+2$",
+      "$2x^2-9x+16$",
+      "$2x^2+3x-2$"
+    ],
+    "question": "O quociente da divisão de $2x^3-3x^2-11x+6$ por $x-3$ é:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "$3x-6=3(x-2)$: o dispositivo entra com $a=2$ e o quociente final é o obtido dividido por $3$.",
+    "id": "q-6",
+    "options": [
+      "usar $a=6$ no dispositivo",
+      "usar $a=3$ no dispositivo",
+      "dividir por $x-2$ e depois dividir o quociente por $3$",
+      "multiplicar o resto por $3$",
+      "dividir por $x-6$ e multiplicar o quociente por $3$"
+    ],
+    "question": "Para dividir $P$ por $3x-6$ usando o dispositivo, deve-se:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "Multiplicidade par faz o gráfico tocar o eixo e voltar, sem troca de sinal.",
+    "id": "q-7",
+    "options": [
+      "cruza o eixo $x$ trocando de sinal",
+      "toca o eixo $x$ sem cruzar",
+      "não encontra o eixo $x$",
+      "tem um salto",
+      "é uma reta"
+    ],
+    "question": "Se $P(x)=(x-2)^2(x+1)$, o gráfico de $P$ em $x=2$:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "$P(2)=16-16=0$; logo $2$ é raiz e o resto é zero.",
+    "id": "q-8",
+    "options": [
+      "$-16$",
+      "$16$",
+      "$8$",
+      "$-8$",
+      "$0$"
+    ],
+    "question": "O resto da divisão de $P(x)=x^4-16$ por $x-2$ é:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Os graus $2$ e $1$ ausentes entram com coeficiente zero: $1,0,0,-8$.",
+    "id": "q-9",
+    "options": [
+      "$1,-8$",
+      "$1,0,-8$",
+      "$1,8,0,0$",
+      "$1,0,0,-8$",
+      "$0,0,1,-8$"
+    ],
+    "question": "Na divisão de $x^3-8$ por $x-2$, os coeficientes escritos no dispositivo são:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Dividindo por $x-1$, o quociente é $x^2+x-6=(x+3)(x-2)$, raízes $-3$ e $2$.",
+    "id": "q-10",
+    "options": [
+      "$-2$ e $3$",
+      "$1$ e $-6$",
+      "$2$ e $-3$",
+      "$2$ e $3$",
+      "$-1$ e $6$"
+    ],
+    "question": "Sabendo que $1$ é raiz de $x^3-7x+6$, as outras raízes são:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Sem raízes reais não há fator linear real; restam dois quadráticos sem raízes reais.",
+    "id": "q-11",
+    "options": [
+      "produto de dois quadráticos irredutíveis",
+      "produto de quatro fatores lineares reais",
+      "um fator linear e um cúbico",
+      "não pode fatorar de forma alguma",
+      "produto de um linear por um quadrático"
+    ],
+    "question": "Um polinômio de grau $4$ sem raízes reais pode fatorar sobre os reais como:",
+    "topic": "Polinômios 2"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "$P(10)=1000-200+30-4=826$, obtido pela cadeia do dispositivo.",
+    "id": "q-12",
+    "options": [
+      "$1000$",
+      "$796$",
+      "$864$",
+      "$600$",
+      "$826$"
+    ],
+    "question": "Usando o dispositivo para calcular $P(10)$ de $P(x)=x^3-2x^2+3x-4$, o resto da divisão por $x-10$ é:",
+    "topic": "Polinômios 2"
+  }
+]

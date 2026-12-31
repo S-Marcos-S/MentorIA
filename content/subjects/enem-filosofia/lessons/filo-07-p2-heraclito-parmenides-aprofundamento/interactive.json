@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dos sinais do ser no poema de Parmênides, o que se deduz?",
+      "options": [
+        "Que o ser nasce, muda e perece como os fenômenos",
+        "Que o ser é gerado, divisível e está em movimento",
+        "Que o ser é não gerado, imperecível, inteiro, único e imóvel",
+        "Que tempo e pluralidade pertencem à via da verdade"
+      ],
+      "answerIndex": 2,
+      "explanation": "A deusa deduz eternidade, unidade e imobilidade; nascimento, morte e movimento são nomes dos mortais."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Unidade dos opostos",
+          "meaning": "Cada polo só existe em relação ao outro e se transforma nele"
+        },
+        {
+          "term": "Medida do logos",
+          "meaning": "Legalidade que regula o devir, como o sol que não ultrapassa suas medidas"
+        },
+        {
+          "term": "Redução ao absurdo",
+          "meaning": "Estratégia de Zenão: admitir o movimento gera contradições"
+        },
+        {
+          "term": "Mortais de duas cabeças",
+          "meaning": "Quem mistura ser e não-ser ao afirmar que as coisas nascem e perecem"
+        },
+        {
+          "term": "Pluralistas",
+          "meaning": "Salvam a mudança como mistura e separação de elementos eternos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os paradoxos de Zenão defendem o movimento contra Parmênides.",
+          "isTrue": false,
+          "explanation": "São armas lógicas a favor de Parmênides, mostrando o absurdo de admitir movimento e pluralidade."
+        },
+        {
+          "text": "Demócrito herda de Parmênides a eternidade do que é, distribuindo-a em átomos que se movem no vazio.",
+          "isTrue": true,
+          "explanation": "Nascer e perecer são agregação e desagregação de átomos indivisíveis."
+        },
+        {
+          "text": "A unidade dos opostos significa que tudo é a mesma coisa, sem distinção alguma.",
+          "isTrue": false,
+          "explanation": "Os polos se definem e se transformam um no outro; a identidade é equilíbrio dinâmico."
+        },
+        {
+          "text": "A via da opinião, em Parmênides, é um relato ordenado dos fenômenos, embora sem necessidade lógica.",
+          "isTrue": true,
+          "explanation": "Não é delírio qualquer: organiza luz e noite, mas não alcança a verdade do ser."
+        }
+      ]
+    }
+  ]
+}

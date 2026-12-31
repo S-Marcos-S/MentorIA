@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que caracteriza a posição chamada de monismo?",
+      "options": [
+        "Defender vários princípios eternos que se misturam e se separam.",
+        "Negar que exista qualquer ordem no cosmos.",
+        "Explicar a variedade do mundo por transformações de um único princípio subjacente a tudo.",
+        "Atribuir cada fenômeno a um deus diferente."
+      ],
+      "answerIndex": 2,
+      "explanation": "Os milesianos são monistas: um só princípio — água, ápeiron ou ar — se diferencia e produz a variedade das coisas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Cosmos",
+          "meaning": "Ordem e arranjo do mundo, o contrário de caos"
+        },
+        {
+          "term": "Opostos",
+          "meaning": "Pares como quente e frio ou seco e úmido, que se combatem, se limitam e se equilibram"
+        },
+        {
+          "term": "Pluralismo",
+          "meaning": "Posição de quem admite vários princípios eternos, como as quatro raízes de Empédocles"
+        },
+        {
+          "term": "Noûs",
+          "meaning": "A inteligência que, em Anaxágoras, ordena as sementes de todas as coisas"
+        },
+        {
+          "term": "Átomos e vazio",
+          "meaning": "Partículas indivisíveis eternas cujo rearranjo explica a mudança, em Leucipo e Demócrito"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Para Heráclito, o fluxo de todas as coisas é um caos sem nenhuma medida.",
+          "isTrue": false,
+          "explanation": "O fluxo segue uma medida e uma ordem, o lógos comum: o fogo se acende e se apaga segundo medidas."
+        },
+        {
+          "text": "Para Parmênides, o ser é uno, eterno e imóvel, e a mudança dos sentidos seria opinião enganosa.",
+          "isTrue": true,
+          "explanation": "É o polo oposto ao fluxo de Heráclito na tensão entre permanência e mudança."
+        },
+        {
+          "text": "O número pitagórico é uma substância material como a água de Tales.",
+          "isTrue": false,
+          "explanation": "O número não é substância material, mas a estrutura formal e harmônica do cosmos."
+        },
+        {
+          "text": "Nas soluções pluralistas, os princípios eternos nascem e morrem a cada mudança.",
+          "isTrue": false,
+          "explanation": "Os princípios permanecem; o que muda são as combinações e os arranjos."
+        }
+      ]
+    }
+  ]
+}

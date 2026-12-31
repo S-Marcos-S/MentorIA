@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Para $P(x)=x^2-3x$, qual é o valor de $P(-2)$?",
+      "options": [
+        "$-2$",
+        "$4$",
+        "$10$",
+        "$-10$"
+      ],
+      "answerIndex": 2,
+      "explanation": "Substituindo com parênteses: $P(-2)=(-2)^2-3(-2)=4+6=10$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Grau",
+          "meaning": "Maior expoente cujo coeficiente é diferente de zero"
+        },
+        {
+          "term": "Coeficiente dominante",
+          "meaning": "Coeficiente do termo de maior grau"
+        },
+        {
+          "term": "Termo independente",
+          "meaning": "Parcela sem a variável, igual a $P(0)$"
+        },
+        {
+          "term": "Raiz",
+          "meaning": "Número $r$ tal que $P(r)=0$, onde o gráfico encontra o eixo $x$"
+        },
+        {
+          "term": "Polinômios idênticos",
+          "meaning": "Têm os mesmos coeficientes nos mesmos graus"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A soma dos coeficientes de $P$ é igual a $P(1)$.",
+          "isTrue": true,
+          "explanation": "Substituir $x=1$ anula os expoentes e soma todos os coeficientes."
+        },
+        {
+          "text": "O polinômio identicamente nulo tem grau zero.",
+          "isTrue": false,
+          "explanation": "Ele não tem grau definido; grau zero é o do polinômio constante não nulo."
+        },
+        {
+          "text": "Toda função polinomial de grau ímpar tem pelo menos uma raiz real.",
+          "isTrue": true,
+          "explanation": "As extremidades vão para infinitos opostos, então o gráfico cruza o eixo $x$."
+        },
+        {
+          "text": "A expressão $x^{-1}$ é um polinômio.",
+          "isTrue": false,
+          "explanation": "Expoentes negativos não são permitidos num polinômio."
+        },
+        {
+          "text": "$P(0)$ é sempre o termo independente de $P$.",
+          "isTrue": true,
+          "explanation": "Todos os termos com $x$ se anulam em $x=0$, restando só $a_0$."
+        }
+      ]
+    }
+  ]
+}

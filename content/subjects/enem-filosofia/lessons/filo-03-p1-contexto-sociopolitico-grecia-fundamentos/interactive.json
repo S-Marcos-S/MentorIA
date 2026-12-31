@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Como era organizada politicamente a Grécia antiga?",
+      "options": [
+        "Como um Estado unificado com capital única.",
+        "Como centenas de póleis independentes, cada uma com leis, exército e moeda próprios.",
+        "Como um império governado por Atenas desde o início.",
+        "Como monarquias sem nenhuma vida política local."
+      ],
+      "answerIndex": 1,
+      "explanation": "As póleis eram unidas por língua, religião e festivais, mas politicamente independentes."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Pólis",
+          "meaning": "Cidade-Estado independente, com leis e governo próprios"
+        },
+        {
+          "term": "Acrópole",
+          "meaning": "Parte alta e fortificada, com templos e função de refúgio"
+        },
+        {
+          "term": "Ágora",
+          "meaning": "Praça pública do comércio, dos encontros e do debate político"
+        },
+        {
+          "term": "Oligarquia",
+          "meaning": "Governo de poucos ricos ou bem-nascidos"
+        },
+        {
+          "term": "Tirania",
+          "meaning": "Governo de um só que tomou o poder fora da ordem tradicional"
+        },
+        {
+          "term": "Metecos",
+          "meaning": "Estrangeiros residentes, sem direitos políticos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em Atenas clássica, mulheres e metecos votavam na assembleia.",
+          "isTrue": false,
+          "explanation": "Era cidadão apenas o homem livre, adulto, filho de pai e mãe atenienses."
+        },
+        {
+          "text": "Para Aristóteles, o ser humano é um animal político que se realiza na pólis.",
+          "isTrue": true,
+          "explanation": "Fora da cidade, dizia ele, ou era um deus ou uma fera."
+        },
+        {
+          "text": "A democracia ateniense existia separada da escravidão.",
+          "isTrue": false,
+          "explanation": "A liberdade política de alguns repousava sobre o trabalho de escravizados, mulheres e metecos."
+        },
+        {
+          "text": "A ágora era apenas um mercado, sem papel político.",
+          "isTrue": false,
+          "explanation": "Ela era também centro de discursos, opinião e filosofia, como a de Sócrates."
+        }
+      ]
+    }
+  ]
+}

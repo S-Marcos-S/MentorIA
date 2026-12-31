@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na oposição grega apresentada, o que é a doxa?",
+      "options": [
+        "O conhecimento fundamentado que sabe dar suas razões.",
+        "A opinião ou crença aceita sem exame suficiente.",
+        "A capacidade racional de julgar bem, presente em todos.",
+        "A estrutura de pares de opostos dos mitos."
+      ],
+      "answerIndex": 1,
+      "explanation": "Doxa é opinião sem fundamento examinado, próxima do senso comum; episteme é o conhecimento que dá razões."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Função explicativa do mito",
+          "meaning": "Responder de onde vieram o mundo, a morte e as estações"
+        },
+        {
+          "term": "Função normativa do mito",
+          "meaning": "Fundamentar costumes e instituições numa ordem sagrada"
+        },
+        {
+          "term": "Função de coesão do mito",
+          "meaning": "Manter a identidade e a memória comum do grupo"
+        },
+        {
+          "term": "Episteme",
+          "meaning": "Conhecimento fundamentado, que sabe dar as razões do que afirma"
+        },
+        {
+          "term": "Ideologia",
+          "meaning": "Ideias que apresentam uma ordem histórica como natural e inevitável"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Para Lévi-Strauss, os mitos organizam o pensamento por pares de opostos, como natureza e cultura.",
+          "isTrue": true,
+          "explanation": "É a leitura estrutural apresentada na aula."
+        },
+        {
+          "text": "Bom senso, em Descartes, é o conjunto das crenças prontas recebidas do meio.",
+          "isTrue": false,
+          "explanation": "Bom senso é a capacidade racional de julgar bem; as crenças prontas do meio são o senso comum."
+        },
+        {
+          "text": "Todo senso comum é ideologia e todo mito é manipulação.",
+          "isTrue": false,
+          "explanation": "O senso comum também guarda sabedoria prática e resistência, e os mitos guardam perguntas profundas de sentido."
+        },
+        {
+          "text": "O preconceito é um juízo formado antes do exame, a partir de estereótipos repetidos.",
+          "isTrue": true,
+          "explanation": "Ele se alimenta do caráter imediato e acrítico do senso comum."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Com $y = 0$, vem $x^2 = 25$ e $x = \\pm 5$: extremidades do diâmetro horizontal.",
+    "id": "q-1",
+    "options": [
+      "$(0, 5)$ e $(0, -5)$",
+      "$(5, 0)$ e $(-5, 0)$",
+      "$(5, 0)$ apenas",
+      "$(25, 0)$ e $(-25, 0)$",
+      "nenhum ponto"
+    ],
+    "question": "Os pontos de interseção da reta $y = 0$ com $x^2 + y^2 = 25$ são:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Metade da corda é $\\sqrt{25 - 9} = 4$; a corda inteira mede o dobro, $8$.",
+    "id": "q-2",
+    "options": [
+      "$10$",
+      "$6$",
+      "$8$",
+      "$\\sqrt{34}$",
+      "$4$"
+    ],
+    "question": "Uma corda a distância $3$ do centro de uma circunferência de raio $5$ mede:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A tangente é perpendicular ao raio no ponto de contato, propriedade fundamental da tangência.",
+    "id": "q-3",
+    "options": [
+      "ao raio até $(3, 4)$, de coeficiente angular $\\dfrac{4}{3}$",
+      "ao diâmetro horizontal",
+      "a nenhuma reta pelo ponto",
+      "ao eixo $x$",
+      "à reta $y = x$"
+    ],
+    "question": "A tangente à circunferência $x^2 + y^2 = 25$ no ponto $(3, 4)$ é perpendicular:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "De fora saem duas tangentes simétricas em relação à reta que liga o ponto ao centro.",
+    "id": "q-4",
+    "options": [
+      "três",
+      "uma",
+      "nenhuma",
+      "duas",
+      "infinitas"
+    ],
+    "question": "De um ponto exterior a uma circunferência, quantas tangentes podem ser traçadas?",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Por Pitágoras: $\\sqrt{100 - 36} = \\sqrt{64} = 8$, triângulo de lados $6$, $8$ e $10$.",
+    "id": "q-5",
+    "options": [
+      "$4$",
+      "$16$",
+      "$\\sqrt{136}$",
+      "$6$",
+      "$8$"
+    ],
+    "question": "O comprimento do segmento tangente de um ponto a distância $10$ do centro, com raio $6$, é:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Substituindo: $x^2 + 4 = 13$, logo $x = \\pm 3$ e os pontos são $(3, 2)$ e $(-3, 2)$.",
+    "id": "q-6",
+    "options": [
+      "$(3, 2)$ apenas",
+      "$(\\sqrt{13}, 2)$ e $(-\\sqrt{13}, 2)$",
+      "$(3, 2)$ e $(-3, 2)$",
+      "nenhum ponto",
+      "$(2, 3)$ e $(2, -3)$"
+    ],
+    "question": "A reta $y = 2$ corta a circunferência $x^2 + y^2 = 13$ nos pontos:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "O raio tem coeficiente $3$, a tangente tem $-\\dfrac{1}{3}$ e passa por $(1, 3)$: $x + 3y = 10$.",
+    "id": "q-7",
+    "options": [
+      "$y = 3x$",
+      "$x + 3y = 10$",
+      "$3x - y = 0$",
+      "$3x + y = 10$",
+      "$x + 3y = 1$"
+    ],
+    "question": "A tangente a $x^2 + y^2 = 10$ no ponto $(1, 3)$ tem equação:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Metade da corda é $5$; por Pitágoras, $r^2 = 144 + 25 = 169$ e o raio é $13$.",
+    "id": "q-8",
+    "options": [
+      "$5$",
+      "$11$",
+      "$\\sqrt{244}$",
+      "$22$",
+      "$13$"
+    ],
+    "question": "Uma secante a distância $12$ do centro determina corda de comprimento $10$. O raio é:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "A simetria em relação à reta do ponto ao centro garante segmentos tangentes iguais.",
+    "id": "q-9",
+    "options": [
+      "um o dobro do outro",
+      "perpendiculares entre si sempre",
+      "iguais ao raio",
+      "iguais em comprimento",
+      "um deles sempre nulo"
+    ],
+    "question": "Os segmentos tangentes traçados de um mesmo ponto exterior são:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Reta por ponto interior sempre corta a curva em dois pontos, nunca apenas encosta nela.",
+    "id": "q-10",
+    "options": [
+      "uma tangente e o resto secantes",
+      "todas externas",
+      "todas secantes à circunferência",
+      "duas tangentes e o resto secantes",
+      "todas tangentes"
+    ],
+    "question": "Por um ponto interior a uma circunferência, as retas que passam por ele são:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "A distância do centro à reta é $4$; a corda mede $2\\sqrt{25 - 16} = 2 \\cdot 3 = 6$.",
+    "id": "q-11",
+    "options": [
+      "$6$",
+      "$10$",
+      "$\\sqrt{41}$",
+      "$3$",
+      "$8$"
+    ],
+    "question": "A corda que a reta $x = 4$ determina em $x^2 + y^2 = 25$ mede:",
+    "topic": "Posições Relativas à Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Por Pitágoras: $\\sqrt{625 - 49} = \\sqrt{576} = 24$, triângulo de lados $7$, $24$ e $25$.",
+    "id": "q-12",
+    "options": [
+      "$7$",
+      "$18$",
+      "$32$",
+      "$\\sqrt{674}$",
+      "$24$"
+    ],
+    "question": "Um ponto $P$ dista $25$ do centro de uma circunferência de raio $7$. O segmento tangente de $P$ mede:",
+    "topic": "Posições Relativas à Circunferência"
+  }
+]

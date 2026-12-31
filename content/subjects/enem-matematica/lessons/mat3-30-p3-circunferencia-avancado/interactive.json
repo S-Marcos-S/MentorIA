@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Três pontos colineares determinam quantas circunferências que passam por eles?",
+      "options": [
+        "Exatamente uma",
+        "Nenhuma",
+        "Exatamente duas",
+        "Infinitas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Se os pontos são colineares, as mediatrizes ficam paralelas e o sistema não tem solução: nenhuma circunferência de raio finito passa pelos três."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Três pontos não colineares",
+          "meaning": "Determinam uma única circunferência; o centro é a interseção das mediatrizes"
+        },
+        {
+          "term": "Sistema na forma geral",
+          "meaning": "Substituir os três pontos gera um sistema linear nas incógnitas $D$, $E$ e $F$"
+        },
+        {
+          "term": "Tangência a uma reta",
+          "meaning": "A distância do centro à reta é igual ao raio, com módulo e dois lados possíveis"
+        },
+        {
+          "term": "Equação paramétrica",
+          "meaning": "$x = a + r\\cos t$ e $y = b + r\\sen t$: ponto girando em torno do centro"
+        },
+        {
+          "term": "Circunferências concêntricas",
+          "meaning": "Mesmo centro e raios diferentes, formando uma coroa circular entre elas"
+        },
+        {
+          "term": "Condições mistas",
+          "meaning": "Três condições independentes (centro numa reta, passar por ponto, tangenciar) fecham o problema"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Montar o sistema dos três pontos na forma geral gera equações lineares em $D$, $E$ e $F$.",
+          "isTrue": true,
+          "explanation": "É o caminho curto; na forma reduzida surgiriam equações quadráticas desnecessárias."
+        },
+        {
+          "text": "Centro sobre uma reta é o mesmo que circunferência tangente a essa reta.",
+          "isTrue": false,
+          "explanation": "No primeiro caso o centro pertence à reta; no segundo, a distância do centro a ela é o raio."
+        },
+        {
+          "text": "A menor circunferência que contém dois pontos tem esse par como diâmetro.",
+          "isTrue": true,
+          "explanation": "O centro é o ponto médio do par e o raio, metade da distância entre eles."
+        },
+        {
+          "text": "O raio encontrado pode ser menor que metade da maior distância entre os pontos dados.",
+          "isTrue": false,
+          "explanation": "Nenhum par de pontos da curva dista mais que o diâmetro; raio menor que isso indica erro de conta."
+        }
+      ]
+    }
+  ]
+}

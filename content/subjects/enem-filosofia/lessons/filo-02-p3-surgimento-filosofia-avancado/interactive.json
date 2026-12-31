@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual é a tese de Jean-Pierre Vernant sobre o surgimento da filosofia grega?",
+      "options": [
+        "Foi um milagre inexplicável de genialidade inata.",
+        "A razão grega tem raízes em transformações sociais: pólis, debate público, escrita e igualdade formal entre cidadãos.",
+        "Os gregos apenas copiaram o Oriente sem criar nada.",
+        "A filosofia nasceu isolada, sem contato com outros povos."
+      ],
+      "answerIndex": 1,
+      "explanation": "Vernant desmonta o 'milagre grego' de Renan e explica a razão grega como filha da cidade."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Milagre grego",
+          "meaning": "Imagem de explosão súbita e inexplicável de genialidade grega"
+        },
+        {
+          "term": "Influências orientais",
+          "meaning": "Geometria e astronomia do Egito e da Babilônia, alfabeto fenício"
+        },
+        {
+          "term": "Maat",
+          "meaning": "Concepção egípcia de justiça e ordem cósmica"
+        },
+        {
+          "term": "Tao",
+          "meaning": "Caminho refletido pelo taoismo chinês sobre natureza e conduta"
+        },
+        {
+          "term": "Virada socrática",
+          "meaning": "Deslocamento da investigação da natureza para o ser humano"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Reconhecer outras tradições obriga a negar qualquer especificidade ao pensamento grego.",
+          "isTrue": false,
+          "explanation": "O equilíbrio é sustentar pluralidade e especificidade: argumentação pública, princípios universais e crítica mútua."
+        },
+        {
+          "text": "Platão usar mitos mostra que ele abandonou a razão.",
+          "isTrue": false,
+          "explanation": "Ele usa mitos filosóficos como recurso para temas que escapam à demonstração."
+        },
+        {
+          "text": "Chamar Tales de primeiro filósofo depende do critério adotado para 'filosofia'.",
+          "isTrue": true,
+          "explanation": "É uma decisão historiográfica: o critério muda a data e os antecedentes reconhecidos."
+        },
+        {
+          "text": "Sócrates foi o primeiro filósofo em sentido absoluto.",
+          "isTrue": false,
+          "explanation": "Isso apagaria dois séculos de pré-socráticos; Sócrates desloca o foco para ética e conduta."
+        }
+      ]
+    }
+  ]
+}

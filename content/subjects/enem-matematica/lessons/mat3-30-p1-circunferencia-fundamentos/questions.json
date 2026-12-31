@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Os sinais dentro dos parênteses são opostos aos do centro: $a = 2$ e $b = -5$.",
+    "id": "q-1",
+    "options": [
+      "$(-2, 5)$",
+      "$(2, -5)$",
+      "$(2, 5)$",
+      "$(-2, -5)$",
+      "$(0, 0)$"
+    ],
+    "question": "O centro da circunferência $(x - 2)^2 + (y + 5)^2 = 9$ é:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O lado direito é $r^2 = 64$, portanto o raio é a raiz quadrada, $8$.",
+    "id": "q-2",
+    "options": [
+      "$32$",
+      "$4$",
+      "$8$",
+      "$16$",
+      "$64$"
+    ],
+    "question": "O raio da circunferência $(x + 1)^2 + (y - 1)^2 = 64$ é:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Com centro na origem, a reduzida é $x^2 + y^2 = r^2 = 9$.",
+    "id": "q-3",
+    "options": [
+      "$x^2 + y^2 = 9$",
+      "$x^2 + y^2 = 6$",
+      "$x + y = 3$",
+      "$x^2 + y^2 = 3$",
+      "$(x - 3)^2 + y^2 = 9$"
+    ],
+    "question": "A equação da circunferência de centro $(0, 0)$ e raio $3$ é:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Substituindo, $9 + 16 = 25$, igualdade verificada; a distância à origem é $5$, o raio.",
+    "id": "q-4",
+    "options": [
+      "ele é o centro da curva",
+      "sua distância à origem é $7$",
+      "ele está no primeiro quadrante",
+      "$3^2 + 4^2 = 25$, satisfazendo a equação",
+      "$3 + 4 = 7$"
+    ],
+    "question": "O ponto $(3, 4)$ pertence à circunferência $x^2 + y^2 = 25$ porque:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "A desigualdade inclui os pontos interiores e a borda, formando o disco completo.",
+    "id": "q-5",
+    "options": [
+      "só a borda da circunferência",
+      "uma reta",
+      "o exterior da circunferência",
+      "um único ponto",
+      "o disco de centro $(1, 2)$ e raio $2$, incluindo o interior"
+    ],
+    "question": "A equação $(x - 1)^2 + (y - 2)^2 \\le 4$ descreve:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A distância do centro ao ponto é $4$, logo $r^2 = 16$ na equação reduzida.",
+    "id": "q-6",
+    "options": [
+      "$(x + 2)^2 + (y + 3)^2 = 16$",
+      "$(x - 2)^2 + (y - 3)^2 = 49$",
+      "$(x - 2)^2 + (y - 3)^2 = 16$",
+      "$(x - 7)^2 + (y - 3)^2 = 16$",
+      "$(x - 2)^2 + (y - 3)^2 = 4$"
+    ],
+    "question": "A circunferência de centro $(2, 3)$ que passa por $(2, 7)$ tem equação:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "O centro é o ponto médio das extremidades: média das abscissas e das ordenadas.",
+    "id": "q-7",
+    "options": [
+      "$(3, 2)$",
+      "$\\left(3, \\dfrac{5}{2}\\right)$",
+      "$(4, 3)$",
+      "$(6, 5)$",
+      "$(2, \\dfrac{3}{2})$"
+    ],
+    "question": "Se um diâmetro tem extremidades $(1, 1)$ e $(5, 4)$, o centro da circunferência é:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "Centro $(2, -1)$ e raio $5$: o extremo superior é $(2, -1 + 5) = (2, 4)$.",
+    "id": "q-8",
+    "options": [
+      "$(-3, -1)$",
+      "$(2, 6)$",
+      "$(7, -1)$",
+      "$(2, -6)$",
+      "$(2, 4)$"
+    ],
+    "question": "O ponto mais alto da circunferência $(x - 2)^2 + (y + 1)^2 = 25$ é:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "A substituição dá $5$, menor que $r^2 = 10$, logo o ponto está dentro da curva.",
+    "id": "q-9",
+    "options": [
+      "exterior, pois $5 > 10$",
+      "pertencente à curva",
+      "o centro",
+      "interior, pois $1 + 4 = 5 < 10$",
+      "um ponto extremo"
+    ],
+    "question": "Em relação à circunferência $x^2 + y^2 = 10$, o ponto $(1, 2)$ é:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "A borda é a circunferência, com igualdade e $r^2 = 9$; a desigualdade daria a praça inteira.",
+    "id": "q-10",
+    "options": [
+      "$(x + 4)^2 + (y + 4)^2 = 9$",
+      "$x^2 + y^2 = 9$",
+      "$(x - 4)^2 + (y - 4)^2 = 9$",
+      "$(x - 4)^2 + (y - 4)^2 \\le 9$",
+      "$(x - 4)^2 + (y - 4)^2 = 3$"
+    ],
+    "question": "Uma praça circular tem centro $(4, 4)$ e raio $3$ num mapa. Sua borda é descrita por:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "A distância entre as extremidades é $4$; o raio é metade do diâmetro, ou seja, $2$.",
+    "id": "q-11",
+    "options": [
+      "$2$",
+      "$\\sqrt{5}$",
+      "$8$",
+      "$4$",
+      "$1$"
+    ],
+    "question": "A circunferência de diâmetro com extremidades $(-1, 2)$ e $(3, 2)$ tem raio:",
+    "topic": "Circunferência"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Substituindo: $(k - 1)^2 = 25$, logo $k - 1 = \\pm 5$ e $k$ vale $6$ ou $-4$.",
+    "id": "q-12",
+    "options": [
+      "$1$ e $25$",
+      "$5$ e $-5$",
+      "$6$ apenas",
+      "$4$ e $-6$",
+      "$6$ e $-4$"
+    ],
+    "question": "Para que $(k, 0)$ pertença a $(x - 1)^2 + y^2 = 25$, os valores de $k$ são:",
+    "topic": "Circunferência"
+  }
+]

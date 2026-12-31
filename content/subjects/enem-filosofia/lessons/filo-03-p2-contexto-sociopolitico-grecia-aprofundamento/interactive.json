@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual reforma é atribuída a Sólon, em 594 a.C.?",
+      "options": [
+        "Escrever leis severíssimas, com pena de morte para quase tudo.",
+        "Abolir a escravidão por dívidas e dividir cidadãos em classes pela renda.",
+        "Reorganizar os cidadãos em dez tribos artificiais.",
+        "Instituir pagamento pela participação em cargos e tribunais."
+      ],
+      "answerIndex": 1,
+      "explanation": "Drácon escreveu as leis severas; Clístenes criou as tribos; Péricles instituiu o pagamento."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Drácon",
+          "meaning": "Leis escritas e severíssimas, origem de 'draconiano'"
+        },
+        {
+          "term": "Clístenes",
+          "meaning": "Fundador da democracia: dez tribos, Bulé e ostracismo"
+        },
+        {
+          "term": "Eclesia",
+          "meaning": "Assembleia de todos os cidadãos atenienses"
+        },
+        {
+          "term": "Isonomia",
+          "meaning": "Igualdade perante a lei"
+        },
+        {
+          "term": "Isegoria",
+          "meaning": "Igual direito de falar na assembleia"
+        },
+        {
+          "term": "Agogé",
+          "meaning": "Educação militar estatal dos meninos esparciatas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O sorteio de cargos expressava, para os atenienses, a igualdade entre cidadãos.",
+          "isTrue": true,
+          "explanation": "Eleger tinha viés aristocrático; sortear expressava igualdade radical."
+        },
+        {
+          "text": "Ostracismo era a pena aplicada a quem cometia um crime.",
+          "isTrue": false,
+          "explanation": "Era mecanismo político preventivo de afastamento de quem ameaçava a democracia."
+        },
+        {
+          "text": "Esparta tinha assembleia soberana e sorteio generalizado como Atenas.",
+          "isTrue": false,
+          "explanation": "Esparta tinha diarquia, gerúsia, éforos e hilotas submetidos."
+        },
+        {
+          "text": "A democracia antiga era direta e restrita; a contemporânea é representativa e tende ao voto universal.",
+          "isTrue": true,
+          "explanation": "Herdamos princípios e vocabulário, não o desenho institucional completo."
+        }
+      ]
+    }
+  ]
+}

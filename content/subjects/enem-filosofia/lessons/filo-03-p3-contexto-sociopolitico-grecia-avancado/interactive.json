@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Segundo Vernant, por que a razão grega é 'filha da pólis'?",
+      "options": [
+        "Porque os reis impuseram a filosofia por decreto.",
+        "Porque, no debate público entre cidadãos formalmente iguais, o argumento precisa valer por si mesmo, não pela autoridade de quem fala.",
+        "Porque os templos proibiram qualquer discussão de ideias.",
+        "Porque a filosofia nasceu fora das cidades, em isolamento."
+      ],
+      "answerIndex": 1,
+      "explanation": "Publicidade do debate, leis escritas e igualdade de palavra criaram espaço de crítica e comparação de ideias."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Sofistas",
+          "meaning": "Mestres itinerantes que ensinavam a argumentar e persuadir, mediante pagamento"
+        },
+        {
+          "term": "Protágoras",
+          "meaning": "'O homem é a medida de todas as coisas': relativismo de valores e leis"
+        },
+        {
+          "term": "Nomos",
+          "meaning": "Leis e costumes como convenções humanas variáveis"
+        },
+        {
+          "term": "Physis",
+          "meaning": "A natureza, distinta das convenções humanas"
+        },
+        {
+          "term": "Liga de Delos",
+          "meaning": "Aliança liderada por Atenas que virou instrumento de dominação"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Sócrates e Platão aprovavam o relativismo de Protágoras.",
+          "isTrue": false,
+          "explanation": "Eles reagiram buscando definições estáveis e verdades além do orador mais hábil."
+        },
+        {
+          "text": "A democracia interna ateniense convivia com imperialismo externo sobre outras cidades.",
+          "isTrue": true,
+          "explanation": "Aliados pagavam tributos usados na frota e em obras como o Partenon."
+        },
+        {
+          "text": "A Guerra do Peloponeso terminou com vitória ateniense e expansão da democracia.",
+          "isTrue": false,
+          "explanation": "Terminou com derrota de Atenas e o breve governo dos Trinta Tiranos."
+        },
+        {
+          "text": "Os sofistas eram apenas vilões ignorantes, sem papel no debate democrático.",
+          "isTrue": false,
+          "explanation": "Eles atuaram na democracia e na reflexão sobre linguagem e convenções."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "A secante é o inverso do cosseno e não existe onde o cosseno se anula.",
+    "id": "q-1",
+    "options": [
+      "Todo o conjunto $\\mathbb{R}$",
+      "$\\mathbb{R}$ menos os arcos $\\dfrac{\\pi}{2} + k\\pi$, com $k$ inteiro",
+      "$\\mathbb{R}$ menos os múltiplos de $\\pi$",
+      "$[-1,1]$",
+      "$\\mathbb{R}$ menos o zero"
+    ],
+    "question": "O domínio da função $f(x) = \\sec x$ é:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "O inverso de um número de módulo no máximo um tem módulo no mínimo um.",
+    "id": "q-2",
+    "options": [
+      "$[-1,1]$",
+      "$\\mathbb{R}$",
+      "$(-\\infty, -1] \\cup [1, \\infty)$",
+      "$[1, \\infty)$",
+      "$(-1,1)$"
+    ],
+    "question": "A imagem da função cossecante é:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A recíproca herda o período do cosseno, e na meia volta o sinal troca.",
+    "id": "q-3",
+    "options": [
+      "$2\\pi$",
+      "$\\pi$",
+      "$\\dfrac{\\pi}{2}$",
+      "$4\\pi$",
+      "Não é periódica"
+    ],
+    "question": "O período da função secante é:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "O cosseno de sessenta graus vale um meio, e seu inverso vale dois.",
+    "id": "q-4",
+    "options": [
+      "$\\dfrac{1}{2}$",
+      "$\\sqrt{2}$",
+      "$\\dfrac{2\\sqrt{3}}{3}$",
+      "$2$",
+      "Não existe"
+    ],
+    "question": "O valor de $\\sec\\dfrac{\\pi}{3}$ é:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "O seno de noventa graus vale um, e o inverso de um é um.",
+    "id": "q-5",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$2$",
+      "Não existe",
+      "$1$"
+    ],
+    "question": "O valor de $\\operatorname{cossec}\\dfrac{\\pi}{2}$ é:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "Uma fração com numerador um nunca se anula, logo a secante não tem zeros.",
+    "id": "q-6",
+    "options": [
+      "Os zeros são os múltiplos de $\\pi$",
+      "Os zeros são $\\dfrac{\\pi}{2} + k\\pi$",
+      "A secante não tem zeros",
+      "O único zero é $x = 0$",
+      "Os zeros coincidem com os do cosseno"
+    ],
+    "question": "Sobre os zeros da secante, é correto afirmar que:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "No quadrante III seno e cosseno são negativos, e inverter não troca o sinal.",
+    "id": "q-7",
+    "options": [
+      "Ambas positivas",
+      "Ambas negativas",
+      "Secante positiva e cossecante negativa",
+      "Secante negativa e cossecante positiva",
+      "Ambas nulas"
+    ],
+    "question": "No quadrante III, os sinais da secante e da cossecante são:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A cossecante herda a paridade do seno, que é função ímpar.",
+    "id": "q-8",
+    "options": [
+      "Par, pois $\\operatorname{cossec}(-x) = \\operatorname{cossec} x$",
+      "Nem par nem ímpar",
+      "Par apenas no primeiro quadrante",
+      "Ímpar apenas para $x$ positivo",
+      "Ímpar, pois $\\operatorname{cossec}(-x) = -\\operatorname{cossec} x$"
+    ],
+    "question": "A função cossecante é classificada como:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medio",
+    "explanation": "Dois terços está entre menos um e um, fora da imagem da cossecante.",
+    "id": "q-9",
+    "options": [
+      "Tem solução $x = \\dfrac{\\pi}{6}$",
+      "Tem infinitas soluções",
+      "Tem solução apenas no quadrante I",
+      "Não tem solução real",
+      "Tem solução $x = \\dfrac{3\\pi}{2}$"
+    ],
+    "question": "A equação $\\operatorname{cossec} x = \\dfrac{2}{3}$:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Onde o cosseno vale mais ou menos um, seu inverso vale o mesmo valor.",
+    "id": "q-10",
+    "options": [
+      "Nos zeros do cosseno",
+      "Em todos os pontos do domínio",
+      "Nos pontos em que o cosseno vale $1$ ou $-1$",
+      "Apenas na origem",
+      "Nunca toca"
+    ],
+    "question": "O gráfico da secante toca o gráfico do cosseno:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "O seno de sete pi sobre seis vale menos um meio, e seu inverso vale menos dois.",
+    "id": "q-11",
+    "options": [
+      "$-2$",
+      "$2$",
+      "$-\\dfrac{1}{2}$",
+      "$\\dfrac{1}{2}$",
+      "Não existe"
+    ],
+    "question": "O valor de $\\operatorname{cossec}\\dfrac{7\\pi}{6}$ é:",
+    "topic": "Função Secante e Cossecante"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "A cossecante explode onde o denominador, o seno, se anula: nos múltiplos de pi.",
+    "id": "q-12",
+    "options": [
+      "$x = \\dfrac{\\pi}{2} + k\\pi$, com $k$ inteiro",
+      "$x = \\dfrac{\\pi}{4} + k\\pi$, com $k$ inteiro",
+      "$y = 1$ e $y = -1$",
+      "A cossecante não tem assíntotas",
+      "$x = k\\pi$, com $k$ inteiro"
+    ],
+    "question": "As assíntotas verticais do gráfico da cossecante são as retas:",
+    "topic": "Função Secante e Cossecante"
+  }
+]
