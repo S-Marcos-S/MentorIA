@@ -160,7 +160,7 @@ def synth(job):
                     time.sleep(3 * (attempt + 1))
                     continue
                 af = "loudnorm=I=-16:TP=-1.5:LRA=11"
-                if variant.startswith(("Say ", "Yesterday ", "Time to ")):
+                if kind == "word" and variant.startswith(("Say ", "Yesterday ", "Time to ")):
                     det = subprocess.run(
                         ["ffmpeg", "-i", str(raw), "-af",
                          "silencedetect=noise=-50dB:d=0.07", "-f", "null", "-"],
