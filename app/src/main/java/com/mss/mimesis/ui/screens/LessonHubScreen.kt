@@ -39,6 +39,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -46,6 +47,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import com.mss.mimesis.data.model.DownloadState
 import com.mss.mimesis.data.model.LessonTab
 import com.mss.mimesis.ui.components.EditorialCard
@@ -53,6 +57,7 @@ import com.mss.mimesis.ui.components.OfflineActionPill
 import com.mss.mimesis.ui.components.SingleLinePill
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import com.mss.mimesis.ui.viewmodel.LessonViewModel
+import kotlinx.coroutines.delay
 
 @Composable
 fun LessonHubScreen(
@@ -68,6 +73,22 @@ fun LessonHubScreen(
 
     val lessonId = uiState.bundle?.lesson?.id
     val downloadState = lessonId?.let { downloadStates[it] } ?: DownloadState.NotDownloaded
+
+    // Study-time tracking for the Progress frequency: while a loaded lesson
+    // is in the foreground, credit 30s ticks to today's activity. Leaving
+    // the lesson or backgrounding the app stops the clock, so idle time is
+    // never counted.
+    val lifecycleOwner = LocalLifecycleOwner.current
+    val lessonLoaded = uiState.bundle != null
+    LaunchedEffect(lifecycleOwner, lessonLoaded) {
+        if (!lessonLoaded) return@LaunchedEffect
+        lifecycleOwner.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            while (true) {
+                delay(30_000L)
+                viewModel.recordStudyTime(30L)
+            }
+        }
+    }
 
     Column(
         modifier = Modifier

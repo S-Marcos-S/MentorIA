@@ -75,6 +75,7 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Text
@@ -127,11 +128,14 @@ import com.mss.mimesis.data.model.EnglishLevel
 import com.mss.mimesis.data.model.EnglishNode
 import com.mss.mimesis.data.model.EnglishWord
 import com.mss.mimesis.data.model.englishCefrLevel
+import com.mss.mimesis.data.model.hasSuggestedMaterial
 import com.mss.mimesis.data.model.englishNextCefrThreshold
 import com.mss.mimesis.data.model.isMastered
 import com.mss.mimesis.data.model.masteredWordCount
 import com.mss.mimesis.data.model.objectiveMasteredWordCount
 import com.mss.mimesis.data.model.parseNotedEnglishWords
+import com.mss.mimesis.data.model.validScenes
+import com.mss.mimesis.data.model.visibleNodes
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.screens.GlassBarBottomPadding
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
@@ -556,9 +560,10 @@ fun EnglishHomeScreen(
         it.nextReviewAtMillis in 1..now
     }
     val currentLevel = course.levels.firstOrNull { level ->
-        level.nodes.any { it.id !in english.completedNodeIds }
+        level.visibleNodes().any { it.id !in english.completedNodeIds }
     } ?: course.levels.lastOrNull()
-    val nextNode = currentLevel?.nodes?.firstOrNull { it.id !in english.completedNodeIds }
+    val nextNode = currentLevel?.visibleNodes()
+        ?.firstOrNull { it.id !in english.completedNodeIds }
     val unlockedBandIds = course.bands.filter { band ->
         band.levels.any { number -> course.levels.any { it.number == number } }
     }.map { it.id }.toSet()
@@ -662,7 +667,7 @@ fun EnglishHomeScreen(
         items(course.bands, key = { it.id }) { band ->
             val unlocked = band.id in unlockedBandIds
             val bandNodes = course.levels.filter { it.bandId == band.id }
-                .flatMap { it.nodes }
+                .flatMap { it.visibleNodes() }
             val done = bandNodes.count { it.id in english.completedNodeIds }
             EditorialCard(
                 modifier = Modifier.fillMaxWidth(),
@@ -749,7 +754,7 @@ fun EnglishBandScreen(
         items(band?.levels.orEmpty().reversed(), key = { it }) { number ->
             val level = course.levels.firstOrNull { it.number == number }
             val available = level != null
-            val done = level?.nodes?.count {
+            val done = level?.visibleNodes()?.count {
                 it.id in progress.english.completedNodeIds
             } ?: 0
             EditorialCard(
@@ -778,7 +783,7 @@ fun EnglishBandScreen(
                         )
                         Text(
                             if (available) {
-                                "${level.cefr} · $done de ${level.nodes.size} concluídos"
+                                "${level.cefr} · $done de ${level.visibleNodes().size} concluídos"
                             } else {
                                 "Em breve"
                             },
@@ -809,6 +814,7 @@ private fun englishNodeColor(type: String): Color = when (type) {
     "dictation" -> Orange
     "podcast" -> ListeningGreen
     "video" -> Coral
+    "scene_challenge" -> Blue
     "exam" -> Color(0xFFF2A65A)
     "challenge" -> Gold
     else -> BlueLight
@@ -819,6 +825,7 @@ private fun englishNodeIcon(type: String): ImageVector = when (type) {
     "dictation" -> Icons.Rounded.Edit
     "podcast" -> Icons.Rounded.Hearing
     "video" -> Icons.Rounded.PlayArrow
+    "scene_challenge" -> Icons.Rounded.SlowMotionVideo
     "exam" -> Icons.Rounded.TrackChanges
     "challenge" -> Icons.Rounded.EmojiEvents
     else -> Icons.AutoMirrored.Rounded.MenuBook
@@ -836,6 +843,7 @@ private fun englishNodeSubtitle(node: EnglishNode, level: EnglishLevel?): String
             }
         }
         "video" -> node.video?.title?.takeIf { it.isNotBlank() } ?: "Assista e compreenda"
+        "scene_challenge" -> "${node.validScenes().size} cenas reais sem legenda"
         "minigame" -> "Revisão das palavras aprendidas"
         "dictation" -> "Ouça, escreva e acompanhe a transcrição"
         "podcast" -> "Ouça e acompanhe a transcrição"
@@ -987,22 +995,25 @@ fun EnglishLevelMapScreen(
     val progress by viewModel.progress.collectAsState()
     val level: EnglishLevel? = course.levels.firstOrNull { it.number == levelNumber }
     val completed = progress.english.completedNodeIds.toSet()
-    val nextId = level?.nodes?.firstOrNull { it.id !in completed }?.id
-    val doneCount = level?.nodes?.count { it.id in completed } ?: 0
-    val fraction = if (level == null || level.nodes.isEmpty()) {
+    // Scene challenge placeholders without scenes stay out of the trail
+    // and never block the nodes after them.
+    val visibleNodes = level?.visibleNodes().orEmpty()
+    val nextId = visibleNodes.firstOrNull { it.id !in completed }?.id
+    val doneCount = visibleNodes.count { it.id in completed }
+    val fraction = if (visibleNodes.isEmpty()) {
         0f
     } else {
-        doneCount.toFloat() / level.nodes.size
+        doneCount.toFloat() / visibleNodes.size
     }
-    val lessonCount = level?.nodes?.count { it.type == "lesson" } ?: 0
+    val lessonCount = visibleNodes.count { it.type == "lesson" }
     val wordCount = level?.lessons?.sumOf { it.words.size } ?: 0
     val listState = rememberLazyListState()
     var lockedNotice by remember { mutableStateOf<String?>(null) }
-    val nextTitle = level?.nodes?.firstOrNull { it.id == nextId }?.title
+    val nextTitle = visibleNodes.firstOrNull { it.id == nextId }?.title
 
     // Open the list already scrolled to where the student stopped.
-    LaunchedEffect(nextId, level?.nodes?.size) {
-        val index = level?.nodes?.indexOfFirst { it.id == nextId } ?: -1
+    LaunchedEffect(nextId, visibleNodes.size) {
+        val index = visibleNodes.indexOfFirst { it.id == nextId }
         if (index > 2) {
             listState.scrollToItem(index + 2)
         }
@@ -1116,7 +1127,7 @@ fun EnglishLevelMapScreen(
                 )
             }
         }
-        items(level?.nodes.orEmpty(), key = { it.id }) { node ->
+        items(visibleNodes, key = { it.id }) { node ->
             val isCompleted = node.id in completed
             val isNext = node.id == nextId
             EnglishNodeCard(
@@ -1278,7 +1289,7 @@ private fun rememberSpeakCheck(
  * visual language. A-/A+ in the header scales the lesson text; the
  * preference is the same persisted fontScale used by regular lessons.
  */
-private data class LessonPalette(
+internal data class LessonPalette(
     val background: Color,
     val cardTop: Color,
     val cardBottom: Color,
@@ -1297,7 +1308,7 @@ private data class LessonPalette(
 )
 
 @Composable
-private fun lessonPalette(): LessonPalette =
+internal fun lessonPalette(): LessonPalette =
     if (MentorIaThemeDefaults.extended.isPureBlackDark) {
         // Exact colors from the Stitch reference HTML.
         LessonPalette(
@@ -1722,8 +1733,35 @@ fun EnglishLessonScreen(
                             }
                         }
                     }
+                    if ((!hasSteps || step == totalSteps - 1) &&
+                        lesson.hasSuggestedMaterial()
+                    ) item(key = "suggested-material") {
+                        EnglishSuggestedMaterialSection(lesson, palette)
+                    }
+                    // Fontes closes the content (after Material
+                    // sugerido, per the approved Stitch screens);
+                    // Concluir aula is the last thing on the lesson.
                     if (!hasSteps || step == totalSteps - 1) item(key = "finish") {
                         Column {
+                            if (lesson.sources.isNotEmpty()) {
+                                Text(
+                                    "Fontes",
+                                    fontSize = 14.sp,
+                                    lineHeight = 20.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = palette.text,
+                                )
+                                Spacer(Modifier.height(4.dp))
+                                lesson.sources.forEach { source ->
+                                    Text(
+                                        "• $source",
+                                        fontSize = 12.sp,
+                                        lineHeight = 16.sp,
+                                        color = palette.textVariant,
+                                    )
+                                }
+                                Spacer(Modifier.height(20.dp))
+                            }
                             Button(
                                 onClick = {
                                     viewModel.recordEnglishSelfScores(scores.toMap())
@@ -1753,23 +1791,6 @@ fun EnglishLessonScreen(
                                 ) {
                                     Text("Voltar ao mapa")
                                 }
-                            }
-                            Spacer(Modifier.height(20.dp))
-                            Text(
-                                "Fontes",
-                                fontSize = 14.sp,
-                                lineHeight = 20.sp,
-                                fontWeight = FontWeight.SemiBold,
-                                color = palette.text,
-                            )
-                            Spacer(Modifier.height(4.dp))
-                            lesson.sources.forEach { source ->
-                                Text(
-                                    "• $source",
-                                    fontSize = 12.sp,
-                                    lineHeight = 16.sp,
-                                    color = palette.textVariant,
-                                )
                             }
                         }
                     }
@@ -4007,18 +4028,37 @@ private fun EnglishFooterButton(
  * html/body/iframe at 100% — without them the iframe collapses and the
  * player area stays black), plus a visible loading state and an error
  * state with retry, so the player area is never silently empty.
+ *
+ * Scene challenge mode ([clipStartSeconds]/[clipEndSeconds] set): the
+ * same embed, driven through the official IFrame Player API so one
+ * player serves the whole scene queue — each [playRequest] increment
+ * loads/seeks the current excerpt and a watcher pauses exactly at its
+ * end, so the student never hears past the cut. Captions start off.
  */
 @Composable
-private fun EnglishYouTubePlayer(
+internal fun EnglishYouTubePlayer(
     youtubeId: String,
     palette: LessonPalette,
+    clipStartSeconds: Double? = null,
+    clipEndSeconds: Double? = null,
+    playRequest: Int = 0,
+    fillHeight: Boolean = false,
 ) {
     val context = LocalContext.current
-    var attempt by remember(youtubeId) { mutableIntStateOf(0) }
-    var loading by remember(youtubeId, attempt) { mutableStateOf(true) }
-    var failed by remember(youtubeId, attempt) { mutableStateOf(false) }
+    val clipMode = clipStartSeconds != null && clipEndSeconds != null &&
+        clipEndSeconds > clipStartSeconds
+    // In clip mode the WebView survives scene changes (single player for
+    // the queue); in video mode each video gets its own, as before.
+    val playerKey = if (clipMode) "scene-clip" else youtubeId
+    var attempt by remember(playerKey) { mutableIntStateOf(0) }
+    var loading by remember(playerKey, attempt) { mutableStateOf(true) }
+    var failed by remember(playerKey, attempt) { mutableStateOf(false) }
+    var pageReady by remember(playerKey, attempt) { mutableStateOf(false) }
+    var webViewRef by remember(playerKey) {
+        mutableStateOf<android.webkit.WebView?>(null)
+    }
 
-    LaunchedEffect(youtubeId, attempt) {
+    LaunchedEffect(playerKey, attempt) {
         delay(20_000)
         if (loading) {
             loading = false
@@ -4026,19 +4066,49 @@ private fun EnglishYouTubePlayer(
         }
     }
 
+    // Sends the current scene to the embed. Runs again when the page
+    // finishes loading or the WebView is recreated (retry), so a scene
+    // request is never lost while the player is still starting; the
+    // page itself queues it until the IFrame API reports ready.
+    LaunchedEffect(webViewRef, pageReady, playRequest) {
+        if (!clipMode || !pageReady || playRequest == 0) return@LaunchedEffect
+        if (!Regex("[A-Za-z0-9_-]{6,20}").matches(youtubeId)) {
+            return@LaunchedEffect
+        }
+        val start = clipStartSeconds ?: return@LaunchedEffect
+        val end = clipEndSeconds ?: return@LaunchedEffect
+        val startText = String.format(java.util.Locale.US, "%.3f", start)
+        val endText = String.format(java.util.Locale.US, "%.3f", end)
+        webViewRef?.evaluateJavascript(
+            "if (window.playScene) { playScene('$youtubeId', $startText, $endText); }",
+            null,
+        )
+    }
+
     Box(
         modifier = Modifier
-            .fillMaxWidth()
-            .aspectRatio(16f / 9f)
+            .then(
+                if (fillHeight) {
+                    Modifier.fillMaxSize()
+                } else {
+                    Modifier.fillMaxWidth().aspectRatio(16f / 9f)
+                },
+            )
             .clip(RoundedCornerShape(16.dp))
             .background(Color.Black),
         contentAlignment = Alignment.Center,
     ) {
         if (!failed) {
-            key(youtubeId, attempt) {
+            key(playerKey, attempt) {
                 androidx.compose.ui.viewinterop.AndroidView(
                     modifier = Modifier.fillMaxSize(),
                     factory = { ctx ->
+                        val clipStartText = String.format(
+                            java.util.Locale.US, "%.3f", clipStartSeconds ?: 0.0,
+                        )
+                        val clipEndText = String.format(
+                            java.util.Locale.US, "%.3f", clipEndSeconds ?: 0.0,
+                        )
                         android.webkit.WebView(ctx).apply {
                             layoutParams = android.view.ViewGroup.LayoutParams(
                                 android.view.ViewGroup.LayoutParams.MATCH_PARENT,
@@ -4057,6 +4127,7 @@ private fun EnglishYouTubePlayer(
                                     url: String?,
                                 ) {
                                     loading = false
+                                    pageReady = true
                                 }
 
                                 override fun onReceivedError(
@@ -4072,34 +4143,117 @@ private fun EnglishYouTubePlayer(
                             }
                             loadDataWithBaseURL(
                                 "https://www.youtube-nocookie.com",
-                                """
-                                <!DOCTYPE html>
-                                <html>
-                                <head>
-                                  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-                                  <style>
-                                    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000000; overflow: hidden; }
-                                    iframe { border: 0; width: 100%; height: 100%; display: block; }
-                                  </style>
-                                </head>
-                                <body>
-                                  <iframe
-                                    src="https://www.youtube-nocookie.com/embed/$youtubeId?rel=0&modestbranding=1&playsinline=1"
-                                    title="YouTube video player"
-                                    referrerpolicy="strict-origin-when-cross-origin"
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
-                                    allowfullscreen>
-                                  </iframe>
-                                </body>
-                                </html>
-                                """.trimIndent(),
+                                if (clipMode) {
+                                    // Official IFrame Player API embed:
+                                    // playScene loads/seeks each excerpt
+                                    // of the queue in this same player and
+                                    // the watcher pauses at its end.
+                                    """
+                                    <!DOCTYPE html>
+                                    <html>
+                                    <head>
+                                      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+                                      <style>
+                                        html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000000; overflow: hidden; }
+                                        #player, iframe { border: 0; width: 100%; height: 100%; display: block; }
+                                      </style>
+                                    </head>
+                                    <body>
+                                      <div id="player"></div>
+                                      <script src="https://www.youtube.com/iframe_api"></script>
+                                      <script>
+                                        var player = null;
+                                        var playerReady = false;
+                                        var pendingScene = null;
+                                        var sceneEndAt = null;
+                                        var currentVideoId = '$youtubeId';
+                                        function playScene(videoId, start, end) {
+                                          if (!playerReady || !player) {
+                                            pendingScene = { id: videoId, start: start, end: end };
+                                            return;
+                                          }
+                                          sceneEndAt = end;
+                                          if (currentVideoId === videoId) {
+                                            player.seekTo(start, true);
+                                            player.playVideo();
+                                          } else {
+                                            currentVideoId = videoId;
+                                            player.loadVideoById({
+                                              videoId: videoId,
+                                              startSeconds: start,
+                                              endSeconds: end
+                                            });
+                                          }
+                                        }
+                                        function onYouTubeIframeAPIReady() {
+                                          player = new YT.Player('player', {
+                                            width: '100%',
+                                            height: '100%',
+                                            videoId: '$youtubeId',
+                                            playerVars: {
+                                              rel: 0,
+                                              modestbranding: 1,
+                                              playsinline: 1,
+                                              cc_load_policy: 0,
+                                              iv_load_policy: 3,
+                                              start: $clipStartText,
+                                              end: $clipEndText
+                                            },
+                                            events: {
+                                              onReady: function() {
+                                                playerReady = true;
+                                                if (pendingScene) {
+                                                  var scene = pendingScene;
+                                                  pendingScene = null;
+                                                  playScene(scene.id, scene.start, scene.end);
+                                                }
+                                              }
+                                            }
+                                          });
+                                          setInterval(function() {
+                                            if (player && playerReady && sceneEndAt !== null &&
+                                                player.getPlayerState && player.getPlayerState() === 1 &&
+                                                player.getCurrentTime() >= sceneEndAt) {
+                                              player.pauseVideo();
+                                            }
+                                          }, 200);
+                                        }
+                                      </script>
+                                    </body>
+                                    </html>
+                                    """.trimIndent()
+                                } else {
+                                    """
+                                    <!DOCTYPE html>
+                                    <html>
+                                    <head>
+                                      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+                                      <style>
+                                        html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000000; overflow: hidden; }
+                                        iframe { border: 0; width: 100%; height: 100%; display: block; }
+                                      </style>
+                                    </head>
+                                    <body>
+                                      <iframe
+                                        src="https://www.youtube-nocookie.com/embed/$youtubeId?rel=0&modestbranding=1&playsinline=1"
+                                        title="YouTube video player"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+                                        allowfullscreen>
+                                      </iframe>
+                                    </body>
+                                    </html>
+                                    """.trimIndent()
+                                },
                                 "text/html",
                                 "utf-8",
                                 null,
                             )
+                            webViewRef = this
                         }
                     },
                     onRelease = { webView ->
+                        if (webViewRef === webView) webViewRef = null
                         webView.stopLoading()
                         webView.loadUrl("about:blank")
                         webView.destroy()
@@ -4108,7 +4262,7 @@ private fun EnglishYouTubePlayer(
             }
         }
         if (loading && !failed) {
-            CircularProgressIndicator(color = Coral)
+            CircularProgressIndicator(color = if (clipMode) palette.primary else Coral)
         }
         if (failed) {
             Column(
@@ -4125,7 +4279,9 @@ private fun EnglishYouTubePlayer(
                     Button(onClick = { attempt++ }) {
                         Text("Tentar de novo")
                     }
-                    OutlinedButton(
+                    // No "open on YouTube" in scene mode: the full video
+                    // would give away the transcript before the reveal.
+                    if (!clipMode) OutlinedButton(
                         onClick = {
                             runCatching {
                                 context.startActivity(
@@ -4329,6 +4485,631 @@ fun EnglishVideoScreen(
             ) {
                 viewModel.completeEnglishNode(nodeId)
                 onBack()
+            }
+        }
+    }
+}
+
+/**
+ * Scene challenge ("Desafio de cenas"), one node per lesson, exactly as
+ * the approved Stitch screens (entrada, cena, compare e aprenda; light
+ * and dark) with Marcos's corrections: the player is the official
+ * YouTube embed above (single player, excerpt queue, pause at each cut),
+ * the final screen uses the app default background in both themes, and
+ * the writing field flexes with the keyboard so the action buttons stay
+ * fixed and visible. The student watches without captions, writes what
+ * they understood, and only at the end compares with the transcript and
+ * translation of each scene.
+ */
+@Composable
+fun EnglishSceneChallengeScreen(
+    levelNumber: Int,
+    nodeId: String,
+    viewModel: MainViewModel,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val course = rememberEnglishCourse()
+    val level = course.levels.firstOrNull { it.number == levelNumber }
+    val node = level?.nodes?.firstOrNull { it.id == nodeId }
+    val scenes = node?.validScenes().orEmpty()
+    val palette = lessonPalette()
+    val lessonTitle = node?.sceneChallenge?.lessonTitle
+        ?.takeIf { it.isNotBlank() }
+        ?: node?.title?.substringAfter("·", "")?.trim().orEmpty()
+
+    // 0 = entrada, 1 = cenas, 2 = compare e aprenda.
+    var phase by remember(nodeId) { mutableIntStateOf(0) }
+    var sceneIndex by remember(nodeId) { mutableIntStateOf(0) }
+    var playRequest by remember(nodeId) { mutableIntStateOf(0) }
+    var answers by remember(nodeId, scenes.size) {
+        mutableStateOf(List(scenes.size) { "" })
+    }
+    // First card starts revealed, as in the approved final screen.
+    var revealed by remember(nodeId) { mutableStateOf(setOf(0)) }
+    var translationShown by remember(nodeId) {
+        mutableStateOf(emptySet<Int>())
+    }
+
+    fun goToScene(index: Int) {
+        sceneIndex = index.coerceIn(0, maxOf(0, scenes.size - 1))
+        playRequest++
+    }
+
+    fun back() {
+        when {
+            phase == 2 -> {
+                phase = 1
+                goToScene(scenes.size - 1)
+            }
+            phase == 1 && sceneIndex > 0 -> goToScene(sceneIndex - 1)
+            phase == 1 -> phase = 0
+            else -> onBack()
+        }
+    }
+    androidx.activity.compose.BackHandler(enabled = phase != 0) { back() }
+
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .imePadding()
+            .background(palette.background),
+    ) {
+        when {
+            scenes.isEmpty() -> {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 8.dp, end = 20.dp, top = 12.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    IconButton(onClick = onBack, modifier = Modifier.size(40.dp)) {
+                        Icon(
+                            Icons.AutoMirrored.Rounded.ArrowBack,
+                            contentDescription = "Voltar",
+                            tint = palette.text,
+                            modifier = Modifier.size(22.dp),
+                        )
+                    }
+                    Text(
+                        "Desafio de cenas",
+                        fontSize = 18.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = palette.text,
+                    )
+                }
+                Text(
+                    "Este desafio chega em breve.",
+                    fontSize = 15.sp,
+                    color = palette.textVariant,
+                    modifier = Modifier.padding(20.dp),
+                )
+            }
+
+            phase == 0 -> {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 8.dp, end = 20.dp, top = 12.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    IconButton(onClick = onBack, modifier = Modifier.size(40.dp)) {
+                        Icon(
+                            Icons.AutoMirrored.Rounded.ArrowBack,
+                            contentDescription = "Voltar",
+                            tint = palette.text,
+                            modifier = Modifier.size(22.dp),
+                        )
+                    }
+                    Text(
+                        "Inglês · Nível $levelNumber",
+                        fontSize = 13.sp,
+                        color = palette.textVariant,
+                    )
+                }
+                Column(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth()
+                        .padding(horizontal = 20.dp),
+                ) {
+                    Spacer(Modifier.height(28.dp))
+                    Text(
+                        "Desafio de cenas",
+                        fontSize = 32.sp,
+                        lineHeight = 38.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = palette.text,
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    Text(
+                        if (lessonTitle.isBlank()) {
+                            "${scenes.size} cenas reais com o que você viu na aula"
+                        } else {
+                            "${scenes.size} cenas reais com o que você viu " +
+                                "na aula: $lessonTitle"
+                        },
+                        fontSize = 16.sp,
+                        lineHeight = 24.sp,
+                        color = palette.textVariant,
+                    )
+                    Spacer(Modifier.height(24.dp))
+                    StepCard(palette) {
+                        Column(verticalArrangement = Arrangement.spacedBy(18.dp)) {
+                            listOf(
+                                Icons.Rounded.SlowMotionVideo to
+                                    "Assista sem legenda",
+                                Icons.Rounded.Edit to
+                                    "Escreva o que você entendeu",
+                                Icons.Rounded.CheckCircle to
+                                    "Compare com o que foi falado",
+                            ).forEach { (icon, label) ->
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Box(
+                                        contentAlignment = Alignment.Center,
+                                        modifier = Modifier
+                                            .size(40.dp)
+                                            .clip(CircleShape)
+                                            .background(
+                                                palette.primary.copy(alpha = 0.12f),
+                                            ),
+                                    ) {
+                                        Icon(
+                                            icon,
+                                            contentDescription = null,
+                                            tint = palette.primary,
+                                            modifier = Modifier.size(20.dp),
+                                        )
+                                    }
+                                    Spacer(Modifier.width(14.dp))
+                                    Text(
+                                        label,
+                                        fontSize = 16.sp,
+                                        fontWeight = FontWeight.Medium,
+                                        color = palette.text,
+                                    )
+                                }
+                            }
+                        }
+                    }
+                    Spacer(Modifier.height(20.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        scenes.take(5).forEach { scene ->
+                            Box(
+                                modifier = Modifier
+                                    .size(width = 54.dp, height = 72.dp)
+                                    .clip(RoundedCornerShape(12.dp))
+                                    .background(palette.cardBottom)
+                                    .border(
+                                        1.dp,
+                                        palette.cardBorder,
+                                        RoundedCornerShape(12.dp),
+                                    ),
+                            ) {
+                                AsyncImage(
+                                    model = "https://i.ytimg.com/vi/" +
+                                        "${scene.videoId}/hqdefault.jpg",
+                                    contentDescription = null,
+                                    modifier = Modifier.fillMaxSize(),
+                                    contentScale = ContentScale.Crop,
+                                )
+                            }
+                        }
+                    }
+                    Spacer(Modifier.weight(1f))
+                }
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 20.dp),
+                ) {
+                    EnglishFooterButton(
+                        label = "Começar o desafio",
+                        palette = palette,
+                    ) {
+                        phase = 1
+                        goToScene(0)
+                    }
+                }
+                Text(
+                    "Cenas de vídeos públicos do YouTube",
+                    fontSize = 12.sp,
+                    color = palette.textVariant,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 12.dp, bottom = 18.dp),
+                )
+            }
+
+            phase == 1 -> {
+                val currentIndex = sceneIndex.coerceIn(0, scenes.lastIndex)
+                val scene = scenes[currentIndex]
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 8.dp, end = 20.dp, top = 12.dp, bottom = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    IconButton(onClick = { back() }, modifier = Modifier.size(40.dp)) {
+                        Icon(
+                            Icons.AutoMirrored.Rounded.ArrowBack,
+                            contentDescription = "Voltar",
+                            tint = palette.text,
+                            modifier = Modifier.size(22.dp),
+                        )
+                    }
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            "Desafio de cenas",
+                            fontSize = 18.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.text,
+                            maxLines = 1,
+                            softWrap = false,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                        Text(
+                            if (lessonTitle.isBlank()) {
+                                "Inglês · Nível $levelNumber"
+                            } else {
+                                "Inglês · Nível $levelNumber · $lessonTitle"
+                            },
+                            fontSize = 12.sp,
+                            color = palette.textVariant,
+                            maxLines = 1,
+                            softWrap = false,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
+                    Spacer(Modifier.width(12.dp))
+                    Text(
+                        "Cena ${currentIndex + 1} de ${scenes.size}",
+                        fontSize = 13.sp,
+                        color = palette.textVariant,
+                        maxLines = 1,
+                        softWrap = false,
+                    )
+                }
+                LinearProgressIndicator(
+                    progress = { (currentIndex + 1).toFloat() / scenes.size },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(4.dp),
+                    color = palette.primary,
+                    trackColor = palette.track,
+                    strokeCap = StrokeCap.Round,
+                )
+                // Player + field share the space above the fixed buttons:
+                // with the keyboard open both shrink instead of pushing
+                // "Repetir cena" / "Próxima cena" off screen.
+                androidx.compose.foundation.layout.BoxWithConstraints(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth()
+                        .padding(start = 20.dp, end = 20.dp, top = 16.dp),
+                ) {
+                    val playerHeight = minOf(
+                        maxWidth * 0.5625f,
+                        maxHeight * 0.45f,
+                    )
+                    Column(modifier = Modifier.fillMaxSize()) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(playerHeight),
+                        ) {
+                            EnglishYouTubePlayer(
+                                youtubeId = scene.videoId,
+                                palette = palette,
+                                clipStartSeconds = scene.startSeconds,
+                                clipEndSeconds = scene.endSeconds,
+                                playRequest = playRequest,
+                                fillHeight = true,
+                            )
+                            Box(
+                                modifier = Modifier
+                                    .align(Alignment.TopStart)
+                                    .padding(10.dp)
+                                    .clip(RoundedCornerShape(999.dp))
+                                    .background(Color.Black.copy(alpha = 0.55f))
+                                    .padding(horizontal = 10.dp, vertical = 4.dp),
+                            ) {
+                                Text(
+                                    "Sem legenda",
+                                    fontSize = 11.sp,
+                                    fontWeight = FontWeight.Medium,
+                                    color = Color.White,
+                                    maxLines = 1,
+                                    softWrap = false,
+                                )
+                            }
+                        }
+                        Spacer(Modifier.height(14.dp))
+                        Text(
+                            "O que você entendeu?",
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.Medium,
+                            color = palette.text,
+                        )
+                        Spacer(Modifier.height(8.dp))
+                        OutlinedTextField(
+                            value = answers.getOrElse(currentIndex) { "" },
+                            onValueChange = { text ->
+                                answers = answers.toMutableList().also { list ->
+                                    if (currentIndex in list.indices) {
+                                        list[currentIndex] = text
+                                    }
+                                }
+                            },
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .weight(1f),
+                            placeholder = {
+                                Text("Escreva em inglês o que você entendeu")
+                            },
+                            shape = RoundedCornerShape(16.dp),
+                            textStyle = MaterialTheme.typography.bodyLarge.copy(
+                                fontSize = 17.sp,
+                                lineHeight = 24.sp,
+                            ),
+                            colors = OutlinedTextFieldDefaults.colors(
+                                focusedContainerColor = palette.cardTop,
+                                unfocusedContainerColor = palette.cardTop,
+                                focusedBorderColor = palette.primary,
+                                unfocusedBorderColor = palette.cardBorder,
+                                focusedTextColor = palette.text,
+                                unfocusedTextColor = palette.text,
+                                cursorColor = palette.primary,
+                                focusedPlaceholderColor = palette.outline,
+                                unfocusedPlaceholderColor = palette.outline,
+                            ),
+                        )
+                    }
+                }
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 20.dp, end = 20.dp, top = 14.dp),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                ) {
+                    Box(
+                        contentAlignment = Alignment.Center,
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(52.dp)
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(palette.cardTop)
+                            .border(1.dp, palette.cardBorder, RoundedCornerShape(14.dp))
+                            .clickable { playRequest++ },
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Icon(
+                                Icons.Rounded.Refresh,
+                                contentDescription = null,
+                                tint = palette.text,
+                                modifier = Modifier.size(18.dp),
+                            )
+                            Spacer(Modifier.width(8.dp))
+                            Text(
+                                "Repetir cena",
+                                fontSize = 15.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = palette.text,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+                    }
+                    Box(
+                        contentAlignment = Alignment.Center,
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(52.dp)
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(palette.primary)
+                            .clickable {
+                                if (currentIndex >= scenes.lastIndex) {
+                                    phase = 2
+                                } else {
+                                    goToScene(currentIndex + 1)
+                                }
+                            },
+                    ) {
+                        Text(
+                            if (currentIndex >= scenes.lastIndex) {
+                                "Ver resultado"
+                            } else {
+                                "Próxima cena"
+                            },
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = palette.onPrimary,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                    }
+                }
+                Text(
+                    "Pode repetir quantas vezes quiser",
+                    fontSize = 12.sp,
+                    color = palette.textVariant,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 10.dp, bottom = 16.dp),
+                )
+            }
+
+            else -> {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 8.dp, end = 20.dp, top = 12.dp, bottom = 6.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    IconButton(onClick = { back() }, modifier = Modifier.size(40.dp)) {
+                        Icon(
+                            Icons.AutoMirrored.Rounded.ArrowBack,
+                            contentDescription = "Voltar",
+                            tint = palette.text,
+                            modifier = Modifier.size(22.dp),
+                        )
+                    }
+                    Text(
+                        "Compare e aprenda",
+                        fontSize = 20.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = palette.text,
+                    )
+                }
+                LazyColumn(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth(),
+                    contentPadding = PaddingValues(
+                        start = 20.dp, end = 20.dp, top = 6.dp, bottom = 16.dp,
+                    ),
+                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    item(key = "subtitle") {
+                        Text(
+                            "O que você escreveu × o que foi falado",
+                            fontSize = 14.sp,
+                            color = palette.textVariant,
+                        )
+                    }
+                    items(scenes.indices.toList(), key = { it }) { index ->
+                        val scene = scenes[index]
+                        StepCard(palette) {
+                            Column {
+                                Text(
+                                    "Cena ${index + 1}",
+                                    fontSize = 16.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = palette.text,
+                                )
+                                Spacer(Modifier.height(10.dp))
+                                Text(
+                                    "Você escreveu",
+                                    fontSize = 12.sp,
+                                    color = palette.textVariant,
+                                )
+                                Spacer(Modifier.height(2.dp))
+                                Text(
+                                    answers.getOrElse(index) { "" }
+                                        .ifBlank { "—" },
+                                    fontSize = 16.sp,
+                                    lineHeight = 23.sp,
+                                    color = palette.text,
+                                )
+                                Spacer(Modifier.height(14.dp))
+                                Box(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(1.dp)
+                                        .background(palette.cardBorder),
+                                )
+                                Spacer(Modifier.height(14.dp))
+                                if (index in revealed) {
+                                    Row(
+                                        verticalAlignment =
+                                            Alignment.CenterVertically,
+                                    ) {
+                                        Icon(
+                                            Icons.Rounded.CheckCircle,
+                                            contentDescription = null,
+                                            tint = ListeningGreen,
+                                            modifier = Modifier.size(18.dp),
+                                        )
+                                        Spacer(Modifier.width(6.dp))
+                                        Text(
+                                            "Foi falado",
+                                            fontSize = 13.sp,
+                                            fontWeight = FontWeight.Medium,
+                                            color = ListeningGreen,
+                                        )
+                                    }
+                                    if (scene.transcript.isNotBlank()) {
+                                        Spacer(Modifier.height(6.dp))
+                                        Text(
+                                            scene.transcript,
+                                            fontSize = 16.sp,
+                                            lineHeight = 23.sp,
+                                            color = palette.text,
+                                        )
+                                    }
+                                    if (scene.translation.isNotBlank()) {
+                                        Spacer(Modifier.height(10.dp))
+                                        Text(
+                                            if (index in translationShown) {
+                                                "Ocultar tradução"
+                                            } else {
+                                                "Ver tradução"
+                                            },
+                                            fontSize = 14.sp,
+                                            fontWeight = FontWeight.Medium,
+                                            color = palette.primary,
+                                            modifier = Modifier.clickable {
+                                                translationShown =
+                                                    if (index in translationShown) {
+                                                        translationShown - index
+                                                    } else {
+                                                        translationShown + index
+                                                    }
+                                            },
+                                        )
+                                        if (index in translationShown) {
+                                            Spacer(Modifier.height(6.dp))
+                                            Text(
+                                                scene.translation,
+                                                fontSize = 15.sp,
+                                                lineHeight = 22.sp,
+                                                color = palette.textVariant,
+                                            )
+                                        }
+                                    }
+                                } else {
+                                    Box(
+                                        contentAlignment = Alignment.Center,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .height(48.dp)
+                                            .clip(RoundedCornerShape(12.dp))
+                                            .border(
+                                                1.dp,
+                                                palette.primary,
+                                                RoundedCornerShape(12.dp),
+                                            )
+                                            .clickable { revealed = revealed + index },
+                                    ) {
+                                        Text(
+                                            "Ver o que foi falado",
+                                            fontSize = 15.sp,
+                                            fontWeight = FontWeight.Medium,
+                                            color = palette.primary,
+                                            maxLines = 1,
+                                            softWrap = false,
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 20.dp, end = 20.dp, bottom = 20.dp),
+                ) {
+                    EnglishFooterButton(
+                        label = "Concluir desafio",
+                        palette = palette,
+                    ) {
+                        viewModel.completeEnglishNode(nodeId)
+                        onBack()
+                    }
+                }
             }
         }
     }

@@ -4,6 +4,7 @@ import androidx.compose.ui.graphics.Color
 import com.mss.mimesis.data.model.ConceptWikiEntry
 import com.mss.mimesis.data.model.ConceptWikiNormalizer
 import com.mss.mimesis.data.model.ContentManifest
+import com.mss.mimesis.data.model.InteractiveData
 import com.mss.mimesis.data.model.LessonItem
 import com.mss.mimesis.data.model.LessonProgress
 import com.mss.mimesis.data.remote.GitHubContentClient
@@ -83,6 +84,56 @@ class ContentParsingTest {
         assertTrue(lesson.hasMindMap)
         assertTrue(lesson.hasFlashcards)
         assertTrue(lesson.hasQuestions)
+        // Manifests generated before interactive blocks have no field.
+        assertNull(lesson.interactiveFile)
+    }
+
+    @Test
+    fun parsesInteractiveMarkersAndData() {
+        val md = """
+            ## Osmose
+            A água atravessa a membrana.
+
+            [[interactive:int-1]]
+
+            Mais texto depois do bloco.
+
+            ## Pontos-chave
+            - Água vai ao meio hipertônico.
+        """.trimIndent()
+
+        val blocks = parseEditorialMarkdown(md)
+        val interactive = blocks.filterIsInstance<MarkdownBlock.Interactive>()
+        assertEquals(1, interactive.size)
+        assertEquals("int-1", interactive.first().id)
+        // Marker sits in the reading flow, before Pontos-chave.
+        assertTrue(
+            blocks.indexOf(interactive.first()) <
+                blocks.indexOfFirst { it is MarkdownBlock.KeyPointsBox },
+        )
+        assertTrue(blocks.none {
+            it is MarkdownBlock.Paragraph && it.text.contains("[[interactive:")
+        })
+
+        val data = json.decodeFromString<InteractiveData>(
+            """
+            {
+              "schemaVersion": 1,
+              "blocks": [
+                {"id": "int-1", "type": "quick_question", "prompt": "Tende a...?",
+                 "options": ["Inchar", "Murchar"], "answerIndex": 1, "explanation": "Sai água."},
+                {"id": "int-2", "type": "match_terms", "prompt": "Combine.",
+                 "pairs": [{"term": "Soluto", "meaning": "Substância dissolvida"}]},
+                {"id": "int-3", "type": "true_false", "prompt": "Verdadeiro ou falso?",
+                 "statements": [{"text": "A água se move.", "isTrue": true, "explanation": "Sim."}]}
+              ]
+            }
+            """.trimIndent(),
+        )
+        assertEquals(3, data.blocks.size)
+        assertEquals(1, data.blocks[0].answerIndex)
+        assertEquals("Soluto", data.blocks[1].pairs.first().term)
+        assertTrue(data.blocks[2].statements.first().isTrue)
     }
 
     @Test

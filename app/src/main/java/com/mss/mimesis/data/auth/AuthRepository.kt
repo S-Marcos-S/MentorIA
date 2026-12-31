@@ -35,7 +35,9 @@ import kotlinx.serialization.json.encodeToJsonElement
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.booleanOrNull
+import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonPrimitive
+import kotlinx.serialization.json.longOrNull
 import kotlinx.serialization.json.put
 import kotlinx.serialization.json.putJsonArray
 import okhttp3.MediaType.Companion.toMediaType
@@ -148,10 +150,19 @@ class AuthRepository(
             add(item("simulados", json.encodeToJsonElement(
                 kotlinx.serialization.builtins.ListSerializer(SimuladoRecord.serializer()),
                 local.simulados), now))
+            // Frequency data syncs as its own items, like onboarding's
+            // "preferences", but with real edit timestamps so the server's
+            // last-write-wins never lets a stale device clobber newer data:
+            // a device that never edited the goal pushes updatedAt 0 and
+            // adopts the account's goal instead of overwriting it.
             add(item("activityDays", json.encodeToJsonElement(
                 kotlinx.serialization.builtins.MapSerializer(
                     serializer<String>(),
-                    DayActivity.serializer()), local.activityDays), now))
+                    DayActivity.serializer()), local.activityDays),
+                local.activityUpdatedAtMillis))
+            add(item("weeklyGoal", buildJsonObject {
+                put("days", local.weeklyGoalDays)
+            }, local.weeklyGoalUpdatedAtMillis))
             if (local.onboardingCompleted) {
                 add(item("preferences", buildJsonObject {
                     put("themeMode", local.themeMode.name)
@@ -188,6 +199,7 @@ class AuthRepository(
                 val obj = element.jsonObject
                 val key = obj["key"]?.jsonPrimitive?.content ?: continue
                 val value = obj["value"] ?: continue
+                val itemUpdatedAt = obj["updatedAt"]?.jsonPrimitive?.longOrNull ?: 0L
                 runCatching {
                     when {
                         key.startsWith("lesson:") -> {
@@ -238,6 +250,59 @@ class AuthRepository(
                         key == "english" && next.english.completedNodeIds.isEmpty() -> {
                             next = next.copy(english = json.decodeFromJsonElement(
                                 EnglishProgress.serializer(), value))
+                        }
+                        key == "activityDays" -> {
+                            // Union of both devices' days; per field the
+                            // larger count wins, so re-syncing the same
+                            // device never double-counts.
+                            val remote = json.decodeFromJsonElement(
+                                kotlinx.serialization.builtins.MapSerializer(
+                                    serializer<String>(),
+                                    DayActivity.serializer()),
+                                value)
+                            val merged = (next.activityDays.keys + remote.keys)
+                                .associateWith { day ->
+                                    val localDay = next.activityDays[day]
+                                        ?: DayActivity()
+                                    val remoteDay = remote[day] ?: DayActivity()
+                                    DayActivity(
+                                        lessonsOpened = maxOf(
+                                            localDay.lessonsOpened,
+                                            remoteDay.lessonsOpened),
+                                        cardsReviewed = maxOf(
+                                            localDay.cardsReviewed,
+                                            remoteDay.cardsReviewed),
+                                        questionsAnswered = maxOf(
+                                            localDay.questionsAnswered,
+                                            remoteDay.questionsAnswered),
+                                        studySeconds = maxOf(
+                                            localDay.studySeconds,
+                                            remoteDay.studySeconds),
+                                        lessonsCompleted = maxOf(
+                                            localDay.lessonsCompleted,
+                                            remoteDay.lessonsCompleted),
+                                    )
+                                }
+                            if (merged != next.activityDays) {
+                                next = next.copy(
+                                    activityDays = merged,
+                                    // The union is newer than either side;
+                                    // stamp it so the next sync publishes it.
+                                    activityUpdatedAtMillis =
+                                        System.currentTimeMillis(),
+                                )
+                            }
+                        }
+                        key == "weeklyGoal" &&
+                            itemUpdatedAt > next.weeklyGoalUpdatedAtMillis -> {
+                            val days = value.jsonObject["days"]
+                                ?.jsonPrimitive?.intOrNull
+                            if (days != null) {
+                                next = next.copy(
+                                    weeklyGoalDays = days.coerceIn(1, 7),
+                                    weeklyGoalUpdatedAtMillis = itemUpdatedAt,
+                                )
+                            }
                         }
                     }
                 }

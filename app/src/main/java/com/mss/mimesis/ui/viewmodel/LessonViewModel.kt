@@ -140,6 +140,11 @@ class LessonViewModel(
         }
     }
 
+    /** Foreground time inside this lesson, ticked by the lesson screen. */
+    fun recordStudyTime(seconds: Long) {
+        viewModelScope.launch { container.progressStore.recordStudyTime(seconds) }
+    }
+
     fun downloadCurrentLesson() {
         val lesson: LessonItem = _uiState.value.bundle?.lesson
             ?: container.studyRepository.findLesson(lessonId)

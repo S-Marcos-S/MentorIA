@@ -75,6 +75,7 @@ import com.mss.mimesis.ui.screens.english.EnglishMinigameScreen
 import com.mss.mimesis.ui.screens.english.EnglishPlacementScreen
 import com.mss.mimesis.ui.screens.english.EnglishPodcastScreen
 import com.mss.mimesis.ui.screens.english.EnglishReviewScreen
+import com.mss.mimesis.ui.screens.english.EnglishSceneChallengeScreen
 import com.mss.mimesis.ui.screens.english.EnglishVideoScreen
 import com.mss.mimesis.ui.viewmodel.LessonViewModel
 import com.mss.mimesis.ui.viewmodel.MainViewModel
@@ -310,6 +311,11 @@ fun MentorIaNavHost(
                                         onPersonalize = {
                                             navController.navigate(Routes.PERSONALIZE)
                                         },
+                                        onOpenProgress = {
+                                            coroutineScope.launch {
+                                                pagerState.animateScrollToPage(2)
+                                            }
+                                        },
                                         modifier = Modifier.statusBarsPadding(),
                                     )
                                     is InicioPage.Track -> TrackScreen(
@@ -518,6 +524,13 @@ fun MentorIaNavHost(
                             modifier = Modifier.statusBarsPadding(),
                         )
                         (nodeId.endsWith("-escuta") || Regex("-p\\d+$").containsMatchIn(nodeId)) -> EnglishPodcastScreen(
+                            levelNumber = levelNumber,
+                            nodeId = nodeId,
+                            viewModel = mainViewModel,
+                            onBack = { navController.popBackStack() },
+                            modifier = Modifier.statusBarsPadding(),
+                        )
+                        nodeId.endsWith("-cenas") -> EnglishSceneChallengeScreen(
                             levelNumber = levelNumber,
                             nodeId = nodeId,
                             viewModel = mainViewModel,

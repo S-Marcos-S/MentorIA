@@ -59,6 +59,7 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import coil.compose.AsyncImage
 import com.mss.mimesis.data.model.DownloadState
+import com.mss.mimesis.data.model.InteractiveBlock
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 
 /**
@@ -339,6 +340,9 @@ sealed interface MarkdownBlock {
     data class ImageBlock(val caption: String, val path: String) : MarkdownBlock
     data class KeyPointsBox(val title: String, val bullets: List<String>) : MarkdownBlock
     data class MathBlock(val latex: String) : MarkdownBlock
+
+    /** `[[interactive:id]]` marker: renders the interactive.json block with this id. */
+    data class Interactive(val id: String) : MarkdownBlock
 }
 
 private val IMAGE_MD_REGEX = Regex("""^!\[(.*?)]\((.+?)\)$""")
@@ -367,6 +371,18 @@ fun parseEditorialMarkdown(raw: String): List<MarkdownBlock> {
         lineIndex += 1
         var line = rawLine.trim()
         if (line.isEmpty()) continue
+        // Interactive block marker: placement of a quick question / match
+        // terms / true-false card from interactive.json in the reading flow.
+        // A marker whose block is missing (legacy or unreadable file) is
+        // hidden at render time, never shown as text.
+        if (line.startsWith("[[interactive:") && line.endsWith("]]")) {
+            val interactiveId = line.removePrefix("[[interactive:").removeSuffix("]]").trim()
+            if (interactiveId.isNotEmpty()) {
+                if (inKeyPoints) flushKeyPoints()
+                blocks.add(MarkdownBlock.Interactive(interactiveId))
+            }
+            continue
+        }
         // Horizontal rules are separators, not student-facing text.
         if (line == "---" || line == "***" || line == "___") continue
         // Blockquotes render as regular editorial paragraphs.
@@ -481,6 +497,8 @@ fun MarkdownEditorialContent(
     imageFallbackModels: Map<String, Any> = emptyMap(),
     isConceptWithLesson: ((String) -> Boolean)? = null,
     onConceptClick: ((String) -> Unit)? = null,
+    interactiveBlocks: Map<String, InteractiveBlock> = emptyMap(),
+    lessonKey: String = "",
     modifier: Modifier = Modifier,
 ) {
     val extended = MentorIaThemeDefaults.extended
@@ -607,6 +625,20 @@ fun MarkdownEditorialContent(
                                 )
                             }
                         }
+                    }
+                }
+
+                is MarkdownBlock.Interactive -> {
+                    // Missing block (legacy lesson, unreadable interactive.json)
+                    // renders nothing — the marker never leaks as text.
+                    interactiveBlocks[block.id]?.let { interactive ->
+                        Spacer(modifier = Modifier.height(4.dp))
+                        InteractiveLessonBlock(
+                            block = interactive,
+                            lessonKey = lessonKey,
+                            fontScale = fontScale,
+                        )
+                        Spacer(modifier = Modifier.height(4.dp))
                     }
                 }
 

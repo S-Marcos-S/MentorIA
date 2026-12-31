@@ -157,19 +157,35 @@ class ProgressStore(
 
     suspend fun recordLessonOpened(subjectId: String, lessonId: String) = update { current ->
         val existing = current.lessons[lessonId] ?: LessonProgress(lessonId = lessonId, subjectId = subjectId)
-        val isFirstOpen = existing.firstOpenedAtMillis == 0L && existing.lastStudiedAtMillis == 0L
         val now = System.currentTimeMillis()
         val updatedLesson = existing.copy(
             lastStudiedAtMillis = now,
             firstOpenedAtMillis = if (existing.firstOpenedAtMillis == 0L) now else existing.firstOpenedAtMillis,
         )
+        // Every opening counts as study activity for today, so the Progress
+        // frequency (week circles / heatmap) reflects real days studied,
+        // not only the first time each lesson was ever opened.
         current.copy(
             lastSubjectId = subjectId,
             lastLessonId = lessonId,
             lessons = current.lessons + (lessonId to updatedLesson),
             unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId },
             unreadNewLessonDetectedAt = current.unreadNewLessonDetectedAt - lessonId,
-        ).let { if (isFirstOpen) it.withActivity(lessonsOpened = 1) else it }
+        ).withActivity(lessonsOpened = 1)
+    }
+
+    /** Adds foreground lesson time to today's activity (timer ticks). */
+    suspend fun recordStudyTime(seconds: Long) {
+        if (seconds <= 0L) return
+        update { it.withActivity(studySeconds = seconds) }
+    }
+
+    /** Weekly goal in study days, 1-7; stamped for last-write-wins sync. */
+    suspend fun setWeeklyGoalDays(days: Int) = update {
+        it.copy(
+            weeklyGoalDays = days.coerceIn(1, 7),
+            weeklyGoalUpdatedAtMillis = System.currentTimeMillis(),
+        )
     }
 
     suspend fun markTextRead(subjectId: String, lessonId: String) = updateLesson(subjectId, lessonId) {
@@ -181,14 +197,38 @@ class ProgressStore(
     }
 
     suspend fun setLessonCompleted(subjectId: String, lessonId: String, completed: Boolean) =
-        updateLesson(subjectId, lessonId) {
+        update { current ->
+            val existing = current.lessons[lessonId]
+                ?: LessonProgress(lessonId = lessonId, subjectId = subjectId)
             val now = System.currentTimeMillis()
-            it.copy(
+            val updated = existing.copy(
                 manuallyCompleted = completed,
                 completedAtMillis = if (completed) now else 0L,
                 lastStudiedAtMillis = now,
-                firstOpenedAtMillis = if (it.firstOpenedAtMillis == 0L) now else it.firstOpenedAtMillis,
+                firstOpenedAtMillis = if (existing.firstOpenedAtMillis == 0L) {
+                    now
+                } else {
+                    existing.firstOpenedAtMillis
+                },
             )
+            val next = current.copy(
+                lastSubjectId = subjectId,
+                lastLessonId = lessonId,
+                lessons = current.lessons + (lessonId to updated),
+                unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId },
+                unreadNewLessonDetectedAt = current.unreadNewLessonDetectedAt - lessonId,
+            )
+            when {
+                // Only real transitions move the day's completed count.
+                completed && !existing.manuallyCompleted ->
+                    next.withActivity(lessonsCompleted = 1)
+                !completed && existing.manuallyCompleted ->
+                    next.withActivity(
+                        lessonsCompleted = -1,
+                        atMillis = existing.completedAtMillis.takeIf { it > 0L } ?: now,
+                    )
+                else -> next
+            }
         }
 
     suspend fun markMindMapViewed(subjectId: String, lessonId: String) = updateLesson(subjectId, lessonId) {
@@ -220,23 +260,35 @@ class ProgressStore(
         questionId: String,
         selectedIndex: Int,
         isCorrect: Boolean,
-    ) = updateLesson(subjectId, lessonId) { existing ->
+    ) = update { current ->
+        val existing = current.lessons[lessonId]
+            ?: LessonProgress(lessonId = lessonId, subjectId = subjectId)
         val answers = existing.quizAnswers + (questionId to selectedIndex)
         val prevSelected = existing.quizAnswers[questionId]
         val delta = when {
             prevSelected == null && isCorrect -> 1
             else -> 0
         }
-        existing.copy(
+        val now = System.currentTimeMillis()
+        val updated = existing.copy(
             quizAnswers = answers,
             quizCorrectCount = (existing.quizCorrectCount + delta).coerceAtMost(answers.size),
-            lastStudiedAtMillis = System.currentTimeMillis(),
+            lastStudiedAtMillis = now,
             firstOpenedAtMillis = if (existing.firstOpenedAtMillis == 0L) {
-                System.currentTimeMillis()
+                now
             } else {
                 existing.firstOpenedAtMillis
             },
         )
+        val next = current.copy(
+            lastSubjectId = subjectId,
+            lastLessonId = lessonId,
+            lessons = current.lessons + (lessonId to updated),
+            unreadNewLessonIds = current.unreadNewLessonIds.filterNot { it == lessonId },
+            unreadNewLessonDetectedAt = current.unreadNewLessonDetectedAt - lessonId,
+        )
+        // Only the first answer to a question counts as new activity.
+        if (prevSelected == null) next.withActivity(questionsAnswered = 1) else next
     }
 
     suspend fun resetQuiz(subjectId: String, lessonId: String) = updateLesson(subjectId, lessonId) { existing ->
@@ -249,6 +301,7 @@ class ProgressStore(
 
     suspend fun recordSimulado(record: SimuladoRecord) = update { current ->
         current.copy(simulados = current.simulados + record)
+            .withActivity(questionsAnswered = record.totalQuestions)
     }
 
     // ---- English course ----
@@ -261,7 +314,7 @@ class ProgressStore(
                 english = current.english.copy(
                     completedNodeIds = current.english.completedNodeIds + nodeId,
                 ),
-            )
+            ).withActivity(lessonsCompleted = 1)
         }
     }
 
@@ -484,19 +537,33 @@ class ProgressStore(
         )
     }
 
+    /**
+     * Adds activity to one local calendar day (today by default; unmarking a
+     * lesson passes its completion day so that day's count is decremented).
+     * Counts never go below zero, and every change stamps
+     * [UserProgress.activityUpdatedAtMillis] for account sync.
+     */
     private fun UserProgress.withActivity(
         lessonsOpened: Int = 0,
         cardsReviewed: Int = 0,
         questionsAnswered: Int = 0,
+        studySeconds: Long = 0L,
+        lessonsCompleted: Int = 0,
+        atMillis: Long = System.currentTimeMillis(),
     ): UserProgress {
-        val day = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
+        val day = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date(atMillis))
         val existing = activityDays[day] ?: DayActivity()
         return copy(
             activityDays = activityDays + (day to existing.copy(
-                lessonsOpened = existing.lessonsOpened + lessonsOpened,
-                cardsReviewed = existing.cardsReviewed + cardsReviewed,
-                questionsAnswered = existing.questionsAnswered + questionsAnswered,
+                lessonsOpened = (existing.lessonsOpened + lessonsOpened).coerceAtLeast(0),
+                cardsReviewed = (existing.cardsReviewed + cardsReviewed).coerceAtLeast(0),
+                questionsAnswered = (existing.questionsAnswered + questionsAnswered)
+                    .coerceAtLeast(0),
+                studySeconds = (existing.studySeconds + studySeconds).coerceAtLeast(0L),
+                lessonsCompleted = (existing.lessonsCompleted + lessonsCompleted)
+                    .coerceAtLeast(0),
             )),
+            activityUpdatedAtMillis = System.currentTimeMillis(),
         )
     }
 

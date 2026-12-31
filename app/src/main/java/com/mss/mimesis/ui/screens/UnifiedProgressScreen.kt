@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.CheckCircleOutline
@@ -30,7 +31,9 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -44,7 +47,12 @@ import androidx.compose.ui.unit.dp
 import com.mss.mimesis.data.model.CardRating
 import com.mss.mimesis.data.model.SimuladoRecord
 import com.mss.mimesis.ui.components.EditorialCard
+import com.mss.mimesis.ui.components.MonthHeatmapCard
 import com.mss.mimesis.ui.components.SingleLinePill
+import com.mss.mimesis.ui.components.ThisWeekCard
+import com.mss.mimesis.ui.components.WeekSummaryCard
+import com.mss.mimesis.ui.components.WeeklyGoalCard
+import com.mss.mimesis.ui.components.computeFrequency
 import com.mss.mimesis.ui.components.formatCompactCount
 import com.mss.mimesis.ui.components.studyPathById
 import com.mss.mimesis.ui.components.isActivePracticeTrack
@@ -72,6 +80,12 @@ fun ProgressScreen(
     val manifest by viewModel.manifest.collectAsState()
     val progress by viewModel.progress.collectAsState()
     val extended = MentorIaThemeDefaults.extended
+    val listState = rememberLazyListState()
+    val coroutineScope = rememberCoroutineScope()
+
+    // Frequency (constância): week checkboxes, goal, streak, month heatmap,
+    // from real recorded daily activity.
+    val frequency = remember(progress) { computeFrequency(progress) }
 
     val lessonById = remember(manifest) {
         manifest.subjects.flatMap { it.lessons }.associateBy { it.id }
@@ -118,6 +132,7 @@ fun ProgressScreen(
     }
 
     LazyColumn(
+        state = listState,
         modifier = modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background),
@@ -127,12 +142,45 @@ fun ProgressScreen(
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         item(key = "header") {
-            Text(
-                text = "Progresso",
-                style = MaterialTheme.typography.headlineMedium,
-                color = MaterialTheme.colorScheme.onBackground,
-                maxLines = 1,
-                softWrap = false,
+            Column {
+                Text(
+                    text = "Progresso",
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = MaterialTheme.colorScheme.onBackground,
+                    maxLines = 1,
+                    softWrap = false,
+                )
+                Spacer(modifier = Modifier.height(4.dp))
+                Text(
+                    text = "Sua constância, sem pressão",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    softWrap = false,
+                )
+            }
+        }
+
+        item(key = "frequency_week") {
+            ThisWeekCard(
+                summary = frequency,
+                // The pencil scrolls to the goal editor card below; its
+                // index is fixed by the four frequency items above it.
+                onEditGoal = {
+                    coroutineScope.launch { listState.animateScrollToItem(4) }
+                },
+            )
+        }
+        item(key = "frequency_summary") {
+            WeekSummaryCard(summary = frequency)
+        }
+        item(key = "frequency_heatmap") {
+            MonthHeatmapCard(summary = frequency)
+        }
+        item(key = "frequency_goal") {
+            WeeklyGoalCard(
+                summary = frequency,
+                onGoalChange = { viewModel.setWeeklyGoalDays(it) },
             )
         }
 

@@ -47,6 +47,10 @@ data class UpdateInfo(
     val apkDownloadUrl: String,
     val apkSizeBytes: Long,
     val releaseUrl: String,
+    /** Server-marked mandatory update: prompt has no close/"Depois" escape. */
+    val isMandatory: Boolean = false,
+    /** Short novelty lines shown as the check list in the update prompt. */
+    val highlights: List<String> = emptyList(),
 )
 
 sealed interface UpdateUiState {
@@ -56,7 +60,8 @@ sealed interface UpdateUiState {
     data class Available(val info: UpdateInfo) : UpdateUiState
     data class Downloading(val info: UpdateInfo, val progress: Float) : UpdateUiState
     data class ReadyToInstall(val info: UpdateInfo, val apkFile: File) : UpdateUiState
-    data class Error(val message: String) : UpdateUiState
+    /** [info] is set when a download failed, so the prompt can offer a retry. */
+    data class Error(val message: String, val info: UpdateInfo? = null) : UpdateUiState
 }
 
 /**
@@ -156,9 +161,36 @@ class AppUpdateManager(
             _state.value = UpdateUiState.ReadyToInstall(info, targetFile)
             Result.success(targetFile)
         } catch (_: Exception) {
-            _state.value = UpdateUiState.Error("Falha ao baixar a atualização.")
+            _state.value = UpdateUiState.Error("Falha ao baixar a atualização.", info)
             Result.failure(IOException("APK download failed"))
         }
+    }
+
+    private val promptPrefs by lazy {
+        context.getSharedPreferences(PROMPT_PREFS_NAME, Context.MODE_PRIVATE)
+    }
+
+    /**
+     * Whether the floating update prompt may appear for [info] right now.
+     * Mandatory updates always show. Optional ones the user postponed with
+     * "Depois" stay hidden for [PROMPT_SNOOZE_MILLIS], and a newer version
+     * than the postponed one shows immediately.
+     */
+    fun shouldShowPrompt(info: UpdateInfo, nowMillis: Long = System.currentTimeMillis()): Boolean =
+        shouldShowPrompt(
+            isMandatory = info.isMandatory,
+            versionName = info.versionName,
+            dismissedVersion = promptPrefs.getString(KEY_DISMISSED_VERSION, null),
+            dismissedAtMillis = promptPrefs.getLong(KEY_DISMISSED_AT, 0L),
+            nowMillis = nowMillis,
+        )
+
+    /** Persists a "Depois" postponement for [info]'s version. */
+    fun dismissPrompt(info: UpdateInfo, nowMillis: Long = System.currentTimeMillis()) {
+        promptPrefs.edit()
+            .putString(KEY_DISMISSED_VERSION, info.versionName)
+            .putLong(KEY_DISMISSED_AT, nowMillis)
+            .apply()
     }
 
     fun launchApkInstaller(activityContext: Context, apkFile: File): Boolean {
@@ -188,6 +220,17 @@ class AppUpdateManager(
     }
 
     companion object {
+        private const val PROMPT_PREFS_NAME = "app_update_prompt"
+        private const val KEY_DISMISSED_VERSION = "dismissed_version"
+        private const val KEY_DISMISSED_AT = "dismissed_at_millis"
+
+        /** How long "Depois" silences the prompt for that same version. */
+        const val PROMPT_SNOOZE_MILLIS: Long = 3L * 24 * 60 * 60 * 1000
+
+        private val MANDATORY_REGEX = Regex(
+            """(\[\s*obrigat[óo]ria\s*]|<!--\s*obrigat[óo]ria\s*-->|^\s*obrigat[óo]ria\s*:\s*(sim|true)\s*$)""",
+            setOf(RegexOption.IGNORE_CASE, RegexOption.MULTILINE),
+        )
         private val SEMVER_REGEX = Regex("""v?(\d+)\.(\d+)\.(\d+)""")
 
         fun selectLatestUpdate(
@@ -217,6 +260,8 @@ class AppUpdateManager(
                         apkDownloadUrl = apkAsset.downloadUrl,
                         apkSizeBytes = apkAsset.size,
                         releaseUrl = release.htmlUrl,
+                        isMandatory = isMandatoryRelease(release.body),
+                        highlights = extractHighlights(release.body),
                     )
                 }
 
@@ -246,6 +291,63 @@ class AppUpdateManager(
                 match.groupValues[2].toIntOrNull() ?: 0,
                 match.groupValues[3].toIntOrNull() ?: 0,
             )
+        }
+
+        fun shouldShowPrompt(
+            isMandatory: Boolean,
+            versionName: String,
+            dismissedVersion: String?,
+            dismissedAtMillis: Long,
+            nowMillis: Long,
+            snoozeMillis: Long = PROMPT_SNOOZE_MILLIS,
+        ): Boolean {
+            if (isMandatory) return true
+            if (dismissedVersion == null || dismissedVersion != versionName) return true
+            return nowMillis - dismissedAtMillis >= snoozeMillis
+        }
+
+        /**
+         * A release is mandatory when its notes carry an explicit marker:
+         * `[obrigatoria]`, `<!-- obrigatoria -->` or a line
+         * `obrigatoria: sim` (accents/case optional). Put it in
+         * CHANGELOG_LATEST.md so it lands in the GitHub release body.
+         */
+        fun isMandatoryRelease(rawBody: String): Boolean =
+            MANDATORY_REGEX.containsMatchIn(rawBody.substringBefore("### Direct APK Download"))
+
+        /**
+         * Novelty lines for the prompt: the markdown bullets of the release
+         * notes, capped at 5. A long "Title: description" bullet shows just
+         * its title, like the approved design's short novelty lines.
+         */
+        fun extractHighlights(rawBody: String): List<String> {
+            val notes = rawBody.substringBefore("### Direct APK Download")
+            val bullets = notes.lineSequence()
+                .map { it.trim() }
+                .filter { it.startsWith("- ") || it.startsWith("* ") }
+                .map { cleanHighlight(it.drop(2)) }
+                .filter { it.isNotBlank() && !MANDATORY_REGEX.containsMatchIn(it) }
+                .take(5)
+                .toList()
+            if (bullets.isNotEmpty()) return bullets
+            val firstLine = notes.lineSequence()
+                .map { it.trim().trim('#', ' ', '*') }
+                .firstOrNull { it.isNotBlank() && !MANDATORY_REGEX.containsMatchIn(it) }
+            return listOf(
+                firstLine?.takeIf { it.isNotBlank() }
+                    ?: "Melhorias de desempenho e estabilidade.",
+            )
+        }
+
+        private fun cleanHighlight(raw: String): String {
+            var text = raw
+                .replace(Regex("""\[([^]]+)]\([^)]*\)"""), "$1")
+                .replace("**", "")
+                .replace("`", "")
+                .trim()
+            val colon = text.indexOf(": ")
+            if (colon in 3..60 && text.length > 70) text = text.substring(0, colon)
+            return text.trim().trimEnd('.')
         }
 
         private fun cleanReleaseNotes(rawBody: String): String {

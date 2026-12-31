@@ -158,6 +158,10 @@ fun LessonTextTab(
                     onConceptClick = { term ->
                         activeConcept = onResolveConcept?.invoke(term)
                     },
+                    interactiveBlocks = remember(bundle.interactiveBlocks) {
+                        bundle.interactiveBlocks.associateBy { it.id }
+                    },
+                    lessonKey = bundle.lesson.id,
                 )
             }
         }

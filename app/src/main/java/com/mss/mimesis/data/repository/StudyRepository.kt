@@ -10,6 +10,7 @@ import com.mss.mimesis.data.model.ExamEssay
 import com.mss.mimesis.data.model.ExamIndex
 import com.mss.mimesis.data.model.ExamQuestion
 import com.mss.mimesis.data.model.FlashcardItem
+import com.mss.mimesis.data.model.InteractiveData
 import com.mss.mimesis.data.model.LessonBundle
 import com.mss.mimesis.data.model.LessonItem
 import com.mss.mimesis.data.model.TimingsData
@@ -26,6 +27,13 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.doubleOrNull
+import kotlinx.serialization.json.intOrNull
 import java.io.File
 import java.util.Locale
 
@@ -53,6 +61,17 @@ class StudyRepository(
     val downloadStates: StateFlow<Map<String, DownloadState>> = _downloadStates.asStateFlow()
 
     val offlineIndex: StateFlow<OfflineIndex> = storage.index
+
+    /**
+     * ENEM incidence weight (1-5) per cronograma topic id, from
+     * content/curriculum/enem_topic_weights.json. Empty until loaded, and
+     * stays empty when the file does not exist yet or cannot be fetched —
+     * the subject screen then hides the "Essencial do ENEM" card and the
+     * weight badges instead of inventing weights.
+     */
+    private val _enemTopicWeights = MutableStateFlow<Map<String, Int>>(emptyMap())
+    val enemTopicWeights: StateFlow<Map<String, Int>> = _enemTopicWeights.asStateFlow()
+    private var enemTopicWeightsLoaded = false
 
     private val memoryCache = mutableMapOf<String, LessonBundle>()
     private var conceptIndex: Map<String, ConceptWikiEntry> = emptyMap()
@@ -88,6 +107,82 @@ class StudyRepository(
         } finally {
             _isSyncing.value = false
         }
+    }
+
+    /**
+     * Loads the ENEM topic weights through the same R2-first/GitHub-fallback
+     * path as the manifest and the exam index (the R2 sync uploads every
+     * file under content/ under its own key). Cached after the first
+     * successful load; a failure keeps the previous value and is retried on
+     * the next call, so publishing the file later needs no app update.
+     */
+    suspend fun loadEnemTopicWeights(force: Boolean = false): Map<String, Int> {
+        if (enemTopicWeightsLoaded && !force) return _enemTopicWeights.value
+        val parsed = runCatching {
+            parseEnemTopicWeights(remote.fetchText("content/curriculum/enem_topic_weights.json"))
+        }.getOrNull() ?: return _enemTopicWeights.value
+        _enemTopicWeights.value = parsed
+        enemTopicWeightsLoaded = true
+        return parsed
+    }
+
+    /**
+     * Tolerant reader for enem_topic_weights.json. Accepts a flat
+     * `{ "topicId": 4 }` map, the same map nested under "weights"/"topics"/
+     * "pesos" or under subject ids, entries as `{ "weight": 4 }` objects,
+     * and a list of `{ "topicId": "...", "weight": 4 }` objects. Weights
+     * are clamped to 1-5; anything unrecognized is skipped.
+     */
+    private fun parseEnemTopicWeights(raw: String): Map<String, Int> {
+        val root = json.parseToJsonElement(raw)
+        val weights = mutableMapOf<String, Int>()
+
+        fun weightOf(element: JsonElement?): Int? {
+            val primitive = element as? JsonPrimitive ?: return null
+            val value = primitive.intOrNull ?: primitive.doubleOrNull?.toInt() ?: return null
+            return value.coerceIn(1, 5)
+        }
+
+        fun readEntry(topicId: String, value: JsonElement) {
+            if (topicId.isBlank()) return
+            when (value) {
+                is JsonPrimitive -> weightOf(value)?.let { weights[topicId] = it }
+                is JsonObject -> {
+                    val nested = value["weight"] ?: value["peso"] ?: value["value"]
+                    if (nested != null) {
+                        weightOf(nested)?.let { weights[topicId] = it }
+                    } else {
+                        // Subject-nested map: { "enem-biologia": { "topicId": 4 } }
+                        value.forEach { (innerId, innerValue) -> readEntry(innerId, innerValue) }
+                    }
+                }
+                else -> Unit
+            }
+        }
+
+        fun readList(list: JsonArray) {
+            for (item in list) {
+                val obj = item as? JsonObject ?: continue
+                val topicId = (obj["topicId"] ?: obj["curriculumTopicId"] ?: obj["id"])
+                    ?.let { (it as? JsonPrimitive)?.contentOrNull }
+                    ?: continue
+                weightOf(obj["weight"] ?: obj["peso"] ?: obj["value"])
+                    ?.let { weights[topicId] = it }
+            }
+        }
+
+        when (root) {
+            is JsonArray -> readList(root)
+            is JsonObject -> {
+                when (val nested = root["weights"] ?: root["topics"] ?: root["pesos"]) {
+                    is JsonObject -> nested.forEach { (topicId, value) -> readEntry(topicId, value) }
+                    is JsonArray -> readList(nested)
+                    else -> root.forEach { (topicId, value) -> readEntry(topicId, value) }
+                }
+            }
+            else -> Unit
+        }
+        return weights
     }
 
     fun findLesson(lessonId: String): LessonItem? {
@@ -270,6 +365,25 @@ class StudyRepository(
                 runCatching { json.decodeFromString<List<VideoItem>>(it) }.getOrDefault(emptyList())
             } ?: emptyList()
 
+            // Interactive blocks: the manifest path when present; on older
+            // manifests derive interactive.json from the lesson.md path, but
+            // only when the text carries a marker — legacy lessons without
+            // markers never pay a doomed fetch. A missing/unreadable file
+            // just leaves the markers hidden, never fails the lesson.
+            val interactivePath = lesson.interactiveFile?.takeIf { it.isNotBlank() }
+                ?: lesson.textFile
+                    ?.takeIf { textMd?.contains("[[interactive:") == true }
+                    ?.substringBeforeLast('/', "")
+                    ?.takeIf { it.isNotBlank() }
+                    ?.let { "$it/interactive.json" }
+            val interactiveBlocks = interactivePath?.let { path ->
+                loadOptionalTextAsset(lesson.id, "interactive.json", path, isOffline)?.let { raw ->
+                    runCatching {
+                        json.decodeFromString<InteractiveData>(raw).blocks
+                    }.getOrDefault(emptyList())
+                }
+            } ?: emptyList()
+
             val localAudio = storage.getLocalAudioFile(lesson.id)?.absolutePath
             val audioSource = lesson.audioUrl?.takeIf { it.isNotBlank() }
                 ?: lesson.audioFile?.takeIf { it.isNotBlank() }
@@ -309,6 +423,7 @@ class StudyRepository(
                 flashcards = flashcards,
                 questions = questions,
                 videos = videos,
+                interactiveBlocks = interactiveBlocks,
                 imageModels = imageModels,
                 imageFallbackModels = imageFallbackModels,
                 isOffline = isOffline,
@@ -329,6 +444,7 @@ class StudyRepository(
                 lesson.questionsFile?.let { add("questions.json" to it) }
                 lesson.videosFile?.let { add("videos.json" to it) }
                 lesson.timingsFile?.let { add("timings.json" to it) }
+                lesson.interactiveFile?.let { add("interactive.json" to it) }
             }
             val audioSource = lesson.audioUrl?.takeIf { it.isNotBlank() } ?: lesson.audioFile?.takeIf { it.isNotBlank() }
             val totalSteps = (textTasks.size + lesson.imageFiles.size + if (audioSource != null) 1 else 0).coerceAtLeast(1)
@@ -417,6 +533,20 @@ class StudyRepository(
         }
         return remote.fetchText(remotePath)
     }
+
+    /**
+     * [loadTextAsset] for files that may legitimately not exist (a derived
+     * interactive.json on a lesson whose manifest predates the field): a
+     * failed fetch returns null instead of failing the whole bundle.
+     */
+    private suspend fun loadOptionalTextAsset(
+        lessonId: String,
+        localFileName: String,
+        remotePath: String,
+        isOffline: Boolean,
+    ): String? = runCatching {
+        loadTextAsset(lessonId, localFileName, remotePath, isOffline)
+    }.getOrNull()
 
     private suspend fun loadLocalOrSeedManifest(): ContentManifest? = withContext(Dispatchers.IO) {
         val cached = storage.readCachedManifest()

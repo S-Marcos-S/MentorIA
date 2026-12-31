@@ -45,6 +45,15 @@ data class LessonItem(
     val title: String,
     val summary: String = "",
     val order: Int = 999,
+    /**
+     * Cronograma (curriculum) topic this lesson belongs to, from the lesson
+     * meta.json `curriculumTopicId`. Null on legacy/non-curricular lessons
+     * and on manifests generated before this field existed; the subject
+     * screen then falls back to grouping by lesson id/title.
+     */
+    val curriculumTopicId: String? = null,
+    /** Full cronograma topic title (e.g. "Citologia: estrutura e funcionamento da célula"). */
+    val curriculumTopicTitle: String? = null,
     val durationMinutes: Int = 5,
     val audioDurationSeconds: Int? = null,
     val tags: List<String> = emptyList(),
@@ -57,6 +66,14 @@ data class LessonItem(
     val flashcardsFile: String? = null,
     val questionsFile: String? = null,
     val videosFile: String? = null,
+    /**
+     * interactive.json beside lesson.md (quick question / match terms /
+     * true-false blocks placed by [[interactive:id]] markers). Null on
+     * legacy lessons and on manifests generated before this field existed;
+     * the repository then derives the path from [textFile] when the written
+     * text actually carries a marker.
+     */
+    val interactiveFile: String? = null,
     val imageFiles: List<String> = emptyList(),
     val mindMapBranchCount: Int = 0,
     val flashcardCount: Int = 0,
@@ -152,6 +169,46 @@ data class QuestionItem(
     val difficulty: String? = null,
 )
 
+/**
+ * Interactive blocks inside the written lesson (docs/INTERACTIVE_LESSON_BLOCKS.md):
+ * interactive.json beside lesson.md, placed in the reading flow by a
+ * `[[interactive:id]]` marker line. One flat shape for the three types —
+ * quick_question uses [InteractiveBlock.options]/[InteractiveBlock.answerIndex],
+ * match_terms uses [InteractiveBlock.pairs], true_false uses
+ * [InteractiveBlock.statements] — so an unknown future type decodes fine and
+ * is simply not rendered. Absent on legacy lessons.
+ */
+@Serializable
+data class InteractiveData(
+    val schemaVersion: Int = 1,
+    val blocks: List<InteractiveBlock> = emptyList(),
+)
+
+@Serializable
+data class InteractiveBlock(
+    val id: String,
+    val type: String,
+    val prompt: String = "",
+    val options: List<String> = emptyList(),
+    val answerIndex: Int = -1,
+    val explanation: String = "",
+    val pairs: List<MatchPair> = emptyList(),
+    val statements: List<TrueFalseStatement> = emptyList(),
+)
+
+@Serializable
+data class MatchPair(
+    val term: String,
+    val meaning: String,
+)
+
+@Serializable
+data class TrueFalseStatement(
+    val text: String,
+    val isTrue: Boolean,
+    val explanation: String = "",
+)
+
 /** Difficulty level of a single question, used to build simulados. */
 enum class QuestionDifficulty(val label: String) {
     EASY("Fácil"),
@@ -228,6 +285,8 @@ data class LessonBundle(
     val flashcards: List<FlashcardItem>,
     val questions: List<QuestionItem>,
     val videos: List<VideoItem> = emptyList(),
+    /** Interactive blocks for the written text, keyed by marker id at render. */
+    val interactiveBlocks: List<InteractiveBlock> = emptyList(),
     val imageModels: Map<String, Any> = emptyMap(),
     val imageFallbackModels: Map<String, Any> = emptyMap(),
     val isOffline: Boolean,
@@ -367,12 +426,28 @@ data class SimuladoRecord(
     val percent: Int get() = if (totalQuestions > 0) correctCount * 100 / totalQuestions else 0
 }
 
+/**
+ * Real study activity recorded for one local calendar day, keyed in
+ * [UserProgress.activityDays] by "yyyy-MM-dd" (device-local date). Powers the
+ * Progress frequency view: week circles, monthly heatmap, weekly goal.
+ * Fields added after the first release default to zero so older local files
+ * and older synced payloads keep decoding.
+ */
 @Serializable
 data class DayActivity(
     val lessonsOpened: Int = 0,
     val cardsReviewed: Int = 0,
     val questionsAnswered: Int = 0,
-)
+    /** Foreground time spent inside a lesson that day, in seconds. */
+    val studySeconds: Long = 0L,
+    /** Lessons marked completed that day (unmarking decrements its day). */
+    val lessonsCompleted: Int = 0,
+) {
+    /** Any recorded study at all that day. */
+    val studied: Boolean
+        get() = lessonsOpened > 0 || cardsReviewed > 0 || questionsAnswered > 0 ||
+            studySeconds > 0L || lessonsCompleted > 0
+}
 
 @Serializable
 data class UserProgress(
@@ -397,6 +472,12 @@ data class UserProgress(
     val skippedLessonIds: List<String> = emptyList(),
     val simulados: List<SimuladoRecord> = emptyList(),
     val activityDays: Map<String, DayActivity> = emptyMap(),
+    /** Last local change to [activityDays]; the sync item's updatedAt. */
+    val activityUpdatedAtMillis: Long = 0L,
+    /** Weekly goal in study days (1-7), shown on Progress and Home. */
+    val weeklyGoalDays: Int = 5,
+    /** When the goal was last edited; drives last-write-wins goal sync. */
+    val weeklyGoalUpdatedAtMillis: Long = 0L,
     val english: EnglishProgress = EnglishProgress(),
 )
 

@@ -49,6 +49,7 @@ class MainViewModel(
     val syncError: StateFlow<String?> = container.studyRepository.syncError
     val downloadStates: StateFlow<Map<String, DownloadState>> = container.studyRepository.downloadStates
     val offlineIndex: StateFlow<OfflineIndex> = container.studyRepository.offlineIndex
+    val enemTopicWeights: StateFlow<Map<String, Int>> = container.studyRepository.enemTopicWeights
     val progress: StateFlow<UserProgress> = container.progressStore.progress
     val updateState: StateFlow<UpdateUiState> = container.updateManager.state
 
@@ -323,6 +324,11 @@ class MainViewModel(
         viewModelScope.launch { container.progressStore.recordSimulado(record) }
     }
 
+    /** Weekly study goal in days (1-7), edited on the Progress tab. */
+    fun setWeeklyGoalDays(days: Int) {
+        viewModelScope.launch { container.progressStore.setWeeklyGoalDays(days) }
+    }
+
     fun recordCardRating(subjectId: String, lessonId: String, cardId: String, rating: CardRating) {
         viewModelScope.launch {
             container.progressStore.recordFlashcardRating(subjectId, lessonId, cardId, rating)
@@ -391,6 +397,16 @@ class MainViewModel(
     fun syncNow() {
         viewModelScope.launch {
             syncAndNotifyNewLessons()
+        }
+        viewModelScope.launch {
+            container.studyRepository.loadEnemTopicWeights(force = true)
+        }
+    }
+
+    /** Loads ENEM topic weights once (cached in the repository afterwards). */
+    fun loadEnemTopicWeights() {
+        viewModelScope.launch {
+            container.studyRepository.loadEnemTopicWeights()
         }
     }
 

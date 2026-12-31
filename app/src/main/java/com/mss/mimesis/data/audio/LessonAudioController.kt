@@ -380,6 +380,9 @@ class LessonAudioController(
             ?.let { raw.substring(it.range.last + 1) }
             ?: raw
         return scriptOnly
+            // Interactive block markers are placement hints for the written
+            // lesson, never narrated or shown in the transcript.
+            .replace(Regex("""^\[\[interactive:[^\]]*]]\s*$""", RegexOption.MULTILINE), "")
             .replace(Regex("^#.*$", RegexOption.MULTILINE), "")
             .replace(
                 Regex(

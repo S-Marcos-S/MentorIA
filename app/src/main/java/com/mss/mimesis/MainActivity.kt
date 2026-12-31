@@ -12,8 +12,10 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.mss.mimesis.data.model.ThemeMode
+import com.mss.mimesis.ui.components.UpdatePromptHost
 import com.mss.mimesis.ui.navigation.MentorIaNavHost
 import com.mss.mimesis.ui.theme.MentorIaTheme
 import coil.ImageLoader
@@ -36,6 +38,8 @@ class MainActivity : ComponentActivity() {
                 factory = MainViewModel.provideFactory(container),
             )
             val progress by mainViewModel.progress.collectAsState()
+            val updateState by mainViewModel.updateState.collectAsState()
+            val activityContext = LocalContext.current
             val systemDark = isSystemInDarkTheme()
             val darkTheme = when (progress.themeMode) {
                 ThemeMode.DARK_AMOLED -> true
@@ -76,6 +80,27 @@ class MainActivity : ComponentActivity() {
                     container = container,
                     mainViewModel = mainViewModel,
                     isDarkTheme = darkTheme,
+                )
+                // Floating update window over any screen when the server
+                // (GitHub Releases) has a newer version; "Depois" snoozes
+                // that version, mandatory releases cannot be postponed.
+                UpdatePromptHost(
+                    state = updateState,
+                    // Optional prompts wait until onboarding is done so a
+                    // fresh install is not greeted by the window; mandatory
+                    // ones always show.
+                    canShowPrompt = { info ->
+                        info.isMandatory ||
+                            (progress.onboardingCompleted &&
+                                container.updateManager.shouldShowPrompt(info))
+                    },
+                    onDismissPrompt = container.updateManager::dismissPrompt,
+                    onUpdateNow = { info ->
+                        mainViewModel.downloadUpdate(info, activityContext)
+                    },
+                    onInstallNow = { apkFile ->
+                        mainViewModel.installDownloadedApk(activityContext, apkFile)
+                    },
                 )
             }
             }

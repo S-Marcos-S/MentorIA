@@ -36,7 +36,10 @@ data class EnglishLevel(
 @Serializable
 data class EnglishNode(
     val id: String,
-    /** lesson | minigame | challenge | podcast | dictation | video | exam */
+    /**
+     * lesson | minigame | challenge | podcast | dictation | video | exam |
+     * scene_challenge
+     */
     val type: String,
     val title: String,
     val image: String? = null,
@@ -48,7 +51,70 @@ data class EnglishNode(
     val video: EnglishVideo? = null,
     /** Exam nodes: level closing test across the four skills. */
     val exam: EnglishExam? = null,
+    /**
+     * Scene challenge nodes (one per lesson, id ending in "-cenas"):
+     * real YouTube excerpts the student watches without captions, writes
+     * what they understood, and compares with the transcript at the end.
+     * Null on every older course.json, which stays valid as-is.
+     */
+    val sceneChallenge: EnglishSceneChallenge? = null,
 )
+
+/**
+ * Scene challenge ("Desafio de cenas") attached to one lesson: a queue of
+ * short real scenes, played one at a time in a single official YouTube
+ * embed. Only vocabulary already presented in that lesson.
+ */
+@Serializable
+data class EnglishSceneChallenge(
+    /** Lesson the scenes draw from, e.g. "Minha vida"; shown on entry. */
+    val lessonTitle: String = "",
+    val scenes: List<EnglishScene> = emptyList(),
+)
+
+/**
+ * One scene: the [startSeconds]..[endSeconds] excerpt of a public YouTube
+ * video (official embed only, never downloaded or rehosted, outside any
+ * paywall). [transcript] and [translation] stay hidden until the final
+ * comparison screen.
+ */
+@Serializable
+data class EnglishScene(
+    /** YouTube video id, e.g. "dQw4w9WgXcQ" (not a URL). */
+    val videoId: String = "",
+    /** Excerpt start in seconds; fractions allowed for precise cuts. */
+    val startSeconds: Double = 0.0,
+    /** Excerpt end in seconds; the player pauses exactly here. */
+    val endSeconds: Double = 0.0,
+    /** Exact English speech of the excerpt, revealed only at the end. */
+    val transcript: String = "",
+    /** Portuguese translation of [transcript], behind "Ver tradução". */
+    val translation: String = "",
+)
+
+private val EnglishYouTubeIdPattern = Regex("[A-Za-z0-9_-]{6,20}")
+
+/** A scene only enters the queue with a real video id and a valid cut. */
+fun EnglishScene.isPlayable(): Boolean =
+    EnglishYouTubeIdPattern.matches(videoId) &&
+        startSeconds >= 0.0 &&
+        endSeconds > startSeconds
+
+/** Playable scenes of a node, in queue order; empty for other node types. */
+fun EnglishNode.validScenes(): List<EnglishScene> =
+    sceneChallenge?.scenes.orEmpty().filter { it.isPlayable() }
+
+/**
+ * A scene challenge node without playable scenes (placeholder published
+ * before its scenes are curated) must not appear in the trail, count in
+ * progress, or block the nodes after it. Every other node always shows.
+ */
+fun EnglishNode.isVisibleInEnglishTrail(): Boolean =
+    type != "scene_challenge" || validScenes().isNotEmpty()
+
+/** Nodes the student can actually see and open, in trail order. */
+fun EnglishLevel.visibleNodes(): List<EnglishNode> =
+    nodes.filter { it.isVisibleInEnglishTrail() }
 
 /** A short English phrase with pronunciation guide, translation and audio. */
 @Serializable
@@ -182,7 +248,88 @@ data class EnglishLesson(
     val practice: List<EnglishPracticeItem> = emptyList(),
     val dialogue: EnglishDialogue? = null,
     val reviewChallenge: String = "",
+    /**
+     * Suggested material ("Material sugerido") shown at the end of the
+     * lesson, before Fontes: separate Vídeos and Músicas sections, each
+     * hidden when empty. Null on every older course.json, which stays
+     * valid as-is.
+     */
+    val suggestedMaterial: EnglishSuggestedMaterial? = null,
 )
+
+/**
+ * Extra listening for one lesson, using only what the lesson presented:
+ * real videos (official YouTube embed, never downloaded or rehosted)
+ * and real songs, opened in the student's own music app. The two
+ * sections never mix; an empty section does not appear.
+ */
+@Serializable
+data class EnglishSuggestedMaterial(
+    val videos: List<EnglishSuggestedVideo> = emptyList(),
+    val songs: List<EnglishSuggestedSong> = emptyList(),
+)
+
+/** One suggested video; [coverage] records what of the lesson it uses. */
+@Serializable
+data class EnglishSuggestedVideo(
+    /** YouTube video id, e.g. "dQw4w9WgXcQ" (not a URL). */
+    val videoId: String = "",
+    val title: String = "",
+    val channel: String = "",
+    /** Lesson words/structures the video covers; curation record. */
+    val coverage: String = "",
+    /** Display duration, e.g. "2:14"; blank hides the line. */
+    val duration: String = "",
+    /**
+     * Words presented with the video (same shape as the old video
+     * nodes' words: en, pronunciation, translation, audio), shown
+     * above the player so the student sees them before watching.
+     * They count as presented vocabulary from this lesson on.
+     * Empty on older course.json, which stays valid as-is.
+     */
+    val glossary: List<EnglishPhrase> = emptyList(),
+)
+
+/**
+ * One suggested song. Each service URL is optional: only the services
+ * with a real link get a button, and the link opens externally in the
+ * student's app (never embedded, never rehosted).
+ */
+@Serializable
+data class EnglishSuggestedSong(
+    val title: String = "",
+    val artist: String = "",
+    /** Lesson words/structures the song covers; curation record. */
+    val coverage: String = "",
+    val youtubeMusicUrl: String = "",
+    val spotifyUrl: String = "",
+    val appleMusicUrl: String = "",
+)
+
+/** A suggested video only shows with a real YouTube id and a title. */
+fun EnglishSuggestedVideo.isPlayable(): Boolean =
+    EnglishYouTubeIdPattern.matches(videoId) && title.isNotBlank()
+
+/** Only real web links open; anything else never becomes a button. */
+fun String.isSuggestedMaterialUrl(): Boolean =
+    startsWith("https://") || startsWith("http://")
+
+/** A suggested song only shows with a title and at least one real link. */
+fun EnglishSuggestedSong.hasPlayableLink(): Boolean =
+    title.isNotBlank() && listOf(youtubeMusicUrl, spotifyUrl, appleMusicUrl)
+        .any { it.isSuggestedMaterialUrl() }
+
+/** Playable suggested videos, in published order. */
+fun EnglishLesson.suggestedVideos(): List<EnglishSuggestedVideo> =
+    suggestedMaterial?.videos.orEmpty().filter { it.isPlayable() }
+
+/** Suggested songs with at least one playable link, in published order. */
+fun EnglishLesson.suggestedSongs(): List<EnglishSuggestedSong> =
+    suggestedMaterial?.songs.orEmpty().filter { it.hasPlayableLink() }
+
+/** True when the lesson has any suggested material worth showing. */
+fun EnglishLesson.hasSuggestedMaterial(): Boolean =
+    suggestedVideos().isNotEmpty() || suggestedSongs().isNotEmpty()
 
 /** Explanation step: rule in Portuguese, contrast rows, caution, example. */
 @Serializable

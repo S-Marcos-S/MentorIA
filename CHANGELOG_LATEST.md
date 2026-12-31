@@ -1,5 +1,6 @@
-# Novidades da versão 0.1.92
+# Novidades da versão 0.1.94
 
-- **Boas-vindas em tema escuro**: o fluxo de boas-vindas agora acompanha o tema do app — quem usa o tema escuro vê as 8 telas em fundo escuro, com os mesmos cartões e o azul do Mimesis.
-- **Transcrição limpa da aula em voz**: a aula em voz é narrada por uma única voz, e a transcrição agora mostra só o texto, sem nomes de apresentadores e sem chamar a aula de podcast.
-- **Diagramas das aulas aparecem**: corrigida a exibição das imagens das aulas novas, que podiam abrir em branco.
+- **Desafio de cenas no inglês**: cenas reais de séries e filmes em cada aula do Nível 0 — assista sem legenda, escreva o que entendeu e compare com a transcrição.
+- **Material sugerido**: ao final da aula, vídeos do conteúdo que você estudou, com glossário antes de assistir.
+- **Inglês A2 completo**: níveis 5 a 8 com todos os áudios.
+- **Janela de atualização**: quando houver versão nova, o Mimesis avisa com as novidades e o botão para atualizar.

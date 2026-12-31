@@ -41,12 +41,14 @@ import com.mss.mimesis.data.model.LessonItem
 import com.mss.mimesis.data.model.StudyPathChoice
 import com.mss.mimesis.data.model.SubjectItem
 import com.mss.mimesis.ui.components.EditorialCard
+import com.mss.mimesis.ui.components.HomeWeekCard
 import com.mss.mimesis.ui.components.PhotoPathCard
 import com.mss.mimesis.ui.components.SingleLinePill
 import com.mss.mimesis.ui.components.StudyPath
 import com.mss.mimesis.ui.components.StudyPaths
 import com.mss.mimesis.ui.components.SubjectImageIds
 import com.mss.mimesis.ui.components.SubjectPhotoCard
+import com.mss.mimesis.ui.components.computeFrequency
 import com.mss.mimesis.ui.components.gradesForPath
 import com.mss.mimesis.ui.components.plannedSubjectsForPath
 import com.mss.mimesis.ui.components.studyPathById
@@ -91,6 +93,7 @@ fun HubScreen(
     onOpenSubject: (String) -> Unit,
     onOpenLesson: (subjectId: String, lessonId: String) -> Unit,
     onPersonalize: () -> Unit,
+    onOpenProgress: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val manifest by viewModel.manifest.collectAsState()
@@ -303,6 +306,13 @@ fun HubScreen(
                     }
                 }
             }
+        }
+
+        item(key = "week_frequency") {
+            HomeWeekCard(
+                summary = remember(progress) { computeFrequency(progress) },
+                onOpenProgress = onOpenProgress,
+            )
         }
 
         if (hasChosenPaths) {
