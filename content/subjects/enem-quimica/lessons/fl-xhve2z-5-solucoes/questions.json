@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "5 - Soluções: comparação de normalidades",
-    "question": "Duas soluções são descritas apenas pelos valores de equivalente-grama (eg) e volume (V): na solução A, eg = 4,5 e V = 1,5; na solução B, eg = 6 e V = 3. Aplicando a relação da normalidade a cada uma, o par (N_A, N_B) obtido é:",
+    "topic": "Soluções: concentração comum",
+    "question": "Dissolvem-se 20 g de um sal em água, completando-se o volume da solução para 500 mL. A concentração comum dessa solução é:",
     "options": [
-      "(1/3; 1/2)",
-      "(6,75; 18)",
-      "(3; 2)",
-      "(2; 3)"
+      "10 g/L",
+      "20 g/L",
+      "40 g/L",
+      "0,04 g/L",
+      "25 g/L"
     ],
     "answerIndex": 2,
-    "explanation": "Pela relação N = eg/V, tem-se N_A = 4,5/1,5 = 3 e N_B = 6/3 = 2. O par (2; 3) é tentador para quem supõe que B, por ter maior eg, também terá maior N, mas desconsidera que o volume de B também é maior e entra no denominador."
+    "explanation": "$C=\\frac{m_1}{V}=\\frac{20}{0{,}5}=40$ g/L. Quem usa 500 mL sem converter para litro obtém 0,04 g/L, e quem divide o volume pela massa inverte a relação.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "5 - Soluções: isolamento de eg e V",
-    "question": "Em um primeiro cálculo, uma solução tem normalidade N = 2,5 e volume V = 4. Mantido o equivalente-grama assim obtido, busca-se o volume correspondente a uma normalidade N = 5. Os valores de eg e desse novo volume são, respectivamente:",
+    "topic": "Soluções: molaridade",
+    "question": "Uma solução contém 0,5 mol de glicose em 250 mL de solução. Sua concentração em quantidade de matéria é:",
     "options": [
-      "(1,6; 0,32)",
-      "(10; 0,5)",
-      "(10; 2)",
-      "(0,625; 0,125)"
+      "0,125 mol/L",
+      "2,0 mol/L",
+      "0,5 mol/L",
+      "1,0 mol/L",
+      "4,0 mol/L"
     ],
-    "answerIndex": 2,
-    "explanation": "Isolando eg em N = eg/V, obtém-se eg = N × V = 2,5 × 4 = 10; depois, V = eg/N = 10/5 = 2. O par (10; 0,5) atrai quem acerta a primeira isolação, mas inverte a segunda ao calcular N/eg em lugar de eg/N."
+    "answerIndex": 1,
+    "explanation": "$\\mathcal{M}=\\frac{n_1}{V}=\\frac{0{,}5}{0{,}25}=2{,}0$ mol/L. O valor 0,125 mol/L resulta de multiplicar mols por volume em vez de dividir.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "5 - Soluções: variação de eg e V",
-    "question": "Partindo de uma situação em que a normalidade é N = eg/V, o equivalente-grama é reduzido à metade e, simultaneamente, o volume é reduzido à quarta parte do valor inicial. Em relação à normalidade inicial, a nova normalidade será:",
+    "topic": "Soluções: título",
+    "question": "Uma solução foi preparada com 15 g de soluto e 85 g de solvente. O título em massa e a porcentagem em massa são, respectivamente:",
     "options": [
-      "o dobro da normalidade inicial.",
-      "a metade da normalidade inicial.",
-      "quatro vezes a normalidade inicial.",
-      "um oitavo da normalidade inicial."
-    ],
-    "answerIndex": 0,
-    "explanation": "A nova normalidade é (eg/2)/(V/4) = 2 × (eg/V) = 2N, ou seja, o dobro da inicial. A alternativa de um oitavo resulta de multiplicar 1/2 por 1/4, erro de tratar V como se estivesse no numerador, quando sua redução no denominador eleva N."
-  },
-  {
-    "id": "q-1-fl-1o0",
-    "topic": "Soluções: alíquota e diluição",
-    "question": "Um frasco contém 100 mL de HCl(aq) 0,2 mol/L. Retira-se uma alíquota de 10 mL e, em seguida, acrescenta-se solvente a essa alíquota até o volume final de 100 mL. Qual é a concentração final da solução obtida?",
-    "options": [
-      "0,020 mol/L; a alíquota mantém 0,2 mol/L e contém 0,002 mol de HCl, quantidade conservada na diluição até 100 mL.",
-      "0,002 mol/L; a alíquota contém 0,002 mol de HCl e, ao ser diluída até 100 mL, essa passa a ser sua concentração final.",
-      "0,20 mol/L; a alíquota conserva a concentração inicial e a diluição também conserva a concentração, alterando apenas a quantidade de HCl.",
-      "2,0 mol/L; ao passar de 100 mL para uma alíquota de 10 mL, a concentração aumenta dez vezes e se mantém na diluição posterior."
-    ],
-    "answerIndex": 0,
-    "explanation": "A alíquota de 10 mL mantém 0,2 mol/L, mas contém apenas 0,002 mol; na diluição, essa quantidade se conserva e, em 0,100 L, resulta em 0,020 mol/L. A alternativa de 0,20 mol/L confunde a conservação da quantidade de soluto na diluição com conservação da concentração, que diminui ao acrescentar solvente."
-  },
-  {
-    "id": "q-2-fl-1o0",
-    "topic": "Soluções: saturação e precipitado",
-    "question": "À temperatura em que o coeficiente de solubilidade do NaCl é 36 g/100 g de água, adicionam-se 50 g de NaCl a 100 g de água e observa-se a formação de precipitado. Como se classifica a solução formada e quanto NaCl permanece dissolvido?",
-    "options": [
-      "Supersaturada, com 36 g dissolvidos e 14 g precipitados, pois a quantidade total adicionada supera o coeficiente de solubilidade.",
-      "Saturada, com 50 g dissolvidos, pois o precipitado indica saturação, mas não reduz a quantidade de NaCl presente na solução.",
-      "Supersaturada, com 50 g dissolvidos, pois a quantidade total adicionada supera o coeficiente, mesmo havendo precipitado no sistema.",
-      "Saturada, com 36 g dissolvidos, pois, atingido o coeficiente, o excesso de 14 g não dissolve e forma o precipitado observado."
-    ],
-    "answerIndex": 3,
-    "explanation": "Com precipitado, a parte dissolvida atingiu o coeficiente de 36 g/100 g de água, de modo que 14 g ficam sem dissolver e a solução é saturada. A alternativa supersaturada com 36 g dissolvidos erra ao classificar pelo total adicionado, e não pela quantidade efetivamente dissolvida."
-  },
-  {
-    "id": "q-3-fl-1o0",
-    "topic": "Soluções: titulação",
-    "question": "Na titulação representada por H2SO4 + 2 NaOH -> Na2SO4 + 2 H2O, um estudante hesita sobre qual relação entre as quantidades de matéria usar antes de substituir n por C·V. Qual relação está correta, e por quê?",
-    "options": [
-      "2nNaOH = 2nH2SO4, pois o coeficiente 2 deve ser aplicado aos dois lados da igualdade para que as quantidades possam ser substituídas por C·V.",
-      "nNaOH = 2nH2SO4, pois é uma igualdade: multiplica-se por 2 a quantidade do ácido para igualá-la aos 2 mol de base antes de usar C·V.",
-      "nNaOH = nH2SO4, pois a neutralização completa exige quantidades iguais de ácido e de base, independentemente dos coeficientes da equação.",
-      "2nNaOH = nH2SO4, pois o coeficiente 2 do NaOH deve multiplicar a quantidade da base para reproduzir diretamente a proporção da equação."
+      "0,176 e 17,6%",
+      "0,15 e 15%",
+      "0,85 e 85%",
+      "1,5 e 15%",
+      "0,015 e 1,5%"
     ],
     "answerIndex": 1,
-    "explanation": "A proporção exige o dobro de NaOH em relação ao H2SO4, logo nNaOH deve ser o dobro de nH2SO4 para formar a igualdade substituível por C·V. A relação invertida, 2nNaOH = nH2SO4, transfere o coeficiente para o lado que já tem maior quantidade e inverte o sentido da proporção."
+    "explanation": "A massa da solução é $15+85=100$ g, logo $\\tau=\\frac{15}{100}=0{,}15$, ou 15%. Atenção: a alternativa correta é 0,15 e 15%; o valor 17,6% usa a massa do solvente no denominador.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Soluções: diluição",
+    "question": "Diluem-se 50 mL de solução 0,4 mol/L até o volume final de 200 mL. A nova concentração é:",
+    "options": [
+      "0,4 mol/L",
+      "0,2 mol/L",
+      "0,1 mol/L",
+      "1,6 mol/L",
+      "0,05 mol/L"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\mathcal{M}_1V_1=\\mathcal{M}_2V_2$ leva a $0{,}4\\cdot50=\\mathcal{M}_2\\cdot200$, portanto $\\mathcal{M}_2=0{,}1$ mol/L. O volume quadruplicou e a concentração caiu à quarta parte.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Soluções: alíquota",
+    "question": "De um frasco com 1 L de solução 0,3 mol/L retira-se uma alíquota de 100 mL. A concentração da alíquota e a quantidade de soluto nela são:",
+    "options": [
+      "0,03 mol/L e 0,003 mol",
+      "0,3 mol/L e 0,03 mol",
+      "0,3 mol/L e 0,3 mol",
+      "0,03 mol/L e 0,03 mol",
+      "3,0 mol/L e 0,03 mol"
+    ],
+    "answerIndex": 1,
+    "explanation": "Retirar alíquota não muda a concentração, que segue 0,3 mol/L. A quantidade é $n=0{,}3\\cdot0{,}1=0{,}03$ mol. Quem reduz a concentração confunde alíquota com diluição.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Soluções: ppm",
+    "question": "Uma amostra de água contém 2 mg de chumbo por litro. Em solução aquosa diluída, essa concentração corresponde aproximadamente a:",
+    "options": [
+      "2 ppb",
+      "0,2 ppm",
+      "2 ppm",
+      "20 ppm",
+      "2000 ppm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Em água diluída, 1 ppm equivale a cerca de 1 mg/L, pois 1 L de água tem massa próxima de 1 kg. Logo, 2 mg/L correspondem a aproximadamente 2 ppm.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Soluções: íons",
+    "question": "Dissolve-se cloreto de cálcio, $CaCl_2$, obtendo-se solução 0,10 mol/L do sal. As concentrações dos íons cálcio e cloreto são, respectivamente:",
+    "options": [
+      "0,10 e 0,10 mol/L",
+      "0,10 e 0,20 mol/L",
+      "0,20 e 0,10 mol/L",
+      "0,20 e 0,20 mol/L",
+      "0,05 e 0,10 mol/L"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cada unidade de $CaCl_2$ libera um $Ca^{2+}$ e dois $Cl^-$. Assim, $[Ca^{2+}]=0{,}10$ mol/L e $[Cl^-]=0{,}20$ mol/L.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Soluções: saturação",
+    "question": "A certa temperatura, a solubilidade de um sal é 36 g por 100 g de água. Adicionam-se 50 g desse sal a 100 g de água, mantida a temperatura. Ao final, haverá:",
+    "options": [
+      "solução insaturada com 50 g dissolvidos",
+      "solução saturada com 14 g de precipitado",
+      "solução supersaturada estável com 50 g dissolvidos",
+      "solução saturada sem precipitado",
+      "apenas precipitado, sem solução"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dissolvem-se no máximo 36 g, formando solução saturada; os 14 g excedentes ficam como precipitado. Supersaturada estável não se forma por simples adição acima do limite.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Soluções: mistura",
+    "question": "Misturam-se 100 mL de solução 0,2 mol/L com 300 mL de solução 0,6 mol/L, ambas do mesmo soluto. A concentração final é:",
+    "options": [
+      "0,8 mol/L",
+      "0,4 mol/L",
+      "0,5 mol/L",
+      "0,3 mol/L",
+      "0,6 mol/L"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\mathcal{M}_f=\\frac{0{,}2\\cdot100+0{,}6\\cdot300}{400}=\\frac{200}{400}=0{,}5$ mol/L, média ponderada pelos volumes. Somar concentrações daria 0,8 mol/L, fora do intervalo possível.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Soluções: normalidade",
+    "question": "Uma solução tem normalidade $N=2{,}5$ eq/L e volume de 4 L. O número de equivalentes-grama do soluto é:",
+    "options": [
+      "0,625",
+      "6,5",
+      "10",
+      "1,6",
+      "2,5"
+    ],
+    "answerIndex": 2,
+    "explanation": "De $N=\\frac{eg}{V}$ vem $eg=N\\cdot V=2{,}5\\cdot4=10$ equivalentes-grama. Dividir 2,5 por 4 inverteria a relação.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Soluções: gases e temperatura",
+    "question": "Um refrigerante gelado, ao ser aberto e deixado aquecer até a temperatura ambiente, perde o gás mais rapidamente porque:",
+    "options": [
+      "a solubilidade dos gases em líquido aumenta com a temperatura",
+      "a solubilidade dos gases em líquido diminui com a temperatura",
+      "o gás se transforma em sólido ao aquecer",
+      "a pressão interna cai a zero ao abrir",
+      "o açúcar precipita e expulsa o gás"
+    ],
+    "answerIndex": 1,
+    "explanation": "A dissolução de gases em líquidos é exotérmica: aquecer desloca o equilíbrio para a saída do gás, reduzindo sua solubilidade. É o comportamento oposto ao da maioria dos sólidos.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Soluções: concentração e densidade",
+    "question": "Uma solução tem título em massa de 16% e densidade 1,1 kg/L. Sua concentração comum é:",
+    "options": [
+      "16 g/L",
+      "176 g/L",
+      "14,5 g/L",
+      "1,76 g/L",
+      "160 g/L"
+    ],
+    "answerIndex": 1,
+    "explanation": "Um litro da solução tem massa de 1100 g, dos quais 16% são soluto: $0{,}16\\cdot1100=176$ g, logo $C=176$ g/L. Ignorar a densidade levaria a 160 g/L.",
+    "difficulty": "dificil"
   }
 ]

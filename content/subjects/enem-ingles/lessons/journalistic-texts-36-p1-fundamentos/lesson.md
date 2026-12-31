@@ -18,17 +18,21 @@ A terceira peça é o vocabulário recorrente da imprensa. Vale fixar: **headlin
 
 Repare também nos verbos de atribuição, que dizem quem sustenta cada informação: **said**, disse; **told reporters**, disse a jornalistas; **stated**, declarou; **argued**, argumentou; **pointed out**, destacou; **denied**, negou. Quando a notícia escreve **according to the study**, de acordo com o estudo, a afirmação pertence ao estudo, não necessariamente ao jornalista. Essa distinção entre fato narrado e fala atribuída é uma das habilidades mais cobradas.
 
+[[interactive:int-1]]
+
 ## 3. Aprofundamento Técnico e Mecanismos
 
 O mecanismo central da notícia é a **objetividade aparente**: terceira pessoa, verbos no passado para narrar o fato, dados verificáveis como números, datas e nomes próprios, e citações de fontes identificadas. O passado simples narra o acontecimento, como em **Scientists discovered a new species**, cientistas descobriram uma nova espécie. O presente perfeito liga fato recente ao presente, como em **The government has announced new measures**, o governo anunciou novas medidas, com efeito atual. E o presente simples aparece nas manchetes e em verdades gerais. Reconhecer o tempo verbal ajuda a situar o fato sem traduzir tudo.
 
-![Anatomia de uma notícia em inglês: headline, lead com as cinco perguntas, corpo em pirâmide invertida, citações atribuídas e estratégias de leitura](images/anatomia-noticia.webp)
+![Anatomia da notícia: headline resume, lead concentra quem, o quê, quando, onde e por quê, corpo em pirâmide invertida, atribuição de fontes](images/anatomia-noticia.svg)
 
 O segundo mecanismo é a **atribuição de fontes**. Jornalismo responsável mostra de onde veio a informação: **researchers**, pesquisadores; **officials**, autoridades; **witnesses**, testemunhas; **experts**, especialistas. Expressões como **according to**, **data show**, os dados mostram, e **the report suggests**, o relatório sugere, calibram a certeza. Verbos como **suggest**, sugerir, **may** e **could**, poder, indicam possibilidade, não certeza. Já **confirm**, confirmar, e **prove**, provar, marcam afirmação forte. Trocar possibilidade por certeza é uma distorção clássica das alternativas erradas.
 
 O terceiro mecanismo são as **estratégias de leitura**. **Skimming** é o sobrevoo rápido por manchete, lide, subtítulos e legendas para captar assunto e estrutura. **Scanning** é a varredura em busca de um dado específico: um nome, uma data, um número, a palavra-chave da pergunta. Some os **cognatos**, palavras parecidas com o português: **information**, **government** não é cognato perfeito, mas **president**, **culture**, **climate**, **public** e **national** ajudam. E use o **contexto**: se a notícia fala de **flood**, enchente, **rain** e **river**, uma palavra desconhecida entre elas provavelmente pertence ao campo das águas.
 
 Por fim, os **falsos amigos** do gênero. **Actual** é real, efetivo, e não atual; atual é **current**, como em **current policy**, política atual. **Eventually** é por fim, finalmente, e não eventualmente no sentido de talvez. **Pretend** é fingir, não pretender. **Library** é biblioteca, não livraria. **Journal** pode ser periódico científico ou diário, e não necessariamente jornal diário, que é **newspaper**. Traduzir pelo som é o erro que a alternativa errada espera.
+
+[[interactive:int-2]]
 
 ## 4. Como o ENEM Cobra e Pegadinhas
 
@@ -45,6 +49,8 @@ Considere esta notícia fictícia, criada para esta aula. Manchete: **Coastal Ci
 Vamos ler em camadas. Primeiro, a manchete: **to plant** indica futuro, a cidade plantará dez mil árvores; o fato ainda não ocorreu. Segundo, o lide responde às perguntas essenciais: quem, **the city council**, a câmara municipal; o quê, anunciou o plantio; quando, **on Monday**, na segunda-feira, com plantio ao longo deste ano; onde, **along the river**, ao longo do rio; por quê, **to reduce flooding and heat**, para reduzir enchentes e calor. Terceiro, a atribuição: o dado das temperaturas vem de um estudo universitário, **according to a university study**, e a preocupação com custos é dos moradores, **some residents claim**. Quarto, a cautela: **may raise** é pode elevar, possibilidade, não certeza.
 
 Agora imagine a pergunta: segundo a notícia, qual é o objetivo do projeto? As alternativas erradas diriam construir uma represa no rio, reduzir o custo de manutenção da cidade ou provar que árvores eliminam enchentes. A correta diz reduzir enchentes e calor nos bairros pobres. Repare no caminho: a palavra-chave é objetivo, **why**; o lide entrega a resposta com **to reduce flooding and heat**; e as falas citadas servem de distração para quem confunde fonte com fato central. É assim que texto jornalístico se resolve: manchete, lide, atribuição e certeza calibrada, nessa ordem.
+
+[[interactive:int-3]]
 
 ## Pontos-chave
 

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na frase \"The company claimed the product was safe\", o que o verbo claimed sugere?",
+      "options": [
+        "Confirmação do jornal",
+        "Dúvida sobre a alegação da empresa",
+        "Admissão de defeito",
+        "Negação de acusação"
+      ],
+      "answerIndex": 1,
+      "explanation": "Claimed é alegou, com sugestão de dúvida. Said seria neutro e admitted seria reconhecimento desfavorável."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Framing",
+          "meaning": "Enquadramento criado por seleção, ordem e sujeito das frases"
+        },
+        {
+          "term": "Reported speech",
+          "meaning": "Discurso relatado, com recuo de tempo verbal"
+        },
+        {
+          "term": "Editorial",
+          "meaning": "Texto com a posição oficial do veículo"
+        },
+        {
+          "term": "So-called",
+          "meaning": "Assim chamado, marca de distância ou ironia"
+        },
+        {
+          "term": "Lead",
+          "meaning": "Primeiro parágrafo, com as informações essenciais"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Se a notícia diz que três pessoas foram presas, ela necessariamente informa quem as prendeu.",
+          "isTrue": false,
+          "explanation": "A voz passiva pode omitir o agente, e o leitor não deve inventá-lo."
+        },
+        {
+          "text": "Promessa relatada em discurso indireto é fato já cumprido.",
+          "isTrue": false,
+          "explanation": "O fato é a declaração; o conteúdo prometido ainda não ocorreu."
+        },
+        {
+          "text": "As ressalvas que limitam a manchete costumam ficar nos últimos parágrafos.",
+          "isTrue": true,
+          "explanation": "Pela pirâmide invertida, o fim traz o que pode ser cortado sem perda aparente."
+        },
+        {
+          "text": "Aspas numa citação garantem que o trecho representa todo o discurso.",
+          "isTrue": false,
+          "explanation": "Aspas garantem literalidade do trecho; a seleção é escolha do veículo."
+        }
+      ]
+    }
+  ]
+}

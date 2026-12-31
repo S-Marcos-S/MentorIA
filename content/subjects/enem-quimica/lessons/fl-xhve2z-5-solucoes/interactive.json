@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Numa solução de água do mar, quem é o soluto e quem é o solvente?",
+      "options": [
+        "Os sais são solutos e a água é o solvente",
+        "A água é o soluto e os sais são o solvente",
+        "Ambos são solventes",
+        "Ambos são solutos"
+      ],
+      "answerIndex": 0,
+      "explanation": "Os sais estão dissolvidos, em menor quantidade: são os solutos. A água é o meio que dissolve: o solvente."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu significado.",
+      "pairs": [
+        {
+          "term": "Saturada",
+          "meaning": "Solução exatamente no limite de solubilidade"
+        },
+        {
+          "term": "Precipitado",
+          "meaning": "Excesso de soluto que não se dissolve e se deposita"
+        },
+        {
+          "term": "Alíquota",
+          "meaning": "Porção retirada da solução, com a mesma concentração"
+        },
+        {
+          "term": "Diluição",
+          "meaning": "Acréscimo de solvente conservando os mols de soluto"
+        },
+        {
+          "term": "ppm",
+          "meaning": "Partes por milhão, cerca de 1 mg/L em água diluída"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Retirar uma alíquota reduz a concentração da solução que ficou no frasco.",
+          "isTrue": false,
+          "explanation": "A alíquota tem a mesma concentração do frasco; muda só a quantidade de soluto retirada."
+        },
+        {
+          "text": "Na diluição, os mols de soluto se conservam.",
+          "isTrue": true,
+          "explanation": "Só se acrescenta solvente, por isso vale a igualdade entre concentração e volume inicial e final."
+        },
+        {
+          "text": "Aquecer um refrigerante aumenta a solubilidade do gás nele dissolvido.",
+          "isTrue": false,
+          "explanation": "Gases ficam menos solúveis em líquido quente, e o gás escapa mais rápido."
+        },
+        {
+          "text": "A concentração final de uma mistura fica entre as concentrações iniciais.",
+          "isTrue": true,
+          "explanation": "Ela é a média ponderada pelos volumes, mais perto da solução de maior volume."
+        }
+      ]
+    }
+  ]
+}

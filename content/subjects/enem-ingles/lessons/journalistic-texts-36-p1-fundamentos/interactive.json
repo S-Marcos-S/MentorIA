@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Numa manchete, o que a construção to mais verbo, como em to plant, costuma indicar?",
+      "options": [
+        "Fato já concluído",
+        "Futuro, algo que ainda vai acontecer",
+        "Negação do fato",
+        "Opinião do jornal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Na gramática da manchete, to mais verbo indica futuro: o fato ainda não ocorreu."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Headline",
+          "meaning": "Manchete que resume o fato em poucas palavras"
+        },
+        {
+          "term": "Lead",
+          "meaning": "Primeiro parágrafo com quem, o quê, quando, onde e por quê"
+        },
+        {
+          "term": "Pirâmide invertida",
+          "meaning": "Corpo da notícia do mais importante ao menos importante"
+        },
+        {
+          "term": "According to",
+          "meaning": "Segundo, de acordo com: atribui a uma fonte"
+        },
+        {
+          "term": "Skimming",
+          "meaning": "Leitura rápida para captar a ideia geral"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Actual, em inglês, significa atual.",
+          "isTrue": false,
+          "explanation": "Actual é real, verdadeiro. Atual é current. É um falso amigo clássico."
+        },
+        {
+          "text": "May e could marcam possibilidade, não certeza.",
+          "isTrue": true,
+          "explanation": "São modalizadores de cautela: indicam que algo pode acontecer."
+        },
+        {
+          "text": "O editorial apresenta a posição do veículo de imprensa.",
+          "isTrue": true,
+          "explanation": "Diferente da notícia, que informa, o editorial defende a posição do jornal."
+        },
+        {
+          "text": "Na manchete, os artigos costumam aparecer completos e formais.",
+          "isTrue": false,
+          "explanation": "A gramática da manchete omite artigos para economizar espaço."
+        }
+      ]
+    }
+  ]
+}
