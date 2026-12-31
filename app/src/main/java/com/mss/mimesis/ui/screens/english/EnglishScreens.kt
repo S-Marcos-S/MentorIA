@@ -128,6 +128,7 @@ import coil.compose.AsyncImage
 import com.mss.mimesis.data.model.EnglishCourse
 import com.mss.mimesis.data.model.EnglishLevel
 import com.mss.mimesis.data.model.EnglishNode
+import com.mss.mimesis.data.model.EnglishPronunciationMatcher
 import com.mss.mimesis.data.model.EnglishWord
 import com.mss.mimesis.data.model.englishCefrLevel
 import com.mss.mimesis.data.model.hasSuggestedMaterial
@@ -373,22 +374,6 @@ fun rememberEnglishAudio(): EnglishAudioPlayer {
     val player = remember { EnglishAudioPlayer(context.applicationContext) }
     DisposableEffect(player) { onDispose { player.stop() } }
     return player
-}
-
-/** Text with ~~wrong form~~ segments struck through (marked errors). */
-private fun strikeAnnotated(text: String) = buildAnnotatedString {
-    var rest = text
-    while (true) {
-        val start = rest.indexOf("~~")
-        if (start < 0) { append(rest); break }
-        append(rest.substring(0, start))
-        val end = rest.indexOf("~~", start + 2)
-        if (end < 0) { append(rest.substring(start + 2)); break }
-        withStyle(SpanStyle(textDecoration = TextDecoration.LineThrough)) {
-            append(rest.substring(start + 2, end))
-        }
-        rest = rest.substring(end + 2)
-    }
 }
 
 /** Pronunciation with [x] segments underlined (complex sounds). */
@@ -1419,6 +1404,9 @@ fun EnglishLessonScreen(
     val lessonIndex = level?.lessons?.indexOfFirst { it.id == lessonId } ?: -1
     val lesson = level?.lessons?.getOrNull(lessonIndex)
     val audio = rememberEnglishAudio()
+    // Tappable pronunciation registry (31/12/2026); null until it loads,
+    // and the lesson then works exactly as before.
+    val pronunciation = rememberEnglishPronunciation()
     val scores = remember { mutableStateMapOf<String, Int>() }
     var finished by remember { mutableStateOf(false) }
     val listState = rememberLazyListState()
@@ -1624,18 +1612,19 @@ fun EnglishLessonScreen(
                     }
                     if (!hasSteps || step == 0) {
                         items(lesson.words, key = { it.id }) { word ->
-                            LessonWordCard(word = word, audio = audio, palette = palette)
+                            LessonWordCard(word, audio, palette, pronunciation)
                         }
                     }
                     if (hasSteps && step == 1) {
                         item(key = "explanation-step") {
-                            LessonExplanationStep(lesson, audio, palette)
+                            LessonExplanationStep(lesson, audio, palette, pronunciation)
                         }
                     }
                     if (hasSteps && step in 2 until 2 + practiceCount) {
                         item(key = "practice-step-$step") {
                             LessonPracticeStep(
-                                lesson.practice[step - 2], palette,
+                                lesson.practice[step - 2], palette, audio,
+                                pronunciation,
                             )
                         }
                     }
@@ -1675,8 +1664,11 @@ fun EnglishLessonScreen(
                                     color = palette.text,
                                 )
                                 Spacer(Modifier.height(6.dp))
-                                Text(
-                                    lesson.explanation,
+                                TappablePronunciationText(
+                                    text = lesson.explanation,
+                                    matcher = pronunciation,
+                                    audio = audio,
+                                    palette = palette,
                                     fontSize = 14.sp,
                                     lineHeight = 20.sp,
                                     color = palette.textVariant,
@@ -1936,8 +1928,16 @@ private fun LessonWordCard(
     word: EnglishWord,
     audio: EnglishAudioPlayer,
     palette: LessonPalette,
+    pronunciation: EnglishPronunciationMatcher?,
 ) {
     val speak = rememberSpeakCheck(word.en)
+    // Registry audio wins when present (deduplicated robotic voice for
+    // standalone words/phrases, 31/12/2026); the lesson's own audio is
+    // the fallback. Tap and buttons play the same resolved file; slow
+    // mode is the same file at 0.55x, as before.
+    val wordAudio = pronunciation?.wordAudio(word.en) ?: word.audio
+    val exampleAudio = pronunciation?.phraseAudio(word.example)
+        ?: word.exampleAudio
     Box(
         modifier = Modifier
             .fillMaxWidth()
@@ -1950,8 +1950,10 @@ private fun LessonWordCard(
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Text(
-                    word.en,
+                TappableEnglishText(
+                    text = word.en,
+                    audioPath = wordAudio,
+                    audio = audio,
                     fontSize = 32.sp,
                     lineHeight = 40.sp,
                     fontWeight = FontWeight.Bold,
@@ -2004,8 +2006,11 @@ private fun LessonWordCard(
 
             // Per-word explanation (uso, contexto, diferença, erro comum).
             if (word.usageNote.isNotBlank()) {
-                Text(
-                    strikeAnnotated(word.usageNote),
+                TappablePronunciationText(
+                    text = word.usageNote,
+                    matcher = pronunciation,
+                    audio = audio,
+                    palette = palette,
                     fontSize = 13.sp,
                     lineHeight = 19.sp,
                     color = palette.textVariant,
@@ -2028,12 +2033,16 @@ private fun LessonWordCard(
                     modifier = Modifier.weight(1f),
                     verticalArrangement = Arrangement.spacedBy(4.dp),
                 ) {
-                    Text(
-                        "“${word.example}”",
+                    TappableEnglishText(
+                        text = "“${word.example}”",
+                        audioPath = exampleAudio,
+                        audio = audio,
                         fontSize = 16.sp,
                         lineHeight = 24.sp,
                         fontStyle = FontStyle.Italic,
                         color = palette.text,
+                        linkStart = 1,
+                        linkEnd = 1 + word.example.length,
                     )
                     PronunciationText(
                         word.examplePronunciation,
@@ -2058,7 +2067,7 @@ private fun LessonWordCard(
                             palette.primary.copy(alpha = 0.30f),
                             CircleShape,
                         )
-                        .clickable { audio.play(word.exampleAudio, slow = false) },
+                        .clickable { audio.play(exampleAudio, slow = false) },
                     contentAlignment = Alignment.Center,
                 ) {
                     Icon(
@@ -2125,7 +2134,7 @@ private fun LessonWordCard(
                                     palette.tertiary.copy(alpha = 0.40f),
                                     RoundedCornerShape(6.dp),
                                 )
-                                .clickable { audio.play(word.audio, slow = true) }
+                                .clickable { audio.play(wordAudio, slow = true) }
                                 .padding(horizontal = 10.dp, vertical = 4.dp),
                         ) {
                             Text(
@@ -2155,7 +2164,7 @@ private fun LessonWordCard(
                         .height(48.dp)
                         .clip(RoundedCornerShape(8.dp))
                         .background(palette.primary)
-                        .clickable { audio.play(word.audio, slow = false) },
+                        .clickable { audio.play(wordAudio, slow = false) },
                     contentAlignment = Alignment.Center,
                 ) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -2182,7 +2191,7 @@ private fun LessonWordCard(
                         .height(48.dp)
                         .clip(RoundedCornerShape(8.dp))
                         .border(1.dp, palette.primary, RoundedCornerShape(8.dp))
-                        .clickable { audio.play(word.audio, slow = true) },
+                        .clickable { audio.play(wordAudio, slow = true) },
                     contentAlignment = Alignment.Center,
                 ) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -3648,6 +3657,7 @@ private fun LessonExplanationStep(
     lesson: com.mss.mimesis.data.model.EnglishLesson,
     audio: EnglishAudioPlayer,
     palette: LessonPalette,
+    pronunciation: EnglishPronunciationMatcher?,
 ) {
     val section = lesson.explanationSection ?: return
     Column(verticalArrangement = Arrangement.spacedBy(18.dp)) {
@@ -3655,8 +3665,11 @@ private fun LessonExplanationStep(
         StepCard(palette) {
             Column {
                 if (section.intro.isNotBlank()) {
-                    Text(
-                        section.intro,
+                    TappablePronunciationText(
+                        text = section.intro,
+                        matcher = pronunciation,
+                        audio = audio,
+                        palette = palette,
                         fontSize = 16.sp,
                         lineHeight = 24.sp,
                         color = palette.textVariant,
@@ -3678,8 +3691,11 @@ private fun LessonExplanationStep(
                             .padding(vertical = 14.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Text(
-                            row.en,
+                        TappableEnglishText(
+                            text = row.en,
+                            audioPath = pronunciation?.phraseAudio(row.en)
+                                ?: row.audio,
+                            audio = audio,
                             fontSize = 24.sp,
                             fontWeight = FontWeight.SemiBold,
                             color = palette.primary,
@@ -3693,7 +3709,12 @@ private fun LessonExplanationStep(
                             color = palette.textVariant,
                             modifier = Modifier.weight(1f),
                         )
-                        RoundAudioButton(palette) { audio.play(row.audio, false) }
+                        RoundAudioButton(palette) {
+                            audio.play(
+                                pronunciation?.phraseAudio(row.en) ?: row.audio,
+                                false,
+                            )
+                        }
                     }
                 }
             }
@@ -3724,22 +3745,11 @@ private fun LessonExplanationStep(
                         )
                     }
                     Spacer(Modifier.height(10.dp))
-                    val annotated = buildAnnotatedString {
-                        var rest = section.caution
-                        while (true) {
-                            val start = rest.indexOf("~~")
-                            if (start < 0) { append(rest); break }
-                            append(rest.substring(0, start))
-                            val end = rest.indexOf("~~", start + 2)
-                            if (end < 0) { append(rest.substring(start + 2)); break }
-                            withStyle(SpanStyle(textDecoration = TextDecoration.LineThrough)) {
-                                append(rest.substring(start + 2, end))
-                            }
-                            rest = rest.substring(end + 2)
-                        }
-                    }
-                    Text(
-                        annotated,
+                    TappablePronunciationText(
+                        text = section.caution,
+                        matcher = pronunciation,
+                        audio = audio,
+                        palette = palette,
                         fontSize = 16.sp,
                         lineHeight = 24.sp,
                         color = palette.textVariant,
@@ -3751,8 +3761,11 @@ private fun LessonExplanationStep(
             StepCard(palette) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
-                        Text(
-                            example.en,
+                        TappableEnglishText(
+                            text = example.en,
+                            audioPath = pronunciation?.phraseAudio(example.en)
+                                ?: example.audio,
+                            audio = audio,
                             fontSize = 22.sp,
                             fontWeight = FontWeight.SemiBold,
                             color = palette.text,
@@ -3766,7 +3779,13 @@ private fun LessonExplanationStep(
                             color = palette.textVariant,
                         )
                     }
-                    RoundAudioButton(palette, 60.dp) { audio.play(example.audio, false) }
+                    RoundAudioButton(palette, 60.dp) {
+                        audio.play(
+                            pronunciation?.phraseAudio(example.en)
+                                ?: example.audio,
+                            false,
+                        )
+                    }
                 }
             }
         }
@@ -3778,6 +3797,8 @@ private fun LessonExplanationStep(
 private fun LessonPracticeStep(
     item: com.mss.mimesis.data.model.EnglishPracticeItem,
     palette: LessonPalette,
+    audio: EnglishAudioPlayer,
+    pronunciation: EnglishPronunciationMatcher?,
 ) {
     var selected by remember(item.sentence) { mutableIntStateOf(-1) }
     Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
@@ -3861,8 +3882,15 @@ private fun LessonPracticeStep(
                         tint = if (correct) palette.secondary else Color(0xFFE5484D),
                     )
                     Spacer(Modifier.width(10.dp))
-                    Text(
-                        if (correct) item.feedbackCorrect else item.feedbackWrong,
+                    TappablePronunciationText(
+                        text = if (correct) {
+                            item.feedbackCorrect
+                        } else {
+                            item.feedbackWrong
+                        },
+                        matcher = pronunciation,
+                        audio = audio,
+                        palette = palette,
                         fontSize = 16.sp,
                         color = palette.text,
                     )

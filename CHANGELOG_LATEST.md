@@ -1,5 +1,4 @@
-# Novidades da versão 0.1.96
+# Novidades da versão 0.1.97
 
-- **Inglês**: dentro de uma aula ou desafio, o botão de voltar do celular agora pergunta se você quer sair antes de fechar a tela. Tocando em Continuar, você segue exatamente de onde parou.
-- **Inglês**: correções dos Níveis 5 a 7, com aulas expandidas, explicação de cada palavra, desafio de cenas e material sugerido.
-- **Inglês**: cenas que não tocavam no Brasil foram substituídas por cenas verificadas.
+- **Inglês**: nos diálogos, cada lado agora fala com uma voz diferente e há uma pausa depois de cada fala para você repetir em voz alta.
+- **Inglês**: nas explicações, toque numa palavra solta em inglês para ouvir a palavra, e toque numa frase em inglês para ouvir a frase inteira.
