@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O pigmento vermelho dominante nas pinturas rupestres brasileiras vinha principalmente de:",
+      "options": [
+        "tinta industrial importada",
+        "óxido de ferro mineral",
+        "sangue de animais caçados",
+        "argila queimada em forno"
+      ],
+      "answerIndex": 1,
+      "explanation": "O vermelho era obtido do óxido de ferro triturado e misturado com água ou gordura."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Tradição Nordeste",
+          "meaning": "pequenas figuras em cenas de ação"
+        },
+        {
+          "term": "Tradição Planalto",
+          "meaning": "animais vermelhos, sobretudo cervídeos"
+        },
+        {
+          "term": "Sambaqui",
+          "meaning": "monte humano de conchas do litoral"
+        },
+        {
+          "term": "Itacoatiara",
+          "meaning": "gravura sulcada na pedra"
+        },
+        {
+          "term": "Zoólito",
+          "meaning": "escultura de pedra em forma de animal"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Serra da Capivara fica no Piauí e é Patrimônio Mundial da UNESCO desde 1991.",
+          "isTrue": true,
+          "explanation": "O parque, em São Raimundo Nonato, foi reconhecido em 1991."
+        },
+        {
+          "text": "Sambaquis são montes naturais de conchas trazidas pelas marés.",
+          "isTrue": false,
+          "explanation": "São construções humanas acumuladas ao longo de gerações."
+        },
+        {
+          "text": "Sociedades sem escrita não possuíam arte nem pensamento simbólico.",
+          "isTrue": false,
+          "explanation": "As pinturas e os sepultamentos revelam linguagem visual e simbolismo."
+        },
+        {
+          "text": "Na Tradição Nordeste predominam cenas de caça, dança e ritual.",
+          "isTrue": true,
+          "explanation": "Figuras pequenas em movimento formam cenas narrativas."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que nas artes indígenas e africanas forma e função caminham juntas significa que:",
+      "options": [
+        "a peça só vale se for vendida em galeria",
+        "o objeto bonito também serve, protege, identifica ou participa do rito",
+        "a beleza é um acidente sem importância",
+        "só a pintura em tela conta como arte"
+      ],
+      "answerIndex": 1,
+      "explanation": "Nessas tradições, uso, sentido espiritual e beleza não se separam: a forma carrega a função."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada expressão com seu sentido.",
+      "pairs": [
+        {
+          "term": "Cerâmica marajoara",
+          "meaning": "urnas e vasos pintados da Ilha de Marajó"
+        },
+        {
+          "term": "Grafismo",
+          "meaning": "padrão que marca identidade e pertencimento"
+        },
+        {
+          "term": "Máscara africana",
+          "meaning": "presença de ancestral ou espírito no rito"
+        },
+        {
+          "term": "Arte plumária",
+          "meaning": "adornos de penas ligados a prestígio e linhagem"
+        },
+        {
+          "term": "Arte afro-brasileira",
+          "meaning": "matriz africana recriada no Brasil"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Chamar essas produções de primitivas apaga sua complexidade técnica e simbólica.",
+          "isTrue": true,
+          "explanation": "O termo primitivo carrega preconceito e esconde sistemas elaborados de forma e sentido."
+        },
+        {
+          "text": "A máscara africana foi feita principalmente para ficar imóvel numa vitrine.",
+          "isTrue": false,
+          "explanation": "Ela foi feita para ser usada, com dança, música e rito; a vitrine é destino posterior."
+        },
+        {
+          "text": "A arte afro-brasileira é simples cópia da arte feita na África.",
+          "isTrue": false,
+          "explanation": "Ela recria matrizes africanas em condições brasileiras, com invenção própria."
+        },
+        {
+          "text": "Grafismo pode indicar pertencimento, idade social e ocasião ritual.",
+          "isTrue": true,
+          "explanation": "O padrão pintado comunica quem a pessoa é dentro do grupo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quando um grafismo cobre parcialmente outro num paredão, conclui-se que:",
+      "options": [
+        "o de cima é mais antigo",
+        "o de cima é mais recente",
+        "ambos são da mesma época",
+        "o de baixo foi apagado de propósito"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pelo princípio da superposição, a figura que cobre a outra foi feita depois."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada tradição com sua marca principal.",
+      "pairs": [
+        {
+          "term": "Tradição Nordeste",
+          "meaning": "cenas com figuras pequenas em ação"
+        },
+        {
+          "term": "Tradição Planalto",
+          "meaning": "animais vermelhos isolados"
+        },
+        {
+          "term": "Tradição Agreste",
+          "meaning": "figuras humanas maiores e estáticas"
+        },
+        {
+          "term": "Tradição São Francisco",
+          "meaning": "sinais geométricos estilizados"
+        },
+        {
+          "term": "Itacoatiaras",
+          "meaning": "gravuras sulcadas na pedra"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O carbono-14 data diretamente qualquer tinta mineral de um painel.",
+          "isTrue": false,
+          "explanation": "Ele data material orgânico; a tinta mineral exige datas do contexto associado."
+        },
+        {
+          "text": "As datas da Pedra Furada são objeto de debate científico ainda aberto.",
+          "isTrue": true,
+          "explanation": "Há defensores e críticos das evidências de ocupação muito antiga."
+        },
+        {
+          "text": "Sepultamentos diferenciados nos sambaquis sugerem hierarquia social.",
+          "isTrue": true,
+          "explanation": "Objetos de prestígio acompanhavam apenas alguns mortos."
+        },
+        {
+          "text": "Grafismo geométrico é sempre uma evolução do grafismo naturalista.",
+          "isTrue": false,
+          "explanation": "Tradições diferentes coexistiram sem hierarquia de evolução."
+        }
+      ]
+    }
+  ]
+}

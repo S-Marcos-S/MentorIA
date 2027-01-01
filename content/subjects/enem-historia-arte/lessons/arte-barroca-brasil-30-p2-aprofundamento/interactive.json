@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O chamado rococó mineiro, fase final do barroco em Minas, caracteriza-se por:",
+      "options": [
+        "talha dourada densíssima cobrindo todo o interior",
+        "linhas retas e simetria neoclássica",
+        "decoração mais leve, clara e espaçada, com pintura luminosa",
+        "fachadas de ferro e vidro industrial",
+        "ausência completa de ornamentação"
+      ],
+      "answerIndex": 2,
+      "explanation": "Na segunda metade do século XVIII, a decoração mineira clareia e se espaça, com curvas suaves e cor luminosa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada mestre ou técnica com seu traço principal.",
+      "pairs": [
+        {
+          "term": "Mestre Valentim",
+          "meaning": "entalhador e projetista no Rio de Janeiro"
+        },
+        {
+          "term": "José Joaquim da Rocha",
+          "meaning": "pintura de tetos em Salvador"
+        },
+        {
+          "term": "Bolo armênio",
+          "meaning": "argila avermelhada sob a folha de ouro"
+        },
+        {
+          "term": "Capelas dos Passos",
+          "meaning": "imagens de cedro da Paixão em Congonhas"
+        },
+        {
+          "term": "Estilo nacional português",
+          "meaning": "exterior sóbrio e interior de talha densa"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As obras-primas de Aleijadinho e Ataíde surgiram quando o ouro mineiro já declinava.",
+          "isTrue": true,
+          "explanation": "O auge artístico mineiro é da segunda metade do século XVIII, em meio à queda da mineração."
+        },
+        {
+          "text": "Mestre Valentim atuou principalmente em Ouro Preto e Congonhas.",
+          "isTrue": false,
+          "explanation": "Valentim da Fonseca e Silva trabalhou no Rio de Janeiro, em talha, escultura e obras urbanas."
+        },
+        {
+          "text": "Os Doze Profetas foram executados com participação de oficina.",
+          "isTrue": true,
+          "explanation": "Como quase toda obra colonial, o conjunto envolveu ajudantes sob direção do mestre."
+        },
+        {
+          "text": "A talha joanina é mais leve e espaçada que o rococó mineiro.",
+          "isTrue": false,
+          "explanation": "A talha joanina é densa e teatral; a leveza caracteriza a fase final, rococó."
+        }
+      ]
+    }
+  ]
+}

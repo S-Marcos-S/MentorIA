@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif">
+<rect width="960" height="540" fill="#0A0A0C"/>
+<text x="480" y="56" fill="#F5F5F7" font-size="32" font-weight="bold" text-anchor="middle">Curva de aquecimento e gases ideais</text>
+<line x1="110" y1="420" x2="560" y2="420" stroke="#F5F5F7" stroke-width="2"/>
+<line x1="110" y1="420" x2="110" y2="110" stroke="#F5F5F7" stroke-width="2"/>
+<polyline points="110,390 200,300 320,300 430,180 540,180" fill="none" stroke="#22D3EE" stroke-width="4"/>
+<text x="150" y="330" fill="#22D3EE" font-size="20">sensível</text>
+<text x="225" y="282" fill="#FBBF24" font-size="20">latente: fusão</text>
+<text x="345" y="225" fill="#22D3EE" font-size="20">sensível</text>
+<text x="445" y="162" fill="#FBBF24" font-size="20">latente: ebulição</text>
+<text x="335" y="462" fill="#F5F5F7" font-size="20" text-anchor="middle">calor recebido</text>
+<text x="70" y="265" fill="#F5F5F7" font-size="20" text-anchor="middle" transform="rotate(-90 70 265)">temperatura</text>
+<g font-size="21" text-anchor="middle">
+<rect x="620" y="110" width="290" height="86" rx="14" fill="#1C1C22" stroke="#22D3EE" stroke-width="2"/>
+<text x="765" y="145" fill="#22D3EE" font-weight="bold">Q = m · c · ΔT</text>
+<text x="765" y="176" fill="#F5F5F7" font-size="18">muda a temperatura</text>
+<rect x="620" y="216" width="290" height="86" rx="14" fill="#1C1C22" stroke="#FBBF24" stroke-width="2"/>
+<text x="765" y="251" fill="#FBBF24" font-weight="bold">Q = m · L</text>
+<text x="765" y="282" fill="#F5F5F7" font-size="18">muda o estado, T constante</text>
+<rect x="620" y="322" width="290" height="86" rx="14" fill="#1C1C22" stroke="#A78BFA" stroke-width="2"/>
+<text x="765" y="357" fill="#A78BFA" font-weight="bold">P · V = n · R · T</text>
+<text x="765" y="388" fill="#F5F5F7" font-size="18">Clapeyron, T em kelvin</text>
+</g>
+<text x="480" y="505" fill="#F5F5F7" font-size="20" text-anchor="middle">Rampas: calor sensível · Patamares: calor latente</text>
+</svg>

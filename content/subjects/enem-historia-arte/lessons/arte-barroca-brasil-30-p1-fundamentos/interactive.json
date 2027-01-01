@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A talha dourada, marca das igrejas barrocas brasileiras, consiste em:",
+      "options": [
+        "mármore importado esculpido na Europa",
+        "madeira entalhada revestida com folhas de ouro",
+        "pintura a óleo sobre tela de linho",
+        "azulejos portugueses aplicados nas fachadas"
+      ],
+      "answerIndex": 1,
+      "explanation": "A talha dourada é madeira esculpida em relevo e dourada, cobrindo altares e retábulos com volutas, anjos e colunas salomônicas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Aleijadinho",
+          "meaning": "escultor e projetista da pedra-sabão"
+        },
+        {
+          "term": "Mestre Ataíde",
+          "meaning": "pintor de tetos com anjos mestiços"
+        },
+        {
+          "term": "Pedra-sabão",
+          "meaning": "material macio típico de Minas"
+        },
+        {
+          "term": "Irmandades",
+          "meaning": "associações leigas que financiavam capelas"
+        },
+        {
+          "term": "Quadratura",
+          "meaning": "pintura ilusionista de tetos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O barroco brasileiro foi produzido apenas por artistas vindos prontos da Europa.",
+          "isTrue": false,
+          "explanation": "Oficinas locais, com forte presença negra e mestiça, adaptaram modelos europeus com materiais da colônia."
+        },
+        {
+          "text": "A riqueza do ouro mineiro financiou igrejas barrocas no século XVIII.",
+          "isTrue": true,
+          "explanation": "O ciclo do ouro sustentou o florescimento artístico de Ouro Preto, Mariana e Congonhas."
+        },
+        {
+          "text": "Os Doze Profetas de Congonhas foram esculpidos em mármore de Carrara.",
+          "isTrue": false,
+          "explanation": "Os Profetas são de pedra-sabão, material abundante em Minas Gerais."
+        },
+        {
+          "text": "Excesso ornamental e movimento são marcas da linguagem barroca.",
+          "isTrue": true,
+          "explanation": "Curvas, dramaticidade e ornamento abundante diferenciam o barroco da sobriedade clássica."
+        }
+      ]
+    }
+  ]
+}

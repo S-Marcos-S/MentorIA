@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Sobre a biografia de Aleijadinho, é correto afirmar que:",
+      "options": [
+        "foi escrita por ele em diário preservado",
+        "depende principalmente de fonte publicada em 1858, décadas após sua morte",
+        "foi registrada em ata da Câmara de Vila Rica em 1738",
+        "consta integralmente de contratos das irmandades",
+        "foi reconstruída a partir de fotografias da época"
+      ],
+      "answerIndex": 1,
+      "explanation": "O texto de Rodrigo Bretas, de 1858, é a fonte biográfica principal, o que exige cautela com datas e episódios."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada marco com seu significado.",
+      "pairs": [
+        {
+          "term": "Viagem de 1924",
+          "meaning": "modernistas resgatam o barroco mineiro"
+        },
+        {
+          "term": "Iphan, 1937",
+          "meaning": "proteção legal do patrimônio histórico"
+        },
+        {
+          "term": "Atribuição estilística",
+          "meaning": "autoria inferida por comparação de traços"
+        },
+        {
+          "term": "Patrimônio Mundial",
+          "meaning": "reconhecimento da Unesco a conjuntos coloniais"
+        },
+        {
+          "term": "Síntese barroca",
+          "meaning": "modelos europeus transformados na colônia"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os modernistas rejeitaram o barroco mineiro como arte atrasada.",
+          "isTrue": false,
+          "explanation": "Eles o resgataram como raiz da identidade nacional, ainda que com leitura romantizada."
+        },
+        {
+          "text": "Todas as obras atribuídas a Aleijadinho têm comprovação documental.",
+          "isTrue": false,
+          "explanation": "Muitas atribuições são estilísticas; só parte consta de contratos e livros de despesa."
+        },
+        {
+          "text": "Ouro Preto foi tombada como conjunto histórico em 1938.",
+          "isTrue": true,
+          "explanation": "Foi um dos primeiros tombamentos do órgão de patrimônio criado em 1937."
+        },
+        {
+          "text": "A historiografia atual inclui escravidão e mão de obra negra na leitura do barroco.",
+          "isTrue": true,
+          "explanation": "Contratos e inventários mostram quem pagava e quem executava as obras coloniais."
+        }
+      ]
+    }
+  ]
+}

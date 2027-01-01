@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quando artistas indígenas ocupam museus e bienais com curadoria própria, o que muda principalmente?",
+      "options": [
+        "a arte indígena deixa de ser indígena",
+        "quem conta a história e decide o contexto das obras",
+        "as peças perdem todo significado",
+        "o museu vira aldeia"
+      ],
+      "answerIndex": 1,
+      "explanation": "Muda a autoria da narrativa: indígenas deixam de ser tema e passam a ser autores e curadores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou conceito com sua marca.",
+      "pairs": [
+        {
+          "term": "Jaider Esbell",
+          "meaning": "artista Makuxi que levou cosmologias indígenas à arte contemporânea"
+        },
+        {
+          "term": "Rosana Paulino",
+          "meaning": "obra sobre memória, escravidão e mulheres negras"
+        },
+        {
+          "term": "Coletivo Mahku",
+          "meaning": "artistas Huni Kuin em pintura coletiva de cantos e visões"
+        },
+        {
+          "term": "Apropriação",
+          "meaning": "tomar a forma apagando fonte, contexto e crédito"
+        },
+        {
+          "term": "Restituição",
+          "meaning": "devolução de peças tomadas no período colonial"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Picasso conheceu máscaras africanas em museu parisiense e isso marcou o cubismo.",
+          "isTrue": true,
+          "explanation": "O contato de 1907 com esculturas africanas influenciou a geometrização cubista."
+        },
+        {
+          "text": "Referência respeitosa e apropriação são exatamente a mesma coisa.",
+          "isTrue": false,
+          "explanation": "Referência cita fonte e transforma com crédito; apropriação apaga origem e contexto."
+        },
+        {
+          "text": "O manto tupinambá devolvido ao Brasil reacendeu debates sobre restituição e memória.",
+          "isTrue": true,
+          "explanation": "A volta do manto, em 2024, simbolizou reparação e protagonismo indígena."
+        },
+        {
+          "text": "Arte contemporânea indígena é contradição, pois indígena seria só passado.",
+          "isTrue": false,
+          "explanation": "Artistas indígenas produzem hoje, com tradição e invenção ao mesmo tempo."
+        }
+      ]
+    }
+  ]
+}

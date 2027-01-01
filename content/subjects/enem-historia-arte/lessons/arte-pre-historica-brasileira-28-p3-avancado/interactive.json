@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A crítica ao termo pré-história baseia-se em que ele:",
+      "options": [
+        "é uma palavra muito longa",
+        "sugere que povos sem escrita não tinham história",
+        "foi criado por indígenas antigos",
+        "só se aplica à Europa medieval"
+      ],
+      "answerIndex": 1,
+      "explanation": "O termo carrega a ideia eurocêntrica de história apenas a partir da escrita."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "Grafismo puro",
+          "meaning": "sinal sem referente reconhecível hoje"
+        },
+        {
+          "term": "Estreito de Bering",
+          "meaning": "rota clássica do povoamento americano"
+        },
+        {
+          "term": "Luzia",
+          "meaning": "crânio antigo de Lagoa Santa"
+        },
+        {
+          "term": "IPHAN",
+          "meaning": "órgão federal do patrimônio cultural"
+        },
+        {
+          "term": "Analogia controlada",
+          "meaning": "comparação prudente com povos conhecidos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Sítios arqueológicos brasileiros são bens da União protegidos por lei.",
+          "isTrue": true,
+          "explanation": "A Constituição e a legislação específica protegem o patrimônio arqueológico."
+        },
+        {
+          "text": "Proteger um sítio significa proibir toda pesquisa e visitação.",
+          "isTrue": false,
+          "explanation": "Pesquisa autorizada e visitação controlada fazem parte da gestão."
+        },
+        {
+          "text": "Lascas produzidas por macacos-prego exigem critérios mais rigorosos na arqueologia.",
+          "isTrue": true,
+          "explanation": "É preciso distinguir ferramenta humana de quebra animal ou natural."
+        },
+        {
+          "text": "As datas extremas da Pedra Furada já são consenso científico definitivo.",
+          "isTrue": false,
+          "explanation": "O tema segue em debate, com defensores e críticos."
+        }
+      ]
+    }
+  ]
+}

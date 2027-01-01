@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A arte kusiwa, dos Wajãpi, foi reconhecida como patrimônio porque:",
+      "options": [
+        "é um desenho decorativo sem dono",
+        "une grafismo, conhecimento e transmissão entre gerações",
+        "foi inventada para turistas",
+        "imita a pintura europeia"
+      ],
+      "answerIndex": 1,
+      "explanation": "O kusiwa é sistema de desenho e de saber, transmitido oralmente e reconhecido pela UNESCO."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua marca.",
+      "pairs": [
+        {
+          "term": "Mestre Didi",
+          "meaning": "esculturas de palha, búzios e couro ligadas ao sagrado"
+        },
+        {
+          "term": "Rubem Valentim",
+          "meaning": "emblemas geométricos a partir de signos dos orixás"
+        },
+        {
+          "term": "Adinkra",
+          "meaning": "símbolos acã que condensam provérbios"
+        },
+        {
+          "term": "Ritxòkò",
+          "meaning": "bonecas de barro Karajá registradas pelo IPHAN"
+        },
+        {
+          "term": "Cerâmica de Santarém",
+          "meaning": "peças com cariátides e relevo refinado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Lei 11.645 de 2008 tornou obrigatório o ensino de história e cultura indígena e afro-brasileira.",
+          "isTrue": true,
+          "explanation": "Ela ampliou a Lei 10.639, incluindo também a temática indígena nas escolas."
+        },
+        {
+          "text": "Rubem Valentim copiava objetos rituais sem transformá-los.",
+          "isTrue": false,
+          "explanation": "Ele recriava signos dos orixás em emblemas geométricos de linguagem própria."
+        },
+        {
+          "text": "Símbolos adinkra condensam provérbios e valores do povo acã.",
+          "isTrue": true,
+          "explanation": "Cada símbolo resume um ensinamento transmitido pela tradição oral."
+        },
+        {
+          "text": "Patrimônio imaterial é apenas prédio antigo tombado.",
+          "isTrue": false,
+          "explanation": "Patrimônio imaterial são saberes, festas e modos de fazer vivos, registrados pelo IPHAN."
+        }
+      ]
+    }
+  ]
+}
