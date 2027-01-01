@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em O Cortiço, João Romão enriquece principalmente por:",
+      "options": [
+        "explorar Bertoleza, os aluguéis e a taverna, economizando sem escrúpulos",
+        "herdar uma fortuna da família em Portugal",
+        "vencer um prêmio literário no Rio de Janeiro",
+        "casar-se desde o início com a filha de Miranda"
+      ],
+      "answerIndex": 0,
+      "explanation": "A ascensão de João Romão nasce da exploração do trabalho alheio e da avareza; herança, prêmio e casamento inicial não fazem parte do enredo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada personagem com seu papel no romance.",
+      "pairs": [
+        {
+          "term": "Bertoleza",
+          "meaning": "trabalhadora enganada sobre a própria liberdade"
+        },
+        {
+          "term": "Jerônimo",
+          "meaning": "português transformado pelo clima e por Rita Baiana"
+        },
+        {
+          "term": "Rita Baiana",
+          "meaning": "mulata sensual ligada ao instinto e ao meio"
+        },
+        {
+          "term": "Miranda",
+          "meaning": "vizinho do sobrado, representante da elite"
+        },
+        {
+          "term": "Pombinha",
+          "meaning": "jovem cuja trajetória mostra a degradação pelo meio"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Ateneu, de Raul Pompeia, fica na fronteira entre Realismo e Naturalismo.",
+          "isTrue": true,
+          "explanation": "O internato como meio deformador e a memória de Sérgio misturam análise psicológica e determinismo do ambiente."
+        },
+        {
+          "text": "Bom-Crioulo, de Adolfo Caminha, trata da relação entre dois marinheiros.",
+          "isTrue": true,
+          "explanation": "Amaro e Aleixo vivem uma relação marcada por desejo, ciúme e violência, sob olhar naturalista."
+        },
+        {
+          "text": "Em O Cortiço, Bertoleza recebe a carta de alforria no desfecho.",
+          "isTrue": false,
+          "explanation": "Ela descobre que nunca foi liberta e morre para não voltar à escravidão."
+        },
+        {
+          "text": "Jerônimo resiste ao meio e mantém intacta a vida familiar.",
+          "isTrue": false,
+          "explanation": "Ele abandona Piedade, degrada-se e é moldado pelo clima, pelo cortiço e pelo desejo por Rita."
+        }
+      ]
+    }
+  ]
+}

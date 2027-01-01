@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A fórmula de Eça, anatomia do caráter, significa que o realismo:",
+      "options": [
+        "idealiza heróis e amores absolutos",
+        "disseca motivações humanas e sociais sem idealização",
+        "descreve a natureza com lirismo romântico",
+        "reduz a personagem a determinismo biológico"
+      ],
+      "answerIndex": 1,
+      "explanation": "O realismo analisa o caráter e a sociedade; idealização é romântica e determinismo biológico é naturalista."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu autor e foco.",
+      "pairs": [
+        {
+          "term": "O Primo Basílio",
+          "meaning": "Eça: adultério e chantagem na burguesia lisboeta"
+        },
+        {
+          "term": "Memórias Póstumas de Brás Cubas",
+          "meaning": "Machado: defunto autor e elite vazia"
+        },
+        {
+          "term": "O Crime do Padre Amaro",
+          "meaning": "Eça: corrupção do clero de província"
+        },
+        {
+          "term": "Os Maias",
+          "meaning": "Eça: aristocracia decadente em três gerações"
+        },
+        {
+          "term": "Dom Casmurro",
+          "meaning": "Machado: ciúme e narrador não confiável"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Memórias Póstumas de Brás Cubas, de 1881, marca o início do realismo no Brasil.",
+          "isTrue": true,
+          "explanation": "É o marco da segunda fase machadiana e do realismo brasileiro."
+        },
+        {
+          "text": "Machado de Assis foi apenas um autor romântico.",
+          "isTrue": false,
+          "explanation": "A fase romântica é a primeira; a obra cobrada é a realista."
+        },
+        {
+          "text": "Eça critica burguesia, clero e aristocracia decadente.",
+          "isTrue": true,
+          "explanation": "São os três alvos centrais da crítica eciana."
+        },
+        {
+          "text": "Realismo e naturalismo são exatamente a mesma coisa.",
+          "isTrue": false,
+          "explanation": "O naturalismo radicaliza determinismo e crueza científica."
+        }
+      ]
+    }
+  ]
+}

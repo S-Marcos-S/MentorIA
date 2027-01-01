@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No determinismo de Hippolyte Taine, a pessoa é condicionada por:",
+      "options": [
+        "raça, meio e momento histórico",
+        "fé, destino divino e virtude",
+        "talento, sorte e livre escolha absoluta",
+        "tradição, honra e amor idealizado"
+      ],
+      "answerIndex": 0,
+      "explanation": "Taine resume o condicionamento em raça, meio e momento; as demais opções trazem explicações religiosas, românticas ou de liberdade plena, recusadas pelo Naturalismo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "Determinismo",
+          "meaning": "destino condicionado por forças externas e herdadas"
+        },
+        {
+          "term": "Zoomorfização",
+          "meaning": "personagem descrita com traços de animal"
+        },
+        {
+          "term": "Romance de tese",
+          "meaning": "narrativa que demonstra uma ideia sobre a sociedade"
+        },
+        {
+          "term": "Cientificismo",
+          "meaning": "confiança nos métodos da ciência para explicar o humano"
+        },
+        {
+          "term": "Antirromantismo",
+          "meaning": "recusa da idealização amorosa e heroica"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Naturalismo brasileiro estreia em 1881, com O Mulato, de Aluísio Azevedo.",
+          "isTrue": true,
+          "explanation": "1881 é o marco inicial, no mesmo ano de Memórias Póstumas de Brás Cubas, do Realismo machadiano."
+        },
+        {
+          "text": "Zoomorfização é atribuir sentimentos humanos a objetos.",
+          "isTrue": false,
+          "explanation": "Zoomorfização animaliza pessoas; atribuir traços humanos a coisas é personificação ou antropomorfismo."
+        },
+        {
+          "text": "Para Zola, o romancista observa como um experimentador.",
+          "isTrue": true,
+          "explanation": "É a proposta do romance experimental: colocar personagens num meio e registrar as reações."
+        },
+        {
+          "text": "No Naturalismo, o meio é apenas cenário decorativo.",
+          "isTrue": false,
+          "explanation": "O meio é força ativa que molda, corrompe ou degrada as personagens."
+        }
+      ]
+    }
+  ]
+}

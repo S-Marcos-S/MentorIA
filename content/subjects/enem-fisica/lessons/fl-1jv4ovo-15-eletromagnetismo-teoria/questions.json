@@ -1,119 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "15 - Eletromagnetismo Teoria – Solenoide",
+    "topic": "Eletromagnetismo: solenoide",
+    "difficulty": "medio",
     "question": "Em um solenoide, mantida a permeabilidade magnética do meio, o número de espiras e a intensidade da corrente são duplicados, enquanto o comprimento é quadruplicado. Em relação ao valor inicial, a intensidade do campo magnético no interior do solenoide:",
     "options": [
       "dobrará, pois o aumento conjunto de espiras e corrente supera o aumento do comprimento.",
       "cairá à metade, pois o aumento do comprimento supera os aumentos de espiras e de corrente.",
       "permanecerá a mesma, pois os aumentos de espiras e corrente são compensados pelo do comprimento.",
-      "quadruplicará, pois espiras e corrente duplicadas produzem efeito quatro vezes maior no campo."
+      "quadruplicará, pois espiras e corrente duplicadas produzem efeito quatro vezes maior no campo.",
+      "cairá a um quarto, pois o comprimento quadruplicado domina o comportamento do campo."
     ],
     "answerIndex": 2,
-    "explanation": "Por B = μNi/L, duplicar N e i multiplica o numerador por quatro, mas quadruplicar L também multiplica o denominador por quatro, mantendo B. A alternativa de quadruplicar é tentadora porque considera apenas o numerador e ignora a variação do comprimento."
+    "explanation": "Por $B = \\frac{\\mu \\cdot N \\cdot i}{L}$, duplicar $N$ e $i$ multiplica o numerador por quatro, mas quadruplicar $L$ também multiplica o denominador por quatro, mantendo $B$. Quadruplicar considera só o numerador; dobrar ou cair à metade erram a conta dos fatores; cair a um quarto ignora os aumentos de espiras e corrente."
   },
   {
     "id": "q-2",
-    "topic": "15 - Eletromagnetismo Teoria – Indução",
+    "topic": "Eletromagnetismo: indução",
+    "difficulty": "facil",
     "question": "Dois circuitos fechados sofrem a mesma variação de fluxo magnético, no mesmo sentido, mas o segundo a sofre em metade do tempo gasto pelo primeiro. No segundo circuito, em comparação com o primeiro:",
     "options": [
       "a força eletromotriz induzida dobrará, e a corrente terá sentido oposto ao da variação do fluxo.",
       "a força eletromotriz induzida dobrará, e a corrente terá o mesmo sentido da variação do fluxo.",
       "a força eletromotriz induzida manterá a intensidade, e a corrente terá sentido oposto ao da variação do fluxo.",
-      "a força eletromotriz induzida cairá à metade, e a corrente terá sentido oposto ao da variação do fluxo."
+      "a força eletromotriz induzida cairá à metade, e a corrente terá sentido oposto ao da variação do fluxo.",
+      "não haverá força eletromotriz induzida, pois a variação de fluxo é a mesma nos dois circuitos."
     ],
     "answerIndex": 0,
-    "explanation": "Por e = -ΔΦ/Δt, mantido ΔΦ e reduzido Δt à metade, a intensidade da força eletromotriz induzida dobra. A última alternativa acerta esse cálculo, mas inverte a lei de Lenz: o sentido da corrente é oposto ao da variação que a originou."
+    "explanation": "Por $|\\varepsilon| = \\frac{|\\Delta\\Phi|}{\\Delta t}$, mantido $\\Delta\\Phi$ e reduzido $\\Delta t$ à metade, a força eletromotriz dobra. A alternativa do mesmo sentido inverte a lei de Lenz; manter ou cair à metade erra a proporcionalidade inversa com o tempo; e há indução porque o fluxo varia nos dois casos."
   },
   {
     "id": "q-3",
-    "topic": "15 - Eletromagnetismo Teoria – Transformador",
+    "topic": "Eletromagnetismo: transformador",
+    "difficulty": "facil",
     "question": "Um técnico monta um transformador para diminuir a tensão de um circuito alimentado em corrente alternada. Ele usa núcleo ferromagnético, bobinas independentes e bobina primária com número de espiras maior que o da secundária. Nessa montagem, a tensão na bobina secundária:",
     "options": [
       "será maior que a da primária, mantidos a corrente alternada e o núcleo ferromagnético.",
       "será menor que a da primária, mantidos a corrente alternada e o núcleo ferromagnético.",
       "será menor que a da primária, desde que o núcleo ferromagnético seja trocado por material diamagnético.",
-      "será menor que a da primária, desde que a alimentação passe a ser em corrente contínua."
+      "será menor que a da primária, desde que a alimentação passe a ser em corrente contínua.",
+      "será igual à da primária, pois as bobinas compartilham o mesmo núcleo."
     ],
     "answerIndex": 1,
-    "explanation": "Quando a bobina primária tem mais espiras que a secundária, a tensão é diminuída; o transformador funciona em corrente alternada e possui núcleo ferromagnético. A segunda alternativa é tentadora por associar maior número de espiras na primária a maior tensão, invertendo a relação apresentada na aula."
+    "explanation": "Por $\\frac{U_s}{U_p} = \\frac{N_s}{N_p}$, se a primária tem mais espiras que a secundária, a tensão diminui. Maior tensão inverte a razão; núcleo diamagnético não concentra o fluxo como o ferromagnético; corrente contínua não produz fluxo variável; e compartilhar o núcleo não iguala as tensões, que dependem das espiras."
   },
   {
-    "id": "q-1-fl-15y",
-    "topic": "Eletromagnetismo: fluxo e indução",
-    "question": "Um estudante montou um quadro com os três grupos da aula e precisa preencher o grupo 'fluxo magnético e força eletromotriz induzida' apenas com as duas fórmulas desse grupo, com os nomes exatos dados na aula e sem importar nomes do grupo do campo magnético gerado. Qual par preenche corretamente esse espaço?",
+    "id": "q-4",
+    "topic": "Eletromagnetismo: força de Lorentz",
+    "difficulty": "medio",
+    "question": "Uma partícula de carga $q = 3 \\cdot 10^{-6}\\ \\mathrm{C}$ move-se com velocidade de $2 \\cdot 10^{5}\\ \\mathrm{m/s}$, perpendicularmente a um campo magnético uniforme de $0{,}50\\ \\mathrm{T}$. O módulo da força magnética sobre a partícula é:",
     "options": [
-      "Fluxo magnético em superfície e força eletromotriz induzida em solenoide.",
-      "Fluxo magnético em espira e força eletromotriz induzida em superfície.",
-      "Fluxo magnético em superfície e força eletromotriz induzida em espira circular.",
-      "Fluxo magnético em superfície e força eletromotriz induzida em espira."
+      "$0{,}03\\ \\mathrm{N}$, pois a força é inversamente proporcional ao campo.",
+      "$0{,}15\\ \\mathrm{N}$, pois deve-se dividir o produto pela metade do ângulo.",
+      "$0{,}60\\ \\mathrm{N}$, pois o campo não entra no cálculo quando o ângulo é reto.",
+      "$0{,}30\\ \\mathrm{N}$, pois a força é o produto da carga pela velocidade e pelo campo.",
+      "$3{,}0\\ \\mathrm{N}$, pois as potências de dez se somam sem cancelamento."
     ],
     "answerIndex": 3,
-    "explanation": "A aula coloca nesse grupo o fluxo magnético em superfície e a força eletromotriz induzida em espira, com esses complementos exatos. A alternativa com 'espira circular' é tentadora porque essa expressão existe na aula, mas ela nomeia o campo magnético gerado por espira circular, não a força eletromotriz induzida."
+    "explanation": "Com ângulo de $90^{\\circ}$, $\\mathrm{sen}\\,\\theta = 1$ e $F = |q| \\cdot v \\cdot B = 3 \\cdot 10^{-6} \\cdot 2 \\cdot 10^{5} \\cdot 0{,}50 = 0{,}30\\ \\mathrm{N}$. Os demais valores erram a potência de dez, omitem o campo ou inventam uma divisão inexistente."
   },
   {
-    "id": "q-2-fl-15y",
-    "topic": "Eletromagnetismo: força magnética",
-    "question": "Ao revisar, um aluno percebe que 'fio reto' aparece em nomes de grupos diferentes e que o grupo da força magnética tem duas fórmulas, das quais só uma especifica o fio reto. Qual alternativa descreve corretamente, com os nomes exatos da aula, essa distribuição?",
+    "id": "q-5",
+    "topic": "Eletromagnetismo: campo de fio reto",
+    "difficulty": "medio",
+    "question": "Um fio reto e longo é percorrido por corrente de $10\\ \\mathrm{A}$. Considerando $\\mu_0 = 4\\pi \\cdot 10^{-7}\\ \\mathrm{T \\cdot m/A}$, o módulo do campo magnético a $5{,}0\\ \\mathrm{cm}$ do fio é:",
     "options": [
-      "Campo magnético gerado por fio reto e força magnética em fio reto; a outra fórmula do grupo é força magnética em espira.",
-      "Fluxo magnético em fio reto e força magnética em fio reto; a outra fórmula do grupo é apenas força magnética.",
-      "Campo magnético gerado por fio reto e fluxo magnético em fio reto; a outra fórmula do grupo é força magnética em fio reto.",
-      "Campo magnético gerado por fio reto e força magnética em fio reto; a outra fórmula do grupo é apenas força magnética."
+      "$4 \\cdot 10^{-7}\\ \\mathrm{T}$, valor da permeabilidade do vácuo dividida por $\\pi$.",
+      "$2 \\cdot 10^{-5}\\ \\mathrm{T}$, pois a distância deve entrar em centímetros.",
+      "$1 \\cdot 10^{-4}\\ \\mathrm{T}$, pois o denominador é apenas a distância.",
+      "$8 \\cdot 10^{-5}\\ \\mathrm{T}$, pois o denominador é $\\pi \\cdot r$, sem o fator dois.",
+      "$4 \\cdot 10^{-5}\\ \\mathrm{T}$, pela relação entre permeabilidade, corrente e distância."
     ],
-    "answerIndex": 3,
-    "explanation": "O fio reto aparece no campo magnético gerado por fio reto e na força magnética em fio reto, enquanto a outra fórmula do grupo é apenas a força magnética, sem especificação. A alternativa que acrescenta 'em espira' a essa outra fórmula troca o complemento, pois 'em espira' pertence à força eletromotriz induzida."
+    "answerIndex": 4,
+    "explanation": "Por $B = \\frac{\\mu_0 \\cdot i}{2\\pi \\cdot r} = \\frac{4\\pi \\cdot 10^{-7} \\cdot 10}{2\\pi \\cdot 0{,}050} = 4 \\cdot 10^{-5}\\ \\mathrm{T}$, com a distância convertida para metros. Usar centímetros, omitir o fator $2\\pi$ ou confundir $\\mu_0$ com o campo gera os distratores."
   },
   {
-    "id": "q-3-fl-15y",
-    "topic": "Eletromagnetismo: campo magnético gerado",
-    "question": "No fechamento da aula, são oito fórmulas: quatro de campo magnético gerado, duas de força magnética, uma de fluxo magnético e uma de força eletromotriz induzida. Um aluno listou quatro nomes para o primeiro grupo; qual lista, com os nomes exatos da aula, contém somente fórmulas desse grupo?",
+    "id": "q-6",
+    "topic": "Eletromagnetismo: fluxo magnético",
+    "difficulty": "facil",
+    "question": "Uma espira plana de área $0{,}050\\ \\mathrm{m^2}$ está num campo magnético uniforme de $0{,}40\\ \\mathrm{T}$, com a normal à espira formando $60^{\\circ}$ com o campo. O fluxo magnético através da espira é:",
     "options": [
-      "Campo magnético gerado por fio reto, por espira circular, por solenoide e por bobina chata.",
-      "Campo magnético gerado por fio reto, por solenoide, por bobina chata e fluxo magnético em superfície.",
-      "Campo magnético gerado por fio reto, por espira circular, por bobina chata e força eletromotriz induzida em espira.",
-      "Campo magnético gerado por fio reto, por espira circular, por solenoide e força magnética em fio reto."
+      "$0{,}010\\ \\mathrm{Wb}$, pois o cosseno de sessenta graus vale metade.",
+      "$0{,}020\\ \\mathrm{Wb}$, pois o fluxo é apenas o produto do campo pela área.",
+      "$0{,}040\\ \\mathrm{Wb}$, pois o ângulo deve ser somado ao produto.",
+      "$0{,}005\\ \\mathrm{Wb}$, pois o cosseno deve ser aplicado duas vezes.",
+      "nulo, pois qualquer inclinação anula o fluxo magnético."
     ],
     "answerIndex": 0,
-    "explanation": "As quatro fórmulas do campo magnético gerado são as do fio reto, da espira circular, do solenoide e da bobina chata. A lista com força magnética em fio reto é tentadora pela repetição de 'fio reto', mas essa fórmula pertence ao grupo da força magnética, não ao do campo gerado."
+    "explanation": "Por $\\Phi = B \\cdot A \\cdot \\cos\\theta = 0{,}40 \\cdot 0{,}050 \\cdot 0{,}50 = 0{,}010\\ \\mathrm{Wb}$. Ignorar o cosseno dá o dobro; aplicá-lo duas vezes dá a metade; somar o ângulo não tem sentido físico; e o fluxo só é nulo com a normal a $90^{\\circ}$ do campo."
   },
   {
-    "id": "q-1-fl-1kj",
-    "topic": "Transformadores e indução",
-    "question": "Um transformador tem 800 espiras no lado de entrada e 200 no lado de saída. Ao ligar a entrada, primeiro, a 200 V de corrente alternada e, depois, a 200 V de uma bateria de corrente contínua, o que ocorre na saída em cada caso?",
+    "id": "q-7",
+    "topic": "Eletromagnetismo: lei de Faraday",
+    "difficulty": "medio",
+    "question": "Uma bobina de $200$ espiras sofre variação de fluxo de $0{,}020\\ \\mathrm{Wb}$ em cada espira, ao longo de $0{,}40\\ \\mathrm{s}$. O módulo da força eletromotriz média induzida na bobina é:",
     "options": [
-      "800 V com a alternada, pois reduzir o número de espiras aumenta proporcionalmente a voltagem; sem ddp induzida com a contínua, pois não há variação do fluxo.",
-      "50 V com a alternada, pois a voltagem é proporcional ao número de espiras; sem ddp induzida com a contínua, pois não há variação do fluxo.",
-      "Sem ddp induzida com a alternada, pois a variação do fluxo se anula entre as espiras; 50 V com a contínua, pois a bateria mantém o fluxo constante.",
-      "50 V nos dois casos, pois a voltagem de saída depende apenas da proporção entre as espiras, e não de haver variação do fluxo magnético."
+      "$0{,}05\\ \\mathrm{V}$, pois basta dividir a variação de fluxo pelo tempo.",
+      "$2{,}0\\ \\mathrm{V}$, pois o número de espiras entra dividido por dez.",
+      "$10\\ \\mathrm{V}$, pois a variação por espira é multiplicada pelo número de espiras.",
+      "$20\\ \\mathrm{V}$, pois o tempo deve ser considerado metade do informado.",
+      "$200\\ \\mathrm{V}$, pois a força eletromotriz iguala o número de espiras."
     ],
-    "answerIndex": 1,
-    "explanation": "Como as espiras caem de 800 para 200, ou seja, a um quarto, a voltagem alternada também cai a um quarto: 50 V. A alternativa dos 50 V nos dois casos erra ao ignorar que, com corrente contínua, não há variação do fluxo e, portanto, não ocorre a indução necessária ao transformador."
+    "answerIndex": 2,
+    "explanation": "Por $|\\varepsilon| = N \\cdot \\frac{|\\Delta\\Phi|}{\\Delta t} = 200 \\cdot \\frac{0{,}020}{0{,}40} = 200 \\cdot 0{,}050 = 10\\ \\mathrm{V}$. Esquecer as espiras dá $0{,}05\\ \\mathrm{V}$; os demais valores erram fatores de dez ou o tempo."
   },
   {
-    "id": "q-2-fl-1kj",
-    "topic": "Força magnética e trajetórias",
-    "question": "Duas partículas carregadas entram em um mesmo campo magnético. A velocidade da partícula A é perpendicular ao campo, enquanto a velocidade da partícula B forma 45° com ele. Comparando os movimentos das duas, é correto afirmar que:",
+    "id": "q-8",
+    "topic": "Eletromagnetismo: transformador e corrente contínua",
+    "difficulty": "dificil",
+    "question": "Um transformador tem $800$ espiras no lado de entrada e $200$ no lado de saída. Ao ligar a entrada, primeiro, a $200\\ \\mathrm{V}$ de corrente alternada e, depois, a $200\\ \\mathrm{V}$ de uma bateria de corrente contínua, o que ocorre na saída em cada caso?",
     "options": [
-      "A descreve um movimento helicoidal uniforme, combinando MRU e MCU; B descreve uma circunferência, com a força magnética atuando como centrípeta.",
-      "A descreve uma circunferência, com a força magnética atuando como centrípeta; B descreve um movimento helicoidal uniforme, combinando uma componente em MRU e outra em MCU.",
-      "A segue sem desvio, pois o ângulo de 90° anula a força magnética; B descreve um movimento helicoidal uniforme, combinando uma componente em MRU e outra em MCU.",
-      "Ambas descrevem circunferências com a força magnética como centrípeta, diferindo apenas porque, em B, somente a componente perpendicular da velocidade determina o raio."
+      "$800\\ \\mathrm{V}$ com a alternada, pois reduzir as espiras aumenta a voltagem; sem tensão induzida com a contínua.",
+      "Sem tensão induzida com a alternada; $50\\ \\mathrm{V}$ com a contínua, pois a bateria mantém o fluxo constante.",
+      "$50\\ \\mathrm{V}$ nos dois casos, pois a saída depende apenas da razão entre as espiras.",
+      "$200\\ \\mathrm{V}$ com a alternada e $50\\ \\mathrm{V}$ com a contínua, pois a bateria reduz o fluxo.",
+      "$50\\ \\mathrm{V}$ com a alternada, pois a voltagem é proporcional às espiras; sem tensão induzida com a contínua, pois não há variação de fluxo."
     ],
-    "answerIndex": 1,
-    "explanation": "A 90°, a força magnética atua como centrípeta e a partícula descreve uma circunferência de raio R = mv/qB. Entre 0° e 90°, como em B, uma componente da velocidade produz MRU e a outra produz MCU, gerando movimento helicoidal uniforme; a primeira alternativa apenas troca os dois casos."
+    "answerIndex": 4,
+    "explanation": "Com alternada, $U_s = U_p \\cdot \\frac{N_s}{N_p} = 200 \\cdot \\frac{200}{800} = 50\\ \\mathrm{V}$. Com contínua, o fluxo no núcleo é constante e, sem variação, não há indução. Inverter a razão dá $800\\ \\mathrm{V}$; igualar os dois casos ignora a exigência de fluxo variável; e fluxo constante é justamente o que impede a indução, não o que a produz."
   },
   {
-    "id": "q-3-fl-1kj",
-    "topic": "Leis de Faraday e de Lenz",
-    "question": "Um ímã aproxima-se de uma bobina de 20 espiras, fazendo o fluxo magnético em cada espira variar 12 unidades em 3 segundos. Pelas leis de Faraday e de Lenz, quais são a ddp induzida e o efeito da corrente gerada sobre o ímã?",
+    "id": "q-9",
+    "topic": "Eletromagnetismo: trajetórias",
+    "difficulty": "dificil",
+    "question": "Duas partículas carregadas entram em um mesmo campo magnético uniforme. A velocidade da partícula A é perpendicular ao campo, enquanto a velocidade da partícula B forma $45^{\\circ}$ com ele. Comparando os movimentos das duas, é correto afirmar que:",
     "options": [
-      "Ddp de 80 unidades e corrente cujo campo atrai e acelera o ímã, favorecendo a sua aproximação.",
-      "Ddp de 80 unidades e corrente cujo campo repele e freia o ímã, opondo-se à sua aproximação.",
-      "Ddp de 4 unidades e corrente cujo campo repele e freia o ímã, opondo-se à sua aproximação.",
-      "Ddp de 240 unidades e corrente cujo campo repele e freia o ímã, opondo-se à sua aproximação."
+      "A descreve movimento helicoidal uniforme; B descreve uma circunferência, com a força magnética como centrípeta.",
+      "A descreve uma circunferência, com a força magnética como centrípeta; B descreve movimento helicoidal uniforme, combinando avanço e giro.",
+      "A segue sem desvio, pois o ângulo de $90^{\\circ}$ anula a força magnética; B descreve movimento helicoidal uniforme.",
+      "Ambas seguem em linha reta, pois a força magnética não realiza trabalho sobre cargas.",
+      "Ambas descrevem circunferências idênticas, pois o ângulo de lançamento não altera a trajetória."
     ],
     "answerIndex": 1,
-    "explanation": "Por Faraday, a ddp é o número de espiras multiplicado pela variação do fluxo dividida pelo tempo: 20 × 12 ÷ 3 = 80. A alternativa com 80 unidades e atração acerta o cálculo, mas inverte Lenz: a corrente induzida cria um campo que se opõe à aproximação, repelindo e freando o ímã."
+    "explanation": "A $90^{\\circ}$, a força magnética é máxima e centrípeta, gerando circunferência de raio $R = \\frac{m \\cdot v}{|q| \\cdot B}$. Entre $0^{\\circ}$ e $90^{\\circ}$, a componente paralela da velocidade produz avanço uniforme e a perpendicular produz giro, formando a hélice. Trocar os casos, anular a força a $90^{\\circ}$ ou concluir linha reta confunde não realizar trabalho com não desviar."
+  },
+  {
+    "id": "q-10",
+    "topic": "Eletromagnetismo: ondas eletromagnéticas",
+    "difficulty": "facil",
+    "question": "Uma onda eletromagnética no vácuo tem comprimento de onda de $3{,}0\\ \\mathrm{m}$. Sendo $c = 3{,}0 \\cdot 10^{8}\\ \\mathrm{m/s}$, sua frequência é:",
+    "options": [
+      "$1{,}0 \\cdot 10^{6}\\ \\mathrm{Hz}$, na faixa das ondas de rádio curtas.",
+      "$3{,}0 \\cdot 10^{8}\\ \\mathrm{Hz}$, igual numericamente à velocidade da luz.",
+      "$9{,}0 \\cdot 10^{8}\\ \\mathrm{Hz}$, pois frequência é o produto de velocidade e comprimento.",
+      "$1{,}0 \\cdot 10^{8}\\ \\mathrm{Hz}$, pois frequência é a velocidade dividida pelo comprimento de onda.",
+      "$1{,}0 \\cdot 10^{9}\\ \\mathrm{Hz}$, pois o comprimento de onda deve entrar em centímetros."
+    ],
+    "answerIndex": 3,
+    "explanation": "Por $c = \\lambda \\cdot f$, tem-se $f = \\frac{c}{\\lambda} = \\frac{3{,}0 \\cdot 10^{8}}{3{,}0} = 1{,}0 \\cdot 10^{8}\\ \\mathrm{Hz}$. Multiplicar em vez de dividir, igualar à velocidade ou errar a unidade do comprimento de onda gera os distratores."
+  },
+  {
+    "id": "q-11",
+    "topic": "Eletromagnetismo: gerador",
+    "difficulty": "dificil",
+    "question": "Num gerador ideal, uma bobina de $100$ espiras e área $0{,}050\\ \\mathrm{m^2}$ gira com velocidade angular de $50\\ \\mathrm{rad/s}$ num campo magnético uniforme de $0{,}20\\ \\mathrm{T}$. O valor máximo da força eletromotriz induzida é:",
+    "options": [
+      "$0{,}50\\ \\mathrm{V}$, pois a rotação não influencia a tensão gerada.",
+      "$5{,}0\\ \\mathrm{V}$, pois a velocidade angular entra dividida por dez.",
+      "$10\\ \\mathrm{V}$, pois o número de espiras não deve ser considerado.",
+      "$25\\ \\mathrm{V}$, pois a área deve ser considerada metade da informada.",
+      "$50\\ \\mathrm{V}$, pois o máximo reúne espiras, campo, área e velocidade angular."
+    ],
+    "answerIndex": 4,
+    "explanation": "Por $\\varepsilon_{\\mathrm{máx}} = N \\cdot B \\cdot A \\cdot \\omega = 100 \\cdot 0{,}20 \\cdot 0{,}050 \\cdot 50 = 50\\ \\mathrm{V}$. Omitir espiras, rotação ou errar fatores de dez produz os demais valores; sem rotação não haveria variação de fluxo nem geração."
+  },
+  {
+    "id": "q-12",
+    "topic": "Eletromagnetismo: raio da trajetória",
+    "difficulty": "dificil",
+    "question": "Uma partícula de massa $4 \\cdot 10^{-12}\\ \\mathrm{kg}$ e carga $2 \\cdot 10^{-6}\\ \\mathrm{C}$ entra perpendicularmente num campo magnético uniforme de $0{,}30\\ \\mathrm{T}$ com velocidade de $3 \\cdot 10^{5}\\ \\mathrm{m/s}$. O raio de sua trajetória circular é:",
+    "options": [
+      "$0{,}20\\ \\mathrm{m}$, pois a carga deve multiplicar o numerador.",
+      "$0{,}50\\ \\mathrm{m}$, pois o campo entra somado à velocidade.",
+      "$2{,}0\\ \\mathrm{m}$, pela razão entre massa vezes velocidade e carga vezes campo.",
+      "$5{,}0\\ \\mathrm{m}$, pois a massa deve ser dividida pela velocidade.",
+      "$20\\ \\mathrm{m}$, pois as potências de dez não se cancelam."
+    ],
+    "answerIndex": 2,
+    "explanation": "Igualando força magnética e centrípeta, $R = \\frac{m \\cdot v}{|q| \\cdot B} = \\frac{4 \\cdot 10^{-12} \\cdot 3 \\cdot 10^{5}}{2 \\cdot 10^{-6} \\cdot 0{,}30} = \\frac{1{,}2 \\cdot 10^{-6}}{6 \\cdot 10^{-7}} = 2{,}0\\ \\mathrm{m}$. Inverter carga e massa, somar grandezas distintas ou errar as potências de dez gera os distratores."
   }
 ]

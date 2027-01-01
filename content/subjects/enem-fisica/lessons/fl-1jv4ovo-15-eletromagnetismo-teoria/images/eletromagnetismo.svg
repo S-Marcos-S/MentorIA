@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0A0A0C"/>
+<text x="600" y="58" fill="#F5F5F7" font-family="sans-serif" font-size="36" font-weight="bold" text-anchor="middle">Eletromagnetismo</text>
+<!-- magnet -->
+<text x="200" y="118" fill="#22D3EE" font-family="sans-serif" font-size="24" text-anchor="middle">Campo magnético</text>
+<g fill="none" stroke="#22D3EE" stroke-width="3">
+<path d="M270 250 C360 170 360 330 270 410"/><path d="M270 250 C400 130 400 370 270 410"/>
+<path d="M130 250 C40 170 40 330 130 410"/><path d="M130 250 C0 130 0 370 130 410"/>
+</g>
+<rect x="130" y="250" width="70" height="160" fill="#EF4444"/>
+<rect x="200" y="250" width="70" height="160" fill="#3B82F6"/>
+<text x="165" y="345" fill="#FFFFFF" font-family="sans-serif" font-size="34" font-weight="bold" text-anchor="middle">N</text>
+<text x="235" y="345" fill="#FFFFFF" font-family="sans-serif" font-size="34" font-weight="bold" text-anchor="middle">S</text>
+<text x="200" y="470" fill="#D4D4D8" font-family="sans-serif" font-size="21" text-anchor="middle">linhas: norte → sul</text>
+<!-- Lorentz -->
+<text x="600" y="118" fill="#FACC15" font-family="sans-serif" font-size="24" text-anchor="middle">Força de Lorentz</text>
+<circle cx="600" cy="320" r="105" fill="none" stroke="#FACC15" stroke-width="3" stroke-dasharray="8 7"/>
+<circle cx="705" cy="320" r="17" fill="#FACC15"/>
+<text x="705" y="328" fill="#0A0A0C" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle">q</text>
+<path d="M705 320 L705 205" stroke="#4ADE80" stroke-width="5" marker-end="url(#a)"/>
+<path d="M705 320 L600 320" stroke="#F472B6" stroke-width="5" marker-end="url(#a)"/>
+<text x="725" y="235" fill="#4ADE80" font-family="sans-serif" font-size="24">v</text>
+<text x="635" y="300" fill="#F472B6" font-family="sans-serif" font-size="24">F</text>
+<text x="600" y="470" fill="#D4D4D8" font-family="sans-serif" font-size="21" text-anchor="middle">F ⊥ v e F ⊥ B · sem trabalho</text>
+<!-- induction / wave -->
+<text x="985" y="118" fill="#A78BFA" font-family="sans-serif" font-size="24" text-anchor="middle">Indução e ondas</text>
+<g fill="none" stroke="#A78BFA" stroke-width="5">
+<ellipse cx="900" cy="250" rx="26" ry="62"/><ellipse cx="940" cy="250" rx="26" ry="62"/>
+<ellipse cx="980" cy="250" rx="26" ry="62"/><ellipse cx="1020" cy="250" rx="26" ry="62"/>
+</g>
+<rect x="1060" y="218" width="80" height="64" fill="#EF4444"/>
+<text x="1100" y="260" fill="#FFFFFF" font-family="sans-serif" font-size="28" font-weight="bold" text-anchor="middle">N</text>
+<path d="M1050 250 L1035 250" stroke="#F5F5F7" stroke-width="5" marker-end="url(#a)"/>
+<path d="M830 400 Q880 340 930 400 T1030 400 T1130 400" fill="none" stroke="#22D3EE" stroke-width="5"/>
+<path d="M830 400 Q880 460 930 400 T1030 400 T1130 400" fill="none" stroke="#F472B6" stroke-width="4"/>
+<text x="985" y="470" fill="#D4D4D8" font-family="sans-serif" font-size="21" text-anchor="middle">fluxo variável induz · onda a c</text>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 z" fill="#F5F5F7"/></marker></defs>
+<text x="600" y="590" fill="#F5F5F7" font-family="sans-serif" font-size="25" text-anchor="middle">corrente gera campo · campo desvia carga · fluxo variável gera corrente</text>
+</svg>

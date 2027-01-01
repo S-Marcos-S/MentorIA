@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O lema arte pela arte, defendido pelos parnasianos, significa que a obra:",
+      "options": [
+        "deve servir a uma causa política ou moral",
+        "vale pela beleza e pela perfeição formal, sem precisar de utilidade externa",
+        "deve confessar os sentimentos mais íntimos do poeta",
+        "deve denunciar a miséria das cidades com rigor científico"
+      ],
+      "answerIndex": 1,
+      "explanation": "A arte pela arte recusa utilidade política, moral ou confessional: o valor do poema está na sua construção bela e perfeita."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel no Parnasianismo.",
+      "pairs": [
+        {
+          "term": "Teófilo Dias",
+          "meaning": "autor de Fanfarras, marco inicial no Brasil em 1882"
+        },
+        {
+          "term": "Olavo Bilac",
+          "meaning": "poeta-ourives de Profissão de fé, o mais popular da tríade"
+        },
+        {
+          "term": "Alberto de Oliveira",
+          "meaning": "o mais formalista e descritivo da tríade"
+        },
+        {
+          "term": "Raimundo Correia",
+          "meaning": "o mais melancólico da tríade"
+        },
+        {
+          "term": "Francisca Júlia",
+          "meaning": "autora de Mármores, a Musa Impassível"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Parnasianismo reage contra o sentimentalismo romântico.",
+          "isTrue": true,
+          "explanation": "A contenção e a impassibilidade nascem como resposta ao desabafo romântico."
+        },
+        {
+          "text": "Impassibilidade significa ausência total de qualquer sentimento no poema.",
+          "isTrue": false,
+          "explanation": "Significa contenção: a emoção aparece disciplinada pela forma."
+        },
+        {
+          "text": "Soneto, métrica rigorosa e rimas ricas são sinais típicos do movimento.",
+          "isTrue": true,
+          "explanation": "O culto da forma é o traço mais visível do Parnasianismo."
+        },
+        {
+          "text": "Poema nebuloso, musical e espiritual é o retrato típico do Parnasianismo.",
+          "isTrue": false,
+          "explanation": "Nebulosidade e sugestão descrevem o Simbolismo; o parnasiano busca clareza e descrição."
+        }
+      ]
+    }
+  ]
+}

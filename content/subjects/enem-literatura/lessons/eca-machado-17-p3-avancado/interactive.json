@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Ao criticar O Primo Basílio em 1878, Machado rejeitava:",
+      "options": [
+        "o realismo como um todo",
+        "o realismo de tese, com personagem marionete do meio",
+        "a literatura portuguesa",
+        "a análise psicológica"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ele defendia interioridade contraditória contra a personagem produto do meio."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada procedimento com seu autor típico.",
+      "pairs": [
+        {
+          "term": "Quadro social descritivo",
+          "meaning": "Eça: cena ampla e julgamento do narrador"
+        },
+        {
+          "term": "Metalinguagem e leitor provocado",
+          "meaning": "Machado: narrador comenta o próprio relato"
+        },
+        {
+          "term": "Conduta explicada pelo meio",
+          "meaning": "Eça: educação e posição social determinam"
+        },
+        {
+          "term": "Ambiguidade sem veredito",
+          "meaning": "Machado: dúvida construída pelo narrador"
+        },
+        {
+          "term": "Projeto de reforma do país",
+          "meaning": "Eça: literatura contra o atraso português"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O silêncio de Capitu prova a traição dela.",
+          "isTrue": false,
+          "explanation": "Ela não tem a palavra porque quem conta é Bentinho; é estrutura narrativa."
+        },
+        {
+          "text": "Machado está dentro do realismo e, ao mesmo tempo, além dele.",
+          "isTrue": true,
+          "explanation": "Ele recusa as certezas científicas e antecipa procedimentos modernos."
+        },
+        {
+          "text": "Eça é naturalista porque descreve ambientes com detalhe.",
+          "isTrue": false,
+          "explanation": "Faltam determinismo biológico e crueza científica; há ironia e reforma."
+        },
+        {
+          "text": "Prudêncio revela, de modo oblíquo, a ordem escravocrata sob a elite machadiana.",
+          "isTrue": true,
+          "explanation": "Liberto, ele reproduz a violência contra o próprio escravo."
+        }
+      ]
+    }
+  ]
+}

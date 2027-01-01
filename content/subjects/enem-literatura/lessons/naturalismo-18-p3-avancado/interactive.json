@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Ler criticamente o Naturalismo hoje significa:",
+      "options": [
+        "reconhecer a denúncia social e, ao mesmo tempo, os preconceitos científicos da época",
+        "aceitar o determinismo como verdade definitiva sobre as pessoas",
+        "descartar as obras por completo, sem valor literário",
+        "tratar os romances como documentos neutros e exatos da realidade"
+      ],
+      "answerIndex": 0,
+      "explanation": "A leitura avançada sustenta os dois lados: força de denúncia e limites datados; aceitação total, descarte total e neutralidade documental são exageros."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua relação com o Naturalismo.",
+      "pairs": [
+        {
+          "term": "Émile Zola",
+          "meaning": "modelo francês do romance experimental"
+        },
+        {
+          "term": "Machado de Assis",
+          "meaning": "realismo psicológico e irônico, contraste brasileiro"
+        },
+        {
+          "term": "Euclides da Cunha",
+          "meaning": "herança cientificista no pré-modernismo"
+        },
+        {
+          "term": "Lima Barreto",
+          "meaning": "denúncia social com olhar sobre os excluídos"
+        },
+        {
+          "term": "Romance de 30",
+          "meaning": "realismo social que herda o foco nos pobres"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O vocabulário biológico do narrador funciona como parte da prova da tese.",
+          "isTrue": true,
+          "explanation": "Comparações com animais e termos de doença sustentam a explicação determinista da conduta."
+        },
+        {
+          "text": "O Naturalismo brasileiro é cópia sem adaptação do modelo francês.",
+          "isTrue": false,
+          "explanation": "Aluísio adapta o método a escravidão, imigração portuguesa e habitação coletiva carioca."
+        },
+        {
+          "text": "A ausência de punição de João Romão enfraquece a denúncia do romance.",
+          "isTrue": false,
+          "explanation": "A impunidade é parte da denúncia: o sistema premia a exploração."
+        },
+        {
+          "text": "Ideias como histeria feminina e degeneração racial hoje são reconhecidas como preconceitos da época.",
+          "isTrue": true,
+          "explanation": "São noções do cientificismo do século XIX, sem validade científica atual."
+        }
+      ]
+    }
+  ]
+}

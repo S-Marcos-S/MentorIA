@@ -1,52 +1,39 @@
-# Aula em Voz — Realismo, Naturalismo e Parnasianismo
-
-- Matéria: Literatura
-- Tema: Realismo, Naturalismo e Parnasianismo
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 19.1 - Parnasianismo: Fundamentos
 
 ## Roteiro / transcrição
 
-Em 1881, um narrador brasileiro fez algo impensável para um romântico: declarou-se um defunto autor, escrevendo as próprias memórias depois de morto, com ironia e sem ilusão nenhuma.
+Imagine duas oficinas de poesia no fim do século dezenove. Na primeira, o poeta romântico escreve como quem desabafa: chora a saudade, exalta a pátria e confessa um amor impossível. Na segunda oficina, sobre a mesa há uma lupa, uma lima e uma pedra preciosa. O poeta não quer desabafar; quer lapidar.
 
-Era Brás Cubas, de Machado de Assis. E no mesmo ano, Aluísio Azevedo publicava O Mulato. O sentimentalismo romântico chegava ao fim.
+Essa segunda oficina é o Parnasianismo, movimento sobretudo poético da segunda metade do século dezenove. O nome vem do monte Parnaso, na Grécia antiga, morada das musas e de Apolo. A referência anuncia o programa do movimento: voltar aos modelos clássicos e tratar o poema como objeto belo em si mesmo.
 
-Na segunda metade do século dezenove, três escolas convivem: Realismo, Naturalismo e Parnasianismo. Mesmo contexto, respostas bem diferentes.
+A ideia central cabe numa frase: se o Romantismo colocou o sentimento no centro, o Parnasianismo colocou a forma no centro. Entender essa troca explica o soneto rigoroso, o vocabulário erudito, os temas da Antiguidade e a frieza aparente do eu lírico.
 
-O contexto é o cientificismo: Darwin, o positivismo de Comte e o determinismo de Taine, para quem o homem é produto do meio, da raça e do momento.
+O movimento se consolida na França com a antologia Le Parnasse contemporain, publicada a partir de mil oitocentos e sessenta e seis. Antes dela, Théophile Gautier já defendera o lema que marcaria o grupo: a arte pela arte. A obra não precisa servir a uma causa; ela vale pela beleza com que foi construída.
 
-No Brasil, o Império entra em crise: abolição em 1888, República em 1889, cidades crescendo. A literatura troca a imaginação pela observação. Em Portugal, o movimento correspondente tem em Eça de Queirós o seu maior nome, com O Crime do Padre Amaro e O Primo Basílio criticando o clero e a burguesia lisboeta. O ENEM pode apresentar um trecho de Eça ao lado de um de Machado para cobrar o que os dois realismos, o português e o brasileiro, têm em comum: objetividade, ironia e crítica às convenções sociais.
+Leconte de Lisle, autor de Poemas antigos, tornou-se a referência maior dessa poesia impessoal e erudita. Contra o sentimentalismo romântico, os parnasianos franceses propuseram clareza, equilíbrio e perfeição formal, com temas tirados da história e da mitologia.
 
-O Realismo propõe objetividade, análise psicológica e crítica à hipocrisia da burguesia, que vive de aparências. Nada de heróis puros: há seres humanos contraditórios.
+No Brasil, o marco inicial costuma ser Fanfarras, de Teófilo Dias, publicado em mil oitocentos e oitenta e dois. A partir daí, a poesia parnasiana domina o cenário brasileiro por décadas e só perde o posto com a ruptura modernista de mil novecentos e vinte e dois.
 
-Machado é o centro dessa escola. Depois de Memórias Póstumas, vêm Papéis Avulsos, com O Alienista, Quincas Borba e Dom Casmurro.
+Os nomes centrais formam a chamada tríade parnasiana: Olavo Bilac, Alberto de Oliveira e Raimundo Correia. Ao lado deles, destacam-se ainda Francisca Júlia, autora de Mármores, e Vicente de Carvalho, poetas do mesmo rigor formal.
 
-Em Dom Casmurro, quem narra é Bentinho, ciumento e não confiável. Por isso ninguém pode decidir com certeza se Capitu traiu ou não traiu. A ambiguidade é o ponto.
+O culto da forma é o traço mais visível do movimento. O poeta valoriza a métrica rigorosa, a rima bem trabalhada e as formas fixas, com preferência pelo soneto, poema de catorze versos em dois quartetos e dois tercetos.
 
-O Naturalismo radicaliza: as personagens são produtos do ambiente, da hereditariedade e dos instintos, sem autonomia. O foco vai para as classes desfavorecidas.
+Os versos mais frequentes são o decassílabo, de dez sílabas poéticas, e o alexandrino, de doze sílabas poéticas. A rima buscada é a rima rica, entre palavras de classes gramaticais diferentes, e, quando possível, a rima rara. A dificuldade vencida funciona como prova de virtuosismo.
 
-Em O Cortiço, de 1890, o próprio cortiço é a personagem coletiva: miséria, calor e promiscuidade determinam os moradores, descritos muitas vezes como animais. É o zoomorfismo.
+Outro traço decisivo é a impassibilidade. Contra o eu romântico que chora e confessa, o eu parnasiano se afasta, descreve e contém a emoção. Daí o descritivismo: poemas que retratam com minúcia um vaso, uma estátua, uma paisagem ou uma cena da Antiguidade.
 
-Então a diferença é de grau: o Realismo analisa a psicologia e critica a burguesia; o Naturalismo explica tudo pelo determinismo científico.
+Somam-se a isso os temas clássicos e universais, com referências constantes à mitologia greco-latina, e o preciosismo, isto é, o vocabulário erudito e refinado, muitas vezes com inversões da ordem direta da frase. O poema quer parecer uma escultura feita de palavras.
 
-E na poesia, o Parnasianismo reage ao Romantismo pelo caminho da forma. O princípio é a arte pela arte: a poesia vale pela perfeição formal, sem função social.
+Em Profissão de fé, poema de abertura de Poesias, de mil oitocentos e oitenta e oito, Olavo Bilac se compara ao ourives, o artesão que trabalha o ouro e as pedras preciosas. Escrever, para ele, é um ofício paciente de escolha, corte e polimento.
 
-Métrica regular, soneto, rimas ricas e raras, vocabulário erudito e impessoalidade. Bilac compara o poeta a um ourives que lapida o verso.
+Muitos poemas parnasianos falam da própria poesia, num gesto chamado metalinguagem. O poema defende o esforço máximo, mas quer parecer natural, sem mostrar o suor de quem o fez. A forma perfeita deve esconder o trabalho que a produziu.
 
-A tríade parnasiana é Bilac, Raimundo Correia, das Pombas, e Alberto de Oliveira. E o rival contemporâneo é o Simbolismo, de Cruz e Sousa, todo subjetividade e musicalidade. No Naturalismo, a descrição dos ambientes coletivos funciona quase como um experimento de laboratório: cortiços, pensões e ruas são observados como meios que produzem comportamentos, doenças e violências. Por isso a linguagem naturalista é crua e detalhada, sem medo de temas como sexualidade, alcoolismo e patologias, que o Romantismo jamais mostraria dessa forma direta e científica.
+O Parnasianismo é contemporâneo do Realismo e do Naturalismo, que dominam a prosa do mesmo período. Os três reagem contra o Romantismo, mas por caminhos diferentes: análise social na prosa realista, determinismo na naturalista e beleza formal na poesia parnasiana.
 
-Para a prova: trecho irônico de análise psicológica é Realismo; descrição crua de personagens dominadas pelo meio é Naturalismo; soneto perfeito e impessoal é Parnasianismo.
+Na leitura de um poema, três sinais denunciam o movimento: a arquitetura visível, com soneto e métrica regular; o objeto descrito no centro, em vez da confissão; e a linguagem de vitrine, com palavras raras e imagens plásticas, quase esculturais.
 
-E guarde o marco duplo de 1881: Machado abre o Realismo, Aluísio Azevedo abre o Naturalismo, no mesmo ano.
+A pegadinha mais comum é confundir Parnasianismo com Romantismo. Subjetividade, sentimentalismo e liberdade formal descrevem o Romantismo, justamente o adversário do movimento. O poema parnasiano pode falar de amor, mas com contenção e forma regular.
 
-Os contos de Machado são a melhor porta de entrada para o Realismo dele. Em O Alienista, o médico Simão Bacamarte interna quase toda a vila na Casa Verde em nome da ciência, numa sátira ao autoritarismo disfarçado de razão. Em Teoria do Medalhão, um pai ensina ao filho a arte de parecer profundo sem pensar.
+Outra confusão frequente é com o Simbolismo. O parnasiano busca clareza, descrição e objeto visível; o simbolista busca sugestão, musicalidade e mistério. Poema nebuloso e espiritual sugere Simbolismo; poema nítido e escultural sugere Parnasianismo.
 
-E a filosofia do Humanitismo, de Quincas Borba, resume o pessimismo machadiano: ao vencedor, as batatas. A vida é uma luta em que o mais forte esmaga o mais fraco, e a sociedade premia a aparência e a mediocridade bem-vestida. Nada de heróis românticos por aqui.
-
-Na poesia, o soneto As Pombas, de Raimundo Correia, é o exemplo clássico do Parnasianismo: pombas voltando ao pombal ao entardecer, métrica perfeita, rima cuidada e melancolia contida, sem derramamento sentimental. Forma impecável e emoção sob controle são a assinatura da escola.
-
-E lembre que Machado teve uma primeira fase ainda próxima do Romantismo, com romances como Helena, de 1876. O Realismo dele começa em 1881. Na prova, diante de um texto machadiano, desconfie do narrador: a ironia e a crítica costumam estar escondidas sob a frase aparentemente neutra.
-
-Cuidado com a pegadinha de atribuir engajamento ao Parnasianismo: ele é justamente a escola do não engajamento, da arte pela arte.
-
-Objetividade, determinismo e forma perfeita: três respostas do século dezenove ao sonho romântico.
+Impassibilidade não significa ausência total de sentimento, e sim contenção: a emoção aparece disciplinada pela forma. Forma, tema e linguagem são os três filtros que permitem reconhecer o movimento em qualquer poema apresentado numa questão. Guardar esses três filtros transforma um tema de memorização numa habilidade de leitura, válida para qualquer soneto do período que apareça pela frente, mesmo de autor nunca estudado antes.

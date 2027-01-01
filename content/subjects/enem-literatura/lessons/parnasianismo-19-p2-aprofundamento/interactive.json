@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na escansão de um verso, a contagem das sílabas poéticas para:",
+      "options": [
+        "na última sílaba gramatical da última palavra",
+        "na última sílaba tônica do verso",
+        "na primeira sílaba tônica do verso",
+        "sempre na décima sílaba, em qualquer poema"
+      ],
+      "answerIndex": 1,
+      "explanation": "Contam-se as sílabas pelo ouvido, juntando vogais vizinhas, até a última sílaba tônica do verso."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com seu temperamento poético.",
+      "pairs": [
+        {
+          "term": "Olavo Bilac",
+          "meaning": "o mais lírico e popular da tríade"
+        },
+        {
+          "term": "Alberto de Oliveira",
+          "meaning": "o mais formalista e descritivo da tríade"
+        },
+        {
+          "term": "Raimundo Correia",
+          "meaning": "o mais melancólico, autor de As pombas"
+        },
+        {
+          "term": "Francisca Júlia",
+          "meaning": "a Musa Impassível de Mármores"
+        },
+        {
+          "term": "Teófilo Dias",
+          "meaning": "autor de Fanfarras, marco inicial de 1882"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Poema de amor em soneto medido e linguagem erudita pode ser parnasiano.",
+          "isTrue": true,
+          "explanation": "O critério é o tratamento do tema: amor contido e lapidado continua parnasiano."
+        },
+        {
+          "text": "Toda descrição de natureza é, por si só, parnasiana.",
+          "isTrue": false,
+          "explanation": "O Romantismo também descreve a natureza, mas como espelho dos sentimentos do eu."
+        },
+        {
+          "text": "Em As pombas, as aves voltam ao pombal, mas os sonhos humanos não retornam.",
+          "isTrue": true,
+          "explanation": "O contraste entre o retorno das pombas e o não retorno dos sonhos produz a reflexão melancólica."
+        },
+        {
+          "text": "Rima rica combina palavras da mesma classe gramatical.",
+          "isTrue": false,
+          "explanation": "Rima rica combina classes diferentes; mesma classe caracteriza a rima pobre."
+        }
+      ]
+    }
+  ]
+}

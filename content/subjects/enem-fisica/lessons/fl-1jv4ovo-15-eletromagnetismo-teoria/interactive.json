@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma corrente elétrica percorre um fio reto. O campo magnético ao redor do fio:",
+      "options": [
+        "aponta sempre para o norte geográfico",
+        "forma circunferências ao redor do fio, com sentido pela regra da mão direita",
+        "só existe se houver um ímã permanente por perto",
+        "é paralelo ao fio em todos os pontos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Carga em movimento gera campo magnético; no fio reto as linhas são circunferências e o polegar indica a corrente."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua descrição.",
+      "pairs": [
+        {
+          "term": "Força de Lorentz",
+          "meaning": "perpendicular à velocidade e ao campo, não realiza trabalho"
+        },
+        {
+          "term": "Lei de Faraday",
+          "meaning": "variação de fluxo induz força eletromotriz"
+        },
+        {
+          "term": "Lei de Lenz",
+          "meaning": "corrente induzida se opõe à variação do fluxo"
+        },
+        {
+          "term": "Transformador",
+          "meaning": "só funciona com corrente alternada, razão de espiras"
+        },
+        {
+          "term": "Onda eletromagnética",
+          "meaning": "propaga-se no vácuo à velocidade da luz"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Um ímã imóvel dentro de uma bobina gera corrente contínua nela.",
+          "isTrue": false,
+          "explanation": "Sem variação de fluxo, não há força eletromotriz induzida."
+        },
+        {
+          "text": "A força magnética pode curvar a trajetória sem alterar o módulo da velocidade.",
+          "isTrue": true,
+          "explanation": "Ela é perpendicular à velocidade e não realiza trabalho."
+        },
+        {
+          "text": "Raios X e ondas de rádio têm velocidades diferentes no vácuo.",
+          "isTrue": false,
+          "explanation": "Todas as ondas eletromagnéticas viajam a c no vácuo; mudam frequência e energia."
+        },
+        {
+          "text": "Elevar a tensão na transmissão reduz as perdas nos fios.",
+          "isTrue": true,
+          "explanation": "Para a mesma potência, maior tensão significa menor corrente e menos efeito Joule."
+        }
+      ]
+    }
+  ]
+}

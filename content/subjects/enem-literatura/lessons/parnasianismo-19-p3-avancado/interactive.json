@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que o Parnasianismo foi a estética oficial do Brasil letrado significa que ele:",
+      "options": [
+        "era proibido nas academias e nos jornais",
+        "ocupava academias, jornais e o prestígio público por décadas",
+        "existia apenas em livros importados da França",
+        "foi ignorado pelos leitores de sua época"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bilac e Alberto de Oliveira foram fundadores da Academia Brasileira de Letras e o movimento dominou o gosto letrado por décadas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento com seu papel na história do movimento.",
+      "pairs": [
+        {
+          "term": "Os sapos, de Bandeira",
+          "meaning": "sátira modernista ao establishment parnasiano"
+        },
+        {
+          "term": "Arte pela arte",
+          "meaning": "programa que recusava compromisso social da obra"
+        },
+        {
+          "term": "Simbolismo",
+          "meaning": "movimento vizinho da sugestão e do mistério"
+        },
+        {
+          "term": "Geração de 45",
+          "meaning": "retomada da métrica sem retorno ao preciosismo"
+        },
+        {
+          "term": "Francisca Júlia",
+          "meaning": "autora relida e devolvida à centralidade do movimento"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Ver um soneto basta para concluir que o poema é parnasiano.",
+          "isTrue": false,
+          "explanation": "Sonetos existem em muitos movimentos; decide o conjunto de vocabulário, tema, tom e contexto."
+        },
+        {
+          "text": "Os sapos é uma paródia interessada, não um retrato neutro do Parnasianismo.",
+          "isTrue": true,
+          "explanation": "Bandeira exagera os traços que o Modernismo queria derrubar."
+        },
+        {
+          "text": "Um poema formalmente contido pode, ao mesmo tempo, exaltar pátria e disciplina.",
+          "isTrue": true,
+          "explanation": "Contenção estética e posição social são planos diferentes, como mostram os poemas patrióticos de Bilac."
+        },
+        {
+          "text": "A impassibilidade absoluta foi plenamente realizada por todos os parnasianos.",
+          "isTrue": false,
+          "explanation": "Na prática, emoção e eu lírico aparecem, disciplinados pela forma rigorosa."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A chantagem de Juliana em O Primo Basílio mostra que:",
+      "options": [
+        "a burguesia lisboeta era virtuosa",
+        "a moral da reputação pode virar arma contra a própria burguesia",
+        "o adultério era aceito socialmente",
+        "a criada agia por amor a Luísa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Quem está embaixo usa a moral de fachada como instrumento de poder."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada personagem com seu papel.",
+      "pairs": [
+        {
+          "term": "Brás Cubas",
+          "meaning": "defunto autor e herdeiro vazio"
+        },
+        {
+          "term": "Rubião",
+          "meaning": "herdeiro ingênuo devorado por bajuladores"
+        },
+        {
+          "term": "Bentinho",
+          "meaning": "narrador ciumento de Dom Casmurro"
+        },
+        {
+          "term": "Juliana",
+          "meaning": "criada chantagista de O Primo Basílio"
+        },
+        {
+          "term": "Carlos da Maia",
+          "meaning": "protagonista de Os Maias"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em Dom Casmurro, a traição de Capitu é provada objetivamente.",
+          "isTrue": false,
+          "explanation": "Todas as provas passam pelo filtro do ciúme de Bentinho."
+        },
+        {
+          "text": "O Humanitismo é uma paródia do darwinismo social.",
+          "isTrue": true,
+          "explanation": "Ao vencedor, as batatas critica teorias científicas vulgares e bajuladores."
+        },
+        {
+          "text": "Eça usa predominantemente narrador observador em terceira pessoa.",
+          "isTrue": true,
+          "explanation": "Ele descreve o meio e julga as instituições de fora."
+        },
+        {
+          "text": "Luísa trai Jorge por uma grande paixão romântica correspondida.",
+          "isTrue": false,
+          "explanation": "O adultério nasce de tédio e educação sentimental; Basílio é egoísta."
+        }
+      ]
+    }
+  ]
+}
