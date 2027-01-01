@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O arco falso maia, de pedras que avançam até se encontrar, resultava em:",
+      "options": [
+        "cômodos estreitos e paredes grossas",
+        "cúpulas imensas de concreto",
+        "salões sem nenhuma parede",
+        "torres de vidro e aço"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sem a chave do arco verdadeiro, o vão maia era estreito e as paredes, muito espessas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "El Castillo",
+          "meaning": "serpente de luz nos equinócios"
+        },
+        {
+          "term": "Templo das Inscrições",
+          "meaning": "tumba de Pakal em Palenque"
+        },
+        {
+          "term": "Coatlicue",
+          "meaning": "deusa-mãe mexica de saia de serpentes"
+        },
+        {
+          "term": "Coricancha",
+          "meaning": "templo inca do Sol em Cusco"
+        },
+        {
+          "term": "Tocapus",
+          "meaning": "desenhos geométricos em têxteis incas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Templo Mayor foi ampliado em etapas, uma pirâmide cobrindo a anterior.",
+          "isTrue": true,
+          "explanation": "Foram sete etapas reveladas pela escavação, reescrevendo a história da cidade."
+        },
+        {
+          "text": "A Pedra do Sol era um calendário prático pendurado para consulta diária.",
+          "isTrue": false,
+          "explanation": "É monólito cosmológico e político, não instrumento doméstico de consulta."
+        },
+        {
+          "text": "A arte inca se concentra também em têxteis e metalurgia, não só em pedra.",
+          "isTrue": true,
+          "explanation": "Tecidos finos, ouro e prata eram centrais e em parte se perderam."
+        },
+        {
+          "text": "O jogo de bola era apenas esporte moderno com troféu.",
+          "isTrue": false,
+          "explanation": "Era ritual com sentidos cósmicos e políticos, além de espetáculo público."
+        }
+      ]
+    }
+  ]
+}

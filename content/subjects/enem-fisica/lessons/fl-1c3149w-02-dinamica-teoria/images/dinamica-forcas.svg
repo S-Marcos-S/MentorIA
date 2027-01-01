@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif">
+<rect width="960" height="540" fill="#0A0A0C"/>
+<text x="480" y="58" fill="#F5F5F7" font-size="32" font-weight="bold" text-anchor="middle">Diagrama de forças: a resultante decide</text>
+<defs>
+<marker id="seta" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#F5F5F7"/></marker>
+</defs>
+<rect x="400" y="210" width="160" height="110" rx="12" fill="#1C1C22" stroke="#22D3EE" stroke-width="3"/>
+<text x="480" y="272" fill="#F5F5F7" font-size="26" font-weight="bold" text-anchor="middle">bloco</text>
+<line x1="480" y1="210" x2="480" y2="120" stroke="#22D3EE" stroke-width="5" marker-end="url(#seta)"/>
+<text x="500" y="150" fill="#22D3EE" font-size="24" font-weight="bold">Normal</text>
+<line x1="480" y1="320" x2="480" y2="420" stroke="#F87171" stroke-width="5" marker-end="url(#seta)"/>
+<text x="500" y="400" fill="#F87171" font-size="24" font-weight="bold">Peso</text>
+<line x1="560" y1="265" x2="740" y2="265" stroke="#A78BFA" stroke-width="5" marker-end="url(#seta)"/>
+<text x="640" y="240" fill="#A78BFA" font-size="24" font-weight="bold" text-anchor="middle">Força aplicada</text>
+<line x1="400" y1="265" x2="240" y2="265" stroke="#FBBF24" stroke-width="5" marker-end="url(#seta)"/>
+<text x="315" y="240" fill="#FBBF24" font-size="24" font-weight="bold" text-anchor="middle">Atrito</text>
+<line x1="180" y1="350" x2="780" y2="350" stroke="#F5F5F7" stroke-width="2"/>
+<text x="480" y="495" fill="#F5F5F7" font-size="23" text-anchor="middle">Resultante = soma vetorial das forças externas</text>
+</svg>

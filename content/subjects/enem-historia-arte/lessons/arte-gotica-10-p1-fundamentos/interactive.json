@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O marco inicial tradicional da arte gótica, reconstruído sob o abade Suger entre 1140 e 1144, é:",
+      "options": [
+        "a Catedral de Colônia",
+        "a Abadia de Saint-Denis",
+        "a Catedral da Sé, em São Paulo",
+        "a Basílica de São Pedro"
+      ],
+      "answerIndex": 1,
+      "explanation": "Saint-Denis, perto de Paris, inaugurou o coro luminoso que define o nascimento do gótico; Notre-Dame começou depois, em 1163."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento gótico com sua função.",
+      "pairs": [
+        {
+          "term": "Arco ogival",
+          "meaning": "direciona o peso para baixo e empurra menos para os lados"
+        },
+        {
+          "term": "Abóbada de nervuras",
+          "meaning": "concentra as cargas da cobertura nos pilares"
+        },
+        {
+          "term": "Arcobotante",
+          "meaning": "leva o empuxo lateral ao contraforte externo"
+        },
+        {
+          "term": "Vitral",
+          "meaning": "transforma a luz em cor e narra histórias sagradas"
+        },
+        {
+          "term": "Gárgula",
+          "meaning": "escoa a água da chuva para longe da alvenaria"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A igreja românica tem paredes grossas, janelas pequenas e arcos semicirculares.",
+          "isTrue": true,
+          "explanation": "É o contraste clássico com a leveza e a luz do gótico."
+        },
+        {
+          "text": "O nome gótico foi criado pelos próprios construtores medievais das catedrais.",
+          "isTrue": false,
+          "explanation": "O termo surgiu no Renascimento, com sentido depreciativo ligado aos godos."
+        },
+        {
+          "text": "A Catedral da Sé, em São Paulo, é uma catedral gótica medieval.",
+          "isTrue": false,
+          "explanation": "Ela é neogótica, construída nos séculos XIX e XX imitando o modelo medieval."
+        },
+        {
+          "text": "Notre-Dame de Paris começou a ser construída em 1163.",
+          "isTrue": true,
+          "explanation": "A obra começou em 1163, na Île de la Cité, dedicada a Nossa Senhora."
+        }
+      ]
+    }
+  ]
+}

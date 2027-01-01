@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Os maias do período Clássico organizaram-se politicamente como:",
+      "options": [
+        "um império único com capital em Cusco",
+        "cidades-Estado rivais e aliadas",
+        "uma república de mercadores europeus",
+        "colônias do Império Asteca"
+      ],
+      "answerIndex": 1,
+      "explanation": "Maias formavam cidades-Estado como Tikal e Palenque; Cusco é inca e o império mexica é posterior."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Estela maia",
+          "meaning": "bloco esculpido com rei e hieróglifos"
+        },
+        {
+          "term": "Templo Mayor",
+          "meaning": "pirâmide asteca de santuários duplos"
+        },
+        {
+          "term": "Pedra do Sol",
+          "meaning": "disco mexica da cosmologia e do tempo"
+        },
+        {
+          "term": "Quipu",
+          "meaning": "cordões incas com nós de registro"
+        },
+        {
+          "term": "Machu Picchu",
+          "meaning": "cidade inca de pedra nos Andes"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Para maias e astecas, jade e penas podiam valer mais que ouro.",
+          "isTrue": true,
+          "explanation": "Pedras verdes e penas raras tinham valor sagrado e de elite superior ao do ouro."
+        },
+        {
+          "text": "Maias, astecas e incas formaram um único império contemporâneo.",
+          "isTrue": false,
+          "explanation": "São tradições distintas; o auge maia clássico é séculos anterior aos impérios asteca e inca."
+        },
+        {
+          "text": "A alvenaria inca encaixava blocos de pedra sem argamassa.",
+          "isTrue": true,
+          "explanation": "O encaixe preciso, com formas trapezoidais, é a assinatura da arquitetura inca."
+        },
+        {
+          "text": "Os incas registravam informações em escrita hieroglífica como os maias.",
+          "isTrue": false,
+          "explanation": "Os incas usavam quipus, cordões com nós; a escrita completa é maia."
+        }
+      ]
+    }
+  ]
+}

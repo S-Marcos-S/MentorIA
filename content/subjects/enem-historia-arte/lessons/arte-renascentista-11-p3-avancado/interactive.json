@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Corpos alongados, poses torcidas e composição instável após 1520 indicam:",
+      "options": [
+        "Alta Renascença serena",
+        "maneirismo, crise do equilíbrio clássico",
+        "arte medieval simbólica",
+        "fotografia do século XIX"
+      ],
+      "answerIndex": 1,
+      "explanation": "O maneirismo mantém a técnica, mas abandona a serenidade de Rafael em época de crise."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua contribuição.",
+      "pairs": [
+        {
+          "term": "Van Eyck",
+          "meaning": "aperfeiçoa a pintura a óleo em Flandres"
+        },
+        {
+          "term": "Dürer",
+          "meaning": "difunde imagens e proporção pela gravura"
+        },
+        {
+          "term": "Sofonisba Anguissola",
+          "meaning": "retratista profissional da corte espanhola"
+        },
+        {
+          "term": "Concílio de Trento",
+          "meaning": "recomenda decoro e clareza na arte sacra"
+        },
+        {
+          "term": "Bruegel",
+          "meaning": "pinta camponeses, festas e provérbios"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Não existiram mulheres artistas profissionais no século XVI.",
+          "isTrue": false,
+          "explanation": "Sofonisba e Lavinia Fontana trabalharam profissionalmente, apesar das barreiras."
+        },
+        {
+          "text": "A perspectiva linear é uma convenção histórica de representação do espaço.",
+          "isTrue": true,
+          "explanation": "Pressupõe observador fixo; outras tradições organizaram o espaço de outros modos."
+        },
+        {
+          "text": "O norte da Europa apenas copiou a Itália com atraso.",
+          "isTrue": false,
+          "explanation": "Van Eyck e Dürer inovaram e influenciaram também os italianos."
+        },
+        {
+          "text": "Os nus do Juízo Final foram cobertos no clima da Contrarreforma.",
+          "isTrue": true,
+          "explanation": "A decisão institucional buscava decoro na arte sacra após o Concílio de Trento."
+        }
+      ]
+    }
+  ]
+}

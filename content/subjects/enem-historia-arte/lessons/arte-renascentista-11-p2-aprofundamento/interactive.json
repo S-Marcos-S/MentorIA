@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O sfumato de Leonardo consiste em:",
+      "options": [
+        "contornos pretos bem marcados",
+        "transição gradual de luz e sombra, sem contorno definido",
+        "cores planas sem qualquer sombra",
+        "colagem de papéis sobre a tela"
+      ],
+      "answerIndex": 1,
+      "explanation": "O sfumato dissolve a linha em gradações suaves, como fumaça, visível na Mona Lisa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu autor.",
+      "pairs": [
+        {
+          "term": "Mona Lisa",
+          "meaning": "Leonardo da Vinci"
+        },
+        {
+          "term": "Davi",
+          "meaning": "Michelangelo"
+        },
+        {
+          "term": "Escola de Atenas",
+          "meaning": "Rafael"
+        },
+        {
+          "term": "O Nascimento de Vênus",
+          "meaning": "Botticelli"
+        },
+        {
+          "term": "Teto da Capela Sistina",
+          "meaning": "Michelangelo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na Escola de Atenas, Platão aponta para o alto e Aristóteles gesticula para a terra.",
+          "isTrue": true,
+          "explanation": "Os gestos opõem e complementam ideias e experiência no centro da composição."
+        },
+        {
+          "text": "Michelangelo pintou o teto da Sistina deitado de costas.",
+          "isTrue": false,
+          "explanation": "Ele trabalhou de pé sobre andaimes, com a cabeça inclinada para trás."
+        },
+        {
+          "text": "O afresco é pintado sobre reboco ainda úmido.",
+          "isTrue": true,
+          "explanation": "A cor se fixa na parede quando o reboco seca, o que exige rapidez."
+        },
+        {
+          "text": "Temas mitológicos provam que o Renascimento abandonou a religião.",
+          "isTrue": false,
+          "explanation": "Mitologia e temas cristãos conviviam, muitas vezes para os mesmos patronos."
+        }
+      ]
+    }
+  ]
+}

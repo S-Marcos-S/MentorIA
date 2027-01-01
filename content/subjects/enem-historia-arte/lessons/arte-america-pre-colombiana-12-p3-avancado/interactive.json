@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "As cabeças colossais de basalto e a iconografia do jaguar pertencem aos:",
+      "options": [
+        "olmecas, tradição formadora da Mesoamérica",
+        "incas de Cusco",
+        "mexicas de Tenochtitlán",
+        "colonizadores espanhóis"
+      ],
+      "answerIndex": 0,
+      "explanation": "Olmecas, séculos antes de maias clássicos e mexicas, formaram parte do repertório mesoamericano."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Teotihuacan",
+          "meaning": "pirâmides do Sol e da Lua e murais"
+        },
+        {
+          "term": "Linhas de Nazca",
+          "meaning": "figuras gigantes no deserto andino"
+        },
+        {
+          "term": "Qhapaq Ñan",
+          "meaning": "rede de estradas do Império Inca"
+        },
+        {
+          "term": "Ceques",
+          "meaning": "linhas rituais a partir do Coricancha"
+        },
+        {
+          "term": "Restituição",
+          "meaning": "devolução de bens retirados em contexto colonial"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Povos de língua maia e quéchua continuam vivos e produzindo cultura.",
+          "isTrue": true,
+          "explanation": "Milhões de falantes e artesãos mantêm e reinventam essas heranças."
+        },
+        {
+          "text": "A conquista preservou intactos templos, códices e ourivesaria.",
+          "isTrue": false,
+          "explanation": "Houve desmonte, queima de códices e fundição de objetos de ouro."
+        },
+        {
+          "text": "O declínio maia do sul exige explicação por extraterrestres.",
+          "isTrue": false,
+          "explanation": "Seca, guerra, pressão populacional e crise política explicam o processo."
+        },
+        {
+          "text": "Museus estrangeiros e proveniência das peças são tema de debate atual.",
+          "isTrue": true,
+          "explanation": "Restituição e direitos das comunidades de origem estão em disputa."
+        }
+      ]
+    }
+  ]
+}

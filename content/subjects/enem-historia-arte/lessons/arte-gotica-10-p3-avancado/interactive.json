@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A teologia da luz, associada ao abade Suger, defendia que a luz da catedral deveria:",
+      "options": [
+        "apenas economizar velas",
+        "conduzir a mente do visível ao invisível, em direção a Deus",
+        "substituir a escultura dos portais",
+        "imitar os templos gregos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Para Suger, janelas e materiais preciosos elevavam o espírito da matéria luminosa à realidade celeste."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou obra com seu papel na história do gótico.",
+      "pairs": [
+        {
+          "term": "Viollet-le-Duc",
+          "meaning": "restauro de Notre-Dame e flecha no século XIX"
+        },
+        {
+          "term": "Victor Hugo",
+          "meaning": "romance de 1831 que mobilizou a preservação"
+        },
+        {
+          "term": "Jan van Eyck",
+          "meaning": "óleo flamengo e detalhe no Casal Arnolfini"
+        },
+        {
+          "term": "Catedral da Sé",
+          "meaning": "neogótico brasileiro iniciado em 1913"
+        },
+        {
+          "term": "Corporações de ofício",
+          "meaning": "financiavam vitrais e apareciam neles"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As quimeras e a flecha de Notre-Dame são originais do século XIII.",
+          "isTrue": false,
+          "explanation": "São do restauro de Viollet-le-Duc, no século XIX."
+        },
+        {
+          "text": "O incêndio de Notre-Dame ocorreu em 2019 e a reabertura, em dezembro de 2024.",
+          "isTrue": true,
+          "explanation": "O fogo destruiu cobertura e flecha; a catedral reabriu após a restauração."
+        },
+        {
+          "text": "A Catedral da Sé prova que houve gótico medieval no Brasil.",
+          "isTrue": false,
+          "explanation": "Ela é neogótica, iniciada em 1913, séculos depois do estilo medieval."
+        },
+        {
+          "text": "Giotto e Van Eyck mostram continuidades entre gótico tardio e Renascimento.",
+          "isTrue": true,
+          "explanation": "Naturalismo, retrato e observação da luz nascem dentro do mundo gótico tardio."
+        }
+      ]
+    }
+  ]
+}

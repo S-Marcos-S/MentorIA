@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um carro se move em linha reta com velocidade constante. Sobre a força resultante nele, é correto afirmar que:",
+      "options": [
+        "ela aponta no sentido do movimento e mantém a velocidade",
+        "ela é nula, pois as forças individuais se cancelam",
+        "ela é igual ao peso do carro",
+        "ela cresce com a velocidade"
+      ],
+      "answerIndex": 1,
+      "explanation": "Velocidade constante em linha reta significa aceleração nula e, pela segunda lei, resultante nula; o motor vence atrito e resistência do ar."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada força com a sua característica.",
+      "pairs": [
+        {
+          "term": "Peso",
+          "meaning": "atração gravitacional, para o centro da Terra"
+        },
+        {
+          "term": "Normal",
+          "meaning": "contato perpendicular à superfície"
+        },
+        {
+          "term": "Tração",
+          "meaning": "ao longo de fio ou cabo esticado"
+        },
+        {
+          "term": "Atrito",
+          "meaning": "opõe-se ao deslizamento ou à sua tendência"
+        },
+        {
+          "term": "Força elástica",
+          "meaning": "restauradora, proporcional à deformação da mola"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Ação e reação se anulam porque têm mesmo módulo e sentidos opostos.",
+          "isTrue": false,
+          "explanation": "Elas atuam em corpos diferentes, por isso não se anulam no diagrama de um só corpo."
+        },
+        {
+          "text": "O atrito estático pode valer menos que o seu valor máximo.",
+          "isTrue": true,
+          "explanation": "Ele se ajusta à força aplicada até o limite dado pelo produto do coeficiente pela normal."
+        },
+        {
+          "text": "Peso e normal sobre um livro apoiado formam um par ação e reação.",
+          "isTrue": false,
+          "explanation": "Ambas atuam no livro e têm naturezas distintas; a reação ao peso atua na Terra."
+        },
+        {
+          "text": "Aumentar o tempo de uma colisão reduz a força média sobre o corpo.",
+          "isTrue": true,
+          "explanation": "Para a mesma variação de quantidade de movimento, mais tempo significa menor força média."
+        }
+      ]
+    }
+  ]
+}

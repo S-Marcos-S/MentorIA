@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Leis de Newton e equilíbrio",
-    "question": "Um corpo desloca-se em MRU sob a ação de várias forças. Ao mesmo tempo, duas cargas elétricas distintas interagem sem se tocarem. De acordo com a aula, é correto afirmar que:",
+    "topic": "Segunda lei de Newton",
+    "question": "Um corpo de massa $5\\ \\mathrm{kg}$ sofre uma força resultante de $20\\ \\mathrm{N}$. O módulo da sua aceleração é:",
     "options": [
-      "a resultante sobre o corpo em MRU é nula, e as forças elétricas, mesmo sem contato, formam um par de ação e reação em corpos diferentes.",
-      "a resultante sobre o corpo em MRU é diferente de zero, pois há movimento, e as forças elétricas formam um par de ação e reação em corpos diferentes.",
-      "a resultante sobre o corpo em MRU é nula, e as forças elétricas formam um par de ação e reação atuando sobre um mesmo corpo, anulando-se.",
-      "a resultante sobre o corpo em MRU é diferente de zero, pois há movimento, e as forças elétricas só surgem quando há contato entre as cargas."
+      "$2\\ \\mathrm{m/s^2}$",
+      "$5\\ \\mathrm{m/s^2}$",
+      "$25\\ \\mathrm{m/s^2}$",
+      "$100\\ \\mathrm{m/s^2}$",
+      "$4\\ \\mathrm{m/s^2}$"
     ],
-    "answerIndex": 0,
-    "explanation": "Em repouso ou em MRU, o somatório das forças é zero, e as forças elétricas entre cargas distintas formam um par de ação e reação. A alternativa tentadora que coloca esse par no mesmo corpo erra porque, na 3ª Lei de Newton, ação e reação atuam em corpos diferentes."
+    "answerIndex": 4,
+    "explanation": "Pela segunda lei, $a = F_R/m = 20/5 = 4\\ \\mathrm{m/s^2}$. Multiplicar massa por força daria $100$, erro de quem inverte a relação; somar os valores daria $25$, sem significado físico.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Energia cinética, trabalho e potência",
-    "question": "Um corpo de massa 4 kg tem sua velocidade aumentada de 2 m/s para 4 m/s em 3 s. Aplicando Ec = mv²/2, W = ΔEc e Pot = W/Δt, os valores do trabalho e da potência são, respectivamente:",
+    "topic": "Peso e massa",
+    "question": "Uma pessoa de massa $60\\ \\mathrm{kg}$ está na Terra, onde $g = 10\\ \\mathrm{m/s^2}$. O seu peso vale:",
     "options": [
-      "W = 32 J e Pot ≈ 10,7 W.",
-      "W = 40 J e Pot ≈ 13,3 W.",
-      "W = 24 J e Pot = 8 W.",
-      "W = 24 J e Pot = 72 W."
+      "$6\\ \\mathrm{N}$",
+      "$60\\ \\mathrm{N}$",
+      "$6\\ 000\\ \\mathrm{N}$",
+      "$0{,}6\\ \\mathrm{N}$",
+      "$600\\ \\mathrm{N}$"
     ],
-    "answerIndex": 2,
-    "explanation": "Eci = 4·2²/2 = 8 J e Ecf = 4·4²/2 = 32 J, logo W = Ecf − Eci = 24 J e Pot = 24/3 = 8 W. A alternativa com W = 32 J é tentadora, mas usa apenas a energia cinética final, ignorando que o teorema exige a variação ΔEc."
+    "answerIndex": 4,
+    "explanation": "O peso é $P = m \\cdot g = 60 \\cdot 10 = 600\\ \\mathrm{N}$. A massa continua $60\\ \\mathrm{kg}$; confundir massa com peso leva à alternativa de $60\\ \\mathrm{N}$.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Forças de contato e peso na Lua",
-    "question": "Na Lua, um bloco apoiado sobre uma superfície é puxado por uma corda e tende a deslizar sobre ela. Comparando com a Terra e considerando as direções das forças de contato, é correto afirmar que:",
+    "topic": "Atrito cinético",
+    "question": "Um bloco de $10\\ \\mathrm{kg}$ desliza sobre superfície horizontal com $g = 10\\ \\mathrm{m/s^2}$, empurrado por força horizontal de $50\\ \\mathrm{N}$. Sendo $\\mu_c = 0{,}20$, a aceleração do bloco é:",
     "options": [
-      "a massa do bloco é menor e seu peso também é menor; a normal é perpendicular à superfície, o atrito é paralelo a ela e contrário à tendência de deslizamento, e a tração aponta para fora do corpo.",
-      "a massa do bloco é a mesma e seu peso é menor; a normal é perpendicular à superfície, o atrito é paralelo a ela e contrário à tendência de deslizamento, e a tração aponta para fora do corpo.",
-      "a massa do bloco é a mesma e seu peso é menor; a normal é perpendicular à superfície, o atrito é paralelo a ela e contrário à tendência de deslizamento, e a tração aponta para dentro do corpo.",
-      "a massa do bloco é a mesma e seu peso é menor; a normal é paralela à superfície, o atrito é perpendicular a ela e contrário à tendência de deslizamento, e a tração aponta para fora do corpo."
+      "$5\\ \\mathrm{m/s^2}$",
+      "$3\\ \\mathrm{m/s^2}$",
+      "$7\\ \\mathrm{m/s^2}$",
+      "$2\\ \\mathrm{m/s^2}$",
+      "$0\\ \\mathrm{m/s^2}$"
     ],
     "answerIndex": 1,
-    "explanation": "Na Lua, a massa permanece a mesma e o peso é menor que na Terra; além disso, a normal é perpendicular à superfície, o atrito é paralelo a ela e contrário à tendência de deslizamento, e a tração aponta para fora do corpo. A alternativa que reduz também a massa confunde massa com peso, que são grandezas distintas na aula."
+    "explanation": "A normal vale $100\\ \\mathrm{N}$ e o atrito cinético, $0{,}20 \\cdot 100 = 20\\ \\mathrm{N}$. A resultante é $50 - 20 = 30\\ \\mathrm{N}$, logo $a = 30/10 = 3\\ \\mathrm{m/s^2}$. Ignorar o atrito daria $5\\ \\mathrm{m/s^2}$; somá-lo à força aplicada daria $7\\ \\mathrm{m/s^2}$.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-1-fl-1hi",
-    "topic": "Dinâmica: atrito e tração dianteira",
-    "question": "Um carro de tração dianteira acelera, sem derrapar, em pista horizontal. Considerando apenas o atrito do solo sobre as rodas dianteiras (motrizes) e sobre as traseiras (livres), assinale a descrição correta dos sentidos dessas forças em relação ao movimento do carro.",
+    "id": "q-4",
+    "topic": "Ação e reação",
+    "question": "Ao caminhar, uma pessoa empurra o chão para trás com o pé e avança. Isso ocorre porque:",
     "options": [
-      "Nas dianteiras, para frente; nas traseiras, para trás, pois estas tendem a deslizar para frente.",
-      "Nas dianteiras, para frente; nas traseiras, também para frente, pois ambas empurram o chão para trás.",
-      "Nas dianteiras, para trás; nas traseiras, também para trás, pois ambas são arrastadas pelo movimento.",
-      "Nas dianteiras, para trás; nas traseiras, para frente, pois o atrito sempre se opõe ao deslocamento."
+      "o atrito do chão sobre o pé aponta para a frente, como reação ao empurrão do pé",
+      "a força do pé e a do chão se anulam, e o corpo avança por inércia",
+      "o peso da pessoa diminui durante o passo",
+      "a normal do chão empurra a pessoa para a frente",
+      "não há força horizontal sobre a pessoa"
     ],
     "answerIndex": 0,
-    "explanation": "Na roda motriz dianteira, o motor tende a fazê-la empurrar o solo para trás, e o atrito a empurra para frente. A roda traseira livre tende a deslizar para frente quando o carro avança, por isso o atrito sobre ela atua para trás; estender o sentido da roda motriz às traseiras é o erro da alternativa A."
+    "explanation": "O pé exerce força para trás sobre o chão e o chão exerce, por ação e reação, força de atrito para a frente sobre o pé. As forças não se anulam porque atuam em corpos diferentes, e a normal é vertical.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-2-fl-1hi",
-    "topic": "Dinâmica: normal no elevador",
-    "question": "Uma pessoa está sobre uma balança dentro de um elevador que sobe com aceleração. Segundo a análise da força resultante, o que ocorre com a marcação da balança e com o peso da pessoa durante essa subida acelerada?",
+    "id": "q-5",
+    "topic": "Impulso",
+    "question": "Uma força resultante média de $30\\ \\mathrm{N}$ atua sobre um corpo durante $0{,}50\\ \\mathrm{s}$. O módulo do impulso recebido é:",
     "options": [
-      "A marcação aumenta, pois a balança mede a normal, maior que o peso; o peso permanece inalterado.",
-      "A marcação aumenta, pois a balança mede o peso, que se torna maior que a normal durante a subida.",
-      "A marcação não muda, pois a normal continua igual ao peso, embora a resultante aponte para cima.",
-      "A marcação diminui, pois a balança mede a normal, menor que o peso; o peso permanece inalterado."
-    ],
-    "answerIndex": 0,
-    "explanation": "Na subida acelerada, a resultante aponta para cima, logo N - P = m·a e N = m(g + a), maior que o peso. Como a balança mede a normal, sua marcação aumenta sem que o peso se altere; a alternativa B inverte essa relação ao atribuir o aumento ao peso."
-  },
-  {
-    "id": "q-3-fl-1hi",
-    "topic": "Dinâmica: tensão em cordas",
-    "question": "Considere duas situações: (I) duas pessoas puxam as extremidades de uma mesma corda, cada uma com força de 100 N; (II) dois blocos de massas diferentes estão ligados por uma mesma corda. Sobre a tensão na corda, é correto afirmar que:",
-    "options": [
-      "Em I, vale 200 N, pela soma das forças; em II, é maior no bloco de maior massa.",
-      "Em I, vale 200 N, pela soma das forças; em II, tem o mesmo valor nos dois blocos.",
-      "Em I, vale 100 N, sem somar as forças; em II, tem o mesmo valor nos dois blocos.",
-      "Em I, vale 100 N, sem somar as forças; em II, é maior no bloco de maior massa."
+      "$60\\ \\mathrm{N \\cdot s}$",
+      "$30{,}5\\ \\mathrm{N \\cdot s}$",
+      "$15\\ \\mathrm{N \\cdot s}$",
+      "$7{,}5\\ \\mathrm{N \\cdot s}$",
+      "$0{,}017\\ \\mathrm{N \\cdot s}$"
     ],
     "answerIndex": 2,
-    "explanation": "Com 100 N em cada extremidade, a tensão na corda é de 100 N, e não a soma das duas forças. Ligando blocos de massas diferentes, a mesma corda exerce tensões de mesmo valor nos dois, como par de ação e reação; a alternativa D erra ao fazer a tensão depender da maior massa."
+    "explanation": "O impulso é $I = F_R \\cdot \\Delta t = 30 \\cdot 0{,}50 = 15\\ \\mathrm{N \\cdot s}$. Dividir força por tempo daria $60$, que não é impulso; somar os valores não tem significado físico.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Quantidade de movimento",
+    "question": "Um carrinho de massa $2\\ \\mathrm{kg}$ se move com velocidade de $6\\ \\mathrm{m/s}$. O módulo da sua quantidade de movimento é:",
+    "options": [
+      "$3\\ \\mathrm{kg \\cdot m/s}$",
+      "$8\\ \\mathrm{kg \\cdot m/s}$",
+      "$36\\ \\mathrm{kg \\cdot m/s}$",
+      "$12\\ \\mathrm{kg \\cdot m/s}$",
+      "$72\\ \\mathrm{kg \\cdot m/s}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A quantidade de movimento é $Q = m \\cdot v = 2 \\cdot 6 = 12\\ \\mathrm{kg \\cdot m/s}$. Elevar a velocidade ao quadrado pertence à energia cinética, não à quantidade de movimento.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Elevador e normal",
+    "question": "Uma pessoa de $70\\ \\mathrm{kg}$ está num elevador que acelera para cima com $2\\ \\mathrm{m/s^2}$. Adote $g = 10\\ \\mathrm{m/s^2}$. A força normal do piso sobre a pessoa vale:",
+    "options": [
+      "$560\\ \\mathrm{N}$",
+      "$700\\ \\mathrm{N}$",
+      "$840\\ \\mathrm{N}$",
+      "$140\\ \\mathrm{N}$",
+      "$1\\ 400\\ \\mathrm{N}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Na vertical, $N - P = m \\cdot a$, com $P = 700\\ \\mathrm{N}$ e $m \\cdot a = 140\\ \\mathrm{N}$, logo $N = 840\\ \\mathrm{N}$. O valor $700\\ \\mathrm{N}$ seria o peso, válido sem aceleração; $560\\ \\mathrm{N}$ corresponderia a acelerar para baixo.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Conservação da quantidade de movimento",
+    "question": "Um carrinho de $2\\ \\mathrm{kg}$, a $6\\ \\mathrm{m/s}$, colide com outro de $4\\ \\mathrm{kg}$ em repouso e os dois passam a se mover juntos, sem impulso externo relevante. A velocidade final do conjunto é:",
+    "options": [
+      "$6\\ \\mathrm{m/s}$",
+      "$4\\ \\mathrm{m/s}$",
+      "$3\\ \\mathrm{m/s}$",
+      "$2\\ \\mathrm{m/s}$",
+      "$1\\ \\mathrm{m/s}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A quantidade de movimento inicial é $2 \\cdot 6 = 12\\ \\mathrm{kg \\cdot m/s}$. Após a colisão, a massa total é $6\\ \\mathrm{kg}$, logo $v = 12/6 = 2\\ \\mathrm{m/s}$. Conservar a energia cinética, em vez da quantidade de movimento, levaria a outro valor.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Lei de Hooke",
+    "question": "Uma mola de constante elástica $200\\ \\mathrm{N/m}$ é deformada de $0{,}10\\ \\mathrm{m}$. O módulo da força elástica é:",
+    "options": [
+      "$2\\ \\mathrm{N}$",
+      "$20\\ \\mathrm{N}$",
+      "$200\\ \\mathrm{N}$",
+      "$2\\ 000\\ \\mathrm{N}$",
+      "$0{,}0005\\ \\mathrm{N}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela lei de Hooke, $F_{el} = k \\cdot x = 200 \\cdot 0{,}10 = 20\\ \\mathrm{N}$. Dividir a constante pela deformação daria $2\\ 000\\ \\mathrm{N}$, invertendo a relação.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Inércia",
+    "question": "Numa freada brusca, o passageiro sem cinto é projetado para a frente porque:",
+    "options": [
+      "o corpo tende a manter a velocidade que tinha, enquanto o carro desacelera",
+      "uma força o empurra para a frente durante a freada",
+      "o peso do passageiro aumenta na freada",
+      "a normal do banco o lança para a frente",
+      "o atrito com o banco aponta para a frente"
+    ],
+    "answerIndex": 0,
+    "explanation": "É a inércia: o carro diminui a velocidade, mas o corpo tende a conservar o movimento anterior até que uma força, como a do cinto, o detenha. Nenhuma força nova o empurra para a frente.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Atrito estático",
+    "question": "Um bloco sobre superfície horizontal tem normal de $200\\ \\mathrm{N}$ e coeficiente de atrito estático $0{,}40$. Ele é empurrado horizontalmente com $60\\ \\mathrm{N}$ e permanece em repouso. O módulo do atrito estático sobre o bloco é:",
+    "options": [
+      "$80\\ \\mathrm{N}$",
+      "$140\\ \\mathrm{N}$",
+      "$0\\ \\mathrm{N}$",
+      "$60\\ \\mathrm{N}$",
+      "$20\\ \\mathrm{N}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "O atrito máximo seria $0{,}40 \\cdot 200 = 80\\ \\mathrm{N}$, mas, em repouso, o atrito estático se ajusta e equilibra o empurrão de $60\\ \\mathrm{N}$. Usar automaticamente o valor máximo é a pegadinha clássica.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Teorema do impulso",
+    "question": "Uma bola de $0{,}50\\ \\mathrm{kg}$ chega a uma parede a $10\\ \\mathrm{m/s}$ e volta a $10\\ \\mathrm{m/s}$ em sentido contrário, com contato de $0{,}020\\ \\mathrm{s}$. O módulo da força média exercida pela parede é:",
+    "options": [
+      "$0\\ \\mathrm{N}$",
+      "$250\\ \\mathrm{N}$",
+      "$500\\ \\mathrm{N}$",
+      "$1\\ 000\\ \\mathrm{N}$",
+      "$25\\ \\mathrm{N}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A variação da quantidade de movimento tem módulo $0{,}50 \\cdot (10 + 10) = 10\\ \\mathrm{kg \\cdot m/s}$, pois o sentido se inverte. A força média é $10/0{,}020 = 500\\ \\mathrm{N}$. Considerar a variação nula, por a rapidez ser a mesma, ignora o caráter vetorial.",
+    "difficulty": "dificil"
   }
 ]

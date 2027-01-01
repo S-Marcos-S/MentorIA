@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O antropocentrismo renascentista significa principalmente:",
+      "options": [
+        "a eliminação completa da religião das obras",
+        "o ser humano no centro das preocupações culturais",
+        "a cópia de fotografias da natureza",
+        "a recusa de qualquer modelo antigo"
+      ],
+      "answerIndex": 1,
+      "explanation": "O ser humano vira a medida da cultura e da imagem, embora os temas religiosos continuem dominantes."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Brunelleschi",
+          "meaning": "demonstra a perspectiva e ergue a cúpula de Florença"
+        },
+        {
+          "term": "Alberti",
+          "meaning": "teoriza a perspectiva no tratado Da Pintura"
+        },
+        {
+          "term": "Masaccio",
+          "meaning": "aplica a perspectiva no afresco da Trindade"
+        },
+        {
+          "term": "Mecenato",
+          "meaning": "financiamento da arte por papas e famílias ricas"
+        },
+        {
+          "term": "Contrapposto",
+          "meaning": "peso apoiado numa perna, outra relaxada"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A perspectiva linear organiza o espaço com linhas que convergem para um ponto de fuga.",
+          "isTrue": true,
+          "explanation": "É o mecanismo demonstrado por Brunelleschi e teorizado por Alberti."
+        },
+        {
+          "text": "As obras renascentistas abandonaram os temas religiosos.",
+          "isTrue": false,
+          "explanation": "Temas bíblicos dominam a produção, encomendada também por papas."
+        },
+        {
+          "text": "O realismo renascentista idealiza a natureza segundo proporções harmoniosas.",
+          "isTrue": true,
+          "explanation": "A observação é corrigida pelo ideal clássico de beleza."
+        },
+        {
+          "text": "A pintura medieval era incapaz de representar qualquer coisa.",
+          "isTrue": false,
+          "explanation": "Ela usava outra lógica, simbólica e hierárquica, não a da profundidade mensurável."
+        }
+      ]
+    }
+  ]
+}
