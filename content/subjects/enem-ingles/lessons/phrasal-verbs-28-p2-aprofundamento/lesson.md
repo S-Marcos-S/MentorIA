@@ -18,9 +18,11 @@ Já os phrasal verbs **inseparáveis** nunca aceitam objeto no meio, porque a se
 
 Como saber se um phrasal verb é separável? Não há regra perfeita, mas há padrões úteis. Combinações com **up**, **off**, **on**, **out**, **down** e **back** tendem a ser separáveis quando transitivas: **clean up the room**, **take off your shoes**, **write down the address**. Combinações terminadas em preposição como **for**, **after**, **into**, **over** e **with** tendem a ser inseparáveis. Dicionários de aprendizagem marcam essa informação, e a prática de leitura a consolida. Para a prova, o essencial é reconhecer as duas arquiteturas ao encontrá-las, sem estranhar o objeto no meio.
 
+[[interactive:int-1]]
+
 ## 3. Aprofundamento Técnico e Mecanismos
 
-![Diagrama: objeto antes ou depois da partícula, pronome obrigatoriamente no meio e phrasal verbs de três partes](images/phrasal-verbs-separabilidade.webp)
+![Diagrama: objeto antes ou depois da partícula, pronome obrigatoriamente no meio e phrasal verbs de três partes](images/phrasal-verbs-separabilidade.svg)
 
 O aprofundamento traz os **phrasal verbs de três partes**, formados por verbo, advérbio e preposição, sempre inseparáveis e com objeto depois do bloco inteiro. **Put up with** significa tolerar: **I cannot put up with this noise**, não suporto esse barulho. **Look forward to** significa aguardar com expectativa, e pede substantivo ou verbo com **ing**: **we look forward to meeting you**, aguardamos ansiosamente conhecê-lo. **Get along with** é dar-se bem com alguém. **Come up with** é inventar, propor uma ideia: **she came up with a brilliant solution**. **Keep up with** é acompanhar o ritmo de. **Run out of**, já conhecido, também é de três partes. **Get rid of** é livrar-se de. **Take care of** é cuidar de, sinônimo de **look after**.
 
@@ -29,6 +31,8 @@ Outro mecanismo produtivo são as **famílias por verbo base**. O verbo **get** 
 Há também os pares de **registro**: muitos phrasal verbs têm um equivalente formal de origem latina, usado em textos acadêmicos. **Put off** equivale a **postpone**, adiar; **find out** a **discover**, descobrir; **carry out** a **conduct** ou **perform**, realizar; **set up** a **establish**, estabelecer; **bring about** a **cause**, causar; **look into** a **investigate**, investigar. O ENEM mistura os dois registros: o texto pode usar a forma formal e a alternativa correta trazer o phrasal verb, ou o contrário. Reconhecer a equivalência é uma habilidade de paráfrase que vale pontos em várias questões de interpretação.
 
 Por fim, a **polissemia** continua: **take up** é começar um hobby, mas também ocupar tempo ou espaço; **bring up** é criar filhos e também levantar um tema numa reunião; **work out** é exercitar-se, resolver um problema e dar certo. O objeto e o contexto decidem. **She works out every morning** fala de academia; **the plan worked out** fala de sucesso; **work out the answer** fala de cálculo. Ler o objeto é ler o sentido.
+
+[[interactive:int-2]]
 
 ## 4. Como o ENEM Cobra e Pegadinhas
 
@@ -45,6 +49,8 @@ Questão típica: **The city council decided to put the construction of the new 
 Passo um: localize o verbo e a partícula distante. **Put** aparece antes de **the construction of the new hospital** e **off** vem depois do objeto longo: é o phrasal verb separável **put off**, que significa **adiar**. Passo dois: confirme pelo complemento **until next year**, até o ano que vem, que combina perfeitamente com adiamento, e pelos protestos dos moradores, que fazem sentido diante de um atraso, não de uma conclusão antecipada. Passo três: elimine. Concluir antes do prazo é o oposto. Transferir de cidade não está no texto. Aprovar sem protestos contradiz **despite protests**. Falta de médicos inventa uma causa ausente. Resta a alternativa b.
 
 Segundo exemplo, rápido: **We are looking forward to hearing from you soon**, frase clássica de e-mail formal. O bloco de três partes **look forward to** pede verbo com **ing**, **hearing**, e significa aguardamos ansiosamente notícias suas. Quem traduz olhar para frente erra a questão inteira. Junte as peças, leia o bloco, confirme pelo contexto: o método da primeira parte continua valendo, agora com arquiteturas mais complexas.
+
+[[interactive:int-3]]
 
 ## Pontos-chave
 

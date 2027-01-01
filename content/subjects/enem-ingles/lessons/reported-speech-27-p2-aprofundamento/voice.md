@@ -1,9 +1,4 @@
-# Aula em Voz — 27.2 - Reported Speech: Aprofundamento e Aplicações
-
-- Matéria: Inglês
-- Tema: Reported Speech
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 27.2 - Reported Speech: Aprofundamento e Aplicações
 
 ## Roteiro / transcrição
 

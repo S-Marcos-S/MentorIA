@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"The company claims that the product is safe\", o texto garante que:",
+      "options": [
+        "o produto é seguro.",
+        "a empresa alegou que o produto é seguro.",
+        "o jornal testou o produto.",
+        "a segurança foi provada em estudo."
+      ],
+      "answerIndex": 1,
+      "explanation": "Claim marca alegação não comprovada: o texto registra o que a empresa afirmou, sem endossar."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu valor no relato.",
+      "pairs": [
+        {
+          "term": "claim",
+          "meaning": "alegação não comprovada"
+        },
+        {
+          "term": "admit",
+          "meaning": "concessão, reconhecimento"
+        },
+        {
+          "term": "deny",
+          "meaning": "negação"
+        },
+        {
+          "term": "according to",
+          "meaning": "atribuição à fonte citada"
+        },
+        {
+          "term": "it is believed",
+          "meaning": "crença sem fonte nomeada"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"She said she lives in Recife\", o presente sugere que ela continua morando lá.",
+          "isTrue": true,
+          "explanation": "Sem backshift, quem relata marca a informação como ainda verdadeira."
+        },
+        {
+          "text": "\"He said he was busy\" afirma que ele não está mais ocupado.",
+          "isTrue": false,
+          "explanation": "O passado é só o recuo de is; não informa a situação atual."
+        },
+        {
+          "text": "Na citação mista, o trecho entre aspas é palavra exata da fonte.",
+          "isTrue": true,
+          "explanation": "Fora das aspas fala o jornal; dentro, a fonte."
+        },
+        {
+          "text": "A condicional irreal recua de novo no relato: if he had had money, he would have traveled.",
+          "isTrue": false,
+          "explanation": "If he had money, he would travel já está na forma distante e permanece."
+        }
+      ]
+    }
+  ]
+}

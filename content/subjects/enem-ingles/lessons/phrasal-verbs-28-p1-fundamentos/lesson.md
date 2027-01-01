@@ -18,9 +18,11 @@ Outra noção fundamental é que só o verbo se conjuga; a partícula nunca muda
 
 Também é importante distinguir phrasal verb de uma simples sequência de verbo mais preposição de lugar. Em **she ran up the stairs**, ela subiu as escadas correndo, **up** indica direção e pode ser substituído por outras direções sem criar um verbo novo. Já em **she gave up smoking**, ela parou de fumar, **up** faz parte do significado de desistir e não pode ser retirado. O teste prático é perguntar se retirar a partícula destrói ou altera profundamente o sentido. Se altera, você está diante de um phrasal verb.
 
+[[interactive:int-1]]
+
 ## 3. Aprofundamento Técnico e Mecanismos
 
-![Diagrama: phrasal verb como verbo mais partícula, com sentidos orientadores de up, out, off e back](images/phrasal-verbs-estrutura.webp)
+![Diagrama: phrasal verb como verbo mais partícula, com sentidos orientadores de up, out, off e back](images/phrasal-verbs-estrutura.svg)
 
 O mecanismo que organiza esse vocabulário é o **sentido orientador da partícula**. As partículas não são aleatórias: cada uma carrega uma ideia espacial que, por extensão, gera sentidos figurados recorrentes. Conhecer essas ideias permite inferir o significado de combinações novas, habilidade valiosa quando o texto traz um phrasal verb desconhecido.
 
@@ -29,6 +31,8 @@ A partícula **up** indica movimento para cima e também **completude**, a ideia
 Esse mapa mental transforma uma lista infinita em famílias compreensíveis. Diante de **the tickets sold out**, a ideia de esgotamento de **out** conduz ao sentido correto. Diante de **please slow down**, a redução de **down** resolve. Nem sempre a inferência é perfeita, pois há casos opacos, mas ela funciona como primeira hipótese, a ser confirmada pelo contexto da frase e pelo assunto do texto.
 
 Há ainda a questão da **transitividade**: alguns phrasal verbs não pedem objeto, como **wake up** e **go out**; outros pedem objeto, como **turn off the light**, desligue a luz, e **look for my keys**, procurar minhas chaves. Reconhecer se há objeto e qual é ele ajuda a montar o sentido da frase, principalmente em textos longos, nos quais o objeto pode estar distante do verbo. Nesta etapa, basta identificar a combinação e seu objeto; a posição do objeto, que gera pegadinhas clássicas, será aprofundada na segunda parte da trilha.
+
+[[interactive:int-2]]
 
 ## 4. Como o ENEM Cobra e Pegadinhas
 
@@ -45,6 +49,8 @@ Vamos resolver uma questão típica. Texto: **After months of drought, the small
 Passo um: identifique a unidade. **Run** sozinho é correr, mas **run out of** é um phrasal verb consagrado que significa **ficar sem, esgotar**. A partícula **out** carrega a ideia de esgotamento, como em **sell out**, esgotar ingressos. Passo dois: confirme pelo contexto. Houve meses de seca, **drought**, e as famílias passaram a depender de caminhões que traziam suprimentos da capital. Isso só faz sentido se a água local acabou. Passo três: elimine os distratores. Correr para fora é tradução literal de **run out** sem o **of** e sem considerar o conjunto. Desperdiçar correndo mistura os dois sentidos sem apoio no texto. Exportar água contradiz a dependência de caminhões. Encontrar nova fonte contradiz a seca e a necessidade de suprimento externo. Resta a alternativa b, ficou sem água.
 
 Repare no método: unidade primeiro, partícula como pista, contexto como juiz, eliminação pelo absurdo. Esse mesmo roteiro resolve a maioria das questões de phrasal verbs do ENEM, mesmo quando a combinação é desconhecida, porque o texto sempre oferece pistas suficientes para inferir o sentido. Guarde também o parente próximo: **run out** sem objeto significa acabar, como em **time is running out**, o tempo está acabando; **run out of** mais substantivo significa ficar sem aquele item. Pequenas diferenças de construção mudam a tradução, e a prova adora esse detalhe.
+
+[[interactive:int-3]]
 
 ## Pontos-chave
 

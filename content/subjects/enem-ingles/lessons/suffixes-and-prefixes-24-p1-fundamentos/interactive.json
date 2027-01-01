@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"unbelievable\", o prefixo un- e o sufixo -able indicam, respectivamente:",
+      "options": [
+        "repetição e pessoa que faz",
+        "negação e que pode ser feito",
+        "erro e qualidade",
+        "oposição e modo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Un- nega e -able indica que pode ser feito: que não pode ser acreditado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "unfair",
+          "meaning": "injusto, prefixo de negação"
+        },
+        {
+          "term": "teacher",
+          "meaning": "professor, pessoa que ensina"
+        },
+        {
+          "term": "kindness",
+          "meaning": "gentileza, substantivo de qualidade"
+        },
+        {
+          "term": "quickly",
+          "meaning": "rapidamente, advérbio de modo"
+        },
+        {
+          "term": "homeless",
+          "meaning": "sem casa, sem-teto"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Prefixos mudam principalmente a classe gramatical da palavra.",
+          "isTrue": false,
+          "explanation": "Prefixos mudam principalmente o sentido; sufixos mudam a classe."
+        },
+        {
+          "text": "Useful e useless são opostos formados pela mesma base.",
+          "isTrue": true,
+          "explanation": "-ful é cheio de e -less é sem."
+        },
+        {
+          "text": "Kindness é um substantivo formado por kind + -ness.",
+          "isTrue": true,
+          "explanation": "-ness forma substantivos de qualidade a partir de adjetivos."
+        },
+        {
+          "text": "Toda palavra terminada em -ly é advérbio.",
+          "isTrue": false,
+          "explanation": "Friendly e lonely são adjetivos; o contexto decide."
+        }
+      ]
+    }
+  ]
+}

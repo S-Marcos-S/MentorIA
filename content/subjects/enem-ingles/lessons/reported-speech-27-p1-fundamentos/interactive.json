@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Ana disse: \"I am tired.\" Qual é o relato correto?",
+      "options": [
+        "Ana said me she was tired.",
+        "Ana told she was tired.",
+        "Ana said she was tired.",
+        "Ana said she is tired yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "Say não leva a pessoa colada e o am recua para was depois de said. Com a pessoa, seria Ana told me she was tired."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada expressão da fala original com a forma no relato.",
+      "pairs": [
+        {
+          "term": "now",
+          "meaning": "then"
+        },
+        {
+          "term": "today",
+          "meaning": "that day"
+        },
+        {
+          "term": "tomorrow",
+          "meaning": "the next day"
+        },
+        {
+          "term": "yesterday",
+          "meaning": "the day before"
+        },
+        {
+          "term": "here",
+          "meaning": "there"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"The mayor said the bridge would open in June\", o would é o will original recuado, e não uma condição nova.",
+          "isTrue": true,
+          "explanation": "O backshift transforma will em would; não há condição na frase."
+        },
+        {
+          "text": "A forma \"She said me that she was busy\" está correta.",
+          "isTrue": false,
+          "explanation": "Com a pessoa colada no verbo usa-se told: She told me that she was busy."
+        },
+        {
+          "text": "O that depois de say e tell é opcional na conversa.",
+          "isTrue": true,
+          "explanation": "She said she was tired e She told me she was tired estão corretos sem that."
+        },
+        {
+          "text": "Em \"He said he had lost his keys\", a perda aconteceu depois do relato.",
+          "isTrue": false,
+          "explanation": "O had mais particípio marca o fato mais antigo, anterior ao relato."
+        }
+      ]
+    }
+  ]
+}

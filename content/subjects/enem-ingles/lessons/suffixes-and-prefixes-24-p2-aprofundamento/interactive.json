@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O sufixo -tion forma substantivos de ação, processo ou resultado: pollution é poluição.",
+      "id": "int-1",
+      "options": [
+        "um verbo no passado",
+        "um substantivo que indica processo ou resultado",
+        "um adjetivo de possibilidade",
+        "um advérbio de modo"
+      ],
+      "prompt": "Em \"Pollution threatens the health of coastal communities\", a palavra pollution é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "antes",
+          "term": "pre-"
+        },
+        {
+          "meaning": "de novo, outra vez",
+          "term": "re-"
+        },
+        {
+          "meaning": "excesso ou acima",
+          "term": "over-"
+        },
+        {
+          "meaning": "abaixo ou insuficiência",
+          "term": "under-"
+        },
+        {
+          "meaning": "entre",
+          "term": "inter-"
+        }
+      ],
+      "prompt": "Combine cada prefixo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "-ful indica presença e -less indica ausência da qualidade.",
+          "isTrue": true,
+          "text": "Careful e careless são opostos: cuidadoso e descuidado."
+        },
+        {
+          "explanation": "Water e river não têm sufixo agentivo; é um falso corte.",
+          "isTrue": false,
+          "text": "Toda palavra terminada em -er indica a pessoa que faz algo, como water e river."
+        },
+        {
+          "explanation": "Over- é excesso e under- é insuficiência: superestimar e subestimar.",
+          "isTrue": true,
+          "text": "Overestimate e underestimate têm sentidos opostos."
+        },
+        {
+          "explanation": "-able indica possibilidade: readable é legível, aquilo que pode ser lido.",
+          "isTrue": false,
+          "text": "O sufixo -able indica que algo já foi feito no passado."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

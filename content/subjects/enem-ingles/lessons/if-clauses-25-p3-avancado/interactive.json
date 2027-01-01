@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"If the team had checked the weather, they would have cancelled the trip\", o fato real é que a equipe:",
+      "options": [
+        "verificou o tempo e cancelou a viagem",
+        "não verificou o tempo e não cancelou a viagem",
+        "verificará o tempo amanhã",
+        "cancelou a viagem por outro motivo confirmado"
+      ],
+      "answerIndex": 1,
+      "explanation": "No third conditional, o fato real é o contrário do imaginado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Had I known",
+          "meaning": "se eu tivesse sabido, inversão formal"
+        },
+        {
+          "term": "I wish I had studied more",
+          "meaning": "queria ter estudado mais, arrependimento"
+        },
+        {
+          "term": "would have + particípio",
+          "meaning": "resultado passado imaginário"
+        },
+        {
+          "term": "now / still",
+          "meaning": "resultado presente na mixed conditional"
+        },
+        {
+          "term": "if only",
+          "meaning": "se ao menos, desejo contrário à realidade"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Had officials invested earlier é uma pergunta sobre um investimento real.",
+          "isTrue": false,
+          "explanation": "É inversão formal: se as autoridades tivessem investido antes."
+        },
+        {
+          "text": "Em If she had taken the job, she would live abroad now, o resultado é presente.",
+          "isTrue": true,
+          "explanation": "Would + verbo base com now indica resultado presente: mixed conditional."
+        },
+        {
+          "text": "I wish I had known lamenta não ter sabido.",
+          "isTrue": true,
+          "explanation": "Wish + past perfect expressa arrependimento passado."
+        },
+        {
+          "text": "If I would have known é a forma correta do third conditional.",
+          "isTrue": false,
+          "explanation": "O correto é If I had known; would não entra após if."
+        }
+      ]
+    }
+  ]
+}

@@ -1,43 +1,38 @@
-# Aula em Voz — 28.2 - Phrasal Verbs: Aprofundamento e Aplicações
-
-- Matéria: Inglês
-- Tema: Phrasal Verbs
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 28.2 - Phrasal Verbs: Aprofundamento e Aplicações
 
 ## Roteiro / transcrição
 
-Na leitura real, as peças do phrasal verb nem sempre ficam juntas. She turned the lights off coloca o objeto entre o verbo e a partícula. They called the whole trip off significa que cancelaram a viagem inteira, com o off bem distante do called.
+Na leitura real, as peças de um phrasal verb nem sempre ficam juntas. She turned the lights off coloca o objeto entre o verbo e a partícula. They called the whole trip off significa que cancelaram a viagem inteira, com o off bem distante do called.
 
-Esse fenômeno é a separabilidade. Um phrasal verb transitivo separável aceita o objeto antes ou depois da partícula, sem mudar o sentido. Turn off the light e turn the light off são equivalentes: desligue a luz, das duas maneiras.
+Esse fenômeno tem nome: separabilidade. Alguns phrasal verbs permitem, e às vezes exigem, que o objeto entre no meio da construção.
 
-Quando o objeto é longo, ele costuma ir depois da partícula, para não afastar demais as peças. She put off the meeting with the foreign investors: ela adiou a reunião com os investidores estrangeiros. Objeto curto aparece muito no meio.
+Um phrasal verb transitivo separável aceita o objeto antes ou depois da partícula, sem mudar o sentido. Turn off the light e turn the light off são equivalentes: desligue a luz, das duas maneiras. Pick up the children e pick the children up significam buscar as crianças.
 
-A regra de ouro envolve os pronomes objeto: it, them, him, her, me, us. Com separável, o pronome vai obrigatoriamente no meio. Turn it off, nunca turn off it. Pick them up. Give it back, devolva isso. Essa estrutura cai muito em prova.
+Quando o objeto é longo, a preferência natural é colocá-lo depois da partícula, para não afastar demais as duas peças. She put off the meeting with the foreign investors quer dizer que ela adiou a reunião com os investidores estrangeiros.
 
-Ao ler, o pronome no meio é um sinal luminoso: ali há um phrasal verb separável, e o pronome retoma algo mencionado antes no texto. She picked it up at the airport só se entende sabendo o que esse it retoma, talvez uma encomenda citada antes.
+A regra de ouro envolve os pronomes objeto: it, them, him, her, me, us, you. Com phrasal verb separável, o pronome vai obrigatoriamente no meio. Turn it off, nunca turn off it. Pick them up, nunca pick up them. Give it back, devolva isso.
 
-Já os inseparáveis nunca aceitam objeto no meio, porque a segunda palavra é preposição colada ao objeto. Look after the baby, cuide do bebê. Look after her, cuide dela, jamais look her after. O mesmo vale para look for, procurar, e depend on, depender de.
+Ao ler, o pronome no meio funciona como um sinal luminoso: ali há um phrasal verb separável, e o pronome retoma algo mencionado antes no texto. She picked it up at the airport só se entende por completo sabendo o que esse it retoma, talvez uma encomenda citada algumas linhas antes.
 
-Não há regra perfeita para saber quem é separável, mas há padrões. Combinações com up, off, on, out, down e back tendem a ser separáveis: clean up the room, write down the address. Terminadas em for, after, into, over e with, tendem a ser inseparáveis.
+Já os phrasal verbs inseparáveis nunca aceitam objeto no meio, porque a segunda palavra é uma preposição que precisa ficar colada ao objeto. Look after the baby é cuide do bebê, e look after her é cuide dela, jamais com o pronome no meio. O mesmo vale para look for, procurar; run into, encontrar por acaso; get over, superar; deal with, lidar com; depend on, depender de; listen to, escutar.
 
-O aprofundamento traz os de três partes, sempre inseparáveis, com objeto depois do bloco. Put up with é tolerar: I cannot put up with this noise. Come up with é inventar uma ideia. Get rid of é livrar-se de alguma coisa.
+Não existe regra perfeita para saber quem é separável, mas há padrões úteis. Combinações com up, off, on, out, down e back tendem a ser separáveis quando transitivas: clean up the room, take off your shoes, write down the address. Combinações terminadas em preposição, como for, after, into, over e with, tendem a ser inseparáveis.
 
-Look forward to merece atenção especial: significa aguardar com expectativa e pede substantivo ou verbo com ing. We look forward to meeting you. Aquele to é preposição, então nada de infinitivo depois dele. É erro clássico e pegadinha frequente.
+O aprofundamento traz também os phrasal verbs de três partes, formados por verbo, advérbio e preposição, sempre inseparáveis e com o objeto depois do bloco inteiro. Put up with significa tolerar: I cannot put up with this noise, não suporto esse barulho. Come up with é inventar, propor uma ideia. Get rid of é livrar-se de alguma coisa.
 
-Outro mecanismo produtivo são as famílias por verbo base. Get gera get up, get over, superar, get along, dar-se bem, get back, voltar. Take gera take off, take over, assumir o controle, take up, começar um hobby, take after, parecer-se com um parente.
+Look forward to merece atenção especial: significa aguardar com expectativa e pede substantivo ou verbo com ing. We look forward to meeting you é aguardamos ansiosamente conhecê-lo. Aquele to é preposição, e não marca de infinitivo, então nada de verbo na forma base depois dele.
 
-Put gera put on, vestir, put off, adiar, put away, guardar. Bring gera bring up, criar uma criança ou mencionar um assunto, e bring about, causar. Estudar por famílias organiza dezenas de combinações frequentes em textos de prova.
+Outro mecanismo produtivo são as famílias por verbo base. O verbo get gera get up, levantar; get over, superar; get along, dar-se bem; get back, voltar; get rid of, livrar-se. O verbo take gera take off, decolar ou tirar; take over, assumir o controle; take up, começar um hobby; take after, parecer-se com um parente. O verbo bring gera bring up, criar uma criança ou mencionar um assunto, e bring about, causar.
 
-Muitos phrasal verbs têm equivalente formal latino. Put off é postpone, adiar. Find out é discover. Carry out é realizar uma pesquisa. Look into é investigate, investigar. O ENEM mistura os registros: texto com um, alternativa certa com o outro.
 
-A polissemia continua decidida pelo objeto. She works out every morning fala de academia. The plan worked out fala de dar certo. Work out the answer fala de resolver um cálculo. Ler o objeto é ler o sentido da combinação inteira.
+Muitos phrasal verbs têm um equivalente formal, de origem latina, usado em textos acadêmicos. Put off equivale a postpone, adiar. Find out equivale a discover, descobrir. Carry out é realizar uma pesquisa. Look into é investigate, investigar. Set up é establish, estabelecer. O ENEM mistura os dois registros: o texto pode usar a forma formal e a alternativa certa trazer o phrasal verb, ou o contrário.
 
-Vamos ao exemplo resolvido. The city council decided to put the construction of the new hospital off until next year. Put separado de off pelo objeto longo forma put off, adiar. O complemento até o ano que vem e os protestos dos moradores confirmam.
+A polissemia, os vários sentidos de uma mesma combinação, continua decidida pelo objeto e pelo contexto. She works out every morning fala de academia, de exercitar-se. The plan worked out fala de um plano que deu certo. Work out the answer fala de resolver um cálculo.
 
-As pegadinhas estruturais são claras: não reconhecer o phrasal verb separado, como em turned the proposal down, rejeitou a proposta; traduzir só duas partes de um bloco de três; e confundir membros da mesma família, como put off e put out.
+Vamos ao exemplo resolvido. The city council decided to put the construction of the new hospital off until next year, apesar dos protestos dos moradores. Put aparece antes de um objeto longo, e off vem depois dele: juntos, formam put off, adiar. O complemento até o ano que vem confirma o adiamento, e os protestos fazem sentido diante de um atraso, não de uma conclusão antecipada.
 
-A estratégia ganha um passo novo: verbo comum seguido, algumas palavras depois, de partícula solta como off, up ou down, é suspeito de phrasal verb separado. Junte as peças mentalmente antes de traduzir, verifique o pronome e leia blocos de três partes de uma vez.
+As pegadinhas desta etapa são estruturais. Não reconhecer o phrasal verb separado pelo objeto, como em turned the proposal down, rejeitou a proposta. Traduzir só duas partes de um bloco de três, como em look forward to. E confundir membros da mesma família, como put off, adiar, contra put out, apagar ou publicar.
 
-Fechando nos pontos-chave: separáveis aceitam objeto no meio, pronome vai sempre no meio, inseparáveis mantêm sequência fixa, três partes formam bloco único e equivalentes formais ajudam na paráfrase. A próxima parte ataca os casos avançados e as pegadinhas finas.
+A estratégia de leitura ganha, portanto, um passo novo: ao encontrar um verbo comum seguido, algumas palavras depois, de uma partícula solta como off, up, down ou out, suspeite de um phrasal verb separado e junte as peças mentalmente antes de traduzir. Verifique se há um pronome no meio, pois ele confirma a separabilidade e aponta o referente. Em combinações de três partes, leia o bloco inteiro de uma vez. E quando a alternativa oferecer um verbo formal como postpone ou investigate, considere que ele pode ser a paráfrase exata do phrasal verb do texto.
 
+Nos pontos que ficam: separáveis aceitam o objeto no meio ou depois da partícula, o pronome vai sempre no meio, inseparáveis mantêm a sequência fixa, três partes formam um bloco único e os equivalentes formais ajudam na paráfrase.

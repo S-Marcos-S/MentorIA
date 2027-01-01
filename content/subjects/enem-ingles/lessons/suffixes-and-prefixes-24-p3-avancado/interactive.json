@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Bio- é vida, e não bi- (dois): biodiversity é biodiversidade.",
+      "id": "int-1",
+      "options": [
+        "dois tipos de vida",
+        "diversidade da vida",
+        "estudo dos animais",
+        "vida subterrânea"
+      ],
+      "prompt": "Em \"Biodiversity declines when forests are removed\", a palavra biodiversity significa:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "água",
+          "term": "hydro-"
+        },
+        {
+          "meaning": "calor",
+          "term": "thermo-"
+        },
+        {
+          "meaning": "estudo de",
+          "term": "-logy"
+        },
+        {
+          "meaning": "metade ou parcial",
+          "term": "semi-"
+        },
+        {
+          "meaning": "processo amplo",
+          "term": "-ization"
+        }
+      ],
+      "prompt": "Combine cada afixo clássico com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Inflammable é inflamável, o mesmo que flammable; o in- ali não nega.",
+          "isTrue": false,
+          "text": "Inflammable significa não inflamável, por causa do prefixo de negação."
+        },
+        {
+          "explanation": "O sentido se afastou das peças: awful hoje é horrível.",
+          "isTrue": true,
+          "text": "Awful, no uso atual, significa horrível."
+        },
+        {
+          "explanation": "Inter- é entre e intra- é dentro.",
+          "isTrue": false,
+          "text": "Inter- e intra- significam a mesma coisa."
+        },
+        {
+          "explanation": "Desert mais -ification, processo: desertificação.",
+          "isTrue": true,
+          "text": "Desertification pode ser decifrada como processo de tornar-se deserto."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

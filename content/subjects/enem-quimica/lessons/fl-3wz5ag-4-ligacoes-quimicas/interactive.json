@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Íons presos no retículo ganham mobilidade ao dissolver: é o comportamento típico do composto iônico.",
+      "id": "int-1",
+      "options": [
+        "metálica",
+        "iônica",
+        "covalente molecular",
+        "nenhuma ligação"
+      ],
+      "prompt": "Um sólido não conduz eletricidade, mas conduz quando dissolvido em água e funde a temperatura muito alta. A ligação predominante é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "iônica",
+          "term": "NaCl"
+        },
+        {
+          "meaning": "covalente",
+          "term": "H2O"
+        },
+        {
+          "meaning": "metálica",
+          "term": "Cu (fio de cobre)"
+        },
+        {
+          "meaning": "covalente",
+          "term": "CO2"
+        },
+        {
+          "meaning": "metálica (liga)",
+          "term": "Aço"
+        }
+      ],
+      "prompt": "Combine cada substância com sua ligação predominante.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Rompem-se as interações entre moléculas; a molécula de água continua intacta no vapor.",
+          "isTrue": false,
+          "text": "Ao ferver a água, rompem-se as ligações covalentes dentro da molécula."
+        },
+        {
+          "explanation": "Elétrons deslocalizados circulam nas camadas da grafite.",
+          "isTrue": true,
+          "text": "A grafite conduz eletricidade apesar de ser uma substância covalente."
+        },
+        {
+          "explanation": "O sal é um retículo de íons na proporção de um para um, não moléculas.",
+          "isTrue": false,
+          "text": "Existe uma molécula isolada de NaCl no sal de cozinha sólido."
+        },
+        {
+          "explanation": "As camadas de cátions deslizam sem romper a ligação, pois os elétrons envolvem todos os cátions.",
+          "isTrue": true,
+          "text": "O mar de elétrons explica a maleabilidade dos metais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

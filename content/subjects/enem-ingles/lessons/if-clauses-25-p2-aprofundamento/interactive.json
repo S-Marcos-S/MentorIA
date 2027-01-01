@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"If I were you, I would read the instructions first\", o autor está:",
+      "options": [
+        "afirmando que trocou de identidade",
+        "dando um conselho",
+        "relatando um fato passado",
+        "fazendo uma promessa"
+      ],
+      "answerIndex": 1,
+      "explanation": "If I were you, I would... é o bloco fixo de conselho: se eu fosse você, leria as instruções primeiro."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "unless",
+          "meaning": "a menos que, se não"
+        },
+        {
+          "term": "provided that",
+          "meaning": "desde que, condição exigida"
+        },
+        {
+          "term": "as long as",
+          "meaning": "desde que, enquanto continuar"
+        },
+        {
+          "term": "even if",
+          "meaning": "mesmo que"
+        },
+        {
+          "term": "might no resultado",
+          "meaning": "talvez acontecesse, possibilidade fraca"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em If I had money, I would travel, o passado had indica um fato do passado.",
+          "isTrue": false,
+          "explanation": "Had aqui sinaliza hipótese presente: não tenho dinheiro agora."
+        },
+        {
+          "text": "Unless já carrega a negação e dispensa outro not na mesma oração.",
+          "isTrue": true,
+          "explanation": "Unless equivale a if... not."
+        },
+        {
+          "text": "Provided that impõe uma condição exigida, como em regras e contratos.",
+          "isTrue": true,
+          "explanation": "É o desde que formal de exigência."
+        },
+        {
+          "text": "Would pode entrar na oração com if no second conditional.",
+          "isTrue": false,
+          "explanation": "Would fica só no resultado; a condição usa simple past."
+        }
+      ]
+    }
+  ]
+}

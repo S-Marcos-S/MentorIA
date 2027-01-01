@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "\"Where do you live?\" Qual é a pergunta relatada correta?",
+      "options": [
+        "She asked me where did I live.",
+        "She asked me where I lived.",
+        "She asked me where do I live.",
+        "She asked me that where I lived."
+      ],
+      "answerIndex": 1,
+      "explanation": "Pergunta relatada volta à ordem afirmativa, sem do e sem inversão: where I lived."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada verbo de relato com sua estrutura.",
+      "pairs": [
+        {
+          "term": "suggest",
+          "meaning": "verbo com ing ou that, nunca pessoa mais to"
+        },
+        {
+          "term": "refuse",
+          "meaning": "to mais infinitivo"
+        },
+        {
+          "term": "deny",
+          "meaning": "verbo com ing"
+        },
+        {
+          "term": "accuse someone of",
+          "meaning": "preposição of mais verbo com ing"
+        },
+        {
+          "term": "apologize for",
+          "meaning": "preposição for mais verbo com ing"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"The company claims that the product is safe\", a segurança do produto está comprovada.",
+          "isTrue": false,
+          "explanation": "Claim registra alegação não comprovada da empresa."
+        },
+        {
+          "text": "\"She suggested me to leave\" está errado; o correto é suggested leaving ou suggested that we should leave.",
+          "isTrue": true,
+          "explanation": "Suggest não aceita pessoa mais to."
+        },
+        {
+          "text": "Pergunta de sim ou não relatada pede if ou whether.",
+          "isTrue": true,
+          "explanation": "Are you ready vira she asked if I was ready."
+        },
+        {
+          "text": "Em pedido relatado negativo, o not entra antes do to: told me not to be late.",
+          "isTrue": true,
+          "explanation": "É a estrutura do imperativo negativo relatado."
+        }
+      ]
+    }
+  ]
+}

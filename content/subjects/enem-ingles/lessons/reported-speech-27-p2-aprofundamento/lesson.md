@@ -14,19 +14,23 @@ Se a pergunta original é de sim ou não, sem palavra interrogativa, entra **if*
 
 O segundo desenho é o **pedido, a ordem e o conselho relatados**. O imperativo original vira **ask** ou **tell** mais a pessoa mais **to** mais o verbo na forma base: **Close the door**, feche a porta, vira **She told me to close the door**, ela me mandou fechar a porta. **Please wait here**, por favor espere aqui, vira **He asked us to wait there**, ele nos pediu para esperar lá. Na negativa, o **not** entra antes do **to**: **Don't be late**, não se atrase, vira **She told me not to be late**. O verbo de relato marca o tom: **tell** para ordem ou instrução, **ask** para pedido, **advise** para conselho, **warn** para alerta e **remind** para lembrete, todos com a mesma estrutura de pessoa mais **to**. Sem a pessoa, a estrutura quebra: não existe **She told to close the door**.
 
+[[interactive:int-1]]
+
 A sugestão tem desenho próprio. **Suggest** e **recommend** não aceitam pessoa mais **to**; eles pedem verbo com **-ing** ou oração com **that**: **Let's leave early**, vamos sair cedo, vira **She suggested leaving early** ou **She suggested that we should leave early**, ela sugeriu que saíssemos cedo. A forma **She suggested me to leave** é um erro clássico de brasileiro, porque o português diz sugeriu que eu saísse e a tentação é montar pessoa mais **to** como em **ask**.
 
 ## 3. Aprofundamento Técnico e Mecanismos
 
 O terceiro desenho é a família dos **reporting verbs** além de **say** e **tell**, que tornam o relato preciso. Em vez de repetir **said** para tudo, o inglês escolhe o verbo pela intenção da fala original, e cada verbo impõe sua estrutura. Há quatro padrões principais. Primeiro, **verbo mais that mais oração**: **explain**, explicar; **admit**, admitir; **mention**, mencionar; **complain**, reclamar; **agree**, concordar. **She explained that the test had failed**, ela explicou que o teste tinha falhado. Segundo, **verbo mais to mais infinitivo**, quando quem relata e quem age são a mesma pessoa: **offer**, oferecer-se; **refuse**, recusar-se; **promise**, prometer; **agree** também entra aqui. **He offered to help**, ele se ofereceu para ajudar. **She refused to answer**, ela se recusou a responder. **They promised to return**, eles prometeram voltar.
 
-![Três desenhos do reported speech: pergunta relatada com ordem afirmativa e if ou whether, pedido com ask ou tell mais pessoa mais to, e reporting verbs com that, to ou verbo com ing](images/tres-desenhos-reported-speech.webp)
+![Diagrama dos três desenhos do reported speech: pergunta relatada, pedido com pessoa mais to e reporting verbs](images/tres-desenhos-reported-speech.svg)
 
 Terceiro, **verbo mais pessoa mais to mais infinitivo**, o padrão dos pedidos já visto, que inclui **invite**, convidar; **encourage**, encorajar; **remind**, lembrar; **warn**, alertar. **She invited us to join the team**, ela nos convidou para entrar na equipe. Quarto, **verbo mais verbo com -ing**: **suggest**, **recommend**, **deny**, negar, e **admit** também aceita. **He denied taking the money**, ele negou ter pegado o dinheiro. **She admitted making a mistake**, ela admitiu ter cometido um erro. Dois verbos pedem preposição fixa: **accuse someone of** mais **-ing**, acusar alguém de, como em **They accused him of lying**, acusaram-no de mentir; e **apologize for** mais **-ing**, desculpar-se por, como em **She apologized for arriving late**, ela se desculpou por chegar atrasada.
 
 Aplicar isso à leitura é onde o ENEM ganha sentido. Num texto jornalístico, o verbo de relato entrega a posição de quem fala. **Claim**, alegar, sugere que a afirmação não foi comprovada: **The company claims that the product is safe** não garante segurança, só registra a alegação da empresa. **Admit** indica concessão relutante, **deny** indica negação, **warn** indica alerta de risco e **announce** indica anúncio oficial. Quem lê só o conteúdo e ignora o verbo perde a camada que a questão costuma testar: não o que foi dito, mas com que grau de compromisso.
 
 Falta amarrar os ajustes de perspectiva dentro desses desenhos. Pronomes mudam conforme quem relata: **my** vira **her** ou **his**, **we** vira **they** quando o relator está fora do grupo. Expressões de tempo e lugar se afastam: **today** vira **that day**, **tomorrow** vira **the next day**, **here** vira **there**, **now** vira **then**, **this** vira **that**. E o **that** introdutório é opcional depois de **say** e **tell** na linguagem informal, mas costuma ficar no texto formal e jornalístico, onde ajuda a separar a voz do repórter da voz da fonte. Em pergunta relatada, atenção redobrada: **that** nunca substitui **if** nem a palavra interrogativa.
+
+[[interactive:int-2]]
 
 ## 4. Como o ENEM Cobra e Pegadinhas
 
@@ -41,6 +45,8 @@ Considere esta entrevista fictícia com uma pesquisadora. Pergunta do repórter:
 Vamos relatar em camadas. Primeiro, a pergunta: tem palavra interrogativa **when**, logo ela fica, a ordem vira afirmativa e **will** recua para **would**: **The reporter asked when the results would be ready**, o repórter perguntou quando os resultados estariam prontos. Segundo, a afirmação com futuro: **She said that they would publish them the following month**, ela disse que publicariam no mês seguinte; note **we** virando **they**, porque quem relata está fora da equipe, e **next month** virando **the following month**. Terceiro, o pedido: **Please send me your questions** vira **She asked the reporter to send her his questions by email**, ela pediu ao repórter que enviasse as perguntas por e-mail; repare no **me** virando **her** e no **your** virando **his**, cada pronome seguindo seu dono. Quarto, a sugestão: **She suggested reading the full report**, com verbo em **-ing**, nunca **suggested the reporter to read**. Quinto, a negação enfática vira **deny** mais **-ing**: **She denied hiding any data**, ela negou ter escondido qualquer dado.
 
 Agora imagine a pergunta de prova: segundo o texto, a pesquisadora. As alternativas erradas diriam que ela confirmou ter escondido dados, que pediu ao repórter que lesse o relatório como ordem ou que os resultados já estavam prontos. A correta diria que ela negou ter escondido dados e sugeriu a leitura do relatório completo. O caminho foi ler os verbos de relato, **asked**, **said**, **suggested**, **denied**, antes do conteúdo: eles dizem o tipo de cada fala, e o conteúdo apenas completa.
+
+[[interactive:int-3]]
 
 ## Pontos-chave
 
