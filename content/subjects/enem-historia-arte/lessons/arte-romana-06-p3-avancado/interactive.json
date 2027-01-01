@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Os spolia do Arco de Constantino serviam sobretudo para:",
+      "options": [
+        "economizar sem nenhum sentido",
+        "ligar Constantino aos bons imperadores do passado",
+        "esconder relevos cristãos",
+        "sustentar a cúpula"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reaproveitar clássicos era mensagem de legitimidade e herança política."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Spolia",
+          "meaning": "reaproveitamento intencional de peças antigas"
+        },
+        {
+          "term": "Verismo",
+          "meaning": "retrato republicano sem embelezamento"
+        },
+        {
+          "term": "Frontalidade",
+          "meaning": "figura de frente, hierárquica e simbólica"
+        },
+        {
+          "term": "Neoclassicismo",
+          "meaning": "retomada moderna das formas clássicas"
+        },
+        {
+          "term": "Anfiteatro Flávio",
+          "meaning": "nome original do Coliseu"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A arte romana permaneceu idêntica por mil anos.",
+          "isTrue": false,
+          "explanation": "Mudou da República verista à Antiguidade tardia simbólica."
+        },
+        {
+          "text": "O templo romano tinha escadaria e pórtico apenas na frente.",
+          "isTrue": true,
+          "explanation": "Frontalidade sobre pódio, de herança etrusca."
+        },
+        {
+          "text": "O românico é contemporâneo do Império Romano.",
+          "isTrue": false,
+          "explanation": "É medieval, dos séculos XI e XII."
+        },
+        {
+          "text": "Cópias romanas preservaram esculturas gregas perdidas.",
+          "isTrue": true,
+          "explanation": "Versões em mármore transmitiram modelos gregos em bronze."
+        }
+      ]
+    }
+  ]
+}

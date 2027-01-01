@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que os deuses gregos são antropomorfos significa que eles:",
+      "options": [
+        "têm forma e sentimentos humanos",
+        "são representados só como animais",
+        "não podem ser representados em imagens",
+        "vivem separados de qualquer culto nas cidades"
+      ],
+      "answerIndex": 0,
+      "explanation": "Zeus, Atena e Apolo têm corpo, paixões e conflitos humanos, e por isso a escultura do corpo humano se torna o centro da arte grega."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Pólis",
+          "meaning": "cidade-Estado grega, como Atenas e Esparta"
+        },
+        {
+          "term": "Kouros",
+          "meaning": "estátua arcaica de jovem masculino nu, rígida e frontal"
+        },
+        {
+          "term": "Koré",
+          "meaning": "estátua arcaica de jovem feminina vestida"
+        },
+        {
+          "term": "Partenon",
+          "meaning": "templo de Atena na Acrópole de Atenas, século V a.C."
+        },
+        {
+          "term": "Figuras vermelhas",
+          "meaning": "técnica de vaso com figuras na cor da argila sobre fundo preto"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A escultura clássica grega busca um corpo ideal e equilibrado, e não o retrato fiel de uma pessoa comum.",
+          "isTrue": true,
+          "explanation": "O artista seleciona e corrige formas em nome de uma beleza considerada perfeita."
+        },
+        {
+          "text": "Os templos gregos eram salões internos para grandes multidões assistirem a cerimônias sentadas.",
+          "isTrue": false,
+          "explanation": "O templo guardava a estátua da divindade; os rituais principais aconteciam do lado de fora, junto ao altar."
+        },
+        {
+          "text": "No período arcaico, as estátuas de kouros ainda são rígidas e frontais, com o chamado sorriso arcaico.",
+          "isTrue": true,
+          "explanation": "A rigidez mostra a influência egípcia e o início da caminhada grega rumo ao naturalismo."
+        },
+        {
+          "text": "A arte grega nasceu pronta no período clássico, sem fases anteriores de experimentação.",
+          "isTrue": false,
+          "explanation": "Antes do clássico houve os períodos geométrico e arcaico, de longa experimentação com formas e técnicas."
+        }
+      ]
+    }
+  ]
+}

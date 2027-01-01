@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na fachada do Coliseu, quem sustenta de fato o edifício é:",
+      "options": [
+        "as semicolunas coríntias",
+        "o sistema de arcos, abóbadas e concreto",
+        "os vitrais",
+        "as estátuas dos arcos"
+      ],
+      "answerIndex": 1,
+      "explanation": "As ordens gregas revestem e comunicam hierarquia; a estrutura é o arco romano."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Cardo",
+          "meaning": "via principal norte-sul"
+        },
+        {
+          "term": "Hipogeu",
+          "meaning": "subsolo do anfiteatro"
+        },
+        {
+          "term": "Caixotões",
+          "meaning": "painéis rebaixados que aliviam a cúpula"
+        },
+        {
+          "term": "Ara Pacis",
+          "meaning": "altar da Paz de Augusto"
+        },
+        {
+          "term": "Emblema",
+          "meaning": "painel figurativo central do mosaico"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Anfiteatro e teatro romanos tinham a mesma função.",
+          "isTrue": false,
+          "explanation": "Anfiteatro era para gladiadores; teatro, semicircular com palco, para peças."
+        },
+        {
+          "text": "A basílica romana nasceu como salão civil de justiça e comércio.",
+          "isTrue": true,
+          "explanation": "O modelo só depois foi adotado pelas igrejas cristãs."
+        },
+        {
+          "text": "A Coluna de Trajano narra campanhas militares em relevo contínuo.",
+          "isTrue": true,
+          "explanation": "O friso em espiral conta as guerras da Dácia em imagens."
+        },
+        {
+          "text": "As ordens da fachada do Coliseu são a estrutura principal.",
+          "isTrue": false,
+          "explanation": "São decoração sobre arcos e abóbadas de concreto."
+        }
+      ]
+    }
+  ]
+}

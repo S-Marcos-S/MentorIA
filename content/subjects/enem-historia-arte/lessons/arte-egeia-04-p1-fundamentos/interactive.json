@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Os palácios minoicos de Creta são conhecidos por:",
+      "options": [
+        "muralhas ciclópicas de blocos gigantes",
+        "não terem muralhas defensivas",
+        "colunatas externas de mármore branco",
+        "cúpulas sobre pendentes"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cnossos, Festo e Mália eram complexos abertos, ligados ao poder marítimo de Creta."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada cultura egeia com sua marca.",
+      "pairs": [
+        {
+          "term": "Cicládica",
+          "meaning": "ídolos de mármore de formas abstratas"
+        },
+        {
+          "term": "Minoica",
+          "meaning": "palácios sem muralhas e afrescos de natureza"
+        },
+        {
+          "term": "Micênica",
+          "meaning": "cidadelas, muralhas ciclópicas e ouro funerário"
+        },
+        {
+          "term": "Linear A",
+          "meaning": "escrita de Creta ainda não decifrada"
+        },
+        {
+          "term": "Linear B",
+          "meaning": "escrita micênica em grego antigo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Só os micênicos, entre os três povos egeus, falavam grego.",
+          "isTrue": true,
+          "explanation": "A Linear B registra grego antigo; a Linear A minoica não é grego."
+        },
+        {
+          "text": "A Máscara de Agamenon pertenceu ao rei da Guerra de Troia.",
+          "isTrue": false,
+          "explanation": "A máscara é cerca de três séculos mais antiga que a época situada para a guerra."
+        },
+        {
+          "text": "Os ídolos cicládicos eram sempre brancos, sem pintura.",
+          "isTrue": false,
+          "explanation": "Muitos traziam pintura nos olhos, nos cabelos e no corpo."
+        },
+        {
+          "text": "A erupção de Tera destruiu os palácios de Creta de imediato.",
+          "isTrue": false,
+          "explanation": "Os palácios cretenses seguiram funcionando por gerações depois da erupção."
+        }
+      ]
+    }
+  ]
+}

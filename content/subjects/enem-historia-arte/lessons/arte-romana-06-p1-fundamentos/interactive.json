@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A ideia central da arte romana, em contraste com o ideal grego clássico, é:",
+      "options": [
+        "beleza ideal sem função prática",
+        "realismo, utilidade e propaganda do poder",
+        "abstração geométrica religiosa",
+        "penumbra de igrejas medievais"
+      ],
+      "answerIndex": 1,
+      "explanation": "Roma uniu forma, função pública e divulgação do poder imperial."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Arco pleno",
+          "meaning": "arco semicircular de pedras em cunha"
+        },
+        {
+          "term": "Opus caementicium",
+          "meaning": "concreto romano com pozolana"
+        },
+        {
+          "term": "Verismo",
+          "meaning": "retrato republicano sem embelezamento"
+        },
+        {
+          "term": "Fórum",
+          "meaning": "praça central política e comercial"
+        },
+        {
+          "term": "Óculo",
+          "meaning": "abertura circular no topo da cúpula do Panteão"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O concreto romano permitiu cúpulas e abóbadas em grande escala.",
+          "isTrue": true,
+          "explanation": "Com pozolana e massa bem distribuída, cobriram-se vãos enormes como o do Panteão."
+        },
+        {
+          "text": "Arte romana e arte românica são o mesmo estilo.",
+          "isTrue": false,
+          "explanation": "Romana é antiga; românica é medieval, dos séculos XI e XII."
+        },
+        {
+          "text": "Os romanos apenas copiaram os gregos, sem inovar.",
+          "isTrue": false,
+          "explanation": "Inovaram em engenharia, edifícios, retrato e relevo histórico."
+        },
+        {
+          "text": "Pompeia preservou pintura e mosaico romanos após o Vesúvio.",
+          "isTrue": true,
+          "explanation": "Soterrada em 79 d.C., a cidade guardou afrescos e pisos de tesselas."
+        }
+      ]
+    }
+  ]
+}

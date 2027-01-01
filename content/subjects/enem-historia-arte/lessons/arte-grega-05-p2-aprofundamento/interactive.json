@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O contrapposto, criado na escultura clássica grega, consiste em:",
+      "options": [
+        "figuras totalmente simétricas e rígidas",
+        "apoiar o peso numa perna, com a outra relaxada, gerando equilíbrio natural",
+        "esculpir apenas bustos de governantes",
+        "pintar a estátua inteira de dourado"
+      ],
+      "answerIndex": 1,
+      "explanation": "A distribuição desigual do peso inclina quadris e ombros em sentidos opostos e faz a figura parecer viva e em repouso natural."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Capitel dórico",
+          "meaning": "almofada simples sobre a coluna, sem base no fuste"
+        },
+        {
+          "term": "Volutas",
+          "meaning": "espirais do capitel jônico"
+        },
+        {
+          "term": "Acanto",
+          "meaning": "folhas que decoram o capitel coríntio"
+        },
+        {
+          "term": "Entáxis",
+          "meaning": "leve inchaço do fuste da coluna para corrigir a ilusão óptica"
+        },
+        {
+          "term": "Cânone",
+          "meaning": "sistema de proporções do corpo formulado por Policleto"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Partenon é um templo dórico que também traz um friso contínuo de tipo jônico.",
+          "isTrue": true,
+          "explanation": "A combinação de ordens é uma das sofisticações do edifício da Acrópole."
+        },
+        {
+          "text": "As colunas gregas eram blocos únicos sempre, sem tambores sobrepostos.",
+          "isTrue": false,
+          "explanation": "Os fustes eram montados com tambores cilíndricos de pedra encaixados uns sobre os outros."
+        },
+        {
+          "text": "O Discóbolo, de Míron, representa um atleta no instante de máxima tensão antes do lançamento.",
+          "isTrue": true,
+          "explanation": "A obra clássica congela o movimento num equilíbrio calculado de curvas e diagonais."
+        },
+        {
+          "text": "Praxíteles ficou conhecido por esculturas de graça suave, como a Afrodite de Cnido.",
+          "isTrue": true,
+          "explanation": "No século IV a.C. a escultura ganha sensualidade e curvas mais macias, sem perder o ideal clássico."
+        }
+      ]
+    }
+  ]
+}

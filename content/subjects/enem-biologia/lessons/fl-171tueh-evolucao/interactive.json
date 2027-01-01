@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma rã de cores vivas e venenosa exibe sua coloração aos predadores, que aprendem a evitá-la. Essa adaptação é um caso de:",
+      "options": [
+        "camuflagem",
+        "aposematismo",
+        "mimetismo",
+        "deriva gênica"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cores vivas que advertem sobre veneno ou impalatabilidade caracterizam o aposematismo. Camuflagem confunde com o ambiente e mimetismo imita outra espécie."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada mecanismo com a sua característica.",
+      "pairs": [
+        {
+          "term": "Seleção estabilizadora",
+          "meaning": "favorece fenótipos intermediários"
+        },
+        {
+          "term": "Seleção direcional",
+          "meaning": "favorece um dos fenótipos extremos"
+        },
+        {
+          "term": "Seleção disruptiva",
+          "meaning": "favorece os dois fenótipos extremos"
+        },
+        {
+          "term": "Deriva gênica",
+          "meaning": "mudança de frequências ao acaso, forte em populações pequenas"
+        },
+        {
+          "term": "Fluxo gênico",
+          "meaning": "troca de alelos entre populações por migração"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Um indivíduo se adapta durante a vida e transmite essa adaptação aos descendentes.",
+          "isTrue": false,
+          "explanation": "Quem evolui é a população: variantes hereditárias preexistentes são selecionadas no ambiente."
+        },
+        {
+          "text": "Órgãos homólogos indicam ancestralidade comum, mesmo com funções diferentes.",
+          "isTrue": true,
+          "explanation": "Mesma origem embrionária e estrutura básica indicam parentesco evolutivo."
+        },
+        {
+          "text": "Toda mudança de frequência gênica é causada pela seleção natural.",
+          "isTrue": false,
+          "explanation": "Deriva gênica, migração e mutação também mudam frequências, sem direção adaptativa no caso da deriva."
+        },
+        {
+          "text": "Populações separadas por uma barreira já são, automaticamente, espécies diferentes.",
+          "isTrue": false,
+          "explanation": "Só há especiação com isolamento reprodutivo, sem descendentes férteis no cruzamento."
+        }
+      ]
+    }
+  ]
+}

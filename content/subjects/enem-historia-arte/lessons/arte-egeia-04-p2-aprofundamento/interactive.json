@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A coluna minoica se reconhece porque é:",
+      "options": [
+        "de mármore, com capitel coríntio",
+        "mais larga no topo do que na base",
+        "sempre de bronze dourado",
+        "torcida em espiral, como no barroco"
+      ],
+      "answerIndex": 1,
+      "explanation": "Feita de tronco invertido, pintada de vermelho e preto, sobre base de pedra."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento com sua função.",
+      "pairs": [
+        {
+          "term": "Pátio central",
+          "meaning": "organiza as alas do palácio minoico"
+        },
+        {
+          "term": "Mégaron",
+          "meaning": "salão do trono e da lareira no palácio micênico"
+        },
+        {
+          "term": "Triângulo de descarga",
+          "meaning": "alivia o peso sobre o lintel da porta"
+        },
+        {
+          "term": "Linear B",
+          "meaning": "contabilidade do palácio em grego antigo"
+        },
+        {
+          "term": "Pithoi",
+          "meaning": "jarros de armazenamento de alimentos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O palácio minoico acumulava administração, armazenamento, oficinas e ritual.",
+          "isTrue": true,
+          "explanation": "Não era apenas residência real nem apenas templo."
+        },
+        {
+          "text": "A Linear B guarda os poemas de Homero.",
+          "isTrue": false,
+          "explanation": "Guarda listas de palácio; os poemas são séculos posteriores."
+        },
+        {
+          "text": "O mégaron é considerado antecedente distante do templo grego.",
+          "isTrue": true,
+          "explanation": "A planta retangular com pórtico foi herdada pelo templo."
+        },
+        {
+          "text": "Cnossos, como se vê hoje, é o palácio original intacto.",
+          "isTrue": false,
+          "explanation": "Grande parte é reconstrução de Arthur Evans, com concreto."
+        }
+      ]
+    }
+  ]
+}

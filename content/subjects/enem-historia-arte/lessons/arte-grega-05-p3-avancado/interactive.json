@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma escultura de corpos torcidos, rostos de dor e movimento intenso, como o Laocoonte, indica sobretudo:",
+      "options": [
+        "o período arcaico, pela rigidez frontal",
+        "o período helenístico, pelo dramatismo e pela emoção",
+        "a arte bizantina, pelo fundo dourado",
+        "o período geométrico, pela decoração em faixas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Após Alexandre, a escultura helenística troca a serenidade clássica por emoção, torção e teatralidade."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Laocoonte",
+          "meaning": "grupo helenístico do sacerdote e dos filhos atacados por serpentes"
+        },
+        {
+          "term": "Vitória de Samotrácia",
+          "meaning": "estátua helenística alada, de drapeado agitado pelo vento"
+        },
+        {
+          "term": "Vênus de Milo",
+          "meaning": "estátua helenística de Afrodite, hoje sem os braços"
+        },
+        {
+          "term": "Cópia romana",
+          "meaning": "reprodução em mármore de um original grego, muitas vezes em bronze"
+        },
+        {
+          "term": "Neoclassicismo",
+          "meaning": "retomada das formas greco-romanas nos séculos XVIII e XIX"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Muitas obras gregas famosas são conhecidas hoje por cópias romanas em mármore de originais em bronze.",
+          "isTrue": true,
+          "explanation": "Bronzes foram fundidos ao longo dos séculos; as cópias romanas preservaram as formas."
+        },
+        {
+          "text": "A escultura helenística mantém sempre a mesma serenidade contida do período clássico.",
+          "isTrue": false,
+          "explanation": "O helenístico valoriza emoção, movimento, idades variadas e cenas de sofrimento."
+        },
+        {
+          "text": "O Renascimento retomou conscientemente modelos da Antiguidade greco-romana.",
+          "isTrue": true,
+          "explanation": "Artistas renascentistas estudaram ruínas e estátuas antigas como referência de proporção e beleza."
+        },
+        {
+          "text": "Os mármores do Partenon retirados no século XIX geram até hoje debate sobre restituição à Grécia.",
+          "isTrue": true,
+          "explanation": "Parte das esculturas está em museu fora da Grécia, e o tema envolve patrimônio e memória."
+        }
+      ]
+    }
+  ]
+}

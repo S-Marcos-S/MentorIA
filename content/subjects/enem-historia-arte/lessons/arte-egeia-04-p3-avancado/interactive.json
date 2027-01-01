@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Máscara de Agamenon não pode ser do rei da Guerra de Troia porque:",
+      "options": [
+        "é feita de bronze, não de ouro",
+        "é séculos mais antiga que a época situada para a guerra",
+        "foi encontrada em Creta, não em Micenas",
+        "é uma peça cicládica de mármore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Data de cerca de 1550 a.C.; o nome foi atribuição de Schliemann."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada afirmação com sua camada.",
+      "pairs": [
+        {
+          "term": "Máscara de ouro em Micenas",
+          "meaning": "evidência arqueológica micênica"
+        },
+        {
+          "term": "Minotauro no labirinto",
+          "meaning": "mito grego posterior sobre Creta"
+        },
+        {
+          "term": "Colunas vermelhas de Cnossos hoje",
+          "meaning": "reconstrução moderna de Evans"
+        },
+        {
+          "term": "Linear B em grego antigo",
+          "meaning": "evidência escrita micênica"
+        },
+        {
+          "term": "Invasão dórica derrubando palácios",
+          "meaning": "hipótese antiga sem prova nítida"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A erupção de Tera encerrou a civilização minoica de imediato.",
+          "isTrue": false,
+          "explanation": "Os palácios de Creta seguiram ativos por gerações."
+        },
+        {
+          "text": "O colapso da Idade do Bronze é explicado hoje por combinação de fatores.",
+          "isTrue": true,
+          "explanation": "Seca, terremotos, guerras e quebra das rotas de comércio, entre outros."
+        },
+        {
+          "text": "A Grécia clássica não herdou nada do mundo egeu.",
+          "isTrue": false,
+          "explanation": "Herdou formas, deuses, motivos e mitos, com rupturas profundas."
+        },
+        {
+          "text": "A Ilíada foi escrita nos palácios micênicos em Linear B.",
+          "isTrue": false,
+          "explanation": "Foi composta séculos depois do colapso; a Linear B guarda contabilidade."
+        }
+      ]
+    }
+  ]
+}

@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "EVOLUÇÃO",
-    "question": "Um aluno monta um quadro de revisão com as colunas 'Adaptação' e 'Evolução' e precisa distribuir, sem repetir, os cinco termos da aula: aposematismo, camuflagem, mimetismo, deriva gênica e efeito fundador. Considerando estritamente as associações apresentadas na aula, qual distribuição está correta?",
-    "options": [
-      "Adaptação: camuflagem, mimetismo, deriva gênica e efeito fundador; Evolução: aposematismo.",
-      "Adaptação: aposematismo, camuflagem, mimetismo e efeito fundador; Evolução: deriva gênica.",
-      "Adaptação: aposematismo, camuflagem, deriva gênica e efeito fundador; Evolução: mimetismo.",
-      "Adaptação: aposematismo, camuflagem, mimetismo e deriva gênica; Evolução: efeito fundador."
-    ],
-    "answerIndex": 3,
-    "explanation": "Na aula, aposematismo, camuflagem, mimetismo e deriva gênica estão associados à adaptação, enquanto efeito fundador é o termo ligado à evolução. A alternativa A é a mais tentadora porque mantém o trio da adaptação, mas inverte justamente deriva gênica e efeito fundador."
-  },
-  {
-    "id": "q-2",
-    "topic": "EVOLUÇÃO e adaptação",
-    "question": "Ao resumir a estrutura da aula, um aluno precisa registrar, ao mesmo tempo, a hierarquia entre evolução e adaptação e a associação de efeito fundador e deriva gênica. Qual registro reproduz corretamente essas duas informações?",
-    "options": [
-      "Adaptação é o tema central e evolução, seu subtema; efeito fundador associa-se à adaptação e deriva gênica, à evolução.",
-      "Evolução é o tema central e adaptação, seu subtema; efeito fundador associa-se à evolução e deriva gênica, à adaptação.",
-      "Evolução é o tema central e adaptação, seu subtema; efeito fundador associa-se à adaptação e deriva gênica, à evolução.",
-      "Adaptação é o tema central e evolução, seu subtema; efeito fundador associa-se à evolução e deriva gênica, à adaptação."
-    ],
-    "answerIndex": 1,
-    "explanation": "A aula apresenta evolução como tema central e adaptação como subtema, associando efeito fundador à evolução e deriva gênica à adaptação. A alternativa A acerta a hierarquia, mas é tentadora por inverter as associações dos dois termos."
-  },
-  {
-    "id": "q-3",
-    "topic": "Adaptação",
-    "question": "Nos pontos-chave, a aula não trata os cinco termos da mesma forma: ela destaca um trio como exemplos de adaptação, menciona outro termo como associado à adaptação e reserva um termo para evolução. Qual alternativa reproduz exatamente essa distinção?",
-    "options": [
-      "Exemplos de adaptação: aposematismo, camuflagem e mimetismo; associado à adaptação: deriva gênica; termo de evolução: efeito fundador.",
-      "Exemplos de adaptação: camuflagem, mimetismo e efeito fundador; associado à adaptação: aposematismo; termo de evolução: deriva gênica.",
-      "Exemplos de adaptação: aposematismo, camuflagem e deriva gênica; associado à adaptação: mimetismo; termo de evolução: efeito fundador.",
-      "Exemplos de adaptação: aposematismo, mimetismo e efeito fundador; associado à adaptação: camuflagem; termo de evolução: deriva gênica."
-    ],
-    "answerIndex": 0,
-    "explanation": "Os pontos-chave citam aposematismo, camuflagem e mimetismo como exemplos de adaptação, apresentam deriva gênica como associada à adaptação e efeito fundador como termo de evolução. A alternativa B é a mais tentadora porque acerta efeito fundador, mas troca os papéis de mimetismo e deriva gênica."
-  },
-  {
-    "id": "q-1-fl-pu5",
     "topic": "Biogênese e abiogênese",
     "question": "Needham objetou a Spallanzani que a fervura destruía o princípio vital. Considerando o experimento do pescoço de cisne, por que o resultado obtido por Pasteur enfraqueceu essa objeção e sustentou a biogênese?",
     "options": [
       "Porque, mesmo após a fervura, com o pescoço intacto, surgiam microrganismos no caldo fechado, indicando que a vida se originava da matéria bruta.",
       "Porque, ao manter a carne em pote fechado, não surgiam larvas, mas no pote aberto surgiam, indicando que microrganismos eram simples demais para se reproduzir.",
       "Porque, sem ferver o caldo, ao se quebrar o pescoço do vidro, surgiam microrganismos, indicando que a fervura de Spallanzani destruía o princípio vital.",
-      "Porque, mesmo após a fervura, ao se quebrar o pescoço do vidro, surgiam microrganismos, indicando origem em vida preexistente, e não na matéria bruta."
+      "Porque, mesmo após a fervura, ao se quebrar o pescoço do vidro, surgiam microrganismos, indicando origem em vida preexistente, e não na matéria bruta.",
+      "Porque o caldo fervido gerava microrganismos mesmo sem contato com partículas do ar, indicando que o princípio vital resistia à fervura."
     ],
     "answerIndex": 3,
-    "explanation": "Pasteur ferveu o conteúdo e, ao quebrar o pescoço de cisne, observou o surgimento de microrganismos, sustentando a origem a partir de vida preexistente. A alternativa da carne em potes descreve Redi e não responde à objeção de Needham sobre a fervura destruir o princípio vital."
+    "explanation": "Pasteur ferveu o conteúdo e, ao quebrar o pescoço de cisne, observou o surgimento de microrganismos vindos do ambiente, sustentando a origem a partir de vida preexistente. A alternativa da carne em potes descreve Redi e não responde à objeção de Needham sobre a fervura. Se o princípio vital tivesse sido destruído, quebrar o pescoço não traria vida ao caldo.",
+    "difficulty": "media"
   },
   {
-    "id": "q-2-fl-pu5",
+    "id": "q-2",
     "topic": "Seleção natural e evolução",
     "question": "Em uma população, ao longo de gerações, indivíduos de ambos os fenótipos extremos passam a deixar mais descendentes, enquanto os intermediários diminuem, alterando a frequência gênica. Segundo a genética de populações, o que ocorreu e qual seleção explica esse padrão?",
     "options": [
       "Não houve evolução, mas deriva gênica, pois toda mudança de frequência gênica ao longo do tempo ocorre ao acaso, sem seleção natural.",
       "Houve evolução por seleção disruptiva, que favorece os fenótipos das extremidades, em detrimento dos fenótipos intermediários da população.",
       "Houve evolução por seleção estabilizadora, que favorece os fenótipos intermediários, em detrimento dos fenótipos das extremidades da população.",
-      "Houve evolução por seleção direcional, que favorece apenas um dos fenótipos extremos, em detrimento do outro extremo e dos intermediários."
+      "Houve evolução por seleção direcional, que favorece apenas um dos fenótipos extremos, em detrimento do outro extremo e dos intermediários.",
+      "Não houve evolução, pois a frequência gênica só muda quando surgem mutações novas, e não por diferenças de reprodução entre fenótipos."
     ],
     "answerIndex": 1,
-    "explanation": "Houve evolução porque a frequência gênica mudou ao longo do tempo, e o padrão é de seleção disruptiva, que favorece os fenótipos das extremidades. A alternativa da seleção direcional é tentadora, mas ela favorece apenas um fenótipo extremo, não os dois."
+    "explanation": "Houve evolução porque a frequência gênica mudou ao longo do tempo, e o padrão é de seleção disruptiva, que favorece os fenótipos das extremidades. A alternativa da seleção direcional é tentadora, mas ela favorece apenas um fenótipo extremo, não os dois. Diferenças de reprodução entre fenótipos hereditários são justamente o motor da seleção natural.",
+    "difficulty": "media"
   },
   {
-    "id": "q-3-fl-pu5",
+    "id": "q-3",
     "topic": "Origem da vida",
-    "question": "Um pesquisador pretende reproduzir, segundo a aula, a etapa experimental em que, além de aminoácidos, também surgiram monossacarídeos. Qual procedimento corresponde a essa etapa?",
+    "question": "Um pesquisador pretende reproduzir a etapa experimental em que, além de aminoácidos, também surgiram monossacarídeos a partir da simulação da atmosfera primitiva. Qual procedimento corresponde a essa etapa?",
     "options": [
-      "Colocar aminoácidos em ambiente quente e acrescentar radiação UV, como fez Calvin, para obter monossacarídeos no experimento.",
-      "Repetir a simulação de Miller da atmosfera primitiva, com descargas elétricas, sem acrescentar radiação UV ao sistema experimental.",
-      "Repetir a simulação de Miller da atmosfera primitiva, acrescentando radiação UV, como fez Calvin em seu experimento.",
-      "Submeter aminoácidos já formados a um ambiente quente, como fez Fox, para obter peptídeos a partir deles no experimento."
+      "Colocar aminoácidos em ambiente quente e acrescentar radiação ultravioleta, como fez Calvin, para obter monossacarídeos no experimento.",
+      "Repetir a simulação de Miller da atmosfera primitiva, com descargas elétricas, sem acrescentar radiação ultravioleta ao sistema experimental.",
+      "Repetir a simulação de Miller da atmosfera primitiva, acrescentando radiação ultravioleta, como fez Calvin em seu experimento.",
+      "Submeter aminoácidos já formados a um ambiente quente, como fez Fox, para obter peptídeos a partir deles no experimento.",
+      "Ferver caldo nutritivo em frasco de pescoço de cisne, como fez Pasteur, para obter aminoácidos e monossacarídeos no experimento."
     ],
     "answerIndex": 2,
-    "explanation": "Calvin repetiu o experimento de Miller acrescentando radiação UV e obteve aminoácidos e monossacarídeos. A alternativa de Fox é tentadora por também partir de moléculas orgânicas, mas aminoácidos em ambiente quente geraram peptídeos, não monossacarídeos."
+    "explanation": "Calvin repetiu o experimento de Miller acrescentando radiação ultravioleta e obteve aminoácidos e monossacarídeos. A alternativa de Fox é tentadora por também partir de moléculas orgânicas, mas aminoácidos em ambiente quente geraram peptídeos, não monossacarídeos. Pasteur testava a biogênese, não a síntese de moléculas orgânicas.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-4",
+    "topic": "Lamarck e Darwin",
+    "question": "Após o uso de um inseticida, quase todos os insetos de uma lavoura morrem, mas os poucos resistentes se reproduzem e, gerações depois, a população é majoritariamente resistente. A explicação darwiniana correta é que:",
+    "options": [
+      "variantes resistentes já existiam na população e foram selecionadas pelo inseticida, aumentando de frequência.",
+      "os insetos desenvolveram resistência pelo esforço de sobreviver, como previa o uso e desuso de Lamarck.",
+      "o inseticida induziu, em cada inseto, a característica de resistência, transmitida depois aos descendentes.",
+      "a população evoluiu por deriva gênica, pois a resistência se espalhou ao acaso, sem relação com o inseticida.",
+      "o inseticida causou mutações dirigidas exatamente nos genes de resistência de todos os insetos expostos."
+    ],
+    "answerIndex": 0,
+    "explanation": "A seleção natural atua sobre variação hereditária preexistente: os resistentes sobrevivem e se reproduzem mais, e a frequência dos alelos de resistência aumenta. As alternativas lamarckistas invertem a ordem, fazendo o ambiente criar a característica no indivíduo. Mutações não são dirigidas pela necessidade, e a deriva é ao acaso, sem o papel seletivo do inseticida.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-5",
+    "topic": "Adaptações",
+    "question": "Uma borboleta inofensiva tem coloração quase idêntica à de uma borboleta tóxica da mesma região, e os pássaros evitam as duas. Esse fenômeno e o da espécie tóxica são, respectivamente:",
+    "options": [
+      "camuflagem e mimetismo.",
+      "camuflagem e aposematismo.",
+      "aposematismo e camuflagem.",
+      "mimetismo e camuflagem.",
+      "mimetismo e aposematismo."
+    ],
+    "answerIndex": 4,
+    "explanation": "A inofensiva que imita a tóxica é caso de mimetismo; a tóxica que exibe cores de advertência é caso de aposematismo. Camuflagem seria confundir-se com o ambiente, como folhas ou troncos, e não se parecer com outra espécie sinalizadora.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Deriva gênica e efeito fundador",
+    "question": "Dez aves de uma população continental colonizam uma ilha desabitada. Na nova população, um alelo raro no continente é muito comum, sem trazer vantagem. O mecanismo mais provável é:",
+    "options": [
+      "seleção direcional, que favoreceu o alelo raro no novo ambiente da ilha.",
+      "efeito fundador, forma de deriva gênica em que poucos indivíduos originam a população.",
+      "fluxo gênico intenso entre o continente e a ilha, homogeneizando as frequências.",
+      "seleção estabilizadora, que manteve o alelo raro em frequência intermediária.",
+      "mutação recorrente, que recriou o alelo raro em muitos indivíduos da ilha."
+    ],
+    "answerIndex": 1,
+    "explanation": "Poucos fundadores carregam apenas uma amostra da variação original, e alelos raros podem ficar comuns por sorteio: é o efeito fundador, uma forma de deriva gênica. Sem vantagem descrita, não há seleção; fluxo gênico intenso aproximaria as frequências das do continente, e não o contrário.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-7",
+    "topic": "Órgãos homólogos e análogos",
+    "question": "O braço humano, a pata dianteira do cavalo e a nadadeira da baleia têm o mesmo plano básico de ossos, embora funções diferentes. Já a asa do inseto e a da ave têm função semelhante e origens distintas. Essas estruturas são, respectivamente:",
+    "options": [
+      "análogas e homólogas, indicando convergência no primeiro caso.",
+      "homólogas e vestigiais, indicando ancestralidade comum no segundo caso.",
+      "vestigiais e homólogas, indicando perda de função no primeiro caso.",
+      "homólogas e análogas, indicando ancestralidade comum no primeiro caso.",
+      "análogas e vestigiais, indicando convergência nos dois casos."
+    ],
+    "answerIndex": 3,
+    "explanation": "Mesma origem embrionária e estrutura básica definem órgãos homólogos e indicam ancestralidade comum, mesmo com funções diferentes. Mesma função com origens distintas define órgãos análogos, resultado de convergência adaptativa. Vestigiais são estruturas reduzidas sem a função original.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-8",
+    "topic": "Especiação",
+    "question": "Um rio novo separa uma população de roedores em duas margens. Milhares de gerações depois, indivíduos das duas margens, colocados juntos, não geram descendentes férteis. O processo ocorrido foi:",
+    "options": [
+      "especiação simpátrica, pois o isolamento surgiu sem barreira geográfica.",
+      "anagênese, pois houve apenas mudança gradual dentro de uma mesma linhagem.",
+      "especiação alopátrica, com barreira geográfica e isolamento reprodutivo final.",
+      "deriva gênica isolada, sem formação de espécies, pois ainda há cruzamento.",
+      "convergência adaptativa, pois as duas populações ficaram semelhantes ao ambiente."
+    ],
+    "answerIndex": 2,
+    "explanation": "A barreira geográfica interrompeu o fluxo gênico e as populações divergiram até o isolamento reprodutivo, sem descendentes férteis: especiação alopátrica. Simpátrica ocorreria sem barreira. Se não há descendentes férteis, já são espécies distintas, e não apenas deriva dentro da mesma espécie.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-9",
+    "topic": "Hardy-Weinberg",
+    "question": "Uma população está em equilíbrio de Hardy-Weinberg quando as frequências gênicas não mudam entre gerações. Para isso, é necessário, entre outras condições, que:",
+    "options": [
+      "os cruzamentos ocorram ao acaso e não haja migração, mutação, deriva nem seleção.",
+      "haja seleção intensa a favor dos heterozigotos em todas as gerações.",
+      "a população seja pequena, para a deriva fixar rapidamente os alelos.",
+      "ocorra migração constante, trazendo alelos novos a cada geração.",
+      "as mutações sejam frequentes, compensando as perdas por seleção."
+    ],
+    "answerIndex": 0,
+    "explanation": "O equilíbrio exige população grande, cruzamentos ao acaso e ausência de mutação, migração, deriva e seleção. População pequena intensifica a deriva, e seleção, migração e mutação são justamente fatores que mudam frequências e afastam a população do equilíbrio.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Seleção artificial e sexual",
+    "question": "Raças de cães muito diferentes entre si foram obtidas por cruzamentos escolhidos por humanos, enquanto a cauda longa e colorida do pavão é mantida pela escolha das fêmeas. Esses processos são, respectivamente:",
+    "options": [
+      "seleção natural e seleção artificial.",
+      "seleção sexual e seleção natural.",
+      "seleção artificial e deriva gênica.",
+      "deriva gênica e seleção sexual.",
+      "seleção artificial e seleção sexual."
+    ],
+    "answerIndex": 4,
+    "explanation": "Quando humanos escolhem quem se reproduz, há seleção artificial, como nas raças de cães e nas variedades agrícolas. Quando a escolha de parceiros mantém características como a cauda do pavão, há seleção sexual, mesmo que a característica custe sobrevivência.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Neodarwinismo",
+    "question": "Darwin explicou a seleção natural, mas não sabia como a variação hereditária surgia nem como era transmitida. A teoria sintética da evolução resolveu essa lacuna ao incorporar:",
+    "options": [
+      "a herança de caracteres adquiridos pelo uso e desuso dos órgãos.",
+      "a genética, com mutação e recombinação como fontes da variação hereditária.",
+      "a abiogênese, com geração espontânea de novas variantes a cada geração.",
+      "o equilíbrio de Hardy-Weinberg como mecanismo de criação de espécies.",
+      "a seleção artificial como principal mecanismo de mudança das populações naturais."
+    ],
+    "answerIndex": 1,
+    "explanation": "O neodarwinismo junta Darwin à genética: mutação e recombinação gênica geram a variação hereditária sobre a qual a seleção natural atua. Herança de caracteres adquiridos é a proposta lamarckista, e Hardy-Weinberg descreve ausência de evolução, não criação de espécies.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Conservação e vórtice da extinção",
+    "question": "Uma espécie restou em três fragmentos florestais pequenos e isolados, com perda de diversidade genética e aumento de doenças hereditárias. A medida de conservação mais coerente com a genética de populações é:",
+    "options": [
+      "impedir qualquer contato entre os fragmentos, para preservar as diferenças entre eles.",
+      "selecionar artificialmente apenas os indivíduos mais fortes de cada fragmento.",
+      "criar corredores ecológicos ligando os fragmentos, restabelecendo o fluxo gênico.",
+      "introduzir predadores nos fragmentos, para intensificar a seleção natural.",
+      "reduzir ainda mais as populações, para acelerar a fixação de alelos vantajosos."
+    ],
+    "answerIndex": 2,
+    "explanation": "Populações pequenas e isoladas perdem diversidade por deriva e endogamia, no vórtice da extinção. Corredores ecológicos restabelecem o fluxo gênico entre os fragmentos, aumentando a diversidade e reduzindo os efeitos da endogamia. Isolar ainda mais ou reduzir as populações agrava o problema.",
+    "difficulty": "dificil"
   }
 ]
