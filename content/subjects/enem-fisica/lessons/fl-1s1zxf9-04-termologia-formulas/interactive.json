@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um corpo esquenta 20 °C. Em Fahrenheit, essa variação corresponde a:",
+      "options": [
+        "20 °F",
+        "36 °F",
+        "52 °F",
+        "68 °F"
+      ],
+      "answerIndex": 1,
+      "explanation": "Variação não soma 32: basta multiplicar por 1,8, e 20 vezes 1,8 resulta em 36 °F. Somar 32 daria 68 °F, que é a conversão da leitura, não da variação."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada grandeza com sua fórmula ou significado.",
+      "pairs": [
+        {
+          "term": "Calor sensível",
+          "meaning": "$Q = m \\cdot c \\cdot \\Delta\\theta$, muda a temperatura"
+        },
+        {
+          "term": "Calor latente",
+          "meaning": "$Q = m \\cdot L$, muda o estado físico"
+        },
+        {
+          "term": "Capacidade térmica",
+          "meaning": "$C = m \\cdot c$, calor por grau do corpo"
+        },
+        {
+          "term": "Fluxo por condução",
+          "meaning": "cresce com área e diferença de temperatura, cai com a espessura"
+        },
+        {
+          "term": "Potência térmica",
+          "meaning": "energia dividida pelo tempo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Uma variação de 10 °C equivale a uma variação de 10 K.",
+          "isTrue": true,
+          "explanation": "Celsius e Kelvin têm o mesmo tamanho de grau, então as variações coincidem."
+        },
+        {
+          "text": "Durante a fusão do gelo, a temperatura sobe enquanto ele derrete.",
+          "isTrue": false,
+          "explanation": "Na mudança de estado, a energia vira calor latente e a temperatura fica constante."
+        },
+        {
+          "text": "A temperatura final de uma mistura isolada fica entre as temperaturas iniciais.",
+          "isTrue": true,
+          "explanation": "É consequência da conservação de energia na soma dos calores igual a zero."
+        },
+        {
+          "text": "Um corpo quente possui mais calor guardado do que um corpo frio.",
+          "isTrue": false,
+          "explanation": "Calor é energia em trânsito; o corpo possui energia interna."
+        }
+      ]
+    }
+  ]
+}

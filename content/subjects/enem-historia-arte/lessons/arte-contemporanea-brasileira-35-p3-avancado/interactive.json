@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Nas Inserções em Circuitos Ideológicos, de Cildo Meireles, a força da obra está em:",
+      "options": [
+        "pintar garrafas com paisagens brasileiras",
+        "fazer mensagens críticas circularem pelo sistema de consumo",
+        "produzir garrafas de vidro artesanal",
+        "expor a garrafa como escultura em bronze"
+      ],
+      "answerIndex": 1,
+      "explanation": "As garrafas retornáveis voltavam ao mercado com mensagens serigrafadas: o circuito de consumo virava circuito de crítica."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada marco com seu significado.",
+      "pairs": [
+        {
+          "term": "Bienal de 1969",
+          "meaning": "boicote de artistas após o AI-5"
+        },
+        {
+          "term": "Marca Registrada",
+          "meaning": "videoarte de Letícia Parente sobre o corpo feminino"
+        },
+        {
+          "term": "Trouxas Ensanguentadas",
+          "meaning": "ação de Artur Barrio com pacotes no espaço público"
+        },
+        {
+          "term": "Bienal de 1998",
+          "meaning": "núcleo histórico em torno da antropofagia"
+        },
+        {
+          "term": "Geração 80",
+          "meaning": "retorno festivo da pintura nos anos 1980"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na arte conceitual, a ideia pode importar mais do que o objeto final.",
+          "isTrue": true,
+          "explanation": "O conceito comanda a escolha de materiais e procedimentos, às vezes efêmeros."
+        },
+        {
+          "text": "A Bienal de São Paulo sempre foi um espaço neutro, sem disputas políticas.",
+          "isTrue": false,
+          "explanation": "O boicote de 1969 e os debates curatoriais mostram a Bienal como campo de disputa."
+        },
+        {
+          "text": "Rosana Paulino trabalha memória, raça e história das mulheres negras.",
+          "isTrue": true,
+          "explanation": "Sua obra relê arquivos e imagens do Brasil a partir dessas experiências."
+        },
+        {
+          "text": "Arte contemporânea brasileira tem um único estilo oficial.",
+          "isTrue": false,
+          "explanation": "Ela é plural: pintura, instalação, performance, vídeo e outras linguagens coexistem."
+        }
+      ]
+    }
+  ]
+}

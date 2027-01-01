@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Os murais de Portinari no Ministério da Educação revelam que o Estado Novo:",
+      "options": [
+        "perseguiu toda e qualquer arte moderna",
+        "patrocinou seletivamente a arte moderna como imagem de um Brasil novo",
+        "proibiu murais em prédios públicos",
+        "financiou apenas pintura acadêmica europeia"
+      ],
+      "answerIndex": 1,
+      "explanation": "O regime autoritário usou a arte moderna como imagem oficial, ao mesmo tempo em que censurava opositores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua marca central.",
+      "pairs": [
+        {
+          "term": "Candido Portinari",
+          "meaning": "trabalhador monumental e pintura social"
+        },
+        {
+          "term": "Di Cavalcanti",
+          "meaning": "imagem mestiça, samba e carnaval"
+        },
+        {
+          "term": "Gustavo Capanema",
+          "meaning": "ministro que encomendou os murais"
+        },
+        {
+          "term": "Retirantes",
+          "meaning": "seca e migração, tela de 1944"
+        },
+        {
+          "term": "Bienal de São Paulo",
+          "meaning": "institucionalização a partir de 1951"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Retirantes foi pintada para a Semana de Arte Moderna.",
+          "isTrue": false,
+          "explanation": "A tela é de 1944, mais de duas décadas depois da Semana."
+        },
+        {
+          "text": "Portinari expôs na Semana de 22 como artista consagrado.",
+          "isTrue": false,
+          "explanation": "Em 1922 ele ainda estava em formação no Rio de Janeiro."
+        },
+        {
+          "text": "Guerra e Paz foi oferecida à sede da ONU, em Nova York.",
+          "isTrue": true,
+          "explanation": "Os painéis de 1952-1956 foram presente do governo brasileiro à ONU."
+        },
+        {
+          "text": "O modernismo foi um movimento homogêneo e sem disputas internas.",
+          "isTrue": false,
+          "explanation": "Houve grupos rivais, como Verde-Amarelo e Anta, contra a antropofagia."
+        }
+      ]
+    }
+  ]
+}

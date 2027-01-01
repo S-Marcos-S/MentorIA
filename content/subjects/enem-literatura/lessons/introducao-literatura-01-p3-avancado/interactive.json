@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma obra rejeitada na época do lançamento e consagrada décadas depois ilustra, sobretudo:",
+      "options": [
+        "a alteração do texto pelos editores",
+        "a mudança do horizonte de expectativas dos leitores",
+        "a perda da qualidade formal da obra",
+        "a proibição definitiva da leitura"
+      ],
+      "answerIndex": 1,
+      "explanation": "A obra é a mesma; mudaram valores e perguntas do público, como descreve a estética da recepção."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Mimese",
+          "meaning": "recriação verossímil da experiência"
+        },
+        {
+          "term": "Catarse",
+          "meaning": "clarificação das emoções na tragédia"
+        },
+        {
+          "term": "Horizonte de expectativas",
+          "meaning": "referências e valores que o público traz à obra"
+        },
+        {
+          "term": "Lugares vazios",
+          "meaning": "indeterminações preenchidas pelo leitor"
+        },
+        {
+          "term": "Transfiguração",
+          "meaning": "seleção e simbolização da realidade pela obra"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Mimese é cópia fiel e fotográfica da realidade.",
+          "isTrue": false,
+          "explanation": "É recriação ordenada segundo verossimilhança e necessidade."
+        },
+        {
+          "text": "Para Candido, a construção formal sustenta expressão e conhecimento.",
+          "isTrue": true,
+          "explanation": "A eficácia humanizadora depende da organização da forma."
+        },
+        {
+          "text": "O leitor pode atribuir qualquer sentido ao texto, sem limites.",
+          "isTrue": false,
+          "explanation": "A estrutura da obra impõe limites ao preenchimento dos vazios."
+        },
+        {
+          "text": "A literatura apenas reflete a sociedade, sem agir sobre ela.",
+          "isTrue": false,
+          "explanation": "Ela forma imaginários, legitima e contesta valores."
+        }
+      ]
+    }
+  ]
+}

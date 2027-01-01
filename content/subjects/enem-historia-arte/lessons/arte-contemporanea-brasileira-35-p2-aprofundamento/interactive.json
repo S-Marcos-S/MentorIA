@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em Caminhando, de Lygia Clark, a obra consiste principalmente em:",
+      "options": [
+        "uma pintura acabada entregue ao colecionador",
+        "o ato de cortar uma fita, seguindo uma proposição da artista",
+        "uma escultura em bronze de forma definitiva",
+        "um retrato fotográfico do participante"
+      ],
+      "answerIndex": 1,
+      "explanation": "Clark entrega uma instrução e um material simples; a obra é o gesto de quem corta e transforma a fita."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada série com seu procedimento.",
+      "pairs": [
+        {
+          "term": "Bichos",
+          "meaning": "placas articuladas manipuláveis"
+        },
+        {
+          "term": "Parangolés",
+          "meaning": "capas para vestir e dançar"
+        },
+        {
+          "term": "Penetráveis",
+          "meaning": "ambientes para atravessar"
+        },
+        {
+          "term": "Divisor, de Lygia Pape",
+          "meaning": "tecido coletivo com aberturas para cabeças"
+        },
+        {
+          "term": "Bólides",
+          "meaning": "recipientes com materiais para manipular"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Oiticica chamou suas obras participativas de antiarte, contra o objeto artístico tradicional.",
+          "isTrue": true,
+          "explanation": "A antiarte recusa a obra fechada e consagrada, em favor da experiência vivida."
+        },
+        {
+          "text": "Nos Parangolés, o participante da Mangueira era apenas figurante sem papel na obra.",
+          "isTrue": false,
+          "explanation": "Quem veste e dança incorpora e realiza a obra; sem esse corpo, ela não acontece."
+        },
+        {
+          "text": "Lygia Clark abandonou progressivamente o objeto em favor de proposições sensoriais.",
+          "isTrue": true,
+          "explanation": "Das esculturas manipuláveis, ela passou a experiências com o corpo e com objetos relacionais."
+        },
+        {
+          "text": "Tropicália, de 1967, é uma paisagem pintada em tela de grandes dimensões.",
+          "isTrue": false,
+          "explanation": "É uma instalação penetrável, para ser atravessada pelo visitante."
+        }
+      ]
+    }
+  ]
+}

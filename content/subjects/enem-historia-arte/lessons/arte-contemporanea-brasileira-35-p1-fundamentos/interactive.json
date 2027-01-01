@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Manifesto Neoconcreto, de 1959, criticava no concretismo principalmente:",
+      "options": [
+        "o uso de qualquer forma geométrica",
+        "o racionalismo frio que afastava expressão e corpo",
+        "a ligação com museus e bienais",
+        "a presença de artistas brasileiros"
+      ],
+      "answerIndex": 1,
+      "explanation": "Os neoconcretos mantiveram a geometria, mas recusaram o dogmatismo racionalista, recolocando expressão, tempo e participação."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou marco com seu sentido.",
+      "pairs": [
+        {
+          "term": "Bienal de 1951",
+          "meaning": "intercâmbio e arte concreta em destaque"
+        },
+        {
+          "term": "Bichos, de Lygia Clark",
+          "meaning": "escultura articulada manipulável"
+        },
+        {
+          "term": "Parangolés, de Oiticica",
+          "meaning": "capa vestível ativada na dança"
+        },
+        {
+          "term": "Manifesto Neoconcreto",
+          "meaning": "expressão contra o racionalismo frio"
+        },
+        {
+          "term": "Não-objeto",
+          "meaning": "obra que se realiza na experiência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Nos Bichos, o público manipula placas articuladas e muda a forma da obra.",
+          "isTrue": true,
+          "explanation": "A forma não é única: ela nasce da ação de quem manipula."
+        },
+        {
+          "text": "O neoconcretismo abandonou toda geometria em favor da figuração acadêmica.",
+          "isTrue": false,
+          "explanation": "Ele humanizou a geometria, sem voltar à pintura acadêmica."
+        },
+        {
+          "text": "A Bienal de São Paulo começou em 1951.",
+          "isTrue": true,
+          "explanation": "A primeira edição ocorreu em 1951, no Trianon."
+        },
+        {
+          "text": "No Parangolé, a obra dispensa o corpo de quem a veste.",
+          "isTrue": false,
+          "explanation": "Sem corpo e movimento, a capa não se realiza como obra."
+        }
+      ]
+    }
+  ]
+}

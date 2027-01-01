@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Escala Kelvin",
-    "question": "Um registro indica inicialmente 0 K e, depois, 0 °C. Quais são, respectivamente, a temperatura inicial expressa em graus Celsius e a temperatura final expressa em Kelvin?",
+    "topic": "Escalas termométricas",
+    "question": "Um termômetro marca 25 °C. Essa leitura corresponde, em kelvin e em graus Fahrenheit, respectivamente, a:",
     "options": [
-      "-273 °C e 32 K",
-      "0 °C e 273 K",
-      "-273 °C e 273 K",
-      "273 °C e 0 K"
+      "273 K e 45 °F",
+      "298 K e 45 °F",
+      "298 K e 77 °F",
+      "248 K e 77 °F",
+      "298 K e 97 °F"
     ],
     "answerIndex": 2,
-    "explanation": "A temperatura inicial é -273 °C, pois -273 °C = 0 K, e a final é 273 K, pois 0 °C = 273 K. A alternativa '0 °C e 273 K' é tentadora porque supõe que 0 K corresponde a 0 °C, confundindo os zeros das duas escalas."
+    "explanation": "Kelvin: 25 mais 273 resulta em 298 K. Fahrenheit: 1,8 vezes 25 mais 32 resulta em 77 °F. A opção com 45 °F esquece de somar 32, e a de 248 K subtrai em vez de somar 273.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Escala Fahrenheit",
-    "question": "Considere a passagem de 0 °C para 100 °C, usando apenas os pontos de referência em Fahrenheit apresentados na aula. Qual análise dos aumentos das leituras está correta?",
+    "topic": "Escalas termométricas",
+    "question": "Um forno americano é ajustado para 212 °F. Em graus Celsius e em kelvin, essa temperatura vale, respectivamente:",
     "options": [
-      "O aumento é de 32 em °F e de 100 em °C, pois 32 °F é a leitura no ponto inicial.",
-      "O aumento é de 100 em °F e de 100 em °C, pois os pontos inicial e final são correspondentes.",
-      "O aumento é de 180 em °F e de 100 em °C, pois a leitura passa de 32 °F para 212 °F.",
-      "O aumento é de 212 em °F e de 100 em °C, pois 212 °F é a leitura no ponto final."
+      "100 °C e 373 K",
+      "100 °C e 273 K",
+      "180 °C e 453 K",
+      "212 °C e 485 K",
+      "80 °C e 353 K"
     ],
-    "answerIndex": 2,
-    "explanation": "De 0 °C para 100 °C, o aumento é de 100, enquanto em Fahrenheit a leitura passa de 32 °F para 212 °F, um aumento de 180. A alternativa com aumento de 212 em °F confunde a leitura final com a variação entre os dois pontos."
+    "answerIndex": 0,
+    "explanation": "212 °F é o ponto de ebulição da água: 100 °C, que somados a 273 dão 373 K. As demais opções convertem errado a leitura ou esquecem o deslocamento entre Celsius e Kelvin.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Pontos de equivalência",
-    "question": "Ao revisar os pontos-chave da aula, um aluno copiou quatro equivalências em diferentes versões, trocando valores entre pontos ou escalas em algumas delas. Qual versão está integralmente correta?",
+    "topic": "Calor sensível",
+    "question": "Para aquecer 200 g de água (calor específico de 1 cal por grama e grau Celsius) de 20 °C para 50 °C, a quantidade de calor necessária é de:",
     "options": [
-      "-273 °C = 273 K; 0 °C = 0 K; 0 °C = 32 °F; 100 °C = 212 °F.",
-      "-273 °C = 0 K; 0 °C = 32 K; 0 °C = 273 °F; 100 °C = 212 °F.",
-      "-273 °C = 0 K; 0 °C = 273 K; 0 °C = 212 °F; 100 °C = 32 °F.",
-      "-273 °C = 0 K; 0 °C = 273 K; 0 °C = 32 °F; 100 °C = 212 °F."
+      "2 000 cal",
+      "4 000 cal",
+      "10 000 cal",
+      "6 000 cal",
+      "30 000 cal"
     ],
     "answerIndex": 3,
-    "explanation": "Os pontos da aula são -273 °C = 0 K, 0 °C = 273 K, 0 °C = 32 °F e 100 °C = 212 °F. A versão que traz 0 °C = 32 K e 0 °C = 273 °F é tentadora porque usa os números certos, mas troca as escalas associadas a 0 °C."
+    "explanation": "A variação é de 30 °C. Pela fórmula $Q = m \\cdot c \\cdot \\Delta\\theta$, tem-se 200 vezes 1 vezes 30, ou seja, 6 000 cal. Usar a temperatura final em vez da variação daria 10 000 cal.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Calor latente",
+    "question": "Sabendo que o calor latente de fusão do gelo é de 80 cal por grama, a energia necessária para derreter completamente 50 g de gelo a 0 °C é de:",
+    "options": [
+      "1 600 cal",
+      "4 000 cal",
+      "400 cal",
+      "8 000 cal",
+      "40 000 cal"
+    ],
+    "answerIndex": 1,
+    "explanation": "Na fusão vale $Q = m \\cdot L$: 50 vezes 80 resulta em 4 000 cal, sem variação de temperatura. As opções vizinhas erram a ordem de grandeza da multiplicação.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Variação de temperatura",
+    "question": "Durante um experimento, a temperatura de uma amostra aumenta 20 °C. Esse aumento, expresso em graus Fahrenheit e em kelvin, vale, respectivamente:",
+    "options": [
+      "20 °F e 20 K",
+      "52 °F e 20 K",
+      "36 °F e 36 K",
+      "68 °F e 293 K",
+      "36 °F e 20 K"
+    ],
+    "answerIndex": 4,
+    "explanation": "Variação não soma 32: 20 vezes 1,8 resulta em 36 °F. Como Celsius e Kelvin têm o mesmo tamanho de grau, a variação é de 20 K. Somar 32 daria 68 °F, conversão de leitura, não de variação.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Capacidade térmica",
+    "question": "Um bloco de 500 g de um material de calor específico 0,2 cal por grama e grau Celsius tem capacidade térmica de:",
+    "options": [
+      "0,2 cal por grau Celsius",
+      "2,5 cal por grau Celsius",
+      "500 cal por grau Celsius",
+      "1 000 cal por grau Celsius",
+      "100 cal por grau Celsius"
+    ],
+    "answerIndex": 4,
+    "explanation": "A capacidade térmica é $C = m \\cdot c$: 500 vezes 0,2 resulta em 100 cal por grau Celsius. Confundir capacidade com calor específico daria apenas 0,2.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Equilíbrio térmico",
+    "question": "Misturam-se, em recipiente isolado, 100 g de água a 80 °C com 100 g de água a 20 °C. Desprezando perdas, a temperatura final da mistura é de:",
+    "options": [
+      "40 °C",
+      "50 °C",
+      "60 °C",
+      "100 °C",
+      "25 °C"
+    ],
+    "answerIndex": 1,
+    "explanation": "Massas iguais do mesmo líquido levam à média das temperaturas: 80 mais 20, dividido por 2, resulta em 50 °C, valor entre as temperaturas iniciais, como exige a conservação de energia.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Fluxo de calor",
+    "question": "Uma parede de área de 0,5 metro quadrado e espessura de 0,1 metro, feita de material de condutividade térmica de 2 watts por metro e grau Celsius, separa ambientes com diferença de temperatura de 40 °C. O fluxo de calor por condução através dela é de:",
+    "options": [
+      "40 W",
+      "100 W",
+      "200 W",
+      "400 W",
+      "800 W"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pela lei de Fourier, o fluxo é condutividade vezes área vezes diferença de temperatura, dividido pela espessura: 2 vezes 0,5 vezes 40, dividido por 0,1, resulta em 400 W. Esquecer de dividir pela espessura daria 40 W.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Potência térmica",
+    "question": "Um aquecedor de 1 050 W aquece 1 kg de água (calor específico de 4 200 joules por quilograma e grau Celsius) em 50 °C, sem perdas. O tempo de aquecimento é de:",
+    "options": [
+      "200 s",
+      "50 s",
+      "100 s",
+      "420 s",
+      "1 000 s"
+    ],
+    "answerIndex": 0,
+    "explanation": "A energia é massa vezes calor específico vezes variação: 1 vezes 4 200 vezes 50 resulta em 210 000 J. Dividindo pela potência de 1 050 W, obtêm-se 200 s. As demais opções erram a energia ou a divisão.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Equilíbrio com gelo",
+    "question": "Em recipiente isolado, colocam-se 100 g de gelo a 0 °C em 300 g de água a 40 °C. Dados o calor específico da água de 1 cal por grama e grau Celsius e o calor latente de fusão do gelo de 80 cal por grama, a temperatura final é de:",
+    "options": [
+      "0 °C, com gelo restante",
+      "5 °C",
+      "20 °C",
+      "40 °C",
+      "10 °C"
+    ],
+    "answerIndex": 4,
+    "explanation": "Derreter o gelo consome 100 vezes 80, ou seja, 8 000 cal. A água, ao esfriar até 0 °C, liberaria 300 vezes 40, ou seja, 12 000 cal, mais que o necessário: o gelo derrete todo. Sobram 4 000 cal para aquecer 400 g de água, o que eleva a temperatura em 10 °C.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Escala termométrica inventada",
+    "question": "Uma escala X marca menos 10 °X para o gelo em fusão e 110 °X para a água em ebulição. Quando essa escala marca 50 °X, a temperatura em graus Celsius é de:",
+    "options": [
+      "40 °C",
+      "60 °C",
+      "50 °C",
+      "30 °C",
+      "75 °C"
+    ],
+    "answerIndex": 2,
+    "explanation": "A leitura 50 está a 60 unidades do ponto do gelo, num intervalo total de 120, ou seja, na metade do caminho entre fusão e ebulição. Metade de 100 °C resulta em 50 °C.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Equilíbrio térmico",
+    "question": "Em recipiente isolado, 200 g de um líquido de calor específico 0,5 cal por grama e grau Celsius, a 90 °C, são misturados a 300 g de água (calor específico de 1 cal por grama e grau Celsius) a 10 °C. A temperatura final da mistura é de:",
+    "options": [
+      "30 °C",
+      "50 °C",
+      "40 °C",
+      "20 °C",
+      "60 °C"
+    ],
+    "answerIndex": 0,
+    "explanation": "As capacidades térmicas são 200 vezes 0,5, ou seja, 100, e 300 vezes 1, ou seja, 300. A média ponderada é 100 vezes 90 mais 300 vezes 10, dividido por 400, o que resulta em 30 °C. A média simples daria 50 °C, ignorando as capacidades diferentes.",
+    "difficulty": "dificil"
   }
 ]

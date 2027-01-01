@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um texto literário se distingue de um texto informativo principalmente porque:",
+      "options": [
+        "usa apenas palavras raras e antigas",
+        "trabalha a linguagem de forma conotativa, com imagens e vários sentidos possíveis",
+        "relata somente fatos que aconteceram de verdade",
+        "evita qualquer emoção do leitor"
+      ],
+      "answerIndex": 1,
+      "explanation": "A marca é o trabalho conotativo e a plurissignificação; palavra rara ou fato real não definem literatura."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Conotação",
+          "meaning": "sentido figurado no contexto"
+        },
+        {
+          "term": "Denotação",
+          "meaning": "sentido literal, de dicionário"
+        },
+        {
+          "term": "Eu lírico",
+          "meaning": "voz que expressa sentimentos no poema"
+        },
+        {
+          "term": "Plurissignificação",
+          "meaning": "vários sentidos legítimos no texto"
+        },
+        {
+          "term": "Verossimilhança",
+          "meaning": "convicção dentro do mundo criado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Ambiguidade no texto literário é sempre um defeito.",
+          "isTrue": false,
+          "explanation": "Ela é abertura planejada de sentidos, sustentada pelo texto."
+        },
+        {
+          "text": "A função humanizadora é dar lição de moral com personagens exemplares.",
+          "isTrue": false,
+          "explanation": "Humanizar é organizar sentimentos e fazer viver experiências pela imaginação."
+        },
+        {
+          "text": "No gênero dramático, as personagens falam sem narrador contando por elas.",
+          "isTrue": true,
+          "explanation": "O texto dramático é feito para o palco, em diálogos."
+        },
+        {
+          "text": "As escolas literárias reagem umas às outras conforme o contexto histórico.",
+          "isTrue": true,
+          "explanation": "Cada escola expressa uma visão de mundo e responde à anterior."
+        }
+      ]
+    }
+  ]
+}

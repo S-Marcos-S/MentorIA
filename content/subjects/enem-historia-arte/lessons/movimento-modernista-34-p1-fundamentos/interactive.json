@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A exposição de Anita Malfatti, em 1917, foi decisiva porque:",
+      "options": [
+        "consagrou o academicismo nos salões paulistas",
+        "provocou polêmica e uniu os jovens que organizariam a Semana de 22",
+        "apresentou o Abaporu ao público pela primeira vez",
+        "foi patrocinada pelo Estado Novo"
+      ],
+      "answerIndex": 1,
+      "explanation": "O ataque de Monteiro Lobato à exposição uniu os jovens modernistas; o Abaporu é de 1928 e o Estado Novo começa em 1937."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua marca central.",
+      "pairs": [
+        {
+          "term": "Anita Malfatti",
+          "meaning": "precursora expressionista de 1917"
+        },
+        {
+          "term": "Di Cavalcanti",
+          "meaning": "capa do catálogo da Semana de 22"
+        },
+        {
+          "term": "Monteiro Lobato",
+          "meaning": "crítico feroz da exposição de Anita"
+        },
+        {
+          "term": "Victor Brecheret",
+          "meaning": "escultor participante da Semana"
+        },
+        {
+          "term": "Tarsila do Amaral",
+          "meaning": "estava em Paris em fevereiro de 1922"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Semana de Arte Moderna ocorreu no centenário da Independência.",
+          "isTrue": true,
+          "explanation": "1922 marcava os cem anos da Independência, e os modernistas buscavam também independência cultural."
+        },
+        {
+          "text": "Tarsila do Amaral foi a principal expositora da Semana de 22.",
+          "isTrue": false,
+          "explanation": "Tarsila estava em Paris e só depois integrou o Grupo dos Cinco."
+        },
+        {
+          "text": "O modernismo rejeitou qualquer diálogo com a Europa.",
+          "isTrue": false,
+          "explanation": "Houve diálogo intenso com as vanguardas, sem cópia servil."
+        },
+        {
+          "text": "O público recebeu a Semana com entusiasmo imediato.",
+          "isTrue": false,
+          "explanation": "Houve vaias, ridicularização na imprensa e pouca venda de obras."
+        }
+      ]
+    }
+  ]
+}

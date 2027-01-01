@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um anúncio com rima e metáfora, feito para convencer o leitor a comprar, tem como função predominante:",
+      "options": [
+        "a poética, porque há rima",
+        "a conativa, pois a finalidade dominante é agir sobre o receptor",
+        "a fática, porque testa o canal",
+        "a referencial, porque informa o preço"
+      ],
+      "answerIndex": 1,
+      "explanation": "A rima está a serviço de convencer; predominância se mede pela finalidade dominante."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Literariedade",
+          "meaning": "traços que fazem o texto ser lido como literatura"
+        },
+        {
+          "term": "Estranhamento",
+          "meaning": "desautomatização da percepção"
+        },
+        {
+          "term": "Função poética",
+          "meaning": "foco na forma da mensagem"
+        },
+        {
+          "term": "Função metalinguística",
+          "meaning": "linguagem falando do próprio código"
+        },
+        {
+          "term": "Paródia",
+          "meaning": "retomada que subverte o sentido"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Paráfrase inverte o sentido do texto original com ironia.",
+          "isTrue": false,
+          "explanation": "Quem subverte é a paródia; a paráfrase reafirma."
+        },
+        {
+          "text": "O eu lírico é sempre o autor em confissão pessoal.",
+          "isTrue": false,
+          "explanation": "O eu lírico é uma voz criada pelo poema."
+        },
+        {
+          "text": "A função poética pode aparecer fora da poesia, como num slogan.",
+          "isTrue": true,
+          "explanation": "Ela é o destaque da forma, em qualquer gênero de texto."
+        },
+        {
+          "text": "O cânone é uma lista natural e eterna de obras.",
+          "isTrue": false,
+          "explanation": "Ele resulta de escolhas históricas e pode excluir vozes."
+        }
+      ]
+    }
+  ]
+}

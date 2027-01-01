@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A antropofagia cultural proposta por Oswald de Andrade defendia:",
+      "options": [
+        "rejeitar tudo o que viesse da Europa",
+        "copiar fielmente as vanguardas europeias",
+        "assimilar criticamente a cultura estrangeira para criar algo brasileiro",
+        "voltar ao academicismo do século XIX"
+      ],
+      "answerIndex": 2,
+      "explanation": "Devorar é assimilar e transformar; nem rejeição total, nem cópia servil, nem retorno ao academicismo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua marca central.",
+      "pairs": [
+        {
+          "term": "Tarsila do Amaral",
+          "meaning": "fases Pau-Brasil, antropofágica e social"
+        },
+        {
+          "term": "Anita Malfatti",
+          "meaning": "precursora expressionista de 1917"
+        },
+        {
+          "term": "Di Cavalcanti",
+          "meaning": "samba, carnaval e mulher mestiça"
+        },
+        {
+          "term": "Abaporu",
+          "meaning": "tela de 1928 que inspirou o manifesto"
+        },
+        {
+          "term": "Operários",
+          "meaning": "fase social, industrialização de 1933"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Abaporu foi exposto na Semana de Arte Moderna.",
+          "isTrue": false,
+          "explanation": "A tela é de 1928, seis anos depois da Semana."
+        },
+        {
+          "text": "Operários, de 1933, pertence à fase social de Tarsila.",
+          "isTrue": true,
+          "explanation": "A tela dos rostos diante das chaminés é do momento social, após a crise de 1929."
+        },
+        {
+          "text": "Anita Malfatti ficou mais ousada depois da polêmica de 1917.",
+          "isTrue": false,
+          "explanation": "Sua pintura posterior se tornou mais clássica e contida."
+        },
+        {
+          "text": "Di Cavalcanti fez da mulher mestiça um símbolo da brasilidade.",
+          "isTrue": true,
+          "explanation": "As mulatas e sambistas de Di se tornaram imagem oficial da identidade nacional."
+        }
+      ]
+    }
+  ]
+}
