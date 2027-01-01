@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Brás Cubas é chamado de defunto autor porque:",
+      "options": [
+        "morreu depois de publicar o romance",
+        "é um morto que escreve as próprias memórias",
+        "o autor do livro é desconhecido",
+        "narra apenas a vida de outras pessoas"
+      ],
+      "answerIndex": 1,
+      "explanation": "A expressão marca a inversão: não um autor defunto, mas um defunto que se torna autor."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu mecanismo central.",
+      "pairs": [
+        {
+          "term": "Memórias Póstumas",
+          "meaning": "defunto autor e digressão"
+        },
+        {
+          "term": "Dom Casmurro",
+          "meaning": "memória ciumenta e ambiguidade"
+        },
+        {
+          "term": "Quincas Borba",
+          "meaning": "Humanitismo e exploração de Rubião"
+        },
+        {
+          "term": "O Alienista",
+          "meaning": "ciência que vira poder"
+        },
+        {
+          "term": "O Cortiço",
+          "meaning": "meio coletivo e determinismo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Bentinho prova definitivamente a traição de Capitu.",
+          "isTrue": false,
+          "explanation": "O romance sustenta a ambiguidade da versão interessada do narrador."
+        },
+        {
+          "text": "O Humanitismo é parodiado por Machado.",
+          "isTrue": true,
+          "explanation": "A teoria legitima a vitória dos fortes e é exposta com ironia."
+        },
+        {
+          "text": "O cortiço funciona quase como personagem coletivo.",
+          "isTrue": true,
+          "explanation": "O espaço condiciona comportamentos e concentra a exploração."
+        },
+        {
+          "text": "Digressão em Machado é apenas enfeite.",
+          "isTrue": false,
+          "explanation": "Ela imita a consciência e expõe o narrador enquanto ele se defende."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A crítica ao paternalismo condoreiro aponta que, em Castro Alves, as pessoas escravizadas aparecem sobretudo como:",
+      "options": [
+        "sujeitos com estratégias próprias de resistência",
+        "vítimas definidas pela dor, à espera da consciência de quem ouve",
+        "narradoras de romances urbanos",
+        "heroínas indianistas",
+        "personagens cômicas"
+      ],
+      "answerIndex": 1,
+      "explanation": "A compaixão mobiliza, mas pode apagar a agência histórica das vítimas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu modo de denúncia.",
+      "pairs": [
+        {
+          "term": "Castro Alves",
+          "meaning": "compaixão indignada e oratória"
+        },
+        {
+          "term": "Luís Gama",
+          "meaning": "ironia, sátira e afirmação negra"
+        },
+        {
+          "term": "Narcisa Amália",
+          "meaning": "diálogo e lirismo com voz do escravizado"
+        },
+        {
+          "term": "Sousândrade",
+          "meaning": "fragmentação e crítica ampla"
+        },
+        {
+          "term": "Tobias Barreto",
+          "meaning": "polêmica de ideias e ciência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Lei Áurea aboliu a escravidão com políticas de integração dos libertos.",
+          "isTrue": false,
+          "explanation": "A abolição de 1888 não trouxe terra, educação nem cidadania plena."
+        },
+        {
+          "text": "A abolição resultou de um processo com muitos atores, incluindo a resistência dos escravizados.",
+          "isTrue": true,
+          "explanation": "Imprensa, tribunais, clubes e resistência cotidiana atuaram juntos."
+        },
+        {
+          "text": "Tema social na 3ª geração já significa linguagem realista e objetiva.",
+          "isTrue": false,
+          "explanation": "A linguagem continua romântica e declamatória."
+        },
+        {
+          "text": "A crítica recente recupera vozes como Luís Gama e Narcisa Amália.",
+          "isTrue": true,
+          "explanation": "Reedições e pesquisas ampliam o cânone do século XIX."
+        }
+      ]
+    }
+  ]
+}

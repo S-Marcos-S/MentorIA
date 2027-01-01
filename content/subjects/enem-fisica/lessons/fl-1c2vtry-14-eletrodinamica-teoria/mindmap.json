@@ -1,70 +1,64 @@
 {
-  "center": "Eletrodinâmica e Circuitos",
+  "center": "Eletrodinâmica e circuitos",
   "branches": [
     {
-      "title": "Natureza e intensidade",
+      "title": "Corrente elétrica",
       "points": [
-        "Existência ligada a cargas positivas e negativas",
-        "Eletrônica: deslocamento de elétrons livres",
-        "Sentido real: polo negativo → polo positivo",
-        "Iônica: íons + e − em sentidos opostos",
-        "Intensidade: I = Q/Δt, em ampère (A)"
+        "Movimento ordenado de cargas",
+        "Sentido convencional oposto ao dos elétrons",
+        "Intensidade: carga dividida pelo tempo",
+        "Contínua nas baterias, alternada na rede",
+        "Efeitos: Joule, luminoso, magnético, químico"
       ]
     },
     {
-      "title": "Tipos e efeitos",
+      "title": "Resistência e leis de Ohm",
       "points": [
-        "Contínua: estabelecida por baterias de automóveis",
-        "Alternada: intensidade e sentido variam periodicamente",
-        "Alternada é usada nas residências",
-        "Efeitos: Joule, luminoso, magnético, químico, fisiológico",
-        "Joule: energia elétrica vira energia térmica"
+        "Primeira lei: tensão proporcional à corrente",
+        "Resistor ôhmico tem resistência constante",
+        "Segunda lei: depende de comprimento e área",
+        "Fio mais grosso resiste menos",
+        "Reostato é resistência variável"
       ]
     },
     {
-      "title": "Resistência elétrica",
+      "title": "Potência e energia",
       "points": [
-        "R = U/i; unidade ohm (Ω)",
-        "Diretamente proporcional ao comprimento do fio",
-        "Inversamente proporcional à área do fio",
-        "Reostatos: resistências variáveis"
+        "Potência é tensão vezes corrente",
+        "Em série dissipa mais a maior resistência",
+        "Em paralelo dissipa mais a menor resistência",
+        "Energia é potência vezes tempo",
+        "Conta de luz em quilowatt-hora"
       ]
     },
     {
-      "title": "Potência, capacitores, circuito",
+      "title": "Associações",
       "points": [
-        "Pot = W/Δt (trabalho por tempo)",
-        "Q = CU: carga, capacitância e ddp",
-        "Circuito: caminhos para passagem da corrente",
-        "Interruptores e chaves: dispositivos de manobra"
+        "Série: mesma corrente, resistências somam",
+        "Paralelo: mesma ddp, correntes somam",
+        "Equivalente em paralelo é a menor de todas",
+        "Tomadas residenciais em paralelo",
+        "Mista resolve-se por trechos"
       ]
     },
     {
-      "title": "Associação de resistores",
+      "title": "Geradores e Kirchhoff",
       "points": [
-        "Série: ddp total soma ddps individuais",
-        "Paralelo: mesma ddp para todos",
-        "Paralelo: falha de um não interrompe demais"
+        "Força eletromotriz é energia por carga",
+        "Gerador real tem resistência interna",
+        "Lei dos nós conserva a carga",
+        "Lei das malhas conserva a energia",
+        "Rendimento é tensão útil sobre força eletromotriz"
       ]
     },
     {
-      "title": "Geradores elétricos",
+      "title": "Medidas e capacitores",
       "points": [
-        "Outras energias → elétrica; aumenta carga potencial",
-        "U = e − ri (e = força eletromotriz)",
-        "U: ddp lançada; ri: ddp remanescente na bateria",
-        "Série e paralelo; série aumenta potência",
-        "Ideal: resistência interna nula, não dissipa energia"
-      ]
-    },
-    {
-      "title": "Kirchhoff e instrumentos",
-      "points": [
-        "Leis: dos nós e das malhas",
-        "Lei dos nós: soma entradas = soma saídas",
-        "Amperímetro: mede intensidade; série, resistência nula ideal",
-        "Voltímetro: mede ddp; resistência interna infinita ideal",
-        "Ponte de Wheatstone: descobre resistência desconhecida"
+        "Amperímetro em série, resistência nula ideal",
+        "Voltímetro em paralelo, resistência infinita ideal",
+        "Ponte de Wheatstone acha resistência desconhecida",
+        "Capacitor armazena carga e energia",
+        "Capacitores em paralelo somam capacitâncias"
       ]
     }
   ]

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O nome condoreirismo indica que o poeta se vê como:",
+      "options": [
+        "um sofredor isolado em seu quarto",
+        "uma ave que voa alto, enxerga longe e guia o povo",
+        "um artesão da forma perfeita e fria",
+        "um cronista neutro da sociedade"
+      ],
+      "answerIndex": 1,
+      "explanation": "O condor simboliza visão ampla e missão pública; isolamento, forma fria e neutralidade descrevem outras posturas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua marca na geração.",
+      "pairs": [
+        {
+          "term": "Castro Alves",
+          "meaning": "poeta dos escravos, O Navio Negreiro"
+        },
+        {
+          "term": "Tobias Barreto",
+          "meaning": "Escola do Recife e polêmica intelectual"
+        },
+        {
+          "term": "Sousândrade",
+          "meaning": "O Guesa e experimentação de linguagem"
+        },
+        {
+          "term": "Luís Gama",
+          "meaning": "sátira abolicionista e advocacia"
+        },
+        {
+          "term": "Narcisa Amália",
+          "meaning": "Nebulosas, lirismo e denúncia"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A 3ª geração floresce por volta de 1870, com abolicionismo e republicanismo.",
+          "isTrue": true,
+          "explanation": "É o contexto da crise do Império e da contestação da escravidão."
+        },
+        {
+          "text": "Castro Alves comemorou a Lei Áurea em seus poemas.",
+          "isTrue": false,
+          "explanation": "Ele morreu em 1871, muito antes de 1888; lutava por uma abolição futura."
+        },
+        {
+          "text": "A poesia amorosa da geração ganha sensualidade e corpo.",
+          "isTrue": true,
+          "explanation": "Rompe com a virgem etérea do ultrarromantismo."
+        },
+        {
+          "text": "Engajamento condoreiro significa descrição objetiva e científica.",
+          "isTrue": false,
+          "explanation": "A linguagem continua romântica, grandiloquente e declamatória."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um pretendente declara amor desinteressado e depois anota o valor do dote. O trecho exemplifica:",
+      "options": [
+        "idealização romântica do amor",
+        "contraste entre aparência e essência",
+        "determinismo biológico naturalista",
+        "fuga para a natureza"
+      ],
+      "answerIndex": 1,
+      "explanation": "O discurso público e o cálculo privado se contradizem, expondo a hipocrisia burguesa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento com seu papel no Realismo.",
+      "pairs": [
+        {
+          "term": "1881",
+          "meaning": "marco brasileiro do Realismo"
+        },
+        {
+          "term": "Objetividade",
+          "meaning": "conter o lirismo e expor fatos"
+        },
+        {
+          "term": "Análise psicológica",
+          "meaning": "motivos internos contraditórios"
+        },
+        {
+          "term": "Naturalismo",
+          "meaning": "determinismo e zoomorfismo"
+        },
+        {
+          "term": "Eça de Queirós",
+          "meaning": "Realismo português"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Realismo reage ao idealismo romântico.",
+          "isTrue": true,
+          "explanation": "Ele examina motivos e interesses em vez de idealizar heróis e sentimentos."
+        },
+        {
+          "text": "Objetividade significa ausência de crítica.",
+          "isTrue": false,
+          "explanation": "A crítica aparece por ironia, detalhe e contradição entre discurso e prática."
+        },
+        {
+          "text": "Machado concentra-se na consciência e na ambiguidade moral.",
+          "isTrue": true,
+          "explanation": "É o que o separa do determinismo naturalista mais mecânico."
+        },
+        {
+          "text": "Personagem realista é sempre um vilão excepcional.",
+          "isTrue": false,
+          "explanation": "Ela é comum: age por vaidade, tédio, conveniência e medo."
+        }
+      ]
+    }
+  ]
+}

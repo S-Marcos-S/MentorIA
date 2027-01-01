@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na leitura de Antonio Candido, Leonardo oscila entre:",
+      "options": [
+        "o polo da ordem e o polo da desordem",
+        "o campo e a cidade industrial",
+        "o indianismo e o regionalismo",
+        "o verso e a prosa"
+      ],
+      "answerIndex": 0,
+      "explanation": "A dialética da malandragem organiza o romance nesse vaivém."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu autor ou obra.",
+      "pairs": [
+        {
+          "term": "Dialética da Malandragem",
+          "meaning": "ensaio de Antonio Candido, 1970"
+        },
+        {
+          "term": "Bênção Paterna",
+          "meaning": "prefácio de Alencar, 1872"
+        },
+        {
+          "term": "Instinto de Nacionalidade",
+          "meaning": "ensaio de Machado, 1873"
+        },
+        {
+          "term": "Macunaíma",
+          "meaning": "herdeiro do malandro Leonardo"
+        },
+        {
+          "term": "Moacir",
+          "meaning": "símbolo da nação em Iracema"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Leonardo é promovido sem regeneração moral, por intercessão.",
+          "isTrue": true,
+          "explanation": "A ordem absorve o malandro pelo favor."
+        },
+        {
+          "text": "Candido considera Leonardo um pícaro espanhol transplantado.",
+          "isTrue": false,
+          "explanation": "A tese é o contrário: primeiro grande malandro brasileiro."
+        },
+        {
+          "text": "O mito indianista harmoniza a colonização e marginaliza o negro escravizado.",
+          "isTrue": true,
+          "explanation": "Fundação e exclusão convivem no projeto alencariano."
+        },
+        {
+          "text": "Machado rejeitou Alencar por completo em 1873.",
+          "isTrue": false,
+          "explanation": "Ele reconhece a fundação e a desloca criticamente."
+        }
+      ]
+    }
+  ]
+}

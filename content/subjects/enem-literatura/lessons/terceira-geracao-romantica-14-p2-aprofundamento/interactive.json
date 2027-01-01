@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em Vozes d'África, quem fala é:",
+      "options": [
+        "o capitão do navio negreiro",
+        "a África personificada, que cobra Deus pelo silêncio",
+        "um senhor de escravos arrependido",
+        "o eu lírico ultrarromântico diante da morte"
+      ],
+      "answerIndex": 1,
+      "explanation": "A prosopopeia entrega a palavra ao continente saqueado, que vira acusador."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada recurso com seu efeito no poema condoreiro.",
+      "pairs": [
+        {
+          "term": "Apóstrofe",
+          "meaning": "interpela Deus, o mar ou a pátria"
+        },
+        {
+          "term": "Pergunta retórica",
+          "meaning": "acusa sem esperar resposta"
+        },
+        {
+          "term": "Anáfora",
+          "meaning": "cria ritmo de protesto pela repetição"
+        },
+        {
+          "term": "Antítese",
+          "meaning": "opõe céu e porão, liberdade e correntes"
+        },
+        {
+          "term": "Hipérbole",
+          "meaning": "amplia o horror e a esperança"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Navio Negreiro varia a métrica conforme a cena descrita.",
+          "isTrue": true,
+          "explanation": "O ritmo acompanha do oceano solene ao açoite violento."
+        },
+        {
+          "text": "A grandiloquência era apenas defeito de contenção dos poetas.",
+          "isTrue": false,
+          "explanation": "Era estratégia de declamação e persuasão pública."
+        },
+        {
+          "text": "Luís Gama denuncia pela sátira, e não pela solenidade condoreira.",
+          "isTrue": true,
+          "explanation": "O humor expõe a hipocrisia da elite escravocrata."
+        },
+        {
+          "text": "Sousândrade escreve com a mesma clareza oratória de Castro Alves.",
+          "isTrue": false,
+          "explanation": "O Guesa é fragmentado e experimental."
+        }
+      ]
+    }
+  ]
+}

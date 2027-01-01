@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na trilogia indianista, o romance ambientado antes da chegada dos europeus é:",
+      "options": [
+        "O Guarani",
+        "Iracema",
+        "Ubirajara",
+        "Senhora"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ubirajara celebra a honra guerreira indígena em tempo pré-colonial."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada personagem com seu papel.",
+      "pairs": [
+        {
+          "term": "Aurélia",
+          "meaning": "compra o casamento com Seixas"
+        },
+        {
+          "term": "Lúcia",
+          "meaning": "cortesã redimida pelo amor"
+        },
+        {
+          "term": "Maria Regalada",
+          "meaning": "intercede junto ao Major Vidigal"
+        },
+        {
+          "term": "Peri",
+          "meaning": "índio devotado a Ceci"
+        },
+        {
+          "term": "Moacir",
+          "meaning": "filho de Iracema e Martim"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Alencar defendeu uma expressão literária brasileira própria, inclusive na língua.",
+          "isTrue": true,
+          "explanation": "As polêmicas sobre poesia nacional e língua brasileira integram o projeto."
+        },
+        {
+          "text": "Aurélia alcança emancipação plena e dispensa o casamento.",
+          "isTrue": false,
+          "explanation": "O dinheiro não a dispensa de marido e respeitabilidade."
+        },
+        {
+          "text": "Memórias avança em episódios de costumes, herança do folhetim.",
+          "isTrue": true,
+          "explanation": "As cenas autônomas compõem o painel da cidade."
+        },
+        {
+          "text": "O narrador de Memórias condena moralmente os personagens populares.",
+          "isTrue": false,
+          "explanation": "Ele observa com ironia, sem sermão moral."
+        }
+      ]
+    }
+  ]
+}

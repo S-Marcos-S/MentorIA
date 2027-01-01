@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um benfeitor protege um jovem pobre e, em troca, recebe obediência pública. A leitura realista é:",
+      "options": [
+        "celebração da generosidade desinteressada",
+        "favor como relação de dependência e encenação moral",
+        "determinismo biológico naturalista",
+        "fuga espiritual simbolista"
+      ],
+      "answerIndex": 1,
+      "explanation": "O gesto aparentemente generoso produz dependência e confirma o poder de quem concede."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada escola com seu procedimento dominante.",
+      "pairs": [
+        {
+          "term": "Romantismo",
+          "meaning": "idealização de amor e herói"
+        },
+        {
+          "term": "Realismo",
+          "meaning": "exame de motivos e contradições"
+        },
+        {
+          "term": "Naturalismo",
+          "meaning": "determinismo do meio e instinto"
+        },
+        {
+          "term": "Parnasianismo",
+          "meaning": "perfeição formal na poesia"
+        },
+        {
+          "term": "Simbolismo",
+          "meaning": "sugestão e musicalidade vaga"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A escravidão sustenta o mundo machadiano mesmo em cenas domésticas.",
+          "isTrue": true,
+          "explanation": "Favor, herança e prestígio estavam ligados à propriedade escravista."
+        },
+        {
+          "text": "As referências a Otelo provam a traição de Capitu.",
+          "isTrue": false,
+          "explanation": "Elas mostram Bentinho lendo a vida por um modelo teatral de ciúme."
+        },
+        {
+          "text": "Machado adota sem crítica o cientificismo da época.",
+          "isTrue": false,
+          "explanation": "Ele satiriza teorias que viram álibi de poder, como o Humanitismo."
+        },
+        {
+          "text": "Ironia machadiana é apenas humor leve.",
+          "isTrue": false,
+          "explanation": "O riso revela violência, humilhação e autoengano."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "As três vertentes da ficção de Alencar são:",
+      "options": [
+        "indianista, urbana e regionalista",
+        "épica, lírica e dramática",
+        "naturalista, parnasiana e simbolista",
+        "urbana, policial e de ficção científica"
+      ],
+      "answerIndex": 0,
+      "explanation": "Índio, corte carioca e interior compõem o projeto de mapear o Brasil."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou personagem com sua descrição.",
+      "pairs": [
+        {
+          "term": "Iracema",
+          "meaning": "indianismo e mito de origem"
+        },
+        {
+          "term": "Senhora",
+          "meaning": "romance urbano e casamento por interesse"
+        },
+        {
+          "term": "Leonardo",
+          "meaning": "anti-herói malandro de Memórias"
+        },
+        {
+          "term": "Major Vidigal",
+          "meaning": "autoridade policial temida e cômica"
+        },
+        {
+          "term": "O Sertanejo",
+          "meaning": "vertente regionalista de Alencar"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Memórias de um Sargento de Milícias se passa no Rio do tempo do rei.",
+          "isTrue": true,
+          "explanation": "O cenário é o Rio da época de D. João VI."
+        },
+        {
+          "text": "Leonardo vence na vida pelo mérito heroico e pelo trabalho.",
+          "isTrue": false,
+          "explanation": "Ele avança por proteção, sorte e arranjos de favores."
+        },
+        {
+          "text": "O indianismo de Alencar idealiza índio e natureza.",
+          "isTrue": true,
+          "explanation": "A idealização serve ao mito de origem nacional."
+        },
+        {
+          "text": "Memórias é um romance realista pleno, sem relação com o romantismo.",
+          "isTrue": false,
+          "explanation": "É obra romântica que antecipa traços do realismo."
+        }
+      ]
+    }
+  ]
+}

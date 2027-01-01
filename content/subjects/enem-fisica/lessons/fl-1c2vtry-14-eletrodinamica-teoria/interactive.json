@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um fio metálico tem seu comprimento dobrado, mantidos o material e a área da seção. Pela segunda lei de Ohm, sua resistência:",
+      "options": [
+        "cai à metade",
+        "permanece igual",
+        "dobra",
+        "quadruplica"
+      ],
+      "answerIndex": 2,
+      "explanation": "A resistência é diretamente proporcional ao comprimento; dobrar o comprimento, sem mudar material nem área, dobra a resistência."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento ou associação com sua característica central.",
+      "pairs": [
+        {
+          "term": "Associação em série",
+          "meaning": "mesma corrente em todos os componentes"
+        },
+        {
+          "term": "Associação em paralelo",
+          "meaning": "mesma ddp em todos os componentes"
+        },
+        {
+          "term": "Gerador real",
+          "meaning": "lança tensão menor que a força eletromotriz"
+        },
+        {
+          "term": "Amperímetro ideal",
+          "meaning": "ligado em série, resistência nula"
+        },
+        {
+          "term": "Voltímetro ideal",
+          "meaning": "ligado em paralelo, resistência infinita"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Acrescentar aparelhos em paralelo em uma residência diminui a resistência equivalente.",
+          "isTrue": true,
+          "explanation": "Cada novo ramo em paralelo reduz a equivalente e aumenta a corrente total."
+        },
+        {
+          "text": "Em série, dissipa mais potência o resistor de menor resistência.",
+          "isTrue": false,
+          "explanation": "Em série a corrente é a mesma; dissipa mais a maior resistência."
+        },
+        {
+          "text": "A fonte fixa a corrente do circuito, qualquer que seja a resistência ligada a ela.",
+          "isTrue": false,
+          "explanation": "A fonte fixa a tensão; a corrente resulta da resistência total."
+        },
+        {
+          "text": "Um fio ideal em paralelo com um resistor deixa esse resistor sem corrente.",
+          "isTrue": true,
+          "explanation": "O curto-circuito faz a ddp entre os pontos ser nula."
+        }
+      ]
+    }
+  ]
+}

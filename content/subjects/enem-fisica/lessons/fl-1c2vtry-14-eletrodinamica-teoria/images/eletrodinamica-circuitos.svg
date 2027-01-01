@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif">
+<rect width="960" height="540" fill="#0A0A0C"/>
+<text x="480" y="58" fill="#F5F5F7" font-size="32" font-weight="bold" text-anchor="middle">Eletrodinâmica: quem empurra, quem resiste</text>
+<g stroke="#F5F5F7" stroke-width="3" fill="none">
+<path d="M180 150 H780 V330 H180 Z"/>
+<path d="M480 150 V330"/>
+</g>
+<circle cx="180" cy="240" r="34" fill="#1C1C22" stroke="#22D3EE" stroke-width="3"/>
+<text x="180" y="252" fill="#22D3EE" font-size="26" font-weight="bold" text-anchor="middle">ε</text>
+<rect x="300" y="128" width="110" height="44" rx="8" fill="#1C1C22" stroke="#FBBF24" stroke-width="3"/>
+<text x="355" y="158" fill="#FBBF24" font-size="24" font-weight="bold" text-anchor="middle">R₁ série</text>
+<rect x="425" y="200" width="110" height="44" rx="8" fill="#1C1C22" stroke="#A78BFA" stroke-width="3"/>
+<text x="480" y="230" fill="#A78BFA" font-size="24" font-weight="bold" text-anchor="middle">R₂</text>
+<rect x="700" y="200" width="110" height="44" rx="8" fill="#1C1C22" stroke="#A78BFA" stroke-width="3"/>
+<text x="755" y="230" fill="#A78BFA" font-size="24" font-weight="bold" text-anchor="middle">R₃</text>
+<g fill="#F5F5F7" font-size="21" text-anchor="middle">
+<text x="180" y="310">fonte mantém a ddp</text>
+<text x="355" y="105">mesma corrente</text>
+<text x="620" y="185">paralelo: mesma ddp</text>
+<text x="620" y="380">correntes dos ramos se somam no nó</text>
+</g>
+<g font-size="23" text-anchor="middle">
+<rect x="60" y="415" width="260" height="85" rx="16" fill="#1C1C22" stroke="#22D3EE" stroke-width="2"/>
+<text x="190" y="450" fill="#22D3EE" font-weight="bold">Corrente</text>
+<text x="190" y="482" fill="#F5F5F7" font-size="20">i = ΔQ / Δt</text>
+<rect x="350" y="415" width="260" height="85" rx="16" fill="#1C1C22" stroke="#FBBF24" stroke-width="2"/>
+<text x="480" y="450" fill="#FBBF24" font-weight="bold">Lei de Ohm</text>
+<text x="480" y="482" fill="#F5F5F7" font-size="20">U = R · i</text>
+<rect x="640" y="415" width="260" height="85" rx="16" fill="#1C1C22" stroke="#F87171" stroke-width="2"/>
+<text x="770" y="450" fill="#F87171" font-weight="bold">Potência</text>
+<text x="770" y="482" fill="#F5F5F7" font-size="20">P = U · i</text>
+</g>
+</svg>
