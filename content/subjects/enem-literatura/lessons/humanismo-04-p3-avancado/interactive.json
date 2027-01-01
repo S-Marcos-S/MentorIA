@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Ler Gil Vicente sem anacronismo significa reconhecer que sua crítica aos padres:",
+      "options": [
+        "antecipa o ateísmo do século XIX",
+        "condena os vícios do clero em nome da própria fé cristã",
+        "defende a Reforma protestante em Portugal",
+        "pede o fim de qualquer religião"
+      ],
+      "answerIndex": 1,
+      "explanation": "A régua da sátira é a moral cristã; o alvo é a conduta viciosa, não a fé."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada período com seu traço dominante.",
+      "pairs": [
+        {
+          "term": "Trovadorismo",
+          "meaning": "cantigas de amor e de amigo, amor cortês medieval"
+        },
+        {
+          "term": "Humanismo",
+          "meaning": "crônica, poesia de corte e teatro de crítica social"
+        },
+        {
+          "term": "Classicismo",
+          "meaning": "soneto, medida nova e retorno à Antiguidade"
+        },
+        {
+          "term": "Sátira estamental",
+          "meaning": "cada estado social exposto em seu vício típico"
+        },
+        {
+          "term": "Auto da Compadecida",
+          "meaning": "legado vicentino no teatro de Ariano Suassuna"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "No juízo das barcas, a hierarquia social é invertida pela conduta.",
+          "isTrue": true,
+          "explanation": "Poderosos viciados condenam-se; o Parvo pobre e inocente salva-se."
+        },
+        {
+          "text": "Arcaísmos num trecho indicam, sozinhos, que ele é humanista.",
+          "isTrue": false,
+          "explanation": "Linguagem antiga também aparece no Trovadorismo; é preciso ler gênero e procedimento."
+        },
+        {
+          "text": "Suassuna retoma a alegoria do juízo final em O Auto da Compadecida.",
+          "isTrue": true,
+          "explanation": "O julgamento das almas no sertão dialoga diretamente com Gil Vicente."
+        },
+        {
+          "text": "O Humanismo português já usa o soneto e o decassílabo clássicos.",
+          "isTrue": false,
+          "explanation": "Soneto e medida nova chegam com Sá de Miranda, no Classicismo."
+        }
+      ]
+    }
+  ]
+}

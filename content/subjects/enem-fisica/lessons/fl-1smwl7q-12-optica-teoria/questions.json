@@ -2,79 +2,181 @@
   {
     "id": "q-1",
     "topic": "Sombra e penumbra",
-    "question": "Considere um objeto opaco entre a fonte e um anteparo em três montagens: I, uma única fonte pontual; II, uma fonte extensa; III, duas fontes pontuais. Em quais montagens se forma penumbra, a região parcialmente iluminada ao redor da sombra?",
+    "question": "Um objeto opaco é colocado entre uma fonte e um anteparo em três montagens: I, uma única fonte pontual; II, uma fonte extensa; III, duas fontes pontuais. Forma-se penumbra, a região parcialmente iluminada, em:",
     "options": [
-      "Em I, II e III, pois a propagação retilínea sempre produz penumbra ao redor da sombra de um objeto opaco.",
-      "Em I e II, pois a penumbra surge com uma fonte pontual ou extensa, mas desaparece com duas pontuais.",
-      "Apenas em II, pois só a fonte extensa produz penumbra, enquanto fontes pontuais produzem apenas sombra.",
-      "Em II e III, pois a penumbra surge com fonte extensa ou com duas pontuais, e I produz apenas sombra."
+      "II e III apenas, pois a penumbra exige fonte extensa ou duas fontes pontuais.",
+      "I, II e III, pois a propagação retilínea sempre produz penumbra ao redor da sombra.",
+      "I e II apenas, pois duas fontes pontuais eliminam a penumbra.",
+      "II apenas, pois fontes pontuais nunca produzem penumbra, nem em dupla.",
+      "I apenas, pois a fonte pontual concentra a luz e gera a borda parcial."
     ],
-    "answerIndex": 3,
-    "explanation": "A penumbra, região parcialmente iluminada, exige fonte extensa ou duas fontes pontuais; uma única fonte pontual gera apenas sombra. A alternativa 'apenas em II' é tentadora por lembrar a fonte extensa, mas esquece a possibilidade das duas pontuais em III."
+    "answerIndex": 0,
+    "explanation": "A penumbra exige fonte extensa (II) ou duas fontes pontuais (III); uma única fonte pontual (I) gera apenas sombra. A alternativa que cita só II esquece o caso das duas pontuais, e as demais invertem o papel da fonte pontual.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Lentes esféricas",
-    "question": "Uma lente A é côncavo-convexa e uma lente B é convexa-côncava. Embora ambas tenham uma face côncava e uma face convexa, pela classificação da aula, como elas se distinguem quanto à convergência?",
+    "topic": "Reflexão",
+    "question": "Um raio de luz incide sobre um espelho plano formando ângulo de $35^{\\circ}$ com a reta normal. O ângulo entre o raio incidente e o raio refletido vale:",
     "options": [
-      "Ambas são divergentes, pois a presença de uma face côncava define a divergência, mesmo havendo face convexa.",
-      "A é convergente e aumenta objetos, e B é divergente, apesar de ambas reunirem uma face côncava e uma convexa.",
-      "Ambas são convergentes e aumentam objetos, pois a presença de uma face convexa define a convergência da lente.",
-      "A é divergente e B é convergente e aumenta objetos, pois a primeira face nomeada define o tipo de cada lente."
+      "$35^{\\circ}$, pois os dois raios coincidem em direção.",
+      "$70^{\\circ}$, pois o ângulo de reflexão também vale $35^{\\circ}$ em relação à normal.",
+      "$55^{\\circ}$, pois é o complementar do ângulo de incidência.",
+      "$90^{\\circ}$, pois incidente e refletido são sempre perpendiculares.",
+      "$110^{\\circ}$, pois soma o ângulo com a superfície e o de incidência."
     ],
     "answerIndex": 1,
-    "explanation": "Pela aula, a côncavo-convexa está entre as convergentes, que aumentam objetos, e a convexa-côncava está entre as divergentes ou côncavas. Inverter A e B é o erro de supor que a primeira face nomeada define o tipo da lente, quando a classificação apresentada é a contrária."
+    "explanation": "Pelas leis da reflexão, o ângulo de reflexão é igual ao de incidência, $35^{\\circ}$, ambos medidos em relação à normal. O ângulo entre os raios é a soma, $35^{\\circ} + 35^{\\circ} = 70^{\\circ}$. O valor $55^{\\circ}$ seria o ângulo com a superfície, armadilha clássica.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Refração e cores",
-    "question": "Luz vermelha e luz violeta propagam-se no mesmo meio. Combinando a ordem decrescente de velocidade das cores com a relação n = c/v, em que c é a velocidade da luz no vácuo e v, a velocidade no meio, assinale a comparação correta.",
+    "topic": "Espelhos planos associados",
+    "question": "Dois espelhos planos associados formam entre si um ângulo de $60^{\\circ}$. Um objeto colocado entre eles, em posição simétrica, forma quantas imagens?",
     "options": [
-      "A violeta é mais rápida que a vermelha e tem maior índice de refração nesse meio, pois maior v implica maior n.",
-      "A vermelha é mais rápida que a violeta e tem maior índice de refração nesse meio, pois maior v implica maior n.",
-      "A violeta é mais rápida que a vermelha e tem menor índice de refração nesse meio, pois maior v implica menor n.",
-      "A vermelha é mais rápida que a violeta e tem menor índice de refração nesse meio, pois maior v implica menor n."
+      "3 imagens.",
+      "4 imagens.",
+      "5 imagens.",
+      "6 imagens.",
+      "11 imagens."
+    ],
+    "answerIndex": 2,
+    "explanation": "O número de imagens é $N = \\dfrac{360^{\\circ}}{\\alpha} - 1 = \\dfrac{360^{\\circ}}{60^{\\circ}} - 1 = 6 - 1 = 5$. Quem responde 6 esquece de subtrair a unidade da fórmula.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Olho humano",
+    "question": "Uma pessoa com miopia enxerga mal de longe porque a imagem dos objetos distantes se forma antes da retina. A correção adequada usa lente:",
+    "options": [
+      "convergente, de vergência positiva, para aproximar ainda mais o foco.",
+      "convergente, de vergência negativa, para reduzir o tamanho da imagem.",
+      "plana, sem vergência, apenas para proteger o olho.",
+      "divergente, de vergência negativa, para afastar o foco até a retina.",
+      "divergente, de vergência positiva, para ampliar o campo visual."
     ],
     "answerIndex": 3,
-    "explanation": "Na ordem decrescente VAAVAAV, a vermelha é a mais rápida e a violeta, a mais lenta; como n = c/v, maior v corresponde a menor n. A alternativa que atribui maior n à vermelha acerta a ordem das cores, mas inverte a relação entre n e v."
+    "explanation": "A lente divergente espalha os raios antes de entrarem no olho, deslocando o foco para trás, até a retina; sua vergência é negativa. Lente convergente de vergência positiva corrige a hipermetropia, defeito oposto, e vergência positiva nunca acompanha lente divergente.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-1-fl-28t",
-    "topic": "Espelhos esféricos e projeção",
-    "question": "Um aluno deseja projetar, em um anteparo, a imagem de um objeto utilizando um espelho esférico. Qual arranjo pode funcionar, considerando o tipo de imagem formada e o efeito de aproximar o objeto do ponto focal?",
+    "id": "q-5",
+    "topic": "Espelho côncavo",
+    "question": "Um objeto é colocado a $p = 60\\ \\mathrm{cm}$ de um espelho côncavo de distância focal $f = 20\\ \\mathrm{cm}$. A imagem forma-se a que distância do espelho e com que aumento?",
     "options": [
-      "Utilizar um espelho côncavo com o objeto entre o foco e o vértice: ele forma imagem virtual, direta e maior, podendo projetá-la no anteparo.",
-      "Utilizar um espelho convexo com o objeto antes do foco: ele forma imagem real e invertida, podendo projetá-la no anteparo, e ela aumenta ao aproximar o objeto do foco.",
-      "Utilizar um espelho côncavo com o objeto antes do foco: ele forma imagem real e invertida, podendo projetá-la no anteparo, e ela aumenta ao aproximar o objeto do foco.",
-      "Utilizar um espelho convexo: ele forma imagem virtual, direta e menor que o objeto, podendo projetá-la no anteparo."
+      "$p' = 60\\ \\mathrm{cm}$ e $A = -1$, imagem real do mesmo tamanho.",
+      "$p' = 15\\ \\mathrm{cm}$ e $A = +0{,}25$, imagem virtual e menor.",
+      "$p' = 40\\ \\mathrm{cm}$ e $A = -2$, imagem real e maior.",
+      "$p' = 20\\ \\mathrm{cm}$ e $A = -3$, imagem no foco e ampliada.",
+      "$p' = 30\\ \\mathrm{cm}$ e $A = -0{,}5$, imagem real, invertida e menor."
     ],
-    "answerIndex": 2,
-    "explanation": "Só imagens reais podem ser projetadas, e o espelho côncavo com o objeto antes do foco forma imagem real e invertida, que aumenta quando o objeto se aproxima do ponto focal. A alternativa do objeto entre o foco e o vértice é tentadora porque a imagem é maior, como no espelho de maquiagem, mas ela é virtual e direta, logo não é projetável."
+    "answerIndex": 4,
+    "explanation": "Pela equação de Gauss, $\\dfrac{1}{p'} = \\dfrac{1}{f} - \\dfrac{1}{p} = \\dfrac{1}{20} - \\dfrac{1}{60} = \\dfrac{2}{60}$, logo $p' = 30\\ \\mathrm{cm}$, real por ser positiva. O aumento é $A = -\\dfrac{p'}{p} = -\\dfrac{30}{60} = -0{,}5$: invertida e com metade do tamanho, coerente com o objeto além do centro de curvatura.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-2-fl-28t",
-    "topic": "Refração",
-    "question": "Um pescador observa um peixe submerso e percebe sua posição aparente diferente da posição real. Ao passar da água para o ar, meio em que a luz viaja mais rápido, o que ocorre com o raio em relação à normal e com a posição aparente do peixe?",
+    "id": "q-6",
+    "topic": "Espelho convexo",
+    "question": "Um espelho convexo de distância focal, em módulo, igual a $15\\ \\mathrm{cm}$ recebe um objeto real a $30\\ \\mathrm{cm}$ do vértice. A imagem é:",
     "options": [
-      "O raio se afasta da normal, e o peixe parece estar mais afastado da superfície do que realmente está.",
-      "O raio se aproxima da normal, e o peixe parece estar mais afastado da superfície do que realmente está.",
-      "O raio se afasta da normal, e o peixe parece estar mais próximo da superfície do que realmente está.",
-      "O raio se aproxima da normal, e o peixe parece estar mais próximo da superfície do que realmente está."
+      "virtual, direita e menor, a $10\\ \\mathrm{cm}$ atrás do espelho.",
+      "real, invertida e maior, a $30\\ \\mathrm{cm}$ do espelho.",
+      "virtual, direita e maior, a $30\\ \\mathrm{cm}$ atrás do espelho.",
+      "real, direita e menor, a $10\\ \\mathrm{cm}$ do espelho.",
+      "imprópria, pois o objeto está sobre o centro de curvatura."
     ],
-    "answerIndex": 2,
-    "explanation": "Da água para o ar, a luz passa ao meio mais rápido e o raio se afasta da normal, pois o meio mais veloz corresponde ao maior ângulo com a normal. Isso faz o peixe parecer mais próximo da superfície; a alternativa que aproxima o raio da normal acerta a posição aparente, mas inverte a regra, pois a aproximação ocorre do meio mais veloz para o menos veloz."
+    "answerIndex": 0,
+    "explanation": "No convexo, $f = -15\\ \\mathrm{cm}$. Então $\\dfrac{1}{p'} = \\dfrac{1}{-15} - \\dfrac{1}{30} = -\\dfrac{3}{30}$, logo $p' = -10\\ \\mathrm{cm}$: imagem virtual, atrás do espelho, entre o foco e o vértice. O aumento $A = -\\dfrac{-10}{30} = +\\dfrac{1}{3}$ confirma imagem direita e menor, como sempre ocorre no convexo com objeto real.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-3-fl-28t",
-    "topic": "Lentes: projetor e câmera",
-    "question": "Projetor e câmera fotográfica empregam lente convergente, mas posicionam o objeto de modos distintos em relação a F e a 2F. Qual comparação descreve corretamente a posição do objeto e a imagem formada em cada aparelho?",
+    "id": "q-7",
+    "topic": "Lei de Snell",
+    "question": "Um raio de luz passa do ar, de índice $n_1 = 1$, para um meio de índice $n_2 = 1{,}6$. Se o seno do ângulo de incidência vale $0{,}8$, o seno do ângulo de refração e o comportamento do raio são:",
     "options": [
-      "Projetor: objeto atrás do 2F e imagem real, invertida e menor; câmera: objeto entre F e 2F e imagem real, invertida e maior.",
-      "Projetor: objeto entre F e 2F e imagem real, invertida e maior; câmera: objeto atrás do 2F e imagem real, invertida e menor.",
-      "Projetor: objeto atrás do 2F e imagem real, invertida e maior; câmera: objeto entre F e 2F e imagem real, invertida e menor.",
-      "Projetor: objeto entre F e 2F e imagem real, invertida e menor; câmera: objeto atrás do 2F e imagem real, invertida e maior."
+      "$0{,}8$, e o raio não se desvia.",
+      "$0{,}5$, e o raio se aproxima da normal.",
+      "$1{,}28$, e o raio se afasta da normal.",
+      "$0{,}5$, e o raio se afasta da normal.",
+      "$0{,}2$, e ocorre reflexão total."
     ],
     "answerIndex": 1,
-    "explanation": "No projetor, a lente convergente recebe o objeto entre F e 2F e forma imagem real, invertida e maior; na câmera, também convergente, o objeto fica atrás do 2F e a imagem é real, invertida e menor. A alternativa que troca essas posições é tentadora por manter a imagem maior no projetor e a menor na câmera, mas associa cada tamanho à posição do outro aparelho."
+    "explanation": "Pela lei de Snell, $n_1 \\cdot \\mathrm{sen}\\,\\theta_1 = n_2 \\cdot \\mathrm{sen}\\,\\theta_2$, ou seja, $1 \\cdot 0{,}8 = 1{,}6 \\cdot \\mathrm{sen}\\,\\theta_2$, donde $\\mathrm{sen}\\,\\theta_2 = 0{,}5$. Como o meio de destino é mais refringente, o ângulo diminui e o raio se aproxima da normal. Seno maior que 1 é impossível, e reflexão total só ocorre do meio mais refringente para o menos refringente.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Lente convergente",
+    "question": "Um objeto de $6\\ \\mathrm{cm}$ de altura está a $30\\ \\mathrm{cm}$ de uma lente convergente de distância focal $10\\ \\mathrm{cm}$. A imagem tem altura de:",
+    "options": [
+      "$6\\ \\mathrm{cm}$, direita, pois objeto e imagem são simétricos.",
+      "$12\\ \\mathrm{cm}$, invertida, pois a lente sempre amplia.",
+      "$3\\ \\mathrm{cm}$, invertida e real.",
+      "$2\\ \\mathrm{cm}$, direita e virtual.",
+      "$1{,}5\\ \\mathrm{cm}$, invertida e virtual."
+    ],
+    "answerIndex": 2,
+    "explanation": "De $\\dfrac{1}{p'} = \\dfrac{1}{10} - \\dfrac{1}{30} = \\dfrac{2}{30}$, vem $p' = 15\\ \\mathrm{cm}$, imagem real. O aumento é $A = -\\dfrac{15}{30} = -0{,}5$, logo $i = A \\cdot o = -0{,}5 \\cdot 6\\ \\mathrm{cm} = -3\\ \\mathrm{cm}$: altura de $3\\ \\mathrm{cm}$, invertida. Imagem virtual e direita só ocorreria com o objeto dentro da distância focal.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Vergência",
+    "question": "Uma lente de óculos para correção de miopia tem distância focal $f = -0{,}50\\ \\mathrm{m}$. Sua vergência, o grau da lente, é:",
+    "options": [
+      "$+2{,}0$ dioptrias.",
+      "$-0{,}5$ dioptria.",
+      "$+0{,}5$ dioptria.",
+      "$-2{,}0$ dioptrias.",
+      "$-4{,}0$ dioptrias."
+    ],
+    "answerIndex": 3,
+    "explanation": "A vergência é o inverso da distância focal em metros: $V = \\dfrac{1}{f} = \\dfrac{1}{-0{,}50} = -2{,}0$ dioptrias. O sinal negativo confirma a lente divergente usada na miopia; responder $-0{,}5$ confunde vergência com a própria distância focal.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-10",
+    "topic": "Reflexão total",
+    "question": "Um material transparente tem índice de refração $n = \\sqrt{2}$ e está imerso no ar, de índice $1$. O ângulo limite para a reflexão total na interface com o ar é:",
+    "options": [
+      "$30^{\\circ}$, pois o seno do limite é a metade do índice.",
+      "$60^{\\circ}$, pois o limite cresce com o índice sem teto.",
+      "$90^{\\circ}$, pois a reflexão total exige incidência rasante.",
+      "Não existe, pois a luz sempre sai para o ar.",
+      "$45^{\\circ}$, pois $\\mathrm{sen}\\,L = \\dfrac{1}{\\sqrt{2}}$."
+    ],
+    "answerIndex": 4,
+    "explanation": "O ângulo limite satisfaz $\\mathrm{sen}\\,L = \\dfrac{n_{\\mathrm{menor}}}{n_{\\mathrm{maior}}} = \\dfrac{1}{\\sqrt{2}}$, logo $L = 45^{\\circ}$. Acima desse ângulo, vindo do meio mais refringente, a luz sofre reflexão total, princípio das fibras ópticas. Incidência rasante não é requisito, e o limite existe sempre que a luz vai do meio mais refringente para o menos refringente.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Lupa",
+    "question": "Uma lupa é uma lente convergente de distância focal $10\\ \\mathrm{cm}$. Um objeto colocado a $5\\ \\mathrm{cm}$ da lente, dentro da distância focal, forma imagem:",
+    "options": [
+      "virtual, direita e maior, com aumento $A = +2$.",
+      "real, invertida e menor, a $10\\ \\mathrm{cm}$ da lente.",
+      "virtual, invertida e maior, com aumento $A = -2$.",
+      "real, direita e maior, projetável numa tela.",
+      "imprópria, pois o objeto está dentro do foco."
+    ],
+    "answerIndex": 0,
+    "explanation": "De $\\dfrac{1}{p'} = \\dfrac{1}{10} - \\dfrac{1}{5} = -\\dfrac{1}{10}$, vem $p' = -10\\ \\mathrm{cm}$: imagem virtual, do mesmo lado do objeto. O aumento é $A = -\\dfrac{-10}{5} = +2$, ou seja, direita e com o dobro do tamanho, exatamente o funcionamento da lupa. Imagem imprópria ocorreria com o objeto sobre o foco, e imagem real seria invertida.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Câmara escura",
+    "question": "Numa câmara escura de orifício de profundidade $20\\ \\mathrm{cm}$, uma pessoa de $1{,}8\\ \\mathrm{m}$ de altura está a $6\\ \\mathrm{m}$ do orifício. A altura da imagem projetada no fundo da câmara é:",
+    "options": [
+      "$60\\ \\mathrm{cm}$, direita.",
+      "$6\\ \\mathrm{cm}$, invertida.",
+      "$18\\ \\mathrm{cm}$, invertida.",
+      "$3\\ \\mathrm{cm}$, direita.",
+      "$54\\ \\mathrm{cm}$, invertida."
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela semelhança de triângulos, $\\dfrac{i}{o} = \\dfrac{p'}{p} = \\dfrac{0{,}20}{6}$, logo $i = 1{,}8 \\cdot \\dfrac{0{,}20}{6} = 0{,}06\\ \\mathrm{m} = 6\\ \\mathrm{cm}$. A imagem da câmara escura é invertida, pois os raios do topo do objeto atingem a parte inferior do fundo. Valores maiores resultam de trocar numerador e denominador da razão.",
+    "difficulty": "dificil"
   }
 ]

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que o Humanismo português é um período de transição significa que ele:",
+      "options": [
+        "rompe de uma vez com todos os valores medievais",
+        "combina valores medievais, como a fé cristã, com um olhar novo para o ser humano",
+        "copia integralmente o Renascimento italiano",
+        "antecipa o Romantismo do século XIX"
+      ],
+      "answerIndex": 1,
+      "explanation": "A marca do período é a coexistência: moral cristã e crítica social, tradição e novidade, no mesmo texto."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada frente do Humanismo português com seu nome central.",
+      "pairs": [
+        {
+          "term": "Crônica historiográfica",
+          "meaning": "Fernão Lopes e as crônicas dos reis"
+        },
+        {
+          "term": "Poesia palaciana",
+          "meaning": "Cancioneiro Geral, de Garcia de Resende"
+        },
+        {
+          "term": "Teatro",
+          "meaning": "autos e farsas de Gil Vicente"
+        },
+        {
+          "term": "Teocentrismo",
+          "meaning": "Deus no centro da visão de mundo medieval"
+        },
+        {
+          "term": "Antropocentrismo",
+          "meaning": "o ser humano ganha o centro da reflexão"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Humanismo português floresce no século XV e no início do XVI.",
+          "isTrue": true,
+          "explanation": "É o período entre o Trovadorismo medieval e o Classicismo renascentista."
+        },
+        {
+          "text": "Gil Vicente abandona a moral cristã para criticar a sociedade.",
+          "isTrue": false,
+          "explanation": "A crítica vicentina é feita dentro do horizonte cristão, contra os vícios humanos."
+        },
+        {
+          "text": "Fernão Lopes deu lugar ao povo em suas crônicas de reis.",
+          "isTrue": true,
+          "explanation": "A multidão lisboeta age, fala e decide, sobretudo na crise de 1383 a 1385."
+        },
+        {
+          "text": "Antropocentrismo significa negação completa de Deus.",
+          "isTrue": false,
+          "explanation": "Significa deslocar o centro da reflexão para o ser humano, sem apagar a fé."
+        }
+      ]
+    }
+  ]
+}

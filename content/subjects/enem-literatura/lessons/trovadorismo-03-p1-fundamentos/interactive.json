@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "As cantigas trovadorescas eram, antes de tudo:",
+      "options": [
+        "textos escritos para leitura silenciosa e solitária",
+        "poemas feitos para serem cantados, com acompanhamento musical",
+        "peças de teatro encenadas nas igrejas",
+        "crônicas históricas sobre os reis de Portugal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cantiga é poesia cantada: letra e melodia circulavam pela voz, numa cultura majoritariamente oral."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Cantiga de amor",
+          "meaning": "voz masculina, dama idealizada, vassalagem"
+        },
+        {
+          "term": "Cantiga de amigo",
+          "meaning": "voz feminina, saudade do amado, paralelismo"
+        },
+        {
+          "term": "Cantiga de escárnio",
+          "meaning": "crítica indireta, ironia, alvo não nomeado"
+        },
+        {
+          "term": "Cantiga de maldizer",
+          "meaning": "crítica direta, insulto, alvo nomeado"
+        },
+        {
+          "term": "Coita de amor",
+          "meaning": "dor de amar sem ser correspondido"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na cantiga de amigo, o eu lírico é feminino, mas o autor era um homem.",
+          "isTrue": true,
+          "explanation": "A voz da moça é construída pelo trovador; autoria e eu lírico não coincidem."
+        },
+        {
+          "text": "Amigo, nas cantigas, significa apenas companheiro de amizade.",
+          "isTrue": false,
+          "explanation": "Amigo significava namorado ou amado, o objeto da saudade da moça."
+        },
+        {
+          "text": "O trovadorismo aconteceu no Brasil colonial.",
+          "isTrue": false,
+          "explanation": "É português e medieval, anterior à existência do Brasil."
+        },
+        {
+          "text": "Escárnio esconde o alvo; maldizer o expõe.",
+          "isTrue": true,
+          "explanation": "O escárnio critica por duplo sentido sem nomear; o maldizer ataca diretamente."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Texto breve de jornal que comenta um fato do cotidiano com humor e olhar pessoal é:",
+      "options": [
+        "fábula",
+        "crônica",
+        "epopeia",
+        "elegia"
+      ],
+      "answerIndex": 1,
+      "explanation": "A crônica parte do cotidiano e o comenta com leveza, na fronteira com o jornalismo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com sua marca central.",
+      "pairs": [
+        {
+          "term": "Conto",
+          "meaning": "conflito concentrado e efeito único"
+        },
+        {
+          "term": "Soneto",
+          "meaning": "catorze versos em forma fixa"
+        },
+        {
+          "term": "Elegia",
+          "meaning": "luto e meditação sobre a perda"
+        },
+        {
+          "term": "Farsa",
+          "meaning": "cômico exagerado e caricatura"
+        },
+        {
+          "term": "Auto",
+          "meaning": "alegoria de intenção moral ou religiosa"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Conto é apenas um romance mais curto.",
+          "isTrue": false,
+          "explanation": "A diferença é de concentração e unidade de efeito, não só de tamanho."
+        },
+        {
+          "text": "A comédia pode criticar costumes e poderes.",
+          "isTrue": true,
+          "explanation": "O riso expõe vícios sociais; comédia não é só diversão."
+        },
+        {
+          "text": "O soneto só trata de amor.",
+          "isTrue": false,
+          "explanation": "A forma fixa acolhe morte, tempo, fé e ironia."
+        },
+        {
+          "text": "A fábula costuma terminar com moral explícita.",
+          "isTrue": true,
+          "explanation": "A lição final é marca tradicional da fábula."
+        }
+      ]
+    }
+  ]
+}

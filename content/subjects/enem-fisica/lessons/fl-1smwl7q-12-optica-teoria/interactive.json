@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um objeto opaco é iluminado por uma única fonte pontual. No anteparo forma-se:",
+      "options": [
+        "sombra e penumbra, pois toda sombra tem borda parcialmente iluminada",
+        "apenas sombra, pois a penumbra exige fonte extensa ou duas fontes pontuais",
+        "apenas penumbra, pois a fonte pontual espalha a luz",
+        "nenhuma região escura, pois a luz contorna o objeto"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com uma única fonte pontual há apenas sombra. A penumbra, região parcialmente iluminada, surge com fonte extensa ou com duas fontes pontuais."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento óptico com sua característica central.",
+      "pairs": [
+        {
+          "term": "Espelho convexo",
+          "meaning": "imagem virtual, direita e menor; amplia o campo visual"
+        },
+        {
+          "term": "Espelho côncavo",
+          "meaning": "converge raios; imagem varia com a posição do objeto"
+        },
+        {
+          "term": "Lente convergente",
+          "meaning": "bordas finas no ar; vergência positiva"
+        },
+        {
+          "term": "Lente divergente",
+          "meaning": "bordas grossas no ar; vergência negativa"
+        },
+        {
+          "term": "Fibra óptica",
+          "meaning": "reflexão total confina a luz no núcleo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os ângulos de incidência e reflexão são medidos em relação à reta normal.",
+          "isTrue": true,
+          "explanation": "É a definição das leis da reflexão; medir em relação à superfície dá o ângulo complementar."
+        },
+        {
+          "text": "A miopia é corrigida com lente convergente.",
+          "isTrue": false,
+          "explanation": "Na miopia a imagem se forma antes da retina; a correção usa lente divergente, de vergência negativa."
+        },
+        {
+          "text": "Toda imagem real, em objeto real, é invertida.",
+          "isTrue": true,
+          "explanation": "Imagem real tem aumento negativo; imagem virtual, com objeto real, é direita."
+        },
+        {
+          "text": "Ano-luz é uma unidade de tempo.",
+          "isTrue": false,
+          "explanation": "Ano-luz é distância: o espaço que a luz percorre no vácuo em um ano."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O método de Fernão Lopes diferencia-se da crônica medieval tradicional porque ele:",
+      "options": [
+        "inventa os fatos para agradar o rei",
+        "consulta documentos, compara versões e busca a verdade dos acontecimentos",
+        "escreve apenas em latim para os clérigos",
+        "elimina o povo de suas narrativas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Documento, comparação de fontes e protagonismo popular são as marcas do cronista de Avis."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou gênero com sua característica.",
+      "pairs": [
+        {
+          "term": "Auto da Barca do Inferno",
+          "meaning": "alegoria do juízo final e condenação dos vícios"
+        },
+        {
+          "term": "Farsa de Inês Pereira",
+          "meaning": "comédia de costumes sobre casamento e vaidade"
+        },
+        {
+          "term": "Crônica de Dom João I",
+          "meaning": "crise dinástica e povo como herói coletivo"
+        },
+        {
+          "term": "Tragicomédia",
+          "meaning": "mistura de tom grave e cômico, como Dom Duardos"
+        },
+        {
+          "term": "Auto da Índia",
+          "meaning": "sátira à euforia das navegações e à vida doméstica"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Fernão Lopes era cronista oficial e, mesmo assim, deu voz à multidão.",
+          "isTrue": true,
+          "explanation": "Ele legitima a dinastia de Avis sem apagar a ação do povo de Lisboa."
+        },
+        {
+          "text": "Gil Vicente escrevia só em português, sem qualquer castelhano.",
+          "isTrue": false,
+          "explanation": "A corte era bilíngue; há peças e trechos em castelhano, como Dom Duardos."
+        },
+        {
+          "text": "A redondilha é o verso curto tradicional do teatro vicentino.",
+          "isTrue": true,
+          "explanation": "Versos de cinco ou sete sílabas, a medida velha, sustentam autos e farsas."
+        },
+        {
+          "text": "Na Trilogia das Barcas, quase todos os poderosos se salvam.",
+          "isTrue": false,
+          "explanation": "Fidalgo, agiota, frade e juízes embarcam para o inferno; salvam-se o Parvo e os cavaleiros."
+        }
+      ]
+    }
+  ]
+}

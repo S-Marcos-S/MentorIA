@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A voz feminina da cantiga de amigo deve ser lida como:",
+      "options": [
+        "manifesto das mulheres medievais",
+        "construção de autores homens, com força poética própria",
+        "transcrição de cantos reais de moças do povo",
+        "prova de que as mulheres dominavam a corte"
+      ],
+      "answerIndex": 1,
+      "explanation": "O eu lírico é feminino, mas a autoria e as convenções são masculinas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Paródia do louvor",
+          "meaning": "elogio prometido que vira insulto"
+        },
+        {
+          "term": "Vigilância de costumes",
+          "meaning": "função social da sátira pelo riso"
+        },
+        {
+          "term": "Novela de cavalaria",
+          "meaning": "narrativa em prosa de cavaleiros e donzelas"
+        },
+        {
+          "term": "Cancioneiros",
+          "meaning": "manuscritos que preservaram as letras"
+        },
+        {
+          "term": "Humanismo",
+          "meaning": "período seguinte, centrado no homem"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A sátira trovadoresca propunha derrubar a ordem feudal.",
+          "isTrue": false,
+          "explanation": "Ela vigiava costumes dentro das regras da corte, sem propor outra ordem social."
+        },
+        {
+          "text": "O elogio que insulta é uma paródia da cantiga de amor.",
+          "isTrue": true,
+          "explanation": "A forma do louvor carrega o ataque, e o refrão entrega a inversão."
+        },
+        {
+          "text": "As melodias das cantigas se preservaram quase todas.",
+          "isTrue": false,
+          "explanation": "A maior parte da música se perdeu; restaram as letras nos cancioneiros."
+        },
+        {
+          "text": "O romantismo do século XIX é o mesmo movimento do trovadorismo.",
+          "isTrue": false,
+          "explanation": "O romantismo apenas idealizou a Idade Média, séculos depois e com outros valores."
+        }
+      ]
+    }
+  ]
+}

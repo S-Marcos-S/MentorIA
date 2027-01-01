@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um trecho só traz falas de personagens e rubricas, sem narrador. O gênero é:",
+      "options": [
+        "lírico, porque há sentimentos",
+        "dramático, porque o texto é feito para a cena",
+        "épico, porque há acontecimentos",
+        "narrativo, porque há personagens"
+      ],
+      "answerIndex": 1,
+      "explanation": "Falas diretas e rubricas, sem narrador, caracterizam o gênero dramático."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua definição.",
+      "pairs": [
+        {
+          "term": "Narrador",
+          "meaning": "conta a história no gênero narrativo"
+        },
+        {
+          "term": "Eu lírico",
+          "meaning": "voz que expressa sentimentos no poema"
+        },
+        {
+          "term": "Rubrica",
+          "meaning": "indicação de gesto, cenário ou tom no teatro"
+        },
+        {
+          "term": "Epopeia",
+          "meaning": "poema narrativo longo de feitos grandiosos"
+        },
+        {
+          "term": "Drama",
+          "meaning": "palavra grega que significa ação"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Todo texto em versos pertence ao gênero lírico.",
+          "isTrue": false,
+          "explanation": "A epopeia é narrativa em versos e há teatro em versos."
+        },
+        {
+          "text": "O eu lírico pode diferir do autor.",
+          "isTrue": true,
+          "explanation": "O autor cria uma voz poética, que não é depoimento pessoal."
+        },
+        {
+          "text": "Diálogo dentro de um romance o torna dramático.",
+          "isTrue": false,
+          "explanation": "No romance, o diálogo é apresentado por um narrador."
+        },
+        {
+          "text": "Tema sozinho não define o gênero.",
+          "isTrue": true,
+          "explanation": "Voz e estrutura definem; o mesmo tema cabe nos três gêneros."
+        }
+      ]
+    }
+  ]
+}

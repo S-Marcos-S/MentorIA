@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma crônica contemplativa, cheia de imagens, continua crônica porque:",
+      "options": [
+        "o modo lírico atravessa o texto sem apagar o gênero predominante",
+        "crônica e poema são o mesmo gênero",
+        "imagens só existem em crônicas",
+        "o cotidiano impede qualquer lirismo"
+      ],
+      "answerIndex": 0,
+      "explanation": "Modo lírico pode atravessar a crônica; o vínculo com o cotidiano mantém o gênero."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu procedimento.",
+      "pairs": [
+        {
+          "term": "Poema em prosa",
+          "meaning": "lirismo concentrado sem versos"
+        },
+        {
+          "term": "Teatro épico",
+          "meaning": "distanciamento e comentário da cena"
+        },
+        {
+          "term": "Autoficção",
+          "meaning": "biografia e invenção em pacto ambíguo"
+        },
+        {
+          "term": "Cordel",
+          "meaning": "narrativa popular em versos rimados"
+        },
+        {
+          "term": "Fluxo de consciência",
+          "meaning": "pensamentos em sequência associativa"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A ausência de versos elimina o lirismo.",
+          "isTrue": false,
+          "explanation": "O poema em prosa é lírico sem versos."
+        },
+        {
+          "text": "Elementos biográficos tornam toda narrativa autobiografia.",
+          "isTrue": false,
+          "explanation": "A autoficção mantém pacto ambíguo com o real."
+        },
+        {
+          "text": "A paródia depende de reconhecer a forma citada.",
+          "isTrue": true,
+          "explanation": "O efeito nasce do diálogo com o texto ou forma retomada."
+        },
+        {
+          "text": "Num texto híbrido, importa o procedimento predominante.",
+          "isTrue": true,
+          "explanation": "A classificação avançada nomeia predominância e efeito da mistura."
+        }
+      ]
+    }
+  ]
+}

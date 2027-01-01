@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No amor cortês, amar significa, acima de tudo:",
+      "options": [
+        "conquistar a dama a qualquer custo",
+        "servir à dama como o vassalo serve ao senhor feudal",
+        "casar-se com a dama em segredo",
+        "ignorar as regras da corte"
+      ],
+      "answerIndex": 1,
+      "explanation": "Serviço, fidelidade e espera da recompensa formam o código do amor cortês."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Cantiga de mestria",
+          "meaning": "cantiga sem refrão, mais elaborada"
+        },
+        {
+          "term": "Leixa-pren",
+          "meaning": "verso que encadeia uma estrofe à seguinte"
+        },
+        {
+          "term": "Equívoco",
+          "meaning": "palavra com dois sentidos, um deles ofensivo"
+        },
+        {
+          "term": "Tenção",
+          "meaning": "debate em versos entre dois trovadores"
+        },
+        {
+          "term": "Redondilha",
+          "meaning": "verso curto, de cinco ou sete sílabas poéticas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A repetição de versos na cantiga de amigo é técnica, não pobreza de vocabulário.",
+          "isTrue": true,
+          "explanation": "Paralelismo e leixa-pren criam musicalidade e expressam a espera circular."
+        },
+        {
+          "text": "A cantiga de amor é uma declaração espontânea, no estilo romântico.",
+          "isTrue": false,
+          "explanation": "Ela segue um código social: vocabulário feudal, dama idealizada e sofrimento regrado."
+        },
+        {
+          "text": "Se o alvo é nomeado e o insulto é direto, a cantiga é de maldizer.",
+          "isTrue": true,
+          "explanation": "O critério de distinção é a identificação do alvo e a franqueza do ataque."
+        },
+        {
+          "text": "As Cantigas de Santa Maria foram compostas em castelhano.",
+          "isTrue": false,
+          "explanation": "Foram compostas em galego-português, língua de prestígio da poesia lírica."
+        }
+      ]
+    }
+  ]
+}
