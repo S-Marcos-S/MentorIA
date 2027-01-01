@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A simplicidade da linguagem de Caeiro significa:",
+      "options": [
+        "falta de técnica poética",
+        "um programa de desaprendizagem: ver as coisas sem interpretação",
+        "imitação da poesia romântica",
+        "recusa de escrever sobre a natureza"
+      ],
+      "answerIndex": 1,
+      "explanation": "A forma simples executa a tese objetivista: sem metáfora elaborada nem significado oculto."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com sua voz e fase.",
+      "pairs": [
+        {
+          "term": "Opiário",
+          "meaning": "Campos, fase decadente"
+        },
+        {
+          "term": "Ode Triunfal",
+          "meaning": "Campos, fase futurista"
+        },
+        {
+          "term": "Tabacaria",
+          "meaning": "Campos, fase intimista"
+        },
+        {
+          "term": "O Guardador de Rebanhos",
+          "meaning": "Caeiro, objetivismo dos sentidos"
+        },
+        {
+          "term": "Livro do Desassossego",
+          "meaning": "Soares, prosa fragmentária"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Reis defende o prazer sem limites e a ambição máxima.",
+          "isTrue": false,
+          "explanation": "O epicurismo de Reis é moderado e melancólico, combinado ao estoicismo."
+        },
+        {
+          "text": "Bernardo Soares é o autor fictício do Livro do Desassossego.",
+          "isTrue": true,
+          "explanation": "Soares, semi-heterônimo, assina a prosa fragmentária do desassossego."
+        },
+        {
+          "text": "Fingimento, em Pessoa, significa mentira moral do poeta.",
+          "isTrue": false,
+          "explanation": "Fingir é construir artisticamente a emoção para comunicá-la."
+        },
+        {
+          "text": "Campos só escreveu poemas de euforia futurista.",
+          "isTrue": false,
+          "explanation": "A fase intimista, de Tabacaria, é de tédio e angústia."
+        }
+      ]
+    }
+  ]
+}

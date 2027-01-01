@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Decorebas — CNTP, Kelvin e Fahrenheit",
-    "question": "Duas amostras de um gás estão a 1 atm: a amostra A está nas CNTP e a amostra B, nas condições ambientes. Considerando a passagem da temperatura de A para a de B, qual é, respectivamente, a diferença de temperatura em kelvin e a variação correspondente em graus Fahrenheit?",
+    "topic": "Fórmulas-chave — CNTP, Kelvin e Fahrenheit",
+    "question": "Duas amostras de um gás estão a $1\\ \\mathrm{atm}$: a amostra A está nas CNTP e a amostra B, nas condições ambientes. Considerando a passagem da temperatura de A para a de B, qual é, respectivamente, a diferença de temperatura em kelvin e a variação correspondente em graus Fahrenheit?",
     "options": [
-      "Diferença de 45 K e variação de 25 °F.",
-      "Diferença de 25 K e variação de 25 °F.",
-      "Diferença de 25 K e variação de 45 °F.",
-      "Diferença de 45 K e variação de 45 °F."
+      "Diferença de $45\\ \\mathrm{K}$ e variação de $25\\ ^{\\circ}\\mathrm{F}$.",
+      "Diferença de $25\\ \\mathrm{K}$ e variação de $25\\ ^{\\circ}\\mathrm{F}$.",
+      "Diferença de $25\\ \\mathrm{K}$ e variação de $45\\ ^{\\circ}\\mathrm{F}$.",
+      "Diferença de $45\\ \\mathrm{K}$ e variação de $45\\ ^{\\circ}\\mathrm{F}$.",
+      "Diferença de $298\\ \\mathrm{K}$ e variação de $45\\ ^{\\circ}\\mathrm{F}$."
     ],
     "answerIndex": 2,
-    "explanation": "Nas CNTP a temperatura é 0 °C e, nas condições ambientes, 25 °C, gerando variação de 25 °C; como K = °C + 273, passa-se de 273 K para 298 K, com diferença de 25 K. A variação em Fahrenheit é 1,8 × 25 = 45 °F. A alternativa com 45 K e 25 °F inverte as conversões, aplicando o fator 1,8 ao kelvin e nenhum fator ao Fahrenheit."
+    "explanation": "Nas CNTP a temperatura é $0\\ ^{\\circ}\\mathrm{C}$ e, nas condições ambientes, $25\\ ^{\\circ}\\mathrm{C}$, variação de $25\\ ^{\\circ}\\mathrm{C}$. Em kelvin, passa-se de $273\\ \\mathrm{K}$ para $298\\ \\mathrm{K}$, diferença de $25\\ \\mathrm{K}$. Em Fahrenheit, $1{,}8 \\cdot 25 = 45\\ ^{\\circ}\\mathrm{F}$. Aplicar o fator $1{,}8$ ao kelvin ou somar $273$ à variação são os erros dos distratores.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Decorebas — carga elétrica e carga elementar",
-    "question": "Uma corrente elétrica constante de 2 A atravessa um condutor durante 30 minutos. Qual é a carga elétrica total transportada e a quantas cargas elementares, em módulo, ela equivale?",
+    "topic": "Fórmulas-chave — carga elétrica e carga elementar",
+    "question": "Uma corrente elétrica constante de $2\\ \\mathrm{A}$ atravessa um condutor durante $30$ minutos. Qual é a carga elétrica total transportada e a quantas cargas elementares, em módulo, ela equivale? Considere $e = 1{,}6 \\cdot 10^{-19}\\ \\mathrm{C}$.",
     "options": [
-      "7.200 C e 4,50 × 10^22 cargas elementares.",
-      "3.600 C e 2,25 × 10^22 cargas elementares.",
-      "60 C e 3,75 × 10^20 cargas elementares.",
-      "360 C e 2,25 × 10^21 cargas elementares."
+      "$7200\\ \\mathrm{C}$ e $4{,}50 \\cdot 10^{22}$ cargas elementares.",
+      "$3600\\ \\mathrm{C}$ e $2{,}25 \\cdot 10^{22}$ cargas elementares.",
+      "$60\\ \\mathrm{C}$ e $3{,}75 \\cdot 10^{20}$ cargas elementares.",
+      "$360\\ \\mathrm{C}$ e $2{,}25 \\cdot 10^{21}$ cargas elementares.",
+      "$1800\\ \\mathrm{C}$ e $1{,}125 \\cdot 10^{22}$ cargas elementares."
     ],
     "answerIndex": 1,
-    "explanation": "Como 30 minutos correspondem a 0,5 h, Q = i·Δt = 2 × 0,5 = 1 Ah, e 1 Ah equivale a 3.600 C. Dividindo essa carga pela carga elementar, obtém-se 3.600/(1,6 × 10^-19) = 2,25 × 10^22. A alternativa de 60 C resulta do erro de multiplicar 2 A por 30 sem converter minutos para horas ou segundos."
+    "explanation": "Trinta minutos são $1800\\ \\mathrm{s}$, logo $Q = i \\cdot \\Delta t = 2 \\cdot 1800 = 3600\\ \\mathrm{C}$, ou $1\\ \\mathrm{Ah}$. Dividindo pela carga elementar, $3600/(1{,}6 \\cdot 10^{-19}) = 2{,}25 \\cdot 10^{22}$. Multiplicar $2$ por $30$ sem converter o tempo produz o distrator de $60\\ \\mathrm{C}$.",
+    "difficulty": "medio"
   },
   {
     "id": "q-3",
-    "topic": "Decorebas — primeira lei da termodinâmica",
-    "question": "Um gás se expande realizando trabalho de 300 J e, nesse processo, perde 100 J de calor para o meio. Segundo a primeira lei da termodinâmica, qual é a variação de sua energia interna e o que ocorre com sua temperatura?",
+    "topic": "Fórmulas-chave — primeira lei da termodinâmica",
+    "question": "Um gás se expande realizando trabalho de $300\\ \\mathrm{J}$ e, nesse processo, perde $100\\ \\mathrm{J}$ de calor para o meio. Segundo a primeira lei da termodinâmica, qual é a variação de sua energia interna e o que ocorre com sua temperatura?",
     "options": [
-      "ΔU = -400 J, com redução da temperatura.",
-      "ΔU = +400 J, com aumento da temperatura.",
-      "ΔU = +200 J, com aumento da temperatura.",
-      "ΔU = -200 J, com redução da temperatura."
+      "$\\Delta U = -400\\ \\mathrm{J}$, com redução da temperatura.",
+      "$\\Delta U = +400\\ \\mathrm{J}$, com aumento da temperatura.",
+      "$\\Delta U = +200\\ \\mathrm{J}$, com aumento da temperatura.",
+      "$\\Delta U = -200\\ \\mathrm{J}$, com redução da temperatura.",
+      "$\\Delta U = 0$, sem mudança de temperatura."
     ],
     "answerIndex": 0,
-    "explanation": "A perda de calor implica Q = -100 J, enquanto a expansão implica trabalho positivo, W = +300 J. Assim, ΔU = Q - W = -100 - 300 = -400 J, e o sinal negativo indica redução da temperatura. O valor +200 J seria obtido ao somar Q e W, contrariando a relação ΔU = Q - W."
+    "explanation": "Perder calor implica $Q = -100\\ \\mathrm{J}$ e expandir implica $W = +300\\ \\mathrm{J}$. Assim, $\\Delta U = Q - W = -100 - 300 = -400\\ \\mathrm{J}$, e o sinal negativo indica redução da energia interna e da temperatura. Somar $Q$ e $W$ contrariaria a primeira lei.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Fórmulas-chave — MRUV e Torricelli",
+    "question": "Um móvel parte com velocidade de $10\\ \\mathrm{m/s}$, acelera uniformemente a $2\\ \\mathrm{m/s^{2}}$ e percorre $24\\ \\mathrm{m}$ em linha reta, sem inverter o sentido. Qual é sua velocidade ao fim desse deslocamento?",
+    "options": [
+      "$12\\ \\mathrm{m/s}$",
+      "$16\\ \\mathrm{m/s}$",
+      "$20\\ \\mathrm{m/s}$",
+      "$14\\ \\mathrm{m/s}$",
+      "$34\\ \\mathrm{m/s}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sem o tempo, usa-se Torricelli: $v^{2} = v_{0}^{2} + 2 \\cdot a \\cdot \\Delta s = 100 + 2 \\cdot 2 \\cdot 24 = 196$, logo $v = 14\\ \\mathrm{m/s}$. Somar velocidade, aceleração e deslocamento como se fossem a mesma grandeza gera os distratores maiores.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Fórmulas-chave — dilatação superficial",
+    "question": "Uma chapa metálica de área inicial $2{,}0\\ \\mathrm{m^{2}}$ tem coeficiente de dilatação linear $2{,}0 \\cdot 10^{-5}\\ \\mathrm{K^{-1}}$. Ao ser aquecida em $50\\ \\mathrm{K}$, qual é o aumento de sua área?",
+    "options": [
+      "$0{,}0010\\ \\mathrm{m^{2}}$",
+      "$0{,}0020\\ \\mathrm{m^{2}}$",
+      "$0{,}0060\\ \\mathrm{m^{2}}$",
+      "$0{,}020\\ \\mathrm{m^{2}}$",
+      "$0{,}0040\\ \\mathrm{m^{2}}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "O coeficiente superficial é $\\beta \\approx 2 \\cdot \\alpha = 4{,}0 \\cdot 10^{-5}\\ \\mathrm{K^{-1}}$. Logo, $\\Delta A = A_{0} \\cdot \\beta \\cdot \\Delta \\theta = 2{,}0 \\cdot 4{,}0 \\cdot 10^{-5} \\cdot 50 = 0{,}0040\\ \\mathrm{m^{2}}$. Usar $\\alpha$ daria metade do valor, e usar o coeficiente volumétrico daria uma vez e meia.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Fórmulas-chave — lei de Coulomb",
+    "question": "Duas cargas puntiformes de $2{,}0\\ \\mu\\mathrm{C}$ e $3{,}0\\ \\mu\\mathrm{C}$ estão no vácuo, separadas por $0{,}30\\ \\mathrm{m}$. Com $k = 9{,}0 \\cdot 10^{9}\\ \\mathrm{N \\cdot m^{2}/C^{2}}$, qual é o módulo da força elétrica entre elas e sua natureza?",
+    "options": [
+      "$1{,}8\\ \\mathrm{N}$, de atração.",
+      "$0{,}20\\ \\mathrm{N}$, de repulsão.",
+      "$0{,}60\\ \\mathrm{N}$, de repulsão.",
+      "$0{,}60\\ \\mathrm{N}$, de atração.",
+      "$6{,}0\\ \\mathrm{N}$, de repulsão."
+    ],
+    "answerIndex": 2,
+    "explanation": "$F_{\\mathrm{e}} = k \\cdot |Q| \\cdot |q|/d^{2} = 9{,}0 \\cdot 10^{9} \\cdot 2{,}0 \\cdot 10^{-6} \\cdot 3{,}0 \\cdot 10^{-6}/0{,}090 = 0{,}60\\ \\mathrm{N}$. Como as cargas têm o mesmo sinal, a força é de repulsão. Esquecer o quadrado da distância ou o sinal das cargas produz os distratores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Fórmulas-chave — campo uniforme, potencial e trabalho",
+    "question": "Entre duas placas paralelas há um campo elétrico uniforme de $500\\ \\mathrm{N/C}$. Dois pontos sobre a direção do campo distam $0{,}040\\ \\mathrm{m}$. Uma carga de $2{,}0\\ \\mu\\mathrm{C}$ é levada do ponto de maior potencial ao de menor potencial. Qual é o módulo da diferença de potencial e o trabalho da força elétrica?",
+    "options": [
+      "$20\\ \\mathrm{V}$ e $4{,}0 \\cdot 10^{-5}\\ \\mathrm{J}$",
+      "$20\\ \\mathrm{V}$ e $-4{,}0 \\cdot 10^{-5}\\ \\mathrm{J}$",
+      "$12500\\ \\mathrm{V}$ e $2{,}5 \\cdot 10^{-2}\\ \\mathrm{J}$",
+      "$0{,}080\\ \\mathrm{V}$ e $1{,}6 \\cdot 10^{-7}\\ \\mathrm{J}$",
+      "$20\\ \\mathrm{V}$ e $4{,}0 \\cdot 10^{-2}\\ \\mathrm{J}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Em campo uniforme, $|V_{A} - V_{B}| = E \\cdot d = 500 \\cdot 0{,}040 = 20\\ \\mathrm{V}$. O trabalho é $W = q \\cdot (V_{A} - V_{B}) = 2{,}0 \\cdot 10^{-6} \\cdot 20 = 4{,}0 \\cdot 10^{-5}\\ \\mathrm{J}$, positivo porque a carga positiva vai para o menor potencial. Dividir campo por distância ou trocar o sinal são os erros típicos.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Fórmulas-chave — gases ideais e constante R",
+    "question": "Um recipiente contém $2{,}0\\ \\mathrm{mol}$ de um gás ideal a $300\\ \\mathrm{K}$ e $1{,}0\\ \\mathrm{atm}$. Usando $R = 0{,}082\\ \\mathrm{atm \\cdot L/(mol \\cdot K)}$, qual é o volume ocupado pelo gás?",
+    "options": [
+      "$24{,}6\\ \\mathrm{L}$",
+      "$12{,}3\\ \\mathrm{L}$",
+      "$98{,}4\\ \\mathrm{L}$",
+      "$4{,}1\\ \\mathrm{L}$",
+      "$49{,}2\\ \\mathrm{L}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "De $p \\cdot V = n \\cdot R \\cdot T$, $V = n \\cdot R \\cdot T/p = 2{,}0 \\cdot 0{,}082 \\cdot 300/1{,}0 = 49{,}2\\ \\mathrm{L}$. Usar $1{,}0\\ \\mathrm{mol}$ daria metade do volume, e usar a temperatura em grau Celsius reduziria drasticamente o resultado.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Fórmulas-chave — mol e unidade de massa atômica",
+    "question": "Uma amostra contém $0{,}50\\ \\mathrm{mol}$ de moléculas. Quantas moléculas há nela, aproximadamente, e qual é a massa de $1\\ \\mathrm{u}$ em gramas?",
+    "options": [
+      "$6{,}02 \\cdot 10^{23}$ moléculas e $1{,}66 \\cdot 10^{-27}\\ \\mathrm{g}$.",
+      "$3{,}01 \\cdot 10^{23}$ moléculas e $1{,}66 \\cdot 10^{-24}\\ \\mathrm{g}$.",
+      "$3{,}01 \\cdot 10^{22}$ moléculas e $1{,}66 \\cdot 10^{-24}\\ \\mathrm{g}$.",
+      "$1{,}20 \\cdot 10^{24}$ moléculas e $1{,}60 \\cdot 10^{-19}\\ \\mathrm{g}$.",
+      "$3{,}01 \\cdot 10^{23}$ moléculas e $1{,}66 \\cdot 10^{-21}\\ \\mathrm{g}$."
+    ],
+    "answerIndex": 1,
+    "explanation": "Meio mol contém metade da constante de Avogadro: $0{,}50 \\cdot 6{,}02 \\cdot 10^{23} = 3{,}01 \\cdot 10^{23}$ moléculas. E $1\\ \\mathrm{u} \\approx 1{,}66 \\cdot 10^{-24}\\ \\mathrm{g}$, que equivale a $1{,}66 \\cdot 10^{-27}\\ \\mathrm{kg}$. Confundir grama com quilograma ou com a carga elementar gera os distratores.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Fórmulas-chave — potência térmica",
+    "question": "Um aquecedor transfere $6000\\ \\mathrm{J}$ de calor para a água em $30\\ \\mathrm{s}$, de forma uniforme. Qual é sua potência térmica média?",
+    "options": [
+      "$20\\ \\mathrm{W}$",
+      "$180000\\ \\mathrm{W}$",
+      "$300\\ \\mathrm{W}$",
+      "$200\\ \\mathrm{W}$",
+      "$2000\\ \\mathrm{W}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A potência térmica é $P = Q/\\Delta t = 6000/30 = 200\\ \\mathrm{W}$. Multiplicar calor por tempo, em vez de dividir, produz o distrator de $180000\\ \\mathrm{W}$, com unidade incompatível.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Fórmulas-chave — direção, sentido, conversão e MRUV",
+    "question": "Um ciclista se desloca para a direita a $54\\ \\mathrm{km/h}$ e passa a frear uniformemente, com aceleração de módulo $3{,}0\\ \\mathrm{m/s^{2}}$, até parar, sem inverter o sentido. Adotando a direita como sentido positivo, quais são a aceleração e a distância de frenagem?",
+    "options": [
+      "$a = +3{,}0\\ \\mathrm{m/s^{2}}$ e $37{,}5\\ \\mathrm{m}$.",
+      "$a = -3{,}0\\ \\mathrm{m/s^{2}}$ e $486\\ \\mathrm{m}$.",
+      "$a = -3{,}0\\ \\mathrm{m/s^{2}}$ e $37{,}5\\ \\mathrm{m}$.",
+      "$a = +3{,}0\\ \\mathrm{m/s^{2}}$ e $75\\ \\mathrm{m}$.",
+      "$a = -3{,}0\\ \\mathrm{m/s^{2}}$ e $25\\ \\mathrm{m}$."
+    ],
+    "answerIndex": 2,
+    "explanation": "A velocidade inicial é $54/3{,}6 = 15\\ \\mathrm{m/s}$. Como a frenagem é oposta ao sentido positivo, $a = -3{,}0\\ \\mathrm{m/s^{2}}$, embora a direção continue horizontal. Por Torricelli, $0 = 15^{2} + 2 \\cdot (-3{,}0) \\cdot \\Delta s$, logo $\\Delta s = 225/6 = 37{,}5\\ \\mathrm{m}$. Não converter a velocidade daria $486\\ \\mathrm{m}$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Fórmulas-chave — força no campo e energia potencial",
+    "question": "Uma carga de $-4{,}0\\ \\mu\\mathrm{C}$ está num ponto de potencial $V = 250\\ \\mathrm{V}$, onde o campo elétrico tem módulo $1000\\ \\mathrm{N/C}$. Qual é o módulo da força elétrica sobre ela e sua energia potencial elétrica nesse ponto?",
+    "options": [
+      "$4{,}0 \\cdot 10^{-3}\\ \\mathrm{N}$ e $+1{,}0 \\cdot 10^{-3}\\ \\mathrm{J}$.",
+      "$2{,}5 \\cdot 10^{-1}\\ \\mathrm{N}$ e $-1{,}0 \\cdot 10^{-3}\\ \\mathrm{J}$.",
+      "$4{,}0 \\cdot 10^{-3}\\ \\mathrm{N}$ e $-4{,}0 \\cdot 10^{-3}\\ \\mathrm{J}$.",
+      "$1{,}0 \\cdot 10^{-3}\\ \\mathrm{N}$ e $-1{,}0 \\cdot 10^{-3}\\ \\mathrm{J}$.",
+      "$4{,}0 \\cdot 10^{-3}\\ \\mathrm{N}$ e $-1{,}0 \\cdot 10^{-3}\\ \\mathrm{J}$."
+    ],
+    "answerIndex": 4,
+    "explanation": "O módulo da força é $F_{\\mathrm{e}} = |q| \\cdot E = 4{,}0 \\cdot 10^{-6} \\cdot 1000 = 4{,}0 \\cdot 10^{-3}\\ \\mathrm{N}$. A energia potencial é $E_{\\mathrm{p}} = q \\cdot V = -4{,}0 \\cdot 10^{-6} \\cdot 250 = -1{,}0 \\cdot 10^{-3}\\ \\mathrm{J}$, negativa porque a carga é negativa. Usar o módulo também na energia, ou trocar campo por potencial, gera os distratores.",
+    "difficulty": "dificil"
   }
 ]

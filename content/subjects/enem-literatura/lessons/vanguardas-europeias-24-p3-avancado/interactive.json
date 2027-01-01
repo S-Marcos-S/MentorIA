@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A fotografia libertou a pintura de qual obrigação?",
+      "options": [
+        "usar cores",
+        "copiar fielmente a aparência do mundo",
+        "expor em museus",
+        "assinar as obras"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com a câmera registrando a aparência, a pintura pôde investigar estrutura, emoção e conceito."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou gesto com seu problema central.",
+      "pairs": [
+        {
+          "term": "A Fonte, de Duchamp",
+          "meaning": "escolha e contexto definem a arte"
+        },
+        {
+          "term": "Cachimbo de Magritte",
+          "meaning": "imagem não é o objeto"
+        },
+        {
+          "term": "Espelho de Magritte",
+          "meaning": "ver é também interpretar"
+        },
+        {
+          "term": "Poemas de Oswald",
+          "meaning": "colagem e humor contra o Brasil oficial"
+        },
+        {
+          "term": "Macunaíma, de Mário",
+          "meaning": "mistura de lendas, línguas e gêneros"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O futurismo italiano exaltou a guerra e aproximou-se do fascismo.",
+          "isTrue": true,
+          "explanation": "É a dimensão política mais cobrada do futurismo de Marinetti."
+        },
+        {
+          "text": "O dada buscava libertar o inconsciente com método terapêutico.",
+          "isTrue": false,
+          "explanation": "Método do inconsciente é projeto surrealista, posterior ao dada."
+        },
+        {
+          "text": "A Semana de 1922 foi simples importação das vanguardas.",
+          "isTrue": false,
+          "explanation": "Houve adaptação a um projeto nacional, depois formulada como antropofagia."
+        },
+        {
+          "text": "Procedimentos de vanguarda reaparecem na publicidade contemporânea.",
+          "isTrue": true,
+          "explanation": "Colagem, montagem e estranhamento são legados vivos das vanguardas."
+        }
+      ]
+    }
+  ]
+}

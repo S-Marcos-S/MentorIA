@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que as cinco vanguardas europeias têm em comum?",
+      "options": [
+        "a defesa das regras acadêmicas",
+        "a imitação fiel da natureza",
+        "a ruptura com o academicismo e a liberdade formal",
+        "o retorno aos temas clássicos"
+      ],
+      "answerIndex": 2,
+      "explanation": "Todas recusam o modelo acadêmico e defendem novas formas; imitação fiel e temas clássicos descrevem a arte que elas combatem."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada vanguarda com sua palavra-chave.",
+      "pairs": [
+        {
+          "term": "Futurismo",
+          "meaning": "velocidade e máquina"
+        },
+        {
+          "term": "Cubismo",
+          "meaning": "fragmentação geométrica"
+        },
+        {
+          "term": "Expressionismo",
+          "meaning": "deformação pela emoção"
+        },
+        {
+          "term": "Dadaísmo",
+          "meaning": "absurdo e antiarte"
+        },
+        {
+          "term": "Surrealismo",
+          "meaning": "sonho e inconsciente"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Manifesto Futurista, de Marinetti, é de 1909.",
+          "isTrue": true,
+          "explanation": "Marinetti lança o futurismo em 1909, antes da Primeira Guerra."
+        },
+        {
+          "text": "O dadaísmo exalta a máquina e o progresso.",
+          "isTrue": false,
+          "explanation": "Quem exalta a máquina é o futurismo; o dada protesta contra a guerra e a razão."
+        },
+        {
+          "text": "A Semana de Arte Moderna ocorreu em 1922, em São Paulo.",
+          "isTrue": true,
+          "explanation": "A Semana de 1922 reúne as artes em chave de ruptura modernista."
+        },
+        {
+          "text": "O modernismo brasileiro copiou as vanguardas sem adaptação.",
+          "isTrue": false,
+          "explanation": "Ele combinou procedimentos europeus com a busca de identidade nacional."
+        }
+      ]
+    }
+  ]
+}

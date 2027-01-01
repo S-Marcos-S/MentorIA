@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um corpo aquece de $0\\ ^{\\circ}\\mathrm{C}$ para $25\\ ^{\\circ}\\mathrm{C}$. Sua variação de temperatura é:",
+      "options": [
+        "$25\\ \\mathrm{K}$ e $45\\ ^{\\circ}\\mathrm{F}$",
+        "$298\\ \\mathrm{K}$ e $25\\ ^{\\circ}\\mathrm{F}$",
+        "$25\\ \\mathrm{K}$ e $25\\ ^{\\circ}\\mathrm{F}$",
+        "$45\\ \\mathrm{K}$ e $45\\ ^{\\circ}\\mathrm{F}$"
+      ],
+      "answerIndex": 0,
+      "explanation": "A variação vale o mesmo em kelvin e em grau Celsius, $25\\ \\mathrm{K}$; em Fahrenheit, $1{,}8 \\cdot 25 = 45\\ ^{\\circ}\\mathrm{F}$. Somar $273$ a uma variação é o erro clássico."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada fórmula com o que ela calcula.",
+      "pairs": [
+        {
+          "term": "Torricelli",
+          "meaning": "velocidade e deslocamento sem o tempo"
+        },
+        {
+          "term": "Dilatação superficial",
+          "meaning": "variação de área de uma chapa"
+        },
+        {
+          "term": "Primeira lei da termodinâmica",
+          "meaning": "variação da energia interna"
+        },
+        {
+          "term": "Lei de Coulomb",
+          "meaning": "força entre duas cargas puntiformes"
+        },
+        {
+          "term": "Equação dos gases ideais",
+          "meaning": "pressão, volume, mol e temperatura"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Converter $\\mathrm{km/h}$ para $\\mathrm{m/s}$ exige dividir por $3{,}6$.",
+          "isTrue": true,
+          "explanation": "De quilômetro por hora para metro por segundo divide-se por $3{,}6$; multiplicar é o caminho inverso."
+        },
+        {
+          "text": "Dobrar a distância entre duas cargas divide a força de Coulomb por dois.",
+          "isTrue": false,
+          "explanation": "A distância entra ao quadrado, portanto dobrá-la divide a força por quatro."
+        },
+        {
+          "text": "Um ampère-hora é unidade de carga, não de corrente.",
+          "isTrue": true,
+          "explanation": "$1\\ \\mathrm{Ah} = 3600\\ \\mathrm{C}$; corrente é medida em ampère."
+        },
+        {
+          "text": "Na equação dos gases, $25\\ ^{\\circ}\\mathrm{C}$ entra como $25$ no lugar da temperatura.",
+          "isTrue": false,
+          "explanation": "A temperatura é absoluta: $25\\ ^{\\circ}\\mathrm{C}$ correspondem a $298\\ \\mathrm{K}$."
+        }
+      ]
+    }
+  ]
+}

@@ -1,52 +1,37 @@
-# Aula em Voz — Pré-Modernismo e Vanguardas Europeias
-
-- Matéria: Literatura
-- Tema: Pré-Modernismo e Vanguardas Europeias
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 24.1 - Vanguardas Europeias: Fundamentos
 
 ## Roteiro / transcrição
 
-No início do século vinte, o Brasil vivia um contraste gritante: o Rio de Janeiro ganhava avenidas ao estilo parisiense, enquanto no interior da Bahia o Exército massacrava sertanejos em Canudos.
+Imagine uma cidade europeia por volta de mil novecentos e dez. Bondes elétricos cruzam as avenidas, automóveis disputam espaço com carroças, o cinema projeta imagens em movimento e a fotografia congela instantes. Para muitos artistas jovens, a arte herdada do século dezenove parecia incapaz de representar esse mundo acelerado e fragmentado.
 
-A literatura oficial, parnasiana e bem-comportada, fingia não ver esse outro Brasil. Foi contra essa cegueira que escreveram os pré-modernistas.
+É nesse choque que nascem as vanguardas europeias: movimentos artísticos e literários do início do século vinte que romperam com as regras acadêmicas e propuseram novas formas de ver, escrever e pensar a arte. O termo vem do vocabulário militar e indica a tropa que vai à frente, abrindo caminho contra o passado.
 
-O Pré-Modernismo vai de 1902, com Os Sertões, de Euclides da Cunha, até 1922, com a Semana de Arte Moderna. E atenção: ele não é uma escola literária.
+O contexto é decisivo. As vanguardas surgem entre aproximadamente mil novecentos e cinco e mil novecentos e vinte e quatro, num período de industrialização acelerada, urbanização e, no centro, a Primeira Guerra Mundial. Parte dos movimentos celebra a máquina; outra parte protesta contra a destruição que a própria modernidade produziu.
 
-Não tem manifesto nem estilo comum. É um período de transição, com permanências do século dezenove e renovações que antecipam o Modernismo.
+Contra as academias, que defendiam perspectiva tradicional, temas nobres e imitação fiel da natureza, as vanguardas defendem a liberdade formal: verso livre, frases fragmentadas, cores arbitrárias, formas geométricas e colagens. A pergunta deixa de ser se a obra imita bem a realidade e passa a ser se ela cria uma realidade nova.
 
-Euclides foi a Canudos como jornalista, achando que os sertanejos eram fanáticos. Voltou denunciando o massacre e revelando um Brasil desconhecido das elites do litoral. O contexto brasileiro ajuda a entender essa literatura: a Primeira República era dominada pelas oligarquias do café com leite, as capitais se modernizavam à força, derrubando cortiços e expulsando os pobres para os subúrbios, e o interior vivia coronelismo, cangaço e conflitos como Canudos e o Contestado. Os pré-modernistas escreveram exatamente sobre esse Brasil dividido.
+Quase toda vanguarda se lança por um manifesto, texto programático que anuncia princípios e ataca adversários. O Manifesto Futurista, de Marinetti, de mil novecentos e nove, é o modelo, e o Manifesto Surrealista, de André Breton, segue o mesmo gesto quinze anos depois.
 
-Os Sertões se divide em A Terra, O Homem e A Luta. A linguagem ainda é rebuscada e determinista, mas a temática é radicalmente nova.
+O futurismo nasce na Itália e sua palavra-chave é velocidade. Ele exalta a máquina, o automóvel, a eletricidade e a cidade industrial, e proclama guerra ao passado, tratando museus e tradições como peso morto. Na literatura, surgem as palavras em liberdade, com substantivos soltos e disposição gráfica na página.
 
-Lima Barreto, escritor negro do subúrbio carioca, retratou o racismo, a burocracia e os excluídos da modernização, com linguagem simples, contra o beletrismo oficial.
+O cubismo surge na França, por volta de mil novecentos e sete, com Picasso e Braque. Sua palavra-chave é fragmentação. A pintura decompõe as formas em planos geométricos e mostra vários ângulos do objeto ao mesmo tempo, como se o olhar girasse em torno dele. Na literatura, aparecem a quebra da sintaxe e a simultaneidade de imagens.
 
-Em Triste Fim de Policarpo Quaresma, ele satiriza o nacionalismo ufanista e a República oligárquica com um patriota ingênuo esmagado pela realidade.
+O expressionismo desenvolve-se sobretudo na Alemanha. Sua palavra-chave é deformação. Cores violentas, contornos marcados e rostos distorcidos projetam a emoção do artista, a angústia e a crítica à sociedade burguesa e à guerra. Se o impressionismo registrava a luz de fora, o expressionismo expõe a pressão de dentro.
 
-Monteiro Lobato criou o Jeca Tatu, o caboclo doente e abandonado pelo Estado, símbolo do atraso rural. E Augusto dos Anjos misturou forma parnasiana, simbolismo e vocabulário científico.
+O dadaísmo nasce em Zurique, em mil novecentos e dezesseis, em plena guerra. Sua palavra-chave é absurdo. Para os dadaístas, a razão conduziu a Europa à carnificina; logo, a arte deveria renunciar ao sentido e à beleza. Daí os poemas de sons, as colagens caóticas e os objetos comuns expostos como arte por Duchamp.
 
-Enquanto isso, na Europa, as vanguardas rompiam com a arte acadêmica por meio de manifestos e experimentação. São elas que vão inspirar a Semana de 22.
+O surrealismo é lançado em Paris, em mil novecentos e vinte e quatro, pelo manifesto de Breton. Sua palavra-chave é sonho. Influenciado pela psicanálise, ele busca libertar o inconsciente por meio da escrita automática, das imagens oníricas e dos encontros impossíveis entre objetos, como nos relógios derretidos de Dalí.
 
-O Futurismo, de Marinetti, em 1909, exalta a velocidade, a máquina e a cidade moderna, e quer destruir museus e bibliotecas, símbolos do passado.
+Repare no fio que liga os cinco movimentos. Todos recusam a imitação fiel e as regras acadêmicas, mas cada um responde de um jeito à modernidade: o futurismo celebra a máquina, o cubismo fragmenta o olhar, o expressionismo deforma pela emoção, o dada destrói o sentido e o surrealismo liberta o inconsciente.
 
-O Cubismo, de Picasso, decompõe as formas em geometria e mostra vários pontos de vista ao mesmo tempo. O Expressionismo deforma formas e cores para expressar angústia, como em O Grito, de Munch.
+Essas ideias atravessaram o Atlântico. Artistas brasileiros como Anita Malfatti, Oswald de Andrade e Tarsila do Amaral conheceram as vanguardas na Europa e trouxeram procedimentos para cá. A exposição de Anita, em mil novecentos e dezessete, provocou escândalo, e em mil novecentos e vinte e dois a Semana de Arte Moderna reuniu as artes em chave de ruptura.
 
-O Dadaísmo surge em 1916, no meio da Primeira Guerra, como protesto nonsense: é a antiarte. Duchamp expôs um mictório assinado como obra de arte, o famoso ready-made.
+O modernismo brasileiro, porém, não foi cópia. Ele combinou os procedimentos europeus com a busca de uma identidade nacional, tensão que Oswald formularia na ideia de antropofagia: devorar a cultura estrangeira para transformá-la em algo próprio.
 
-E o Surrealismo, de Breton, em 1924, busca o inconsciente, o sonho e a escrita automática, sob influência da psicanálise de Freud, como nos relógios derretidos de Dalí. O Expressionismo merece um destaque: ele não quer retratar o mundo como ele é, mas como ele é sentido, com cores violentas e formas torcidas pela emoção. Essa deformação expressiva influenciou pintura, teatro e cinema, e continua reconhecível hoje sempre que uma obra exagera cores e formas para transmitir angústia, medo ou euforia.
+No exame, as vanguardas aparecem sobretudo na leitura de uma imagem ou de um poema. A estratégia é procurar o procedimento: máquina e velocidade indicam futurismo; geometria e múltiplos ângulos, cubismo; cor violenta e deformação, expressionismo; absurdo, dadaísmo; sonho e inconsciente, surrealismo.
 
-Para a prova, guarde as marcas: velocidade é Futurismo, geometria é Cubismo, deformação é Expressionismo, nonsense é Dadaísmo e sonho é Surrealismo.
+A pegadinha mais comum troca as palavras-chave entre movimentos vizinhos, atribuindo ao surrealismo a exaltação da máquina ou ao cubismo a deformação emocional. Outra confusão é tratar o dadaísmo como brincadeira sem contexto, quando ele é protesto contra a guerra.
 
-E no Brasil: Canudos é Euclides, subúrbio é Lima Barreto, Jeca Tatu é Lobato e poesia científica é Augusto dos Anjos.
+Diante de uma questão, identifique primeiro o procedimento visível no texto ou na imagem e só depois associe o movimento. Quem tenta apenas decorar listas de artistas costuma cair nas trocas de alternativas.
 
-Um autor faz a ponte entre os dois mundos da aula: Graça Aranha publicou Canaã em 1902 e, vinte anos depois, fez a conferência de abertura da Semana de Arte Moderna, atacando a Academia. O Pré-Modernismo não foi simplesmente substituído: parte de suas inquietações atravessou a fronteira de 1922.
-
-E Lima Barreto, morto justamente em 1922, deixou Clara dos Anjos, publicado depois de sua morte: a história de uma jovem negra do subúrbio, seduzida e abandonada, é uma denúncia do racismo e do machismo que só seria plenamente reconhecida décadas depois.
-
-Do lado europeu, as vanguardas renovaram também a literatura: Apollinaire, ligado ao Cubismo, criou os caligramas, poemas em que as palavras desenham a forma do tema na página. E o Expressionismo influenciou o cinema alemão, com cenários deformados e sombras extremas.
-
-Para fechar, fixe a ordem das vanguardas: Cubismo em 1907, Futurismo em 1909, Expressionismo a partir de 1910, Dadaísmo em 1916 e Surrealismo em 1924. Note que o Surrealismo é posterior à Semana de 22, então ele não influenciou o nascimento do Modernismo brasileiro. Detalhe clássico de pegadinha.
-
-Pré-modernismo por dentro, vanguardas por fora: os dois preparam a ruptura da Semana de Arte Moderna.
-
-Transição e ruptura, Brasil real e experimentação europeia. É assim que nasce o Modernismo de 1922.
+Guarde o mapa desta aula: velocidade, fragmentação, deformação, absurdo e sonho. Cinco palavras-chave, cinco respostas diferentes ao mesmo mundo novo que nascia na Europa e que, adaptado, ajudou a reinventar a arte brasileira.

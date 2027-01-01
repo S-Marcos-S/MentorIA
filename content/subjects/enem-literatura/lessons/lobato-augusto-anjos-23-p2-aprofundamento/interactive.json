@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No Jeca Tatuzinho, a transformação do personagem decorre principalmente de:",
+      "options": [
+        "uma herança inesperada",
+        "tratamento do amarelão e higiene",
+        "mudança para a capital",
+        "casamento com uma fazendeira"
+      ],
+      "answerIndex": 1,
+      "explanation": "Curado da doença e instruído em higiene, o Jeca passa a trabalhar e prosperar."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu tema central.",
+      "pairs": [
+        {
+          "term": "Negrinha",
+          "meaning": "violência racial depois da abolição"
+        },
+        {
+          "term": "Cidades Mortas",
+          "meaning": "decadência das cidades do café"
+        },
+        {
+          "term": "O Presidente Negro",
+          "meaning": "ficção científica e questão racial"
+        },
+        {
+          "term": "Versos íntimos",
+          "meaning": "desconfiança do afeto e da amizade"
+        },
+        {
+          "term": "O Escândalo do Petróleo",
+          "meaning": "defesa do petróleo nacional"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Lobato atuou como editor e profissionalizou o mercado do livro no Brasil.",
+          "isTrue": true,
+          "explanation": "Fundou revistas e editoras com tiragens maiores e distribuição ampla."
+        },
+        {
+          "text": "Em Augusto, a ciência aparece como salvação do homem.",
+          "isTrue": false,
+          "explanation": "A ciência descreve a condenação da matéria à decomposição."
+        },
+        {
+          "text": "Negrinha expõe a violência contra uma menina negra depois da abolição.",
+          "isTrue": true,
+          "explanation": "O conto mostra a hierarquia escravocrata persistindo sem escravidão formal."
+        },
+        {
+          "text": "A forma clássica de Augusto enfraquece o tema da morte.",
+          "isTrue": false,
+          "explanation": "A precisão formal intensifica o horror do conteúdo."
+        }
+      ]
+    }
+  ]
+}

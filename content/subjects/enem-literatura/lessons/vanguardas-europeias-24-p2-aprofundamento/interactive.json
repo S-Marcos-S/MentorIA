@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual movimento rompe sobretudo o sentido, e não apenas a forma?",
+      "options": [
+        "o cubismo",
+        "o futurismo",
+        "o dadaísmo",
+        "o expressionismo"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dada e surrealismo rompem também o sentido; futurismo e cubismo rompem sobretudo a forma."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada procedimento com seu movimento.",
+      "pairs": [
+        {
+          "term": "Palavras em liberdade",
+          "meaning": "futurismo"
+        },
+        {
+          "term": "Caligrama",
+          "meaning": "cubismo de Apollinaire"
+        },
+        {
+          "term": "Deformação expressiva",
+          "meaning": "expressionismo"
+        },
+        {
+          "term": "Ready-made",
+          "meaning": "dadaísmo de Duchamp"
+        },
+        {
+          "term": "Escrita automática",
+          "meaning": "surrealismo de Breton"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O dada destrói sem propor sistema; o surrealismo organiza a revolta em método.",
+          "isTrue": true,
+          "explanation": "Essa é a comparação fina central entre os dois movimentos do irracional."
+        },
+        {
+          "text": "O cubismo deforma as formas por angústia do artista.",
+          "isTrue": false,
+          "explanation": "Deformação emocional é expressionista; o cubismo analisa a forma geometricamente."
+        },
+        {
+          "text": "A revista Klaxon divulgou o modernismo brasileiro após a Semana de 1922.",
+          "isTrue": true,
+          "explanation": "Klaxon, de 1922, foi o veículo de divulgação do grupo modernista."
+        },
+        {
+          "text": "Abaporu, de Tarsila, inspirou o Manifesto Antropófago de Oswald.",
+          "isTrue": true,
+          "explanation": "A tela de 1928 motiva a formulação antropofágica de Oswald de Andrade."
+        }
+      ]
+    }
+  ]
+}

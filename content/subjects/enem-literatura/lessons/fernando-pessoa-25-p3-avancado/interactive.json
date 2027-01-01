@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Quinto Império, em Mensagem, é:",
+      "options": [
+        "um projeto de reconquista colonial",
+        "um império espiritual e cultural, não territorial",
+        "o retorno literal de D. Sebastião ao trono",
+        "uma aliança militar com a Espanha"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pessoa desloca o mito: o destino de Portugal seria cultural e espiritual."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada parte de Mensagem e símbolo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Brasão",
+          "meaning": "origem e fundação, mito e história"
+        },
+        {
+          "term": "Mar Português",
+          "meaning": "navegações e custo humano"
+        },
+        {
+          "term": "O Encoberto",
+          "meaning": "destino futuro e Quinto Império"
+        },
+        {
+          "term": "Nevoeiro",
+          "meaning": "decadência e véu do futuro"
+        },
+        {
+          "term": "Ulisses",
+          "meaning": "o mito é o nada que é tudo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Mensagem exalta o passado de forma acrítica e defende novo império colonial.",
+          "isTrue": false,
+          "explanation": "O livro lamenta o custo humano e projeta um império espiritual e cultural."
+        },
+        {
+          "text": "Mensagem dialoga com Os Lusíadas a partir da decadência.",
+          "isTrue": true,
+          "explanation": "É uma releitura épico-lírica da epopeia camoniana."
+        },
+        {
+          "text": "Grande parte da obra de Pessoa foi publicada postumamente.",
+          "isTrue": true,
+          "explanation": "Os manuscritos da arca foram editados ao longo do século XX."
+        },
+        {
+          "text": "O sebastianismo pessoano é crença literal na volta do rei.",
+          "isTrue": false,
+          "explanation": "Em Pessoa, o mito funciona simbolicamente, como esperança de renovação."
+        }
+      ]
+    }
+  ]
+}

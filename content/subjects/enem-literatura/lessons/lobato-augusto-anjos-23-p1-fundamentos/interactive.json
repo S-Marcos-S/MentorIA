@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Jeca Tatu, de Monteiro Lobato, representa principalmente:",
+      "options": [
+        "o herói romântico do campo brasileiro",
+        "o caipira doente e abandonado pelo Estado",
+        "o índio idealizado do romantismo",
+        "o fazendeiro rico do café"
+      ],
+      "answerIndex": 1,
+      "explanation": "O Jeca simboliza o homem rural apático por doença, miséria e abandono, sem idealização."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento com sua descrição.",
+      "pairs": [
+        {
+          "term": "Urupês",
+          "meaning": "livro de contos de Lobato, de 1918"
+        },
+        {
+          "term": "Eu",
+          "meaning": "livro único de Augusto dos Anjos, de 1912"
+        },
+        {
+          "term": "Jeca Tatu",
+          "meaning": "caipira símbolo do abandono rural"
+        },
+        {
+          "term": "Pré-modernismo",
+          "meaning": "transição de 1902 a 1922"
+        },
+        {
+          "term": "Psicologia de um vencido",
+          "meaning": "soneto do carbono e do amoníaco"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O pré-modernismo vai de 1902 até a Semana de Arte Moderna, em 1922.",
+          "isTrue": true,
+          "explanation": "É o período de transição entre as estéticas do século XIX e o modernismo."
+        },
+        {
+          "text": "Augusto dos Anjos publicou muitos livros de poesia em vida.",
+          "isTrue": false,
+          "explanation": "Publicou um único livro, Eu, em 1912."
+        },
+        {
+          "text": "Lobato reviu a imagem do Jeca ao conhecer as campanhas de saneamento.",
+          "isTrue": true,
+          "explanation": "Passou a culpar a doença e o abandono, não a natureza do caipira."
+        },
+        {
+          "text": "A forma de soneto faz de Augusto um parnasiano típico.",
+          "isTrue": false,
+          "explanation": "O tema científico e repugnante rompe com o belo parnasiano."
+        }
+      ]
+    }
+  ]
+}

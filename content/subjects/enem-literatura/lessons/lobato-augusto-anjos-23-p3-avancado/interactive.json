@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A leitura crítica contemporânea de Lobato deve:",
+      "options": [
+        "absolver tudo em nome do contexto da época",
+        "reduzir o autor apenas ao racismo",
+        "reconhecer denúncia e racismo, com mediação crítica",
+        "ignorar a obra infantil e a adulta",
+        "tratar o Jeca como herói romântico"
+      ],
+      "answerIndex": 2,
+      "explanation": "A contradição é sustentada: houve denúncia do abandono e houve racismo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento com sua descrição.",
+      "pairs": [
+        {
+          "term": "Órris Soares",
+          "meaning": "organizou a edição póstuma de Eu"
+        },
+        {
+          "term": "Modernidade pela matéria",
+          "meaning": "o novo no que o poema se permite dizer"
+        },
+        {
+          "term": "Tia Nastácia",
+          "meaning": "estereótipo racial que exige mediação crítica"
+        },
+        {
+          "term": "Ciência em Lobato",
+          "meaning": "instrumento de reforma do país"
+        },
+        {
+          "term": "Ciência em Augusto",
+          "meaning": "prova da ruína da matéria"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Augusto dos Anjos participou da Semana de Arte Moderna de 1922.",
+          "isTrue": false,
+          "explanation": "Ele morreu em 1914, oito anos antes da Semana."
+        },
+        {
+          "text": "Eu teve acolhida fria e estranhamento quando foi publicado, em 1912.",
+          "isTrue": true,
+          "explanation": "O reconhecimento de Augusto foi sobretudo póstumo."
+        },
+        {
+          "text": "Lobato e Augusto usaram a ciência do mesmo modo.",
+          "isTrue": false,
+          "explanation": "Reforma em Lobato; prova da decomposição em Augusto."
+        },
+        {
+          "text": "O modernismo herdou elementos dos dois autores.",
+          "isTrue": true,
+          "explanation": "Linguagem direta e Brasil real de Lobato; liberdade vocabular de Augusto."
+        }
+      ]
+    }
+  ]
+}

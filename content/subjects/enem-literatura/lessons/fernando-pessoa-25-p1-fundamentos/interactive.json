@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um heterônimo difere de um pseudônimo porque:",
+      "options": [
+        "é usado apenas para publicar em jornais",
+        "é um autor inventado por inteiro, com biografia, estilo e ideias próprios",
+        "esconde o nome verdadeiro por medo da censura",
+        "só existe na prosa, nunca na poesia"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pseudônimo muda só a assinatura; heterônimo é outra personalidade poética completa, como Caeiro, Reis e Campos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada voz com seu traço central.",
+      "pairs": [
+        {
+          "term": "Alberto Caeiro",
+          "meaning": "natureza, sentidos e recusa do pensamento"
+        },
+        {
+          "term": "Ricardo Reis",
+          "meaning": "odes clássicas, moderação e destino"
+        },
+        {
+          "term": "Álvaro de Campos",
+          "meaning": "máquinas, modernidade e angústia"
+        },
+        {
+          "term": "Ortônimo",
+          "meaning": "fingimento poético e Mensagem"
+        },
+        {
+          "term": "Bernardo Soares",
+          "meaning": "prosa fragmentária do desassossego"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Mensagem foi escrita por Álvaro de Campos.",
+          "isTrue": false,
+          "explanation": "Mensagem é obra do ortônimo, assinada pelo próprio Pessoa."
+        },
+        {
+          "text": "A revista Orpheu, de 1915, marca o modernismo em Portugal.",
+          "isTrue": true,
+          "explanation": "Orpheu reuniu Pessoa, Sá-Carneiro e Almada Negreiros."
+        },
+        {
+          "text": "Caeiro projeta sentimentos melancólicos na paisagem, como os românticos.",
+          "isTrue": false,
+          "explanation": "Caeiro recusa a projeção: as coisas são apenas o que são."
+        },
+        {
+          "text": "Pessoa publicou muitos livros de poemas em português em vida.",
+          "isTrue": false,
+          "explanation": "O livro publicado foi Mensagem, em 1934; o resto ficou na arca."
+        }
+      ]
+    }
+  ]
+}
