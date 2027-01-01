@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em Canaã, de Graça Aranha, o debate central entre as personagens gira em torno de:",
+      "options": [
+        "a perfeição do soneto parnasiano",
+        "a imigração alemã e o choque entre culturas e ideias sobre raça",
+        "a vida boêmia das capitais europeias",
+        "a guerra de Canudos no sertão baiano"
+      ],
+      "answerIndex": 1,
+      "explanation": "O romance se passa numa comunidade de imigrantes alemães no Espírito Santo e opõe visões sobre raça, cultura e futuro do Brasil."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com seu procedimento ou território característico.",
+      "pairs": [
+        {
+          "term": "Graça Aranha",
+          "meaning": "romance de ideias sobre imigração"
+        },
+        {
+          "term": "Monteiro Lobato",
+          "meaning": "conto e artigo que criam o Jeca Tatu"
+        },
+        {
+          "term": "Lima Barreto",
+          "meaning": "ironia contra burocracia e preconceito"
+        },
+        {
+          "term": "João do Rio",
+          "meaning": "crônica das ruas e dos ofícios urbanos"
+        },
+        {
+          "term": "Augusto dos Anjos",
+          "meaning": "soneto com vocabulário científico e morte"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Lobato foi apenas autor infantil, sem atuação crítica no período.",
+          "isTrue": false,
+          "explanation": "Antes da literatura infantil, ele denuncia o abandono do caipira em contos e artigos e atua como editor."
+        },
+        {
+          "text": "A crônica e o conto ganham força no Pré-Modernismo por sua ligação com o jornal.",
+          "isTrue": true,
+          "explanation": "Gêneros breves e jornalísticos aproximam a literatura da realidade cotidiana."
+        },
+        {
+          "text": "Augusto dos Anjos abandona o soneto e escreve em verso livre.",
+          "isTrue": false,
+          "explanation": "Ele mantém soneto, métrica e rima; a ruptura está no tema e no vocabulário."
+        },
+        {
+          "text": "Graça Aranha liga os dois períodos ao participar da Semana de 1922.",
+          "isTrue": true,
+          "explanation": "Autor de Canaã em 1902, ele está presente na inauguração do Modernismo vinte anos depois."
+        }
+      ]
+    }
+  ]
+}

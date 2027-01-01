@@ -2,15 +2,17 @@
   {
     "id": "q-1",
     "topic": "Relatividade restrita",
-    "question": "Dois observadores deslocam-se um em relação ao outro com velocidade linear constante, e um deles acompanha o relógio em movimento do outro. Segundo a relatividade restrita proposta por Einstein, qual conjunto de conclusões está correto?",
+    "question": "Dois observadores deslocam-se um em relação ao outro com velocidade constante, e um deles acompanha o relógio em movimento do outro. Segundo a relatividade restrita de Einstein, qual conjunto de conclusões está correto?",
     "options": [
-      "As leis da física são iguais para ambos, a velocidade da luz é invariável em qualquer sistema inercial e o relógio em movimento adianta.",
+      "As leis da física são iguais para ambos, a velocidade da luz é invariável em qualquer referencial inercial e o relógio em movimento adianta.",
       "As leis da física são iguais para ambos, a velocidade da luz pode ser ultrapassada por um observador e o relógio em movimento atrasa.",
-      "As leis da física são iguais para ambos, a velocidade da luz é invariável em qualquer sistema inercial e o relógio em movimento atrasa.",
-      "As leis da física são diferentes para ambos, a velocidade da luz é invariável em qualquer sistema inercial e o relógio em movimento atrasa."
+      "As leis da física são iguais para ambos, a velocidade da luz é invariável em qualquer referencial inercial e o relógio em movimento atrasa.",
+      "As leis da física são diferentes para ambos, a velocidade da luz é invariável em qualquer referencial inercial e o relógio em movimento atrasa.",
+      "As leis da física são iguais para ambos, a velocidade da luz soma-se à velocidade da fonte e o relógio em movimento atrasa."
     ],
     "answerIndex": 2,
-    "explanation": "Pelo 1º postulado, as leis são iguais para observadores em velocidade linear constante; pelo 2º, a velocidade da luz é invariável em qualquer sistema inercial, e relógios em movimento funcionam mais lentamente, atrasando. A alternativa que admite ultrapassar a velocidade da luz é tentadora por manter os demais pontos, mas a aula afirma ser impossível ultrapassá-la."
+    "explanation": "Pelo primeiro postulado, as leis são iguais para observadores em velocidade constante; pelo segundo, a velocidade da luz é invariável em qualquer referencial inercial, e relógios em movimento funcionam mais lentamente, atrasando. As alternativas que admitem ultrapassar a luz ou somá-la à velocidade da fonte negam o segundo postulado.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
@@ -20,61 +22,161 @@
       "efeito fotoelétrico, pela absorção de fótons e liberação de elétrons; e efeito Compton, pelo aumento da energia do fóton.",
       "efeito Compton, pela absorção de fótons e liberação de elétrons; e efeito fotoelétrico, pela diminuição da energia do fóton.",
       "efeito fotoelétrico, pela absorção de elétrons e liberação de fótons; e efeito Compton, pela diminuição da energia do fóton.",
-      "efeito fotoelétrico, pela absorção de fótons e liberação de elétrons; e efeito Compton, pela diminuição da energia do fóton."
+      "efeito fotoelétrico, pela absorção de fótons e liberação de elétrons; e efeito Compton, pela diminuição da energia do fóton.",
+      "efeito Compton nos dois casos, pois todo fóton que interage com a matéria perde energia sem ser absorvido."
     ],
     "answerIndex": 3,
-    "explanation": "No efeito fotoelétrico, há absorção de fótons e liberação de elétrons; no efeito Compton, um fóton de raios X ou gama diminui de energia ao interagir com a matéria. A alternativa que inverte os nomes confunde os dois fenômenos, embora descreva corretamente os processos observados."
+    "explanation": "No efeito fotoelétrico, há absorção de fótons e liberação de elétrons; no efeito Compton, um fóton de raios X ou gama diminui de energia ao interagir com a matéria, sem ser absorvido. A alternativa que inverte os nomes confunde os dois fenômenos.",
+    "difficulty": "medio"
   },
   {
     "id": "q-3",
     "topic": "Dualidade e princípio da incerteza",
-    "question": "Um estudante afirma que a matéria pode manifestar-se simultaneamente como onda e partícula e que posição e velocidade de uma partícula podem ser determinadas ao mesmo tempo. Qual correção reúne adequadamente a dualidade onda-partícula e o princípio da incerteza?",
+    "question": "Um estudante afirma que a matéria pode manifestar-se simultaneamente como onda e partícula no mesmo experimento e que posição e velocidade de uma partícula podem ser determinadas ao mesmo tempo com precisão arbitrária. Qual correção reúne adequadamente a dualidade onda-partícula e o princípio da incerteza?",
     "options": [
-      "A matéria comporta-se como onda ou partícula conforme as circunstâncias, mas não ao mesmo tempo; pela incerteza de Einstein, posição e velocidade não são determinadas ao mesmo tempo.",
-      "A matéria comporta-se como onda ou partícula conforme as circunstâncias, mas não ao mesmo tempo; pela incerteza de Heisenberg, posição e velocidade são determinadas ao mesmo tempo.",
-      "A matéria comporta-se como onda ou partícula conforme as circunstâncias, mas não ao mesmo tempo; pela incerteza de Heisenberg, posição e velocidade não são determinadas ao mesmo tempo.",
-      "A matéria comporta-se como onda e partícula ao mesmo tempo conforme as circunstâncias; pela incerteza de Heisenberg, posição e velocidade não são determinadas ao mesmo tempo."
+      "A matéria comporta-se como onda ou partícula conforme as circunstâncias; pela incerteza de Einstein, posição e velocidade não são determinadas juntas com precisão arbitrária.",
+      "A matéria comporta-se como onda ou partícula conforme as circunstâncias; pela incerteza de Heisenberg, posição e velocidade não são determinadas juntas com precisão arbitrária.",
+      "A matéria comporta-se como onda ou partícula conforme as circunstâncias; pela incerteza de Heisenberg, posição e velocidade são determinadas juntas com precisão arbitrária.",
+      "A matéria comporta-se como onda e partícula ao mesmo tempo em qualquer experimento; pela incerteza de Heisenberg, posição e velocidade não são determinadas juntas.",
+      "A matéria comporta-se apenas como partícula, pois a luz é a única entidade dual; pela incerteza de Heisenberg, posição e velocidade não são determinadas juntas."
     ],
-    "answerIndex": 2,
-    "explanation": "Na dualidade, a matéria comporta-se como partícula ou onda conforme as circunstâncias, mas não ao mesmo tempo. A alternativa que mantém a incerteza de Heisenberg, mas admite onda e partícula simultaneamente, erra justamente nessa simultaneidade. Pelo princípio de Heisenberg, posição e velocidade não se determinam ao mesmo tempo."
+    "answerIndex": 1,
+    "explanation": "Na dualidade, luz e matéria manifestam comportamento de onda ou de partícula conforme o experimento. Pelo princípio da incerteza de Heisenberg, posição e velocidade não se determinam simultaneamente com precisão arbitrária, limitação da natureza e não do aparelho.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-1-fl-yzn",
+    "id": "q-4",
     "topic": "Efeito fotoelétrico",
-    "question": "Uma placa metálica é iluminada primeiro por luz vermelha de intensidade muito alta e, depois, por luz verde de intensidade baixa, nas condições descritas para o efeito fotoelétrico. Ao aumentar ainda mais a intensidade da luz vermelha, o que deve ocorrer?",
+    "question": "Uma placa metálica é iluminada primeiro por luz vermelha de intensidade muito alta, sem gerar corrente, e depois por luz verde de intensidade baixa, que gera corrente. Ao aumentar ainda mais a intensidade da luz vermelha, o que deve ocorrer?",
     "options": [
       "Ela passará a gerar corrente menor que a da luz verde, pois sua frequência aumenta quando a intensidade aumenta.",
       "Ela passará a gerar corrente, pois o maior número de fótons compensará a menor energia de cada fóton vermelho.",
       "Ela gerará corrente igual à da luz verde, pois a corrente depende apenas da quantidade total de fótons emitidos.",
+      "Ela gerará corrente apenas após longo tempo de exposição, pois os elétrons acumulam energia de vários fótons.",
       "Ela continuará sem gerar corrente, pois a energia de cada fóton depende da frequência, e não da intensidade."
     ],
-    "answerIndex": 3,
-    "explanation": "A luz vermelha, nas condições descritas, não gera corrente independentemente da intensidade, porque a energia de cada fóton varia com a frequência. A alternativa da compensação confunde quantidade de fótons, ligada à intensidade, com energia por fóton, que não aumenta ao intensificar a luz vermelha."
+    "answerIndex": 4,
+    "explanation": "A luz vermelha, nas condições descritas, está abaixo da frequência de corte: cada fóton tem energia $E = h \\cdot f$ insuficiente para vencer a função trabalho, independentemente da intensidade. Intensidade maior só aumenta o número de fótons, sem aumentar a energia de cada um, e cada elétron absorve um único fóton.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-2-fl-yzn",
+    "id": "q-5",
     "topic": "Intensidade e energia do fóton",
-    "question": "Uma luz verde já produz efeito fotoelétrico em um metal. Mantida sua frequência, dobra-se sua intensidade. O que ocorre com a energia de cada fóton, com a energia cinética dos elétrons arrancados e com a corrente?",
+    "question": "Uma luz verde já produz efeito fotoelétrico em um metal. Mantida sua frequência, dobra-se sua intensidade. O que ocorre com a energia de cada fóton, com a energia cinética máxima dos elétrons arrancados e com a corrente?",
     "options": [
+      "A energia de cada fóton e a energia cinética máxima permanecem as mesmas, mas a corrente aumenta pelo maior número de fótons.",
       "A energia de cada fóton dobra e a energia cinética aumenta, mas a corrente permanece a mesma pelo número de fótons.",
       "A energia de cada fóton e a energia cinética dobram, e a corrente também aumenta pelo maior número de fótons emitidos.",
       "A energia de cada fóton permanece a mesma e a energia cinética dobra, pois mais fótons atingem cada elétron arrancado.",
-      "A energia de cada fóton e a energia cinética permanecem as mesmas, mas a corrente aumenta pelo maior número de fótons."
+      "Nada muda, pois intensidade não influencia nem o número de elétrons arrancados nem a corrente do circuito."
     ],
-    "answerIndex": 3,
-    "explanation": "Com a frequência mantida, E = h·f não muda; como a função trabalho do metal é a mesma, a energia cinética dos elétrons também não muda. A intensidade maior significa mais fótons emitidos e, portanto, corrente maior; a alternativa que dobra tudo confunde intensidade com energia de cada fóton."
+    "answerIndex": 0,
+    "explanation": "Com a frequência mantida, $E = h \\cdot f$ não muda; como a função trabalho do metal é a mesma, a energia cinética máxima $E_{c,\\text{máx}} = h \\cdot f - \\phi$ também não muda. A intensidade maior significa mais fótons por segundo, mais elétrons arrancados e corrente maior.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-3-fl-yzn",
+    "id": "q-6",
     "topic": "Equação de Planck e função trabalho",
-    "question": "Em um metal cuja função trabalho vale 4 unidades de energia, incidem fótons A, de energia 3 unidades, e, separadamente, fótons B, cuja frequência é o dobro da de A. Considerando E = h·f, qual é o resultado para cada feixe?",
+    "question": "Em um metal cuja função trabalho vale $4$ unidades de energia, incidem fótons A, de energia $3$ unidades, e, separadamente, fótons B, cuja frequência é o dobro da de A. Considerando $E = h \\cdot f$, qual é o resultado para cada feixe?",
     "options": [
-      "A arranca elétrons com energia cinética de 1 unidade, e B arranca elétrons com energia cinética de 2 unidades.",
-      "A não arranca elétrons, e B arranca elétrons com energia cinética de 2 unidades, diferença entre sua energia e a função trabalho.",
-      "A não arranca elétrons, e B também não arranca elétrons, pois sua energia permanece em 3 unidades, independente da frequência.",
-      "A não arranca elétrons, e B arranca elétrons com energia cinética de 10 unidades, soma de sua energia com a função trabalho."
+      "A arranca elétrons com energia cinética de $1$ unidade, e B arranca elétrons com energia cinética de $2$ unidades.",
+      "A não arranca elétrons, e B arranca elétrons com energia cinética de $2$ unidades, diferença entre sua energia e a função trabalho.",
+      "A não arranca elétrons, e B também não arranca elétrons, pois sua energia permanece em $3$ unidades, independente da frequência.",
+      "A não arranca elétrons, e B arranca elétrons com energia cinética de $10$ unidades, soma de sua energia com a função trabalho.",
+      "A arranca elétrons sem energia cinética, e B arranca elétrons com energia cinética de $6$ unidades, igual à energia do fóton."
     ],
     "answerIndex": 1,
-    "explanation": "Como E = h·f, dobrar a frequência eleva a energia de B para 6 unidades; com função trabalho de 4, sua energia cinética é 6 − 4 = 2, enquanto A, com 3, daria energia cinética negativa e não produz efeito. A alternativa que obtém 10 inverte o rearranjo de E do fóton = energia cinética + função trabalho, somando em vez de subtrair a função trabalho."
+    "explanation": "Como $E = h \\cdot f$, dobrar a frequência eleva a energia de B para $6$ unidades; com função trabalho de $4$, a energia cinética máxima é $6 - 4 = 2$ unidades. A, com $3$ unidades, está abaixo da função trabalho e não produz emissão. Somar em vez de subtrair a função trabalho gera o distrator de $10$ unidades.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Dilatação do tempo",
+    "question": "Uma nave viaja a $v = 0{,}6 \\cdot c$ em relação à Terra. Um relógio a bordo marca um intervalo próprio de $10\\ \\text{s}$ entre dois eventos. Usando $\\gamma = \\dfrac{1}{\\sqrt{1 - v^{2}/c^{2}}}$ e $\\Delta t = \\gamma \\cdot \\Delta t_{0}$, o intervalo medido na Terra é de:",
+    "options": [
+      "$6{,}0\\ \\text{s}$, pois o relógio em movimento adianta em relação ao da Terra.",
+      "$8{,}0\\ \\text{s}$, pois o intervalo próprio é sempre o maior dos dois intervalos.",
+      "$10\\ \\text{s}$, pois intervalos de tempo são absolutos em qualquer referencial.",
+      "$12{,}5\\ \\text{s}$, pois o relógio em movimento atrasa em relação ao da Terra.",
+      "$16{,}7\\ \\text{s}$, resultado de dividir o intervalo próprio por $0{,}6$."
+    ],
+    "answerIndex": 3,
+    "explanation": "Com $v = 0{,}6 \\cdot c$, tem-se $v^{2}/c^{2} = 0{,}36$ e $\\gamma = 1/\\sqrt{1 - 0{,}36} = 1/0{,}8 = 1{,}25$. Logo, $\\Delta t = 1{,}25 \\cdot 10 = 12{,}5\\ \\text{s}$: na Terra, o relógio da nave é visto atrasando. Dividir por $0{,}6$ ou inverter o fator gera os distratores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Equivalência massa-energia",
+    "question": "Considere $c = 3{,}0 \\cdot 10^{8}\\ \\text{m/s}$. Se uma massa de $1{,}0\\ \\text{g}$ fosse integralmente convertida em energia, segundo $E = m \\cdot c^{2}$, a energia liberada seria de aproximadamente:",
+    "options": [
+      "$3{,}0 \\cdot 10^{8}\\ \\text{J}$, produto direto da massa em gramas pela velocidade da luz.",
+      "$9{,}0 \\cdot 10^{13}\\ \\text{J}$, pois $1{,}0\\ \\text{g} = 1{,}0 \\cdot 10^{-3}\\ \\text{kg}$ e $c^{2} = 9{,}0 \\cdot 10^{16}\\ \\text{m}^{2}/\\text{s}^{2}$.",
+      "$9{,}0 \\cdot 10^{16}\\ \\text{J}$, valor obtido usando a massa como se fosse $1{,}0\\ \\text{kg}$.",
+      "$9{,}0 \\cdot 10^{10}\\ \\text{J}$, valor obtido sem elevar a velocidade da luz ao quadrado.",
+      "$1{,}0 \\cdot 10^{-3}\\ \\text{J}$, pois massa e energia são grandezas sem relação quantitativa."
+    ],
+    "answerIndex": 1,
+    "explanation": "Convertendo a massa, $m = 1{,}0 \\cdot 10^{-3}\\ \\text{kg}$. Como $c^{2} = (3{,}0 \\cdot 10^{8})^{2} = 9{,}0 \\cdot 10^{16}$, resulta $E = 1{,}0 \\cdot 10^{-3} \\cdot 9{,}0 \\cdot 10^{16} = 9{,}0 \\cdot 10^{13}\\ \\text{J}$. Usar $1{,}0\\ \\text{kg}$ em vez de $1{,}0\\ \\text{g}$ gera o distrator mil vezes maior.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Energia do fóton",
+    "question": "Um fóton de luz visível tem frequência $f = 5{,}0 \\cdot 10^{14}\\ \\text{Hz}$. Usando $h = 6{,}6 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}$ e $E = h \\cdot f$, a energia desse fóton é de aproximadamente:",
+    "options": [
+      "$1{,}3 \\cdot 10^{-48}\\ \\text{J}$, resultado da divisão da constante de Planck pela frequência.",
+      "$3{,}3 \\cdot 10^{-20}\\ \\text{J}$, resultado de somar os expoentes sem multiplicar os coeficientes.",
+      "$7{,}6 \\cdot 10^{47}\\ \\text{J}$, resultado da divisão da frequência pela constante de Planck.",
+      "$6{,}6 \\cdot 10^{-34}\\ \\text{J}$, valor igual ao da constante de Planck, independente da frequência.",
+      "$3{,}3 \\cdot 10^{-19}\\ \\text{J}$, produto da constante de Planck pela frequência da radiação."
+    ],
+    "answerIndex": 4,
+    "explanation": "Basta multiplicar: $E = 6{,}6 \\cdot 10^{-34} \\cdot 5{,}0 \\cdot 10^{14} = 33 \\cdot 10^{-20} = 3{,}3 \\cdot 10^{-19}\\ \\text{J}$. Dividir em vez de multiplicar, ou errar a soma dos expoentes, gera os distratores.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Modelos atômicos e espectros",
+    "question": "Um gás aquecido emite luz apenas em comprimentos de onda bem definidos, formando um espectro de linhas. Esse fato é explicado pelo modelo de Bohr porque:",
+    "options": [
+      "os elétrons ocupam níveis de energia quantizados e emitem um fóton ao saltar de um nível mais energético para um menos energético.",
+      "os elétrons estão incrustados em uma esfera de carga positiva e vibram apenas nas frequências do espectro.",
+      "o átomo é indivisível e emite luz ao colidir com outros átomos do gás aquecido.",
+      "os elétrons giram em órbitas de qualquer raio, emitindo radiação contínua de todas as frequências.",
+      "o núcleo pequeno e denso emite fótons ao absorver elétrons das camadas mais externas."
+    ],
+    "answerIndex": 0,
+    "explanation": "Em Bohr, os níveis de energia são quantizados; na emissão, o fóton carrega a diferença entre os níveis, $E_{\\text{fóton}} = E_{\\text{inicial}} - E_{\\text{final}}$, e só certas frequências aparecem. Órbitas de qualquer raio produziriam espectro contínuo, e os demais distratores descrevem Thomson, Dalton e uma inversão do processo.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Comprimento de onda de de Broglie",
+    "question": "Uma partícula tem quantidade de movimento $m \\cdot v = 6{,}6 \\cdot 10^{-24}\\ \\text{kg} \\cdot \\text{m/s}$. Usando $h = 6{,}6 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}$ e $\\lambda = \\dfrac{h}{m \\cdot v}$, seu comprimento de onda de de Broglie é de:",
+    "options": [
+      "$1{,}0 \\cdot 10^{-58}\\ \\text{m}$, produto da constante de Planck pela quantidade de movimento.",
+      "$1{,}0 \\cdot 10^{10}\\ \\text{m}$, resultado da divisão da quantidade de movimento pela constante de Planck.",
+      "$6{,}6 \\cdot 10^{-10}\\ \\text{m}$, valor obtido sem cancelar os coeficientes da divisão.",
+      "$1{,}0 \\cdot 10^{-10}\\ \\text{m}$, da ordem de grandeza das dimensões atômicas.",
+      "$1{,}0 \\cdot 10^{-24}\\ \\text{m}$, valor igual ao inverso da quantidade de movimento dada."
+    ],
+    "answerIndex": 3,
+    "explanation": "Dividindo, $\\lambda = \\dfrac{6{,}6 \\cdot 10^{-34}}{6{,}6 \\cdot 10^{-24}} = 1{,}0 \\cdot 10^{-10}\\ \\text{m}$, escala atômica em que o comportamento ondulatório da matéria se torna perceptível. Multiplicar em vez de dividir, ou inverter a fração, gera os distratores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Fóton e comprimento de onda",
+    "question": "Um metal tem função trabalho $\\phi = 2{,}0\\ \\text{eV}$ e é iluminado por luz de comprimento de onda $\\lambda = 400\\ \\text{nm}$. Com $h \\cdot c \\approx 1240\\ \\text{eV} \\cdot \\text{nm}$, a energia cinética máxima dos elétrons emitidos é de:",
+    "options": [
+      "$5{,}1\\ \\text{eV}$, soma da energia do fóton com a função trabalho do metal.",
+      "$3{,}1\\ \\text{eV}$, valor igual à energia do fóton incidente sobre o metal.",
+      "$1{,}1\\ \\text{eV}$, diferença entre a energia do fóton e a função trabalho.",
+      "$0{,}9\\ \\text{eV}$, diferença entre a função trabalho e a energia do fóton, em módulo.",
+      "zero, pois fótons de $400\\ \\text{nm}$ nunca arrancam elétrons de metais."
+    ],
+    "answerIndex": 2,
+    "explanation": "A energia do fóton é $E = \\dfrac{h \\cdot c}{\\lambda} = \\dfrac{1240}{400} = 3{,}1\\ \\text{eV}$, maior que a função trabalho de $2{,}0\\ \\text{eV}$, logo há emissão. A energia cinética máxima é $3{,}1 - 2{,}0 = 1{,}1\\ \\text{eV}$. Somar as parcelas ou esquecer de subtrair a função trabalho gera os distratores.",
+    "difficulty": "dificil"
   }
 ]

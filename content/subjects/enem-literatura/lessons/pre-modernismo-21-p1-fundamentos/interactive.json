@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que o Pré-Modernismo é um período de transição, e não uma escola, significa que:",
+      "options": [
+        "os autores seguiam um manifesto comum",
+        "não havia programa único: conviviam tendências diferentes entre o século XIX e 1922",
+        "ninguém escrevia poesia na época",
+        "o período só existiu fora do Brasil"
+      ],
+      "answerIndex": 1,
+      "explanation": "Não houve manifesto nem estética única; o rótulo reúne autores diversos que rompem, cada um a seu modo, com o passado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com o Brasil que ele coloca no centro da obra.",
+      "pairs": [
+        {
+          "term": "Euclides da Cunha",
+          "meaning": "o sertão e Canudos"
+        },
+        {
+          "term": "Lima Barreto",
+          "meaning": "o subúrbio carioca e a burocracia"
+        },
+        {
+          "term": "Monteiro Lobato",
+          "meaning": "o caipira do interior paulista"
+        },
+        {
+          "term": "Graça Aranha",
+          "meaning": "o imigrante alemão no Espírito Santo"
+        },
+        {
+          "term": "Augusto dos Anjos",
+          "meaning": "a morte e a decomposição em sonetos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O marco inicial usual do período é 1902, com Os Sertões e Canaã.",
+          "isTrue": true,
+          "explanation": "Os dois livros de 1902 abrem convencionalmente o período, que vai até 1922."
+        },
+        {
+          "text": "A denúncia pré-modernista é um nacionalismo ufanista, de exaltação da pátria.",
+          "isTrue": false,
+          "explanation": "É o contrário: nacionalismo crítico, que expõe miséria, preconceito e abandono."
+        },
+        {
+          "text": "Um soneto bem medido pode ser pré-modernista se o conteúdo romper com o parnasianismo.",
+          "isTrue": true,
+          "explanation": "Augusto dos Anjos mantém a forma e choca no tema e no vocabulário."
+        },
+        {
+          "text": "O Pré-Modernismo já usa verso livre e humor como a Semana de 1922.",
+          "isTrue": false,
+          "explanation": "Verso livre e irreverência são marcas do Modernismo; antes, a ruptura é sobretudo temática."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Os Sertões, de Euclides da Cunha, organiza-se em quais três partes?",
+      "options": [
+        "A Cidade, O Subúrbio e A Repartição",
+        "A Terra, O Homem e A Luta",
+        "O Tupi, O Sítio e A Armada",
+        "A Seca, O Rio e O Mar"
+      ],
+      "answerIndex": 1,
+      "explanation": "A estrutura euclidiana vai do meio físico ao homem moldado por ele e, por fim, ao conflito de Canudos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor ou obra com sua marca central.",
+      "pairs": [
+        {
+          "term": "Euclides da Cunha",
+          "meaning": "sertão, determinismo e linguagem científica"
+        },
+        {
+          "term": "Lima Barreto",
+          "meaning": "subúrbio carioca, ironia e linguagem simples"
+        },
+        {
+          "term": "Policarpo Quaresma",
+          "meaning": "patriotismo ingênuo punido pelo Estado"
+        },
+        {
+          "term": "Antônio Conselheiro",
+          "meaning": "líder religioso de Canudos"
+        },
+        {
+          "term": "Pré-modernismo",
+          "meaning": "transição entre 1902 e 1922, sem manifesto único"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os Sertões é um romance de ficção sem base histórica.",
+          "isTrue": false,
+          "explanation": "É obra híbrida de reportagem, ensaio e literatura sobre a Guerra de Canudos."
+        },
+        {
+          "text": "Lima Barreto defende o nacionalismo ingênuo de Quaresma.",
+          "isTrue": false,
+          "explanation": "A ironia do romance critica esse patriotismo de fachada."
+        },
+        {
+          "text": "O sertanejo é, antes de tudo, um forte é frase de Euclides.",
+          "isTrue": true,
+          "explanation": "Ela sintetiza a inversão do preconceito inicial do autor."
+        },
+        {
+          "text": "O pré-modernismo é um período de transição, sem manifesto único.",
+          "isTrue": true,
+          "explanation": "Ele reúne estilos diversos entre 1902 e 1922."
+        }
+      ]
+    }
+  ]
+}

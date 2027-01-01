@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Afirmar que o Pré-Modernismo é um rótulo retrospectivo significa que:",
+      "options": [
+        "os autores se reuniam sob esse nome",
+        "a crítica criou o nome depois, para agrupar uma transição sem consciência de grupo",
+        "o período foi inventado sem base em obras reais",
+        "os modernistas de 1922 fundaram o movimento"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ninguém escrevia como pré-modernista; o nome organiza, depois, autores heterogêneos de uma transição."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada tensão do período com sua manifestação característica.",
+      "pairs": [
+        {
+          "term": "Determinismo contra denúncia",
+          "meaning": "explicar o homem pelo meio, mas expor a violência do Estado"
+        },
+        {
+          "term": "Forma herdada, conteúdo novo",
+          "meaning": "soneto medido com vocabulário científico e morte"
+        },
+        {
+          "term": "Nacionalismo crítico",
+          "meaning": "perguntar quem é o brasileiro, sem ufanismo"
+        },
+        {
+          "term": "Linguagem em transição",
+          "meaning": "simplicidade de Lima Barreto contra o rebuscamento"
+        },
+        {
+          "term": "Legado para 1930",
+          "meaning": "regionalismo e denúncia amadurecidos no romance social"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As fronteiras de 1902 e 1922 são marcos convencionais, não datas de fundação e encerramento de um grupo.",
+          "isTrue": true,
+          "explanation": "São referências historiográficas úteis, não atos de um movimento organizado."
+        },
+        {
+          "text": "O determinismo científico foi totalmente superado pelos autores do período.",
+          "isTrue": false,
+          "explanation": "Ele convive com a denúncia, e essa contradição é uma marca do período."
+        },
+        {
+          "text": "A ruptura formal completa, com verso livre e linguagem da rua, é conquista do Modernismo, não do Pré-Modernismo.",
+          "isTrue": true,
+          "explanation": "Antes de 1922, a ruptura é sobretudo temática e de olhar."
+        },
+        {
+          "text": "O romance regionalista de 1930 não deve nada ao Pré-Modernismo.",
+          "isTrue": false,
+          "explanation": "Ele amadurece o regionalismo crítico e a denúncia ensaiados no período."
+        }
+      ]
+    }
+  ]
+}

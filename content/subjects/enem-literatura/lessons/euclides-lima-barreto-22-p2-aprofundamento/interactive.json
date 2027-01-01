@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A tríade determinista que estrutura Os Sertões é:",
+      "options": [
+        "fé, esperança e caridade",
+        "meio, raça e momento",
+        "centro, subúrbio e trem",
+        "tupi, sítio e armada"
+      ],
+      "answerIndex": 1,
+      "explanation": "A Terra estuda o meio, O Homem a formação do sertanejo e A Luta o choque histórico."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu autor ou obra.",
+      "pairs": [
+        {
+          "term": "Dois Brasis",
+          "meaning": "litoral e interior que se desconhecem, em Euclides"
+        },
+        {
+          "term": "Ufanismo",
+          "meaning": "patriotismo vazio criticado por Lima Barreto"
+        },
+        {
+          "term": "Isaías Caminha",
+          "meaning": "romance de Lima sobre racismo e imprensa"
+        },
+        {
+          "term": "Barroco científico",
+          "meaning": "estilo erudito e metafórico de Euclides"
+        },
+        {
+          "term": "Ricardo Coração dos Outros",
+          "meaning": "violeiro suburbano de Policarpo Quaresma"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Euclides defendeu os sertanejos sem nenhum preconceito da época.",
+          "isTrue": false,
+          "explanation": "Ele denuncia o massacre, mas mantém categorias raciais e psiquiátricas preconceituosas."
+        },
+        {
+          "text": "Lima Barreto critica o ufanismo, não o amor ao país.",
+          "isTrue": true,
+          "explanation": "Ele defende um patriotismo lúcido, baseado no conhecimento da realidade."
+        },
+        {
+          "text": "Clara dos Anjos se passa no sertão baiano.",
+          "isTrue": false,
+          "explanation": "A obra se passa no subúrbio carioca e trata de racismo e exclusão."
+        },
+        {
+          "text": "Os dois autores escreveram ligados à imprensa do seu tempo.",
+          "isTrue": true,
+          "explanation": "Euclides foi correspondente de guerra e Lima viveu dos jornais."
+        }
+      ]
+    }
+  ]
+}

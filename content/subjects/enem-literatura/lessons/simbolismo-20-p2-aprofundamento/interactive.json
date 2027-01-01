@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A obsessão pelo branco na poesia de Cruz e Sousa pode ser lida como:",
+      "options": [
+        "apenas descrição parnasiana de objetos claros",
+        "símbolo de pureza e elevação, em tensão com sua condição histórica",
+        "prova de que ele rejeitava o programa simbolista",
+        "tema nacionalista de exaltação da natureza"
+      ],
+      "answerIndex": 1,
+      "explanation": "O branco une dimensão espiritual simbolista e resposta dolorosa ao racismo da época."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou imagem com seu autor.",
+      "pairs": [
+        {
+          "term": "Broquéis e Missal",
+          "meaning": "Cruz e Sousa, 1893"
+        },
+        {
+          "term": "Ismália",
+          "meaning": "Alphonsus de Guimaraens"
+        },
+        {
+          "term": "Cisne Negro",
+          "meaning": "apelido de Cruz e Sousa"
+        },
+        {
+          "term": "Septenário das Dores",
+          "meaning": "Alphonsus de Guimaraens"
+        },
+        {
+          "term": "Últimos Sonetos",
+          "meaning": "Cruz e Sousa, póstumo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Faróis, de Cruz e Sousa, foi publicado postumamente, em 1900.",
+          "isTrue": true,
+          "explanation": "O poeta morreu em 1898; Faróis saiu dois anos depois."
+        },
+        {
+          "text": "Alphonsus de Guimaraens viveu no Rio de Janeiro como figura celebrada da imprensa.",
+          "isTrue": false,
+          "explanation": "Ele viveu em Mariana, Minas Gerais, como juiz municipal, longe dos centros culturais."
+        },
+        {
+          "text": "Em Alphonsus, amor, morte e fé católica se fundem.",
+          "isTrue": true,
+          "explanation": "A noiva morta é tratada com linguagem de devoção religiosa."
+        },
+        {
+          "text": "A prosa simbolista dominou o romance brasileiro da época.",
+          "isTrue": false,
+          "explanation": "O movimento é essencialmente poético; o romance seguiu realista e naturalista."
+        }
+      ]
+    }
+  ]
+}

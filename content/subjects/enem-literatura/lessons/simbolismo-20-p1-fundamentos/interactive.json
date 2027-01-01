@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O poema simbolista, em vez de descrever o mundo visível, procura:",
+      "options": [
+        "analisar a sociedade com rigor científico",
+        "sugerir estados de alma por símbolos e musicalidade",
+        "descrever objetos com perfeição fria e impessoal",
+        "declarar o sentimento de forma direta e clara"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sugestão e musicalidade definem o Simbolismo; ciência é do realismo, frieza do parnasianismo e declaração direta do romantismo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua contribuição.",
+      "pairs": [
+        {
+          "term": "Baudelaire",
+          "meaning": "precursor, As Flores do Mal"
+        },
+        {
+          "term": "Verlaine",
+          "meaning": "musicalidade do verso"
+        },
+        {
+          "term": "Mallarmé",
+          "meaning": "sugestão e lacunas"
+        },
+        {
+          "term": "Jean Moréas",
+          "meaning": "manifesto de 1886"
+        },
+        {
+          "term": "Cruz e Sousa",
+          "meaning": "Missal e Broquéis, 1893"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Simbolismo brasileiro começa em 1893, com Missal e Broquéis.",
+          "isTrue": true,
+          "explanation": "Os dois livros de Cruz e Sousa marcam o início do movimento no Brasil."
+        },
+        {
+          "text": "O simbolista expressa o sentimento de forma direta e clara, como o romântico.",
+          "isTrue": false,
+          "explanation": "O simbolista sugere e vela; a expressão direta é marca romântica."
+        },
+        {
+          "text": "Sinestesia mistura sensações de sentidos diferentes.",
+          "isTrue": true,
+          "explanation": "Perfume que lembra cor é exemplo clássico de sinestesia."
+        },
+        {
+          "text": "Um soneto bem medido prova que o poema é parnasiano.",
+          "isTrue": false,
+          "explanation": "Simbolistas também usaram o soneto; decide o procedimento do texto."
+        }
+      ]
+    }
+  ]
+}

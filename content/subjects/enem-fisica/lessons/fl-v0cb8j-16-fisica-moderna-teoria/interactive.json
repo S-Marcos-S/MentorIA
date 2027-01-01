@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Segundo o segundo postulado da relatividade restrita, a velocidade da luz no vácuo:",
+      "options": [
+        "soma-se à velocidade da fonte que a emite",
+        "é a mesma para todos os observadores inerciais",
+        "diminui quando o observador se afasta da fonte",
+        "pode ser ultrapassada por corpos muito leves"
+      ],
+      "answerIndex": 1,
+      "explanation": "A velocidade da luz no vácuo é invariável para qualquer observador inercial, e nenhum corpo com massa a ultrapassa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua descrição.",
+      "pairs": [
+        {
+          "term": "Efeito fotoelétrico",
+          "meaning": "fóton absorvido e elétron liberado do metal"
+        },
+        {
+          "term": "Efeito Compton",
+          "meaning": "fóton de raios X ou gama sai com energia diminuída"
+        },
+        {
+          "term": "Função trabalho",
+          "meaning": "energia mínima para remover um elétron do metal"
+        },
+        {
+          "term": "Nuvem de elétrons",
+          "meaning": "região de maior probabilidade de encontrar o elétron"
+        },
+        {
+          "term": "Princípio da incerteza",
+          "meaning": "posição e velocidade não se determinam juntas com precisão arbitrária"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Aumentar a intensidade da luz aumenta a energia cinética máxima dos fotoelétrons.",
+          "isTrue": false,
+          "explanation": "Intensidade aumenta o número de fótons e de elétrons; a energia máxima depende da frequência."
+        },
+        {
+          "text": "Abaixo da frequência de corte, não há emissão de elétrons, por mais intensa que seja a luz.",
+          "isTrue": true,
+          "explanation": "Cada fóton tem energia insuficiente para vencer a função trabalho."
+        },
+        {
+          "text": "No modelo atômico atual, o elétron descreve órbitas circulares bem definidas.",
+          "isTrue": false,
+          "explanation": "As órbitas foram substituídas por nuvens de probabilidade."
+        },
+        {
+          "text": "Um relógio em movimento, visto de outro referencial, marca o tempo mais lentamente.",
+          "isTrue": true,
+          "explanation": "É a dilatação do tempo da relatividade restrita."
+        }
+      ]
+    }
+  ]
+}

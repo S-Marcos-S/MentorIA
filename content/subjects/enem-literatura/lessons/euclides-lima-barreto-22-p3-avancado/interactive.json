@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A literatura militante, projeto de Lima Barreto, significa:",
+      "options": [
+        "escrever apenas para distrair a elite",
+        "usar a escrita como combate social e esclarecimento",
+        "imitar a forma perfeita parnasiana",
+        "evitar temas políticos",
+        "escrever somente poesia patriótica"
+      ],
+      "answerIndex": 1,
+      "explanation": "Para Lima, a literatura tem função social: ligar os homens e combater injustiças."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor ou obra com seu destino ou legado.",
+      "pairs": [
+        {
+          "term": "Euclides da Cunha",
+          "meaning": "consagrado em vida e legado regionalista"
+        },
+        {
+          "term": "Lima Barreto",
+          "meaning": "boicotado em vida e redescoberto depois"
+        },
+        {
+          "term": "Gonzaga de Sá",
+          "meaning": "romance-ensaio de Lima sobre a cidade"
+        },
+        {
+          "term": "Diário do Hospício",
+          "meaning": "escrito durante a internação de Lima"
+        },
+        {
+          "term": "À Margem da História",
+          "meaning": "Euclides olha a Amazônia e os esquecidos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Lima Barreto foi celebrado pela Academia e pela grande imprensa em vida.",
+          "isTrue": false,
+          "explanation": "Ele foi recusado pela Academia, boicotado e morreu pobre em 1922."
+        },
+        {
+          "text": "Os Sertões foi um sucesso imediato de crítica e público.",
+          "isTrue": true,
+          "explanation": "O livro consagrou Euclides ainda em vida."
+        },
+        {
+          "text": "O legado de Euclides alimenta o regionalismo dos anos 1930.",
+          "isTrue": true,
+          "explanation": "Graciliano, Rachel e José Lins retomam o sertão euclidiano."
+        },
+        {
+          "text": "A contradição de Os Sertões deve ser resolvida escolhendo um só lado.",
+          "isTrue": false,
+          "explanation": "A leitura crítica sustenta denúncia e racismo científico ao mesmo tempo."
+        }
+      ]
+    }
+  ]
+}

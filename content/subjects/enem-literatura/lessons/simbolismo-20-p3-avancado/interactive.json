@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A diferença entre símbolo simbolista e alegoria é que o símbolo:",
+      "options": [
+        "tem um único sentido estável e decodificável",
+        "irradia sentidos múltiplos, sem fechamento único",
+        "serve apenas para descrever objetos reais",
+        "aparece somente em textos em prosa"
+      ],
+      "answerIndex": 1,
+      "explanation": "A alegoria fecha a correspondência; o símbolo simbolista mantém os sentidos abertos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua relação com o Simbolismo.",
+      "pairs": [
+        {
+          "term": "Cecília Meireles",
+          "meaning": "herdeira: névoa, mar e efemeridade"
+        },
+        {
+          "term": "Henriqueta Lisboa",
+          "meaning": "herdeira: lírica espiritual delicada"
+        },
+        {
+          "term": "Manuel Bandeira",
+          "meaning": "melancolia em linguagem simples"
+        },
+        {
+          "term": "Augusto dos Anjos",
+          "meaning": "poeta de transição"
+        },
+        {
+          "term": "Baudelaire",
+          "meaning": "referência do decadentismo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Modernismo nada deve ao Simbolismo.",
+          "isTrue": false,
+          "explanation": "Herdou interioridade, musicalidade e imagem sugestiva."
+        },
+        {
+          "text": "O Simbolismo rejeita qualquer trabalho formal.",
+          "isTrue": false,
+          "explanation": "Ele é rigoroso em musicalidade e usa muito o soneto."
+        },
+        {
+          "text": "Missal é um marco brasileiro do poema em prosa.",
+          "isTrue": true,
+          "explanation": "A prosa de Cruz e Sousa ganha ritmo e concentração de poema."
+        },
+        {
+          "text": "Toda imagem noturna prova que o poema é simbolista.",
+          "isTrue": false,
+          "explanation": "O Romantismo também usa noite e lua, com função expressiva direta."
+        }
+      ]
+    }
+  ]
+}
