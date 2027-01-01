@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Doesn't nega o verbo drive; o so mostra a consequência: ela anda a pé.",
+      "id": "int-1",
+      "options": [
+        "dirige até o trabalho",
+        "não dirige, por isso vai a pé",
+        "dirige apenas às vezes",
+        "quer aprender a dirigir"
+      ],
+      "prompt": "Em \"she doesn't drive, so she walks to work\", ela:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "afirmativa com he/she/it: verbo + -s",
+          "term": "she works"
+        },
+        {
+          "meaning": "afirmativa plural: verbo na forma base",
+          "term": "they work"
+        },
+        {
+          "meaning": "pergunta com does e verbo na base",
+          "term": "does she work?"
+        },
+        {
+          "meaning": "negativa com doesn't e verbo na base",
+          "term": "she doesn't work"
+        },
+        {
+          "meaning": "have na terceira pessoa do singular",
+          "term": "she has"
+        }
+      ],
+      "prompt": "Combine cada forma com seu uso.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Sujeito equivalente a he/she/it pede verbo com -s na afirmativa.",
+          "isTrue": true,
+          "text": "Em \"the bus stops here\", o verbo ganha -s porque the bus equivale a it."
+        },
+        {
+          "explanation": "No verbo, o -s marca sujeito singular de terceira pessoa; plural é they work, sem -s.",
+          "isTrue": false,
+          "text": "O -s de \"she works\" indica que várias pessoas trabalham."
+        },
+        {
+          "explanation": "O does já carrega o -s; o verbo principal volta à forma base: does she work?",
+          "isTrue": false,
+          "text": "\"Does she works here?\" está correto porque she pede -s."
+        },
+        {
+          "explanation": "Para o agora, o inglês usa a forma contínua: she is working now.",
+          "isTrue": true,
+          "text": "Simple present descreve rotina e característica, não ação acontecendo agora."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

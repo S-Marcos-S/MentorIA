@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"at eight last night, she was cooking\", a frase indica que às oito ela:",
+      "options": [
+        "já tinha terminado de cozinhar",
+        "estava no meio do preparo do jantar",
+        "cozinharia mais tarde",
+        "cozinhava todos os dias às oito"
+      ],
+      "answerIndex": 1,
+      "explanation": "O past continuous mostra a cena em curso no momento de referência, sem afirmar começo nem conclusão."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada sujeito com o auxiliar correto.",
+      "pairs": [
+        {
+          "term": "I / he / she / it",
+          "meaning": "was + verbo com -ing"
+        },
+        {
+          "term": "you / we / they",
+          "meaning": "were + verbo com -ing"
+        },
+        {
+          "term": "make, write",
+          "meaning": "cai o e mudo: making, writing"
+        },
+        {
+          "term": "run, sit, stop",
+          "meaning": "dobra a consoante: running, sitting"
+        },
+        {
+          "term": "lie, die",
+          "meaning": "ie vira y: lying, dying"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A pergunta no past continuous usa did antes do sujeito.",
+          "isTrue": false,
+          "explanation": "A pergunta inverte was/were com o sujeito: was she working? Não há did nesta estrutura."
+        },
+        {
+          "text": "They weren't listening significa que eles não estavam ouvindo.",
+          "isTrue": true,
+          "explanation": "Weren't é were + not, e o verbo principal leva -ing: listening."
+        },
+        {
+          "text": "I was knowing the answer é a forma padrão para eu sabia a resposta.",
+          "isTrue": false,
+          "explanation": "Know é verbo de estado e fica no simple past: I knew the answer."
+        },
+        {
+          "text": "She was reading at noon não garante que ela terminou a leitura.",
+          "isTrue": true,
+          "explanation": "O contínuo suspende o desfecho: ao meio-dia, a leitura estava em curso."
+        }
+      ]
+    }
+  ]
+}

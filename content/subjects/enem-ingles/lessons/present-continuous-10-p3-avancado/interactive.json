@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"she is always forgetting my birthday\", o continuous com always expressa:",
+      "options": [
+        "frequência exata e neutra",
+        "irritação ou mágoa de quem fala",
+        "ação acontecendo neste segundo",
+        "plano combinado para o futuro"
+      ],
+      "answerIndex": 1,
+      "explanation": "Always com continuous é construção de reclamação: carrega julgamento e exagero, não estatística neutra."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada frase com sua perspectiva.",
+      "pairs": [
+        {
+          "term": "the train leaves at six tomorrow",
+          "meaning": "horário de tabela no simple present"
+        },
+        {
+          "term": "I'm leaving at six tomorrow",
+          "meaning": "plano pessoal combinado"
+        },
+        {
+          "term": "researchers are investigating a treatment",
+          "meaning": "pesquisa em andamento, resultado aberto"
+        },
+        {
+          "term": "I need help now",
+          "meaning": "estado no simple, mesmo com now"
+        },
+        {
+          "term": "we are going to travel",
+          "meaning": "futuro com going to, não ação em curso"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Now obriga o uso do -ing em qualquer verbo.",
+          "isTrue": false,
+          "explanation": "Verbo de estado fica no simple mesmo com now: I need help now."
+        },
+        {
+          "text": "Manchete em continuous apresenta o fato como processo em andamento.",
+          "isTrue": true,
+          "explanation": "Government is cutting taxes cria imediatismo e desdobramento."
+        },
+        {
+          "text": "He always complains e he is always complaining têm exatamente o mesmo tom.",
+          "isTrue": false,
+          "explanation": "O continuous adiciona irritação e exagero; o simple só registra o hábito."
+        },
+        {
+          "text": "The course starts in March pode ser horário programado no simple present.",
+          "isTrue": true,
+          "explanation": "Tabelas e programações oficiais usam simple present para o futuro."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

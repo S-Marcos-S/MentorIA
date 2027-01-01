@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"he was always losing his keys\", o uso de always com o contínuo indica:",
+      "options": [
+        "frequência neutra, sem emoção",
+        "repetição com irritação de quem conta",
+        "uma única perda de chaves",
+        "um plano para o futuro"
+      ],
+      "answerIndex": 1,
+      "explanation": "Always + past continuous marca comportamento repetido com carga emocional, geralmente de queixa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada uso avançado com seu sentido.",
+      "pairs": [
+        {
+          "term": "pano de fundo narrativo",
+          "meaning": "contínuos que pintam o cenário antes do fato"
+        },
+        {
+          "term": "always + contínuo",
+          "meaning": "repetição irritante com julgamento"
+        },
+        {
+          "term": "was having lunch",
+          "meaning": "have como refeição, não posse"
+        },
+        {
+          "term": "used to play",
+          "meaning": "hábito passado encerrado"
+        },
+        {
+          "term": "I was wondering if...",
+          "meaning": "pedido suavizado, polidez"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "She was seeing a doctor significa que ela estava enxergando um médico.",
+          "isTrue": false,
+          "explanation": "See no contínuo muda de sentido: estava se consultando com um médico."
+        },
+        {
+          "text": "Cientistas monitorando um vulcão garantem que a erupção foi evitada.",
+          "isTrue": false,
+          "explanation": "O contínuo deixa o desfecho em aberto; conclusão seria inventada."
+        },
+        {
+          "text": "I used to play soccer every day descreve hábito passado.",
+          "isTrue": true,
+          "explanation": "Hábito encerrado pede used to ou simple past, não o contínuo de cena."
+        },
+        {
+          "text": "Enquanto a banda tocava, as luzes se apagaram: o texto garante simultaneidade, não causa.",
+          "isTrue": true,
+          "explanation": "Causa e desfecho precisam estar escritos; o tempo verbal não os inventa."
+        }
+      ]
+    }
+  ]
+}

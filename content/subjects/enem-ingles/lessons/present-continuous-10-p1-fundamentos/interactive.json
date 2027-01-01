@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"they are studying at home this week\", a situação é:",
+      "options": [
+        "rotina permanente deles",
+        "temporária, só nesta semana",
+        "um fato passado encerrado",
+        "um plano para o ano que vem"
+      ],
+      "answerIndex": 1,
+      "explanation": "This week marca situação passageira ao redor do agora; rotina permanente pediria simple present com usually ou every day."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com sua regra de ortografia do -ing.",
+      "pairs": [
+        {
+          "term": "making",
+          "meaning": "cai o e mudo de make"
+        },
+        {
+          "term": "running",
+          "meaning": "dobra a consoante final de run"
+        },
+        {
+          "term": "lying",
+          "meaning": "ie vira ying em lie"
+        },
+        {
+          "term": "studying",
+          "meaning": "o y permanece em study"
+        },
+        {
+          "term": "seeing",
+          "meaning": "ee mantém o e em see"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "She working now está correta, porque o -ing já marca o tempo.",
+          "isTrue": false,
+          "explanation": "Falta o is: a estrutura exige am/is/are mais verbo-ing, as duas peças."
+        },
+        {
+          "text": "Usually puxa para o simple present e this week puxa para o continuous.",
+          "isTrue": true,
+          "explanation": "Usually marca hábito; this week marca situação temporária."
+        },
+        {
+          "text": "À pergunta Are you listening, responde-se Yes, I do.",
+          "isTrue": false,
+          "explanation": "A resposta curta ecoa o auxiliar da pergunta: Yes, I am."
+        },
+        {
+          "text": "I'm reading a novel these days descreve situação temporária, mesmo sem ler neste segundo.",
+          "isTrue": true,
+          "explanation": "These days indica período passageiro ao redor do agora."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

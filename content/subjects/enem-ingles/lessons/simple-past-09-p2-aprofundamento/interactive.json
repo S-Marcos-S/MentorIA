@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"she didn't go to work yesterday\", a forma go está na base porque:",
+      "options": [
+        "go é regular",
+        "o didn't já marca o passado",
+        "a frase é presente",
+        "yesterday pede base"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com did ou didn't, o verbo volta à base: didn't go, nunca didn't went."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada irregular com seu significado.",
+      "pairs": [
+        {
+          "term": "went",
+          "meaning": "foi (go)"
+        },
+        {
+          "term": "bought",
+          "meaning": "comprou (buy)"
+        },
+        {
+          "term": "brought",
+          "meaning": "trouxe (bring)"
+        },
+        {
+          "term": "thought",
+          "meaning": "pensou (think)"
+        },
+        {
+          "term": "became",
+          "meaning": "tornou-se (become)"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "\"I used to smoke\" indica que a pessoa ainda fuma.",
+          "isTrue": false,
+          "explanation": "Used to marca hábito encerrado: fumava, mas não fuma mais."
+        },
+        {
+          "text": "\"She is used to waking up early\" indica costume atual.",
+          "isTrue": true,
+          "explanation": "Be used to mais ing é estar acostumado hoje."
+        },
+        {
+          "text": "\"Yesterday he put the book on the table\" está no passado, embora put não mude.",
+          "isTrue": true,
+          "explanation": "Put tem a mesma forma; yesterday ancora o tempo."
+        },
+        {
+          "text": "\"Did you saw the film?\" está correta.",
+          "isTrue": false,
+          "explanation": "Com did, o verbo volta à base: did you see."
+        }
+      ]
+    }
+  ]
+}

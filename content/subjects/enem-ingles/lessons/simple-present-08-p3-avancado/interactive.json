@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Manchete no presente anuncia fato recente já ocorrido ou recém-decidido.",
+      "id": "int-1",
+      "options": [
+        "proíbe sacolas plásticas como costume antigo",
+        "acabou de proibir sacolas plásticas",
+        "proibirá sacolas plásticas algum dia",
+        "nunca proibiu sacolas plásticas"
+      ],
+      "prompt": "A manchete \"City bans plastic bags in supermarkets\" anuncia que a cidade:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "manchete: fato recente",
+          "term": "City opens new hospital"
+        },
+        {
+          "meaning": "manchete: futuro anunciado",
+          "term": "Mayor to open new school"
+        },
+        {
+          "meaning": "instrução: passo a executar",
+          "term": "you add the flour"
+        },
+        {
+          "meaning": "presente histórico",
+          "term": "in 1822, Brazil declares"
+        },
+        {
+          "meaning": "do enfático: insistência",
+          "term": "we do care"
+        }
+      ],
+      "prompt": "Combine cada forma com seu efeito.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O to da manchete indica futuro: ele abrirá a escola.",
+          "isTrue": false,
+          "text": "\"Mayor to open new school\" significa que o prefeito abre escolas por hábito."
+        },
+        {
+          "explanation": "O you genérico das instruções vale para quem segue o procedimento.",
+          "isTrue": true,
+          "text": "Numa receita, \"you heat the oven\" é um passo para o leitor executar."
+        },
+        {
+          "explanation": "Simple present é permanente; continuous é fase passageira.",
+          "isTrue": true,
+          "text": "\"She works at a bank\" e \"she is working from home this week\" marcam, respectivamente, situação estável e temporária."
+        },
+        {
+          "explanation": "É posse: os parques da cidade.",
+          "isTrue": false,
+          "text": "Em \"the city's parks\", o 's é o verbo com -s da terceira pessoa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

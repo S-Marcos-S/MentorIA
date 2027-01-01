@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual frase está correta?",
+      "options": [
+        "She has arrived yesterday.",
+        "She arrived yesterday.",
+        "She has arrived in 2019.",
+        "She arrive yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "Yesterday e datas fecham o tempo e exigem simple past; present perfect não aceita marcador encerrado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada frase com sua leitura temporal.",
+      "pairs": [
+        {
+          "term": "She lived in Recife for two years.",
+          "meaning": "morou lá e não mora mais"
+        },
+        {
+          "term": "She has lived in Recife for two years.",
+          "meaning": "ainda mora lá"
+        },
+        {
+          "term": "Have you ever visited the Amazon?",
+          "meaning": "experiência de vida sem data"
+        },
+        {
+          "term": "I visited it in 2018.",
+          "meaning": "episódio datado e encerrado"
+        },
+        {
+          "term": "I have lost my keys.",
+          "meaning": "resultado presente: estou sem as chaves"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "De um autor morto, diz-se \"she wrote ten novels\", total fechado.",
+          "isTrue": true,
+          "explanation": "Obra encerrada pede simple past; has written sugere produção aberta."
+        },
+        {
+          "text": "\"He has gone to Lisbon\" indica que ele foi e já voltou.",
+          "isTrue": false,
+          "explanation": "Has gone é foi e ainda está lá; has been é já foi e voltou."
+        },
+        {
+          "text": "\"Since 2020\" combina com present perfect.",
+          "isTrue": true,
+          "explanation": "Since liga o ponto de partida ao presente."
+        },
+        {
+          "text": "\"The river used to flood every year\" afirma enchentes anuais atuais.",
+          "isTrue": false,
+          "explanation": "Used to descreve regime encerrado, possivelmente alterado."
+        }
+      ]
+    }
+  ]
+}

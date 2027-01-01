@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"she didn't visit her grandmother yesterday\", o verbo visit está na forma base porque:",
+      "options": [
+        "a frase está no presente",
+        "o didn't já carrega a marca do passado",
+        "visit é um verbo irregular",
+        "yesterday exige forma base"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com did ou didn't, o auxiliar carrega o passado e o verbo principal volta à forma base; didn't visited marcaria o passado duas vezes."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com sua regra de grafia.",
+      "pairs": [
+        {
+          "term": "studied",
+          "meaning": "consoante + y vira ied"
+        },
+        {
+          "term": "lived",
+          "meaning": "verbo terminado em e recebe só d"
+        },
+        {
+          "term": "stopped",
+          "meaning": "dobra a consoante final curta e tônica"
+        },
+        {
+          "term": "played",
+          "meaning": "vogal + y mantém o y e recebe ed"
+        },
+        {
+          "term": "visited",
+          "meaning": "sem dobrar: tônica fora do fim"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "\"Three years ago\" significa há três anos, com o ago depois do período.",
+          "isTrue": true,
+          "explanation": "Ago vem depois do período: three years ago, a long time ago."
+        },
+        {
+          "text": "\"Last night\" e \"the last night\" significam exatamente a mesma coisa.",
+          "isTrue": false,
+          "explanation": "Last night é ontem à noite; the last night é a última noite de um período."
+        },
+        {
+          "text": "Em \"did she visit the museum?\", a pergunta é sobre o presente porque visit está na base.",
+          "isTrue": false,
+          "explanation": "O did carrega o passado; o verbo principal fica na base."
+        },
+        {
+          "text": "\"There were many people\" indica que havia muitas pessoas.",
+          "isTrue": true,
+          "explanation": "There were é existência no passado com plural."
+        }
+      ]
+    }
+  ]
+}

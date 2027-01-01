@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"we're flying to Recife next Friday\", o continuous indica:",
+      "options": [
+        "ação acontecendo neste segundo",
+        "hábito de viajar toda sexta",
+        "plano futuro já combinado",
+        "fato encerrado no passado"
+      ],
+      "answerIndex": 2,
+      "explanation": "Next Friday é marca de futuro e o voo supõe passagem comprada: plano combinado, o futuro da agenda."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada frase com o uso do continuous ou do simple.",
+      "pairs": [
+        {
+          "term": "I'm seeing the doctor tomorrow",
+          "meaning": "encontro combinado, sentido de ação"
+        },
+        {
+          "term": "I think the plan is good",
+          "meaning": "opinião, verbo de estado"
+        },
+        {
+          "term": "prices are rising",
+          "meaning": "mudança e tendência em curso"
+        },
+        {
+          "term": "she is having lunch",
+          "meaning": "ação em andamento agora"
+        },
+        {
+          "term": "they own two dogs",
+          "meaning": "posse, estado sem -ing"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "It is raining tomorrow é a forma natural de prever chuva.",
+          "isTrue": false,
+          "explanation": "Ninguém combina a chuva: previsão pede going to, it is going to rain tomorrow."
+        },
+        {
+          "text": "I am knowing the answer é erro, mesmo falando de agora.",
+          "isTrue": true,
+          "explanation": "Know é verbo de estado e fica no simple present: I know the answer now."
+        },
+        {
+          "text": "What are you doing this weekend pergunta sobre planos combinados.",
+          "isTrue": true,
+          "explanation": "Perguntas sobre planos usam o continuous, o futuro da agenda."
+        },
+        {
+          "text": "Sea levels are rising descreve um nível fixo e parado.",
+          "isTrue": false,
+          "explanation": "Are rising mostra processo em curso, tendência de elevação."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

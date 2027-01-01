@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Always depois do is marca atraso constante; never antes do verbo comum nega as faltas.",
+      "id": "int-1",
+      "options": [
+        "sempre chega atrasada e sempre falta",
+        "sempre chega atrasada, mas nunca falta",
+        "nunca chega atrasada e sempre falta",
+        "às vezes chega atrasada e falta"
+      ],
+      "prompt": "Em \"she is always late, but she never misses class\", ela:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sempre, sem exceção",
+          "term": "always"
+        },
+        {
+          "meaning": "geralmente, regra com exceções",
+          "term": "usually"
+        },
+        {
+          "meaning": "frequentemente",
+          "term": "often"
+        },
+        {
+          "meaning": "raramente",
+          "term": "rarely"
+        },
+        {
+          "meaning": "nunca, zero por cento",
+          "term": "never"
+        }
+      ],
+      "prompt": "Combine cada advérbio com sua intensidade.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Horário de tabela oficial é tratado como fato programado.",
+          "isTrue": true,
+          "text": "Em \"the train leaves at five\" numa tabela, o simple present indica horário marcado, mesmo futuro."
+        },
+        {
+          "explanation": "Never já nega; o verbo fica afirmativo: I never drink soda.",
+          "isTrue": false,
+          "text": "\"I never don't drink soda\" é a forma correta de dizer que nunca tomo refrigerante."
+        },
+        {
+          "explanation": "Com to be, o advérbio vem depois; com verbo comum, antes.",
+          "isTrue": true,
+          "text": "O advérbio de frequência vem depois do verbo to be: she is usually at home."
+        },
+        {
+          "explanation": "Believe marca crença dos cientistas, não fato comprovado.",
+          "isTrue": false,
+          "text": "\"Scientists believe the treatment works\" afirma como fato que o tratamento funciona."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
