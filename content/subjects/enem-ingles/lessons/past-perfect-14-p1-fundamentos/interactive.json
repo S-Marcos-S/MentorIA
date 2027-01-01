@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"when I arrived, the train had already left\", o que aconteceu primeiro?",
+      "options": [
+        "A chegada de quem fala",
+        "A partida do trem",
+        "Os dois ao mesmo tempo",
+        "Nenhum dos dois"
+      ],
+      "answerIndex": 1,
+      "explanation": "Had already left é o fato mais antigo; arrived marca o ponto de referência posterior."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada marcador com seu sentido.",
+      "pairs": [
+        {
+          "term": "already",
+          "meaning": "já concluído antes da referência"
+        },
+        {
+          "term": "just",
+          "meaning": "recém-concluído"
+        },
+        {
+          "term": "never ... before",
+          "meaning": "inédito até aquele ponto"
+        },
+        {
+          "term": "by the time",
+          "meaning": "na altura em que, prazo final"
+        },
+        {
+          "term": "before / after",
+          "meaning": "conectivos da ordem entre passados"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Had é igual para todas as pessoas no past perfect.",
+          "isTrue": true,
+          "explanation": "I had, she had, they had: o auxiliar não varia com o sujeito."
+        },
+        {
+          "text": "She'd leave, com forma base, é past perfect.",
+          "isTrue": false,
+          "explanation": "'d mais forma base é would; past perfect pede particípio: she'd left."
+        },
+        {
+          "text": "Had had é erro de repetição e deve ser corrigido.",
+          "isTrue": false,
+          "explanation": "O primeiro had é auxiliar e o segundo é o particípio de have."
+        },
+        {
+          "text": "O fato com had é o mais antigo dos dois passados.",
+          "isTrue": true,
+          "explanation": "O simple past marca o ponto de referência posterior ao fato em past perfect."
+        }
+      ]
+    }
+  ]
+}

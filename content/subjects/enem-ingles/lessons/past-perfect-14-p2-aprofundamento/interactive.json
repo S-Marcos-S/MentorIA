@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"she had been crying\", a forma had been mais ing indica:",
+      "options": [
+        "Fato futuro planejado",
+        "Processo que vinha acontecendo antes de um ponto do passado",
+        "Ação recebida pelo sujeito",
+        "Hábito do presente"
+      ],
+      "answerIndex": 1,
+      "explanation": "Had been mais ing é o past perfect continuous: atividade em curso até um ponto do passado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada peça com sua função.",
+      "pairs": [
+        {
+          "term": "for two hours",
+          "meaning": "quantidade de tempo da duração"
+        },
+        {
+          "term": "since Monday",
+          "meaning": "ponto de partida da duração"
+        },
+        {
+          "term": "by the time",
+          "meaning": "prazo final em simple past"
+        },
+        {
+          "term": "had been closed",
+          "meaning": "passiva: tinha sido fechado"
+        },
+        {
+          "term": "had been closing",
+          "meaning": "processo ativo: vinha fechando"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Had been mais particípio é past perfect continuous.",
+          "isTrue": false,
+          "explanation": "Com particípio é passiva; o contínuo pede verbo com ing."
+        },
+        {
+          "text": "Since acompanha quantidade de tempo, como since two hours.",
+          "isTrue": false,
+          "explanation": "Since pede marco inicial; quantidade de tempo pede for."
+        },
+        {
+          "text": "O contínuo destaca processo e duração; o simples, resultado e quantidade.",
+          "isTrue": true,
+          "explanation": "Had been writing foca a atividade; had written three letters foca o concluído."
+        },
+        {
+          "text": "Verbos de estado como know ficam no past perfect simples.",
+          "isTrue": true,
+          "explanation": "She had known him for years, sem forma contínua com knowing."
+        }
+      ]
+    }
+  ]
+}

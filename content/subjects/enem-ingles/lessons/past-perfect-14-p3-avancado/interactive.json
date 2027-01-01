@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"she said she had lost her keys\", o had lost nasce de:",
+      "options": [
+        "Uma condição irreal",
+        "O recuo da fala original no relato",
+        "Uma ordem dada por ela",
+        "Um fato futuro"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com said no passado, o passado simples e o present perfect da fala recuam para past perfect."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada estrutura com sua distância.",
+      "pairs": [
+        {
+          "term": "when we arrived, she had left",
+          "meaning": "anterioridade entre fatos"
+        },
+        {
+          "term": "she said she had left",
+          "meaning": "recuo de fala relatada"
+        },
+        {
+          "term": "if she had left earlier",
+          "meaning": "passado irreal imaginado"
+        },
+        {
+          "term": "I wish she had called",
+          "meaning": "lamento do que não foi"
+        },
+        {
+          "term": "the firm claimed it had paid",
+          "meaning": "alegação não confirmada"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "If I would have known é a forma correta da condição irreal.",
+          "isTrue": false,
+          "explanation": "Depois de if entra past perfect: if I had known, nunca would have."
+        },
+        {
+          "text": "A third conditional descreve o contrário do que aconteceu.",
+          "isTrue": true,
+          "explanation": "Had known significa não sabia; would have left significa não saiu."
+        },
+        {
+          "text": "Claimed transforma a alegação em fato confirmado pelo texto.",
+          "isTrue": false,
+          "explanation": "Claimed marca distância: o conteúdo é versão de quem alega."
+        },
+        {
+          "text": "Wish mais past perfect lamenta um passado que não pode ser refeito.",
+          "isTrue": true,
+          "explanation": "I wish I had studied more confessa que não estudei o suficiente."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"this is the first time I have flown\", o present perfect aparece porque:",
+      "options": [
+        "o voo acontecerá no futuro",
+        "a estrutura first time compara com a experiência acumulada até hoje",
+        "voar é um verbo de estado",
+        "há uma data definida na frase"
+      ],
+      "answerIndex": 1,
+      "explanation": "This is the first time mais present perfect é estrutura fixa de experiência acumulada até o presente."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com o estado do mundo que ela descreve.",
+      "pairs": [
+        {
+          "term": "has visited three times",
+          "meaning": "visitas acumuladas, porta aberta para outra"
+        },
+        {
+          "term": "visited in March",
+          "meaning": "visita única em tempo definido e fechado"
+        },
+        {
+          "term": "has gone to the region",
+          "meaning": "foi e está lá agora"
+        },
+        {
+          "term": "has recorded its hottest day ever",
+          "meaning": "recorde histórico válido no presente"
+        },
+        {
+          "term": "studies have shown",
+          "meaning": "dado acumulado como saldo atual"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Shakespeare has written many plays é a forma adequada, pois as peças ainda são lidas.",
+          "isTrue": false,
+          "explanation": "O período de produção do autor está fechado; usa-se o simple past: Shakespeare wrote."
+        },
+        {
+          "text": "Numa notícia, o present perfect anuncia o fato e o simple past detalha quando aconteceu.",
+          "isTrue": true,
+          "explanation": "Perfect anuncia resultado relevante; past detalha tempo definido e circunstâncias."
+        },
+        {
+          "text": "I have read two reports today é possível enquanto o dia ainda não terminou.",
+          "isTrue": true,
+          "explanation": "Today é período ainda aberto e aceita o present perfect."
+        },
+        {
+          "text": "The largest increase the country has recorded compara apenas com o ano anterior.",
+          "isTrue": false,
+          "explanation": "O superlativo com perfect compara com todo o histórico acumulado até hoje."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

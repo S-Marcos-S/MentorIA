@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"visitors must not use flash\", o aviso diz que usar flash é:",
+      "options": [
+        "opcional",
+        "proibido",
+        "recomendável",
+        "uma possibilidade"
+      ],
+      "answerIndex": 1,
+      "explanation": "Must not é proibição forte: os visitantes não podem usar flash. Opcional seria don't have to."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada modal com sua função na frase.",
+      "pairs": [
+        {
+          "term": "can (she can swim)",
+          "meaning": "habilidade no presente"
+        },
+        {
+          "term": "could (when she was four)",
+          "meaning": "habilidade no passado"
+        },
+        {
+          "term": "may (may I come in?)",
+          "meaning": "permissão formal"
+        },
+        {
+          "term": "might (it might rain)",
+          "meaning": "possibilidade incerta"
+        },
+        {
+          "term": "must (passengers must...)",
+          "meaning": "obrigação, regra"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"the treatment may reduce symptoms\", o texto afirma a redução como fato comprovado.",
+          "isTrue": false,
+          "explanation": "May marca possibilidade em estudo; afirmar como fato é o exagero de força."
+        },
+        {
+          "text": "\"She cans swim\" está errado: modal não recebe s na terceira pessoa.",
+          "isTrue": true,
+          "explanation": "A forma do modal é fixa: she can swim."
+        },
+        {
+          "text": "\"Could you help me?\" é um pedido educado, não uma pergunta sobre o passado.",
+          "isTrue": true,
+          "explanation": "Could em pergunta dirigida a alguém marca cortesia, como o nosso poderia."
+        },
+        {
+          "text": "\"You mustn't park here\" significa que estacionar aqui é opcional.",
+          "isTrue": false,
+          "explanation": "Mustn't é proibição; opcional seria you don't have to park here."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"By 2050, sea levels will have risen\", o texto afirma que em 2050 o nível do mar:",
+      "options": [
+        "começará a subir",
+        "já terá subido",
+        "estará subindo naquele dia",
+        "terá parado de subir para sempre"
+      ],
+      "answerIndex": 1,
+      "explanation": "Future perfect com by + prazo: no prazo, a ação já estará concluída. By marca o limite, não o momento da ação."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu sentido.",
+      "pairs": [
+        {
+          "term": "will have + particípio",
+          "meaning": "concluído antes do prazo: by Friday I'll have finished"
+        },
+        {
+          "term": "will have been + -ing",
+          "meaning": "duração até o prazo: will have been working for ten years"
+        },
+        {
+          "term": "be likely to",
+          "meaning": "provável: prices are likely to rise"
+        },
+        {
+          "term": "may / might",
+          "meaning": "possibilidade sem compromisso: the treatment may help"
+        },
+        {
+          "term": "will have to",
+          "meaning": "obrigação futura: we will have to act soon"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"by the time you arrive, we will have eaten\", o verbo depois de by the time fica no presente.",
+          "isTrue": true,
+          "explanation": "Orações de tempo ficam no presente; o futuro mora na oração principal com will have."
+        },
+        {
+          "text": "\"The vaccine may reduce infections\" garante a redução das infecções.",
+          "isTrue": false,
+          "explanation": "May indica possibilidade, não garantia; endurecer o may é pegadinha clássica."
+        },
+        {
+          "text": "\"She will have a new car next year\" é future perfect.",
+          "isTrue": false,
+          "explanation": "Will have + substantivo é posse futura; future perfect pede particípio passado."
+        },
+        {
+          "text": "\"In 2040, companies will be developing batteries\" mostra processo em andamento.",
+          "isTrue": true,
+          "explanation": "Will be + -ing com in + ano descreve o cenário em curso naquele ponto."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

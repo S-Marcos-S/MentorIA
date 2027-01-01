@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"she has lived here since 2020\", since 2020 indica:",
+      "options": [
+        "a duração total da moradia",
+        "o ponto de início, e ela ainda mora aqui",
+        "que ela se mudou em 2020",
+        "que ela morará aqui em 2020"
+      ],
+      "answerIndex": 1,
+      "explanation": "Since marca o ponto de partida de uma situação que continua até o presente."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada expressão com sua função.",
+      "pairs": [
+        {
+          "term": "for two years",
+          "meaning": "duração medida em extensão"
+        },
+        {
+          "term": "since Monday",
+          "meaning": "ponto de início no tempo"
+        },
+        {
+          "term": "have been studying",
+          "meaning": "atividade em processo até agora"
+        },
+        {
+          "term": "have read three chapters",
+          "meaning": "resultado e quantidade concluída"
+        },
+        {
+          "term": "lived there for five years",
+          "meaning": "período fechado, não mora mais lá"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "I have been knowing her for years é a forma correta para conheço-a há anos.",
+          "isTrue": false,
+          "explanation": "Know é verbo de estado e não usa continuous: I have known her for years."
+        },
+        {
+          "text": "The museum has been closed since March indica que o museu continua fechado.",
+          "isTrue": true,
+          "explanation": "Since marca o início de um estado vigente até o momento da leitura."
+        },
+        {
+          "text": "Scientists have been studying the virus afirma que a pesquisa já terminou com resultado final.",
+          "isTrue": false,
+          "explanation": "O continuous foca o processo prolongado, sem afirmar conclusão."
+        },
+        {
+          "text": "I lived in Recife for five years indica um período encerrado.",
+          "isTrue": true,
+          "explanation": "Simple past fecha o ciclo: morei lá por cinco anos e não moro mais."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

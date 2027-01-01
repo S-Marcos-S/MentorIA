@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"We're flying to Recife on Friday\", o present continuous indica:",
+      "options": [
+        "um voo acontecendo agora",
+        "um compromisso futuro já marcado",
+        "um horário oficial de aeroporto",
+        "uma decisão tomada na hora"
+      ],
+      "answerIndex": 1,
+      "explanation": "Am/is/are + -ing com expressão de tempo futuro (on Friday) indica compromisso marcado, com providências tomadas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu uso.",
+      "pairs": [
+        {
+          "term": "present continuous futuro",
+          "meaning": "compromisso marcado: I'm seeing the dentist at 3"
+        },
+        {
+          "term": "present simple futuro",
+          "meaning": "horário oficial: the museum opens at nine"
+        },
+        {
+          "term": "future continuous",
+          "meaning": "ação em andamento num momento futuro: I'll be working at nine"
+        },
+        {
+          "term": "will you be...?",
+          "meaning": "pergunta educada sobre planos: will you be using the car?"
+        },
+        {
+          "term": "when + presente",
+          "meaning": "oração de tempo sem will: when you arrive, I'll be waiting"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"the train leaves at seven\", o trem sai às sete segundo o horário oficial.",
+          "isTrue": true,
+          "explanation": "Present simple descreve programações fixas e tabelas de horário."
+        },
+        {
+          "text": "\"It is raining tomorrow\" é a forma correta de prever chuva.",
+          "isTrue": false,
+          "explanation": "Previsão do tempo pede going to: it is going to rain tomorrow; ninguém marca a chuva."
+        },
+        {
+          "text": "\"When you will arrive, I'll be waiting\" está correta.",
+          "isTrue": false,
+          "explanation": "Depois de when o verbo fica no presente: when you arrive."
+        },
+        {
+          "text": "\"What are you doing this weekend?\" pergunta sobre planos futuros.",
+          "isTrue": true,
+          "explanation": "Present continuous com this weekend é a pergunta natural sobre compromissos e planos."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

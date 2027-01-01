@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"she has already paid\", o sentido é:",
+      "options": [
+        "ela pagará em breve",
+        "ela já pagou, antes do esperado",
+        "ela tem dinheiro para pagar",
+        "ela pagava todo mês"
+      ],
+      "answerIndex": 1,
+      "explanation": "Already, entre has e o particípio paid, indica que o pagamento já aconteceu, antes do momento em questão."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada palavra-sinal com seu sentido e posição.",
+      "pairs": [
+        {
+          "term": "ever",
+          "meaning": "alguma vez, em perguntas, no meio da frase"
+        },
+        {
+          "term": "never",
+          "meaning": "nunca, nega sozinho, no meio da frase"
+        },
+        {
+          "term": "just",
+          "meaning": "acabar de acontecer, no meio da frase"
+        },
+        {
+          "term": "already",
+          "meaning": "já, antes do esperado, no meio da frase"
+        },
+        {
+          "term": "yet",
+          "meaning": "já ou ainda não, no final da frase"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "I have visited Japan in 2019 está correto, pois o present perfect aceita data fechada.",
+          "isTrue": false,
+          "explanation": "Data fechada como in 2019 pede passado simples: I visited Japan in 2019."
+        },
+        {
+          "text": "She has gone to school indica que ela foi e ainda não voltou.",
+          "isTrue": true,
+          "explanation": "Gone implica ausência presente; been indicaria experiência já concluída, com retorno."
+        },
+        {
+          "text": "Em I haven't finished yet, yet significa ainda não.",
+          "isTrue": true,
+          "explanation": "Yet no final de frase negativa vale ainda não; em pergunta, vale já."
+        },
+        {
+          "text": "Em she has finished, has indica posse de alguma coisa.",
+          "isTrue": false,
+          "explanation": "Has é apenas auxiliar do present perfect; o sentido é ela já terminou."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the driver must have fallen asleep\", a reportagem está:",
+      "options": [
+        "mandando o motorista dormir",
+        "concluindo que ele certamente adormeceu",
+        "aconselhando descanso",
+        "dispensando o motorista"
+      ],
+      "answerIndex": 1,
+      "explanation": "Must have mais particípio é dedução sobre o passado a partir das evidências, não ordem."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu valor.",
+      "pairs": [
+        {
+          "term": "must have left",
+          "meaning": "dedução quase certa sobre o passado"
+        },
+        {
+          "term": "should have told",
+          "meaning": "crítica: devia ter contado"
+        },
+        {
+          "term": "could have won",
+          "meaning": "oportunidade perdida"
+        },
+        {
+          "term": "mustn't bring phones",
+          "meaning": "proibição"
+        },
+        {
+          "term": "don't have to print",
+          "meaning": "dispensa, é opcional"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "\"Students don't have to wear uniforms on Fridays\" proíbe o uniforme na sexta.",
+          "isTrue": false,
+          "explanation": "Don't have to dispensa: não precisam usar, mas podem."
+        },
+        {
+          "text": "\"I shouldn't have eaten so much\" indica que a pessoa comeu demais.",
+          "isTrue": true,
+          "explanation": "Shouldn't have critica um fato que aconteceu."
+        },
+        {
+          "text": "\"She can't have seen the message\" proíbe a leitura da mensagem.",
+          "isTrue": false,
+          "explanation": "Can't have conclui impossibilidade passada, não proíbe."
+        },
+        {
+          "text": "Em regulamento, should marca recomendação e must marca obrigação.",
+          "isTrue": true,
+          "explanation": "São camadas diferentes de força dentro da mesma norma."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Look at those clouds! It is going to rain\", a previsão se baseia em:",
+      "options": [
+        "uma opinião sem evidência",
+        "um sinal visível no presente",
+        "uma promessa do falante",
+        "um horário oficial"
+      ],
+      "answerIndex": 1,
+      "explanation": "Be going to expressa previsão baseada em evidência presente: as nuvens escuras visíveis agora."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu sinal.",
+      "pairs": [
+        {
+          "term": "will (decisão)",
+          "meaning": "decidido no momento da fala: I'll help you"
+        },
+        {
+          "term": "be going to (plano)",
+          "meaning": "decisão anterior à conversa: I'm going to study medicine"
+        },
+        {
+          "term": "be going to (evidência)",
+          "meaning": "previsão a partir do que se vê agora: nuvens, vai chover"
+        },
+        {
+          "term": "will (opinião)",
+          "meaning": "crença ou expectativa: I think it will rain"
+        },
+        {
+          "term": "won't (recusa)",
+          "meaning": "não querer, recusar-se: the car won't start"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"I'll carry your bag\", o will expressa uma oferta decidida na hora.",
+          "isTrue": true,
+          "explanation": "Will marca decisão do momento, promessa e oferta."
+        },
+        {
+          "text": "\"She will goes tomorrow\" é uma frase correta.",
+          "isTrue": false,
+          "explanation": "Depois de will o verbo fica na forma base: she will go."
+        },
+        {
+          "text": "Um plano já decidido combina melhor com be going to do que com will.",
+          "isTrue": true,
+          "explanation": "Going to indica decisão anterior à conversa."
+        },
+        {
+          "text": "Em \"the car won't start\", o carro promete não ligar amanhã.",
+          "isTrue": false,
+          "explanation": "Won't aqui é recusa: o carro não quer pegar."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

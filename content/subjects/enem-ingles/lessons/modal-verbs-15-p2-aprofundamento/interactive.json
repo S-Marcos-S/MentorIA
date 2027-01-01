@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"you should see a doctor\", quem fala está:",
+      "options": [
+        "impondo uma obrigação legal",
+        "aconselhando, recomendando",
+        "proibindo a consulta",
+        "concluindo um fato"
+      ],
+      "answerIndex": 1,
+      "explanation": "Should é o modal do conselho: recomenda sem impor. Obrigação seria must ou have to."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu valor.",
+      "pairs": [
+        {
+          "term": "should rest",
+          "meaning": "conselho, recomendação"
+        },
+        {
+          "term": "ought to apologize",
+          "meaning": "dever moral formal"
+        },
+        {
+          "term": "has to wear a uniform",
+          "meaning": "necessidade imposta pela situação"
+        },
+        {
+          "term": "must be at home",
+          "meaning": "dedução quase certa"
+        },
+        {
+          "term": "don't have to pay",
+          "meaning": "dispensa, não é necessário"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "\"You shouldn't work so late\" proíbe o trabalho até tarde.",
+          "isTrue": false,
+          "explanation": "Shouldn't desaconselha; proibição seria mustn't."
+        },
+        {
+          "text": "\"She has to wear a uniform\" mostra have to conjugado como verbo comum.",
+          "isTrue": true,
+          "explanation": "Have to recebe has na terceira pessoa e had no passado."
+        },
+        {
+          "text": "Em \"the package should arrive tomorrow\", should expressa expectativa.",
+          "isTrue": true,
+          "explanation": "É o esperado pelo prazo, não uma ordem dada ao pacote."
+        },
+        {
+          "text": "\"You don't have to come early\" significa que é proibido vir cedo.",
+          "isTrue": false,
+          "explanation": "Don't have to dispensa: não precisa vir cedo, mas pode."
+        }
+      ]
+    }
+  ]
+}
