@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na disputa entre Ingres e Delacroix, o que estava em jogo era:",
+      "options": [
+        "apenas uma rivalidade pessoal sem ideias",
+        "a oposição entre desenho e regra, de um lado, e cor e liberdade, do outro",
+        "o uso da fotografia na pintura",
+        "a proibição de temas históricos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Linha contra cor resumia duas concepções de arte: tradição clássica e expressão romântica."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "Figura de costas",
+          "meaning": "espectador ocupa o lugar da personagem"
+        },
+        {
+          "term": "O Navio Negreiro",
+          "meaning": "denúncia do tráfico de escravizados"
+        },
+        {
+          "term": "Orientalismo",
+          "meaning": "Oriente imaginado pela Europa"
+        },
+        {
+          "term": "Independência ou Morte",
+          "meaning": "história nacional idealizada"
+        },
+        {
+          "term": "Cor dividida",
+          "meaning": "toques puros misturados pelo olho"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As formas dissolvidas de Turner indicam falta de técnica.",
+          "isTrue": false,
+          "explanation": "A dissolução em luz e vapor é programa estético deliberado."
+        },
+        {
+          "text": "Delacroix viajou ao Marrocos em 1832 e transformou a experiência em obras de cor intensa.",
+          "isTrue": true,
+          "explanation": "A viagem alimentou seu orientalismo e suas pesquisas cromáticas."
+        },
+        {
+          "text": "Independência ou Morte reproduz fielmente a cena real de 1822.",
+          "isTrue": false,
+          "explanation": "A tela é de 1888 e encena heroicamente o episódio, décadas depois."
+        },
+        {
+          "text": "A figura de costas de Friedrich convida o espectador a contemplar com a personagem.",
+          "isTrue": true,
+          "explanation": "Sem ver o rosto dela, projetamos nela nossa própria contemplação."
+        }
+      ]
+    }
+  ]
+}

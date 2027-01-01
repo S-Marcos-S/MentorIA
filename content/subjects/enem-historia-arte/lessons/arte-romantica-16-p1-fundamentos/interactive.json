@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Romantismo nas artes visuais reagiu ao Neoclassicismo principalmente ao defender:",
+      "options": [
+        "a imitação rigorosa dos modelos greco-romanos",
+        "a emoção, a imaginação e a liberdade de expressão",
+        "a geometria abstrata sem temas",
+        "a cópia fotográfica da realidade"
+      ],
+      "answerIndex": 1,
+      "explanation": "Contra a regra racional neoclássica, os românticos colocaram sentimento, imaginação e subjetividade no centro da obra."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "A Jangada da Medusa",
+          "meaning": "naufrágio real em grande formato"
+        },
+        {
+          "term": "A Liberdade guiando o povo",
+          "meaning": "revolta de julho de 1830"
+        },
+        {
+          "term": "O Viajante sobre o mar de névoa",
+          "meaning": "solidão diante da paisagem imensa"
+        },
+        {
+          "term": "Sublime",
+          "meaning": "temor e fascínio diante do grandioso"
+        },
+        {
+          "term": "Neoclassicismo",
+          "meaning": "razão, desenho e modelos antigos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Romantismo nas artes significa principalmente histórias de amor.",
+          "isTrue": false,
+          "explanation": "O termo indica emoção, imaginação, natureza e liberdade, não romance amoroso."
+        },
+        {
+          "text": "A Liberdade guiando o povo, de Delacroix, celebra a Revolução de Julho de 1830.",
+          "isTrue": true,
+          "explanation": "A tela responde à queda de Carlos X em 1830, não aos fatos de 1789."
+        },
+        {
+          "text": "Na pintura romântica, a cor e o movimento tendem a prevalecer sobre o desenho contido.",
+          "isTrue": true,
+          "explanation": "Pincelada solta, diagonais e cor intensa são marcas do movimento."
+        },
+        {
+          "text": "A paisagem romântica é uma cópia neutra e fotográfica da natureza.",
+          "isTrue": false,
+          "explanation": "Friedrich e Turner compunham atmosferas carregadas de emoção e sentido."
+        }
+      ]
+    }
+  ]
+}

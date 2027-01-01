@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O nome Jugendstil designa a variante do Art Nouveau de qual país?",
+      "options": [
+        "Itália",
+        "Alemanha",
+        "Espanha",
+        "Bélgica"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jugendstil vem da revista Jugend, de Munique, e nomeia a variante alemã do estilo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou nome com seu sentido.",
+      "pairs": [
+        {
+          "term": "Hotel Tassel",
+          "meaning": "primeiro edifício plenamente Art Nouveau, em Bruxelas"
+        },
+        {
+          "term": "Hector Guimard",
+          "meaning": "entradas de ferro do metrô de Paris"
+        },
+        {
+          "term": "Gismonda",
+          "meaning": "cartaz de Mucha para Sarah Bernhardt"
+        },
+        {
+          "term": "Secessão de Viena",
+          "meaning": "ruptura com o gosto oficial, liderada por Klimt"
+        },
+        {
+          "term": "Trencadís",
+          "meaning": "mosaico de fragmentos de cerâmica de Gaudí"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Guimard usou peças de ferro fundido repetíveis nas entradas do metrô.",
+          "isTrue": true,
+          "explanation": "O desenho artístico foi pensado também para reprodução industrial."
+        },
+        {
+          "text": "Klimt foi aceito sem polêmica pela Viena oficial.",
+          "isTrue": false,
+          "explanation": "Suas obras causaram escândalo e painéis universitários foram recusados."
+        },
+        {
+          "text": "O japonismo influenciou o contorno forte e a assimetria do estilo.",
+          "isTrue": true,
+          "explanation": "As gravuras japonesas circularam na Europa desde os anos 1850."
+        },
+        {
+          "text": "O auge do Art Nouveau ocorreu depois da Segunda Guerra Mundial.",
+          "isTrue": false,
+          "explanation": "O auge vai de cerca de 1890 a 1910, antes da Primeira Guerra."
+        }
+      ]
+    }
+  ]
+}

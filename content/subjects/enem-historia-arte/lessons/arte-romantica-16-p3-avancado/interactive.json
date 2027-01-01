@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Para Burke, o sublime se diferencia do belo porque:",
+      "options": [
+        "é apenas um grau maior de beleza harmoniosa",
+        "nasce do terror e da tensão, enquanto o belo relaxa",
+        "exige cópia dos modelos antigos",
+        "dispensa qualquer emoção"
+      ],
+      "answerIndex": 1,
+      "explanation": "Belo e sublime têm fontes opostas: amor e relaxamento de um lado, terror e tensão do outro."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "Sublime matemático",
+          "meaning": "grandeza que a imaginação não abarca"
+        },
+        {
+          "term": "Sublime dinâmico",
+          "meaning": "poder ameaçador da natureza"
+        },
+        {
+          "term": "Gênio romântico",
+          "meaning": "criador original além das regras"
+        },
+        {
+          "term": "Salão de Paris",
+          "meaning": "exposição oficial que decidia carreiras"
+        },
+        {
+          "term": "Hierarquia dos gêneros",
+          "meaning": "pintura histórica no topo, paisagem na base"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Sublime é sinônimo de muito bonito e harmonioso.",
+          "isTrue": false,
+          "explanation": "Harmonia define o belo; o sublime envolve tensão, terror e grandeza."
+        },
+        {
+          "text": "Kant distingue sublime matemático e sublime dinâmico.",
+          "isTrue": true,
+          "explanation": "Grandeza absoluta e poder da natureza são as duas formas kantianas."
+        },
+        {
+          "text": "Os românticos fugiam de qualquer tema político ou social.",
+          "isTrue": false,
+          "explanation": "Revoltas, naufrágios e navios negreiros julgam o presente."
+        },
+        {
+          "text": "A originalidade romântica dispensava estudo e trabalho técnico.",
+          "isTrue": false,
+          "explanation": "Delacroix copiava mestres e Géricault pesquisou sobreviventes e cadáveres."
+        }
+      ]
+    }
+  ]
+}

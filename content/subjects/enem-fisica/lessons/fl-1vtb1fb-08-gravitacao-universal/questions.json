@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Modelos planetários",
-    "question": "Comparando os modelos de Ptolomeu e de Copérnico quanto ao centro do universo, à posição da Igreja e aos epiciclos descritos para Marte, Júpiter e Saturno, é correto afirmar que:",
+    "topic": "Leis de Kepler",
+    "question": "Pela primeira lei de Kepler, a órbita de um planeta em torno do Sol é:",
     "options": [
-      "Ptolomeu: Terra no centro, aprovado pela Igreja, epiciclos de órbitas circulares dentro de circulares; Copérnico: Sol no centro, rejeitado e reprimido pela Igreja.",
-      "Ptolomeu: Terra no centro, aprovado pela Igreja, epiciclos de órbitas elípticas com o Sol em um foco; Copérnico: Sol no centro, rejeitado e reprimido pela Igreja.",
-      "Ptolomeu: Sol no centro, aprovado pela Igreja, epiciclos de órbitas circulares dentro de circulares; Copérnico: Terra no centro, rejeitado e reprimido pela Igreja.",
-      "Ptolomeu: Terra no centro, rejeitado pela Igreja, epiciclos de órbitas circulares dentro de circulares; Copérnico: Sol no centro, aprovado pela Igreja."
+      "um círculo com o Sol no centro",
+      "uma elipse com o Sol no centro",
+      "uma elipse com o Sol em um dos focos",
+      "um círculo com a Terra em um dos focos",
+      "uma parábola com o Sol no vértice"
     ],
-    "answerIndex": 0,
-    "explanation": "Ptolomeu colocava a Terra no centro, era aprovado pela Igreja e explicava Marte, Júpiter e Saturno por epiciclos circulares, enquanto Copérnico colocava o Sol no centro e foi rejeitado e reprimido. A alternativa das órbitas elípticas com o Sol em um foco é tentadora, mas essa é a lei das órbitas de Kepler, não a descrição ptolomaica dos epiciclos."
+    "answerIndex": 2,
+    "explanation": "A órbita é elíptica e o Sol ocupa um dos focos. Círculo com Sol no centro é o modelo antigo, e elipse com Sol no centro troca foco por centro.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
     "topic": "Leis de Kepler",
-    "question": "Um planeta em órbita elíptica passa pelo periélio e pelo afélio em trechos distintos da órbita. Combinando a posição desses pontos, a relação entre distância ao Sol e velocidade e a segunda lei de Kepler, conclui-se que:",
+    "question": "Um cometa em órbita elíptica muito alongada atinge sua maior velocidade quando está:",
     "options": [
-      "No periélio, ponto mais próximo do Sol, sua velocidade é maior que no afélio, ponto mais afastado; apesar disso, a velocidade areolar permanece constante.",
-      "No periélio, ponto mais afastado do Sol, sua velocidade é menor que no afélio, ponto mais próximo; apesar disso, a velocidade areolar permanece constante.",
-      "No periélio, ponto mais próximo do Sol, sua velocidade é igual à do afélio, ponto mais afastado; isso ocorre porque a velocidade areolar permanece constante.",
-      "No periélio, ponto mais próximo do Sol, sua velocidade é maior que no afélio, ponto mais afastado; por isso, a velocidade areolar também é maior no periélio."
+      "no periélio, mais perto do Sol",
+      "no afélio, mais longe do Sol",
+      "no ponto médio entre periélio e afélio",
+      "sempre com a mesma velocidade",
+      "ao cruzar o plano da órbita terrestre"
     ],
     "answerIndex": 0,
-    "explanation": "O periélio é o ponto mais próximo e o afélio, o mais afastado; como maior distância implica menor velocidade, o planeta é mais rápido no periélio. A alternativa da velocidade igual confunde a constância da velocidade areolar, definida pela área varrida no tempo, com constância da velocidade do planeta ao longo da órbita."
+    "explanation": "Pela lei das áreas, perto do Sol o cometa varre o mesmo ângulo em menos tempo: velocidade máxima no periélio e mínima no afélio, nunca constante.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Gravitação Universal de Newton",
-    "question": "Dois corpos atraem-se gravitacionalmente segundo a lei proposta por Newton. Mantida a constante G, se a massa de um dos corpos dobrar e a distância entre seus centros também dobrar, a nova força de atração, em relação à original, será:",
+    "topic": "Gravitação universal",
+    "question": "Dois corpos se atraem com força $F$. Se a distância entre seus centros dobrar, mantidas as massas, a nova força será:",
     "options": [
-      "um quarto da original, pois apenas o quadrado do dobro da distância altera a força de atração entre os corpos.",
-      "igual à original, pois o dobro da massa é compensado exatamente pelo dobro da distância entre os centros.",
-      "duas vezes maior, pois o efeito do dobro da massa prevalece sobre o efeito do dobro da distância entre os centros.",
-      "metade da original, pois o dobro da massa é superado pelo efeito do quadrado do dobro da distância."
+      "$2F$",
+      "$F/2$",
+      "$4F$",
+      "$F/4$",
+      "$F/8$"
     ],
     "answerIndex": 3,
-    "explanation": "Por F = G.(m1.m2/d²), dobrar uma massa multiplica o numerador por 2, mas dobrar a distância multiplica o denominador por 4, resultando em metade da força original. A alternativa da força igual é tentadora para quem compensa os dois dobros como se a distância entrasse apenas na primeira potência, esquecendo seu quadrado."
+    "explanation": "A força é inversamente proporcional ao quadrado da distância: dobrar a distância divide a força por $2^{2} = 4$. Metade seria a dependência linear, e um oitavo, a cúbica.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-1-fl-11a",
-    "topic": "Gravitação — terceira lei de Kepler",
-    "question": "Dois planetas A e B orbitam o Sol, sendo o raio orbital médio de B quatro vezes o de A. Um corpo C orbita a Terra. Aplicando a terceira lei de Kepler, conclui-se corretamente que:",
+    "id": "q-4",
+    "topic": "Campo gravitacional",
+    "question": "O campo gravitacional na superfície de um planeta depende de:",
     "options": [
-      "o período de B é oito vezes o de A, e a mesma relação permite comparar diretamente os períodos de B e de C.",
-      "o período de B é quatro vezes o de A, e a mesma relação não permite comparar diretamente os períodos de B e de C.",
-      "o período de B é oito vezes o de A, e a mesma relação não permite comparar diretamente os períodos de B e de C.",
-      "o período de B é 64 vezes o de A, e a mesma relação não permite comparar diretamente os períodos de B e de C."
-    ],
-    "answerIndex": 2,
-    "explanation": "Como o quadrado do período é proporcional ao cubo do raio orbital médio, (T_B/T_A)² = 4³ = 64, logo T_B/T_A = 8. A alternativa que indica 64 confunde a razão entre os quadrados dos períodos com a razão entre os períodos, e B e C não admitem comparação direta pela mesma relação porque orbitam corpos centrais diferentes, o Sol e a Terra."
-  },
-  {
-    "id": "q-2-fl-11a",
-    "topic": "Gravitação — satélite geoestacionário",
-    "question": "Um satélite geoestacionário, a cerca de 36.000 km da Terra, é substituído por outro de massa bem menor, mantida a velocidade de órbita. Para o novo satélite continuar geoestacionário, ele deve:",
-    "options": [
-      "manter o mesmo raio da órbita, mas com velocidade angular maior que a da Terra para compensar sua menor massa, no plano equatorial.",
-      "manter o mesmo raio da órbita, com velocidade angular igual à da Terra e órbita no plano equatorial, apesar de sua menor massa.",
-      "reduzir o raio da órbita para compensar sua menor massa, mantendo velocidade angular igual à da Terra e órbita no plano equatorial.",
-      "manter o mesmo raio da órbita e velocidade angular igual à da Terra, mas fora do plano equatorial, sobre um ponto fixo da superfície."
+      "apenas da massa do corpo colocado sobre a superfície",
+      "da massa e do raio do planeta",
+      "apenas da altitude do corpo",
+      "da massa do corpo e da massa do planeta",
+      "apenas do raio do planeta"
     ],
     "answerIndex": 1,
-    "explanation": "Mantida a velocidade de órbita, o raio não muda com a massa do satélite, pois independe dela e depende da massa do planeta; para ser geoestacionário, ele ainda precisa de velocidade angular igual à da Terra e de órbita no plano equatorial. A alternativa que reduz o raio erra ao supor que a menor massa do satélite exige uma órbita menor."
+    "explanation": "O campo superficial é $g = G \\cdot M/R^{2}$: depende da massa e do raio do planeta, e não da massa do corpo de prova.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-3-fl-11a",
-    "topic": "Gravitação — marés",
-    "question": "Em certo instante, um ponto da Terra situado sobre a linha que passa pela Lua está em maré alta. Considerando também o outro ponto sobre essa linha, do lado oposto, e o decorrer de um dia, é correto afirmar que:",
+    "id": "q-5",
+    "topic": "Leis de Kepler",
+    "question": "Um planeta hipotético tem semieixo maior igual a quatro vezes o da Terra. Seu período de revolução em torno do Sol é de:",
     "options": [
-      "ambos os pontos têm maré baixa nesse alinhamento, ocorrendo duas marés altas por dia nos pontos perpendiculares à linha da Lua, com influência da Lua igual ao dobro da do Sol.",
-      "ambos os pontos têm maré alta, ocorrendo duas marés altas por dia, com influência do Sol igual ao dobro da influência da Lua.",
-      "ambos os pontos têm maré alta, ocorrendo duas marés altas por dia, com influência da Lua igual ao dobro da influência do Sol.",
-      "somente o ponto voltado para a Lua tem maré alta, ocorrendo uma maré alta por dia, com influência da Lua igual ao dobro da do Sol."
+      "2 anos",
+      "4 anos",
+      "6 anos",
+      "16 anos",
+      "8 anos"
+    ],
+    "answerIndex": 4,
+    "explanation": "Pela terceira lei de Kepler, $(T/1)^{2} = 4^{3} = 64$, logo $T = 8$ anos. Quatro anos seria proporcionalidade simples, e dezesseis, o quadrado do fator.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Gravitação universal",
+    "question": "Entre dois corpos, a massa de um dobra, a do outro triplica e a distância entre os centros dobra. A força gravitacional fica multiplicada por:",
+    "options": [
+      "6",
+      "3",
+      "1,5",
+      "0,75",
+      "12"
     ],
     "answerIndex": 2,
-    "explanation": "Há dois pontos da Terra sobre a linha que passa pela Lua com maré alta, o que corresponde a duas marés altas por dia, e a influência da Lua nas marés é o dobro da do Sol. A alternativa de uma única maré alta é tentadora, mas erra ao considerar apenas o ponto voltado para a Lua e ignorar o ponto oposto sobre a mesma linha."
+    "explanation": "O numerador ganha fator $2 \\cdot 3 = 6$ e o denominador, fator $2^{2} = 4$; a força fica multiplicada por $6/4 = 1{,}5$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Campo gravitacional",
+    "question": "Considerando $g = 10\\ \\text{m/s}^{2}$ na superfície da Terra, o campo gravitacional a uma altitude igual ao raio terrestre vale, aproximadamente:",
+    "options": [
+      "$2{,}5\\ \\text{m/s}^{2}$",
+      "$5\\ \\text{m/s}^{2}$",
+      "$10\\ \\text{m/s}^{2}$",
+      "$1{,}25\\ \\text{m/s}^{2}$",
+      "zero"
+    ],
+    "answerIndex": 0,
+    "explanation": "A altitude igual ao raio coloca o ponto a $2R$ do centro; o campo cai com o quadrado da distância, para $10/4 = 2{,}5\\ \\text{m/s}^{2}$. Cinco seria a queda linear, e zero confunde altitude com ausência de gravidade.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Órbitas",
+    "question": "Um satélite passa de uma órbita circular de raio $r$ para outra de raio $4r$, em torno do mesmo planeta. Sua velocidade orbital:",
+    "options": [
+      "quadruplica",
+      "dobra",
+      "permanece a mesma",
+      "cai à metade",
+      "cai a um quarto"
+    ],
+    "answerIndex": 3,
+    "explanation": "A velocidade orbital é inversamente proporcional à raiz quadrada do raio: raio quatro vezes maior implica velocidade duas vezes menor.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Leis de Kepler",
+    "question": "Um planeta tem periélio a uma distância $r$ do Sol, com velocidade de $30\\ \\text{km/s}$, e afélio a uma distância $3r$. Sua velocidade no afélio é de, aproximadamente:",
+    "options": [
+      "$30\\ \\text{km/s}$",
+      "$10\\ \\text{km/s}$",
+      "$15\\ \\text{km/s}$",
+      "$90\\ \\text{km/s}$",
+      "$3{,}3\\ \\text{km/s}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela conservação do momento angular, expressa na lei das áreas, $v_{p} \\cdot r_{p} = v_{a} \\cdot r_{a}$ nos pontos extremos: $30 \\cdot r = v_{a} \\cdot 3r$, logo $v_{a} = 10\\ \\text{km/s}$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Órbitas",
+    "question": "Um satélite rasante, junto à superfície de um planeta, tem período de $1{,}5$ hora. Outro satélite, em órbita circular de raio igual a quatro vezes o raio do planeta, terá período de:",
+    "options": [
+      "3 horas",
+      "6 horas",
+      "24 horas",
+      "1,5 hora",
+      "12 horas"
+    ],
+    "answerIndex": 4,
+    "explanation": "O período cresce com o raio elevado a $3/2$: fator $4^{3/2} = 8$, e $1{,}5 \\cdot 8 = 12$ horas. Seis horas seria proporcionalidade simples com o raio.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Órbitas",
+    "question": "Em um planeta hipotético, a velocidade orbital rasante é de $8\\ \\text{km/s}$. A velocidade de escape a partir da superfície desse planeta é de, aproximadamente:",
+    "options": [
+      "$8\\ \\text{km/s}$",
+      "$16\\ \\text{km/s}$",
+      "$11{,}3\\ \\text{km/s}$",
+      "$5{,}7\\ \\text{km/s}$",
+      "$64\\ \\text{km/s}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A velocidade de escape é $\\sqrt{2}$ vezes a velocidade orbital rasante: $8 \\cdot 1{,}41 \\approx 11{,}3\\ \\text{km/s}$. Dezesseis seria o dobro, e cinco vírgula sete, a divisão por $\\sqrt{2}$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Campo gravitacional",
+    "question": "Um planeta tem massa igual ao dobro da massa da Terra e raio igual ao dobro do raio terrestre. Com $g = 10\\ \\text{m/s}^{2}$ na Terra, o campo gravitacional na superfície desse planeta vale:",
+    "options": [
+      "$5\\ \\text{m/s}^{2}$",
+      "$10\\ \\text{m/s}^{2}$",
+      "$20\\ \\text{m/s}^{2}$",
+      "$2{,}5\\ \\text{m/s}^{2}$",
+      "$40\\ \\text{m/s}^{2}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "O campo é proporcional à massa e inversamente proporcional ao quadrado do raio: fator $2/4 = 0{,}5$, logo $5\\ \\text{m/s}^{2}$. Vinte consideraria só a massa, e dois vírgula cinco, só o raio.",
+    "difficulty": "dificil"
   }
 ]

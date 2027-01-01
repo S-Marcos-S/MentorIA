@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Realismo do século XIX reagia principalmente contra:",
+      "options": [
+        "a pintura ao ar livre e a paisagem",
+        "a idealização neoclássica e a fuga romântica do presente",
+        "o uso de tinta a óleo sobre tela",
+        "a existência de exposições públicas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Os realistas recusaram o ideal antigo e a fantasia romântica para pintar a sociedade contemporânea observável."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada artista com sua marca.",
+      "pairs": [
+        {
+          "term": "Courbet",
+          "meaning": "escala monumental para gente comum"
+        },
+        {
+          "term": "Millet",
+          "meaning": "dignidade do trabalho camponês"
+        },
+        {
+          "term": "Daumier",
+          "meaning": "caricatura e crítica na imprensa"
+        },
+        {
+          "term": "Daguerre",
+          "meaning": "fotografia anunciada em 1839"
+        },
+        {
+          "term": "Hierarquia dos gêneros",
+          "meaning": "escala acadêmica subvertida"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em Um Enterro em Ornans, os modelos eram moradores reais da região.",
+          "isTrue": true,
+          "explanation": "Courbet pintou vizinhos de Ornans, e não atores idealizados."
+        },
+        {
+          "text": "O Realismo se define apenas pelo desenho fotográfico perfeito.",
+          "isTrue": false,
+          "explanation": "Define-se pela escolha do presente sem idealização e pela crítica social."
+        },
+        {
+          "text": "As Respigadoras, de Millet, foi exposta em 1857.",
+          "isTrue": true,
+          "explanation": "A tela foi apresentada no Salão de Paris de 1857."
+        },
+        {
+          "text": "Daumier nunca sofreu punição por suas caricaturas.",
+          "isTrue": false,
+          "explanation": "Gargântua lhe rendeu meses de prisão."
+        }
+      ]
+    }
+  ]
+}

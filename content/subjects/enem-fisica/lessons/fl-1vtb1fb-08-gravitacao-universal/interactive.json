@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Se a distância entre dois corpos dobrar, mantidas as massas, a força gravitacional entre eles passa a valer:",
+      "options": [
+        "a metade do valor inicial",
+        "o dobro do valor inicial",
+        "um quarto do valor inicial",
+        "um oitavo do valor inicial"
+      ],
+      "answerIndex": 2,
+      "explanation": "A força é inversamente proporcional ao quadrado da distância: dobrar a distância divide a força por quatro."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua descrição.",
+      "pairs": [
+        {
+          "term": "Periélio",
+          "meaning": "ponto da órbita mais próximo do Sol, velocidade máxima"
+        },
+        {
+          "term": "Afélio",
+          "meaning": "ponto da órbita mais afastado do Sol, velocidade mínima"
+        },
+        {
+          "term": "Campo gravitacional",
+          "meaning": "força gravitacional por unidade de massa em um ponto"
+        },
+        {
+          "term": "Velocidade orbital",
+          "meaning": "depende do astro central e do raio, não da massa do satélite"
+        },
+        {
+          "term": "Geoestacionário",
+          "meaning": "período de um dia, no plano do equador"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Astronautas flutuam na estação espacial porque não há gravidade lá.",
+          "isTrue": false,
+          "explanation": "Há gravidade intensa; a flutuação vem da queda livre conjunta de astronautas e estação."
+        },
+        {
+          "text": "Um satélite mais pesado, no mesmo raio orbital, tem período maior.",
+          "isTrue": false,
+          "explanation": "A massa do satélite cancela: mesmo raio, mesmo período."
+        },
+        {
+          "text": "O Sol ocupa um dos focos da elipse orbital de cada planeta.",
+          "isTrue": true,
+          "explanation": "É a primeira lei de Kepler; o Sol não fica no centro da elipse."
+        },
+        {
+          "text": "A velocidade areolar de um planeta é constante ao longo da órbita.",
+          "isTrue": true,
+          "explanation": "É a segunda lei de Kepler: áreas iguais em tempos iguais."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Movimento das Artes e Ofícios, liderado por William Morris, reagia principalmente contra:",
+      "options": [
+        "a pintura de paisagens ao ar livre",
+        "a produção industrial de má qualidade e a separação entre projetar e executar",
+        "o uso de qualquer ornamento nos objetos",
+        "a existência de museus e exposições"
+      ],
+      "answerIndex": 1,
+      "explanation": "Morris e Ruskin criticavam a indústria que alienava o trabalhador e produzia objetos feios e mal acabados."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel.",
+      "pairs": [
+        {
+          "term": "John Ruskin",
+          "meaning": "crítica teórica ao trabalho mecânico"
+        },
+        {
+          "term": "William Morris",
+          "meaning": "firma de móveis, tecidos e papéis de parede"
+        },
+        {
+          "term": "Casa Vermelha",
+          "meaning": "casa como obra total artesanal"
+        },
+        {
+          "term": "Alphonse Mucha",
+          "meaning": "cartazes teatrais de linhas florais"
+        },
+        {
+          "term": "Linha orgânica",
+          "meaning": "curva sinuosa inspirada na natureza"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A unidade das artes apaga a hierarquia entre pintura e objeto útil.",
+          "isTrue": true,
+          "explanation": "Cadeira, tecido e livro merecem o mesmo cuidado que um quadro."
+        },
+        {
+          "text": "Morris defendia a produção industrial em série como ideal.",
+          "isTrue": false,
+          "explanation": "Ele criticava a produção mecânica que alienava o trabalhador."
+        },
+        {
+          "text": "O nome Art Nouveau se popularizou a partir de uma galeria parisiense de 1895.",
+          "isTrue": true,
+          "explanation": "A Maison de l'Art Nouveau, de Siegfried Bing, difundiu o nome."
+        },
+        {
+          "text": "O Art Déco, geométrico, é anterior ao Art Nouveau.",
+          "isTrue": false,
+          "explanation": "O Déco floresce nos anos 1920, depois do Nouveau."
+        }
+      ]
+    }
+  ]
+}

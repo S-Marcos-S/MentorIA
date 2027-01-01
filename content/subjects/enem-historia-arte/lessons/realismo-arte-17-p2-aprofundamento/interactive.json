@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Pavilhão do Realismo, de 1855, foi:",
+      "options": [
+        "a exposição oficial do governo francês",
+        "uma exposição independente de Courbet contra o sistema oficial",
+        "um museu de fotografia",
+        "uma escola de pintura mitológica"
+      ],
+      "answerIndex": 1,
+      "explanation": "Courbet montou espaço próprio após recusas, com catálogo-manifesto."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada mecanismo com sua obra.",
+      "pairs": [
+        {
+          "term": "Escala monumental",
+          "meaning": "Um Enterro em Ornans"
+        },
+        {
+          "term": "Contraste figura e fundo",
+          "meaning": "As Respigadoras"
+        },
+        {
+          "term": "Síntese gráfica",
+          "meaning": "Gargântua"
+        },
+        {
+          "term": "Enquadramento apertado",
+          "meaning": "O Vagão de Terceira Classe"
+        },
+        {
+          "term": "Alegoria do programa",
+          "meaning": "O Ateliê do Pintor"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Barbizon preparou a pintura ao ar livre posterior.",
+          "isTrue": true,
+          "explanation": "Observar paisagem e luz fora do ateliê antecede práticas impressionistas."
+        },
+        {
+          "text": "O calótipo produzia imagem única sem cópias.",
+          "isTrue": false,
+          "explanation": "O calótipo usava negativo em papel e permitia cópias; imagem única era o daguerreótipo."
+        },
+        {
+          "text": "O Ângelus mistura fé, cansaço e resignação.",
+          "isTrue": true,
+          "explanation": "A ambiguidade da cena gerou leituras opostas."
+        },
+        {
+          "text": "A fotografia acabou de imediato com a pintura realista.",
+          "isTrue": false,
+          "explanation": "Ela dividiu tarefas e serviu até de estudo para pintores."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que o Realismo constrói sua verdade significa que ele:",
+      "options": [
+        "copia o mundo sem nenhuma escolha",
+        "seleciona tema, escala e enquadramento com intenção",
+        "recusa qualquer observação do presente",
+        "usa apenas fotografia mecânica"
+      ],
+      "answerIndex": 1,
+      "explanation": "Seleção e composição fazem da imagem realista um argumento, e não um relatório neutro."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel.",
+      "pairs": [
+        {
+          "term": "Manet",
+          "meaning": "ponte para a arte moderna"
+        },
+        {
+          "term": "Almeida Júnior",
+          "meaning": "caipira e identidade brasileira"
+        },
+        {
+          "term": "Rosa Bonheur",
+          "meaning": "sucesso raro de mulher artista"
+        },
+        {
+          "term": "Champfleury",
+          "meaning": "difusão do termo Realismo"
+        },
+        {
+          "term": "Salão dos Recusados",
+          "meaning": "crise do sistema oficial, 1863"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Courbet usou alegoria em O Ateliê do Pintor.",
+          "isTrue": true,
+          "explanation": "Personagens representam grupos sociais da época."
+        },
+        {
+          "text": "Almeida Júnior copiou literalmente um quadro de Courbet.",
+          "isTrue": false,
+          "explanation": "Ele adaptou a observação realista ao interior paulista e ao debate nacional."
+        },
+        {
+          "text": "A fotografia tornou a pintura inútil.",
+          "isTrue": false,
+          "explanation": "Ela redistribuiu funções e empurrou a pintura a novas perguntas."
+        },
+        {
+          "text": "O olhar realista incluiu todos os grupos com igual dignidade.",
+          "isTrue": false,
+          "explanation": "Mulheres autoras e povos colonizados ficaram em grande parte fora do enquadramento."
+        }
+      ]
+    }
+  ]
+}
