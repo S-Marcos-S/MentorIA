@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A geração de 45 em sentido estrito designa:",
+      "options": [
+        "todos os prosadores do pós-guerra",
+        "o grupo de poetas que defendia a retomada do rigor formal",
+        "os fundadores da Semana de Arte Moderna",
+        "os poetas concretos dos anos 1950"
+      ],
+      "answerIndex": 1,
+      "explanation": "Em sentido amplo, a fase inclui os prosadores; em sentido estrito, é o grupo de poetas do rigor."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua descrição.",
+      "pairs": [
+        {
+          "term": "Cânone",
+          "meaning": "construção histórica feita de escolhas e revisões"
+        },
+        {
+          "term": "Etiqueta automática",
+          "meaning": "classificar sem ler o procedimento do trecho"
+        },
+        {
+          "term": "Crise da linguagem",
+          "meaning": "palavra que falha ou é reinventada de propósito"
+        },
+        {
+          "term": "Universalização do local",
+          "meaning": "lugar brasileiro como palco de perguntas universais"
+        },
+        {
+          "term": "Maturidade técnica",
+          "meaning": "dialogar com tradição e mundo sem pedir licença"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Clarice estreou antes do marco de 1945.",
+          "isTrue": true,
+          "explanation": "Perto do Coração Selvagem é de 1943."
+        },
+        {
+          "text": "A geração de 45 rompeu totalmente com o modernismo.",
+          "isTrue": false,
+          "explanation": "Ela consolidou conquistas modernistas corrigindo excessos formais."
+        },
+        {
+          "text": "Cabral é frio e sem compromisso social.",
+          "isTrue": false,
+          "explanation": "A secura é uma ética diante da pobreza, recusando a piedade fácil."
+        },
+        {
+          "text": "O cânone é uma lista natural e definitiva.",
+          "isTrue": false,
+          "explanation": "É construção histórica, sujeita a revisões."
+        }
+      ]
+    }
+  ]
+}

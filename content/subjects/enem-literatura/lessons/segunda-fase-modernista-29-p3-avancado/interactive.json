@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma obra de 1928 com denúncia da seca e linguagem moderna, como A Bagaceira, deve ser lida como:",
+      "options": [
+        "primeira fase, só pela data",
+        "anúncio da segunda fase, pelo projeto estético e temático",
+        "terceira fase antecipada",
+        "romantismo tardio"
+      ],
+      "answerIndex": 1,
+      "explanation": "O critério é estético e temático; as datas são guias, não muros."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada pegadinha com seu antídoto.",
+      "pairs": [
+        {
+          "term": "Cecília musical",
+          "meaning": "intimismo modernista, não parnasianismo"
+        },
+        {
+          "term": "Capitães da Areia",
+          "meaning": "denúncia do abandono, não apologia"
+        },
+        {
+          "term": "Menino de Engenho",
+          "meaning": "memória com crítica ao patriarcalismo"
+        },
+        {
+          "term": "Drummond da pedra",
+          "meaning": "trajetória até a poesia social"
+        },
+        {
+          "term": "Regionalismo de 30",
+          "meaning": "região em crise, sem idealização"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Musicalidade em Cecília prova filiação parnasiana.",
+          "isTrue": false,
+          "explanation": "A forma serve à reflexão sobre tempo e identidade, em projeto modernista."
+        },
+        {
+          "text": "O particular regional pode apontar para um sentido universal.",
+          "isTrue": true,
+          "explanation": "Seca e trapiche falam de dignidade, poder e abandono em geral."
+        },
+        {
+          "text": "Clarice Lispector e Guimarães Rosa são autores da Geração de 1930.",
+          "isTrue": false,
+          "explanation": "Pertencem à terceira fase, posterior a 1945."
+        },
+        {
+          "text": "Poesia social de Drummond dispensa elaboração formal.",
+          "isTrue": false,
+          "explanation": "Imagem, ironia e construção rigorosa sustentam a consciência política."
+        }
+      ]
+    }
+  ]
+}

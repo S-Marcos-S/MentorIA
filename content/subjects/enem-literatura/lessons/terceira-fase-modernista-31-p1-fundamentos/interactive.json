@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A retomada de métrica e rima pela geração de 45 significa:",
+      "options": [
+        "volta integral ao parnasianismo do século XIX",
+        "rigor formal como instrumento de pensamento, sem abandonar o modernismo",
+        "abandono de temas contemporâneos",
+        "recusa de qualquer liberdade criativa"
+      ],
+      "answerIndex": 1,
+      "explanation": "A forma volta como precisão e contenção, com temas do presente; preciosismo e temas clássicos descrevem o parnasianismo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com seu procedimento central.",
+      "pairs": [
+        {
+          "term": "João Cabral de Melo Neto",
+          "meaning": "poema construído, antilirismo"
+        },
+        {
+          "term": "Clarice Lispector",
+          "meaning": "epifania e sondagem da consciência"
+        },
+        {
+          "term": "Guimarães Rosa",
+          "meaning": "invenção verbal e sertão universal"
+        },
+        {
+          "term": "Lygia Fagundes Telles",
+          "meaning": "segredo familiar e tensão íntima"
+        },
+        {
+          "term": "Autran Dourado",
+          "meaning": "memória e versões contraditórias"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A 3ª fase nasce no pós-guerra, com o fim do Estado Novo.",
+          "isTrue": true,
+          "explanation": "1945 concentra o fim da guerra e a queda do Estado Novo."
+        },
+        {
+          "text": "A prosa de 45 abandona qualquer crítica social.",
+          "isTrue": false,
+          "explanation": "A crítica passa pela experiência interior das personagens."
+        },
+        {
+          "text": "Clarice e Rosa funcionam como pontes do período.",
+          "isTrue": true,
+          "explanation": "Estreiam nos anos 1940 e influenciam a literatura seguinte."
+        },
+        {
+          "text": "Soneto em poema de 45 prova retorno ao parnasianismo.",
+          "isTrue": false,
+          "explanation": "A forma regular serve à precisão, não ao preciosismo."
+        }
+      ]
+    }
+  ]
+}

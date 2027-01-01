@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A marca central que separa a 2ª fase modernista da 1ª é:",
+      "options": [
+        "a ruptura humorística com a tradição",
+        "a maturidade, com denúncia social e reflexão",
+        "o culto parnasiano da forma perfeita",
+        "o experimentalismo radical da linguagem"
+      ],
+      "answerIndex": 1,
+      "explanation": "A 1ª fase rompe e provoca; a 2ª consolida as conquistas e as usa para denunciar e refletir."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com seu território literário.",
+      "pairs": [
+        {
+          "term": "Rachel de Queiroz",
+          "meaning": "sertão cearense e seca"
+        },
+        {
+          "term": "José Lins do Rego",
+          "meaning": "engenhos de cana-de-açúcar"
+        },
+        {
+          "term": "Jorge Amado",
+          "meaning": "Bahia do cacau e de Salvador"
+        },
+        {
+          "term": "Érico Veríssimo",
+          "meaning": "Sul histórico e urbano"
+        },
+        {
+          "term": "Cecília Meireles",
+          "meaning": "poesia intimista do tempo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O romance regionalista de 30 idealiza a natureza e o campo.",
+          "isTrue": false,
+          "explanation": "Ele mostra a região em crise: seca, latifúndio e exploração, sem idealização."
+        },
+        {
+          "text": "O Estado Novo, a partir de 1937, censurou e perseguiu escritores.",
+          "isTrue": true,
+          "explanation": "Houve censura, prisões e até queima de livros de Jorge Amado."
+        },
+        {
+          "text": "A poesia da geração é apenas social, sem intimismo.",
+          "isTrue": false,
+          "explanation": "Cecília Meireles e parte de Drummond mostram o intimismo como marca da fase."
+        },
+        {
+          "text": "A linguagem da 2ª fase é mais madura e densa que a da 1ª.",
+          "isTrue": true,
+          "explanation": "Menos manifesto e humor, mais reflexão e consciência social."
+        }
+      ]
+    }
+  ]
+}

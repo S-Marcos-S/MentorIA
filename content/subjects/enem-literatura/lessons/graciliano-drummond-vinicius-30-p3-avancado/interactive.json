@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um trecho enxuto e áspero, com personagem que mal fala diante do poderoso, tem assinatura de:",
+      "options": [
+        "Vinicius de Moraes",
+        "Carlos Drummond de Andrade",
+        "Graciliano Ramos",
+        "Mário de Andrade"
+      ],
+      "answerIndex": 2,
+      "explanation": "Economia, secura e silêncio eloquente são a assinatura formal de Graciliano."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada pegadinha com sua defesa.",
+      "pairs": [
+        {
+          "term": "Troca de fase",
+          "meaning": "ancorar a obra em data e tom"
+        },
+        {
+          "term": "Ironia ao pé da letra",
+          "meaning": "perceber o deboche drummondiano"
+        },
+        {
+          "term": "Narrador confundido com autor",
+          "meaning": "separar personagem e escritor"
+        },
+        {
+          "term": "Regionalismo como folclore",
+          "meaning": "ler o sertão como denúncia"
+        },
+        {
+          "term": "Verso adulterado",
+          "meaning": "conferir infinito, não eterno"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Paulo Honório é o próprio Graciliano Ramos falando de si.",
+          "isTrue": false,
+          "explanation": "Paulo Honório é personagem cuja visão de mundo o romance expõe e condena."
+        },
+        {
+          "text": "O amor, em Vinicius, é intenso justamente porque é finito.",
+          "isTrue": true,
+          "explanation": "Não imortal, mas infinito enquanto dure: intensidade no tempo finito."
+        },
+        {
+          "text": "Drummond deve ser reduzido ao poeta da pedra no caminho.",
+          "isTrue": false,
+          "explanation": "Ele é também cronista, poeta da guerra e memorialista de Itabira."
+        },
+        {
+          "text": "Os três autores tiveram compromisso diante da história.",
+          "isTrue": true,
+          "explanation": "Cárcere e denúncia, poesia de guerra e protesto contra a bomba e a censura."
+        }
+      ]
+    }
+  ]
+}

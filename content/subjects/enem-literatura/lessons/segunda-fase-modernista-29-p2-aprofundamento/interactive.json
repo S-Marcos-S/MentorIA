@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em Capitães da Areia, o narrador se posiciona:",
+      "options": [
+        "a favor da repressão policial aos meninos",
+        "ao lado dos meninos, denunciando o abandono social",
+        "com indiferença jornalística",
+        "idealizando o crime como liberdade absoluta"
+      ],
+      "answerIndex": 1,
+      "explanation": "O romance humaniza os meninos e critica a cidade que os abandona e depois os reprime."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu núcleo.",
+      "pairs": [
+        {
+          "term": "O Quinze",
+          "meaning": "seca e retirantes do Ceará"
+        },
+        {
+          "term": "Menino de Engenho",
+          "meaning": "infância e decadência do engenho"
+        },
+        {
+          "term": "Capitães da Areia",
+          "meaning": "infância abandonada em Salvador"
+        },
+        {
+          "term": "Vidas Secas",
+          "meaning": "família retirante e linguagem seca"
+        },
+        {
+          "term": "Viagem",
+          "meaning": "tempo e efemeridade em Cecília"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Menino de Engenho é apenas nostalgia, sem crítica social.",
+          "isTrue": false,
+          "explanation": "A memória afetiva convive com a crítica ao patriarcalismo e à exploração."
+        },
+        {
+          "text": "Cecília Meireles é poeta parnasiana por usar musicalidade.",
+          "isTrue": false,
+          "explanation": "Sua poesia é modernista intimista; a musicalidade serve à reflexão existencial."
+        },
+        {
+          "text": "A personagem coletiva representa um grupo social inteiro.",
+          "isTrue": true,
+          "explanation": "Os capitães da areia e a família de Fabiano valem pelo grupo que revelam."
+        },
+        {
+          "text": "O espaço, no romance de 30, é cenário neutro e decorativo.",
+          "isTrue": false,
+          "explanation": "Seca, engenho e trapiche são forças que limitam escolhas e expõem hierarquias."
+        }
+      ]
+    }
+  ]
+}

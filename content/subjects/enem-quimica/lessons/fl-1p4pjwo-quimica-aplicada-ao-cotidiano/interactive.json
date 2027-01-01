@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um mosquito pousa em água com detergente e afunda. Isso ocorre porque o detergente:",
+      "options": [
+        "aumenta a tensão superficial",
+        "reduz a tensão superficial",
+        "torna a água fortemente ácida",
+        "transforma a água em óleo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Moléculas anfifílicas do detergente enfraquecem a película da superfície: a tensão superficial diminui e o mosquito afunda."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada fenômeno com seu mecanismo.",
+      "pairs": [
+        {
+          "term": "Vinho aberto azeda",
+          "meaning": "oxidação do etanol a ácido acético"
+        },
+        {
+          "term": "Sabão limpa a gordura",
+          "meaning": "molécula anfifílica forma micelas"
+        },
+        {
+          "term": "NaOH exposto ao ar se dissolve",
+          "meaning": "deliquescência"
+        },
+        {
+          "term": "Antiácido alivia a azia",
+          "meaning": "neutralização do ácido do estômago"
+        },
+        {
+          "term": "Ferrugem no portão",
+          "meaning": "oxidação do ferro"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Misturar água sanitária com vinagre libera gás cloro tóxico.",
+          "isTrue": true,
+          "explanation": "Hipoclorito com ácido libera cloro; produtos de limpeza nunca devem ser misturados."
+        },
+        {
+          "text": "O detergente sulfônico tem caráter básico como o sabão.",
+          "isTrue": false,
+          "explanation": "Detergente sulfônico é sal de ácido forte e base forte, aproximadamente neutro; o sabão é básico."
+        },
+        {
+          "text": "Antitranspirante e desodorante têm exatamente a mesma função.",
+          "isTrue": false,
+          "explanation": "Desodorante combate odor e bactérias; antitranspirante reduz a saída do suor."
+        },
+        {
+          "text": "A liga metálica é uma mistura homogênea.",
+          "isTrue": true,
+          "explanation": "Metais misturados uniformemente formam uma única fase sólida."
+        }
+      ]
+    }
+  ]
+}

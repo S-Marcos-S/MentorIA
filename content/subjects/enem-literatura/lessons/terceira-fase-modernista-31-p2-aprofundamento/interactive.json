@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um conto em que nada acontece por fora, mas uma personagem percebe de repente o vazio da própria vida, exemplifica:",
+      "options": [
+        "denúncia regionalista",
+        "epifania e tempo psicológico",
+        "humor antropofágico",
+        "preciosismo parnasiano"
+      ],
+      "answerIndex": 1,
+      "explanation": "O acontecimento é interior: cena banal que revela uma verdade existencial."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou conceito com sua descrição.",
+      "pairs": [
+        {
+          "term": "O Engenheiro",
+          "meaning": "poema como objeto fabricado, de Cabral"
+        },
+        {
+          "term": "Epifania",
+          "meaning": "revelação súbita a partir do banal"
+        },
+        {
+          "term": "Grande Sertão: Veredas",
+          "meaning": "sertão metafísico e língua reinventada"
+        },
+        {
+          "term": "Ciranda de Pedra",
+          "meaning": "conflito íntimo e segredo familiar"
+        },
+        {
+          "term": "Antilirismo",
+          "meaning": "recusa do sentimentalismo no poema"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A forma medida, em Cabral, pode servir à denúncia social sem sentimentalismo.",
+          "isTrue": true,
+          "explanation": "A secura impede a emoção fácil diante da pobreza."
+        },
+        {
+          "text": "Qualquer poema com rima pertence ao parnasianismo.",
+          "isTrue": false,
+          "explanation": "Na geração de 45, a rima convive com temas contemporâneos e economia verbal."
+        },
+        {
+          "text": "Em Rosa, o neologismo tem função apenas folclórica.",
+          "isTrue": false,
+          "explanation": "A invenção verbal universaliza o sertão e estranha o mundo."
+        },
+        {
+          "text": "Em Lygia, o segredo é parte da arquitetura narrativa.",
+          "isTrue": true,
+          "explanation": "Aparências escondem culpas e desejos revelados por fissuras."
+        }
+      ]
+    }
+  ]
+}

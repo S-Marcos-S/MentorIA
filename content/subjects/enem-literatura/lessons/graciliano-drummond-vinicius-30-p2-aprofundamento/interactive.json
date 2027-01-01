@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em Vidas Secas, o enredo circular, que começa e termina em fuga, indica:",
+      "options": [
+        "a vitória final dos retirantes",
+        "a ausência de saída naquela ordem social",
+        "a celebração do sertão",
+        "o retorno triunfal à fazenda"
+      ],
+      "answerIndex": 1,
+      "explanation": "A família foge da seca no início e foge de novo no fim: o círculo denuncia a estrutura que a esmaga."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou fase com sua marca.",
+      "pairs": [
+        {
+          "term": "São Bernardo",
+          "meaning": "reificação e ciúme de Paulo Honório"
+        },
+        {
+          "term": "A Rosa do Povo",
+          "meaning": "poesia de compromisso na guerra"
+        },
+        {
+          "term": "Primeira fase de Vinicius",
+          "meaning": "misticismo católico e linguagem elevada"
+        },
+        {
+          "term": "Claro Enigma",
+          "meaning": "memória, morte e reflexão de Drummond"
+        },
+        {
+          "term": "Angústia",
+          "meaning": "fluxo de consciência e crime de Luís da Silva"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Vidas Secas é narrado em primeira pessoa por Fabiano.",
+          "isTrue": false,
+          "explanation": "O narrador é em terceira pessoa, com discurso indireto livre que entra na mente dos personagens."
+        },
+        {
+          "text": "O poema José expressa o homem comum sem rumo em tempos de crise.",
+          "isTrue": true,
+          "explanation": "José, de 1942, pergunta repetidamente o que fazer diante do mundo que desabou."
+        },
+        {
+          "text": "Vinicius começou a obra com poesia mística e religiosa.",
+          "isTrue": true,
+          "explanation": "Nos anos 1930, o jovem Vinicius busca Deus com linguagem elevada e influência simbolista."
+        },
+        {
+          "text": "Paulo Honório deve ser lido como narrador totalmente confiável.",
+          "isTrue": false,
+          "explanation": "Sua confissão é interessada: a linguagem de proprietário revela e condena sua visão de mundo."
+        }
+      ]
+    }
+  ]
+}

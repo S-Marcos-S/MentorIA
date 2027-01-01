@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quem é o autor de Vidas Secas e São Bernardo, de linguagem seca e denúncia social?",
+      "options": [
+        "Carlos Drummond de Andrade",
+        "Graciliano Ramos",
+        "Vinicius de Moraes",
+        "Oswald de Andrade"
+      ],
+      "answerIndex": 1,
+      "explanation": "Graciliano Ramos é o romancista regionalista da geração de 1930, autor de Vidas Secas e São Bernardo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada marca com seu autor.",
+      "pairs": [
+        {
+          "term": "Linguagem seca e sertão",
+          "meaning": "Graciliano Ramos"
+        },
+        {
+          "term": "Pedra no caminho e gauche",
+          "meaning": "Carlos Drummond de Andrade"
+        },
+        {
+          "term": "Soneto de Fidelidade",
+          "meaning": "Vinicius de Moraes"
+        },
+        {
+          "term": "Bossa nova com Tom Jobim",
+          "meaning": "Vinicius de Moraes"
+        },
+        {
+          "term": "Ironia do cotidiano",
+          "meaning": "Carlos Drummond de Andrade"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A segunda fase modernista é também chamada de geração de 1930.",
+          "isTrue": true,
+          "explanation": "A geração de 1930 consolida o Modernismo com denúncia social e amadurecimento formal."
+        },
+        {
+          "text": "Vinicius de Moraes foi apenas compositor, sem obra poética em livro.",
+          "isTrue": false,
+          "explanation": "Vinicius é poeta de livro e sonetista antes de ser letrista da bossa nova."
+        },
+        {
+          "text": "O gauche de Drummond é o eu lírico desajeitado, que não se encaixa no mundo.",
+          "isTrue": true,
+          "explanation": "Gauche significa esquerdo, desajeitado: a persona poética drummondiana."
+        },
+        {
+          "text": "O Soneto de Fidelidade promete amor imortal e eterno.",
+          "isTrue": false,
+          "explanation": "O verso final nega a imortalidade: o amor deve ser infinito enquanto dure."
+        }
+      ]
+    }
+  ]
+}
