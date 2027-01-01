@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the United States has announced\", o verbo no singular mostra que:",
+      "options": [
+        "são vários países",
+        "é um país só, apesar do plural no nome",
+        "states é adjetivo",
+        "falta artigo"
+      ],
+      "answerIndex": 1,
+      "explanation": "The United States é um país só; o the vem de States, palavra genérica no nome."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua regra.",
+      "pairs": [
+        {
+          "term": "the Amazon",
+          "meaning": "rio ou floresta, geografia com the"
+        },
+        {
+          "term": "Brazil",
+          "meaning": "país isolado sem artigo"
+        },
+        {
+          "term": "the Andes",
+          "meaning": "cordilheira no plural com the"
+        },
+        {
+          "term": "Mount Everest",
+          "meaning": "pico isolado sem artigo"
+        },
+        {
+          "term": "the Netherlands",
+          "meaning": "país com forma plural, pede the"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "The tiger is endangered, em texto científico, fala da espécie.",
+          "isTrue": true,
+          "explanation": "É o the genérico de espécie, típico de divulgação científica."
+        },
+        {
+          "text": "The government, depois de citar o Brasil, fala de governos em geral.",
+          "isTrue": false,
+          "explanation": "É pressuposição ancorada: o governo brasileiro, específico."
+        },
+        {
+          "text": "The education of girls in rural areas trata de educação em geral.",
+          "isTrue": false,
+          "explanation": "A especificação com of restringe o tema: educação de meninas em áreas rurais."
+        },
+        {
+          "text": "Lake Victoria dispensa artigo, mas the Atlantic exige.",
+          "isTrue": true,
+          "explanation": "Lago isolado sem artigo; oceano com the, como the Pacific e the Mediterranean."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

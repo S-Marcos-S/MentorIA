@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"she bought an old car\", usa-se an porque:",
+      "options": [
+        "car começa com vogal",
+        "old começa com som de vogal",
+        "o carro é antigo e único",
+        "profissão pede an"
+      ],
+      "answerIndex": 1,
+      "explanation": "Quem decide é o som da palavra logo depois do artigo: old começa com som de vogal, por isso an old car."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu uso.",
+      "pairs": [
+        {
+          "term": "a university",
+          "meaning": "u com som de iu pede a"
+        },
+        {
+          "term": "an hour",
+          "meaning": "h mudo pede an"
+        },
+        {
+          "term": "a teacher",
+          "meaning": "profissão no singular pede artigo"
+        },
+        {
+          "term": "twice a week",
+          "meaning": "a de frequência, equivale a por"
+        },
+        {
+          "term": "the book on the table",
+          "meaning": "the com referente especificado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "The só pode aparecer a partir da segunda frase do texto.",
+          "isTrue": false,
+          "explanation": "O critério é a identificabilidade: the president pode abrir o texto se o contexto já identifica o referente."
+        },
+        {
+          "text": "A dog is a loyal animal fala da espécie em geral.",
+          "isTrue": true,
+          "explanation": "É o a genérico, comum em textos de divulgação, não um cachorro específico."
+        },
+        {
+          "text": "An information é a forma correta para uma informação.",
+          "isTrue": false,
+          "explanation": "A e an só acompanham contáveis no singular; information é incontável."
+        },
+        {
+          "text": "Em a red apple e an old car, quem decide é o adjetivo seguinte.",
+          "isTrue": true,
+          "explanation": "Vale o som da palavra logo depois do artigo: red pede a, old pede an."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

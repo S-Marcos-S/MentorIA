@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "Na embutida vale a ordem de afirmação: where the station is, sujeito antes do verbo.",
+      "id": "int-1",
+      "options": [
+        "Do you know where is the station?",
+        "Do you know where does the station is?",
+        "Do you know is where the station?",
+        "Do you know where the station is?"
+      ],
+      "prompt": "Assinale a pergunta embutida correta:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "de onde você é",
+          "term": "Where are you from?"
+        },
+        {
+          "meaning": "com quem você mora",
+          "term": "Who do you live with?"
+        },
+        {
+          "meaning": "o que você está procurando",
+          "term": "What are you looking for?"
+        },
+        {
+          "meaning": "para quem é isto",
+          "term": "Who is this for?"
+        },
+        {
+          "meaning": "do que você tem medo",
+          "term": "What are you afraid of?"
+        }
+      ],
+      "prompt": "Combine cada pergunta com a preposição no fim e seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Na embutida o does desaparece e o s volta ao verbo: where she lives.",
+          "isTrue": true,
+          "text": "\"I wonder where she lives\" é a forma embutida de \"Where does she live?\"."
+        },
+        {
+          "explanation": "Nesse caso if indica dúvida, se ela virá ou não, e não uma condição.",
+          "isTrue": false,
+          "text": "Em \"I do not know if she will come\", if introduz uma condição."
+        },
+        {
+          "explanation": "A preposição final pertence ao verbo wait for, esperar por.",
+          "isTrue": true,
+          "text": "\"What are you waiting for?\" pergunta o que a pessoa está esperando."
+        },
+        {
+          "explanation": "Perguntas embutidas e relatadas não levam ponto de interrogação próprio.",
+          "isTrue": false,
+          "text": "Toda pergunta em inglês termina com ponto de interrogação."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

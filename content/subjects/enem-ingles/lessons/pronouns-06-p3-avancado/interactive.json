@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the company hired workers because it was expanding\", o it retoma:",
+      "options": [
+        "os trabalhadores",
+        "a empresa",
+        "a expansão",
+        "o salário"
+      ],
+      "answerIndex": 1,
+      "explanation": "It é singular e institucional; quem estava expandindo é a empresa, não os trabalhadores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com sua referência.",
+      "pairs": [
+        {
+          "term": "this (de ideia)",
+          "meaning": "retoma o fato inteiro da frase anterior"
+        },
+        {
+          "term": "the former / the latter",
+          "meaning": "o primeiro / o segundo de dois elementos"
+        },
+        {
+          "term": "one / ones",
+          "meaning": "substituem substantivo contável já citado"
+        },
+        {
+          "term": "they singular",
+          "meaning": "retoma uma pessoa sem marcar gênero"
+        },
+        {
+          "term": "it vazio",
+          "meaning": "it is known that: não retoma nada"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O antecedente de um pronome é sempre o substantivo mais próximo dele.",
+          "isTrue": false,
+          "explanation": "Proximidade não é referência; número, papel e coerência decidem."
+        },
+        {
+          "text": "His e her funcionam como pista do gênero do dono.",
+          "isTrue": true,
+          "explanation": "Her pede dona mulher e his pede dono homem já citados."
+        },
+        {
+          "text": "Em it is clear that traffic fell, o it retoma o trânsito.",
+          "isTrue": false,
+          "explanation": "É it vazio; a informação real vem depois de that."
+        },
+        {
+          "text": "Substituir o pronome pelo candidato e testar a frase é parte do rastreamento.",
+          "isTrue": true,
+          "explanation": "É o terceiro passo do protocolo: filtrar, substituir e confirmar."
+        }
+      ]
+    }
+  ]
+}

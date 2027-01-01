@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"my parents' house\", a casa é:",
+      "options": [
+        "da minha mãe",
+        "dos meus pais",
+        "do meu pai",
+        "das casas dos pais"
+      ],
+      "answerIndex": 1,
+      "explanation": "Parents é plural terminado em s, por isso só o apóstrofo depois do s: a casa dos meus pais, dois possuidores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu significado.",
+      "pairs": [
+        {
+          "term": "the student's book",
+          "meaning": "o livro de um estudante"
+        },
+        {
+          "term": "the students' books",
+          "meaning": "os livros dos estudantes"
+        },
+        {
+          "term": "the children's toys",
+          "meaning": "os brinquedos das crianças"
+        },
+        {
+          "term": "Ana's brother",
+          "meaning": "o irmão da Ana"
+        },
+        {
+          "term": "the dog's tail",
+          "meaning": "o rabo do cachorro"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"Ana's tired\", o 's indica posse.",
+          "isTrue": false,
+          "explanation": "Antes de adjetivo, 's é a contração de is: Ana está cansada."
+        },
+        {
+          "text": "O apóstrofo depois do s em students' indica vários possuidores.",
+          "isTrue": true,
+          "explanation": "Plural regular terminado em s leva só o apóstrofo: os estudantes."
+        },
+        {
+          "text": "Children's leva 's porque children é plural irregular sem s final.",
+          "isTrue": true,
+          "explanation": "Plurais irregulares como children, men e women recebem 's completo."
+        },
+        {
+          "text": "Two dog's é a forma correta de dizer dois cachorros.",
+          "isTrue": false,
+          "explanation": "Apóstrofo não forma plural: two dogs, sem apóstrofo."
+        }
+      ]
+    }
+  ]
+}

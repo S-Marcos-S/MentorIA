@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the children take care of the garden themselves\", quem cuida da horta?",
+      "options": [
+        "jardineiros contratados",
+        "as próprias crianças",
+        "os pais das crianças",
+        "ninguém"
+      ],
+      "answerIndex": 1,
+      "explanation": "Themselves combina com the children e devolve a ação ao sujeito: elas mesmas cuidam."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu uso.",
+      "pairs": [
+        {
+          "term": "herself (ação que volta)",
+          "meaning": "she cut herself: ela se cortou"
+        },
+        {
+          "term": "himself (ênfase)",
+          "meaning": "the president himself: o próprio presidente"
+        },
+        {
+          "term": "by myself",
+          "meaning": "sozinho, sem ajuda"
+        },
+        {
+          "term": "this / these",
+          "meaning": "perto de quem fala, singular e plural"
+        },
+        {
+          "term": "there is / there are",
+          "meaning": "apresenta existência, singular e plural"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "They helped each other e they helped themselves significam a mesma coisa.",
+          "isTrue": false,
+          "explanation": "Each other é um ao outro; themselves é cada um a si mesmo."
+        },
+        {
+          "text": "This pode retomar o fato inteiro da frase anterior.",
+          "isTrue": true,
+          "explanation": "Em prices rose, this worries families, o this retoma a alta dos preços."
+        },
+        {
+          "text": "There is a cat here é frase errada, porque there significa lá.",
+          "isTrue": false,
+          "explanation": "Nesse uso, there apenas apresenta existência; o lugar vem no fim."
+        },
+        {
+          "text": "Levantar-se, em inglês, é get up, sem reflexivo.",
+          "isTrue": true,
+          "explanation": "Muitos verbos com se em português não levam -self em inglês."
+        }
+      ]
+    }
+  ]
+}

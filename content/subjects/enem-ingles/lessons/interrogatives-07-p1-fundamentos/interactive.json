@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Why pede o motivo, e a resposta natural começa com because.",
+      "id": "int-1",
+      "options": [
+        "um lugar",
+        "um momento",
+        "um motivo",
+        "uma pessoa"
+      ],
+      "prompt": "Na pergunta \"Why did you leave early?\", a informação pedida é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "coisa ou informação aberta",
+          "term": "what"
+        },
+        {
+          "meaning": "lugar",
+          "term": "where"
+        },
+        {
+          "meaning": "momento",
+          "term": "when"
+        },
+        {
+          "meaning": "pessoa",
+          "term": "who"
+        },
+        {
+          "meaning": "motivo, resposta com because",
+          "term": "why"
+        }
+      ],
+      "prompt": "Combine cada palavra interrogativa com a informação que ela pede.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Com to be, ele mesmo ocupa a posição do auxiliar, sem do ou does.",
+          "isTrue": true,
+          "text": "Em \"Where is she?\", não se usa do nem does."
+        },
+        {
+          "explanation": "O auxiliar does carrega o s da terceira pessoa; o verbo principal fica na forma base, study.",
+          "isTrue": false,
+          "text": "Em \"What does she study?\", o verbo principal deveria ser studies."
+        },
+        {
+          "explanation": "Who sujeito dispensa auxiliar; who objeto exige, como em Who did you call?",
+          "isTrue": true,
+          "text": "\"Who called you?\" pergunta quem fez a ligação, sem auxiliar do."
+        },
+        {
+          "explanation": "What do you do? é a pergunta clássica sobre profissão.",
+          "isTrue": false,
+          "text": "\"What do you do?\" pergunta o que a pessoa está fazendo agora."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

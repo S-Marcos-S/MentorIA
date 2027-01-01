@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"I love music\", não há artigo porque:",
+      "options": [
+        "music é plural",
+        "música em geral é incontável sem artigo",
+        "falta o the obrigatório",
+        "music é nome próprio"
+      ],
+      "answerIndex": 1,
+      "explanation": "Generalização com incontável usa artigo zero: I love music. The music seria uma música específica."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada expressão com seu sentido.",
+      "pairs": [
+        {
+          "term": "go to school",
+          "meaning": "ir estudar, função"
+        },
+        {
+          "term": "go to the school",
+          "meaning": "ir ao prédio da escola"
+        },
+        {
+          "term": "in prison",
+          "meaning": "cumprir pena"
+        },
+        {
+          "term": "the best solution",
+          "meaning": "superlativo único com the"
+        },
+        {
+          "term": "the elderly",
+          "meaning": "grupo de pessoas, verbo no plural"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Play football e play the piano seguem a mesma regra de artigo.",
+          "isTrue": false,
+          "explanation": "Esporte dispensa artigo, play football; instrumento pede the, play the piano."
+        },
+        {
+          "text": "Women earn less than men, sem artigo, fala das categorias em geral.",
+          "isTrue": true,
+          "explanation": "Plural sem artigo generaliza; the women restringiria a um grupo específico."
+        },
+        {
+          "text": "The first study marca um estudo pioneiro, único na posição.",
+          "isTrue": true,
+          "explanation": "Ordinal pede the porque a posição é única: the first, the second."
+        },
+        {
+          "text": "My car pode virar the my car em inglês formal.",
+          "isTrue": false,
+          "explanation": "Possessivo ocupa o lugar do artigo: my car, nunca the my car."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"she gave him her notes\", quem recebeu as anotações dela?",
+      "options": [
+        "ela mesma",
+        "ele",
+        "as anotações",
+        "um terceiro não citado"
+      ],
+      "answerIndex": 1,
+      "explanation": "Him é objeto e indica o recebedor; her notes são as anotações dela, a dona é mulher."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com sua função.",
+      "pairs": [
+        {
+          "term": "she / he / they",
+          "meaning": "sujeito, antes do verbo"
+        },
+        {
+          "term": "her / him / them",
+          "meaning": "objeto, depois do verbo ou da preposição"
+        },
+        {
+          "term": "her car / his house",
+          "meaning": "possessivo antes de substantivo, conforme o dono"
+        },
+        {
+          "term": "hers / his / mine",
+          "meaning": "possessivo sozinho, substituindo o nome"
+        },
+        {
+          "term": "its / it's",
+          "meaning": "posse sem apóstrofo / it is com apóstrofo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O carro dela, em inglês, é her car, mesmo carro sendo masculino em português.",
+          "isTrue": true,
+          "explanation": "His e her concordam com o dono, não com a coisa possuída."
+        },
+        {
+          "text": "Em I saw her, o her indica posse.",
+          "isTrue": false,
+          "explanation": "Sem substantivo depois, her é objeto: eu a vi."
+        },
+        {
+          "text": "You e it mantêm a mesma forma como sujeito e como objeto.",
+          "isTrue": true,
+          "explanation": "A posição na frase decide a função dos dois."
+        },
+        {
+          "text": "It's, com apóstrofo, indica posse.",
+          "isTrue": false,
+          "explanation": "Posse é its, sem apóstrofo; it's é it is ou it has."
+        }
+      ]
+    }
+  ]
+}

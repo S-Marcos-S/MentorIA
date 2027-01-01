@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"a friend of mine\", o sentido é:",
+      "options": [
+        "meu único amigo",
+        "um amigo meu, um entre vários",
+        "o amigo que me pertence",
+        "um amigo de um amigo",
+        "meu melhor amigo"
+      ],
+      "answerIndex": 1,
+      "explanation": "O duplo genitivo apresenta um entre vários: um amigo meu, não o único."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com sua função.",
+      "pairs": [
+        {
+          "term": "today's news",
+          "meaning": "genitivo de tempo"
+        },
+        {
+          "term": "a two weeks' holiday",
+          "meaning": "genitivo de duração"
+        },
+        {
+          "term": "the end of the story",
+          "meaning": "of com coisa"
+        },
+        {
+          "term": "a colleague of Ana's",
+          "meaning": "duplo genitivo: um entre vários"
+        },
+        {
+          "term": "at the doctor's",
+          "meaning": "lugar com substantivo omitido"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Instituições e países aceitam 's: the company's plan, Brazil's exports.",
+          "isTrue": true,
+          "explanation": "Empresas, países e cidades usam o genitivo com naturalidade."
+        },
+        {
+          "text": "Yesterday's decision significa que o dia de ontem é dono da decisão.",
+          "isTrue": false,
+          "explanation": "É genitivo de tempo: a decisão tomada ontem."
+        },
+        {
+          "text": "Ana and Pedro's house indica uma casa dos dois.",
+          "isTrue": true,
+          "explanation": "'s só no último nome é posse compartilhada; nos dois nomes, casas separadas."
+        },
+        {
+          "text": "A cup of coffee expressa posse da xícara sobre o café.",
+          "isTrue": false,
+          "explanation": "Of de conteúdo ou quantidade: uma xícara de café, sem dono."
+        }
+      ]
+    }
+  ]
+}

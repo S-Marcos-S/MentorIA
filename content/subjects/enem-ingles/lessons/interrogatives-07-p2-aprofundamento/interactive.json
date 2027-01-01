@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Money é incontável em inglês, por isso how much, mesmo com valores exatos.",
+      "id": "int-1",
+      "options": [
+        "How many money",
+        "How much money",
+        "How long money",
+        "How often money"
+      ],
+      "prompt": "Complete: \"___ do you need for the trip?\"",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "quantidade contável, no plural",
+          "term": "how many"
+        },
+        {
+          "meaning": "quantidade incontável ou preço",
+          "term": "how much"
+        },
+        {
+          "meaning": "duração ou comprimento",
+          "term": "how long"
+        },
+        {
+          "meaning": "frequência",
+          "term": "how often"
+        },
+        {
+          "meaning": "idade",
+          "term": "how old"
+        }
+      ],
+      "prompt": "Combine cada bloco de how com a medida que ele pede.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Which pressupõe opções conhecidas; what pergunta em aberto, sem lista.",
+          "isTrue": true,
+          "text": "\"Which do you prefer, tea or coffee?\" apresenta as opções da escolha."
+        },
+        {
+          "explanation": "Whose, sem apóstrofo, pergunta o dono; who's é who is e pergunta a identidade.",
+          "isTrue": false,
+          "text": "\"Whose is this jacket?\" pergunta quem está vestindo a jaqueta."
+        },
+        {
+          "explanation": "When pede o momento de início; how long pede a duração até agora.",
+          "isTrue": true,
+          "text": "\"How long have you worked here?\" espera um período, não uma data."
+        },
+        {
+          "explanation": "People é contável, portanto how many people.",
+          "isTrue": false,
+          "text": "O correto é \"How much people attended the event?\"."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

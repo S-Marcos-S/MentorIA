@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the King of Spain's visit\", a visita é:",
+      "options": [
+        "da Espanha",
+        "do rei da Espanha",
+        "do rei e da Espanha",
+        "à Espanha",
+        "de vários reis"
+      ],
+      "answerIndex": 1,
+      "explanation": "O 's fecha o grupo inteiro: o possuidor é o rei da Espanha, não só a Espanha."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com sua leitura.",
+      "pairs": [
+        {
+          "term": "it's raining",
+          "meaning": "it is: está chovendo"
+        },
+        {
+          "term": "its tail",
+          "meaning": "possessivo: o rabo dele"
+        },
+        {
+          "term": "a women's magazine",
+          "meaning": "descritivo: revista feminina"
+        },
+        {
+          "term": "someone else's problem",
+          "meaning": "problema de outra pessoa"
+        },
+        {
+          "term": "James's book",
+          "meaning": "livro de uma pessoa, James"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Its, sem apóstrofo, é o possessivo de it, como his e theirs.",
+          "isTrue": true,
+          "explanation": "Possessivos nunca levam apóstrofo: his, hers, yours, theirs, its."
+        },
+        {
+          "text": "A children's book pertence a crianças específicas do texto.",
+          "isTrue": false,
+          "explanation": "Genitivo descritivo: livro infantil, categoria, sem possuidor identificável."
+        },
+        {
+          "text": "Who's pergunta de quem é algo.",
+          "isTrue": false,
+          "explanation": "Who's é who is; quem pergunta posse é whose, sem apóstrofo."
+        },
+        {
+          "text": "Em manchetes, o substantivo principal de cada grupo é o último.",
+          "isTrue": true,
+          "explanation": "Desmonte de trás para frente: teachers' demands, reivindicações dos professores."
+        }
+      ]
+    }
+  ]
+}
