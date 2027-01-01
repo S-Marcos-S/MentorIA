@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O zigurate sumério era, principalmente:",
+      "options": [
+        "um túmulo de pedra para o rei, como a pirâmide egípcia",
+        "a base escalonada de um templo, com santuário no topo",
+        "um palácio sem muralhas voltado para o comércio marítimo",
+        "um teatro para festas e jogos da cidade"
+      ],
+      "answerIndex": 1,
+      "explanation": "O zigurate elevava o templo acima da planície, como escada entre homens e deuses; não era túmulo nem moradia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Zigurate",
+          "meaning": "torre-templo em degraus, de tijolos, na Mesopotâmia"
+        },
+        {
+          "term": "Escrita cuneiforme",
+          "meaning": "sinais em forma de cunha pressionados na argila"
+        },
+        {
+          "term": "Selo cilíndrico",
+          "meaning": "cilindro gravado que imprime cena na argila, como assinatura"
+        },
+        {
+          "term": "Cnossos",
+          "meaning": "maior palácio da Creta minoica, ligado ao mito do labirinto"
+        },
+        {
+          "term": "Linear A",
+          "meaning": "escrita cretense ainda não decifrada"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As estátuas orantes sumérias, de olhos grandes, ficavam no templo rezando em lugar do fiel.",
+          "isTrue": true,
+          "explanation": "A estátua representava a pessoa em devoção permanente diante da divindade."
+        },
+        {
+          "text": "Os palácios cretenses eram cercados por muralhas fortes e decorados sobretudo com cenas de guerra.",
+          "isTrue": false,
+          "explanation": "Não tinham muralhas defensivas e os afrescos mostram natureza, procissões e festas."
+        },
+        {
+          "text": "O Estandarte de Ur organiza as cenas em faixas horizontais sobrepostas, chamadas registros.",
+          "isTrue": true,
+          "explanation": "Guerra e banquete aparecem em registros, como linhas de um texto visual."
+        },
+        {
+          "text": "Os minoicos eram gregos do período clássico, contemporâneos do Partenon.",
+          "isTrue": false,
+          "explanation": "Creta minoica é anterior à Grécia clássica e tinha língua e escrita próprias."
+        }
+      ]
+    }
+  ]
+}

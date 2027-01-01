@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A arte parietal do Paleolítico Superior é aquela feita:",
+      "options": [
+        "em objetos portáteis de osso e marfim",
+        "nas paredes e tetos de cavernas e abrigos",
+        "em potes de cerâmica decorada",
+        "em círculos de pedras erguidas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Parietal vem de parede: pinturas, gravuras e relevos fixos na rocha, como em Lascaux e Altamira."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua marca.",
+      "pairs": [
+        {
+          "term": "Arte mobiliar",
+          "meaning": "objetos portáteis, como as vênus paleolíticas"
+        },
+        {
+          "term": "Vênus de Willendorf",
+          "meaning": "estatueta de calcário de cerca de 11 cm, da Áustria"
+        },
+        {
+          "term": "Menir",
+          "meaning": "pedra única fincada na vertical"
+        },
+        {
+          "term": "Dólmen",
+          "meaning": "câmara de pedras coberta por laje, ligada a sepultamentos"
+        },
+        {
+          "term": "Cromeleque",
+          "meaning": "círculo de menires, como Stonehenge"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Stonehenge foi construído por druidas.",
+          "isTrue": false,
+          "explanation": "O monumento é neolítico; os druidas viveram cerca de dois mil anos depois de suas fases principais."
+        },
+        {
+          "text": "As mãos em negativo eram feitas soprando pigmento ao redor da mão apoiada na parede.",
+          "isTrue": true,
+          "explanation": "O sopro por tubo de osso deixava a silhueta da mão sem pigmento."
+        },
+        {
+          "text": "A cerâmica decorada e as aldeias fixas marcam o Neolítico.",
+          "isTrue": true,
+          "explanation": "Agricultura, excedentes e sedentarismo pedem recipientes e moradia permanente."
+        },
+        {
+          "text": "O nome vênus foi dado às estatuetas pelos próprios criadores paleolíticos.",
+          "isTrue": false,
+          "explanation": "O nome é moderno, criado por arqueólogos do século XIX."
+        }
+      ]
+    }
+  ]
+}

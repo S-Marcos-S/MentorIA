@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "As imagens figurativas mais antigas conhecidas foram encontradas em:",
+      "options": [
+        "Lascaux, na França",
+        "Altamira, na Espanha",
+        "Sulawesi, na Indonésia",
+        "Stonehenge, na Inglaterra"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pinturas de animais em cavernas de Sulawesi passam de 45 mil anos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada sítio com sua marca.",
+      "pairs": [
+        {
+          "term": "Göbekli Tepe",
+          "meaning": "pilares em T esculpidos por caçadores-coletores"
+        },
+        {
+          "term": "Çatalhöyük",
+          "meaning": "aldeia de casas coladas com pinturas e crânios de bois"
+        },
+        {
+          "term": "Jericó",
+          "meaning": "crânios humanos modelados com gesso e conchas"
+        },
+        {
+          "term": "Carnac",
+          "meaning": "milhares de menires alinhados em fileiras"
+        },
+        {
+          "term": "Dolní Věstonice",
+          "meaning": "vênus de argila cozida de cerca de 29 mil anos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os animais mais pintados nas cavernas eram sempre os mais caçados.",
+          "isTrue": false,
+          "explanation": "Cavalos e bisões dominam paredes mesmo onde a comida era sobretudo rena: há seleção simbólica."
+        },
+        {
+          "text": "A argila cozida já existia entre caçadores paleolíticos.",
+          "isTrue": true,
+          "explanation": "A Vênus de Dolní Věstonice, de cerca de 29 mil anos, é cerâmica muito anterior aos potes neolíticos."
+        },
+        {
+          "text": "Göbekli Tepe foi construído por uma cidade agrícola com escrita.",
+          "isTrue": false,
+          "explanation": "Seus construtores eram caçadores-coletores, cerca de 11 mil anos atrás."
+        },
+        {
+          "text": "Sobreposições de figuras ajudam a ordenar as fases de uma caverna.",
+          "isTrue": true,
+          "explanation": "O que está por cima foi feito depois."
+        }
+      ]
+    }
+  ]
+}

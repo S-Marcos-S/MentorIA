@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A ideia central da arte egípcia é:",
+      "options": [
+        "expressão livre e individual do artista",
+        "arte monumental e funerária, feita para a eternidade",
+        "busca do corpo ideal em movimento",
+        "decoração de espaços públicos de debate"
+      ],
+      "answerIndex": 1,
+      "explanation": "Religião, poder do faraó e vida após a morte orientavam formas e funções."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Lei da frontalidade",
+          "meaning": "cabeça de perfil, tronco e olho de frente"
+        },
+        {
+          "term": "Hierarquia de escala",
+          "meaning": "tamanho indica importância, não distância"
+        },
+        {
+          "term": "Maat",
+          "meaning": "ordem do universo contra o caos"
+        },
+        {
+          "term": "Ka",
+          "meaning": "espírito do morto que habita a estátua"
+        },
+        {
+          "term": "Registros",
+          "meaning": "faixas horizontais que ordenam as cenas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As pirâmides de Gizé eram tumbas reais.",
+          "isTrue": true,
+          "explanation": "Eram o centro de conjuntos funerários dos faraós da quarta dinastia."
+        },
+        {
+          "text": "A lei da frontalidade prova que os egípcios não sabiam desenhar o corpo.",
+          "isTrue": false,
+          "explanation": "Era uma convenção consciente, ligada à função mágica das imagens."
+        },
+        {
+          "text": "O faraó era considerado um deus vivo.",
+          "isTrue": true,
+          "explanation": "Ele intermediava homens e deuses e garantia Maat."
+        },
+        {
+          "text": "A arte egípcia era expressão individual e sem regras.",
+          "isTrue": false,
+          "explanation": "Era coletiva, anônima e regida por cânones transmitidos por gerações."
+        }
+      ]
+    }
+  ]
+}

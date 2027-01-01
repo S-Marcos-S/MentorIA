@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O período amarniano caracteriza-se por:",
+      "options": [
+        "rigidez máxima e pirâmides gigantes",
+        "culto de Aton, nova capital e estilo alongado e íntimo",
+        "dominação romana e retrato verista",
+        "templos gregos de colunas e frontão"
+      ],
+      "answerIndex": 1,
+      "explanation": "Akhenaton rompeu com os deuses tradicionais e a arte acompanhou a reforma."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Akhenaton",
+          "meaning": "faraó que elevou o deus Aton e fundou Amarna"
+        },
+        {
+          "term": "Deir el-Bahari",
+          "meaning": "templo em terraços de Hatshepsut"
+        },
+        {
+          "term": "Abu Simbel",
+          "meaning": "templos de Ramsés II escavados na rocha"
+        },
+        {
+          "term": "Retratos de Faium",
+          "meaning": "rostos naturalistas sobre múmias greco-egípcias"
+        },
+        {
+          "term": "Pedra de Roseta",
+          "meaning": "chave para decifrar os hieróglifos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As pirâmides foram construídas por escravos estrangeiros chicoteados.",
+          "isTrue": false,
+          "explanation": "Eram equipes de trabalhadores egípcios organizados e alimentados."
+        },
+        {
+          "text": "O nariz da Esfinge já faltava antes da expedição de Napoleão.",
+          "isTrue": true,
+          "explanation": "Desenhos anteriores à expedição francesa já a mostram sem nariz."
+        },
+        {
+          "text": "Cleópatra era da dinastia ptolomaica, de origem macedônica.",
+          "isTrue": true,
+          "explanation": "Ela governou um Egito de cultura helenística, com capital em Alexandria."
+        },
+        {
+          "text": "A maldição de Tutancâmon estava escrita na tumba.",
+          "isTrue": false,
+          "explanation": "Não havia inscrição de maldição; a lenda foi alimentada por jornais."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O mosaico de cones nos templos sumérios servia para:",
+      "options": [
+        "proteger e decorar paredes de barro com desenhos geométricos",
+        "sustentar o teto de pedra do templo",
+        "registrar leis em escrita cuneiforme",
+        "imprimir selos em tabuletas de argila"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cones de argila colorida cravados no reboco protegiam a parede de adobe e formavam padrões decorativos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Gudea",
+          "meaning": "governante de Lagash esculpido em diorito importado"
+        },
+        {
+          "term": "Estela dos Abutres",
+          "meaning": "relevo que narra vitória militar de Eannatum"
+        },
+        {
+          "term": "Estilo Kamares",
+          "meaning": "cerâmica cretense fina com motivos claros sobre fundo escuro"
+        },
+        {
+          "term": "Estilo marinho",
+          "meaning": "vasos minoicos cobertos de polvos, algas e conchas"
+        },
+        {
+          "term": "Coluna minoica",
+          "meaning": "coluna de madeira mais larga no topo que na base"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A perspectiva torcida, com olho frontal em rosto de perfil, é um código visual antigo, não um erro.",
+          "isTrue": true,
+          "explanation": "Cada parte do corpo é mostrada pelo ângulo mais reconhecível, convenção comum na arte antiga."
+        },
+        {
+          "text": "Os palácios cretenses não tinham nenhum recurso de iluminação ou drenagem planejado.",
+          "isTrue": false,
+          "explanation": "Poços de luz, escadarias e drenagem de pedra e argila mostram engenharia avançada."
+        },
+        {
+          "text": "O diorito das estátuas de Gudea era importado, pois a planície suméria não tinha pedra de escultura.",
+          "isTrue": true,
+          "explanation": "Material nobre e distante também funcionava como mensagem de poder e eternidade."
+        },
+        {
+          "text": "A Porta de Ishtar, de tijolos azuis, é uma obra suméria do terceiro milênio antes de Cristo.",
+          "isTrue": false,
+          "explanation": "A porta pertence à Babilônia posterior, não aos sumérios."
+        }
+      ]
+    }
+  ]
+}

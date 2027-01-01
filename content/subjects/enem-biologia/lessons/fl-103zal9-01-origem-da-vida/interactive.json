@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No frasco de pescoço de cisne de Pasteur, o caldo fervido permanecia sem microrganismos enquanto o gargalo estava intacto. Isso acontecia porque:",
+      "options": [
+        "a fervura destruía o princípio vital do caldo",
+        "as partículas do ar ficavam retidas na curva do gargalo",
+        "o caldo gerava microrganismos apenas sem ar",
+        "os microrganismos surgiam da matéria bruta do caldo"
+      ],
+      "answerIndex": 1,
+      "explanation": "O gargalo curvo deixava o ar entrar, mas retinha as partículas com microrganismos. Ao quebrar o pescoço, eles alcançavam o caldo, mostrando origem em vida preexistente."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com a sua característica.",
+      "pairs": [
+        {
+          "term": "Abiogênese",
+          "meaning": "vida surge espontaneamente da matéria bruta"
+        },
+        {
+          "term": "Biogênese",
+          "meaning": "vida vem de vida preexistente"
+        },
+        {
+          "term": "Coacervados",
+          "meaning": "aglomerados de proteínas envoltos por água"
+        },
+        {
+          "term": "Hipótese heterotrófica",
+          "meaning": "primeiros seres consomem orgânicos por fermentação"
+        },
+        {
+          "term": "Mutação gênica",
+          "meaning": "única fonte de genes novos na população"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O experimento de Miller criou as primeiras células em laboratório.",
+          "isTrue": false,
+          "explanation": "Miller obteve aminoácidos ao simular a atmosfera primitiva; não criou vida nem células."
+        },
+        {
+          "text": "A atmosfera primitiva de Oparin e Haldane não tinha oxigênio livre.",
+          "isTrue": true,
+          "explanation": "Ela seria formada por metano, amônia, hidrogênio e vapor de água."
+        },
+        {
+          "text": "Órgãos análogos têm a mesma origem embrionária e indicam parentesco.",
+          "isTrue": false,
+          "explanation": "Análogos têm mesma função e origens distintas, por convergência; homólogos indicam parentesco."
+        },
+        {
+          "text": "Populações separadas por uma barreira já são, automaticamente, espécies diferentes.",
+          "isTrue": false,
+          "explanation": "Só há especiação com isolamento reprodutivo, sem descendentes férteis no cruzamento."
+        }
+      ]
+    }
+  ]
+}

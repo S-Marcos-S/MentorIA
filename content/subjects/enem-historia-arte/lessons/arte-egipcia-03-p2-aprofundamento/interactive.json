@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A sequência correta da evolução da tumba real egípcia é:",
+      "options": [
+        "pirâmide lisa, mastaba, Vale dos Reis, degraus",
+        "mastaba, pirâmide de degraus, pirâmide lisa, tumba escavada no Vale dos Reis",
+        "Vale dos Reis, mastaba, Gizé, degraus",
+        "templo de pilone, mastaba, esfinge, pirâmide"
+      ],
+      "answerIndex": 1,
+      "explanation": "Da mastaba empilhada de Djoser às pirâmides lisas e, no Império Novo, às tumbas escondidas na rocha."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Imhotep",
+          "meaning": "arquiteto da pirâmide de degraus de Djoser"
+        },
+        {
+          "term": "Pilone",
+          "meaning": "portal monumental de duas torres inclinadas"
+        },
+        {
+          "term": "Sala hipostila",
+          "meaning": "floresta de colunas altíssimas do templo"
+        },
+        {
+          "term": "Ushabti",
+          "meaning": "estatueta que trabalharia pelo morto no além"
+        },
+        {
+          "term": "Cartucho",
+          "meaning": "oval que protegia magicamente o nome real"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A pirâmide fazia parte de um conjunto funerário com templos e calçada.",
+          "isTrue": true,
+          "explanation": "Templo do vale, calçada e templo mortuário completavam o conjunto."
+        },
+        {
+          "text": "Os templos egípcios eram abertos à população como igrejas.",
+          "isTrue": false,
+          "explanation": "O culto diário era feito por sacerdotes diante da imagem do deus."
+        },
+        {
+          "text": "O cânone era uma grade de proporções para o corpo.",
+          "isTrue": true,
+          "explanation": "Ele padronizava as figuras e permitia trabalho em equipe."
+        },
+        {
+          "text": "A tumba de Tutancâmon foi descoberta em 1922 por Howard Carter.",
+          "isTrue": true,
+          "explanation": "A descoberta no Vale dos Reis revelou milhares de objetos funerários."
+        }
+      ]
+    }
+  ]
+}

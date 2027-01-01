@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Porta de Ishtar, de tijolos vidrados azuis, pertence a qual contexto?",
+      "options": [
+        "Suméria das cidades-Estado, terceiro milênio antes de Cristo",
+        "Babilônia de Nabucodonosor II, século sexto antes de Cristo",
+        "Creta minoica dos palácios sem muralhas",
+        "Grécia clássica do Partenon"
+      ],
+      "answerIndex": 1,
+      "explanation": "A porta é neobabilônica, muito posterior aos sumérios, embora também mesopotâmica."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu contexto.",
+      "pairs": [
+        {
+          "term": "Naram-Sin",
+          "meaning": "rei acadiano representado como divindade em estela de vitória"
+        },
+        {
+          "term": "Lamassu",
+          "meaning": "touro alado de cabeça humana, guardião de portas assírias"
+        },
+        {
+          "term": "Porta dos Leões",
+          "meaning": "entrada monumental da cidadela micênica de Micenas"
+        },
+        {
+          "term": "Linear B",
+          "meaning": "escrita micênica decifrada como grego antigo"
+        },
+        {
+          "term": "Arthur Evans",
+          "meaning": "escavador que também reconstruiu partes de Cnossos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Linear A continua sem decifração, enquanto a Linear B foi lida como grego antigo.",
+          "isTrue": true,
+          "explanation": "São sistemas diferentes; a língua minoica registrada na Linear A permanece desconhecida."
+        },
+        {
+          "text": "A erupção de Thera destruiu todos os palácios cretenses de um dia para o outro.",
+          "isTrue": false,
+          "explanation": "Os palácios continuaram por décadas; o fim combina vários fatores, incluindo o avanço micênico."
+        },
+        {
+          "text": "Parte do que se vê hoje em Cnossos é reconstrução moderna feita a partir de fragmentos.",
+          "isTrue": true,
+          "explanation": "Evans reconstruiu estruturas e repintou afrescos, o que pede leitura crítica das fotografias."
+        },
+        {
+          "text": "A ausência de cenas de guerra nos afrescos prova que a sociedade minoica não conhecia violência.",
+          "isTrue": false,
+          "explanation": "A arte oficial do palácio mostra festa e natureza; isso não prova ausência de guerra ou hierarquia."
+        }
+      ]
+    }
+  ]
+}

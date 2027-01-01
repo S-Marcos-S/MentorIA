@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Datar uma crosta mineral formada sobre uma pintura fornece:",
+      "options": [
+        "a data exata da pintura",
+        "uma idade mínima para a pintura",
+        "o nome do artista",
+        "a língua do grupo"
+      ],
+      "answerIndex": 1,
+      "explanation": "A pintura é pelo menos tão antiga quanto a crosta que a cobre."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada caso com sua lição.",
+      "pairs": [
+        {
+          "term": "Altamira em 1879",
+          "meaning": "descoberta recebida com descrédito científico"
+        },
+        {
+          "term": "Lascaux fechada em 1963",
+          "meaning": "visitação intensa danifica pinturas frágeis"
+        },
+        {
+          "term": "Pedra Furada",
+          "meaning": "datas extremas ainda disputadas"
+        },
+        {
+          "term": "Nome vênus",
+          "meaning": "rótulo moderno, com viés do século XIX"
+        },
+        {
+          "term": "Stonehenge e druidas",
+          "meaning": "anacronismo de cerca de dois mil anos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Está provado que as vênus eram uma deusa-mãe universal.",
+          "isTrue": false,
+          "explanation": "É hipótese antiga, sem comprovação; outras leituras existem."
+        },
+        {
+          "text": "Pré-história significa ausência de escrita daqueles povos, não ausência de história.",
+          "isTrue": true,
+          "explanation": "A história deles é reconstruída pela arqueologia e por outras fontes."
+        },
+        {
+          "text": "Megalitos semelhantes no mundo provam uma única cultura de origem.",
+          "isTrue": false,
+          "explanation": "Surgiram de forma independente em regiões e tempos distintos."
+        },
+        {
+          "text": "A arte rupestre brasileira é cópia da europeia.",
+          "isTrue": false,
+          "explanation": "São tradições independentes, com temas e estilos próprios."
+        }
+      ]
+    }
+  ]
+}
