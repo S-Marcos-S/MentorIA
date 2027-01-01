@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O daguerreótipo, anunciado em 1839, era importante porque:",
+      "options": [
+        "produzia cópias ilimitadas em papel",
+        "fixava uma imagem detalhada numa placa metálica",
+        "projetava imagens em movimento",
+        "coloria pinturas a óleo automaticamente"
+      ],
+      "answerIndex": 1,
+      "explanation": "O daguerreótipo gerava uma imagem única e detalhada sobre placa; cópias em papel vieram com o negativo de Talbot."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada marco com seu sentido.",
+      "pairs": [
+        {
+          "term": "Daguerre, 1839",
+          "meaning": "fotografia anunciada ao público"
+        },
+        {
+          "term": "Kodak, 1888",
+          "meaning": "fotografia amadora para muitos"
+        },
+        {
+          "term": "Lumière, 1895",
+          "meaning": "primeira sessão pública de cinema"
+        },
+        {
+          "term": "Bauhaus, 1919",
+          "meaning": "arte, ofício e indústria juntos"
+        },
+        {
+          "term": "Aura",
+          "meaning": "presença única da obra original"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A fotografia acabou com a pintura no século XIX.",
+          "isTrue": false,
+          "explanation": "Ela liberou a pintura da obrigação de copiar o real e estimulou novos caminhos."
+        },
+        {
+          "text": "Hércules Florence fez experiências fotográficas no Brasil nos anos 1830.",
+          "isTrue": true,
+          "explanation": "Em Campinas, ele registrou imagens e usou a palavra fotografia antes do anúncio de Paris."
+        },
+        {
+          "text": "O cinema dos Lumière já nasceu com som e cor sincronizados.",
+          "isTrue": false,
+          "explanation": "Os primeiros filmes eram curtos, mudos e em preto e branco, com música ao vivo na sala."
+        },
+        {
+          "text": "Na Bauhaus, projetar para a produção em série era parte do ensino.",
+          "isTrue": true,
+          "explanation": "A escola unia oficinas e indústria, pensando objetos úteis e fabricáveis."
+        }
+      ]
+    }
+  ]
+}

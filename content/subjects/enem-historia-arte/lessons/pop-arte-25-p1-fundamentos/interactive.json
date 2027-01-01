@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Pop Arte se alimenta principalmente de imagens vindas de:",
+      "options": [
+        "temas mitológicos e religiosos antigos",
+        "publicidade, embalagens, quadrinhos, TV e cinema",
+        "paisagens naturais observadas ao ar livre",
+        "retratos oficiais da aristocracia"
+      ],
+      "answerIndex": 1,
+      "explanation": "O repertório pop é o da cultura de massa urbana: anúncio, produto, quadrinho, televisão e cinema."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Richard Hamilton",
+          "meaning": "colagem do lar moderno, 1956"
+        },
+        {
+          "term": "Independent Group",
+          "meaning": "debates sobre cultura de massa em Londres"
+        },
+        {
+          "term": "Cultura de massa",
+          "meaning": "imagens industriais para milhões"
+        },
+        {
+          "term": "Serigrafia",
+          "meaning": "impressão repetível de cartazes e camisetas"
+        },
+        {
+          "term": "Apropriação",
+          "meaning": "deslocar imagem pronta para a tela"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Pop Arte é o mesmo que arte popular tradicional, como o artesanato do povo.",
+          "isTrue": false,
+          "explanation": "Pop remete à cultura de massa industrial, não ao folclore ou ao artesanato comunitário."
+        },
+        {
+          "text": "A conversa pop começou na Inglaterra dos anos 1950.",
+          "isTrue": true,
+          "explanation": "Hamilton e o Independent Group atuaram em Londres antes da consolidação americana."
+        },
+        {
+          "text": "A repetição em série enfraquece a ideia de obra única.",
+          "isTrue": true,
+          "explanation": "Repetir imita fábrica e mídia, contra a unicidade tradicional da obra."
+        },
+        {
+          "text": "Warhol pintava cada imagem à mão, sem processo mecânico.",
+          "isTrue": false,
+          "explanation": "Ele usava serigrafia fotográfica, processo repetível próximo da impressão comercial."
+        }
+      ]
+    }
+  ]
+}

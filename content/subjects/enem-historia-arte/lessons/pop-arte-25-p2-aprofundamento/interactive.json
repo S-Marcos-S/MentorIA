@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Os pontos Ben-Day, na obra de Lichtenstein, imitam:",
+      "options": [
+        "a retícula de impressão comercial dos quadrinhos",
+        "a vibração óptica da luz no pontilhismo de Seurat",
+        "as manchas gestuais do expressionismo abstrato",
+        "o craquelado antigo da pintura a óleo clássica"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lichtenstein pinta com estêncil a retícula barata dos quadrinhos, revelando o artifício gráfico."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "The Factory",
+          "meaning": "ateliê-fábrica de Warhol com assistentes"
+        },
+        {
+          "term": "Pontos Ben-Day",
+          "meaning": "retícula da impressão comercial barata"
+        },
+        {
+          "term": "Whaam!",
+          "meaning": "quadrinho de guerra ampliado, 1963"
+        },
+        {
+          "term": "Esvaziamento",
+          "meaning": "repetição que transforma rosto em padrão"
+        },
+        {
+          "term": "Oldenburg",
+          "meaning": "objeto cotidiano mole e monumental"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Warhol pintava cada Marilyn à mão, uma a uma, sem assistentes.",
+          "isTrue": false,
+          "explanation": "Ele usava serigrafia fotográfica e assistentes na Factory."
+        },
+        {
+          "text": "Lichtenstein imitava à mão um efeito de máquina.",
+          "isTrue": true,
+          "explanation": "Ele pintava os pontos Ben-Day com estêncil, um a um."
+        },
+        {
+          "text": "Pontos Ben-Day e pontilhismo de Seurat têm a mesma função.",
+          "isTrue": false,
+          "explanation": "Seurat busca vibração da luz; Lichtenstein imita retícula comercial."
+        },
+        {
+          "text": "A frieza formal de Lichtenstein contrasta com a emoção melodramática das cenas.",
+          "isTrue": true,
+          "explanation": "Amor e guerra intensos no enredo, forma fria e gráfica."
+        }
+      ]
+    }
+  ]
+}

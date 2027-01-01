@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Para Adorno e Horkheimer, a indústria cultural se caracteriza por:",
+      "options": [
+        "produzir obras únicas para museus",
+        "padronizar produtos culturais e vender diversão como mercadoria",
+        "proibir o cinema e o rádio",
+        "defender apenas a arte popular tradicional"
+      ],
+      "answerIndex": 1,
+      "explanation": "Filme, rádio e revista seguem fórmulas repetidas, com diferenças superficiais, para consumo em massa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada referência com seu sentido.",
+      "pairs": [
+        {
+          "term": "Indústria cultural",
+          "meaning": "cultura padronizada como mercadoria"
+        },
+        {
+          "term": "Estetização da política",
+          "meaning": "poder que se encena como espetáculo"
+        },
+        {
+          "term": "Serigrafia de Warhol",
+          "meaning": "repetição da celebridade como produto"
+        },
+        {
+          "term": "ESDI, 1963",
+          "meaning": "primeira escola superior de design do Brasil"
+        },
+        {
+          "term": "Pseudoindividualidade",
+          "meaning": "diferença superficial sobre fórmula igual"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Benjamin e Adorno avaliavam a reprodução técnica exatamente do mesmo modo.",
+          "isTrue": false,
+          "explanation": "Benjamin via chance de politização; Adorno enfatizava padronização e controle pela indústria cultural."
+        },
+        {
+          "text": "Na pop art, repetir a imagem de uma celebridade expõe seu funcionamento como produto.",
+          "isTrue": true,
+          "explanation": "A serigrafia repetida mostra a fama como mercadoria reproduzível."
+        },
+        {
+          "text": "A ESDI, criada no Rio em 1963, ligou o design brasileiro à tradição da Bauhaus e de Ulm.",
+          "isTrue": true,
+          "explanation": "A escola nasceu sob influência do modelo racional de Ulm, herdeiro da Bauhaus."
+        },
+        {
+          "text": "Fotografia documental é registro neutro, sem escolha de enquadramento.",
+          "isTrue": false,
+          "explanation": "Enquadrar, esperar e editar são escolhas que constroem sentido, mesmo no documento."
+        }
+      ]
+    }
+  ]
+}

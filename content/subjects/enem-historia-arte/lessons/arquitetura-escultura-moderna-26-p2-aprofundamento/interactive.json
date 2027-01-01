@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quem desenhou o Plano Piloto de Brasília?",
+      "options": [
+        "Oscar Niemeyer",
+        "Lúcio Costa",
+        "Le Corbusier",
+        "Joaquim Cardozo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lúcio Costa venceu o concurso do plano; Niemeyer fez os palácios."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu autor ou marca.",
+      "pairs": [
+        {
+          "term": "Igreja da Pampulha",
+          "meaning": "abóbadas curvas de Niemeyer"
+        },
+        {
+          "term": "Ministério da Educação",
+          "meaning": "equipe de Lúcio Costa e brise-soleil"
+        },
+        {
+          "term": "Coluna sem Fim",
+          "meaning": "módulos de Brancusi"
+        },
+        {
+          "term": "Porta do Inferno",
+          "meaning": "centenas de figuras de Rodin"
+        },
+        {
+          "term": "Catedral de Brasília",
+          "meaning": "colunas curvas que se abrem ao céu"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os palácios de Brasília são de Niemeyer e o plano, de Lúcio Costa.",
+          "isTrue": true,
+          "explanation": "Essa é a divisão clássica de tarefas da capital."
+        },
+        {
+          "text": "Brasília levou séculos para ser construída.",
+          "isTrue": false,
+          "explanation": "Foi erguida em poucos anos e inaugurada em 1960."
+        },
+        {
+          "text": "O brise-soleil adapta o modernismo ao sol tropical.",
+          "isTrue": true,
+          "explanation": "Protege da insolação sem fechar a ventilação."
+        },
+        {
+          "text": "A curva de Niemeyer é apenas enfeite aplicado ao prédio.",
+          "isTrue": false,
+          "explanation": "Ela é forma e estrutura em concreto armado."
+        }
+      ]
+    }
+  ]
+}

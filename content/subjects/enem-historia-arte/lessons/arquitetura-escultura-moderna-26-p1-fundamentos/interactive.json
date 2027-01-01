@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual material viabilizou pilotis, planta livre e fachada livre na arquitetura moderna?",
+      "options": [
+        "mármore polido",
+        "concreto armado",
+        "madeira entalhada",
+        "pedra bruta"
+      ],
+      "answerIndex": 1,
+      "explanation": "O concreto armado, com aço e vidro, permitiu estrutura independente e paredes não estruturais."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua marca.",
+      "pairs": [
+        {
+          "term": "Le Corbusier",
+          "meaning": "cinco pontos da nova arquitetura"
+        },
+        {
+          "term": "Rodin",
+          "meaning": "superfície expressiva e fragmentos"
+        },
+        {
+          "term": "Brancusi",
+          "meaning": "forma reduzida à essência"
+        },
+        {
+          "term": "Henry Moore",
+          "meaning": "volume perfurado e vazio"
+        },
+        {
+          "term": "Niemeyer",
+          "meaning": "curvas livres em concreto"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os pilotis elevam o edifício e liberam o térreo.",
+          "isTrue": true,
+          "explanation": "É um dos cinco pontos de Le Corbusier."
+        },
+        {
+          "text": "Os cinco pontos foram criados por Niemeyer.",
+          "isTrue": false,
+          "explanation": "Foram formulados por Le Corbusier e adaptados por Niemeyer."
+        },
+        {
+          "text": "Brancusi buscava a essência da forma, sem detalhar o animal.",
+          "isTrue": true,
+          "explanation": "Pássaro no Espaço é a linha do voo, sem bico ou asas."
+        },
+        {
+          "text": "Em Moore, o vazio é um defeito da escultura.",
+          "isTrue": false,
+          "explanation": "O vazio é parte constitutiva da obra."
+        }
+      ]
+    }
+  ]
+}

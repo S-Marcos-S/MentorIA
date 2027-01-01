@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A capela curva de Ronchamp é obra de qual arquiteto?",
+      "options": [
+        "Oscar Niemeyer",
+        "Le Corbusier",
+        "Lúcio Costa",
+        "Joaquim Cardozo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ronchamp, de 1955, é de Le Corbusier em sua fase escultórica."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "Carta de Atenas",
+          "meaning": "separação das funções urbanas"
+        },
+        {
+          "term": "Modulor",
+          "meaning": "medidas baseadas no corpo humano"
+        },
+        {
+          "term": "MAC de Niterói",
+          "meaning": "cálice de Niemeyer sobre pilotis"
+        },
+        {
+          "term": "Caso Brancusi",
+          "meaning": "abstração reconhecida como arte"
+        },
+        {
+          "term": "Pós-modernismo",
+          "meaning": "defesa da rua e da memória"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Carta de Atenas propunha separar as funções da cidade.",
+          "isTrue": true,
+          "explanation": "Morar, trabalhar, circular e recrear em zonas distintas."
+        },
+        {
+          "text": "O patrimônio mundial encerra os debates sobre Brasília.",
+          "isTrue": false,
+          "explanation": "Preservação convive com discussão social permanente."
+        },
+        {
+          "text": "Pássaro no Espaço foi inicialmente taxado como objeto industrial.",
+          "isTrue": true,
+          "explanation": "O tribunal depois o reconheceu como obra de arte."
+        },
+        {
+          "text": "Niemeyer só projetou durante a construção de Brasília.",
+          "isTrue": false,
+          "explanation": "Sua obra vai dos anos trinta ao MAC, nos anos noventa."
+        }
+      ]
+    }
+  ]
+}

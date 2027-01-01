@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma chapa metálica é aquecida e sua área aumenta. Para calcular essa variação de área, o coeficiente correto é:",
+      "options": [
+        "o linear, sem alteração",
+        "o superficial, que vale o dobro do linear",
+        "o volumétrico, que vale o triplo do linear",
+        "nenhum, pois chapas não dilatam"
+      ],
+      "answerIndex": 1,
+      "explanation": "Área envolve duas dimensões: usa-se o coeficiente superficial, aproximadamente o dobro do linear. O triplo corresponde ao volume."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada processo de propagação de calor com sua característica central.",
+      "pairs": [
+        {
+          "term": "Condução",
+          "meaning": "energia partícula a partícula, sem transporte de matéria"
+        },
+        {
+          "term": "Convecção",
+          "meaning": "circulação de fluido, com o quente subindo e o frio descendo"
+        },
+        {
+          "term": "Irradiação",
+          "meaning": "ondas eletromagnéticas, inclusive no vácuo"
+        },
+        {
+          "term": "Isolante térmico",
+          "meaning": "material de baixa condutividade, que reduz o fluxo de calor"
+        },
+        {
+          "term": "Lei de Fourier",
+          "meaning": "fluxo proporcional à área e à diferença de temperatura, inverso à espessura"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Ao aquecer uma placa com um furo, o diâmetro do furo aumenta.",
+          "isTrue": true,
+          "explanation": "O furo dilata como se fosse feito do material da placa."
+        },
+        {
+          "text": "O cobertor aquece o corpo porque produz calor.",
+          "isTrue": false,
+          "explanation": "O cobertor apenas reduz a perda de calor do corpo para o ambiente."
+        },
+        {
+          "text": "Dobrar a espessura de uma parede reduz o fluxo de calor à metade, mantido o resto.",
+          "isTrue": true,
+          "explanation": "Na lei de Fourier, a espessura está no denominador."
+        },
+        {
+          "text": "A dilatação aparente de um líquido é maior que a dilatação real.",
+          "isTrue": false,
+          "explanation": "A aparente é a real menos a dilatação do recipiente, portanto menor."
+        }
+      ]
+    }
+  ]
+}

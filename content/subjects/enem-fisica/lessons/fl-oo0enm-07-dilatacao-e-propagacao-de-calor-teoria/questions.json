@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Dilatação térmica – coeficientes",
-    "question": "Um material apresenta coeficiente de dilatação linear α = 15×10⁻⁶ °C⁻¹. Mantidas as relações entre os coeficientes estudadas para esse material, os valores de β (superficial) e de γ (volumétrico), nessa ordem, são:",
-    "options": [
-      "45×10⁻⁶ °C⁻¹ e 45×10⁻⁶ °C⁻¹.",
-      "30×10⁻⁶ °C⁻¹ e 45×10⁻⁶ °C⁻¹.",
-      "45×10⁻⁶ °C⁻¹ e 30×10⁻⁶ °C⁻¹.",
-      "30×10⁻⁶ °C⁻¹ e 30×10⁻⁶ °C⁻¹."
-    ],
+    "topic": "Dilatação linear",
+    "difficulty": "facil",
     "answerIndex": 1,
-    "explanation": "Como β é duas vezes α, β = 30×10⁻⁶ °C⁻¹; como α é três vezes menor que γ, γ = 3α = 45×10⁻⁶ °C⁻¹. A alternativa que traz 45 e 30 inverte as relações, atribuindo ao coeficiente superficial o fator três, que corresponde ao volumétrico."
+    "question": "Uma barra metálica de $10\\ \\mathrm{m}$ de comprimento, com coeficiente de dilatação linear $\\alpha = 12 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$, é aquecida de modo que sua temperatura aumente $50\\ ^{\\circ}\\mathrm{C}$. O alongamento da barra é de:",
+    "options": [
+      "$0{,}6\\ \\mathrm{mm}$.",
+      "$6\\ \\mathrm{mm}$.",
+      "$12\\ \\mathrm{mm}$.",
+      "$60\\ \\mathrm{mm}$.",
+      "$600\\ \\mathrm{mm}$."
+    ],
+    "explanation": "Pela dilatação linear, $\\Delta L = L_0 \\cdot \\alpha \\cdot \\Delta T = 10 \\cdot 12 \\cdot 10^{-6} \\cdot 50 = 6 \\cdot 10^{-3}\\ \\mathrm{m} = 6\\ \\mathrm{mm}$. Os demais valores erram a potência de dez ou trocam o coeficiente pelo alongamento."
   },
   {
     "id": "q-2",
-    "topic": "Propagação de calor – condução e convecção",
-    "question": "Considere duas situações: (I) a extremidade de uma barra sólida é aquecida e o calor se propaga pela barra; (II) um líquido é aquecido e suas porções se movimentam, com alteração de densidade conforme a temperatura. A caracterização correta das duas situações é:",
+    "topic": "Coeficientes de dilatação",
+    "difficulty": "facil",
+    "answerIndex": 2,
+    "question": "Um material apresenta coeficiente de dilatação linear $\\alpha = 15 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$. Os coeficientes de dilatação superficial $\\beta$ e volumétrica $\\gamma$ desse material valem, respectivamente:",
     "options": [
-      "I ocorre por condução, com deslocamento de partículas; II, por convecção, sem alteração de densidade.",
-      "I ocorre por condução, sem deslocamento de partículas; II, por convecção, com correntes no fluido.",
-      "I ocorre por convecção, sem deslocamento de partículas; II, por condução, com correntes no fluido.",
-      "I ocorre por convecção, com deslocamento de partículas; II, por condução, sem alteração de densidade."
+      "$15 \\cdot 10^{-6}$ e $15 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$.",
+      "$45 \\cdot 10^{-6}$ e $30 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$.",
+      "$30 \\cdot 10^{-6}$ e $45 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$.",
+      "$30 \\cdot 10^{-6}$ e $30 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$.",
+      "$7{,}5 \\cdot 10^{-6}$ e $5 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$."
     ],
-    "answerIndex": 1,
-    "explanation": "Na condução, predominante em sólidos, o calor passa de molécula a molécula sem deslocamento das partículas; na convecção, em líquidos e gases, a densidade se altera com a temperatura e formam-se correntes no fluido. A alternativa que mantém os nomes, mas afirma deslocamento na condução e densidade inalterada, inverte justamente esses dois traços distintivos."
+    "explanation": "Para um mesmo sólido, $\\beta \\cong 2\\alpha = 30 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$ e $\\gamma \\cong 3\\alpha = 45 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$. A alternativa que traz 45 e 30 inverte as relações, e as demais mantêm ou dividem o coeficiente em vez de multiplicá-lo."
   },
   {
     "id": "q-3",
-    "topic": "Dilatação anômala da água",
-    "question": "Um recipiente contém água inicialmente a 0 °C. Ela é aquecida lentamente até 4 °C e, em outro experimento, água a 4 °C é resfriada até 0 °C. Desprezando a dilatação do recipiente, o que ocorre com o volume da água, respectivamente, nos dois experimentos?",
+    "topic": "Condução térmica",
+    "difficulty": "facil",
+    "answerIndex": 0,
+    "question": "Uma colher de metal esquecida dentro de uma panela de sopa quente esquenta até a extremidade que está fora do líquido. O processo predominante nessa extremidade é a:",
     "options": [
-      "Diminui no aquecimento de 0 °C a 4 °C e diminui no resfriamento de 4 °C a 0 °C.",
-      "Diminui no aquecimento de 0 °C a 4 °C e aumenta no resfriamento de 4 °C a 0 °C.",
-      "Aumenta no aquecimento de 0 °C a 4 °C e aumenta no resfriamento de 4 °C a 0 °C.",
-      "Aumenta no aquecimento de 0 °C a 4 °C e diminui no resfriamento de 4 °C a 0 °C."
+      "condução, com transferência de energia partícula a partícula, sem transporte de matéria.",
+      "convecção, com circulação do metal fundido ao longo da colher.",
+      "irradiação, pois o metal só troca calor por ondas eletromagnéticas.",
+      "convecção, porque o ar quente sobe ao redor da colher.",
+      "irradiação, já que não há contato entre a sopa e a mão."
     ],
-    "answerIndex": 1,
-    "explanation": "Entre 0 °C e 4 °C ocorre a dilatação anômala da água: ao ser aquecida nesse intervalo ela se contrai e, ao ser resfriada, expande-se. A alternativa oposta aplica indevidamente a regra geral de que aquecer aumenta as dimensões, ignorando essa exceção."
+    "explanation": "No sólido, a energia se propaga por vibração e contato entre partículas, sem deslocamento de matéria: é a condução. Não há circulação de fluido dentro do metal, o que exclui a convecção, e a irradiação não é o processo predominante ao longo da colher."
   },
   {
-    "id": "q-1-fl-1h0",
-    "topic": "Dilatação - lâmina bimetálica",
-    "question": "Uma lâmina bimetálica reta, formada pelos metais X e Y, tem coeficiente de dilatação linear de X maior que o de Y. Ela é primeiro aquecida e, depois, resfriada até temperatura inferior à inicial. O que ocorre nas duas etapas?",
-    "options": [
-      "No aquecimento, Y fica no lado de fora da curva; no resfriamento, Y permanece no lado de fora, pois o metal de menor coeficiente comanda a curvatura.",
-      "No aquecimento, Y fica no lado de fora da curva; no resfriamento, X fica no lado de fora, e a curvatura aumenta com a diferença entre os coeficientes.",
-      "No aquecimento, X fica no lado de fora da curva; no resfriamento, Y fica no lado de fora, e a curvatura aumenta com a diferença entre os coeficientes.",
-      "No aquecimento, X fica no lado de fora da curva; no resfriamento, X permanece no lado de fora, pois ele sempre dilata e contrai mais que Y."
-    ],
-    "answerIndex": 2,
-    "explanation": "No aquecimento, fica por fora o metal de maior coeficiente (X); no resfriamento, fica por fora o de menor coeficiente (Y), e maior diferença entre coeficientes gera maior curva. Manter X por fora nas duas etapas erra ao supor que dilatar e contrair mais implica sempre ocupar o lado externo."
-  },
-  {
-    "id": "q-2-fl-1h0",
-    "topic": "Calorimetria - água e gelo",
-    "question": "Em um calorímetro, mistura-se gelo a 0 °C com água a temperatura superior a 0 °C. Calcula-se que, ao esfriar até 0 °C, a água liberaria 2.000 cal, enquanto a fusão completa do gelo, por Q = mL, exigiria 3.000 cal. Qual é o estado final previsto?",
-    "options": [
-      "Equilíbrio acima de 0 °C, pois, derretido todo o gelo, ainda sobra calor da água para aquecer a mistura, devendo-se isolar Tf em Qa + Qb = 0.",
-      "Equilíbrio a 0 °C, com fusão completa do gelo, pois o calor liberado pela água até 0 °C corresponde exatamente ao necessário para derretê-lo.",
-      "Equilíbrio abaixo de 0 °C, pois o gelo que não derrete continua retirando calor da água já resfriada até 0 °C e a faz passar desse valor.",
-      "Equilíbrio a 0 °C, com fusão apenas parcial do gelo, pois o calor liberado pela água até 0 °C é insuficiente para derretê-lo por completo."
-    ],
+    "id": "q-4",
+    "topic": "Irradiação térmica",
+    "difficulty": "facil",
     "answerIndex": 3,
-    "explanation": "Como 2.000 cal é menor que 3.000 cal, a água ao chegar a 0 °C não consegue derreter todo o gelo, restando equilíbrio a 0 °C com fusão parcial. A fusão completa a 0 °C exigiria igualdade entre esses calores, e temperatura final positiva exigiria sobra de calor."
+    "question": "A energia emitida pelo Sol chega à Terra atravessando o espaço praticamente vazio. Isso é possível porque essa transferência de calor ocorre por:",
+    "options": [
+      "condução, através das partículas do vácuo.",
+      "convecção, pelas correntes de ar do espaço.",
+      "condução e convecção ao mesmo tempo.",
+      "irradiação, por ondas eletromagnéticas, que se propagam no vácuo.",
+      "convecção, pois o ar quente do Sol sobe até a Terra."
+    ],
+    "explanation": "Condução e convecção exigem meio material. A irradiação transfere energia por ondas eletromagnéticas, principalmente o infravermelho, e é o único processo que ocorre no vácuo."
   },
   {
-    "id": "q-3-fl-1h0",
-    "topic": "Capacidade térmica e potência",
-    "question": "Dois corpos do mesmo material, A com 200 g e B com 400 g, são aquecidos separadamente pelo mesmo dispositivo de potência constante, para sofrer a mesma variação de temperatura. Sem perdas, qual comparação está correta?",
+    "id": "q-5",
+    "topic": "Dilatação superficial",
+    "difficulty": "medio",
+    "answerIndex": 4,
+    "question": "Uma chapa metálica de área inicial $2{,}0\\ \\mathrm{m}^2$, feita de material com $\\alpha = 10 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$, é aquecida em $100\\ ^{\\circ}\\mathrm{C}$. A variação de sua área é de:",
     "options": [
-      "B leva o dobro do tempo de A: sua capacidade térmica é a mesma, mas seu calor específico é o dobro por ter o dobro da massa.",
-      "B leva o mesmo tempo de A: como o calor específico é o mesmo, a quantidade de calor para a mesma variação também é a mesma.",
-      "B leva o dobro do tempo de A: o calor específico é o mesmo, mas sua capacidade térmica é o dobro, exigindo o dobro de calor.",
-      "B leva a metade do tempo de A: sua capacidade térmica é o dobro, o que faz sua temperatura variar mais rapidamente sob a mesma potência."
+      "$10\\ \\mathrm{cm}^2$.",
+      "$20\\ \\mathrm{cm}^2$.",
+      "$30\\ \\mathrm{cm}^2$.",
+      "$60\\ \\mathrm{cm}^2$.",
+      "$40\\ \\mathrm{cm}^2$."
     ],
+    "explanation": "Na dilatação superficial usa-se $\\beta = 2\\alpha = 20 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$. Assim, $\\Delta A = A_0 \\cdot \\beta \\cdot \\Delta T = 2 \\cdot 20 \\cdot 10^{-6} \\cdot 100 = 4 \\cdot 10^{-3}\\ \\mathrm{m}^2 = 40\\ \\mathrm{cm}^2$. Usar $\\alpha$ sem dobrar daria $20\\ \\mathrm{cm}^2$, e usar $\\gamma$ daria $60\\ \\mathrm{cm}^2$."
+  },
+  {
+    "id": "q-6",
+    "topic": "Dilatação de líquidos",
+    "difficulty": "medio",
+    "answerIndex": 1,
+    "question": "Um frasco contém $500\\ \\mathrm{cm}^3$ de um líquido com coeficiente de dilatação volumétrica real $\\gamma_{\\text{real}} = 1\\,000 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$. O recipiente tem $\\gamma_{\\text{rec}} = 100 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$. Aquecendo o conjunto em $20\\ ^{\\circ}\\mathrm{C}$, a dilatação aparente observada é de:",
+    "options": [
+      "$10\\ \\mathrm{cm}^3$.",
+      "$9\\ \\mathrm{cm}^3$.",
+      "$11\\ \\mathrm{cm}^3$.",
+      "$1\\ \\mathrm{cm}^3$.",
+      "$90\\ \\mathrm{cm}^3$."
+    ],
+    "explanation": "O coeficiente aparente é $\\gamma_{\\text{ap}} = \\gamma_{\\text{real}} - \\gamma_{\\text{rec}} = 900 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$. Logo, $\\Delta V_{\\text{ap}} = 500 \\cdot 900 \\cdot 10^{-6} \\cdot 20 = 9\\ \\mathrm{cm}^3$. Ignorar o recipiente daria $10\\ \\mathrm{cm}^3$, a dilatação real, e somar os coeficientes daria $11\\ \\mathrm{cm}^3$."
+  },
+  {
+    "id": "q-7",
+    "topic": "Lei de Fourier",
+    "difficulty": "medio",
     "answerIndex": 2,
-    "explanation": "O calor específico, definido por grama, é igual nos dois corpos, mas C = c·m dobra em B; por Q = m·c·ΔT, o calor necessário também dobra e, com a mesma potência, o tempo dobra. Dizer que o tempo é igual confunde igualdade de c com igualdade de Q, ignorando a massa."
+    "question": "Uma barra metálica de condutividade térmica $k = 200\\ \\mathrm{W/(m \\cdot K)}$, seção transversal de área $0{,}01\\ \\mathrm{m}^2$ e comprimento $0{,}5\\ \\mathrm{m}$ tem as extremidades mantidas com diferença de temperatura de $100\\ ^{\\circ}\\mathrm{C}$. O fluxo de calor através da barra é de:",
+    "options": [
+      "$40\\ \\mathrm{W}$.",
+      "$200\\ \\mathrm{W}$.",
+      "$400\\ \\mathrm{W}$.",
+      "$1\\,000\\ \\mathrm{W}$.",
+      "$4\\,000\\ \\mathrm{W}$."
+    ],
+    "explanation": "Pela lei de Fourier, $\\Phi = \\dfrac{k \\cdot A \\cdot \\Delta T}{L} = \\dfrac{200 \\cdot 0{,}01 \\cdot 100}{0{,}5} = 400\\ \\mathrm{W}$. Esquecer de dividir pelo comprimento daria $200\\ \\mathrm{W}$, e errar a área por um fator dez levaria aos demais valores."
+  },
+  {
+    "id": "q-8",
+    "topic": "Convecção térmica",
+    "difficulty": "medio",
+    "answerIndex": 0,
+    "question": "O ar-condicionado é instalado na parte alta da parede e o congelador, na parte superior da geladeira. A explicação comum aos dois casos é que:",
+    "options": [
+      "o ar frio, mais denso, desce e mistura o ambiente por convecção.",
+      "o ar frio sobe, pois é menos denso que o ar quente.",
+      "a irradiação do aparelho frio atinge melhor o ambiente do alto.",
+      "a condução pelo ar é mais rápida na parte superior.",
+      "o calor desce naturalmente, como um líquido pesado."
+    ],
+    "explanation": "Ao esfriar, o ar se contrai, fica mais denso e desce, enquanto o ar quente sobe: formam-se correntes de convecção que misturam todo o ambiente. Dizer que o ar frio sobe inverte a relação entre temperatura e densidade."
+  },
+  {
+    "id": "q-9",
+    "topic": "Dilatação de furos",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "question": "Uma placa metálica com um orifício circular de raio $10\\ \\mathrm{cm}$, feita de material com $\\alpha = 20 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$, é aquecida em $200\\ ^{\\circ}\\mathrm{C}$. O raio do orifício:",
+    "options": [
+      "diminui $0{,}4\\ \\mathrm{mm}$, pois o material dilata para dentro do furo.",
+      "permanece igual, pois não há material no orifício.",
+      "diminui $4\\ \\mathrm{mm}$.",
+      "aumenta $0{,}4\\ \\mathrm{mm}$, pois o furo dilata como o material da placa.",
+      "aumenta $4\\ \\mathrm{mm}$."
+    ],
+    "explanation": "O furo dilata como se fosse feito do material da placa: $\\Delta r = r_0 \\cdot \\alpha \\cdot \\Delta T = 0{,}10 \\cdot 20 \\cdot 10^{-6} \\cdot 200 = 4 \\cdot 10^{-4}\\ \\mathrm{m} = 0{,}4\\ \\mathrm{mm}$, e o raio aumenta. A ideia de que o material invade o furo é a pegadinha clássica desse tema."
+  },
+  {
+    "id": "q-10",
+    "topic": "Lei de Fourier",
+    "difficulty": "dificil",
+    "answerIndex": 4,
+    "question": "Uma parede conduz um fluxo de calor $\\Phi$ entre dois ambientes. Numa reforma, a espessura da parede é dobrada, sua área também é dobrada e a diferença de temperatura entre as faces cai à metade. O novo fluxo de calor passa a ser:",
+    "options": [
+      "$2\\Phi$.",
+      "$\\Phi$.",
+      "$\\Phi/4$.",
+      "$4\\Phi$.",
+      "$\\Phi/2$."
+    ],
+    "explanation": "Pela lei de Fourier, $\\Phi = \\dfrac{k \\cdot A \\cdot \\Delta T}{L}$. Com área dobrada, diferença de temperatura reduzida à metade e espessura dobrada, o novo fluxo é $\\dfrac{k \\cdot (2A) \\cdot (\\Delta T/2)}{2L} = \\dfrac{\\Phi}{2}$. Quem ignora a espessura concluiria, erradamente, que o fluxo não muda."
+  },
+  {
+    "id": "q-11",
+    "topic": "Dilatação anômala da água",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "question": "Num lago de região fria, a superfície congela, mas a água do fundo permanece líquida, a cerca de $4\\ ^{\\circ}\\mathrm{C}$, permitindo a sobrevivência dos peixes. Isso ocorre porque:",
+    "options": [
+      "o gelo é mais denso que a água e afunda, isolando o fundo.",
+      "a água tem densidade máxima a $4\\ ^{\\circ}\\mathrm{C}$ e o gelo, menos denso, flutua e isola a superfície.",
+      "a água a $4\\ ^{\\circ}\\mathrm{C}$ é a menos densa e sobe, aquecendo a superfície.",
+      "o fundo do lago recebe irradiação direta do Sol através do gelo.",
+      "a condução pelo gelo aquece a água do fundo."
+    ],
+    "explanation": "Entre $0\\ ^{\\circ}\\mathrm{C}$ e $4\\ ^{\\circ}\\mathrm{C}$ a água apresenta dilatação anômala, com densidade máxima a $4\\ ^{\\circ}\\mathrm{C}$: essa água afunda. O gelo, menos denso, flutua e funciona como isolante, mantendo o fundo líquido."
+  },
+  {
+    "id": "q-12",
+    "topic": "Dilatação linear",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "question": "Uma barra de aço de $2{,}0\\ \\mathrm{m}$, com $\\alpha = 12 \\cdot 10^{-6}\\ ^{\\circ}\\mathrm{C}^{-1}$, precisa alongar exatamente $4{,}8\\ \\mathrm{mm}$ para encaixar numa estrutura. A variação de temperatura necessária é de:",
+    "options": [
+      "$100\\ ^{\\circ}\\mathrm{C}$.",
+      "$150\\ ^{\\circ}\\mathrm{C}$.",
+      "$200\\ ^{\\circ}\\mathrm{C}$.",
+      "$240\\ ^{\\circ}\\mathrm{C}$.",
+      "$400\\ ^{\\circ}\\mathrm{C}$."
+    ],
+    "explanation": "Isolando a variação de temperatura, $\\Delta T = \\dfrac{\\Delta L}{L_0 \\cdot \\alpha} = \\dfrac{4{,}8 \\cdot 10^{-3}}{2 \\cdot 12 \\cdot 10^{-6}} = 200\\ ^{\\circ}\\mathrm{C}$. Usar o alongamento em milímetros sem converter para metros, ou trocar o coeficiente pelo superficial, leva aos demais valores."
   }
 ]

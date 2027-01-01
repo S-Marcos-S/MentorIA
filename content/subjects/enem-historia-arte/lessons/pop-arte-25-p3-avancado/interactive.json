@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A leitura mais adequada da Pop Arte diante do consumo é reconhecer que ela:",
+      "options": [
+        "celebra o consumo sem qualquer distância crítica",
+        "denuncia o consumo com manifesto moralizante fechado",
+        "sustenta fascínio e ironia ao mesmo tempo, em ambiguidade",
+        "ignora completamente produtos, marcas e celebridades"
+      ],
+      "answerIndex": 2,
+      "explanation": "A ambiguidade é constitutiva: repetição até o esvaziamento comenta mercadoria e fama sem panfleto."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Indústria cultural",
+          "meaning": "cultura padronizada para o mercado de massa"
+        },
+        {
+          "term": "Reprodutibilidade técnica",
+          "meaning": "fotografia e cinema contra a aura da obra única"
+        },
+        {
+          "term": "Lindonéia",
+          "meaning": "vítima do subúrbio como Gioconda, 1966"
+        },
+        {
+          "term": "Guevara, Vivo ou Morto",
+          "meaning": "foto de mídia em cartaz político, 1967"
+        },
+        {
+          "term": "Nova Figuração brasileira",
+          "meaning": "figuração crítica dos anos 1960"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O pop brasileiro foi mera cópia do modelo americano.",
+          "isTrue": false,
+          "explanation": "Sob ditadura, a linguagem foi deslocada para crítica social e política."
+        },
+        {
+          "text": "Indústria cultural e cultura popular tradicional são o mesmo conceito.",
+          "isTrue": false,
+          "explanation": "Indústria cultural é produção padronizada para o mercado; cultura tradicional é comunitária."
+        },
+        {
+          "text": "Benjamin viu na reprodução perda da aura e possibilidade de democratização.",
+          "isTrue": true,
+          "explanation": "As duas faces convivem na análise dele e na prática pop."
+        },
+        {
+          "text": "A Pop Arte tinha um manifesto político único e declarado.",
+          "isTrue": false,
+          "explanation": "A recusa do discurso fechado é parte da força do movimento."
+        }
+      ]
+    }
+  ]
+}

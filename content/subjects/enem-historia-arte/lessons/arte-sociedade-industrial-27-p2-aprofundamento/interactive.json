@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O curso preliminar da Bauhaus, o Vorkurs, servia para:",
+      "options": [
+        "ensinar apenas história da arte antiga",
+        "desaprender hábitos e experimentar materiais, forma e cor",
+        "formar pintores de retratos oficiais",
+        "treinar copistas de museus"
+      ],
+      "answerIndex": 1,
+      "explanation": "O Vorkurs, com Itten e depois Albers, soltava o aluno das fórmulas e o fazia testar matéria, equilíbrio e cor."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua contribuição.",
+      "pairs": [
+        {
+          "term": "Marcel Breuer",
+          "meaning": "móvel de tubos de aço curvado"
+        },
+        {
+          "term": "Herbert Bayer",
+          "meaning": "tipografia e gráfica moderna"
+        },
+        {
+          "term": "John Heartfield",
+          "meaning": "fotomontagem contra o nazismo"
+        },
+        {
+          "term": "Eisenstein",
+          "meaning": "montagem que cria ideias pelo choque"
+        },
+        {
+          "term": "Gunta Stölzl",
+          "meaning": "oficina de tecelagem da Bauhaus"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Bauhaus funcionou em Weimar, Dessau e Berlim, e fechou em 1933 sob pressão nazista.",
+          "isTrue": true,
+          "explanation": "A escola mudou de cidade duas vezes e foi dissolvida no início do regime nazista."
+        },
+        {
+          "text": "Na Bauhaus, as mulheres foram proibidas de estudar.",
+          "isTrue": false,
+          "explanation": "Elas estudaram, embora fossem empurradas para oficinas como a de tecelagem, onde fizeram trabalho central."
+        },
+        {
+          "text": "Na montagem de Eisenstein, o sentido nasce do choque entre planos diferentes.",
+          "isTrue": true,
+          "explanation": "Dois planos justapostos geram uma ideia que nenhum deles tinha sozinho."
+        },
+        {
+          "text": "A fotomontagem era apenas enfeite publicitário, sem uso político.",
+          "isTrue": false,
+          "explanation": "Heartfield usou recortes de fotos e jornais para atacar o nazismo em capas e cartazes."
+        }
+      ]
+    }
+  ]
+}
