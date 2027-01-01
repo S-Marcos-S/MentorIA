@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"The road is being repaired\", a estrada:",
+      "options": [
+        "é consertada todos os anos",
+        "será consertada no futuro",
+        "está sendo consertada agora",
+        "já foi consertada"
+      ],
+      "answerIndex": 2,
+      "explanation": "Is being mais particípio marca ação em andamento no presente."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada pilha de auxiliares com sua nuance.",
+      "pairs": [
+        {
+          "term": "has been cancelled",
+          "meaning": "conclusão com efeito presente"
+        },
+        {
+          "term": "must be followed",
+          "meaning": "obrigação: devem ser seguidas"
+        },
+        {
+          "term": "will be announced",
+          "meaning": "futuro: será anunciado"
+        },
+        {
+          "term": "should have been sent",
+          "meaning": "deveria ter sido enviado, e não foi"
+        },
+        {
+          "term": "was being painted",
+          "meaning": "andamento num momento do passado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "\"He got fired\" significa que ele demitiu alguém.",
+          "isTrue": false,
+          "explanation": "Get mais particípio é passiva informal: ele foi demitido, algo aconteceu a ele."
+        },
+        {
+          "text": "\"The data may be checked\" apenas levanta uma possibilidade.",
+          "isTrue": true,
+          "explanation": "May indica possibilidade; obrigação seria must be checked."
+        },
+        {
+          "text": "Em texto científico, a passiva destaca o método e apaga o pesquisador.",
+          "isTrue": true,
+          "explanation": "O procedimento aparece como neutro e reproduzível, sem a pessoa que o executou."
+        },
+        {
+          "text": "\"Has been tested\" e \"is being tested\" dizem a mesma coisa.",
+          "isTrue": false,
+          "explanation": "Been marca conclusão; being marca andamento. A nuance temporal é oposta."
+        }
+      ]
+    }
+  ]
+}

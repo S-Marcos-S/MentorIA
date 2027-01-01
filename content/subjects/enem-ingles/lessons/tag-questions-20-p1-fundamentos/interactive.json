@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"He works at the airport, ___?\", a tag correta é:",
+      "options": [
+        "isn't he?",
+        "doesn't he?",
+        "don't he?",
+        "works he?"
+      ],
+      "answerIndex": 1,
+      "explanation": "Presente simples sem auxiliar visível pede do/does; com he, a tag é doesn't he?"
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada frase com a sua tag.",
+      "pairs": [
+        {
+          "term": "She is a teacher,",
+          "meaning": "isn't she?"
+        },
+        {
+          "term": "They went home early,",
+          "meaning": "didn't they?"
+        },
+        {
+          "term": "You will help us,",
+          "meaning": "won't you?"
+        },
+        {
+          "term": "You've finished,",
+          "meaning": "haven't you?"
+        },
+        {
+          "term": "They can't swim,",
+          "meaning": "can they?"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Frase afirmativa recebe tag negativa, e frase negativa recebe tag afirmativa.",
+          "isTrue": true,
+          "explanation": "É a regra da polaridade invertida, o mecanismo básico da tag."
+        },
+        {
+          "text": "Isn't it? funciona como o né do português e serve para qualquer frase.",
+          "isTrue": false,
+          "explanation": "Cada frase gera o seu eco: You're Brazilian pede aren't you, não isn't it."
+        },
+        {
+          "text": "Com a entonação descendente, quem fala tem certeza e espera concordância.",
+          "isTrue": true,
+          "explanation": "A voz descendo transforma a tag quase em comentário; a ascendente indica dúvida real."
+        },
+        {
+          "text": "Diante de \"You don't work on Fridays, do you?\", quem não trabalha às sextas responde \"Yes, I don't\".",
+          "isTrue": false,
+          "explanation": "Responde-se pelo fato: o conteúdo é negativo, então a resposta é No, I don't."
+        }
+      ]
+    }
+  ]
+}

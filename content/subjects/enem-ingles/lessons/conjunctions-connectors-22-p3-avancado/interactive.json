@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"The plan is slow. Nevertheless, mayors defend it\", os prefeitos:",
+      "options": [
+        "rejeitam o plano por ser lento",
+        "defendem o plano apesar da lentidão",
+        "ignoram a existência do plano",
+        "pedem um plano ainda mais lento"
+      ],
+      "answerIndex": 1,
+      "explanation": "Nevertheless insiste contra a expectativa: apesar do defeito admitido, a defesa se mantém."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conector avançado com seu gesto.",
+      "pairs": [
+        {
+          "term": "nevertheless",
+          "meaning": "insiste apesar do obstáculo"
+        },
+        {
+          "term": "whereas",
+          "meaning": "compara dois lados em balança"
+        },
+        {
+          "term": "provided that",
+          "meaning": "condiciona a afirmação a uma exigência"
+        },
+        {
+          "term": "despite",
+          "meaning": "concede com substantivo ou verbo em ing"
+        },
+        {
+          "term": "on the other hand",
+          "meaning": "abre o segundo lado do tema"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Whereas subordina um lado ao outro, como although.",
+          "isTrue": false,
+          "explanation": "Whereas equilibra os dois lados sem tomar partido; although subordina."
+        },
+        {
+          "text": "Despite the rain está correto e despite of the rain está errado.",
+          "isTrue": true,
+          "explanation": "Despite não leva of; quem leva é in spite of."
+        },
+        {
+          "text": "Provided that torna a afirmação garantida, sem condição.",
+          "isTrue": false,
+          "explanation": "Provided that trava a afirmação numa exigência: só vale se a condição se cumprir."
+        },
+        {
+          "text": "Nevertheless é mais forte que however e protege a tese.",
+          "isTrue": true,
+          "explanation": "Na escala but, however, nevertheless, o último insiste contra a expectativa."
+        }
+      ]
+    }
+  ]
+}

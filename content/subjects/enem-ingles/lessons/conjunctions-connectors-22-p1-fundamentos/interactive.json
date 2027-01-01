@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the library is small, but it is always full\", o but anuncia:",
+      "options": [
+        "uma causa para a biblioteca ser pequena",
+        "um contraste com a expectativa de que ela fosse vazia",
+        "uma alternativa entre pequena e cheia",
+        "um resultado de ela ser pequena"
+      ],
+      "answerIndex": 1,
+      "explanation": "But contrasta: pequena sugere vazia, e cheia quebra a expectativa; o peso está depois do but."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conector com a relação que ele anuncia.",
+      "pairs": [
+        {
+          "term": "and",
+          "meaning": "adição: soma uma ideia"
+        },
+        {
+          "term": "but",
+          "meaning": "contraste: quebra a expectativa"
+        },
+        {
+          "term": "or",
+          "meaning": "alternativa: apresenta opções"
+        },
+        {
+          "term": "because",
+          "meaning": "causa: responde por quê"
+        },
+        {
+          "term": "so",
+          "meaning": "resultado: mostra a consequência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Because aponta para o motivo e so aponta para a consequência.",
+          "isTrue": true,
+          "explanation": "São a mesma história em direções opostas: causa para trás, resultado para frente."
+        },
+        {
+          "text": "Em \"act now or the forest disappears\", o or apresenta duas opções equivalentes.",
+          "isTrue": false,
+          "explanation": "É or de ameaça em cartaz: um apelo urgente, não escolha neutra."
+        },
+        {
+          "text": "And declara a causa entre duas ideias que ele soma.",
+          "isTrue": false,
+          "explanation": "And só soma; a causa seria dedução do leitor, sem because no texto."
+        },
+        {
+          "text": "A ideia depois de but costuma ser a que o autor defende.",
+          "isTrue": true,
+          "explanation": "But hierarquiza: a segunda metade corrige a expectativa e carrega o peso."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"The letter was sent yesterday\", a carta:",
+      "options": [
+        "enviou algo ontem",
+        "foi enviada ontem",
+        "será enviada amanhã",
+        "envia cartas todos os dias"
+      ],
+      "answerIndex": 1,
+      "explanation": "Was mais particípio sent é passiva no passado: a carta recebeu a ação de enviar."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com sua leitura.",
+      "pairs": [
+        {
+          "term": "is spoken",
+          "meaning": "presente: é falado"
+        },
+        {
+          "term": "was built",
+          "meaning": "passado: foi construído"
+        },
+        {
+          "term": "are cleaned every day",
+          "meaning": "rotina presente: são limpos todos os dias"
+        },
+        {
+          "term": "were broken",
+          "meaning": "passado plural: foram quebradas"
+        },
+        {
+          "term": "by Shakespeare",
+          "meaning": "agente da passiva: por Shakespeare"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"Mistakes were made\", o texto não diz quem cometeu os erros.",
+          "isTrue": true,
+          "explanation": "Sem agente com by, o responsável foi omitido; nomear um culpado seria extrapolar."
+        },
+        {
+          "text": "O particípio muda conforme o tempo: is speak, was spoke.",
+          "isTrue": false,
+          "explanation": "Quem muda é o be; o particípio fica congelado: is spoken, was spoken."
+        },
+        {
+          "text": "Verbos sem objeto, como happen, não têm voz passiva.",
+          "isTrue": true,
+          "explanation": "Só verbos transitivos, com objeto, podem ser passivizados."
+        },
+        {
+          "text": "Em \"Cars are sold\", o are concorda com o agente que vende.",
+          "isTrue": false,
+          "explanation": "O be concorda com o novo sujeito, cars, que recebe a ação."
+        }
+      ]
+    }
+  ]
+}

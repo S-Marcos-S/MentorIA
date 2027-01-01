@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Let's start the meeting, ___?\", a tag correta é:",
+      "options": [
+        "will we?",
+        "shall we?",
+        "don't we?",
+        "aren't we?"
+      ],
+      "answerIndex": 1,
+      "explanation": "Let's propõe ação conjunta e tem tag fixa: shall we?"
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada caso especial com a sua tag.",
+      "pairs": [
+        {
+          "term": "Close the door,",
+          "meaning": "will you?"
+        },
+        {
+          "term": "I'm late,",
+          "meaning": "aren't I?"
+        },
+        {
+          "term": "Nobody called,",
+          "meaning": "did they?"
+        },
+        {
+          "term": "You never eat breakfast,",
+          "meaning": "do you?"
+        },
+        {
+          "term": "There's a bank near here,",
+          "meaning": "isn't there?"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Everybody gera tag com they, mesmo com o verbo no singular.",
+          "isTrue": true,
+          "explanation": "Indefinidos de pessoa usam they na tag: Everybody knows, don't they?"
+        },
+        {
+          "text": "You never told me recebe a tag didn't you, porque a frase não tem not.",
+          "isTrue": false,
+          "explanation": "Never já nega pelo sentido, então a tag vem afirmativa: did you?"
+        },
+        {
+          "text": "Let us go, sem contração, recebe shall we como let's.",
+          "isTrue": false,
+          "explanation": "Let us sem contração é pedido de permissão e recebe will you; shall we é só de let's."
+        },
+        {
+          "text": "Em I think she's right, isn't she, a tag ecoa a oração she's right.",
+          "isTrue": true,
+          "explanation": "A tag acompanha a informação confirmada, não o I think inicial."
+        }
+      ]
+    }
+  ]
+}

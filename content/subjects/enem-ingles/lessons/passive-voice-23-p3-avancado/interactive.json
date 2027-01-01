@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"She was offered a job\", entende-se que:",
+      "options": [
+        "ela ofereceu um emprego",
+        "ofereceram um emprego a ela",
+        "ela recusou o emprego",
+        "o emprego ofereceu algo a ela"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com verbos de dois objetos, a pessoa vira sujeito da passiva: ela recebeu a oferta."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada estrutura com sua leitura.",
+      "pairs": [
+        {
+          "term": "it is said that",
+          "meaning": "dizem que, relato sem fonte nomeada"
+        },
+        {
+          "term": "had my hair cut",
+          "meaning": "mandei cortar o cabelo, outra pessoa cortou"
+        },
+        {
+          "term": "is believed to have been built",
+          "meaning": "acredita-se que tenha sido construído"
+        },
+        {
+          "term": "opened with a knife",
+          "meaning": "instrumento: aberta com uma faca"
+        },
+        {
+          "term": "were given a prize",
+          "meaning": "receberam um prêmio"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "\"The actor is said to have left the country\" confirma que ele deixou o país.",
+          "isTrue": false,
+          "explanation": "A passiva impessoal marca relato: dizem que ele deixou, sem confirmação do autor."
+        },
+        {
+          "text": "\"I cut my hair\" e \"I had my hair cut\" descrevem a mesma situação.",
+          "isTrue": false,
+          "explanation": "Na primeira, eu mesmo cortei; na segunda, outra pessoa cortou para mim."
+        },
+        {
+          "text": "\"He is said to live abroad\" relata um fato presente.",
+          "isTrue": true,
+          "explanation": "Infinitivo simples aponta presente; passado seria to have lived."
+        },
+        {
+          "text": "O agente da passiva leva with, e o instrumento leva by.",
+          "isTrue": false,
+          "explanation": "É o contrário: agente com by, instrumento com with."
+        }
+      ]
+    }
+  ]
+}

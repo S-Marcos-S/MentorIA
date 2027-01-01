@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Although the program is expensive, it reaches the poorest neighborhoods\", a posição do autor é:",
+      "options": [
+        "criticar o custo como problema central",
+        "defender o alcance do programa, admitindo o custo",
+        "pedir o fim do programa",
+        "negar que o programa seja caro"
+      ],
+      "answerIndex": 1,
+      "explanation": "Although concede o custo; a tese mora na oração principal, o alcance aos bairros mais pobres."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conector com o gesto do autor.",
+      "pairs": [
+        {
+          "term": "although",
+          "meaning": "concede um fato e entrega a tese depois"
+        },
+        {
+          "term": "however",
+          "meaning": "vira o rumo e corrige a frase anterior"
+        },
+        {
+          "term": "moreover",
+          "meaning": "soma um argumento na mesma direção"
+        },
+        {
+          "term": "in addition",
+          "meaning": "acrescenta outra razão ao acúmulo"
+        },
+        {
+          "term": "therefore",
+          "meaning": "fecha a cadeia com a conclusão"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Moreover anuncia contraste com o argumento anterior.",
+          "isTrue": false,
+          "explanation": "Moreover soma na mesma direção; contraste é gesto de however."
+        },
+        {
+          "text": "However pede ponto ou ponto e vírgula antes, não uma vírgula só como but.",
+          "isTrue": true,
+          "explanation": "However liga frases; a pontuação forte é pista visual da virada."
+        },
+        {
+          "text": "A tese de uma frase com although costuma estar na oração principal.",
+          "isTrue": true,
+          "explanation": "A parte do although é cenário admitido; a posição vem na oração principal."
+        },
+        {
+          "text": "Therefore apresenta um fato novo, sem relação com as premissas.",
+          "isTrue": false,
+          "explanation": "Therefore conclui a partir do que foi dito; exagero além das premissas é distrator."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Oh, you passed the exam, did you?\", a mesma polaridade entre frase e tag indica principalmente:",
+      "options": [
+        "pedido de informação neutro",
+        "surpresa ou ironia de quem fala",
+        "ordem suavizada",
+        "convite para comemorar juntos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tag de mesma polaridade quebra a regra de propósito e carrega surpresa, interesse ou ironia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada situação com o efeito da tag.",
+      "pairs": [
+        {
+          "term": "Entrevista com político",
+          "meaning": "cobrança que encurrala"
+        },
+        {
+          "term": "Campanha de conscientização",
+          "meaning": "cumplicidade e coerência"
+        },
+        {
+          "term": "Reunião de equipe",
+          "meaning": "suavizar e validar decisão"
+        },
+        {
+          "term": "Vendedor com cliente",
+          "meaning": "persuasão disfarçada de convite"
+        },
+        {
+          "term": "Amigos conversando",
+          "meaning": "convite a concordar"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Numa campanha, a tag busca a resposta do leitor sobre seus hábitos.",
+          "isTrue": false,
+          "explanation": "Campanha não recebe respostas; a tag cria cumplicidade e cobra coerência."
+        },
+        {
+          "text": "Neither do I concorda com uma frase negativa, como I don't like crowds.",
+          "isTrue": true,
+          "explanation": "O eco com neither concorda com negativa; so concorda com afirmativa."
+        },
+        {
+          "text": "Right? no fim da frase é erro gramatical que o texto usa para marcar ignorância.",
+          "isTrue": false,
+          "explanation": "Right? é forma invariável informal que marca proximidade e registro coloquial."
+        },
+        {
+          "text": "Well, actually pode introduzir discordância educada, sem concordância real.",
+          "isTrue": true,
+          "explanation": "Suavizadores como actually e well disfarçam a discordância de polidez."
+        }
+      ]
+    }
+  ]
+}
