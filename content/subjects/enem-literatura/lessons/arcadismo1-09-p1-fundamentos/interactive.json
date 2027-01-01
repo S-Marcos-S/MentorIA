@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Arcadismo surge, no século XVIII, principalmente como reação a:",
+      "options": [
+        "ao Romantismo e seu sentimentalismo",
+        "ao Barroco e seu exagero rebuscado",
+        "ao Modernismo e ao verso livre",
+        "ao Parnasianismo e seu preciosismo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Contra o excesso barroco, os árcades pregam simplicidade, clareza e equilíbrio, sob influência do Iluminismo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada expressão latina com seu significado.",
+      "pairs": [
+        {
+          "term": "Fugere urbem",
+          "meaning": "fugir da cidade corrupta para o campo"
+        },
+        {
+          "term": "Locus amoenus",
+          "meaning": "paisagem serena e idealizada"
+        },
+        {
+          "term": "Aurea mediocritas",
+          "meaning": "meio-termo feliz, contentar-se com o suficiente"
+        },
+        {
+          "term": "Carpe diem",
+          "meaning": "aproveitar o dia e a juventude"
+        },
+        {
+          "term": "Inutilia truncat",
+          "meaning": "cortar o inútil e os excessos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Arcádia Lusitana, de 1756, é o marco inicial do Arcadismo em Portugal.",
+          "isTrue": true,
+          "explanation": "A academia foi criada para reformar o gosto e combater o mau gosto barroco."
+        },
+        {
+          "text": "No Brasil, o Arcadismo floresceu sobretudo no litoral açucareiro da Bahia.",
+          "isTrue": false,
+          "explanation": "Floresceu em Minas Gerais, no ciclo do ouro, com o grupo mineiro."
+        },
+        {
+          "text": "Vários poetas árcades brasileiros participaram da Inconfidência Mineira.",
+          "isTrue": true,
+          "explanation": "Cláudio Manuel da Costa, Gonzaga e Alvarenga Peixoto foram inconfidentes."
+        },
+        {
+          "text": "O amor árcade é exagerado e dramático, como o romântico.",
+          "isTrue": false,
+          "explanation": "É contido, sereno e convencional, seguindo modelos clássicos."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "As três faces da obra de Bocage são:",
+      "options": [
+        "lírica, satírica e erótica",
+        "épica, dramática e jornalística",
+        "pastoril, mística e científica",
+        "romântica, realista e simbolista"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sonetos líricos intensos, sátiras ferinas e poesia erótica e libertina compõem a obra bocagiana."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com sua obra ou marca.",
+      "pairs": [
+        {
+          "term": "Cláudio Manuel da Costa",
+          "meaning": "Obras, de 1768, e Vila Rica"
+        },
+        {
+          "term": "Tomás Antônio Gonzaga",
+          "meaning": "Marília de Dirceu e Cartas Chilenas"
+        },
+        {
+          "term": "Basílio da Gama",
+          "meaning": "O Uraguai"
+        },
+        {
+          "term": "Santa Rita Durão",
+          "meaning": "Caramuru"
+        },
+        {
+          "term": "Bocage",
+          "meaning": "sonetos líricos e sátiras, Elmano Sadino"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Gonzaga foi degredado para Moçambique após a Inconfidência.",
+          "isTrue": true,
+          "explanation": "Preso em 1789, Gonzaga foi degredado para a África, onde morreu."
+        },
+        {
+          "text": "Marília de Dirceu é um romance romântico em prosa.",
+          "isTrue": false,
+          "explanation": "É poesia lírica árcade em liras, ainda que a parte final seja mais sentimental."
+        },
+        {
+          "text": "As Cartas Chilenas criticam, sob disfarce, o governador de Minas.",
+          "isTrue": true,
+          "explanation": "O cenário chileno protege o autor; o alvo real é Luís da Cunha Meneses."
+        },
+        {
+          "text": "O Uraguai, de Basílio da Gama, valoriza o indígena e critica os jesuítas.",
+          "isTrue": true,
+          "explanation": "É a épica nativista sobre as guerras guaraníticas."
+        }
+      ]
+    }
+  ]
+}

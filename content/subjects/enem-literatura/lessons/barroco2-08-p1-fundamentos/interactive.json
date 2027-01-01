@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O apelido Boca do Inferno, dado a Gregório de Matos, deve-se sobretudo a:",
+      "options": [
+        "seus sermões pregados na Capela Real",
+        "sua poesia satírica contra autoridades e costumes da Bahia",
+        "sua defesa das missões jesuíticas",
+        "seus poemas de natureza idealizada"
+      ],
+      "answerIndex": 1,
+      "explanation": "A sátira contra governadores, juízes, padres e falsos nobres rendeu o apelido; sermões e missões são o campo de Vieira."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Cultismo",
+          "meaning": "jogo com as palavras e imagens sensoriais"
+        },
+        {
+          "term": "Conceptismo",
+          "meaning": "jogo com as ideias e raciocínio lógico"
+        },
+        {
+          "term": "Antítese",
+          "meaning": "aproximação de ideias opostas"
+        },
+        {
+          "term": "Alegoria",
+          "meaning": "imagem conhecida que significa outra coisa"
+        },
+        {
+          "term": "Vanitas",
+          "meaning": "vaidade e vazio das coisas terrenas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A poesia de Gregório divide-se em satírica, lírica e religiosa.",
+          "isTrue": true,
+          "explanation": "São as três vertentes clássicas da obra gregoriana."
+        },
+        {
+          "text": "Vieira é associado sobretudo ao cultismo gongórico.",
+          "isTrue": false,
+          "explanation": "Vieira é o grande nome do conceptismo, o jogo de ideias."
+        },
+        {
+          "text": "No Sermão aos Peixes, a alegoria critica a exploração dos indígenas.",
+          "isTrue": true,
+          "explanation": "Os peixes grandes que devoram os pequenos representam os poderosos exploradores."
+        },
+        {
+          "text": "Linguagem carregada de antíteses e culpa indica Arcadismo.",
+          "isTrue": false,
+          "explanation": "Tensão, excesso e culpa são marcas do Barroco; o Arcadismo busca equilíbrio."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma onda passa do ar para a água e sua velocidade aumenta. O que acontece com frequência e comprimento de onda?",
+      "options": [
+        "A frequência aumenta e o comprimento de onda fica igual.",
+        "A frequência fica igual e o comprimento de onda aumenta.",
+        "A frequência diminui e o comprimento de onda diminui.",
+        "Frequência e comprimento de onda ficam iguais."
+      ],
+      "answerIndex": 1,
+      "explanation": "A frequência é determinada pela fonte e não muda na refração; como a velocidade aumenta, o comprimento de onda aumenta na mesma proporção."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada fenômeno com sua descrição.",
+      "pairs": [
+        {
+          "term": "Difração",
+          "meaning": "contornar obstáculos e espalhar-se por aberturas"
+        },
+        {
+          "term": "Interferência destrutiva",
+          "meaning": "amplitudes se cancelam em oposição de fase"
+        },
+        {
+          "term": "Polarização",
+          "meaning": "vibração transversal restrita a um plano"
+        },
+        {
+          "term": "Ressonância",
+          "meaning": "excitação na frequência natural do sistema"
+        },
+        {
+          "term": "Efeito Doppler",
+          "meaning": "frequência percebida muda com movimento relativo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Som alto, no sentido físico, é som agudo, ligado à frequência.",
+          "isTrue": true,
+          "explanation": "Altura depende da frequência; intensidade, ligada à amplitude, distingue som forte de fraco."
+        },
+        {
+          "text": "Na refração, a frequência da onda muda junto com a velocidade.",
+          "isTrue": false,
+          "explanation": "A frequência é da fonte; quem muda é o comprimento de onda."
+        },
+        {
+          "text": "O som no ar pode ser polarizado como a luz.",
+          "isTrue": false,
+          "explanation": "Polarização exige onda transversal; o som no ar é longitudinal."
+        },
+        {
+          "text": "Na aproximação entre fonte e observador, a frequência percebida aumenta.",
+          "isTrue": true,
+          "explanation": "As frentes de onda chegam mais juntas, e o som parece mais agudo."
+        }
+      ]
+    }
+  ]
+}

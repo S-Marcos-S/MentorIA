@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A máscara pastoril, para um ouvidor como Gonzaga, funcionava sobretudo como:",
+      "options": [
+        "registro documental do trabalho no campo",
+        "estratégia para dizer, em voz simples, o que o cargo não comportava",
+        "prova de que ele abandonou a magistratura",
+        "imitação sem qualquer função local"
+      ],
+      "answerIndex": 1,
+      "explanation": "A voz do pastor Dirceu permitia ao magistrado expressar desejo de vida modesta e crítica à ambição."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Formação",
+          "meaning": "literatura contínua no Brasil, entre colônia e nação"
+        },
+        {
+          "term": "Nativismo incipiente",
+          "meaning": "experiência brasileira dentro das formas europeias"
+        },
+        {
+          "term": "Circulação manuscrita",
+          "meaning": "poema que passa de mão em mão, como as Cartas Chilenas"
+        },
+        {
+          "term": "Parte III de Marília de Dirceu",
+          "meaning": "autenticidade discutida pela crítica"
+        },
+        {
+          "term": "Anacronismo",
+          "meaning": "cobrar dos árcades valores de outro século"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Inconfidência Mineira foi a independência de todo o Brasil, consumada em 1789.",
+          "isTrue": false,
+          "explanation": "Foi uma conspiração mineira denunciada antes de eclodir."
+        },
+        {
+          "text": "A autoria das Cartas Chilenas foi discutida por circular anônima em manuscritos.",
+          "isTrue": true,
+          "explanation": "Só estudos do século XX consolidaram a atribuição a Gonzaga."
+        },
+        {
+          "text": "A dor das liras da prisão transforma Gonzaga em autor romântico.",
+          "isTrue": false,
+          "explanation": "A forma regular e a linguagem clara mantêm o Arcadismo."
+        },
+        {
+          "text": "Os montes ásperos de Cláudio indicam experiência brasileira no modelo clássico.",
+          "isTrue": true,
+          "explanation": "É o nativismo incipiente do Arcadismo mineiro."
+        }
+      ]
+    }
+  ]
+}

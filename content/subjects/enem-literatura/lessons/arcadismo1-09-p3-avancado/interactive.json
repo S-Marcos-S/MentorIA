@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que o bucolismo árcade é uma fantasia de classe significa que:",
+      "options": [
+        "os poetas eram camponeses pobres",
+        "a vida simples celebrada apaga o trabalho real e a escravidão, sendo encenação da elite letrada",
+        "o campo brasileiro era exatamente como o poema descreve",
+        "os pastores existiam nas fazendas mineiras"
+      ],
+      "answerIndex": 1,
+      "explanation": "O pastor não trabalha: canta e descansa. É o refúgio imaginário de quem podia fingir simplicidade."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada traço com o movimento correspondente.",
+      "pairs": [
+        {
+          "term": "Antítese e tensão entre fé e prazer",
+          "meaning": "Barroco"
+        },
+        {
+          "term": "Clareza, equilíbrio e carpe diem medido",
+          "meaning": "Arcadismo"
+        },
+        {
+          "term": "Eu exagerado e nacionalismo",
+          "meaning": "Romantismo"
+        },
+        {
+          "term": "Angústia pessoal em soneto clássico",
+          "meaning": "pré-romantismo de Bocage"
+        },
+        {
+          "term": "Valorização da terra e do indígena na épica",
+          "meaning": "nativismo árcade"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O carpe diem árcade é hedonismo desenfreado.",
+          "isTrue": false,
+          "explanation": "É gozo medido e racional do presente, dentro do equilíbrio."
+        },
+        {
+          "text": "O nativismo árcade prepara o indianismo romântico.",
+          "isTrue": true,
+          "explanation": "O Uraguai e Caramuru ensinam a literatura a olhar para a terra e o indígena."
+        },
+        {
+          "text": "Todos os poemas dos mineiros são panfletos políticos.",
+          "isTrue": false,
+          "explanation": "A maioria é lírica convencional; a crítica aparece sobretudo na sátira."
+        },
+        {
+          "text": "A natureza árcade brasileira é descrição realista da mineração.",
+          "isTrue": false,
+          "explanation": "É cenário idealizado de modelos europeus, que apaga a colônia real."
+        }
+      ]
+    }
+  ]
+}

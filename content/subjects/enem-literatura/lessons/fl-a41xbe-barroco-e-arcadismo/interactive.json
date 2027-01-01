@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um poema em que Dirceu convida Marília a viver com simplicidade no campo exemplifica:",
+      "options": [
+        "a angústia e a antítese do Barroco",
+        "o bucolismo e o equilíbrio do Arcadismo",
+        "o sentimentalismo exagerado do Romantismo",
+        "a denúncia social do romance de 1930"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dirceu e Marília são pseudônimos pastoris de Gonzaga, e o convite à vida simples resume o programa árcade."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Glauceste Satúrnio",
+          "meaning": "pseudônimo pastoril de Cláudio Manuel da Costa"
+        },
+        {
+          "term": "Dirceu",
+          "meaning": "pseudônimo pastoril de Tomás Antônio Gonzaga"
+        },
+        {
+          "term": "Fugere urbem",
+          "meaning": "fuga da cidade e de sua ambição"
+        },
+        {
+          "term": "Locus amoenus",
+          "meaning": "lugar ameno da paisagem pastoril"
+        },
+        {
+          "term": "Aurea mediocritas",
+          "meaning": "elogio da vida equilibrada e modesta"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As Obras Poéticas de Cláudio Manuel da Costa, de 1768, abrem o Arcadismo brasileiro.",
+          "isTrue": true,
+          "explanation": "1768 é o marco inicial convencional do período."
+        },
+        {
+          "text": "Marília era uma pastora real que Gonzaga conheceu no campo.",
+          "isTrue": false,
+          "explanation": "Marília é o nome pastoril de Maria Doroteia, jovem da elite de Vila Rica."
+        },
+        {
+          "text": "O Arcadismo reage ao exagero barroco com simplicidade e equilíbrio.",
+          "isTrue": true,
+          "explanation": "É a reação neoclássica, sob influência do Iluminismo."
+        },
+        {
+          "text": "Gonzaga morreu na prisão em 1789, como Cláudio.",
+          "isTrue": false,
+          "explanation": "Gonzaga foi degredado para Moçambique e morreu por volta de 1810."
+        }
+      ]
+    }
+  ]
+}

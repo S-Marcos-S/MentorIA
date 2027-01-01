@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Reflexão de ondas em cordas",
-    "question": "Dois pulsos idênticos propagam-se em cordas iguais, um em direção a uma extremidade fixa e outro a uma extremidade livre. Assinale a descrição correta da onda e das reflexões.",
+    "topic": "Equação fundamental",
+    "question": "Uma onda sonora no ar tem comprimento de onda $\\lambda = 0{,}50\\ \\text{m}$ e frequência $f = 680\\ \\text{Hz}$. Sua velocidade de propagação é:",
     "options": [
-      "Onda mecânica longitudinal; a extremidade fixa inverte a fase, e a livre não inverte.",
-      "Onda mecânica transversal; a extremidade fixa não inverte a fase, e a livre inverte.",
-      "Onda mecânica transversal; a extremidade fixa inverte a fase, e a livre não inverte.",
-      "Onda eletromagnética transversal; a extremidade fixa inverte a fase, e a livre não inverte."
+      "$170\\ \\text{m/s}$",
+      "$3400\\ \\text{m/s}$",
+      "$340\\ \\text{m/s}$",
+      "$1360\\ \\text{m/s}$",
+      "$680\\ \\text{m/s}$"
     ],
     "answerIndex": 2,
-    "explanation": "A onda na corda é mecânica transversal. Na reflexão, a extremidade fixa inverte a fase, enquanto a livre não inverte; a alternativa mais tentadora erra ao trocar exatamente essas duas condições."
+    "explanation": "Pela equação fundamental, $v = \\lambda \\cdot f = 0{,}50 \\cdot 680 = 340\\ \\text{m/s}$. Dividir frequência por comprimento de onda daria $1360$, e multiplicar por dez a mais daria $3400$; $170$ resulta de usar metade do comprimento de onda.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Altura e intensidade do som",
-    "question": "Um som é modificado em duas etapas independentes: primeiro, aumenta-se apenas sua frequência; depois, voltando à condição inicial, aumenta-se apenas sua amplitude. Assinale o efeito direto de cada etapa, na ordem apresentada.",
+    "topic": "Período e frequência",
+    "question": "Uma fonte oscila com frequência de $50\\ \\text{Hz}$. O período de cada oscilação é:",
     "options": [
-      "Aumenta a altura, tornando-o mais agudo; depois, aumenta a intensidade, com maior volume.",
-      "Aumenta a altura, tornando-o mais agudo; depois, aumenta novamente a altura, com maior volume.",
-      "Aumenta a intensidade, com maior volume; depois, aumenta a altura, tornando-o mais agudo.",
-      "Aumenta a altura, tornando-o mais grave; depois, aumenta a intensidade, com maior volume."
+      "$0{,}02\\ \\text{s}$",
+      "$0{,}20\\ \\text{s}$",
+      "$2{,}0\\ \\text{s}$",
+      "$50\\ \\text{s}$",
+      "$0{,}005\\ \\text{s}$"
     ],
     "answerIndex": 0,
-    "explanation": "A altura relaciona-se à frequência, e som alto é sinônimo de agudo; a intensidade relaciona-se à amplitude e ao volume. A alternativa que atribui maior volume ao aumento da frequência e som mais agudo ao aumento da amplitude inverte as duas relações."
+    "explanation": "O período é o inverso da frequência: $T = \\dfrac{1}{f} = \\dfrac{1}{50} = 0{,}02\\ \\text{s}$. Os demais valores erram a casa decimal ou confundem período com a própria frequência.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Pulso, onda e classificação",
-    "question": "Uma sequência periódica de pulsos exige um meio material para se propagar, e nela a propagação de Ɛ é paralela à perturbação. Assinale a caracterização completa e correta dessa propagação.",
+    "topic": "Qualidades do som",
+    "question": "Ao girar o botão de volume de um aparelho, sem trocar a nota tocada, altera-se principalmente:",
     "options": [
-      "É uma onda mecânica longitudinal e transporta Ɛ acompanhada de matéria.",
-      "É uma onda mecânica transversal e transporta Ɛ sem transportar matéria.",
-      "É um pulso mecânico longitudinal e transporta Ɛ sem transportar matéria.",
-      "É uma onda mecânica longitudinal e transporta Ɛ sem transportar matéria."
+      "a altura do som, que fica mais aguda",
+      "o timbre, que passa a ser de outro instrumento",
+      "a frequência emitida pela fonte",
+      "a intensidade do som, ligada à amplitude",
+      "a velocidade do som no ar"
     ],
     "answerIndex": 3,
-    "explanation": "Sequência periódica de pulsos é onda; exigir meio material indica natureza mecânica, e propagação de Ɛ paralela à perturbação indica forma longitudinal. Há transporte de Ɛ sem transporte de matéria. A alternativa transversal erra porque, nesse caso, a propagação seria perpendicular à perturbação."
+    "explanation": "Volume é intensidade, ligada à amplitude da onda. A altura depende da frequência, que não mudou porque a nota é a mesma; o timbre identifica a fonte, e a velocidade do som depende do meio e da temperatura.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-1-fl-17j",
-    "topic": "Tubos sonoros",
-    "question": "Dois tubos de mesmo comprimento L, um fechado e um aberto, vibram ambos no 3º harmônico. Considerando as relações entre L e o comprimento de onda e as extremidades de cada tubo, o que se pode afirmar?",
+    "id": "q-4",
+    "topic": "Classificação das ondas",
+    "question": "O som que se propaga no ar é classificado como onda:",
     "options": [
-      "O tubo fechado tem λ = 4L/3 e o aberto, λ = 2L/3; no fechado há ventre na extremidade fechada e nó na aberta, e no aberto há nó nas duas extremidades.",
-      "O tubo fechado tem λ = 2L/3 e o aberto, λ = 4L/3; no fechado há nó na extremidade fechada e ventre na aberta, e no aberto há ventre nas duas extremidades.",
-      "O tubo fechado tem λ = 4L/3 e o aberto, λ = 2L/3; no fechado há nó na extremidade fechada e ventre na aberta, e no aberto há ventre nas duas extremidades.",
-      "Os dois tubos têm λ = 2L/3, pois possuem o mesmo L e o mesmo harmônico; no fechado há nó na extremidade fechada e ventre na aberta, e no aberto há ventre nas duas."
-    ],
-    "answerIndex": 2,
-    "explanation": "No tubo fechado, λ = 4L/n, com nó na extremidade fechada e ventre na aberta; no aberto, λ = 2L/n, com ventre nas duas extremidades. Para n = 3, obtêm-se 4L/3 e 2L/3, respectivamente. A alternativa que iguala os comprimentos de onda erra ao aplicar a mesma relação aos dois tubos, ignorando que a fórmula do tubo fechado é diferente."
-  },
-  {
-    "id": "q-2-fl-17j",
-    "topic": "Efeito Doppler e altura do som",
-    "question": "Um observador parado ouve a sirene de uma ambulância que primeiro se aproxima dele e depois se afasta. Sem considerar a mudança de volume causada pela distância, como interpretar a alteração percebida no som?",
-    "options": [
-      "Na aproximação, o comprimento de onda percebido é menor e a frequência é maior, com som mais agudo; no afastamento, ocorre o inverso, em uma variação de altura ligada à frequência.",
-      "Na aproximação, o comprimento de onda percebido é menor e a frequência é maior, com som mais agudo; no afastamento, ocorre o inverso, em uma variação de intensidade ligada à amplitude.",
-      "Na aproximação, o comprimento de onda percebido é menor e a frequência é maior, com som mais grave; no afastamento, a frequência é menor e o som fica mais agudo, por variação de intensidade.",
-      "Na aproximação, o comprimento de onda percebido é maior e a frequência é menor, com som mais grave; no afastamento, ocorre o inverso, em uma variação de altura ligada à frequência."
-    ],
-    "answerIndex": 0,
-    "explanation": "Na aproximação, o comprimento de onda percebido diminui e a frequência aumenta, tornando o som mais agudo; no afastamento, o comprimento de onda aumenta e a frequência diminui, tornando-o mais grave. Agudo e grave dizem respeito à altura, ligada à frequência, e não à intensidade, ligada ao volume e à amplitude, que é a confusão da alternativa mais tentadora."
-  },
-  {
-    "id": "q-3-fl-17j",
-    "topic": "Interferência de ondas",
-    "question": "Duas ondas sonoras de mesmo comprimento de onda chegam a dois pontos: em P, a diferença entre as distâncias percorridas por elas é 1,5λ; em Q, essa diferença é 2λ. O que ocorre em cada ponto quanto ao tipo de interferência e à amplitude resultante?",
-    "options": [
-      "Em P e em Q, a interferência é destrutiva, com amplitude igual à diferença entre as amplitudes, pois a construtiva só ocorreria se a diferença de percursos fosse nula.",
-      "Em P, a interferência é destrutiva, com amplitude igual à diferença entre as amplitudes; em Q, é construtiva, com amplitude igual à soma das amplitudes.",
-      "Em P, a interferência é destrutiva, com amplitude igual à soma das amplitudes; em Q, é construtiva, com amplitude igual à diferença entre as amplitudes.",
-      "Em P, a interferência é construtiva, com amplitude igual à soma das amplitudes; em Q, é destrutiva, com amplitude igual à diferença entre as amplitudes."
+      "eletromagnética transversal",
+      "mecânica longitudinal",
+      "mecânica transversal",
+      "eletromagnética longitudinal",
+      "mecânica que se propaga no vácuo"
     ],
     "answerIndex": 1,
-    "explanation": "A diferença de 1,5λ corresponde a um número quebrado de comprimentos de onda, produzindo interferência destrutiva em P e amplitude resultante igual à diferença. A diferença de 2λ é um número inteiro de comprimentos de onda, produzindo interferência construtiva em Q e amplitude igual à soma; a alternativa tentadora acerta os tipos, mas troca soma e diferença."
+    "explanation": "O som exige meio material, portanto é mecânico, e suas compressões e rarefações vibram na direção da propagação, portanto é longitudinal. Ondas eletromagnéticas são sempre transversais e não precisam de meio.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Refração",
+    "question": "Uma onda de frequência constante passa de um meio para outro em que sua velocidade dobra. Nesse novo meio, o comprimento de onda:",
+    "options": [
+      "cai à metade",
+      "fica igual",
+      "quadruplica",
+      "cai a um quarto",
+      "dobra"
+    ],
+    "answerIndex": 4,
+    "explanation": "A frequência é da fonte e não muda na refração. Como $\\lambda = \\dfrac{v}{f}$, se a velocidade dobra com a mesma frequência, o comprimento de onda também dobra. Cair à metade seria o efeito de dobrar a frequência, não a velocidade.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Interferência",
+    "question": "Duas fontes coerentes emitem ondas de comprimento de onda $\\lambda$. Num ponto em que a diferença de caminho entre as ondas é $1{,}5 \\cdot \\lambda$, a interferência é:",
+    "options": [
+      "construtiva, com amplitude máxima",
+      "nula em qualquer ponto",
+      "destrutiva, com cancelamento das amplitudes",
+      "construtiva apenas se houver polarização",
+      "impossível, pois ondas não se superpõem"
+    ],
+    "answerIndex": 2,
+    "explanation": "Diferença de caminho igual a número ímpar de meios comprimentos de onda, como $1{,}5 \\cdot \\lambda$, coloca as ondas em oposição de fase: interferência destrutiva. Construtiva exige diferença igual a número inteiro de comprimentos de onda.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Efeito Doppler",
+    "question": "Uma sirene emite $612\\ \\text{Hz}$ e aproxima-se de um observador parado a $34\\ \\text{m/s}$. Com a velocidade do som de $340\\ \\text{m/s}$, a frequência percebida é:",
+    "options": [
+      "$680\\ \\text{Hz}$",
+      "$612\\ \\text{Hz}$",
+      "$556\\ \\text{Hz}$",
+      "$646\\ \\text{Hz}$",
+      "$578\\ \\text{Hz}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Na aproximação da fonte, $f' = f \\cdot \\dfrac{v}{v - v_F} = 612 \\cdot \\dfrac{340}{306} = 680\\ \\text{Hz}$, som mais agudo. O valor $556\\ \\text{Hz}$ corresponderia ao afastamento, e $612\\ \\text{Hz}$ ignoraria o efeito Doppler.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Nível sonoro",
+    "question": "Um som tem intensidade $I = 10^{-8}\\ \\text{W/m}^2$. Sendo a referência $I_0 = 10^{-12}\\ \\text{W/m}^2$, seu nível de intensidade sonora é:",
+    "options": [
+      "$4\\ \\text{dB}$",
+      "$80\\ \\text{dB}$",
+      "$10\\ \\text{dB}$",
+      "$40\\ \\text{dB}$",
+      "$120\\ \\text{dB}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\beta = 10 \\cdot \\log\\left(\\dfrac{10^{-8}}{10^{-12}}\\right) = 10 \\cdot \\log\\left(10^{4}\\right) = 40\\ \\text{dB}$. Contar apenas as ordens de grandeza daria $4$, sem o fator dez da definição em decibéis.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Equação de Taylor",
+    "question": "Uma corda de comprimento $0{,}50\\ \\text{m}$, densidade linear $\\mu = 0{,}010\\ \\text{kg/m}$ e tração $F = 100\\ \\text{N}$ vibra em seu modo fundamental, com nós nas extremidades. A frequência fundamental é:",
+    "options": [
+      "$50\\ \\text{Hz}$",
+      "$100\\ \\text{Hz}$",
+      "$200\\ \\text{Hz}$",
+      "$25\\ \\text{Hz}$",
+      "$400\\ \\text{Hz}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pela equação de Taylor, $v = \\sqrt{\\dfrac{F}{\\mu}} = \\sqrt{\\dfrac{100}{0{,}010}} = 100\\ \\text{m/s}$. No fundamental, $\\lambda = 2 \\cdot 0{,}50 = 1{,}0\\ \\text{m}$, logo $f = \\dfrac{v}{\\lambda} = 100\\ \\text{Hz}$. Usar $\\lambda = 0{,}50\\ \\text{m}$ daria o dobro, $200\\ \\text{Hz}$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Efeito Doppler",
+    "question": "Uma fonte emite $680\\ \\text{Hz}$ aproximando-se a $34\\ \\text{m/s}$ de um observador que se afasta dela também a $34\\ \\text{m/s}$, na mesma direção. Com som a $340\\ \\text{m/s}$, a frequência percebida é:",
+    "options": [
+      "$756\\ \\text{Hz}$",
+      "$612\\ \\text{Hz}$",
+      "$748\\ \\text{Hz}$",
+      "$646\\ \\text{Hz}$",
+      "$680\\ \\text{Hz}$, pois os dois efeitos se compensam exatamente"
+    ],
+    "answerIndex": 4,
+    "explanation": "$f' = 680 \\cdot \\dfrac{340 - 34}{340 - 34} = 680 \\cdot \\dfrac{306}{306} = 680\\ \\text{Hz}$. O afastamento do observador reduz o numerador na mesma medida em que a aproximação da fonte reduz o denominador, e os efeitos se compensam. As demais alternativas consideram só um dos movimentos.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Interferência",
+    "question": "Dois alto-falantes emitem em fase um som de $400\\ \\text{Hz}$ no ar, onde a velocidade é $340\\ \\text{m/s}$. Num ponto em que a diferença de caminho é $1{,}275\\ \\text{m}$, observa-se:",
+    "options": [
+      "interferência construtiva, pois a diferença é maior que um comprimento de onda",
+      "som com o dobro da frequência",
+      "interferência destrutiva, com cancelamento do som",
+      "polarização do som",
+      "ressonância dos alto-falantes"
+    ],
+    "answerIndex": 2,
+    "explanation": "O comprimento de onda é $\\lambda = \\dfrac{340}{400} = 0{,}85\\ \\text{m}$. A diferença de caminho vale $\\dfrac{1{,}275}{0{,}85} = 1{,}5$ comprimento de onda, número ímpar de meios comprimentos de onda: oposição de fase e interferência destrutiva. Som não se polariza, pois é longitudinal.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Nível sonoro",
+    "question": "Uma fonte sonora pontual produz nível de $80\\ \text{dB}$ a certa distância. Ao dobrar a distância até a fonte, mantidas as demais condições, o nível passa a ser aproximadamente:",
+    "options": [
+      "$74\\ \\text{dB}$",
+      "$40\\ \\text{dB}$",
+      "$77\\ \\text{dB}$",
+      "$86\\ \\text{dB}$",
+      "$80\\ \\text{dB}$, pois decibel não depende da distância"
+    ],
+    "answerIndex": 0,
+    "explanation": "A intensidade cai com o quadrado da distância: dobrar a distância reduz a intensidade a um quarto. A variação do nível é $10 \\cdot \\log\\left(\\dfrac{1}{4}\\right) \\approx -6\\ \\text{dB}$, logo o nível vai de $80$ para cerca de $74\\ \\text{dB}$. Cair à metade, $40\\ \\text{dB}$, trataria a escala logarítmica como linear.",
+    "difficulty": "dificil"
   }
 ]

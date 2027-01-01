@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No soneto A cada canto um grande conselheiro, a enumeração de tipos sociais produz o efeito de:",
+      "options": [
+        "multidão corrupta em que todos querem governar mal",
+        "harmonia política da Bahia colonial",
+        "elogio aos conselheiros do rei",
+        "descrição neutra da cidade"
+      ],
+      "answerIndex": 0,
+      "explanation": "A lista de tipos mostra a inversão de valores como sistema, não como desvio isolado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada sermão com seu alvo central.",
+      "pairs": [
+        {
+          "term": "Sermão da Sexagésima",
+          "meaning": "pregadores vaidosos e obscuros"
+        },
+        {
+          "term": "Sermão aos Peixes",
+          "meaning": "colonos que exploram indígenas"
+        },
+        {
+          "term": "Sermão do Bom Ladrão",
+          "meaning": "corrupção e impunidade pública"
+        },
+        {
+          "term": "Triste Bahia",
+          "meaning": "decadência econômica e moral da cidade"
+        },
+        {
+          "term": "Soneto do arrependimento",
+          "meaning": "a própria culpa do eu lírico"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Sexagésima é um sermão sobre a arte de pregar.",
+          "isTrue": true,
+          "explanation": "É metalinguístico: fala de pregar pregando e defende clareza."
+        },
+        {
+          "text": "Vieira defendeu a abolição universal e moderna da escravidão.",
+          "isTrue": false,
+          "explanation": "Defendeu indígenas e cristãos-novos, mas aceitava a escravidão africana em seu tempo."
+        },
+        {
+          "text": "A linguagem crua da sátira aumentava sua circulação e ofensa.",
+          "isTrue": true,
+          "explanation": "O vocabulário da rua aproximava o poema da fala real da cidade."
+        },
+        {
+          "text": "Antíteses no poema são enfeite sem função.",
+          "isTrue": false,
+          "explanation": "Elas expressam a tensão e a decadência, carregando o conflito de ideias."
+        }
+      ]
+    }
+  ]
+}

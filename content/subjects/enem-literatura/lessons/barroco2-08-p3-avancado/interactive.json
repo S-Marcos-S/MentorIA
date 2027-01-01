@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A variedade extrema de tons na obra atribuída a Gregório explica-se, em parte, porque:",
+      "options": [
+        "ele publicou muitos livros em vida com estilos distintos",
+        "os poemas circularam em manuscritos e tradição oral, com autoria por vezes duvidosa",
+        "ele escreveu apenas para a corte de Lisboa",
+        "a obra foi traduzida do latim no século XVIII"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sem livro publicado em vida, a obra foi reconstruída de códices e cópias, com atribuições nem sempre seguras."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua descrição.",
+      "pairs": [
+        {
+          "term": "Vitupério",
+          "meaning": "discurso de injúria que corrige pelo riso e pela vergonha"
+        },
+        {
+          "term": "Quinto Império",
+          "meaning": "império universal e português anunciado nas profecias de Vieira"
+        },
+        {
+          "term": "Arrependimento argumentativo",
+          "meaning": "culpa negociada com Deus pela teologia da misericórdia"
+        },
+        {
+          "term": "Letrado colonial",
+          "meaning": "posição de Gregório, formado em Coimbra e frustrado na Bahia"
+        },
+        {
+          "term": "Fronteira porosa",
+          "meaning": "cultismo e conceptismo como tendências, não essências"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Vieira foi preso pela Inquisição também por suas ideias proféticas.",
+          "isTrue": true,
+          "explanation": "O processo de 1665 a 1667 envolveu o profetismo e a defesa dos cristãos-novos."
+        },
+        {
+          "text": "A sátira gregoriana questionava a escravidão que sustentava a Bahia.",
+          "isTrue": false,
+          "explanation": "Ele critica ganância e corrupção sem romper com a ordem escravista."
+        },
+        {
+          "text": "Gregório pode raciocinar como conceptista nos sonetos religiosos.",
+          "isTrue": true,
+          "explanation": "Ele encadeia premissas até a conclusão paradoxal do perdão."
+        },
+        {
+          "text": "Alternativas com sempre e nunca costumam descrever bem esses autores.",
+          "isTrue": false,
+          "explanation": "Os dois oscilam; a alternativa que reconhece a tensão costuma vencer."
+        }
+      ]
+    }
+  ]
+}
