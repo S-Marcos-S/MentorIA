@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O fusionismo do Classicismo português é:",
+      "options": [
+        "a rejeição completa da religião",
+        "a convivência de valores medievais e renascentistas, fé e mitologia",
+        "a fusão de verso livre e soneto",
+        "o abandono da medida nova"
+      ],
+      "answerIndex": 1,
+      "explanation": "Portugal renascentista mantém a fé cristã e a herança medieval ao lado dos modelos antigos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua leitura avançada.",
+      "pairs": [
+        {
+          "term": "Vênus e Baco",
+          "meaning": "alegoria das forças em disputa pelo destino português"
+        },
+        {
+          "term": "Polifonia",
+          "meaning": "muitas vozes que julgam a empresa marítima"
+        },
+        {
+          "term": "Desconcerto do mundo",
+          "meaning": "crise da ideia de ordem dentro da forma clássica"
+        },
+        {
+          "term": "Soneto argumentativo",
+          "meaning": "quartetos apresentam, tercetos giram a chave"
+        },
+        {
+          "term": "Adamastor",
+          "meaning": "construção simbólica do medo do desconhecido"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Dom Sebastião morreu em Alcácer-Quibir, em 1578.",
+          "isTrue": true,
+          "explanation": "O desastre antecede a perda da independência, em 1580."
+        },
+        {
+          "text": "Os Lusíadas são uma reportagem fiel dos fatos da viagem.",
+          "isTrue": false,
+          "explanation": "Camões seleciona, idealiza e inventa episódios segundo o modelo épico."
+        },
+        {
+          "text": "O Barroco herdou e extremou as antíteses camonianas.",
+          "isTrue": true,
+          "explanation": "O jogo de opostos barroco nasce dessa matriz clássica."
+        },
+        {
+          "text": "O Classicismo português foi anticlerical e ateu.",
+          "isTrue": false,
+          "explanation": "O fusionismo mantém fé e mitologia lado a lado."
+        }
+      ]
+    }
+  ]
+}

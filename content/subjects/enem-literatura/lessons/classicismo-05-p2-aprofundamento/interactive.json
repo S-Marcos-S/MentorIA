@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O herói de Os Lusíadas é:",
+      "options": [
+        "apenas Vasco da Gama",
+        "o povo português, os lusíadas do título",
+        "o rei Dom Sebastião",
+        "o gigante Adamastor"
+      ],
+      "answerIndex": 1,
+      "explanation": "Gama comanda a viagem narrada, mas o poema celebra os portugueses ao longo de sua história."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada episódio com sua função.",
+      "pairs": [
+        {
+          "term": "Inês de Castro",
+          "meaning": "trágico amoroso dentro da épica"
+        },
+        {
+          "term": "Adamastor",
+          "meaning": "perigo e medo do mar desconhecido"
+        },
+        {
+          "term": "Velho do Restelo",
+          "meaning": "crítica à ambição das navegações"
+        },
+        {
+          "term": "Ilha dos Amores",
+          "meaning": "recompensa dos navegadores"
+        },
+        {
+          "term": "Consílio dos deuses",
+          "meaning": "disputa mitológica pelo destino da frota"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A epopeia tem dez cantos em oitavas decassílabas.",
+          "isTrue": true,
+          "explanation": "Oitava rima com esquema ABABABCC sustenta todo o poema."
+        },
+        {
+          "text": "O poema é um elogio sem nenhuma crítica.",
+          "isTrue": false,
+          "explanation": "Restelo, Adamastor e o epílogo introduzem crítica e melancolia."
+        },
+        {
+          "text": "Vênus protege e Baco persegue os portugueses.",
+          "isTrue": true,
+          "explanation": "É a disputa central do plano mitológico."
+        },
+        {
+          "text": "A lírica camoniana usa só a medida nova.",
+          "isTrue": false,
+          "explanation": "Camões escreveu também em medida velha, as redondilhas."
+        }
+      ]
+    }
+  ]
+}

@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "REFRAÇÃO — cores, índice e velocidade",
-    "question": "Um aluno compara luz violeta e luz vermelha em meios materiais e tenta relacionar, para cada cor, índice de refração e velocidade de propagação. Qual relação está correta?",
+    "topic": "Índice de refração",
+    "question": "Num vidro de índice de refração $1{,}5$, a velocidade da luz, sendo $c = 3{,}0 \\cdot 10^8\\ \\text{m/s}$, vale:",
     "options": [
-      "Violeta: menor índice e maior velocidade; vermelha: maior índice e menor velocidade.",
-      "Violeta: maior índice e menor velocidade; vermelha: menor índice e maior velocidade.",
-      "Violeta: maior índice e maior velocidade; vermelha: menor índice e menor velocidade.",
-      "Violeta: menor índice e menor velocidade; vermelha: maior índice e maior velocidade."
+      "$4{,}5 \\cdot 10^8\\ \\text{m/s}$",
+      "$3{,}0 \\cdot 10^8\\ \\text{m/s}$",
+      "$2{,}0 \\cdot 10^8\\ \\text{m/s}$",
+      "$1{,}5 \\cdot 10^8\\ \\text{m/s}$",
+      "$1{,}0 \\cdot 10^8\\ \\text{m/s}$"
     ],
-    "answerIndex": 1,
-    "explanation": "A aula associa a luz violeta ao maior índice de refração e à menor velocidade, e a vermelha ao menor índice e à maior velocidade. A alternativa mais tentadora inverte apenas as velocidades, como se maior índice implicasse maior velocidade, contrariando o contraste apresentado."
+    "answerIndex": 2,
+    "explanation": "De $n = \\dfrac{c}{v}$, vem $v = \\dfrac{c}{n} = \\dfrac{3{,}0 \\cdot 10^8}{1{,}5} = 2{,}0 \\cdot 10^8\\ \\text{m/s}$. Multiplicar em vez de dividir daria valor acima de $c$, impossível num meio material.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "REFRAÇÃO — fórmulas",
-    "question": "Ao montar um quadro de revisão, um aluno precisa reproduzir fielmente as denominações das fórmulas destacadas na aula, sem trocar nomes nem qualificativos. Qual lista cumpre essa exigência?",
+    "topic": "Lei de Snell-Descartes",
+    "question": "Um raio passa do ar ($n = 1$) para um vidro ($n = 1{,}5$) com seno do ângulo de incidência igual a $0{,}6$. O seno do ângulo de refração é:",
     "options": [
-      "Lei de Snell-Descartes; profundidade aparente; ângulo limite (L); equação de Halley; vergência equivalente na associação com justaposição.",
-      "Lei de Snell-Descartes; profundidade aparente; ângulo limite (L); equação da vergência equivalente; Halley na associação com justaposição.",
-      "Lei de Snell-Descartes; ângulo limite aparente; profundidade (L); equação de Halley; vergência equivalente na associação com justaposição.",
-      "Lei de Halley; profundidade aparente; ângulo limite (L); equação de Snell-Descartes; vergência equivalente na associação com justaposição."
+      "$0{,}9$",
+      "$0{,}6$",
+      "$0{,}3$",
+      "$1{,}5$",
+      "$0{,}4$"
     ],
-    "answerIndex": 0,
-    "explanation": "A lista fiel reúne lei de Snell-Descartes, profundidade aparente, ângulo limite (L), equação de Halley e vergência equivalente na associação com justaposição. A alternativa mais tentadora mantém quase todos os termos, mas liga a justaposição a Halley e apresenta a vergência como equação, invertendo os qualificativos da aula."
+    "answerIndex": 4,
+    "explanation": "Por Snell-Descartes, $1 \\cdot 0{,}6 = 1{,}5 \\cdot \\operatorname{sen} \\theta_2$, logo $\\operatorname{sen} \\theta_2 = 0{,}4$. O seno diminui porque o raio se aproxima da normal ao entrar no meio mais refringente.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "REFRAÇÃO — lente convergente",
-    "question": "Considere as afirmações sobre casos de imagem formados por uma lente convergente: I. Há imagem virtual, direita e maior, atrás do objeto. II. Há imagem pontual em Ai. III. Há imagem imprópria. IV. Há imagem real, invertida e maior, à direita de Ai. Estão corretas apenas:",
+    "topic": "Desvio do raio",
+    "question": "Um raio inclinado passa da água para o ar. Em relação à normal, o raio refratado:",
     "options": [
-      "I, II e IV.",
-      "II, III e IV.",
-      "I, III e IV.",
-      "I, II e III."
+      "aproxima-se da normal",
+      "mantém o mesmo ângulo de incidência",
+      "não existe, pois sempre há reflexão total",
+      "afasta-se da normal",
+      "passa a viajar ao longo da normal"
+    ],
+    "answerIndex": 3,
+    "explanation": "O ar é menos refringente que a água; a luz acelera e o raio afasta-se da normal. Reflexão total só ocorreria acima do ângulo limite, o que não foi afirmado.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Dispersão",
+    "question": "Num prisma de vidro, comparando luz violeta e luz vermelha, é correto afirmar que a violeta:",
+    "options": [
+      "tem menor índice e maior velocidade",
+      "tem maior índice, menor velocidade e maior desvio",
+      "não sofre refração",
+      "tem a mesma velocidade da vermelha no vidro",
+      "desvia menos que a vermelha"
+    ],
+    "answerIndex": 1,
+    "explanation": "Na dispersão, a violeta tem o maior índice de refração nos meios materiais, portanto a menor velocidade e o maior desvio; a vermelha tem o menor índice e a maior velocidade.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Ângulo limite",
+    "question": "Para um vidro de índice $1{,}5$ em contato com o ar ($n = 1$), o seno do ângulo limite vale aproximadamente:",
+    "options": [
+      "$1{,}5$",
+      "$0{,}50$",
+      "$0{,}67$",
+      "$0{,}33$",
+      "$1{,}0$"
     ],
     "answerIndex": 2,
-    "explanation": "Estão corretas I, III e IV, que reproduzem os casos de imagem virtual, direita e maior atrás do objeto; imagem imprópria; e imagem real, invertida e maior à direita de Ai. A afirmação II é a armadilha porque troca Fi por Ai: a imagem pontual é em Fi, enquanto em Ai a imagem é real, invertida e de mesmo tamanho."
+    "explanation": "$\\operatorname{sen} L = \\dfrac{n_{\\text{menor}}}{n_{\\text{maior}}} = \\dfrac{1}{1{,}5} \\approx 0{,}67$. Inverter a razão daria seno maior que $1$, impossível.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Profundidade aparente",
+    "question": "Um objeto está a $2{,}0\\ \\text{m}$ de profundidade numa piscina. Para um observador no ar olhando quase na vertical, com $n_{\\text{água}} = \\dfrac{4}{3}$ e $n_{\\text{ar}} = 1$, a profundidade aparente é:",
+    "options": [
+      "$2{,}7\\ \\text{m}$",
+      "$2{,}0\\ \\text{m}$",
+      "$1{,}0\\ \\text{m}$",
+      "$1{,}5\\ \\text{m}$",
+      "$0{,}75\\ \\text{m}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\dfrac{p'}{p} = \\dfrac{n_{\\text{observador}}}{n_{\\text{objeto}}} = \\dfrac{1}{4/3} = \\dfrac{3}{4}$, logo $p' = 2{,}0 \\cdot \\dfrac{3}{4} = 1{,}5\\ \\text{m}$: a piscina parece mais rasa.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Equação de Gauss",
+    "question": "Um objeto está a $30\\ \\text{cm}$ de uma lente convergente de distância focal $20\\ \\text{cm}$. A imagem forma-se a:",
+    "options": [
+      "$12\\ \\text{cm}$ da lente",
+      "$60\\ \\text{cm}$ da lente",
+      "$20\\ \\text{cm}$ da lente",
+      "$30\\ \\text{cm}$ da lente",
+      "$10\\ \\text{cm}$ da lente"
+    ],
+    "answerIndex": 1,
+    "explanation": "De Gauss, $\\dfrac{1}{p'} = \\dfrac{1}{f} - \\dfrac{1}{p} = \\dfrac{1}{20} - \\dfrac{1}{30} = \\dfrac{1}{60}$, portanto $p' = 60\\ \\text{cm}$, imagem real, invertida e maior, pois o objeto está entre $A_o$ e $F_o$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Vergência",
+    "question": "Uma lente convergente de distância focal $0{,}50\\ \\text{m}$ é justaposta a uma divergente de vergência $-1{,}0$ dioptria. A vergência equivalente da associação é:",
+    "options": [
+      "$+1{,}0$ dioptria",
+      "$+3{,}0$ dioptrias",
+      "$-1{,}0$ dioptria",
+      "$+0{,}5$ dioptria",
+      "$+2{,}0$ dioptrias"
+    ],
+    "answerIndex": 0,
+    "explanation": "A convergente tem $V = \\dfrac{1}{0{,}50} = +2{,}0$ dioptrias. Na justaposição as vergências se somam: $V_{\\text{eq}} = 2{,}0 - 1{,}0 = +1{,}0$ dioptria.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Aumento linear",
+    "question": "Um objeto de $4\\ \\text{cm}$ está a $15\\ \\text{cm}$ de uma lente convergente de foco $10\\ \\text{cm}$. A imagem tem altura de:",
+    "options": [
+      "$2\\ \\text{cm}$, direita",
+      "$4\\ \\text{cm}$, invertida",
+      "$8\\ \\text{cm}$, direita",
+      "$12\\ \\text{cm}$, invertida",
+      "$8\\ \\text{cm}$, invertida"
+    ],
+    "answerIndex": 4,
+    "explanation": "$\\dfrac{1}{p'} = \\dfrac{1}{10} - \\dfrac{1}{15} = \\dfrac{1}{30}$, logo $p' = 30\\ \\text{cm}$ e $A = -\\dfrac{p'}{p} = -2$. A imagem mede $8\\ \\text{cm}$ e é invertida, como indica o sinal negativo.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Reflexão total",
+    "question": "Um raio dentro de um material de índice $1{,}6$, em contato com outro de índice $1{,}2$, incide na fronteira com seno do ângulo de incidência igual a $0{,}87$. O que ocorre?",
+    "options": [
+      "Refração com afastamento da normal",
+      "Reflexão total, pois a incidência supera o ângulo limite",
+      "Refração sem desvio",
+      "Absorção total da luz",
+      "Reflexão total, pois a luz parte do meio menos refringente"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\operatorname{sen} L = \\dfrac{1{,}2}{1{,}6} = 0{,}75$. Como o seno da incidência, $0{,}87$, é maior, o ângulo supera $L$ e, partindo do meio mais refringente, ocorre reflexão total.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Equação de Halley",
+    "question": "Uma lente biconvexa de vidro ($n = 1{,}5$) no ar tem raios de curvatura de $20\\ \\text{cm}$ nas duas faces. Sua distância focal, pela equação de Halley, é:",
+    "options": [
+      "$40\\ \\text{cm}$",
+      "$10\\ \\text{cm}$",
+      "$5\\ \\text{cm}$",
+      "$20\\ \\text{cm}$",
+      "$80\\ \\text{cm}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\dfrac{1}{f} = (1{,}5 - 1) \\cdot \\left(\\dfrac{1}{0{,}20} + \\dfrac{1}{0{,}20}\\right) = 0{,}5 \\cdot 10 = 5\\ \\text{m}^{-1}$, logo $f = 0{,}20\\ \\text{m} = 20\\ \\text{cm}$.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Snell-Descartes inverso",
+    "question": "Um raio sai da água ($n = \\dfrac{4}{3}$) para o ar ($n = 1$) com seno do ângulo de incidência igual a $0{,}60$. O seno do ângulo de refração e o comportamento do raio são:",
+    "options": [
+      "$0{,}45$; aproxima-se da normal",
+      "$0{,}60$; sem desvio",
+      "$0{,}80$; afasta-se da normal",
+      "$0{,}80$; aproxima-se da normal",
+      "$1{,}20$; afasta-se da normal"
+    ],
+    "answerIndex": 2,
+    "explanation": "Por Snell-Descartes, $\\dfrac{4}{3} \\cdot 0{,}60 = 1 \\cdot \\operatorname{sen} \\theta_2$, logo $\\operatorname{sen} \\theta_2 = 0{,}80$. O seno aumenta porque, ao passar ao meio menos refringente, o raio se afasta da normal.",
+    "difficulty": "dificil"
   }
 ]

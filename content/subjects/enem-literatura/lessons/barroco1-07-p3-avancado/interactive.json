@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A circulação manuscrita dos poemas de Gregório gerou, para a crítica:",
+      "options": [
+        "certeza total sobre a autoria de todos os textos",
+        "problemas de atribuição, pois copistas podiam acrescentar poemas",
+        "a publicação imediata em livro pelo autor",
+        "o desaparecimento completo da obra"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sem edição do autor, a fama atraía sátiras alheias e a autoria de vários poemas é discutida."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada item com sua descrição.",
+      "pairs": [
+        {
+          "term": "Quinto Império",
+          "meaning": "império universal português profetizado por Vieira"
+        },
+        {
+          "term": "Aleijadinho",
+          "meaning": "escultura mineira do século XVIII"
+        },
+        {
+          "term": "Arcadismo",
+          "meaning": "simplicidade pastoril a partir de 1768"
+        },
+        {
+          "term": "Anacronismo",
+          "meaning": "julgar o passado com categorias de outra época"
+        },
+        {
+          "term": "Inquisição",
+          "meaning": "tribunal que processou Vieira nos anos 1660"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Barroco literário baiano e o esplendor mineiro de Aleijadinho são do mesmo século.",
+          "isTrue": false,
+          "explanation": "Literatura seiscentista na Bahia; escultura mineira no século XVIII."
+        },
+        {
+          "text": "Gregório publicou sua obra completa em livro ainda em vida.",
+          "isTrue": false,
+          "explanation": "Os poemas circularam manuscritos e foram reunidos depois."
+        },
+        {
+          "text": "Vieira escreveu obras proféticas além dos sermões.",
+          "isTrue": true,
+          "explanation": "História do Futuro e Clavis Prophetarum tratam do Quinto Império."
+        },
+        {
+          "text": "A forma barroca tinha função de persuasão e poder.",
+          "isTrue": true,
+          "explanation": "Pregar e satirizar eram formas de ação social."
+        }
+      ]
+    }
+  ]
+}

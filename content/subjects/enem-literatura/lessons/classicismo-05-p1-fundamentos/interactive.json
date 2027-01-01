@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A troca do teocentrismo pelo antropocentrismo significa que:",
+      "options": [
+        "a religião desaparece da literatura portuguesa",
+        "o homem, guiado pela razão, passa ao centro do pensamento",
+        "os deuses pagãos viram objeto de culto",
+        "a forma poética deixa de importar"
+      ],
+      "answerIndex": 1,
+      "explanation": "O centro muda para a capacidade humana de conhecer e criar; a fé cristã permanece, e a mitologia é recurso literário."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Medida nova",
+          "meaning": "decassílabo e soneto, vindos da Itália"
+        },
+        {
+          "term": "Medida velha",
+          "meaning": "redondilhas medievais de cinco ou sete sílabas"
+        },
+        {
+          "term": "Humanismo",
+          "meaning": "estudo renovado dos textos da Antiguidade"
+        },
+        {
+          "term": "Sá de Miranda",
+          "meaning": "introdutor do Classicismo em Portugal"
+        },
+        {
+          "term": "Fusionismo",
+          "meaning": "convivência de fé cristã e mitologia pagã"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os Lusíadas foram publicados em 1572.",
+          "isTrue": true,
+          "explanation": "A epopeia de Camões saiu em 1572, dedicada a Dom Sebastião."
+        },
+        {
+          "text": "A mitologia no poema prova a fé pagã de Camões.",
+          "isTrue": false,
+          "explanation": "É convenção épica e recurso literário herdado dos antigos."
+        },
+        {
+          "text": "O soneto tem catorze versos em dois quartetos e dois tercetos.",
+          "isTrue": true,
+          "explanation": "Essa é a arquitetura clássica do soneto petrarquista."
+        },
+        {
+          "text": "Classicismo e Arcadismo são o mesmo movimento.",
+          "isTrue": false,
+          "explanation": "O Arcadismo é do século XVIII, pastoril e iluminista."
+        }
+      ]
+    }
+  ]
+}

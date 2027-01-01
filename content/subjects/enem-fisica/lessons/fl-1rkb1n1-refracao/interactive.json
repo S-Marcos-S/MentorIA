@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um raio de luz passa do ar para a água incidindo inclinado. O raio refratado, em relação à normal,",
+      "options": [
+        "afasta-se da normal, pois a luz acelera na água",
+        "aproxima-se da normal, pois a água é mais refringente que o ar",
+        "mantém a direção, pois só a velocidade muda",
+        "reflete-se totalmente de volta ao ar"
+      ],
+      "answerIndex": 1,
+      "explanation": "A água tem índice maior que o ar; a luz diminui de velocidade e o raio aproxima-se da normal, como prevê a lei de Snell-Descartes."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua descrição.",
+      "pairs": [
+        {
+          "term": "Índice de refração",
+          "meaning": "razão entre c e a velocidade da luz no meio"
+        },
+        {
+          "term": "Ângulo limite",
+          "meaning": "incidência para a qual o refratado sairia rasante"
+        },
+        {
+          "term": "Dispersão",
+          "meaning": "índice depende da cor; violeta desvia mais"
+        },
+        {
+          "term": "Vergência",
+          "meaning": "inverso da distância focal, em dioptrias"
+        },
+        {
+          "term": "Dioptro plano",
+          "meaning": "superfície plana entre dois meios"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na refração, a frequência da luz permanece a mesma.",
+          "isTrue": true,
+          "explanation": "Mudam velocidade e comprimento de onda; a frequência é da fonte."
+        },
+        {
+          "text": "A reflexão total pode ocorrer da água para o ar acima do ângulo limite.",
+          "isTrue": true,
+          "explanation": "A luz parte do meio mais refringente e incide acima de L."
+        },
+        {
+          "text": "A luz vermelha desvia mais que a violeta num prisma.",
+          "isTrue": false,
+          "explanation": "A violeta tem maior índice e desvia mais."
+        },
+        {
+          "text": "Os ângulos de Snell-Descartes são medidos em relação à superfície.",
+          "isTrue": false,
+          "explanation": "São medidos em relação à reta normal."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na Carta de Caminha, o inventário de águas, madeiras e frutos, com registro da ausência de ouro e prata, revela:",
+      "options": [
+        "preocupação estética com a paisagem",
+        "avaliação econômica da terra para a Coroa",
+        "defesa da preservação ambiental",
+        "crítica ao projeto colonial"
+      ],
+      "answerIndex": 1,
+      "explanation": "Descrever recursos é avaliar o que a colônia pode render; é descrição interessada, não neutra."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com sua marca no período.",
+      "pairs": [
+        {
+          "term": "Pero de Magalhães Gândavo",
+          "meaning": "descrição para atrair colonizadores"
+        },
+        {
+          "term": "Gabriel Soares de Sousa",
+          "meaning": "inventário detalhado de 1587"
+        },
+        {
+          "term": "Hans Staden",
+          "meaning": "alemão prisioneiro dos tupinambás"
+        },
+        {
+          "term": "Jean de Léry",
+          "meaning": "francês, Viagem à Terra do Brasil"
+        },
+        {
+          "term": "José de Anchieta",
+          "meaning": "autos em tupi e gramática de 1595"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A gramática de Anchieta servia para formar missionários em tupi.",
+          "isTrue": true,
+          "explanation": "Descrevia a língua para que outros padres pudessem catequizar."
+        },
+        {
+          "text": "Todos os textos quinhentistas são de autores portugueses.",
+          "isTrue": false,
+          "explanation": "Staden era alemão e Léry, francês."
+        },
+        {
+          "text": "Jesuítas e colonos disputavam os indígenas.",
+          "isTrue": true,
+          "explanation": "Aldeamento sob tutela jesuítica contra escravização nos engenhos."
+        },
+        {
+          "text": "A descrição detalhada dos cronistas era neutra e científica.",
+          "isTrue": false,
+          "explanation": "Era seletiva e interessada, guiada por lucro e conversão."
+        }
+      ]
+    }
+  ]
+}

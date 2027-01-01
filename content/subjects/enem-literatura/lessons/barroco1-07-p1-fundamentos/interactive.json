@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O dualismo barroco nasce principalmente:",
+      "options": [
+        "da harmonia entre fé e razão no Renascimento",
+        "do conflito entre teocentrismo medieval e antropocentrismo renascentista, sob a Contrarreforma",
+        "da objetividade científica do século XIX",
+        "da liberdade formal das vanguardas"
+      ],
+      "answerIndex": 1,
+      "explanation": "O homem barroco oscila entre Deus e o homem no centro; harmonia, objetividade e vanguardas pertencem a outros momentos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua definição.",
+      "pairs": [
+        {
+          "term": "Cultismo",
+          "meaning": "jogo de palavras e imagens"
+        },
+        {
+          "term": "Conceptismo",
+          "meaning": "jogo de ideias e argumentos"
+        },
+        {
+          "term": "Antítese",
+          "meaning": "aproximação de ideias opostas"
+        },
+        {
+          "term": "Paradoxo",
+          "meaning": "contradição fundida numa afirmação"
+        },
+        {
+          "term": "Prosopopeia",
+          "meaning": "marco inicial de 1601, de Bento Teixeira"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Contrarreforma foi a resposta católica à Reforma Protestante.",
+          "isTrue": true,
+          "explanation": "Trento e os jesuítas fazem parte dessa reação."
+        },
+        {
+          "text": "Cultismo é o jogo de ideias e conceptismo, o de palavras.",
+          "isTrue": false,
+          "explanation": "É o contrário: cultismo trabalha a forma; conceptismo, o raciocínio."
+        },
+        {
+          "text": "Gregório de Matos escreveu apenas poesia satírica.",
+          "isTrue": false,
+          "explanation": "Ele também escreveu poesia lírica amorosa e religiosa."
+        },
+        {
+          "text": "O Barroco brasileiro é datado de 1601 a 1768 nos manuais.",
+          "isTrue": true,
+          "explanation": "De Prosopopeia ao início do Arcadismo."
+        }
+      ]
+    }
+  ]
+}

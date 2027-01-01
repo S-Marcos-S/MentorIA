@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Para Antonio Candido, no século XVI não havia sistema literário no Brasil porque faltavam:",
+      "options": [
+        "autores talentosos",
+        "imprensa, público leitor local e circulação contínua de obras",
+        "temas interessantes",
+        "língua escrita"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sistema exige autores, obras e público em circuito; na colônia, os textos iam para a Europa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua definição.",
+      "pairs": [
+        {
+          "term": "Eurocentrismo",
+          "meaning": "Europa como centro e medida do mundo"
+        },
+        {
+          "term": "Bom selvagem",
+          "meaning": "indígena inocente inventado pelo europeu"
+        },
+        {
+          "term": "Silenciamento",
+          "meaning": "indígena descrito, sem falar por si"
+        },
+        {
+          "term": "Língua geral",
+          "meaning": "tupi simplificado de missionários e colonos"
+        },
+        {
+          "term": "Prosopopeia",
+          "meaning": "poema épico de Bento Teixeira, 1601"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Quinhentismo já expressava uma identidade nacional brasileira.",
+          "isTrue": false,
+          "explanation": "Não havia nação nem autores brasileiros; é anacronismo."
+        },
+        {
+          "text": "Anchieta é do século XVI e Vieira, do século XVII.",
+          "isTrue": true,
+          "explanation": "Autos em tupi de um lado; sermões barrocos do outro."
+        },
+        {
+          "text": "A ausência de escrita europeia prova ausência de cultura indígena.",
+          "isTrue": false,
+          "explanation": "Havia oralidade complexa e houve destruição colonial."
+        },
+        {
+          "text": "Oswald de Andrade relê a antropofagia como metáfora cultural.",
+          "isTrue": true,
+          "explanation": "No Manifesto Antropófago, devorar a Europa para criar o próprio."
+        }
+      ]
+    }
+  ]
+}

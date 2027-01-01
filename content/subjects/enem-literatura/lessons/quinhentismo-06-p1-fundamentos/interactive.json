@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Quinhentismo reúne textos que, em sua maioria, foram escritos:",
+      "options": [
+        "por autores brasileiros para um público leitor na colônia",
+        "por europeus sobre o Brasil, para informar a Coroa ou catequizar os indígenas",
+        "como manifestos de uma escola literária nacional",
+        "para celebrar a independência do Brasil"
+      ],
+      "answerIndex": 1,
+      "explanation": "Não havia sociedade letrada nem público leitor na colônia; quem escrevia era europeu, com função prática de informar ou converter."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua função no Quinhentismo.",
+      "pairs": [
+        {
+          "term": "Pero Vaz de Caminha",
+          "meaning": "escrivão da frota, carta ao rei"
+        },
+        {
+          "term": "José de Anchieta",
+          "meaning": "jesuíta, autos e gramática do tupi"
+        },
+        {
+          "term": "Manuel da Nóbrega",
+          "meaning": "chefe da primeira missão jesuítica"
+        },
+        {
+          "term": "Literatura de informação",
+          "meaning": "descrever a terra para a Europa"
+        },
+        {
+          "term": "Literatura de catequese",
+          "meaning": "converter e ensinar os indígenas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Quinhentismo vai, em geral, de 1500 a 1601.",
+          "isTrue": true,
+          "explanation": "É a produção escrita sobre o Brasil ao longo do século XVI."
+        },
+        {
+          "text": "Caminha era um padre jesuíta.",
+          "isTrue": false,
+          "explanation": "Caminha era escrivão da frota de Cabral, funcionário da Coroa."
+        },
+        {
+          "text": "Anchieta escreveu também em tupi.",
+          "isTrue": true,
+          "explanation": "Autos e gramática usavam o tupi como instrumento de catequese."
+        },
+        {
+          "text": "Os textos quinhentistas buscavam a arte pela arte.",
+          "isTrue": false,
+          "explanation": "A função era prática: informar a Coroa ou catequizar."
+        }
+      ]
+    }
+  ]
+}

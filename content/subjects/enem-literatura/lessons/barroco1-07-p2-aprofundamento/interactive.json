@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um texto difícil por inversões e metáforas encadeadas é, sobretudo:",
+      "options": [
+        "conceptista",
+        "cultista",
+        "realista",
+        "arcádico"
+      ],
+      "answerIndex": 1,
+      "explanation": "O esforço está na frase e na imagem, marca do cultismo; conceptismo é dificuldade de raciocínio."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada recurso com seu efeito.",
+      "pairs": [
+        {
+          "term": "Hipérbato",
+          "meaning": "inversão da ordem da frase"
+        },
+        {
+          "term": "Alegoria",
+          "meaning": "sentido figurado sustentado no texto"
+        },
+        {
+          "term": "Silogismo",
+          "meaning": "premissas que levam a uma conclusão"
+        },
+        {
+          "term": "Sinestesia",
+          "meaning": "mistura de sensações de sentidos diferentes"
+        },
+        {
+          "term": "Sermão aos Peixes",
+          "meaning": "crítica aos colonos pelo espelho dos animais"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Gregório de Matos escreveu sátira, lírica amorosa e poesia religiosa.",
+          "isTrue": true,
+          "explanation": "As três faces compõem sua obra."
+        },
+        {
+          "text": "A sátira barroca propõe transformar a estrutura da sociedade como o romance de 1930.",
+          "isTrue": false,
+          "explanation": "Ela é moral e pessoal, de dentro da ordem colonial."
+        },
+        {
+          "text": "Vieira foi perseguido pela Inquisição.",
+          "isTrue": true,
+          "explanation": "Suas ideias e sua defesa dos indígenas geraram conflitos com autoridades."
+        },
+        {
+          "text": "Botelho de Oliveira é autor de Prosopopeia.",
+          "isTrue": false,
+          "explanation": "Prosopopeia é de Bento Teixeira; Botelho publicou Música do Parnaso."
+        }
+      ]
+    }
+  ]
+}
