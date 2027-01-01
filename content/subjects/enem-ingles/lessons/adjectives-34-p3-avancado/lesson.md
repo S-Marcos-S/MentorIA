@@ -18,6 +18,8 @@ O terceiro fundamento reúne **adjetivos compostos**, formados por duas ou mais 
 
 O quarto fundamento é a distinção entre adjetivos **gradáveis** e **extremos**. Gradáveis aceitam escala e combinam com **very**, **quite** e **rather**: **very tired**, muito cansado; **quite interesting**, bem interessante. Extremos já trazem intensidade máxima e combinam com **absolutely**, **completely** e **totally**: **absolutely amazing**, absolutamente incrível; **completely impossible**, completamente impossível. Dizer very perfect ou very impossible soa errado no uso padrão, porque perfeito e impossível não admitem graus comuns. Em textos publicitários, essa escolha de intensificador revela exagero ou moderação, e a questão pode cobrar o tom.
 
+[[interactive:int-1]]
+
 ## 3. Aprofundamento Técnico e Mecanismos
 
 ![Diagrama dos adjetivos em nível avançado](images/adjetivos-avancado.webp)
@@ -25,6 +27,8 @@ O quarto fundamento é a distinção entre adjetivos **gradáveis** e **extremos
 O mecanismo comparativo ganha formas avançadas. A estrutura de **proporção** usa comparativo dos dois lados: **the more you practice, the better you get**, quanto mais você pratica, melhor você fica; **the older he gets, the wiser he becomes**, quanto mais velho, mais sábio. Não há than nessa construção, e a tradução natural é quanto mais, mais. A **inferioridade** usa **less** e **the least**: **less expensive than**, menos caro que; **the least expensive of all**, o menos caro de todos. A **igualdade negada** usa **not as** mais adjetivo mais **as**: **not as efficient as**, não tão eficiente quanto, o que na prática significa menos eficiente. E o comparativo pode ser **reforçado** ou **suavizado**: **much better**, muito melhor; **far more interesting**, bem mais interessante; **slightly cheaper**, um pouco mais barato; **a bit taller**, um pouquinho mais alto. Em gráficos e notícias, slightly e much mudam a leitura do dado.
 
 Os **irregulares** também têm nuances. **Far** gera **farther** e **further**: farther é distância física, **farther from home**, mais longe de casa; further é adicional ou abstrato, **further information**, informações adicionais, **further studies**, estudos posteriores. **Old** gera **older** e **elder**: older é o comparativo geral, **older than me**; elder aparece antes do substantivo, em relação de família ou posição, **my elder sister**, minha irmã mais velha, e nunca com than. **Late** gera **later**, mais tarde, e **latter**, o segundo de dois mencionados: **the latter option**, a última opção citada. **Near** gera **nearer** e **nearest**, e **next** indica o próximo na sequência. Confundir latter com later é pegadinha clássica de leitura.
+
+[[interactive:int-2]]
 
 Há ainda posições especiais. Depois de **something**, **anything**, **nothing**, **anyone** e **somebody**, o adjetivo vem depois: **something new**, algo novo; **nothing special**, nada especial; **anyone available**, alguém disponível. Alguns adjetivos vão depois do substantivo por natureza: **the tickets available**, os ingressos disponíveis; **the best option possible**, a melhor opção possível; **the president elect**, o presidente eleito. E **the** mais adjetivo forma grupo de pessoas com verbo no plural: **the rich**, os ricos; **the poor**, os pobres; **the young**, os jovens; **the elderly**, os idosos. Em textos sociais do ENEM, essa construção é frequentíssima.
 
@@ -41,6 +45,8 @@ Há também a pegadinha do **tom avaliativo**. Adjetivos como **outstanding**, e
 ## 5. Exemplo Resolvido Passo a Passo
 
 Considere o trecho fictício de uma resenha: **The new museum is absolutely amazing. The more you explore it, the more interesting it becomes. Unlike the old building, it is not as crowded as before, and further information is available for anyone interested in guided tours.** A pergunta seria: o que o texto afirma sobre o museu? Vamos por partes. Primeiro, **absolutely amazing** usa intensificador de extremo, avaliação máxima e positiva. Segundo, **the more you explore, the more interesting** é proporção: quanto mais explora, mais interessante fica. Terceiro, **not as crowded as before** nega a igualdade: está menos lotado que antes, crowded é lotado. Quarto, **further information** é informação adicional, não distante. Quinto, **anyone interested in** traz adjetivo depois de anyone e o bloco interested in, interessado em. Conclusão: o museu é elogiado, fica mais interessante com a exploração, está menos lotado que o prédio antigo e oferece informações adicionais a interessados em visitas guiadas. Cada adjetivo resolveu um pedaço da questão, sem traduzir o texto inteiro.
+
+[[interactive:int-3]]
 
 ## Pontos-chave
 

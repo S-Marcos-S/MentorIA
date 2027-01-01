@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma substância dissolvida em água libera $Na^+$ e $Cl^-$, sem liberar $H^+$ nem $OH^-$ como íons característicos. Por Arrhenius, ela é:",
+      "options": [
+        "Um ácido, pois libera cátion em água.",
+        "Uma base, pois contém metal.",
+        "Um sal, pois o cátion é diferente de $H^+$ e o ânion é diferente de $OH^-$.",
+        "Um óxido, pois é formada por dois elementos."
+      ],
+      "answerIndex": 2,
+      "explanation": "É o cloreto de sódio, um sal: cátion diferente de $H^+$ e ânion diferente de $OH^-$. Liberar cátion qualquer não basta para ser ácido, conter metal não basta para ser base e óxido exige oxigênio como elemento mais eletronegativo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Ionização",
+          "meaning": "Criação de íons quando o ácido molecular entra em contato com a água"
+        },
+        {
+          "term": "Dissociação iônica",
+          "meaning": "Separação de íons que já existiam no cristal de uma base ou de um sal"
+        },
+        {
+          "term": "Sal haloide",
+          "meaning": "Sal sem oxigênio na fórmula, derivado de um hidrácido"
+        },
+        {
+          "term": "Óxido anfótero",
+          "meaning": "Óxido que reage tanto com ácido forte quanto com base forte"
+        },
+        {
+          "term": "Grau de ionização",
+          "meaning": "Fração das moléculas dissolvidas que se ioniza, medida da força do ácido"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Todo sal dissolvido em água gera solução neutra.",
+          "isTrue": false,
+          "explanation": "Na hidrólise salina, o caráter segue o eletrólito mais forte: há sais de solução ácida e de solução básica."
+        },
+        {
+          "text": "Na neutralização, o cátion do sal vem da base e o ânion vem do ácido.",
+          "isTrue": true,
+          "explanation": "Ácido mais base forma sal e água, combinando o cátion da base com o ânion do ácido."
+        },
+        {
+          "text": "Um ácido fraco tem grau de ionização igual a zero.",
+          "isTrue": false,
+          "explanation": "O grau de ionização do ácido fraco é pequeno, de 5% ou menos, mas não é nulo."
+        },
+        {
+          "text": "Óxido ácido com água forma ácido, como na chuva ácida.",
+          "isTrue": true,
+          "explanation": "Óxidos de enxofre e de nitrogênio formam ácidos fortes ao reagir com a água das nuvens."
+        }
+      ]
+    }
+  ]
+}

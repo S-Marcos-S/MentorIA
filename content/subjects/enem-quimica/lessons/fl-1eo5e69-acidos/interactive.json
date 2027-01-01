@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O ácido fosfórico tem fórmula $H_3PO_4$ e o ácido fosforoso, $H_3PO_3$. Sabendo que só o hidrogênio ligado ao oxigênio é ionizável, como eles se classificam quanto ao número de hidrogênios ionizáveis?",
+      "options": [
+        "Ambos são triácidos, pois os dois têm três hidrogênios na fórmula.",
+        "O $H_3PO_4$ é triácido e o $H_3PO_3$ é diácido.",
+        "O $H_3PO_4$ é diácido e o $H_3PO_3$ é monoácido.",
+        "Ambos são monoácidos, pois liberam um único tipo de cátion."
+      ],
+      "answerIndex": 1,
+      "explanation": "Nos oxiácidos, só o H ligado ao oxigênio sai como $H^+$: no $H_3PO_4$ são três, logo triácido; no $H_3PO_3$ são dois, logo diácido. Contar os hidrogênios da fórmula é o erro clássico, e liberar um único tipo de cátion é a definição de Arrhenius, não a classificação por quantidade."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Ionização",
+          "meaning": "Formação de íons quando o ácido molecular entra em contato com a água"
+        },
+        {
+          "term": "Grau de ionização",
+          "meaning": "Fração das moléculas dissolvidas que se ioniza, medida da força do ácido"
+        },
+        {
+          "term": "Regra de Pauling",
+          "meaning": "Estimativa da força do oxiácido pela diferença entre oxigênios e hidrogênios ionizáveis"
+        },
+        {
+          "term": "Hidrácido",
+          "meaning": "Ácido sem oxigênio na fórmula, como o clorídrico e o sulfídrico"
+        },
+        {
+          "term": "Ácido muriático",
+          "meaning": "Solução comercial impura de ácido clorídrico, usada em limpeza"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Um ácido fraco muito concentrado passa a ser considerado um ácido forte.",
+          "isTrue": false,
+          "explanation": "Força é a fração ionizada, o grau de ionização; concentração é a quantidade dissolvida. Um ácido fraco concentrado continua ionizando pouco proporcionalmente."
+        },
+        {
+          "text": "O ácido carbônico é fraco, embora a regra de Pauling sugerisse força moderada.",
+          "isTrue": true,
+          "explanation": "Grande parte do $H_2CO_3$ se decompõe em $CO_2$ e água, por isso ele é a exceção famosa da regra e confere apenas leve acidez à chuva natural."
+        },
+        {
+          "text": "Na diluição do ácido sulfúrico concentrado, deve-se adicionar a água sobre o ácido.",
+          "isTrue": false,
+          "explanation": "É o contrário: adiciona-se o ácido à água, lentamente. A dissolução é fortemente exotérmica e a água sobre o ácido pode ferver e projetar gotas corrosivas."
+        },
+        {
+          "text": "A fenolftaleína fica incolor e o papel de tornassol fica vermelho em meio ácido.",
+          "isTrue": true,
+          "explanation": "São as cores clássicas dos indicadores em solução ácida, de pH menor que 7; em meio básico a fenolftaleína fica rosa e o tornassol, azul."
+        }
+      ]
+    }
+  ]
+}

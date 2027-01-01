@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"I had my hair cut\" (eu mandei cortar o cabelo), quem cortou o cabelo?",
+      "options": [
+        "Outra pessoa, um profissional, pois é construção causativa",
+        "Eu mesmo, com a tesoura na mão",
+        "Ninguém, o cabelo ainda não foi cortado",
+        "O cabelo cortou sozinho"
+      ],
+      "answerIndex": 0,
+      "explanation": "Have mais objeto mais particípio indica serviço providenciado: outra pessoa executou o corte. Eu mesmo cortando seria I cut my hair."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada estrutura com seu significado.",
+      "pairs": [
+        {
+          "term": "I cut my hair",
+          "meaning": "eu mesmo cortei meu cabelo, voz ativa comum"
+        },
+        {
+          "term": "I had my hair cut",
+          "meaning": "mandei cortar o cabelo, outra pessoa cortou"
+        },
+        {
+          "term": "I got my phone fixed",
+          "meaning": "mandei consertar o celular, tom informal com get"
+        },
+        {
+          "term": "I had the mechanic check the brakes",
+          "meaning": "pedi ao mecânico para verificar os freios, sem to"
+        },
+        {
+          "term": "She got her brother to help her",
+          "meaning": "ela conseguiu que o irmão a ajudasse, com to"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"We will have the house painted\", a pintura da casa foi providenciada para o futuro.",
+          "isTrue": true,
+          "explanation": "Will have marca o futuro e painted é o particípio: mandar pintar a casa, outra pessoa pinta."
+        },
+        {
+          "text": "\"I had cut my hair\" e \"I had my hair cut\" significam exatamente a mesma coisa.",
+          "isTrue": false,
+          "explanation": "I had cut my hair é eu tinha cortado eu mesmo; I had my hair cut é mandei cortar. A posição do objeto muda o sentido."
+        },
+        {
+          "text": "A pergunta \"Did you have your car fixed?\" pergunta se você mandou consertar o carro.",
+          "isTrue": true,
+          "explanation": "Did mais have mais objeto mais particípio pergunta pelo serviço providenciado no passado."
+        },
+        {
+          "text": "Com get e pessoa, o to é proibido, como em get him call.",
+          "isTrue": false,
+          "explanation": "Get someone to do something exige o to: get him to call. Sem to é a fórmula com have e pessoa."
+        }
+      ]
+    }
+  ]
+}

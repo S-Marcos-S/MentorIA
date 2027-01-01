@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"two big houses\", por que big não ganha s?",
+      "options": [
+        "Porque house já está no plural e o adjetivo inglês não flexiona",
+        "Porque big é advérbio",
+        "Porque two dispensa plural em tudo",
+        "Porque adjetivo só muda no feminino"
+      ],
+      "answerIndex": 0,
+      "explanation": "O adjetivo inglês é invariável: não muda de número nem de gênero. O plural fica só no substantivo, houses."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada adjetivo com a família de descrição.",
+      "pairs": [
+        {
+          "term": "big / small",
+          "meaning": "Tamanho: grande / pequeno"
+        },
+        {
+          "term": "old / new",
+          "meaning": "Idade: antigo / novo"
+        },
+        {
+          "term": "red / blue",
+          "meaning": "Cor: vermelho / azul"
+        },
+        {
+          "term": "important / difficult",
+          "meaning": "Qualidade: importante / difícil"
+        },
+        {
+          "term": "happy / tired",
+          "meaning": "Sentimento ou estado: feliz / cansado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em inglês, o adjetivo vem antes do substantivo: a red car.",
+          "isTrue": true,
+          "explanation": "A qualidade chega antes da coisa qualificada, ao contrário do português carro vermelho."
+        },
+        {
+          "text": "Depois do verbo be, usa-se advérbio: the house is bigly.",
+          "isTrue": false,
+          "explanation": "Depois do be vem o adjetivo: the house is big, a casa é grande."
+        },
+        {
+          "text": "Free pode significar gratuito ou livre, conforme o contexto.",
+          "isTrue": true,
+          "explanation": "Free tickets, ingressos gratuitos; free people, pessoas livres."
+        },
+        {
+          "text": "Those old books está errado porque old deveria ganhar s.",
+          "isTrue": false,
+          "explanation": "O adjetivo não flexiona; o plural está em those e books."
+        }
+      ]
+    }
+  ]
+}

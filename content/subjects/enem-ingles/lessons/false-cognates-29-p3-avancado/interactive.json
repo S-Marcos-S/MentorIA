@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"The report denounces racial prejudice in hiring\", a palavra prejudice significa:",
+      "options": [
+        "prejuízo financeiro",
+        "preconceito",
+        "pressa",
+        "processo judicial"
+      ],
+      "answerIndex": 1,
+      "explanation": "Prejudice é preconceito. Prejuízo, perda financeira, é loss ou damage."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "novel (adjetivo)",
+          "meaning": "novo, inédito"
+        },
+        {
+          "term": "legend (em mapa)",
+          "meaning": "legenda que explica os símbolos"
+        },
+        {
+          "term": "office (em take office)",
+          "meaning": "cargo público"
+        },
+        {
+          "term": "particular",
+          "meaning": "específico, determinado"
+        },
+        {
+          "term": "support",
+          "meaning": "apoiar, nunca aguentar"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A alternativa que traduz o falso cognato pelo sentido português costuma ser o espelho e deve gerar desconfiança.",
+          "isTrue": true,
+          "explanation": "É o padrão da alternativa-espelho; a correta costuma parafrasear."
+        },
+        {
+          "text": "Traduzir o texto inteiro, palavra por palavra, é a melhor estratégia sob pressão de tempo.",
+          "isTrue": false,
+          "explanation": "O protocolo é comando, varredura, localizar o trecho e testar o sentido."
+        },
+        {
+          "text": "Em \"a sensible policy\", sensible significa sensata, e não sensível.",
+          "isTrue": true,
+          "explanation": "Sensible é sensato; sensível é sensitive."
+        },
+        {
+          "text": "Eventually significa eventualmente, no sentido de talvez.",
+          "isTrue": false,
+          "explanation": "Eventually é com o tempo, por fim."
+        }
+      ]
+    }
+  ]
+}

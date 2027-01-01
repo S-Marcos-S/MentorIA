@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na equação N₂ + 3H₂ → 2NH₃, o que os coeficientes 1, 3 e 2 indicam diretamente?",
+      "options": [
+        "As massas, em gramas, de cada substância que reage ou se forma.",
+        "A proporção em mols entre reagentes e produto.",
+        "Os volumes em litros de cada substância em qualquer condição.",
+        "As massas molares das três substâncias."
+      ],
+      "answerIndex": 1,
+      "explanation": "Os coeficientes contam partículas e, portanto, mols: 1 mol de N₂ reage com 3 mols de H₂ e forma 2 mols de NH₃. Em massa a proporção é outra (28 g para 6 g para 34 g), e volume só segue os coeficientes para gases nas mesmas condições."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Reagente limitante",
+          "meaning": "Reagente que se esgota primeiro e determina quanto produto se forma."
+        },
+        {
+          "term": "Rendimento teórico",
+          "meaning": "Quantidade máxima de produto calculada a partir do reagente limitante."
+        },
+        {
+          "term": "Pureza",
+          "meaning": "Fração da amostra que é de fato a substância que reage; corrige a entrada da conta."
+        },
+        {
+          "term": "Volume molar",
+          "meaning": "Volume de 1 mol de gás ideal nas CNTP, cerca de 22,4 L."
+        },
+        {
+          "term": "Constante de Avogadro",
+          "meaning": "Número de partículas em 1 mol: 6,02 × 10²³ por mol."
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O reagente limitante é sempre o de menor massa na mistura.",
+          "isTrue": false,
+          "explanation": "O limitante é o de menor valor de mols divididos pelo coeficiente; massa e coeficientes pesam na comparação."
+        },
+        {
+          "text": "Aplicar a pureza no fim da conta, sobre o produto, equivale a aplicá-la no início.",
+          "isTrue": false,
+          "explanation": "Pureza corrige a massa do reagente que entra; quem corrige o produto que sai é o rendimento."
+        },
+        {
+          "text": "Um mol de gás ideal ocupa 22,4 L em qualquer pressão e temperatura.",
+          "isTrue": false,
+          "explanation": "Os 22,4 L valem só nas CNTP (0 °C e 1 atm). Fora delas, usa-se PV = nRT."
+        },
+        {
+          "text": "Dobrar a quantidade de um reagente sempre dobra a quantidade de produto.",
+          "isTrue": false,
+          "explanation": "Se o outro reagente se tornar limitante, o produto para de crescer, mesmo com excesso do primeiro."
+        }
+      ]
+    }
+  ]
+}

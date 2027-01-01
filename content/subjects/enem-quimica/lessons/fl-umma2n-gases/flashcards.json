@@ -1,1 +1,202 @@
-[{"id":"On};a6+r[t","front":"Qual o Estado físico da água na atmosfera?","back":"GASOSO","image":null,"imageBack":null,"tags":[]},{"id":"e<CNpeVlS0","front":"Qual a diferença entre as transformações isotérmicas, isocóricas (isovolumetrica) e isobaricas? Qual é o nome da relação das grandezas de cada uma dessas transformações?","back":"Isotérmicas = temperatura constante -> Lei de Boyle (P.v=k -> P e V são inv proporcionais)\n\nIsovolumétricas = volume constante -> Lei de Charles (P/T = k -> P e T são inv proporcionais)\n\nIsobáricas = pressão constante -> Lei de Gay Lussac (V/T = k -> T e V são diretamente proporcionais)","image":null,"imageBack":null,"tags":[]},{"id":"u^;fX]bhqs","front":"Qual é a equação geral dos gases?","back":"PV/T =k (OBS: A TEMPERATURA SEMPRE PRECISA ESTAR EM KELVIN","image":null,"imageBack":null,"tags":[]},{"id":"y3dqDI+t7F","front":"No contexto de gases ideais, o que diz a hipótese de avogrado?","back":"Hipótese de avogrado -> Em um recipiente de mesmo volume, mesma pressão e temperatura, haverão o mesmo número de mols de gás, mesmo se for elementos diferentes","image":null,"imageBack":null,"tags":["IMPORTANTE"]},{"id":"y9=fob1@n/","front":"Ao analisar gases ideais, a pressão é causa ou consequência?","back":"A pressão é a consequência das colisões de partículas com as paredes dos recipientes, sendo que a pressão depende da frequência de colisões (temperatura e volume), e da força média das colisões (temperatura)\n\nLembrando que a energia cinética depende exclusivamente da temperatura\n\nOBS: Pressão e temperatura são diretamente proporcional, e volume e pressão são inversamente proporcionais","image":null,"imageBack":null,"tags":[]}]
+[
+  {
+    "id": "On};a6+r[t",
+    "front": "Qual o estado físico da água na atmosfera?",
+    "back": "Gasoso: como vapor misturado ao ar, a água ocupa o espaço disponível sem forma nem volume próprios e sem superfície definida.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "e<CNpeVlS0",
+    "front": "Qual a diferença entre as transformações isotérmica, isocórica (isovolumétrica) e isobárica? Qual é a relação entre as grandezas em cada uma?",
+    "back": "Isotérmica: temperatura constante, lei de Boyle, P·V = k (P e V inversamente proporcionais). Isocórica/isovolumétrica: volume constante, lei de Charles, P/T = k (P e T diretamente proporcionais). Isobárica: pressão constante, lei de Gay-Lussac, V/T = k (V e T diretamente proporcionais). Temperatura sempre em kelvin.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "u^;fX]bhqs",
+    "front": "Qual é a equação geral dos gases?",
+    "back": "P1·V1/T1 = P2·V2/T2, para uma quantidade fixa de gás. A temperatura deve estar sempre em kelvin. Dela saem Boyle (T constante), Gay-Lussac (P constante) e Charles (V constante) como casos particulares.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "y3dqDI+t7F",
+    "front": "No contexto de gases ideais, o que diz a hipótese de Avogadro?",
+    "back": "Volumes iguais de gases diferentes, nas mesmas pressão e temperatura, contêm o mesmo número de partículas, isto é, o mesmo número de mols, mesmo sendo substâncias diferentes. As massas, porém, são diferentes.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "y9=fob1@n/",
+    "front": "Ao analisar gases ideais, a pressão é causa ou consequência?",
+    "back": "Consequência das colisões das partículas com as paredes do recipiente. A pressão depende da frequência das colisões (ligada a volume e temperatura) e da força média de cada colisão (ligada à temperatura). A energia cinética média depende exclusivamente da temperatura absoluta.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-06",
+    "front": "Quais são as variáveis de estado de um gás e qual grandeza acompanha a descrição?",
+    "back": "Pressão (P), volume (V) e temperatura (T), acompanhadas da quantidade de matéria (n), em mols. Juntas, elas descrevem o estado da amostra gasosa.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-07",
+    "front": "Por que a temperatura nas leis dos gases deve estar em kelvin?",
+    "back": "Porque as proporcionalidades valem a partir do zero absoluto. Em Celsius, aquecer de 10 °C para 20 °C pareceria dobrar a temperatura, mas em kelvin vai de 283 K para 293 K, aumento de cerca de 3,5%.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-08",
+    "front": "Quais são as hipóteses do modelo do gás ideal?",
+    "back": "Partículas com volume próprio desprezível, movimento desordenado, sem forças mútuas exceto nas colisões, e colisões perfeitamente elásticas, sem perda de energia.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-09",
+    "front": "O que acontece com a pressão se um gás é comprimido isotermicamente à metade do volume?",
+    "back": "A pressão dobra (lei de Boyle, P·V = k): as partículas colidem com as paredes com o dobro da frequência, mantida a mesma energia cinética, pois a temperatura não muda.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-10",
+    "front": "Qual é a equação de Clapeyron e o valor de R com pressão em atm e volume em litros?",
+    "back": "P·V = n·R·T, com R = 0,082 atm·L/(mol·K). No SI, com pressão em pascais e volume em metros cúbicos, R = 8,31 J/(mol·K).",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-11",
+    "front": "O que são as CNTP e qual é o volume molar nessas condições?",
+    "back": "Condições normais de temperatura e pressão: 0 °C (273 K) e 1 atm. Nelas, 1 mol de qualquer gás ideal ocupa cerca de 22,4 L. Fora das CNTP, o volume molar muda.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-12",
+    "front": "Como calcular a quantidade de matéria a partir da massa de um gás?",
+    "back": "n = m/M, em que m é a massa da amostra e M é a massa molar. Substituindo em P·V = n·R·T, calculam-se massas, densidades e massas molares de gases.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-13",
+    "front": "O que diz a lei de Dalton das pressões parciais?",
+    "back": "A pressão total de uma mistura gasosa é a soma das pressões parciais de cada componente. Cada pressão parcial é a que o gás exerceria sozinho no volume da mistura.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-14",
+    "front": "Como se calcula a pressão parcial de um gás numa mistura?",
+    "back": "p_i = x_i · P_total, em que x_i é a fração molar do gás: seus mols divididos pelo total de mols. A fração é calculada com mols, nunca com massas.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-15",
+    "front": "Qual é a pressão parcial do oxigênio no ar seco ao nível do mar?",
+    "back": "Cerca de 0,21 atm, pois o oxigênio representa aproximadamente 21% dos mols do ar e a pressão total é 1 atm. É a pressão parcial que governa a entrada de oxigênio no sangue.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-16",
+    "front": "Qual a diferença entre difusão e efusão?",
+    "back": "Difusão é o espalhamento espontâneo de um gás por outro, como o cheiro de perfume pelo ambiente. Efusão é a passagem de um gás por um pequeno orifício, como o vazamento lento de um balão.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-17",
+    "front": "O que estabelece a lei de Graham?",
+    "back": "A velocidade de difusão ou efusão é inversamente proporcional à raiz quadrada da massa molar: gases mais leves se movem mais rápido. O hélio efunde cerca de 2,8 vezes mais rápido que o oxigênio.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-18",
+    "front": "Em que condições um gás real desvia do comportamento ideal?",
+    "back": "Em pressões altas, quando o volume próprio das partículas importa, e em temperaturas baixas, próximas da liquefação, quando as atrações intermoleculares se tornam relevantes.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-19",
+    "front": "Numa reação entre gases medidos nas mesmas condições, como se relacionam os volumes?",
+    "back": "Os volumes são proporcionais aos coeficientes estequiométricos da equação balanceada, consequência direta da hipótese de Avogadro.",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  },
+  {
+    "id": "gases-fc-20",
+    "front": "Um cilindro rígido e fechado é aquecido. O que acontece com pressão e quantidade de matéria?",
+    "back": "O volume e a quantidade de matéria não mudam (transformação isocórica); a pressão aumenta na mesma proporção da temperatura absoluta (P/T = k).",
+    "image": null,
+    "imageBack": null,
+    "tags": [
+      "QUI::Gases"
+    ]
+  }
+]

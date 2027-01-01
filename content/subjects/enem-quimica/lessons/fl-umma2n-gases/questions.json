@@ -7,10 +7,12 @@
       "pressão igual ao quádruplo, volume igual ao dobro e temperatura absoluta igual ao quádruplo.",
       "pressão igual à inicial, volume igual ao dobro e temperatura absoluta igual ao dobro.",
       "pressão igual ao dobro, volume igual ao dobro e temperatura absoluta igual ao quádruplo.",
-      "pressão igual ao dobro, volume igual ao dobro e temperatura absoluta igual ao dobro."
+      "pressão igual ao dobro, volume igual ao dobro e temperatura absoluta igual ao dobro.",
+      "pressão igual ao quádruplo, volume igual ao quádruplo e temperatura absoluta igual ao dobro."
     ],
     "answerIndex": 2,
-    "explanation": "Na etapa isovolumétrica, pela Lei de Charles (P/T = k), dobrar a temperatura absoluta dobra a pressão. Na etapa isobárica, pela Lei de Gay-Lussac (V/T = k), dobrar o volume dobra novamente a temperatura, mantendo a pressão já dobrada; a alternativa B esquece esse segundo aumento de temperatura."
+    "explanation": "Na etapa isocórica, pela lei de Charles (P/T = k), dobrar a temperatura absoluta dobra a pressão. Na etapa isobárica, pela lei de Gay-Lussac (V/T = k), dobrar o volume dobra novamente a temperatura, mantendo a pressão já dobrada: resultado final é pressão e volume dobrados e temperatura quadruplicada. A primeira alternativa quadruplica a pressão sem motivo; a segunda esquece os dois aumentos; a quarta esquece o segundo aumento de temperatura; a quinta quadruplica o volume, que só dobrou.",
+    "difficulty": "medio"
   },
   {
     "id": "q-2",
@@ -20,10 +22,12 @@
       "aumento da frequência das colisões com as paredes, mantidas a força média das colisões e a energia cinética das partículas.",
       "aumento da energia cinética das partículas, acompanhado de manutenção da frequência e da força média das colisões com as paredes.",
       "aumento da frequência e da força média das colisões com as paredes, acompanhado de aumento da energia cinética das partículas.",
-      "aumento da força média das colisões com as paredes, mantidas a frequência das colisões e a energia cinética das partículas."
+      "aumento da força média das colisões com as paredes, mantidas a frequência das colisões e a energia cinética das partículas.",
+      "diminuição da frequência das colisões, compensada por aumento da força média de cada colisão com as paredes."
     ],
     "answerIndex": 0,
-    "explanation": "A pressão é consequência das colisões com as paredes: ao reduzir o volume a temperatura constante, aumenta a frequência das colisões. A força média e a energia cinética não aumentam, pois dependem da temperatura — a energia cinética, exclusivamente dela —, ao contrário do que afirma a alternativa C."
+    "explanation": "A pressão é consequência das colisões com as paredes: ao reduzir o volume a temperatura constante, as partículas atingem as paredes com maior frequência. A força média e a energia cinética não aumentam, pois dependem da temperatura, que não mudou. A segunda e a terceira alternativas supõem aumento de energia cinética sem aquecimento; a quarta atribui o efeito só à força média; a quinta inverte o que acontece com a frequência.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
@@ -33,9 +37,146 @@
       "o mesmo número de mols e a mesma pressão.",
       "o mesmo número de mols e o dobro da pressão.",
       "metade do número de mols e a mesma pressão.",
-      "metade do número de mols e o dobro da pressão."
+      "metade do número de mols e o dobro da pressão.",
+      "o dobro do número de mols e o dobro da pressão."
     ],
     "answerIndex": 1,
-    "explanation": "Inicialmente, pela hipótese de Avogadro, gases diferentes em mesmo volume, pressão e temperatura têm o mesmo número de mols, e a compressão sem vazamento não altera esse número. Pela Lei de Boyle (P·V = k), reduzir o volume à metade dobra a pressão; a alternativa C erra ao supor que os mols acompanham apenas a redução do volume."
+    "explanation": "Inicialmente, pela hipótese de Avogadro, gases diferentes em mesmo volume, pressão e temperatura têm o mesmo número de mols, e a compressão sem vazamento não altera esse número. Pela lei de Boyle (P·V = k), reduzir o volume à metade dobra a pressão. A primeira alternativa ignora o efeito da compressão; a terceira e a quarta supõem perda de mols que não ocorreu; a quinta inventa um ganho de mols.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Equação de Clapeyron",
+    "question": "Um cilindro de 8,2 L contém 0,5 mol de um gás ideal a 27 °C. Sabendo que R = 0,082 atm·L/(mol·K), a pressão do gás no cilindro é de",
+    "options": [
+      "0,75 atm.",
+      "1,0 atm.",
+      "1,25 atm.",
+      "1,5 atm.",
+      "3,0 atm."
+    ],
+    "answerIndex": 3,
+    "explanation": "Convertendo a temperatura: T = 27 + 273 = 300 K. Pela equação de Clapeyron, P = nRT/V = (0,5 × 0,082 × 300)/8,2 = 12,3/8,2 = 1,5 atm. Os demais valores resultam de erros como usar a temperatura em Celsius, esquecer o fator 0,5 mol ou inverter a fração nRT/V.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Misturas gasosas e lei de Dalton",
+    "question": "Um recipiente contém uma mistura de 3 mol de nitrogênio e 1 mol de oxigênio, sob pressão total de 4,0 atm. A pressão parcial do oxigênio nessa mistura é de",
+    "options": [
+      "0,5 atm.",
+      "1,0 atm.",
+      "2,0 atm.",
+      "3,0 atm.",
+      "4,0 atm."
+    ],
+    "answerIndex": 1,
+    "explanation": "A fração molar do oxigênio é 1/(3+1) = 0,25. Pela lei de Dalton, sua pressão parcial é 0,25 × 4,0 = 1,0 atm. A alternativa de 3,0 atm corresponde à pressão parcial do nitrogênio; 4,0 atm é a pressão total; 0,5 e 2,0 atm não correspondem a nenhuma fração molar da mistura.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Difusão e efusão (lei de Graham)",
+    "question": "Dois balões idênticos, um com hélio (massa molar 4 g/mol) e outro com metano (massa molar 16 g/mol), vazam lentamente por efusão nas mesmas condições. A razão entre a velocidade de efusão do hélio e a do metano é de",
+    "options": [
+      "0,5.",
+      "1.",
+      "2.",
+      "4.",
+      "16."
+    ],
+    "answerIndex": 2,
+    "explanation": "Pela lei de Graham, a velocidade de efusão é inversamente proporcional à raiz quadrada da massa molar: v(He)/v(CH4) = raiz(16/4) = raiz(4) = 2. A alternativa 4 resultaria de esquecer a raiz quadrada; 0,5 inverte a razão; 1 supõe velocidades iguais; 16 usa a massa molar do metano diretamente.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "CNTP e volume molar",
+    "question": "Nas condições normais de temperatura e pressão (0 °C e 1 atm), o volume ocupado por 2 mol de gás carbônico, tratado como gás ideal, é de aproximadamente",
+    "options": [
+      "11,2 L.",
+      "22,4 L.",
+      "33,6 L.",
+      "44,8 L.",
+      "67,2 L."
+    ],
+    "answerIndex": 3,
+    "explanation": "Nas CNTP, o volume molar de qualquer gás ideal é de cerca de 22,4 L/mol, independentemente da substância. Para 2 mol, V = 2 × 22,4 = 44,8 L. A alternativa 22,4 L valeria para 1 mol; 11,2 L, para 0,5 mol; 33,6 e 67,2 L correspondem a 1,5 e 3 mol.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Massa molar pela equação de Clapeyron",
+    "question": "Uma amostra de 1,6 g de um gás desconhecido ocupa 0,82 L a 1,0 atm e 27 °C, comportando-se como gás ideal. Com R = 0,082 atm·L/(mol·K), a massa molar desse gás é de",
+    "options": [
+      "16 g/mol.",
+      "24 g/mol.",
+      "32 g/mol.",
+      "40 g/mol.",
+      "48 g/mol."
+    ],
+    "answerIndex": 4,
+    "explanation": "T = 300 K e n = PV/(RT) = (1,0 × 0,82)/(0,082 × 300) = 0,82/24,6 = 1/30 mol. A massa molar é M = m/n = 1,6 × 30 = 48 g/mol. Os demais valores decorrem de erros de conversão de temperatura ou de inversão da relação entre massa, mols e massa molar.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Equação geral dos gases",
+    "question": "Um balão meteorológico parte do solo com 6,0 L de hélio a 1,0 atm e 27 °C. Ao atingir certa altitude, a pressão externa cai para 0,5 atm e a temperatura do gás passa a −23 °C. Supondo que não haja vazamento, o volume do balão nessa altitude será de",
+    "options": [
+      "5,0 L.",
+      "6,0 L.",
+      "8,0 L.",
+      "10,0 L.",
+      "12,0 L."
+    ],
+    "answerIndex": 3,
+    "explanation": "T1 = 300 K e T2 = 250 K. Pela equação geral, V2 = P1·V1·T2/(T1·P2) = (1,0 × 6,0 × 250)/(300 × 0,5) = 1500/150 = 10,0 L. A alternativa 12,0 L ignora o resfriamento; 5,0 L inverte o efeito da queda de pressão; 6,0 L supõe que nada muda; 8,0 L não satisfaz a equação geral.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Gases reais e ideais",
+    "question": "O modelo do gás ideal descreve bem um gás real quando ele se encontra em condições de",
+    "options": [
+      "pressão baixa e temperatura alta, longe da liquefação.",
+      "pressão alta e temperatura baixa, perto da liquefação.",
+      "pressão alta e temperatura alta, com partículas muito próximas.",
+      "pressão baixa e temperatura baixa, com atrações intensas entre partículas.",
+      "qualquer pressão e temperatura, pois o modelo vale sempre."
+    ],
+    "answerIndex": 0,
+    "explanation": "O modelo supõe partículas sem volume próprio e sem atração mútua, o que é boa aproximação em pressões baixas e temperaturas altas, longe da liquefação. Em pressões altas, o volume das partículas importa; em temperaturas baixas, as atrações intermoleculares pesam. Por isso as demais alternativas, que incluem pressão alta, temperatura baixa ou validade irrestrita, estão erradas.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Volumes gasosos em reações",
+    "question": "Na combustão completa do metano, CH4 + 2 O2 → CO2 + 2 H2O, todos os gases são medidos nas mesmas condições de pressão e temperatura, com a água no estado de vapor. Para queimar completamente 10 L de metano, o volume de oxigênio necessário é de",
+    "options": [
+      "5 L.",
+      "10 L.",
+      "15 L.",
+      "30 L.",
+      "20 L."
+    ],
+    "answerIndex": 4,
+    "explanation": "Pela hipótese de Avogadro, volumes gasosos nas mesmas condições são proporcionais aos coeficientes estequiométricos. A proporção metano:oxigênio é 1:2, logo 10 L de metano exigem 20 L de oxigênio. A alternativa 5 L inverte a proporção; 10 L supõe proporção 1:1; 15 e 30 L não correspondem a nenhum coeficiente da equação.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Fração molar e pressão parcial",
+    "question": "Uma mistura gasosa é formada por 32 g de hidrogênio (massa molar 2 g/mol) e 32 g de oxigênio (massa molar 32 g/mol), sob pressão total de 1,7 atm. A pressão parcial do hidrogênio é de",
+    "options": [
+      "0,1 atm.",
+      "0,85 atm.",
+      "1,6 atm.",
+      "1,7 atm.",
+      "3,2 atm."
+    ],
+    "answerIndex": 2,
+    "explanation": "As quantidades são 32/2 = 16 mol de H2 e 32/32 = 1 mol de O2, totalizando 17 mol. A fração molar do hidrogênio é 16/17, e sua pressão parcial é (16/17) × 1,7 = 1,6 atm. A alternativa 0,85 atm resultaria de usar as massas iguais como se as frações fossem iguais; 0,1 atm é a pressão parcial do oxigênio; 1,7 atm é a pressão total; 3,2 atm supera a pressão total, o que é impossível.",
+    "difficulty": "dificil"
   }
 ]

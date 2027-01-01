@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Combinação de n = m/MM e PV = nRT",
-    "question": "Um aluno conhece a massa m e a massa molar MM de uma amostra e também P, R e T, mas desconhece n e V. Ao combinar corretamente as duas relações da aula para isolar V apenas em função das grandezas conhecidas, ele deve obter:",
+    "topic": "Mol e massa molar",
+    "question": "Uma amostra contém 36 g de água, cuja massa molar é 18 g/mol. A quantidade de matéria dessa amostra é de",
     "options": [
-      "V = (m/MM) · [P/(RT)]",
-      "V = (m/MM) · (RT/P)",
-      "V = (MM/m) · (RT/P)",
-      "V = (m · MM) · (RT/P)"
+      "0,5 mol.",
+      "1 mol.",
+      "2 mols.",
+      "18 mols.",
+      "36 mols."
     ],
-    "answerIndex": 1,
-    "explanation": "De n = m/MM e de PV = nRT, obtém-se V = nRT/P; substituindo n, resulta V = (m/MM) · (RT/P). A expressão com MM/m é tentadora, mas inverte massa e massa molar na fórmula do número de mols."
+    "answerIndex": 2,
+    "explanation": "n = m/MM = 36/18 = 2 mols. Dividir ao contrário daria 0,5 mol; 18 e 36 apenas repetem os dados sem aplicar a relação; 1 mol corresponderia a 18 g, metade da amostra.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Valores da constante R",
-    "question": "Durante uma revisão da equação PV = nRT, foram anotados os três valores que a constante R pode assumir. Considerando exclusivamente os valores apresentados na aula, com seus respectivos acompanhamentos de unidade, a anotação fiel é:",
+    "topic": "Constante de Avogadro",
+    "question": "Considerando a constante de Avogadro igual a 6,02 × 10²³ partículas por mol, o número de moléculas em 0,5 mol de gás carbônico é de",
     "options": [
-      "R = 0,082 atm.L/mol.K; R = 1,987/mol.K; R = 8,314 cal/mol.K.",
-      "R = 0,082 cal/mol.K; R = 8,314 atm.L/mol.K; R = 1,987/mol.K.",
-      "R = 0,082 atm.L/mol.K; R = 8,314/mol.K; R = 1,987 cal/mol.K.",
-      "R = 8,314 atm.L/mol.K; R = 0,082/mol.K; R = 1,987 cal/mol.K."
+      "3,01 × 10²³ moléculas.",
+      "6,02 × 10²³ moléculas.",
+      "1,20 × 10²⁴ moléculas.",
+      "3,01 × 10²² moléculas.",
+      "6,02 × 10²² moléculas."
     ],
-    "answerIndex": 2,
-    "explanation": "Na aula, R vale 0,082 atm.L/mol.K, 8,314/mol.K ou 1,987 cal/mol.K, exatamente nessa correspondência. A alternativa que mantém o primeiro valor, mas troca 8,314 por 1,987 nos demais, erra ao permutar dois valores da constante."
+    "answerIndex": 0,
+    "explanation": "Multiplica-se a quantidade em mols pela constante: 0,5 × 6,02 × 10²³ = 3,01 × 10²³. O valor 6,02 × 10²³ seria para 1 mol inteiro; 1,20 × 10²⁴ corresponderia a 2 mols; os expoentes 22 resultam de erro de ordem de grandeza.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Proporcionalidade em n e em PV = nRT",
-    "question": "Uma segunda amostra tem massa igual ao dobro da massa da primeira e massa molar também igual ao dobro da massa molar da primeira. Mantidos P, R e T na equação de Clapeyron, em relação à primeira amostra, a segunda terá:",
+    "topic": "Proporção massa-massa",
+    "question": "Na fabricação de cal, o carbonato de cálcio se decompõe segundo CaCO₃ → CaO + CO₂. Decompondo-se completamente 50 g de CaCO₃ (massa molar 100 g/mol), a massa de CO₂ liberada (massa molar 44 g/mol) é de",
     "options": [
-      "n igual à metade e V igual à metade do inicial.",
-      "n igual ao inicial e V igual ao inicial.",
-      "n igual ao quádruplo e V igual ao quádruplo do inicial.",
-      "n igual ao dobro e V igual ao dobro do inicial."
+      "44 g.",
+      "50 g.",
+      "11 g.",
+      "22 g.",
+      "88 g."
+    ],
+    "answerIndex": 3,
+    "explanation": "50 g de CaCO₃ são 0,5 mol; a proporção é de 1 para 1, logo formam-se 0,5 mol de CO₂, ou 0,5 × 44 = 22 g. Os 44 g seriam para 1 mol inteiro de CaCO₃; 50 g ignoraria que parte da massa vira CaO; 11 g usaria 0,25 mol; 88 g dobraria o resultado sem motivo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-4",
+    "topic": "Proporção em mols",
+    "question": "Na síntese da amônia, N₂ + 3H₂ → 2NH₃, fazendo reagir 6 mols de H₂ com nitrogênio em excesso, a quantidade de amônia formada é de",
+    "options": [
+      "2 mols.",
+      "4 mols.",
+      "6 mols.",
+      "3 mols.",
+      "9 mols."
     ],
     "answerIndex": 1,
-    "explanation": "Como n = m/MM, dobrar simultaneamente m e MM mantém n inalterado; com P, R e T mantidos em PV = nRT, V também não muda. Concluir pelo dobro de n e de V considera apenas o aumento da massa e ignora o aumento proporcional da massa molar."
+    "explanation": "A proporção é de 3 mols de H₂ para 2 mols de NH₃; com 6 mols de H₂, o dobro, formam-se 4 mols de NH₃. Os 2 mols seriam a receita mínima; 6 mols suporia proporção de 1 para 1; 3 e 9 mols invertem ou distorcem a razão entre os coeficientes.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Reagente limitante",
+    "question": "Na reação 2H₂ + O₂ → 2H₂O, misturam-se 4 g de H₂ (massa molar 2 g/mol) com 48 g de O₂ (massa molar 32 g/mol). A massa de água formada (massa molar 18 g/mol) é de",
+    "options": [
+      "54 g.",
+      "72 g.",
+      "18 g.",
+      "27 g.",
+      "36 g."
+    ],
+    "answerIndex": 4,
+    "explanation": "4 g de H₂ são 2 mols e 48 g de O₂ são 1,5 mol. Dividindo pelos coeficientes: H₂ dá 2/2 = 1 e O₂ dá 1,5/1 = 1,5, logo o H₂ é o limitante e forma 2 mols de água, ou 36 g, sobrando O₂. Os 54 g resultam de calcular a partir do O₂ em excesso; 72 g dobra o resultado; 18 e 27 g usam frações incorretas da proporção.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Pureza",
+    "question": "Um calcário com 80% de pureza em CaCO₃ é aquecido segundo CaCO₃ → CaO + CO₂. A partir de 200 g desse calcário, a massa de CO₂ obtida, supondo decomposição completa do carbonato presente, é de (massas molares: CaCO₃ = 100 g/mol; CO₂ = 44 g/mol)",
+    "options": [
+      "88 g.",
+      "56 g.",
+      "70,4 g.",
+      "35,2 g.",
+      "44 g."
+    ],
+    "answerIndex": 2,
+    "explanation": "A massa pura é 200 × 0,80 = 160 g de CaCO₃, ou 1,6 mol, que forma 1,6 mol de CO₂: 1,6 × 44 = 70,4 g. Os 88 g ignoram a pureza, tratando os 200 g como puros; 56 g é a massa molar do CaO, produto errado; 35,2 g é a metade do valor correto; 44 g corresponderia a apenas 1 mol.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Rendimento percentual",
+    "question": "Num processo industrial, o cálculo estequiométrico prevê a formação de 80 g de um produto, mas a quantidade efetivamente obtida foi de 60 g. O rendimento percentual do processo é de",
+    "options": [
+      "75%.",
+      "60%.",
+      "80%.",
+      "25%.",
+      "133%."
+    ],
+    "answerIndex": 0,
+    "explanation": "Rendimento percentual = real/teórico × 100 = 60/80 × 100 = 75%. Os valores 60% e 80% repetem os dados; 25% é a fração perdida, não a obtida; 133% inverteria a divisão e ainda superaria o máximo teórico.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Volume de gás nas CNTP",
+    "question": "Na queima completa do metano, CH₄ + 2O₂ → CO₂ + 2H₂O, queimam-se 16 g de CH₄ (massa molar 16 g/mol). O volume de CO₂ produzido, medido nas CNTP, é de",
+    "options": [
+      "11,2 L.",
+      "44,8 L.",
+      "16 L.",
+      "44 L.",
+      "22,4 L."
+    ],
+    "answerIndex": 4,
+    "explanation": "16 g de CH₄ são 1 mol, que forma 1 mol de CO₂ pela proporção de 1 para 1; nas CNTP, 1 mol de gás ocupa 22,4 L. Os 11,2 L seriam meio mol; 44,8 L, dois mols; 16 L e 44 L confundem massa com volume.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Equação de Clapeyron",
+    "question": "A decomposição completa de 100 g de CaCO₃ (massa molar 100 g/mol), segundo CaCO₃ → CaO + CO₂, libera CO₂ que é recolhido a 1 atm e 300 K. Usando R = 0,082 atm·L/(mol·K), o volume do gás recolhido é de, aproximadamente,",
+    "options": [
+      "22,4 L.",
+      "24,6 L.",
+      "2,46 L.",
+      "8,2 L.",
+      "44,8 L."
+    ],
+    "answerIndex": 1,
+    "explanation": "100 g de CaCO₃ são 1 mol, que gera 1 mol de CO₂. Pela equação de Clapeyron, V = nRT/P = 1 × 0,082 × 300/1 = 24,6 L. Os 22,4 L valeriam só nas CNTP, a 273 K; 2,46 L erra a ordem de grandeza; 8,2 L usaria 100 K; 44,8 L suporia 2 mols nas CNTP.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Limitante e excesso",
+    "question": "Na síntese N₂ + 3H₂ → 2NH₃, misturam-se 28 g de N₂ (massa molar 28 g/mol) com 9 g de H₂ (massa molar 2 g/mol). Ao final da reação completa do reagente limitante, obtêm-se de NH₃ (massa molar 17 g/mol) e sobram de H₂, respectivamente,",
+    "options": [
+      "51 g e 0 g.",
+      "17 g e 6 g.",
+      "34 g e 0 g.",
+      "34 g e 3 g.",
+      "68 g e 3 g."
+    ],
+    "answerIndex": 3,
+    "explanation": "28 g de N₂ são 1 mol e 9 g de H₂ são 4,5 mols. Dividindo pelos coeficientes: N₂ dá 1 e H₂ dá 1,5, logo o N₂ limita. Formam-se 2 mols de NH₃, ou 34 g, consumindo 3 mols de H₂, ou 6 g, e sobram 3 g de H₂. Os 51 g calculariam a partir do H₂ em excesso; 17 g seria 1 mol de produto; 34 g sem sobra ignoraria o excesso; 68 g dobraria o produto.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Coeficiente não é massa",
+    "question": "Na reação 2H₂ + O₂ → 2H₂O, um estudante afirmou que 2 g de H₂ reagem com 1 g de O₂, porque os coeficientes são 2 e 1. Sabendo que as massas molares são H₂ = 2 g/mol e O₂ = 32 g/mol, a massa de O₂ que reage completamente com 4 g de H₂ é de",
+    "options": [
+      "2 g.",
+      "16 g.",
+      "32 g.",
+      "64 g.",
+      "4 g."
+    ],
+    "answerIndex": 2,
+    "explanation": "Os coeficientes dão proporção em mols, não em gramas. Quatro gramas de H₂ são 2 mols, que reagem com 1 mol de O₂, ou 32 g. Os 2 g repetem o erro do estudante; 16 g seria meio mol de O₂; 64 g, dois mols; 4 g suporia massas iguais reagindo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-12",
+    "topic": "Pureza e rendimento combinados",
+    "question": "Uma fábrica aquece 250 g de calcário com 80% de pureza em CaCO₃, segundo CaCO₃ → CaO + CO₂, com rendimento de 75% no processo. A massa de CaO efetivamente obtida é de (massas molares: CaCO₃ = 100 g/mol; CaO = 56 g/mol)",
+    "options": [
+      "112 g.",
+      "140 g.",
+      "56 g.",
+      "105 g.",
+      "84 g."
+    ],
+    "answerIndex": 4,
+    "explanation": "Pureza na entrada: 250 × 0,80 = 200 g de CaCO₃, ou 2 mols, que dariam 2 mols de CaO, ou 112 g no rendimento teórico. Rendimento na saída: 112 × 0,75 = 84 g. Os 112 g ignoram o rendimento; 140 g ignora a pureza e aplica só o rendimento sobre 250 g puros; 56 g é 1 mol de CaO; 105 g aplica o rendimento sobre a massa total sem a proporção correta.",
+    "difficulty": "dificil"
   }
 ]

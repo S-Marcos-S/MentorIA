@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma substância em água libera como único ânion o $OH^-$ e é formada por cálcio ligado a dois grupos hidroxila. Ela é classificada como:",
+      "options": [
+        "Sal, pois contém metal e oxigênio.",
+        "Óxido básico, pois é binária.",
+        "Base dibase, o hidróxido de cálcio.",
+        "Ácido fraco, pois libera hidroxila."
+      ],
+      "answerIndex": 2,
+      "explanation": "Liberar $OH^-$ como único ânion em água é a definição de base de Arrhenius; com dois grupos hidroxila, $Ca(OH)_2$ é uma dibase. Não é sal, pois o ânion é justamente o hidróxido; não é óxido, pois tem três elementos; e ácido libera $H^+$, não $OH^-$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Deliquescente",
+          "meaning": "Absorve água do ar até se dissolver nela, como o hidróxido de sódio mal fechado"
+        },
+        {
+          "term": "Hidrogenossal",
+          "meaning": "Sal de neutralização parcial que ainda guarda hidrogênio, como o bicarbonato de sódio"
+        },
+        {
+          "term": "Hidrólise salina",
+          "meaning": "Reação do sal dissolvido com a água, que pode deixar a solução ácida ou básica"
+        },
+        {
+          "term": "Precipitado",
+          "meaning": "Sólido insolúvel formado ao misturar soluções, como o cloreto de prata branco"
+        },
+        {
+          "term": "Neutralização",
+          "meaning": "Reação entre ácido e base que forma sal e água"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O óxido de zinco reage com ácido forte como base e com base forte como ácido.",
+          "isTrue": true,
+          "explanation": "O $ZnO$ é anfótero, como o $Al_2O_3$: não reage com água, mas reage com ácido forte e com base forte, formando sal e água nos dois casos."
+        },
+        {
+          "text": "Todos os fluoretos são insolúveis em água.",
+          "isTrue": false,
+          "explanation": "Muitos fluoretos são pouco solúveis, como o $CaF_2$, mas há exceções solúveis importantes, como $NaF$, $KF$ e $AgF$."
+        },
+        {
+          "text": "O ânion superóxido é $O_2^-$ e o superóxido de potássio libera oxigênio ao reagir com gás carbônico.",
+          "isTrue": true,
+          "explanation": "No $KO_2$, o Nox médio do oxigênio é menos um meio e o ânion tem carga menos um; a reação com $CO_2$ forma carbonato de potássio e libera $O_2$, uso das máscaras de emergência."
+        },
+        {
+          "text": "Uma solução de carbonato de sódio em água é neutra, como a de cloreto de sódio.",
+          "isTrue": false,
+          "explanation": "O carbonato de sódio vem de ácido fraco e base forte e sofre hidrólise, gerando solução básica; só o sal de ácido forte com base forte, como o $NaCl$, é neutro."
+        }
+      ]
+    }
+  ]
+}

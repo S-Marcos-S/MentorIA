@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Apparently, the store has closed\", o que apparently indica?",
+      "options": [
+        "Certeza absoluta de quem fala",
+        "Uma suposição a partir de sinais, sem confirmação",
+        "O modo como a loja fechou",
+        "A frequência do fechamento"
+      ],
+      "answerIndex": 1,
+      "explanation": "Apparently, aparentemente, marca aparência ou suposição. Certeza seria clearly ou obviously."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada advérbio de ligação com a relação que ele marca.",
+      "pairs": [
+        {
+          "term": "moreover",
+          "meaning": "Soma: além disso"
+        },
+        {
+          "term": "nevertheless",
+          "meaning": "Contraste: mesmo assim"
+        },
+        {
+          "term": "meanwhile",
+          "meaning": "Simultaneidade: enquanto isso"
+        },
+        {
+          "term": "otherwise",
+          "meaning": "Risco: senão, caso contrário"
+        },
+        {
+          "term": "consequently",
+          "meaning": "Consequência: consequentemente"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Largely significa em grande parte, não totalmente.",
+          "isTrue": true,
+          "explanation": "Largely indica predominância; transformar em totalidade distorce o texto."
+        },
+        {
+          "text": "Nearly significa perto, o mesmo que near.",
+          "isTrue": false,
+          "explanation": "Near é perto; nearly é quase: we nearly missed the bus."
+        },
+        {
+          "text": "Em \"Never have I seen\", há inversão entre auxiliar e sujeito para dar ênfase.",
+          "isTrue": true,
+          "explanation": "Advérbio negativo no início provoca inversão formal: never + have + I."
+        },
+        {
+          "text": "Approximately indica um número exato e confirmado.",
+          "isTrue": false,
+          "explanation": "Approximately marca aproximação: approximately nine million não é contagem exata."
+        }
+      ]
+    }
+  ]
+}

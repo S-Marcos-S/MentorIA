@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"He drives carefully\", o que a palavra carefully modifica?",
+      "options": [
+        "O substantivo driver",
+        "O verbo drives, indicando o modo de dirigir",
+        "Um adjetivo da frase",
+        "O tempo da ação"
+      ],
+      "answerIndex": 1,
+      "explanation": "Carefully é advérbio de modo: diz como ele dirige, modificando o verbo drives."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada advérbio com o tipo de informação que ele dá.",
+      "pairs": [
+        {
+          "term": "carefully",
+          "meaning": "Modo: diz como a ação é feita"
+        },
+        {
+          "term": "yesterday",
+          "meaning": "Tempo: diz quando aconteceu"
+        },
+        {
+          "term": "here",
+          "meaning": "Lugar: diz onde"
+        },
+        {
+          "term": "always",
+          "meaning": "Frequência: diz com que regularidade"
+        },
+        {
+          "term": "extremely",
+          "meaning": "Grau: diz quanto, intensifica"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O adjetivo descreve o substantivo, e o advérbio descreve a ação ou a qualidade.",
+          "isTrue": true,
+          "explanation": "É a diferença de alvo: a careful driver, mas he drives carefully."
+        },
+        {
+          "text": "Hardly significa com afinco, o mesmo que hard.",
+          "isTrue": false,
+          "explanation": "Hard é com afinco; hardly é quase não. Sentidos quase opostos."
+        },
+        {
+          "text": "Na escala de frequência, sometimes indica mais frequência que usually.",
+          "isTrue": false,
+          "explanation": "Usually, geralmente, fica acima de sometimes, às vezes, na escala."
+        },
+        {
+          "text": "Com o verbo be, o advérbio de frequência vem depois dele: she is always late.",
+          "isTrue": true,
+          "explanation": "Antes do verbo principal, mas depois do be."
+        }
+      ]
+    }
+  ]
+}

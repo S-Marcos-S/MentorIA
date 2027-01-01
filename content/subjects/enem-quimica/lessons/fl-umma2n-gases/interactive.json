@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um cilindro rígido e fechado, cheio de gás, é aquecido sem vazamento. O que acontece com a pressão e com a energia cinética média das partículas?",
+      "options": [
+        "A pressão aumenta e a energia cinética média aumenta.",
+        "A pressão aumenta e a energia cinética média não muda.",
+        "A pressão não muda e a energia cinética média aumenta.",
+        "A pressão diminui e a energia cinética média aumenta."
+      ],
+      "answerIndex": 0,
+      "explanation": "No cilindro rígido o volume é constante (transformação isocórica, lei de Charles, P/T = k): ao aquecer, a pressão aumenta na proporção da temperatura absoluta. E a energia cinética média, que depende exclusivamente da temperatura, também aumenta."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Lei de Boyle",
+          "meaning": "A temperatura constante, pressão e volume são inversamente proporcionais."
+        },
+        {
+          "term": "Lei de Gay-Lussac",
+          "meaning": "A pressão constante, volume e temperatura absoluta são diretamente proporcionais."
+        },
+        {
+          "term": "Lei de Charles",
+          "meaning": "A volume constante, pressão e temperatura absoluta são diretamente proporcionais."
+        },
+        {
+          "term": "Hipótese de Avogadro",
+          "meaning": "Volumes iguais de gases, nas mesmas pressão e temperatura, têm o mesmo número de mols."
+        },
+        {
+          "term": "CNTP",
+          "meaning": "0 °C e 1 atm, condições em que 1 mol de gás ideal ocupa cerca de 22,4 L."
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Numa mistura gasosa, o gás de maior massa molar exerce necessariamente a maior pressão parcial.",
+          "isTrue": false,
+          "explanation": "A pressão parcial depende da fração molar, isto é, do número de partículas, e não da massa de cada partícula (lei de Dalton)."
+        },
+        {
+          "text": "O hélio efunde mais rápido que o oxigênio porque sua massa molar é menor.",
+          "isTrue": true,
+          "explanation": "Pela lei de Graham, a velocidade de efusão é inversamente proporcional à raiz quadrada da massa molar; gases leves são mais rápidos."
+        },
+        {
+          "text": "O volume molar de 22,4 L vale para 1 mol de gás ideal em qualquer pressão e temperatura.",
+          "isTrue": false,
+          "explanation": "Os 22,4 L valem apenas nas CNTP (273 K e 1 atm). Fora delas, usa-se a equação de Clapeyron."
+        },
+        {
+          "text": "Em pressões muito altas e temperaturas muito baixas, um gás real desvia do comportamento ideal.",
+          "isTrue": true,
+          "explanation": "Nessas condições o volume próprio das partículas e as atrações intermoleculares deixam de ser desprezíveis."
+        }
+      ]
+    }
+  ]
+}

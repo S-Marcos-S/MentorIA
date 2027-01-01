@@ -1,46 +1,58 @@
 {
-  "center": "Estequiometria: cálculo de mols",
+  "center": "Estequiometria",
   "branches": [
     {
-      "title": "Base quantitativa",
+      "title": "Mol e massa molar",
       "points": [
-        "Quantidades expressas em número de mols",
-        "Essencial: n, Clapeyron e Avogadro"
+        "1 mol = 6,02 × 10²³ partículas (Avogadro)",
+        "Massa molar: soma das massas atômicas da fórmula",
+        "n = m/MM liga massa e mols",
+        "Coeficientes contam mols, nunca gramas"
       ]
     },
     {
-      "title": "Cálculo do n",
+      "title": "Proporção da equação",
       "points": [
-        "Fórmula: n = m/MM",
-        "n: número de mols",
-        "m representa a massa",
-        "MM representa a massa molar"
+        "Balancear antes de calcular",
+        "Regra de três em mols",
+        "Massa → mols → mols → massa",
+        "Conservação da massa (Lavoisier)"
       ]
     },
     {
-      "title": "Equação de Clapeyron",
+      "title": "Reagente limitante",
       "points": [
-        "Fórmula: PV = nRT",
-        "P: pressão; V: volume",
-        "n: número de mols",
-        "R: constante; T: temperatura"
+        "Esgota primeiro e fixa o produto",
+        "Menor mols ÷ coeficiente",
+        "O outro sobra em excesso",
+        "Não é o de menor massa necessariamente"
       ]
     },
     {
-      "title": "Valores de R",
+      "title": "Pureza e rendimento",
       "points": [
-        "Três valores possíveis para R",
-        "R = 0,082 atm.L/mol.K",
-        "R = 8,314/mol.K",
-        "R = 1,987 cal/mol.K"
+        "Pureza corrige a entrada",
+        "Rendimento corrige a saída",
+        "Rendimento % = real/teórico × 100",
+        "Teórico é o máximo possível"
       ]
     },
     {
-      "title": "Constante de Avogadro",
+      "title": "Volume de gás",
       "points": [
-        "Valor: 6,02 x 10²³",
-        "Memorizar junto a n = m/MM",
-        "Memorizar junto a PV = nRT"
+        "CNTP: 22,4 L por mol",
+        "Fora das CNTP: PV = nRT",
+        "R = 0,082 atm·L/(mol·K)",
+        "R = 8,314 J/(mol·K); T em kelvin"
+      ]
+    },
+    {
+      "title": "Pegadinhas do ENEM",
+      "points": [
+        "Coeficiente tratado como massa",
+        "Limitante disfarçado no enunciado",
+        "Unidades: kg, t, °C sem converter",
+        "Dobrar reagente nem sempre dobra produto"
       ]
     }
   ]

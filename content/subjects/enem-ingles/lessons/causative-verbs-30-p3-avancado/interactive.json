@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em “Activists got the council to change the rule”, o que get indica?",
+      "options": [
+        "Imposição legal sobre o conselho",
+        "Persuasão bem-sucedida, com to obrigatório",
+        "Permissão concedida aos ativistas",
+        "Serviço contratado pelo conselho"
+      ],
+      "answerIndex": 1,
+      "explanation": "Get someone to do indica convencimento ou esforço e exige to. Imposição seria make, permissão seria let e serviço seria have something done."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada estrutura avançada com seu significado.",
+      "pairs": [
+        {
+          "term": "be made to do",
+          "meaning": "Passiva de make, com o to de volta: ser obrigado a fazer"
+        },
+        {
+          "term": "be allowed to do",
+          "meaning": "Permissão formal, substituta da passiva de let"
+        },
+        {
+          "term": "had her bag stolen",
+          "meaning": "Acontecimento sofrido, sem encomenda nenhuma"
+        },
+        {
+          "term": "force someone to do",
+          "meaning": "Forçar alguém a fazer, verbo de influência com to"
+        },
+        {
+          "term": "have someone doing",
+          "meaning": "Manter alguém fazendo algo em andamento"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na passiva de make, o to reaparece: landlords are made to fix.",
+          "isTrue": true,
+          "explanation": "Na ativa é makes landlords fix, sem to; na passiva, be made to do exige o to."
+        },
+        {
+          "text": "Cause, force e allow seguem a forma de make, sem to.",
+          "isTrue": false,
+          "explanation": "Esses verbos de influência pedem pessoa mais to: the rules allow visitors to take photos."
+        },
+        {
+          "text": "She has had her portrait painted combina present perfect com serviço causativo.",
+          "isTrue": true,
+          "explanation": "O primeiro has é auxiliar do present perfect e o had é o causativo: outra pessoa pintou o retrato."
+        },
+        {
+          "text": "Get dressed é um causativo de serviço, como get my hair cut.",
+          "isTrue": false,
+          "explanation": "Get dressed é mudança de estado, vestir-se; não há serviço providenciado por terceiros."
+        }
+      ]
+    }
+  ]
+}

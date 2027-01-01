@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"a new policy to support small companies\", policy significa:",
+      "options": [
+        "Polícia",
+        "Política pública",
+        "Apólice de seguro apenas",
+        "Partido político"
+      ],
+      "answerIndex": 1,
+      "explanation": "Policy é política, plano ou diretriz de ação. Polícia é police."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada falso cognato com seu significado correto.",
+      "pairs": [
+        {
+          "term": "prejudice",
+          "meaning": "preconceito"
+        },
+        {
+          "term": "require",
+          "meaning": "exigir"
+        },
+        {
+          "term": "application",
+          "meaning": "candidatura, inscrição"
+        },
+        {
+          "term": "injury",
+          "meaning": "ferimento, lesão"
+        },
+        {
+          "term": "compromise",
+          "meaning": "acordo com concessões mútuas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Data significa dados, e data de calendário é date.",
+          "isTrue": true,
+          "explanation": "Data são informações; date é a data do calendário."
+        },
+        {
+          "text": "Compromise é um compromisso marcado na agenda.",
+          "isTrue": false,
+          "explanation": "Compromise é acordo com concessões. Compromisso marcado é appointment."
+        },
+        {
+          "text": "No falso cognato parcial, o contexto ativa o sentido correto.",
+          "isTrue": true,
+          "explanation": "Realize é perceber ou concretizar conforme o objeto da frase."
+        },
+        {
+          "text": "Physician é o profissional da física.",
+          "isTrue": false,
+          "explanation": "Physician é médico. Físico é physicist."
+        }
+      ]
+    }
+  ]
+}

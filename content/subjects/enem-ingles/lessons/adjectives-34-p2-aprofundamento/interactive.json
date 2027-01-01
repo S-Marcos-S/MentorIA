@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Ana is taller than Pedro\" (Ana é mais alta que Pedro), a palavra than serve para:",
+      "options": [
+        "introduzir o segundo termo da comparação",
+        "indicar o superlativo",
+        "negar a comparação",
+        "marcar o passado"
+      ],
+      "answerIndex": 0,
+      "explanation": "Than significa que ou do que e apresenta Pedro, o segundo termo comparado com Ana. O superlativo usaria the, e than não nega nem marca tempo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu significado.",
+      "pairs": [
+        {
+          "term": "bigger than",
+          "meaning": "maior que, com dobra da consoante final de big"
+        },
+        {
+          "term": "the most expensive",
+          "meaning": "o mais caro, superlativo de adjetivo longo"
+        },
+        {
+          "term": "better",
+          "meaning": "melhor, comparativo irregular de good"
+        },
+        {
+          "term": "not as tall as",
+          "meaning": "não tão alto quanto, igualdade negada"
+        },
+        {
+          "term": "the least expensive",
+          "meaning": "o menos caro, superlativo de inferioridade"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "\"Too expensive\" significa apenas muito caro, sem ideia de excesso.",
+          "isTrue": false,
+          "explanation": "Too indica excesso: caro demais. Muito caro, sem excesso, é very expensive."
+        },
+        {
+          "text": "\"Cheap enough\" significa barato o suficiente, com enough depois do adjetivo.",
+          "isTrue": true,
+          "explanation": "Enough indica suficiência e vem depois do adjetivo: cheap enough, barato o suficiente."
+        },
+        {
+          "text": "Se um índice foi lower than no ano anterior, ele é necessariamente baixo em termos absolutos.",
+          "isTrue": false,
+          "explanation": "O comparativo expressa relação com o ano anterior; o valor pode continuar alto em termos absolutos."
+        },
+        {
+          "text": "\"The best\" destaca o melhor dentro de um grupo, e não apenas algo muito bom.",
+          "isTrue": true,
+          "explanation": "Very good é muito bom; the best é o melhor do grupo considerado."
+        }
+      ]
+    }
+  ]
+}

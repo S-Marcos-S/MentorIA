@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na frase \"The official allegedly received money\", o que allegedly indica?",
+      "options": [
+        "Confirmação do jornal",
+        "Alegação relatada sem ser assumida como fato",
+        "Negação do funcionário",
+        "Previsão firme de pagamento"
+      ],
+      "answerIndex": 1,
+      "explanation": "Allegedly é supostamente: há uma alegação, e o veículo não a assume como fato confirmado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Linked to",
+          "meaning": "Associado a: correlação, não causa provada"
+        },
+        {
+          "term": "Up to",
+          "meaning": "Até, no máximo: indica teto, não média"
+        },
+        {
+          "term": "Lateral reading",
+          "meaning": "Checagem em outras fontes confiáveis, fora da página"
+        },
+        {
+          "term": "Misleading",
+          "meaning": "Enganoso: pode ser verdade que induz conclusão falsa"
+        },
+        {
+          "term": "Noun stack",
+          "meaning": "Pilha de substantivos cujo núcleo é o último"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Se a notícia diz que um plano may reduce cases, a redução já aconteceu.",
+          "isTrue": false,
+          "explanation": "May marca possibilidade futura, não resultado ocorrido."
+        },
+        {
+          "text": "Fontes anônimas e allegedly marcam o trecho mais fraco de uma notícia.",
+          "isTrue": true,
+          "explanation": "Fonte vaga e advérbio de distanciamento indicam baixo compromisso do veículo."
+        },
+        {
+          "text": "Uma charge relata fatos com neutralidade, como uma notícia.",
+          "isTrue": false,
+          "explanation": "A charge critica por desenho, exagero e ironia: defende uma posição."
+        },
+        {
+          "text": "Sensible significa sensato, e sensível é sensitive.",
+          "isTrue": true,
+          "explanation": "É um falso cognato clássico do jornalismo em inglês."
+        }
+      ]
+    }
+  ]
+}

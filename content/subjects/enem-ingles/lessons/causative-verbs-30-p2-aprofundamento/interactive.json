@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em “Her story made us cry”, qual é a relação indicada por make?",
+      "options": [
+        "Permissão concedida",
+        "Causa de uma reação, sem to",
+        "Serviço contratado",
+        "Ajuda oferecida"
+      ],
+      "answerIndex": 1,
+      "explanation": "Make someone do, sem to na ativa, obriga ou provoca: a história provocou o choro. Permissão seria let, serviço seria have something done e ajuda seria help."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada estrutura com seu significado.",
+      "pairs": [
+        {
+          "term": "be made to do",
+          "meaning": "Ser obrigado a fazer, passiva de make com to"
+        },
+        {
+          "term": "be allowed to do",
+          "meaning": "Ter permissão formal para fazer"
+        },
+        {
+          "term": "have had something done",
+          "meaning": "Já ter mandado fazer um serviço"
+        },
+        {
+          "term": "had my wallet stolen",
+          "meaning": "Experiência infeliz sofrida pelo sujeito"
+        },
+        {
+          "term": "get something done",
+          "meaning": "Mandar fazer, tom coloquial e de esforço"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na passiva de make, o to volta: he was made to apologize.",
+          "isTrue": true,
+          "explanation": "Na ativa é made him apologize, sem to; na passiva, be made to do exige o to."
+        },
+        {
+          "text": "I had my wallet stolen significa que a pessoa encomendou o roubo.",
+          "isTrue": false,
+          "explanation": "É experiência infeliz: a pessoa sofreu o roubo, sem contratação nenhuma."
+        },
+        {
+          "text": "Get someone to do indica persuasão e exige to.",
+          "isTrue": true,
+          "explanation": "Get com pessoa pede to e sugere convencimento ou esforço, diferente de have, que encarrega."
+        },
+        {
+          "text": "I had cut my hair e I had my hair cut significam exatamente o mesmo.",
+          "isTrue": false,
+          "explanation": "A primeira é past perfect, eu tinha cortado; a segunda é serviço, outro cortou no salão."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Few people understood the question\", o sentido de few é:",
+      "options": [
+        "algumas pessoas, sentido positivo",
+        "poucas pessoas, quase ninguém, sentido negativo",
+        "a maioria das pessoas",
+        "todas as pessoas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Few sem artigo, com contável no plural, indica poucos, quase nenhum, com sentido de escassez. Algumas, positivo, seria a few."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada quantificador com seu significado.",
+      "pairs": [
+        {
+          "term": "a few",
+          "meaning": "alguns, sentido positivo, contável plural"
+        },
+        {
+          "term": "little",
+          "meaning": "pouco, quase nada, incontável"
+        },
+        {
+          "term": "plenty of",
+          "meaning": "de sobra, mais que suficiente"
+        },
+        {
+          "term": "neither",
+          "meaning": "nenhum dos dois"
+        },
+        {
+          "term": "nearly all",
+          "meaning": "quase todos, sem ser todos"
+        },
+        {
+          "term": "too many",
+          "meaning": "demais, excesso com contável plural"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Most significa a maioria, mais da metade, mas não todos.",
+          "isTrue": true,
+          "explanation": "Most é maioria; todos seria all."
+        },
+        {
+          "text": "Not enough significa quantidade zero.",
+          "isTrue": false,
+          "explanation": "Not enough é insuficiência, menos que o necessário, sem ser zero."
+        },
+        {
+          "text": "Both é usado para exatamente dois elementos.",
+          "isTrue": true,
+          "explanation": "Both significa ambos, os dois."
+        },
+        {
+          "text": "A little leva of antes do substantivo, como em a little of time.",
+          "isTrue": false,
+          "explanation": "O correto é a little time, sem of antes do substantivo."
+        }
+      ]
+    }
+  ]
+}

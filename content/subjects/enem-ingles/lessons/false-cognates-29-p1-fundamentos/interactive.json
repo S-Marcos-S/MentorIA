@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Actually, I am from Brazil\", o que actually significa?",
+      "options": [
+        "Atualmente",
+        "Na verdade",
+        "Aparentemente",
+        "Finalmente"
+      ],
+      "answerIndex": 1,
+      "explanation": "Actually corrige ou acrescenta informação e significa na verdade. Atualmente é currently ou nowadays."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada falso cognato com seu significado correto.",
+      "pairs": [
+        {
+          "term": "pretend",
+          "meaning": "fingir"
+        },
+        {
+          "term": "parents",
+          "meaning": "pais, pai e mãe"
+        },
+        {
+          "term": "library",
+          "meaning": "biblioteca"
+        },
+        {
+          "term": "fabric",
+          "meaning": "tecido"
+        },
+        {
+          "term": "sensible",
+          "meaning": "sensato, razoável"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Push significa empurrar e pull significa puxar.",
+          "isTrue": true,
+          "explanation": "É o par das portas: push empurra, pull puxa, o contrário do instinto de brasileiro."
+        },
+        {
+          "text": "College é o colégio de ensino fundamental e médio.",
+          "isTrue": false,
+          "explanation": "College é faculdade. Colégio, escola, é school."
+        },
+        {
+          "text": "A maioria dos cognatos parecidos com o português é confiável.",
+          "isTrue": true,
+          "explanation": "Information, important e possible mantêm o sentido. O falso cognato é a exceção a decorar."
+        },
+        {
+          "text": "Attend significa atender ao telefone.",
+          "isTrue": false,
+          "explanation": "Attend é comparecer ou frequentar. Atender ao telefone é answer the phone."
+        }
+      ]
+    }
+  ]
+}

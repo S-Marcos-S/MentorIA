@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"I enjoy reading\" (eu gosto de ler), a forma reading aparece porque:",
+      "options": [
+        "enjoy pede gerund, a atividade nomeada com -ing",
+        "enjoy pede infinitive com to",
+        "reading é o sujeito da frase",
+        "há uma preposição antes de reading"
+      ],
+      "answerIndex": 0,
+      "explanation": "Enjoy pertence ao grupo que pede gerund: a atividade de que se gosta vem com -ing. Não há to nem preposição, e o sujeito é I."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada estrutura com seu significado.",
+      "pairs": [
+        {
+          "term": "want to travel",
+          "meaning": "querer viajar, desejo com infinitive"
+        },
+        {
+          "term": "enjoy traveling",
+          "meaning": "gostar de viajar, atividade com gerund"
+        },
+        {
+          "term": "before leaving",
+          "meaning": "antes de sair, preposição com -ing"
+        },
+        {
+          "term": "Reading helps",
+          "meaning": "ler ajuda, gerund como sujeito"
+        },
+        {
+          "term": "study to pass",
+          "meaning": "estudar para passar, finalidade com to"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Depois de preposição, o verbo seguinte vai com -ing, como em before leaving.",
+          "isTrue": true,
+          "explanation": "É a regra firme: before, after, without, in e at pedem verbo com -ing."
+        },
+        {
+          "text": "\"I would like swimming\" é a forma correta para eu gostaria de nadar.",
+          "isTrue": false,
+          "explanation": "Would like só aceita infinitive: I would like to swim."
+        },
+        {
+          "text": "Em \"Reading expands vocabulary\", reading é o sujeito da frase.",
+          "isTrue": true,
+          "explanation": "A atividade de ler é o assunto da frase e funciona como sujeito singular."
+        },
+        {
+          "text": "Finalidade se expressa com for mais verbo na forma base, como for pass.",
+          "isTrue": false,
+          "explanation": "Finalidade usa to mais forma base: study to pass, estudar para passar."
+        }
+      ]
+    }
+  ]
+}

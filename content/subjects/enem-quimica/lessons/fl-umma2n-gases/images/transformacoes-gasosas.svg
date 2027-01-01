@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="640" fill="#0A0A0C"/>
+  <text x="600" y="58" text-anchor="middle" font-size="36" font-weight="bold" fill="#FFFFFF">Transformações gasosas</text>
+  <text x="600" y="96" text-anchor="middle" font-size="22" fill="#9AD1FF">Temperatura sempre em kelvin (K)</text>
+
+  <!-- Panel 1: Boyle -->
+  <g>
+    <rect x="40" y="130" width="350" height="380" rx="16" fill="#15151A" stroke="#33333D" stroke-width="2"/>
+    <text x="215" y="172" text-anchor="middle" font-size="25" font-weight="bold" fill="#FFD166">Isotérmica · Boyle</text>
+    <text x="215" y="202" text-anchor="middle" font-size="20" fill="#CCCCCC">T constante</text>
+    <line x1="95" y1="450" x2="350" y2="450" stroke="#888888" stroke-width="2"/>
+    <line x1="95" y1="450" x2="95" y2="235" stroke="#888888" stroke-width="2"/>
+    <text x="345" y="478" text-anchor="end" font-size="20" fill="#FFFFFF">V</text>
+    <text x="78" y="245" text-anchor="end" font-size="20" fill="#FFFFFF">P</text>
+    <path d="M 115 255 Q 150 420 340 438" fill="none" stroke="#FFD166" stroke-width="5"/>
+    <circle cx="150" cy="368" r="8" fill="#FFFFFF"/>
+    <circle cx="300" cy="432" r="8" fill="#FFFFFF"/>
+    <text x="215" y="540" text-anchor="middle" font-size="24" font-weight="bold" fill="#FFFFFF">P · V = k</text>
+    <text x="215" y="572" text-anchor="middle" font-size="19" fill="#CCCCCC">P e V inversamente proporcionais</text>
+  </g>
+
+  <!-- Panel 2: Gay-Lussac -->
+  <g>
+    <rect x="425" y="130" width="350" height="380" rx="16" fill="#15151A" stroke="#33333D" stroke-width="2"/>
+    <text x="600" y="172" text-anchor="middle" font-size="25" font-weight="bold" fill="#7EE8A2">Isobárica · Gay-Lussac</text>
+    <text x="600" y="202" text-anchor="middle" font-size="20" fill="#CCCCCC">P constante</text>
+    <line x1="480" y1="450" x2="735" y2="450" stroke="#888888" stroke-width="2"/>
+    <line x1="480" y1="450" x2="480" y2="235" stroke="#888888" stroke-width="2"/>
+    <text x="730" y="478" text-anchor="end" font-size="20" fill="#FFFFFF">T (K)</text>
+    <text x="463" y="245" text-anchor="end" font-size="20" fill="#FFFFFF">V</text>
+    <line x1="490" y1="442" x2="700" y2="255" stroke="#7EE8A2" stroke-width="5"/>
+    <circle cx="560" cy="380" r="8" fill="#FFFFFF"/>
+    <circle cx="665" cy="286" r="8" fill="#FFFFFF"/>
+    <text x="600" y="540" text-anchor="middle" font-size="24" font-weight="bold" fill="#FFFFFF">V / T = k</text>
+    <text x="600" y="572" text-anchor="middle" font-size="19" fill="#CCCCCC">V e T diretamente proporcionais</text>
+  </g>
+
+  <!-- Panel 3: Charles -->
+  <g>
+    <rect x="810" y="130" width="350" height="380" rx="16" fill="#15151A" stroke="#33333D" stroke-width="2"/>
+    <text x="985" y="172" text-anchor="middle" font-size="25" font-weight="bold" fill="#FF9DB1">Isocórica · Charles</text>
+    <text x="985" y="202" text-anchor="middle" font-size="20" fill="#CCCCCC">V constante</text>
+    <line x1="865" y1="450" x2="1120" y2="450" stroke="#888888" stroke-width="2"/>
+    <line x1="865" y1="450" x2="865" y2="235" stroke="#888888" stroke-width="2"/>
+    <text x="1115" y="478" text-anchor="end" font-size="20" fill="#FFFFFF">T (K)</text>
+    <text x="848" y="245" text-anchor="end" font-size="20" fill="#FFFFFF">P</text>
+    <line x1="875" y1="442" x2="1085" y2="255" stroke="#FF9DB1" stroke-width="5"/>
+    <circle cx="945" cy="380" r="8" fill="#FFFFFF"/>
+    <circle cx="1050" cy="286" r="8" fill="#FFFFFF"/>
+    <text x="985" y="540" text-anchor="middle" font-size="24" font-weight="bold" fill="#FFFFFF">P / T = k</text>
+    <text x="985" y="572" text-anchor="middle" font-size="19" fill="#CCCCCC">P e T diretamente proporcionais</text>
+  </g>
+
+  <rect x="300" y="592" width="600" height="0" fill="none"/>
+  <text x="600" y="622" text-anchor="middle" font-size="24" font-weight="bold" fill="#9AD1FF">Equação geral: P₁V₁/T₁ = P₂V₂/T₂   ·   Clapeyron: PV = nRT</text>
+</svg>

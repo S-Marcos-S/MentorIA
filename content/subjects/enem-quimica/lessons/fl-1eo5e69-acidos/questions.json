@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Força dos oxiácidos pelo Δ",
-    "question": "Classificando apenas pela faixa de força indicada por Δ = O − H ionizáveis, sem desempate por eletronegatividade, qual ordenação de H3PO4, H2SO4, HNO3 e HClO4 está correta?",
+    "topic": "Definição de Arrhenius",
+    "difficulty": "facil",
+    "question": "Segundo a definição de Arrhenius, uma substância é classificada como ácido quando, dissolvida em água, ela:",
     "options": [
-      "HNO3 = HClO4 < H2SO4 < H3PO4, pois a faixa de força aumenta com o número de hidrogênios da fórmula.",
-      "HNO3 < H3PO4 = H2SO4 = HClO4, pois a faixa de força aumenta apenas com o número de oxigênios da fórmula.",
-      "HClO4 < H2SO4 = HNO3 < H3PO4, pois quanto maior o valor de Δ, menor é a faixa de força do oxiácido.",
-      "H3PO4 < H2SO4 = HNO3 < HClO4, pois Δ vale, respectivamente, 1, 2, 2 e 3 para esses ácidos."
+      "libera íons hidróxido como único ânion.",
+      "libera o íon $H^+$ como único cátion, por ionização.",
+      "se dissocia separando íons que já existiam no cristal.",
+      "forma uma solução de pH maior que 7 a 25 °C.",
+      "libera elétrons livres e conduz corrente como um metal."
     ],
-    "answerIndex": 3,
-    "explanation": "Os valores são H3PO4: 4 − 3 = 1, moderado; H2SO4: 4 − 2 = 2 e HNO3: 3 − 1 = 2, fortes; HClO4: 4 − 1 = 3, muito forte. Contar apenas os hidrogênios é o erro tentador, pois o H3PO4 tem mais H ionizáveis, mas apresenta o menor Δ do conjunto."
+    "answerIndex": 1,
+    "explanation": "Para Arrhenius, o ácido é molecular e, em água, sofre ionização liberando $H^+$ como único cátion. Liberar hidróxido e formar pH maior que 7 descreve uma base; separar íons já existentes é dissociação iônica, típica de sais; e conduzir por elétrons livres é propriedade de metais, enquanto soluções ácidas conduzem por íons."
   },
   {
     "id": "q-2",
-    "topic": "Eletronegatividade e força dos ácidos",
-    "question": "Considere dois pares de ácidos do mesmo grupo. No par de hidrácidos, o ametal do ácido A é mais eletronegativo que o do ácido B; no par de oxiácidos, com o mesmo Δ, o ametal do ácido C é mais eletronegativo que o do ácido D. Qual comparação está correta?",
+    "topic": "Nomenclatura de hidrácidos",
+    "difficulty": "facil",
+    "question": "O ácido de fórmula $HCl$, presente no suco gástrico, recebe o nome de:",
     "options": [
-      "A é mais fraco que B, e C é mais fraco que D, pois maior eletronegatividade sempre dificulta a liberação do H+.",
-      "A é mais forte que B, mas C é mais fraco que D, pois a relação se inverte entre hidrácidos e oxiácidos de mesmo Δ.",
-      "A é mais fraco que B, mas C é mais forte que D, pois a relação se inverte entre hidrácidos e oxiácidos de mesmo Δ.",
-      "A é mais forte que B, e C é mais forte que D, pois maior eletronegatividade sempre aumenta a força do ácido."
+      "ácido clorídrico, e seu ânion é o cloreto.",
+      "ácido clórico, e seu ânion é o clorato.",
+      "ácido hipocloroso, e seu ânion é o hipoclorito.",
+      "ácido perclórico, e seu ânion é o perclorato.",
+      "ácido cloroso, e seu ânion é o clorito."
     ],
-    "answerIndex": 2,
-    "explanation": "Nos hidrácidos do mesmo grupo, eletronegatividade e força são inversamente proporcionais, logo A é mais fraco que B. Entre oxiácidos de mesmo Δ, maior eletronegatividade indica maior força, logo C é mais forte que D; a alternativa que troca esses sentidos inverte as duas regras."
+    "answerIndex": 0,
+    "explanation": "O $HCl$ é hidrácido, pois não tem oxigênio: nome em -ídrico, ácido clorídrico, e ânion em -eto, cloreto. Clórico, cloroso, hipocloroso e percloroso são oxiácidos do cloro, com oxigênio na fórmula, e seus ânions terminam em -ato ou -ito."
   },
   {
     "id": "q-3",
-    "topic": "Volatilidade e diluição segura",
-    "question": "Em uma bancada há HCl, HF, HNO3 e H2SO4 concentrado, que será diluído. Aplicando as exceções de volatilidade e a regra de segurança da aula, qual classificação e conduta estão corretas?",
+    "topic": "Indicadores e pH",
+    "difficulty": "facil",
+    "question": "Uma solução desconhecida deixa a fenolftaleína incolor e o papel de tornassol vermelho. Sobre essa solução, é correto afirmar que ela:",
     "options": [
-      "HCl e HNO3 são voláteis, HF e H2SO4 não são voláteis, e a água deve ser adicionada ao H2SO4.",
-      "HCl e HNO3 são voláteis, HF e H2SO4 não são voláteis, e o H2SO4 deve ser adicionado à água.",
-      "HCl e HF são voláteis, HNO3 e H2SO4 não são voláteis, e o H2SO4 deve ser adicionado à água.",
-      "HCl e HF são voláteis, HNO3 e H2SO4 não são voláteis, e a água deve ser adicionada ao H2SO4."
+      "é básica e tem pH maior que 7.",
+      "é neutra e tem pH igual a 7.",
+      "é ácida e tem pH menor que 7.",
+      "é ácida e tem pH maior que 7.",
+      "é básica e tem pH menor que 7."
+    ],
+    "answerIndex": 2,
+    "explanation": "Fenolftaleína incolor e tornassol vermelho são as cores clássicas em meio ácido, cujo pH é menor que 7. Em meio básico, a fenolftaleína fica rosa, o tornassol fica azul e o pH é maior que 7; as alternativas que misturam caráter e faixa de pH trocam justamente essa relação."
+  },
+  {
+    "id": "q-4",
+    "topic": "Ácidos do cotidiano",
+    "difficulty": "facil",
+    "question": "Associe corretamente cada produto ao ácido que o caracteriza: vinagre, suco gástrico e bateria de automóvel correspondem, respectivamente, a:",
+    "options": [
+      "ácido clorídrico, ácido acético e ácido sulfúrico.",
+      "ácido sulfúrico, ácido clorídrico e ácido acético.",
+      "ácido acético, ácido sulfúrico e ácido clorídrico.",
+      "ácido acético, ácido clorídrico e ácido sulfúrico.",
+      "ácido carbônico, ácido nítrico e ácido fosfórico."
+    ],
+    "answerIndex": 3,
+    "explanation": "O vinagre é uma solução de ácido acético; o estômago produz ácido clorídrico; e a bateria automotiva usa ácido sulfúrico diluído como eletrólito. As demais sequências trocam os pares, e carbônico, nítrico e fosfórico pertencem a outros contextos, como chuva natural, fertilizantes e refrigerantes de cola."
+  },
+  {
+    "id": "q-5",
+    "topic": "Hidrogênios ionizáveis",
+    "difficulty": "medio",
+    "question": "O ácido fosforoso, $H_3PO_3$, e o ácido acético, $CH_3COOH$, são classificados, quanto ao número de hidrogênios ionizáveis, respectivamente como:",
+    "options": [
+      "triácido e tetrácido.",
+      "diácido e diácido.",
+      "monoácido e monoácido.",
+      "triácido e monoácido.",
+      "diácido e monoácido."
+    ],
+    "answerIndex": 4,
+    "explanation": "Só o hidrogênio ligado ao oxigênio é ionizável: no $H_3PO_3$ são dois, logo diácido, e no ácido acético apenas o hidrogênio do grupo $COOH$ sai, logo monoácido. Contar todos os hidrogênios das fórmulas levaria a triácido e tetrácido, o erro que a questão quer punir."
+  },
+  {
+    "id": "q-6",
+    "topic": "Volatilidade e diluição segura",
+    "difficulty": "medio",
+    "question": "Em uma bancada há $HCl$, $HF$, $HNO_3$ e $H_2SO_4$ concentrado, que será diluído. Aplicando as exceções de volatilidade e a regra de segurança, qual classificação e conduta estão corretas?",
+    "options": [
+      "$HCl$ e $HNO_3$ são voláteis, $HF$ e $H_2SO_4$ não são voláteis, e a água deve ser adicionada ao $H_2SO_4$.",
+      "$HCl$ e $HNO_3$ são voláteis, $HF$ e $H_2SO_4$ não são voláteis, e o $H_2SO_4$ deve ser adicionado à água.",
+      "$HCl$ e $HF$ são voláteis, $HNO_3$ e $H_2SO_4$ não são voláteis, e o $H_2SO_4$ deve ser adicionado à água.",
+      "$HCl$ e $HF$ são voláteis, $HNO_3$ e $H_2SO_4$ não são voláteis, e a água deve ser adicionada ao $H_2SO_4$.",
+      "Todos são voláteis, e a ordem de mistura não importa se for rápida."
     ],
     "answerIndex": 1,
-    "explanation": "HCl, como hidrácido, e HNO3 são voláteis, enquanto HF é a exceção entre os hidrácidos e H2SO4, oxiácido, é fixo. Na diluição, adiciona-se o ácido à água, pois a ionização é extremamente exotérmica; generalizar 'hidrácido volátil e oxiácido fixo' ignora justamente HF e HNO3."
+    "explanation": "O $HCl$, hidrácido, e o $HNO_3$ são voláteis, enquanto o $HF$ é a exceção entre os hidrácidos e o $H_2SO_4$, oxiácido, é fixo. Na diluição, adiciona-se o ácido à água, pois a dissolução é fortemente exotérmica. Generalizar hidrácido volátil e oxiácido fixo ignora justamente $HF$ e $HNO_3$, e misturar rápido aumenta o risco de projeção."
+  },
+  {
+    "id": "q-7",
+    "topic": "Eletronegatividade e força",
+    "difficulty": "medio",
+    "question": "Considere dois pares de ácidos do mesmo grupo. No par de hidrácidos, o ametal do ácido A é mais eletronegativo que o do ácido B; no par de oxiácidos, com o mesmo delta da regra de Pauling, o ametal do ácido C é mais eletronegativo que o do ácido D. Qual comparação está correta?",
+    "options": [
+      "A é mais fraco que B, e C é mais fraco que D, pois maior eletronegatividade sempre dificulta a liberação do $H^+$.",
+      "A é mais forte que B, mas C é mais fraco que D, pois a relação se inverte entre hidrácidos e oxiácidos de mesmo delta.",
+      "A é mais fraco que B, mas C é mais forte que D, pois a relação se inverte entre hidrácidos e oxiácidos de mesmo delta.",
+      "A é mais forte que B, e C é mais forte que D, pois maior eletronegatividade sempre aumenta a força do ácido.",
+      "A e B têm a mesma força, assim como C e D, pois eletronegatividade não influencia ácidos."
+    ],
+    "answerIndex": 2,
+    "explanation": "Nos hidrácidos do mesmo grupo, eletronegatividade e força são inversamente proporcionais, logo A é mais fraco que B. Entre oxiácidos de mesmo delta, maior eletronegatividade indica maior força, logo C é mais forte que D. As alternativas que aplicam um único sentido aos dois pares invertem uma das regras."
+  },
+  {
+    "id": "q-8",
+    "topic": "Ânions de oxiácidos",
+    "difficulty": "medio",
+    "question": "O sal formado pela neutralização completa do ácido sulfúrico com hidróxido de sódio contém o ânion derivado do ácido. O nome desse ânion é:",
+    "options": [
+      "sulfato, pois ácido em -ico forma ânion em -ato.",
+      "sulfito, pois ácido em -ico forma ânion em -ito.",
+      "sulfeto, pois todo ânion de enxofre termina em -eto.",
+      "sulfuroso, pois o ânion mantém o nome do ácido.",
+      "bissulfito, pois o ácido sulfúrico é diácido."
+    ],
+    "answerIndex": 0,
+    "explanation": "A troca de sufixos é: ácido em -ico forma ânion em -ato, como sulfúrico e sulfato, e ácido em -oso forma ânion em -ito, como sulfuroso e sulfito. Sulfeto é o ânion do hidrácido sulfídrico, $H_2S$, e bissulfito remeteria ao ácido sulfuroso parcialmente neutralizado, não ao sulfúrico."
+  },
+  {
+    "id": "q-9",
+    "topic": "Força dos oxiácidos pela regra de Pauling",
+    "difficulty": "dificil",
+    "question": "Classificando apenas pela faixa de força indicada por delta igual ao número de oxigênios menos o de hidrogênios ionizáveis, sem desempate por eletronegatividade, qual ordenação de $H_3PO_4$, $H_2SO_4$, $HNO_3$ e $HClO_4$ está correta?",
+    "options": [
+      "$HNO_3$ igual a $HClO_4$, menor que $H_2SO_4$, menor que $H_3PO_4$, pois a força aumenta com o número de hidrogênios.",
+      "$HNO_3$ menor que $H_3PO_4$ igual a $H_2SO_4$ igual a $HClO_4$, pois a força aumenta apenas com o número de oxigênios.",
+      "$HClO_4$ menor que $H_2SO_4$ igual a $HNO_3$ menor que $H_3PO_4$, pois quanto maior o delta, menor a força.",
+      "$H_3PO_4$ menor que $H_2SO_4$ igual a $HNO_3$ menor que $HClO_4$, pois delta vale, respectivamente, 1, 2, 2 e 3.",
+      "Todos têm a mesma força, pois todos são oxiácidos de ametais."
+    ],
+    "answerIndex": 3,
+    "explanation": "Os valores de delta são: $H_3PO_4$, quatro menos três igual a um, moderado; $H_2SO_4$ e $HNO_3$, delta igual a dois, fortes; $HClO_4$, delta igual a três, muito forte. Contar apenas hidrogênios ou apenas oxigênios erra a regra, que usa a diferença entre os dois."
+  },
+  {
+    "id": "q-10",
+    "topic": "Chuva ácida",
+    "difficulty": "dificil",
+    "question": "Em uma região industrial, a chuva passou a corroer monumentos de mármore muito mais rápido que o normal. A explicação química mais adequada é que:",
+    "options": [
+      "o gás carbônico do ar forma ácido carbônico forte, que dissolve o mármore.",
+      "o vapor de água condensa ácido acético produzido pelas indústrias de vinagre.",
+      "o oxigênio do ar oxida o mármore, gerando uma base forte que o corrói.",
+      "a chuva dissolve o ácido muriático dos solos e o deposita sobre os monumentos.",
+      "óxidos de enxofre e de nitrogênio formam, com a água das nuvens, ácidos fortes como o sulfúrico e o nítrico."
+    ],
+    "answerIndex": 4,
+    "explanation": "A queima de combustíveis fósseis libera óxidos de enxofre e de nitrogênio, que na atmosfera e com a água formam ácidos fortes, como $H_2SO_4$ e $HNO_3$, responsáveis pela chuva ácida que ataca o mármore. O ácido carbônico é fraco e explica apenas a leve acidez natural da chuva; as demais alternativas inventam mecanismos sem base no fenômeno."
+  },
+  {
+    "id": "q-11",
+    "topic": "Grau de ionização",
+    "difficulty": "dificil",
+    "question": "Uma solução de um ácido monoprótico contém 200 moléculas dissolvidas, das quais apenas 10 se ionizaram. O grau de ionização e a classificação de força desse ácido são, respectivamente:",
+    "options": [
+      "alfa igual a 20 por cento, ácido forte.",
+      "alfa igual a 5 por cento, ácido fraco.",
+      "alfa igual a 5 por cento, ácido forte.",
+      "alfa igual a 0,05 por cento, ácido fraco.",
+      "alfa igual a 50 por cento, ácido moderado."
+    ],
+    "answerIndex": 1,
+    "explanation": "O grau de ionização é a razão entre moléculas ionizadas e total dissolvido: 10 dividido por 200 igual a 0,05, ou seja, 5 por cento, faixa de ácido fraco. As alternativas erradas invertem a razão, esquecem de converter para porcentagem ou classificam 5 por cento como forte."
+  },
+  {
+    "id": "q-12",
+    "topic": "Neutralização",
+    "difficulty": "dificil",
+    "question": "Para neutralizar completamente 1 mol de ácido sulfúrico, $H_2SO_4$, com hidróxido de sódio, $NaOH$, a quantidade de base necessária é de:",
+    "options": [
+      "0,5 mol, pois o ácido é diácido.",
+      "1 mol, pois ácido e base reagem sempre na proporção de um para um.",
+      "2 mol, pois cada molécula do ácido libera dois $H^+$ e cada fórmula da base fornece um $OH^-$.",
+      "3 mol, pois o ácido tem quatro oxigênios e libera três $H^+$.",
+      "4 mol, pois são necessários dois $OH^-$ para cada $H^+$ liberado."
+    ],
+    "answerIndex": 2,
+    "explanation": "O $H_2SO_4$ é diácido e libera dois $H^+$ por molécula; como cada $NaOH$ fornece um $OH^-$, são necessários 2 mol de base para 1 mol de ácido, formando sulfato de sódio e água. A proporção de um para um só valeria para um monoácido, e contar oxigênios não determina a quantidade de $H^+$ ionizáveis."
   }
 ]

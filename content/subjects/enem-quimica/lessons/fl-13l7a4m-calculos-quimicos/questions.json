@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Volume molar e CNTP",
-    "question": "Em CNTP (0 °C e 1 atm), considere 2 mol de um gás ideal e, separadamente, 2 mol de água líquida (massa molar 18 g/mol e d = 1 g/mL). Quais são, respectivamente, os volumes ocupados?",
+    "topic": "Mol e massa molar",
+    "question": "Uma garrafa contém 36 g de água (H2O, massa molar 18 g/mol). Qual é a quantidade de matéria de água na garrafa?",
     "options": [
-      "22,4 L para o gás ideal e 36 mL para a água líquida.",
-      "36 L para o gás ideal e 44,8 mL para a água líquida.",
-      "44,8 L para o gás ideal e 36 mL para a água líquida.",
-      "44,8 L para o gás ideal e 44,8 L para a água líquida."
+      "0,5 mol",
+      "1 mol",
+      "2 mol",
+      "3 mol",
+      "4 mol"
     ],
     "answerIndex": 2,
-    "explanation": "O volume molar do gás ideal em CNTP é 22,4 L/mol, logo 2 mol ocupam 44,8 L; já 1 mol de água tem 18 g e, com d = 1 g/mL, ocupa 18 mL, portanto 2 mol ocupam 36 mL. A alternativa de 44,8 L para ambos erra ao estender o volume molar gasoso em CNTP à água líquida."
+    "difficulty": "facil",
+    "explanation": "A quantidade de matéria é a massa dividida pela massa molar: 36 g / 18 g/mol = 2 mol. As demais alternativas erram a divisão: 0,5 mol seria inverter a fração (18/36), 1 mol corresponderia a apenas 18 g, e 3 mol ou 4 mol exigiriam 54 g ou 72 g de água."
   },
   {
     "id": "q-2",
-    "topic": "Fórmula centesimal",
-    "question": "Para a água, H2O, com H = 1 g/mol, O = 16 g/mol e massa molar de 18 g/mol, qual é a fórmula centesimal correta, em percentuais de massa?",
+    "topic": "Substâncias diatômicas",
+    "question": "Um cilindro de mergulho é abastecido com gás oxigênio, O2 (massa atômica do O = 16 u). Qual é a massa molar do gás oxigênio?",
     "options": [
-      "Aproximadamente 11,1% de H e 88,9% de O.",
-      "Aproximadamente 5,6% de H e 94,4% de O.",
-      "Aproximadamente 88,9% de H e 11,1% de O.",
-      "Aproximadamente 66,7% de H e 33,3% de O."
+      "32 g/mol",
+      "16 g/mol",
+      "18 g/mol",
+      "48 g/mol",
+      "64 g/mol"
     ],
     "answerIndex": 0,
-    "explanation": "Na fórmula centesimal comparam-se massas: os dois H somam 2 g em 18 g, ou seja, 11,1%, e o O corresponde a 16 g em 18 g, ou seja, 88,9%. A alternativa com 5,6% de H é tentadora, mas conta apenas 1 g de hidrogênio, esquecendo que H2O contém dois átomos de H."
+    "difficulty": "facil",
+    "explanation": "Cada molécula de O2 tem dois átomos de oxigênio, logo a massa molar é 2 × 16 = 32 g/mol. A alternativa de 16 g/mol é a massa molar de 1 mol de átomos de oxigênio, não do gás; 18 g/mol é a da água; 48 e 64 g/mol corresponderiam a três e quatro átomos por molécula."
   },
   {
     "id": "q-3",
-    "topic": "Fórmula mínima e massa molar",
-    "question": "A glicose tem fórmula molecular C6H12O6 (C = 12 g/mol, H = 1 g/mol e O = 16 g/mol). Um aluno determina sua fórmula mínima e a massa de 1 mol da substância. Qual conclusão está correta?",
+    "topic": "Volume molar nas CNTP",
+    "question": "Nas CNTP (0 °C e 1 atm), qual volume é ocupado por 0,5 mol de um gás ideal?",
     "options": [
-      "Fórmula mínima C6H12O6 e massa molar de 180 g/mol.",
-      "Fórmula mínima C3H6O3 e massa molar de 90 g/mol.",
-      "Fórmula mínima C1H2O1 e massa molar de 30 g/mol.",
-      "Fórmula mínima C1H2O1 e massa molar de 180 g/mol."
+      "22,4 L",
+      "44,8 L",
+      "5,6 L",
+      "11,2 L",
+      "0,5 L"
     ],
     "answerIndex": 3,
-    "explanation": "Dividindo os índices de C6H12O6 por 6 obtém-se a menor proporção, C1H2O1, mas a massa molar usa a fórmula molecular: 6×12 + 12×1 + 6×16 = 180 g/mol. A alternativa com 30 g/mol confunde a fórmula mínima, que só indica proporção, com a quantidade real de átomos em 1 mol."
+    "difficulty": "medio",
+    "explanation": "Nas CNTP, 1 mol de gás ideal ocupa 22,4 L, então 0,5 mol ocupa metade: 11,2 L. A alternativa de 22,4 L esquece o fator 0,5; 44,8 L corresponderia a 2 mol; 5,6 L seria um quarto de mol; e 0,5 L confunde a quantidade em mol com o volume."
+  },
+  {
+    "id": "q-4",
+    "topic": "Átomos dentro da molécula",
+    "question": "Em 1 mol de moléculas de água, H2O, qual é a quantidade de matéria de átomos de hidrogênio?",
+    "options": [
+      "0,5 mol",
+      "2 mol",
+      "1 mol",
+      "3 mol",
+      "18 mol"
+    ],
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Cada molécula de H2O tem dois átomos de hidrogênio, portanto 1 mol de moléculas contém 2 mol de átomos de H. A alternativa de 1 mol conta as moléculas, não os átomos de H; 3 mol é o total de átomos (2 de H mais 1 de O); 0,5 e 18 mol não têm relação com a composição da molécula."
+  },
+  {
+    "id": "q-5",
+    "topic": "Substâncias diatômicas",
+    "question": "Para desinfecção de uma piscina, usam-se 71 g de gás cloro, Cl2 (massa atômica do Cl = 35,5 u). Quantos mols de Cl2 foram usados?",
+    "options": [
+      "2 mol",
+      "0,5 mol",
+      "35,5 mol",
+      "71 mol",
+      "1 mol"
+    ],
+    "answerIndex": 4,
+    "difficulty": "medio",
+    "explanation": "A massa molar do Cl2 é 2 × 35,5 = 71 g/mol, logo 71 g correspondem a exatamente 1 mol. A alternativa de 2 mol usa 35,5 g/mol, a massa de um único átomo de cloro, esquecendo que a molécula é diatômica; 0,5 mol exigiria 35,5 g; e 35,5 ou 71 mol confundem massa com quantidade de matéria."
+  },
+  {
+    "id": "q-6",
+    "topic": "Fórmula centesimal",
+    "question": "O metano, CH4, é o principal componente do gás natural (C = 12 g/mol, H = 1 g/mol). Qual é o percentual em massa de hidrogênio no metano?",
+    "options": [
+      "12,5%",
+      "20%",
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A massa molar do CH4 é 12 + 4 × 1 = 16 g/mol, dos quais 4 g são de hidrogênio: 4/16 × 100 = 25%. A alternativa de 75% é o percentual do carbono; 50% e 20% tratariam a proporção como contagem de átomos ou usariam massa molar errada; 12,5% contaria apenas 2 g de hidrogênio."
+  },
+  {
+    "id": "q-7",
+    "topic": "Fórmula mínima",
+    "question": "A glicose tem fórmula molecular C6H12O6. Qual é a sua fórmula mínima?",
+    "options": [
+      "CH2O",
+      "C3H6O3",
+      "CHO",
+      "C2H4O2",
+      "CH3O"
+    ],
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Dividindo todos os índices de C6H12O6 pelo maior divisor comum, 6, obtém-se a menor proporção inteira: CH2O. C3H6O3 e C2H4O2 mantêm a proporção, mas ainda podem ser simplificadas; CHO perde um hidrogênio da proporção; e CH3O altera a razão entre os átomos."
+  },
+  {
+    "id": "q-8",
+    "topic": "Fórmula mínima a partir de porcentagens",
+    "question": "Um composto apresenta, em massa, 43,4% de sódio, 11,3% de carbono e 45,3% de oxigênio (Na = 23 g/mol, C = 12 g/mol, O = 16 g/mol). Qual é a fórmula mínima desse composto?",
+    "options": [
+      "NaCO",
+      "Na2CO2",
+      "NaCO3",
+      "Na2CO3",
+      "Na3CO3"
+    ],
+    "answerIndex": 3,
+    "difficulty": "dificil",
+    "explanation": "Supondo 100 g: 43,4/23 ≈ 1,89 mol de Na, 11,3/12 ≈ 0,94 mol de C e 45,3/16 ≈ 2,83 mol de O. Dividindo pelo menor valor, a proporção é 2 : 1 : 3, ou seja, Na2CO3. As demais alternativas não reproduzem essa proporção: NaCO e NaCO3 subestimam o sódio, Na2CO2 subestima o oxigênio e Na3CO3 exagera o sódio."
+  },
+  {
+    "id": "q-9",
+    "topic": "Número de partículas",
+    "question": "Um sachê contém 180 g de glicose, C6H12O6 (massa molar 180 g/mol). Quantas moléculas de glicose há no sachê? Use a constante de Avogadro como NA.",
+    "options": [
+      "0,5 × NA moléculas",
+      "1 × NA moléculas",
+      "2 × NA moléculas",
+      "6 × NA moléculas",
+      "180 × NA moléculas"
+    ],
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "180 g divididos pela massa molar de 180 g/mol dão 1 mol, que contém exatamente NA moléculas. As alternativas de 0,5 e 2 × NA erram a divisão; 6 × NA confunde o índice do carbono com a quantidade de matéria; e 180 × NA trata a massa em gramas como se fosse número de mols."
+  },
+  {
+    "id": "q-10",
+    "topic": "Fórmula molecular",
+    "question": "Uma substância tem fórmula mínima CH2O (C = 12 g/mol, H = 1 g/mol, O = 16 g/mol) e massa molar de 60 g/mol. Qual é a sua fórmula molecular?",
+    "options": [
+      "CH2O",
+      "C3H6O3",
+      "C6H12O6",
+      "C2H2O2",
+      "C2H4O2"
+    ],
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "A massa da fórmula mínima CH2O é 12 + 2 + 16 = 30 g/mol. O fator é 60/30 = 2, logo a fórmula molecular é C2H4O2. CH2O teria massa molar de 30 g/mol; C3H6O3, de 90 g/mol; C6H12O6, de 180 g/mol; e C2H2O2 nem mantém a proporção da fórmula mínima."
+  },
+  {
+    "id": "q-11",
+    "topic": "Volume molar e líquidos",
+    "question": "Considere 2 mol de água líquida (massa molar 18 g/mol, densidade 1 g/mL) e, separadamente, 2 mol de um gás ideal nas CNTP. Quais são os volumes ocupados, respectivamente?",
+    "options": [
+      "36 mL e 44,8 L",
+      "44,8 L e 44,8 L",
+      "18 mL e 22,4 L",
+      "36 L e 44,8 L",
+      "22,4 L e 36 mL"
+    ],
+    "answerIndex": 0,
+    "difficulty": "medio",
+    "explanation": "Dois mols de água têm 36 g e, com densidade 1 g/mL, ocupam 36 mL; já 2 mol de gás nas CNTP ocupam 2 × 22,4 = 44,8 L. A alternativa com 44,8 L para ambos estende o volume molar gasoso ao líquido; 18 mL e 22,4 L seriam os volumes de apenas 1 mol; 36 L erra a unidade do líquido; e a última inverte os dois volumes."
+  },
+  {
+    "id": "q-12",
+    "topic": "Conversão volume–massa",
+    "question": "Um balão nas CNTP contém 5,6 L de gás carbônico, CO2 (massa molar 44 g/mol, volume molar 22,4 L/mol). Qual é a massa de gás no balão?",
+    "options": [
+      "44 g",
+      "22 g",
+      "11 g",
+      "5,6 g",
+      "88 g"
+    ],
+    "answerIndex": 2,
+    "difficulty": "dificil",
+    "explanation": "A quantidade de matéria é 5,6/22,4 = 0,25 mol, e a massa é 0,25 × 44 = 11 g. A alternativa de 44 g corresponderia a 1 mol, ou 22,4 L; 22 g seria meio mol; 88 g, dois mols; e 5,6 g confunde o volume em litros com a massa em gramas."
   }
 ]

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quantos mols há em 90 g de glicose, C6H12O6, cuja massa molar é 180 g/mol?",
+      "options": [
+        "2 mol",
+        "0,5 mol",
+        "1 mol",
+        "90 mol"
+      ],
+      "answerIndex": 1,
+      "explanation": "A quantidade de matéria é a massa dividida pela massa molar: 90/180 = 0,5 mol. Inverter a divisão daria 2 mol, e 1 mol corresponderia a 180 g."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Mol",
+          "meaning": "Quantidade de matéria que contém 6,02 × 10^23 partículas"
+        },
+        {
+          "term": "Massa molar",
+          "meaning": "Massa de 1 mol de uma substância, em gramas por mol"
+        },
+        {
+          "term": "Constante de Avogadro",
+          "meaning": "Número de partículas em 1 mol, cerca de 6,02 × 10^23 por mol"
+        },
+        {
+          "term": "Volume molar nas CNTP",
+          "meaning": "Volume de 1 mol de gás ideal a 0 °C e 1 atm: 22,4 litros"
+        },
+        {
+          "term": "Unidade de massa atômica",
+          "meaning": "Um doze avos da massa de um átomo de carbono-12"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "1 mol de gás oxigênio, O2, tem massa de 32 g.",
+          "isTrue": true,
+          "explanation": "A molécula de O2 tem dois átomos de 16 u, logo a massa molar é 32 g/mol."
+        },
+        {
+          "text": "1 mol de água líquida ocupa 22,4 L nas CNTP.",
+          "isTrue": false,
+          "explanation": "22,4 L/mol vale só para gases. Um mol de água líquida tem 18 g e ocupa cerca de 18 mL."
+        },
+        {
+          "text": "Na água, o hidrogênio representa cerca de 11,1% da massa.",
+          "isTrue": true,
+          "explanation": "Os dois hidrogênios somam 2 g em 18 g/mol: 2/18 × 100 ≈ 11,1% em massa."
+        },
+        {
+          "text": "A fórmula mínima da glicose, C6H12O6, é C3H6O3.",
+          "isTrue": false,
+          "explanation": "C3H6O3 ainda pode ser simplificada. Dividindo C6H12O6 por 6, a fórmula mínima é CH2O."
+        }
+      ]
+    }
+  ]
+}
