@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A passagem do Dadá ao surrealismo, em Paris, envolveu principalmente:",
+      "options": [
+        "a volta à pintura acadêmica de história",
+        "a troca da negação pura pela exploração do inconsciente",
+        "a proibição de manifestos e revistas",
+        "a defesa do nacionalismo francês"
+      ],
+      "answerIndex": 1,
+      "explanation": "Breton manteve acaso e automatismo, mas deu a eles um programa positivo: investigar sonho e inconsciente."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada legado com sua origem dadaísta.",
+      "pairs": [
+        {
+          "term": "Arte conceitual",
+          "meaning": "a ideia vale mais que a fabricação"
+        },
+        {
+          "term": "Performance",
+          "meaning": "o evento e o corpo como obra"
+        },
+        {
+          "term": "Pop art",
+          "meaning": "objeto de consumo dentro da arte"
+        },
+        {
+          "term": "Crítica institucional",
+          "meaning": "a obra expõe as regras do museu"
+        },
+        {
+          "term": "Automatismo surrealista",
+          "meaning": "acaso dirigido ao inconsciente"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O urinol original da Fonte está hoje exposto tal como Duchamp o enviou em 1917.",
+          "isTrue": false,
+          "explanation": "O original se perdeu; os museus exibem réplicas autorizadas produzidas décadas depois."
+        },
+        {
+          "text": "Houve um movimento dadaísta brasileiro organizado, com grupo e manifestos próprios.",
+          "isTrue": false,
+          "explanation": "No Brasil houve diálogos e influências sobre o modernismo, não um Dadá organizado como o europeu."
+        },
+        {
+          "text": "A arte conceitual herdou do ready-made a primazia da ideia sobre a fabricação.",
+          "isTrue": true,
+          "explanation": "Se escolher pode ser criar, a concepção da obra passa a valer mais que sua execução manual."
+        },
+        {
+          "text": "O Dadá durou poucos anos como grupo, mas seu legado atravessa o século XX.",
+          "isTrue": true,
+          "explanation": "Dissolvido por volta de 1924, ele alimentou surrealismo, pop, performance e arte conceitual."
+        }
+      ]
+    }
+  ]
+}

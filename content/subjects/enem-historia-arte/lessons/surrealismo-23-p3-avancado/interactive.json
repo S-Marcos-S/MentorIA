@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A expulsão de Dalí do grupo surrealista se ligou principalmente:",
+      "options": [
+        "à sua recusa em pintar sonhos",
+        "à postura ambígua diante do fascismo e à comercialização da obra",
+        "à mudança dele para o Brasil",
+        "ao abandono da pintura pela escultura"
+      ],
+      "answerIndex": 1,
+      "explanation": "Breton o acusou de vender o surrealismo, no anagrama Avida Dollars."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel nesta aula.",
+      "pairs": [
+        {
+          "term": "Segundo Manifesto, 1930",
+          "meaning": "reorganização e expulsões sob Breton"
+        },
+        {
+          "term": "Peggy Guggenheim",
+          "meaning": "colecionadora que acolheu exilados em Nova York"
+        },
+        {
+          "term": "Jackson Pollock",
+          "meaning": "automatismo transformado em gesto monumental"
+        },
+        {
+          "term": "Maria Martins",
+          "meaning": "escultora brasileira reconhecida em Nova York"
+        },
+        {
+          "term": "Abaporu",
+          "meaning": "afinidade onírica dentro da antropofagia de Tarsila"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Brasil teve um grupo surrealista organizado, filiado a Breton.",
+          "isTrue": false,
+          "explanation": "Houve afinidades e apropriações, sem grupo organizado."
+        },
+        {
+          "text": "Pollock herdou do surrealismo o automatismo do gesto.",
+          "isTrue": true,
+          "explanation": "O gotejamento realiza o desenho automático em escala monumental."
+        },
+        {
+          "text": "Dalí permaneceu fiel ao grupo até o fim da vida.",
+          "isTrue": false,
+          "explanation": "Ele foi expulso em meados dos anos 1930."
+        },
+        {
+          "text": "Tarsila criticava o surrealismo francês e defendia autonomia brasileira.",
+          "isTrue": true,
+          "explanation": "Afinidade onírica não significou filiação ao grupo de Paris."
+        }
+      ]
+    }
+  ]
+}

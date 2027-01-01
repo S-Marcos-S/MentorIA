@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A monocromia de Guernica, em preto, branco e cinza, serve principalmente para:",
+      "options": [
+        "economizar tinta em tempo de guerra",
+        "aproximar a tela do documento e do luto, sem prazer decorativo",
+        "imitar a pintura rupestre pré-histórica",
+        "esconder erros de desenho do pintor"
+      ],
+      "answerIndex": 1,
+      "explanation": "A paleta de jornal e cartaz reforça a denúncia do bombardeio e impede tratar a cena como decoração."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento com seu sentido.",
+      "pairs": [
+        {
+          "term": "Bombardeio de 1937",
+          "meaning": "fato histórico que Guernica denuncia"
+        },
+        {
+          "term": "Mãe com filho morto",
+          "meaning": "eco da Pietà em chave de protesto"
+        },
+        {
+          "term": "Plano frontal simultâneo",
+          "meaning": "vários episódios ao mesmo tempo"
+        },
+        {
+          "term": "Colagem dadaísta",
+          "meaning": "herança cubista virada fotomontagem"
+        },
+        {
+          "term": "Antropofagia",
+          "meaning": "digestão brasileira das vanguardas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Guernica pertence à fase analítica do cubismo, de 1909 a 1912.",
+          "isTrue": false,
+          "explanation": "A obra é de 1937 e usa a linguagem cubista amadurecida, décadas depois da fase analítica."
+        },
+        {
+          "text": "Picasso pintou Guernica em Paris, a partir de notícias do bombardeio.",
+          "isTrue": true,
+          "explanation": "Ele não foi testemunha ocular: compôs símbolos da violência para a Exposição de Paris."
+        },
+        {
+          "text": "Touro e cavalo têm uma única interpretação oficial definida por Picasso.",
+          "isTrue": false,
+          "explanation": "Os símbolos foram mantidos abertos a interpretações pelo próprio artista."
+        },
+        {
+          "text": "Anita e Tarsila digeriram o cubismo em linguagem brasileira, sem cópia servil.",
+          "isTrue": true,
+          "explanation": "O repertório europeu foi deslocado para temas, cores e corpos do Brasil moderno."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A ordem correta das fases do cubismo é:",
+      "options": [
+        "sintética, analítica e cezanniana",
+        "analítica, cezanniana e sintética",
+        "cezanniana, analítica e sintética",
+        "cezanniana, sintética e analítica"
+      ],
+      "answerIndex": 2,
+      "explanation": "Primeiro a simplificação dos volumes, depois a fragmentação extrema e, por fim, a reconstrução com colagem."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada fase ou recurso com seu sinal visual.",
+      "pairs": [
+        {
+          "term": "Fase cezanniana",
+          "meaning": "volumes sólidos ainda reconhecíveis"
+        },
+        {
+          "term": "Fase analítica",
+          "meaning": "pequenas facetas quase monocromáticas"
+        },
+        {
+          "term": "Fase sintética",
+          "meaning": "planos largos, cor e colagem"
+        },
+        {
+          "term": "Papier collé",
+          "meaning": "papéis recortados colados à obra"
+        },
+        {
+          "term": "Atributos",
+          "meaning": "pistas para identificar o tema"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A colagem surgiu depois da fragmentação extrema da fase analítica.",
+          "isTrue": true,
+          "explanation": "Primeiro a análise desmonta o objeto; a síntese, com colagem, vem a partir de 1912."
+        },
+        {
+          "text": "A fase analítica é a mais colorida e decorativa do cubismo.",
+          "isTrue": false,
+          "explanation": "Ela é quase monocromática, com ocres, marrons e cinzas a serviço da estrutura."
+        },
+        {
+          "text": "Na fase sintética, o objeto legível continua construído por sinais, sem realismo acadêmico.",
+          "isTrue": true,
+          "explanation": "Planos, letras e materiais significam o objeto sem copiar sua aparência."
+        },
+        {
+          "text": "As letras nas telas cubistas devem ser lidas como poemas completos.",
+          "isTrue": false,
+          "explanation": "São fragmentos de cartazes e jornais, pistas visuais e elementos plásticos da composição."
+        }
+      ]
+    }
+  ]
+}

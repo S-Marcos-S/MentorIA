@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "04 - Termometria Teoria: variação de temperatura",
-    "question": "Um corpo sofre uma elevação de temperatura cuja variação é de 25 °C. Um estudante precisa expressar apenas essa variação — e não uma temperatura específica de 25 °C — nas escalas Fahrenheit e Kelvin. Quais são, respectivamente, ΔF e ΔK?",
+    "topic": "Termometria",
+    "question": "Uma temperatura de 25 °C corresponde, em Fahrenheit, a:",
     "options": [
-      "ΔF = 45 °F e ΔK = 298 K.",
-      "ΔF = 45 °F e ΔK = 25 K.",
-      "ΔF = 77 °F e ΔK = 25 K.",
-      "ΔF = 77 °F e ΔK = 298 K."
+      "57 °F",
+      "67 °F",
+      "77 °F",
+      "87 °F",
+      "45 °F"
     ],
-    "answerIndex": 1,
-    "explanation": "Pela relação de variação, ΔC/5 = ΔF/9 = ΔK/5, logo 25/5 = 5 implica ΔF = 45 °F e ΔK = 25 K. A alternativa A é tentadora porque 77 °F e 298 K correspondem à conversão de uma temperatura específica de 25 °C, na qual entram 32 e 273, e não a uma variação."
+    "answerIndex": 2,
+    "explanation": "T_F = 1,8·25 + 32 = 45 + 32 = 77 °F. A alternativa de 45 °F esquece de somar 32, pois 45 é apenas a variação correspondente; as demais erram a multiplicação ou o deslocamento do zero.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "04 - Termometria Teoria: equilíbrio térmico",
-    "question": "Dois corpos X e Y são colocados em contato, sendo a temperatura inicial de X maior que a de Y. Considerando a agitação molecular e o trânsito de calor, o que deve ocorrer até o equilíbrio térmico?",
+    "topic": "Termometria",
+    "question": "O ponto de vapor da água, 100 °C, corresponde em kelvin a:",
     "options": [
-      "O calor transita de X para Y, no sentido decrescente das temperaturas, com diminuição da agitação molecular em X e aumento em Y, até que suas temperaturas se igualem.",
-      "O calor transita de X para Y, no sentido decrescente das temperaturas, até que a agitação molecular cesse nos dois corpos, ainda que suas temperaturas permaneçam diferentes.",
-      "O calor transita de X para Y, no sentido decrescente das temperaturas, até que as quantidades de calor dos dois se igualem, ainda que as temperaturas permaneçam diferentes.",
-      "O calor transita de Y para X, no sentido crescente das temperaturas, com aumento da agitação molecular em X e diminuição em Y, até que suas temperaturas se igualem."
+      "373 K",
+      "273 K",
+      "100 K",
+      "212 K",
+      "0 K"
     ],
     "answerIndex": 0,
-    "explanation": "Como X está mais quente, o calor — energia térmica em trânsito — vai de X para Y, no sentido decrescente das temperaturas, reduzindo a agitação em X e aumentando-a em Y. O equilíbrio ocorre quando as temperaturas se igualam; a alternativa B erra ao substituir esse critério pela igualdade das quantidades de calor, mantendo temperaturas diferentes."
+    "explanation": "T_K = 100 + 273 = 373 K. O valor 273 K é o ponto de gelo, 100 K ignora o deslocamento entre as escalas e 212 é o ponto de vapor em Fahrenheit.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "04 - Termometria Teoria: pontos fixos e intervalos",
-    "question": "Entre o ponto de gelo e o ponto de vapor, um termômetro Fahrenheit percorre todo o intervalo, enquanto um termômetro Kelvin, partindo do ponto de gelo, percorre metade do intervalo entre esses pontos fixos. Respectivamente, quantas partes iguais o primeiro percorre e qual é a leitura final do segundo?",
+    "topic": "Termometria",
+    "question": "Uma leitura de 32 °F corresponde, em Celsius, a:",
     "options": [
-      "180 partes iguais e 323 K.",
-      "212 partes iguais e 323 K.",
-      "180 partes iguais e 50 K.",
-      "100 partes iguais e 323 K."
+      "32 °C",
+      "100 °C",
+      "-32 °C",
+      "0 °C",
+      "273 °C"
+    ],
+    "answerIndex": 3,
+    "explanation": "T_C = (32 - 32)/1,8 = 0 °C, o ponto de gelo. Manter 32 °C ignora a conversão, e 100 °C e 273 confundem ponto de vapor e escala Kelvin.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Termometria",
+    "question": "Uma leitura de 212 °F corresponde, em Celsius, a:",
+    "options": [
+      "0 °C",
+      "100 °C",
+      "212 °C",
+      "373 °C",
+      "180 °C"
+    ],
+    "answerIndex": 1,
+    "explanation": "T_C = (212 - 32)/1,8 = 180/1,8 = 100 °C, o ponto de vapor. O valor 180 é o intervalo Fahrenheit entre gelo e vapor, não a leitura convertida, e 373 é o ponto de vapor em kelvin.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-5",
+    "topic": "Termometria",
+    "question": "Uma temperatura de 300 K corresponde, em Celsius, a aproximadamente:",
+    "options": [
+      "300 °C",
+      "573 °C",
+      "73 °C",
+      "37 °C",
+      "27 °C"
+    ],
+    "answerIndex": 4,
+    "explanation": "T_C = 300 - 273 = 27 °C. Somar 273 em vez de subtrair daria 573 °C, e manter 300 °C ignora o deslocamento do zero Kelvin.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Termometria",
+    "question": "A temperatura de uma cidade sobe 10 °C entre a madrugada e a tarde. Essa variação, em Fahrenheit, é de:",
+    "options": [
+      "10 °F",
+      "32 °F",
+      "18 °F",
+      "50 °F",
+      "5 °F"
+    ],
+    "answerIndex": 2,
+    "explanation": "Na variação não entra o 32: ΔF = 1,8·10 = 18 °F. O valor 50 °F seria a conversão da temperatura específica de 10 °C, erro clássico de misturar variação com leitura.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Termometria",
+    "question": "Um forno tem sua temperatura elevada em 36 °F durante o preaquecimento. Essa variação, em Celsius, é de:",
+    "options": [
+      "20 °C",
+      "36 °C",
+      "64 °C",
+      "10 °C",
+      "4 °C"
     ],
     "answerIndex": 0,
-    "explanation": "Em Fahrenheit, o intervalo gelo–vapor tem 180 partes iguais, de 32 °F a 212 °F; em Kelvin, ele tem 100 partes e começa em 273 K, de modo que metade corresponde a um acréscimo de 50 K e à leitura de 323 K. A alternativa B é tentadora porque toma esse acréscimo de 50 K como se fosse a leitura final, esquecendo o ponto de gelo de 273 K."
+    "explanation": "Na variação, ΔC = 36/1,8 = 20 °C, sem subtrair 32. Subtrair 32 antes de dividir, como numa temperatura específica, geraria um valor pequeno e errado para uma variação.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Termometria",
+    "question": "A temperatura em que as escalas Celsius e Fahrenheit apresentam a mesma leitura é:",
+    "options": [
+      "40 graus",
+      "0 grau",
+      "-32 graus",
+      "-40 graus",
+      "-273 graus"
+    ],
+    "answerIndex": 3,
+    "explanation": "Igualando as leituras, T = 1,8·T + 32 leva a T = -40, ou seja, -40 °C = -40 °F. O sinal positivo é o erro comum, e -273 é o zero absoluto em Celsius, não a coincidência das escalas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-9",
+    "topic": "Termometria",
+    "question": "A temperatura normal do corpo humano, 37 °C, corresponde em Fahrenheit a:",
+    "options": [
+      "37 °F",
+      "98,6 °F",
+      "100 °F",
+      "66,6 °F",
+      "310 °F"
+    ],
+    "answerIndex": 1,
+    "explanation": "T_F = 1,8·37 + 32 = 66,6 + 32 = 98,6 °F. O valor 66,6 °F esquece de somar 32, e 310 é a leitura aproximada em kelvin.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Termometria",
+    "question": "Um termômetro nos Estados Unidos marca 86 °F. Em Celsius, essa temperatura é:",
+    "options": [
+      "86 °C",
+      "54 °C",
+      "18 °C",
+      "46 °C",
+      "30 °C"
+    ],
+    "answerIndex": 4,
+    "explanation": "T_C = (86 - 32)/1,8 = 54/1,8 = 30 °C. O valor 54 °C para na subtração sem dividir, e dividir antes de subtrair gera um resultado sem sentido no contexto.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Termometria",
+    "question": "Uma escala arbitrária X marca -10 no ponto de gelo e 110 no ponto de vapor. Quando ela marca 50, a temperatura em Celsius é:",
+    "options": [
+      "40 °C",
+      "60 °C",
+      "50 °C",
+      "30 °C",
+      "25 °C"
+    ],
+    "answerIndex": 2,
+    "explanation": "A fração do intervalo é (50 - (-10))/(110 - (-10)) = 60/120 = 0,5, logo a temperatura é metade do intervalo Celsius: 50 °C. Ignorar o -10 inicial desloca a fração e gera os demais valores.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Termometria",
+    "question": "Um termômetro defeituoso marca 2 °C no ponto de gelo e 102 °C no ponto de vapor. Quando ele marca 52 °C, a temperatura real é:",
+    "options": [
+      "52 °C",
+      "50 °C",
+      "54 °C",
+      "48 °C",
+      "25 °C"
+    ],
+    "answerIndex": 1,
+    "explanation": "A fração percorrida é (52 - 2)/(102 - 2) = 50/100 = 0,5, portanto a temperatura real é 50 °C. Aceitar a leitura de 52 °C ignora o defeito de calibração, e somar ou subtrair 2 sem a proporção também erra.",
+    "difficulty": "dificil"
   }
 ]

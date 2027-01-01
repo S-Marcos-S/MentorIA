@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Dadá de Berlim se diferenciou do de Zurique principalmente por:",
+      "options": [
+        "abandonar qualquer crítica social",
+        "usar a fotomontagem como sátira política direta",
+        "defender a pintura acadêmica alemã",
+        "celebrar o militarismo prussiano"
+      ],
+      "answerIndex": 1,
+      "explanation": "Em Berlim, Höch, Grosz e Heartfield transformaram recortes de jornal e foto em arma contra generais, políticos e imprensa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada procedimento ou obra com seu sentido.",
+      "pairs": [
+        {
+          "term": "Ready-made retificado",
+          "meaning": "objeto pronto alterado pelo artista"
+        },
+        {
+          "term": "Fotomontagem",
+          "meaning": "colagem de fotografias recortadas"
+        },
+        {
+          "term": "Poema ao acaso",
+          "meaning": "palavras sorteadas de um chapéu"
+        },
+        {
+          "term": "Merz",
+          "meaning": "colagens de Schwitters com restos urbanos"
+        },
+        {
+          "term": "L.H.O.O.Q.",
+          "meaning": "Mona Lisa com bigode, de Duchamp"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Duchamp escolhia os ready-mades pelo encanto estético que sentia por eles.",
+          "isTrue": false,
+          "explanation": "Ele buscava indiferença visual, sem emoção estética, para não transformar a escolha em gosto pessoal."
+        },
+        {
+          "text": "Hannah Höch usava fotomontagem para criticar políticos e papéis de gênero.",
+          "isTrue": true,
+          "explanation": "Suas montagens com recortes de revistas satirizavam autoridades e a imagem da mulher na imprensa."
+        },
+        {
+          "text": "Na receita de Tzara, o poema dadaísta nasce de palavras recortadas e sorteadas.",
+          "isTrue": true,
+          "explanation": "Recortar um jornal, sacudir as palavras num chapéu e copiá-las na ordem sorteada era o método proposto."
+        },
+        {
+          "text": "O Dadá existiu apenas em Zurique e nunca se espalhou.",
+          "isTrue": false,
+          "explanation": "Houve centros em Berlim, Nova York, Colônia, Hannover e Paris, cada um com alvo e técnica próprios."
+        }
+      ]
+    }
+  ]
+}

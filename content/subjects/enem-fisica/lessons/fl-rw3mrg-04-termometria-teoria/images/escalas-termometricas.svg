@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif">
+<rect width="960" height="540" fill="#0A0A0C"/>
+<text x="480" y="58" fill="#F5F5F7" font-size="32" font-weight="bold" text-anchor="middle">Escalas termométricas alinhadas</text>
+<g font-size="22" text-anchor="middle">
+<text x="240" y="110" fill="#22D3EE" font-weight="bold">Celsius</text>
+<text x="480" y="110" fill="#FACC15" font-weight="bold">Fahrenheit</text>
+<text x="720" y="110" fill="#F472B6" font-weight="bold">Kelvin</text>
+</g>
+<g stroke-width="6" stroke-linecap="round">
+<line x1="240" y1="150" x2="240" y2="450" stroke="#22D3EE"/>
+<line x1="480" y1="150" x2="480" y2="450" stroke="#FACC15"/>
+<line x1="720" y1="150" x2="720" y2="450" stroke="#F472B6"/>
+</g>
+<g stroke="#3F3F46" stroke-width="2" stroke-dasharray="8 8">
+<line x1="150" y1="170" x2="810" y2="170"/>
+<line x1="150" y1="320" x2="810" y2="320"/>
+<line x1="150" y1="450" x2="810" y2="450"/>
+</g>
+<g font-size="23" text-anchor="middle" fill="#F5F5F7">
+<text x="240" y="162">100 °C</text><text x="480" y="162">212 °F</text><text x="720" y="162">373 K</text>
+<text x="240" y="312">0 °C</text><text x="480" y="312">32 °F</text><text x="720" y="312">273 K</text>
+<text x="240" y="442">-273 °C</text><text x="480" y="442">-460 °F</text><text x="720" y="442">0 K</text>
+</g>
+<g font-size="19" fill="#A1A1AA">
+<text x="96" y="176" text-anchor="end">vapor</text>
+<text x="96" y="326" text-anchor="end">gelo</text>
+<text x="96" y="456" text-anchor="end">zero absoluto</text>
+</g>
+<text x="480" y="505" fill="#A1A1AA" font-size="20" text-anchor="middle">Intervalos gelo-vapor: 100 partes, 180 partes e 100 partes</text>
+</svg>

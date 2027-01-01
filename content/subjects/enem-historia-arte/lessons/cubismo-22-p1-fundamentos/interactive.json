@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Les Demoiselles d'Avignon, de 1907, é considerada o marco inicial do cubismo porque:",
+      "options": [
+        "copia fielmente a perspectiva renascentista",
+        "rompe com a perspectiva profunda e com a beleza clássica, com corpos angulosos e rostos-máscara",
+        "usa apenas cores puras e pinceladas soltas",
+        "celebra a velocidade das máquinas modernas"
+      ],
+      "answerIndex": 1,
+      "explanation": "A tela achata o espaço, fragmenta os corpos em planos cortantes e usa rostos que lembram máscaras africanas e esculturas ibéricas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou obra com seu sentido.",
+      "pairs": [
+        {
+          "term": "Cézanne",
+          "meaning": "esfera, cone e cilindro como estrutura da forma"
+        },
+        {
+          "term": "Les Demoiselles d'Avignon",
+          "meaning": "marco inicial do cubismo, em 1907"
+        },
+        {
+          "term": "Louis Vauxcelles",
+          "meaning": "crítico dos pequenos cubos, origem do nome"
+        },
+        {
+          "term": "Simultaneidade",
+          "meaning": "vários pontos de vista ao mesmo tempo"
+        },
+        {
+          "term": "Espaço achatado",
+          "meaning": "ruptura com a perspectiva renascentista"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Picasso e Braque construíram o cubismo em parceria intensa em Paris.",
+          "isTrue": true,
+          "explanation": "Entre 1908 e 1914, os dois trabalharam tão próximos que obras de ambos são difíceis de distinguir."
+        },
+        {
+          "text": "O cubismo inicial já era abstração total, sem nenhum objeto reconhecível.",
+          "isTrue": false,
+          "explanation": "Violões, garrafas, casas e rostos continuam identificáveis, apenas decompostos em planos."
+        },
+        {
+          "text": "O nome cubismo veio de um comentário de crítico sobre paisagens de Braque.",
+          "isTrue": true,
+          "explanation": "Louis Vauxcelles falou em pequenos cubos em 1908, e o apelido virou nome oficial."
+        },
+        {
+          "text": "Celebrar velocidade e máquinas é o princípio central do cubismo.",
+          "isTrue": false,
+          "explanation": "Velocidade e máquinas são marcas do futurismo; o cubismo analisa a estrutura da forma."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um termômetro em equilíbrio com um corpo indica a temperatura porque:",
+      "options": [
+        "mede a quantidade de calor contida no corpo",
+        "sua temperatura se iguala à do corpo e uma propriedade sua varia com ela",
+        "o calor passa do termômetro frio para o corpo quente",
+        "a agitação das partículas do corpo cessa durante a medida"
+      ],
+      "answerIndex": 1,
+      "explanation": "O termômetro troca calor até o equilíbrio térmico e a leitura vem de uma propriedade termométrica, como a expansão de um líquido; calor é transferência, não conteúdo medido."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada escala com seus pontos fixos de gelo e vapor.",
+      "pairs": [
+        {
+          "term": "Celsius",
+          "meaning": "0 °C e 100 °C, intervalo de 100 partes"
+        },
+        {
+          "term": "Fahrenheit",
+          "meaning": "32 °F e 212 °F, intervalo de 180 partes"
+        },
+        {
+          "term": "Kelvin",
+          "meaning": "273 K e 373 K, intervalo de 100 partes"
+        },
+        {
+          "term": "Zero absoluto",
+          "meaning": "0 K, cerca de -273 °C"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Uma variação de 10 °C corresponde a uma variação de 18 °F.",
+          "isTrue": true,
+          "explanation": "Na variação não entram 32 nem 273: 10/5 = ΔF/9, logo ΔF = 18 °F."
+        },
+        {
+          "text": "É possível registrar uma temperatura de -10 K.",
+          "isTrue": false,
+          "explanation": "O zero absoluto, 0 K, é o limite inferior; não há kelvin negativo."
+        },
+        {
+          "text": "Variações em Celsius e em Kelvin têm o mesmo valor numérico.",
+          "isTrue": true,
+          "explanation": "As divisões das duas escalas têm o mesmo tamanho, com 100 partes entre gelo e vapor."
+        },
+        {
+          "text": "Para converter 86 °F em Celsius, divide-se 86 por 1,8 e depois subtrai-se 32.",
+          "isTrue": false,
+          "explanation": "Primeiro subtrai-se 32 e depois divide-se por 1,8: (86 - 32)/1,8 = 30 °C."
+        }
+      ]
+    }
+  ]
+}

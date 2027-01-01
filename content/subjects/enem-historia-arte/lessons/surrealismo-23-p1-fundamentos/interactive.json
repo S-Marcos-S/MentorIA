@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No Manifesto de 1924, Breton define o surrealismo principalmente como:",
+      "options": [
+        "exaltação da máquina e da velocidade",
+        "automatismo psíquico puro, sem controle da razão",
+        "fragmentação geométrica do objeto",
+        "registro fiel da luz natural"
+      ],
+      "answerIndex": 1,
+      "explanation": "A definição de Breton pede exprimir o pensamento sem controle racional e fora de preocupações estéticas ou morais."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Escrita automática",
+          "meaning": "registrar frases sem corrigir nem planejar"
+        },
+        {
+          "term": "Encontro fortuito",
+          "meaning": "aproximar elementos distantes e gerar faísca de sentido"
+        },
+        {
+          "term": "Inconsciente",
+          "meaning": "fundo da mente ligado a desejo e sonho"
+        },
+        {
+          "term": "Dadaísmo",
+          "meaning": "protesto e negação que antecedeu o surrealismo"
+        },
+        {
+          "term": "Manifesto de 1924",
+          "meaning": "programa de Breton para o movimento"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O surrealismo nasceu em Paris, nos anos 1920, depois da Primeira Guerra Mundial.",
+          "isTrue": true,
+          "explanation": "O movimento se organizou em Paris a partir do Manifesto de 1924."
+        },
+        {
+          "text": "Para Breton, a criação devia obedecer primeiro à lógica e à moral.",
+          "isTrue": false,
+          "explanation": "Ele defendia suspender o controle da razão e das preocupações morais."
+        },
+        {
+          "text": "Freud influenciou os surrealistas com sua teoria dos sonhos.",
+          "isTrue": true,
+          "explanation": "A interpretação dos sonhos ofereceu o modelo do inconsciente criador."
+        },
+        {
+          "text": "Qualquer imagem fantástica é, por si só, surrealista.",
+          "isTrue": false,
+          "explanation": "É preciso ligação com o movimento e com a lógica do sonho e do desejo."
+        }
+      ]
+    }
+  ]
+}

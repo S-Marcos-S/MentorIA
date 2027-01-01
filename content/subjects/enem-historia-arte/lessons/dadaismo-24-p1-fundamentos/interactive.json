@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O dadaísmo nasceu em Zurique, em 1916, principalmente como reação a:",
+      "options": [
+        "ao sucesso comercial da pintura acadêmica",
+        "à Primeira Guerra Mundial e à lógica que a produziu",
+        "ao surgimento da fotografia colorida",
+        "à proibição das exposições de arte moderna"
+      ],
+      "answerIndex": 1,
+      "explanation": "Exilados na Suíça neutra, os dadaístas viam a guerra como fruto da razão, do nacionalismo e da ordem burguesa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou obra com seu sentido.",
+      "pairs": [
+        {
+          "term": "Cabaré Voltaire",
+          "meaning": "palco de nascimento do Dadá em Zurique"
+        },
+        {
+          "term": "Hugo Ball",
+          "meaning": "fundador do cabaré e da poesia sonora"
+        },
+        {
+          "term": "Ready-made",
+          "meaning": "objeto industrial escolhido como obra"
+        },
+        {
+          "term": "Fonte, 1917",
+          "meaning": "urinol assinado R. Mutt por Duchamp"
+        },
+        {
+          "term": "Antiarte",
+          "meaning": "negação da arte tradicional e do museu"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Dadá defendia a lógica e a ordem como caminho para a paz.",
+          "isTrue": false,
+          "explanation": "Ele acusava justamente a lógica e a ordem burguesas de terem levado à guerra, apostando no absurdo."
+        },
+        {
+          "text": "Zurique, na Suíça neutra, abrigou artistas exilados durante a guerra.",
+          "isTrue": true,
+          "explanation": "A neutralidade suíça fez da cidade refúgio de desertores e intelectuais de vários países."
+        },
+        {
+          "text": "Na Fonte, Duchamp esculpiu o urinol em mármore com as próprias mãos.",
+          "isTrue": false,
+          "explanation": "O urinol era um objeto industrial comprado pronto; o gesto foi escolher, virar e assinar."
+        },
+        {
+          "text": "O nome dadá foi escolhido também pelo som infantil e sem sentido solene.",
+          "isTrue": true,
+          "explanation": "A palavra curta e balbuciada combinava com a recusa de qualquer solenidade artística."
+        }
+      ]
+    }
+  ]
+}

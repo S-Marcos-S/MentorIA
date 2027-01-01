@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O método paranoico-crítico, de Dalí, consiste em:",
+      "options": [
+        "pintar ao ar livre registrando a luz",
+        "provocar um delírio de leitura e pintá-lo com rigor acadêmico",
+        "fragmentar o objeto em cubos",
+        "copiar fotografias de máquinas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dalí sistematizava o delírio interpretativo e o executava com técnica precisa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou técnica com seu autor ou sentido.",
+      "pairs": [
+        {
+          "term": "A persistência da memória",
+          "meaning": "Dalí e os relógios moles de 1931"
+        },
+        {
+          "term": "A traição das imagens",
+          "meaning": "Magritte e o cachimbo que não é cachimbo"
+        },
+        {
+          "term": "Xícara de pele",
+          "meaning": "objeto surrealista de Meret Oppenheim"
+        },
+        {
+          "term": "Frottage",
+          "meaning": "esfregar grafite sobre textura, com Max Ernst"
+        },
+        {
+          "term": "Cadáver esquisito",
+          "meaning": "criação coletiva sem ver as partes alheias"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A técnica de Dalí é deliberadamente acadêmica e precisa.",
+          "isTrue": true,
+          "explanation": "O rigor da execução torna a cena impossível mais perturbadora."
+        },
+        {
+          "text": "Para Magritte, a imagem de um cachimbo é o próprio cachimbo.",
+          "isTrue": false,
+          "explanation": "A obra separa representação e referente."
+        },
+        {
+          "text": "Um cão andaluz, de Buñuel e Dalí, recusa a narrativa causal tradicional.",
+          "isTrue": true,
+          "explanation": "As cenas se ligam por associação, como num sonho."
+        },
+        {
+          "text": "As mulheres surrealistas atuaram apenas como musas.",
+          "isTrue": false,
+          "explanation": "Carrington, Varo, Fini e Oppenheim foram autoras centrais."
+        }
+      ]
+    }
+  ]
+}
