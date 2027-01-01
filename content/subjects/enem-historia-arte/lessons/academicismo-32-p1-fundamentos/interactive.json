@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Academia Imperial de Belas Artes, instalada em 1826, tinha como função central:",
+      "options": [
+        "formar artistas segundo regras oficiais e organizar a vida artística do Império",
+        "incentivar a ruptura com os modelos europeus",
+        "substituir a pintura pela fotografia",
+        "proibir temas históricos e religiosos"
+      ],
+      "answerIndex": 0,
+      "explanation": "A AIBA formava, expunha e premiava artistas, reproduzindo o gosto oficial do Estado imperial."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento com seu sentido.",
+      "pairs": [
+        {
+          "term": "Missão Artística Francesa",
+          "meaning": "grupo de 1816 que trouxe o modelo de academia"
+        },
+        {
+          "term": "Pintura histórica",
+          "meaning": "gênero mais nobre da hierarquia acadêmica"
+        },
+        {
+          "term": "Prêmio de viagem",
+          "meaning": "bolsa para aperfeiçoamento em Roma ou Paris"
+        },
+        {
+          "term": "Acabamento liso",
+          "meaning": "superfície sem pinceladas aparentes"
+        },
+        {
+          "term": "AIBA",
+          "meaning": "Academia Imperial de Belas Artes"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Primeira Missa no Brasil foi pintada em Paris mais de três séculos depois do episódio representado.",
+          "isTrue": true,
+          "explanation": "Meirelles pintou a tela entre 1859 e 1861, a partir da carta de Caminha."
+        },
+        {
+          "text": "Na hierarquia acadêmica, a natureza-morta ocupava o topo dos gêneros.",
+          "isTrue": false,
+          "explanation": "O topo era a pintura histórica; a natureza-morta era o gênero mais baixo."
+        },
+        {
+          "text": "O desenho, com anatomia e perspectiva, era a base do ensino na AIBA.",
+          "isTrue": true,
+          "explanation": "Antes da cor, o aluno dominava linha, volume e proporção."
+        },
+        {
+          "text": "A pintura histórica acadêmica registrava o passado como uma fotografia.",
+          "isTrue": false,
+          "explanation": "Eram reconstruções idealizadas, montadas no ateliê a partir de estudos."
+        }
+      ]
+    }
+  ]
+}

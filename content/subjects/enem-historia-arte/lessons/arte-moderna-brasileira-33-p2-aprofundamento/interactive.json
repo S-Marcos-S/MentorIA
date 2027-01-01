@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A têmpera usada por Volpi produz, em suas telas, sobretudo:",
+      "options": [
+        "brilho metálico industrial",
+        "cor fosca, seca e luminosa",
+        "transparência fotográfica",
+        "relevo escultórico em mármore"
+      ],
+      "answerIndex": 1,
+      "explanation": "A têmpera de pigmento com aglutinante gera superfície mate e luminosa, diferente do óleo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada mecanismo com seu artista.",
+      "pairs": [
+        {
+          "term": "Bandeirinha como módulo geométrico",
+          "meaning": "Alfredo Volpi"
+        },
+        {
+          "term": "Diagonal que comprime os corpos",
+          "meaning": "Lasar Segall"
+        },
+        {
+          "term": "Luz escavada no preto da madeira",
+          "meaning": "Oswaldo Goeldi"
+        },
+        {
+          "term": "Carretel que se dissolve em matéria",
+          "meaning": "Iberê Camargo"
+        },
+        {
+          "term": "Repetição com variação de cor",
+          "meaning": "fachadas e bandeirinhas de Volpi"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Volpi aderiu integralmente ao programa industrial do concretismo.",
+          "isTrue": false,
+          "explanation": "Ele dialoga com a geometria, mas mantém têmpera artesanal e memória popular."
+        },
+        {
+          "text": "Os carretéis de Iberê marcam uma transição entre figuração e abstração.",
+          "isTrue": true,
+          "explanation": "Repetidos, os objetos perdem o contorno e viram massa de tinta."
+        },
+        {
+          "text": "Na xilogravura, os brancos correspondem às partes entalhadas da madeira.",
+          "isTrue": true,
+          "explanation": "O relevo restante recebe tinta e imprime o preto; o entalhe gera o branco."
+        },
+        {
+          "text": "A paleta contida de Segall indica desconhecimento da cor.",
+          "isTrue": false,
+          "explanation": "É escolha expressiva contra o Brasil cartão-postal."
+        }
+      ]
+    }
+  ]
+}

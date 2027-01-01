@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um gás recebe 500 J de calor e realiza 200 J de trabalho ao se expandir. A variação de sua energia interna é:",
+      "options": [
+        "700 J",
+        "300 J",
+        "-300 J",
+        "100 J"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pela primeira lei, ΔU = Q − W = 500 − 200 = 300 J; somar os valores ignoraria que parte do calor saiu como trabalho."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu significado.",
+      "pairs": [
+        {
+          "term": "Transformação isotérmica",
+          "meaning": "temperatura constante e ΔU = 0"
+        },
+        {
+          "term": "Transformação adiabática",
+          "meaning": "sem troca de calor, Q = 0"
+        },
+        {
+          "term": "Rendimento de Carnot",
+          "meaning": "teto teórico dado por 1 − T2/T1 em kelvin"
+        },
+        {
+          "term": "Entropia",
+          "meaning": "medida da dispersão da energia, nunca diminui no total"
+        },
+        {
+          "term": "Fonte fria",
+          "meaning": "recebe o calor rejeitado pela máquina térmica"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na fórmula de Carnot, as temperaturas devem estar em kelvin.",
+          "isTrue": true,
+          "explanation": "A razão usa temperaturas absolutas; Celsius gera um teto falso."
+        },
+        {
+          "text": "Um motor cíclico pode converter todo o calor recebido em trabalho.",
+          "isTrue": false,
+          "explanation": "A segunda lei exige rejeitar parte do calor para a fonte fria."
+        },
+        {
+          "text": "Em um ciclo completo, a variação de energia interna é nula.",
+          "isTrue": true,
+          "explanation": "O sistema retorna ao estado inicial, logo ΔU = 0."
+        },
+        {
+          "text": "Calor é uma propriedade que um corpo possui.",
+          "isTrue": false,
+          "explanation": "O corpo possui energia interna; calor é energia em trânsito."
+        }
+      ]
+    }
+  ]
+}

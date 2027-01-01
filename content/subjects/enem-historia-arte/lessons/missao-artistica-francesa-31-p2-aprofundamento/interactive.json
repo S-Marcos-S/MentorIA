@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A dupla produção de Debret no Brasil consistia em:",
+      "options": [
+        "fotografia jornalística e cinema",
+        "pintura oficial da corte e registro documental do cotidiano",
+        "escultura sacra e talha dourada",
+        "grafite urbano e instalação",
+        "cartazes publicitários e design industrial"
+      ],
+      "answerIndex": 1,
+      "explanation": "Debret pintava retratos e cerimônias oficiais e, ao mesmo tempo, aquarelas de costumes da população carioca."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada artista com sua frente de atuação.",
+      "pairs": [
+        {
+          "term": "Debret",
+          "meaning": "cotidiano e escravidão urbana"
+        },
+        {
+          "term": "Taunay",
+          "meaning": "paisagem tropical ordenada"
+        },
+        {
+          "term": "Grandjean de Montigny",
+          "meaning": "arquitetura neoclássica"
+        },
+        {
+          "term": "Porto-Alegre",
+          "meaning": "aluno brasileiro da Academia"
+        },
+        {
+          "term": "Viagem pitoresca",
+          "meaning": "obra publicada em Paris, 1834 a 1839"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A primeira exposição de arte no Brasil foi organizada por Debret em 1829.",
+          "isTrue": true,
+          "explanation": "Debret expôs obras de seus alunos da Academia em 1829."
+        },
+        {
+          "text": "Taunay foi o arquiteto responsável pelo prédio da Academia.",
+          "isTrue": false,
+          "explanation": "O arquiteto era Grandjean de Montigny; Taunay era paisagista."
+        },
+        {
+          "text": "As aquarelas de Debret foram publicadas em livro na França, na década de 1830.",
+          "isTrue": true,
+          "explanation": "Viagem pitoresca e histórica ao Brasil saiu em Paris entre 1834 e 1839."
+        },
+        {
+          "text": "O método acadêmico dispensava o estudo do desenho.",
+          "isTrue": false,
+          "explanation": "O desenho era a base de toda a formação acadêmica, do gesso ao modelo vivo."
+        }
+      ]
+    }
+  ]
+}

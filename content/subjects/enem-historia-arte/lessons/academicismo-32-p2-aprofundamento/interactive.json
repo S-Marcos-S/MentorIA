@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Primeira Missa no Brasil, de Meirelles, foi pintada:",
+      "options": [
+        "na praia em 1500, durante a missa",
+        "em Paris, entre 1859 e 1861, a partir da carta de Caminha",
+        "no Rio de Janeiro, em 1822",
+        "por um artista português do século XVI"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bolsista da AIBA, Meirelles reconstruiu a cena em Paris e a expôs no Salão de 1861."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu autor e sentido.",
+      "pairs": [
+        {
+          "term": "Moema, 1866",
+          "meaning": "Meirelles e o indianismo idealizado"
+        },
+        {
+          "term": "Batalha do Avaí",
+          "meaning": "Pedro Américo e a Guerra do Paraguai"
+        },
+        {
+          "term": "Batalha dos Guararapes",
+          "meaning": "Meirelles e o mito da unidade das raças"
+        },
+        {
+          "term": "Independência ou Morte",
+          "meaning": "Pedro Américo, pintada em Florença em 1888"
+        },
+        {
+          "term": "Salão de Paris de 1861",
+          "meaning": "consagração internacional de Meirelles"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em Moema, o corpo da indígena é idealizado, sem marcas realistas de afogamento.",
+          "isTrue": true,
+          "explanation": "É a representação dramática e idealizada típica do romantismo indianista."
+        },
+        {
+          "text": "Pedro Américo presenciou o Grito do Ipiranga e o registrou na tela.",
+          "isTrue": false,
+          "explanation": "Ele nasceu em 1843 e pintou a cena em Florença, concluindo-a em 1888."
+        },
+        {
+          "text": "Avaí e Guararapes foram expostas juntas na Exposição Geral de 1879.",
+          "isTrue": true,
+          "explanation": "O confronto entre as duas telas gerou grande polêmica pública."
+        },
+        {
+          "text": "A harmonia entre raças em Guararapes prova a igualdade racial no Império.",
+          "isTrue": false,
+          "explanation": "A tela projeta um mito de unidade numa sociedade escravocrata."
+        }
+      ]
+    }
+  ]
+}

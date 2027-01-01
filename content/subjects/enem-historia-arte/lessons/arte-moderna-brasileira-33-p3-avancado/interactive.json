@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Grupo Ruptura, formado em 1952, defendia sobretudo:",
+      "options": [
+        "pintura histórica acadêmica",
+        "geometria, objetividade e diálogo com a indústria",
+        "participação corporal do público",
+        "paisagem suburbana em têmpera"
+      ],
+      "answerIndex": 1,
+      "explanation": "O manifesto do Ruptura propõe construção geométrica e aproximação entre arte e indústria."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada posição com sua marca na disputa pelo moderno.",
+      "pairs": [
+        {
+          "term": "Grupo Ruptura",
+          "meaning": "geometria objetiva e industrial"
+        },
+        {
+          "term": "Grupo Frente",
+          "meaning": "geometria experimental carioca"
+        },
+        {
+          "term": "Iberê Camargo",
+          "meaning": "matéria espessa contra a geometria limpa"
+        },
+        {
+          "term": "Alfredo Volpi",
+          "meaning": "geometria sensível do motivo popular"
+        },
+        {
+          "term": "Bienal de 1951",
+          "meaning": "instituição que legitima linguagens"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A geometria substituiu a figura de forma completa e pacífica nos anos 1950.",
+          "isTrue": false,
+          "explanation": "Houve coexistência, resistência e prêmios para os dois campos."
+        },
+        {
+          "text": "O neoconcretismo nasceu criticando a frieza do concretismo ortodoxo.",
+          "isTrue": true,
+          "explanation": "O manifesto de 1959 recoloca expressão, corpo e participação."
+        },
+        {
+          "text": "Segall e Goeldi apenas copiaram modelos europeus sem transformação.",
+          "isTrue": false,
+          "explanation": "Eles aplicaram o expressionismo à realidade brasileira, com temas próprios."
+        },
+        {
+          "text": "Manifestos e prêmios funcionam como instâncias de legitimação artística.",
+          "isTrue": true,
+          "explanation": "Eles consagram linguagens e disputam o futuro da arte."
+        }
+      ]
+    }
+  ]
+}

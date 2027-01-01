@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0A0A0C"/>
+<text x="600" y="64" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#F5F5F7">Máquina térmica e ciclo de Carnot</text>
+<rect x="90" y="140" width="330" height="110" rx="18" fill="#3A1D12" stroke="#FF8A4C" stroke-width="3"/>
+<text x="255" y="188" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#FFB37E">Fonte quente T1</text>
+<text x="255" y="226" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#F5F5F7">retira calor Q1</text>
+<rect x="90" y="330" width="330" height="110" rx="18" fill="#14232E" stroke="#22D3EE" stroke-width="3"/>
+<text x="255" y="378" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#8FE3F5">Máquina</text>
+<text x="255" y="416" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#F5F5F7">trabalho W = Q1 − Q2</text>
+<rect x="90" y="520" width="330" height="110" rx="18" fill="#12202E" stroke="#60A5FA" stroke-width="3"/>
+<text x="255" y="568" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#A8CCFA">Fonte fria T2</text>
+<text x="255" y="606" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#F5F5F7">rejeita calor Q2</text>
+<path d="M255 250 L255 322" stroke="#FF8A4C" stroke-width="6" marker-end="url(#a)"/>
+<path d="M255 440 L255 512" stroke="#60A5FA" stroke-width="6" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5F5F7"/></marker></defs>
+<line x1="620" y1="560" x2="620" y2="150" stroke="#9CA3AF" stroke-width="3"/>
+<line x1="620" y1="560" x2="1120" y2="560" stroke="#9CA3AF" stroke-width="3"/>
+<text x="600" y="170" text-anchor="end" font-family="sans-serif" font-size="28" fill="#F5F5F7">p</text>
+<text x="1110" y="600" text-anchor="end" font-family="sans-serif" font-size="28" fill="#F5F5F7">V</text>
+<path d="M700 230 Q860 190 980 300 Q1010 420 880 480 Q760 500 700 230" fill="rgba(34,211,238,0.14)" stroke="#22D3EE" stroke-width="5"/>
+<text x="850" y="370" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#F5F5F7">área = trabalho</text>
+<text x="850" y="640" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#8FE3F5">rendimento máximo = 1 − T2/T1 (kelvin)</text>
+</svg>

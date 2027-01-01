@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Caipira Picando Fumo, de Almeida Júnior, é melhor descrita como:",
+      "options": [
+        "tela modernista de 1922",
+        "realismo regionalista com técnica de formação acadêmica",
+        "pintura histórica oficial do Império",
+        "abstração geométrica"
+      ],
+      "answerIndex": 1,
+      "explanation": "Formado na AIBA e em Paris, Almeida Júnior aplicou a disciplina acadêmica ao cotidiano caipira."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou marco com seu sentido.",
+      "pairs": [
+        {
+          "term": "Tiradentes Esquartejado",
+          "meaning": "mártir republicano em linguagem acadêmica"
+        },
+        {
+          "term": "Grupo Grimm",
+          "meaning": "pintura ao ar livre contra o ateliê fechado"
+        },
+        {
+          "term": "Abigail de Andrade",
+          "meaning": "mulher premiada nos salões dos anos 1880"
+        },
+        {
+          "term": "Semana de 1922",
+          "meaning": "ruptura modernista com a academia"
+        },
+        {
+          "term": "Partida da Monção",
+          "meaning": "grande tela histórica de Almeida Júnior"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Almeida Júnior foi um pintor modernista da Semana de 1922.",
+          "isTrue": false,
+          "explanation": "Ele morreu em 1899 e teve formação acadêmica; é precursor do olhar nacional."
+        },
+        {
+          "text": "A República manteve a técnica acadêmica para celebrar novos heróis.",
+          "isTrue": true,
+          "explanation": "Tiradentes Esquartejado usa desenho e grande formato oficiais."
+        },
+        {
+          "text": "Em Caipira Picando Fumo, o protagonista é um trabalhador anônimo em gesto cotidiano.",
+          "isTrue": true,
+          "explanation": "Não há herói nem episódio fundador: há o homem comum do interior."
+        },
+        {
+          "text": "O tema nacional na pintura só surgiu com o modernismo.",
+          "isTrue": false,
+          "explanation": "Indianismo, pintura histórica e regionalismo já disputavam esse tema no século XIX."
+        }
+      ]
+    }
+  ]
+}

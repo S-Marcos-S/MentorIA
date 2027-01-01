@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Missão Artística Francesa chegou ao Brasil em 1816 principalmente para:",
+      "options": [
+        "restaurar igrejas barrocas coloniais",
+        "implantar o ensino oficial das artes e dos ofícios",
+        "fundar a Semana de Arte Moderna",
+        "criar o cinema brasileiro"
+      ],
+      "answerIndex": 1,
+      "explanation": "Contratado pela Coroa, o grupo deveria criar uma escola de artes e ofícios segundo o modelo acadêmico europeu."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com sua função na Missão.",
+      "pairs": [
+        {
+          "term": "Joachim Lebreton",
+          "meaning": "organizador e chefe do grupo"
+        },
+        {
+          "term": "Jean-Baptiste Debret",
+          "meaning": "pintor que registrou o cotidiano do Rio"
+        },
+        {
+          "term": "Nicolas-Antoine Taunay",
+          "meaning": "paisagista da natureza carioca"
+        },
+        {
+          "term": "Grandjean de Montigny",
+          "meaning": "arquiteto neoclássico"
+        },
+        {
+          "term": "Escola Real de 1816",
+          "meaning": "Ciências, Artes e Ofícios"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Missão chegou ao Brasil junto com a família real, em 1808.",
+          "isTrue": false,
+          "explanation": "A família real chegou em 1808; a Missão desembarcou oito anos depois, em 1816."
+        },
+        {
+          "text": "O estilo associado ao grupo é o neoclassicismo.",
+          "isTrue": true,
+          "explanation": "Ordem, simetria e modelos greco-romanos definem a formação dos artistas da Missão."
+        },
+        {
+          "text": "A Academia Imperial abriu seus cursos em 1826.",
+          "isTrue": true,
+          "explanation": "O decreto da Escola Real é de 1816, mas a abertura efetiva dos cursos ocorreu em 1826."
+        },
+        {
+          "text": "Antes de 1816 já existia uma academia oficial de belas-artes no Brasil.",
+          "isTrue": false,
+          "explanation": "A formação ocorria em oficinas de mestres artesãos, sem escola estatal de arte."
+        }
+      ]
+    }
+  ]
+}

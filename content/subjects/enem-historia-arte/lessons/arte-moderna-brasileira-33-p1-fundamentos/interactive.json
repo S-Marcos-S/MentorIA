@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Grupo Santa Helena ficou conhecido sobretudo por reunir:",
+      "options": [
+        "professores da academia imperial",
+        "pintores trabalhadores, muitos imigrantes, em ateliês da Praça da Sé",
+        "escultores estrangeiros da Bienal de 1951",
+        "poetas concretistas dos anos 1950"
+      ],
+      "answerIndex": 1,
+      "explanation": "Os santa-helenistas eram pintores de origem modesta, muitos imigrantes, reunidos nos ateliês de Rebolo e Zanini."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada artista ou grupo com sua marca.",
+      "pairs": [
+        {
+          "term": "Grupo Santa Helena",
+          "meaning": "paisagem suburbana e modernidade sóbria"
+        },
+        {
+          "term": "Lasar Segall",
+          "meaning": "expressionismo e Navio de Emigrantes"
+        },
+        {
+          "term": "Oswaldo Goeldi",
+          "meaning": "xilogravura de preto, luz e chuva"
+        },
+        {
+          "term": "Artistas proletários",
+          "meaning": "nome dado por Mário de Andrade ao Santa Helena"
+        },
+        {
+          "term": "Bienal de 1951",
+          "meaning": "impulso à abstração geométrica"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A arte moderna brasileira se consolidou depois da Semana de 1922, com grupos e ateliês.",
+          "isTrue": true,
+          "explanation": "Sociedades, ateliês e exposições mantiveram o moderno vivo nos anos 1930 e 1940."
+        },
+        {
+          "text": "A gravura moderna era apenas cópia de pinturas famosas.",
+          "isTrue": false,
+          "explanation": "Em Goeldi, Segall e Abramo, a gravura é obra original pensada para a matriz."
+        },
+        {
+          "text": "Segall expôs no Brasil antes da Semana de Arte Moderna.",
+          "isTrue": true,
+          "explanation": "Ele expôs em São Paulo e Campinas em 1913."
+        },
+        {
+          "text": "O Grupo Santa Helena nasceu com um manifesto teórico rígido.",
+          "isTrue": false,
+          "explanation": "O grupo se formou espontaneamente, sem programa conceitual fechado."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O conceito de pitoresco, presente no título da obra de Debret, indica:",
+      "options": [
+        "registro fotográfico neutro",
+        "enquadramento do Brasil exótico para o olhar europeu",
+        "técnica de pintura abstrata",
+        "estilo arquitetônico colonial",
+        "gênero de escultura sacra"
+      ],
+      "answerIndex": 1,
+      "explanation": "O pitoresco organizava cenas brasileiras para despertar curiosidade em leitores europeus."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "Academicismo",
+          "meaning": "sistema institucional de consagração"
+        },
+        {
+          "term": "Pitoresco",
+          "meaning": "exótico para o olhar de fora"
+        },
+        {
+          "term": "Identidade nacional",
+          "meaning": "imagens oficiais do Brasil imperial"
+        },
+        {
+          "term": "Negociação cultural",
+          "meaning": "apropriação e adaptação local"
+        },
+        {
+          "term": "Crítica modernista",
+          "meaning": "ataque ao monopólio da Academia"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Antes de 1816 não existia produção artística relevante no Brasil.",
+          "isTrue": false,
+          "explanation": "Barroco mineiro e arte carioca de Mestre Valentim mostram produção rica anterior à Missão."
+        },
+        {
+          "text": "Os modernistas de 1922 romperam com toda referência europeia.",
+          "isTrue": false,
+          "explanation": "Eles trocaram a Europa acadêmica pela Europa das vanguardas."
+        },
+        {
+          "text": "Telas de história do Império construíam memória nacional idealizada.",
+          "isTrue": true,
+          "explanation": "As obras legitimavam a monarquia e criavam heróis e mitos fundadores."
+        },
+        {
+          "text": "Brasileiros ocuparam e transformaram a Academia ao longo do século XIX.",
+          "isTrue": true,
+          "explanation": "Diretores, professores e alunos brasileiros abrasileiraram a instituição."
+        }
+      ]
+    }
+  ]
+}
