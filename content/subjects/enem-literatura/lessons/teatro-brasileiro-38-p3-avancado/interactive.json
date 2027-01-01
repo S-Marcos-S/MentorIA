@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma personagem elogia exageradamente o chefe e, em aparte, diz que ele deve a todo mundo. O elogio deve ser lido como:",
+      "options": [
+        "admiração sincera",
+        "bajulação irônica",
+        "fala do narrador",
+        "erro de rubrica"
+      ],
+      "answerIndex": 1,
+      "explanation": "O aparte revela o pensamento real e desmente o elogio: há ironia dramática e crítica ao poderoso."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada recurso com sua função.",
+      "pairs": [
+        {
+          "term": "Aparte",
+          "meaning": "revela ao público o pensamento escondido"
+        },
+        {
+          "term": "Ironia dramática",
+          "meaning": "público sabe mais do que a personagem"
+        },
+        {
+          "term": "Subtexto",
+          "meaning": "intenção real sob a fala aparente"
+        },
+        {
+          "term": "Metalinguagem",
+          "meaning": "a peça fala de si mesma como teatro"
+        },
+        {
+          "term": "Paródia",
+          "meaning": "imita um discurso para ridicularizá-lo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "No texto dramático, um narrador onisciente explica as intenções.",
+          "isTrue": false,
+          "explanation": "Não há narrador: intenções aparecem em diálogo, rubricas e apartes."
+        },
+        {
+          "text": "O humor do teatro brasileiro costuma ter alvo social.",
+          "isTrue": true,
+          "explanation": "De Martins Pena a Suassuna, o riso denuncia corrupção, coronelismo e hipocrisia."
+        },
+        {
+          "text": "Ignorar as rubricas não prejudica a interpretação da cena.",
+          "isTrue": false,
+          "explanation": "Rubricas indicam ironia, gesto e aparte, e frequentemente decidem a questão."
+        },
+        {
+          "text": "Suassuna escreveu tragédias cariocas e Nelson, autos de cordel.",
+          "isTrue": false,
+          "explanation": "É o contrário: Nelson é o das tragédias cariocas; Suassuna, o do auto popular nordestino."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A espécie Na+ (Z=11) tem quantos elétrons?",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "23"
+      ],
+      "answerIndex": 1,
+      "explanation": "O cátion perdeu um elétron: 11 prótons e 10 elétrons. O número atômico não muda."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada relação com seu critério.",
+      "pairs": [
+        {
+          "term": "Isótopos",
+          "meaning": "mesmo número atômico Z"
+        },
+        {
+          "term": "Isóbaros",
+          "meaning": "mesmo número de massa A"
+        },
+        {
+          "term": "Isótonos",
+          "meaning": "mesmo número de nêutrons"
+        },
+        {
+          "term": "Isoeletrônicos",
+          "meaning": "mesmo número de elétrons"
+        },
+        {
+          "term": "Cátion",
+          "meaning": "perdeu elétrons, íon positivo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O núcleo atômico é a proposta de Thomson.",
+          "isTrue": false,
+          "explanation": "Thomson propôs o pudim de passas; o núcleo central é de Rutherford."
+        },
+        {
+          "text": "A camada de valência é a camada mais externa.",
+          "isTrue": true,
+          "explanation": "Valência é a camada de maior n, cujos elétrons participam das ligações."
+        },
+        {
+          "text": "No diagrama de Pauling, 4s é preenchido antes de 3d.",
+          "isTrue": true,
+          "explanation": "4s tem menor energia que 3d, por isso entra antes na ordem de preenchimento."
+        },
+        {
+          "text": "Formar um íon altera o número atômico do elemento.",
+          "isTrue": false,
+          "explanation": "Íon muda o número de elétrons; Z, o número de prótons, permanece."
+        }
+      ]
+    }
+  ]
+}

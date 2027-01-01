@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Num poema, a voz que fala e expressa sentimentos e visões de mundo é chamada de:",
+      "options": [
+        "narrador onisciente",
+        "eu lírico, voz construída pelo poeta",
+        "personagem secundária",
+        "autor em confissão biográfica literal"
+      ],
+      "answerIndex": 1,
+      "explanation": "O eu lírico é uma persona poética criada no texto; não se confunde com a pessoa real do autor."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou autor com sua marca de forma curta.",
+      "pairs": [
+        {
+          "term": "Camões, soneto do amor",
+          "meaning": "antíteses em versos decassílabos rimados"
+        },
+        {
+          "term": "Drummond, pedra no caminho",
+          "meaning": "repetição que transforma obstáculo em símbolo"
+        },
+        {
+          "term": "Cecília Meireles",
+          "meaning": "musicalidade e imagens da efemeridade"
+        },
+        {
+          "term": "O alienista, de Machado",
+          "meaning": "ironia contra a certeza científica e o poder"
+        },
+        {
+          "term": "A terceira margem do rio, de Rosa",
+          "meaning": "enigma do pai na canoa e desfecho aberto"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em formas curtas, a forma cria sentido: repetição, quebra de verso e desfecho significam.",
+          "isTrue": true,
+          "explanation": "Poema e conto concentram o sentido na forma; cada palavra e cada pausa pesam."
+        },
+        {
+          "text": "Se o poema fala de uma pedra no caminho, ele trata de geologia e de tropeço físico.",
+          "isTrue": false,
+          "explanation": "É leitura literal da imagem: a pedra repetida simboliza os impasses persistentes da vida."
+        },
+        {
+          "text": "O desfecho aberto de Clarice e Rosa é uma escolha de sentido, não uma falha do conto.",
+          "isTrue": true,
+          "explanation": "O final expõe ou aprofunda o enigma; inventar explicação definitiva é errar por excesso de certeza."
+        },
+        {
+          "text": "Analisar um conto é resumir o enredo com o máximo de detalhes.",
+          "isTrue": false,
+          "explanation": "A análise busca o efeito produzido pela situação central e pelo desfecho, não o resumo da história."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um trecho mostra, sem aspas, o pensamento humilhado de um vaqueiro em terceira pessoa. O procedimento é:",
+      "options": [
+        "fala direta do patrão",
+        "discurso indireto livre",
+        "narrador defunto",
+        "poema-piada modernista"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sem marcação de fala, a frase mistura narrador e consciência da personagem: discurso indireto livre."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua definição.",
+      "pairs": [
+        {
+          "term": "Narrador não confiável",
+          "meaning": "seleciona, interpreta e omite"
+        },
+        {
+          "term": "Ironia",
+          "meaning": "distância entre afirmação e sentido mostrado"
+        },
+        {
+          "term": "Estrutura circular",
+          "meaning": "começo e fim repetem a fuga e a miséria"
+        },
+        {
+          "term": "Intertextualidade",
+          "meaning": "retomada com deslocamento de sentido"
+        },
+        {
+          "term": "Símbolo",
+          "meaning": "objeto concreto que acumula sentidos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Declarar provada a traição de Capitu respeita a construção do romance.",
+          "isTrue": false,
+          "explanation": "O romance sustenta a dúvida pela narração parcial de Bento."
+        },
+        {
+          "text": "Macunaíma parodia o indígena idealizado do Romantismo.",
+          "isTrue": true,
+          "explanation": "O herói sem caráter expõe mistura e contradição da identidade brasileira."
+        },
+        {
+          "text": "Contexto histórico substitui a leitura do trecho.",
+          "isTrue": false,
+          "explanation": "Contexto ilumina o fragmento, mas não dispensa analisá-lo."
+        },
+        {
+          "text": "Alternativa pode acertar o tema e errar o procedimento.",
+          "isTrue": true,
+          "explanation": "É o distrator parcialmente certo, típico das questões difíceis."
+        }
+      ]
+    }
+  ]
+}

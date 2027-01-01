@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O teatro jesuítico de Anchieta tinha como função principal:",
+      "options": [
+        "divertir uma plateia pagante",
+        "catequizar indígenas e colonos",
+        "criticar a corte portuguesa",
+        "formar atores profissionais"
+      ],
+      "answerIndex": 1,
+      "explanation": "Os autos jesuíticos eram instrumento didático-religioso de catequese e colonização, não entretenimento comercial."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "Rubrica",
+          "meaning": "instrução do dramaturgo para a encenação"
+        },
+        {
+          "term": "Aparte",
+          "meaning": "comentário ao público que as outras personagens não ouvem"
+        },
+        {
+          "term": "Auto",
+          "meaning": "peça breve medieval, religiosa ou moral"
+        },
+        {
+          "term": "Comédia de costumes",
+          "meaning": "riso que ridiculariza hábitos e vícios sociais"
+        },
+        {
+          "term": "Ato",
+          "meaning": "grande bloco da ação de uma peça"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Martins Pena é um dramaturgo do Modernismo do século XX.",
+          "isTrue": false,
+          "explanation": "Martins Pena viveu no século XIX, no período romântico, e criou a comédia de costumes brasileira."
+        },
+        {
+          "text": "O texto dramático avança por diálogo e rubricas, sem narrador.",
+          "isTrue": true,
+          "explanation": "Diferente do romance, a peça não tem narrador: a ação aparece nas falas e nas indicações de cena."
+        },
+        {
+          "text": "A comédia de costumes apenas diverte, sem criticar a sociedade.",
+          "isTrue": false,
+          "explanation": "O riso é o veículo da crítica a corrupção, hipocrisia e casamentos por interesse."
+        },
+        {
+          "text": "Anchieta escreveu autos também em tupi.",
+          "isTrue": true,
+          "explanation": "Ele usava português, espanhol e tupi para alcançar indígenas e colonos na catequese."
+        }
+      ]
+    }
+  ]
+}

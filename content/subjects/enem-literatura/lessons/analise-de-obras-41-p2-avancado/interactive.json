@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dois fragmentos criticam a burguesia do século XIX: um descreve em detalhe salões e costumes de Lisboa; o outro usa um narrador irônico que conversa com o leitor. Eles são, respectivamente, de:",
+      "options": [
+        "Machado de Assis e Eça de Queirós",
+        "Eça de Queirós e Machado de Assis",
+        "Graciliano Ramos e Guimarães Rosa",
+        "Camões e Clarice Lispector"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eça constrói o panorama social descrito; Machado concentra a crítica na psicologia e na ironia do narrador."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com seu projeto de linguagem.",
+      "pairs": [
+        {
+          "term": "Graciliano Ramos",
+          "meaning": "frase seca que denuncia a miséria do sertão"
+        },
+        {
+          "term": "Guimarães Rosa",
+          "meaning": "palavras inventadas e sertão como metáfora humana"
+        },
+        {
+          "term": "Clarice Lispector",
+          "meaning": "acontecimento interior e tempo psicológico"
+        },
+        {
+          "term": "Camões",
+          "meaning": "antíteses que definem o amor no soneto"
+        },
+        {
+          "term": "Eça de Queirós",
+          "meaning": "panorama detalhado da sociedade lisboeta"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Uma alternativa com sempre ou nunca merece desconfiança, porque a literatura trabalha com nuance.",
+          "isTrue": true,
+          "explanation": "Termos absolutos costumam exagerar o que o fragmento sustenta; um termo trocado derruba a alternativa."
+        },
+        {
+          "text": "Se uma personagem de Eça defende ideias atrasadas, o romance defende as mesmas ideias.",
+          "isTrue": false,
+          "explanation": "A posição da obra aparece no conjunto: destino das personagens, ironia e contraste entre fala e ação."
+        },
+        {
+          "text": "Em questões de comparação, uma alternativa pode estar certa sobre um texto e errada sobre o outro.",
+          "isTrue": true,
+          "explanation": "É a pegadinha da troca de obra: marque a qual fragmento cada alternativa se refere."
+        },
+        {
+          "text": "Dizer que o amor é fogo, em Camões, descreve um incêndio real no poema.",
+          "isTrue": false,
+          "explanation": "É metáfora organizada por antítese: fogo que arde sem se ver define o amor, não um fato."
+        }
+      ]
+    }
+  ]
+}

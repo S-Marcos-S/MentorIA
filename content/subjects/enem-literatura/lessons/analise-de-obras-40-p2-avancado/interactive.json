@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um poema em versos livres, sem rima, com cortes e repetições marcadas, deve ser lido como:",
+      "options": [
+        "texto sem forma e sem ritmo",
+        "construção rítmica por corte, pausa e repetição",
+        "notícia jornalística disfarçada",
+        "confissão biográfica automática"
+      ],
+      "answerIndex": 1,
+      "explanation": "Verso livre também tem ritmo: corte da linha, pausa, repetição e enjambement orientam a leitura."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua definição.",
+      "pairs": [
+        {
+          "term": "Eu lírico",
+          "meaning": "voz construída no poema"
+        },
+        {
+          "term": "Imagem poética",
+          "meaning": "metáfora que cria sentido"
+        },
+        {
+          "term": "Enjambement",
+          "meaning": "quebra da frase no fim do verso"
+        },
+        {
+          "term": "Antropofagia",
+          "meaning": "devorar influência e criar algo brasileiro"
+        },
+        {
+          "term": "Poema-piada",
+          "meaning": "humor que critica a linguagem solene"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Eu lírico e autor são sempre a mesma pessoa.",
+          "isTrue": false,
+          "explanation": "O eu lírico é voz construída, podendo ser máscara ou figura coletiva."
+        },
+        {
+          "text": "João Cabral usa rigor formal para evitar sentimentalismo fácil.",
+          "isTrue": true,
+          "explanation": "Palavra enxuta e forma regular sustentam a crítica social."
+        },
+        {
+          "text": "Literalizar a metáfora é o caminho correto da análise.",
+          "isTrue": false,
+          "explanation": "É preciso ligar imagem e sentido, não ler como descrição literal."
+        },
+        {
+          "text": "Título e último verso podem reler o poema inteiro.",
+          "isTrue": true,
+          "explanation": "Ambos orientam e deslocam a interpretação dos versos."
+        }
+      ]
+    }
+  ]
+}

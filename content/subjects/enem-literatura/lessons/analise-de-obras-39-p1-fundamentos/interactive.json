@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Bento Santiago narra Dom Casmurro já velho e interessado em sustentar sua suspeita. Isso faz dele um narrador:",
+      "options": [
+        "onisciente e neutro",
+        "em primeira pessoa e parcial",
+        "observador distante dos fatos",
+        "defunto e irônico"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bento é personagem que conta a própria história com interesse próprio; a parcialidade produz a dúvida central do romance."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua definição.",
+      "pairs": [
+        {
+          "term": "Foco narrativo",
+          "meaning": "posição de quem conta a história"
+        },
+        {
+          "term": "Narrador onisciente",
+          "meaning": "conhece pensamentos de várias personagens"
+        },
+        {
+          "term": "Discurso indireto livre",
+          "meaning": "voz do narrador misturada à da personagem"
+        },
+        {
+          "term": "Tema",
+          "meaning": "problema humano explorado pela obra"
+        },
+        {
+          "term": "Enredo",
+          "meaning": "sequência de fatos da história"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Autor, narrador e personagem são a mesma instância.",
+          "isTrue": false,
+          "explanation": "São instâncias diferentes: pessoa histórica, voz ficcional e figura da história."
+        },
+        {
+          "text": "Em Vidas Secas, a linguagem seca reforça a crítica social.",
+          "isTrue": true,
+          "explanation": "A forma econômica encena a escassez material e verbal dos retirantes."
+        },
+        {
+          "text": "Capitu é apresentada ao leitor sem mediação de Bento.",
+          "isTrue": false,
+          "explanation": "Capitu só existe para o leitor através do olhar do narrador ciumento."
+        },
+        {
+          "text": "Informação verdadeira fora do trecho pode ser distrator no ENEM.",
+          "isTrue": true,
+          "explanation": "A resposta precisa responder ao fragmento e ao comando da questão."
+        }
+      ]
+    }
+  ]
+}

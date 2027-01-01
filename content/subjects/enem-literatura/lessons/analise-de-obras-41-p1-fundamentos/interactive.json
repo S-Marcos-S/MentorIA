@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em Dom Casmurro, tudo o que sabemos sobre Capitu passa pelo filtro de Bentinho. Isso significa que o narrador é:",
+      "options": [
+        "onisciente e neutro",
+        "personagem, com visão parcial e interessada",
+        "observador distante dos fatos",
+        "o próprio autor da obra"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bentinho narra a própria vida para sustentar sua tese sobre Capitu: é narrador-personagem, parcial, e não deve ser confundido com Machado de Assis."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada lente do método com a pergunta que ela faz ao texto.",
+      "pairs": [
+        {
+          "term": "Narrador",
+          "meaning": "quem conta e é confiável?"
+        },
+        {
+          "term": "Linguagem",
+          "meaning": "como o modo de dizer cria sentido?"
+        },
+        {
+          "term": "Tema",
+          "meaning": "que questão humana a obra interroga?"
+        },
+        {
+          "term": "Contexto histórico",
+          "meaning": "em que momento a obra nasceu e o que critica?"
+        },
+        {
+          "term": "Intertextualidade",
+          "meaning": "com que outras obras o texto dialoga?"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Dizer que Vidas Secas trata de uma família fugindo da seca é indicar o tema da obra.",
+          "isTrue": false,
+          "explanation": "Isso é o assunto. Os temas são a desumanização pela miséria, a exploração e a falta de domínio da palavra."
+        },
+        {
+          "text": "Uma alternativa verdadeira sobre a obra inteira pode estar errada se o comando pede o que o trecho mostra.",
+          "isTrue": true,
+          "explanation": "No ENEM, a resposta precisa ser sustentada pelo fragmento apresentado, não pelo livro todo."
+        },
+        {
+          "text": "A frase curta e seca de Graciliano imita, na forma, a aridez da vida dos retirantes.",
+          "isTrue": true,
+          "explanation": "A linguagem é parte do sentido: a forma espelha o conteúdo em Vidas Secas."
+        },
+        {
+          "text": "As afirmações de Bentinho sobre Capitu expressam diretamente a opinião de Machado de Assis.",
+          "isTrue": false,
+          "explanation": "Narrador não é autor: Bentinho tem visão parcial, e a ironia de Machado nasce desse contraste."
+        }
+      ]
+    }
+  ]
+}

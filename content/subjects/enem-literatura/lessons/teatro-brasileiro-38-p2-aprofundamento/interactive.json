@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Vestido de noiva, de Nelson Rodrigues, modernizou o palco brasileiro ao:",
+      "options": [
+        "retomar o auto jesuítico",
+        "dividir a ação em planos de realidade, memória e alucinação",
+        "encenar uma greve operária",
+        "usar apenas personagens de cordel"
+      ],
+      "answerIndex": 1,
+      "explanation": "A estrutura em três planos simultâneos expõe a psicologia e o inconsciente de Alaíde, inovação de 1943."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor ou grupo com seu projeto.",
+      "pairs": [
+        {
+          "term": "Oswald de Andrade",
+          "meaning": "vanguarda escrita nos anos 1930, encenada décadas depois"
+        },
+        {
+          "term": "Nelson Rodrigues",
+          "meaning": "psicologia e tabus da família urbana carioca"
+        },
+        {
+          "term": "Ariano Suassuna",
+          "meaning": "auto medieval e cultura popular nordestina"
+        },
+        {
+          "term": "Teatro de Arena",
+          "meaning": "palco barato, nacional e engajado"
+        },
+        {
+          "term": "Augusto Boal",
+          "meaning": "sistema coringa e Teatro do Oprimido"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O rei da vela foi um sucesso de palco nos anos 1930.",
+          "isTrue": false,
+          "explanation": "Escrita em 1933, a peça só foi encenada em 1967, pelo Teatro Oficina."
+        },
+        {
+          "text": "As tragédias cariocas de Nelson misturam trágico e cômico no subúrbio.",
+          "isTrue": true,
+          "explanation": "Peças como A falecida expõem hipocrisia e tabus com humor nervoso e desfechos extremos."
+        },
+        {
+          "text": "O humor do Auto da Compadecida é apenas regionalismo sem crítica.",
+          "isTrue": false,
+          "explanation": "A farsa critica corrupção, racismo, coronelismo e defende a misericórdia no julgamento final."
+        },
+        {
+          "text": "O Arena colocou o operário como protagonista em 1958.",
+          "isTrue": true,
+          "explanation": "Eles não usam black-tie, de Guarnieri, encenou um conflito de greve operária."
+        }
+      ]
+    }
+  ]
+}
