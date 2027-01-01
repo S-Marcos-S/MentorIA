@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Manifesto Antropófago, de 1928, propõe:",
+      "options": [
+        "recusar toda cultura estrangeira",
+        "copiar os modelos europeus com fidelidade",
+        "devorar a cultura estrangeira e transformá-la em arte própria",
+        "retornar ao soneto parnasiano"
+      ],
+      "answerIndex": 2,
+      "explanation": "Devorar é absorver e transformar, nem recusa total nem cópia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou manifesto com sua proposta.",
+      "pairs": [
+        {
+          "term": "Manifesto Pau-Brasil (1924)",
+          "meaning": "poesia brasileira enxuta e de exportação"
+        },
+        {
+          "term": "Manifesto Antropófago (1928)",
+          "meaning": "devorar o estrangeiro e criar o próprio"
+        },
+        {
+          "term": "Macunaíma (1928)",
+          "meaning": "herói sem nenhum caráter, mistura de lendas"
+        },
+        {
+          "term": "\"Pronominais\"",
+          "meaning": "conflito entre gramática oficial e fala real"
+        },
+        {
+          "term": "Libertinagem (1930)",
+          "meaning": "lirismo simples e íntimo de Bandeira"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Macunaíma é um herói exemplar, modelo de virtudes nacionais.",
+          "isTrue": false,
+          "explanation": "Ele é o herói sem nenhum caráter, espelho das contradições do país."
+        },
+        {
+          "text": "O Abaporu, de Tarsila do Amaral, simboliza a antropofagia.",
+          "isTrue": true,
+          "explanation": "O nome em tupi significa homem que come."
+        },
+        {
+          "text": "Pau-Brasil e Antropofagia são o mesmo manifesto.",
+          "isTrue": false,
+          "explanation": "Pau-Brasil é de 1924; o Antropófago, de 1928, com propostas distintas."
+        },
+        {
+          "text": "O grupo da Anta defendia um nacionalismo tradicional e fechado.",
+          "isTrue": true,
+          "explanation": "Verde-amarelos e antropófagos disputavam o sentido de ser brasileiro."
+        }
+      ]
+    }
+  ]
+}

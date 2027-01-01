@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na paródia de Oswald, trocar palmeiras por palmares significa:",
+      "options": [
+        "homenagear o romantismo sem mudanças",
+        "incluir a resistência negra na imagem do Brasil",
+        "defender o ufanismo verde-amarelo",
+        "retomar a forma parnasiana"
+      ],
+      "answerIndex": 1,
+      "explanation": "Palmares remete ao quilombo de Zumbi: a paródia revisa criticamente a história oficial."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada traço com a fase ou grupo correspondente.",
+      "pairs": [
+        {
+          "term": "Paródia e manifesto",
+          "meaning": "primeira fase, anos 1920"
+        },
+        {
+          "term": "Denúncia sistemática da seca",
+          "meaning": "segunda fase, anos 1930"
+        },
+        {
+          "term": "Soneto rigoroso contemporâneo",
+          "meaning": "geração de 45"
+        },
+        {
+          "term": "Ufanismo sem crítica",
+          "meaning": "Verde-Amarelismo"
+        },
+        {
+          "term": "Crítica sem ruptura formal",
+          "meaning": "pré-modernismo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Tarsila do Amaral expôs na Semana de 1922.",
+          "isTrue": false,
+          "explanation": "Ela estava em Paris; sua importância é posterior."
+        },
+        {
+          "text": "Antropofagia é apropriação crítica, não rejeição do estrangeiro.",
+          "isTrue": true,
+          "explanation": "Devorar pressupõe contato e transformação."
+        },
+        {
+          "text": "Oswald é o Andrade da pesquisa folclórica sistemática.",
+          "isTrue": false,
+          "explanation": "A pesquisa sistemática é de Mário; Oswald é síntese e manifestos."
+        },
+        {
+          "text": "A Semana teve antecedentes como a exposição de Anita em 1917.",
+          "isTrue": true,
+          "explanation": "O episódio de 1917 uniu os jovens que fariam a Semana."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Macunaíma é chamado de rapsódia porque:",
+      "options": [
+        "segue um único mito europeu",
+        "costura episódios, lendas e falas de várias regiões",
+        "usa apenas sonetos regulares",
+        "denuncia a seca em capítulos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rapsódia é costura de episódios e materiais diversos, como faz o cantador de histórias."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu procedimento.",
+      "pairs": [
+        {
+          "term": "Macunaíma",
+          "meaning": "mistura de mitos e registros"
+        },
+        {
+          "term": "Manifesto Antropófago",
+          "meaning": "devorar e transformar o estrangeiro"
+        },
+        {
+          "term": "Poética",
+          "meaning": "defesa da fala viva sem palavras raras"
+        },
+        {
+          "term": "João Miramar",
+          "meaning": "narrativa em fragmentos e colagem"
+        },
+        {
+          "term": "Pasárgada",
+          "meaning": "lugar imaginário de compensação"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A preguiça de Macunaíma é também crítica ao ritmo industrial.",
+          "isTrue": true,
+          "explanation": "O bordão desmonta o elogio oficial do progresso e do trabalho imposto."
+        },
+        {
+          "text": "A paródia de Oswald homenageia sinceramente a história oficial.",
+          "isTrue": false,
+          "explanation": "O deboche expõe a versão oficial como construção interessada."
+        },
+        {
+          "text": "Simplicidade em Bandeira significa falta de técnica.",
+          "isTrue": false,
+          "explanation": "Ele domina a técnica para parecer simples; coloquial é exato."
+        },
+        {
+          "text": "Denúncia direta da seca tende ao romance de 1930, não à primeira fase.",
+          "isTrue": true,
+          "explanation": "Situar a fase do trecho elimina alternativas."
+        }
+      ]
+    }
+  ]
+}

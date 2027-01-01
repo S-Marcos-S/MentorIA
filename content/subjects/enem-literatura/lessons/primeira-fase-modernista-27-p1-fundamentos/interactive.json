@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A palavra-chave da 1ª fase modernista (1922–1930) é:",
+      "options": [
+        "contenção formal e retorno à métrica",
+        "ruptura com o parnasianismo e o academicismo",
+        "denúncia documental da seca nordestina",
+        "introspecção e fluxo de consciência"
+      ],
+      "answerIndex": 1,
+      "explanation": "A fase heroica rompe com a forma perfeita parnasiana; denúncia da seca é da fase de 30 e introspecção, da geração de 45."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel na fase.",
+      "pairs": [
+        {
+          "term": "Semana de Arte Moderna",
+          "meaning": "marco de 1922 no Teatro Municipal de São Paulo"
+        },
+        {
+          "term": "Grupo dos Cinco",
+          "meaning": "Mário, Oswald, Anita, Tarsila e Menotti"
+        },
+        {
+          "term": "Klaxon",
+          "meaning": "primeira revista modernista, de 1922"
+        },
+        {
+          "term": "Manuel Bandeira",
+          "meaning": "autor de \"Os sapos\", lido na Semana"
+        },
+        {
+          "term": "Vanguardas europeias",
+          "meaning": "futurismo, cubismo, expressionismo e dadaísmo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Semana de Arte Moderna foi aplaudida de imediato pelo público e pela imprensa.",
+          "isTrue": false,
+          "explanation": "Houve vaias e ridicularização; o reconhecimento veio com o tempo."
+        },
+        {
+          "text": "Verso livre e coloquialismo são marcas formais da fase heroica.",
+          "isTrue": true,
+          "explanation": "Liberdade de forma e fala cotidiana definem a ruptura de 1922."
+        },
+        {
+          "text": "Os modernistas queriam copiar a vanguarda europeia sem alterações.",
+          "isTrue": false,
+          "explanation": "A vanguarda era instrumento para criar uma arte brasileira autônoma."
+        },
+        {
+          "text": "Nacionalismo crítico é diferente de ufanismo.",
+          "isTrue": true,
+          "explanation": "É investigação do Brasil real, não elogio cego do país."
+        }
+      ]
+    }
+  ]
+}

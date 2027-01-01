@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A poesia Pau-Brasil, proposta por Oswald em 1924, caracteriza-se por:",
+      "options": [
+        "sonetos de rimas raras e temas clássicos",
+        "síntese, humor, versos curtíssimos e fala cotidiana",
+        "denúncia sistemática da seca",
+        "introspecção e tempo psicológico"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pau-Brasil é poesia de exportação: síntese, humor e material brasileiro, contra a retórica parnasiana."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou texto com seu autor.",
+      "pairs": [
+        {
+          "term": "Manifesto Antropófago (1928)",
+          "meaning": "Oswald de Andrade"
+        },
+        {
+          "term": "Macunaíma (1928)",
+          "meaning": "Mário de Andrade"
+        },
+        {
+          "term": "Abaporu (1928)",
+          "meaning": "Tarsila do Amaral"
+        },
+        {
+          "term": "Cobra Norato (1931)",
+          "meaning": "Raul Bopp"
+        },
+        {
+          "term": "Libertinagem (1930)",
+          "meaning": "Manuel Bandeira"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A antropofagia propõe rejeitar toda influência estrangeira.",
+          "isTrue": false,
+          "explanation": "Ela propõe devorar e transformar criticamente o estrangeiro."
+        },
+        {
+          "text": "O Verde-Amarelismo defendia um nacionalismo ufanista.",
+          "isTrue": true,
+          "explanation": "Exaltava a terra e o índio idealizado, rejeitando o estrangeiro."
+        },
+        {
+          "text": "Macunaíma é o herói sem nenhum caráter de Mário de Andrade.",
+          "isTrue": true,
+          "explanation": "A rapsódia de 1928 condensa as contradições da identidade brasileira."
+        },
+        {
+          "text": "Klaxon foi a revista do Verde-Amarelismo.",
+          "isTrue": false,
+          "explanation": "Klaxon (1922) foi a primeira revista modernista, do grupo da Semana."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O ataque de Monteiro Lobato à exposição de Anita Malfatti, em 1917, teve como efeito:",
+      "options": [
+        "encerrar a arte moderna no Brasil",
+        "unir os jovens artistas em defesa de Anita e preparar a Semana",
+        "consagrar o parnasianismo como escola oficial",
+        "levar Anita a abandonar a pintura"
+      ],
+      "answerIndex": 1,
+      "explanation": "O artigo Paranoia ou Mistificação? teve efeito contrário: aglutinou os descontentes que fariam a Semana de 1922."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel na Semana de Arte Moderna.",
+      "pairs": [
+        {
+          "term": "Graça Aranha",
+          "meaning": "abriu a Semana com a conferência inaugural"
+        },
+        {
+          "term": "Manuel Bandeira",
+          "meaning": "ausente por saúde, autor de Os sapos"
+        },
+        {
+          "term": "Tarsila do Amaral",
+          "meaning": "estava em Paris e se juntou ao grupo depois"
+        },
+        {
+          "term": "Anita Malfatti",
+          "meaning": "pintora cuja exposição de 1917 antecedeu a Semana"
+        },
+        {
+          "term": "Heitor Villa-Lobos",
+          "meaning": "compositor vaiado ao se apresentar de chinelos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Semana ocorreu em fevereiro de 1922, no Teatro Municipal de São Paulo.",
+          "isTrue": true,
+          "explanation": "Foram três noites: 13, 15 e 17 de fevereiro de 1922."
+        },
+        {
+          "text": "Tarsila do Amaral expôs suas telas durante a Semana.",
+          "isTrue": false,
+          "explanation": "Tarsila estava em Paris e só se juntou ao grupo depois."
+        },
+        {
+          "text": "A denúncia sistemática da seca é a marca central da Semana.",
+          "isTrue": false,
+          "explanation": "Esse traço pertence à segunda fase, dos anos 1930."
+        },
+        {
+          "text": "Verso livre, coloquialidade e paródia são gestos da primeira fase modernista.",
+          "isTrue": true,
+          "explanation": "São características da fase heroica, de 1922 a 1930."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um texto critica a elite e mostra o Brasil real, mas mantém forma e linguagem tradicionais. Ele se aproxima de:",
+      "options": [
+        "antropofagia de 1928",
+        "geração de 45",
+        "pré-modernismo",
+        "poesia Pau-Brasil"
+      ],
+      "answerIndex": 2,
+      "explanation": "Crítica social sem revolução formal é marca pré-modernista; a fase de 22 muda também forma e linguagem."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada procedimento com seu sentido na fase.",
+      "pairs": [
+        {
+          "term": "Paródia",
+          "meaning": "reescrita irônica que critica a história oficial"
+        },
+        {
+          "term": "Fragmentação",
+          "meaning": "montagem em flashes, como no cinema"
+        },
+        {
+          "term": "Coloquialismo",
+          "meaning": "fala brasileira como identidade, não como erro"
+        },
+        {
+          "term": "Antropofagia",
+          "meaning": "técnica universal, material local devorado"
+        },
+        {
+          "term": "Fase heroica",
+          "meaning": "esforço de ruptura, não exaltação patriótica"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Fase heroica significa literatura de heróis guerreiros e exaltação patriótica.",
+          "isTrue": false,
+          "explanation": "Heroica nomeia o esforço de ruptura contra a tradição."
+        },
+        {
+          "text": "Bandeira e Villa-Lobos integravam o Grupo dos Cinco.",
+          "isTrue": false,
+          "explanation": "O grupo reúne Mário, Oswald, Anita, Tarsila e Menotti."
+        },
+        {
+          "text": "A antropofagia reaparece, décadas depois, no tropicalismo.",
+          "isTrue": true,
+          "explanation": "Devorar influências e criar algo brasileiro é a lógica comum."
+        },
+        {
+          "text": "Fragmentação narrativa é sinal de descuido técnico dos modernistas.",
+          "isTrue": false,
+          "explanation": "É montagem deliberada, ligada ao cinema e à experiência urbana."
+        }
+      ]
+    }
+  ]
+}

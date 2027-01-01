@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Num diagrama pressão × volume de um gás, a área sob a curva da transformação indica:",
+      "options": [
+        "a quantidade de calor recebida pelo gás",
+        "a variação de temperatura do gás",
+        "o trabalho realizado pelo gás",
+        "a energia interna final do gás"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pressão multiplicada por volume tem unidade de energia: a área sob a curva pressão × volume é o trabalho do gás. Calor e energia interna entram na primeira lei, mas não são essa área."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada bloco da Física com sua relação central.",
+      "pairs": [
+        {
+          "term": "Mecânica",
+          "meaning": "força resultante igual a massa vezes aceleração"
+        },
+        {
+          "term": "Termologia",
+          "meaning": "variação da energia interna igual a calor menos trabalho"
+        },
+        {
+          "term": "Ondas",
+          "meaning": "velocidade igual a comprimento de onda vezes frequência"
+        },
+        {
+          "term": "Eletricidade",
+          "meaning": "tensão igual a resistência vezes corrente"
+        },
+        {
+          "term": "Física moderna",
+          "meaning": "energia do fóton proporcional à frequência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Quilowatt-hora é unidade de energia, não de potência.",
+          "isTrue": true,
+          "explanation": "É potência multiplicada por tempo, portanto energia."
+        },
+        {
+          "text": "A força magnética sobre uma carga acelera a carga ao longo da velocidade.",
+          "isTrue": false,
+          "explanation": "Ela é perpendicular à velocidade: curva a trajetória sem mudar o módulo da velocidade."
+        },
+        {
+          "text": "Na refração de uma onda, a frequência permanece a mesma.",
+          "isTrue": true,
+          "explanation": "A frequência é definida pela fonte; mudam velocidade e comprimento de onda."
+        },
+        {
+          "text": "Luz muito intensa abaixo da frequência limiar arranca elétrons no efeito fotoelétrico.",
+          "isTrue": false,
+          "explanation": "Intensidade é quantidade de fótons; sem frequência mínima, nenhum elétron é emitido."
+        }
+      ]
+    }
+  ]
+}
