@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma mesma força é aplicada sobre uma área dez vezes menor. A pressão exercida fica:",
+      "options": [
+        "dez vezes menor",
+        "a mesma",
+        "dez vezes maior",
+        "cem vezes maior"
+      ],
+      "answerIndex": 2,
+      "explanation": "Como $p = F/A$, reduzir a área a um décimo, mantida a força, multiplica a pressão por dez."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada princípio com a sua afirmação central.",
+      "pairs": [
+        {
+          "term": "Teorema de Stevin",
+          "meaning": "a pressão cresce com a profundidade, $\\Delta p = d \\cdot g \\cdot \\Delta h$"
+        },
+        {
+          "term": "Princípio de Pascal",
+          "meaning": "o acréscimo de pressão transmite-se integralmente no líquido"
+        },
+        {
+          "term": "Teorema de Arquimedes",
+          "meaning": "o empuxo iguala o peso do fluido deslocado"
+        },
+        {
+          "term": "Pontos isóbaros",
+          "meaning": "mesmo nível horizontal, mesma pressão"
+        },
+        {
+          "term": "Peso aparente",
+          "meaning": "peso menos empuxo, com o corpo imerso"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Num recipiente mais largo, com a mesma profundidade, a pressão no fundo é maior.",
+          "isTrue": false,
+          "explanation": "Por Stevin, a pressão depende da altura da coluna, não da largura nem do volume."
+        },
+        {
+          "text": "O empuxo sobre um corpo totalmente imerso não muda se ele descer mais fundo.",
+          "isTrue": true,
+          "explanation": "Nem a densidade do fluido nem o volume submerso mudam com a profundidade."
+        },
+        {
+          "text": "A prensa hidráulica multiplica a força e também a energia.",
+          "isTrue": false,
+          "explanation": "Ela troca força por deslocamento; o trabalho se conserva."
+        },
+        {
+          "text": "O peso do corpo diminui dentro da água.",
+          "isTrue": false,
+          "explanation": "O peso é o mesmo; o que diminui é o peso aparente, peso menos empuxo."
+        }
+      ]
+    }
+  ]
+}

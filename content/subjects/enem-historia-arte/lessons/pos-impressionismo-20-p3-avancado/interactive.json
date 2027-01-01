@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A herança de Cézanne para o cubismo é, sobretudo, de:",
+      "options": [
+        "motivo: as mesmas maçãs copiadas",
+        "método: construir volume e espaço sem a perspectiva única",
+        "tema religioso compartilhado",
+        "técnica de pontos ópticos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Picasso e Braque radicalizaram o problema de Cézanne, não copiaram seus motivos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada artista ou conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "Cubismo",
+          "meaning": "herda a estrutura de Cézanne"
+        },
+        {
+          "term": "Expressionismo",
+          "meaning": "herda a cor-grito de Van Gogh"
+        },
+        {
+          "term": "Fauvismo",
+          "meaning": "herda a cor autônoma de Gauguin"
+        },
+        {
+          "term": "Arte óptica",
+          "meaning": "herda a fusão na retina de Seurat"
+        },
+        {
+          "term": "Toulouse-Lautrec",
+          "meaning": "cartaz e cultura de massa"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Van Gogh e Gauguin foram consagrados e ricos ainda em vida.",
+          "isTrue": false,
+          "explanation": "Ambos venderam pouco; a consagração foi póstuma ou tardia."
+        },
+        {
+          "text": "O Taiti pintado por Gauguin já era colônia francesa.",
+          "isTrue": true,
+          "explanation": "A pureza celebrada era em parte invenção europeia sobre uma sociedade transformada."
+        },
+        {
+          "text": "O cubismo influenciou Cézanne a geometrizar a natureza.",
+          "isTrue": false,
+          "explanation": "O fluxo é contrário: Cézanne é fonte do cubismo."
+        },
+        {
+          "text": "Lautrec levou achatamento e contorno ao cartaz de rua.",
+          "isTrue": true,
+          "explanation": "Seus cartazes do Moulin Rouge ligam pintura e cultura de massa."
+        }
+      ]
+    }
+  ]
+}

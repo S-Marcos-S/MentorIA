@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na exposição Arte Degenerada, de 1937, a montagem caótica e as legendas ofensivas serviam para:",
+      "options": [
+        "preservar as obras modernas confiscadas",
+        "humilhar as obras e ensinar o público a rejeitar a arte moderna",
+        "homenagear Kirchner e Kandinsky",
+        "promover intercâmbio cultural com a França"
+      ],
+      "answerIndex": 1,
+      "explanation": "Era propaganda nazista: construir um inimigo interno e impor um gosto oficial acadêmico e heroico."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou marco com seu sentido.",
+      "pairs": [
+        {
+          "term": "Caligari, 1920",
+          "meaning": "cenário torto como estado mental"
+        },
+        {
+          "term": "Arte Degenerada, 1937",
+          "meaning": "propaganda e censura nazista"
+        },
+        {
+          "term": "Anita Malfatti, 1917",
+          "meaning": "polêmica que prepara o modernismo"
+        },
+        {
+          "term": "Metrópolis, 1927",
+          "meaning": "cidade futura e luta de classes"
+        },
+        {
+          "term": "Pollock",
+          "meaning": "herança abstrata do pós-guerra"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Bauhaus foi uma escola criada pelo regime nazista.",
+          "isTrue": false,
+          "explanation": "A Bauhaus foi fechada pelo nazismo em 1933, e seus mestres se exilaram."
+        },
+        {
+          "text": "Anita Malfatti foi atacada pela crítica conservadora e defendida pelos futuros modernistas.",
+          "isTrue": true,
+          "explanation": "A polêmica de 1917 reuniu a juventude modernista e preparou a Semana de 1922."
+        },
+        {
+          "text": "Os cenários tortos de Caligari são apenas defeito de produção sem intenção expressiva.",
+          "isTrue": false,
+          "explanation": "A deformação cenográfica projeta o estado mental da narrativa, como na pintura expressionista."
+        },
+        {
+          "text": "O expressionismo abstrato norte-americano é um herdeiro posterior, não o movimento de 1905.",
+          "isTrue": true,
+          "explanation": "Pollock e Rothko vêm depois da Segunda Guerra, herdando o gesto expressivo sem a figura."
+        }
+      ]
+    }
+  ]
+}

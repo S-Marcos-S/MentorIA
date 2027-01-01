@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O termo pós-impressionismo, criado por Roger Fry em 1910, designa principalmente:",
+      "options": [
+        "um grupo com manifesto e técnica únicos",
+        "artistas que partiram do impressionismo e o ultrapassaram em direções próprias",
+        "pintores acadêmicos que recusavam a cor",
+        "uma escola de escultura do século XX"
+      ],
+      "answerIndex": 1,
+      "explanation": "O rótulo é posterior e reúne caminhos diferentes, sem programa comum."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada artista ou conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "Seurat",
+          "meaning": "ponto científico e mistura óptica"
+        },
+        {
+          "term": "Cézanne",
+          "meaning": "estrutura por modulação de cor"
+        },
+        {
+          "term": "Van Gogh",
+          "meaning": "impasto e cor expressiva"
+        },
+        {
+          "term": "Gauguin",
+          "meaning": "cor plana e simbólica"
+        },
+        {
+          "term": "Roger Fry",
+          "meaning": "criou o termo em 1910"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Todos os pós-impressionistas pintavam com pontinhos de cor pura.",
+          "isTrue": false,
+          "explanation": "O pontilhismo é o caminho de Seurat e de seu círculo, não o de todos."
+        },
+        {
+          "text": "Cézanne buscava tornar o impressionismo sólido e durável.",
+          "isTrue": true,
+          "explanation": "Ele constrói volume e estrutura com planos de cor."
+        },
+        {
+          "text": "Em Gauguin, a cor pode ser arbitrária, escolhida pelo significado.",
+          "isTrue": true,
+          "explanation": "O campo vermelho da Visão depois do sermão é cor como ideia."
+        },
+        {
+          "text": "Van Gogh foi um pintor de grande sucesso comercial em vida.",
+          "isTrue": false,
+          "explanation": "Vendeu pouquíssimo e morreu em 1890 sem conhecer a fama."
+        }
+      ]
+    }
+  ]
+}

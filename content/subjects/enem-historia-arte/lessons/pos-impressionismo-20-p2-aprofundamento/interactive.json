@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A lei do contraste simultâneo, de Chevreul, afirma que cores complementares lado a lado:",
+      "options": [
+        "apagam-se mutuamente",
+        "intensificam-se mutuamente",
+        "viram sempre cinza",
+        "só funcionam em preto e branco"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cada cor projeta sobre a vizinha um halo da sua complementar, reforçando ambas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada artista ou conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "Divisionismo",
+          "meaning": "cor separada em toques puros"
+        },
+        {
+          "term": "Modulação",
+          "meaning": "volume por mudança de cor"
+        },
+        {
+          "term": "Impasto",
+          "meaning": "tinta espessa em relevo"
+        },
+        {
+          "term": "Sintetismo",
+          "meaning": "forma simplificada e cor inventada"
+        },
+        {
+          "term": "Japonismo",
+          "meaning": "recorte, plano e contorno das estampas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Salão dos Independentes, de 1884, não tinha júri nem prêmios.",
+          "isTrue": true,
+          "explanation": "Foi o circuito alternativo onde a Grande Jatte foi exposta."
+        },
+        {
+          "text": "A pincelada curta de Cézanne é pontilhismo, pois funde cores no olho.",
+          "isTrue": false,
+          "explanation": "Ela é inclinada e construtiva; modela volume, não funde pontos."
+        },
+        {
+          "text": "Van Gogh explicava suas escolhas de cor nas cartas ao irmão Theo.",
+          "isTrue": true,
+          "explanation": "As cartas mostram um teórico lúcido, não só instinto."
+        },
+        {
+          "text": "Gauguin recomendava copiar a natureza com fidelidade fotográfica.",
+          "isTrue": false,
+          "explanation": "Ele recomendava sonhar diante dela e pintar de memória, simplificando."
+        }
+      ]
+    }
+  ]
+}

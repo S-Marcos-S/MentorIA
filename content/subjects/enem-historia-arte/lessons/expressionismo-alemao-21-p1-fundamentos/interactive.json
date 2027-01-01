@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No expressionismo, um céu pintado em faixas vermelhas e ondulantes significa principalmente:",
+      "options": [
+        "erro de observação da luz do entardecer",
+        "projeção de um estado interior de angústia sobre a paisagem",
+        "registro científico de um fenômeno atmosférico",
+        "homenagem à pintura de paisagem acadêmica"
+      ],
+      "answerIndex": 1,
+      "explanation": "A cor antinatural e a deformação servem para tornar visível o sentimento, como no céu em chamas de O Grito."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada grupo ou artista com sua marca.",
+      "pairs": [
+        {
+          "term": "Die Brücke",
+          "meaning": "Dresden, 1905, xilogravura e rua"
+        },
+        {
+          "term": "Der Blaue Reiter",
+          "meaning": "Munique, 1911, cor espiritual"
+        },
+        {
+          "term": "Kirchner",
+          "meaning": "cenas de rua e alienação urbana"
+        },
+        {
+          "term": "Kandinsky",
+          "meaning": "cor sobre a alma, rumo à abstração"
+        },
+        {
+          "term": "Munch",
+          "meaning": "precursor norueguês de O Grito"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O impressionismo e o expressionismo têm o mesmo programa: registrar a luz do instante.",
+          "isTrue": false,
+          "explanation": "São programas opostos: impressão da luz de fora contra expressão do sentimento de dentro."
+        },
+        {
+          "text": "A deformação expressionista é um método deliberado, não falta de técnica.",
+          "isTrue": true,
+          "explanation": "Torcer forma e cor é o instrumento para projetar emoção e crítica."
+        },
+        {
+          "text": "Die Brücke nasceu em Munique em 1911, em torno de Kandinsky.",
+          "isTrue": false,
+          "explanation": "Die Brücke é Dresden, 1905, com Kirchner; Munique, 1911, é Der Blaue Reiter."
+        },
+        {
+          "text": "O expressionismo abstrato de Pollock é posterior e norte-americano.",
+          "isTrue": true,
+          "explanation": "Ele surge nos anos 1940 e 1950 nos Estados Unidos, décadas depois das vanguardas alemãs."
+        }
+      ]
+    }
+  ]
+}

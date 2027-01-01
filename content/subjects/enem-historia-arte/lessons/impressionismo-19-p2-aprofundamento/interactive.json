@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Nas séries de Monet, repetir o mesmo motivo serve para:",
+      "options": [
+        "economizar modelos e telas",
+        "investigar a variação da luz e da atmosfera",
+        "copiar a fotografia com exatidão",
+        "reforçar o contorno geométrico"
+      ],
+      "answerIndex": 1,
+      "explanation": "O motivo é pretexto: o assunto é como a luz muda a aparência da mesma cena ao longo do dia e das estações."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada artista com sua marca.",
+      "pairs": [
+        {
+          "term": "Monet",
+          "meaning": "séries do mesmo motivo sob luzes diversas"
+        },
+        {
+          "term": "Renoir",
+          "meaning": "lazer e sociabilidade sob manchas de sol"
+        },
+        {
+          "term": "Degas",
+          "meaning": "balé, desenho e enquadramento cortado"
+        },
+        {
+          "term": "Pissarro",
+          "meaning": "presente nas oito exposições do grupo"
+        },
+        {
+          "term": "Durand-Ruel",
+          "meaning": "marchand que sustentou o mercado impressionista"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Degas pintava sobretudo paisagens ao ar livre, como Monet.",
+          "isTrue": false,
+          "explanation": "Degas preferia interiores, desenho rigoroso e o corpo em movimento."
+        },
+        {
+          "text": "Cores complementares justapostas intensificam uma à outra.",
+          "isTrue": true,
+          "explanation": "É o fundamento óptico da divisão da cor impressionista."
+        },
+        {
+          "text": "Berthe Morisot e Mary Cassatt expuseram com o grupo.",
+          "isTrue": true,
+          "explanation": "Ambas foram artistas do circuito impressionista, com obra própria."
+        },
+        {
+          "text": "O mercado parisiense aceitou o grupo de imediato em 1874.",
+          "isTrue": false,
+          "explanation": "O reconhecimento foi lento e dependeu de marchands e colecionadores estrangeiros."
+        }
+      ]
+    }
+  ]
+}

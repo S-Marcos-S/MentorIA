@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Salão dos Recusados, de 1863, foi importante porque:",
+      "options": [
+        "encerrou as exposições em Paris",
+        "mostrou publicamente obras rejeitadas pelo júri oficial",
+        "proibiu a pintura ao ar livre",
+        "consagrou Monet como pintor da corte"
+      ],
+      "answerIndex": 1,
+      "explanation": "A exposição paralela transformou a recusa em debate público e mostrou que era possível expor fora do Salão oficial."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada marco com seu sentido.",
+      "pairs": [
+        {
+          "term": "Plein air",
+          "meaning": "pintar ao ar livre diante do motivo"
+        },
+        {
+          "term": "Impressão, nascer do sol",
+          "meaning": "tela de Monet que deu nome ao movimento"
+        },
+        {
+          "term": "Louis Leroy",
+          "meaning": "crítico que ironizou o grupo em 1874"
+        },
+        {
+          "term": "Sombra colorida",
+          "meaning": "azul e violeta no lugar do preto"
+        },
+        {
+          "term": "Almoço na relva",
+          "meaning": "escândalo de Manet em 1863"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A tinta em tubo facilitou a pintura ao ar livre.",
+          "isTrue": true,
+          "explanation": "Ela dispensava preparar pigmentos no ateliê e podia ser levada para o campo."
+        },
+        {
+          "text": "Manet expôs nas oito exposições impressionistas.",
+          "isTrue": false,
+          "explanation": "Manet foi precursor e referência, mas buscou o Salão oficial e não expôs com o grupo."
+        },
+        {
+          "text": "As sombras impressionistas tendem a ser coloridas, não pretas.",
+          "isTrue": true,
+          "explanation": "A sombra recebe reflexos do céu e do ambiente, gerando azuis e violetas."
+        },
+        {
+          "text": "O nome impressionismo nasceu como elogio da crítica oficial.",
+          "isTrue": false,
+          "explanation": "Nasceu como ironia de Louis Leroy e foi assumido pelo grupo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Almanaque do Cavaleiro Azul, de 1912, defendia que a verdadeira arte nasce:",
+      "options": [
+        "da cópia fiel da natureza",
+        "de uma necessidade interior do artista",
+        "das regras das academias imperiais",
+        "da celebração da máquina e da velocidade"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kandinsky e Marc reuniram arte moderna, popular, africana e infantil para mostrar que a expressão interior vale mais que a imitação."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada artista com sua marca.",
+      "pairs": [
+        {
+          "term": "Kirchner",
+          "meaning": "ruas de Berlim e alienação"
+        },
+        {
+          "term": "Kandinsky",
+          "meaning": "dissolve o objeto rumo à abstração"
+        },
+        {
+          "term": "Franz Marc",
+          "meaning": "animais de cor simbólica"
+        },
+        {
+          "term": "Käthe Kollwitz",
+          "meaning": "gravura e denúncia social"
+        },
+        {
+          "term": "Otto Dix",
+          "meaning": "Nova Objetividade do pós-guerra"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Primeira Guerra Mundial criou o expressionismo em 1914.",
+          "isTrue": false,
+          "explanation": "O movimento existe desde 1905; a guerra o radicalizou, matou Marc e Macke e dissolveu grupos."
+        },
+        {
+          "text": "Kirchner deformava a figura, mas a mantinha reconhecível para criticar a cidade.",
+          "isTrue": true,
+          "explanation": "A crítica social precisava do tema; quem dissolve o objeto é Kandinsky."
+        },
+        {
+          "text": "O futurismo e o expressionismo celebravam igualmente a máquina e a guerra.",
+          "isTrue": false,
+          "explanation": "Celebrar máquina e guerra é o programa futurista italiano; o expressionismo alemão criticava esse mundo."
+        },
+        {
+          "text": "A Nova Objetividade é um desdobramento do pós-guerra, com Dix e Grosz.",
+          "isTrue": true,
+          "explanation": "Ela endurece a deformação expressionista na denúncia da República de Weimar."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O pontilhismo de Seurat relaciona-se ao impressionismo porque:",
+      "options": [
+        "abandona a cor pura e volta ao preto",
+        "leva a divisão da cor a um método óptico calculado",
+        "retoma temas mitológicos acadêmicos",
+        "copia a fotografia ponto a ponto"
+      ],
+      "answerIndex": 1,
+      "explanation": "Seurat sistematiza a divisão da cor com pontos regulares, recuperando composição e desenho controlados."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada resposta com seu autor.",
+      "pairs": [
+        {
+          "term": "Estrutura e volumes sólidos",
+          "meaning": "Cézanne reconstrói a forma"
+        },
+        {
+          "term": "Cor expressiva em tensão",
+          "meaning": "Van Gogh interpreta a emoção"
+        },
+        {
+          "term": "Pontos calculados de cor",
+          "meaning": "Seurat e o neoimpressionismo"
+        },
+        {
+          "term": "Pintura ao ar livre em Niterói",
+          "meaning": "Grupo Grimm no Brasil"
+        },
+        {
+          "term": "Bulevares e estações",
+          "meaning": "Paris moderna de Haussmann"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Cézanne buscou tornar o impressionismo sólido e durável.",
+          "isTrue": true,
+          "explanation": "Ele reconstruiu a natureza com volumes, sem abandonar a cor observada."
+        },
+        {
+          "text": "Van Gogh limitou-se a registrar a impressão neutra do olho.",
+          "isTrue": false,
+          "explanation": "Ele torceu cor e gesto para expressar emoção, rompendo a neutralidade impressionista."
+        },
+        {
+          "text": "No Brasil, a pintura de luz foi adaptada a temas e paisagens locais.",
+          "isTrue": true,
+          "explanation": "Visconti e Georgina de Albuquerque não apenas copiaram o modelo europeu."
+        },
+        {
+          "text": "O lazer pintado por Renoir era igualmente acessível a todas as classes.",
+          "isTrue": false,
+          "explanation": "O domingo ao ar livre era privilégio de quem podia pagar por ele; o trabalho pobre aparece em Degas."
+        }
+      ]
+    }
+  ]
+}

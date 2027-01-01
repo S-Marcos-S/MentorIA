@@ -1,61 +1,63 @@
 {
-  "center": "Hidrostática: Fluidos em Equilíbrio",
+  "center": "Hidrostática: fluidos em equilíbrio",
   "branches": [
     {
-      "title": "Conceito Inicial",
+      "title": "Pressão e densidade",
       "points": [
-        "Estuda força por e sobre fluidos em equilíbrio",
-        "Fluidos incluem líquidos e gases",
-        "Abrange pressão, densidade, Stevin, Pascal e Arquimedes"
+        "$p = F/A$, grandeza escalar, em pascal",
+        "Menor área, maior pressão",
+        "$d = m/V$; água: $1000\\ \\text{kg/m}^3$",
+        "Pressão atmosférica: $1\\ \\text{atm}$ ao nível do mar"
       ]
     },
     {
-      "title": "Pressão e Densidade",
+      "title": "Stevin",
       "points": [
-        "Pressão: P = F/A, grandeza escalar",
-        "Menor área de aplicação, maior pressão",
-        "Densidade absoluta: d = m/V, em kg/m³",
-        "Massa específica: μ = m/V, substância homogênea",
-        "Maior volume, mesma massa: densidade pode ser < água"
+        "$\\Delta p = d \\cdot g \\cdot \\Delta h$",
+        "Mesmo nível, mesma pressão",
+        "Independe da forma do recipiente",
+        "Vasos comunicantes: mesmo nível",
+        "$10\\ \\text{m}$ de água somam $1\\ \\text{atm}$"
       ]
     },
     {
-      "title": "Pressão Atmosférica",
+      "title": "Pascal",
       "points": [
-        "Ar exerce sobre a superfície terrestre",
-        "Maior altitude, menor pressão",
-        "Nível do mar: suporta coluna de água de 10 m",
-        "Torricelli: equivale a 760 mm de mercúrio"
+        "Pressão transmitida integralmente",
+        "Líquido incompressível",
+        "Prensa: $F_1/A_1 = F_2/A_2$",
+        "Força maior, deslocamento menor",
+        "Freios e macacos hidráulicos"
       ]
     },
     {
-      "title": "Teorema de Stevin",
+      "title": "Arquimedes",
       "points": [
-        "ΔP = μ·g·Δh",
-        "Só altura da coluna; independe da forma do recipiente",
-        "Mesmo nível: mesma pressão, pontos isóbaros",
-        "Vasos comunicantes abertos com água: colunas iguais",
-        "20 m: 3 atm = ar (1) + água (2)"
+        "Empuxo: peso do fluido deslocado",
+        "$E = d_f \\cdot V_{sub} \\cdot g$",
+        "Vertical, de baixo para cima",
+        "Depende do fluido e do volume submerso",
+        "Peso aparente: $P_{ap} = P - E$"
       ]
     },
     {
-      "title": "Princípio de Pascal",
+      "title": "Flutuação",
       "points": [
-        "Líquido perfeito: volume constante, viscosidade desprezível",
-        "Líquidos incompressíveis; força perpendicular às superfícies",
-        "Pressão aplicada transmite-se integralmente no líquido ideal",
-        "F1/A1 = F2/A2",
-        "Exemplos: seringas de injeção e freios hidráulicos"
+        "Densidade menor: flutua parcialmente",
+        "Densidades iguais: equilíbrio",
+        "Densidade maior: afunda",
+        "Fração submersa: razão das densidades",
+        "Navio flutua pela densidade média"
       ]
     },
     {
-      "title": "Teorema de Arquimedes",
+      "title": "Pegadinhas",
       "points": [
-        "Imersão parcial ou total em qualquer fluido gera empuxo",
-        "Empuxo: força vertical, de baixo para cima",
-        "Igual ao peso do líquido deslocado",
-        "E = df·Vf·g; df densidade, Vf volume do fluido",
-        "Grandeza vetorial, em Newton; peso do corpo inalterado"
+        "Trocar densidade do corpo e do fluido",
+        "Usar volume total em vez do submerso",
+        "Esquecer a pressão atmosférica",
+        "Confundir peso com peso aparente",
+        "Misturar unidades sem converter"
       ]
     }
   ]

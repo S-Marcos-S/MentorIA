@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Teorema de Stevin e vasos comunicantes",
-    "question": "Dois vasos comunicantes abertos, de formas e larguras bem diferentes, são preenchidos com água em equilíbrio. Considerando um ponto em cada vaso, ambos situados no mesmo nível horizontal, assinale a alternativa correta.",
+    "topic": "Pressão",
+    "question": "Uma força perpendicular de $200\\ \\text{N}$ é aplicada sobre uma superfície de área $0{,}5\\ \\text{m}^2$. A pressão exercida sobre essa superfície é de:",
     "options": [
-      "As colunas ficarão em alturas iguais, mas o ponto do recipiente mais largo sofrerá maior pressão por sustentar maior volume de água.",
-      "A coluna do recipiente mais estreito ficará mais alta, e o ponto nela situado, no mesmo nível do outro, sofrerá maior pressão.",
-      "As colunas ficarão em alturas iguais, e os pontos situados no mesmo nível sofrerão a mesma pressão, apesar das formas distintas.",
-      "A coluna do recipiente mais largo ficará mais alta, embora os pontos situados no mesmo nível sofram a mesma pressão."
+      "$100\\ \\text{Pa}$",
+      "$400\\ \\text{Pa}$",
+      "$200\\ \\text{Pa}$",
+      "$50\\ \\text{Pa}$",
+      "$1000\\ \\text{Pa}$"
     ],
-    "answerIndex": 2,
-    "explanation": "Pelo teorema de Stevin, a pressão depende somente da altura da coluna, não da forma do recipiente, e pontos no mesmo nível são isóbaros. Em vasos comunicantes abertos com água, as colunas são iguais; a alternativa que atribui maior pressão ao vaso mais largo confunde volume de água com altura da coluna."
+    "answerIndex": 1,
+    "explanation": "Por $p = F/A$, tem-se $p = 200/0{,}5 = 400\\ \\text{Pa}$. Multiplicar força por área daria $100\\ \\text{Pa}$, e inverter a razão daria um valor sem sentido físico para a pressão pedida.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Princípio de Pascal",
-    "question": "Em um freio hidráulico com líquido ideal, o êmbolo de saída tem área duas vezes maior que a do êmbolo de entrada, no qual se aplica uma força. Desprezadas as perdas, o que ocorre com a pressão transmitida e com a força de saída?",
+    "topic": "Densidade",
+    "question": "Um bloco de massa $2\\ \\text{kg}$ ocupa um volume de $0{,}002\\ \\text{m}^3$. A densidade desse bloco é de:",
     "options": [
-      "A pressão transmitida permanece a mesma, e a força de saída dobra em relação à força aplicada no êmbolo de entrada.",
-      "A pressão transmitida dobra ao atingir o êmbolo maior, e a força de saída também dobra em relação à força aplicada.",
-      "A pressão transmitida permanece a mesma, e a força de saída permanece igual à força aplicada no êmbolo de entrada.",
-      "A pressão transmitida cai pela metade no êmbolo maior, e a força de saída permanece igual à força aplicada na entrada."
+      "$1000\\ \\text{kg/m}^3$",
+      "$500\\ \\text{kg/m}^3$",
+      "$2000\\ \\text{kg/m}^3$",
+      "$100\\ \\text{kg/m}^3$",
+      "$4\\ \\text{kg/m}^3$"
     ],
     "answerIndex": 0,
-    "explanation": "Pelo princípio de Pascal, a pressão no líquido ideal é transmitida integralmente, de modo que F1/A1 = F2/A2. Se A2 é o dobro de A1, F2 é o dobro de F1; a alternativa que mantém a força igual confunde transmissão integral da pressão com transmissão integral da força."
+    "explanation": "Por $d = m/V$, tem-se $d = 2/0{,}002 = 1000\\ \\text{kg/m}^3$, a mesma densidade da água. Multiplicar massa por volume, em vez de dividir, produziria o valor absurdo de $4\\ \\text{kg/m}^3$ nas unidades erradas.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Teorema de Arquimedes e empuxo",
-    "question": "Um corpo é empurrado em um mesmo líquido, passando de uma imersão parcial para uma posição em que o volume de líquido deslocado dobra. Mantidas as demais condições, o que ocorre com o empuxo e com o peso do corpo?",
+    "topic": "Teorema de Stevin",
+    "question": "Num lago de água doce, com densidade $1000\\ \\text{kg/m}^3$ e $g = 10\\ \\text{m/s}^2$, o acréscimo de pressão devido apenas à coluna de água a $5\\ \\text{m}$ de profundidade é de:",
     "options": [
-      "O empuxo vertical, de baixo para cima, dobra de intensidade, e o peso do corpo não se altera com a imersão.",
-      "O empuxo vertical, de baixo para cima, dobra de intensidade, e o peso do corpo diminui na mesma proporção.",
-      "O empuxo vertical, de baixo para cima, cai pela metade, pois o maior volume deslocado reduz a força resultante.",
-      "O empuxo vertical, de baixo para cima, mantém a intensidade, pois depende apenas da densidade do líquido."
+      "$5000\\ \\text{Pa}$",
+      "$10000\\ \\text{Pa}$",
+      "$50000\\ \\text{Pa}$",
+      "$20000\\ \\text{Pa}$",
+      "$250000\\ \\text{Pa}$"
     ],
-    "answerIndex": 0,
-    "explanation": "Como E = df·Vf·g e a densidade do líquido e g permanecem os mesmos, dobrar o volume deslocado dobra o empuxo, que é vertical e de baixo para cima. O peso do corpo, porém, não se altera ao ser submerso; a alternativa tentadora confunde a ação do empuxo com uma diminuição real desse peso."
+    "answerIndex": 2,
+    "explanation": "Por Stevin, $\\Delta p = d \\cdot g \\cdot h = 1000 \\cdot 10 \\cdot 5 = 50000\\ \\text{Pa}$. Esquecer a gravidade daria $5000\\ \\text{Pa}$, e elevar a altura ao quadrado não tem base na lei fundamental da hidrostática.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-1-fl-1mr",
-    "topic": "Garrafa furada e escoamento",
-    "question": "Uma garrafa cheia tem dois furos laterais, um próximo à base e outro mais acima. Com a tampa fechada, ela não vaza; ao abrir a tampa, a água sai pelos dois furos, com jato mais rápido no furo inferior. Qual explicação está correta?",
-    "options": [
-      "Fechada, há apenas a pressão interna, menor que a atmosférica, e a água não tende a sair; aberta, pressão interna e atmosférica somadas superam a atmosférica externa, e o jato inferior é mais rápido pela maior pressão da coluna de água.",
-      "Fechada, pressão interna e atmosférica se somam e se equilibram com a externa; aberta, resta apenas a pressão atmosférica sobre a água, e o jato inferior é mais rápido porque recebe maior pressão atmosférica.",
-      "Fechada, a pressão interna é maior que a atmosférica e retém a água; aberta, a pressão atmosférica passa a empurrar o jato, sendo mais intensa no furo inferior e determinando sua maior velocidade.",
-      "Fechada, a pressão da coluna iguala a atmosférica em qualquer furo e a água não sai; aberta, a soma das pressões faz vazar, mas a velocidade é igual nos dois furos porque a pressão atmosférica que a determina é a mesma."
-    ],
-    "answerIndex": 0,
-    "explanation": "Com a tampa fechada, a pressão interna é menor que a atmosférica; aberta, a soma das duas supera a pressão externa e o fluido escoa do meio de maior para o de menor pressão. A alternativa que atribui a maior velocidade do furo inferior à pressão atmosférica erra porque, segundo a aula, ela não influencia a velocidade do jato, determinada pela pressão da coluna de água."
-  },
-  {
-    "id": "q-2-fl-1mr",
+    "id": "q-4",
     "topic": "Princípio de Pascal",
-    "question": "Em um elevador hidráulico, uma força bem menor no êmbolo de área pequena levanta um carro no êmbolo de área grande, mas o êmbolo pequeno precisa se deslocar muito mais do que o carro sobe. Como o princípio de Pascal explica esse ganho e esse custo?",
+    "question": "Numa prensa hidráulica, uma força de $100\\ \\text{N}$ é aplicada ao êmbolo menor, de área $0{,}01\\ \\text{m}^2$. O êmbolo maior tem área $0{,}1\\ \\text{m}^2$. A força obtida no êmbolo maior é de:",
     "options": [
-      "A variação de pressão se propaga por todo o líquido, mas diminui ao chegar à área maior; por isso a força aplicada pode ser menor, embora o volume deslocado exija um percurso maior no êmbolo de área pequena.",
-      "A variação de pressão é a mesma em todos os pontos, e a área pequena permite produzi-la com força menor; em contrapartida, quanto mais a força é reduzida, maior é o deslocamento necessário no lado pequeno, pois o volume deslocado deve ser proporcional.",
-      "A variação de pressão se propaga integralmente e se concentra na área maior, multiplicando a força sem alterar o volume; assim, o maior deslocamento do êmbolo pequeno serve apenas para compensar a perda de pressão no líquido.",
-      "A pressão é maior no êmbolo pequeno e menor no êmbolo grande, de modo que uma força menor no lado pequeno equilibra o carro; o deslocamento maior decorre de o líquido ser comprimido até ocupar toda a área maior."
-    ],
-    "answerIndex": 1,
-    "explanation": "Pelo princípio de Pascal, a variação de pressão se propaga por todo o líquido e é a mesma em todos os pontos, permitindo levantar a carga com força menor aplicada na área pequena. A alternativa tentadora que fala em perda ou diminuição da pressão erra o custo real: ele está no maior deslocamento exigido, pois o volume deslocado deve ser proporcional."
-  },
-  {
-    "id": "q-3-fl-1mr",
-    "topic": "Colunas de líquidos diferentes",
-    "question": "Em um sistema em equilíbrio com líquidos diferentes, escolhem-se dois pontos no mesmo nível horizontal, ambos no líquido predominante, um deles rente ao líquido diferente. Sobre um ponto há uma coluna de 20 cm de líquido de densidade 0,8 g/cm³; sobre o outro, uma coluna de líquido de densidade 1,0 g/cm³. Qual é a altura dessa segunda coluna?",
-    "options": [
-      "Não se pode determinar por igualdade de pressões, pois pontos sob colunas de líquidos diferentes têm pressões diferentes, ainda que estejam no mesmo nível do líquido predominante.",
-      "25 cm, pois, para pressões iguais, a altura deve crescer na mesma proporção da densidade: 20 × 1,0/0,8.",
-      "20 cm, pois pontos no mesmo nível horizontal têm a mesma pressão somente quando as colunas sobre eles têm alturas iguais, apesar das densidades distintas.",
-      "16 cm, pois pontos no mesmo nível, no mesmo líquido, têm a mesma pressão; igualando d·g·h e cancelando g, tem-se 0,8 × 20 = 1,0 × h."
+      "$10\\ \\text{N}$",
+      "$100\\ \\text{N}$",
+      "$500\\ \\text{N}$",
+      "$1000\\ \\text{N}$",
+      "$10000\\ \\text{N}$"
     ],
     "answerIndex": 3,
-    "explanation": "Pontos no mesmo nível, no mesmo líquido predominante, têm a mesma pressão, logo d1·g·h1 = d2·g·h2 e, cancelando g, 0,8 × 20 = 1,0 × h, donde h = 16 cm. A alternativa de 25 cm inverte a relação, fazendo a altura crescer com a densidade, quando é o produto densidade × altura que deve permanecer igual."
+    "explanation": "Por Pascal, $F_1/A_1 = F_2/A_2$, logo $F_2 = 100 \\cdot 0{,}1/0{,}01 = 1000\\ \\text{N}$, dez vezes a força aplicada, pois a área é dez vezes maior. Manter $100\\ \\text{N}$ ignoraria a multiplicação de força da prensa.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Pressão absoluta",
+    "question": "Um mergulhador está a $20\\ \\text{m}$ de profundidade em água de densidade $1000\\ \\text{kg/m}^3$, com $g = 10\\ \\text{m/s}^2$ e pressão atmosférica de $1{,}0 \\times 10^5\\ \\text{Pa}$. A pressão absoluta sobre ele é de:",
+    "options": [
+      "$1{,}0 \\times 10^5\\ \\text{Pa}$",
+      "$2{,}0 \\times 10^5\\ \\text{Pa}$",
+      "$2{,}5 \\times 10^5\\ \\text{Pa}$",
+      "$4{,}0 \\times 10^5\\ \\text{Pa}$",
+      "$3{,}0 \\times 10^5\\ \\text{Pa}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "A coluna de água acrescenta $d \\cdot g \\cdot h = 1000 \\cdot 10 \\cdot 20 = 2{,}0 \\times 10^5\\ \\text{Pa}$, e a pressão absoluta soma a atmosférica: $3{,}0 \\times 10^5\\ \\text{Pa}$, ou $3\\ \\text{atm}$. Responder $2{,}0 \\times 10^5\\ \\text{Pa}$ esquece a pressão do ar na superfície.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Empuxo",
+    "question": "Uma esfera está totalmente submersa em água de densidade $1000\\ \\text{kg/m}^3$, deslocando um volume de $0{,}003\\ \\text{m}^3$. Com $g = 10\\ \\text{m/s}^2$, o empuxo sobre a esfera é de:",
+    "options": [
+      "$3\\ \\text{N}$",
+      "$30\\ \\text{N}$",
+      "$300\\ \\text{N}$",
+      "$10\\ \\text{N}$",
+      "$0{,}3\\ \\text{N}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Por Arquimedes, $E = d_f \\cdot V_{sub} \\cdot g = 1000 \\cdot 0{,}003 \\cdot 10 = 30\\ \\text{N}$, para cima. Omitir a gravidade daria $3\\ \\text{N}$, que seria a massa de água deslocada, não o seu peso.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Flutuação",
+    "question": "Um bloco de densidade $600\\ \\text{kg/m}^3$ flutua em equilíbrio em água de densidade $1000\\ \\text{kg/m}^3$. A fração do volume do bloco que fica submersa é de:",
+    "options": [
+      "$40\\%$",
+      "$100\\%$",
+      "$60\\%$",
+      "$16\\%$",
+      "$66\\%$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Na flutuação, a fração submersa é a razão entre as densidades: $600/1000 = 0{,}6$, ou seja, $60\\%$ submerso e $40\\%$ emerso. Responder $40\\%$ troca a parte submersa pela parte que fica fora da água.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Vasos comunicantes",
+    "question": "Dois líquidos imiscíveis estão em equilíbrio em vasos comunicantes. A coluna de óleo, de densidade $800\\ \\text{kg/m}^3$, tem altura de $0{,}25\\ \\text{m}$ acima da superfície de separação. A altura da coluna de água, de densidade $1000\\ \\text{kg/m}^3$, acima dessa mesma superfície é de:",
+    "options": [
+      "$0{,}20\\ \\text{m}$",
+      "$0{,}25\\ \\text{m}$",
+      "$0{,}31\\ \\text{m}$",
+      "$0{,}80\\ \\text{m}$",
+      "$0{,}10\\ \\text{m}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "No nível da separação as pressões se igualam: $d_{óleo} \\cdot h_{óleo} = d_{água} \\cdot h_{água}$, logo $h_{água} = 800 \\cdot 0{,}25/1000 = 0{,}20\\ \\text{m}$. Igualar as alturas só valeria para o mesmo líquido, e inverter a razão daria $0{,}31\\ \\text{m}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Prensa hidráulica",
+    "question": "Num macaco hidráulico, a área do êmbolo maior é quatro vezes a do menor. Aplicando $50\\ \\text{N}$ ao êmbolo menor, a força obtida no maior e o deslocamento dele, em relação ao do menor, são, respectivamente:",
+    "options": [
+      "$50\\ \\text{N}$ e o mesmo deslocamento",
+      "$200\\ \\text{N}$ e quatro vezes maior",
+      "$12{,}5\\ \\text{N}$ e quatro vezes menor",
+      "$200\\ \\text{N}$ e quatro vezes menor",
+      "$800\\ \\text{N}$ e dezesseis vezes menor"
+    ],
+    "answerIndex": 3,
+    "explanation": "Por Pascal, a força é multiplicada pela razão das áreas: $50 \\cdot 4 = 200\\ \\text{N}$. Como o volume deslocado é o mesmo, o êmbolo maior se desloca quatro vezes menos, conservando o trabalho; força e deslocamento ambos maiores criariam energia.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Peso aparente",
+    "question": "Um corpo de massa $5\\ \\text{kg}$ e volume $0{,}002\\ \\text{m}^3$ está totalmente imerso em água de densidade $1000\\ \\text{kg/m}^3$, suspenso por um dinamômetro. Com $g = 10\\ \\text{m/s}^2$, a leitura do dinamômetro, isto é, o peso aparente, é de:",
+    "options": [
+      "$50\\ \\text{N}$",
+      "$20\\ \\text{N}$",
+      "$70\\ \\text{N}$",
+      "$10\\ \\text{N}$",
+      "$30\\ \\text{N}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "O peso é $5 \\cdot 10 = 50\\ \\text{N}$ e o empuxo é $1000 \\cdot 0{,}002 \\cdot 10 = 20\\ \\text{N}$, logo o peso aparente é $50 - 20 = 30\\ \\text{N}$. Somar peso e empuxo daria $70\\ \\text{N}$, e responder $50\\ \\text{N}$ ignoraria o empuxo.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Flutuação e empuxo",
+    "question": "Um bloco de madeira de densidade $800\\ \\text{kg/m}^3$ e volume total $0{,}01\\ \\text{m}^3$ flutua em água de densidade $1000\\ \\text{kg/m}^3$, com $g = 10\\ \\text{m/s}^2$. O volume submerso do bloco e o empuxo sobre ele são, respectivamente:",
+    "options": [
+      "$0{,}01\\ \\text{m}^3$ e $100\\ \\text{N}$",
+      "$0{,}008\\ \\text{m}^3$ e $80\\ \\text{N}$",
+      "$0{,}002\\ \\text{m}^3$ e $20\\ \\text{N}$",
+      "$0{,}008\\ \\text{m}^3$ e $100\\ \\text{N}$",
+      "$0{,}01\\ \\text{m}^3$ e $80\\ \\text{N}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A fração submersa é $800/1000 = 0{,}8$, logo o volume submerso é $0{,}008\\ \\text{m}^3$ e o empuxo é $1000 \\cdot 0{,}008 \\cdot 10 = 80\\ \\text{N}$, igual ao peso do bloco, de massa $8\\ \\text{kg}$. Usar o volume total daria $100\\ \\text{N}$, empuxo de imersão completa, incompatível com a flutuação em equilíbrio.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Pressão e profundidade",
+    "question": "Um submarino está submetido a uma pressão absoluta de $4\\ \\text{atm}$ em água do mar cuja densidade é aproximadamente $1000\\ \\text{kg/m}^3$. Sabendo que $1\\ \\text{atm}$ corresponde à pressão de uma coluna de água de cerca de $10\\ \\text{m}$, a profundidade do submarino é de aproximadamente:",
+    "options": [
+      "$30\\ \\text{m}$",
+      "$40\\ \\text{m}$",
+      "$10\\ \\text{m}$",
+      "$4\\ \\text{m}$",
+      "$400\\ \\text{m}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Da pressão absoluta de $4\\ \\text{atm}$, uma atmosfera vem do ar na superfície e restam $3\\ \\text{atm}$ devidas à coluna de água, correspondentes a cerca de $30\\ \\text{m}$. Responder $40\\ \\text{m}$ conta também a pressão atmosférica como se fosse profundidade.",
+    "difficulty": "dificil"
   }
 ]
