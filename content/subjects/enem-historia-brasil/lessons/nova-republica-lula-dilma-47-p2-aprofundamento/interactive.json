@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A alta das commodities entre 2003 e 2011 ajudou a economia brasileira porque:",
+      "options": [
+        "eliminou a necessidade de exportações",
+        "aumentou exportações e arrecadação, com demanda forte da China",
+        "fixou o câmbio em paridade com o dólar",
+        "encerrou a dívida pública interna"
+      ],
+      "answerIndex": 1,
+      "explanation": "Minério de ferro, soja e petróleo mais caros elevaram receitas externas e fiscais no período."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Commodities",
+          "meaning": "produtos primários negociados em bolsas internacionais, como soja e minério de ferro"
+        },
+        {
+          "term": "Nova matriz econômica",
+          "meaning": "conjunto de medidas de 2011 com juros menores, desonerações e preços administrados controlados"
+        },
+        {
+          "term": "Jornadas de Junho",
+          "meaning": "protestos de 2013 iniciados contra o aumento da tarifa de ônibus"
+        },
+        {
+          "term": "Luz para Todos",
+          "meaning": "programa de 2003 que levou energia elétrica a domicílios rurais"
+        },
+        {
+          "term": "Grau de investimento",
+          "meaning": "classificação de baixo risco concedida ao Brasil por agências em 2008"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Brasil quitou antecipadamente sua dívida com o FMI em 2009 e tornou-se credor do fundo.",
+          "isTrue": true,
+          "explanation": "A quitação ocorreu após anos de acúmulo de reservas internacionais."
+        },
+        {
+          "text": "As Jornadas de Junho de 2013 começaram como manifestações pelo impeachment de Dilma.",
+          "isTrue": false,
+          "explanation": "Começaram contra o aumento da tarifa de transporte e ampliaram pautas; o impeachment veio em 2015 e 2016."
+        },
+        {
+          "text": "A Operação Lava Jato foi deflagrada em 2014, investigando contratos da Petrobras.",
+          "isTrue": true,
+          "explanation": "A operação atingiu empreiteiras, executivos da estatal e políticos de vários partidos."
+        },
+        {
+          "text": "O PIB brasileiro caiu em 2015 e em 2016, caracterizando recessão.",
+          "isTrue": true,
+          "explanation": "As quedas foram de 3,8% em 2015 e de 3,6% em 2016."
+        }
+      ]
+    }
+  ]
+}

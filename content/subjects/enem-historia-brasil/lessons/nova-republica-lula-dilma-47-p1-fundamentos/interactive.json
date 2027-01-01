@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Bolsa Família, criado em 2003, caracterizou-se por:",
+      "options": [
+        "distribuir cestas de alimentos sem contrapartidas",
+        "unificar programas anteriores e pagar renda com condicionalidades de educação e saúde",
+        "substituir o salário mínimo dos trabalhadores formais",
+        "financiar mensalidades em faculdades privadas"
+      ],
+      "answerIndex": 1,
+      "explanation": "O programa reuniu Bolsa Escola, Bolsa Alimentação, Auxílio-Gás e Cartão Alimentação e exigia frequência escolar e acompanhamento de saúde."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Carta ao povo brasileiro",
+          "meaning": "compromisso de 2002 com contratos, inflação controlada e responsabilidade fiscal"
+        },
+        {
+          "term": "Tripé macroeconômico",
+          "meaning": "metas de inflação, câmbio flutuante e superávit primário"
+        },
+        {
+          "term": "ProUni",
+          "meaning": "bolsas em faculdades privadas para estudantes de baixa renda via ENEM"
+        },
+        {
+          "term": "PAC",
+          "meaning": "Programa de Aceleração do Crescimento, de obras de infraestrutura, lançado em 2007"
+        },
+        {
+          "term": "Minha Casa, Minha Vida",
+          "meaning": "programa habitacional de 2009 para famílias de baixa renda"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Dilma Rousseff foi a primeira mulher presidente do Brasil, tomando posse em 2011.",
+          "isTrue": true,
+          "explanation": "Eleita em 2010, ela sucedeu Lula e foi a primeira mulher a ocupar a Presidência da República."
+        },
+        {
+          "text": "O Mensalão e a Operação Lava Jato são nomes do mesmo episódio.",
+          "isTrue": false,
+          "explanation": "O Mensalão foi denunciado em 2005; a Lava Jato começou em 2014, investigando contratos da Petrobras."
+        },
+        {
+          "text": "O governo Lula manteve metas de inflação, câmbio flutuante e superávit primário.",
+          "isTrue": true,
+          "explanation": "O tripé macroeconômico adotado desde 1999 foi preservado a partir de 2003."
+        },
+        {
+          "text": "As reservas do pré-sal foram anunciadas durante o governo Dilma.",
+          "isTrue": false,
+          "explanation": "Os anúncios ocorreram em 2006 e 2007, no segundo mandato de Lula."
+        }
+      ]
+    }
+  ]
+}

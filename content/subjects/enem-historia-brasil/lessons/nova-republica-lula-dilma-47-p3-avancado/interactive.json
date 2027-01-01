@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No impeachment de 2016, quem julgou Dilma Rousseff por crime de responsabilidade foi:",
+      "options": [
+        "o Supremo Tribunal Federal, em julgamento criminal",
+        "o Senado Federal, após autorização da Câmara dos Deputados",
+        "um plebiscito nacional",
+        "a Polícia Federal, após a Lava Jato"
+      ],
+      "answerIndex": 1,
+      "explanation": "O rito constitucional atribui a autorização à Câmara e o julgamento ao Senado, presidido pelo presidente do Supremo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Pedaladas fiscais",
+          "meaning": "atrasos de repasses do Tesouro a bancos públicos que pagavam benefícios e subsídios"
+        },
+        {
+          "term": "Fatiamento",
+          "meaning": "votação separada que afastou Dilma do cargo, mas manteve seus direitos políticos"
+        },
+        {
+          "term": "Crime de responsabilidade",
+          "meaning": "infração político-administrativa prevista na Constituição para julgamento do presidente"
+        },
+        {
+          "term": "Ação Penal 470",
+          "meaning": "processo do Mensalão julgado pelo Supremo Tribunal Federal, com condenações em 2012"
+        },
+        {
+          "term": "Reeleição",
+          "meaning": "possibilidade de segundo mandato consecutivo no Executivo, criada por emenda em 1997"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Fernando Collor renunciou em 1992 e, mesmo assim, foi inabilitado por oito anos pelo Senado.",
+          "isTrue": true,
+          "explanation": "A renúncia não impediu a votação da inabilitação no caso Collor."
+        },
+        {
+          "text": "Dilma Rousseff perdeu os direitos políticos por oito anos em 2016.",
+          "isTrue": false,
+          "explanation": "A inabilitação não alcançou os votos necessários; ela perdeu o cargo e manteve os direitos políticos."
+        },
+        {
+          "text": "O impeachment de 2016 foi um julgamento criminal conduzido pelo Judiciário.",
+          "isTrue": false,
+          "explanation": "Foi um processo político-jurídico no Congresso, com fundamento fiscal formal."
+        },
+        {
+          "text": "A Comissão Nacional da Verdade tinha poder de punir agentes da ditadura.",
+          "isTrue": false,
+          "explanation": "Sua função era investigar e recomendar; o relatório final saiu em dezembro de 2014."
+        }
+      ]
+    }
+  ]
+}

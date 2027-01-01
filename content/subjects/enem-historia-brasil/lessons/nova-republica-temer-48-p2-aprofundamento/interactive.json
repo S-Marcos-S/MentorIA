@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Emenda Constitucional nº 95, do teto de gastos, estabelecia que as despesas primárias da União:",
+      "options": [
+        "ficariam congeladas em valores nominais por vinte anos",
+        "só poderiam crescer conforme a inflação do ano anterior, por vinte anos",
+        "cresceriam conforme o crescimento do PIB",
+        "seriam cortadas pela metade em cinco anos"
+      ],
+      "answerIndex": 1,
+      "explanation": "A correção era apenas pela inflação, congelando o gasto em termos reais."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada reforma com seu conteúdo.",
+      "pairs": [
+        {
+          "term": "Reforma trabalhista",
+          "meaning": "negociado sobre o legislado e trabalho intermitente"
+        },
+        {
+          "term": "Terceirização",
+          "meaning": "contratação indireta também na atividade-fim"
+        },
+        {
+          "term": "Ensino médio",
+          "meaning": "itinerários formativos e BNCC"
+        },
+        {
+          "term": "Teto de gastos",
+          "meaning": "despesas primárias corrigidas só pela inflação"
+        },
+        {
+          "term": "Previdência",
+          "meaning": "proposta em 2016, aprovada apenas em 2019"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A contribuição sindical tornou-se facultativa com a reforma trabalhista.",
+          "isTrue": true,
+          "explanation": "Ela passou a depender de autorização do trabalhador."
+        },
+        {
+          "text": "A reforma trabalhista extinguiu o décimo terceiro salário.",
+          "isTrue": false,
+          "explanation": "Décimo terceiro, férias e FGTS foram mantidos."
+        },
+        {
+          "text": "A reforma do ensino médio começou como medida provisória.",
+          "isTrue": true,
+          "explanation": "A MP 746, de 2016, foi convertida na Lei nº 13.415, de 2017."
+        },
+        {
+          "text": "O PIB cresceu mais de 5% ao ano em 2017 e 2018.",
+          "isTrue": false,
+          "explanation": "O crescimento foi lento, próximo de 1% ao ano."
+        }
+      ]
+    }
+  ]
+}

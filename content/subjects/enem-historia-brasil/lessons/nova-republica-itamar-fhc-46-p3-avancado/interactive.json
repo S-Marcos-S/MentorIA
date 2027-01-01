@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A afirmação mais precisa sobre o Plano Real é:",
+      "options": [
+        "obra pessoal e solitária de FHC",
+        "plano do governo Itamar, formulado pela equipe do ministro FHC",
+        "plano imposto pelo FMI em 1994",
+        "plano de congelamento com confisco de poupança"
+      ],
+      "answerIndex": 1,
+      "explanation": "Autoria política e técnica se combinam; simplificações de um só autor costumam estar erradas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada item com seu governo ou ano.",
+      "pairs": [
+        {
+          "term": "CSN privatizada",
+          "meaning": "1993, governo Itamar"
+        },
+        {
+          "term": "Vale privatizada",
+          "meaning": "1997, governo FHC"
+        },
+        {
+          "term": "Emenda da reeleição",
+          "meaning": "1997, governo FHC"
+        },
+        {
+          "term": "Lei de Responsabilidade Fiscal",
+          "meaning": "2000, governo FHC"
+        },
+        {
+          "term": "Bolsa Família",
+          "meaning": "2003, governo Lula"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Neoliberalismo era o nome oficial do programa de governo de FHC.",
+          "isTrue": false,
+          "explanation": "É categoria de debate; o governo falava em reformas estruturais e modernização do Estado."
+        },
+        {
+          "text": "Houve denúncias sobre a aprovação da reeleição, sem condenações pelo episódio.",
+          "isTrue": true,
+          "explanation": "Denúncia, investigação e condenação são planos distintos."
+        },
+        {
+          "text": "O apagão de 2001 teve uma única causa: a seca.",
+          "isTrue": false,
+          "explanation": "Seca e investimento insuficiente em energia se combinaram."
+        },
+        {
+          "text": "Inflação em queda e desemprego em alta podem coexistir no mesmo período.",
+          "isTrue": true,
+          "explanation": "São indicadores diferentes; o balanço dos anos 1990 envolve ganhos e perdas simultâneos."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Numa lagoa de água parada, o centro iluminado é rico em fitoplâncton e zooplâncton e o fundo é dominado por decompositores. Esse ambiente pertence a qual biociclo e província?",
+      "options": [
+        "talassociclo, zona afótica",
+        "limnociclo, província lótica",
+        "limnociclo, província lêntica",
+        "epinociclo, região subterrânea"
+      ],
+      "answerIndex": 2,
+      "explanation": "Águas doces paradas formam a província lêntica do limnociclo, com região límnica rica em plâncton e região profunda de decompositores. Província lótica é a de correnteza."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com a sua característica.",
+      "pairs": [
+        {
+          "term": "Pirâmide de energia",
+          "meaning": "nunca pode ser invertida"
+        },
+        {
+          "term": "Biomagnificação",
+          "meaning": "tóxico se concentra ao longo da cadeia"
+        },
+        {
+          "term": "Mutualismo",
+          "meaning": "benefício mútuo obrigatório entre espécies"
+        },
+        {
+          "term": "Comunidade pioneira",
+          "meaning": "primeiro estágio da sucessão, a ecese"
+        },
+        {
+          "term": "Desnitrificação",
+          "meaning": "Pseudomonas devolve nitrogênio gasoso ao ar"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A energia circula nos ecossistemas e a matéria flui em um único sentido.",
+          "isTrue": false,
+          "explanation": "É o contrário: a matéria circula em ciclos e a energia flui de forma unidirecional e decrescente."
+        },
+        {
+          "text": "No clímax, a produtividade primária líquida tende a diminuir porque respiração e fotossíntese se igualam.",
+          "isTrue": true,
+          "explanation": "Diversidade e produção bruta aumentam, mas sem crescimento líquido a PPL cai ao longo da sucessão."
+        },
+        {
+          "text": "Plantas absorvem nitrogênio gasoso diretamente do ar pelas folhas.",
+          "isTrue": false,
+          "explanation": "O nitrogênio precisa ser fixado por bactérias e convertido em nitrato, absorvido pelas raízes."
+        },
+        {
+          "text": "Toda espécie exótica introduzida num ambiente se torna necessariamente uma praga.",
+          "isTrue": false,
+          "explanation": "Só há esse risco com alta adaptabilidade, alta reprodução e ausência de predadores e competidores."
+        }
+      ]
+    }
+  ]
+}

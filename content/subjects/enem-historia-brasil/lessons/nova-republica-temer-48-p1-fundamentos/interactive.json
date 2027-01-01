@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Michel Temer chegou à Presidência porque:",
+      "options": [
+        "venceu a eleição presidencial de 2014",
+        "era o vice-presidente e assumiu pela regra constitucional de sucessão",
+        "foi escolhido pelo Congresso em eleição indireta",
+        "era presidente da Câmara dos Deputados"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eleito vice na chapa de Dilma, Temer assumiu interinamente em maio de 2016 e definitivamente em agosto, após o impeachment."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Pedaladas fiscais",
+          "meaning": "atrasos de repasses a bancos públicos apontados na denúncia"
+        },
+        {
+          "term": "Uma Ponte para o Futuro",
+          "meaning": "programa do PMDB que orientava a coalizão de governo"
+        },
+        {
+          "term": "Fatiamento",
+          "meaning": "manutenção dos direitos políticos de Dilma após o afastamento"
+        },
+        {
+          "term": "Lava Jato",
+          "meaning": "operação que investigava corrupção na Petrobras e em empreiteiras"
+        },
+        {
+          "term": "Sucessão constitucional",
+          "meaning": "regra pela qual o vice assume em caso de vacância da Presidência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Temer governou de agosto de 2016 a janeiro de 2019.",
+          "isTrue": true,
+          "explanation": "Ele completou o mandato iniciado por Dilma em 2015."
+        },
+        {
+          "text": "A reforma da Previdência foi aprovada durante o governo Temer.",
+          "isTrue": false,
+          "explanation": "Ela foi proposta nesse período, mas só aprovada em 2019."
+        },
+        {
+          "text": "O cargo de vice-presidente ficou vago durante o governo Temer.",
+          "isTrue": true,
+          "explanation": "Com a posse do vice como presidente, não houve substituto para a vice-presidência."
+        },
+        {
+          "text": "Dilma ficou inelegível por oito anos após o impeachment.",
+          "isTrue": false,
+          "explanation": "O Senado manteve os direitos políticos dela em votação separada."
+        }
+      ]
+    }
+  ]
+}

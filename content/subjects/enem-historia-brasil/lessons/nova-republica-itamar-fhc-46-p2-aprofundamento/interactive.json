@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A URV funcionou principalmente porque:",
+      "options": [
+        "congelou todos os preços por um ano",
+        "desindexou preços e contratos ao migrá-los para uma referência estável",
+        "confiscou poupanças acima de certo valor",
+        "proibiu importações durante o plano"
+      ],
+      "answerIndex": 1,
+      "explanation": "A migração para a unidade estável realinhou preços relativos sem congelamento."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua marca.",
+      "pairs": [
+        {
+          "term": "Inflação inercial",
+          "meaning": "reproduzida pela indexação automática à inflação passada"
+        },
+        {
+          "term": "Âncora cambial",
+          "meaning": "real valorizado para baratear importados e conter preços"
+        },
+        {
+          "term": "Proer",
+          "meaning": "reestruturação de bancos em dificuldade em 1995"
+        },
+        {
+          "term": "Tripé macroeconômico",
+          "meaning": "câmbio flutuante, metas de inflação e superávit primário"
+        },
+        {
+          "term": "Fundef",
+          "meaning": "fundo de financiamento do ensino fundamental"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O tripé macroeconômico foi o desenho original do Plano Real, em 1994.",
+          "isTrue": false,
+          "explanation": "Ele se consolida depois da desvalorização de 1999; antes valiam âncora cambial e juros altos."
+        },
+        {
+          "text": "A CSN e a Embraer foram privatizadas antes de FHC assumir a Presidência.",
+          "isTrue": true,
+          "explanation": "A CSN foi vendida em 1993 e a Embraer em 1994, ainda no governo Itamar."
+        },
+        {
+          "text": "O Bolsa Família foi criado no governo FHC.",
+          "isTrue": false,
+          "explanation": "FHC criou programas como o Bolsa Escola; o Bolsa Família surgiu em 2003, unificando-os."
+        },
+        {
+          "text": "Crises na Ásia e na Rússia pressionaram as reservas brasileiras em 1997 e 1998.",
+          "isTrue": true,
+          "explanation": "A fuga de capitais forçou juros maiores, acordo com o FMI e, em 1999, a desvalorização."
+        }
+      ]
+    }
+  ]
+}

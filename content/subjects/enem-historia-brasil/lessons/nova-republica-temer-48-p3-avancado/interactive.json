@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "As denúncias contra Temer em 2017 não resultaram em julgamento porque:",
+      "options": [
+        "o Supremo Tribunal Federal absolveu o presidente",
+        "a Câmara dos Deputados não autorizou a abertura do processo",
+        "a Procuradoria-Geral retirou as denúncias",
+        "o Senado arquivou o caso por unanimidade"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sem autorização de dois terços da Câmara, o processo por crime comum não chega ao Supremo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada episódio com sua descrição.",
+      "pairs": [
+        {
+          "term": "Intervenção federal",
+          "meaning": "União assume a segurança pública do Rio de Janeiro em 2018"
+        },
+        {
+          "term": "Greve dos caminhoneiros",
+          "meaning": "paralisação de maio de 2018 pelo preço do diesel"
+        },
+        {
+          "term": "Operação Acolhida",
+          "meaning": "recepção de migrantes venezuelanos em Roraima"
+        },
+        {
+          "term": "Museu Nacional",
+          "meaning": "incêndio de setembro de 2018 destruiu acervo histórico"
+        },
+        {
+          "term": "Denúncias de 2017",
+          "meaning": "barradas pela Câmara, sem julgamento no Supremo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A intervenção federal afastou o governador do Rio de Janeiro de todas as suas funções.",
+          "isTrue": false,
+          "explanation": "Ela se limitou à área de segurança pública."
+        },
+        {
+          "text": "Durante a intervenção federal, o Congresso não podia votar emendas constitucionais.",
+          "isTrue": true,
+          "explanation": "A Constituição veda emendas durante intervenção federal, o que travou a Previdência."
+        },
+        {
+          "text": "A greve dos caminhoneiros teve como estopim o preço do diesel.",
+          "isTrue": true,
+          "explanation": "Reajustes frequentes do combustível motivaram a paralisação de maio de 2018."
+        },
+        {
+          "text": "O candidato do MDB venceu a eleição presidencial de 2018.",
+          "isTrue": false,
+          "explanation": "Bolsonaro venceu Haddad no segundo turno; Meirelles teve votação baixa."
+        }
+      ]
+    }
+  ]
+}
