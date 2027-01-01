@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A virada central da 2ª geração romântica em relação à 1ª é:",
+      "options": [
+        "do eu íntimo para a construção da pátria",
+        "do projeto nacional para o drama do eu",
+        "da poesia para o romance histórico",
+        "do verso para a prosa jornalística"
+      ],
+      "answerIndex": 1,
+      "explanation": "A segunda geração recolhe-se ao eu; pátria e índio são marcas da primeira."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada traço com seu sentido.",
+      "pairs": [
+        {
+          "term": "Mal do século",
+          "meaning": "tédio, melancolia e pessimismo"
+        },
+        {
+          "term": "Byronismo",
+          "meaning": "herói solitário e rebelde, modelo de Byron"
+        },
+        {
+          "term": "Escapismo",
+          "meaning": "fuga para sonho, infância ou morte"
+        },
+        {
+          "term": "Mulher-anjo",
+          "meaning": "amada idealizada e inatingível"
+        },
+        {
+          "term": "Satanismo",
+          "meaning": "flerte com o sombrio e o profano"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A 2ª geração floresce entre as décadas de 1840 e 1860.",
+          "isTrue": true,
+          "explanation": "É o período central do ultrarromantismo brasileiro."
+        },
+        {
+          "text": "O centro do poema ultrarromântico é a celebração da pátria.",
+          "isTrue": false,
+          "explanation": "O centro é o eu; a pátria marca a primeira geração."
+        },
+        {
+          "text": "A morte pode aparecer como libertação do tédio.",
+          "isTrue": true,
+          "explanation": "É um dos sentidos do mal do século."
+        },
+        {
+          "text": "Casimiro de Abreu está fora do ultrarromantismo por ser suave.",
+          "isTrue": false,
+          "explanation": "A saudade da infância é uma forma de escapismo da geração."
+        }
+      ]
+    }
+  ]
+}

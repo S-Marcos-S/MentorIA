@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O binômio de Álvares de Azevedo opõe:",
+      "options": [
+        "nacionalismo e poesia social",
+        "idealização melancólica e ironia desiludida",
+        "forma parnasiana e verso livre",
+        "fé serena e ateísmo militante"
+      ],
+      "answerIndex": 1,
+      "explanation": "As duas partes da Lira dos Vinte Anos opõem o eu que crê no ideal e o que zomba dele."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com seu polo dominante.",
+      "pairs": [
+        {
+          "term": "Álvares de Azevedo",
+          "meaning": "binômio, ironia e excesso"
+        },
+        {
+          "term": "Casimiro de Abreu",
+          "meaning": "saudade da infância e musicalidade"
+        },
+        {
+          "term": "Junqueira Freire",
+          "meaning": "dúvida entre claustro e desejo"
+        },
+        {
+          "term": "Fagundes Varela",
+          "meaning": "natureza, panteísmo e luto"
+        },
+        {
+          "term": "Noite na Taverna",
+          "meaning": "prosa do excesso byroniano"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A ironia da segunda parte da Lira rompe com o romantismo.",
+          "isTrue": false,
+          "explanation": "Ela é o polo desiludido do binômio, interna ao movimento."
+        },
+        {
+          "text": "Varela é um poeta de transição, não um condoreiro pleno.",
+          "isTrue": true,
+          "explanation": "Sua base é a melancolia subjetiva e o sentimento da natureza."
+        },
+        {
+          "text": "Junqueira Freire expressa certeza serena da fé.",
+          "isTrue": false,
+          "explanation": "Sua marca é a dúvida e o conflito com o claustro."
+        },
+        {
+          "text": "Meus oito anos foi escrito com a infância como paraíso perdido.",
+          "isTrue": true,
+          "explanation": "O escapismo de Casimiro é temporal, voltado ao passado idealizado."
+        }
+      ]
+    }
+  ]
+}

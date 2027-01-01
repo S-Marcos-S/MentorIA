@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que diferencia a idealização da 2ª geração é:",
+      "options": [
+        "a ausência de idealização",
+        "o objeto íntimo e inatingível: mulher, infância e morte",
+        "o objeto nacional e coletivo",
+        "a defesa da forma perfeita"
+      ],
+      "answerIndex": 1,
+      "explanation": "A idealização atravessa as três gerações; na segunda, o objeto é íntimo e inalcançável."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua leitura avançada.",
+      "pairs": [
+        {
+          "term": "Mulher-anjo",
+          "meaning": "projeção do desejo impossível"
+        },
+        {
+          "term": "Satanismo",
+          "meaning": "provocação estética à moral burguesa"
+        },
+        {
+          "term": "Escapismo",
+          "meaning": "recusa crítica do mundo presente"
+        },
+        {
+          "term": "Paródia modernista",
+          "meaning": "diálogo que ressignifica a fonte"
+        },
+        {
+          "term": "Autoconsciência",
+          "meaning": "eu lírico que percebe a própria encenação"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Anjo e mulher fatal são duas faces do mesmo impasse do desejo.",
+          "isTrue": true,
+          "explanation": "Desejo distante idealizado e desejo realizado como perigo se complementam."
+        },
+        {
+          "text": "O escapismo é alienação sem qualquer crítica ao presente.",
+          "isTrue": false,
+          "explanation": "Fugir julga a realidade como medíocre e hipócrita."
+        },
+        {
+          "text": "O simbolismo rompeu por completo com o noturno romântico.",
+          "isTrue": false,
+          "explanation": "Há continuidade de noite, musicalidade e sugestão."
+        },
+        {
+          "text": "Parodiar Casimiro é reconhecer a força de sua permanência cultural.",
+          "isTrue": true,
+          "explanation": "A paródia só funciona se o leitor reconhece a fonte."
+        }
+      ]
+    }
+  ]
+}

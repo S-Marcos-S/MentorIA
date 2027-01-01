@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O marco inicial do Romantismo em Portugal é:",
+      "options": [
+        "a publicação de Amor de Perdição, em 1862",
+        "o poema Camões, de Almeida Garrett, em 1825",
+        "a Questão Coimbrã, em 1865",
+        "a estreia de Júlio Dinis, em 1867"
+      ],
+      "answerIndex": 1,
+      "explanation": "Camões, de Garrett, publicado no exílio em Paris, é o marco convencional de 1825; as demais datas são posteriores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor ou obra com seu traço central.",
+      "pairs": [
+        {
+          "term": "Almeida Garrett",
+          "meaning": "fundador, mistura de gêneros e cor local"
+        },
+        {
+          "term": "Alexandre Herculano",
+          "meaning": "romance histórico e medievalismo"
+        },
+        {
+          "term": "Camilo Castelo Branco",
+          "meaning": "novela passional ultrarromântica"
+        },
+        {
+          "term": "Júlio Dinis",
+          "meaning": "contenção e transição para o Realismo"
+        },
+        {
+          "term": "Soares de Passos",
+          "meaning": "poesia ultrarromântica melancólica"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A primeira geração romântica portuguesa é nacionalista e liberal.",
+          "isTrue": true,
+          "explanation": "Garrett e Herculano ligam literatura e projeto liberal de nação."
+        },
+        {
+          "text": "O indianismo é a marca central do Romantismo em Portugal.",
+          "isTrue": false,
+          "explanation": "Indianismo é brasileiro; Portugal busca o passado medieval."
+        },
+        {
+          "text": "Amor de Perdição é obra de Camilo Castelo Branco.",
+          "isTrue": true,
+          "explanation": "Novela passional publicada em 1862."
+        },
+        {
+          "text": "O medievalismo de Herculano é apenas fuga do presente.",
+          "isTrue": false,
+          "explanation": "O passado discute liberdade, religião e poder no presente liberal."
+        }
+      ]
+    }
+  ]
+}

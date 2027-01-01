@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Questão Coimbrã, em 1865, representa:",
+      "options": [
+        "o início do Romantismo em Portugal",
+        "o choque dos jovens contra o romantismo consagrado",
+        "a publicação de Camões, de Garrett",
+        "a fundação do romance histórico"
+      ],
+      "answerIndex": 1,
+      "explanation": "Antero e os jovens de Coimbra contestam Castilho e preparam o Realismo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor ou obra com seu traço central.",
+      "pairs": [
+        {
+          "term": "Júlio Dinis",
+          "meaning": "contenção e vida aldeã"
+        },
+        {
+          "term": "Antero de Quental",
+          "meaning": "liderança jovem na Questão Coimbrã"
+        },
+        {
+          "term": "Castilho",
+          "meaning": "romantismo consagrado contestado"
+        },
+        {
+          "term": "Garrett",
+          "meaning": "autoconsciência narrativa"
+        },
+        {
+          "term": "Camilo",
+          "meaning": "dupla exposição e sátira"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Júlio Dinis é um realista pleno.",
+          "isTrue": false,
+          "explanation": "Ele é transição, ainda com idealização aldeã."
+        },
+        {
+          "text": "Herculano negou o milagre de Ourique como fato histórico.",
+          "isTrue": true,
+          "explanation": "Ele exigia documento contra a lenda conveniente."
+        },
+        {
+          "text": "O desfecho das Viagens é um final feliz romântico.",
+          "isTrue": false,
+          "explanation": "Joaninha morre e Carlos se acomoda ao interesse."
+        },
+        {
+          "text": "Portugal e Brasil preenchem o nacionalismo com o mesmo conteúdo.",
+          "isTrue": false,
+          "explanation": "Medievalismo português e indianismo brasileiro diferem."
+        }
+      ]
+    }
+  ]
+}

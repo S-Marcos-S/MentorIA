@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em Canção do Exílio, a oposição entre aqui e lá serve para:",
+      "options": [
+        "descrever cientificamente dois climas",
+        "declarar a terra natal superior e transformar saudade em orgulho nacional",
+        "criticar a natureza brasileira",
+        "defender o retorno ao modelo clássico"
+      ],
+      "answerIndex": 1,
+      "explanation": "A comparação sempre favorável à pátria é o ufanismo da geração."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu traço central.",
+      "pairs": [
+        {
+          "term": "Canção do Exílio",
+          "meaning": "saudade e ufanismo em forma de hino"
+        },
+        {
+          "term": "I-Juca Pirama",
+          "meaning": "honra indígena e sacrifício ritual"
+        },
+        {
+          "term": "A Confederação dos Tamoios",
+          "meaning": "épico nacional de Magalhães criticado por Alencar"
+        },
+        {
+          "term": "Colombo",
+          "meaning": "épico de Porto-Alegre sobre o navegador"
+        },
+        {
+          "term": "Os Timbiras",
+          "meaning": "épico indianista inacabado de Gonçalves Dias"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O choro de I-Juca Pirama nasce do dever para com o pai cego.",
+          "isTrue": true,
+          "explanation": "Não é covardia; é o conflito entre dever filial e honra."
+        },
+        {
+          "text": "A Confederação dos Tamoios foi escrita por Gonçalves Dias.",
+          "isTrue": false,
+          "explanation": "O épico é de Gonçalves de Magalhães."
+        },
+        {
+          "text": "A variação de metros em I-Juca Pirama imita tambores e tensão ritual.",
+          "isTrue": true,
+          "explanation": "Versos curtos aceleram; versos longos descrevem."
+        },
+        {
+          "text": "Alencar elogiou sem reservas o épico de Magalhães.",
+          "isTrue": false,
+          "explanation": "Ele o criticou duramente em cartas polêmicas."
+        }
+      ]
+    }
+  ]
+}

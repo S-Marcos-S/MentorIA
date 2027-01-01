@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A invenção da tradição, na 1ª geração, significa:",
+      "options": [
+        "copiar documentos medievais brasileiros autênticos",
+        "construir um passado heroico que legitime a nação nova",
+        "proibir qualquer referência ao passado",
+        "traduzir epopeias gregas sem adaptação"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sem Idade Média própria, os românticos fabricam equivalentes nacionais, como o índio-cavaleiro."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua definição crítica.",
+      "pairs": [
+        {
+          "term": "Indianismo",
+          "meaning": "índio idealizado como símbolo da nação"
+        },
+        {
+          "term": "Apagamento",
+          "meaning": "silêncio sobre escravidão e violência colonial"
+        },
+        {
+          "term": "Marabá",
+          "meaning": "mestiça rejeitada pelos dois mundos"
+        },
+        {
+          "term": "Paródia modernista",
+          "meaning": "forma mantida, ufanismo invertido em crítica"
+        },
+        {
+          "term": "Mecenato imperial",
+          "meaning": "apoio oficial de D. Pedro II às artes e letras"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O silêncio sobre a escravidão é uma escolha do projeto literário oficial.",
+          "isTrue": true,
+          "explanation": "A sociedade era escravista; o retrato idealizado omitia esse centro."
+        },
+        {
+          "text": "Autores indígenas contemporâneos repetem a posição do indianismo romântico.",
+          "isTrue": false,
+          "explanation": "Eles invertem a posição: o índio passa a ser autor, com voz própria."
+        },
+        {
+          "text": "A paródia modernista da canção mantém a forma e inverte o sentido.",
+          "isTrue": true,
+          "explanation": "Exaltação vira ironia e crítica."
+        },
+        {
+          "text": "Reconhecer apagamentos exige descartar o valor da geração.",
+          "isTrue": false,
+          "explanation": "A leitura crítica reconhece fundação e limites ao mesmo tempo."
+        }
+      ]
+    }
+  ]
+}

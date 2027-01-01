@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em Viagens na Minha Terra, a digressão do narrador funciona como:",
+      "options": [
+        "defeito de composição sem função",
+        "leitura crítica do país durante a viagem",
+        "documento histórico medieval",
+        "sátira naturalista da burguesia"
+      ],
+      "answerIndex": 1,
+      "explanation": "Digredir é o procedimento central de Garrett: o viajante interpreta Portugal enquanto o atravessa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor ou obra com seu traço central.",
+      "pairs": [
+        {
+          "term": "Carlos e Joaninha",
+          "meaning": "novela sentimental de Garrett"
+        },
+        {
+          "term": "Eurico e Hermengarda",
+          "meaning": "amor impedido pelo voto religioso"
+        },
+        {
+          "term": "Simão e Teresa",
+          "meaning": "novela passional de Camilo"
+        },
+        {
+          "term": "Mariana",
+          "meaning": "amor devotado e sacrificado"
+        },
+        {
+          "term": "Frei Luís de Sousa",
+          "meaning": "tragédia de honra e identidade"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Frei Luís de Sousa trata apenas de amor impedido.",
+          "isTrue": false,
+          "explanation": "O centro é honra, identidade e destino."
+        },
+        {
+          "text": "Herculano separa documento de lenda em sua ficção histórica.",
+          "isTrue": true,
+          "explanation": "Ele une erudição histórica e romance."
+        },
+        {
+          "text": "Mariana é correspondida no amor por Simão.",
+          "isTrue": false,
+          "explanation": "Ela ama sem ser correspondida e se sacrifica."
+        },
+        {
+          "text": "A ironia de Camilo antecipa o olhar realista.",
+          "isTrue": true,
+          "explanation": "A sátira social aponta para Eça de Queirós."
+        }
+      ]
+    }
+  ]
+}

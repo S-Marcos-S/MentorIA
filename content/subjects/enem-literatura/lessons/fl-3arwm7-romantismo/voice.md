@@ -1,52 +1,39 @@
-# Aula em Voz — Romantismo
-
-- Matéria: Literatura
-- Tema: Romantismo
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 11.1 - Romantismo em Portugal: Fundamentos
 
 ## Roteiro / transcrição
 
-Minha terra tem palmeiras, onde canta o sabiá. Esses versos de Gonçalves Dias, escritos em Coimbra em 1843, resumem o Romantismo brasileiro: sentimento, pátria idealizada e natureza exaltada.
+Imagine um país que perdeu o rei para o outro lado do Atlântico, foi invadido por tropas francesas, viu o Brasil tornar-se independente e mergulhou numa guerra civil entre dois irmãos. Esse país é Portugal nas primeiras décadas do século dezenove, e a literatura que nasce nesse cenário precisava responder o que ainda fazia de Portugal uma nação.
 
-O movimento vai de 1836, com Suspiros Poéticos e Saudades, de Gonçalves de Magalhães, até 1881, quando Machado de Assis inaugura o Realismo com Memórias Póstumas de Brás Cubas.
+O marco convencional é o poema Camões, de Almeida Garrett, publicado em mil oitocentos e vinte e cinco, durante o exílio do autor em Paris. Garrett escolhe como herói o poeta de Os Lusíadas, morto pobre e esquecido segundo a tradição, e com esse gesto denuncia a decadência do presente olhando para o passado glorioso.
 
-O contexto é o Brasil recém-independente, que precisava construir uma identidade nacional. E a literatura assumiu essa tarefa, com um público leitor cada vez maior.
+A intuição central é esta: o Romantismo português é a literatura de um país em crise de identidade, dividido entre liberais e absolutistas, que busca no sentimento, na história medieval e nas tradições populares uma nova ideia de nação.
 
-Contra as regras clássicas, os românticos defendem liberdade formal, subjetivismo, sentimentalismo e idealização: da mulher, do amor, do herói e da natureza.
+O contexto ajuda a entender o movimento. Depois das invasões napoleônicas e da transferência da corte para o Rio de Janeiro, Portugal vive a Revolução Liberal de mil oitocentos e vinte, a primeira Constituição e a guerra civil entre Dom Pedro, liberal, e Dom Miguel, absolutista.
 
-E o romance vira o gênero dominante, publicado em capítulos nos jornais, o famoso folhetim, para fidelizar os leitores. Vale lembrar que esse público novo mudou até o formato das histórias: capítulos curtos, diálogos abundantes, descrições da natureza brasileira e personagens com quem o leitor pudesse se identificar. O romance romântico foi, nesse sentido, a primeira literatura de massa do Brasil, e sua popularidade explica por que os autores da época se tornaram figuras públicas conhecidas em todo o país.
+Os escritores da primeira geração são, em sua maioria, liberais. Garrett e Herculano participaram da vida política, conheceram o exílio e entenderam a literatura como instrumento de formação nacional. Nesse período, literatura e política não se separam.
 
-A poesia se divide em três gerações, e cada uma tem um foco. A primeira olha para a pátria, a segunda para o eu e a terceira para a sociedade.
+As características românticas incluem subjetivismo, exaltação do eu, sentimentalismo, idealização do amor e da mulher, nacionalismo, valorização do passado medieval e gosto pelas tradições populares. Contra a razão equilibrada do século dezoito, o romântico afirma o sentimento como verdade.
 
-A primeira geração é nacionalista e indianista: exalta a natureza e elege o índio como herói nacional, um índio idealizado, nobre e corajoso.
+Contra os modelos greco-latinos do classicismo, o romântico afirma a cor local: a paisagem, a lenda e o costume do seu próprio país. A liberdade formal acompanha essa mudança, porque as regras antigas já não servem para expressar uma sensibilidade nova.
 
-Na prosa, José de Alencar constrói esse projeto com O Guarani e Iracema. Em Iracema, do encontro da índia com o português Martim nasce Moacir, o primeiro brasileiro.
+A primeira geração, de Garrett, Alexandre Herculano e Castilho, é nacionalista e liberal, ainda com traços clássicos de formação. É ela que funda o teatro moderno português, o romance histórico e a recolha da poesia tradicional.
 
-A segunda geração é a ultrarromântica, a do mal do século. Sob influência de Lord Byron, ela exagera o subjetivismo: tédio, pessimismo, amor impossível e fascínio pela morte.
+A segunda geração é chamada de ultrarromântica. Nela, Camilo Castelo Branco e o poeta Soares de Passos levam o sentimento ao exagero, com amor fatal, melancolia e morte como desfecho frequente das narrativas e dos poemas.
 
-O maior nome é Álvares de Azevedo, que morreu aos vinte anos. Lira dos Vinte Anos saiu depois da morte dele, e Noite na Taverna mostra o lado sombrio e boêmio.
+A terceira geração, de Júlio Dinis e João de Deus, atenua o excesso sentimental, aproxima-se da vida simples do campo e prepara a transição para o Realismo, que se impõe depois da Questão Coimbrã e das Conferências do Casino.
 
-Casimiro de Abreu, com Primaveras, também é dessa geração, com uma saudade da infância e da terra natal que é puro escapismo.
+Em Garrett, o mecanismo central é a mistura de gêneros e de registros. Viagens na Minha Terra combina relato de viagem, digressão política e novela sentimental, com uma linguagem próxima da fala viva, muito distante da solenidade clássica.
 
-A terceira geração é a condoreira, a social. O condor, ave de voo alto, simboliza a liberdade defendida por uma poesia engajada, feita para ser declamada em praças e teatros.
+Em Herculano, o mecanismo é o romance histórico. Em Eurico, o Presbítero, a ação recua ao século oito, à invasão muçulmana da Península Ibérica, e mistura história, lenda e uma paixão amorosa impedida pelo voto religioso do protagonista.
 
-O nome central é Castro Alves, o poeta dos escravizados. Navio Negreiro, de 1869, e Vozes d'África denunciam a escravidão em plena campanha abolicionista.
+Esse medievalismo não é simples fuga do presente. Herculano usa o passado para discutir liberdade, religião e poder, temas centrais do Portugal liberal em que ele vivia e pelo qual também lutou como historiador e polemista.
 
-Na prosa urbana, A Moreninha, de Joaquim Manuel de Macedo, abre o romance brasileiro em 1844, e Alencar retrata a burguesia da corte em Lucíola e Senhora. E repare como cada geração responde à anterior: a segunda reage ao otimismo nacionalista da primeira com pessimismo e fuga; a terceira reage ao escapismo da segunda voltando-se para a sociedade e para a causa abolicionista. Essa oscilação entre pátria, eu e sociedade é o movimento interno do Romantismo brasileiro, e reconhecê-la ajuda a situar qualquer texto do período, mesmo sem conhecer o autor.
+Em Camilo, o mecanismo é a novela passional. Amor de Perdição, escrita na prisão, narra o amor de Simão Botelho e Teresa de Albuquerque, separados pela rivalidade das famílias, até um desfecho trágico que envolve também Mariana, apaixonada sem ser correspondida.
 
-E no teatro, Martins Pena cria a comédia de costumes, satirizando a sociedade do Império com peças como O Juiz de Paz na Roça.
+O exagero sentimental de Camilo convive com a ironia do narrador e com a crítica aos costumes. Por isso, reduzir Camilo ao melodrama é um erro: ele é também um observador mordaz da burguesia e da aristocracia provinciana portuguesa.
 
-Para a prova, guarde a lógica das gerações: pátria, eu e sociedade. Texto de exaltação nacional é primeira; tédio e morte, segunda; denúncia social, terceira.
+Para o exame, a comparação decisiva é com o Brasil. O indianismo de Gonçalves Dias e de José de Alencar é brasileiro, porque o Brasil precisava inventar um passado mítico. Portugal, país antigo, busca esse passado na Idade Média e nas tradições populares.
 
-A prosa de José de Alencar forma um projeto consciente de fundação da literatura nacional: ele quis retratar o Brasil inteiro, o passado nos romances indianistas e históricos, a corte nos romances urbanos e o interior nos regionalistas, como O Gaúcho e O Sertanejo. Essa ambição de cobrir o país com a ficção é tipicamente romântica e nacionalista.
+As datas que organizam o tema são poucas e valiosas: mil oitocentos e vinte e cinco para Camões, mil oitocentos e quarenta e quatro para Eurico e Frei Luís de Sousa, mil oitocentos e sessenta e dois para Amor de Perdição.
 
-E o sucesso dessa prosa dependia do folhetim: capítulos nos jornais, com gancho de suspense no fim de cada entrega, para um público leitor em expansão, em grande parte feminino e burguês, acompanhando histórias de amor e casamento como hoje se acompanha uma série. Foi assim que o romance se consolidou no Brasil.
-
-Um cuidado importante: as três gerações poéticas não são compartimentos fechados. Elas se sobrepõem no tempo, com autores convivendo e se influenciando. A divisão serve para reconhecer a tendência dominante de cada momento: a pátria, o eu e a sociedade. Na prova, quem manda é a marca presente no texto, não só a data do autor.
-
-E a Canção do Exílio virou tema de prova por si só, porque foi parodiada por Oswald de Andrade, Drummond e muitos outros. Quando o ENEM apresenta uma paródia, quer que você reconheça o ufanismo original da primeira geração e o gesto crítico de quem o reescreve. Intertextualidade é das cobranças mais frequentes em Linguagens.
-
-E cuidado com o índio romântico: ele é uma construção idealizada do nacionalismo, não um retrato realista da história.
-
-Marcos finais: 1836 abre, 1881 fecha. Gonçalves Dias, Álvares de Azevedo e Castro Alves são os três nomes que você não pode trocar.
+Diante de um trecho, pergunte primeiro pelo cenário e pelo conflito. Guerra medieval e voto religioso indicam Herculano. Amor fatal entre famílias rivais no Portugal provinciano indica Camilo. Viagem, digressão e ironia indicam Garrett. Essa leitura do procedimento resolve a maioria das questões.

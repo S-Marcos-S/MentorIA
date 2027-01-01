@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um corpo neutro perde elétrons para outro corpo. Ao final, ele fica:",
+      "options": [
+        "negativo, pois perdeu partículas",
+        "positivo, pois ficou com excesso de prótons",
+        "neutro, pois a carga se conserva em cada corpo",
+        "positivo apenas se o outro corpo for um isolante"
+      ],
+      "answerIndex": 1,
+      "explanation": "Perder elétrons deixa excesso de prótons, logo carga positiva; a conservação vale para a soma das cargas do sistema, não para cada corpo isoladamente."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada grandeza com sua característica.",
+      "pairs": [
+        {
+          "term": "Campo elétrico",
+          "meaning": "grandeza vetorial, em newton por coulomb"
+        },
+        {
+          "term": "Potencial elétrico",
+          "meaning": "grandeza escalar, em volt"
+        },
+        {
+          "term": "Capacitância",
+          "meaning": "carga por unidade de diferença de potencial, em farad"
+        },
+        {
+          "term": "Carga elementar",
+          "meaning": "módulo da carga do elétron e do próton"
+        },
+        {
+          "term": "Rigidez dielétrica",
+          "meaning": "campo limite acima do qual o isolante rompe"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Dobrar a distância entre duas cargas reduz a força elétrica à metade.",
+          "isTrue": false,
+          "explanation": "A força cai com o quadrado da distância: dobrar a distância a reduz a um quarto."
+        },
+        {
+          "text": "Um capacitor carregado tem carga total igual a zero.",
+          "isTrue": true,
+          "explanation": "As armaduras têm cargas opostas de mesmo módulo, que se cancelam."
+        },
+        {
+          "text": "Em série, todos os capacitores têm a mesma carga.",
+          "isTrue": true,
+          "explanation": "Na associação em série a carga é a mesma; em paralelo, a mesma é a diferença de potencial."
+        },
+        {
+          "text": "As linhas de campo nascem nas cargas negativas.",
+          "isTrue": false,
+          "explanation": "As linhas nascem nas cargas positivas e terminam nas negativas."
+        }
+      ]
+    }
+  ]
+}

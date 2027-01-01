@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O indianismo da 1ª geração romântica consiste em:",
+      "options": [
+        "retratar com fidelidade documental as sociedades indígenas",
+        "eleger o índio idealizado como herói e símbolo da origem nacional",
+        "denunciar a escravidão dos africanos no Império",
+        "copiar os temas medievais europeus sem adaptação"
+      ],
+      "answerIndex": 1,
+      "explanation": "O guerreiro indígena ocupa o lugar do herói nacional, moldado por valores europeus de honra; não é retrato fiel nem denúncia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou conceito com seu papel na geração.",
+      "pairs": [
+        {
+          "term": "Gonçalves de Magalhães",
+          "meaning": "introdutor do programa romântico em 1836"
+        },
+        {
+          "term": "Gonçalves Dias",
+          "meaning": "consolidação poética da geração"
+        },
+        {
+          "term": "Araújo Porto-Alegre",
+          "meaning": "animador cultural do projeto nacional"
+        },
+        {
+          "term": "Ufanismo",
+          "meaning": "exagero orgulhoso das qualidades da pátria"
+        },
+        {
+          "term": "Idealização",
+          "meaning": "seleção dos traços luminosos, apagando conflitos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A 1ª geração nasce ligada ao projeto de identidade após a Independência.",
+          "isTrue": true,
+          "explanation": "O nacionalismo responde à pergunta sobre o rosto da nação nova."
+        },
+        {
+          "text": "O índio romântico é um retrato realista da violência colonial.",
+          "isTrue": false,
+          "explanation": "Ele é símbolo idealizado da origem nacional."
+        },
+        {
+          "text": "A denúncia da escravidão é a marca típica da 1ª geração.",
+          "isTrue": false,
+          "explanation": "Essa é a marca da 3ª geração, condoreira."
+        },
+        {
+          "text": "O modelo romântico veio da Europa e foi aplicado à matéria brasileira.",
+          "isTrue": true,
+          "explanation": "Conteúdo nacional, forma de olhar romântica europeia."
+        }
+      ]
+    }
+  ]
+}
