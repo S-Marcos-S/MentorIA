@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Does he live here?\", o verbo principal está:",
+      "options": [
+        "com s, lives",
+        "na base, live",
+        "no passado, lived",
+        "com ing, living"
+      ],
+      "answerIndex": 1,
+      "explanation": "O does já carrega a marca da terceira pessoa; o verbo principal volta à base: live."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu significado.",
+      "pairs": [
+        {
+          "term": "She works every day",
+          "meaning": "hábito presente, terceira pessoa"
+        },
+        {
+          "term": "They went to school",
+          "meaning": "fato passado, go irregular"
+        },
+        {
+          "term": "Why...? Because...",
+          "meaning": "motivo e causa"
+        },
+        {
+          "term": "on Monday",
+          "meaning": "preposição de dia"
+        },
+        {
+          "term": "at seven o'clock",
+          "meaning": "preposição de hora"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"Did you saw the news?\", a forma está correta.",
+          "isTrue": false,
+          "explanation": "Com did, o verbo volta à base: Did you see the news?"
+        },
+        {
+          "text": "How many pede um número contável.",
+          "isTrue": true,
+          "explanation": "How many students espera uma quantidade contável; how much pede quantidade ou preço."
+        },
+        {
+          "text": "In July, on Monday e at seven seguem do geral ao específico.",
+          "isTrue": true,
+          "explanation": "In para mês, on para dia e at para hora pontual."
+        },
+        {
+          "text": "Never precisa de not para negar.",
+          "isTrue": false,
+          "explanation": "Never já nega sozinho: She never arrives late."
+        }
+      ]
+    }
+  ]
+}

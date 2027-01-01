@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"few women\", o sentido é:",
+      "options": [
+        "algumas mulheres, sem avaliação",
+        "poucas mulheres, quase nenhuma",
+        "todas as mulheres",
+        "uma única mulher"
+      ],
+      "answerIndex": 1,
+      "explanation": "Few sem o a marca escassez, e women já é o plural irregular de woman."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu significado.",
+      "pairs": [
+        {
+          "term": "children",
+          "meaning": "crianças"
+        },
+        {
+          "term": "much information",
+          "meaning": "muita informação"
+        },
+        {
+          "term": "a little time",
+          "meaning": "um pouco de tempo"
+        },
+        {
+          "term": "mothers-in-law",
+          "meaning": "sogras"
+        },
+        {
+          "term": "two sheep",
+          "meaning": "duas ovelhas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Advices é o plural correto de advice.",
+          "isTrue": false,
+          "explanation": "Advice é incontável: some advice ou pieces of advice."
+        },
+        {
+          "text": "People pede verbo no plural, como em people are.",
+          "isTrue": true,
+          "explanation": "People é o plural comum de person."
+        },
+        {
+          "text": "Many combina com information.",
+          "isTrue": false,
+          "explanation": "Information é incontável e pede much; many vai com contável plural."
+        },
+        {
+          "text": "O plural de knife é knives.",
+          "isTrue": true,
+          "explanation": "Knife troca fe por ves: knives."
+        }
+      ]
+    }
+  ]
+}

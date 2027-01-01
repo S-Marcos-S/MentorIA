@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the news is good\", o verbo is aparece porque news:",
+      "options": [
+        "é plural formal",
+        "é singular, apesar do s final",
+        "é nome próprio",
+        "está no passado"
+      ],
+      "answerIndex": 1,
+      "explanation": "News é falso plural: termina em s, mas funciona como singular."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu significado.",
+      "pairs": [
+        {
+          "term": "these clothes are",
+          "meaning": "estas roupas são"
+        },
+        {
+          "term": "the police are",
+          "meaning": "a polícia está, sempre plural"
+        },
+        {
+          "term": "little progress",
+          "meaning": "pouco progresso, escassez"
+        },
+        {
+          "term": "a five-year plan",
+          "meaning": "um plano de cinco anos"
+        },
+        {
+          "term": "growth",
+          "meaning": "crescimento, nominalização de grow"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Mathematics pede verbo no plural por terminar em s.",
+          "isTrue": false,
+          "explanation": "Como disciplina, mathematics é singular: mathematics is."
+        },
+        {
+          "text": "Glasses, óculos, é sempre plural e se conta com a pair of.",
+          "isTrue": true,
+          "explanation": "Objetos de duas partes ficam no plural; a unidade é a pair of glasses."
+        },
+        {
+          "text": "People pode ser singular em people is no uso comum.",
+          "isTrue": false,
+          "explanation": "People é sempre plural no uso comum: people are."
+        },
+        {
+          "text": "Em student loans, student fica no singular por ser modificador.",
+          "isTrue": true,
+          "explanation": "Quem pluraliza é o núcleo loans; o modificador não ganha s."
+        }
+      ]
+    }
+  ]
+}

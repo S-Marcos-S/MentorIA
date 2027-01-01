@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Technology connects people. However, it can also isolate them\", a posição do autor está:",
+      "options": [
+        "no elogio inicial à tecnologia",
+        "no alerta depois do however",
+        "na palavra people",
+        "na repetição de it"
+      ],
+      "answerIndex": 1,
+      "explanation": "However anuncia contraste; a tese costuma vir depois da placa de contraste."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conector com sua relação.",
+      "pairs": [
+        {
+          "term": "however",
+          "meaning": "contraste"
+        },
+        {
+          "term": "because",
+          "meaning": "causa"
+        },
+        {
+          "term": "therefore",
+          "meaning": "consequência"
+        },
+        {
+          "term": "moreover",
+          "meaning": "soma de argumento"
+        },
+        {
+          "term": "for example",
+          "meaning": "exemplo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Inferência válida precisa de pistas concretas no texto.",
+          "isTrue": true,
+          "explanation": "Sem lastro nos trechos, a conclusão é distrator, mesmo se for verdade no mundo."
+        },
+        {
+          "text": "O pronome it só pode retomar um substantivo.",
+          "isTrue": false,
+          "explanation": "It pode retomar uma ação ou ideia inteira mencionada antes."
+        },
+        {
+          "text": "Exemplos introduzidos por for example são a ideia principal.",
+          "isTrue": false,
+          "explanation": "Exemplos ilustram a ideia; não a substituem."
+        },
+        {
+          "text": "Reconhecer o gênero ajuda a prever a intenção do texto.",
+          "isTrue": true,
+          "explanation": "Notícia informa, campanha convence, tirinha critica: o gênero antecipa a pergunta."
+        }
+      ]
+    }
+  ]
+}

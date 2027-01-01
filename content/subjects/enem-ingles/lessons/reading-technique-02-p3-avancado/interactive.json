@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma alternativa repete quase palavra por palavra uma frase do texto. Isso é:",
+      "options": [
+        "sinal seguro de acerto",
+        "motivo para leitura lenta: pode ser distrator-cópia",
+        "prova de que o texto é fácil",
+        "indicação de tradução literal correta"
+      ],
+      "answerIndex": 1,
+      "explanation": "O distrator-cópia repete vocabulário e adultera a relação; a correta costuma parafrasear."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu efeito.",
+      "pairs": [
+        {
+          "term": "except",
+          "meaning": "recorta uma exceção"
+        },
+        {
+          "term": "unless",
+          "meaning": "a menos que"
+        },
+        {
+          "term": "only",
+          "meaning": "restringe o alcance"
+        },
+        {
+          "term": "never",
+          "meaning": "nega por completo"
+        },
+        {
+          "term": "without",
+          "meaning": "sem, ausência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Numa charge, a imagem faz parte do sentido e deve ser descrita antes da conclusão.",
+          "isTrue": true,
+          "explanation": "Imagem e palavra produzem o sentido juntas nos textos multimodais."
+        },
+        {
+          "text": "Alternativas com sempre e nunca são seguras quando o texto usa may e often.",
+          "isTrue": false,
+          "explanation": "O distrator absoluto exagera onde o texto foi cauteloso."
+        },
+        {
+          "text": "Unless equivale a a menos que.",
+          "isTrue": true,
+          "explanation": "Unless introduz a única condição que libera a regra."
+        },
+        {
+          "text": "Responder pelo conhecimento prévio do tema é mais seguro que pelo texto.",
+          "isTrue": false,
+          "explanation": "A regra é responder pelo texto; sem apoio nos trechos, a alternativa está fora."
+        }
+      ]
+    }
+  ]
+}

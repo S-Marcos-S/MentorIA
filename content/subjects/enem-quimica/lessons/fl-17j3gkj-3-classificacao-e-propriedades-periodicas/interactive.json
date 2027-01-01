@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um elemento está no 4º período e no grupo 16, com distribuição terminando em p. Ele é:",
+      "options": [
+        "de transição, com quatro camadas, um halogênio",
+        "representativo, com quatro camadas, um calcogênio",
+        "representativo, com dezesseis camadas, um calcogênio",
+        "de transição interna, com quatro camadas"
+      ],
+      "answerIndex": 1,
+      "explanation": "O período indica quatro camadas ocupadas, a terminação em p indica elemento representativo e o grupo 16 reúne os calcogênios."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada propriedade com sua tendência de crescimento na tabela.",
+      "pairs": [
+        {
+          "term": "Raio atômico",
+          "meaning": "aumenta para a esquerda e para baixo"
+        },
+        {
+          "term": "Energia de ionização",
+          "meaning": "aumenta para a direita e para cima"
+        },
+        {
+          "term": "Eletronegatividade",
+          "meaning": "aumenta para a direita e para cima, com o flúor no topo"
+        },
+        {
+          "term": "Caráter metálico",
+          "meaning": "aumenta para a esquerda e para baixo"
+        },
+        {
+          "term": "Afinidade eletrônica",
+          "meaning": "em geral aumenta para a direita e para cima"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Todos os metais são sólidos à temperatura ambiente.",
+          "isTrue": false,
+          "explanation": "O mercúrio é um metal líquido à temperatura ambiente."
+        },
+        {
+          "text": "O cátion é sempre menor que o átomo neutro correspondente.",
+          "isTrue": true,
+          "explanation": "Ao perder elétrons, a atração do núcleo sobre os elétrons restantes aumenta e o raio diminui."
+        },
+        {
+          "text": "O hidrogênio é um metal alcalino porque aparece sobre o grupo 1.",
+          "isTrue": false,
+          "explanation": "O hidrogênio tem propriedades únicas e aparece isolado, sem pertencer de fato à família dos metais alcalinos."
+        },
+        {
+          "text": "Os gases nobres são estáveis e pouco reativos.",
+          "isTrue": true,
+          "explanation": "Eles já apresentam a camada de valência completa, por isso têm baixa reatividade."
+        }
+      ]
+    }
+  ]
+}

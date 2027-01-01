@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"Actually, many parents don't realize the problem\", a leitura correta é:",
+      "options": [
+        "atualmente, muitos parentes realizam o problema",
+        "na verdade, muitos pais não percebem o problema",
+        "atualmente, muitos pais realizam o problema",
+        "na verdade, muitos parentes percebem o problema"
+      ],
+      "answerIndex": 1,
+      "explanation": "Actually é na verdade, parents é pais, realize é perceber e don't nega: três armadilhas em uma frase."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu significado.",
+      "pairs": [
+        {
+          "term": "actually",
+          "meaning": "na verdade"
+        },
+        {
+          "term": "parents",
+          "meaning": "pais"
+        },
+        {
+          "term": "library",
+          "meaning": "biblioteca"
+        },
+        {
+          "term": "pretend",
+          "meaning": "fingir"
+        },
+        {
+          "term": "few students",
+          "meaning": "quase nenhum estudante"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Not all students significa nenhum estudante.",
+          "isTrue": false,
+          "explanation": "Not all é nem todos, escopo parcial; nenhum seria none."
+        },
+        {
+          "text": "However anuncia contraste entre as frases.",
+          "isTrue": true,
+          "explanation": "However funciona como but: corrige ou limita o que veio antes."
+        },
+        {
+          "text": "College é o colégio de ensino médio.",
+          "isTrue": false,
+          "explanation": "College é faculdade; ensino médio é high school."
+        },
+        {
+          "text": "O teste do contexto denuncia o falso cognato pelo absurdo.",
+          "isTrue": true,
+          "explanation": "Se o sentido parecido não cabe na frase, o contexto manda trocar a leitura."
+        }
+      ]
+    }
+  ]
+}

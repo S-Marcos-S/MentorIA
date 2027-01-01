@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"There are computers near the entrance, and they are free\", o they retoma:",
+      "options": [
+        "a entrada",
+        "os computadores",
+        "a biblioteca",
+        "as pessoas"
+      ],
+      "answerIndex": 1,
+      "explanation": "They é plural e retoma computers; entrance e library são singulares e pediriam it."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu significado.",
+      "pairs": [
+        {
+          "term": "I am a student",
+          "meaning": "eu sou estudante"
+        },
+        {
+          "term": "She is tired",
+          "meaning": "ela está cansada"
+        },
+        {
+          "term": "these books",
+          "meaning": "estes livros, perto"
+        },
+        {
+          "term": "those days",
+          "meaning": "aqueles dias, longe"
+        },
+        {
+          "term": "there is a problem",
+          "meaning": "há um problema"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"It's raining\", o it's indica posse.",
+          "isTrue": false,
+          "explanation": "It's é a contração de it is: está chovendo, sem posse."
+        },
+        {
+          "text": "There are acompanha substantivo no plural.",
+          "isTrue": true,
+          "explanation": "Existência no plural pede there are; no singular, there is."
+        },
+        {
+          "text": "Idade em inglês usa have: I have seventeen.",
+          "isTrue": false,
+          "explanation": "Idade usa be: I am seventeen years old."
+        },
+        {
+          "text": "Their school significa a escola deles.",
+          "isTrue": true,
+          "explanation": "Their é possessivo e acompanha o substantivo school."
+        }
+      ]
+    }
+  ]
+}

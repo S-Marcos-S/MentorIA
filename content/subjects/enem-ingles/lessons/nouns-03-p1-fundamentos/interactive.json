@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual frase está correta?",
+      "options": [
+        "She is teacher.",
+        "She is a teacher.",
+        "She is an teacher.",
+        "She is teachers."
+      ],
+      "answerIndex": 1,
+      "explanation": "Teacher é contável singular de profissão e pede determinante: a teacher."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu significado.",
+      "pairs": [
+        {
+          "term": "some water",
+          "meaning": "um pouco de água"
+        },
+        {
+          "term": "two books",
+          "meaning": "dois livros"
+        },
+        {
+          "term": "an hour",
+          "meaning": "uma hora"
+        },
+        {
+          "term": "cities",
+          "meaning": "cidades"
+        },
+        {
+          "term": "a piece of advice",
+          "meaning": "um conselho"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Information pode ir ao plural como informations.",
+          "isTrue": false,
+          "explanation": "Information é incontável: sem plural, com some ou a piece of information."
+        },
+        {
+          "text": "An hour está correto porque hour começa com som de vogal.",
+          "isTrue": true,
+          "explanation": "O h de hour não soa, então usa-se an."
+        },
+        {
+          "text": "O plural de day é daies.",
+          "isTrue": false,
+          "explanation": "Vogal mais y leva só s: days."
+        },
+        {
+          "text": "Some aparece em ofertas como Would you like some tea?",
+          "isTrue": true,
+          "explanation": "Em ofertas e pedidos gentis, some é o padrão mesmo em pergunta."
+        }
+      ]
+    }
+  ]
+}

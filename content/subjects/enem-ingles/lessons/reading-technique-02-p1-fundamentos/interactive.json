@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Para descobrir rapidamente do que um texto trata, a técnica indicada é:",
+      "options": [
+        "scanning, procurando datas e números",
+        "skimming, lendo título, fonte e frases-chave",
+        "tradução palavra por palavra",
+        "leitura apenas das alternativas"
+      ],
+      "answerIndex": 1,
+      "explanation": "O skimming é a leitura panorâmica da ideia geral; o scanning localiza um dado específico depois."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada palavra com seu significado.",
+      "pairs": [
+        {
+          "term": "actually",
+          "meaning": "na verdade"
+        },
+        {
+          "term": "pretend",
+          "meaning": "fingir"
+        },
+        {
+          "term": "parents",
+          "meaning": "os pais"
+        },
+        {
+          "term": "library",
+          "meaning": "biblioteca"
+        },
+        {
+          "term": "information",
+          "meaning": "informação"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "No scanning, o leitor procura um dado específico, como uma data ou um nome.",
+          "isTrue": true,
+          "explanation": "Scanning é varredura seletiva atrás de um alvo definido pelo enunciado."
+        },
+        {
+          "text": "Actually significa atualmente.",
+          "isTrue": false,
+          "explanation": "Actually é na verdade; atualmente é currently."
+        },
+        {
+          "text": "A ideia principal pode ser um número citado num único parágrafo.",
+          "isTrue": false,
+          "explanation": "Número é detalhe; a ideia principal cobre o texto inteiro."
+        },
+        {
+          "text": "Cognatos devem ser confirmados pelo contexto geral do texto.",
+          "isTrue": true,
+          "explanation": "O cognato é hipótese inicial; o assunto geral confirma o sentido."
+        }
+      ]
+    }
+  ]
+}
