@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Os pendentes na arquitetura bizantina servem para:",
+      "options": [
+        "sustentar os sinos das torres",
+        "fazer a transição entre a base quadrada e a cúpula circular",
+        "iluminar a nave com vitrais coloridos",
+        "separar o altar dos fiéis"
+      ],
+      "answerIndex": 1,
+      "explanation": "Os pendentes são triângulos curvos que transferem o peso da cúpula circular para quatro pilares sobre a base quadrada."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Iconóstase",
+          "meaning": "parede de ícones que separa o altar da nave"
+        },
+        {
+          "term": "Nártex",
+          "meaning": "vestíbulo de entrada da igreja bizantina"
+        },
+        {
+          "term": "Iconoclastia",
+          "meaning": "proibição e destruição de imagens sagradas"
+        },
+        {
+          "term": "Iconófilos",
+          "meaning": "defensores da veneração dos ícones"
+        },
+        {
+          "term": "Triunfo da Ortodoxia",
+          "meaning": "restauração definitiva dos ícones em 843"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "No programa de mosaicos, o Pantocrator ocupa a cúpula, o ponto mais alto e central da igreja.",
+          "isTrue": true,
+          "explanation": "A hierarquia das imagens espelha a hierarquia do céu: Cristo no topo, depois a Virgem, festas e santos."
+        },
+        {
+          "text": "O exterior austero das igrejas bizantinas indica pobreza e falta de recursos.",
+          "isTrue": false,
+          "explanation": "O contraste é simbólico: simplicidade por fora, esplendor do Reino dos Céus por dentro."
+        },
+        {
+          "text": "A iconoclastia proibiu e destruiu imagens sagradas nos séculos VIII e IX.",
+          "isTrue": true,
+          "explanation": "Imperadores iconoclastas consideravam a veneração de ícones uma forma de idolatria."
+        },
+        {
+          "text": "Depois de 843, os ícones voltaram a ser proibidos de forma definitiva.",
+          "isTrue": false,
+          "explanation": "Em 843 deu-se a restauração definitiva, celebrada como Triunfo da Ortodoxia."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif">
+<rect width="960" height="540" fill="#0A0A0C"/>
+<text x="480" y="58" fill="#F5F5F7" font-size="32" font-weight="bold" text-anchor="middle">Lançamento oblíquo: dois movimentos independentes</text>
+<defs>
+<marker id="seta" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#F5F5F7"/></marker>
+</defs>
+<line x1="120" y1="450" x2="860" y2="450" stroke="#F5F5F7" stroke-width="2"/>
+<path d="M160,450 Q480,90 800,450" fill="none" stroke="#22D3EE" stroke-width="4" stroke-dasharray="10 8"/>
+<circle cx="160" cy="450" r="12" fill="#FBBF24"/>
+<circle cx="480" cy="270" r="12" fill="#FBBF24"/>
+<circle cx="800" cy="450" r="12" fill="#FBBF24"/>
+<line x1="160" y1="450" x2="300" y2="450" stroke="#A78BFA" stroke-width="5" marker-end="url(#seta)"/>
+<text x="230" y="425" fill="#A78BFA" font-size="23" font-weight="bold" text-anchor="middle">horizontal: MRU</text>
+<line x1="160" y1="450" x2="160" y2="330" stroke="#F87171" stroke-width="5" marker-end="url(#seta)"/>
+<text x="175" y="385" fill="#F87171" font-size="23" font-weight="bold">vertical: MRUV</text>
+<line x1="160" y1="450" x2="265" y2="345" stroke="#F5F5F7" stroke-width="4" marker-end="url(#seta)"/>
+<text x="285" y="340" fill="#F5F5F7" font-size="23" font-weight="bold">velocidade inicial</text>
+<text x="480" y="240" fill="#F5F5F7" font-size="23" text-anchor="middle">altura máxima</text>
+<text x="480" y="495" fill="#F5F5F7" font-size="23" text-anchor="middle">Alcance máximo a 45° (mesma altura de saída e chegada)</text>
+</svg>

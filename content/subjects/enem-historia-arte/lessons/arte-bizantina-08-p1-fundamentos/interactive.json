@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O teocentrismo na arte bizantina significa principalmente:",
+      "options": [
+        "o ser humano como medida de todas as imagens",
+        "Deus no centro da visão de mundo e das obras",
+        "a proibição de qualquer imagem religiosa",
+        "a cópia fiel da natureza observada"
+      ],
+      "answerIndex": 1,
+      "explanation": "A imagem bizantina organiza o mundo em torno de Deus, do Cristo e da corte celeste, com o imperador legitimado por essa ordem sagrada."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Constantinopla",
+          "meaning": "capital fundada por Constantino em 330"
+        },
+        {
+          "term": "Justiniano",
+          "meaning": "imperador que ergue Santa Sofia no século VI"
+        },
+        {
+          "term": "Tesselas",
+          "meaning": "pequenas peças de vidro, pedra ou ouro do mosaico"
+        },
+        {
+          "term": "Pantocrator",
+          "meaning": "Cristo Todo-Poderoso, imagem central da cúpula"
+        },
+        {
+          "term": "Frontalidade",
+          "meaning": "figuras de frente, solenes, olhando o fiel"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O fundo dourado dos mosaicos representa a luz divina e a eternidade, não um céu natural.",
+          "isTrue": true,
+          "explanation": "O ouro elimina a paisagem e situa a cena fora do tempo terreno."
+        },
+        {
+          "text": "As figuras bizantinas são planas porque os artistas desconheciam qualquer técnica de desenho.",
+          "isTrue": false,
+          "explanation": "A bidimensionalidade é uma escolha simbólica: importa a verdade espiritual, não a ilusão de profundidade."
+        },
+        {
+          "text": "Nos mosaicos de Ravena, Justiniano e Teodora aparecem com auréola, ao lado de figuras sagradas.",
+          "isTrue": true,
+          "explanation": "A imagem aproxima o poder imperial do sagrado e legitima o governante."
+        },
+        {
+          "text": "A arte bizantina terminou com a queda do Império Romano do Ocidente, em 476.",
+          "isTrue": false,
+          "explanation": "Ela floresceu no Oriente por quase mil anos depois disso, até 1453 e além."
+        }
+      ]
+    }
+  ]
+}

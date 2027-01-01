@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O deambulatório com capelas radiais, nas igrejas de peregrinação, servia para:",
+      "options": [
+        "defender a igreja como muralha interna",
+        "permitir a circulação dos peregrinos ao redor das relíquias sem interromper a liturgia",
+        "iluminar o interior com vitrais amplos",
+        "servir de moradia permanente aos monges"
+      ],
+      "answerIndex": 1,
+      "explanation": "A girola organizava o fluxo devocional ao redor da abside e das capelas de relíquias."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Arco fajão",
+          "meaning": "arco transversal que reforça a abóbada"
+        },
+        {
+          "term": "Tribuna",
+          "meaning": "galeria sobre a nave lateral que escora a cobertura"
+        },
+        {
+          "term": "Cluny",
+          "meaning": "ordem monástica rica e de liturgia solene"
+        },
+        {
+          "term": "Cister",
+          "meaning": "ordem que reagiu com simplicidade e sobriedade"
+        },
+        {
+          "term": "Lei do quadro",
+          "meaning": "adaptação da figura ao espaço arquitetônico"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As igrejas românicas eram originalmente policromadas por dentro e por fora.",
+          "isTrue": true,
+          "explanation": "Esculturas e paredes recebiam cor intensa; a pedra nua atual é efeito do tempo e de restaurações."
+        },
+        {
+          "text": "O românico foi idêntico em toda a Europa, sem variantes regionais.",
+          "isTrue": false,
+          "explanation": "Há gramática comum com sotaques: Itália marmórea, Alemanha torreada, França dos portais."
+        },
+        {
+          "text": "Durham cobriu a nave com abóbadas de nervuras ainda no período românico.",
+          "isTrue": true,
+          "explanation": "Experimentações românicas prepararam o sistema gótico; a transição foi gradual."
+        },
+        {
+          "text": "Cister defendia igrejas luxuosas e escultura exuberante como Cluny.",
+          "isTrue": false,
+          "explanation": "Cister reagiu ao luxo cluniacense com simplicidade e sobriedade arquitetônica."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um atleta dá uma volta completa numa pista circular e retorna ao ponto de partida. Sobre deslocamento e distância percorrida, é correto afirmar que:",
+      "options": [
+        "ambos são nulos",
+        "o deslocamento é o perímetro da pista e a distância percorrida é nula",
+        "o deslocamento é nulo e a distância percorrida é o perímetro da pista",
+        "ambos valem o perímetro da pista"
+      ],
+      "answerIndex": 2,
+      "explanation": "O deslocamento é a variação de posição: voltando ao início, é nulo. A distância percorrida é o comprimento total do caminho, o perímetro da pista."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada grandeza do movimento circular com a sua característica.",
+      "pairs": [
+        {
+          "term": "Período",
+          "meaning": "tempo de uma volta completa"
+        },
+        {
+          "term": "Frequência",
+          "meaning": "voltas por unidade de tempo"
+        },
+        {
+          "term": "Velocidade angular",
+          "meaning": "variação do ângulo por tempo"
+        },
+        {
+          "term": "Aceleração centrípeta",
+          "meaning": "perpendicular à velocidade, para o centro"
+        },
+        {
+          "term": "Aceleração tangencial",
+          "meaning": "paralela à velocidade, muda o seu módulo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "No movimento circular uniforme, a aceleração é nula porque a rapidez é constante.",
+          "isTrue": false,
+          "explanation": "A direção da velocidade muda, o que exige aceleração centrípeta, perpendicular à velocidade e para o centro."
+        },
+        {
+          "text": "A correnteza perpendicular à travessia de um barco não altera o tempo de travessia.",
+          "isTrue": true,
+          "explanation": "Pela independência de Galileu, movimentos perpendiculares não interferem um no outro."
+        },
+        {
+          "text": "Rodas num mesmo eixo solidário têm a mesma velocidade linear na borda.",
+          "isTrue": false,
+          "explanation": "No eixo solidário, a velocidade angular é a mesma; a linear é proporcional ao raio."
+        },
+        {
+          "text": "A área sob o gráfico velocidade por tempo indica o deslocamento.",
+          "isTrue": true,
+          "explanation": "A área nesse gráfico tem unidade de velocidade vezes tempo, ou seja, de deslocamento."
+        }
+      ]
+    }
+  ]
+}

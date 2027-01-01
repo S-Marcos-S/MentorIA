@@ -2,28 +2,32 @@
   {
     "id": "q-1",
     "topic": "MRUV e encontro de móveis",
-    "question": "Um carro parte do repouso com aceleração constante de 2 m/s² no mesmo instante em que um ônibus, a 10 m/s constantes e no mesmo sentido, passa por ele. Desconsiderando o instante inicial, após quanto tempo o carro reencontra o ônibus e com que velocidade ele estará nesse instante?",
+    "question": "Um carro parte do repouso com aceleração constante de $2\\ \\mathrm{m/s^2}$ no mesmo instante em que um ônibus, a $10\\ \\mathrm{m/s}$ constantes e no mesmo sentido, passa por ele. Desconsiderando o instante inicial, após quanto tempo o carro reencontra o ônibus e com que velocidade ele estará nesse instante?",
     "options": [
-      "Após 5 s, com velocidade de 10 m/s, igual à do ônibus.",
-      "Após 10 s, com velocidade de 10 m/s, igual à do ônibus.",
-      "Após 20 s, com velocidade de 20 m/s, o dobro da do ônibus.",
-      "Após 10 s, com velocidade de 20 m/s, o dobro da do ônibus."
+      "Após $10\\ \\mathrm{s}$, com velocidade de $20\\ \\mathrm{m/s}$, o dobro da do ônibus.",
+      "Após $5\\ \\mathrm{s}$, com velocidade de $10\\ \\mathrm{m/s}$, igual à do ônibus.",
+      "Após $10\\ \\mathrm{s}$, com velocidade de $10\\ \\mathrm{m/s}$, igual à do ônibus.",
+      "Após $20\\ \\mathrm{s}$, com velocidade de $20\\ \\mathrm{m/s}$, o dobro da do ônibus.",
+      "Após $5\\ \\mathrm{s}$, com velocidade de $20\\ \\mathrm{m/s}$, o dobro da do ônibus."
     ],
-    "answerIndex": 3,
-    "explanation": "Igualando as posições, S do carro = 2t²/2 = t² e S do ônibus = 10t, logo o reencontro ocorre em t = 10 s. Nesse intervalo, a velocidade média do carro é 100/10 = 10 m/s e, por Vm = (Vo + V)/2, obtém-se V = 20 m/s. A alternativa com 10 m/s confunde ocupar a mesma posição do ônibus com ter a mesma velocidade dele."
+    "answerIndex": 0,
+    "explanation": "Igualando as posições, $s$ do carro $= t^2$ e $s$ do ônibus $= 10 \\cdot t$, logo o reencontro ocorre em $t = 10\\ \\mathrm{s}$. A velocidade do carro é $v = 0 + 2 \\cdot 10 = 20\\ \\mathrm{m/s}$. A alternativa com $10\\ \\mathrm{m/s}$ confunde ocupar a mesma posição do ônibus com ter a mesma velocidade dele.",
+    "difficulty": "media"
   },
   {
     "id": "q-2",
     "topic": "Movimento circular - eixo solidário",
-    "question": "Dois discos A e B, de raios R e 3R respectivamente, estão fixos em um mesmo eixo solidário e giram juntos. Comparando o disco B com o disco A, é correto afirmar que:",
+    "question": "Dois discos A e B, de raios $R$ e $3R$ respectivamente, estão fixos em um mesmo eixo solidário e giram juntos. Comparando o disco B com o disco A, é correto afirmar que:",
     "options": [
       "a velocidade angular é o triplo, a velocidade linear é o triplo e a aceleração centrípeta é o triplo.",
       "a velocidade angular é igual, a velocidade linear é igual e a aceleração centrípeta é igual.",
       "a velocidade angular é igual, a velocidade linear é o triplo e a aceleração centrípeta é nove vezes maior.",
-      "a velocidade angular é igual, a velocidade linear é o triplo e a aceleração centrípeta é o triplo."
+      "a velocidade angular é igual, a velocidade linear é o triplo e a aceleração centrípeta é o triplo.",
+      "a velocidade angular é um terço, a velocidade linear é igual e a aceleração centrípeta é um terço."
     ],
     "answerIndex": 3,
-    "explanation": "Em eixo solidário, T, f e ω são iguais, mas V = ωR e Ac = ω²R são proporcionais ao raio, portanto ambas triplicam no disco B. A alternativa com aceleração centrípeta nove vezes maior usa Ac = V²/R esquecendo que R também triplica. Velocidade linear igual seria o caso de acoplamento por contato ou correia, não de eixo solidário."
+    "explanation": "Em eixo solidário, $T$, $f$ e $\\omega$ são iguais, mas $v = \\omega \\cdot R$ e $a_{cp} = \\omega^2 \\cdot R$ são proporcionais ao raio, portanto ambas triplicam no disco B. A alternativa com aceleração centrípeta nove vezes maior usa $a_{cp} = v^2/R$ esquecendo que $R$ também triplica. Velocidade linear igual seria o caso de contato ou correia.",
+    "difficulty": "media"
   },
   {
     "id": "q-3",
@@ -33,9 +37,146 @@
       "O tempo cai à metade, o alcance permanece o mesmo e a velocidade final é apenas a componente vertical.",
       "O tempo dobra, o alcance quadruplica e a velocidade final é a resultante vetorial das componentes vertical e horizontal.",
       "O tempo permanece o mesmo, o alcance dobra e a velocidade final é a soma escalar das componentes vertical e horizontal.",
-      "O tempo permanece o mesmo, o alcance dobra e a velocidade final é a resultante vetorial das componentes vertical e horizontal."
+      "O tempo permanece o mesmo, o alcance dobra e a velocidade final é a resultante vetorial das componentes vertical e horizontal.",
+      "O tempo cai à metade, o alcance dobra e a velocidade final é a resultante vetorial das componentes vertical e horizontal."
     ],
     "answerIndex": 3,
-    "explanation": "Pelo princípio da independência de Galileu, dobrar a velocidade horizontal não altera o movimento vertical, portanto o tempo de queda permanece o mesmo. Como o movimento horizontal é MRU, com o mesmo tempo e o dobro da velocidade, o alcance dobra. A velocidade ao tocar o solo é a resultante vetorial das componentes, e não a sua soma escalar, como sugere a alternativa mais tentadora."
+    "explanation": "Pela independência de Galileu, dobrar a velocidade horizontal não altera o movimento vertical, portanto o tempo de queda permanece o mesmo. Como o movimento horizontal é MRU, com o mesmo tempo e o dobro da velocidade, o alcance dobra. A velocidade ao tocar o solo é a resultante vetorial das componentes, e não a sua soma escalar.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-4",
+    "topic": "Velocidade média",
+    "question": "Um carro percorre metade de um trajeto a $40\\ \\mathrm{km/h}$ e a outra metade a $60\\ \\mathrm{km/h}$. A velocidade escalar média no trajeto inteiro é:",
+    "options": [
+      "$50\\ \\mathrm{km/h}$",
+      "$52\\ \\mathrm{km/h}$",
+      "$48\\ \\mathrm{km/h}$",
+      "$45\\ \\mathrm{km/h}$",
+      "$55\\ \\mathrm{km/h}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Velocidade média é distância total dividida pelo tempo total. Para um trajeto de $240\\ \\mathrm{km}$, os tempos são $120/40 = 3\\ \\mathrm{h}$ e $120/60 = 2\\ \\mathrm{h}$, total $5\\ \\mathrm{h}$, logo $v_m = 240/5 = 48\\ \\mathrm{km/h}$. A média aritmética $50\\ \\mathrm{km/h}$ erra porque o carro passa mais tempo no trecho lento.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-5",
+    "topic": "Deslocamento e distância",
+    "question": "Um ciclista percorre $3\\ \\mathrm{km}$ para o leste e depois $4\\ \\mathrm{km}$ para o norte. O módulo do deslocamento e a distância percorrida valem, respectivamente:",
+    "options": [
+      "$7\\ \\mathrm{km}$ e $7\\ \\mathrm{km}$",
+      "$5\\ \\mathrm{km}$ e $7\\ \\mathrm{km}$",
+      "$7\\ \\mathrm{km}$ e $5\\ \\mathrm{km}$",
+      "$1\\ \\mathrm{km}$ e $7\\ \\mathrm{km}$",
+      "$5\\ \\mathrm{km}$ e $5\\ \\mathrm{km}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "O deslocamento é o vetor do ponto inicial ao final, hipotenusa do triângulo de catetos $3$ e $4$: $5\\ \\mathrm{km}$. A distância percorrida é o comprimento do caminho, $3 + 4 = 7\\ \\mathrm{km}$. Somar os trechos para o deslocamento é o erro de quem trata grandeza vetorial como escalar.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Gráfico velocidade por tempo",
+    "question": "Num gráfico velocidade por tempo, um móvel parte do repouso, acelera uniformemente até $20\\ \\mathrm{m/s}$ em $4\\ \\mathrm{s}$ e mantém essa velocidade por mais $6\\ \\mathrm{s}$. O deslocamento total nesses $10\\ \\mathrm{s}$ é:",
+    "options": [
+      "$200\\ \\mathrm{m}$",
+      "$120\\ \\mathrm{m}$",
+      "$160\\ \\mathrm{m}$",
+      "$80\\ \\mathrm{m}$",
+      "$240\\ \\mathrm{m}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "O deslocamento é a área sob o gráfico: triângulo de base $4$ e altura $20$, área $40\\ \\mathrm{m}$, mais retângulo de base $6$ e altura $20$, área $120\\ \\mathrm{m}$, total $160\\ \\mathrm{m}$. Multiplicar $20$ por $10$ ignora que, no início, a velocidade era menor.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-7",
+    "topic": "Torricelli e frenagem",
+    "question": "Um carro a $20\\ \\mathrm{m/s}$ freia com desaceleração constante de $5\\ \\mathrm{m/s^2}$ até parar. A distância percorrida durante a frenagem é:",
+    "options": [
+      "$20\\ \\mathrm{m}$",
+      "$80\\ \\mathrm{m}$",
+      "$100\\ \\mathrm{m}$",
+      "$10\\ \\mathrm{m}$",
+      "$40\\ \\mathrm{m}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "Por Torricelli, $v^2 = v_0^2 + 2 \\cdot a \\cdot \\Delta s$, com $v = 0$ e $a = -5\\ \\mathrm{m/s^2}$: $0 = 400 - 10 \\cdot \\Delta s$, logo $\\Delta s = 40\\ \\mathrm{m}$. Esquecer o fator $2$ da equação leva a $80\\ \\mathrm{m}$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-8",
+    "topic": "Lançamento oblíquo",
+    "question": "Um projétil é lançado obliquamente, do solo ao solo, sem resistência do ar. Comparando lançamentos com a mesma velocidade inicial e ângulos de $30^{\\circ}$ e $60^{\\circ}$ com a horizontal, é correto afirmar que:",
+    "options": [
+      "o de $60^{\\circ}$ tem maior alcance e maior altura máxima",
+      "os alcances são iguais e o de $60^{\\circ}$ atinge maior altura máxima",
+      "os alcances são iguais e as alturas máximas são iguais",
+      "o de $30^{\\circ}$ tem maior alcance e maior altura máxima",
+      "o de $60^{\\circ}$ tem menor alcance e menor altura máxima"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ângulos complementares produzem o mesmo alcance, pois o alcance depende de $\\sin(2\\theta)$ e $\\sin 60^{\\circ} = \\sin 120^{\\circ}$. A altura máxima depende da componente vertical inicial, maior no lançamento de $60^{\\circ}$, que por isso sobe mais e demora mais.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-9",
+    "topic": "Queda livre",
+    "question": "Uma pedra é solta do repouso de uma altura de $45\\ \\mathrm{m}$. Adote $g = 10\\ \\mathrm{m/s^2}$ e despreze a resistência do ar. O tempo de queda e a velocidade ao tocar o solo são:",
+    "options": [
+      "$4{,}5\\ \\mathrm{s}$ e $45\\ \\mathrm{m/s}$",
+      "$3\\ \\mathrm{s}$ e $30\\ \\mathrm{m/s}$",
+      "$9\\ \\mathrm{s}$ e $90\\ \\mathrm{m/s}$",
+      "$3\\ \\mathrm{s}$ e $45\\ \\mathrm{m/s}$",
+      "$1{,}5\\ \\mathrm{s}$ e $15\\ \\mathrm{m/s}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "De $h = \\dfrac{g \\cdot t^2}{2}$, vem $45 = 5 \\cdot t^2$, logo $t = 3\\ \\mathrm{s}$. A velocidade final é $v = g \\cdot t = 10 \\cdot 3 = 30\\ \\mathrm{m/s}$. Dividir altura por gravidade, sem a raiz, é o erro que produz $4{,}5\\ \\mathrm{s}$.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Movimento circular uniforme",
+    "question": "Um ponto descreve movimento circular uniforme de raio $2\\ \\mathrm{m}$ com velocidade linear de $6\\ \\mathrm{m/s}$. A aceleração centrípeta e a velocidade angular valem, respectivamente:",
+    "options": [
+      "$18\\ \\mathrm{m/s^2}$ e $3\\ \\mathrm{rad/s}$",
+      "$3\\ \\mathrm{m/s^2}$ e $3\\ \\mathrm{rad/s}$",
+      "$18\\ \\mathrm{m/s^2}$ e $12\\ \\mathrm{rad/s}$",
+      "$12\\ \\mathrm{m/s^2}$ e $3\\ \\mathrm{rad/s}$",
+      "$18\\ \\mathrm{m/s^2}$ e $0{,}33\\ \\mathrm{rad/s}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "A aceleração centrípeta é $a_{cp} = v^2/R = 36/2 = 18\\ \\mathrm{m/s^2}$, perpendicular à velocidade e para o centro. A velocidade angular é $\\omega = v/R = 6/2 = 3\\ \\mathrm{rad/s}$. Dizer que a aceleração é nula porque a rapidez é constante ignora a mudança de direção.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Acoplamento por correia",
+    "question": "Duas polias ligadas por correia têm raios de $10\\ \\mathrm{cm}$ e $30\\ \\mathrm{cm}$. Se a polia menor gira a $60\\ \\mathrm{rpm}$, a frequência da polia maior é:",
+    "options": [
+      "$180\\ \\mathrm{rpm}$",
+      "$60\\ \\mathrm{rpm}$",
+      "$30\\ \\mathrm{rpm}$",
+      "$20\\ \\mathrm{rpm}$",
+      "$10\\ \\mathrm{rpm}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Na correia, a velocidade linear na borda é a mesma: $2 \\cdot \\pi \\cdot R_1 \\cdot f_1 = 2 \\cdot \\pi \\cdot R_2 \\cdot f_2$. Logo $f_2 = f_1 \\cdot R_1/R_2 = 60 \\cdot 10/30 = 20\\ \\mathrm{rpm}$: a polia maior gira mais devagar, no mesmo sentido. Igualar as frequências seria o caso de eixo solidário.",
+    "difficulty": "media"
+  },
+  {
+    "id": "q-12",
+    "topic": "Movimento acelerado e retardado",
+    "question": "Um móvel se desloca no sentido negativo do eixo com velocidade de $-10\\ \\mathrm{m/s}$ e aceleração de $-2\\ \\mathrm{m/s^2}$. Sobre esse movimento, é correto afirmar que:",
+    "options": [
+      "é retardado, pois a aceleração é negativa",
+      "é uniforme, pois os sinais são iguais",
+      "o módulo da velocidade diminui $2\\ \\mathrm{m/s}$ a cada segundo",
+      "o móvel está freando até parar",
+      "é acelerado, pois velocidade e aceleração têm o mesmo sentido"
+    ],
+    "answerIndex": 4,
+    "explanation": "Velocidade e aceleração têm o mesmo sentido, ambos negativos, logo o movimento é acelerado e o módulo da velocidade cresce $2\\ \\mathrm{m/s}$ a cada segundo. Aceleração negativa não é sinônimo de frear: o que decide é a comparação de sentidos entre velocidade e aceleração.",
+    "difficulty": "media"
   }
 ]

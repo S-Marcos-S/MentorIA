@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A crise iconoclasta, entre 726 e 843, foi uma disputa interna:",
+      "options": [
+        "do Ocidente latino contra o papa",
+        "do Império Bizantino sobre a legitimidade das imagens",
+        "dos reinos germânicos sobre relíquias",
+        "da França gótica sobre vitrais"
+      ],
+      "answerIndex": 1,
+      "explanation": "Imperadores, monges e fiéis bizantinos disputaram o lugar do ícone."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento com sua leitura histórica.",
+      "pairs": [
+        {
+          "term": "Manuscrito iluminado",
+          "meaning": "livro copiado em mosteiro, com miniaturas e iniciais ornamentadas"
+        },
+        {
+          "term": "Relicário",
+          "meaning": "objeto precioso que guarda relíquia de santo e atrai peregrinos"
+        },
+        {
+          "term": "Iconóstase",
+          "meaning": "parede de ícones que separa o altar dos fiéis no Oriente"
+        },
+        {
+          "term": "Cruz latina",
+          "meaning": "planta de braços desiguais, longitudinal, típica do Ocidente"
+        },
+        {
+          "term": "Cisma de 1054",
+          "meaning": "separação formal entre católicos e ortodoxos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Arte cristã é sinônimo de arte medieval.",
+          "isTrue": false,
+          "explanation": "Começa nas catacumbas do século II e continua depois da Idade Média."
+        },
+        {
+          "text": "Os primeiros cristãos produziram imagens desde o século II.",
+          "isTrue": true,
+          "explanation": "Pinturas e símbolos nas catacumbas comprovam isso."
+        },
+        {
+          "text": "A distinção entre veneração e adoração foi central na defesa dos ícones.",
+          "isTrue": true,
+          "explanation": "Honra-se a pessoa representada; adora-se somente Deus."
+        },
+        {
+          "text": "O iconoclasmo foi imposto pelo Ocidente a Constantinopla.",
+          "isTrue": false,
+          "explanation": "Foi uma crise interna do Império Bizantino."
+        }
+      ]
+    }
+  ]
+}

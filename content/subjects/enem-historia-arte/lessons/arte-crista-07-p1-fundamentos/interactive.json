@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Edito de Milão, de 313, concedeu aos cristãos:",
+      "options": [
+        "a condição de religião oficial do Império",
+        "liberdade de culto no Império Romano",
+        "o direito de construir catedrais góticas",
+        "a posse das catacumbas de Roma"
+      ],
+      "answerIndex": 1,
+      "explanation": "O edito legalizou o culto; a oficialização do cristianismo veio em 380, com Teodósio."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada símbolo paleocristão com seu sentido.",
+      "pairs": [
+        {
+          "term": "Peixe",
+          "meaning": "acróstico grego para Jesus Cristo, Filho de Deus, Salvador"
+        },
+        {
+          "term": "Âncora",
+          "meaning": "esperança e firmeza na fé"
+        },
+        {
+          "term": "Pomba",
+          "meaning": "paz e vida nova"
+        },
+        {
+          "term": "Bom Pastor",
+          "meaning": "Cristo que busca a ovelha perdida"
+        },
+        {
+          "term": "Crismon",
+          "meaning": "monograma com as letras gregas iniciais de Cristo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As catacumbas eram cemitérios subterrâneos, não moradias permanentes.",
+          "isTrue": true,
+          "explanation": "Serviam para sepultar os mortos e celebrar a memória dos mártires."
+        },
+        {
+          "text": "A basílica era originalmente um templo cristão.",
+          "isTrue": false,
+          "explanation": "Era um salão civil romano, adaptado pelos cristãos para reunir os fiéis."
+        },
+        {
+          "text": "O cristianismo se tornou religião oficial do Império em 313.",
+          "isTrue": false,
+          "explanation": "Em 313 houve liberdade de culto; a oficialização foi em 380."
+        },
+        {
+          "text": "A orante é a figura de braços levantados em oração nas pinturas das catacumbas.",
+          "isTrue": true,
+          "explanation": "É um dos motivos mais frequentes da pintura paleocristã."
+        }
+      ]
+    }
+  ]
+}

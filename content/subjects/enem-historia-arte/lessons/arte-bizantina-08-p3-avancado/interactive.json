@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma imagem com fundo dourado, figuras frontais e tamanhos definidos pela importância espiritual é melhor interpretada como:",
+      "options": [
+        "tentativa fracassada de realismo fotográfico",
+        "linguagem simbólica voltada à verdade espiritual",
+        "cópia da escultura grega clássica",
+        "arte sem qualquer função religiosa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Plano, ouro e hierarquia de tamanhos formam um programa visual teocêntrico, não um erro de técnica."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo ou fase com seu sentido.",
+      "pairs": [
+        {
+          "term": "Fase justinianeia",
+          "meaning": "século VI, Santa Sofia e mosaicos de Ravena"
+        },
+        {
+          "term": "Fase média",
+          "meaning": "após 843, programa de mosaicos codificado"
+        },
+        {
+          "term": "Fase paleóloga",
+          "meaning": "séculos XIII a XV, maior narrativa e emoção"
+        },
+        {
+          "term": "Perspectiva invertida",
+          "meaning": "linhas que se abrem em direção ao observador"
+        },
+        {
+          "term": "Protótipo",
+          "meaning": "pessoa sagrada à qual a honra do ícone se dirige"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A queda de Constantinopla em 1453 encerrou também toda a produção de ícones no mundo ortodoxo.",
+          "isTrue": false,
+          "explanation": "A arte de tradição bizantina seguiu viva na Rússia, nos Bálcãs e na Grécia por séculos."
+        },
+        {
+          "text": "Comparada à pintura renascentista, a bizantina troca a profundidade mensurável pela presença sagrada frontal.",
+          "isTrue": true,
+          "explanation": "São programas opostos: medida humana e janela para o mundo, de um lado; janela para o céu, do outro."
+        },
+        {
+          "text": "O artista bizantino assinava suas obras buscando fama pessoal, como os mestres renascentistas.",
+          "isTrue": false,
+          "explanation": "Predominava o trabalho de oficinas e a fidelidade ao modelo; a autoria pessoal raramente era destacada."
+        },
+        {
+          "text": "Na fase tardia, os mosaicos e afrescos ganham cenas mais narrativas e figuras com mais emoção.",
+          "isTrue": true,
+          "explanation": "O período paleólogo mostra maior movimento, paisagens e expressividade, sem abandonar o fundo dourado."
+        }
+      ]
+    }
+  ]
+}

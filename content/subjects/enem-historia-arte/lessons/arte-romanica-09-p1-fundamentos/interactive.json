@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O nome românico, criado no século XIX, indica que esse estilo:",
+      "options": [
+        "é a arte do Império Romano antigo",
+        "é medieval, com semelhanças percebidas em relação a Roma",
+        "surgiu depois do gótico",
+        "foi criado pelos romanos para igrejas cristãs"
+      ],
+      "answerIndex": 1,
+      "explanation": "Românico é estilo medieval dos séculos XI e XII; o nome posterior registra semelhanças com arcos e abóbadas romanas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Arco pleno",
+          "meaning": "arco semicircular de meio ponto"
+        },
+        {
+          "term": "Abóbada de berço",
+          "meaning": "cobertura de pedra em meio cilindro"
+        },
+        {
+          "term": "Tímpano",
+          "meaning": "espaço semicircular esculpido sobre o portal"
+        },
+        {
+          "term": "Abside",
+          "meaning": "extremidade semicircular onde fica o altar"
+        },
+        {
+          "term": "Cristo Pantocrator",
+          "meaning": "Cristo Todo-Poderoso pintado na abside"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Paredes grossas e janelas pequenas resultam também do peso da abóbada de pedra.",
+          "isTrue": true,
+          "explanation": "O empuxo da abóbada exige muros espessos e poucas aberturas, gerando a penumbra românica."
+        },
+        {
+          "text": "O românico é posterior ao gótico e copiou seus vitrais.",
+          "isTrue": false,
+          "explanation": "O românico precede o gótico, que nasce em meados do século XII superando seus limites."
+        },
+        {
+          "text": "Escultura e pintura românicas ensinavam a fé a uma população majoritariamente analfabeta.",
+          "isTrue": true,
+          "explanation": "Imagens nos portais e absides funcionavam como Bíblia visual e advertência moral."
+        },
+        {
+          "text": "As figuras românicas buscavam proporção e naturalismo clássicos.",
+          "isTrue": false,
+          "explanation": "São rígidas, frontais e simbólicas, com tamanho conforme a importância sagrada."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma igreja com nave românica, coro gótico e fachada barroca deve ser classificada:",
+      "options": [
+        "apenas pela fachada atual",
+        "por um único arco ogival encontrado",
+        "pela leitura das campanhas de obras de cada parte",
+        "como obra romana reaproveitada"
+      ],
+      "answerIndex": 2,
+      "explanation": "Edifícios medievais têm fases distintas; a leitura em camadas evita classificar pelo elemento isolado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Abade Suger",
+          "meaning": "reformador de Saint-Denis e da teologia da luz"
+        },
+        {
+          "term": "Viollet-le-Duc",
+          "meaning": "restaurador francês do século XIX"
+        },
+        {
+          "term": "Neorromânico",
+          "meaning": "releitura tardia de arcos plenos e torres maciças"
+        },
+        {
+          "term": "Mestre Mateo",
+          "meaning": "escultor do Pórtico da Glória de Santiago"
+        },
+        {
+          "term": "Taüll",
+          "meaning": "afrescos românicos catalães hoje em museu"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Românico e gótico coexistiram por mais de um século em regiões diferentes.",
+          "isTrue": true,
+          "explanation": "Enquanto o norte da França erguia catedrais góticas, outras regiões seguiam românicas."
+        },
+        {
+          "text": "O Brasil colonial teve igrejas românicas medievais europeias.",
+          "isTrue": false,
+          "explanation": "A colonização é posterior; no Brasil houve herança indireta e, depois, neorromânico."
+        },
+        {
+          "text": "O românico recebeu influências bizantinas e islâmicas.",
+          "isTrue": true,
+          "explanation": "Pantocrator, mosaicos e motivos decorativos mostram contatos culturais intensos."
+        },
+        {
+          "text": "A fachada atual de Santiago de Compostela é a original românica.",
+          "isTrue": false,
+          "explanation": "A fachada do Obradoiro é barroca, do século XVIII, sobre estrutura românica."
+        }
+      ]
+    }
+  ]
+}

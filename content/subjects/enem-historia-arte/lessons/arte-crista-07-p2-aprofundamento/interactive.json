@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Santa Sofia, em Constantinopla, foi inaugurada em 537 sob o imperador:",
+      "options": [
+        "Constantino",
+        "Teodósio",
+        "Justiniano",
+        "Carlos Magno"
+      ],
+      "answerIndex": 2,
+      "explanation": "Justiniano mandou reconstruir Santa Sofia após a revolta de Nika, em 532."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento bizantino com seu sentido.",
+      "pairs": [
+        {
+          "term": "Pendentes",
+          "meaning": "triângulos curvos que apoiam a cúpula sobre o espaço quadrado"
+        },
+        {
+          "term": "Fundo dourado",
+          "meaning": "luz divina e eternidade, sem paisagem terrena"
+        },
+        {
+          "term": "Pantocrator",
+          "meaning": "Cristo Todo-Poderoso, representado na cúpula"
+        },
+        {
+          "term": "Theotokos",
+          "meaning": "Maria, Mãe de Deus, representada na ábside"
+        },
+        {
+          "term": "Ícone",
+          "meaning": "pintura sobre madeira, janela para o sagrado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os habitantes do Império Bizantino se chamavam romanos.",
+          "isTrue": true,
+          "explanation": "O nome bizantino foi criado depois, por historiadores."
+        },
+        {
+          "text": "Santa Sofia foi construída como mesquita.",
+          "isTrue": false,
+          "explanation": "Foi catedral cristã por mais de novecentos anos; virou mesquita após 1453."
+        },
+        {
+          "text": "A crise iconoclasta ocorreu entre 726 e 843.",
+          "isTrue": true,
+          "explanation": "Terminada com a vitória dos defensores das imagens."
+        },
+        {
+          "text": "Justiniano viveu durante a crise iconoclasta.",
+          "isTrue": false,
+          "explanation": "Justiniano é do século VI; o iconoclasmo, dos séculos VIII e IX."
+        }
+      ]
+    }
+  ]
+}
