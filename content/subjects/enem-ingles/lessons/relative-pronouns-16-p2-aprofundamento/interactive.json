@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the girl whose phone rang\", whose significa:",
+      "options": [
+        "quem é",
+        "cujo, de quem",
+        "onde",
+        "que objeto"
+      ],
+      "answerIndex": 1,
+      "explanation": "Whose marca posse: o celular da menina tocou."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu uso.",
+      "pairs": [
+        {
+          "term": "whose",
+          "meaning": "posse, cujo"
+        },
+        {
+          "term": "whom",
+          "meaning": "objeto formal de pessoa"
+        },
+        {
+          "term": "omissão",
+          "meaning": "pronome objeto some na restritiva"
+        },
+        {
+          "term": "vírgulas",
+          "meaning": "comentário, não identificação"
+        },
+        {
+          "term": "in which",
+          "meaning": "no qual, arranjo formal"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na oração não-restritiva, that é proibido.",
+          "isTrue": true,
+          "explanation": "Entre vírgulas só entram who, which, whose e where."
+        },
+        {
+          "text": "O pronome relativo sujeito pode ser omitido.",
+          "isTrue": false,
+          "explanation": "Só o objeto some; the woman who called precisa do who."
+        },
+        {
+          "text": "\"The workers, who were tired, stopped\" diz que todos pararam.",
+          "isTrue": true,
+          "explanation": "As vírgulas fazem da oração um comentário sobre todos."
+        },
+        {
+          "text": "Depois de preposição, usa-se to who no registro formal.",
+          "isTrue": false,
+          "explanation": "O formal exige to whom; who depois de preposição é erro."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

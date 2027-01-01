@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"would you like something to drink?\", o uso de something indica:",
+      "options": [
+        "dúvida sobre a existência da bebida",
+        "oferta, com expectativa de sim",
+        "negação da bebida",
+        "qualquer bebida, sem exceção"
+      ],
+      "answerIndex": 1,
+      "explanation": "Em ofertas e pedidos, some aparece mesmo em pergunta, porque quem oferece pressupõe a existência e espera o sim."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada expressão com seu sentido.",
+      "pairs": [
+        {
+          "term": "anyone can learn",
+          "meaning": "qualquer pessoa pode aprender"
+        },
+        {
+          "term": "anything else?",
+          "meaning": "mais alguma coisa?"
+        },
+        {
+          "term": "if you need anything",
+          "meaning": "se precisar de alguma coisa"
+        },
+        {
+          "term": "everybody else",
+          "meaning": "todos os outros"
+        },
+        {
+          "term": "can I have some water?",
+          "meaning": "pedido: pode me dar um pouco de água?"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Anyone em afirmativa pode significar qualquer pessoa.",
+          "isTrue": true,
+          "explanation": "Any afirmativo abre as opções: anyone can join é qualquer pessoa pode entrar."
+        },
+        {
+          "text": "Else vem antes do pronome, como em else something.",
+          "isTrue": false,
+          "explanation": "Else vem sempre depois: something else, anybody else, nowhere else."
+        },
+        {
+          "text": "Depois de if, o padrão é any: if you need anything.",
+          "isTrue": true,
+          "explanation": "A condição não afirma a existência, por isso atrai any."
+        },
+        {
+          "text": "Someone can help you e anyone can help you dizem exatamente o mesmo.",
+          "isTrue": false,
+          "explanation": "Someone afirma que existe uma pessoa capaz; anyone afirma que qualquer pessoa é capaz."
+        }
+      ]
+    }
+  ]
+}

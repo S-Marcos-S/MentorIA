@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"nobody was using the computers\", o sentido é:",
+      "options": [
+        "alguém usava os computadores",
+        "ninguém usava os computadores",
+        "todos usavam os computadores",
+        "alguém não usava um computador específico"
+      ],
+      "answerIndex": 1,
+      "explanation": "Nobody nega pessoas por completo, com verbo em forma afirmativa: ninguém usava os computadores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada composto com sua categoria e polaridade.",
+      "pairs": [
+        {
+          "term": "somebody",
+          "meaning": "pessoa afirmada: alguém"
+        },
+        {
+          "term": "anything",
+          "meaning": "coisa em pergunta ou negação"
+        },
+        {
+          "term": "nowhere",
+          "meaning": "lugar negado: lugar nenhum"
+        },
+        {
+          "term": "everything",
+          "meaning": "coisas totalizadas: tudo"
+        },
+        {
+          "term": "everywhere",
+          "meaning": "lugares totalizados: em toda parte"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "I did not see nobody é a forma padrão de dizer não vi ninguém.",
+          "isTrue": false,
+          "explanation": "O inglês padrão nega uma vez só: I did not see anybody ou I saw nobody."
+        },
+        {
+          "text": "No one se escreve em duas palavras.",
+          "isTrue": true,
+          "explanation": "No one é a exceção de grafia; os demais compostos são uma palavra só."
+        },
+        {
+          "text": "Something se refere a uma pessoa não identificada.",
+          "isTrue": false,
+          "explanation": "Thing marca coisa; pessoa é body ou one, como somebody e someone."
+        },
+        {
+          "text": "Every student significa cada aluno, sem exceção.",
+          "isTrue": true,
+          "explanation": "Every totaliza e pede substantivo singular: every student, every day."
+        }
+      ]
+    }
+  ]
+}

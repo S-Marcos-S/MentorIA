@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the bridge built in 1900 collapsed\", built é:",
+      "options": [
+        "o verbo principal",
+        "particípio que descreve a ponte",
+        "gerúndio de ação simultânea",
+        "substantivo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reduzida da passiva which was built; o verbo principal é collapsed."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada bloco com a relação que ele carrega.",
+      "pairs": [
+        {
+          "term": "as a result of which",
+          "meaning": "consequência"
+        },
+        {
+          "term": "in spite of which",
+          "meaning": "concessão"
+        },
+        {
+          "term": "by means of which",
+          "meaning": "instrumento"
+        },
+        {
+          "term": "most of whom",
+          "meaning": "fração do conjunto"
+        },
+        {
+          "term": "in which",
+          "meaning": "no qual, lugar ou contexto"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "\"Students living abroad\" equivale a students who live abroad.",
+          "isTrue": true,
+          "explanation": "Gerúndio reduzido vem da ativa com pronome sujeito."
+        },
+        {
+          "text": "\"Some of which\" afirma algo sobre o conjunto inteiro.",
+          "isTrue": false,
+          "explanation": "Some marca uma fração; generalizar é a pegadinha da parte pelo todo."
+        },
+        {
+          "text": "Particípio colado em substantivo, sem auxiliar, é descrição.",
+          "isTrue": true,
+          "explanation": "O verbo principal vem depois, conjugado."
+        },
+        {
+          "text": "\"In spite of which\" indica causa e efeito.",
+          "isTrue": false,
+          "explanation": "É concessão: apesar do que. Causa é as a result of which."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

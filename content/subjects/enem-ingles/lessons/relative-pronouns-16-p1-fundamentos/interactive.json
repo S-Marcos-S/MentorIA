@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"the teacher who explains grammar\", o pronome who se refere a:",
+      "options": [
+        "grammar",
+        "the teacher",
+        "the students",
+        "the school"
+      ],
+      "answerIndex": 1,
+      "explanation": "Who retoma pessoas e o antecedente imediato é the teacher."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada pronome com seu uso.",
+      "pairs": [
+        {
+          "term": "who",
+          "meaning": "pessoas"
+        },
+        {
+          "term": "which",
+          "meaning": "coisas e animais"
+        },
+        {
+          "term": "that",
+          "meaning": "pessoas e coisas, sem vírgulas"
+        },
+        {
+          "term": "where",
+          "meaning": "lugar-cenário"
+        },
+        {
+          "term": "what",
+          "meaning": "o que, sem antecedente"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em \"the song that I love\", o that é objeto da oração relativa.",
+          "isTrue": true,
+          "explanation": "Depois de that vem sujeito novo, I; logo that é objeto de love."
+        },
+        {
+          "text": "\"The man which called\" está correto porque which serve para tudo.",
+          "isTrue": false,
+          "explanation": "Pessoa pede who ou that; which é para coisas e animais."
+        },
+        {
+          "text": "A oração restritiva, sem vírgulas, identifica o antecedente.",
+          "isTrue": true,
+          "explanation": "Ela recorta o grupo e diz de qual pessoa ou coisa se fala."
+        },
+        {
+          "text": "\"The house where I live in\" está correto e completo.",
+          "isTrue": false,
+          "explanation": "Where já embute o in; a preposição no fim sobra."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

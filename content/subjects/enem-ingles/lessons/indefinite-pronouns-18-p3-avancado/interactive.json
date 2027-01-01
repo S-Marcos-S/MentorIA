@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em \"neither option was accepted\", o texto afirma que:",
+      "options": [
+        "uma das opções foi aceita",
+        "nenhuma das duas opções foi aceita",
+        "as duas opções foram aceitas",
+        "qualquer opção seria aceita"
+      ],
+      "answerIndex": 1,
+      "explanation": "Neither nega o par inteiro: nenhuma das duas opções foi aceita, com verbo no singular."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada forma com seu alcance.",
+      "pairs": [
+        {
+          "term": "none of them",
+          "meaning": "nenhum deles, dentro do grupo mencionado"
+        },
+        {
+          "term": "either of them",
+          "meaning": "qualquer um dos dois"
+        },
+        {
+          "term": "both options",
+          "meaning": "as duas opções"
+        },
+        {
+          "term": "every one of the samples",
+          "meaning": "cada uma das amostras"
+        },
+        {
+          "term": "everybody",
+          "meaning": "todo mundo, com verbo singular"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Everybody are here é a forma padrão.",
+          "isTrue": false,
+          "explanation": "Os compostos são singulares: everybody is here, mesmo com ideia de multidão."
+        },
+        {
+          "text": "None of the participants fala apenas dos participantes mencionados.",
+          "isTrue": true,
+          "explanation": "None delimita o conjunto conhecido, sem generalizar para fora do estudo."
+        },
+        {
+          "text": "Either e neither pressupõem um par de elementos.",
+          "isTrue": true,
+          "explanation": "Either é um ou outro dos dois; neither é nenhum dos dois."
+        },
+        {
+          "text": "Everyone e every one of them significam exatamente o mesmo.",
+          "isTrue": false,
+          "explanation": "Everyone é todo mundo; every one of é cada um de um conjunto delimitado."
+        }
+      ]
+    }
+  ]
+}
