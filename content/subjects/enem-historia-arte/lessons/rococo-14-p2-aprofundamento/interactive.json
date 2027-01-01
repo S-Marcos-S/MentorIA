@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A criação da categoria festa galante pela Academia, em 1717, revela que:",
+      "options": [
+        "a Academia proibiu temas de prazer",
+        "o gosto aristocrático já pesava mais que os gêneros oficiais",
+        "a pintura de história tinha sido abolida",
+        "Watteau pintava apenas temas religiosos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sem categoria para a obra de Watteau, a Academia inventou uma nova, reconhecendo o novo assunto galante."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Watteau",
+          "meaning": "festa galante e melancolia"
+        },
+        {
+          "term": "Boucher",
+          "meaning": "decorador oficial de Pompadour"
+        },
+        {
+          "term": "Fragonard",
+          "meaning": "autor de O Balanço"
+        },
+        {
+          "term": "Pompadour",
+          "meaning": "mecenas na corte de Luís XV"
+        },
+        {
+          "term": "Vigée Le Brun",
+          "meaning": "retratista de Maria Antonieta"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em O Balanço, um cupido pede silêncio e um sapato voa pelo ar.",
+          "isTrue": true,
+          "explanation": "São detalhes narrativos típicos da comédia galante de Fragonard."
+        },
+        {
+          "text": "Boucher foi o precursor melancólico que morreu em 1721.",
+          "isTrue": false,
+          "explanation": "Quem morreu em 1721 foi Watteau; Boucher é o apogeu oficial, décadas depois."
+        },
+        {
+          "text": "O rococó também decorou igrejas na Baviera e na Áustria.",
+          "isTrue": true,
+          "explanation": "Na Europa central, o vocabulário rococó serviu à religião católica."
+        },
+        {
+          "text": "As porcelanas de Sèvres e Meissen difundiram o gosto rococó.",
+          "isTrue": true,
+          "explanation": "Figuras galantes em miniatura espalharam o estilo pelas artes decorativas."
+        }
+      ]
+    }
+  ]
+}

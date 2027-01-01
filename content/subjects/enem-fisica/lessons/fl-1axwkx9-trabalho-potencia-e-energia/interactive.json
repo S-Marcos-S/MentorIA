@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Uma força de $50\\ \\mathrm{N}$ desloca um bloco por $4\\ \\mathrm{m}$, formando $60^{\\circ}$ com o deslocamento, com $\\cos 60^{\\circ} = 0{,}5$. O trabalho dessa força é:",
+      "options": [
+        "$200\\ \\mathrm{J}$",
+        "$50\\ \\mathrm{J}$",
+        "$100\\ \\mathrm{J}$",
+        "$0\\ \\mathrm{J}$"
+      ],
+      "answerIndex": 2,
+      "explanation": "$\\tau = F \\cdot d \\cdot \\cos\\theta = 50 \\cdot 4 \\cdot 0{,}5 = 100\\ \\mathrm{J}$. Esquecer o cosseno daria $200\\ \\mathrm{J}$."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada grandeza com sua expressão ou significado.",
+      "pairs": [
+        {
+          "term": "Trabalho de força constante",
+          "meaning": "$\\tau = F \\cdot d \\cdot \\cos\\theta$, em joules"
+        },
+        {
+          "term": "Energia cinética",
+          "meaning": "$E_c = \\dfrac{m \\cdot v^2}{2}$, energia do movimento"
+        },
+        {
+          "term": "Energia potencial gravitacional",
+          "meaning": "$E_{pg} = m \\cdot g \\cdot h$, depende da altura"
+        },
+        {
+          "term": "Energia potencial elástica",
+          "meaning": "$E_{pe} = \\dfrac{k \\cdot x^2}{2}$, depende da deformação"
+        },
+        {
+          "term": "Potência média",
+          "meaning": "$P = \\dfrac{\\Delta E}{\\Delta t}$, em watts"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Força perpendicular ao deslocamento realiza trabalho nulo.",
+          "isTrue": true,
+          "explanation": "O cosseno de $90^{\\circ}$ é zero, logo $\\tau = 0$."
+        },
+        {
+          "text": "Dobrar a velocidade dobra a energia cinética.",
+          "isTrue": false,
+          "explanation": "A velocidade entra ao quadrado: dobrá-la quadruplica $E_c$."
+        },
+        {
+          "text": "Sem dissipação, a energia mecânica se conserva e a trajetória não importa.",
+          "isTrue": true,
+          "explanation": "Só forças conservativas realizam trabalho, e o trabalho delas independe do caminho."
+        },
+        {
+          "text": "Quilowatt-hora é unidade de potência.",
+          "isTrue": false,
+          "explanation": "É unidade de energia: potência vezes tempo."
+        }
+      ]
+    }
+  ]
+}

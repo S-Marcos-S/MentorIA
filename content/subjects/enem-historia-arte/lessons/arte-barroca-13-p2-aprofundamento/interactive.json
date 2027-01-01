@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O naturalismo de Caravaggio escandalizou parte dos contemporâneos porque ele:",
+      "options": [
+        "pintava santos com corpos de pessoas comuns e imperfeitas",
+        "eliminava figuras humanas das cenas",
+        "usava apenas cores claras e suaves",
+        "copiava esculturas gregas sem alteração"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pés sujos, roupas gastas e rostos reais aproximavam o sagrado da vida comum, o que alguns julgaram inadequado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu autor ou recurso.",
+      "pairs": [
+        {
+          "term": "A vocação de São Mateus",
+          "meaning": "Caravaggio e a luz que aponta o escolhido"
+        },
+        {
+          "term": "Êxtase de Santa Teresa",
+          "meaning": "Bernini e a integração das artes"
+        },
+        {
+          "term": "Apolo e Dafne",
+          "meaning": "mármore no instante da metamorfose"
+        },
+        {
+          "term": "Judite de Artemisia",
+          "meaning": "caravaggismo com heroína de força própria"
+        },
+        {
+          "term": "Colunata de São Pedro",
+          "meaning": "urbanismo barroco que abraça a multidão"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Todo claro-escuro é automaticamente tenebrismo.",
+          "isTrue": false,
+          "explanation": "Tenebrismo é a radicalização: fundo quase negro e luz violenta e seletiva."
+        },
+        {
+          "text": "Bernini foi escultor, arquiteto e urbanista em Roma.",
+          "isTrue": true,
+          "explanation": "Baldaquino, Cátedra e colunata mostram essa atuação ampla."
+        },
+        {
+          "text": "Caravaggio é o mesmo Michelangelo da Capela Sistina.",
+          "isTrue": false,
+          "explanation": "Buonarroti é renascentista; Caravaggio viveu um século depois."
+        },
+        {
+          "text": "No Êxtase de Santa Teresa, arquitetura e luz fazem parte da obra.",
+          "isTrue": true,
+          "explanation": "Nicho, camarotes, raios e luz escondida compõem a encenação."
+        }
+      ]
+    }
+  ]
+}

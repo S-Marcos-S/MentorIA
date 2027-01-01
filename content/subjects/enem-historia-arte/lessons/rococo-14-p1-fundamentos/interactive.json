@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O rococó se diferencia do barroco principalmente por:",
+      "options": [
+        "usar apenas cores escuras e temas religiosos",
+        "ser uma arte popular e revolucionária",
+        "trocar o drama religioso pela leveza galante em cores pastel",
+        "retomar a simetria rígida da Antiguidade"
+      ],
+      "answerIndex": 2,
+      "explanation": "O rococó mantém curvas e ornamento, mas com cores pastel, escala íntima e temas de prazer aristocrático."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Rocaille",
+          "meaning": "ornamento de conchas e curvas"
+        },
+        {
+          "term": "Cores pastel",
+          "meaning": "rosa, azul-claro e verde-água"
+        },
+        {
+          "term": "Cena galante",
+          "meaning": "flerte e festa em jardim"
+        },
+        {
+          "term": "Watteau",
+          "meaning": "precursor das festas galantes"
+        },
+        {
+          "term": "O Balanço",
+          "meaning": "obra-símbolo de Fragonard"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O rococó floresceu na França do século XVIII, ligado à aristocracia.",
+          "isTrue": true,
+          "explanation": "Ele é a arte da corte de Luís XV e dos salões parisienses."
+        },
+        {
+          "text": "As cores típicas do rococó são escuras, com forte claro-escuro dramático.",
+          "isTrue": false,
+          "explanation": "Predominam tons pastel e luz difusa; o drama de luz é barroco."
+        },
+        {
+          "text": "O nome rococó deriva de rocaille, ornamento de conchas e pedras.",
+          "isTrue": true,
+          "explanation": "A palavra francesa designava esse enfeite de grutas e jardins."
+        },
+        {
+          "text": "O rococó foi uma arte de protesto popular contra a monarquia.",
+          "isTrue": false,
+          "explanation": "Ele celebrava o modo de vida da aristocracia e foi criticado pelos iluministas."
+        }
+      ]
+    }
+  ]
+}

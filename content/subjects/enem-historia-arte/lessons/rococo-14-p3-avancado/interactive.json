@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Juramento dos Horácios, de David, funcionou como manifesto contra o rococó porque trocou:",
+      "options": [
+        "a pintura a óleo pela aquarela",
+        "curvas e flerte por linhas retas, Antiguidade e virtude cívica",
+        "a França pela Inglaterra",
+        "o retrato pela paisagem"
+      ],
+      "answerIndex": 1,
+      "explanation": "O neoclassicismo reagiu à leveza galante com sobriedade moral e modelos greco-romanos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Diderot",
+          "meaning": "crítica iluminista ao rococó"
+        },
+        {
+          "term": "David",
+          "meaning": "neoclassicismo cívico"
+        },
+        {
+          "term": "Aleijadinho",
+          "meaning": "São Francisco de Ouro Preto"
+        },
+        {
+          "term": "Mestre Ataíde",
+          "meaning": "forro de anjos em cores claras"
+        },
+        {
+          "term": "André Soares",
+          "meaning": "rococó português no Minho"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "No Brasil, o rococó se combinou com a tradição barroca na arte religiosa mineira.",
+          "isTrue": true,
+          "explanation": "É o barroco mineiro tardio, com leveza e cores claras em igrejas e forros."
+        },
+        {
+          "text": "Aleijadinho foi um artista da corte francesa enviado ao Brasil.",
+          "isTrue": false,
+          "explanation": "Ele era mineiro, filho de africana escravizada, e trabalhou para irmandades religiosas."
+        },
+        {
+          "text": "A Revolução Francesa de 1789 encerrou o mundo que encomendava cenas galantes.",
+          "isTrue": true,
+          "explanation": "Sem aristocracia patrona, o rococó perdeu função e prestígio na França."
+        },
+        {
+          "text": "O neoclassicismo nasceu antes do rococó e foi substituído por ele.",
+          "isTrue": false,
+          "explanation": "O neoclassicismo é reação posterior, da segunda metade do século XVIII."
+        }
+      ]
+    }
+  ]
+}

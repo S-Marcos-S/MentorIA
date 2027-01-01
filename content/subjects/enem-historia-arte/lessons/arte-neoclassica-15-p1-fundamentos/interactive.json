@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A fórmula de Winckelmann para o ideal clássico era:",
+      "options": [
+        "excesso, movimento e êxtase religioso",
+        "nobre simplicidade e serena grandeza",
+        "curvas sensuais e prazer decorativo",
+        "cor vibrante e pincelada solta"
+      ],
+      "answerIndex": 1,
+      "explanation": "Winckelmann definiu a beleza grega pela contenção digna: nobre simplicidade e serena grandeza, contra o exagero barroco e a frivolidade do Rococó."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada marco com seu sentido.",
+      "pairs": [
+        {
+          "term": "Pompeia e Herculano",
+          "meaning": "escavações que revelaram a Antiguidade"
+        },
+        {
+          "term": "Iluminismo",
+          "meaning": "razão, crítica e cidadania"
+        },
+        {
+          "term": "O Juramento dos Horácios",
+          "meaning": "virtude cívica em David, 1784"
+        },
+        {
+          "term": "Canova",
+          "meaning": "mármore branco e beleza ideal"
+        },
+        {
+          "term": "Rococó",
+          "meaning": "frivolidade decorativa da corte"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Neoclassicismo valoriza o desenho preciso e o contorno nítido.",
+          "isTrue": true,
+          "explanation": "A linha manda sobre a cor, com superfície lisa e composição ordenada."
+        },
+        {
+          "text": "David pintava romanos antigos apenas para fugir dos problemas do seu tempo.",
+          "isTrue": false,
+          "explanation": "O passado clássico era espelho moral e político para criticar o presente."
+        },
+        {
+          "text": "As escavações de Pompeia começaram no século XVIII.",
+          "isTrue": true,
+          "explanation": "Pompeia passou a ser escavada a partir de 1748, e Herculano desde 1738."
+        },
+        {
+          "text": "A emoção está totalmente ausente da arte neoclássica.",
+          "isTrue": false,
+          "explanation": "A emoção existe, mas contida, digna e subordinada ao dever."
+        }
+      ]
+    }
+  ]
+}

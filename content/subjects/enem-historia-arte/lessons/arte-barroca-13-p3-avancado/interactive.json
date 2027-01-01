@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na Holanda protestante do século XVII, a pintura dependia sobretudo de:",
+      "options": [
+        "encomendas papais para basílicas",
+        "compradores burgueses, corporações e colecionadores",
+        "apenas da corte de Filipe IV",
+        "missões jesuítas nas Américas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sem corte central forte e com igrejas avessas a imagens devocionais, o mercado burguês sustentava os pintores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra ou centro com sua marca.",
+      "pairs": [
+        {
+          "term": "A ronda noturna",
+          "meaning": "retrato coletivo de milícia em movimento"
+        },
+        {
+          "term": "As meninas",
+          "meaning": "espelho, olhares e pintor na cena"
+        },
+        {
+          "term": "Rubens",
+          "meaning": "Flandres católica de corpos volumosos"
+        },
+        {
+          "term": "Autorretratos de Rembrandt",
+          "meaning": "registro do envelhecimento ao longo da vida"
+        },
+        {
+          "term": "Rococó",
+          "meaning": "suavização leve e íntima do Barroco"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Barroco foi exclusivamente católico e contrarreformista.",
+          "isTrue": false,
+          "explanation": "A Holanda protestante produziu um capítulo central do período."
+        },
+        {
+          "text": "A ronda noturna é um retrato coletivo de milícia cívica.",
+          "isTrue": true,
+          "explanation": "O título posterior engana: é retrato de grupo encenado com movimento e luz."
+        },
+        {
+          "text": "Em As meninas, o espectador ocupa o lugar dos monarcas refletidos.",
+          "isTrue": true,
+          "explanation": "Olhares e espelho colocam quem vê na posição do rei e da rainha."
+        },
+        {
+          "text": "Rococó e Barroco são exatamente o mesmo estilo.",
+          "isTrue": false,
+          "explanation": "O rococó é mais leve, íntimo e típico do século XVIII."
+        }
+      ]
+    }
+  ]
+}

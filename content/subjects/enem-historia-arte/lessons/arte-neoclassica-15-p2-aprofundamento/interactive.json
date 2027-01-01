@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Em A Morte de Marat, de 1793, David usa a forma clássica para:",
+      "options": [
+        "denunciar a Revolução com horror",
+        "transformar Marat em mártir laico da República",
+        "celebrar o luxo da corte",
+        "imitar uma fotografia neutra"
+      ],
+      "answerIndex": 1,
+      "explanation": "Corpo idealizado, pose de Pietà e contenção sacralizam o revolucionário assassinado como mártir republicano."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu sentido.",
+      "pairs": [
+        {
+          "term": "A Morte de Sócrates",
+          "meaning": "serenidade diante da condenação"
+        },
+        {
+          "term": "Napoleão atravessando os Alpes",
+          "meaning": "glória imperial em forma clássica"
+        },
+        {
+          "term": "A Grande Odalisca",
+          "meaning": "linha pura de Ingres, 1814"
+        },
+        {
+          "term": "Paulina Borghese",
+          "meaning": "mármore ideal de Canova"
+        },
+        {
+          "term": "Igreja da Madeleine",
+          "meaning": "templo grego em Paris"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "David serviu à Revolução e depois a Napoleão com a mesma linguagem clássica.",
+          "isTrue": true,
+          "explanation": "A forma clássica emprestou legitimidade à República e, depois, ao Império."
+        },
+        {
+          "text": "A Grande Odalisca é romântica porque o tema é oriental e sensual.",
+          "isTrue": false,
+          "explanation": "O tratamento é de linha pura e frieza calculada: Neoclassicismo tardio de Ingres."
+        },
+        {
+          "text": "Ingres defendia o desenho contra a cor de Delacroix.",
+          "isTrue": true,
+          "explanation": "A disputa linha contra cor opõe Ingres, neoclássico, a Delacroix, romântico."
+        },
+        {
+          "text": "Canova foi um escultor da Grécia antiga.",
+          "isTrue": false,
+          "explanation": "Canova viveu entre 1757 e 1822 e reviveu o ideal antigo com técnica moderna."
+        }
+      ]
+    }
+  ]
+}

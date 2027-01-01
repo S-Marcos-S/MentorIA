@@ -1,41 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Conservação de energia e mola",
-    "question": "Um bloco é lançado por uma mola em superfície sem atrito, de modo que a energia potencial elástica kx²/2 se converte integralmente em energia cinética mv²/2. Mantida a massa do bloco, qual alteração eleva exatamente a quatro vezes sua velocidade final?",
+    "topic": "Trabalho de uma força",
+    "question": "Uma força constante de $50\\ \\mathrm{N}$ desloca um bloco por $4\\ \\mathrm{m}$ em linha reta, formando $60^{\\circ}$ com o deslocamento. Adote $\\cos 60^{\\circ} = 0{,}5$. O trabalho dessa força é:",
     "options": [
-      "Quadruplicar a deformação, mantendo a mesma mola, pois a velocidade final é proporcional à deformação.",
-      "Dobrar a constante elástica e dobrar a deformação, pois os dois efeitos se somam até quadruplicar a velocidade.",
-      "Quadruplicar a constante elástica, mantendo a deformação, pois a velocidade cresce na mesma proporção de k.",
-      "Dobrar a deformação, mantendo a mesma mola, pois a velocidade cresce na mesma proporção da energia armazenada."
+      "$200\\ \\mathrm{J}$",
+      "$25\\ \\mathrm{J}$",
+      "$100\\ \\mathrm{J}$",
+      "$400\\ \\mathrm{J}$",
+      "$0\\ \\mathrm{J}$"
     ],
-    "answerIndex": 0,
-    "explanation": "Igualando mv²/2 a kx²/2, obtém-se que v é proporcional a x e à raiz quadrada de k; logo, quadruplicar x, sem trocar a mola, quadruplica v. Quadruplicar k é tentador, mas só dobra v, pois k entra sob raiz quadrada na relação."
+    "answerIndex": 2,
+    "explanation": "$\\tau = F \\cdot d \\cdot \\cos\\theta = 50 \\cdot 4 \\cdot 0{,}5 = 100\\ \\mathrm{J}$. O valor $200\\ \\mathrm{J}$ esquece o cosseno; $0\\ \\mathrm{J}$ valeria apenas para força perpendicular.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Colisões",
-    "question": "Dois carrinhos colidem em um trilho, com forças externas desprezíveis, e passam a se mover juntos após o choque. Comparando os instantes imediatamente antes e depois da colisão, o que ocorre com a quantidade de movimento total e com a energia cinética total?",
+    "topic": "Energia cinética",
+    "question": "Um corpo de massa $2\\ \\mathrm{kg}$ move-se a $10\\ \\mathrm{m/s}$. Sua energia cinética é:",
     "options": [
-      "A quantidade de movimento total diminui, mas a energia cinética total se conserva, pois parte do movimento é dissipada na deformação.",
-      "A quantidade de movimento total se conserva, mas a energia cinética total diminui, com perda máxima nesse tipo de colisão.",
-      "A quantidade de movimento total se conserva e a energia cinética total só diminui se houver força externa durante a colisão.",
-      "A quantidade de movimento total e a energia cinética total se conservam, pois a conservação de uma garante a conservação da outra."
+      "$100\\ \\mathrm{J}$",
+      "$20\\ \\mathrm{J}$",
+      "$200\\ \\mathrm{J}$",
+      "$50\\ \\mathrm{J}$",
+      "$10\\ \\mathrm{J}$"
     ],
-    "answerIndex": 1,
-    "explanation": "Como as forças externas são desprezíveis e os corpos permanecem juntos, trata-se de colisão completamente inelástica: a quantidade de movimento total se conserva, mas a energia cinética sofre perda máxima por dissipação na deformação. Conservar a quantidade de movimento não implica conservar a energia cinética, erro de quem aplica as características da colisão elástica."
+    "answerIndex": 0,
+    "explanation": "$E_c = \\dfrac{m \\cdot v^2}{2} = \\dfrac{2 \\cdot 100}{2} = 100\\ \\mathrm{J}$. Esquecer o quadrado daria $20\\ \\mathrm{J}$; esquecer a divisão por dois daria $200\\ \\mathrm{J}$.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Potência e rendimento",
-    "question": "Um motor eleva água até um reservatório situado acima do rio. A potência útil, associada ao aumento da energia potencial gravitacional da água, deve ser de 800 W, e o rendimento do motor é de 0,80. Qual deve ser a potência total fornecida ao motor?",
+    "topic": "Energia potencial gravitacional",
+    "question": "Uma caixa de $5\\ \\mathrm{kg}$ é colocada a $4\\ \\mathrm{m}$ de altura em relação ao solo. Com $g = 10\\ \\mathrm{m/s^2}$, sua energia potencial gravitacional em relação ao solo é:",
     "options": [
-      "1.000 W",
-      "640 W",
-      "800 W",
-      "960 W"
+      "$20\\ \\mathrm{J}$",
+      "$50\\ \\mathrm{J}$",
+      "$100\\ \\mathrm{J}$",
+      "$200\\ \\mathrm{J}$",
+      "$400\\ \\mathrm{J}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$E_{pg} = m \\cdot g \\cdot h = 5 \\cdot 10 \\cdot 4 = 200\\ \\mathrm{J}$. Os demais valores omitem um dos fatores ou duplicam o produto.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Potência média",
+    "question": "Um motor realiza um trabalho de $600\\ \\mathrm{J}$ em $3\\ \\mathrm{s}$, de modo uniforme. Sua potência média é:",
+    "options": [
+      "$1800\\ \\mathrm{W}$",
+      "$200\\ \\mathrm{W}$",
+      "$600\\ \\mathrm{W}$",
+      "$100\\ \\mathrm{W}$",
+      "$300\\ \\mathrm{W}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$P = \\dfrac{\\tau}{\\Delta t} = \\dfrac{600}{3} = 200\\ \\mathrm{W}$. Multiplicar em vez de dividir daria $1800\\ \\mathrm{W}$, que confunde potência com energia.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-5",
+    "topic": "Rendimento",
+    "question": "Um motor recebe potência total de $1000\\ \\mathrm{W}$ e entrega potência útil de $800\\ \\mathrm{W}$. Seu rendimento e sua potência dissipada são, respectivamente:",
+    "options": [
+      "$125\\%$ e $200\\ \\mathrm{W}$",
+      "$20\\%$ e $800\\ \\mathrm{W}$",
+      "$80\\%$ e $800\\ \\mathrm{W}$",
+      "$20\\%$ e $200\\ \\mathrm{W}$",
+      "$80\\%$ e $200\\ \\mathrm{W}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "$\\eta = \\dfrac{800}{1000} = 0{,}80 = 80\\%$ e $P_{\\text{dissipada}} = 1000 - 800 = 200\\ \\mathrm{W}$. Rendimento de $125\\%$ trocaria útil e total, o que é impossível.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-6",
+    "topic": "Conservação da energia mecânica",
+    "question": "Uma esfera parte do repouso e desce, sem atrito, uma altura de $5\\ \\mathrm{m}$ até o solo. Com $g = 10\\ \\mathrm{m/s^2}$, sua velocidade ao chegar ao solo é:",
+    "options": [
+      "$5\\ \\mathrm{m/s}$",
+      "$50\\ \\mathrm{m/s}$",
+      "$10\\ \\mathrm{m/s}$",
+      "$25\\ \\mathrm{m/s}$",
+      "$100\\ \\mathrm{m/s}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sem dissipação, $m \\cdot g \\cdot h = \\dfrac{m \\cdot v^2}{2}$, logo $v = \\sqrt{2 \\cdot g \\cdot h} = \\sqrt{2 \\cdot 10 \\cdot 5} = 10\\ \\mathrm{m/s}$. A massa se cancela e a forma da rampa não importa.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-7",
+    "topic": "Energia potencial elástica",
+    "question": "Uma mola de constante elástica $k = 200\\ \\mathrm{N/m}$ é comprimida de $0{,}10\\ \\mathrm{m}$. A energia potencial elástica armazenada é:",
+    "options": [
+      "$1\\ \\mathrm{J}$",
+      "$2\\ \\mathrm{J}$",
+      "$10\\ \\mathrm{J}$",
+      "$20\\ \\mathrm{J}$",
+      "$0{,}5\\ \\mathrm{J}$"
     ],
     "answerIndex": 0,
-    "explanation": "Como rendimento = Pútil/Ptotal, tem-se Ptotal = 800/0,80 = 1.000 W, dos quais 200 W correspondem à potência dissipada. Multiplicar 800 por 0,80, obtendo 640 W, inverte a relação e daria uma potência total menor que a útil."
+    "explanation": "$E_{pe} = \\dfrac{k \\cdot x^2}{2} = \\dfrac{200 \\cdot 0{,}01}{2} = 1\\ \\mathrm{J}$. Esquecer o quadrado da deformação inflaria o resultado para $10\\ \\mathrm{J}$ ou $20\\ \\mathrm{J}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Teorema da energia cinética",
+    "question": "Um bloco de $2\\ \\mathrm{kg}$ tem sua velocidade aumentada de $3\\ \\mathrm{m/s}$ para $5\\ \\mathrm{m/s}$. O trabalho da força resultante nesse intervalo é:",
+    "options": [
+      "$4\\ \\mathrm{J}$",
+      "$34\\ \\mathrm{J}$",
+      "$8\\ \\mathrm{J}$",
+      "$25\\ \\mathrm{J}$",
+      "$16\\ \\mathrm{J}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "$\\tau_{\\text{resultante}} = \\Delta E_c = \\dfrac{2 \\cdot 25}{2} - \\dfrac{2 \\cdot 9}{2} = 25 - 9 = 16\\ \\mathrm{J}$. Usar só a energia final daria $25\\ \\mathrm{J}$; somar as energias daria $34\\ \\mathrm{J}$.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Potência e rendimento",
+    "question": "Uma bomba eleva $3\\,600\\ \\mathrm{kg}$ de água por hora a $30\\ \\mathrm{m}$ de altura, com $g = 10\\ \\mathrm{m/s^2}$ e rendimento de $75\\%$. A potência total que deve ser fornecida à bomba é:",
+    "options": [
+      "$300\\ \\mathrm{W}$",
+      "$400\\ \\mathrm{W}$",
+      "$225\\ \\mathrm{W}$",
+      "$600\\ \\mathrm{W}$",
+      "$1200\\ \\mathrm{W}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "A energia útil por hora é $3\\,600 \\cdot 10 \\cdot 30 = 1\\,080\\,000\\ \\mathrm{J}$; dividindo por $3\\,600\\ \\mathrm{s}$, a potência útil é $300\\ \\mathrm{W}$. Com rendimento de $75\\%$, $P_{\\text{total}} = \\dfrac{300}{0{,}75} = 400\\ \\mathrm{W}$. O valor $225\\ \\mathrm{W}$ multiplicaria pelo rendimento em vez de dividir.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Potência de uma força",
+    "question": "Um veículo é empurrado por uma força constante de $2\\,000\\ \\mathrm{N}$ na direção e no sentido de sua velocidade de $15\\ \\mathrm{m/s}$. A potência instantânea dessa força é:",
+    "options": [
+      "$133\\ \\mathrm{W}$",
+      "$15\\ \\mathrm{kW}$",
+      "$2\\ \\mathrm{kW}$",
+      "$30\\ \\mathrm{kW}$",
+      "$60\\ \\mathrm{kW}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$P = F \\cdot v = 2\\,000 \\cdot 15 = 30\\,000\\ \\mathrm{W} = 30\\ \\mathrm{kW}$. Dividir força por velocidade não tem significado físico aqui, e $15\\ \\mathrm{kW}$ usaria metade da força.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Dissipação de energia",
+    "question": "Um bloco de $4\\ \\mathrm{kg}$ parte do repouso a $5\\ \\mathrm{m}$ de altura e chega ao solo a $8\\ \\mathrm{m/s}$, com $g = 10\\ \\mathrm{m/s^2}$. A energia mecânica dissipada na descida foi de:",
+    "options": [
+      "$200\\ \\mathrm{J}$",
+      "$128\\ \\mathrm{J}$",
+      "$72\\ \\mathrm{J}$",
+      "$328\\ \\mathrm{J}$",
+      "$0\\ \\mathrm{J}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "A energia mecânica inicial é $E_{pg} = 4 \\cdot 10 \\cdot 5 = 200\\ \\mathrm{J}$ e a final é $E_c = \\dfrac{4 \\cdot 64}{2} = 128\\ \\mathrm{J}$. A diferença, $200 - 128 = 72\\ \\mathrm{J}$, foi dissipada em energia térmica e outras formas.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Rendimento e elevação",
+    "question": "Um motor de potência total $2\\ \\mathrm{kW}$ e rendimento de $80\\%$ eleva uma carga a $10\\ \\mathrm{m}$ de altura em $10\\ \\mathrm{s}$, com velocidade praticamente constante e $g = 10\\ \\mathrm{m/s^2}$. A massa da carga é:",
+    "options": [
+      "$200\\ \\mathrm{kg}$",
+      "$100\\ \\mathrm{kg}$",
+      "$80\\ \\mathrm{kg}$",
+      "$160\\ \\mathrm{kg}$",
+      "$250\\ \\mathrm{kg}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "A potência útil é $0{,}80 \\cdot 2000 = 1600\\ \\mathrm{W}$ e a energia útil em $10\\ \\mathrm{s}$ é $16\\,000\\ \\mathrm{J}$. Como $E_{pg} = m \\cdot g \\cdot h = m \\cdot 10 \\cdot 10$, resulta $m = 160\\ \\mathrm{kg}$. Ignorar o rendimento daria $200\\ \\mathrm{kg}$.",
+    "difficulty": "dificil"
   }
 ]

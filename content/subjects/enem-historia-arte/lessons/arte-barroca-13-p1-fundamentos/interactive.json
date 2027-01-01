@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Concílio de Trento, no contexto da Contrarreforma, defendeu as imagens religiosas porque elas deveriam:",
+      "options": [
+        "ser retiradas das igrejas",
+        "substituir todos os rituais",
+        "ensinar e comover os fiéis",
+        "servir apenas como decoração neutra"
+      ],
+      "answerIndex": 2,
+      "explanation": "Trento reafirmou o uso das imagens como meio de ensino e devoção, contra as críticas protestantes."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Tenebrismo",
+          "meaning": "fundo escuro e luz seletiva violenta"
+        },
+        {
+          "term": "Contrarreforma",
+          "meaning": "resposta católica à Reforma Protestante"
+        },
+        {
+          "term": "Absolutismo",
+          "meaning": "poder concentrado exibido em espetáculo"
+        },
+        {
+          "term": "Diagonal",
+          "meaning": "composição que sugere ação e movimento"
+        },
+        {
+          "term": "Naturalismo",
+          "meaning": "corpos reais sem idealização"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A ornamentação barroca tinha função de comunicar fé e poder.",
+          "isTrue": true,
+          "explanation": "Ouro, curvas e esplendor persuadiam fiéis e exibiam autoridade."
+        },
+        {
+          "text": "O Barroco buscava o mesmo equilíbrio sereno do Renascimento clássico.",
+          "isTrue": false,
+          "explanation": "Ele troca serenidade por tensão, movimento e drama."
+        },
+        {
+          "text": "Toda arte barroca foi católica e italiana.",
+          "isTrue": false,
+          "explanation": "Houve barrocos espanhol, flamengo e holandês protestante, entre outros."
+        },
+        {
+          "text": "Caravaggio e Bernini são nomes centrais do Barroco italiano.",
+          "isTrue": true,
+          "explanation": "Um marca a pintura pelo tenebrismo; o outro, escultura e arquitetura teatrais."
+        }
+      ]
+    }
+  ]
+}

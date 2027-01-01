@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A mesma forma clássica serviu à Revolução e a Napoleão porque ela vendia sobretudo:",
+      "options": [
+        "um conteúdo político fixo e imutável",
+        "autoridade, permanência e razão",
+        "frivolidade decorativa de corte",
+        "emoção descontrolada"
+      ],
+      "answerIndex": 1,
+      "explanation": "O classicismo empresta legitimidade a projetos opostos: o que ele comunica é ordem e autoridade."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel.",
+      "pairs": [
+        {
+          "term": "Missão Francesa, 1816",
+          "meaning": "funda o ensino acadêmico no Brasil"
+        },
+        {
+          "term": "Jean-Baptiste Debret",
+          "meaning": "aquarelas do cotidiano e da escravidão"
+        },
+        {
+          "term": "Grandjean de Montigny",
+          "meaning": "arquitetura de colunas no Rio"
+        },
+        {
+          "term": "Academia Imperial",
+          "meaning": "instituição do ensino oficial, 1826"
+        },
+        {
+          "term": "Arcadismo",
+          "meaning": "paralelo literário do gosto clássico"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As aquarelas de Debret são fontes neutras e transparentes da realidade.",
+          "isTrue": false,
+          "explanation": "São documentos valiosos, mas feitos com olhar europeu e convenções acadêmicas."
+        },
+        {
+          "text": "No Brasil, a pintura romântica usou a Academia para construir identidade nacional.",
+          "isTrue": true,
+          "explanation": "Meirelles e Pedro Américo fizeram grande pintura histórica dentro da instituição acadêmica."
+        },
+        {
+          "text": "As estátuas antigas eram originalmente pintadas em cores vivas.",
+          "isTrue": true,
+          "explanation": "A brancura absoluta do mármore é uma invenção moderna, celebrada pelo Neoclassicismo."
+        },
+        {
+          "text": "A Missão Francesa chegou ao Brasil em 1500, com os portugueses.",
+          "isTrue": false,
+          "explanation": "Ela chegou em 1816, amparada por dom João VI, já no período joanino."
+        }
+      ]
+    }
+  ]
+}
