@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A terceira fase modernista, pós-1945, caracteriza-se principalmente por:",
+      "options": [
+        "ruptura humorística com o passado",
+        "rigor formal, introspecção e experimentação com a linguagem",
+        "apenas denúncia da seca nordestina",
+        "retorno integral ao Parnasianismo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pós-1945, o Modernismo amadurece: rigor, mergulho interior e trabalho intenso sobre a palavra."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com sua assinatura.",
+      "pairs": [
+        {
+          "term": "Guimarães Rosa",
+          "meaning": "sertão simbólico e linguagem inventiva"
+        },
+        {
+          "term": "Clarice Lispector",
+          "meaning": "fluxo de consciência e epifania"
+        },
+        {
+          "term": "João Cabral",
+          "meaning": "pedra, faca e verso rigoroso"
+        },
+        {
+          "term": "Riobaldo",
+          "meaning": "narrador de Grande Sertão: Veredas"
+        },
+        {
+          "term": "Severino",
+          "meaning": "retirante de Morte e Vida Severina"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A epifania clariceana costuma nascer de um fato banal e desorganizar a personagem.",
+          "isTrue": true,
+          "explanation": "Um detalhe mínimo detona uma percepção máxima, sem consolo garantido."
+        },
+        {
+          "text": "Cabral é indiferente ao sofrimento porque escreve com secura.",
+          "isTrue": false,
+          "explanation": "A secura é o instrumento da denúncia: forma rigorosa contra o sentimentalismo."
+        },
+        {
+          "text": "O sertão de Rosa é apenas cenário folclórico.",
+          "isTrue": false,
+          "explanation": "É espaço simbólico e filosófico, onde se cruzam bem, mal e destino."
+        },
+        {
+          "text": "Rosa inventa, Clarice interrompe e Cabral corta resume os três gestos sobre a palavra.",
+          "isTrue": true,
+          "explanation": "Criar a palavra, quebrar a frase e aparar o verso são as assinaturas do trio."
+        }
+      ]
+    }
+  ]
+}

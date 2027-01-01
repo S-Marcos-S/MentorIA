@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A antropofagia tropicalista propõe, diante da cultura estrangeira:",
+      "options": [
+        "recusá-la para preservar a pureza nacional",
+        "copiá-la fielmente",
+        "devorá-la e reinventá-la à brasileira",
+        "ignorá-la por completo"
+      ],
+      "answerIndex": 2,
+      "explanation": "Nem cópia submissa, nem recusa nacionalista: devorar e transformar, como propôs Oswald de Andrade."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel na Tropicália.",
+      "pairs": [
+        {
+          "term": "Caetano Veloso",
+          "meaning": "formulador de ideias e autor de Alegria, Alegria"
+        },
+        {
+          "term": "Gal Costa",
+          "meaning": "grande voz do movimento"
+        },
+        {
+          "term": "Os Mutantes",
+          "meaning": "rock, psicodelia e humor"
+        },
+        {
+          "term": "Rogério Duprat",
+          "meaning": "arranjos de vanguarda com orquestra"
+        },
+        {
+          "term": "Tom Zé",
+          "meaning": "experimentação de sons e palavras"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Oswald de Andrade participou dos festivais de 1967 ao lado de Caetano.",
+          "isTrue": false,
+          "explanation": "Oswald é de 1928 e inspira o movimento; não participou dele."
+        },
+        {
+          "text": "A guitarra elétrica foi um dos símbolos do choque tropicalista.",
+          "isTrue": true,
+          "explanation": "Nacionalistas a viam como alienação; tropicalistas a devoravam na mistura."
+        },
+        {
+          "text": "O disco-manifesto do movimento é de 1968.",
+          "isTrue": true,
+          "explanation": "Tropicália ou Panis et Circencis foi lançado em 1968."
+        },
+        {
+          "text": "A crítica tropicalista era só panfleto direto contra o regime.",
+          "isTrue": false,
+          "explanation": "A crítica vinha por alegoria, ironia, colagem e forma."
+        }
+      ]
+    }
+  ]
+}

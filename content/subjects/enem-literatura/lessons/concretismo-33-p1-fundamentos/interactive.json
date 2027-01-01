@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Num poema concreto, o branco da página é:",
+      "options": [
+        "fundo vazio sem função",
+        "parte do sentido do poema",
+        "erro de diagramação",
+        "espaço para o leitor escrever"
+      ],
+      "answerIndex": 1,
+      "explanation": "No Concretismo, posição e branco significam: distância, silêncio ou solidão podem nascer do espaço."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "palavra-objeto",
+          "meaning": "palavra com corpo visual e sonoro"
+        },
+        {
+          "term": "verbivocovisual",
+          "meaning": "verbal, vocal e visual juntos"
+        },
+        {
+          "term": "ideograma",
+          "meaning": "ideia nascida da vizinhança de peças"
+        },
+        {
+          "term": "Noigandres",
+          "meaning": "grupo e revista de 1952"
+        },
+        {
+          "term": "decomposição",
+          "meaning": "palavras reveladas dentro da palavra"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Concretismo brasileiro nasce nos anos 1950, com o grupo Noigandres.",
+          "isTrue": true,
+          "explanation": "Grupo e revista em 1952; exposição em 1956; manifesto em 1958."
+        },
+        {
+          "text": "Todo poema curto é um poema concreto.",
+          "isTrue": false,
+          "explanation": "O que define é a exploração material da palavra e do espaço, não a brevidade."
+        },
+        {
+          "text": "A disposição gráfica enfeita o poema, mas não altera o sentido.",
+          "isTrue": false,
+          "explanation": "A forma constrói o significado: é a marca verbivocovisual."
+        },
+        {
+          "text": "O poema concreto dialoga com cartaz e publicidade.",
+          "isTrue": true,
+          "explanation": "Concisão e impacto visual ligam o poema à comunicação da cidade moderna."
+        }
+      ]
+    }
+  ]
+}

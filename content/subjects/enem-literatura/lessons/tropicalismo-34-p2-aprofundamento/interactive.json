@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Citar um produto numa letra tropicalista significa, em geral:",
+      "options": [
+        "propaganda do produto",
+        "colagem que expõe a cultura de massa",
+        "elogio ao regime",
+        "falta de tema para a canção"
+      ],
+      "answerIndex": 1,
+      "explanation": "A citação é transformada pelo contexto e alegoriza as contradições do país."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada mecanismo com seu efeito.",
+      "pairs": [
+        {
+          "term": "colagem",
+          "meaning": "sentido pelo choque de fragmentos"
+        },
+        {
+          "term": "paródia do brega",
+          "meaning": "ironia contra a hierarquia de gosto"
+        },
+        {
+          "term": "alegoria",
+          "meaning": "retrato simbólico do Brasil"
+        },
+        {
+          "term": "arranjo de Duprat",
+          "meaning": "orquestra comentando a letra"
+        },
+        {
+          "term": "ironia",
+          "meaning": "celebrar e criticar ao mesmo tempo"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A paródia tropicalista desprezava o público popular.",
+          "isTrue": false,
+          "explanation": "O alvo era a hierarquia de gosto da elite, não o ouvinte."
+        },
+        {
+          "text": "Poesia concreta e Cinema Novo dialogam com a Tropicália.",
+          "isTrue": true,
+          "explanation": "Montagem, palavra-objeto e alegoria vêm dessas vanguardas."
+        },
+        {
+          "text": "A alegoria tropicalista mostra arcaico e moderno simultâneos.",
+          "isTrue": true,
+          "explanation": "Tempos sobrepostos são a tese sobre o Brasil."
+        },
+        {
+          "text": "O arranjo orquestral era fundo neutro, sem sentido.",
+          "isTrue": false,
+          "explanation": "Em Duprat, o arranjo participa do argumento da canção."
+        }
+      ]
+    }
+  ]
+}

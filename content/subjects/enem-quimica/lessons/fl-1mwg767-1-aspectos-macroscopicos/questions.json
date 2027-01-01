@@ -1,119 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "1 - Aspectos macroscópicos — Misturas e fases",
-    "question": "Dois sistemas são preparados: I, com álcool, água e óleo; II, com água, areia, óleo e serragem. Um estudante conclui que o número de fases será, necessariamente, igual ao número de substâncias misturadas. Considerando a classificação das misturas, a avaliação correta é:",
+    "topic": "Matéria e energia",
+    "question": "Uma pedra, o ar de um balão e a luz de uma lâmpada são comparados. A classificação correta é:",
     "options": [
-      "I é bifásico e II é polifásico, de modo que I já contraria a conclusão do estudante.",
-      "I é bifásico e II é trifásico, de modo que apenas II contraria a conclusão do estudante.",
-      "I é monofásico e II é polifásico, de modo que I já contraria a conclusão do estudante.",
-      "I é trifásico e II é polifásico, confirmando a conclusão do estudante nos dois sistemas."
+      "os três são matéria, pois ocupam espaço.",
+      "pedra e ar são matéria; luz é energia.",
+      "apenas a pedra é matéria; ar e luz são energia.",
+      "pedra e luz são matéria; ar é energia.",
+      "os três são energia, pois produzem mudança."
     ],
-    "answerIndex": 0,
-    "explanation": "Álcool, água e óleo formam um conjunto bifásico, embora sejam três substâncias, enquanto água, areia, óleo e serragem formam uma mistura polifásica. A alternativa mais tentadora classifica o sistema II como trifásico, o que está incorreto; além disso, o sistema I já refuta a igualdade necessária entre número de substâncias e número de fases."
+    "answerIndex": 1,
+    "explanation": "Matéria tem massa e volume, como pedra e ar. Luz é forma de energia, capacidade de produzir mudança, sem ser matéria. O ar engana por ser invisível, mas tem massa e ocupa volume.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "1 - Aspectos macroscópicos — Separação de misturas",
-    "question": "Um técnico precisa: I, reter partículas sólidas suspensas em um líquido ao fazê-lo atravessar um meio permeável; II, separar componentes líquidos de densidades diferentes; III, separar uma mistura homogênea cujos componentes têm pontos de ebulição diferentes, recuperando a fração que evapora. Os processos adequados, na ordem I, II e III, são:",
+    "topic": "Estados físicos",
+    "question": "Um material mantém volume definido, mas assume a forma do recipiente que o contém. Seu estado físico é:",
     "options": [
-      "filtração; decantação; evaporação.",
-      "filtração; destilação simples; decantação.",
-      "filtração; decantação; destilação simples.",
-      "decantação; filtração; destilação simples."
+      "sólido, pois as partículas estão fixas.",
+      "gasoso, pois ocupa todo o espaço.",
+      "plasma, pois perdeu elétrons.",
+      "líquido, pois as partículas deslizam próximas.",
+      "sólido, pois tem volume definido."
     ],
-    "answerIndex": 2,
-    "explanation": "A filtração retém o sólido suspenso em líquido, a decantação explora a diferença de densidades e a destilação simples explora a diferença de pontos de ebulição. A alternativa com evaporação em III é tentadora, mas a evaporação busca evaporar a parte líquida, não acumulá-la ou recuperá-la, como exige a tarefa."
+    "answerIndex": 3,
+    "explanation": "Volume definido com forma variável é a assinatura do líquido. O sólido também define a forma, e o gás não define nem forma nem volume.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "1 - Aspectos macroscópicos — Leis ponderais",
-    "question": "Numa reação completa e sem sobras, 4 g de A reagem com 6 g de B, formando 10 g de C. Repetindo a mesma reação com 8 g de A, também sem sobras, e aplicando conjuntamente as leis de Lavoisier e de Proust, as massas de B consumida e de C formada serão, respectivamente:",
+    "topic": "Mudanças de estado",
+    "question": "A naftalina colocada no armário diminui de tamanho sem deixar poça líquida. A mudança de estado envolvida é:",
     "options": [
-      "8 g e 16 g.",
-      "6 g e 14 g.",
-      "12 g e 20 g.",
-      "12 g e 10 g."
+      "fusão.",
+      "evaporação.",
+      "condensação.",
+      "solidificação.",
+      "sublimação."
+    ],
+    "answerIndex": 4,
+    "explanation": "Passagem direta do sólido ao gasoso, sem passar pelo líquido, é sublimação. Evaporação partiria de um líquido.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Fenômenos físicos e químicos",
+    "question": "Entre as situações a seguir, a que corresponde a um fenômeno químico é:",
+    "options": [
+      "cortar um papel em tiras.",
+      "derreter gelo em um copo.",
+      "queimar álcool em uma lamparina.",
+      "amassar uma lata de alumínio.",
+      "dissolver açúcar em água."
     ],
     "answerIndex": 2,
-    "explanation": "Pela lei de Proust, dobrar a massa de A de 4 g para 8 g exige dobrar a de B, de 6 g para 12 g, mantendo a proporção; pela lei de Lavoisier, formam-se 8 g + 12 g = 20 g de C. A alternativa de 6 g e 14 g é tentadora porque conserva a massa total, mas mantém B inalterado e viola as proporções constantes."
+    "explanation": "Queimar álcool forma substâncias novas, como gás carbônico e água. As demais mudam forma, tamanho, estado ou dispersão, sem alterar a constituição.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-1-fl-11t",
-    "topic": "Gases: difusão e efusão",
-    "question": "Em um laboratório, um frasco aberto de substância volátil, sem qualquer orifício estreito, tem seu vapor disperso pelo ambiente; simultaneamente, um gás contido em recipiente pressurizado escapa lentamente por um microfuro na parede desse recipiente. Considerando o deslocamento de maior para menor pressão, os dois fenômenos são, respectivamente:",
+    "id": "q-5",
+    "topic": "Evidências de reação",
+    "question": "Ao misturar duas soluções incolores, forma-se um sólido branco que se deposita no fundo do recipiente. Esse sólido é chamado de:",
     "options": [
-      "difusão nos dois casos, pois ambos os deslocamentos ocorrem de maior para menor pressão.",
-      "efusão, pela dispersão do vapor no ambiente, e difusão, pela passagem do gás pelo microfuro.",
-      "efusão nos dois casos, pois ambos os deslocamentos ocorrem de maior para menor pressão.",
-      "difusão, pela dispersão do vapor no ambiente, e efusão, pela passagem do gás pelo microfuro."
-    ],
-    "answerIndex": 3,
-    "explanation": "A dispersão do vapor pelo ambiente é difusão, enquanto a passagem do gás por um pequeno orifício, o microfuro, é efusão, ambas de maior para menor pressão. A alternativa que classifica os dois casos como difusão é tentadora porque acerta o sentido do deslocamento, mas ignora que o microfuro caracteriza a efusão."
-  },
-  {
-    "id": "q-2-fl-11t",
-    "topic": "Energia de ionização e eletroafinidade",
-    "question": "Dois átomos neutros sofrem processos distintos: no processo I, um átomo perde um elétron; no processo II, outro átomo recebe um elétron. Considerando a energia envolvida e o íon formado em cada processo, assinale a alternativa correta.",
-    "options": [
-      "I: energia de ionização absorvida, formando cátion; II: eletroafinidade liberada, formando ânion.",
-      "I: energia de ionização liberada, formando ânion; II: eletroafinidade absorvida, formando cátion.",
-      "I: energia de ionização absorvida, formando ânion; II: eletroafinidade liberada, formando cátion.",
-      "I: eletroafinidade liberada, formando cátion; II: energia de ionização absorvida, formando ânion."
+      "precipitado, evidência de reação química.",
+      "condensado, evidência de fusão.",
+      "sublimado, evidência de vaporização.",
+      "destilado, evidência de ebulição.",
+      "cristal de gelo, evidência de solidificação."
     ],
     "answerIndex": 0,
-    "explanation": "Perder elétron corresponde à energia de ionização, que é absorvida e forma cátion; receber elétron corresponde à eletroafinidade, que é liberada e forma ânion. A alternativa mais tentadora acerta absorção e liberação de energia, mas troca cátion e ânion entre os processos."
+    "explanation": "Sólido insolúvel formado na mistura de soluções é precipitado, evidência clássica de reação química. Não houve mudança de estado de uma substância pura.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-3-fl-11t",
-    "topic": "Gases: densidade gasosa",
-    "question": "Um gás de massa molar 49,2 g/mol encontra-se a 2 atm e 27 °C. Utilizando d = P.M/R.T, com R = 0,082, a densidade gasosa desse gás é:",
+    "id": "q-6",
+    "topic": "Mudanças de estado",
+    "question": "Gotinhas de água surgem na parte externa de uma garrafa retirada da geladeira, sem que a garrafa esteja furada. A explicação correta é:",
     "options": [
-      "4,4",
-      "4,0",
-      "2,0",
-      "44,4"
+      "a água atravessou o vidro por impenetrabilidade.",
+      "o vapor de água do ar condensou sobre a superfície fria.",
+      "o gelo interno sublimou para fora da garrafa.",
+      "a água da garrafa evaporou e voltou como líquido.",
+      "ocorreu uma reação entre o vidro e o ar."
     ],
     "answerIndex": 1,
-    "explanation": "A temperatura deve ser convertida para kelvin: Tk = 27 + 273 = 300 K; assim, d = 2 × 49,2/(0,082 × 300) = 4,0. O valor 44,4 é a pegadinha clássica de usar diretamente 27 °C na fórmula, sem a conversão para kelvin."
+    "explanation": "O vapor de água presente no ar perde energia ao tocar a superfície fria e condensa. É mudança de estado, fenômeno físico, sem vazamento.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-1-fl-mfl",
-    "topic": "Propriedades coligativas e pressão de vapor",
-    "question": "Dois sistemas fechados estão em equilíbrio líquido-vapor à mesma temperatura: I contém água pura em recipiente estreito; II contém água com NaCl concentrado em recipiente largo, de maior superfície de contato. Comparando II com I, é correto afirmar que:",
+    "id": "q-7",
+    "topic": "Propriedades da matéria",
+    "question": "Para identificar se um líquido incolor desconhecido é água ou álcool, as propriedades mais úteis são:",
     "options": [
-      "A PMV de II é maior, pois a maior superfície eleva só a evaporação, sem elevar a condensação, e a TE de II é menor que a de I.",
-      "A PMV de II é menor e sua TE também é menor, pois se forma menos vapor, ao passo que sua TF é maior que a de I pela presença do NaCl.",
-      "A PMV de II é menor, pois a maior superfície eleva evaporação e condensação juntas, sem alterá-la, e a TE de II é maior, com TF menor.",
-      "A PMV de II é igual à de I, pois a maior superfície compensa o efeito do soluto, embora a TE de II seja maior e sua TF, menor."
-    ],
-    "answerIndex": 2,
-    "explanation": "O soluto não volátil diminui a PMV, eleva a TE e reduz a TF, e maior concentração acentua a queda da PMV. A alternativa B é tentadora, mas a maior superfície não compensa esse efeito, pois eleva evaporação e condensação juntas, sem alterar a PMV."
-  },
-  {
-    "id": "q-2-fl-mfl",
-    "topic": "Diagrama de fases e fluido supercrítico",
-    "question": "Uma substância inicialmente na área 3 do diagrama de fases é comprimida em duas situações: X, antes do ponto crítico, e Y, depois do ponto crítico. Considerando o comportamento descrito para vapor e gás, o resultado esperado é:",
-    "options": [
-      "Em X, obtém-se líquido, da área 2; em Y, fluido supercrítico com duas fases separadas, partículas afastadas como no gás e interações fortes como no líquido.",
-      "Em X, obtém-se líquido, da área 2; em Y, fluido supercrítico de uma só fase, com partículas próximas como no líquido e interações fracas como no gás.",
-      "Em X e em Y, obtém-se líquido, da área 2, pois a compressão sempre condensa a área 3, mesmo quando as densidades de líquido e vapor se igualam.",
-      "Em X, obtém-se fluido supercrítico de uma só fase; em Y, líquido, da área 2, com partículas próximas como no líquido e interações fracas como no gás."
-    ],
-    "answerIndex": 1,
-    "explanation": "Antes do ponto crítico, o vapor da área 3 comprimido passa ao líquido da área 2; depois dele, o gás gera fluido supercrítico, pois as densidades de líquido e vapor se igualam e resta uma só fase. A alternativa D erra ao manter duas fases separadas e inverter proximidade das partículas e intensidade das interações."
-  },
-  {
-    "id": "q-3-fl-mfl",
-    "topic": "Coloides: Tyndall, browniano e liofilia",
-    "question": "Maionese, feita de vinagre e azeite com lecitina, e gelatina são coloides examinados com um feixe de luz e deixados em repouso prolongado. A análise correta desses sistemas é:",
-    "options": [
-      "A maionese é liofila, com interações favoráveis entre disperso e dispersante, e a gelatina é liofoba, exigindo emulsificante; ambas espalham a luz pelo efeito Tyndall.",
-      "Ambos são muito estáveis e a luz os atravessa sem espalhamento, embora o movimento browniano, constante, lento e aleatório, dificulte a decantação.",
-      "Ambos espalham a luz pelo efeito Tyndall, mas o movimento browniano acelera sua decantação e suas partículas grandes conduzem bem eletricidade sob ddp.",
-      "A maionese é liofoba e exige lecitina como emulsificante, a gelatina é liofila e, em ambas, o movimento browniano dificulta a decantação e há efeito Tyndall."
+      "massa e volume da amostra.",
+      "inércia e impenetrabilidade.",
+      "divisibilidade e compressibilidade.",
+      "ponto de ebulição e densidade.",
+      "elasticidade e volume do recipiente."
     ],
     "answerIndex": 3,
-    "explanation": "A maionese é liofoba, sem interações favoráveis entre disperso e dispersante, por isso requer lecitina; a gelatina é liofila, com interações favoráveis. A alternativa A inverte essa classificação, embora acerte o espalhamento da luz no efeito Tyndall, e o movimento browniano dificulta a decantação."
+    "explanation": "Propriedades específicas, como ponto de ebulição e densidade, são próprias de cada substância e permitem identificá-la. Propriedades gerais são comuns a toda matéria e não distinguem materiais.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Densidade",
+    "question": "Um bloco de massa 270 g ocupa volume de 100 mL. Sua densidade e seu comportamento em água, de densidade 1,0 g/mL, são:",
+    "options": [
+      "0,37 g/mL; flutua.",
+      "2,7 g/mL; flutua.",
+      "27 g/mL; afunda.",
+      "0,37 g/mL; afunda.",
+      "2,7 g/mL; afunda."
+    ],
+    "answerIndex": 4,
+    "explanation": "d = m/V = 270/100 = 2,7 g/mL, maior que a da água, logo o bloco afunda. Inverter a divisão gera o distrator 0,37 g/mL.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-9",
+    "topic": "Fenômenos físicos e químicos",
+    "question": "Um estudante afirma que toda formação de bolhas indica reação química. O contraexemplo correto é:",
+    "options": [
+      "a água fervendo em uma panela.",
+      "o comprimido efervescente em água.",
+      "o enferrujamento de um prego.",
+      "a queima de um papel.",
+      "o escurecimento de uma maçã cortada."
+    ],
+    "answerIndex": 0,
+    "explanation": "Na ebulição, as bolhas são vapor da própria água: mudança de estado, fenômeno físico. O efervescente confirma a afirmação em vez de refutá-la.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-10",
+    "topic": "Densidade",
+    "question": "Dois objetos têm a mesma massa de 1 kg: um de algodão e outro de chumbo. Sobre suas densidades, é correto afirmar que:",
+    "options": [
+      "são iguais, pois as massas são iguais.",
+      "a do algodão é maior, pois ele ocupa mais volume.",
+      "a do chumbo é maior, pois ele ocupa menos volume para a mesma massa.",
+      "dependem apenas da temperatura ambiente.",
+      "são iguais às da água, pois ambos afundam."
+    ],
+    "answerIndex": 2,
+    "explanation": "Com massas iguais, menor volume significa maior densidade, pela relação d = m/V. O chumbo ocupa volume muito menor que o algodão, logo é mais denso. Massa sozinha não decide densidade.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-11",
+    "topic": "Estados físicos e pressão",
+    "question": "Em uma panela de pressão, a água ferve a temperatura maior que 100 °C, cozinhando os alimentos mais rápido. Isso ocorre porque o aumento da pressão:",
+    "options": [
+      "transforma a água em outra substância.",
+      "diminui a agitação das partículas até zero.",
+      "elimina a vaporização da água.",
+      "dificulta a saída das partículas para o estado gasoso, elevando o ponto de ebulição.",
+      "converte o vapor em plasma."
+    ],
+    "answerIndex": 3,
+    "explanation": "Maior pressão sobre o líquido exige temperatura mais alta para que as partículas escapem como vapor, elevando o ponto de ebulição. A substância continua sendo água: é fenômeno físico.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Evidências e critério",
+    "question": "Vidro quebrado dificilmente volta a ser uma garrafa, e algumas reações podem ocorrer nos dois sentidos conforme as condições. Diante disso, o critério seguro para classificar um fenômeno como químico é:",
+    "options": [
+      "ser irreversível.",
+      "ser rápido e visível.",
+      "liberar calor obrigatoriamente.",
+      "mudar de estado físico.",
+      "formar substâncias novas, diferentes das iniciais."
+    ],
+    "answerIndex": 4,
+    "explanation": "Reversibilidade e velocidade são pistas, não critérios: há fenômeno físico difícil de reverter e reação reversível. O critério é a formação de substâncias novas.",
+    "difficulty": "dificil"
   }
 ]

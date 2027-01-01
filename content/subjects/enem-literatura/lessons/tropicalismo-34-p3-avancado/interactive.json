@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Após o AI-5, Caetano e Gil foram:",
+      "options": [
+        "premiados pelo regime",
+        "presos e depois exilados",
+        "contratados pela televisão oficial",
+        "fundadores da Jovem Guarda"
+      ],
+      "answerIndex": 1,
+      "explanation": "Presos no fim de 1968, partiram para o exílio em Londres em 1969."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada movimento vizinho com seu traço.",
+      "pairs": [
+        {
+          "term": "canção de protesto",
+          "meaning": "letra explícita e refrão mobilizador"
+        },
+        {
+          "term": "Bossa Nova",
+          "meaning": "intimismo sofisticado e elegante"
+        },
+        {
+          "term": "Jovem Guarda",
+          "meaning": "rock jovem e comercial"
+        },
+        {
+          "term": "poesia marginal",
+          "meaning": "anos 1970 e livro mimeografado"
+        },
+        {
+          "term": "manguebeat",
+          "meaning": "antropofagia retomada nos anos 1990"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os tropicalistas defendiam a pureza nacional contra o estrangeiro.",
+          "isTrue": false,
+          "explanation": "Defendiam a devoração; a pureza era a posição dos críticos."
+        },
+        {
+          "text": "O exílio de Caetano e Gil foi em Londres.",
+          "isTrue": true,
+          "explanation": "Deixaram o Brasil em 1969 e retornaram em 1972."
+        },
+        {
+          "text": "A poesia marginal é anterior à Tropicália.",
+          "isTrue": false,
+          "explanation": "Ela é dos anos 1970, posterior aos festivais de 1967."
+        },
+        {
+          "text": "O manguebeat retomou a antropofagia tropicalista.",
+          "isTrue": true,
+          "explanation": "Maracatu, rock e eletrônica misturados sem hierarquia."
+        }
+      ]
+    }
+  ]
+}

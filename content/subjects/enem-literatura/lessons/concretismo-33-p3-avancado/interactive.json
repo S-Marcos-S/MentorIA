@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que o Concretismo nasceu com a internet é:",
+      "options": [
+        "correto, pois é poesia de tela",
+        "um anacronismo: ele nasce na página e antecipa o digital",
+        "correto apenas para Augusto de Campos",
+        "uma característica do Neoconcretismo"
+      ],
+      "answerIndex": 1,
+      "explanation": "O movimento é dos anos 1950, na página impressa; seus procedimentos antecipam a poesia digital."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada referência com seu papel na genealogia concretista.",
+      "pairs": [
+        {
+          "term": "Mallarmé",
+          "meaning": "palavras espalhadas pela página"
+        },
+        {
+          "term": "Ezra Pound",
+          "meaning": "teoria do ideograma"
+        },
+        {
+          "term": "Oswald de Andrade",
+          "meaning": "concisão e poema-piada"
+        },
+        {
+          "term": "Ferreira Gullar",
+          "meaning": "ruptura neoconcreta de 1959"
+        },
+        {
+          "term": "Tropicalismo",
+          "meaning": "herdeiro na música e na cultura de massa"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Qualquer interpretação de um poema concreto é válida, pois a leitura é livre.",
+          "isTrue": false,
+          "explanation": "A leitura precisa de âncora em evidências da forma."
+        },
+        {
+          "text": "O poema concreto pode migrar de suporte mantendo a estrutura verbivocovisual.",
+          "isTrue": true,
+          "explanation": "A identidade está na estrutura, não só no papel: cartaz, objeto ou tela."
+        },
+        {
+          "text": "Ferreira Gullar permaneceu concretista ortodoxo até o fim.",
+          "isTrue": false,
+          "explanation": "Ele rompeu e liderou o Neoconcretismo em 1959."
+        },
+        {
+          "text": "Críticas de formalismo e frieza acompanham o movimento desde o início.",
+          "isTrue": true,
+          "explanation": "A tensão entre inovação formal e comunicação é parte do debate concretista."
+        }
+      ]
+    }
+  ]
+}

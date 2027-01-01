@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Afirmar que os três autores formaram um grupo organizado, com manifesto comum da geração de 45, é:",
+      "options": [
+        "correto, eles assinaram um manifesto em 1945",
+        "incorreto: o rótulo estrito é de poetas do rigor e o amplo é classificação posterior",
+        "correto apenas para Rosa e Clarice",
+        "incorreto porque viveram em séculos diferentes"
+      ],
+      "answerIndex": 1,
+      "explanation": "Não houve grupo nem manifesto comum; geração de 45 estrita nomeia poetas, e o sentido amplo abriga os prosadores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada final típico com seu autor.",
+      "pairs": [
+        {
+          "term": "final em abertura, travessia contínua",
+          "meaning": "Guimarães Rosa"
+        },
+        {
+          "term": "final em suspensão, personagem transformada",
+          "meaning": "Clarice Lispector"
+        },
+        {
+          "term": "final em fresta, nascimento concreto",
+          "meaning": "João Cabral"
+        },
+        {
+          "term": "pacto sem confirmação",
+          "meaning": "Grande Sertão: Veredas"
+        },
+        {
+          "term": "estrela irônica na morte",
+          "meaning": "A Hora da Estrela"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A epifania clariceana é um momento bonito de autoconhecimento com lição final.",
+          "isTrue": false,
+          "explanation": "Ela desorganiza e expõe, sem consolo nem manual."
+        },
+        {
+          "text": "O verso medido de Cabral é volta ingênua ao Parnasianismo.",
+          "isTrue": false,
+          "explanation": "É escolha consciente de construção e denúncia."
+        },
+        {
+          "text": "Palavras absolutas como apenas e sempre, aplicadas ao trio, costumam marcar distrator.",
+          "isTrue": true,
+          "explanation": "A diversidade de gestos recusa generalizações absolutas."
+        },
+        {
+          "text": "Nos três autores, o universal nasce do concreto bem trabalhado.",
+          "isTrue": true,
+          "explanation": "Sertão, objeto banal e rio pobre viram pergunta humana geral."
+        }
+      ]
+    }
+  ]
+}

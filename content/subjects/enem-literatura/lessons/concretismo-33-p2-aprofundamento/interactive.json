@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na sintaxe espacial do poema concreto, quem liga as palavras é:",
+      "options": [
+        "a proximidade no espaço da página",
+        "a conjunção subordinativa",
+        "a rima entre os versos",
+        "a pontuação tradicional"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sem conectivos, vizinhança e afastamento no espaço criam as relações de sentido."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada movimento com seu traço distintivo.",
+      "pairs": [
+        {
+          "term": "Concretismo",
+          "meaning": "palavra-objeto verbivocovisual"
+        },
+        {
+          "term": "Neoconcretismo",
+          "meaning": "obra sensível e participativa"
+        },
+        {
+          "term": "Poesia-práxis",
+          "meaning": "palavra-ação com compromisso social"
+        },
+        {
+          "term": "Poema-processo",
+          "meaning": "signos gráficos, palavra dispensável"
+        },
+        {
+          "term": "Decomposição",
+          "meaning": "palavras reveladas dentro da palavra"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Neoconcretismo reagiu ao que via como frieza e rigor excessivo do Concretismo.",
+          "isTrue": true,
+          "explanation": "Manifesto de Ferreira Gullar em 1959, defendendo sensibilidade e participação."
+        },
+        {
+          "text": "O poema-processo mantém a palavra sempre no centro, como o Concretismo.",
+          "isTrue": false,
+          "explanation": "Ele radicaliza o visual e pode dispensar a palavra, usando signos e procedimentos."
+        },
+        {
+          "text": "Na poesia-práxis, experimentação formal e compromisso social coexistem.",
+          "isTrue": true,
+          "explanation": "A palavra-ação de Mário Chamie não volta ao verso tradicional."
+        },
+        {
+          "text": "Descrever só o tema do poema basta para acertar a questão.",
+          "isTrue": false,
+          "explanation": "É preciso nomear o mecanismo gráfico e ligá-lo ao efeito de sentido."
+        }
+      ]
+    }
+  ]
+}

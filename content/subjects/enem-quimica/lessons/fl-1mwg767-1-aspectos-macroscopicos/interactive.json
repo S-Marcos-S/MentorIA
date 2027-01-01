@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um gás dentro de um recipiente fechado ocupa todo o espaço disponível porque suas partículas:",
+      "options": [
+        "estão fixas e organizadas",
+        "deslizam mantendo o volume",
+        "estão afastadas e em alta agitação",
+        "perderam todos os elétrons"
+      ],
+      "answerIndex": 2,
+      "explanation": "No estado gasoso as partículas estão afastadas e se movem livremente, sem forma nem volume próprios."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada mudança de estado com sua descrição.",
+      "pairs": [
+        {
+          "term": "Fusão",
+          "meaning": "sólido para líquido"
+        },
+        {
+          "term": "Condensação",
+          "meaning": "gasoso para líquido"
+        },
+        {
+          "term": "Sublimação",
+          "meaning": "sólido direto para gasoso"
+        },
+        {
+          "term": "Solidificação",
+          "meaning": "líquido para sólido"
+        },
+        {
+          "term": "Vaporização",
+          "meaning": "líquido para gasoso"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Ferver água é um fenômeno químico porque surgem bolhas.",
+          "isTrue": false,
+          "explanation": "Na ebulição as bolhas são vapor da própria água: mudança de estado, fenômeno físico."
+        },
+        {
+          "text": "Enferrujar ferro é fenômeno químico porque forma substância nova.",
+          "isTrue": true,
+          "explanation": "A ferrugem é uma substância diferente do ferro inicial."
+        },
+        {
+          "text": "A densidade de uma gota de água pura é menor que a de um litro de água pura.",
+          "isTrue": false,
+          "explanation": "Densidade não depende da quantidade da amostra, à mesma temperatura."
+        },
+        {
+          "text": "Mudança de cor pode ser evidência de reação química.",
+          "isTrue": true,
+          "explanation": "Mudança de cor é uma das evidências clássicas, junto com gás, precipitado, luz e calor."
+        }
+      ]
+    }
+  ]
+}
