@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um conto corta entre notícia, bilhete e depoimento, sem ordem linear. O procedimento é:",
+      "options": [
+        "fragmentação e colagem",
+        "narração onisciente linear",
+        "métrica clássica",
+        "descrição romântica"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cortes e mistura de materiais formam fragmentação/colagem, marca contemporânea."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu significado.",
+      "pairs": [
+        {
+          "term": "fragmentação",
+          "meaning": "narrativa em pedaços e vozes"
+        },
+        {
+          "term": "paródia",
+          "meaning": "imitação com distância crítica"
+        },
+        {
+          "term": "metaficção",
+          "meaning": "ficção que expõe sua construção"
+        },
+        {
+          "term": "escrevivência",
+          "meaning": "escrita da vivência negra coletiva"
+        },
+        {
+          "term": "intertextualidade",
+          "meaning": "conversa entre textos"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Fragmentação é apenas desorganização sem sentido.",
+          "isTrue": false,
+          "explanation": "Os cortes produzem sentido: memória, versões em conflito e vida urbana."
+        },
+        {
+          "text": "Paródia pode ser crítica séria, não só humor.",
+          "isTrue": true,
+          "explanation": "A paródia contesta discursos e estereótipos."
+        },
+        {
+          "text": "Cultura de massa no texto é estratégia estética e crítica.",
+          "isTrue": true,
+          "explanation": "Mídia entra como tema, forma e crítica."
+        },
+        {
+          "text": "Modernismo e pós-modernismo são sinônimos perfeitos.",
+          "isTrue": false,
+          "explanation": "Há continuidade e diferença de atitude diante da tradição."
+        }
+      ]
+    }
+  ]
+}

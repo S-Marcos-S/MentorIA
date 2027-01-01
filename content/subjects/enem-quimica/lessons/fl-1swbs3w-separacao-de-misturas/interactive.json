@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Água com sal totalmente dissolvido e água com areia são, respectivamente, misturas:",
+      "options": [
+        "heterogênea e homogênea",
+        "homogênea e heterogênea",
+        "ambas homogêneas",
+        "ambas heterogêneas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sal dissolvido forma uma única fase, mistura homogênea. Areia forma uma segunda fase visível, mistura heterogênea."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada método com a propriedade que ele explora.",
+      "pairs": [
+        {
+          "term": "Peneiração (tamisação)",
+          "meaning": "tamanho dos grãos"
+        },
+        {
+          "term": "Decantação",
+          "meaning": "diferença de densidade"
+        },
+        {
+          "term": "Dissolução fracionada",
+          "meaning": "solubilidade de um dos sólidos"
+        },
+        {
+          "term": "Separação magnética",
+          "meaning": "atração por ímã"
+        },
+        {
+          "term": "Destilação fracionada",
+          "meaning": "temperaturas de ebulição diferentes"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Filtrar água do mar em papel de filtro retira o sal dissolvido.",
+          "isTrue": false,
+          "explanation": "O filtro só retém sólido não dissolvido; o sal dissolvido atravessa com a água."
+        },
+        {
+          "text": "Na destilação simples, o líquido é condensado e recuperado.",
+          "isTrue": true,
+          "explanation": "O vapor passa pelo condensador e volta a ser líquido; na evaporação, ele se perde."
+        },
+        {
+          "text": "Alumínio e cobre são separados de uma mistura com um ímã comum.",
+          "isTrue": false,
+          "explanation": "Só materiais ferromagnéticos, como ferro, cobalto e níquel, são atraídos."
+        },
+        {
+          "text": "Na floculação, flocos gelatinosos de hidróxido de alumínio agregam a sujeira da água.",
+          "isTrue": true,
+          "explanation": "Os flocos agrupam as partículas finas para depois sedimentarem na decantação."
+        }
+      ]
+    }
+  ]
+}

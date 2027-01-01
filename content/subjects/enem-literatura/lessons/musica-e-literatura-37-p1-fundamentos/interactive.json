@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Numa letra cantada por uma intérprete, mas escrita na voz de um operário, quem fala no texto é:",
+      "options": [
+        "a intérprete, em sua vida real",
+        "o eu lírico, persona construída pela letra",
+        "o compositor, contando a própria biografia",
+        "o público que ouve a canção"
+      ],
+      "answerIndex": 1,
+      "explanation": "O eu lírico é a voz construída pelo texto, uma máscara poética, e não se confunde com cantor ou compositor."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu significado.",
+      "pairs": [
+        {
+          "term": "Eu lírico",
+          "meaning": "voz que fala dentro da letra"
+        },
+        {
+          "term": "Refrão",
+          "meaning": "parte repetida que concentra a ideia central"
+        },
+        {
+          "term": "Intertextualidade",
+          "meaning": "diálogo da canção com outro texto"
+        },
+        {
+          "term": "Personificação",
+          "meaning": "dar ação humana a algo abstrato"
+        },
+        {
+          "term": "Repetição com variação",
+          "meaning": "verso que volta com palavra trocada e mostra mudança"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Conhecer a melodia dispensa ler o fragmento impresso na prova.",
+          "isTrue": false,
+          "explanation": "O texto da questão é o recorte; a memória da música pode enganar."
+        },
+        {
+          "text": "A gíria numa letra pode marcar quem fala e de onde fala.",
+          "isTrue": true,
+          "explanation": "Variação linguística é parte do sentido, não erro."
+        },
+        {
+          "text": "Metáfora deve ser lida sempre ao pé da letra.",
+          "isTrue": false,
+          "explanation": "A imagem transfere sentido; a leitura literal é pegadinha."
+        },
+        {
+          "text": "Cartola e Lupicínio são nomes ligados ao samba.",
+          "isTrue": true,
+          "explanation": "Cartola, da Mangueira, e Lupicínio, da dor de cotovelo, fundam a poética do samba."
+        }
+      ]
+    }
+  ]
+}

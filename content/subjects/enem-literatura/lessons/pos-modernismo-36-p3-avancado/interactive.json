@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Imitar um discurso oficial para expô-lo ao ridículo é:",
+      "options": [
+        "paródia",
+        "paráfrase fiel",
+        "alusão vaga",
+        "resumo"
+      ],
+      "answerIndex": 0,
+      "explanation": "Imitação com distância crítica é paródia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua definição.",
+      "pairs": [
+        {
+          "term": "paráfrase",
+          "meaning": "reformular mantendo o sentido"
+        },
+        {
+          "term": "metaficção",
+          "meaning": "ficção que expõe sua construção"
+        },
+        {
+          "term": "colagem",
+          "meaning": "incorporar materiais de outros gêneros"
+        },
+        {
+          "term": "lugar de enunciação",
+          "meaning": "lugar social de onde se fala"
+        },
+        {
+          "term": "grandes narrativas",
+          "meaning": "explicações totais contestadas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Superfície irônica é sempre adesão do narrador.",
+          "isTrue": false,
+          "explanation": "Pode ser citação do discurso criticado."
+        },
+        {
+          "text": "Autores-ponte exigem ler marcas internas, não só datas.",
+          "isTrue": true,
+          "explanation": "Clarice e Lygia atravessam fases."
+        },
+        {
+          "text": "Metaficção histórica nega todos os fatos.",
+          "isTrue": false,
+          "explanation": "Ela contesta a versão única e os apagamentos."
+        },
+        {
+          "text": "Gíria isolada prova pós-modernismo.",
+          "isTrue": false,
+          "explanation": "Decide o conjunto de procedimentos."
+        }
+      ]
+    }
+  ]
+}

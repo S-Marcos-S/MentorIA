@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O trocadilho cálice e cale-se, de Chico e Gil, denuncia principalmente:",
+      "options": [
+        "o gosto por bebidas em festas",
+        "a ordem de silenciar imposta pela censura",
+        "a falta de rimas na MPB",
+        "o fim dos festivais de televisão"
+      ],
+      "answerIndex": 1,
+      "explanation": "Recusar o cálice soa como recusar o cale-se: o som da palavra carrega a denúncia sob censura."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou movimento com sua marca.",
+      "pairs": [
+        {
+          "term": "Cartola",
+          "meaning": "samba e fundação da Mangueira"
+        },
+        {
+          "term": "Lupicínio Rodrigues",
+          "meaning": "dor de cotovelo no samba-canção"
+        },
+        {
+          "term": "Vinicius e Tom Jobim",
+          "meaning": "bossa nova intimista e urbana"
+        },
+        {
+          "term": "Tropicália",
+          "meaning": "colagem de Brasil arcaico e moderno"
+        },
+        {
+          "term": "Chico Buarque",
+          "meaning": "personas e cenas mínimas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A tropicália misturou guitarra elétrica, ritmos brasileiros e poesia concreta.",
+          "isTrue": true,
+          "explanation": "Caetano, Gil, Mutantes e Tom Zé fizeram da mistura um projeto cultural."
+        },
+        {
+          "text": "Sob a ditadura, a MPB dizia tudo de forma direta, sem metáforas.",
+          "isTrue": false,
+          "explanation": "A censura prévia empurrou a letra para a alegoria e o duplo sentido."
+        },
+        {
+          "text": "Julgar uma letra antiga só com valores de hoje pode ser anacronismo.",
+          "isTrue": true,
+          "explanation": "É preciso considerar o momento de produção do texto."
+        },
+        {
+          "text": "Toda letra de Chico Buarque é panfleto de protesto direto.",
+          "isTrue": false,
+          "explanation": "Há amor, humor, personas e ironia; o fragmento manda na leitura."
+        }
+      ]
+    }
+  ]
+}

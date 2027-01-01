@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual confusão é um anacronismo numa questão sobre os anos 1970?",
+      "options": [
+        "citar o mimeógrafo",
+        "atribuir aos mimeografados o programa da periferia dos anos 2000",
+        "mencionar a censura",
+        "falar de humor"
+      ],
+      "answerIndex": 1,
+      "explanation": "Contextos e bases sociais dos dois fenômenos são distintos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada armadilha com seu antídoto.",
+      "pairs": [
+        {
+          "term": "Humor como alienação",
+          "meaning": "perguntar o alvo da piada"
+        },
+        {
+          "term": "Diário como confissão",
+          "meaning": "perceber forma, ironia e interlocutor"
+        },
+        {
+          "term": "Coloquial como descuido",
+          "meaning": "observar corte e ritmo construídos"
+        },
+        {
+          "term": "Rótulo sem leitura",
+          "meaning": "exigir prova no trecho"
+        },
+        {
+          "term": "Absolutos",
+          "meaning": "desconfiar de sempre, nunca e apenas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Leminski mistura concretismo e haicai com gíria e música.",
+          "isTrue": true,
+          "explanation": "Ele é uma ponte entre vanguarda formal e coloquialismo."
+        },
+        {
+          "text": "A Tropicália é posterior ao auge da geração mimeógrafo.",
+          "isTrue": false,
+          "explanation": "A Tropicália é de 1967 e 1968, antes dos anos 1970 marginais."
+        },
+        {
+          "text": "Um poema íntimo sobre o corpo pode ter dimensão política sob ditadura.",
+          "isTrue": true,
+          "explanation": "Ele afirma liberdade contra o controle moral oficial."
+        },
+        {
+          "text": "Alternativa parcialmente verdadeira deve ser marcada mesmo sem prova no trecho.",
+          "isTrue": false,
+          "explanation": "Sem prova no poema apresentado, o distrator cai."
+        }
+      ]
+    }
+  ]
+}

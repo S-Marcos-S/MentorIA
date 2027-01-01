@@ -1,80 +1,182 @@
 [
   {
     "id": "q-1",
-    "topic": "Dois sólidos: solubilidade ou densidade",
-    "question": "Em um laboratório, há duas misturas, cada uma formada por dois sólidos. Para a primeira, o critério de separação escolhido foi a diferença de densidade; para a segunda, a solubilidade. Os métodos correspondentes, nessa ordem, são, respectivamente:",
+    "topic": "Fases e métodos",
+    "question": "Um estudante mistura areia em água e, em outro béquer, dissolve sal em água. Para separar a areia e para recuperar o sal dissolvido, os métodos adequados são, respectivamente:",
     "options": [
-      "flotação e tamisação.",
-      "flotação e dissolução fracionada.",
-      "tamisação e dissolução fracionada.",
-      "dissolução fracionada e flotação."
+      "filtração e filtração.",
+      "filtração e evaporação.",
+      "evaporação e filtração.",
+      "decantação e peneiração.",
+      "destilação fracionada e filtração."
     ],
     "answerIndex": 1,
-    "explanation": "A flotação separa dois sólidos pela diferença de densidade, enquanto a dissolução fracionada separa dois sólidos com base na solubilidade. A alternativa A é tentadora porque reúne os dois métodos corretos, mas inverte a ordem pedida e troca o critério associado a cada um."
+    "explanation": "Areia em água é mistura heterogênea sólido-líquido: a filtração retém a areia. Sal dissolvido forma mistura homogênea e atravessa o filtro; recupera-se o sal por evaporação da água (ou destilação simples, se a água também interessar). Filtrar os dois casos é a pegadinha clássica, pois filtro não retém substância dissolvida.",
+    "difficulty": "facil"
   },
   {
     "id": "q-2",
-    "topic": "Coagulação e floculação",
-    "question": "Um relatório precisa distinguir coagulação de floculação sem trocar os marcadores químicos de cada etapa. A redação que faz essa distinção corretamente é:",
+    "topic": "Sólido com sólido",
+    "question": "Pedras misturadas ao feijão e areia fina misturada a pedregulho são separadas, respectivamente, por:",
     "options": [
-      "Na coagulação, adicionam-se Aℓ2(SO4)3 e CaO; na floculação, está presente o Aℓ(OH)3 gelatinoso.",
-      "Na coagulação, está presente o Aℓ(OH)3 gelatinoso; na floculação, adicionam-se Aℓ2(SO4)3 e CaO.",
-      "Na coagulação, adicionam-se Aℓ2(SO4)3 e Aℓ(OH)3; na floculação, está presente o CaO gelatinoso.",
-      "Na coagulação, adicionam-se Aℓ(OH)3 e CaO; na floculação, está presente o Aℓ2(SO4)3 gelatinoso."
+      "peneiração e catação.",
+      "flotação e catação.",
+      "catação e flotação.",
+      "levigação e peneiração.",
+      "catação e peneiração."
     ],
-    "answerIndex": 0,
-    "explanation": "Na coagulação, adicionam-se Aℓ2(SO4)3 e CaO; na floculação, está presente o Aℓ(OH)3, substância gelatinosa. A alternativa A mantém as substâncias da aula, mas troca as etapas a que pertencem, erro típico de quem memoriza as fórmulas sem ligá-las aos seus marcadores."
+    "answerIndex": 4,
+    "explanation": "As pedras são retiradas manualmente do feijão: catação. Areia e pedregulho diferem no tamanho dos grãos: peneiração, ou tamisação. Flotação e levigação exploram densidade em meio líquido ou corrente, inadequadas aqui.",
+    "difficulty": "facil"
   },
   {
     "id": "q-3",
-    "topic": "Separação de misturas: associações",
-    "question": "Um estudante montou fichas de revisão combinando métodos, etapas e seus marcadores. Qual conjunto apresenta somente associações previstas na aula?",
+    "topic": "Separação magnética",
+    "question": "Limalha de ferro misturada a enxofre em pó pode ser separada com um ímã porque o ferro é ferromagnético. O mesmo procedimento não funcionaria para separar:",
     "options": [
-      "tamisação–peneiração; dissolução fracionada–diferença de densidade; floculação–Aℓ(OH)3 gelatinoso.",
-      "tamisação–peneiração; dissolução fracionada–solubilidade; floculação–Aℓ(OH)3 gelatinoso.",
-      "tamisação–peneiração; flotação–solubilidade; coagulação–Aℓ(OH)3 gelatinoso.",
-      "tamisação–solubilidade; flotação–diferença de densidade; floculação–adição de Aℓ2(SO4)3 e CaO."
+      "ferro de areia.",
+      "níquel de areia.",
+      "cobalto de enxofre.",
+      "alumínio de areia.",
+      "ferro de serragem."
+    ],
+    "answerIndex": 3,
+    "explanation": "Separação magnética só atrai materiais ferromagnéticos, como ferro, cobalto e níquel. Alumínio é metal, mas não é atraído por ímã comum, assim como o cobre.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-4",
+    "topic": "Flotação e dissolução fracionada",
+    "question": "Duas misturas de dois sólidos serão separadas: na primeira, os sólidos são mergulhados em um líquido de densidade intermediária, um flutua e o outro afunda; na segunda, adiciona-se água, um sólido se dissolve e o outro é filtrado. Os métodos são, respectivamente:",
+    "options": [
+      "dissolução fracionada e flotação.",
+      "flotação e dissolução fracionada.",
+      "flotação e tamisação.",
+      "levigação e flotação.",
+      "dissolução fracionada e decantação."
     ],
     "answerIndex": 1,
-    "explanation": "Tamisação é sinônimo de peneiração, a dissolução fracionada se baseia na solubilidade e a floculação é marcada pelo Aℓ(OH)3 gelatinoso. A alternativa A acerta duas associações, mas atribui à dissolução fracionada a diferença de densidade, critério da flotação."
+    "explanation": "Flutuar ou afundar conforme a densidade em líquido intermediário é flotação (sedimentação fracionada). Dissolver só um dos sólidos e filtrar o outro é dissolução fracionada, cujo critério é a solubilidade. Inverter os dois é o erro mais cobrado.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-1-fl-1p3",
-    "topic": "Floculação e flotação",
-    "question": "Em uma estação de tratamento de água, a agitação lenta forma flocos de Al(OH)3 aos quais partículas sólidas aderem; em uma barragem de mineração de ouro, injeta-se ar comprimido para deslocar sólidos menos densos à superfície. Os processos descritos, nessa ordem, e o critério comum de separação são, respectivamente:",
+    "id": "q-5",
+    "topic": "Decantação de líquidos",
+    "question": "Água e gasolina, líquidos imiscíveis, formam duas camadas em um recipiente. O equipamento e o critério usados para separá-las são:",
     "options": [
-      "floculação e flotação, tendo como critério comum a densidade das fases.",
-      "flotação e floculação, tendo como critério comum a densidade das fases.",
-      "decantação e levigação, tendo como critério comum a densidade das fases.",
-      "floculação e flotação, tendo como critério comum a solubilidade das fases."
+      "funil de filtração e tamanho das partículas.",
+      "coluna de fracionamento e temperatura de ebulição.",
+      "funil de decantação e diferença de densidade.",
+      "centrífuga e solubilidade.",
+      "peneira e diferença de densidade."
+    ],
+    "answerIndex": 2,
+    "explanation": "Líquidos imiscíveis se separam em camadas pela diferença de densidade e são escoados pelo funil de decantação (funil de bromo). Filtração não separa líquidos entre si, e destilação fracionada é para líquidos miscíveis.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-6",
+    "topic": "Centrifugação",
+    "question": "Em um laboratório clínico, o sangue coletado é girado em alta rotação para separar rapidamente as células do plasma. Esse processo é a:",
+    "options": [
+      "filtração a vácuo.",
+      "floculação.",
+      "destilação simples.",
+      "centrifugação, uma decantação acelerada.",
+      "cristalização fracionada."
+    ],
+    "answerIndex": 3,
+    "explanation": "A rotação empurra as partículas mais densas para o fundo do tubo em segundos: centrifugação, que é uma decantação acelerada, ideal para partículas finas que demorariam a sedimentar.",
+    "difficulty": "facil"
+  },
+  {
+    "id": "q-7",
+    "topic": "Destilações",
+    "question": "Para obter água pura a partir de água com sais dissolvidos e para separar os componentes líquidos miscíveis do petróleo, usam-se, respectivamente:",
+    "options": [
+      "destilação fracionada e destilação simples.",
+      "destilação simples e destilação fracionada.",
+      "evaporação e filtração.",
+      "destilação simples e decantação.",
+      "liquefação fracionada e destilação simples."
+    ],
+    "answerIndex": 1,
+    "explanation": "Sólido dissolvido em líquido pede destilação simples: a água vaporiza, condensa e é recolhida, e os sais ficam no balão. Líquidos miscíveis com temperaturas de ebulição diferentes pedem destilação fracionada, com coluna de fracionamento, como no refino do petróleo.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-8",
+    "topic": "Evaporação e cristalização",
+    "question": "Nas salinas, a água do mar fica em tanques rasos expostos ao sol e ao vento até o sal cristalizar. Nesse processo, em comparação com a destilação simples:",
+    "options": [
+      "a água evapora e se perde, restando o sal.",
+      "a água é recuperada como destilado.",
+      "o sal se perde para o ar e a água fica.",
+      "ocorre reação química entre sal e água.",
+      "o sal é retido por um filtro."
     ],
     "answerIndex": 0,
-    "explanation": "A formação de flocos de Al(OH)3 que aderem partículas caracteriza a floculação, enquanto o ar comprimido que eleva sólidos menos densos caracteriza a flotação; ambas separam misturas heterogêneas sólido/líquido pela densidade. A alternativa da decantação e levigação é tentadora porque a decantação ocorre após a floculação e a levigação também envolve ouro, mas esta usa bateia, não ar comprimido."
+    "explanation": "Na evaporação, o líquido escapa como vapor e não é recuperado; o sólido cristaliza no tanque. Na destilação simples, o vapor é condensado e o líquido também é aproveitado. Não há reação química: é separação física.",
+    "difficulty": "facil"
   },
   {
-    "id": "q-2-fl-1p3",
-    "topic": "Destilações e liquefação fracionada",
-    "question": "Três misturas homogêneas devem ser separadas: NaCl dissolvido em água; etanol de caldo de cana fermentado misturado à água; e oxigênio e nitrogênio do ar atmosférico. A associação correta entre as misturas, nessa ordem, os métodos e seus equipamentos distintivos é:",
+    "id": "q-9",
+    "topic": "Tratamento de água",
+    "question": "Na estação de tratamento, adicionam-se sulfato de alumínio e cal à água bruta, formando hidróxido de alumínio gelatinoso que, sob agitação lenta, agrega a sujeira em flocos. As etapas descritas são:",
     "options": [
-      "destilação fracionada, destilação simples e liquefação fracionada; coluna de fracionamento apenas na primeira e compressor com fonte fria na terceira.",
-      "destilação simples, liquefação fracionada e destilação fracionada; compressor com fonte fria na segunda e coluna de fracionamento apenas na terceira.",
-      "destilação simples, destilação fracionada e liquefação fracionada; coluna de fracionamento apenas na segunda e compressor com fonte fria na terceira.",
-      "destilação simples, destilação fracionada e destilação por arraste de vapor; coluna de fracionamento apenas na segunda e arraste por vapor na terceira."
+      "flotação e filtração.",
+      "decantação e desinfecção.",
+      "fluoretação e coagulação.",
+      "filtração e floculação.",
+      "coagulação e floculação."
     ],
-    "answerIndex": 2,
-    "explanation": "A destilação simples separa sólido/líquido homogêneo, como NaCl e água; a fracionada separa líquido/líquido homogêneo e exige coluna de fracionamento; a liquefação fracionada separa gases homogêneos com compressor e fonte fria. A segunda alternativa é tentadora pela semelhança dos nomes, mas troca os métodos do etanol e dos gases do ar."
+    "answerIndex": 4,
+    "explanation": "A adição de sulfato de alumínio e cal é a coagulação, que forma o hidróxido de alumínio gelatinoso. A agitação lenta que forma os flocos é a floculação. Só depois os flocos sedimentam na decantação e a água é filtrada.",
+    "difficulty": "medio"
   },
   {
-    "id": "q-3-fl-1p3",
-    "topic": "Separação de sólidos",
-    "question": "Considere três separações envolvendo sólidos: sal de cozinha misturado à areia, usando água; ouro misturado ao cascalho, usando uma bateia; e NaCl, CaCl2 e FeCl3, usando um solvente para todos os sólidos. Os métodos adequados, nessa ordem, e seus critérios são:",
+    "id": "q-10",
+    "topic": "Floculação e flotação",
+    "question": "Em uma estação de tratamento, flocos gelatinosos agregam partículas de sujeira que depois sedimentam; em uma planta de mineração, bolhas de ar carregam partículas do minério para a superfície. Os processos são, respectivamente:",
     "options": [
-      "cristalização fracionada, pelo coeficiente de solubilidade; levigação, pela densidade; e dissolução fracionada, pela solubilidade.",
-      "dissolução fracionada, pela solubilidade; flutuação, pela densidade; e cristalização fracionada, pelo coeficiente de solubilidade.",
-      "dissolução fracionada, pela solubilidade; levigação, pela densidade; e cristalização fracionada, pelo coeficiente de solubilidade.",
-      "dissolução fracionada, pela densidade; levigação, pela solubilidade; e cristalização fracionada, pelo coeficiente de solubilidade."
+      "flotação e floculação.",
+      "decantação e levigação.",
+      "floculação e flotação.",
+      "floculação e filtração.",
+      "coagulação e decantação."
     ],
     "answerIndex": 2,
-    "explanation": "Na dissolução fracionada, o sal se dissolve em água e a areia não; na levigação, a bateia separa ouro e cascalho pela densidade; na cristalização fracionada, usa-se solvente para todos os sólidos e o coeficiente de solubilidade. A flutuação é tentadora porque também separa sólidos pela densidade, mas o processo com bateia para ouro e cascalho é a levigação."
+    "explanation": "Flocos que agregam a sujeira para sedimentar caracterizam a floculação. Bolhas que fazem partículas subirem caracterizam a flotação. Os nomes parecidos são a pegadinha; o destino das partículas, fundo ou superfície, distingue os dois.",
+    "difficulty": "medio"
+  },
+  {
+    "id": "q-11",
+    "topic": "Sequência de separação",
+    "question": "Uma mistura seca contém areia, sal de cozinha e limalha de ferro. Para recuperar os três componentes, a sequência mais adequada é:",
+    "options": [
+      "adicionar água, filtrar, evaporar e depois usar o ímã.",
+      "peneirar, destilar fracionadamente e decantar.",
+      "adicionar água, decantar o sal e filtrar o ferro.",
+      "usar o ímã, adicionar água, filtrar a areia e evaporar a solução para obter o sal.",
+      "usar o ímã, destilar a mistura seca e peneirar o resíduo."
+    ],
+    "answerIndex": 3,
+    "explanation": "Primeiro a separação magnética retira o ferro seco, sem interferir nos demais. Depois a dissolução fracionada dissolve o sal em água, a filtração retém a areia e a evaporação da solução devolve o sal. Molhar o ferro antes dificultaria a separação e favoreceria a ferrugem.",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "q-12",
+    "topic": "Tratamento de esgoto",
+    "question": "No tratamento de esgoto, grades retêm sólidos grosseiros, tanques removem o material sedimentável e microrganismos degradam a matéria orgânica dissolvida. Sobre esse processo, é correto afirmar que:",
+    "options": [
+      "a degradação biológica consome oxigênio, e sua demanda indica a carga poluidora.",
+      "o gradeamento elimina os microrganismos do esgoto.",
+      "a decantação primária dissolve a matéria orgânica.",
+      "o efluente tratado é água pura, sem nenhum resíduo.",
+      "a filtração em papel substitui todas as etapas em larga escala."
+    ],
+    "answerIndex": 0,
+    "explanation": "Microrganismos consomem oxigênio ao degradar a matéria orgânica; a demanda bioquímica de oxigênio mede essa carga. Grades só retêm sólidos grosseiros, a decantação sedimenta sem dissolver, e o efluente tratado não é água pura.",
+    "difficulty": "dificil"
   }
 ]

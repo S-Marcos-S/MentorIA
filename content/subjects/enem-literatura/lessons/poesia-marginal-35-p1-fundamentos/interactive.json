@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Nos anos 1970, poesia marginal era marginal principalmente em relação a quê?",
+      "options": [
+        "à língua portuguesa",
+        "ao mercado editorial e à academia",
+        "ao uso de versos",
+        "à cidade do Rio de Janeiro"
+      ],
+      "answerIndex": 1,
+      "explanation": "Marginal nomeia a posição fora das editoras e da academia, com circulação alternativa."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com sua descrição.",
+      "pairs": [
+        {
+          "term": "Mimeógrafo",
+          "meaning": "máquina barata de copiar os livrinhos"
+        },
+        {
+          "term": "Chacal",
+          "meaning": "rua, oralidade e cotidiano"
+        },
+        {
+          "term": "Cacaso",
+          "meaning": "ironia breve e crítica social"
+        },
+        {
+          "term": "Ana Cristina Cesar",
+          "meaning": "diário, carta e fragmento"
+        },
+        {
+          "term": "26 poetas hoje",
+          "meaning": "antologia organizada por Heloísa Buarque de Hollanda"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os livrinhos marginais eram vendidos de mão em mão, fora das livrarias tradicionais.",
+          "isTrue": true,
+          "explanation": "Bares, praias, universidades e filas de cinema eram pontos de circulação."
+        },
+        {
+          "text": "Marginal, nos anos 1970, significava necessariamente autor pobre e sem escolaridade.",
+          "isTrue": false,
+          "explanation": "Muitos poetas eram universitários; a margem era editorial e acadêmica."
+        },
+        {
+          "text": "Humor e ironia podiam disfarçar e afiar a crítica sob censura.",
+          "isTrue": true,
+          "explanation": "A piada tinha segunda camada, percebida pelo leitor atento."
+        },
+        {
+          "text": "A poesia marginal defendia a solenidade e o vocabulário rebuscado da literatura oficial.",
+          "isTrue": false,
+          "explanation": "Ela recusava a solenidade, com fala coloquial e poema curto."
+        }
+      ]
+    }
+  ]
+}

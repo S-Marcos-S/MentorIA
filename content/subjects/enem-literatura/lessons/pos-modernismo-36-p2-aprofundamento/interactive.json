@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Reformular um texto mantendo o sentido, sem contestá-lo, é:",
+      "options": [
+        "paráfrase",
+        "paródia",
+        "metaficção",
+        "colagem"
+      ],
+      "answerIndex": 0,
+      "explanation": "Paráfrase mantém o sentido; paródia desloca com crítica."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor com sua marca.",
+      "pairs": [
+        {
+          "term": "Dalton Trevisan",
+          "meaning": "conto mínimo e irônico"
+        },
+        {
+          "term": "Rubem Fonseca",
+          "meaning": "violência urbana seca"
+        },
+        {
+          "term": "Lygia Fagundes Telles",
+          "meaning": "tensão psicológica feminina"
+        },
+        {
+          "term": "João Ubaldo Ribeiro",
+          "meaning": "sátira da história do Brasil"
+        },
+        {
+          "term": "Conceição Evaristo",
+          "meaning": "escrevivência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Narrador contraditório sistemático pode ser procedimento, não erro.",
+          "isTrue": true,
+          "explanation": "A disputa de versões constrói o sentido."
+        },
+        {
+          "text": "Metaficção é sinal de que o autor não soube terminar.",
+          "isTrue": false,
+          "explanation": "Expor a construção é deliberado."
+        },
+        {
+          "text": "Linguagem coloquial no conto é sempre descuido.",
+          "isTrue": false,
+          "explanation": "É registro escolhido para efeito de realidade e crítica."
+        },
+        {
+          "text": "Mídia pode atuar como forma, não só como tema.",
+          "isTrue": true,
+          "explanation": "Manchete e corte organizam capítulos."
+        }
+      ]
+    }
+  ]
+}

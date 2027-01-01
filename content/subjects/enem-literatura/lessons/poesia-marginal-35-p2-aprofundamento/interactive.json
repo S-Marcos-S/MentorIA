@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual mecanismo aproxima o poema marginal da conversa e da declamação?",
+      "options": [
+        "métrica fixa",
+        "oralidade",
+        "mitologia clássica",
+        "desenho geométrico"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cortes, repetições e ritmo da fala criam oralidade."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada voz com sua marca.",
+      "pairs": [
+        {
+          "term": "Chacal",
+          "meaning": "rua e performance"
+        },
+        {
+          "term": "Cacaso",
+          "meaning": "ironia e crítica institucional"
+        },
+        {
+          "term": "Ana Cristina Cesar",
+          "meaning": "diário, carta e fragmento"
+        },
+        {
+          "term": "Torquato Neto",
+          "meaning": "ponte com a Tropicália"
+        },
+        {
+          "term": "Leminski",
+          "meaning": "haicai, concretismo e gíria"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O corpo, na poesia marginal, podia afirmar liberdade contra o moralismo oficial.",
+          "isTrue": true,
+          "explanation": "Desejo e vulnerabilidade tinham dimensão política sob a ditadura."
+        },
+        {
+          "text": "Intimidade em Ana Cristina Cesar é confissão literal, sem trabalho de linguagem.",
+          "isTrue": false,
+          "explanation": "Diário e carta são formas montadas, com ironia e interlocutor."
+        },
+        {
+          "text": "Muitos poetas marginais também escreviam letras de música.",
+          "isTrue": true,
+          "explanation": "A canção era canal importante de circulação sob censura."
+        },
+        {
+          "text": "Uma característica do movimento vale mesmo se não aparece no poema da questão.",
+          "isTrue": false,
+          "explanation": "É o rótulo sem leitura: a prova cobra o trecho apresentado."
+        }
+      ]
+    }
+  ]
+}

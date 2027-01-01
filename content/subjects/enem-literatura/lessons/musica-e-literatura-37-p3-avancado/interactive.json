@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quando uma letra de rap apresenta a palavra como arma, o procedimento central é:",
+      "options": [
+        "enumeração de objetos",
+        "metalinguagem combativa",
+        "comparação com a natureza",
+        "descrição neutra da cidade"
+      ],
+      "answerIndex": 1,
+      "explanation": "O texto fala do poder da própria palavra e o executa no verso ritmado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada mecanismo com seu efeito.",
+      "pairs": [
+        {
+          "term": "Montagem de vozes",
+          "meaning": "alternar narrador e falas citadas"
+        },
+        {
+          "term": "Ironia estrutural",
+          "meaning": "descompasso entre forma e conteúdo"
+        },
+        {
+          "term": "Ambiguidade produtiva",
+          "meaning": "dois sentidos ativos ao mesmo tempo"
+        },
+        {
+          "term": "Citação com desvio",
+          "meaning": "verso famoso alterado numa palavra"
+        },
+        {
+          "term": "Recorte",
+          "meaning": "fragmento impresso que manda na resposta"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Uma alternativa verdadeira sobre o artista, sem apoio nos versos, pode ser a correta.",
+          "isTrue": false,
+          "explanation": "Verdade fora do texto é distrator; a resposta nasce do fragmento."
+        },
+        {
+          "text": "Gíria e oralidade no rap são escolhas estéticas e identitárias.",
+          "isTrue": true,
+          "explanation": "Tratá-las como falta de elaboração é preconceito linguístico."
+        },
+        {
+          "text": "A persona sempre concorda com a voz que ela cita na letra.",
+          "isTrue": false,
+          "explanation": "Ela pode citar para expor ou criticar; é preciso mapear as vozes."
+        },
+        {
+          "text": "Slam e sarau trabalham ritmo, repetição e imagem na poesia oral.",
+          "isTrue": true,
+          "explanation": "A poesia falada é texto construído para voz e corpo."
+        }
+      ]
+    }
+  ]
+}
