@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Sul desvia para a esquerda; norte, para a direita.",
+      "id": "int-1",
+      "options": [
+        "para a direita",
+        "para a esquerda",
+        "para cima",
+        "não são desviados"
+      ],
+      "prompt": "No hemisfério sul, os ventos são desviados:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "giro anti-horário",
+          "term": "Ciclone no norte"
+        },
+        {
+          "meaning": "giro horário",
+          "term": "Ciclone no sul"
+        },
+        {
+          "meaning": "giro horário",
+          "term": "Anticiclone no norte"
+        },
+        {
+          "meaning": "giro anti-horário",
+          "term": "Anticiclone no sul"
+        },
+        {
+          "meaning": "efeito Coriolis nulo",
+          "term": "Equador"
+        }
+      ],
+      "prompt": "Combine cada sistema com seu giro.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele é nulo no Equador e máximo nos polos.",
+          "isTrue": false,
+          "text": "O efeito Coriolis é máximo no Equador."
+        },
+        {
+          "explanation": "Ciclones do hemisfério norte giram anti-horário.",
+          "isTrue": true,
+          "text": "Furacões do Caribe giram no sentido anti-horário."
+        },
+        {
+          "explanation": "A escala é pequena demais; manda o formato da cuba.",
+          "isTrue": false,
+          "text": "A pia de casa gira conforme o hemisfério."
+        },
+        {
+          "explanation": "O desvio para a esquerda inclina o vento de retorno.",
+          "isTrue": true,
+          "text": "Alísios do sul sopram de sudeste por causa do desvio."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A mEc nasce sobre a Amazônia e é úmida graças à evapotranspiração da floresta.",
+      "id": "int-1",
+      "options": [
+        "equatorial continental, quente e úmida",
+        "polar atlântica, fria e seca",
+        "tropical continental, quente e seca",
+        "equatorial atlântica, fria e úmida"
+      ],
+      "prompt": "A massa de ar que se forma sobre a Amazônia é a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "quente e seca, do interior do continente",
+          "term": "mTc"
+        },
+        {
+          "meaning": "fria, das frentes frias de inverno",
+          "term": "mPa"
+        },
+        {
+          "meaning": "quente e úmida, do anticiclone do Atlântico Sul",
+          "term": "mTa"
+        },
+        {
+          "meaning": "corredor de chuva de verão Amazônia–Sudeste",
+          "term": "ZCAS"
+        },
+        {
+          "meaning": "queda brusca de temperatura no oeste amazônico",
+          "term": "Friagem"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Quem sobe e precipita é o ar quente empurrado pela cunha fria.",
+          "isTrue": true,
+          "text": "Na frente fria, quem sobe e forma nuvens é o ar quente."
+        },
+        {
+          "explanation": "A mEc é continental e úmida, exceção entre as massas continentais.",
+          "isTrue": false,
+          "text": "Toda massa continental é seca."
+        },
+        {
+          "explanation": "A ZCIT regula a estação chuvosa do norte do Nordeste.",
+          "isTrue": true,
+          "text": "A posição da ZCIT influencia a chuva do semiárido nordestino."
+        },
+        {
+          "explanation": "Se o ar à frente estiver seco, pode haver só vento e resfriamento.",
+          "isTrue": false,
+          "text": "Frente fria sempre traz chuva intensa por onde passa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

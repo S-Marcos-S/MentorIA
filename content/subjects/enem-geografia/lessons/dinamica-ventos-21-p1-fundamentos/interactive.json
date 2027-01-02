@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O ar se desloca da alta para a baixa pressão buscando equilíbrio.",
+      "id": "int-1",
+      "options": [
+        "da baixa para a alta pressão",
+        "da alta para a baixa pressão",
+        "apenas de norte para sul",
+        "somente sobre os oceanos"
+      ],
+      "prompt": "O vento sopra, em regra:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "entre os trópicos, quente o ano todo",
+          "term": "Zona tropical"
+        },
+        {
+          "meaning": "entre trópicos e círculos polares",
+          "term": "Zonas temperadas"
+        },
+        {
+          "meaning": "além dos círculos polares, frias sempre",
+          "term": "Zonas polares"
+        },
+        {
+          "meaning": "ar subindo, nuvens e chuva",
+          "term": "Baixa pressão"
+        },
+        {
+          "meaning": "ar descendo, céu aberto",
+          "term": "Alta pressão"
+        }
+      ],
+      "prompt": "Combine cada zona térmica com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Raios perpendiculares concentram energia numa área menor.",
+          "isTrue": true,
+          "text": "O calor equatorial se deve principalmente ao ângulo dos raios solares."
+        },
+        {
+          "explanation": "Na alta pressão o ar desce, inibindo nuvens.",
+          "isTrue": false,
+          "text": "Alta pressão costuma trazer chuva intensa."
+        },
+        {
+          "explanation": "A terra esfria mais rápido que o oceano.",
+          "isTrue": true,
+          "text": "À noite, a brisa litorânea sopra da terra para o mar."
+        },
+        {
+          "explanation": "Sol a pino só ocorre entre os trópicos.",
+          "isTrue": false,
+          "text": "O Sol fica a pino nas zonas temperadas no verão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Água fria reduz a evaporação e dificulta a subida do ar e a formação de nuvens.",
+      "id": "int-1",
+      "options": [
+        "evaporação intensa e chuvas diárias",
+        "ar costeiro frio e estável, com pouca chuva",
+        "invernos muito amenos e úmidos",
+        "amplitude térmica nula"
+      ],
+      "prompt": "Uma costa banhada por corrente fria tende a apresentar:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "invernos amenos na Europa ocidental",
+          "term": "Corrente do Golfo"
+        },
+        {
+          "meaning": "aridez do deserto de Atacama",
+          "term": "Corrente de Humboldt"
+        },
+        {
+          "meaning": "reciclagem de vapor pela vegetação",
+          "term": "Evapotranspiração"
+        },
+        {
+          "meaning": "cidade mais quente que o entorno",
+          "term": "Ilha de calor"
+        },
+        {
+          "meaning": "nuvens e chuva no contato de massas",
+          "term": "Frente atmosférica"
+        }
+      ],
+      "prompt": "Combine cada fator com seu efeito.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Correntes frias geram desertos costeiros, como o Atacama.",
+          "isTrue": false,
+          "text": "Toda costa oceânica é úmida e chuvosa."
+        },
+        {
+          "explanation": "Pela evapotranspiração, a vegetação devolve vapor e influencia chuvas regionais.",
+          "isTrue": false,
+          "text": "A vegetação apenas sofre o clima, sem modificá-lo."
+        },
+        {
+          "explanation": "Ela decorre das superfícies construídas e da pouca evaporação na cidade.",
+          "isTrue": true,
+          "text": "Ilha de calor urbana é um fenômeno local, distinto do aquecimento global."
+        },
+        {
+          "explanation": "Águas aquecidas aumentam a evaporação e o vapor disponível.",
+          "isTrue": true,
+          "text": "Correntes quentes favorecem a umidade das costas que banham."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

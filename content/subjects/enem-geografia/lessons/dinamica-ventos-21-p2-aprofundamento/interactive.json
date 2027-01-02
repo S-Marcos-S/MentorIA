@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A descida subtropical forma as altas pressões secas.",
+      "id": "int-1",
+      "options": [
+        "sobre o Equador",
+        "perto de trinta graus de latitude",
+        "sobre os polos",
+        "perto de sessenta graus"
+      ],
+      "prompt": "Na célula de Hadley, o ar desce principalmente:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ventos alísios",
+          "term": "Hadley"
+        },
+        {
+          "meaning": "ventos de oeste",
+          "term": "Ferrel"
+        },
+        {
+          "meaning": "ventos polares de leste",
+          "term": "Polar"
+        },
+        {
+          "meaning": "convergência e chuva equatorial",
+          "term": "ZCIT"
+        },
+        {
+          "meaning": "ar descendo e tempo seco",
+          "term": "Alta subtropical"
+        }
+      ],
+      "prompt": "Combine cada célula com seu vento de superfície.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "São o ramo de retorno da célula de Hadley.",
+          "isTrue": true,
+          "text": "Os alísios sopram dos trópicos para o Equador pela superfície."
+        },
+        {
+          "explanation": "Ela migra acompanhando a faixa de maior aquecimento.",
+          "isTrue": false,
+          "text": "A ZCIT fica fixa sobre o Equador o ano inteiro."
+        },
+        {
+          "explanation": "A descida de ar seco inibe a chuva perto de 30 graus.",
+          "isTrue": true,
+          "text": "Desertos quentes se alinham sob as altas subtropicais."
+        },
+        {
+          "explanation": "São das latitudes médias, entre 30 e 60 graus.",
+          "isTrue": false,
+          "text": "Ventos de oeste são típicos da faixa equatorial."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

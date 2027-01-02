@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "No anticiclone o ar desce, diverge na superfície e inibe nuvens.",
+      "id": "int-1",
+      "options": [
+        "convergência e subida do ar, com chuva",
+        "giro sempre horário nos dois hemisférios",
+        "descida e divergência do ar, com tempo firme",
+        "formação apenas sobre oceanos quentes"
+      ],
+      "prompt": "Um centro de alta pressão se caracteriza por:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "faixa equatorial de baixa pressão e chuvas",
+          "term": "ZCIT"
+        },
+        {
+          "meaning": "ventos que convergem para o Equador",
+          "term": "Alísios"
+        },
+        {
+          "meaning": "descida do ar num anticiclone",
+          "term": "Subsidência"
+        },
+        {
+          "meaning": "desvio dos ventos pela rotação terrestre",
+          "term": "Coriolis"
+        },
+        {
+          "meaning": "anticiclone persistente que trava frentes",
+          "term": "Bloqueio atmosférico"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "No sul, o ciclone gira no sentido horário e o anticiclone, no anti-horário.",
+          "isTrue": true,
+          "text": "No hemisfério sul, um ciclone gira no sentido horário."
+        },
+        {
+          "explanation": "Qualquer baixa organizada é ciclone, inclusive as extratropicais comuns.",
+          "isTrue": false,
+          "text": "Todo ciclone é um furacão tropical."
+        },
+        {
+          "explanation": "A descida permanente do ar nas altas subtropicais inibe chuvas.",
+          "isTrue": true,
+          "text": "Desertos subtropicais se relacionam às altas pressões de cerca de trinta graus."
+        },
+        {
+          "explanation": "Perto do Equador o efeito de Coriolis é quase nulo.",
+          "isTrue": false,
+          "text": "Ciclones tropicais se formam com facilidade sobre a linha equatorial."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Umidade é grandeza medida na atmosfera; os demais são condições geográficas que a modificam.",
+      "id": "int-1",
+      "options": [
+        "latitude",
+        "altitude",
+        "umidade do ar",
+        "proximidade do mar"
+      ],
+      "prompt": "Qual item é um elemento do clima, e não um fator?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "termômetro",
+          "term": "Temperatura"
+        },
+        {
+          "meaning": "higrômetro",
+          "term": "Umidade"
+        },
+        {
+          "meaning": "barômetro",
+          "term": "Pressão"
+        },
+        {
+          "meaning": "anemômetro",
+          "term": "Vento"
+        },
+        {
+          "meaning": "pluviômetro",
+          "term": "Precipitação"
+        }
+      ],
+      "prompt": "Combine cada elemento com seu instrumento de medida.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Na saturação, o vapor começa a se condensar.",
+          "isTrue": true,
+          "text": "Umidade relativa de cem por cento indica ar saturado."
+        },
+        {
+          "explanation": "O deslocamento ocorre da alta para a baixa pressão.",
+          "isTrue": false,
+          "text": "O vento sopra da baixa pressão para a alta pressão."
+        },
+        {
+          "explanation": "Clima exige séries longas de observação, não episódios curtos.",
+          "isTrue": false,
+          "text": "Uma semana de calor excepcional define o clima de uma cidade."
+        },
+        {
+          "explanation": "Por isso o resfriamento noturno eleva a umidade relativa.",
+          "isTrue": true,
+          "text": "Ar frio comporta menos vapor de água que ar quente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

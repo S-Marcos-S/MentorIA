@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Seis graus por mil metros, multiplicados por três, resultam em cerca de dezoito graus a menos.",
+      "id": "int-1",
+      "options": [
+        "cerca de 18 graus mais fria",
+        "cerca de 18 graus mais quente",
+        "igualmente quente",
+        "mais úmida e mais quente"
+      ],
+      "prompt": "Cidade tropical a 3.000 metros de altitude tende a ser, em relação ao nível do mar na mesma latitude:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "radiação oblíqua e médias menores",
+          "term": "Latitude alta"
+        },
+        {
+          "meaning": "temperatura reduzida pela subida",
+          "term": "Altitude elevada"
+        },
+        {
+          "meaning": "amplitude térmica reduzida",
+          "term": "Maritimidade"
+        },
+        {
+          "meaning": "amplitude térmica ampliada",
+          "term": "Continentalidade"
+        },
+        {
+          "meaning": "chuva de um lado, secura do outro",
+          "term": "Barreira montanhosa"
+        }
+      ],
+      "prompt": "Combine cada fator com seu efeito principal.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O mar modera: esfria o verão e aquece o inverno em relação ao interior.",
+          "isTrue": false,
+          "text": "O litoral é sempre mais quente que o interior na mesma latitude."
+        },
+        {
+          "explanation": "O gradiente térmico reduz a temperatura com a subida, como em Quito.",
+          "isTrue": true,
+          "text": "Altitude pode gerar clima ameno mesmo perto do Equador."
+        },
+        {
+          "explanation": "Significa oscilação ampliada, com verões quentes e invernos frios.",
+          "isTrue": false,
+          "text": "Continentalidade significa apenas calor."
+        },
+        {
+          "explanation": "A faixa de maior aquecimento migra entre os hemisférios ao longo do ano.",
+          "isTrue": true,
+          "text": "A inclinação do eixo terrestre produz as estações do ano."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

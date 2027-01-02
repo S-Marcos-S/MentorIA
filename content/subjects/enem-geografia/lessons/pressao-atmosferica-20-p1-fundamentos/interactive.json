@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Pressão atmosférica é o peso da coluna de ar sobre cada unidade de área.",
+      "id": "int-1",
+      "options": [
+        "a velocidade do vento junto à superfície",
+        "o peso da coluna de ar acima de cada unidade de área",
+        "a quantidade de vapor de água no ar",
+        "a temperatura média da troposfera"
+      ],
+      "prompt": "Pressão atmosférica é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cerca de 1013 hectopascais",
+          "term": "Nível do mar"
+        },
+        {
+          "meaning": "mede a pressão atmosférica",
+          "term": "Barômetro"
+        },
+        {
+          "meaning": "linhas de mesma pressão no mapa",
+          "term": "Isóbaras"
+        },
+        {
+          "meaning": "diferença de pressão por distância",
+          "term": "Gradiente de pressão"
+        },
+        {
+          "meaning": "camada onde ocorrem nuvens e ventos",
+          "term": "Troposfera"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Quanto maior a altitude, menor a coluna de ar acima do lugar.",
+          "isTrue": true,
+          "text": "A pressão atmosférica diminui com a altitude."
+        },
+        {
+          "explanation": "O ar quente se expande, sobe e gera baixa pressão na superfície.",
+          "isTrue": false,
+          "text": "Ar quente sobre a superfície gera alta pressão porque se expande."
+        },
+        {
+          "explanation": "O vapor de água é menos denso que o ar seco.",
+          "isTrue": true,
+          "text": "Ar quente e úmido é mais leve que ar quente e seco."
+        },
+        {
+          "explanation": "Isóbaras próximas indicam gradiente forte e vento intenso.",
+          "isTrue": false,
+          "text": "Isóbaras muito afastadas indicam ventos muito fortes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
