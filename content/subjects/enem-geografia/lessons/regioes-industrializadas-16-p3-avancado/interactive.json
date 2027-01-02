@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A disputa com incentivos tributários e financeiros entre entes federativos é a guerra fiscal.",
+      "id": "int-1",
+      "options": [
+        "economias de aglomeração",
+        "guerra fiscal",
+        "substituição de importações",
+        "interiorização paulista"
+      ],
+      "prompt": "Dois estados oferecem reduções crescentes de ICMS e terrenos gratuitos para receber a mesma montadora. Esse episódio ilustra:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "imposto não arrecadado por causa do incentivo",
+          "term": "Renúncia fiscal"
+        },
+        {
+          "meaning": "queda da participação da transformação no PIB",
+          "term": "Desindustrialização"
+        },
+        {
+          "meaning": "commodities ganhando peso nas exportações",
+          "term": "Reprimarização"
+        },
+        {
+          "meaning": "imposto cobrado no destino do consumo",
+          "term": "IBS"
+        },
+        {
+          "meaning": "fábricas se espalhando pelo território",
+          "term": "Desconcentração"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Um processo é espacial e o outro é setorial, embora possam ocorrer juntos.",
+          "isTrue": true,
+          "text": "Desconcentração trata do lugar das fábricas; desindustrialização, do peso da indústria."
+        },
+        {
+          "explanation": "Outros setores podem ter crescido mais rápido que a indústria.",
+          "isTrue": false,
+          "text": "Participação menor no PIB prova, sozinha, que a produção absoluta caiu."
+        },
+        {
+          "explanation": "O ganho estadual convive com renúncia de receita e simples deslocamento da planta.",
+          "isTrue": true,
+          "text": "A guerra fiscal pode gerar empregos locais e, ao mesmo tempo, custo nacional elevado."
+        },
+        {
+          "explanation": "São commodities de baixo processamento, ligadas à reprimarização.",
+          "isTrue": false,
+          "text": "Soja em grão e minério bruto são exemplos de manufatura de alta complexidade."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Conexão, dados e decisão algorítmica definem a indústria 4.0.",
+      "id": "int-1",
+      "options": [
+        "o artesanato de oficina",
+        "a indústria 4.0, com sistemas ciberfísicos",
+        "o taylorismo do cronômetro",
+        "a verticalização fordista clássica"
+      ],
+      "prompt": "Sensores em máquinas, algoritmos que preveem falhas e linha reprogramada por dados caracterizam:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "máquinas com sensores em rede",
+          "term": "Internet das coisas"
+        },
+        {
+          "meaning": "réplica virtual da planta",
+          "term": "Gêmeo digital"
+        },
+        {
+          "meaning": "prever falhas antes da parada",
+          "term": "Manutenção preditiva"
+        },
+        {
+          "meaning": "lotes variados com eficiência",
+          "term": "Personalização em massa"
+        },
+        {
+          "meaning": "formação para funções digitais",
+          "term": "Requalificação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O núcleo é conexão e uso de dados para decidir.",
+          "isTrue": false,
+          "text": "Indústria 4.0 se resume a colocar robôs isolados na linha."
+        },
+        {
+          "explanation": "Novas funções digitais crescem ao mesmo tempo.",
+          "isTrue": true,
+          "text": "Tarefas repetitivas tendem a ser automatizadas, exigindo requalificação."
+        },
+        {
+          "explanation": "Infraestrutura e qualificação concentram a difusão.",
+          "isTrue": false,
+          "text": "A adoção da indústria 4.0 é igual em todas as regiões e empresas."
+        },
+        {
+          "explanation": "Os modelos se combinam conforme setor e lugar.",
+          "isTrue": true,
+          "text": "Fordismo, toyotismo e indústria 4.0 podem coexistir na mesma cadeia."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

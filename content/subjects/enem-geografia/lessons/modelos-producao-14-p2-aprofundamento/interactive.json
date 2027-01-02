@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Produzir conforme a demanda, com peças no momento certo, define o just in time.",
+      "id": "int-1",
+      "options": [
+        "a verticalização fordista",
+        "o just in time do toyotismo",
+        "a produção artesanal doméstica",
+        "o estudo taylorista de tempos"
+      ],
+      "prompt": "Uma fábrica produz apenas o que foi encomendado e recebe peças pouco antes do uso, com estoque mínimo. O princípio descrito é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "peças no momento certo, estoque mínimo",
+          "term": "Just in time"
+        },
+        {
+          "meaning": "sinais que autorizam repor o consumido",
+          "term": "Kanban"
+        },
+        {
+          "meaning": "operar várias máquinas e tarefas",
+          "term": "Polivalência"
+        },
+        {
+          "meaning": "melhoria contínua em pequenos passos",
+          "term": "Kaizen"
+        },
+        {
+          "meaning": "etapas transferidas a fornecedores",
+          "term": "Terceirização"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Fabrica-se o vendido ou encomendado, sem grandes estoques.",
+          "isTrue": true,
+          "text": "No toyotismo, a produção é puxada pela demanda dos pedidos."
+        },
+        {
+          "explanation": "Ele é polivalente e trabalha em equipe.",
+          "isTrue": false,
+          "text": "O trabalhador toyotista repete um único gesto, como no fordismo clássico."
+        },
+        {
+          "explanation": "Fornecedores assumem etapas antes internas.",
+          "isTrue": true,
+          "text": "A terceirização substitui a verticalização na empresa enxuta."
+        },
+        {
+          "explanation": "Metas, sinais visuais e qualidade total controlam o processo.",
+          "isTrue": false,
+          "text": "Flexibilidade significa ausência total de controle sobre o trabalho."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Automóveis e eletrodomésticos de multinacionais marcam a fase de JK e do tripé econômico.",
+      "id": "int-1",
+      "options": [
+        "a Era Vargas",
+        "a abertura dos anos 1990",
+        "o governo JK e o tripé econômico",
+        "a década perdida"
+      ],
+      "prompt": "Montadoras multinacionais se instalam no ABC Paulista produzindo automóveis, enquanto o Estado investe em energia e estradas. Esse quadro ilustra:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "31 metas e Brasília como meta-síntese",
+          "term": "Plano de Metas"
+        },
+        {
+          "meaning": "crescimento acelerado de 1968 a 1973",
+          "term": "Milagre econômico"
+        },
+        {
+          "meaning": "salários contidos abaixo da inflação",
+          "term": "Arrocho salarial"
+        },
+        {
+          "meaning": "crise da dívida e inflação nos anos 1980",
+          "term": "Década perdida"
+        },
+        {
+          "meaning": "queda de tarifas e privatizações",
+          "term": "Abertura econômica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O milagre combinou crescimento acelerado com concentração de renda.",
+          "isTrue": false,
+          "text": "O milagre econômico distribuiu renda e elevou os salários."
+        },
+        {
+          "explanation": "CSN e Vale foram privatizadas nos anos 1990.",
+          "isTrue": true,
+          "text": "Estatais criadas por Vargas foram privatizadas na abertura econômica."
+        },
+        {
+          "explanation": "A prioridade rodoviária acompanhou a indústria automobilística de JK.",
+          "isTrue": true,
+          "text": "O rodoviarismo se ligou à instalação das montadoras."
+        },
+        {
+          "explanation": "As fábricas se espalharam, mas o comando permaneceu no Sudeste.",
+          "isTrue": false,
+          "text": "A desconcentração eliminou a liderança industrial do Sudeste."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

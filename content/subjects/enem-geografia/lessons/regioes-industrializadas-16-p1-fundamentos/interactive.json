@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "Fornecedores, mercado, transportes e serviços reunidos no mesmo espaço formam economias de aglomeração.",
+      "id": "int-1",
+      "options": [
+        "a dispersão total da indústria pelo território",
+        "a ausência de fatores locacionais na decisão empresarial",
+        "a dependência exclusiva de matéria-prima agrícola",
+        "as economias de aglomeração do Sudeste"
+      ],
+      "prompt": "Montadoras se instalam no ABC paulista atraídas por mercado consumidor, fornecedores de peças, ferrovia, rodovias e proximidade do Porto de Santos. Esse conjunto de vantagens ilustra:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "montadoras, autopeças e metalurgia",
+          "term": "ABC paulista"
+        },
+        {
+          "meaning": "poupança, ferrovias e bancos de São Paulo",
+          "term": "Capital cafeeiro"
+        },
+        {
+          "meaning": "produzir no país o que vinha de fora",
+          "term": "Substituição de importações"
+        },
+        {
+          "meaning": "aço, petróleo, energia e química pesada",
+          "term": "Indústria de base"
+        },
+        {
+          "meaning": "Sudeste comandando e outras regiões fornecendo",
+          "term": "Centro-periferia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Capital, mercado, mão de obra, energia e transportes atuaram em conjunto.",
+          "isTrue": true,
+          "text": "O Sudeste liderou a industrialização por reunir vários fatores locacionais ao mesmo tempo."
+        },
+        {
+          "explanation": "Outras regiões produziam, mas com participação relativa menor.",
+          "isTrue": false,
+          "text": "Concentração industrial significa que não havia fábricas fora do Sudeste."
+        },
+        {
+          "explanation": "Santo André, São Bernardo do Campo, São Caetano do Sul e Diadema têm identidade industrial própria.",
+          "isTrue": true,
+          "text": "O ABC paulista é um conjunto de municípios da Região Metropolitana de São Paulo."
+        },
+        {
+          "explanation": "Ferrovias, bancos, mercado, mão de obra e ação do Estado também foram decisivos.",
+          "isTrue": false,
+          "text": "O café, sozinho e sem infraestrutura, explica toda a concentração industrial."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

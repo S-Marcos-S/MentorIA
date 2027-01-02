@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Cronometragem, método prescrito e separação entre planejamento e execução definem o taylorismo.",
+      "id": "int-1",
+      "options": [
+        "a produção flexível sob encomenda",
+        "o taylorismo, com separação entre planejar e executar",
+        "o artesanato de oficina familiar",
+        "a automação integral sem trabalhadores"
+      ],
+      "prompt": "Em uma fábrica, engenheiros cronometram gestos, definem o método de cada tarefa e o operário apenas executa o prescrito. Esse arranjo expressa, sobretudo:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "tempos medidos e tarefas padronizadas",
+          "term": "Taylorismo"
+        },
+        {
+          "meaning": "linha de montagem e produção em massa",
+          "term": "Fordismo"
+        },
+        {
+          "meaning": "controle de várias etapas pela empresa",
+          "term": "Verticalização"
+        },
+        {
+          "meaning": "estranhamento diante do processo produtivo",
+          "term": "Alienação"
+        },
+        {
+          "meaning": "público amplo comprando bens padronizados",
+          "term": "Consumo em massa"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O produto se desloca e o operário acompanha a velocidade da linha.",
+          "isTrue": true,
+          "text": "No fordismo, o ritmo do trabalho é definido pela esteira da linha de montagem."
+        },
+        {
+          "explanation": "Ele repete uma operação especializada e fragmentada.",
+          "isTrue": false,
+          "text": "O operário fordista domina todas as etapas e monta o produto inteiro sozinho."
+        },
+        {
+          "explanation": "O estoque garantia que a linha nunca parasse.",
+          "isTrue": true,
+          "text": "Grandes estoques de peças e produtos caracterizam a fábrica fordista."
+        },
+        {
+          "explanation": "Ela é padronizada, em massa e voltada para estoque.",
+          "isTrue": false,
+          "text": "A produção fordista é variada e feita apenas sob encomenda de cada cliente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

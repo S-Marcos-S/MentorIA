@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Queda persistente da participação industrial no PIB caracteriza a desindustrialização.",
+      "id": "int-1",
+      "options": [
+        "a desconcentração industrial",
+        "a desindustrialização",
+        "o fordismo",
+        "a substituição de importações"
+      ],
+      "prompt": "A participação da indústria de transformação no PIB cai de forma contínua desde meados dos anos 1980. Esse processo é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "perda de peso da indústria na economia",
+          "term": "Desindustrialização"
+        },
+        {
+          "meaning": "commodities dominam as exportações",
+          "term": "Reprimarização"
+        },
+        {
+          "meaning": "moeda valorizada pelo boom primário",
+          "term": "Doença holandesa"
+        },
+        {
+          "meaning": "automação, dados e inteligência artificial",
+          "term": "Indústria 4.0"
+        },
+        {
+          "meaning": "fábricas espalhadas, comando no Sudeste",
+          "term": "Desconcentração relativa"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É peso relativo: a produção absoluta pode crescer enquanto a fração do PIB cai.",
+          "isTrue": false,
+          "text": "Desindustrialização significa que a produção industrial absoluta sempre cai."
+        },
+        {
+          "explanation": "Uma trata do peso na economia; a outra, da distribuição pelo território.",
+          "isTrue": true,
+          "text": "Desindustrialização e desconcentração são processos distintos."
+        },
+        {
+          "explanation": "Qualificação e infraestrutura digital ganham peso na indústria 4.0.",
+          "isTrue": true,
+          "text": "Na indústria 4.0, mão de obra barata perde importância locacional."
+        },
+        {
+          "explanation": "A Nova Indústria Brasil é de 2024, com missões até 2033.",
+          "isTrue": false,
+          "text": "A Nova Indústria Brasil foi lançada nos anos 1990."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

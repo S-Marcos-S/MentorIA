@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O deslocamento para cidade média do mesmo estado, com custos menores, é interiorização.",
+      "id": "int-1",
+      "options": [
+        "interiorização industrial",
+        "desindustrialização precoce",
+        "reprimarização exportadora",
+        "concentração no ABC paulista"
+      ],
+      "prompt": "Uma fábrica deixa a capital paulista por causa de aluguel alto e trânsito e instala-se em Sorocaba, mantendo fornecedores e clientes próximos. Esse movimento é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "petroquímica e automotivo na Bahia",
+          "term": "Camaçari"
+        },
+        {
+          "meaning": "têxteis e confecções em Santa Catarina",
+          "term": "Vale do Itajaí"
+        },
+        {
+          "meaning": "farmacêuticas e logística em Goiás",
+          "term": "Anápolis"
+        },
+        {
+          "meaning": "couro e calçados no Rio Grande do Sul",
+          "term": "Vale do Sinos"
+        },
+        {
+          "meaning": "complexo industrial portuário em Pernambuco",
+          "term": "Suape"
+        }
+      ],
+      "prompt": "Combine cada polo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A liderança permanece, com fatia menor que no auge da concentração.",
+          "isTrue": true,
+          "text": "A desconcentração reduziu a participação relativa do Sudeste, que segue liderando."
+        },
+        {
+          "explanation": "Frigoríficos e usinas transformam matéria-prima e são indústria de transformação.",
+          "isTrue": false,
+          "text": "Agroindústria não é indústria, porque usa matéria-prima do campo."
+        },
+        {
+          "explanation": "Automotivo, têxtil, calçados, máquinas e alimentos marcam a região.",
+          "isTrue": true,
+          "text": "O Sul é a segunda região industrial do país, com parque diversificado."
+        },
+        {
+          "explanation": "O comando econômico permaneceu muito concentrado, sobretudo em São Paulo.",
+          "isTrue": false,
+          "text": "Sedes e bancos se espalharam na mesma proporção que as fábricas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
