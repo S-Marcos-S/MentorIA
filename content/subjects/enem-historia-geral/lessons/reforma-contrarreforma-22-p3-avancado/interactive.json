@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Trento reafirmou fé e obras, Escritura e tradição e os sete sacramentos, contra as teses protestantes.",
+      "id": "int-1",
+      "options": [
+        "Reafirmou os dogmas católicos e corrigiu abusos do clero",
+        "Aceitou a salvação somente pela fé e aboliu os sacramentos",
+        "Entregou a chefia da Igreja aos reis católicos",
+        "Autorizou a venda de indulgências em toda a Europa"
+      ],
+      "prompt": "Um concílio reunido entre 1545 e 1563 confirma os sete sacramentos, mantém o celibato e cria seminários para formar padres. Qual foi o sentido geral de suas decisões?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "assembleia que, de 1545 a 1563, reafirmou os dogmas e reformou a disciplina católica",
+          "term": "Concílio de Trento"
+        },
+        {
+          "meaning": "ordem fundada por Inácio de Loyola, dedicada a educação e missões",
+          "term": "Companhia de Jesus"
+        },
+        {
+          "meaning": "tribunal eclesiástico encarregado de julgar suspeitos de heresia",
+          "term": "Inquisição"
+        },
+        {
+          "meaning": "lista oficial de livros cuja leitura era proibida aos católicos",
+          "term": "Index"
+        },
+        {
+          "meaning": "arte sacra exuberante usada para emocionar e atrair os fiéis",
+          "term": "Barroco"
+        }
+      ],
+      "prompt": "Combine cada termo com sua definição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Trento manteve as indulgências, mas proibiu sua venda e os abusos na pregação.",
+          "isTrue": false,
+          "text": "O Concílio de Trento aboliu por completo as indulgências e o purgatório."
+        },
+        {
+          "explanation": "Aprovada em 1540, a Companhia de Jesus atuou em colégios europeus e missões na América e na Ásia.",
+          "isTrue": true,
+          "text": "Os jesuítas combinaram educação das elites europeias e catequese nos territórios coloniais."
+        },
+        {
+          "explanation": "Houve reforma interna real, com seminários e disciplina do clero, além do combate ao protestantismo.",
+          "isTrue": false,
+          "text": "A Contrarreforma foi apenas repressão, sem nenhuma reforma interna da Igreja."
+        },
+        {
+          "explanation": "A primeira missão jesuíta chegou com Manuel da Nóbrega em 1549, junto ao governo-geral.",
+          "isTrue": true,
+          "text": "No Brasil colonial, a catequese jesuíta começou já em 1549, com a chegada de Manuel da Nóbrega."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

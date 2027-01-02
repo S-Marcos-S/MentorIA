@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Direitos naturais, consentimento e resistência ao tirano são as marcas de Locke.",
+      "id": "int-1",
+      "options": [
+        "Montesquieu",
+        "Locke",
+        "Voltaire",
+        "Rousseau"
+      ],
+      "prompt": "Um texto afirma que o governo nasce do consentimento para proteger vida, liberdade e propriedade, e pode ser resistido se virar tirania. Quem é o autor dessa proposta?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "direitos naturais e resistência à tirania",
+          "term": "Locke"
+        },
+        {
+          "meaning": "separação dos poderes",
+          "term": "Montesquieu"
+        },
+        {
+          "meaning": "tolerância e liberdade de expressão",
+          "term": "Voltaire"
+        },
+        {
+          "meaning": "soberania popular e vontade geral",
+          "term": "Rousseau"
+        },
+        {
+          "meaning": "governo limitado por constituição e direitos",
+          "term": "Liberalismo político"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A separação dos poderes é a proposta de Montesquieu.",
+          "isTrue": false,
+          "text": "Locke propôs separar Executivo, Legislativo e Judiciário."
+        },
+        {
+          "explanation": "A autoridade legítima vem do povo e a lei deve expressar o interesse comum.",
+          "isTrue": true,
+          "text": "Para Rousseau, a soberania pertence ao povo."
+        },
+        {
+          "explanation": "O alvo era o arbítrio e a intolerância; muitos defendiam reformas e monarquia limitada.",
+          "isTrue": false,
+          "text": "Todos os iluministas defendiam abolir qualquer governo."
+        },
+        {
+          "explanation": "A participação inicial era restrita, sobretudo a homens proprietários e letrados.",
+          "isTrue": false,
+          "text": "O liberalismo nascente já garantia voto a todas as pessoas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

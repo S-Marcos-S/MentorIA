@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Mercado aberto com censura e controle de tribunais separa liberalismo econômico de político.",
+      "id": "int-1",
+      "options": [
+        "Liberalismo econômico sem liberalismo político pleno",
+        "Democracia liberal completa",
+        "Socialismo de Estado",
+        "Absolutismo mercantilista clássico"
+      ],
+      "prompt": "Um governo abre o comércio e privatiza, mas censura jornais e controla tribunais. Como ler esse caso?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "limites ao poder e direitos civis",
+          "term": "Liberalismo político"
+        },
+        {
+          "meaning": "mercado, concorrência e propriedade",
+          "term": "Liberalismo econômico"
+        },
+        {
+          "meaning": "problemas da industrialização e do contrato desigual",
+          "term": "Questão social"
+        },
+        {
+          "meaning": "excluídos cobrando a promessa de direitos",
+          "term": "Apropriação de direitos"
+        },
+        {
+          "meaning": "projetar sentidos atuais sobre o passado",
+          "term": "Anacronismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Resultaram de lutas longas que usaram a linguagem de direitos contra exclusões.",
+          "isTrue": false,
+          "text": "Voto feminino e direitos trabalhistas foram entregues automaticamente pelo Iluminismo."
+        },
+        {
+          "explanation": "Mercado aberto pode conviver com autoritarismo e restrição de liberdades civis.",
+          "isTrue": true,
+          "text": "Liberalismo econômico e político podem se separar."
+        },
+        {
+          "explanation": "Crises fiscais, guerras e mobilização popular também decidem desfechos.",
+          "isTrue": false,
+          "text": "Revoluções são aplicação simples dos livros dos filósofos."
+        },
+        {
+          "explanation": "A cidadania era restrita, apesar da linguagem universal de direitos.",
+          "isTrue": false,
+          "text": "Em 1789, cidadania já incluía mulheres e escravizados na prática."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

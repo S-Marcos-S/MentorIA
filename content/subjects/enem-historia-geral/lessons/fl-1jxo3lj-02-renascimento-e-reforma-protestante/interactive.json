@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Financiar artistas e intelectuais em troca de prestígio e memória é o mecenato, sustentado pela riqueza urbana italiana.",
+      "id": "int-1",
+      "options": [
+        "Servidão",
+        "Mecenato",
+        "Indulgência",
+        "Vassalagem"
+      ],
+      "prompt": "Um banqueiro florentino paga a construção de uma biblioteca e encomenda retratos e esculturas para sua família. Essa prática é chamada de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "estudo dos clássicos e valorização da capacidade humana",
+          "term": "Humanismo"
+        },
+        {
+          "meaning": "ser humano no centro do estudo e da representação",
+          "term": "Antropocentrismo"
+        },
+        {
+          "meaning": "Deus no centro da visão de mundo medieval",
+          "term": "Teocentrismo"
+        },
+        {
+          "meaning": "financiamento de arte e saber por patronos ricos",
+          "term": "Mecenato"
+        },
+        {
+          "meaning": "retomada consciente de modelos greco-romanos",
+          "term": "Classicismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A maioria era cristã e papas foram grandes mecenas; mudou o lugar do humano na criação.",
+          "isTrue": false,
+          "text": "Os renascentistas abandonaram em massa a religião cristã."
+        },
+        {
+          "explanation": "Florença, Veneza, Gênova, Milão e Roma reuniram riqueza, bancos e círculos letrados.",
+          "isTrue": true,
+          "text": "O Renascimento nasceu em cidades italianas enriquecidas pelo comércio."
+        },
+        {
+          "explanation": "É um programa de estudos dos clássicos e uma visão valorizadora do ser humano.",
+          "isTrue": false,
+          "text": "Humanismo renascentista significa ajuda humanitária aos pobres."
+        },
+        {
+          "explanation": "Foi um processo gradual de elites urbanas letradas; a maioria seguia camponesa e analfabeta.",
+          "isTrue": false,
+          "text": "O movimento atingiu de imediato toda a população europeia."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

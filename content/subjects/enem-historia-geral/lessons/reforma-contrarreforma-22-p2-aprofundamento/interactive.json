@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Predestinação absoluta, Genebra disciplinada e trabalho como sinal de eleição são marcas do calvinismo.",
+      "id": "int-1",
+      "options": [
+        "Luteranismo",
+        "Anglicanismo",
+        "Calvinismo",
+        "Catolicismo tridentino"
+      ],
+      "prompt": "Uma cidade governada com disciplina rígida, onde o sucesso no trabalho honesto é lido como sinal de que a pessoa está entre os eleitos por Deus desde sempre. De qual corrente reformadora se trata?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "doutrina segundo a qual Deus já escolheu quem será salvo e quem será condenado",
+          "term": "Predestinação"
+        },
+        {
+          "meaning": "lei de 1534 que fez do rei da Inglaterra o chefe supremo da Igreja nacional",
+          "term": "Ato de Supremacia"
+        },
+        {
+          "meaning": "protestantes calvinistas franceses, perseguidos nas guerras de religião",
+          "term": "Huguenotes"
+        },
+        {
+          "meaning": "acordo de 1555 pelo qual cada príncipe escolhia a religião de seu território",
+          "term": "Paz de Augsburgo"
+        },
+        {
+          "meaning": "tratados de 1648 que encerraram a Guerra dos Trinta Anos",
+          "term": "Paz de Vestfália"
+        }
+      ],
+      "prompt": "Combine cada termo com sua definição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O rompimento inglês nasceu de motivos políticos e matrimoniais do rei; a doutrina mudou aos poucos.",
+          "isTrue": false,
+          "text": "O anglicanismo nasceu de uma disputa teológica sobre a predestinação, como o calvinismo."
+        },
+        {
+          "explanation": "Augsburgo reconheceu católicos e luteranos; o calvinismo só entrou no acordo de Vestfália, em 1648.",
+          "isTrue": false,
+          "text": "A Paz de Augsburgo, de 1555, reconheceu oficialmente católicos, luteranos e calvinistas."
+        },
+        {
+          "explanation": "Milhares de huguenotes foram mortos em Paris e em outras cidades francesas em 1572.",
+          "isTrue": true,
+          "text": "O massacre da Noite de São Bartolomeu, em 1572, atingiu os huguenotes na França."
+        },
+        {
+          "explanation": "Os tratados de 1648 reconheceram a soberania dos Estados e redesenharam o mapa europeu.",
+          "isTrue": true,
+          "text": "A Paz de Vestfália fortaleceu a ideia de soberania dos Estados sobre seus assuntos internos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

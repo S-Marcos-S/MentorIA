@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Se monges preservaram os clássicos, a narrativa de trevas absolutas e renascimento súbito precisa de nuance.",
+      "id": "int-1",
+      "options": [
+        "A existência do mecenato",
+        "A ideia de Idade Média totalmente obscura",
+        "A autoria da Mona Lisa",
+        "O uso da perspectiva linear"
+      ],
+      "prompt": "Um historiador afirma que mosteiros medievais preservaram os manuscritos que os humanistas depois estudaram. Essa afirmação questiona:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "elites urbanas, maioria camponesa à margem",
+          "term": "Limite social"
+        },
+        {
+          "meaning": "imagem construída pelos humanistas e revista hoje",
+          "term": "Idade das Trevas"
+        },
+        {
+          "meaning": "cultura exibida legitimando famílias e papas",
+          "term": "Mecenato e poder"
+        },
+        {
+          "meaning": "observação e matemática rumo à Revolução Científica",
+          "term": "Legado científico"
+        },
+        {
+          "meaning": "mosteiros e universidades preservando e debatendo clássicos",
+          "term": "Continuidade medieval"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Foi de elites urbanas letradas, com exclusão da maioria e das mulheres.",
+          "isTrue": false,
+          "text": "O Renascimento foi um movimento popular e igualitário."
+        },
+        {
+          "explanation": "Retorno às fontes, leitura da Bíblia e imprensa ligam os dois processos.",
+          "isTrue": true,
+          "text": "A crítica de fontes alimentou debates da Reforma Protestante."
+        },
+        {
+          "explanation": "Há legado e transformação ao longo de séculos, em contextos diferentes.",
+          "isTrue": false,
+          "text": "Humanismo renascentista e Iluminismo são a mesma coisa."
+        },
+        {
+          "explanation": "Obras visíveis afirmavam grandeza de famílias, papas e cortes diante de rivais.",
+          "isTrue": true,
+          "text": "O mecenato servia também para exibir prestígio e legitimar governos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

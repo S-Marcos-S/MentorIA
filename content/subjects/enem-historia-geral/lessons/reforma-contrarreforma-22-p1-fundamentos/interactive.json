@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A venda de indulgências, perdão de penas mediante pagamento, foi o alvo direto das 95 teses de 1517.",
+      "id": "int-1",
+      "options": [
+        "O dízimo cobrado dos camponeses",
+        "A venda de indulgências",
+        "O celibato dos padres",
+        "A tradução da Bíblia"
+      ],
+      "prompt": "Um pregador promete reduzir penas no purgatório a quem contribuir com moedas para a construção de uma basílica. Lutero ataca, nas 95 teses, exatamente qual prática?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "perdão de penas do purgatório obtido mediante pagamento",
+          "term": "Indulgência"
+        },
+        {
+          "meaning": "venda de cargos e benefícios eclesiásticos",
+          "term": "Simonia"
+        },
+        {
+          "meaning": "a salvação depende somente da fé, não de pagamentos ou méritos",
+          "term": "Salvação pela fé"
+        },
+        {
+          "meaning": "a Bíblia é a única autoridade religiosa suprema",
+          "term": "Só a Escritura"
+        },
+        {
+          "meaning": "assembleia imperial de 1521 em que Lutero recusou retratar-se",
+          "term": "Dieta de Worms"
+        }
+      ],
+      "prompt": "Combine cada termo com sua definição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As teses foram um convite ao debate acadêmico sobre as indulgências; a ruptura veio depois.",
+          "isTrue": false,
+          "text": "Em 1517, Lutero já pretendia fundar uma igreja separada e romper de imediato com Roma."
+        },
+        {
+          "explanation": "Lutero manteve batismo e eucaristia, rejeitando os demais cinco sacramentos católicos.",
+          "isTrue": true,
+          "text": "O luteranismo reconheceu apenas dois sacramentos: batismo e eucaristia."
+        },
+        {
+          "explanation": "Para Lutero, boas ações são fruto da fé, mas não compram nem garantem a salvação.",
+          "isTrue": false,
+          "text": "Na doutrina luterana, a salvação se obtém somando fé, obras e pagamentos à Igreja."
+        },
+        {
+          "explanation": "A imprensa difundiu as teses e os panfletos reformadores em poucas semanas pela Alemanha.",
+          "isTrue": true,
+          "text": "A imprensa de tipos móveis ajudou a espalhar as ideias de Lutero com rapidez inédita."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

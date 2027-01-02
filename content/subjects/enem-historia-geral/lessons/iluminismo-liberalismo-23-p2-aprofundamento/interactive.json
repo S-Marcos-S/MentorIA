@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Terra como fonte do excedente e laissez-faire são marcadores da fisiocracia de Quesnay.",
+      "id": "int-1",
+      "options": [
+        "Mercantilismo",
+        "Liberalismo de Smith",
+        "Fisiocracia",
+        "Despotismo esclarecido"
+      ],
+      "prompt": "Um texto afirma que só a agricultura produz excedente verdadeiro e pede livre comércio de grãos. Qual doutrina é essa?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reuniu saber e crítica entre 1751 e 1772",
+          "term": "Enciclopédia"
+        },
+        {
+          "meaning": "terra como fonte do excedente",
+          "term": "Fisiocracia"
+        },
+        {
+          "meaning": "trabalho, divisão do trabalho e mão invisível",
+          "term": "Adam Smith"
+        },
+        {
+          "meaning": "reforma pelo alto com poder absoluto",
+          "term": "Despotismo esclarecido"
+        },
+        {
+          "meaning": "monopólios e pacto colonial",
+          "term": "Mercantilismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Smith atribuía ao governo defesa, justiça e obras de interesse público.",
+          "isTrue": false,
+          "text": "Adam Smith defendia ausência total de Estado em qualquer função."
+        },
+        {
+          "explanation": "Reformavam a administração sem abrir mão da concentração de poder.",
+          "isTrue": true,
+          "text": "Déspotas esclarecidos modernizavam mantendo o poder absoluto."
+        },
+        {
+          "explanation": "A Enciclopédia enfrentou censura, proibições e perseguição a colaboradores.",
+          "isTrue": false,
+          "text": "A Enciclopédia circulou sem qualquer reação dos governos."
+        },
+        {
+          "explanation": "Mulheres e escravizados foram em geral excluídos da cidadania formal.",
+          "isTrue": false,
+          "text": "A promessa universal de direitos já incluía todas as pessoas na prática."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

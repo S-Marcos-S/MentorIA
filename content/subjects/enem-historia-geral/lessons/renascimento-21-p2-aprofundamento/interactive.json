@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A perspectiva linear, de Brunelleschi e Alberti, cria profundidade e organiza a cena pelo olhar de quem observa.",
+      "id": "int-1",
+      "options": [
+        "Perspectiva linear",
+        "Xilogravura",
+        "Vitral gótico",
+        "Miniatura plana"
+      ],
+      "prompt": "Uma pintura mostra arquitetura com linhas convergindo para um ponto de fuga e corpos proporcionais. A técnica que organiza esse espaço é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "pintura, anatomia e engenharia no saber universal",
+          "term": "Leonardo da Vinci"
+        },
+        {
+          "meaning": "Davi, Pietà e teto da Capela Sistina",
+          "term": "Michelangelo"
+        },
+        {
+          "meaning": "heliocentrismo proposto em 1543",
+          "term": "Copérnico"
+        },
+        {
+          "meaning": "imprensa de tipos móveis que barateou o livro",
+          "term": "Gutenberg"
+        },
+        {
+          "meaning": "humanismo cristão e Elogio da Loucura",
+          "term": "Erasmo de Roterdã"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Copérnico propôs o modelo em 1543; Galileu o reforçou com telescópio décadas depois.",
+          "isTrue": false,
+          "text": "Galileu propôs o heliocentrismo antes de Copérnico."
+        },
+        {
+          "explanation": "Livros mais baratos e numerosos espalharam clássicos e críticas religiosas pela Europa.",
+          "isTrue": true,
+          "text": "A imprensa multiplicou a circulação de textos humanistas."
+        },
+        {
+          "explanation": "Ele criticou abusos e defendeu reforma pela educação, permanecendo católico.",
+          "isTrue": false,
+          "text": "Erasmo rompeu com a Igreja e fundou uma igreja protestante."
+        },
+        {
+          "explanation": "Seu tratado de 1543 baseou-se em dissecações próprias, contra erros herdados dos antigos.",
+          "isTrue": true,
+          "text": "Vesálio corrigiu Galeno observando corpos dissecados."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
