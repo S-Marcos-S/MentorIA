@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Escolas, cópias e minúscula carolina definem a reforma carolíngia.",
+      "id": "int-1",
+      "options": [
+        "a fundação das universidades medievais",
+        "o Renascimento Carolíngio",
+        "a invenção da imprensa",
+        "a conversão de Clóvis"
+      ],
+      "prompt": "Monges copiam obras latinas antigas em uma letra nova e legível, por ordem imperial, enquanto escolas são abertas em mosteiros. Esse processo é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "diretor da reforma cultural",
+          "term": "Alcuíno de York"
+        },
+        {
+          "meaning": "escrita legível e uniforme",
+          "term": "Minúscula carolina"
+        },
+        {
+          "meaning": "império dividido em três",
+          "term": "Verdun (843)"
+        },
+        {
+          "meaning": "parte ocidental do império",
+          "term": "Carlos, o Calvo"
+        },
+        {
+          "meaning": "poder local e vassalagem",
+          "term": "Feudalização"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Foi uma reforma de elite, em corte, mosteiros e catedrais.",
+          "isTrue": false,
+          "text": "O Renascimento Carolíngio alfabetizou a massa camponesa."
+        },
+        {
+          "explanation": "Carlos, o Calvo, Luís, o Germânico, e Lotário repartiram o território.",
+          "isTrue": true,
+          "text": "Verdun dividiu o império entre três irmãos em 843."
+        },
+        {
+          "explanation": "Partilhas, laços pessoais e condes hereditários já corroíam a unidade.",
+          "isTrue": false,
+          "text": "As invasões vikings foram a única causa da fragmentação."
+        },
+        {
+          "explanation": "Muitos textos só sobreviveram por essas transcrições.",
+          "isTrue": true,
+          "text": "Cópias carolíngias preservaram grande parte da literatura latina antiga."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

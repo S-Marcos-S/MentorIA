@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Hégira de 622 e a comunidade de Medina marcam a origem histórica do Islã com Maomé.",
+      "id": "int-1",
+      "options": [
+        "Justiniano restaurando o império",
+        "Maomé e a origem do Islã",
+        "o patriarca Cerulário no Cisma",
+        "Belisário reconquistando a Itália"
+      ],
+      "prompt": "Um comerciante de Meca passa a pregar um único Deus, é perseguido, migra para Medina em 622 e organiza ali a primeira comunidade de fiéis. Esse percurso descreve:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "migração de Meca para Medina em 622",
+          "term": "Hégira"
+        },
+        {
+          "meaning": "sucessor de Maomé na liderança",
+          "term": "Califa"
+        },
+        {
+          "meaning": "califado de Damasco, até a Ibéria",
+          "term": "Omíadas"
+        },
+        {
+          "meaning": "califado de Bagdá e da Casa da Sabedoria",
+          "term": "Abássidas"
+        },
+        {
+          "meaning": "Ibéria muçulmana a partir de 711",
+          "term": "Al-Andalus"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Árabe é identidade linguística e cultural; muçulmano é quem segue o Islã.",
+          "isTrue": false,
+          "text": "Árabe e muçulmano são sinônimos perfeitos."
+        },
+        {
+          "explanation": "Cristãos e judeus podiam manter a fé como dhimmis, pagando a jizya.",
+          "isTrue": true,
+          "text": "A islamização dos territórios conquistados foi gradual."
+        },
+        {
+          "explanation": "Damasco foi a capital omíada; Bagdá foi fundada pelos abássidas em 762.",
+          "isTrue": false,
+          "text": "Bagdá foi capital omíada antes de Damasco."
+        },
+        {
+          "explanation": "Ambos remetem à obra e ao nome de al-Khwarizmi, em Bagdá.",
+          "isTrue": true,
+          "text": "A álgebra e o termo algoritmo têm origem no mundo islâmico clássico."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

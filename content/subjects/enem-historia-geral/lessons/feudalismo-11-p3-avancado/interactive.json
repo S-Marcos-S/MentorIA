@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A mortalidade em massa deu poder de barganha aos sobreviventes.",
+      "id": "int-1",
+      "options": [
+        "a Igreja proibiu a servidão em toda a Europa",
+        "a mão de obra ficou escassa e o trabalho se valorizou",
+        "os reis aboliram os feudos por decreto",
+        "as cidades deixaram de precisar de alimentos"
+      ],
+      "prompt": "Após a Peste Negra, senhores passaram a oferecer salários e liberdade a camponeses. Isso ocorreu porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "colheitas fracassadas entre 1315 e 1317",
+          "term": "Grande Fome"
+        },
+        {
+          "meaning": "revolta camponesa francesa de 1358",
+          "term": "Jacquerie"
+        },
+        {
+          "meaning": "papas rivais entre 1378 e 1417",
+          "term": "Cisma do Ocidente"
+        },
+        {
+          "meaning": "conflito entre França e Inglaterra, 1337-1453",
+          "term": "Guerra dos Cem Anos"
+        },
+        {
+          "meaning": "pregador que criticou a autoridade papal na Boêmia",
+          "term": "Jan Hus"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A transição foi gradual; resquícios duraram até 1789 na França.",
+          "isTrue": false,
+          "text": "O feudalismo terminou de repente, em um único ano, em toda a Europa."
+        },
+        {
+          "explanation": "Impostos e exércitos permanentes centralizaram recursos.",
+          "isTrue": true,
+          "text": "A Guerra dos Cem Anos ajudou a fortalecer as monarquias."
+        },
+        {
+          "explanation": "No leste ela até se endureceu a partir do século XVI.",
+          "isTrue": false,
+          "text": "No leste europeu, a servidão enfraqueceu mais rápido que no Ocidente."
+        },
+        {
+          "explanation": "Recursos para os reis; mercados e segurança para os burgueses.",
+          "isTrue": true,
+          "text": "Reis e burguesia tinham interesses convergentes contra a fragmentação feudal."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

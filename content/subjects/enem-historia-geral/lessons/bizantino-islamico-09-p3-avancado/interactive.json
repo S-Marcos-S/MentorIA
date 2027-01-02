@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Quarta Cruzada saqueou Constantinopla e aprofundou a divisão entre católicos e ortodoxos.",
+      "id": "int-1",
+      "options": [
+        "Bizâncio só enfrentou inimigos muçulmanos",
+        "conflitos entre cristãos e interesses comerciais também enfraqueceram Bizâncio",
+        "as Cruzadas nunca chegaram ao Oriente",
+        "Constantinopla já era otomana em 1204"
+      ],
+      "prompt": "Em 1204, uma cidade cristã ortodoxa é saqueada por cruzados cristãos ocidentais, com apoio de interesses venezianos. Esse episódio mostra que:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "derrota de 1071 que abriu a Anatólia",
+          "term": "Manzikert"
+        },
+        {
+          "meaning": "saque latino de Constantinopla em 1204",
+          "term": "Quarta Cruzada"
+        },
+        {
+          "meaning": "sultão que conquistou a cidade em 1453",
+          "term": "Mehmed II"
+        },
+        {
+          "meaning": "arma incendiária da defesa bizantina",
+          "term": "Fogo grego"
+        },
+        {
+          "meaning": "último imperador, morto em 1453",
+          "term": "Constantino XI"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve comércio, embaixadas, tratados e intercâmbio de manuscritos.",
+          "isTrue": false,
+          "text": "Bizâncio e califados só se relacionaram pela guerra."
+        },
+        {
+          "explanation": "O comércio continuou com otomanos e mercadores italianos como intermediários.",
+          "isTrue": false,
+          "text": "A queda de 1453 fechou totalmente o comércio europeu com o Oriente."
+        },
+        {
+          "explanation": "Perda da Anatólia e saque latino são causas acumuladas do declínio.",
+          "isTrue": true,
+          "text": "Manzikert e o saque de 1204 enfraqueceram Bizâncio antes de 1453."
+        },
+        {
+          "explanation": "Permanências e mudanças atravessam a data nos dois sentidos.",
+          "isTrue": true,
+          "text": "1453 é um marco convencional, não um corte absoluto entre eras."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

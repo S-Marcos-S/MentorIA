@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A conversão de Clóvis selou a aliança entre francos e Igreja.",
+      "id": "int-1",
+      "options": [
+        "Teodorico, dos ostrogodos",
+        "Clóvis, dos francos",
+        "Alarico, dos visigodos",
+        "Odoacro, rei da Itália"
+      ],
+      "prompt": "Um rei germânico adota o catolicismo, religião da maioria da população e dos bispos de seu reino, e passa a contar com o apoio deles. Esse rei é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "vitória de Carlos Martel",
+          "term": "Poitiers (732)"
+        },
+        {
+          "meaning": "Pepino funda a dinastia carolíngia",
+          "term": "751"
+        },
+        {
+          "meaning": "origem dos Estados Pontifícios",
+          "term": "Doação de Pepino"
+        },
+        {
+          "meaning": "inspetores do imperador",
+          "term": "Missi dominici"
+        },
+        {
+          "meaning": "coroação de Carlos Magno",
+          "term": "800"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Martel foi mordomo do palácio; quem fundou a dinastia foi seu filho Pepino.",
+          "isTrue": false,
+          "text": "Carlos Martel foi rei dos francos e fundou a dinastia carolíngia."
+        },
+        {
+          "explanation": "Clóvis reinou três séculos antes dos carolíngios.",
+          "isTrue": true,
+          "text": "Clóvis pertencia à dinastia merovíngia."
+        },
+        {
+          "explanation": "Condes, marqueses e inspetores estruturavam a administração.",
+          "isTrue": true,
+          "text": "Carlos Magno governava por condados, marcas e capitulares."
+        },
+        {
+          "explanation": "O império era uma monarquia germânica e cristã, anterior aos Estados nacionais.",
+          "isTrue": false,
+          "text": "A coroação de 800 criou imediatamente a França moderna."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

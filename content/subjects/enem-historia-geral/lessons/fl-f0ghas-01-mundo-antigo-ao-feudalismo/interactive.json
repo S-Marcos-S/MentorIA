@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Homenagem é o juramento de fidelidade; investidura, a entrega do feudo ao vassalo.",
+      "id": "int-1",
+      "options": [
+        "a entrada de um monge em um mosteiro",
+        "a homenagem e a investidura na vassalagem",
+        "o pagamento da talha pelos servos",
+        "a concessão de uma carta de franquia a uma cidade"
+      ],
+      "prompt": "Um nobre ajoelha-se diante de outro, jura fidelidade e recebe um território com aldeias e campos. Essa cena descreve:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "terra concedida em troca de serviços",
+          "term": "Feudo"
+        },
+        {
+          "meaning": "dias de trabalho gratuito para o senhor",
+          "term": "Corveia"
+        },
+        {
+          "meaning": "taxa pelo uso do moinho e do forno senhoriais",
+          "term": "Banalidade"
+        },
+        {
+          "meaning": "camponeses ligados às terras de grandes proprietários",
+          "term": "Colonato"
+        },
+        {
+          "meaning": "fidelidade entre chefe guerreiro e companheiros",
+          "term": "Comitatus"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Cada senhor governava seu feudo com autonomia; o poder era fragmentado.",
+          "isTrue": false,
+          "text": "O rei feudal controlava impostos e justiça em todo o território."
+        },
+        {
+          "explanation": "Ele estava preso à gleba, diferente do escravo vendável.",
+          "isTrue": true,
+          "text": "O servo da gleba não podia ser vendido separadamente da terra."
+        },
+        {
+          "explanation": "Vassalagem ligava nobres; com camponeses valia a servidão.",
+          "isTrue": false,
+          "text": "Vassalagem era a relação entre senhor e camponês servo."
+        },
+        {
+          "explanation": "Era a instituição mais poderosa e universal da época.",
+          "isTrue": true,
+          "text": "A Igreja cobrava o dízimo e detinha grande parte da cultura escrita."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Arco ogival, arcobotantes e vitrais definem o gótico.",
+      "id": "int-1",
+      "options": [
+        "românico, de paredes grossas",
+        "gótico, dos séculos XII e XIII",
+        "barroco, da Contrarreforma",
+        "neoclássico, do século XVIII"
+      ],
+      "prompt": "Vitrais coloridos contando histórias bíblicas em uma catedral alta e luminosa são típicos de qual estilo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "devoção idealizada à dama na literatura trovadoresca",
+          "term": "Amor cortês"
+        },
+        {
+          "meaning": "controle de preços, qualidade e formação artesanal",
+          "term": "Corporação de ofício"
+        },
+        {
+          "meaning": "conciliação entre fé e razão nas universidades",
+          "term": "Escolástica"
+        },
+        {
+          "meaning": "autonomia da cidade frente ao senhor feudal",
+          "term": "Carta de franquia"
+        },
+        {
+          "meaning": "Deus no centro da visão de mundo",
+          "term": "Teocentrismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Universidades, catedrais e técnicas agrícolas mostram dinamismo.",
+          "isTrue": false,
+          "text": "A Idade Média não teve produção cultural nem técnica relevante."
+        },
+        {
+          "explanation": "Cidades italianas e o Mediterrâneo ganharam força.",
+          "isTrue": true,
+          "text": "As Cruzadas reativaram rotas comerciais com o Oriente."
+        },
+        {
+          "explanation": "Era grupo urbano em ascensão dentro da sociedade estamental.",
+          "isTrue": false,
+          "text": "A burguesia medieval já controlava o Estado nacional."
+        },
+        {
+          "explanation": "A escolástica articulou fé cristã e razão aristotélica.",
+          "isTrue": true,
+          "text": "Tomás de Aquino dialogou com a filosofia de Aristóteles."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

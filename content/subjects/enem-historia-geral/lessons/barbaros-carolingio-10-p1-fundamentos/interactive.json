@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O comitatus é a fidelidade pessoal germânica, embrião da vassalagem.",
+      "id": "int-1",
+      "options": [
+        "colonato romano",
+        "comitatus germânico",
+        "senado de Roma",
+        "dízimo eclesiástico"
+      ],
+      "prompt": "Guerreiros recebem armas e parte do butim em troca de lutar ao lado de seu chefe, ligados a ele por fidelidade pessoal. Essa relação é o:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "visigodos vencem Roma e matam Valente",
+          "term": "Adrianópolis (378)"
+        },
+        {
+          "meaning": "visigodos de Alarico tomam a cidade",
+          "term": "Saque de Roma (410)"
+        },
+        {
+          "meaning": "Odoacro depõe Rômulo Augústulo",
+          "term": "476"
+        },
+        {
+          "meaning": "capital do reino visigodo",
+          "term": "Toledo"
+        },
+        {
+          "meaning": "capital ostrogoda de Teodorico",
+          "term": "Ravena"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Eram vários povos, com interesses próprios e disputas entre si.",
+          "isTrue": false,
+          "text": "Os bárbaros eram um único povo unificado contra Roma."
+        },
+        {
+          "explanation": "Constantinopla só caiu diante dos otomanos no século XV.",
+          "isTrue": true,
+          "text": "O Império Romano do Oriente sobreviveu até 1453."
+        },
+        {
+          "explanation": "Houve séculos de transição, com reinos bárbaros e Império Carolíngio.",
+          "isTrue": false,
+          "text": "O feudalismo surgiu imediatamente em 476."
+        },
+        {
+          "explanation": "Aliados germânicos defendiam trechos da fronteira imperial.",
+          "isTrue": true,
+          "text": "Muitos germânicos serviram a Roma como federados."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
