@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Causalidade dosada: as expedições foram acelerador e ponte de contato, não causa única.",
+      "id": "int-1",
+      "options": [
+        "a retomada urbana já tinha causas internas, como excedentes agrícolas e crescimento demográfico",
+        "o Mediterrâneo ficou totalmente fechado até 1291",
+        "a burguesia planejou as Cruzadas para derrubar os reis",
+        "as especiarias passaram a ser produzidas na Europa"
+      ],
+      "prompt": "Um historiador afirma que as Cruzadas aceleraram o comércio europeu, mas não o criaram do nada. Essa leitura se apoia no fato de que:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "queda da última grande cidade latina no Levante",
+          "term": "Acre, 1291"
+        },
+        {
+          "meaning": "cidades italianas enriquecidas pelo comércio cruzado",
+          "term": "Veneza e Gênova"
+        },
+        {
+          "meaning": "ordem extinta entre 1307 e 1312 após perder sua função",
+          "term": "Templários"
+        },
+        {
+          "meaning": "herdeira portuguesa dos bens templários, cruz nas caravelas",
+          "term": "Ordem de Cristo"
+        },
+        {
+          "meaning": "projetar conflitos atuais sobre o passado medieval",
+          "term": "Anacronismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Jerusalém foi perdida em 1187 e Acre caiu em 1291, encerrando a presença latina.",
+          "isTrue": false,
+          "text": "As Cruzadas cumpriram seu objetivo declarado de manter Jerusalém cristã."
+        },
+        {
+          "explanation": "O objetivo declarado era religioso-territorial; o estímulo ao comércio foi efeito do processo.",
+          "isTrue": true,
+          "text": "O renascimento comercial foi uma consequência não planejada das expedições."
+        },
+        {
+          "explanation": "O declínio feudal foi um processo longo, com servidão persistindo por séculos.",
+          "isTrue": false,
+          "text": "As Cruzadas acabaram de imediato com o feudalismo e a servidão na Europa."
+        },
+        {
+          "explanation": "Heroísmo romântico, Saladino como símbolo e usos atuais do termo mostram essa disputa.",
+          "isTrue": true,
+          "text": "A memória das Cruzadas é disputada e usada em discursos políticos até hoje."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

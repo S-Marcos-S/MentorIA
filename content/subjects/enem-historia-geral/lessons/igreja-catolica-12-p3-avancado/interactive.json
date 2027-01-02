@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Urbano VI em Roma e Clemente VII em Avinhão abriram o Cisma do Ocidente, com obediências rivais.",
+      "id": "int-1",
+      "options": [
+        "A separação entre católicos e ortodoxos gregos",
+        "A coroação de Carlos Magno pelo papa",
+        "A divisão da Igreja latina entre papas rivais em Roma e Avinhão",
+        "A criação das ordens mendicantes nas cidades"
+      ],
+      "prompt": "A eleição de dois papas rivais em 1378 deu início a qual crise?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "papas na França, de 1309 a 1377",
+          "term": "Avinhão"
+        },
+        {
+          "meaning": "concílio acima do papa em crise extrema",
+          "term": "Conciliarismo"
+        },
+        {
+          "meaning": "encerrou o cisma e elegeu Martinho V",
+          "term": "Constança"
+        },
+        {
+          "meaning": "Bíblia acima do papa, crítico em Oxford",
+          "term": "Wycliffe"
+        },
+        {
+          "meaning": "queimado em 1415 após pregar contra abusos",
+          "term": "Jan Hus"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O de 1054 separou católicos e ortodoxos; o do Ocidente dividiu a Igreja latina entre papas rivais.",
+          "isTrue": false,
+          "text": "O Cisma do Ocidente e o Cisma do Oriente são o mesmo episódio."
+        },
+        {
+          "explanation": "Cativeiro é imagem dos críticos; os papas mantiveram a sede por segurança e influência francesa.",
+          "isTrue": true,
+          "text": "Os papas de Avinhão não estavam literalmente presos."
+        },
+        {
+          "explanation": "A devoção popular até cresceu; o que caiu foi a confiança na hierarquia.",
+          "isTrue": false,
+          "text": "A crise do século XIV fez desaparecer a religiosidade medieval."
+        },
+        {
+          "explanation": "A ruptura protestante dependeu também de imprensa, príncipes e indulgências de 1517.",
+          "isTrue": true,
+          "text": "Wycliffe e Hus foram antecedentes da Reforma, não sua causa suficiente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Axum, na Etiópia e Eritreia atuais, comerciava por Adulis e se cristianizou com Ezana.",
+      "id": "int-1",
+      "options": [
+        "Axum, com o porto de Adulis e o rei Ezana",
+        "o Mali, com Mansa Musa",
+        "o Congo, com o manicongo",
+        "Quíloa, cidade suaíli do Índico"
+      ],
+      "prompt": "Um porto do mar Vermelho exporta marfim e incenso, e seu rei cunha moedas de ouro e adota o cristianismo no século IV. Trata-se de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "muralhas de pedra sem argamassa dos xonas",
+          "term": "Grande Zimbábue"
+        },
+        {
+          "meaning": "cidade-Estado suaíli do oceano Índico",
+          "term": "Quíloa"
+        },
+        {
+          "meaning": "conchas usadas como moeda no Congo",
+          "term": "Nzimbu"
+        },
+        {
+          "meaning": "ventos sazonais que moviam os veleiros do Índico",
+          "term": "Monções"
+        },
+        {
+          "meaning": "igrejas escavadas na rocha na Etiópia",
+          "term": "Lalibela"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A arqueologia demonstrou a origem xona, africana, da cidade de pedra.",
+          "isTrue": false,
+          "text": "O Grande Zimbábue foi construído por fenícios, como afirmavam colonizadores europeus."
+        },
+        {
+          "explanation": "Ela nasceu do contato entre africanos e mercadores muçulmanos do Índico.",
+          "isTrue": true,
+          "text": "A língua suaíli tem base banta e muito vocabulário de origem árabe."
+        },
+        {
+          "explanation": "Chegou pelo mar Vermelho, ligado ao Egito, já no século IV.",
+          "isTrue": false,
+          "text": "O cristianismo chegou a Axum trazido por europeus no século XV."
+        },
+        {
+          "explanation": "Havia também cidades-Estado e comunidades organizadas por linhagens e anciãos.",
+          "isTrue": false,
+          "text": "Toda sociedade africana medieval era um reino centralizado com rei."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

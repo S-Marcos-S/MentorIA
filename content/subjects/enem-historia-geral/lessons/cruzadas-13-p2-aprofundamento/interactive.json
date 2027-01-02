@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Os Templários, fundados por volta de 1119, uniam função militar, terras e finanças.",
+      "id": "int-1",
+      "options": [
+        "Templários",
+        "seljúcidas",
+        "mamelucos",
+        "fatímidas"
+      ],
+      "prompt": "Monges-soldados que protegiam peregrinos, guardavam castelos e atuavam como banqueiros na Europa eram os:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "Estado latino cuja queda, em 1144, gerou a Segunda Cruzada",
+          "term": "Edessa"
+        },
+        {
+          "meaning": "batalha de 1187 que destruiu o exército cruzado",
+          "term": "Hattin"
+        },
+        {
+          "meaning": "sultão que uniu Egito e Síria e retomou Jerusalém",
+          "term": "Saladino"
+        },
+        {
+          "meaning": "acordo de 1192 que manteve Jerusalém muçulmana",
+          "term": "Tratado de Jafa"
+        },
+        {
+          "meaning": "capital cristã saqueada pela Quarta Cruzada em 1204",
+          "term": "Constantinopla"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A destruição do exército latino em Hattin abriu caminho para a retomada da cidade.",
+          "isTrue": true,
+          "text": "Saladino retomou Jerusalém em 1187 após vencer os cruzados em Hattin."
+        },
+        {
+          "explanation": "Ricardo retomou o litoral; pelo tratado de Jafa, Jerusalém ficou com os muçulmanos.",
+          "isTrue": false,
+          "text": "A Terceira Cruzada reconquistou Jerusalém e a manteve cristã por um século."
+        },
+        {
+          "explanation": "O desvio de 1204 enriqueceu Veneza e aprofundou a divisão da cristandade.",
+          "isTrue": true,
+          "text": "A Quarta Cruzada saqueou Constantinopla, cidade de cristãos ortodoxos."
+        },
+        {
+          "explanation": "Eram elites europeias governando maiorias muçulmanas, judias e cristãs orientais.",
+          "isTrue": false,
+          "text": "Os Estados latinos tinham maioria de população europeia católica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

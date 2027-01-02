@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Afonso I do Congo protestou contra mercadores que capturavam até nobres e súditos livres.",
+      "id": "int-1",
+      "options": [
+        "Mansa Musa, do Mali",
+        "Afonso I, do Congo",
+        "Askia Muhammad, do Songhai",
+        "Ezana, de Axum"
+      ],
+      "prompt": "Um rei africano cristão escreve a Portugal em 1526 protestando contra o sequestro de súditos livres para o tráfico. Esse rei é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "postos comerciais costeiros europeus do século XV",
+          "term": "Feitorias"
+        },
+        {
+          "meaning": "rainha de Ndongo e Matamba que resistiu a Portugal",
+          "term": "Nzinga"
+        },
+        {
+          "meaning": "quilombo que resistiu por quase um século",
+          "term": "Palmares"
+        },
+        {
+          "meaning": "derrota do Congo diante de Angola portuguesa em 1665",
+          "term": "Mbwila"
+        },
+        {
+          "meaning": "ensino obrigatório de história africana e afro-brasileira",
+          "term": "Lei 10.639/2003"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A atlântica foi massiva, racial, hereditária e ligada à plantation.",
+          "isTrue": false,
+          "text": "A escravidão atlântica era igual à escravidão interna africana anterior."
+        },
+        {
+          "explanation": "Feitorias costeiras comerciavam sob condições impostas localmente.",
+          "isTrue": true,
+          "text": "No contato inicial, europeus dependiam da intermediação de governantes africanos."
+        },
+        {
+          "explanation": "Foi o maior destino, com cerca de 5 milhões de desembarcados.",
+          "isTrue": false,
+          "text": "O Brasil foi um destino menor do tráfico atlântico de escravizados."
+        },
+        {
+          "explanation": "Ela é estrutural: língua, religião, trabalho, comida e música.",
+          "isTrue": false,
+          "text": "A herança africana no Brasil se resume a folclore e festas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

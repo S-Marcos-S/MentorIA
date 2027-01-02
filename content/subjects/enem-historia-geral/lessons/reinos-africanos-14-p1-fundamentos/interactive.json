@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Kumbi Saleh era a capital de Gana (Wagadu), império soninquê que tributava o comércio transaariano.",
+      "id": "int-1",
+      "options": [
+        "o Império Songhai, de Askia Muhammad",
+        "o antigo Império de Gana, dos soninquês",
+        "o Reino do Congo, de Mbanza Kongo",
+        "o Reino de Axum, do porto de Adulis"
+      ],
+      "prompt": "Uma caravana desce do Saara com barras de sal e outra sobe com pó de ouro, pagando tributos ao rei de Kumbi Saleh. Esse rei governa:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "peregrinação a Meca em 1324 com muito ouro",
+          "term": "Mansa Musa"
+        },
+        {
+          "meaning": "fundador do Mali, herói dos griôs",
+          "term": "Sundiata Keita"
+        },
+        {
+          "meaning": "organizou a administração do Songhai",
+          "term": "Askia Muhammad"
+        },
+        {
+          "meaning": "cidade mercantil e centro de estudos",
+          "term": "Tombuctu"
+        },
+        {
+          "meaning": "derrota do Songhai diante do Marrocos em 1591",
+          "term": "Tondibi"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ficava mais ao norte, entre Mauritânia e Mali atuais; o país adotou o nome em homenagem.",
+          "isTrue": false,
+          "text": "O antigo Império de Gana ficava no território do país atual de mesmo nome."
+        },
+        {
+          "explanation": "Sal e ouro eram os dois produtos centrais do comércio pelo Saara.",
+          "isTrue": true,
+          "text": "O sal do deserto era trocado pelo ouro vindo do sul nas rotas transaarianas."
+        },
+        {
+          "explanation": "A adesão concentrou-se nas elites e mercadores, convivendo com religiões locais.",
+          "isTrue": false,
+          "text": "O islã substituiu de imediato todas as religiões locais no Mali."
+        },
+        {
+          "explanation": "A batalha de Tondibi encerrou o maior império da África Ocidental.",
+          "isTrue": true,
+          "text": "O Songhai foi derrotado por tropas marroquinas com armas de fogo em 1591."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

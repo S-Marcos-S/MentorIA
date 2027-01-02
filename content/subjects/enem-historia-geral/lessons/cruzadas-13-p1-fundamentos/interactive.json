@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Após Manzikert (1071), Aleixo I pediu socorro ao Ocidente, e Urbano II respondeu com o apelo de Clermont.",
+      "id": "int-1",
+      "options": [
+        "Aleixo I, do Império Bizantino",
+        "Godofredo de Bulhão, do Reino de Jerusalém",
+        "Frederico Barbarossa, do Sacro Império",
+        "Saladino, do sultanato do Egito"
+      ],
+      "prompt": "Um imperador cristão ortodoxo pede ajuda militar ao Ocidente após perder territórios para os turcos seljúcidas. Esse imperador e esse império são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "papa do apelo de Clermont, em 1095",
+          "term": "Urbano II"
+        },
+        {
+          "meaning": "perdão das penas dos pecados prometido aos cruzados",
+          "term": "Indulgência"
+        },
+        {
+          "meaning": "multidões pobres exterminadas na Anatólia em 1096",
+          "term": "Cruzada Popular"
+        },
+        {
+          "meaning": "comandante da Primeira Cruzada e defensor do Santo Sepulcro",
+          "term": "Godofredo de Bulhão"
+        },
+        {
+          "meaning": "derrota bizantina diante dos seljúcidas em 1071",
+          "term": "Manzikert"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela foi comandada por grandes senhores, sem reis; Ricardo só aparece na Terceira Cruzada.",
+          "isTrue": false,
+          "text": "A Primeira Cruzada foi comandada por reis europeus, como Ricardo Coração de Leão."
+        },
+        {
+          "explanation": "Nobres, camponeses e mercadores tinham motivos diversos além da religião.",
+          "isTrue": true,
+          "text": "As motivações dos cruzados combinavam fé, busca de terras e interesses comerciais."
+        },
+        {
+          "explanation": "A cidade estava sob domínio islâmico desde o século VII; o fato novo era o avanço seljúcida.",
+          "isTrue": false,
+          "text": "Jerusalém foi conquistada pelos muçulmanos pela primeira vez em 1095."
+        },
+        {
+          "explanation": "As próprias crônicas cristãs relatam a violência após a conquista da cidade.",
+          "isTrue": true,
+          "text": "Jerusalém caiu para os cruzados em 15 de julho de 1099, seguida de massacre de moradores."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

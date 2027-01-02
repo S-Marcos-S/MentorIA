@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Os sacramentos eram o canal da graça; sem padre, o fiel arriscava a salvação, base do poder espiritual.",
+      "id": "int-1",
+      "options": [
+        "O comando dos exércitos reais",
+        "A cunhagem das moedas dos reinos",
+        "O monopólio dos sacramentos e da salvação",
+        "A eleição direta dos reis pelos fiéis"
+      ],
+      "prompt": "Um camponês medieval temia morrer sem confissão e sem os últimos ritos. Esse temor revela a base de qual poder da Igreja?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cerca de um décimo da produção dos fiéis",
+          "term": "Dízimo"
+        },
+        {
+          "meaning": "exclusão da comunidade cristã",
+          "term": "Excomunhão"
+        },
+        {
+          "meaning": "suspensão dos ritos num território",
+          "term": "Interdito"
+        },
+        {
+          "meaning": "reza e trabalha, lema beneditino",
+          "term": "Ora et labora"
+        },
+        {
+          "meaning": "leis e tribunais próprios da Igreja",
+          "term": "Direito canônico"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Teocentrismo é visão de mundo; reis e senhores mantinham poder próprio, sem governo direto de sacerdotes.",
+          "isTrue": false,
+          "text": "Teocentrismo e teocracia significam a mesma coisa na Europa medieval."
+        },
+        {
+          "explanation": "Os monges copistas reproduziam manuscritos à mão nos scriptoria dos mosteiros.",
+          "isTrue": true,
+          "text": "Mosteiros ajudaram a preservar a cultura escrita antiga."
+        },
+        {
+          "explanation": "O dízimo era obrigação religiosa com força de lei, não doação voluntária.",
+          "isTrue": false,
+          "text": "O dízimo era uma doação totalmente voluntária dos fiéis."
+        },
+        {
+          "explanation": "A fórmula legitimava a hierarquia apresentando-a como ordem estabelecida por Deus.",
+          "isTrue": true,
+          "text": "A imagem das três ordens justificava religiosamente a hierarquia social."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

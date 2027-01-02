@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A excomunhão liberava os súditos do juramento de fidelidade, ameaçando diretamente o trono de Henrique IV.",
+      "id": "int-1",
+      "options": [
+        "O papa comandava o maior exército da Europa",
+        "A excomunhão liberava os súditos do juramento de fidelidade ao rei",
+        "Os bispos alemães elegeram Gregório VII imperador",
+        "Henrique IV queria tornar-se monge em Cluny"
+      ],
+      "prompt": "Por que um rei como Henrique IV se humilhou diante do papa em Canossa, em 1077?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "venda de cargos sagrados",
+          "term": "Simonia"
+        },
+        {
+          "meaning": "compromisso de 1122 sobre investiduras",
+          "term": "Concordata de Worms"
+        },
+        {
+          "meaning": "tribunais papais contra heresias desde 1231",
+          "term": "Inquisição medieval"
+        },
+        {
+          "meaning": "pobreza radical e pregação urbana",
+          "term": "Franciscanos"
+        },
+        {
+          "meaning": "conciliar fé e razão com lógica",
+          "term": "Escolástica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A medieval é do século XIII, papal; as ibéricas são modernas e controladas pelas coroas.",
+          "isTrue": false,
+          "text": "A Inquisição medieval e a Inquisição espanhola são a mesma instituição."
+        },
+        {
+          "explanation": "Mendicantes viviam nas cidades, de esmolas e pregação, ao contrário dos monges recolhidos.",
+          "isTrue": true,
+          "text": "Frades mendicantes atuavam nas cidades, e não recolhidos em mosteiros rurais."
+        },
+        {
+          "explanation": "Worms foi um compromisso que dividiu investidura espiritual e direitos temporais.",
+          "isTrue": false,
+          "text": "A Concordata de Worms foi a rendição completa do imperador ao papa."
+        },
+        {
+          "explanation": "Tomás de Aquino usou a lógica de Aristóteles a serviço da teologia cristã.",
+          "isTrue": true,
+          "text": "A escolástica buscava conciliar fé e razão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
