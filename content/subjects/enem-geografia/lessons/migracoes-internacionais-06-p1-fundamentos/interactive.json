@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Com a abolição, fazendeiros de café e o Estado subsidiaram a vinda de europeus, sobretudo italianos.",
+      "id": "int-1",
+      "options": [
+        "a abolição da escravatura e a demanda de mão de obra no café",
+        "a chegada dos japoneses em 1908",
+        "a Constituição de 1934",
+        "a industrialização dos anos 1950"
+      ],
+      "prompt": "O que impulsionou a grande imigração europeia ao Brasil no fim do século XIX?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "maior grupo da grande onda, ligado ao café",
+          "term": "Italianos"
+        },
+        {
+          "meaning": "colônias agrícolas a partir de 1824 no Sul",
+          "term": "Alemães"
+        },
+        {
+          "meaning": "chegada a partir de 1908, navio Kasato Maru",
+          "term": "Japoneses"
+        },
+        {
+          "meaning": "mascates e comerciantes urbanos",
+          "term": "Sírio-libaneses"
+        },
+        {
+          "meaning": "migração forçada e trabalho compulsório",
+          "term": "Africanos escravizados"
+        }
+      ],
+      "prompt": "Combine cada grupo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Foi migração forçada, com violência e sem escolha.",
+          "isTrue": false,
+          "text": "Africanos escravizados vieram ao Brasil como imigrantes voluntários."
+        },
+        {
+          "explanation": "Cerca de 1,5 milhão de italianos entraram entre 1884 e 1959.",
+          "isTrue": true,
+          "text": "Italianos foram o maior grupo da grande onda imigratória."
+        },
+        {
+          "explanation": "No Sul predominou o pequeno lote próprio e a agricultura familiar.",
+          "isTrue": true,
+          "text": "Nas colônias do Sul, muitos imigrantes viraram pequenos proprietários."
+        },
+        {
+          "explanation": "Houve exploração, dívidas, xenofobia e racismo contra vários grupos.",
+          "isTrue": false,
+          "text": "Todos os imigrantes europeus prosperaram rapidamente e sem preconceito."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

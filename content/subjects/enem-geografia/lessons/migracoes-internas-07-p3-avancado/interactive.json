@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Há vaivém diário sem mudança de residência: movimento pendular metropolitano.",
+      "id": "int-1",
+      "options": [
+        "movimento pendular, sem mudança de residência",
+        "migração inter-regional definitiva",
+        "êxodo rural rumo à metrópole",
+        "migração sazonal de safra"
+      ],
+      "prompt": "Milhões de moradores da Grande São Paulo trabalham na capital e voltam à noite para casa. Isso é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fluxos dentro da mesma região",
+          "term": "Migração intrarregional"
+        },
+        {
+          "meaning": "deslocamento diário casa-trabalho",
+          "term": "Pendularidade"
+        },
+        {
+          "meaning": "polos do interior que atraem o entorno",
+          "term": "Cidades médias"
+        },
+        {
+          "meaning": "saída forçada por enchente ou seca extrema",
+          "term": "Deslocamento climático"
+        },
+        {
+          "meaning": "mover-se várias vezes mantendo vínculos",
+          "term": "Circulação"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Hoje predominam fluxos curtos e intrarregionais.",
+          "isTrue": false,
+          "text": "A maioria das migrações atuais cruza várias regiões do país."
+        },
+        {
+          "explanation": "Sem troca de residência, é deslocamento, não migração estrita.",
+          "isTrue": true,
+          "text": "O movimento pendular não envolve mudança de residência."
+        },
+        {
+          "explanation": "Saldo resume o líquido; entradas e saídas podem ser enormes.",
+          "isTrue": false,
+          "text": "Saldo migratório pequeno significa pouca gente se movendo."
+        },
+        {
+          "explanation": "Vulnerabilidade social decide quem é expulso pelo desastre.",
+          "isTrue": true,
+          "text": "Desastres expulsam sobretudo os mais vulneráveis."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

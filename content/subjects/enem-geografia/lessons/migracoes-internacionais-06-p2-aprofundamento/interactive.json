@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Descendentes de japoneses emigraram do Brasil para fábricas no Japão, sobretudo após 1990.",
+      "id": "int-1",
+      "options": [
+        "descendentes de japoneses que foram trabalhar no Japão",
+        "japoneses que chegaram ao Brasil em 1908",
+        "refugiados reconhecidos pelo Conare",
+        "brasileiros aposentados em Portugal"
+      ],
+      "prompt": "Quem são os dekasseguis?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "dinheiro enviado às famílias no país de origem",
+          "term": "Remessas"
+        },
+        {
+          "meaning": "saída de profissionais altamente qualificados",
+          "term": "Fuga de cérebros"
+        },
+        {
+          "meaning": "órgão que reconhece refugiados no Brasil",
+          "term": "Conare"
+        },
+        {
+          "meaning": "quem foge sem cruzar fronteira internacional",
+          "term": "Deslocado interno"
+        },
+        {
+          "meaning": "rejeição ao estrangeiro",
+          "term": "Xenofobia"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Refúgio exige perseguição ou grave violação de direitos humanos.",
+          "isTrue": false,
+          "text": "Qualquer imigrante pobre é, juridicamente, um refugiado."
+        },
+        {
+          "explanation": "Milhões de brasileiros vivem no exterior e o país também recebe migrantes.",
+          "isTrue": true,
+          "text": "O Brasil é ao mesmo tempo país de emigração e de refúgio."
+        },
+        {
+          "explanation": "O país forma o profissional e outro aproveita a inovação produzida.",
+          "isTrue": true,
+          "text": "A fuga de cérebros restringe o avanço tecnológico do país de origem."
+        },
+        {
+          "explanation": "Solicitantes podem permanecer, trabalhar e acessar serviços enquanto aguardam.",
+          "isTrue": false,
+          "text": "Quem pede refúgio deve sair do Brasil até a decisão final."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

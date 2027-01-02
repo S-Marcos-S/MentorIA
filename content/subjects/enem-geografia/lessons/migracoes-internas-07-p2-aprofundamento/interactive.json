@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A colonização foi induzida pelo Estado, com estradas, Programa de Integração Nacional e lotes do INCRA.",
+      "id": "int-1",
+      "options": [
+        "industrialização concentrada nas metrópoles do Sudeste",
+        "ciclo da borracha nos seringais do século XIX",
+        "colonização incentivada pelo Estado ao longo de rodovias federais",
+        "retorno de nordestinos aos estados de origem"
+      ],
+      "prompt": "O assentamento de famílias em lotes de Rondônia nos anos 1970 e 1980 resultou, sobretudo, de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "avanço da agropecuária sobre novas áreas",
+          "term": "Fronteira agrícola"
+        },
+        {
+          "meaning": "volta do migrante à região de origem",
+          "term": "Migração de retorno"
+        },
+        {
+          "meaning": "falsificação de títulos de terra pública",
+          "term": "Grilagem"
+        },
+        {
+          "meaning": "fronteira de grãos em MA, TO, PI e BA",
+          "term": "MATOPIBA"
+        },
+        {
+          "meaning": "ocupação do interior pregada por Vargas",
+          "term": "Marcha para o Oeste"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A área já era vivida por indígenas e comunidades tradicionais.",
+          "isTrue": false,
+          "text": "A colonização da Amazônia ocupou terras totalmente desabitadas."
+        },
+        {
+          "explanation": "Retorno e saída coexistem; muda o saldo do fluxo.",
+          "isTrue": true,
+          "text": "O retorno nordestino coexiste com a continuidade da saída."
+        },
+        {
+          "explanation": "Estradas, crédito e colonização estatal induziram a ocupação.",
+          "isTrue": false,
+          "text": "A fronteira agrícola avançou sem participação do Estado."
+        },
+        {
+          "explanation": "Tecnologia e correção do solo viabilizaram a soja no Cerrado.",
+          "isTrue": true,
+          "text": "A soja adaptada ao Cerrado impulsionou o Centro-Oeste."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

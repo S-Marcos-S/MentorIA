@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A seca agrava, mas a expulsão combina terra concentrada, desemprego e falta de políticas, diante da atração industrial.",
+      "id": "int-1",
+      "options": [
+        "apenas as secas prolongadas do semiárido nordestino",
+        "a combinação de expulsão estrutural na origem com atração industrial no destino",
+        "o excesso de empregos formais oferecidos no campo nordestino",
+        "a proibição legal de permanecer nos estados de origem"
+      ],
+      "prompt": "Uma família nordestina migra para São Paulo nos anos 1960. A melhor explicação do fluxo é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "quem sai do lugar de origem",
+          "term": "Emigrante"
+        },
+        {
+          "meaning": "quem entra no lugar de destino",
+          "term": "Imigrante"
+        },
+        {
+          "meaning": "entradas menos saídas num período",
+          "term": "Saldo migratório"
+        },
+        {
+          "meaning": "saída em massa do campo para a cidade",
+          "term": "Êxodo rural"
+        },
+        {
+          "meaning": "deslocamento temporário ligado à safra",
+          "term": "Migração sazonal"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A seca agrava; a causa é estrutural, com terra concentrada e falta de emprego.",
+          "isTrue": false,
+          "text": "A migração nordestina foi causada apenas pelo clima seco."
+        },
+        {
+          "explanation": "A mesma pessoa é emigrante na origem e imigrante no destino.",
+          "isTrue": true,
+          "text": "Quem sai do Ceará para São Paulo é emigrante para os cearenses."
+        },
+        {
+          "explanation": "Saldo negativo é resultado líquido; pode haver muitas entradas.",
+          "isTrue": false,
+          "text": "Saldo migratório negativo significa que ninguém chegou ao lugar."
+        },
+        {
+          "explanation": "No pendular não há mudança de residência, só vaivém diário.",
+          "isTrue": true,
+          "text": "O movimento pendular não envolve troca de residência."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Redes de parentes e conterrâneos reduzem custo e risco e ajudam na adaptação ao destino.",
+      "id": "int-1",
+      "options": [
+        "apenas o salário maior do destino, sem nenhum apoio",
+        "redes migratórias de parentes e conterrâneos já instalados",
+        "a proibição de morar em outros bairros da cidade",
+        "o clima idêntico ao da cidade de origem"
+      ],
+      "prompt": "Migrantes de uma mesma origem concentram-se em poucos bairros do destino. O mecanismo central é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "quem sai do país de origem",
+          "term": "Emigrante"
+        },
+        {
+          "meaning": "entradas menos saídas num período",
+          "term": "Saldo migratório"
+        },
+        {
+          "meaning": "condições que empurram para fora da origem",
+          "term": "Expulsão"
+        },
+        {
+          "meaning": "migração entre países vizinhos do Sul",
+          "term": "Sul-Sul"
+        },
+        {
+          "meaning": "total residente fora do país de nascimento",
+          "term": "Estoque"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Grande parte dos fluxos é Sul-Sul, entre vizinhos.",
+          "isTrue": false,
+          "text": "Quase toda migração internacional vai de países pobres para países ricos."
+        },
+        {
+          "explanation": "A mesma pessoa é emigrante na origem e imigrante no destino.",
+          "isTrue": true,
+          "text": "Emigrante e imigrante podem ser a mesma pessoa, conforme o referencial."
+        },
+        {
+          "explanation": "Barreiras mudam caminho, preço e perigo, sem eliminar o fluxo.",
+          "isTrue": true,
+          "text": "Muros e vistos tornam a travessia mais seletiva e perigosa."
+        },
+        {
+          "explanation": "Migrar custa dinheiro e exige contatos; a pobreza extrema pode travar a partida.",
+          "isTrue": false,
+          "text": "Quanto mais pobre a família, mais fácil é migrar para longe."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

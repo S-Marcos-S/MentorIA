@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Remessas ajudam famílias e trazem divisas, mas são privadas, instáveis e não substituem investimento público.",
+      "id": "int-1",
+      "options": [
+        "ajudam famílias, mas não substituem investimento público na origem",
+        "resolvem sozinhas o desenvolvimento do país de origem",
+        "não têm efeito algum sobre a pobreza das famílias",
+        "são transferências oficiais entre governos aliados"
+      ],
+      "prompt": "Sobre as remessas enviadas por migrantes, a leitura correta é que elas:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "dinheiro enviado à família na origem",
+          "term": "Remessas"
+        },
+        {
+          "meaning": "saída de profissionais altamente qualificados",
+          "term": "Fuga de cérebros"
+        },
+        {
+          "meaning": "retorno e colaboração da diáspora",
+          "term": "Circulação"
+        },
+        {
+          "meaning": "comunidade de migrantes ligada à origem",
+          "term": "Diáspora"
+        },
+        {
+          "meaning": "canais para profissões em falta no destino",
+          "term": "Seletividade"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O Brasil é emissor e receptor ao mesmo tempo.",
+          "isTrue": false,
+          "text": "O Brasil é apenas um país receptor de imigrantes."
+        },
+        {
+          "explanation": "Trabalhadores jovens sustentam serviços e previdência.",
+          "isTrue": true,
+          "text": "Países envelhecidos demandam imigrantes para trabalho e cuidado."
+        },
+        {
+          "explanation": "Retorno e colaboração à distância fazem parte do fenômeno.",
+          "isTrue": true,
+          "text": "Migrantes qualificados podem voltar ou colaborar com a origem."
+        },
+        {
+          "explanation": "São privadas e instáveis, sem substituir políticas públicas.",
+          "isTrue": false,
+          "text": "Remessas substituem investimento público em saúde e educação."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

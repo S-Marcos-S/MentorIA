@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A entrada principal é a fronteira seca de Pacaraima, em Roraima, com destino inicial a Boa Vista.",
+      "id": "int-1",
+      "options": [
+        "Pacaraima, em Roraima",
+        "Brasiléia, no Acre",
+        "Foz do Iguaçu, no Paraná",
+        "Santos, em São Paulo"
+      ],
+      "prompt": "Por onde entra a maior parte dos venezuelanos que chegam ao Brasil?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fluxo após o terremoto de 2010",
+          "term": "Haitianos"
+        },
+        {
+          "meaning": "maior fluxo recente, por Roraima",
+          "term": "Venezuelanos"
+        },
+        {
+          "meaning": "lei de 2017 centrada em direitos humanos",
+          "term": "Lei de Migração"
+        },
+        {
+          "meaning": "abrigo, documentos e interiorização desde 2018",
+          "term": "Operação Acolhida"
+        },
+        {
+          "meaning": "fluxos entre países vizinhos do Sul global",
+          "term": "Migração Sul-Sul"
+        }
+      ],
+      "prompt": "Combine cada item com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Terremoto, colapso estatal e escassez marcam deslocamento forçado.",
+          "isTrue": false,
+          "text": "Haitianos e venezuelanos vieram ao Brasil apenas por preferência turística."
+        },
+        {
+          "explanation": "Ordenar a fronteira, abrigar e interiorizar são suas três frentes.",
+          "isTrue": true,
+          "text": "A Operação Acolhida é uma resposta humanitária, não de repressão."
+        },
+        {
+          "explanation": "A lei de 2017 prevê acolhida humanitária e repudia a xenofobia.",
+          "isTrue": true,
+          "text": "A Lei de Migração coloca os direitos humanos no centro."
+        },
+        {
+          "explanation": "A maioria dos refugiados está em países vizinhos de renda média ou baixa.",
+          "isTrue": false,
+          "text": "A maior parte dos refugiados do mundo vive nos países mais ricos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

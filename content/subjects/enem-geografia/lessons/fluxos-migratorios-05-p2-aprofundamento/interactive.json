@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Sem cruzar fronteira internacional, a pessoa é deslocada interna, mesmo fugindo de guerra.",
+      "id": "int-1",
+      "options": [
+        "refugiada reconhecida pela Convenção de 1951",
+        "solicitante de refúgio em outro Estado",
+        "deslocada interna, pois não cruzou fronteira",
+        "imigrante econômica internacional"
+      ],
+      "prompt": "Uma família foge dos combates e se instala em outra região do mesmo país. Sua situação é de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "temor de perseguição fora do país de origem",
+          "term": "Refugiado"
+        },
+        {
+          "meaning": "pediu proteção e aguarda decisão",
+          "term": "Solicitante"
+        },
+        {
+          "meaning": "fugiu sem cruzar fronteira",
+          "term": "Deslocado interno"
+        },
+        {
+          "meaning": "proibição de retorno ao lugar de risco",
+          "term": "Não devolução"
+        },
+        {
+          "meaning": "aversão e preconceito contra estrangeiros",
+          "term": "Xenofobia"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A maioria é acolhida por vizinhos de renda baixa e média.",
+          "isTrue": false,
+          "text": "Os países mais ricos recebem a maioria dos refugiados do mundo."
+        },
+        {
+          "explanation": "É o maior grupo entre os deslocados à força.",
+          "isTrue": true,
+          "text": "Deslocados internos formam a maior parcela do deslocamento forçado."
+        },
+        {
+          "explanation": "O termo circula no debate, sem categoria específica na Convenção.",
+          "isTrue": true,
+          "text": "Não há status jurídico específico de refugiado do clima na Convenção de 1951."
+        },
+        {
+          "explanation": "São categorias distintas, com causas e proteção diferentes.",
+          "isTrue": false,
+          "text": "Todo migrante pobre é, juridicamente, um refugiado."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
