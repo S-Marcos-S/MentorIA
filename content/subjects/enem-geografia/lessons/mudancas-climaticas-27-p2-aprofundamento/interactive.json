@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "É o padrão clássico associado ao Pacífico equatorial mais quente.",
+      "id": "int-1",
+      "options": [
+        "chuva abundante no Nordeste e seca no Sul",
+        "seca no Norte e Nordeste e chuva acima da média no Sul",
+        "frio intenso em todas as regiões do país",
+        "ausência total de frentes frias no inverno"
+      ],
+      "prompt": "Em ano de El Niño forte, a tendência mais conhecida para o Brasil é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "Pacífico equatorial mais quente",
+          "term": "El Niño"
+        },
+        {
+          "meaning": "Pacífico equatorial mais frio",
+          "term": "La Niña"
+        },
+        {
+          "meaning": "água fria sobe junto ao Peru",
+          "term": "Ressurgência"
+        },
+        {
+          "meaning": "cidade mais quente que o entorno",
+          "term": "Ilha de calor"
+        },
+        {
+          "meaning": "poluentes presos sob camada quente",
+          "term": "Inversão térmica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Formam o ENOS, conhecido muito antes da era industrial.",
+          "isTrue": true,
+          "text": "El Niño e La Niña são fases de uma oscilação natural do Pacífico."
+        },
+        {
+          "explanation": "Materiais urbanos, falta de verde e atividades humanas são centrais.",
+          "isTrue": false,
+          "text": "A ilha de calor é causada apenas por fatores naturais."
+        },
+        {
+          "explanation": "Uma é diferença vertical; a outra, diferença entre centro e entorno.",
+          "isTrue": false,
+          "text": "Inversão térmica e ilha de calor são o mesmo fenômeno."
+        },
+        {
+          "explanation": "Intensidade e outros sistemas modulam cada episódio.",
+          "isTrue": true,
+          "text": "Efeitos do ENOS no Brasil são tendências, não certezas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A ZCAS é o corredor de umidade amazônica com frentes sobre o centro-sul no verão.",
+      "id": "int-1",
+      "options": [
+        "a massa Polar atlântica estacionada no Sul",
+        "o corredor persistente de nuvens e chuva entre a Amazônia e o Atlântico Sul",
+        "a seca do sertão nordestino",
+        "a friagem no oeste amazônico"
+      ],
+      "prompt": "A ZCAS, responsável por episódios longos de chuva no Sudeste no verão, é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "faixa de chuva que alcança o norte do país",
+          "term": "ZCIT"
+        },
+        {
+          "meaning": "umidade amazônica levada pelo vento",
+          "term": "Rios voadores"
+        },
+        {
+          "meaning": "alta pressão que prolonga seca e calor",
+          "term": "Bloqueio"
+        },
+        {
+          "meaning": "Pacífico equatorial mais quente que o normal",
+          "term": "El Niño"
+        },
+        {
+          "meaning": "Pacífico equatorial mais frio que o normal",
+          "term": "La Niña"
+        }
+      ],
+      "prompt": "Combine cada fenômeno com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "El Niño tende a secar Norte e Nordeste e a aumentar chuvas no Sul.",
+          "isTrue": false,
+          "text": "Em anos de El Niño, chove mais na Amazônia e menos no Sul do Brasil."
+        },
+        {
+          "explanation": "A umidade reciclada pela floresta alimenta chuvas no centro-sul.",
+          "isTrue": true,
+          "text": "Os rios voadores ligam a floresta amazônica às chuvas do Sudeste."
+        },
+        {
+          "explanation": "Bloqueio é alta pressão persistente que desvia frentes e umidade.",
+          "isTrue": false,
+          "text": "Um bloqueio atmosférico é um corredor de chuva persistente."
+        },
+        {
+          "explanation": "La Niña tende a favorecer chuva no Norte e Nordeste e estiagem no centro-sul.",
+          "isTrue": true,
+          "text": "A La Niña costuma inverter os efeitos regionais do El Niño."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

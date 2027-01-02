@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Calor constante, amplitude mínima e chuva abundante sem seca definida caracterizam o equatorial.",
+      "id": "int-1",
+      "options": [
+        "mediterrâneo, de verão seco",
+        "semiárido, de chuva escassa",
+        "equatorial, quente e úmido o ano inteiro",
+        "subtropical, de inverno frio"
+      ],
+      "prompt": "Um climograma com médias entre 26 e 28 °C e 2.300 mm bem distribuídos indica clima:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "verão chuvoso e inverno seco, com calor o ano todo",
+          "term": "Tropical"
+        },
+        {
+          "meaning": "300 a 800 mm irregulares e meses quase sem chuva",
+          "term": "Semiárido"
+        },
+        {
+          "meaning": "inverno frio moderado e chuva distribuída",
+          "term": "Subtropical"
+        },
+        {
+          "meaning": "verão quente e seco, inverno ameno e chuvoso",
+          "term": "Mediterrâneo"
+        },
+        {
+          "meaning": "amplitude enorme e inverno abaixo de zero",
+          "term": "Temperado continental"
+        }
+      ],
+      "prompt": "Combine cada clima com sua assinatura no climograma.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O tropical também é quente; o que o separa do equatorial é a estação seca.",
+          "isTrue": false,
+          "text": "Todo clima quente é necessariamente equatorial."
+        },
+        {
+          "explanation": "É o limiar usado na classificação de Köppen para o mundo tropical.",
+          "isTrue": true,
+          "text": "Mês mais frio acima de 18 °C indica clima tropical em sentido amplo."
+        },
+        {
+          "explanation": "No Sul do Brasil, a chuva subtropical é bem distribuída, sem estação seca.",
+          "isTrue": false,
+          "text": "O clima subtropical brasileiro tem estação seca longa no inverno."
+        },
+        {
+          "explanation": "Semiárido recebe mais chuva que o desértico e sustenta vegetação arbustiva.",
+          "isTrue": true,
+          "text": "Semiárido e desértico são graus diferentes de escassez de água."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

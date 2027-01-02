@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Clima é o padrão médio de cerca de 30 anos; tempo é o estado momentâneo da atmosfera.",
+      "id": "int-1",
+      "options": [
+        "o tempo, pois descreve um único dia",
+        "o clima, pois resume o padrão de décadas",
+        "a previsão do tempo da semana",
+        "a amplitude térmica de um dia"
+      ],
+      "prompt": "Dizer que o sertão nordestino é quente e seco na maior parte dos anos descreve:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "quente e úmida, nasce na Amazônia",
+          "term": "mEc"
+        },
+        {
+          "meaning": "quente e seca, vem do Chaco",
+          "term": "mTc"
+        },
+        {
+          "meaning": "fria, avança do sul no inverno",
+          "term": "mPa"
+        },
+        {
+          "meaning": "quente e úmida, atua no litoral leste",
+          "term": "mTa"
+        },
+        {
+          "meaning": "quente e úmida, litoral norte e nordeste",
+          "term": "mEa"
+        }
+      ],
+      "prompt": "Combine cada massa de ar com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Tempo é o momento; clima é a média de longo prazo.",
+          "isTrue": false,
+          "text": "Tempo e clima são sinônimos."
+        },
+        {
+          "explanation": "A evapotranspiração da floresta carrega a mEc de umidade, exceção entre massas continentais.",
+          "isTrue": true,
+          "text": "A massa Equatorial continental é úmida apesar de nascer sobre o continente."
+        },
+        {
+          "explanation": "A única massa tipicamente seca é a mTc; a mPa é fria.",
+          "isTrue": false,
+          "text": "A massa Polar atlântica é a massa seca do Brasil."
+        },
+        {
+          "explanation": "O mar modera a temperatura e reduz a amplitude térmica.",
+          "isTrue": true,
+          "text": "Cidades litorâneas tendem a ter menor amplitude térmica que cidades do interior."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

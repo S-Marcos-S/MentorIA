@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Pico térmico em janeiro e inverno em julho indicam hemisfério sul, de estações invertidas.",
+      "id": "int-1",
+      "options": [
+        "hemisfério sul, pois o verão cai em janeiro",
+        "hemisfério norte, pois o verão cai em janeiro",
+        "região equatorial, sem estações térmicas",
+        "região polar, de inverno permanente"
+      ],
+      "prompt": "Um climograma com 24 °C em janeiro e 13 °C em julho, com estações marcadas, fica no:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "chuva abaixo da evapotranspiração potencial",
+          "term": "Mês seco"
+        },
+        {
+          "meaning": "diferença entre o observado e a normal climatológica",
+          "term": "Anomalia"
+        },
+        {
+          "meaning": "escala da chuva dobrada em relação à da temperatura",
+          "term": "Walter e Lieth"
+        },
+        {
+          "meaning": "corrente fria que inibe chuva no litoral peruano",
+          "term": "Humboldt"
+        },
+        {
+          "meaning": "maior amplitude térmica longe do oceano",
+          "term": "Continentalidade"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As estações se invertem; o mediterrâneo do sul é seco em janeiro.",
+          "isTrue": false,
+          "text": "Todo clima mediterrâneo tem verão seco em julho."
+        },
+        {
+          "explanation": "Escalas independentes podem ser esticadas ou comprimidas no desenho.",
+          "isTrue": true,
+          "text": "Comparar visualmente barra e linha sem conferir escalas pode enganar."
+        },
+        {
+          "explanation": "Seca é relativa ao balanço hídrico entre chuva e evapotranspiração.",
+          "isTrue": false,
+          "text": "Estação seca significa ausência absoluta de chuva."
+        },
+        {
+          "explanation": "Médias escondem anos extremos, que produzem secas e cheias.",
+          "isTrue": true,
+          "text": "Um semiárido de média de 600 mm pode ter anos de 300 mm e de 900 mm."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

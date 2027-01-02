@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O efeito estufa é natural; a intensificação por emissões humanas é o problema.",
+      "id": "int-1",
+      "options": [
+        "passou a existir apenas depois da Revolução Industrial",
+        "está sendo intensificado pelo excesso de gases lançados pela humanidade",
+        "deixou de reter calor na atmosfera",
+        "é causado pela destruição da camada de ozônio"
+      ],
+      "prompt": "O problema climático atual, em relação ao efeito estufa, é que ele:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "mecanismo natural de retenção de calor",
+          "term": "Efeito estufa"
+        },
+        {
+          "meaning": "alta de longo prazo da temperatura média",
+          "term": "Aquecimento global"
+        },
+        {
+          "meaning": "gás potente e de vida curta",
+          "term": "Metano"
+        },
+        {
+          "meaning": "gás ligado a fertilizantes",
+          "term": "Óxido nitroso"
+        },
+        {
+          "meaning": "amplificador do aquecimento",
+          "term": "Vapor de água"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A média cairia de cerca de quinze graus positivos para dezoito negativos.",
+          "isTrue": true,
+          "text": "Sem efeito estufa, a Terra seria muito mais fria."
+        },
+        {
+          "explanation": "Ozônio filtra ultravioleta; efeito estufa retém infravermelho.",
+          "isTrue": false,
+          "text": "Efeito estufa e destruição da camada de ozônio são o mesmo fenômeno."
+        },
+        {
+          "explanation": "Episódio local de tempo não refuta tendência climática planetária.",
+          "isTrue": false,
+          "text": "Um recorde de frio numa cidade refuta o aquecimento global."
+        },
+        {
+          "explanation": "Isso retarda, sem impedir, o aquecimento da superfície.",
+          "isTrue": true,
+          "text": "Os oceanos absorvem grande parte do calor excedente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

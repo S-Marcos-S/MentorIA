@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O tropical típico tem verão chuvoso sob a mEc e inverno seco com o recuo das massas úmidas.",
+      "id": "int-1",
+      "options": [
+        "chuva abundante e bem distribuída o ano todo",
+        "invernos rigorosos com neve frequente",
+        "verão quente e chuvoso e inverno seco",
+        "temperaturas médias abaixo de 10 °C"
+      ],
+      "prompt": "O climograma de Goiânia, no Brasil Central, mostra sobretudo:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "quente e úmido o ano todo, na Amazônia",
+          "term": "Equatorial"
+        },
+        {
+          "meaning": "quente e seco, chuva irregular no sertão",
+          "term": "Semiárido"
+        },
+        {
+          "meaning": "quatro estações e geada, no Sul",
+          "term": "Subtropical"
+        },
+        {
+          "meaning": "ameno nas serras do Sudeste",
+          "term": "Tropical de altitude"
+        },
+        {
+          "meaning": "úmido na costa leste sob a mTa",
+          "term": "Tropical litorâneo"
+        }
+      ],
+      "prompt": "Combine cada clima com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O semiárido recebe em geral menos de 800 mm, de forma irregular.",
+          "isTrue": false,
+          "text": "O clima semiárido recebe mais de 2.000 mm de chuva por ano."
+        },
+        {
+          "explanation": "A altitude reduz as médias e permite geadas ocasionais.",
+          "isTrue": true,
+          "text": "O tropical de altitude é mais ameno que o tropical típico por causa do relevo elevado."
+        },
+        {
+          "explanation": "No subtropical a chuva se distribui ao longo do ano, sem estação seca definida.",
+          "isTrue": false,
+          "text": "O clima subtropical tem inverno totalmente seco, como o tropical."
+        },
+        {
+          "explanation": "Baixa amplitude térmica anual é marca do equatorial.",
+          "isTrue": true,
+          "text": "Em Manaus, a diferença entre o mês mais quente e o mais frio é pequena."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Barras são a precipitação mensal em milímetros e a linha é a temperatura média mensal em graus Celsius.",
+      "id": "int-1",
+      "options": [
+        "barras de temperatura e linha de chuva",
+        "barras de chuva em mm e linha de temperatura em °C",
+        "barras de umidade e linha de pressão",
+        "barras de vento e linha de nebulosidade"
+      ],
+      "prompt": "Num climograma típico, as barras e a linha representam, respectivamente:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "médias de pelo menos 30 anos de observação",
+          "term": "Normais climatológicas"
+        },
+        {
+          "meaning": "maior média mensal menos a menor média mensal",
+          "term": "Amplitude térmica anual"
+        },
+        {
+          "meaning": "concentração da chuva numa parte do ano",
+          "term": "Sazonalidade"
+        },
+        {
+          "meaning": "comportamento habitual da atmosfera",
+          "term": "Clima"
+        },
+        {
+          "meaning": "estado momentâneo do ar",
+          "term": "Tempo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As escalas são independentes; a altura visual depende da escala escolhida.",
+          "isTrue": false,
+          "text": "Se uma barra alcança a altura da linha, chuva e temperatura têm o mesmo valor."
+        },
+        {
+          "explanation": "As normais são médias de longo prazo, em geral 30 anos.",
+          "isTrue": true,
+          "text": "O climograma descreve o clima habitual, não o tempo de um dia específico."
+        },
+        {
+          "explanation": "A distribuição ao longo do ano pode gerar paisagens muito diferentes com o mesmo total.",
+          "isTrue": false,
+          "text": "Dois lugares com o mesmo total anual de chuva têm necessariamente o mesmo clima."
+        },
+        {
+          "explanation": "Amplitude pequena indica ausência de inverno bem definido.",
+          "isTrue": true,
+          "text": "Amplitude térmica anual de poucos graus é típica de áreas equatoriais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

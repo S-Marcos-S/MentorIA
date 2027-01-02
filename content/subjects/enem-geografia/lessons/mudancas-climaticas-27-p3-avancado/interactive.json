@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Adaptação prepara o território; mitigação cortaria as causas.",
+      "id": "int-1",
+      "options": [
+        "mitigação, porque corta emissões de gases estufa",
+        "adaptação, porque reduz danos de impactos presentes e esperados",
+        "geoengenharia, porque altera a órbita do planeta",
+        "compensação, porque apaga emissões passadas"
+      ],
+      "prompt": "Construir drenagem maior e instalar alertas de enchente numa cidade é exemplo de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cortar emissões e proteger florestas",
+          "term": "Mitigação"
+        },
+        {
+          "meaning": "drenagem, alertas e zoneamento",
+          "term": "Adaptação"
+        },
+        {
+          "meaning": "impactos desiguais entre grupos",
+          "term": "Justiça climática"
+        },
+        {
+          "meaning": "umidade da Amazônia para outras regiões",
+          "term": "Rios voadores"
+        },
+        {
+          "meaning": "meta de temperatura global",
+          "term": "Acordo de Paris"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Uma corta causas; a outra reduz danos já contratados.",
+          "isTrue": true,
+          "text": "Adaptação e mitigação são frentes complementares."
+        },
+        {
+          "explanation": "O correto é falar em probabilidade e intensidade dos extremos.",
+          "isTrue": false,
+          "text": "Um evento isolado, sozinho, prova as mudanças climáticas."
+        },
+        {
+          "explanation": "Desmatamento e agropecuária pesam muito nas emissões nacionais.",
+          "isTrue": false,
+          "text": "O Brasil emite pouco porque sua eletricidade é limpa."
+        },
+        {
+          "explanation": "Guarda carbono e protege a costa de marés e enchentes.",
+          "isTrue": true,
+          "text": "Restaurar manguezal pode mitigar e adaptar ao mesmo tempo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
