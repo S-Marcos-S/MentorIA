@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Todos os seus cerca de 850 mil km² estão dentro do Brasil.",
+      "id": "int-1",
+      "options": [
+        "o maior bioma brasileiro",
+        "uma planície alagável de Mato Grosso",
+        "o único bioma exclusivamente brasileiro",
+        "um campo subtropical do Sul"
+      ],
+      "prompt": "A Caatinga é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "perda de folhas na seca",
+          "term": "Caducifolia"
+        },
+        {
+          "meaning": "rio que seca na estiagem",
+          "term": "Intermitente"
+        },
+        {
+          "meaning": "alternância de cheia e seca",
+          "term": "Pulso de inundação"
+        },
+        {
+          "meaning": "terreno alto que nunca alaga",
+          "term": "Cordilheira"
+        },
+        {
+          "meaning": "degradação de solos do semiárido",
+          "term": "Desertificação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É semiárido com biodiversidade própria; reverdece com as chuvas.",
+          "isTrue": false,
+          "text": "A Caatinga é um deserto sem vida."
+        },
+        {
+          "explanation": "A alternância anual concentra alimento e sustenta a fauna.",
+          "isTrue": true,
+          "text": "O Pantanal depende da alternância entre cheia e seca."
+        },
+        {
+          "explanation": "A cheia vem dos rios dos planaltos do entorno, com atraso de meses.",
+          "isTrue": false,
+          "text": "A cheia pantaneira depende só da chuva sobre a planície."
+        },
+        {
+          "explanation": "Cisternas e criação adaptada são exemplos dessa estratégia.",
+          "isTrue": true,
+          "text": "Conviver com o semiárido é diferente de combater a seca."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

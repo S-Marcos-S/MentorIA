@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "É o segundo maior bioma, com cerca de 22% do território nacional.",
+      "id": "int-1",
+      "options": [
+        "cerca de 2% do território, só no Distrito Federal",
+        "cerca de 22% do território, núcleo no Planalto Central",
+        "mais da metade do país, superando a Amazônia",
+        "apenas a faixa costeira do Nordeste"
+      ],
+      "prompt": "O Cerrado ocupa, aproximadamente:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "verão chuvoso e inverno seco",
+          "term": "Clima tropical sazonal"
+        },
+        {
+          "meaning": "área úmida com buritis",
+          "term": "Vereda"
+        },
+        {
+          "meaning": "mata mais fechada do bioma",
+          "term": "Cerradão"
+        },
+        {
+          "meaning": "biodiversidade única sob ameaça",
+          "term": "Hotspot"
+        },
+        {
+          "meaning": "nascentes de grandes bacias",
+          "term": "Berço das águas"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os solos são ácidos e pobres; a lavoura exigiu correção com calcário.",
+          "isTrue": false,
+          "text": "A soja avançou no Cerrado porque seus solos são naturalmente férteis."
+        },
+        {
+          "explanation": "Casca grossa e rebrota são adaptações a queimadas naturais antigas.",
+          "isTrue": true,
+          "text": "O fogo faz parte do funcionamento natural do Cerrado."
+        },
+        {
+          "explanation": "A chuva anual é considerável; o problema é a concentração no verão.",
+          "isTrue": false,
+          "text": "No Cerrado quase não chove em nenhum mês do ano."
+        },
+        {
+          "explanation": "Rios de várias bacias nascem nos planaltos do bioma.",
+          "isTrue": true,
+          "text": "Desmatar o Cerrado pode afetar rios distantes dele."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

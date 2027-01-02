@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O domínio combina relevo, clima, vegetação, solos e hidrografia de forma coerente.",
+      "id": "int-1",
+      "options": [
+        "apenas pelo clima predominante",
+        "pela combinação de relevo, clima, vegetação, solos e hidrografia",
+        "apenas pela fauna regional",
+        "pelos limites dos estados"
+      ],
+      "prompt": "Um domínio morfoclimático é definido:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "miolo típico de cada domínio",
+          "term": "Área nuclear"
+        },
+        {
+          "meaning": "mistura de traços entre domínios vizinhos",
+          "term": "Faixa de transição"
+        },
+        {
+          "meaning": "mancha diferente dentro de um domínio",
+          "term": "Enclave"
+        },
+        {
+          "meaning": "chapadões tropicais com florestas-galeria",
+          "term": "Domínio do Cerrado"
+        },
+        {
+          "meaning": "depressões semiáridas do Nordeste",
+          "term": "Domínio das Caatingas"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Domínio e bioma têm critérios distintos e recortes diferentes.",
+          "isTrue": false,
+          "text": "Domínio morfoclimático e bioma são a mesma classificação com nomes diferentes."
+        },
+        {
+          "explanation": "Para Ab'Saber, o Pantanal é faixa de transição entre domínios.",
+          "isTrue": true,
+          "text": "O Pantanal é faixa de transição na proposta de Ab'Saber."
+        },
+        {
+          "explanation": "Araucárias e Pradarias são os dois domínios subtropicais do Sul.",
+          "isTrue": true,
+          "text": "Os domínios das Araucárias e das Pradarias são subtropicais."
+        },
+        {
+          "explanation": "Os núcleos são separados por faixas de transição, sem linha brusca.",
+          "isTrue": false,
+          "text": "Os domínios são separados por fronteiras rígidas e abruptas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

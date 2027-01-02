@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Entre as raízes, os filhotes crescem protegidos e alimentados.",
+      "id": "int-1",
+      "options": [
+        "Servir de porto para barcos grandes",
+        "Ser berçário de filhotes de peixes e crustáceos",
+        "Produzir sal para conservação do pescado",
+        "Impedir a entrada de marés nos rios"
+      ],
+      "prompt": "Qual é a função mais conhecida do manguezal para a pesca?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "raízes que captam oxigênio",
+          "term": "Pneumatóforos"
+        },
+        {
+          "meaning": "carbono enterrado no lodo",
+          "term": "Carbono azul"
+        },
+        {
+          "meaning": "semente da araucária",
+          "term": "Pinhão"
+        },
+        {
+          "meaning": "dispersora de pinhões",
+          "term": "Gralha-azul"
+        },
+        {
+          "meaning": "tanques de camarão no mangue",
+          "term": "Carcinicultura"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É berçário pesqueiro, proteção costeira e estoque de carbono.",
+          "isTrue": false,
+          "text": "Manguezal é lama improdutiva, sem valor econômico."
+        },
+        {
+          "explanation": "Ela ocupa planaltos subtropicais frios, com geadas.",
+          "isTrue": false,
+          "text": "A araucária é árvore típica de clima tropical quente."
+        },
+        {
+          "explanation": "Araucária não tem flores nem frutos verdadeiros.",
+          "isTrue": true,
+          "text": "O pinhão é a semente de uma gimnosperma, não um fruto."
+        },
+        {
+          "explanation": "Espécies comerciais dependem do berçário para se reproduzir.",
+          "isTrue": true,
+          "text": "Aterrar manguezal pode reduzir a pesca longe dali."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

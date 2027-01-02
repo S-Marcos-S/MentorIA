@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O Pampa brasileiro fica na metade sul do Rio Grande do Sul.",
+      "id": "int-1",
+      "options": [
+        "metade sul do Rio Grande do Sul",
+        "Planalto Central de Goiás",
+        "sertão nordestino",
+        "bacia do Alto Paraguai"
+      ],
+      "prompt": "No Brasil, o Pampa ocupa:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "colinas suaves do relevo gaúcho",
+          "term": "Coxilhas"
+        },
+        {
+          "meaning": "expansão de areais em solo arenoso",
+          "term": "Arenização"
+        },
+        {
+          "meaning": "vegetação campestre original",
+          "term": "Campo nativo"
+        },
+        {
+          "meaning": "remanescentes isolados em ilhas",
+          "term": "Fragmentação"
+        },
+        {
+          "meaning": "agrupamentos de palmeira butiá",
+          "term": "Butiazais"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Só o Pantanal, dos quatro, está na lista constitucional.",
+          "isTrue": false,
+          "text": "Cerrado, Caatinga e Pampa são Patrimônio Nacional pela Constituição."
+        },
+        {
+          "explanation": "Com manejo adequado, o gado pasta a vegetação original.",
+          "isTrue": true,
+          "text": "Pecuária em campo nativo pode conservar o Pampa."
+        },
+        {
+          "explanation": "Ele é o ecossistema original, rico em gramíneas e fauna campestre.",
+          "isTrue": false,
+          "text": "Campo nativo é terra degradada sem valor ecológico."
+        },
+        {
+          "explanation": "Conversão e fragmentação afetam Cerrado, Caatinga, Pantanal e Pampa.",
+          "isTrue": true,
+          "text": "A conversão da vegetação nativa ameaça os quatro biomas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

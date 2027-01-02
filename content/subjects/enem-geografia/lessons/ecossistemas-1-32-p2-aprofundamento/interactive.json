@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Hotspot combina riqueza, endemismo e ameaça elevada.",
+      "id": "int-1",
+      "options": [
+        "Por ter clima quente e seco",
+        "Por reunir muita biodiversidade endêmica sob forte ameaça",
+        "Por não ter nenhuma espécie ameaçada",
+        "Por ocupar a maior área do Brasil"
+      ],
+      "prompt": "Por que a Mata Atlântica é chamada de hotspot?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "mata úmida da Serra do Mar",
+          "term": "Ombrófila densa"
+        },
+        {
+          "meaning": "mata de araucárias do Sul",
+          "term": "Ombrófila mista"
+        },
+        {
+          "meaning": "luz e vento secando o fragmento",
+          "term": "Efeito de borda"
+        },
+        {
+          "meaning": "ligação entre fragmentos",
+          "term": "Corredor ecológico"
+        },
+        {
+          "meaning": "ar úmido subindo a encosta",
+          "term": "Chuva orográfica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É um mosaico de formações, da restinga aos campos de altitude.",
+          "isTrue": false,
+          "text": "A Mata Atlântica é uma floresta única e uniforme."
+        },
+        {
+          "explanation": "Pau-brasil, cana, café, madeira e urbanização ocuparam seu domínio.",
+          "isTrue": true,
+          "text": "A devastação do bioma acompanha os ciclos econômicos brasileiros."
+        },
+        {
+          "explanation": "Efeito de borda e isolamento genético prejudicam o fragmento.",
+          "isTrue": false,
+          "text": "Fragmento isolado conserva as espécies sensíveis tão bem quanto mata contínua."
+        },
+        {
+          "explanation": "Infiltração da chuva e raízes firmam encostas e alimentam nascentes.",
+          "isTrue": true,
+          "text": "Matas de encosta ajudam a proteger mananciais e a segurar o solo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

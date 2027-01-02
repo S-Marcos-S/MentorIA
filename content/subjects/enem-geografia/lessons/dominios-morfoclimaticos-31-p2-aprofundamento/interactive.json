@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O inverno seco bem marcado, com verão chuvoso, é típico do Cerrado.",
+      "id": "int-1",
+      "options": [
+        "Amazônico",
+        "Caatingas",
+        "Cerrado",
+        "Mares de Morros"
+      ],
+      "prompt": "Clima tropical com verão chuvoso e inverno seco caracteriza o domínio:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "terras baixas florestadas equatoriais",
+          "term": "Amazônico"
+        },
+        {
+          "meaning": "chapadões com matas de galeria e veredas",
+          "term": "Cerrado"
+        },
+        {
+          "meaning": "depressões semiáridas com rios intermitentes",
+          "term": "Caatingas"
+        },
+        {
+          "meaning": "morros mamelonares com Mata Atlântica",
+          "term": "Mares de Morros"
+        },
+        {
+          "meaning": "floresta permanentemente inundada",
+          "term": "Mata de igapó"
+        }
+      ],
+      "prompt": "Combine cada domínio ou termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os solos são pobres e lixiviados; a riqueza está na biomassa reciclada.",
+          "isTrue": false,
+          "text": "O solo amazônico é muito fértil, e é isso que sustenta a floresta."
+        },
+        {
+          "explanation": "É vegetação xerófila adaptada, com biodiversidade própria.",
+          "isTrue": false,
+          "text": "A caatinga é um deserto praticamente sem vida."
+        },
+        {
+          "explanation": "Cabeceiras de grandes bacias nascem nas chapadas do Cerrado.",
+          "isTrue": true,
+          "text": "O Cerrado funciona como caixa-d'água de grandes bacias brasileiras."
+        },
+        {
+          "explanation": "É o domínio mais transformado, com a Mata Atlântica reduzida a fragmentos.",
+          "isTrue": true,
+          "text": "Os Mares de Morros concentram grande ocupação urbana e pouca mata original."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

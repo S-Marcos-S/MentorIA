@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O solo é pobre e lixiviado; a riqueza circula pela biomassa e pela serapilheira.",
+      "id": "int-1",
+      "options": [
+        "No solo profundo e fértil",
+        "Na biomassa das plantas e dos animais",
+        "Nas rochas calcárias do subsolo",
+        "Na água dos rios de águas pretas"
+      ],
+      "prompt": "Onde está guardada a maior parte dos nutrientes da floresta amazônica?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "floresta nunca inundada",
+          "term": "Terra firme"
+        },
+        {
+          "meaning": "margem de rio de águas brancas",
+          "term": "Várzea"
+        },
+        {
+          "meaning": "mata inundada por meses",
+          "term": "Igapó"
+        },
+        {
+          "meaning": "umidade que viaja pelo céu",
+          "term": "Rios voadores"
+        },
+        {
+          "meaning": "lavagem dos nutrientes do solo",
+          "term": "Lixiviação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É o contrário: o solo é pobre; os nutrientes estão na biomassa.",
+          "isTrue": false,
+          "text": "O solo amazônico é muito fértil, e por isso a floresta é exuberante."
+        },
+        {
+          "explanation": "São os rios voadores, desviados pelos Andes para o sul.",
+          "isTrue": true,
+          "text": "A umidade da Amazônia ajuda a fazer chover no Centro-Oeste e no Sudeste."
+        },
+        {
+          "explanation": "Há terra firme, várzea e igapó, e milhões de moradores, incluindo povos indígenas.",
+          "isTrue": false,
+          "text": "A Amazônia é uma mata homogênea e praticamente desabitada."
+        },
+        {
+          "explanation": "O carbono estocado na biomassa vira gás carbônico na queimada.",
+          "isTrue": true,
+          "text": "Queimar a floresta libera carbono e agrava o aquecimento global."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Chuvas bem distribuídas e inverno frio com geadas definem o clima subtropical.",
+      "id": "int-1",
+      "options": [
+        "inverno seco e verão chuvoso",
+        "chuvas bem distribuídas e inverno frio com geadas",
+        "chuvas escassas e irregulares",
+        "calor constante o ano todo"
+      ],
+      "prompt": "O clima dos domínios das Araucárias e das Pradarias é subtropical, ou seja:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "planaltos com mata de pinheiro-do-paraná",
+          "term": "Araucárias"
+        },
+        {
+          "meaning": "coxilhas e campos do sul gaúcho",
+          "term": "Pradarias"
+        },
+        {
+          "meaning": "planície de inundação, transição para Ab'Saber",
+          "term": "Pantanal"
+        },
+        {
+          "meaning": "palmeiras entre Amazônia, Cerrado e Caatingas",
+          "term": "Mata dos Cocais"
+        },
+        {
+          "meaning": "entre a Zona da Mata e o sertão",
+          "term": "Agreste"
+        }
+      ],
+      "prompt": "Combine cada nome com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Pampa é o bioma do IBGE; o domínio é o das Pradarias.",
+          "isTrue": false,
+          "text": "Pampa é o nome de um domínio morfoclimático de Ab'Saber."
+        },
+        {
+          "explanation": "Para Ab'Saber é faixa de transição; bioma é a leitura do IBGE.",
+          "isTrue": false,
+          "text": "O Pantanal é um dos seis domínios de Ab'Saber."
+        },
+        {
+          "explanation": "O inverno sulista se define pelo frio, com chuvas bem distribuídas.",
+          "isTrue": true,
+          "text": "O clima subtropical tem chuvas bem distribuídas ao longo do ano."
+        },
+        {
+          "explanation": "Brejos de altitude são enclaves úmidos dentro do semiárido.",
+          "isTrue": true,
+          "text": "Enclaves podem registrar condições locais e climas passados."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
