@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "É o apelido da Constituição de 1988, pela participação popular e pelo amplo catálogo de direitos.",
+      "id": "int-1",
+      "options": [
+        "A Constituição de 1967, do período militar",
+        "A primeira Constituição, de 1824",
+        "A Constituição de 1988, da redemocratização",
+        "Um tratado comercial de 1948"
+      ],
+      "prompt": "O que é a Constituição Cidadã?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Artigo 1º",
+          "dignidade da pessoa humana como fundamento"
+        ],
+        [
+          "Artigo 5º",
+          "igualdade perante a lei e liberdades individuais"
+        ],
+        [
+          "Artigo 6º",
+          "direitos sociais como saúde e educação"
+        ],
+        [
+          "Artigo 225",
+          "meio ambiente equilibrado para gerações futuras"
+        ],
+        [
+          "SUS",
+          "saúde pública gratuita e universal"
+        ]
+      ],
+      "prompt": "Combine cada item com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Saúde e educação são direitos sociais e deveres do Estado.",
+          true,
+          "Estão no artigo 6º e são detalhados em outros artigos."
+        ],
+        [
+          "Uma emenda pode abolir os direitos e garantias individuais.",
+          false,
+          "Eles são cláusulas pétreas, protegidas contra abolição."
+        ],
+        [
+          "O habeas corpus protege a liberdade de ir e vir.",
+          true,
+          "Ele é usado contra prisão ilegal ou ameaça de prisão."
+        ],
+        [
+          "A Constituição Cidadã foi promulgada durante a ditadura militar.",
+          false,
+          "Ela é de 1988, fruto da redemocratização."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

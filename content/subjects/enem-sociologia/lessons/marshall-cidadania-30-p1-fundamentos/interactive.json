@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Para Marshall, cidadania é o status de membro pleno da comunidade, com direitos e deveres iguais.",
+      "id": "int-1",
+      "options": [
+        "Ter apenas o título de eleitor",
+        "Ser membro pleno da comunidade, com direitos e deveres iguais",
+        "Pertencer a uma família nobre",
+        "Ter renda alta e propriedade"
+      ],
+      "prompt": "Para Marshall, o que é cidadania?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Direitos civis",
+          "liberdades individuais e acesso à Justiça"
+        ],
+        [
+          "Direitos políticos",
+          "votar, ser votado e participar do poder"
+        ],
+        [
+          "Direitos sociais",
+          "educação, saúde, previdência e bem-estar"
+        ],
+        [
+          "Igualdade formal",
+          "a mesma lei valendo para todos"
+        ],
+        [
+          "Cidadania incompleta",
+          "ter apenas parte dos direitos de cidadão"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Na Inglaterra de Marshall, os direitos civis se consolidaram antes dos políticos e dos sociais.",
+          true,
+          "A ordem inglesa foi: civis no século XVIII, políticos no XIX e sociais no XX."
+        ],
+        [
+          "O voto é um exemplo de direito civil.",
+          false,
+          "Votar e ser votado são direitos políticos, pois permitem participar do poder."
+        ],
+        [
+          "Igualdade perante a lei garante, sozinha, igualdade de renda.",
+          false,
+          "A igualdade formal convive com desigualdade econômica e de acesso real aos direitos."
+        ],
+        [
+          "O direito à Justiça sustenta os demais direitos civis.",
+          true,
+          "É diante dos tribunais que o cidadão defende suas liberdades."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

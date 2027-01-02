@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Precarização é instabilidade, renda incerta e perda de proteção, com risco transferido a quem trabalha.",
+      "id": "int-1",
+      "options": [
+        "O aumento do número de empregos formais",
+        "A perda de estabilidade, renda previsível e direitos no trabalho",
+        "A troca de uma profissão por outra",
+        "O trabalho realizado dentro de casa"
+      ],
+      "prompt": "O que é a precarização do trabalho?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Trabalho formal",
+          "registro legal, carteira assinada e direitos da CLT"
+        ],
+        [
+          "Informalidade",
+          "trabalho sem carteira assinada ou sem registro"
+        ],
+        [
+          "Cidadania regulada",
+          "direitos sociais amarrados ao emprego registrado"
+        ],
+        [
+          "Proteção social",
+          "garantias contra doença, acidente, desemprego e velhice"
+        ],
+        [
+          "MEI",
+          "formalização simplificada criada em 2008"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Informalidade e desemprego são a mesma coisa.",
+          false,
+          "O informal está trabalhando, apenas fora do registro legal."
+        ],
+        [
+          "A informalidade brasileira tem raízes históricas e caráter estrutural.",
+          true,
+          "Ela persiste mesmo em períodos de crescimento econômico."
+        ],
+        [
+          "Um trabalho formal pode ter traços de precarização.",
+          true,
+          "Renda variável e metas abusivas precarizam mesmo com carteira assinada."
+        ],
+        [
+          "Na precarização, o risco da oscilação recai sobre o trabalhador.",
+          true,
+          "Sem cliente ou doente, a renda e a cobertura desaparecem."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

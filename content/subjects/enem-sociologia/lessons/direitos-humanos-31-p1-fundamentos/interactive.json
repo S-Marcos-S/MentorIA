@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "É o texto com 30 artigos aprovado pela ONU em 1948, após a Segunda Guerra Mundial.",
+      "id": "int-1",
+      "options": [
+        "Uma lei penal válida em todos os países",
+        "O documento com 30 artigos aprovado pela ONU em 1948",
+        "A Constituição brasileira de 1988",
+        "Um tratado comercial entre países ricos"
+      ],
+      "prompt": "O que é o documento universal de direitos humanos?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Universalidade",
+          "direitos para todos, em qualquer país, sem distinção"
+        ],
+        [
+          "Inalienabilidade",
+          "ninguém pode vender, ceder ou perder os direitos"
+        ],
+        [
+          "Dignidade humana",
+          "valor de cada pessoa, que não pode ser humilhada"
+        ],
+        [
+          "ONU",
+          "organização criada em 1945 para promover a paz"
+        ],
+        [
+          "Documento de 1948",
+          "30 artigos aprovados após a Segunda Guerra Mundial"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Saúde e educação são direitos de segunda geração e pedem ação do Estado.",
+          true,
+          "Direitos sociais exigem políticas públicas para garantir igualdade."
+        ],
+        [
+          "Uma geração de direitos substitui e apaga a anterior.",
+          false,
+          "Os direitos se acumulam em dimensões que se complementam."
+        ],
+        [
+          "Liberdade de expressão é direito civil e político, da primeira geração.",
+          true,
+          "Ela está ligada à liberdade e limita abusos do Estado."
+        ],
+        [
+          "O documento de 1948 pune automaticamente quem o descumpre.",
+          false,
+          "Ele é referência que inspira tratados e constituições."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

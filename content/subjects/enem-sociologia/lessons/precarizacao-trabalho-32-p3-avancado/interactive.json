@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Standing difundiu o precariado como grupo marcado por insegurança e poucos direitos.",
+      "id": "int-1",
+      "options": [
+        "Guy Standing",
+        "Robert Castel",
+        "Ricardo Antunes",
+        "Ludmila Abílio"
+      ],
+      "prompt": "Quem difundiu o termo precariado como uma nova classe?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Precariado",
+          "grupo da insegurança, em Standing"
+        ],
+        [
+          "Desfiliação",
+          "ruptura dos laços de trabalho e pertencimento, em Castel"
+        ],
+        [
+          "Proletariado de serviços",
+          "nova classe trabalhadora dos serviços, em Antunes"
+        ],
+        [
+          "Trabalhador just-in-time",
+          "mobilizado só sob demanda, em Abílio"
+        ],
+        [
+          "Uberização",
+          "controle algorítmico com custos transferidos ao trabalhador"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Castel, desfiliação é apenas estar desempregado.",
+          false,
+          "É o rompimento mais amplo dos laços de trabalho e pertencimento."
+        ],
+        [
+          "Antunes chama de proletariado de serviços a nova classe trabalhadora.",
+          true,
+          "Ela se espalha por comércio, entregas, cuidados e plataformas."
+        ],
+        [
+          "Na uberização, a plataforma não exerce nenhum controle.",
+          false,
+          "Ela define preços, distribui tarefas, avalia e pode desligar."
+        ],
+        [
+          "No Brasil, o trabalho precário surgiu com os aplicativos.",
+          false,
+          "A informalidade brasileira é estrutural e muito anterior às plataformas."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

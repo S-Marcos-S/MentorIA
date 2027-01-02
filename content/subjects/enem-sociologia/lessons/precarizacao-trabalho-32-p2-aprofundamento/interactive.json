@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Tomadora, prestadora e trabalhador formam a relação triangular da terceirização.",
+      "id": "int-1",
+      "options": [
+        "Apenas empregador e empregado",
+        "Governo, empresa e cliente",
+        "Tomadora, prestadora e trabalhador",
+        "Sindicato, empresa e banco"
+      ],
+      "prompt": "Quais são as três partes da relação de terceirização?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Atividade-meio",
+          "atividade de apoio, como limpeza e vigilância"
+        ],
+        [
+          "Atividade-fim",
+          "atividade central do negócio da empresa"
+        ],
+        [
+          "Trabalho intermitente",
+          "convocado sob demanda e pago pelas horas trabalhadas"
+        ],
+        [
+          "Pejotização",
+          "contratar como pessoa jurídica quem trabalha como empregado"
+        ],
+        [
+          "Súmula 331",
+          "limitava a terceirização sobretudo às atividades-meio"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Todo trabalhador terceirizado é informal.",
+          false,
+          "Ele pode ter carteira assinada pela empresa prestadora."
+        ],
+        [
+          "As leis de 2017 permitiram terceirizar a atividade-fim.",
+          true,
+          "E o Supremo confirmou essa possibilidade em 2018."
+        ],
+        [
+          "O contrato intermitente garante salário mensal fixo.",
+          false,
+          "Ele paga apenas as horas efetivamente trabalhadas."
+        ],
+        [
+          "A terceirização pode fragmentar a organização sindical.",
+          true,
+          "Trabalhadores da mesma planta ficam em empresas e sindicatos distintos."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Violação é ação ou omissão que desrespeita direitos reconhecidos, como tortura e discriminação.",
+      "id": "int-1",
+      "options": [
+        "Ação ou omissão que desrespeita direitos reconhecidos",
+        "Qualquer discordância de opinião",
+        "Apenas crimes de guerra entre países",
+        "Somente atos de estrangeiros"
+      ],
+      "prompt": "O que é uma violação de direitos humanos?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Racismo estrutural",
+          "discriminação reproduzida por instituições e práticas sociais"
+        ],
+        [
+          "Feminicídio",
+          "assassinato de mulher por razões de gênero"
+        ],
+        [
+          "Impunidade",
+          "ausência de investigação e punição de violações"
+        ],
+        [
+          "Vulnerabilidade",
+          "menos proteção e mais exposição a abusos"
+        ],
+        [
+          "Trabalho escravo contemporâneo",
+          "dívida, condições degradantes e restrição de liberdade"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Liberdade de expressão protege discurso de ódio e racismo.",
+          false,
+          "Incitação à violência e racismo são limitados pela lei."
+        ],
+        [
+          "Proposta com tortura prejudica a competência 5 da redação.",
+          true,
+          "A intervenção deve respeitar os direitos humanos."
+        ],
+        [
+          "Violações atingem todos os grupos exatamente da mesma forma.",
+          false,
+          "Elas se concentram em grupos vulneráveis."
+        ],
+        [
+          "Defender direitos de um acusado é defender julgamento justo, sem tortura.",
+          true,
+          "Direitos garantem processo legal, não impunidade."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

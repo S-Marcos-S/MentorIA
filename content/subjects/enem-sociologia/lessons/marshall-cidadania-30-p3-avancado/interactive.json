@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Direitos sociais avançaram sob autoritarismo, antes dos civis e políticos plenos.",
+      "id": "int-1",
+      "options": [
+        "Ordem invertida em relação à Inglaterra de Marshall",
+        "A mesma ordem descrita por Marshall",
+        "Ausência total de direitos sociais",
+        "Cidadania plena já nos anos 1940"
+      ],
+      "prompt": "Direitos trabalhistas sem voto livre, na Era Vargas, ilustram:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Cidadania regulada",
+          "direitos dependentes da ocupação formal reconhecida"
+        ],
+        [
+          "Estadania",
+          "buscar benefícios como favores do governante"
+        ],
+        [
+          "Ordem invertida",
+          "sociais antes dos civis e políticos plenos"
+        ],
+        [
+          "Constituição Cidadã",
+          "Carta de 1988 que reuniu os três conjuntos de direitos"
+        ],
+        [
+          "Coronelismo",
+          "controle do voto pelos chefes locais"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A cidadania regulada é um conceito criado por Marshall.",
+          false,
+          "O conceito é de Wanderley Guilherme dos Santos, usado por Carvalho."
+        ],
+        [
+          "Na Era Vargas, direitos trabalhistas conviveram com autoritarismo.",
+          true,
+          "O Estado Novo fechou o Congresso e censurou a imprensa."
+        ],
+        [
+          "A Constituição de 1988 reuniu direitos civis, políticos e sociais.",
+          true,
+          "Por isso é chamada de Constituição Cidadã."
+        ],
+        [
+          "Trabalhadores rurais tiveram desde o início os mesmos direitos dos urbanos formais.",
+          false,
+          "Ficaram décadas fora da proteção ligada à carteira de trabalho."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

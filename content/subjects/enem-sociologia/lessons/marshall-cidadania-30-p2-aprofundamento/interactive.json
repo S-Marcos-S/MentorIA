@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Votar e ser votado permitem participar do exercício do poder: são direitos políticos.",
+      "id": "int-1",
+      "options": [
+        "Um direito civil",
+        "Um direito social",
+        "Um direito político",
+        "Um privilégio de nascimento"
+      ],
+      "prompt": "O direito de votar e de se candidatar é, em Marshall:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Sufrágio universal",
+          "voto estendido a todos os adultos"
+        ],
+        [
+          "Parlamento",
+          "instituição típica dos direitos políticos"
+        ],
+        [
+          "Estado de bem-estar social",
+          "Estado que garante serviços e proteções à população"
+        ],
+        [
+          "Previdência social",
+          "proteção contra velhice, doença e desemprego"
+        ],
+        [
+          "Herança social",
+          "padrões de vida da sociedade a compartilhar"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Na Inglaterra, as mulheres conquistaram o voto antes dos trabalhadores homens.",
+          false,
+          "Os trabalhadores homens votaram no século XIX; as mulheres, só no início do XX."
+        ],
+        [
+          "Liberdades civis ajudaram trabalhadores a se organizar e lutar pelo voto.",
+          true,
+          "Expressão, reunião e associação sustentaram sindicatos e partidos."
+        ],
+        [
+          "Direitos sociais eliminam a desigualdade de classes.",
+          false,
+          "Eles reduzem seus efeitos, mas as classes continuam desiguais."
+        ],
+        [
+          "Saúde pública gratuita é um direito social.",
+          true,
+          "Garante bem-estar e segurança material a toda a população."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
