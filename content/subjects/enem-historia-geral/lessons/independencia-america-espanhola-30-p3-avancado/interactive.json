@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O pan-americanismo bolivariano buscava unir as repúblicas para negociar em bloco; o congresso não realizou a liga.",
+      "id": "int-1",
+      "options": [
+        "Uma monarquia única com capital em Lima",
+        "Uma confederação de repúblicas hispano-americanas",
+        "A volta ao domínio espanhol",
+        "Uma aliança militar com a Espanha"
+      ],
+      "prompt": "O que o Congresso do Panamá, convocado por Bolívar em 1826, pretendia criar?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "poder de chefes militares e proprietários com milícias e clientelas",
+          "term": "Caudilhismo"
+        },
+        {
+          "meaning": "divisão da América Espanhola em repúblicas rivais",
+          "term": "Fragmentação"
+        },
+        {
+          "meaning": "soberania formal com subordinação comercial e financeira externa",
+          "term": "Dependência econômica"
+        },
+        {
+          "meaning": "projeto de unidade ou confederação das repúblicas americanas",
+          "term": "Pan-americanismo"
+        },
+        {
+          "meaning": "oposição dos Estados Unidos a novas colonizações europeias",
+          "term": "Doutrina Monroe"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Voto restrito, escravidão persistente e caudilhismo marcaram as novas repúblicas.",
+          "isTrue": false,
+          "text": "A independência gerou democracia plena e igualdade imediata."
+        },
+        {
+          "explanation": "A Grã-Colômbia e o Congresso do Panamá expressaram seu projeto de confederação.",
+          "isTrue": true,
+          "text": "Bolívar defendia a unidade americana, não a fragmentação."
+        },
+        {
+          "explanation": "O Brasil manteve monarquia e unidade territorial após a independência.",
+          "isTrue": false,
+          "text": "O Brasil adotou república e se fragmentou em 1822."
+        },
+        {
+          "explanation": "Manufaturados britânicos baratos arruinaram artesãos e manufaturas locais.",
+          "isTrue": false,
+          "text": "A abertura comercial beneficiou artesãos locais contra produtos ingleses."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A mais-valia é o valor produzido além do salário, apropriado pelo capitalista como lucro.",
+      "id": "int-1",
+      "options": [
+        "O imposto cobrado pelo Estado sobre fábricas",
+        "O salário mínimo garantido por lei",
+        "A diferença entre o valor produzido pelo trabalhador e seu salário",
+        "O preço das máquinas importadas"
+      ],
+      "prompt": "Na teoria de Marx, o que é a mais-valia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "história movida por conflitos entre classes sociais",
+          "term": "Luta de classes"
+        },
+        {
+          "meaning": "explicação da sociedade a partir da produção e da propriedade",
+          "term": "Materialismo histórico"
+        },
+        {
+          "meaning": "fase de transição com meios de produção coletivos",
+          "term": "Socialismo"
+        },
+        {
+          "meaning": "sociedade final sem classes e sem Estado",
+          "term": "Comunismo"
+        },
+        {
+          "meaning": "associações e comunas livres sem governo central",
+          "term": "Federações livres"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Marx previa uma fase de transição antes do desaparecimento do Estado.",
+          "isTrue": false,
+          "text": "Marx defendia abolir o Estado imediatamente no dia da revolução, sem transição."
+        },
+        {
+          "explanation": "Anarquistas propunham ordem social por federações e apoio mútuo, sem Estado.",
+          "isTrue": true,
+          "text": "O anarquismo propunha uma sociedade organizada sem Estado."
+        },
+        {
+          "explanation": "A Comuna durou cerca de dois meses e foi reprimida por Versalhes.",
+          "isTrue": false,
+          "text": "A Comuna de Paris implantou o comunismo em toda a França."
+        },
+        {
+          "explanation": "A divergência entre Marx e Bakunin sobre Estado e estratégia rompeu a entidade.",
+          "isTrue": true,
+          "text": "A disputa entre Marx e Bakunin contribuiu para o fim da Primeira Internacional."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A unidade política não eliminou o atraso do sul, marcado por latifúndios e pobreza, origem da emigração em massa.",
+      "id": "int-1",
+      "options": [
+        "Que norte e sul se integraram economicamente de imediato",
+        "Que persistiu forte desigualdade entre o norte industrial e o sul agrário e pobre",
+        "Que o sul comandava a indústria e os bancos do país",
+        "Que a emigração italiana foi proibida pelo novo Estado"
+      ],
+      "prompt": "O que a questão meridional revela sobre a Itália unificada?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "tentativa do Estado alemão de subordinar a Igreja Católica nos anos 1870",
+          "term": "Kulturkampf"
+        },
+        {
+          "meaning": "reivindicação italiana de territórios sob domínio austríaco, como Trento e Trieste",
+          "term": "Irredentismo"
+        },
+        {
+          "meaning": "desejo francês de recuperar a Alsácia-Lorena perdida em 1871",
+          "term": "Revanchismo"
+        },
+        {
+          "meaning": "proprietários de terras do leste prussiano com influência no exército e na administração",
+          "term": "Junkers"
+        },
+        {
+          "meaning": "acordos de 1929 que encerraram a Questão Romana e reconheceram o Vaticano",
+          "term": "Tratados de Latrão"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O chanceler era nomeado pelo imperador e não respondia ao Reichstag.",
+          "isTrue": false,
+          "text": "O chanceler do Reich alemão dependia da confiança do parlamento para governar."
+        },
+        {
+          "explanation": "O papado só reconheceu o Estado italiano em 1929, com os Tratados de Latrão.",
+          "isTrue": false,
+          "text": "A Questão Romana terminou com a ocupação de Roma em 1870."
+        },
+        {
+          "explanation": "As leis antissocialistas são de 1878 e o seguro social foi criado nos anos 1880.",
+          "isTrue": true,
+          "text": "Bismarck combinou repressão aos socialistas com a criação do seguro social."
+        },
+        {
+          "explanation": "O Reich era federal, com Estados membros e dinastias próprias sob hegemonia prussiana.",
+          "isTrue": false,
+          "text": "O Reich alemão de 1871 era um Estado centralizado sem governos estaduais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

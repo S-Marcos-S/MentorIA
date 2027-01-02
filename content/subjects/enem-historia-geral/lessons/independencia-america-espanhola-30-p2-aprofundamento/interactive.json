@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Sucre, aliado de Bolívar, venceu os realistas em Ayacucho, selando a derrota espanhola no continente.",
+      "id": "int-1",
+      "options": [
+        "José de San Martín",
+        "Miguel Hidalgo",
+        "Antonio José de Sucre",
+        "Agustín de Iturbide"
+      ],
+      "prompt": "Quem comandou em campo o exército patriota na batalha de Ayacucho, em 1824?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "líder da revolta indígena peruana de 1780",
+          "term": "Túpac Amaru II"
+        },
+        {
+          "meaning": "acordo conservador que consumou a independência do México em 1821",
+          "term": "Plano de Iguala"
+        },
+        {
+          "meaning": "união de Venezuela, Colômbia e Equador sob Bolívar",
+          "term": "Grã-Colômbia"
+        },
+        {
+          "meaning": "texto de Bolívar de 1815 defendendo a unidade americana",
+          "term": "Carta da Jamaica"
+        },
+        {
+          "meaning": "advertência dos Estados Unidos contra novas colonizações europeias",
+          "term": "Doutrina Monroe"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Hidalgo foi executado em 1811; a independência veio em 1821, com Iturbide.",
+          "isTrue": false,
+          "text": "Hidalgo consumou a independência do México em 1810."
+        },
+        {
+          "explanation": "A travessia de 1817 e as vitórias de Chacabuco e Maipú consolidaram o Chile independente.",
+          "isTrue": true,
+          "text": "San Martín atravessou os Andes e libertou o Chile com O'Higgins."
+        },
+        {
+          "explanation": "Ela se desfez em 1830 e 1831, originando Venezuela, Colômbia e Equador.",
+          "isTrue": false,
+          "text": "A Grã-Colômbia é um país atual da América do Sul."
+        },
+        {
+          "explanation": "Alexandre Pétion forneceu apoio em troca da promessa de abolir a escravidão.",
+          "isTrue": true,
+          "text": "O Haiti apoiou Bolívar com armas e navios."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

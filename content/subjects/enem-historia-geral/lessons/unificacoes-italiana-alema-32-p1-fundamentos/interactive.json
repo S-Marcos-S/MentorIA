@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "França e Inglaterra já eram Estados unificados havia séculos; Itália e Alemanha só se unificaram na segunda metade do século XIX.",
+      "id": "int-1",
+      "options": [
+        "Porque aconteceram apenas no século XX",
+        "Porque Itália e Alemanha só se tornaram Estados únicos no século XIX, depois de França e Inglaterra",
+        "Porque foram adiadas pelo Congresso de Viena para 1900",
+        "Porque os dois países já eram unificados desde a Idade Média"
+      ],
+      "prompt": "Por que as unificações italiana e alemã são chamadas de tardias?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "união aduaneira de 1834 liderada pela Prússia, sem a Áustria",
+          "term": "Zollverein"
+        },
+        {
+          "meaning": "reorganização da Europa em 1815, com restauração das dinastias",
+          "term": "Congresso de Viena"
+        },
+        {
+          "meaning": "Estado que conduziu a unificação italiana, com capital em Turim",
+          "term": "Piemonte-Sardenha"
+        },
+        {
+          "meaning": "reunião frouxa de 39 Estados alemães criada em 1815",
+          "term": "Confederação Germânica"
+        },
+        {
+          "meaning": "ideia de que um povo com cultura comum deve ter um único Estado",
+          "term": "Nacionalismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os dois territórios estavam fragmentados em vários Estados; a unidade só veio em 1861 e 1871.",
+          "isTrue": false,
+          "text": "Em 1850, Itália e Alemanha já eram Estados nacionais unificados."
+        },
+        {
+          "explanation": "A união aduaneira de 1834 eliminou tarifas internas sob liderança prussiana.",
+          "isTrue": true,
+          "text": "O Zollverein integrou economicamente os Estados alemães antes da unidade política."
+        },
+        {
+          "explanation": "O rei da Prússia recusou a coroa oferecida pelo Parlamento, e o movimento fracassou.",
+          "isTrue": false,
+          "text": "As revoluções de 1848 unificaram a Alemanha por meio do Parlamento de Frankfurt."
+        },
+        {
+          "explanation": "Vítor Emanuel II e Cavour lideraram o processo a partir do Piemonte-Sardenha.",
+          "isTrue": true,
+          "text": "A unificação italiana foi conduzida pelo Reino de Piemonte-Sardenha."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,53 +1,75 @@
-# 04 - América
+# 30.1 - Independência da América Espanhola: Fundamentos
 
 ## 1. Intuição e Cenário Real
 
-Imagine chegar, depois de meses de oceano, a uma cidade maior que qualquer capital europeia da época, construída sobre um lago, com templos em pirâmide, mercados cheios de mercadorias e canais por onde circulam canoas carregadas de milho e cacau. Foi isso que os espanhóis encontraram em **Tenochtitlán**, capital dos astecas, em 1519. A América de 1492 não era um continente vazio à espera de europeus: abrigava dezenas de milhões de pessoas, centenas de povos, impérios, cidades-Estado, agricultura sofisticada, calendários precisos e religiões próprias. Entender essa América — e o que a conquista fez com ela — é o objetivo desta aula.
+Imagine um mapa das Américas em 1800: da Califórnia ao Cabo Horn, quase tudo ao sul dos Estados Unidos pertencia à Espanha, com exceção do Brasil português e de pequenas possessões de outras potências. Vinte e cinco anos depois, esse imenso império colonial havia praticamente desaparecido do continente, substituído por uma dezena de repúblicas novas, como México, Colômbia, Venezuela, Peru, Chile e Argentina. Esse processo, concentrado entre 1810 e 1825, é a **independência da América Espanhola**: não um ato único, mas um conjunto de guerras, juntas de governo, congressos e campanhas militares que romperam três séculos de domínio colonial.
 
-O tema se organiza em três blocos. Primeiro, as civilizações **pré-colombianas**, com destaque para **maias**, **astecas** e **incas**. Segundo, a **conquista espanhola** e a organização da **América Espanhola**, com vice-reinos, trabalho compulsório e sociedade de castas. Terceiro, a colonização inglesa das **Treze Colônias**, bem diferente da ibérica, e o **comércio triangular** que ligava América, Europa e África. O ENEM cobra esses blocos comparando modelos de colonização e criticando a visão eurocêntrica de "descobrimento".
+Para o ENEM, o tema é central porque conecta a crise do **Antigo Regime**, o **Iluminismo**, a independência dos Estados Unidos, a Revolução Francesa e as guerras napoleônicas à formação dos Estados latino-americanos. Também permite comparar caminhos: enquanto a América Espanhola se fragmentou em várias repúblicas, o Brasil manteve a unidade territorial e adotou a monarquia. Entender quem liderou o processo, contra quem, com quais ideias e com quais limites sociais é a chave para responder bem às questões.
 
 ## 2. Fundamentos Básicos
 
-Os **maias** ocuparam a península de Yucatán e regiões vizinhas da Mesoamérica. Nunca formaram um império unificado: organizaram-se em **cidades-Estado** independentes, como Tikal e Chichén Itzá, governadas por reis-sacerdotes. Desenvolveram a escrita hieroglífica mais completa da América antiga, calendários de grande precisão e matemática com o uso do zero. Seu período clássico floresceu entre os séculos III e IX; quando os espanhóis chegaram, as grandes cidades clássicas já estavam em declínio, mas o povo maia continuou existindo — e existe até hoje.
+A sociedade colonial espanhola era rigidamente hierarquizada pelo nascimento e pela origem. No topo estavam os **chapetones**, também chamados peninsulares, espanhóis nascidos na Europa que ocupavam os cargos mais altos de vice-reis, governadores, juízes e bispos. Logo abaixo vinham os **criollos**, descendentes de espanhóis nascidos na América: eram donos de terras, minas e comércios, formavam a elite econômica e letrada local, mas eram barrados dos principais postos de governo. Abaixo deles estavam mestiços, indígenas submetidos a tributos e trabalho compulsório e africanos escravizados e seus descendentes, que formavam a maioria da população.
 
-Os **astecas**, ou mexicas, fundaram Tenochtitlán em 1325, numa ilha do lago Texcoco, onde hoje fica a Cidade do México. Construíram um império tributário: conquistavam povos vizinhos e cobravam tributos em produtos e pessoas. A agricultura usava as **chinampas**, canteiros flutuantes sobre o lago, e a base alimentar era o milho. A religião, politeísta, incluía sacrifícios humanos rituais ligados ao culto do Sol. O descontentamento dos povos tributários seria decisivo na conquista espanhola.
+Essa estrutura gerava uma tensão específica: os criollos tinham riqueza e instrução, mas não poder político nem liberdade comercial. O **pacto colonial** reservava o comércio das colônias à metrópole, com monopólios e impostos que encareciam produtos e limitavam a produção local. No século XVIII, as **reformas bourbônicas** tentaram modernizar o império aumentando impostos, criando novos vice-reinos e capitanias e reforçando o controle administrativo, muitas vezes retirando cargos e privilégios dos criollos. O resultado foi o oposto do pretendido: mais arrecadação no curto prazo, mais ressentimento no longo prazo.
 
-Os **incas** formaram o maior império da América pré-colombiana, o **Tawantinsuyu**, nos Andes, com capital em **Cusco** e território do atual Equador ao Chile. O poder era centralizado no **Sapa Inca**, considerado filho do Sol. Sem escrita alfabética, registravam informações nos **quipus**, cordões com nós. A economia baseava-se na **mita**, trabalho compulsório prestado ao Estado em troca de proteção e redistribuição, e em terraços agrícolas nas montanhas, com cultivo de batata e milho. Estradas e mensageiros, os chasquis, integravam o império.
+Ao mesmo tempo circulavam ideias novas. O **Iluminismo** defendia razão, direitos naturais, soberania popular e crítica ao absolutismo. A independência dos **Estados Unidos**, em 1776, mostrou que uma colônia americana podia romper com a metrópole e fundar uma república. A **Revolução Francesa**, a partir de 1789, abalou a legitimidade das monarquias. E a revolução do **Haiti**, onde escravizados derrubaram o domínio francês e fundaram um Estado independente em 1804, era ao mesmo tempo inspiração para alguns e advertência assustadora para as elites escravistas, que temiam uma revolta popular semelhante.
 
-A **conquista espanhola** derrubou esses impérios em poucos anos: **Hernán Cortés** tomou Tenochtitlán em 1521, e **Francisco Pizarro** capturou o inca Atahualpa em 1532. As armas de aço e de fogo e os cavalos pesaram, mas os fatores decisivos foram as **alianças com povos inimigos** dos impérios e, sobretudo, as **epidemias** de doenças europeias, como a varíola, contra as quais os indígenas não tinham imunidade. Estima-se que a população americana tenha caído drasticamente no primeiro século de colonização.
+[[interactive:int-1]]
 
 ## 3. Aprofundamento Técnico e Mecanismos
 
-![Diagrama das civilizações americanas e dos modelos de colonização](images/america.webp)
+O estopim veio da Europa. Em 1808, **Napoleão Bonaparte** invadiu a Espanha, depôs o rei Fernando VII e colocou seu irmão José no trono. Sem um rei legítimo reconhecido, quem deveria governar as colônias? Em várias cidades americanas, os **cabildos**, conselhos municipais dominados por criollos, formaram **juntas de governo** em 1810, inicialmente em nome do rei cativo. Mas governar sem a metrópole ensinou autonomia, e muitas juntas logo passaram a defender a independência completa. Caracas e Buenos Aires, em 1810, estão entre os marcos iniciais desse movimento.
 
-Organizada a conquista, a Espanha administrou suas terras por **vice-reinos** — Nova Espanha, Peru e, depois, Nova Granada e Rio da Prata — governados por vice-reis nomeados pelo rei, e por **capitanias gerais** nas regiões de fronteira. A economia girava em torno da mineração de prata, como em Potosí e Zacatecas, e de fazendas de produtos tropicais. O trabalho indígena era explorado por mecanismos como a **encomienda**, concessão de indígenas a um colono em troca de catequese, e a **mita** colonial, recrutamento compulsório para as minas, que adaptou a instituição inca a fins de exploração. Com o colapso demográfico indígena e a demanda das plantações, cresceu a importação de **africanos escravizados**.
+A reação espanhola e os conflitos internos tornaram o processo violento e prolongado. Houve uma primeira fase de derrotas patriotas, seguida por campanhas vitoriosas a partir de cerca de 1816. No norte da América do Sul, **Simón Bolívar**, criollo venezuelano, liderou a libertação de Venezuela, Colômbia e Equador, reunidos por algum tempo na **Grã-Colômbia**. No sul, **José de San Martín**, criollo argentino, atravessou os Andes em 1817, libertou o Chile e avançou sobre o Peru. No México, o processo começou popular, com os padres **Miguel Hidalgo**, em 1810, e **José María Morelos**, e só se concluiu em 1821, sob liderança conservadora de Agustín de Iturbide.
 
-A sociedade colonial espanhola era estamental e racializada: no topo, os **chapetones**, espanhóis nascidos na Espanha, ocupavam os cargos mais altos; abaixo, os **criollos**, descendentes de espanhóis nascidos na América, ricos mas excluídos dos cargos principais; na base, a maioria indígena, mestiços e africanos escravizados ou livres. Essa hierarquia explica tensões que explodiriam nas independências do século XIX, lideradas em geral por criollos.
+![Diagrama da aula 30.1 - Independência da América Espanhola: Fundamentos](images/independencia-america-espanhola-fundamentos.svg)
 
-A colonização inglesa seguiu outro caminho. As **Treze Colônias**, na costa atlântica da América do Norte, foram fundadas por companhias e grupos religiosos, com grande autonomia local: assembleias coloniais, leis próprias e o chamado **autogoverno** (self-government). O Norte, de clima frio, desenvolveu pequenas propriedades, comércio, pesca e manufaturas, com mão de obra livre e servos por contrato; o Sul, de clima quente, adotou o **plantation**, grandes propriedades monocultoras de tabaco, arroz e algodão com trabalho escravizado. Durante muito tempo, a Inglaterra praticou a **negligência salutar**, interferindo pouco — até tentar apertar o controle após 1763, o que levaria à independência.
+O desfecho militar no continente veio com a batalha de **Ayacucho**, em 1824, no Peru, vencida pelo general Antonio José de Sucre, aliado de Bolívar, e com a independência da Bolívia em 1825. Restaram sob domínio espanhol apenas Cuba e Porto Rico, no Caribe, até 1898. A Inglaterra, interessada em mercados abertos para seus produtos industriais, apoiou diplomaticamente e financiou os novos Estados, enquanto os Estados Unidos, com a **Doutrina Monroe**, de 1823, declararam oposição a novas colonizações europeias nas Américas.
 
-Entre os dois modelos circulava o **comércio triangular**: navios saíam da Europa com manufaturados, trocavam-nos na África por pessoas escravizadas, vendiam-nas na América e retornavam com açúcar, tabaco e algodão. Versões desse circuito ligavam também as colônias do Norte, que vendiam rum e alimentos às Antilhas e compravam melaço. O tráfico transatlântico deportou cerca de 12 milhões de africanos, dos quais mais de 10 milhões chegaram vivos à América — a maior migração forçada da história.
+O resultado político foi a **fragmentação**: em vez de um único país hispano-americano, surgiram várias repúblicas, frequentemente em conflito por fronteiras e poder. As elites criollas mantiveram terras, privilégios e, em muitos lugares, a escravidão por décadas. A independência rompeu com a Espanha, mas não realizou, de imediato, uma transformação social profunda para indígenas, mestiços e escravizados.
 
-A dominação, porém, nunca foi total nem pacífica. Povos indígenas resistiram de muitas formas: fugas para regiões de fronteira, manutenção clandestina de línguas e rituais, revoltas armadas e, no século XVIII, grandes rebeliões como a de **Túpac Amaru II** no Peru (1780), que mobilizou indígenas e mestiços contra os abusos coloniais. Africanos escravizados também resistiram, fugindo para quilombos e palenques e preservando culturas que marcariam profundamente a América Latina e o Caribe. A sociedade colonial nasceu, assim, de um encontro violento entre europeus, indígenas e africanos, cuja mistura — desigual e conflituosa — formou as populações americanas atuais. Reconhecer esse protagonismo de indígenas e africanos, em vez de tratá-los como vítimas passivas, é uma cobrança frequente do ENEM.
+[[interactive:int-2]]
 
 ## 4. Como o ENEM Cobra e Pegadinhas
 
-O ENEM cobra a América comparando civilizações, modelos de colonização e formas de trabalho, e questionando o eurocentrismo: termos como "descobrimento" e "índio" genérico são criticados em favor de "conquista" e da diversidade dos povos originários. Também caem a administração espanhola, a sociedade de castas, as diferenças entre Norte e Sul das Treze Colônias e o comércio triangular.
+O ENEM costuma cobrar o tema por meio de textos de Bolívar, mapas dos vice-reinos e das novas repúblicas, comparações com o Brasil e questões sobre a sociedade colonial. Perguntas frequentes envolvem o papel dos criollos, o estopim de 1808, a diferença entre as frentes de Bolívar e San Martín e as razões da fragmentação. Também aparecem relações com o Iluminismo e com a independência dos Estados Unidos como referências ideológicas e práticas.
 
-As pegadinhas clássicas são quatro. Primeira: misturar maias, astecas e incas — maias são cidades-Estado com escrita e calendário; astecas, império tributário de Tenochtitlán com chinampas; incas, império centralizado andino com quipus e mita. Segunda: atribuir a conquista só às armas europeias, esquecendo alianças indígenas e epidemias. Terceira: tratar a colonização inglesa como igual à ibérica, ignorando autogoverno e negligência salutar. Quarta: afirmar que os povos pré-colombianos "desapareceram": milhões de descendentes maias, quéchuas e de outros povos vivem hoje na América.
+Algumas pegadinhas se repetem. A primeira é dizer que a independência foi liderada pelos chapetones, quando eles defendiam, em geral, o domínio espanhol; a liderança foi criolla. A segunda é tratar o processo como pacífico e negociado, ignorando mais de uma década de guerras. A terceira é afirmar que Bolívar libertou o México ou o Brasil: ele atuou no norte da América do Sul, e o México seguiu caminho próprio. A quarta é supor que a independência acabou com as desigualdades coloniais, quando elites locais preservaram grande parte de seus privilégios.
 
-Vale ainda comparar os dois modelos coloniais em seus objetivos. A colonização ibérica foi pensada desde o início como empresa de Estado para extrair riqueza — metais, açúcar, tributos — e por isso foi centralizada e controlada. A inglesa nasceu mais de iniciativas privadas e religiosas, em terras de clima semelhante ao europeu, onde famílias de colonos buscavam reproduzir sua sociedade; daí o autogoverno e, no Norte, a pequena propriedade. Essa diferença de origem ajuda a explicar por que as independências seguiram caminhos distintos: nos Estados Unidos, uma república federal proclamada em 1776; na América Espanhola, uma fragmentação em vários países no século XIX, com elites criollas mantendo grande parte das estruturas coloniais.
+Outra cobrança comum é a comparação com o Brasil: lá, a vinda da corte portuguesa em 1808 e a proclamação por D. Pedro em 1822 mantiveram monarquia e unidade; na América Espanhola, a ausência do rei, as juntas e as guerras regionais favoreceram repúblicas separadas. Atenção também ao Haiti: foi a primeira independência latino-americana, em 1804, feita por escravizados, e não deve ser confundida com os processos criollos posteriores.
+
+[[interactive:int-3]]
 
 ## 5. Exemplo Resolvido Passo a Passo
 
-Considere um enunciado típico: um texto descreve uma sociedade andina sem moeda nem escrita alfabética, na qual camponeses trabalhavam periodicamente em obras do Estado e recebiam, em troca, alimentos dos depósitos imperiais em tempos de escassez. A questão pergunta a qual civilização e instituição o texto se refere.
+Considere um enunciado com um texto de 1815 em que um líder americano afirma que os habitantes do continente, nascidos no solo americano, não são europeus nem indígenas, mas uma espécie intermediária, e defende a união das antigas colônias contra a Espanha. A questão pergunta o que o texto revela. As alternativas tratam de defesa do absolutismo espanhol, de projeto criollo de independência com unidade americana, de revolta apenas de escravizados, de apoio à monarquia portuguesa e de indiferença política das elites.
 
-Passo um: identifique as pistas — Andes, ausência de escrita alfabética, trabalho para o Estado com redistribuição. Passo dois: relacione — esse é o império inca, o Tawantinsuyu, administrado a partir de Cusco com registros em quipus. Passo três: nomeie a instituição — é a **mita**, o trabalho compulsório prestado ao Estado inca. Passo quatro: elimine distratores — não são os astecas, que cobravam tributos e usavam chinampas no México; não são os maias, organizados em cidades-Estado com escrita hieroglífica; não é a encomienda, instituição colonial espanhola posterior. A resposta correta liga incas e mita.
+Passo um: identifique o autor e o contexto. O texto remete à **Carta da Jamaica**, de Simón Bolívar, escrita em 1815, em meio às guerras de independência. Passo dois: interprete a identidade descrita. Falar de americanos que não são europeus expressa a consciência criolla, nascida na América e excluída do poder pelos peninsulares. Passo três: nomeie o projeto: independência em relação à Espanha com alguma forma de união entre os novos Estados, o **pan-americanismo** bolivariano. Passo quatro: elimine as demais alternativas, pois não há defesa do absolutismo, revolta exclusivamente escrava, monarquia portuguesa nem indiferença. A resposta correta combina liderança criolla, ruptura com a metrópole e ideal de unidade.
 
 ## Pontos-chave
 
-- Maias: cidades-Estado, escrita hieroglífica, calendários e zero; astecas: Tenochtitlán, tributos e chinampas; incas: Tawantinsuyu, Cusco, quipus e mita.
-- A conquista espanhola venceu por alianças indígenas e epidemias, além das armas: Cortés (1521) e Pizarro (1532).
-- América Espanhola: vice-reinos, mineração, encomienda, mita colonial e sociedade de castas.
-- Treze Colônias: autogoverno, Norte de pequenas propriedades e comércio, Sul de plantation escravista.
-- O comércio triangular ligou Europa, África e América com base no tráfico de escravizados.
+- A **independência da América Espanhola**, entre cerca de 1810 e 1825, desfez o império colonial espanhol no continente e gerou várias repúblicas.
+
+- A liderança foi sobretudo dos **criollos**, elite nascida na América e excluída dos altos cargos reservados aos **chapetones**.
+
+- Causas: pacto colonial e monopólios, reformas bourbônicas e impostos, Iluminismo, independência dos Estados Unidos e exemplo e temor do Haiti.
+
+- O estopim foi a invasão napoleônica da Espanha em 1808, que gerou juntas de governo americanas em 1810.
+
+- **Bolívar** atuou no norte, **San Martín** no sul e o México seguiu caminho próprio, de Hidalgo e Morelos a Iturbide.
+
+- Ayacucho, em 1824, selou a derrota espanhola no continente; Cuba e Porto Rico ficaram com a Espanha até 1898.
+
+- O resultado foi fragmentação em repúblicas, manutenção de privilégios das elites e dependência econômica externa.
+
+## Fontes
+
+- LYNCH, John. Las revoluciones hispanoamericanas: 1808-1826. Barcelona: Ariel.
+
+- PRADO, Maria Ligia. A formação das nações latino-americanas. São Paulo: Atual.
+
+- BETHELL, Leslie (org.). História da América Latina: da independência a 1870. São Paulo: Edusp.
+
+- BOLÍVAR, Simón. Escritos políticos. Campinas: Editora da Unicamp.
+
+- INEP. Matriz de Referência do ENEM: Ciências Humanas e suas Tecnologias. Ministério da Educação.

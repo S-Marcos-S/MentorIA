@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Cavour modernizou o Piemonte-Sardenha e firmou os acordos de Plombières com Napoleão III em 1858.",
+      "id": "int-1",
+      "options": [
+        "Comandar os voluntários que conquistaram o sul",
+        "Articular a diplomacia e a aliança com a França contra a Áustria",
+        "Defender uma república italiana sem rei",
+        "Proteger o papa em Roma contra o Piemonte"
+      ],
+      "prompt": "Qual foi o papel de Cavour na unificação italiana?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "anexação da Lombardia pelo Piemonte-Sardenha",
+          "term": "Guerra de 1859"
+        },
+        {
+          "meaning": "conquista do Reino das Duas Sicílias por Garibaldi em 1860",
+          "term": "Expedição dos Mil"
+        },
+        {
+          "meaning": "derrota da Áustria e exclusão dos assuntos alemães",
+          "term": "Sadowa, 1866"
+        },
+        {
+          "meaning": "captura de Napoleão III e queda do Segundo Império francês",
+          "term": "Sedan, 1870"
+        },
+        {
+          "meaning": "ocupação de Roma pelas tropas italianas",
+          "term": "Porta Pia, 1870"
+        }
+      ],
+      "prompt": "Combine cada episódio com seu resultado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Em Teano, Garibaldi entregou o sul ao rei Vítor Emanuel II, e o resultado foi uma monarquia.",
+          "isTrue": false,
+          "text": "Garibaldi proclamou uma república italiana após conquistar o sul."
+        },
+        {
+          "explanation": "A Áustria foi excluída dos assuntos alemães após a derrota de 1866.",
+          "isTrue": false,
+          "text": "A Áustria fez parte do Império Alemão proclamado em 1871."
+        },
+        {
+          "explanation": "Napoleão III apoiou a guerra contra a Áustria e manteve tropas em Roma a pedido de Pio IX.",
+          "isTrue": true,
+          "text": "A França ajudou o Piemonte em 1859, mas protegeu o papa em Roma até 1870."
+        },
+        {
+          "explanation": "1864 contra a Dinamarca, 1866 contra a Áustria e 1870-1871 contra a França.",
+          "isTrue": true,
+          "text": "As três guerras de Bismarck foram contra Dinamarca, Áustria e França, nessa ordem."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

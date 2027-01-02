@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O positivismo de Comte combinava ciência, ordem, autoridade e progresso conduzido por especialistas.",
+      "id": "int-1",
+      "options": [
+        "Porque defendia revolução operária imediata",
+        "Porque unia ciência, ordem e autoridade no lema ordem e progresso",
+        "Porque propunha abolir o Estado",
+        "Porque defendia voto feminino universal"
+      ],
+      "prompt": "Por que o positivismo não deve ser confundido com uma defesa genérica da democracia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "povo com língua e cultura comuns que busca Estado próprio",
+          "term": "Nação"
+        },
+        {
+          "meaning": "filosofia de Comte baseada na ciência, na ordem e no progresso",
+          "term": "Positivismo"
+        },
+        {
+          "meaning": "uso da biologia para justificar hierarquias sociais e coloniais",
+          "term": "Darwinismo social"
+        },
+        {
+          "meaning": "encíclica de 1891 sobre a condição operária",
+          "term": "Rerum Novarum"
+        },
+        {
+          "meaning": "movimento pelo direito de voto das mulheres",
+          "term": "Sufragismo"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela criticou a miséria, mas condenou o socialismo e defendeu a propriedade privada.",
+          "isTrue": false,
+          "text": "A encíclica Rerum Novarum apoiou o socialismo revolucionário."
+        },
+        {
+          "explanation": "Foi liberal e emancipador em alguns contextos e expansionista em outros.",
+          "isTrue": true,
+          "text": "O nacionalismo teve faces diferentes ao longo do século."
+        },
+        {
+          "explanation": "O darwinismo social foi uma apropriação política posterior de conceitos biológicos.",
+          "isTrue": false,
+          "text": "Darwin defendeu pessoalmente a hierarquia racial entre povos."
+        },
+        {
+          "explanation": "Bernstein propôs acumular reformas democráticas em vez de esperar a revolução.",
+          "isTrue": true,
+          "text": "O revisionismo de Bernstein apostava em reformas acumuladas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

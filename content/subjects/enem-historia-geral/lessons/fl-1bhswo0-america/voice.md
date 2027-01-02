@@ -1,46 +1,45 @@
-# Aula em Voz — América
-
-- Matéria: História Geral
-- Tema: América pré-colombiana e colonização
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 30.1 - Independência da América Espanhola: Fundamentos
 
 ## Roteiro / transcrição
 
-A América de 1492 não era um continente vazio. Eram dezenas de milhões de pessoas, centenas de povos e cidades enormes. Tenochtitlán, capital dos astecas, era maior que quase todas as capitais europeias da época. Hoje a gente percorre as civilizações pré-colombianas e os modelos de colonização.
+Imagine um mapa das Américas no ano de mil e oitocentos. Da Califórnia ao Cabo Horn, quase tudo ao sul dos Estados Unidos pertencia à Espanha, com exceção do Brasil português e de pequenas possessões de outras potências europeias.
 
-Começando pelos maias, na península de Yucatán. Eles nunca formaram um império unificado: eram cidades-Estado independentes, como Tikal e Chichén Itzá. Desenvolveram escrita hieroglífica, calendários precisíssimos e matemática com o zero. E atenção: o povo maia não desapareceu, existe até hoje.
+Vinte e cinco anos depois, esse imenso império colonial havia praticamente desaparecido do continente. Em seu lugar surgiram repúblicas novas, como México, Colômbia, Venezuela, Peru, Chile e Argentina.
 
-Os astecas, ou mexicas, fundaram Tenochtitlán em 1325, numa ilha do lago Texcoco. Era um império tributário: conquistava os vizinhos e cobrava tributo. A agricultura usava as chinampas, canteiros flutuantes no lago, e a religião incluía sacrifícios humanos rituais.
+Esse processo, concentrado entre mil oitocentos e dez e mil oitocentos e vinte e cinco, é a independência da América Espanhola. Não foi um ato único, mas um conjunto de guerras, juntas de governo, congressos e campanhas militares.
 
-Já os incas formaram o maior império da América antiga, o Tawantinsuyu, nos Andes, com capital em Cusco. Poder centralizado no Sapa Inca, filho do Sol, registros em quipus, aqueles cordões com nós, e a mita, o trabalho compulsório para o Estado em troca de proteção e redistribuição.
+A sociedade colonial espanhola era rigidamente hierarquizada pelo nascimento e pela origem. No topo estavam os chapetones, espanhóis nascidos na Europa, que ocupavam os cargos mais altos de vice-reis, governadores, juízes e bispos.
 
-Como impérios tão grandes caíram em poucos anos? Cortés tomou Tenochtitlán em 1521 e Pizarro capturou Atahualpa em 1532. Armas de aço, cavalos e canhões pesaram, mas o decisivo foi outra coisa: alianças com povos inimigos dos impérios e as epidemias.
+Logo abaixo vinham os criollos, descendentes de espanhóis nascidos na América. Eram donos de terras, minas e comércios, formavam a elite econômica e letrada local, mas eram barrados dos principais postos de governo.
 
-A varíola e outras doenças europeias mataram milhões de indígenas sem imunidade. Foi uma catástrofe demográfica no primeiro século da colonização. Sem isso, dificilmente poucos milhares de espanhóis teriam dominado milhões de pessoas.
+Abaixo deles estavam mestiços, indígenas submetidos a tributos e trabalho compulsório e africanos escravizados e seus descendentes. Juntos, formavam a maioria da população e sustentavam a economia colonial com seu trabalho.
 
-Organizada a conquista, a Espanha administrou tudo por vice-reinos, como Nova Espanha e Peru, e capitanias gerais nas fronteiras. A economia era mineração de prata, Potosí e Zacatecas, com trabalho indígena explorado pela encomienda e pela mita colonial nas minas.
+O pacto colonial reservava o comércio das colônias à metrópole, com monopólios e impostos que encareciam produtos e limitavam a produção local. Os criollos tinham riqueza e instrução, mas não poder político nem liberdade comercial.
 
-E a sociedade era uma hierarquia de castas: chapetones, espanhóis da Espanha, no topo e nos cargos; criollos, filhos de espanhóis nascidos na América, ricos mas barrados dos cargos principais; e na base, indígenas, mestiços e africanos. Essa tensão explodiria nas independências.
+No século dezoito, as reformas bourbônicas aumentaram impostos, criaram novos vice-reinos e reforçaram o controle administrativo. Muitas vezes, retiraram cargos e privilégios dos criollos, gerando ressentimento crescente.
 
-A colonização inglesa foi bem diferente. As Treze Colônias tinham autogoverno, assembleias próprias e muita autonomia. A Inglaterra praticou por muito tempo a negligência salutar, interferindo pouco na vida colonial.
+Ao mesmo tempo circulavam ideias novas. O Iluminismo defendia razão, direitos naturais, soberania popular e crítica ao absolutismo, e essas ideias chegavam a universidades e círculos letrados americanos.
 
-E dentro das Treze Colônias havia dois mundos: o Norte, de pequenas propriedades, comércio e mão de obra livre; e o Sul, de plantation, grandes fazendas de tabaco e algodão com trabalho escravizado. Quando Londres tentou apertar o controle depois de 1763, veio a crise que levou à independência.
+A independência dos Estados Unidos, em mil setecentos e setenta e seis, mostrou que uma colônia americana podia romper com a metrópole e fundar uma república. A Revolução Francesa abalou ainda mais a legitimidade das monarquias.
 
-Ligando tudo, o comércio triangular: manufaturados da Europa para a África, africanos escravizados para a América, açúcar, tabaco e algodão de volta para a Europa. Foram cerca de 12 milhões de pessoas deportadas, a maior migração forçada da história.
+A revolução do Haiti, onde escravizados derrubaram o domínio francês e fundaram um Estado independente em mil oitocentos e quatro, era inspiração para alguns e advertência assustadora para as elites escravistas.
 
-Para a prova, guarde o trio sem misturar: maias, cidades-Estado e escrita; astecas, Tenochtitlán e chinampas; incas, Cusco, quipus e mita. E lembre que conquista não é descobrimento: havia civilizações inteiras aqui, e seus descendentes continuam aqui.
+O estopim veio da Europa. Em mil oitocentos e oito, Napoleão Bonaparte invadiu a Espanha, depôs o rei Fernando Sétimo e colocou seu irmão José no trono espanhol.
 
-Outra pegadinha: não atribua a queda dos impérios só às armas. Alianças indígenas e epidemias foram decisivas. E não iguale colonização inglesa e ibérica: autogoverno de um lado, vice-reinos e castas do outro.
+Sem um rei legítimo reconhecido, cabildos de várias cidades americanas formaram juntas de governo em mil oitocentos e dez, inicialmente em nome do rei cativo. Governar sem a metrópole ensinou autonomia, e muitas juntas logo passaram a defender a independência completa.
 
-E a dominação nunca foi pacífica. Indígenas fugiram, mantiveram línguas e rituais, e se revoltaram, como na rebelião de Túpac Amaru segundo, no Peru, em 1780. Africanos escravizados fugiram para quilombos e preservaram culturas que formaram a América Latina e o Caribe.
+No norte da América do Sul, Simón Bolívar liderou a libertação de Venezuela, Colômbia e Equador, reunidos por algum tempo na Grã-Colômbia. No sul, José de San Martín atravessou os Andes, libertou o Chile e avançou sobre o Peru.
 
-Ou seja, a sociedade colonial nasceu do encontro violento de europeus, indígenas e africanos, com resistência dos três lados oprimidos. Nada de vítimas passivas: a prova cobra esse protagonismo.
+No México, o processo começou popular, com os padres Miguel Hidalgo e José María Morelos, e só se concluiu em mil oitocentos e vinte e um, sob liderança conservadora de Agustín de Iturbide.
 
-Comparando os modelos: a colonização ibérica era empresa de Estado para extrair riqueza, centralizada e controlada. A inglesa nasceu de iniciativas privadas e religiosas, com famílias buscando reproduzir sua sociedade, daí o autogoverno e a pequena propriedade no Norte.
+O desfecho militar no continente veio com a batalha de Ayacucho, em mil oitocentos e vinte e quatro, vencida pelo general Antonio José de Sucre. Restaram sob domínio espanhol apenas Cuba e Porto Rico, até mil oitocentos e noventa e oito.
 
-E isso explica as independências diferentes: os Estados Unidos viram uma república federal em 1776, enquanto a América Espanhola se fragmenta em vários países no século dezenove, com os criollos mantendo boa parte das estruturas coloniais.
+A Inglaterra apoiou os novos Estados buscando mercados abertos, e os Estados Unidos, com a Doutrina Monroe, manifestaram oposição a novas colonizações europeias nas Américas.
 
-Um último reflexo para a questão de prova: se o texto fala de vice-rei, encomienda ou chapetón, é América Espanhola; se fala de assembleia colonial, negligência salutar ou plantation, é Treze Colônias. Identificar o modelo de colonização costuma ser metade da resposta.
+O resultado foi a fragmentação em várias repúblicas, com elites criollas mantendo terras e privilégios. A independência rompeu com a Espanha, mas não realizou, de imediato, uma transformação social profunda.
 
-Fechando: América pré-colombiana diversa e complexa, conquista espanhola violenta, colonização inglesa autônoma e um sistema atlântico baseado na escravidão. É esse quadro que explica a América que vai buscar independência no fim do século XVIII.
+Vale notar que os dois lados das guerras eram formados sobretudo por americanos. Muitos indígenas, mestiços e negros lutaram em exércitos realistas, seja por lealdade, por rivalidades locais ou por promessas de direitos e alforria.
+
+Também é importante lembrar que a Espanha não perdeu tudo de uma vez. Houve avanços e recuos, repúblicas que caíram e foram refeitas, e regiões, como o Peru, onde o poder colonial resistiu por mais tempo.
+
+Para fixar o essencial, guarde três elementos: a insatisfação criolla com o pacto colonial, o estopim de mil oitocentos e oito com a invasão napoleônica e as campanhas de Bolívar no norte e de San Martín no sul. Com esses três elementos, somados ao caminho próprio do México, é possível compreender por que o império espanhol desmoronou em tão poucos anos e por que surgiram várias repúblicas, e não um único país. Esse desfecho ajuda a entender o mapa político atual da América Latina, com países de língua espanhola separados, fronteiras herdadas em grande parte dos antigos vice-reinos e capitanias, e debates permanentes sobre integração regional e desigualdade social.

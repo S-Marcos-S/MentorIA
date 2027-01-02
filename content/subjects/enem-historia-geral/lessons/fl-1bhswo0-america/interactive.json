@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Napoleão depôs Fernando VII em 1808; sem rei reconhecido, cabildos americanos formaram juntas em 1810.",
+      "id": "int-1",
+      "options": [
+        "A invasão da Espanha por Napoleão e a deposição de Fernando VII",
+        "A unificação da Alemanha sob Bismarck",
+        "A Conferência de Berlim sobre a África",
+        "A independência dos Estados Unidos"
+      ],
+      "prompt": "Qual acontecimento europeu de 1808 funcionou como estopim das juntas de governo americanas de 1810?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "espanhóis nascidos na Europa, no topo do governo colonial",
+          "term": "Chapetones"
+        },
+        {
+          "meaning": "descendentes de espanhóis nascidos na América, elite sem altos cargos",
+          "term": "Criollos"
+        },
+        {
+          "meaning": "monopólio comercial da metrópole sobre as colônias",
+          "term": "Pacto colonial"
+        },
+        {
+          "meaning": "aumento de impostos e de controle metropolitano no século XVIII",
+          "term": "Reformas bourbônicas"
+        },
+        {
+          "meaning": "governos locais formados em 1810 após a crise de 1808",
+          "term": "Juntas de governo"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Foram mais de dez anos de guerras entre patriotas e realistas, com avanços e recuos regionais.",
+          "isTrue": false,
+          "text": "A independência da América Espanhola foi um ato único e pacífico, sem guerras."
+        },
+        {
+          "explanation": "A elite nascida na América tinha riqueza e instrução, mas não poder político nem liberdade comercial.",
+          "isTrue": true,
+          "text": "Os criollos lideraram o processo, excluídos que eram dos altos cargos coloniais."
+        },
+        {
+          "explanation": "Bolívar atuou no norte da América do Sul; o México seguiu caminho próprio e o Brasil era português.",
+          "isTrue": false,
+          "text": "Bolívar libertou o México e o Brasil."
+        },
+        {
+          "explanation": "Após Ayacucho, em 1824, restaram apenas as possessões caribenhas sob domínio espanhol.",
+          "isTrue": true,
+          "text": "Cuba e Porto Rico permaneceram espanholas até 1898."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O liberalismo inicial combinava direitos individuais e propriedade com voto censitário, restrito a homens com renda.",
+      "id": "int-1",
+      "options": [
+        "Porque defendia voto universal e igualdade social imediata",
+        "Porque protegia liberdades civis e econômicas, mas mantinha o voto restrito por renda",
+        "Porque propunha abolir a propriedade privada",
+        "Porque defendia monarquias absolutas sem constituição"
+      ],
+      "prompt": "Por que o liberalismo do início do século XIX é considerado excludente?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "não intervenção do Estado na economia",
+          "term": "Laissez-faire"
+        },
+        {
+          "meaning": "comunidade agroindustrial coletiva projetada por Fourier",
+          "term": "Falanstério"
+        },
+        {
+          "meaning": "empregos financiados pelo Estado defendidos por Louis Blanc",
+          "term": "Oficinas nacionais"
+        },
+        {
+          "meaning": "restauração de monarquias após a derrota de Napoleão",
+          "term": "Congresso de Viena"
+        },
+        {
+          "meaning": "classe que vende sua força de trabalho por salário",
+          "term": "Proletariado"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os utópicos apostavam na persuasão, no exemplo e em reformas, sem teoria da luta de classes.",
+          "isTrue": false,
+          "text": "Os socialistas utópicos defendiam a revolução violenta como caminho principal."
+        },
+        {
+          "explanation": "Burke e seus herdeiros aceitavam mudanças graduais que preservassem a ordem.",
+          "isTrue": true,
+          "text": "O conservadorismo podia aceitar reformas graduais."
+        },
+        {
+          "explanation": "O voto era censitário e excluía mulheres, operários pobres e colonizados.",
+          "isTrue": false,
+          "text": "O liberalismo inicial garantiu voto universal desde o começo do século."
+        },
+        {
+          "explanation": "Leis fabris limitaram trabalho infantil e jornada sob pressão operária.",
+          "isTrue": true,
+          "text": "A pressão dos trabalhadores produziu leis fabris ao longo do século."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
