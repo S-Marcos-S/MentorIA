@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Redes de movimentos articulam coletivos sem comando único.",
+      "id": "int-1",
+      "options": [
+        "Coletivos articulados sem comando único",
+        "Um partido com liderança centralizada",
+        "Um órgão estatal de comunicação",
+        "Uma empresa dona das plataformas"
+      ],
+      "prompt": "Uma rede de movimentos sociais é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Ativismo digital",
+          "uso de plataformas para mobilizar e pressionar"
+        ],
+        [
+          "Hashtag",
+          "marcador que agrupa publicações do tema"
+        ],
+        [
+          "Bolha de informação",
+          "só conteúdos que confirmam opiniões"
+        ],
+        [
+          "Institucionalização",
+          "demandas viram leis e políticas"
+        ],
+        [
+          "Horizontalidade",
+          "organização sem liderança única"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "As redes de movimentos surgiram apenas com a internet.",
+          false,
+          "Já existiam por igrejas, sindicatos e associações; o digital acelerou as conexões."
+        ],
+        [
+          "Visibilidade online garante, sozinha, mudanças duradouras.",
+          false,
+          "Sem organização e disputa institucional, a atenção se dissipa."
+        ],
+        [
+          "Algoritmos e bolhas podem favorecer polarização e desinformação.",
+          true,
+          "Plataformas moldam o debate e não são neutras."
+        ],
+        [
+          "Junho de 2013 começou com protestos contra tarifas de transporte.",
+          true,
+          "As pautas se ampliaram com o crescimento das manifestações."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

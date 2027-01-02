@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Meritocracia distribui posições segundo talento e esforço, em oposição ao privilégio de nascimento.",
+      "id": "int-1",
+      "options": [
+        "A distribuição de posições segundo talento e esforço",
+        "A herança automática dos cargos pelos filhos",
+        "A proibição de mudar de classe",
+        "A igualdade completa de renda"
+      ],
+      "prompt": "O que é meritocracia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Capital cultural",
+          "linguagem e familiaridade com a cultura valorizada pela escola"
+        ],
+        [
+          "Igualdade formal",
+          "mesmas regras e mesma prova para todos"
+        ],
+        [
+          "Igualdade de oportunidades",
+          "condições reais comparáveis de partida"
+        ],
+        [
+          "Reprodução social",
+          "manutenção das posições entre gerações"
+        ],
+        [
+          "Credencialismo",
+          "exigências de diploma cada vez maiores"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Michael Young criou o termo meritocracia como elogio ao sistema de seleção.",
+          false,
+          "O termo nasceu como sátira e crítica, em 1958."
+        ],
+        [
+          "A mesma prova para todos garante igualdade de oportunidades.",
+          false,
+          "É igualdade formal; as condições de preparação podem ser muito desiguais."
+        ],
+        [
+          "Para Bourdieu, o capital cultural herdado pode parecer talento individual na escola.",
+          true,
+          "A escola premia a cultura que alguns já trazem de casa."
+        ],
+        [
+          "A Lei de Cotas aboliu a competição pelas vagas universitárias.",
+          false,
+          "A competição continua, dentro de grupos com trajetórias mais comparáveis."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

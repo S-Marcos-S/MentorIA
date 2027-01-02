@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Para Florestan, o mito esconde a desigualdade racial real e dificulta o combate ao racismo.",
+      "id": "int-1",
+      "options": [
+        "Esconde a desigualdade racial e dificulta o combate ao racismo",
+        "Prova que o Brasil eliminou o preconceito de cor",
+        "Foi defendido por Florestan Fernandes como realidade",
+        "Garanta igualdade de renda entre brancos e negros"
+      ],
+      "prompt": "Qual é a função do mito da democracia racial, na crítica de Florestan Fernandes?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Democracia racial",
+          "ideia de harmonia entre raças graças à miscigenação"
+        ],
+        [
+          "Branqueamento",
+          "valorização da população branca e incentivo à imigração europeia"
+        ],
+        [
+          "Racismo estrutural",
+          "racismo embutido na própria ordem social e econômica"
+        ],
+        [
+          "Racismo institucional",
+          "discriminação produzida por regras e rotinas de instituições"
+        ],
+        [
+          "Ação afirmativa",
+          "política que corrige desigualdades históricas, como as cotas"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Não ter havido segregação legal prova que não há racismo no Brasil.",
+          false,
+          "É a tese do mito da democracia racial; os dados mostram desigualdade racial persistente."
+        ],
+        [
+          "O Movimento Negro Unificado foi fundado em 1978, denunciando o mito da democracia racial.",
+          true,
+          "O MNU nasceu em plena ditadura militar, exigindo políticas concretas."
+        ],
+        [
+          "Racismo estrutural se resume a ofensas individuais entre pessoas.",
+          false,
+          "Ele está embutido nas instituições e na ordem social, além da ofensa individual."
+        ],
+        [
+          "As cotas raciais são um exemplo de ação afirmativa voltada à equidade.",
+          true,
+          "Elas buscam corrigir desvantagens históricas no acesso ao ensino superior."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

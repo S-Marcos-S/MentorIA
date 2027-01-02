@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Movimento social é ação coletiva contínua, com identidade e demandas de mudança.",
+      "id": "int-1",
+      "options": [
+        "Uma multidão passageira sem vínculos",
+        "Uma ação coletiva organizada e contínua por mudanças",
+        "Um órgão do Estado que aplica leis",
+        "Um partido que disputa eleições"
+      ],
+      "prompt": "O que define um movimento social?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Movimentos clássicos",
+          "conflito de classe e condições de trabalho"
+        ],
+        [
+          "Novos movimentos",
+          "gênero, raça, ambiente e cultura"
+        ],
+        [
+          "Identidade coletiva",
+          "pertencimento que une os participantes"
+        ],
+        [
+          "Reconhecimento",
+          "valorização pública da dignidade do grupo"
+        ],
+        [
+          "Repertório de ação",
+          "formas de protesto disponíveis"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Touraine, um movimento envolve identidade, opositor e projeto.",
+          true,
+          "São os três elementos ligados da análise de Touraine."
+        ],
+        [
+          "Os novos movimentos ignoram completamente as questões econômicas.",
+          false,
+          "Eles combinam demandas materiais e culturais."
+        ],
+        [
+          "Segundo Melucci, a identidade coletiva nasce pronta.",
+          false,
+          "Ela é construída nas reuniões, símbolos e experiências do grupo."
+        ],
+        [
+          "Movimentos podem produzir mudanças legais, institucionais e culturais.",
+          true,
+          "As conquistas aparecem nesses três planos."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

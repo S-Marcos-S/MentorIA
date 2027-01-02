@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O artigo 231 reconhece direitos originários e atribui à União o dever de demarcar e proteger as terras.",
+      "id": "int-1",
+      "options": [
+        "Aos estados onde fica a terra",
+        "Aos municípios vizinhos",
+        "À União, que deve demarcar e proteger",
+        "Aos fazendeiros da região"
+      ],
+      "prompt": "Segundo a Constituição de 1988, a quem cabe demarcar as terras tradicionalmente ocupadas pelos povos indígenas?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Direitos originários",
+          "direitos anteriores ao Estado, reconhecidos pela Constituição"
+        ],
+        [
+          "Terra tradicionalmente ocupada",
+          "espaço de moradia, produção e reprodução física e cultural"
+        ],
+        [
+          "Usufruto exclusivo",
+          "uso exclusivo das riquezas do solo, dos rios e dos lagos"
+        ],
+        [
+          "Demarcação",
+          "processo que oficializa os limites da terra indígena"
+        ],
+        [
+          "Consulta prévia",
+          "direito de ser ouvido antes de decisões que afetem o território"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A terra indígena pode ser vendida pelo povo a empresas interessadas.",
+          false,
+          "Ela é bem da União, inalienável, destinada à posse permanente dos povos."
+        ],
+        [
+          "A demarcação cria o direito indígena à terra.",
+          false,
+          "Ela apenas reconhece e oficializa um direito originário, anterior ao Estado."
+        ],
+        [
+          "Existem centenas de povos indígenas no Brasil, com línguas próprias.",
+          true,
+          "O Censo 2022 registrou cerca de 1,69 milhão de indígenas de centenas de povos."
+        ],
+        [
+          "A Constituição de 1988 manteve o regime de tutela sobre os indígenas.",
+          false,
+          "Ela rompeu com a tutela e reconheceu direitos e autonomia, nos artigos 231 e 232."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

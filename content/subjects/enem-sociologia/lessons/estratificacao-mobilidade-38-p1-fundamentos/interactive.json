@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Estratificação é a divisão em camadas hierarquizadas com acesso desigual a recursos valorizados.",
+      "id": "int-1",
+      "options": [
+        "Qualquer diferença de gosto entre pessoas",
+        "A divisão da sociedade em camadas hierarquizadas com recompensas desiguais",
+        "A igualdade completa de renda entre todos",
+        "A mudança de cidade em busca de emprego"
+      ],
+      "prompt": "O que é estratificação social?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Casta",
+          "grupo fechado e hereditário, legitimado pela religião"
+        ],
+        [
+          "Estamento",
+          "ordem com privilégios garantidos por lei ou costume"
+        ],
+        [
+          "Classe social",
+          "camada definida pela posição econômica"
+        ],
+        [
+          "Estrato",
+          "cada camada da hierarquia social"
+        ],
+        [
+          "Meios de produção",
+          "terras, fábricas, máquinas e capital"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Nas castas, a posição social é definida pelo nascimento.",
+          true,
+          "A casta é hereditária e legitimada pela religião, com mobilidade praticamente nula."
+        ],
+        [
+          "Um comerciante rico na Europa feudal tornava-se automaticamente nobre.",
+          false,
+          "O privilégio estamental dependia de estatuto jurídico, não de riqueza."
+        ],
+        [
+          "Para Marx, a classe se define pela relação com os meios de produção.",
+          true,
+          "Burguesia e proletariado se distinguem pela posse ou não desses meios."
+        ],
+        [
+          "No sistema de classes, a lei fixa a posição de cada um no nascimento.",
+          false,
+          "As classes são um sistema aberto perante a lei, definido pela posição econômica."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

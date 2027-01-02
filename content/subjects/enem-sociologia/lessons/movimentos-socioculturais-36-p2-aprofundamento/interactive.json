@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Identidade se forma nas relações sociais e pode ser ressignificada pelos grupos.",
+      "id": "int-1",
+      "options": [
+        "Um traço biológico imutável",
+        "Um documento oficial do Estado",
+        "Uma construção social formada nas relações",
+        "Uma escolha puramente individual sem influência social"
+      ],
+      "prompt": "Para a Sociologia, a identidade é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Estigma",
+          "marca negativa atribuída a um grupo"
+        ],
+        [
+          "Reconhecimento",
+          "valorização pública da dignidade"
+        ],
+        [
+          "Redistribuição",
+          "repartição justa de recursos e oportunidades"
+        ],
+        [
+          "Interseccionalidade",
+          "cruzamento de desigualdades diversas"
+        ],
+        [
+          "Essencialismo",
+          "identidade tratada como essência fixa"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Fraser, justiça exige reconhecimento e redistribuição juntos.",
+          true,
+          "Um sem o outro mantém formas de injustiça."
+        ],
+        [
+          "Cultura se resume a festa, arte e folclore.",
+          false,
+          "Cultura inclui normas, valores e hierarquias do cotidiano."
+        ],
+        [
+          "Valorizar diferenças é incompatível com igualdade de direitos.",
+          false,
+          "Os movimentos defendem direitos iguais com respeito às diferenças."
+        ],
+        [
+          "A representação na mídia influencia o que é visto como normal ou inferior.",
+          true,
+          "Imagens moldam expectativas e hierarquias silenciosas."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

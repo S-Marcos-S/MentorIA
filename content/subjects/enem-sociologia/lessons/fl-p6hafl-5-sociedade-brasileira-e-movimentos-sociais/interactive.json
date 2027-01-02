@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Florestan mostrou que a ideia de harmonia racial esconde a desigualdade real entre brancos e negros.",
+      "id": "int-1",
+      "options": [
+        "A defesa de que o Brasil não tem racismo",
+        "A crítica ao mito da democracia racial",
+        "A tese de que a abolição integrou os negros",
+        "A ideia de que indígenas são do passado"
+      ],
+      "prompt": "Qual é a contribuição mais conhecida de Florestan Fernandes para o debate racial brasileiro?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Florestan Fernandes",
+          "A integração do negro na sociedade de classes"
+        ],
+        [
+          "Darcy Ribeiro",
+          "O povo brasileiro e a etnogênese"
+        ],
+        [
+          "Ninguendade",
+          "condição de quem não era reconhecido nas identidades de origem"
+        ],
+        [
+          "Mito da democracia racial",
+          "ideia de harmonia racial que esconde a desigualdade"
+        ],
+        [
+          "Etnogênese",
+          "surgimento de um povo novo do encontro de matrizes"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Florestan, a abolição de 1888 integrou plenamente a população negra.",
+          false,
+          "A abolição libertou juridicamente, mas sem terra, escola e apoio do Estado não houve integração."
+        ],
+        [
+          "Darcy Ribeiro descreveu a formação brasileira como etnogênese, com matrizes tupi, lusa e afro.",
+          true,
+          "É a tese central de O povo brasileiro, de 1995."
+        ],
+        [
+          "Florestan e Darcy trataram os povos indígenas como sociedades completas e vivas.",
+          true,
+          "Ambos rejeitaram a imagem do indígena como resíduo atrasado do passado."
+        ],
+        [
+          "A miscigenação, nos dois autores, ocorreu de forma pacífica e harmoniosa.",
+          false,
+          "Ela se deu sob colonização, escravidão e violência, sem harmonia romantizada."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

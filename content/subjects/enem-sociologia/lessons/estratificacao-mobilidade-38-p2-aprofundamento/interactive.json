@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Mobilidade social é o movimento entre posições da estrutura social, para cima, para baixo ou na mesma camada.",
+      "id": "int-1",
+      "options": [
+        "A mudança de endereço dentro da mesma rua",
+        "O aumento do preço dos alimentos",
+        "O movimento de pessoas ou grupos entre posições da estrutura social",
+        "A troca de roupa conforme a ocasião"
+      ],
+      "prompt": "O que é mobilidade social?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Vertical ascendente",
+          "subida de posição na hierarquia"
+        ],
+        [
+          "Vertical descendente",
+          "queda de posição na hierarquia"
+        ],
+        [
+          "Horizontal",
+          "mudança dentro da mesma camada"
+        ],
+        [
+          "Intergeracional",
+          "comparação entre filhos e pais"
+        ],
+        [
+          "Intrageracional",
+          "trajetória da mesma pessoa ao longo da vida"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Trocar de emprego mantendo renda e prestígio é mobilidade horizontal.",
+          true,
+          "Houve movimento, mas a camada social permaneceu a mesma."
+        ],
+        [
+          "Perder o emprego e cair de renda não é mobilidade, porque mobilidade é só subir.",
+          false,
+          "A queda é mobilidade vertical descendente."
+        ],
+        [
+          "Comparar a ocupação dos filhos com a dos pais é mobilidade intergeracional.",
+          true,
+          "A comparação é entre gerações diferentes."
+        ],
+        [
+          "Comprar um celular caro significa mudar de classe social.",
+          false,
+          "Consumo de prestígio não altera, sozinho, a posição na hierarquia."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
