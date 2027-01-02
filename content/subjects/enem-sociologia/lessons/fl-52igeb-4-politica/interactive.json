@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Estado é a organização permanente; governo é sua direção temporária.",
+      "id": "int-1",
+      "options": [
+        "Estado e governo são exatamente a mesma coisa",
+        "Estado é permanente; governo dirige o Estado por um tempo",
+        "Governo é permanente; Estado muda a cada eleição",
+        "Estado é apenas o prédio onde fica o presidente"
+      ],
+      "prompt": "Qual é a diferença entre Estado e governo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Povo",
+          "vínculo jurídico com o Estado, pela nacionalidade"
+        ],
+        [
+          "Território",
+          "espaço delimitado onde vale a autoridade estatal"
+        ],
+        [
+          "Soberania",
+          "poder supremo interno e independência externa"
+        ],
+        [
+          "Governo",
+          "direção política temporária do Estado"
+        ],
+        [
+          "Nação",
+          "comunidade de história, língua e cultura"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Trocar de presidente significa o fim do Estado.",
+          false,
+          "Muda o governo; Estado, povo e território permanecem."
+        ],
+        [
+          "Para Weber, o Estado reivindica o monopólio legítimo da força física.",
+          true,
+          "É a definição clássica de Weber para o Estado moderno."
+        ],
+        [
+          "Toda nação possui um Estado próprio.",
+          false,
+          "Há nações sem Estado, como os curdos."
+        ],
+        [
+          "Povo e população são conceitos idênticos.",
+          false,
+          "População é dado demográfico; povo é vínculo jurídico."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

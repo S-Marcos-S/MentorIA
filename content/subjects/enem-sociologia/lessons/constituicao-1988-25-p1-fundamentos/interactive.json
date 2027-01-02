@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O texto nasceu da Constituinte eleita, após mobilização popular contra a ditadura.",
+      "id": "int-1",
+      "options": [
+        "Foi imposto pelos militares ao fim do regime",
+        "Resultou da redemocratização e de uma Assembleia Constituinte eleita",
+        "Foi copiado integralmente de outro país",
+        "Surgiu por decreto do presidente em 1985"
+      ],
+      "prompt": "Como nasceu a Constituição de 1988?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "AI-5",
+          "endurecimento da ditadura em 1968"
+        ],
+        [
+          "Anistia",
+          "volta de exilados e libertação de presos políticos em 1979"
+        ],
+        [
+          "Diretas Já",
+          "campanha por eleição direta para presidente"
+        ],
+        [
+          "Constituinte",
+          "Assembleia eleita que elaborou o texto de 1988"
+        ],
+        [
+          "Ulysses Guimarães",
+          "presidente da Constituinte, chamou o texto de Constituição Cidadã"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A Constituição de 1988 foi outorgada pelos militares.",
+          false,
+          "Ela foi promulgada por uma Assembleia Constituinte eleita."
+        ],
+        [
+          "A redemocratização foi um processo gradual, com mobilização social.",
+          true,
+          "Abertura, anistia, Diretas Já e Constituinte formaram uma sequência de anos."
+        ],
+        [
+          "O apelido Constituição Cidadã veio de Ulysses Guimarães.",
+          true,
+          "Ele presidia a Constituinte na promulgação, em 5 de outubro de 1988."
+        ],
+        [
+          "Promulgado o texto, todos os direitos passaram a valer automaticamente.",
+          false,
+          "Entre a norma e a realidade existe a efetivação, que é desigual."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

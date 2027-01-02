@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Saúde, educação e previdência exigem prestação do Estado: são direitos sociais.",
+      "id": "int-1",
+      "options": [
+        "Direitos apenas de quem tem carteira assinada",
+        "Favores concedidos pelo governo",
+        "Direitos sociais, que exigem ação do Estado",
+        "Privilégios de servidores públicos"
+      ],
+      "prompt": "Saúde pública, educação e previdência, na Constituição de 1988, são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Artigo 5º",
+          "direitos individuais e coletivos, como liberdade e igualdade"
+        ],
+        [
+          "Artigo 6º",
+          "lista dos direitos sociais"
+        ],
+        [
+          "SUS",
+          "sistema universal e gratuito de saúde"
+        ],
+        [
+          "Habeas corpus",
+          "protege a liberdade de ir e vir"
+        ],
+        [
+          "Plebiscito",
+          "consulta ao povo antes da decisão ou da lei"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "O SUS atende apenas quem não pode pagar plano de saúde.",
+          false,
+          "O SUS é universal: atende a todos, como direito de cidadania."
+        ],
+        [
+          "Analfabetos podem votar, com voto facultativo.",
+          true,
+          "O art. 14 inclui analfabetos entre os eleitores facultativos."
+        ],
+        [
+          "Racismo é crime inafiançável e imprescritível.",
+          true,
+          "É o que determina o artigo quinto da Constituição."
+        ],
+        [
+          "Direitos fundamentais só valem depois de lei que os regulamente.",
+          false,
+          "Eles têm aplicação imediata, segundo o art. 5º, parágrafo primeiro."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Sistema de governo organiza a relação entre Executivo e Legislativo e a dependência do governante.",
+      "id": "int-1",
+      "options": [
+        "Como o chefe de Estado chega ao cargo, por eleição ou herança",
+        "O arranjo de regras da relação entre Executivo e Legislativo",
+        "O grau de liberdade dos cidadãos no regime",
+        "A divisão do país em estados e municípios"
+      ],
+      "prompt": "O que é sistema de governo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Presidente",
+          "chefe de Estado e de governo ao mesmo tempo"
+        ],
+        [
+          "Mandato fixo",
+          "duração definida na Constituição"
+        ],
+        [
+          "Separação de poderes",
+          "Executivo e Legislativo independentes"
+        ],
+        [
+          "Freios e contrapesos",
+          "limites e fiscalizações recíprocos"
+        ],
+        [
+          "Dupla legitimidade",
+          "presidente e parlamentares eleitos separadamente"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "No presidencialismo, o presidente cai ao perder a maioria no Congresso.",
+          false,
+          "O mandato é fixo; a saída antecipada exige impeachment por crime de responsabilidade."
+        ],
+        [
+          "Impeachment exige crime de responsabilidade previsto na Constituição.",
+          true,
+          "Discordância política ou impopularidade, sozinhas, não fundamentam o processo."
+        ],
+        [
+          "Montar coalizão transforma o Brasil em país parlamentarista.",
+          false,
+          "A permanência do presidente continua independente da confiança do Congresso."
+        ],
+        [
+          "Separação de poderes significa que Executivo e Legislativo nunca interagem.",
+          false,
+          "Eles negociam, vetam e se fiscalizam; o que não há é dependência de permanência."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

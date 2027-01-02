@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Parlamentarismo é sistema de governo: relação entre Executivo e Legislativo.",
+      "id": "int-1",
+      "options": [
+        "Forma de governo",
+        "Regime político",
+        "Sistema de governo",
+        "Forma de Estado"
+      ],
+      "prompt": "Parlamentarismo e presidencialismo são exemplos de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Monarquia",
+          "chefia de Estado hereditária"
+        ],
+        [
+          "República",
+          "chefia de Estado eleita e temporária"
+        ],
+        [
+          "Presidencialismo",
+          "presidente com mandato fixo, eleito pelo povo"
+        ],
+        [
+          "Parlamentarismo",
+          "governo depende da confiança do Parlamento"
+        ],
+        [
+          "Democracia",
+          "eleições livres e direitos garantidos"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Toda monarquia é autoritária.",
+          false,
+          "Monarquias parlamentares podem ser democráticas, como o Reino Unido."
+        ],
+        [
+          "Toda república é democrática.",
+          false,
+          "Existem repúblicas autoritárias, com eleições controladas."
+        ],
+        [
+          "No parlamentarismo, o governo pode cair por voto de desconfiança.",
+          true,
+          "O gabinete depende continuamente da maioria parlamentar."
+        ],
+        [
+          "O veto presidencial é sempre a palavra final sobre um projeto.",
+          false,
+          "O Congresso pode derrubar o veto."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

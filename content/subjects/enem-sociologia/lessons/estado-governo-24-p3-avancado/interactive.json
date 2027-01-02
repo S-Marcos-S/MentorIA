@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Federação é forma de Estado: divisão territorial do poder.",
+      "id": "int-1",
+      "options": [
+        "Forma de Estado",
+        "Sistema de governo",
+        "Regime político",
+        "Forma de governo"
+      ],
+      "prompt": "Federação e Estado unitário são exemplos de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "República",
+          "forma de governo do Brasil"
+        ],
+        [
+          "Federação",
+          "forma de Estado do Brasil"
+        ],
+        [
+          "Presidencialismo",
+          "sistema de governo do Brasil"
+        ],
+        [
+          "Democracia",
+          "regime político do Brasil"
+        ],
+        [
+          "Cláusula pétrea",
+          "núcleo constitucional que emenda não abole"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Um estado brasileiro pode se separar do país por decisão própria.",
+          false,
+          "A união federativa é indissolúvel; autonomia não é soberania."
+        ],
+        [
+          "No Estado Democrático de Direito, o presidente está acima da lei.",
+          false,
+          "Todos, inclusive governantes, se submetem à Constituição."
+        ],
+        [
+          "Plebiscito consulta o povo antes da decisão; referendo, depois.",
+          true,
+          "É exatamente essa a diferença entre os dois mecanismos."
+        ],
+        [
+          "Cláusula pétrea pode ser abolida por maioria simples do Congresso.",
+          false,
+          "Nem emenda constitucional pode abolir o núcleo protegido."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

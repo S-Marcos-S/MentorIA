@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Cláusulas pétreas protegem o núcleo democrático contra emendas abolitivas.",
+      "id": "int-1",
+      "options": [
+        "Impedir que emendas abolam o núcleo democrático da Constituição",
+        "Impedir qualquer mudança no texto constitucional",
+        "Permitir ao presidente governar por decreto",
+        "Eliminar o Poder Judiciário"
+      ],
+      "prompt": "Qual é a função das cláusulas pétreas?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Emenda constitucional",
+          "alteração formal do texto pelo artigo 60"
+        ],
+        [
+          "Cláusulas pétreas",
+          "núcleo que nenhuma emenda pode abolir"
+        ],
+        [
+          "Cidadão de papel",
+          "quem tem direitos escritos, mas não os exerce"
+        ],
+        [
+          "Judicialização",
+          "decisões políticas e sociais levadas aos tribunais"
+        ],
+        [
+          "Rigidez constitucional",
+          "quórum maior para mudar a Constituição"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Uma emenda constitucional é aprovada como uma lei comum.",
+          false,
+          "Exige três quintos dos votos, em dois turnos, nas duas Casas."
+        ],
+        [
+          "O voto direto, secreto, universal e periódico é cláusula pétrea.",
+          true,
+          "Está no parágrafo quarto do artigo 60."
+        ],
+        [
+          "Direitos escritos são sempre direitos vividos por todos.",
+          false,
+          "A efetivação é desigual, como mostra a ideia de cidadão de papel."
+        ],
+        [
+          "A Constituição de 1988 já recebeu mais de cem emendas.",
+          true,
+          "Foram mais de 130 emendas ao longo das décadas."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

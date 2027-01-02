@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Há presidente eleito com poderes reais e primeiro-ministro dependente da confiança do Parlamento.",
+      "id": "int-1",
+      "options": [
+        "O presidente acumula tudo e não há primeiro-ministro",
+        "Presidente eleito e primeiro-ministro compartilham o Executivo",
+        "O chefe de Estado é simbólico e só o Parlamento governa",
+        "Os ministros são eleitos diretamente pela população"
+      ],
+      "prompt": "O que caracteriza o semipresidencialismo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Presidencialismo",
+          "presidente governa com mandato fixo"
+        ],
+        [
+          "Parlamentarismo",
+          "primeiro-ministro depende da confiança"
+        ],
+        [
+          "Semipresidencialismo",
+          "presidente eleito e governo dependente do Parlamento"
+        ],
+        [
+          "Coabitação",
+          "presidente e maioria de campos opostos"
+        ],
+        [
+          "Coalizão",
+          "aliança de partidos que sustenta o governo"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "O Brasil é semipresidencialista porque o presidente negocia com o Congresso.",
+          false,
+          "Não há primeiro-ministro dependente de confiança; negociar coalizão não muda o sistema."
+        ],
+        [
+          "Na França, a moção de censura derruba o governo, mas não o presidente.",
+          true,
+          "Quem depende da confiança é o primeiro-ministro e seu gabinete."
+        ],
+        [
+          "O plebiscito de 1993 tratou apenas de república ou monarquia.",
+          false,
+          "Também se votou entre presidencialismo e parlamentarismo."
+        ],
+        [
+          "Coabitação e coalizão são a mesma coisa.",
+          false,
+          "Coabitação divide o Executivo entre rivais; coalizão alia partidos em apoio ao governo."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "No parlamentarismo, o governo nasce do Parlamento e depende da confiança de sua maioria.",
+      "id": "int-1",
+      "options": [
+        "O presidente acumula as duas chefias com mandato fixo",
+        "O chefe de Estado governa e o Parlamento apenas aconselha",
+        "O governo depende da confiança da maioria parlamentar",
+        "Os ministros são eleitos diretamente pelo povo"
+      ],
+      "prompt": "Qual é a marca central do parlamentarismo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Primeiro-ministro",
+          "chefe de governo que comanda o gabinete"
+        ],
+        [
+          "Chefe de Estado",
+          "rei ou presidente com papel sobretudo simbólico"
+        ],
+        [
+          "Gabinete",
+          "primeiro-ministro e conjunto de ministros"
+        ],
+        [
+          "Moção de desconfiança",
+          "votação que derruba o governo"
+        ],
+        [
+          "Dissolução",
+          "encerramento antecipado do Parlamento com novas eleições"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Parlamentarismo só existe em monarquias.",
+          false,
+          "Alemanha e Itália são repúblicas parlamentaristas."
+        ],
+        [
+          "Quando o gabinete cai, o chefe de Estado também perde o cargo.",
+          false,
+          "Quem cai é o governo; o rei ou presidente permanece."
+        ],
+        [
+          "O primeiro-ministro é eleito diretamente pelo povo para o cargo.",
+          false,
+          "Ele chega ao governo como líder da maioria parlamentar."
+        ],
+        [
+          "No Brasil, houve parlamentarismo entre 1961 e 1963.",
+          true,
+          "Após a renúncia de Jânio Quadros, sob João Goulart, até o plebiscito de 1963."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
