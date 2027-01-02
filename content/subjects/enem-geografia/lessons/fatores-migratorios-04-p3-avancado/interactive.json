@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Fuga cruzando fronteira por violação grave de direitos caracteriza refugiados, protegidos pela lei brasileira.",
+      "id": "int-1",
+      "options": [
+        "refugiados com direito à proteção e à não devolução",
+        "migrantes pendulares em vaivém diário",
+        "turistas em viagem prolongada de lazer",
+        "deslocados internos que não cruzaram fronteira"
+      ],
+      "prompt": "Cidadãos de um país vizinho cruzam a fronteira brasileira fugindo de violação grave de direitos humanos. A categoria é de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fugiu e cruzou fronteira por perseguição",
+          "term": "Refugiado"
+        },
+        {
+          "meaning": "fugiu sem cruzar a fronteira do próprio país",
+          "term": "Deslocado interno"
+        },
+        {
+          "meaning": "aguarda análise do pedido de proteção",
+          "term": "Solicitante de refúgio"
+        },
+        {
+          "meaning": "proibição de devolver quem pede proteção",
+          "term": "Não devolução"
+        },
+        {
+          "meaning": "preconceito contra estrangeiros",
+          "term": "Xenofobia"
+        }
+      ],
+      "prompt": "Combine cada categoria com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Refugiado é categoria do deslocamento forçado; imigração por emprego é voluntária.",
+          "isTrue": false,
+          "text": "Todo imigrante pobre é, juridicamente, um refugiado."
+        },
+        {
+          "explanation": "A fronteira cruzada separa refugiado de deslocado interno.",
+          "isTrue": true,
+          "text": "Quem fugiu sem sair do próprio país é deslocado interno, não refugiado."
+        },
+        {
+          "explanation": "A expressão é comum, mas a Convenção de 1951 não inclui o clima como motivo.",
+          "isTrue": false,
+          "text": "A Convenção de 1951 criou a categoria jurídica de refugiado climático."
+        },
+        {
+          "explanation": "A maioria cruza a fronteira mais próxima e fica em países vizinhos.",
+          "isTrue": true,
+          "text": "Países vizinhos, em geral mais pobres, acolhem a maior parte dos refugiados."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

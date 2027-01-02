@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O envelhecimento pressiona previdência e saúde, que precisam se adaptar à nova estrutura etária.",
+      "id": "int-1",
+      "options": [
+        "ampliar apenas escolas de educação infantil",
+        "reestruturar a previdência e ampliar a saúde voltada aos idosos",
+        "incentivar famílias numerosas por lei",
+        "reduzir o atendimento de doenças crônicas",
+        "fechar serviços de atenção primária"
+      ],
+      "prompt": "Duas pirâmides mostram base estreitando e topo engrossando ao longo das décadas. A ação estatal mais adequada é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "mulheres são maioria entre os idosos",
+          "term": "Feminização da velhice"
+        },
+        {
+          "meaning": "contribuições atuais pagam benefícios atuais",
+          "term": "Repartição"
+        },
+        {
+          "meaning": "doenças crônicas substituem as infecciosas",
+          "term": "Transição epidemiológica"
+        },
+        {
+          "meaning": "idosos para cada 100 crianças",
+          "term": "Índice de envelhecimento"
+        },
+        {
+          "meaning": "dependência total volta a subir",
+          "term": "Fim do bônus"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O motor principal é a queda da fecundidade, que estreita a base.",
+          "isTrue": false,
+          "text": "O envelhecimento brasileiro deve-se só ao aumento da expectativa de vida."
+        },
+        {
+          "explanation": "Elas vivem mais e eram 55,7% das pessoas com 60 anos ou mais em 2022.",
+          "isTrue": true,
+          "text": "Mulheres são maioria entre os idosos no Brasil."
+        },
+        {
+          "explanation": "Ela apenas adia o processo, pois os imigrantes também envelhecem.",
+          "isTrue": false,
+          "text": "Imigração elimina o envelhecimento de um país."
+        },
+        {
+          "explanation": "O Brasil ainda cresce devagar; o declínio é projetado para depois de 2041.",
+          "isTrue": false,
+          "text": "População envelhecendo é o mesmo que população diminuindo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

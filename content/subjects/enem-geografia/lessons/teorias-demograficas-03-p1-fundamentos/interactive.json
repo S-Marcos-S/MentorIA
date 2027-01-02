@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Multiplicação contra soma é a assinatura de Malthus (1798), cuja saída era a sujeição moral.",
+      "id": "int-1",
+      "options": [
+        "a reformista, com distribuição de renda e terra",
+        "a malthusiana, com sujeição moral e casamento tardio",
+        "a neomalthusiana, com metas estatais de contracepção",
+        "a ecomalthusiana, com redução do consumo de energia"
+      ],
+      "prompt": "Um texto opõe população multiplicando a alimentos somando. A teoria e a saída coerentes são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "evita o nascimento, como casar mais tarde",
+          "term": "Freio preventivo"
+        },
+        {
+          "meaning": "eleva a morte, como fome e epidemias",
+          "term": "Freio positivo"
+        },
+        {
+          "meaning": "filhos por mulher na vida reprodutiva",
+          "term": "Fecundidade"
+        },
+        {
+          "meaning": "natalidade menos mortalidade",
+          "term": "Crescimento vegetativo"
+        },
+        {
+          "meaning": "habitantes divididos pela área",
+          "term": "Densidade demográfica"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É o contrário: população geométrica, alimentos aritméticos.",
+          "isTrue": false,
+          "text": "Para Malthus, os alimentos cresceriam em progressão geométrica."
+        },
+        {
+          "explanation": "É a sujeição moral, freio preventivo da teoria.",
+          "isTrue": true,
+          "text": "Malthus defendia casamento tardio e abstinência como freios."
+        },
+        {
+          "explanation": "Josué de Castro mostrou a fome como fenômeno social e de distribuição.",
+          "isTrue": false,
+          "text": "A fome atual prova falta absoluta de comida no planeta."
+        },
+        {
+          "explanation": "População absoluta é total; densidade divide o total pela área.",
+          "isTrue": false,
+          "text": "País populoso é necessariamente muito povoado."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

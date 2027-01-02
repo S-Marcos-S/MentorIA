@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Na fase 2 a mortalidade já caiu e a natalidade segue alta, abrindo a distância entre as curvas.",
+      "id": "int-1",
+      "options": [
+        "fase 1, com crescimento quase nulo",
+        "fase 2, com explosão demográfica",
+        "fase 4, com crescimento perto de zero",
+        "fase 5, com população encolhendo"
+      ],
+      "prompt": "Um país tem mortalidade em queda rápida e natalidade ainda alta. Ele está em qual situação?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "natalidade menos mortalidade",
+          "term": "Crescimento vegetativo"
+        },
+        {
+          "meaning": "filhos por mulher",
+          "term": "Fecundidade"
+        },
+        {
+          "meaning": "cerca de 2,1 filhos por mulher",
+          "term": "Nível de reposição"
+        },
+        {
+          "meaning": "muitos adultos para poucos dependentes",
+          "term": "Bônus demográfico"
+        },
+        {
+          "meaning": "crescimento acelerado da fase 2",
+          "term": "Explosão demográfica"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Quem cai primeiro é a mortalidade; o descompasso gera a explosão demográfica.",
+          "isTrue": false,
+          "text": "A natalidade cai antes da mortalidade na transição."
+        },
+        {
+          "explanation": "É o patamar que mantém a população estável no longo prazo, sem migração.",
+          "isTrue": true,
+          "text": "Fecundidade de 2,1 filhos por mulher é o nível de reposição."
+        },
+        {
+          "explanation": "O crescimento desacelera, mas o total ainda sobe enquanto a natalidade supera a mortalidade.",
+          "isTrue": false,
+          "text": "Na fase 3 a população total já diminui."
+        },
+        {
+          "explanation": "Ele é apenas natalidade menos mortalidade.",
+          "isTrue": true,
+          "text": "Crescimento vegetativo ignora as migrações."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

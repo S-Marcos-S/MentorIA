@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Base estreita é poucos nascimentos; topo largo é envelhecimento.",
+      "id": "int-1",
+      "options": [
+        "explosão demográfica e rejuvenescimento",
+        "envelhecimento, com natalidade baixa e vida mais longa",
+        "natalidade altíssima e poucos idosos",
+        "migração de retorno de idosos ao campo"
+      ],
+      "prompt": "Uma pirâmide com base estreita, meio largo e topo em expansão indica:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "nascimentos recentes",
+          "term": "Base da pirâmide"
+        },
+        {
+          "meaning": "idosos e expectativa de vida",
+          "term": "Topo da pirâmide"
+        },
+        {
+          "meaning": "ocupados mais quem procura emprego",
+          "term": "PEA"
+        },
+        {
+          "meaning": "dependentes por população ativa",
+          "term": "Razão de dependência"
+        },
+        {
+          "meaning": "saúde, educação e renda de 0 a 1",
+          "term": "IDH"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Força de trabalho inclui ocupados e desocupados em busca.",
+          "isTrue": true,
+          "text": "Desempregado que procura emprego faz parte da PEA."
+        },
+        {
+          "explanation": "Pode refletir serviços precários e informalidade.",
+          "isTrue": false,
+          "text": "Setor terciário grande prova, sozinho, país desenvolvido."
+        },
+        {
+          "explanation": "É média de saúde, educação e renda, sem distribuição.",
+          "isTrue": false,
+          "text": "O IDH mede a igualdade de renda dentro do país."
+        },
+        {
+          "explanation": "O envelhecimento eleva a razão de dependência.",
+          "isTrue": true,
+          "text": "O Brasil vive a reta final do bônus demográfico."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

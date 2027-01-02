@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Metas estatais e contracepção contra a pobreza formam o repertório neomalthusiano.",
+      "id": "int-1",
+      "options": [
+        "a reformista, pois pede reformas sociais primeiro",
+        "a neomalthusiana, pois culpa os filhos pelo travamento do desenvolvimento",
+        "a malthusiana original, pois prega casamento tardio",
+        "a da transição, pois apenas descreve as fases"
+      ],
+      "prompt": "Um governo fixa metas de redução dos nascimentos alegando que famílias menores liberam recursos para investir. A teoria é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "muitos filhos causam a pobreza",
+          "term": "Neomalthusiano"
+        },
+        {
+          "meaning": "a pobreza causa famílias numerosas",
+          "term": "Reformista"
+        },
+        {
+          "meaning": "população e consumo pressionam a natureza",
+          "term": "Ecomalthusiano"
+        },
+        {
+          "meaning": "livre decisão com informação e métodos",
+          "term": "Planejamento familiar"
+        },
+        {
+          "meaning": "mortalidade cai e natalidade segue alta",
+          "term": "Explosão demográfica"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Planejamento é direito e escolha; controle impõe metas estatais.",
+          "isTrue": false,
+          "text": "Planejamento familiar e controle de natalidade são sinônimos."
+        },
+        {
+          "explanation": "Caiu com urbanização, escolaridade e acesso voluntário a métodos.",
+          "isTrue": true,
+          "text": "A fecundidade brasileira caiu sem política oficial de controle."
+        },
+        {
+          "explanation": "Defendem reformas sociais, renda, escola e saúde.",
+          "isTrue": false,
+          "text": "Reformistas defendem esterilização em massa dos pobres."
+        },
+        {
+          "explanation": "Essa defasagem produz a fase de explosão demográfica.",
+          "isTrue": true,
+          "text": "Na transição, a mortalidade cai antes da natalidade."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

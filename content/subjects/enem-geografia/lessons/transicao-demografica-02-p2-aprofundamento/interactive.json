@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A queda foi espontânea, ligada a mudanças urbanas, escolares, laborais e contraceptivas.",
+      "id": "int-1",
+      "options": [
+        "um programa estatal coercitivo de controle de natalidade",
+        "urbanização, estudo e trabalho femininos e difusão de contraceptivos",
+        "aumento da mortalidade infantil nas cidades",
+        "proibição legal de famílias numerosas",
+        "retorno em massa da população ao campo"
+      ],
+      "prompt": "A fecundidade brasileira caiu de cerca de seis filhos por mulher em 1960 para 1,57 em 2023. A melhor explicação é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ritmo de crescimento entre 2010 e 2022",
+          "term": "0,52% ao ano"
+        },
+        {
+          "meaning": "idade mediana em 2022",
+          "term": "35 anos"
+        },
+        {
+          "meaning": "filhos por mulher em 2023",
+          "term": "1,57"
+        },
+        {
+          "meaning": "ano projetado do pico populacional",
+          "term": "2041"
+        },
+        {
+          "meaning": "crescimento mantido por gerações numerosas",
+          "term": "Inércia demográfica"
+        }
+      ],
+      "prompt": "Combine cada dado com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela ainda cresce devagar; o declínio é projetado para depois de 2041.",
+          "isTrue": false,
+          "text": "A população brasileira já está diminuindo."
+        },
+        {
+          "explanation": "Sua estrutura etária é a mais jovem e sua fecundidade, a maior.",
+          "isTrue": true,
+          "text": "O Norte é a região mais jovem do país."
+        },
+        {
+          "explanation": "A inércia demográfica mantém o crescimento por algum tempo.",
+          "isTrue": false,
+          "text": "Fecundidade abaixo da reposição faz o total cair de imediato."
+        },
+        {
+          "explanation": "Mortalidade desde os anos 1940; fecundidade desde os anos 1960.",
+          "isTrue": true,
+          "text": "A mortalidade começou a cair antes da fecundidade no Brasil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

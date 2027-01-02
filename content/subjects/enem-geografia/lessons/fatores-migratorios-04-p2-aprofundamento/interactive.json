@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Vaivém diário entre residência e trabalho, sem troca de moradia, é movimento pendular.",
+      "id": "int-1",
+      "options": [
+        "migração sazonal ligada à safra",
+        "migração externa definitiva",
+        "movimento pendular metropolitano",
+        "migração de retorno à origem"
+      ],
+      "prompt": "Moradores de uma cidade vizinha trabalham na capital e voltam toda noite para dormir em casa. O deslocamento é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "deslocamento dentro do mesmo país",
+          "term": "Migração interna"
+        },
+        {
+          "meaning": "deslocamento que cruza fronteira nacional",
+          "term": "Migração externa"
+        },
+        {
+          "meaning": "vaivém diário sem troca de residência",
+          "term": "Movimento pendular"
+        },
+        {
+          "meaning": "ausência de semanas ou meses ligada à safra",
+          "term": "Migração sazonal"
+        },
+        {
+          "meaning": "fuga de guerra, perseguição ou desastre",
+          "term": "Migração forçada"
+        }
+      ],
+      "prompt": "Combine cada tipo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "No pendular não há troca de residência; é mobilidade cotidiana.",
+          "isTrue": false,
+          "text": "O movimento pendular envolve mudança definitiva de residência."
+        },
+        {
+          "explanation": "A ausência dura a temporada da colheita e termina com o retorno.",
+          "isTrue": true,
+          "text": "A migração sazonal tem retorno previsto ao fim da safra."
+        },
+        {
+          "explanation": "Refugiado é categoria da migração forçada, ligada a perseguição ou violação grave.",
+          "isTrue": false,
+          "text": "Todo imigrante internacional é um refugiado."
+        },
+        {
+          "explanation": "No retorno, a pessoa volta a residir na origem após período fora.",
+          "isTrue": true,
+          "text": "A migração de retorno é a volta para morar no lugar de origem."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O fluxo combina repulsão estrutural na origem, como desemprego e terra concentrada, com atração de empregos e parentes no destino.",
+      "id": "int-1",
+      "options": [
+        "apenas a seca prolongada da região de origem",
+        "a combinação de repulsão na origem com atração e redes no destino",
+        "o excesso de empregos formais oferecidos na origem",
+        "a proibição legal de permanecer na cidade de origem"
+      ],
+      "prompt": "Jovens deixam uma região agrícola empobrecida rumo a uma metrópole onde parentes já moram e há empregos. A melhor explicação é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "condições da origem que empurram a saída",
+          "term": "Repulsão"
+        },
+        {
+          "meaning": "condições do destino que puxam a chegada",
+          "term": "Atração"
+        },
+        {
+          "meaning": "entradas menos saídas num período",
+          "term": "Saldo migratório"
+        },
+        {
+          "meaning": "parentes e conterrâneos que apoiam a chegada",
+          "term": "Redes migratórias"
+        },
+        {
+          "meaning": "dinheiro enviado por quem partiu à família",
+          "term": "Remessas"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A seca pesa através da desigualdade: terra concentrada e falta de emprego completam a repulsão.",
+          "isTrue": false,
+          "text": "A seca, sozinha, explica qualquer fluxo migratório nordestino."
+        },
+        {
+          "explanation": "A mesma pessoa é emigrante na origem e imigrante no destino.",
+          "isTrue": true,
+          "text": "Quem sai do Ceará para São Paulo é emigrante para os cearenses."
+        },
+        {
+          "explanation": "Saldo negativo é resultado líquido; pode haver muitas entradas no período.",
+          "isTrue": false,
+          "text": "Saldo migratório negativo significa que ninguém chegou ao lugar."
+        },
+        {
+          "explanation": "Redes reduzem custo e risco, concentrando conterrâneos nos mesmos bairros.",
+          "isTrue": true,
+          "text": "Parentes já instalados no destino facilitam novas chegadas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
