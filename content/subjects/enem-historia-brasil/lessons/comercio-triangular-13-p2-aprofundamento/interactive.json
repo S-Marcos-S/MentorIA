@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quais mercadorias brasileiras eram decisivas como moeda de troca no comércio direto com a África?",
+      "options": [
+        "Ouro em barras e diamantes do Tijuco",
+        "Cachaça e tabaco de corda baiano",
+        "Café e algodão do Sudeste",
+        "Pau-brasil e açúcar refinado"
+      ],
+      "answerIndex": 1,
+      "explanation": "A jeribita e o tabaco de corda da Bahia eram muito valorizados, sobretudo na Costa da Mina."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "passagem do meio",
+          "meaning": "travessia atlântica dos africanos escravizados nos tumbeiros"
+        },
+        {
+          "term": "jeribita",
+          "meaning": "cachaça brasileira usada como mercadoria de troca na África"
+        },
+        {
+          "term": "Cais do Valongo",
+          "meaning": "principal ponto de desembarque e venda de africanos no Rio no início do século XIX"
+        },
+        {
+          "term": "Costa da Mina",
+          "meaning": "região do golfo do Benim com portos como Ajudá"
+        },
+        {
+          "term": "Njinga",
+          "meaning": "rainha de Ndongo e Matamba que resistiu e negociou com os portugueses em Angola"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A maioria dos africanos trazidos ao Brasil embarcou na África centro-ocidental.",
+          "isTrue": true,
+          "explanation": "Angola e Congo responderam pela maior parte dos embarques, seguidos pela Costa da Mina."
+        },
+        {
+          "text": "Os europeus capturavam pessoalmente, no interior africano, a maioria dos cativos.",
+          "isTrue": false,
+          "explanation": "Agentes africanos capturavam e levavam as pessoas à costa; os europeus compravam nos portos."
+        },
+        {
+          "text": "Houve revoltas de cativos a bordo dos tumbeiros.",
+          "isTrue": true,
+          "explanation": "Levantes, recusas de alimento e outras resistências marcaram as travessias."
+        },
+        {
+          "text": "O tráfico abastecia apenas os engenhos de açúcar do Nordeste.",
+          "isTrue": false,
+          "explanation": "Ele abasteceu também minas, fazendas de café, pecuária, cidades e trabalho doméstico."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

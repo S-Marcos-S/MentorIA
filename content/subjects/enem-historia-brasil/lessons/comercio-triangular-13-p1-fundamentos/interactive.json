@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No comércio triangular clássico, o que circulava no trecho entre a África e a América?",
+      "options": [
+        "Açúcar e tabaco produzidos nos engenhos",
+        "Pessoas africanas capturadas e escravizadas",
+        "Tecidos e armas fabricados na Europa",
+        "Ouro e diamantes das minas brasileiras"
+      ],
+      "answerIndex": 1,
+      "explanation": "Da África para a América seguiam as pessoas escravizadas, vendidas nos portos americanos para o trabalho forçado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "comércio triangular",
+          "meaning": "circuito entre Europa, África e América com manufaturas, pessoas escravizadas e produtos coloniais"
+        },
+        {
+          "term": "feitoria",
+          "meaning": "posto comercial fortificado europeu no litoral africano"
+        },
+        {
+          "term": "tumbeiro",
+          "meaning": "navio negreiro, assim chamado pela alta mortalidade da travessia"
+        },
+        {
+          "term": "plantation",
+          "meaning": "latifúndio de monocultura de exportação com trabalho escravizado"
+        },
+        {
+          "term": "pacto colonial",
+          "meaning": "regras que obrigavam a colônia a comerciar sobretudo com a metrópole"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Brasil foi o maior destino de africanos escravizados nas Américas.",
+          "isTrue": true,
+          "explanation": "Estimativas do Slave Voyages indicam cerca de 4,9 milhões de desembarcados vivos no Brasil."
+        },
+        {
+          "text": "A escravidão africana substituiu a indígena porque os indígenas não se adaptavam ao trabalho.",
+          "isTrue": false,
+          "explanation": "A explicação combina epidemias, resistência indígena, pressão jesuítica e um tráfico africano já organizado e lucrativo."
+        },
+        {
+          "text": "Portugal já produzia açúcar com mão de obra africana escravizada na Madeira e em São Tomé.",
+          "isTrue": true,
+          "explanation": "O modelo açucareiro escravista das ilhas atlânticas foi transplantado para os engenhos brasileiros."
+        },
+        {
+          "text": "Todo navio do tráfico fazia obrigatoriamente os três trechos do triângulo.",
+          "isTrue": false,
+          "explanation": "Havia rotas bilaterais, como o comércio direto entre Brasil e África com cachaça e tabaco."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

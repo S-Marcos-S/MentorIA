@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual foi a principal diferença entre as invasões francesas e a ocupação holandesa?",
+      "options": [
+        "Os franceses ocuparam o Nordeste por 24 anos e os holandeses foram expulsos em poucos meses",
+        "As tentativas francesas foram colônias de curta duração, enquanto os holandeses mantiveram um domínio organizado no Nordeste por 24 anos",
+        "Os holandeses só comerciavam pau-brasil e os franceses controlavam o açúcar",
+        "Não houve diferença: ambas foram comandadas pela Companhia das Índias Ocidentais"
+      ],
+      "answerIndex": 1,
+      "explanation": "A França Antártica e a França Equinocial duraram poucos anos; o Brasil holandês, de 1630 a 1654, teve capital, administração e economia organizadas pela companhia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "França Antártica",
+          "meaning": "colônia francesa na baía de Guanabara, de 1555 a 1567"
+        },
+        {
+          "term": "França Equinocial",
+          "meaning": "colônia francesa no Maranhão, de 1612 a 1615, com capital em São Luís"
+        },
+        {
+          "term": "Cidade Maurícia",
+          "meaning": "núcleo urbano planejado por Nassau na ilha de Antônio Vaz, no Recife"
+        },
+        {
+          "term": "Kahal Zur Israel",
+          "meaning": "sinagoga erguida no Recife holandês, considerada a primeira das Américas"
+        },
+        {
+          "term": "Luanda",
+          "meaning": "porto de Angola tomado pelos holandeses em 1641 para garantir o tráfico de pessoas escravizadas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Maurício de Nassau aboliu a escravidão no Brasil holandês.",
+          "isTrue": false,
+          "explanation": "Nassau manteve a escravidão e concedeu empréstimos para que senhores de engenho comprassem pessoas escravizadas."
+        },
+        {
+          "text": "São Luís foi fundada pelos franceses em 1612, como capital da França Equinocial.",
+          "isTrue": true,
+          "explanation": "A cidade foi fundada por Daniel de la Touche e os franceses foram expulsos em 1615."
+        },
+        {
+          "text": "Os holandeses chegaram a controlar todo o território brasileiro.",
+          "isTrue": false,
+          "explanation": "O domínio se concentrou no litoral nordestino, entre o Maranhão e Sergipe."
+        },
+        {
+          "text": "Frans Post e Albert Eckhout registraram paisagens e tipos humanos da colônia holandesa.",
+          "isTrue": true,
+          "explanation": "Os dois pintores vieram com Nassau e produziram obras sob encomenda da administração holandesa."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

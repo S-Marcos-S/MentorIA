@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que os holandeses passaram a atacar o Brasil no século XVII?",
+      "options": [
+        "Porque Portugal proibiu o cultivo de cana-de-açúcar no Nordeste",
+        "Porque, sob a União Ibérica, foram proibidos de comerciar com o açúcar brasileiro e decidiram tomá-lo pela força",
+        "Porque a Espanha vendeu Pernambuco aos Países Baixos",
+        "Porque os senhores de engenho convidaram a Companhia das Índias Ocidentais"
+      ],
+      "answerIndex": 1,
+      "explanation": "Portugal herdou a guerra da Espanha contra os Países Baixos; excluídos do comércio do açúcar, os holandeses criaram a Companhia das Índias Ocidentais e invadiram o Nordeste."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "União Ibérica",
+          "meaning": "período de 1580 a 1640 em que Portugal e Espanha tiveram o mesmo rei"
+        },
+        {
+          "term": "Cortes de Tomar",
+          "meaning": "assembleia de 1581 que reconheceu Filipe I como rei de Portugal"
+        },
+        {
+          "term": "Companhia das Índias Ocidentais",
+          "meaning": "empresa holandesa criada em 1621 para comerciar e conquistar territórios na América e na África"
+        },
+        {
+          "term": "Jornada dos Vassalos",
+          "meaning": "armada luso-espanhola que retomou Salvador dos holandeses em 1625"
+        },
+        {
+          "term": "Restauração Portuguesa",
+          "meaning": "derrubada do domínio espanhol em 1640, com a aclamação de D. João IV"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Durante a União Ibérica, o Brasil passou a ser administrado em espanhol, como colônia da Espanha.",
+          "isTrue": false,
+          "explanation": "Era uma união dinástica: leis, língua e administração do Brasil continuaram portuguesas."
+        },
+        {
+          "text": "Os holandeses tomaram Salvador em 1624 e Pernambuco a partir de 1630.",
+          "isTrue": true,
+          "explanation": "Salvador foi ocupada em 1624 e recuperada em 1625; Olinda e Recife caíram em 1630."
+        },
+        {
+          "text": "A Companhia das Índias Ocidentais queria controlar tanto o açúcar do Nordeste quanto entrepostos na costa africana.",
+          "isTrue": true,
+          "explanation": "O plano era dominar a produção açucareira e o fornecimento de pessoas escravizadas."
+        },
+        {
+          "text": "A União Ibérica terminou em 1654, com a expulsão dos holandeses do Recife.",
+          "isTrue": false,
+          "explanation": "A união terminou em 1640, com a Restauração Portuguesa; a expulsão dos holandeses só ocorreu em 1654."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Quilombos eram comunidades organizadas de pessoas fugidas da escravidão, com vida própria fora do controle dos senhores.",
+      "id": "int-1",
+      "options": [
+        "Eram vilas oficiais fundadas pela Coroa portuguesa",
+        "Eram comunidades de pessoas fugidas da escravidão",
+        "Eram missões de catequese de povos indígenas",
+        "Eram postos de comércio de estrangeiros no litoral"
+      ],
+      "prompt": "O que caracterizava um quilombo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "comunidade de pessoas fugidas da escravidão",
+          "term": "Quilombo"
+        },
+        {
+          "meaning": "outro nome usado para os quilombos nos documentos",
+          "term": "Mocambo"
+        },
+        {
+          "meaning": "moradores dos quilombos",
+          "term": "Quilombolas"
+        },
+        {
+          "meaning": "obtenção da liberdade pela pessoa escravizada",
+          "term": "Alforria"
+        },
+        {
+          "meaning": "agentes que capturavam fugitivos",
+          "term": "Capitães do mato"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Palmares ficava na Serra da Barriga, região hoje pertencente a Alagoas.",
+          "isTrue": true,
+          "text": "Palmares localizava-se na Serra da Barriga, no atual estado de Alagoas."
+        },
+        {
+          "explanation": "Ganga Zumba aceitou o acordo de 1678; Zumbi o recusou e manteve a resistência.",
+          "isTrue": false,
+          "text": "Zumbi aceitou o acordo de 1678 e entregou os fugitivos recentes."
+        },
+        {
+          "explanation": "Quilombos tinham roças, comércio, lideranças e defesa, sem isolamento total.",
+          "isTrue": true,
+          "text": "Os quilombos produziam alimentos e trocavam produtos com o entorno."
+        },
+        {
+          "explanation": "O núcleo principal caiu em 1694 e Zumbi foi morto em 1695.",
+          "isTrue": false,
+          "text": "Zumbi morreu no mesmo ano da queda do núcleo de Palmares, em 1694."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

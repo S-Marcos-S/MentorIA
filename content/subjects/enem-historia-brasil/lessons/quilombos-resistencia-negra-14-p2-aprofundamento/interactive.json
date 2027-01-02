@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Nas áreas de mineração, a concentração de escravizados e o relevo serrano favoreceram a formação de muitos quilombos.",
+      "id": "int-1",
+      "options": [
+        "Eram cópias idênticas de Palmares em todas as regiões",
+        "Existiam apenas no litoral açucareiro do Nordeste",
+        "Variavam conforme a região, como mineração, fronteiras e cidades",
+        "Eram fundados oficialmente pelas câmaras municipais"
+      ],
+      "prompt": "Como eram os quilombos nas diferentes regiões do Brasil escravista?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "levante de africanos muçulmanos em Salvador, em 1835",
+          "term": "Revolta dos Malês"
+        },
+        {
+          "meaning": "associações religiosas de escravizados e libertos",
+          "term": "Irmandades negras"
+        },
+        {
+          "meaning": "prática afro-brasileira de luta, jogo e música",
+          "term": "Capoeira"
+        },
+        {
+          "meaning": "grande quilombo mineiro destruído em 1746",
+          "term": "Quilombo do Ambrósio"
+        },
+        {
+          "meaning": "líder de revolta de fugitivos em Vassouras, em 1838",
+          "term": "Manuel Congo"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os malês planejaram o levante e muitos eram alfabetizados em árabe.",
+          "isTrue": true,
+          "text": "A Revolta dos Malês foi planejada com antecedência por africanos muçulmanos."
+        },
+        {
+          "explanation": "A repressão incluiu mortes, prisões, açoites e deportações.",
+          "isTrue": false,
+          "text": "Após 1835, as autoridades ampliaram a liberdade dos africanos na Bahia."
+        },
+        {
+          "explanation": "Havia comércio, denúncia e proteção entre quilombos e vizinhos.",
+          "isTrue": true,
+          "text": "Quilombos mantinham relações variadas com a sociedade ao redor."
+        },
+        {
+          "explanation": "Negociação, fuga, cultura e revolta eram estratégias combinadas.",
+          "isTrue": false,
+          "text": "Quem negociava com o entorno nunca recorria à defesa armada."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

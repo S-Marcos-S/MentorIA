@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "RNA mais transcriptase reversa é a assinatura dos retrovírus, como o HIV. Adenovírus têm DNA, arbovírus são definidos pelo vetor artrópode e bacteriófagos pelo hospedeiro bacteriano.",
+      "id": "int-1",
+      "options": [
+        "adenovírus, definido pelo DNA e pela ausência de envelope.",
+        "arbovírus, definido pela transmissão por artrópodes.",
+        "retrovírus, como o HIV, definido pelo RNA e pela transcriptase reversa.",
+        "bacteriófago, definido por se multiplicar dentro de bactérias."
+      ],
+      "prompt": "Um vírus tem RNA como material genético e carrega a enzima transcriptase reversa, que converte esse RNA em DNA dentro da célula hospedeira. Esse vírus é classificado como:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "bolhas vermelhas no corpo e transmissão por secreções",
+          "term": "Catapora"
+        },
+        {
+          "meaning": "paralisia infantil, prevenida por vacina de alta eficácia",
+          "term": "Poliomielite"
+        },
+        {
+          "meaning": "picada de mosquito infectado, prevenção por vacinação",
+          "term": "Febre amarela"
+        },
+        {
+          "meaning": "conhecida como bexiga, erradicada por campanhas de vacina",
+          "term": "Varíola"
+        },
+        {
+          "meaning": "causada pelo HIV, que atinge os linfócitos T",
+          "term": "AIDS"
+        }
+      ],
+      "prompt": "Combine cada virose com a característica correspondente.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A destruição da célula ocorre no ciclo lítico; no lisogênico, o genoma viral se integra ao DNA da célula e sua estrutura é mantida.",
+          "isTrue": false,
+          "text": "No ciclo lisogênico, a célula hospedeira é destruída ao liberar novos vírus."
+        },
+        {
+          "explanation": "Após a entrada, o vírus se desmonta e suas peças são produzidas; os vírions completos só reaparecem na montagem, antes da liberação.",
+          "isTrue": true,
+          "text": "O eclipse viral é o período logo após a entrada, em que as partículas completas não são detectáveis na célula."
+        },
+        {
+          "explanation": "Na fase adulta, a catapora é comumente mais agressiva do que na infância.",
+          "isTrue": false,
+          "text": "A catapora é comumente mais branda quando ocorre na fase adulta."
+        },
+        {
+          "explanation": "Antibióticos agem sobre bactérias e não têm efeito sobre vírus; contra viroses valem vacina, controle de vetor e interrupção da transmissão.",
+          "isTrue": false,
+          "text": "Antibióticos são o tratamento indicado contra as viroses, como a gripe."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

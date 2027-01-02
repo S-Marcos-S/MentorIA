@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Documentos de autoridades e militares que combatiam os quilombos carregam interesses e juízos que precisam ser criticados.",
+      "id": "int-1",
+      "options": [
+        "Considerar autor, interesse e juízos de valor do documento",
+        "Aceitar todo documento antigo como verdade neutra",
+        "Usar apenas números oficiais de população",
+        "Ignorar tradições orais e arqueologia"
+      ],
+      "prompt": "Como ler uma fonte colonial sobre um quilombo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reconhece a propriedade das terras de remanescentes de quilombos",
+          "term": "Artigo 68 do ADCT"
+        },
+        {
+          "meaning": "regulamenta autodefinição, certificação e titulação",
+          "term": "Decreto 4.887, de 2003"
+        },
+        {
+          "meaning": "quilombo urbano de Santos no abolicionismo",
+          "term": "Jabaquara"
+        },
+        {
+          "meaning": "advogado negro que libertou escravizados pelos tribunais",
+          "term": "Luiz Gama"
+        },
+        {
+          "meaning": "ensino obrigatório de história e cultura afro-brasileira",
+          "term": "Lei 10.639, de 2003"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Resistência, abolicionismo e fugas em massa prepararam o fim da escravidão.",
+          "isTrue": true,
+          "text": "A abolição foi um processo com protagonismo das pessoas escravizadas."
+        },
+        {
+          "explanation": "A lei extinguiu a escravidão sem terra, educação ou reparação.",
+          "isTrue": false,
+          "text": "A Lei Áurea distribuiu terras e escolas aos libertos."
+        },
+        {
+          "explanation": "O título é coletivo, em nome da associação da comunidade.",
+          "isTrue": true,
+          "text": "A titulação quilombola é coletiva."
+        },
+        {
+          "explanation": "O processo é lento e marcado por disputas judiciais e pressões econômicas.",
+          "isTrue": false,
+          "text": "A titulação das terras quilombolas já foi concluída em todo o país."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A tese de Eric Williams, de 1944, sustentava que:",
+      "options": [
+        "o tráfico não gerou lucro algum para a Europa",
+        "os lucros do tráfico e das plantações ajudaram a financiar a industrialização britânica",
+        "a escravidão foi abolida por motivos apenas religiosos",
+        "o Brasil nunca participou do tráfico atlântico"
+      ],
+      "answerIndex": 1,
+      "explanation": "Williams ligou os lucros do sistema escravista atlântico à Revolução Industrial, tese depois debatida e relativizada."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "asiento",
+          "meaning": "contrato de fornecimento de cativos para as colônias espanholas"
+        },
+        {
+          "term": "Bill Aberdeen",
+          "meaning": "lei inglesa de 1845 que autorizava apreender navios negreiros brasileiros"
+        },
+        {
+          "term": "Lei Eusébio de Queirós",
+          "meaning": "lei de 1850 que proibiu e encerrou efetivamente o tráfico para o Brasil"
+        },
+        {
+          "term": "tráfico interno",
+          "meaning": "venda de escravizados entre regiões do Brasil após 1850"
+        },
+        {
+          "term": "sistema sul-atlântico",
+          "meaning": "ligação estrutural entre Angola e Brasil centrada no tráfico"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Lei Eusébio de Queirós, de 1850, aboliu a escravidão no Brasil.",
+          "isTrue": false,
+          "explanation": "Ela encerrou o tráfico transatlântico; a escravidão continuou legal até a Lei Áurea, de 1888."
+        },
+        {
+          "text": "A lei brasileira de 1831 proibiu a importação de africanos, mas foi amplamente descumprida.",
+          "isTrue": true,
+          "explanation": "Centenas de milhares de pessoas foram trazidas ilegalmente entre 1831 e 1850."
+        },
+        {
+          "text": "Grandes traficantes residentes no Rio de Janeiro controlavam parte importante do negócio.",
+          "isTrue": true,
+          "explanation": "Pesquisas de Manolo Florentino mostram uma elite traficante formada no próprio Brasil."
+        },
+        {
+          "text": "Após 1850, o preço das pessoas escravizadas caiu e o tráfico interno diminuiu.",
+          "isTrue": false,
+          "explanation": "Sem novos africanos, o preço subiu e cresceu a venda de escravizados para o Sudeste cafeeiro."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

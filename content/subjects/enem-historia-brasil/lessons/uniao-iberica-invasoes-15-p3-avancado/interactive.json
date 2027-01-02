@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que muitos senhores de engenho apoiaram a revolta contra os holandeses a partir de 1645?",
+      "options": [
+        "Porque queriam abolir a escravidão nos engenhos",
+        "Porque estavam endividados com a companhia e a cobrança rigorosa ameaçava suas propriedades",
+        "Porque Portugal ordenou a independência do Brasil",
+        "Porque os holandeses proibiram o cultivo de cana-de-açúcar"
+      ],
+      "answerIndex": 1,
+      "explanation": "Após a saída de Nassau, a companhia cobrou as dívidas com rigor; expulsar os holandeses significava também se livrar dos credores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Insurreição Pernambucana",
+          "meaning": "revolta iniciada em 1645 que expulsou os holandeses do Nordeste"
+        },
+        {
+          "term": "Batalhas dos Guararapes",
+          "meaning": "vitórias luso-brasileiras de 1648 e 1649 nos morros ao sul do Recife"
+        },
+        {
+          "term": "Capitulação da Taborda",
+          "meaning": "rendição holandesa no Recife, em janeiro de 1654"
+        },
+        {
+          "term": "Tratado de Haia",
+          "meaning": "paz formal de 1661 entre Portugal e os Países Baixos, com indenização portuguesa"
+        },
+        {
+          "term": "Concorrência antilhana",
+          "meaning": "produção açucareira organizada por holandeses no Caribe após a expulsão do Brasil"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Insurreição Pernambucana foi um movimento pela independência do Brasil em relação a Portugal.",
+          "isTrue": false,
+          "explanation": "Os revoltosos lutavam para restaurar o domínio português e pediram recompensas ao rei."
+        },
+        {
+          "text": "A paz formal entre Portugal e os Países Baixos só foi assinada em 1661, pelo Tratado de Haia.",
+          "isTrue": true,
+          "explanation": "A rendição no Recife foi em 1654; o acordo diplomático, com indenização, veio sete anos depois."
+        },
+        {
+          "text": "Após a expulsão, os holandeses organizaram produção açucareira nas Antilhas e derrubaram os preços do açúcar.",
+          "isTrue": true,
+          "explanation": "A concorrência antilhana gerou a crise do açúcar brasileiro na segunda metade do século XVII."
+        },
+        {
+          "text": "A participação de soldados negros na guerra garantiu igualdade e liberdade a todos os escravizados.",
+          "isTrue": false,
+          "explanation": "Promessas de liberdade foram descumpridas ou cumpridas parcialmente, e a sociedade permaneceu escravista."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}
