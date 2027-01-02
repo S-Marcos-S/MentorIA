@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Quem foi dado como vencedor das eleições presidenciais de março de 1930, mas nunca tomou posse?",
+      "options": [
+        "Getúlio Vargas",
+        "Washington Luís",
+        "Júlio Prestes",
+        "João Pessoa"
+      ],
+      "answerIndex": 2,
+      "explanation": "Júlio Prestes venceu segundo a apuração oficial, mas a Revolução de 1930 impediu sua posse e levou Vargas ao poder."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "café com leite",
+          "meaning": "revezamento de paulistas e mineiros na Presidência"
+        },
+        {
+          "term": "Aliança Liberal",
+          "meaning": "aliança de Minas, Rio Grande do Sul e Paraíba que lançou Vargas em 1930"
+        },
+        {
+          "term": "Governo Provisório",
+          "meaning": "fase de 1930 a 1934, sem Constituição e sem Congresso"
+        },
+        {
+          "term": "interventores",
+          "meaning": "governantes nomeados por Vargas para os estados"
+        },
+        {
+          "term": "Código Eleitoral de 1932",
+          "meaning": "lei que instituiu voto secreto, voto feminino e Justiça Eleitoral"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Vargas venceu as eleições presidenciais de 1930 nas urnas.",
+          "isTrue": false,
+          "explanation": "Júlio Prestes foi dado como vencedor; Vargas chegou ao poder pelo movimento armado de outubro de 1930."
+        },
+        {
+          "text": "O voto feminino foi instituído pelo Código Eleitoral de 1932.",
+          "isTrue": true,
+          "explanation": "O código de 1932 reconheceu o voto feminino, confirmado depois pela Constituição de 1934."
+        },
+        {
+          "text": "São Paulo venceu militarmente a Revolução Constitucionalista de 1932.",
+          "isTrue": false,
+          "explanation": "São Paulo foi derrotado militarmente, embora tenha obtido ganhos políticos."
+        },
+        {
+          "text": "Em 1934, Vargas foi eleito presidente de forma indireta pela Constituinte.",
+          "isTrue": true,
+          "explanation": "A Assembleia Constituinte promulgou a Constituição e elegeu Vargas indiretamente."
+        }
+      ]
+    }
+  ]
+}

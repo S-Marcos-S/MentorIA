@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "As cartas falsas, na eleição de 1922, eram:",
+      "options": [
+        "cartas de Bernardes pedindo apoio aos coronéis",
+        "documentos forjados com ofensas aos militares, atribuídos a Artur Bernardes",
+        "o programa da Reação Republicana de Nilo Peçanha",
+        "ordens do Clube Militar para fechar o Congresso"
+      ],
+      "answerIndex": 1,
+      "explanation": "Os documentos forjados agravaram o conflito entre militares e o candidato oficial e ajudaram a precipitar os 18 do Forte."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada elemento com sua função na crise.",
+      "pairs": [
+        {
+          "term": "Estado de sítio de Bernardes",
+          "meaning": "repressão e censura contra tenentes e opositores"
+        },
+        {
+          "term": "Guerra de movimento",
+          "meaning": "tática que manteve a Coluna viva sem batalhas decisivas"
+        },
+        {
+          "term": "Valorização do café",
+          "meaning": "compra estatal de excedentes que gerou estoques e dívida"
+        },
+        {
+          "term": "Partido Democrático",
+          "meaning": "dissidência oligárquica paulista fundada em 1926"
+        },
+        {
+          "term": "Junta Governativa",
+          "meaning": "generais que depuseram Washington Luís e entregaram o poder a Vargas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Todos os tenentes exilados apoiaram a Aliança Liberal em 1930.",
+          "isTrue": false,
+          "explanation": "Luís Carlos Prestes rompeu publicamente com a Aliança em maio de 1930; outros tenentes aderiram."
+        },
+        {
+          "text": "A Coluna Prestes tomou capitais estaduais e nelas instalou governos rebeldes.",
+          "isTrue": false,
+          "explanation": "A Coluna marchou pelo interior sem tomar capitais nem derrubar o governo."
+        },
+        {
+          "text": "A valorização do café estimulou novos plantios e superprodução.",
+          "isTrue": true,
+          "explanation": "Preços sustentados pelo Estado incentivaram o plantio, acumulando estoques e dívida."
+        },
+        {
+          "text": "A Crise de 1929, sozinha, explica a Revolução de 1930.",
+          "isTrue": false,
+          "explanation": "Somaram-se a ruptura do café com leite e a organização política e militar da Aliança Liberal."
+        }
+      ]
+    }
+  ]
+}

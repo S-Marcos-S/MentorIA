@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual combinação de fatores melhor explica o surgimento do cangaço no sertão nordestino?",
+      "options": [
+        "industrialização das capitais e chegada de imigrantes",
+        "latifúndio, coronelismo, secas e fraca presença do Estado",
+        "expansão do café e das ferrovias pelo interior",
+        "proibição do cultivo de algodão na região"
+      ],
+      "answerIndex": 1,
+      "explanation": "O cangaço nasceu de uma sociedade de terras concentradas, poder dos coronéis, secas repetidas e pouca proteção estatal aos pobres."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        [
+          "Lampião",
+          "Virgulino Ferreira da Silva, chefe do bando mais famoso, de 1922 a 1938"
+        ],
+        [
+          "Maria Bonita",
+          "primeira mulher a integrar o bando de Lampião, por volta de 1930"
+        ],
+        [
+          "Coiteiros",
+          "moradores que apoiavam os bandos com comida, esconderijo e informações"
+        ],
+        [
+          "Volantes",
+          "tropas policiais móveis que perseguiam os cangaceiros"
+        ],
+        [
+          "Grota de Angico",
+          "local, em Sergipe, onde Lampião e Maria Bonita foram mortos em 1938"
+        ]
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Lampião inventou o cangaço, fenômeno sem antecedentes no sertão.",
+          false,
+          "Bandos armados existiam havia séculos; Jesuíno Brilhante e Antônio Silvino atuaram antes de Lampião."
+        ],
+        [
+          "O jagunço era o guarda armado a serviço de um coronel, diferente do cangaceiro.",
+          true,
+          "O jagunço servia a um fazendeiro; o cangaceiro pertencia a um bando que agia por conta própria."
+        ],
+        [
+          "Maria Bonita juntou-se ao bando por volta de 1930 e abriu caminho para outras mulheres.",
+          true,
+          "Sua entrada permanente no bando foi seguida pela de outras mulheres, como Dadá."
+        ],
+        [
+          "O cangaço terminou no século XIX, com a Proclamação da República.",
+          false,
+          "O auge do bando de Lampião foi nos anos 1920 e 1930, e o ciclo se encerrou em 1940, com Corisco."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual era a principal fonte de renda do bando de Lampião?",
+      "options": [
+        "salários pagos pelo governo federal",
+        "extorsão de fazendeiros e comerciantes por cartas de ameaça",
+        "exportação de algodão para a Europa",
+        "impostos cobrados nas feiras das capitais"
+      ],
+      "answerIndex": 1,
+      "explanation": "As cartas exigiam dinheiro sob ameaça de ataque ou sequestro; somavam-se saques e resgates."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        [
+          "Coiteiros",
+          "moradores que escondiam, alimentavam e informavam os bandos"
+        ],
+        [
+          "Volantes",
+          "tropas policiais móveis que perseguiam os cangaceiros"
+        ],
+        [
+          "Patente de capitão",
+          "título e armas recebidos por Lampião em Juazeiro, em 1926"
+        ],
+        [
+          "Mossoró",
+          "cidade que recusou a extorsão e repeliu o bando em 1927"
+        ],
+        [
+          "Benjamin Abrahão",
+          "fotógrafo que registrou o bando em foto e filme em 1936 e 1937"
+        ]
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Lampião derrotou a Coluna Prestes depois de receber a patente de capitão.",
+          false,
+          "Ele recebeu patente e armas em 1926, mas nunca enfrentou a Coluna."
+        ],
+        [
+          "Mossoró pagou a quantia exigida e evitou o ataque de 1927.",
+          false,
+          "A cidade recusou, organizou a defesa e repeliu o bando em 13 de junho de 1927."
+        ],
+        [
+          "Coronéis podiam proteger bandos úteis contra seus rivais.",
+          true,
+          "A fronteira entre cangaço e coronelismo era porosa, com munição e abrigo fornecidos por fazendeiros."
+        ],
+        [
+          "As mulheres dos bandos apenas acompanhavam, sem trabalhar nem combater.",
+          false,
+          "Elas cozinhavam, cuidavam de feridos, costuravam e, em alguns casos, também atiravam."
+        ]
+      ]
+    }
+  ]
+}

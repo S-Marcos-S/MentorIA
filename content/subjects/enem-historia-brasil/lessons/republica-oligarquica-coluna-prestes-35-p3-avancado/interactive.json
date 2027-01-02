@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que a Coluna Prestes era um movimento comunista é um erro porque:",
+      "options": [
+        "Prestes nunca teve relação com o comunismo",
+        "projeta sobre 1925 a trajetória posterior de Prestes, que só aderiu ao comunismo depois de 1930",
+        "a Coluna defendia o coronelismo",
+        "os manifestos da Coluna propunham reforma agrária"
+      ],
+      "answerIndex": 1,
+      "explanation": "Em 1925 o programa era tenentista: voto secreto e moralização. A adesão de Prestes ao comunismo é posterior a 1930."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua leitura historiográfica.",
+      "pairs": [
+        {
+          "term": "Salvação nacional",
+          "meaning": "cultura militar de regenerar o país a partir do Estado"
+        },
+        {
+          "term": "Crise de hegemonia",
+          "meaning": "nenhum grupo impunha sozinho seu projeto em 1930, na leitura de Boris Fausto"
+        },
+        {
+          "term": "Estado de compromisso",
+          "meaning": "Vargas arbitrando entre oligarquias dissidentes, tenentes e burocracia"
+        },
+        {
+          "term": "República Velha",
+          "meaning": "rótulo posterior, criado para legitimar a ordem de 1930"
+        },
+        {
+          "term": "Cavaleiro da Esperança",
+          "meaning": "mito da Coluna consagrado pela biografia de Jorge Amado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O tenentismo era democrático no sentido contemporâneo, pois confiava na mobilização popular.",
+          "isTrue": false,
+          "explanation": "Os tenentes defendiam reformas conduzidas por uma elite fardada, com desconfiança da participação popular."
+        },
+        {
+          "text": "Em 1930 houve ruptura política e, ao mesmo tempo, recomposição de elites e preservação da estrutura agrária.",
+          "isTrue": true,
+          "explanation": "Centralização e questão social conviveram com a permanência da grande propriedade rural."
+        },
+        {
+          "text": "Manifestos tenentistas e relatórios oficiais devem ser lidos sem considerar quem os produziu.",
+          "isTrue": false,
+          "explanation": "Autor, data e interesse da fonte são decisivos para interpretá-la."
+        },
+        {
+          "text": "A rota da Coluna atravessou sobretudo regiões fora do eixo cafeeiro exportador.",
+          "isTrue": true,
+          "explanation": "O mapa da marcha revela o Brasil interiorano que o regime oligárquico mal alcançava."
+        }
+      ]
+    }
+  ]
+}

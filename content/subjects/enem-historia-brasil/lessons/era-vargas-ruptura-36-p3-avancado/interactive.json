@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O conceito de cidadania regulada, de Wanderley Guilherme dos Santos, descreve direitos sociais que dependiam de quê?",
+      "options": [
+        "da posição formal do trabalhador reconhecida pelo Estado",
+        "da propriedade de terras do cidadão",
+        "do voto em eleições diretas",
+        "da filiação a partidos políticos"
+      ],
+      "answerIndex": 0,
+      "explanation": "Férias, jornada e previdência dependiam de profissão regulamentada e carteira profissional; rurais e informais ficavam fora."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "modernização conservadora",
+          "meaning": "modernização estatal e industrial sem romper estruturas como a concentração de terra"
+        },
+        {
+          "term": "cidadania regulada",
+          "meaning": "direitos sociais dependentes da profissão reconhecida pelo Estado"
+        },
+        {
+          "term": "corporativismo",
+          "meaning": "organização da sociedade por categorias profissionais mediadas pelo Estado"
+        },
+        {
+          "term": "Plano Cohen",
+          "meaning": "documento forjado usado como pretexto para o golpe de 1937"
+        },
+        {
+          "term": "Carta outorgada",
+          "meaning": "Constituição imposta pelo governante, como a de 1937"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Constituição de 1934 foi outorgada por Vargas.",
+          "isTrue": false,
+          "explanation": "Ela foi promulgada pela Assembleia Constituinte; outorgada foi a Carta de 1937."
+        },
+        {
+          "text": "Os direitos trabalhistas dos anos 1930 alcançaram igualmente os trabalhadores rurais.",
+          "isTrue": false,
+          "explanation": "Rurais ficaram fora da proteção legal equivalente por décadas."
+        },
+        {
+          "text": "O Plano Cohen era um documento forjado.",
+          "isTrue": true,
+          "explanation": "Foi falsificado pelo capitão integralista Olímpio Mourão Filho e usado como pretexto do golpe de 1937."
+        },
+        {
+          "text": "O café com leite era uma lei escrita da Primeira República.",
+          "isTrue": false,
+          "explanation": "Era um arranjo informal entre oligarquias, com exceções e crises antes de 1930."
+        }
+      ]
+    }
+  ]
+}

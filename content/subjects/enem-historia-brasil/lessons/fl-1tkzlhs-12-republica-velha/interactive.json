@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O voto aberto, sem sigilo, na República Oligárquica servia sobretudo para:",
+      "options": [
+        "garantir a participação das mulheres nas eleições",
+        "permitir ao coronel controlar o voto de seus dependentes",
+        "impedir a atuação dos governadores nos estados",
+        "assegurar o voto secreto defendido pelos tenentes"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sem sigilo, o coronel sabia em quem cada dependente votava: era o voto de cabresto, base do coronelismo."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada episódio com sua marca.",
+      "pairs": [
+        {
+          "term": "18 do Forte",
+          "meaning": "revolta tenentista de 1922, no Rio de Janeiro"
+        },
+        {
+          "term": "Revolta Paulista",
+          "meaning": "tomada de São Paulo pelos tenentes em 1924"
+        },
+        {
+          "term": "Coluna Prestes",
+          "meaning": "marcha de cerca de 25 mil quilômetros pelo interior, entre 1925 e 1927"
+        },
+        {
+          "term": "Aliança Liberal",
+          "meaning": "aliança de Minas, Rio Grande do Sul e Paraíba que lançou Vargas em 1930"
+        },
+        {
+          "term": "Crise de 1929",
+          "meaning": "quebra da Bolsa de Nova York e queda do preço do café"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Coluna Prestes derrubou o governo de Artur Bernardes.",
+          "isTrue": false,
+          "explanation": "A Coluna não derrubou governo algum; terminou exilada na Bolívia em 1927."
+        },
+        {
+          "text": "Luís Carlos Prestes e Júlio Prestes eram a mesma pessoa.",
+          "isTrue": false,
+          "explanation": "Luís Carlos era o militar da Coluna; Júlio, o candidato paulista eleito em 1930 e impedido de tomar posse."
+        },
+        {
+          "text": "Vargas perdeu a eleição de março de 1930 e chegou ao poder pelo movimento armado.",
+          "isTrue": true,
+          "explanation": "Júlio Prestes venceu nas urnas; a Revolução de outubro depôs Washington Luís e levou Vargas ao Governo Provisório."
+        },
+        {
+          "text": "O café com leite era uma regra escrita na Constituição de 1891.",
+          "isTrue": false,
+          "explanation": "Era um pacto informal entre as oligarquias paulista e mineira, frequentemente descumprido."
+        }
+      ]
+    }
+  ]
+}

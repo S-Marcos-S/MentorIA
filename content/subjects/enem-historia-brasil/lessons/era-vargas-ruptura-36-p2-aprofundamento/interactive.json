@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual estado manteve seu governador eleito após 1930, sem receber interventor nomeado por Vargas?",
+      "options": [
+        "São Paulo",
+        "Minas Gerais",
+        "Rio Grande do Sul",
+        "Paraíba"
+      ],
+      "answerIndex": 1,
+      "explanation": "Minas Gerais manteve Olegário Maciel como prêmio pelo apoio mineiro à Revolução de 1930."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "unicidade sindical",
+          "meaning": "um único sindicato oficial por categoria em cada região"
+        },
+        {
+          "term": "MMDC",
+          "meaning": "sigla dos quatro jovens mortos em maio de 1932, símbolo do levante paulista"
+        },
+        {
+          "term": "deputados classistas",
+          "meaning": "representantes escolhidos por sindicatos e associações profissionais"
+        },
+        {
+          "term": "Ação Integralista Brasileira",
+          "meaning": "movimento autoritário de inspiração fascista de Plínio Salgado"
+        },
+        {
+          "term": "Intentona Comunista",
+          "meaning": "levantes militares de novembro de 1935 em Natal, Recife e Rio"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os analfabetos passaram a votar com o Código Eleitoral de 1932.",
+          "isTrue": false,
+          "explanation": "Os analfabetos seguiram excluídos do voto até a Constituição de 1988."
+        },
+        {
+          "text": "Carlota Pereira de Queirós foi a única mulher eleita para a Constituinte de 1933.",
+          "isTrue": true,
+          "explanation": "A médica paulista foi a única constituinte mulher eleita naquele pleito."
+        },
+        {
+          "text": "A Revolução Constitucionalista de 1932 e a Intentona Comunista de 1935 foram o mesmo movimento.",
+          "isTrue": false,
+          "explanation": "São movimentos opostos: o de 1932 era paulista e liberal; o de 1935, militar e de esquerda."
+        },
+        {
+          "text": "As leis trabalhistas protegeram operários urbanos e, ao mesmo tempo, tutelaram os sindicatos.",
+          "isTrue": true,
+          "explanation": "Direitos reais e controle estatal caminharam juntos no modelo sindical oficial."
+        }
+      ]
+    }
+  ]
+}

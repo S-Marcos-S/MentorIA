@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Para Eric Hobsbawm, o banditismo social é:",
+      "options": [
+        "um programa revolucionário de reforma agrária",
+        "uma forma primitiva de protesto social, sem consciência política organizada",
+        "uma invenção dos jornais das capitais",
+        "um partido político camponês"
+      ],
+      "answerIndex": 1,
+      "explanation": "O bandido social protesta de forma primitiva, sem partido, sindicato ou programa de transformação."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada autor ou conceito com seu sentido.",
+      "pairs": [
+        [
+          "Eric Hobsbawm",
+          "formulou o conceito de banditismo social"
+        ],
+        [
+          "Frederico Pernambucano de Mello",
+          "enfatizou violência, extorsão e acordos dos bandos"
+        ],
+        [
+          "Adriana Negreiros",
+          "pesquisou mulheres, sexo e violência no cangaço"
+        ],
+        [
+          "Durval Muniz de Albuquerque Júnior",
+          "analisou a invenção da imagem do Nordeste"
+        ],
+        [
+          "Rui Facó",
+          "leu cangaço e fanatismo como respostas ao abandono do sertão"
+        ]
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Hobsbawm, Lampião tinha um programa detalhado de reforma agrária.",
+          false,
+          "O banditismo social é protesto sem consciência política organizada nem programa."
+        ],
+        [
+          "Mostrar a extorsão dos bandos apaga o contexto de latifúndio e secas.",
+          false,
+          "Crítica e contexto convivem: violência e negociação nasceram do sertão desigual."
+        ],
+        [
+          "O cordel é uma fonte produzida com intenção e público, não um retrato neutro.",
+          true,
+          "Cordel, cinema e música construíram a memória do cangaço com escolhas e interesses."
+        ],
+        [
+          "Canudos e cangaço foram o mesmo movimento, com o mesmo desfecho.",
+          false,
+          "Canudos foi comunidade fixa destruída em 1897; o cangaço foi móvel e terminou em 1940."
+        ]
+      ]
+    }
+  ]
+}

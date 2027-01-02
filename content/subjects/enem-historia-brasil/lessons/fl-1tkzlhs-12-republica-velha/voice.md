@@ -1,44 +1,41 @@
-# Aula em Voz — República Velha
-
-- Matéria: História do Brasil
-- Tema: República Velha
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 35.1 - República Oligárquica: Coluna Prestes e Crise da República Velha: Fundamentos
 
 ## Roteiro / transcrição
 
-A República Velha vai de 1889 a 1930, da Proclamação da República até a Revolução que levou Getúlio Vargas ao poder. A ideia central é simples: mudou o regime, mas o poder continuou concentrado nas mãos de poucos. Por isso ela também é chamada de República Oligárquica na sua fase mais longa.
+Em abril de mil novecentos e vinte e cinco, uma coluna de militares rebeldes começou a marchar pelo interior do Brasil. Eram cerca de mil e quinhentos homens, comandados por Miguel Costa, com Luís Carlos Prestes como chefe do Estado-Maior.
 
-E oligarquia significa governo de poucos, certo? No começo, porém, quem governou foram militares: Deodoro da Fonseca e Floriano Peixoto, na chamada República da Espada, de 1889 a 1894. Depois veio o primeiro presidente civil, Prudente de Morais, e as elites agrárias assumiram o comando.
+Durante quase dois anos, a Coluna Prestes percorreu aproximadamente vinte e cinco mil quilômetros por treze estados, enfrentando tropas do governo sem ser destruída. Em fevereiro de mil novecentos e vinte e sete, exausta e sem ter derrubado o governo, ela se internou na Bolívia.
 
-Isso. A Constituição de 1891 criou o presidencialismo e o federalismo, com estados bem autônomos. O voto era direto, mas aberto, sem sigilo, e só para homens alfabetizados maiores de 21 anos. Mulheres e analfabetos, que eram a maioria da população, ficavam de fora.
+A ideia central do tema é a seguinte: a Coluna não venceu militarmente, mas expôs a fragilidade da República Oligárquica, o regime dominado pelas elites agrárias estaduais entre mil oitocentos e noventa e quatro e mil novecentos e trinta.
 
-Voto aberto é o detalhe que explica muita coisa. Se todo mundo sabe em quem você votou, o coronel da cidade consegue controlar o eleitor. É o famoso voto de cabresto: o grande proprietário trocava favores, emprego e proteção por votos para os seus candidatos.
+Para entender a contestação, é preciso lembrar como o regime funcionava. A Constituição de mil oitocentos e noventa e um criou o presidencialismo e o federalismo, com estados bastante autônomos. O voto era direto, mas aberto, sem sigilo, e restrito a homens alfabetizados maiores de vinte e um anos.
 
-E acima dos coronéis havia a política dos governadores, articulada por Campos Sales: o presidente não interferia nos estados, e os governadores garantiam deputados e senadores fiéis ao governo federal. Quem vencesse contra o sistema podia ser degolado, isto é, ter o diploma negado.
+Mulheres e analfabetos estavam excluídos. Como todos sabiam em quem cada eleitor votava, o coronel, grande proprietário de terras, garantia os votos de seus dependentes. Era o voto de cabresto, a base do coronelismo.
 
-No topo, o pacto mais famoso era o café com leite: São Paulo, do café, e Minas Gerais, do leite e também do café, revezando-se na Presidência. Não era uma regra escrita nem perfeita, mas mostrava o peso das duas oligarquias mais fortes do país.
+Acima dos coronéis atuava a política dos governadores: o presidente não interferia nos estados e, em troca, os governadores garantiam bancadas fiéis no Congresso. No topo, a política do café com leite era o pacto informal entre São Paulo e Minas Gerais, que se revezavam na Presidência.
 
-A economia dependia do café exportado, e o Estado trabalhava para proteger esse setor. No Convênio de Taubaté, de 1906, o governo passou a comprar e estocar o excedente do café para segurar o preço internacional. O prejuízo dos cafeicultores era dividido com toda a sociedade.
+A economia sustentava esse arranjo. O café era o principal produto de exportação, e o Estado comprava e estocava o excedente para sustentar os preços, como no Convênio de Taubaté, de mil novecentos e seis. Quando o preço do café desabou, a base do regime ruiu junto.
 
-Antes disso, na República da Espada, o ministro Rui Barbosa tentou industrializar o país com crédito fácil e emissão de moeda, o encilhamento. Virou especulação e inflação. Deodoro fechou o Congresso, renunciou, e Floriano enfrentou a Revolta da Armada e a Revolta Federalista no Sul.
+A contestação militar veio do tenentismo, movimento de jovens oficiais insatisfeitos com a corrupção, as fraudes eleitorais e o domínio das oligarquias. Eles defendiam o voto secreto, a moralização da política e o ensino público.
 
-A exclusão gerou revoltas bem diferentes, e vale separar cada uma. Canudos, em 1896 e 1897, foi o arraial sertanejo de Antônio Conselheiro na Bahia, destruído pelo Exército. É resistência de sertanejos pobres, com forte religiosidade popular.
+Em mil novecentos e vinte e dois, a Revolta dos Dezoito do Forte de Copacabana protestou contra a posse de Artur Bernardes. Em mil novecentos e vinte e quatro, a Revolta Paulista tomou a cidade de São Paulo por cerca de três semanas.
 
-A Revolta da Vacina, em 1904, foi urbana, no Rio de Janeiro: reação à vacinação obrigatória contra a varíola, de Oswaldo Cruz, no meio da reforma que demoliu cortiços e expulsou os pobres do centro. Não era só medo da vacina; era revolta contra o autoritarismo.
+Da junção dos rebeldes paulistas com os sublevados do Rio Grande do Sul, liderados pelo capitão Luís Carlos Prestes, nasceu a Coluna, em abril de mil novecentos e vinte e cinco. O objetivo era marchar pelo interior denunciando os desmandos das oligarquias e tentar levantar a população contra o governo.
 
-A Revolta da Chibata, em 1910, foi dos marinheiros, liderados por João Cândido, contra os castigos corporais na Marinha. E a Guerra do Contestado, de 1912 a 1916, reuniu camponeses na fronteira entre Paraná e Santa Catarina, expulsos de suas terras por empresas e pela ferrovia.
+A tática era a guerra de movimento: evitar batalhas decisivas e deslocar-se sem parar, desgastando forças governistas muito mais numerosas. Prestes ganhou o apelido de Cavaleiro da Esperança.
 
-Nos anos 1920, o sistema rachou. A indústria cresceu, houve greve geral em 1917, Semana de Arte Moderna e Partido Comunista em 1922. E os jovens oficiais do tenentismo, como na Coluna Prestes, percorreram o interior pedindo voto secreto e o fim das oligarquias.
+Mas a Coluna não conseguiu o apoio popular amplo que esperava. No sertão, encontrou populações pobres e desconfiadas, além do poder dos coronéis locais. Sem derrubar o governo e sem ser derrotada em batalha, ela se exilou na Bolívia em mil novecentos e vinte e sete.
 
-A queda veio com a Crise de 1929, que derrubou o preço do café, somada à ruptura do café com leite: Washington Luís, paulista, indicou outro paulista, Júlio Prestes. Minas, Rio Grande do Sul e Paraíba formaram a Aliança Liberal com Getúlio Vargas.
+Seu efeito foi político: manteve viva a denúncia contra o regime e formou quadros que reapareceriam em mil novecentos e trinta.
 
-Vargas perdeu a eleição de 1930, mas o assassinato de João Pessoa, seu candidato a vice, inflamou a oposição. Em outubro, o movimento armado depôs Washington Luís e impediu a posse de Júlio Prestes. Terminava a República Velha.
+A crise final combinou fatores políticos e econômicos. Nos anos vinte, cresceram as cidades, o operariado e as camadas médias, que não se reconheciam no regime oligárquico. Em outubro de mil novecentos e vinte e nove, a quebra da Bolsa de Nova York fez despencar o preço do café.
 
-Para a prova, guarde os mecanismos: coronelismo e voto de cabresto no município, política dos governadores entre União e estados, café com leite na Presidência e valorização do café na economia. É um sistema inteiro de poder, não fatos soltos.
+Ao mesmo tempo, o presidente paulista Washington Luís rompeu o café com leite ao indicar outro paulista, Júlio Prestes, para sucedê-lo. Minas Gerais aliou-se ao Rio Grande do Sul e à Paraíba na Aliança Liberal, que lançou Getúlio Vargas à Presidência.
 
-E a pegadinha clássica: voto direto não significa voto democrático. Sem sigilo e sem mulheres e analfabetos, a cidadania era para poucos. Quem entende isso entende por que tanta gente se revoltou contra essa República.
+Júlio Prestes venceu a eleição de março de mil novecentos e trinta. Em julho, o assassinato de João Pessoa, candidato a vice na chapa de Vargas, inflamou os oposicionistas. Em outubro, o movimento armado depôs Washington Luís e impediu a posse do eleito.
 
-Outro ponto que a prova adora é comparar as revoltas pelo lugar e pelo motivo: Canudos é sertão e terra, Vacina é cidade e saúde pública, Chibata é quartel e castigo corporal, Contestado é fronteira e expulsão de camponeses. Cada uma revela uma face da exclusão republicana.
+Em três de novembro, Vargas assumiu como chefe do Governo Provisório. Era o fim da República Velha, derrubada pela combinação de crise do café, ruptura do pacto oligárquico e mobilização política e militar.
 
-Fechando o raciocínio: a República Velha caiu porque o café, que pagava as contas, entrou em crise, e porque o pacto entre as oligarquias se rompeu. Sem dinheiro e sem acordo entre os poderosos, abriu-se caminho para Vargas e para uma nova fase da história brasileira.
+Vale guardar também o contraste entre os dois Prestes da crise. Luís Carlos era o militar rebelde que marchou pelo interior e se exilou. Júlio era o político paulista eleito presidente e impedido de tomar posse. Confundir os dois nomes é um dos erros mais comuns nas provas sobre o período.
+
+E vale notar o papel das cidades nesse desgaste. Operários, funcionários, estudantes e profissionais liberais cresciam nas capitais e não se viam representados por um sistema de votos controlados e acordos entre governadores. A contestação militar encontrou eco nesse ambiente urbano, mesmo sem se transformar em movimento de massas.
