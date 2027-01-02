@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Sem tributos autorizados pelo Parlamento, a Coroa não financiava guerras nem governo de forma regular.",
+      "id": "int-1",
+      "options": [
+        "O Parlamento elegia o rei",
+        "A Igreja Anglicana cobrava os impostos",
+        "Só o Parlamento autorizava tributos regulares",
+        "Os Comuns comandavam o exército real"
+      ],
+      "prompt": "Por que a Coroa dependia do Parlamento?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "debates de 1647 sobre quem deveria votar",
+          "term": "Putney"
+        },
+        {
+          "meaning": "direitos políticos amplos e igualdade perante a lei",
+          "term": "Niveladores"
+        },
+        {
+          "meaning": "questionavam a própria propriedade da terra",
+          "term": "Cavadores"
+        },
+        {
+          "meaning": "protecionismo mercantilista contra o frete holandês",
+          "term": "Atos de Navegação"
+        },
+        {
+          "meaning": "limites às prisões arbitrárias em 1679",
+          "term": "Habeas Corpus"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O voto seguiu restrito a proprietários; o documento limitou o rei.",
+          "isTrue": false,
+          "text": "O Bill of Rights criou voto universal na Inglaterra."
+        },
+        {
+          "explanation": "A tolerância valeu para protestantes dissidentes; católicos e ateus ficaram fora.",
+          "isTrue": false,
+          "text": "Após 1689, católicos e ateus tiveram plenos direitos políticos."
+        },
+        {
+          "explanation": "Leviatã, de 1651, defendeu soberano forte diante do caos da guerra civil.",
+          "isTrue": true,
+          "text": "Hobbes defendeu um poder soberano forte para evitar a guerra de todos contra todos."
+        },
+        {
+          "explanation": "Houve guerra na Irlanda, como a Batalha do Boyne em 1690.",
+          "isTrue": true,
+          "text": "A Gloriosa foi relativamente pacífica na Inglaterra, mas não na Irlanda."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

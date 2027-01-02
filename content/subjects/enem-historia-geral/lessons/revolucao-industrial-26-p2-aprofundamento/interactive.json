@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Voto universal masculino, voto secreto e petições ao Parlamento são as marcas da Carta do Povo, do cartismo.",
+      "id": "int-1",
+      "options": [
+        "Ludismo",
+        "Cartismo",
+        "Socialismo utópico",
+        "Anarquismo"
+      ],
+      "prompt": "Um panfleto de 1839 pede voto universal masculino, voto secreto e uma petição nacional ao Parlamento. Esse documento pertence a qual movimento?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "destruição de máquinas contra desemprego e queda de salários",
+          "term": "Ludismo"
+        },
+        {
+          "meaning": "petições políticas por voto universal masculino e voto secreto",
+          "term": "Cartismo"
+        },
+        {
+          "meaning": "sindicatos ingleses organizados por ofício",
+          "term": "Trade unions"
+        },
+        {
+          "meaning": "comunidades cooperativas e reformas pacíficas",
+          "term": "Socialismo utópico"
+        },
+        {
+          "meaning": "luta de classes e tomada dos meios de produção",
+          "term": "Socialismo científico"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Protestavam contra desemprego e queda de salários causados pela mecanização.",
+          "isTrue": false,
+          "text": "Os luditas destruíam máquinas por ódio abstrato a qualquer tecnologia."
+        },
+        {
+          "explanation": "A Carta do Povo pediu voto universal masculino, voto secreto e pagamento a parlamentares.",
+          "isTrue": true,
+          "text": "O cartismo ligou a luta operária a direitos políticos, como o voto."
+        },
+        {
+          "explanation": "Marx criticou os utópicos e propôs o socialismo científico.",
+          "isTrue": false,
+          "text": "Marx foi um socialista utópico, como Owen e Fourier."
+        },
+        {
+          "explanation": "Vieram de greves, petições e pressão organizada ao longo do século XIX.",
+          "isTrue": false,
+          "text": "Os direitos trabalhistas foram concedidos espontaneamente pelos patrões."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Insumos coloniais e escravistas e mercados distantes sustentavam as fábricas: o processo era global e desigual.",
+      "id": "int-1",
+      "options": [
+        "foi um fenômeno apenas nacional, restrito à Inglaterra",
+        "dependia de uma rede mundial de colônias, escravidão e mercados",
+        "aboliu a escravidão assim que as fábricas surgiram",
+        "dispensava matérias-primas vindas de outros continentes"
+      ],
+      "prompt": "Uma fábrica inglesa de 1880 usava algodão de plantações escravistas e borracha de colônias africanas. Isso revela que a industrialização:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "aço, eletricidade, petróleo e difusão da indústria",
+          "term": "Segunda fase"
+        },
+        {
+          "meaning": "acordo entre empresas para controlar preços e mercados",
+          "term": "Cartel"
+        },
+        {
+          "meaning": "bancos financiando e comandando grandes grupos industriais",
+          "term": "Capitalismo financeiro"
+        },
+        {
+          "meaning": "conquista de colônias por insumos, mercados e investimentos",
+          "term": "Imperialismo"
+        },
+        {
+          "meaning": "caso brasileiro, com indústria pesada só a partir de 1930",
+          "term": "Industrialização tardia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ford é do início do século XX, desdobramento da segunda fase.",
+          "isTrue": false,
+          "text": "A linha de montagem de Ford pertence à primeira fase, do século XVIII."
+        },
+        {
+          "explanation": "Plantações escravistas expandiram-se para abastecer as fábricas têxteis.",
+          "isTrue": true,
+          "text": "A demanda por algodão reforçou a escravidão no século XIX."
+        },
+        {
+          "explanation": "Estado, bancos e empresas pesaram de modos diferentes em cada país.",
+          "isTrue": false,
+          "text": "Todos os países se industrializaram pelo mesmo caminho e no mesmo ritmo."
+        },
+        {
+          "explanation": "Matérias-primas, consumidores e investimentos impulsionaram a partilha colonial.",
+          "isTrue": true,
+          "text": "O imperialismo tinha base nas necessidades da indústria por insumos e mercados."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

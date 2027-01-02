@@ -1,52 +1,43 @@
-# Aula em Voz — Revolução Inglesa
-
-- Matéria: História Geral
-- Tema: Revolução Inglesa
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 24.1 - Revoluções Inglesas: Fundamentos
 
 ## Roteiro / transcrição
 
-Hoje é Revolução Inglesa, e o melhor jeito de entender é como uma pergunta repetida por um século: quem manda, o rei ou o Parlamento?
+Imagine um rei que afirma governar por direito divino, cobra impostos sem consultar ninguém e fecha o Parlamento por onze anos. Do outro lado, comerciantes e proprietários pagam esses impostos e querem proteger seus bens. Esse choque, na Inglaterra do século dezessete, mudou o país para sempre.
 
-A Inglaterra vinha dos Tudors, com estabilidade e avanço econômico. Em 1603 entram os Stuarts, com Jaime I defendendo o direito divino: rei manda porque Deus quer, sem prestar contas.
+Não houve uma revolução única, e sim um século de idas e vindas em quatro fases: a Revolução Puritana e a Guerra Civil, a República de Cromwell, a Restauração dos Stuarts e a Revolução Gloriosa. Em todas, a disputa era a mesma: quem manda, o rei ou o Parlamento.
 
-Do outro lado, um Parlamento de maioria protestante, com Câmara dos Lordes da aristocracia e Câmara dos Comuns da burguesia, controlando impostos e gastos da Coroa.
+A Inglaterra vinha da dinastia Tudor, marcada por estabilidade política e avanço econômico, com a formação da Igreja Anglicana após a Reforma Protestante. Em mil seiscentos e três assumiu a dinastia Stuart, com Jaime primeiro, defensor do direito divino dos reis.
 
-O conflito era político, econômico e religioso ao mesmo tempo. Burguesia queria proteger propriedade e negócios, puritanos queriam purificar a Igreja, e todo mundo temia a volta do catolicismo.
+Para Jaime primeiro e depois para Carlos primeiro, o monarca era autoridade absoluta por vontade de Deus e não devia contas a ninguém. O Parlamento, de maioria protestante, aprovava impostos e controlava os gastos da Coroa, e é aí que o conflito nascia.
 
-Carlos I recebeu a Petição de Direito em 1628, governou onze anos sem Parlamento e tentou impor o anglicanismo à Escócia presbiteriana. A revolta escocesa obrigou o rei a pedir dinheiro ao Parlamento.
+O Parlamento dividia-se entre a Câmara dos Lordes, da aristocracia, e a Câmara dos Comuns, da burguesia e dos proprietários. A burguesia queria proteger a propriedade, os puritanos queriam purificar a Igreja Anglicana, e amplos setores temiam a volta do catolicismo.
 
-A ruptura virou a Revolução Puritana, guerra civil de 1642 a 1649: cavaleiros do rei contra cabeças redondas, os burgueses puritanos de cabelo curto, sem peruca.
+Em mil seiscentos e vinte e oito, o Parlamento apresentou a Petição de Direito, contra impostos sem consentimento e prisões arbitrárias. Carlos primeiro respondeu governando onze anos sem Parlamento e tentando impor o anglicanismo à Escócia presbiteriana, que se revoltou.
 
-O exército do Parlamento, reorganizado por Oliver Cromwell, venceu. Carlos I foi preso, julgado e decapitado em 1649. Um rei executado em nome da lei chocou a Europa absolutista.
+A ruptura virou a Revolução Puritana, guerra civil de mil seiscentos e quarenta e dois a mil seiscentos e quarenta e nove, entre os cavaleiros, partidários do rei, e os cabeças redondas, burgueses puritanos do Parlamento, de cabelo curto e sem peruca.
 
-Veio a República de Cromwell, de moldes autoritários: fechou o Parlamento, dominou Irlanda e Escócia, confiscou terras e criou os Atos de Navegação, enfraquecendo o frete dos holandeses.
+O exército do Parlamento, reorganizado por Oliver Cromwell, venceu a guerra. Carlos primeiro foi preso, julgado e decapitado em mil seiscentos e quarenta e nove. Um rei executado em nome da lei chocou a Europa absolutista da época.
 
-E atenção: Cromwell defendia ideais burgueses. Niveladores e Cavadores, que pediam reformas radicais e populares, foram reprimidos. A república ficou com memória tão negativa que o corpo dele foi desenterrado e decapitado depois.
+Veio a República de Cromwell, de moldes autoritários: o Parlamento foi encerrado, Irlanda e Escócia foram dominadas e os Atos de Navegação reservaram o comércio inglês a navios ingleses, enfraquecendo o frete marítimo holandês e fortalecendo a burguesia marítima.
 
-Em 1660, Restauração: volta Carlos II, dos Stuarts. Surgem whigs, do Parlamento e contra o absolutismo, e tories, fiéis à Coroa e à Igreja Anglicana.
+Grupos populares radicais, como os Niveladores e os Cavadores, defendiam reformas sociais profundas e foram reprimidos. Cromwell defendia ideais burgueses, e não os dos setores populares, e essa diferença ajuda a entender os limites daquela república.
 
-Carlos II tentou retomar o absolutismo aliado aos tories. Depois, o irmão católico, Jaime II, tentou restaurar o catolicismo na Inglaterra. Foi a gota final.
+Com a morte de Cromwell, a experiência republicana perdeu sustentação. Em mil seiscentos e sessenta veio a Restauração: Carlos segundo, da dinastia Stuart, voltou ao trono, e a monarquia retornou sem que o rei assinasse documento algum de limites.
 
-Whigs e parte dos tories fizeram um acordo secreto com Guilherme de Orange, príncipe da Holanda, casado com Maria, filha protestante de Jaime.
+Na Restauração surgiram os whigs, ligados ao Parlamento e à limitação do rei, e os tories, fiéis à Coroa e à Igreja Anglicana. A crise final veio com Jaime segundo, que tentou restaurar o catolicismo e nomear católicos para cargos públicos.
 
-Em 1688, a Revolução Gloriosa: Jaime foge, Guilherme e Maria assumem, quase sem sangue. Daí o nome gloriosa, revolução sem sangue.
+Em mil seiscentos e oitenta e oito, a Revolução Gloriosa depôs Jaime segundo de forma quase sem derramamento de sangue na Inglaterra. Guilherme de Orange e Maria assumiram o trono aceitando, no ano seguinte, o Bill of Rights, o documento de direitos de mil seiscentos e oitenta e nove.
 
-Como condição, Guilherme reconheceu o Bill of Rights, em 1689: soberania do Parlamento, impostos e exército sob controle parlamentar e veto a católicos no trono.
+Esse documento estabeleceu a soberania do Parlamento, o controle parlamentar de impostos e do exército, eleições livres e o veto à ascensão de católicos ao trono. Consolidava-se a monarquia parlamentar, em que o rei reina, mas não governa sozinho.
 
-O Ato de Tolerância deu liberdade aos protestantes dissidentes, mas excluiu católicos. Consolidou-se a Igreja Anglicana e acabou o absolutismo inglês.
+John Locke, pensador ligado a esse contexto, defendeu a propriedade privada, o poder do Parlamento e a tolerância religiosa. Suas ideias formam a base do liberalismo político e inspirariam o Iluminismo do século seguinte em toda a Europa.
 
-John Locke, contemporâneo disso tudo, defendeu propriedade privada, poder do Parlamento e tolerância religiosa. É a semente do liberalismo e do Iluminismo.
+Para fixar, guarde a sequência: direito divino dos Stuarts, guerra civil e execução do rei, república de Cromwell, restauração da monarquia e, por fim, a Gloriosa com o Bill of Rights. Cada fase responde à mesma pergunta sobre quem manda no país.
 
-Pegadinhas para guardar: cavaleiro é do rei, cabeça redonda é do Parlamento. Whig limita o rei, tory apoia a Coroa. Gloriosa é 1688, Bill of Rights é 1689.
+Vale guardar três âncoras de data: mil seiscentos e quarenta e nove é a execução de Carlos primeiro, mil seiscentos e sessenta é a volta de Carlos segundo e mil seiscentos e oitenta e oito e oitenta e nove formam a Gloriosa e o documento de direitos.
 
-E a Magna Carta, de 1215, é o antecedente simbólico, o primeiro limite ao rei João. O parlamentarismo mesmo se consolida no século 17.
+Com essas âncoras, e lembrando que Carlos primeiro impôs anglicanismo à Escócia enquanto Jaime segundo tentou restaurar o catolicismo, o panorama inteiro se ordena sem confusão entre as fases nem entre os dois reis Stuart em crise.
 
-Resumo final: a Inglaterra trocou o rei absoluto pelo rei que reina, mas não governa. E abriu caminho para o capitalismo e para a Revolução Industrial.
+Um resumo em verbos ajuda a revisão: em mil seiscentos e vinte e oito o Parlamento protesta, em mil seiscentos e quarenta e nove executa o rei, em mil seiscentos e sessenta restaura a monarquia e em mil seiscentos e oitenta e nove limita a coroa pelo Bill of Rights.
 
-Vale notar o papel do dinheiro nessa história inteira: quem aprova imposto manda no Estado. Foi por precisar de recursos para guerras que Carlos I reconvocou o Parlamento, e foi controlando o tesouro que o Parlamento venceu.
-
-Também é uma história de religião e política misturadas: puritano, anglicano e católico não eram só crenças, eram projetos de país. A tolerância de 1689 foi avanço, mas ainda excluía católicos da vida pública.
-
-E o resultado prático foi uma Inglaterra estável para os negócios: propriedade protegida, Parlamento previsível, marinha forte e crédito público. Não por acaso, a Revolução Industrial nasceria ali no século seguinte. Então, se a questão falar em rei limitado por lei, Parlamento soberano e direitos declarados, pense na Inglaterra de 1688 e 1689. É a matriz do parlamentarismo moderno. E note a diferença para a França, um século depois: lá, a revolução derrubaria a monarquia e proclamaria direitos do homem em nome da nação; na Inglaterra, o acordo manteve o rei, mas o amarrou ao Parlamento e à lei. São dois caminhos de saída do absolutismo, e comparar os dois é um dos exercícios favoritos das provas de ciências humanas, justamente porque o resultado institucional foi bem diferente.
+Também separe os dois documentos: a Petição de Direito pediu limites dentro do reinado de Carlos primeiro, enquanto o documento de mil seiscentos e oitenta e nove impôs limites como preço da coroa de Guilherme e Maria, e por isso consolidou a monarquia parlamentar.

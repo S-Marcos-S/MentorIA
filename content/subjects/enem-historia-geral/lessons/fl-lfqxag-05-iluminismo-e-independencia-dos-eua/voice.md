@@ -1,50 +1,43 @@
-# Aula em Voz — Iluminismo e Independência dos EUA
-
-- Matéria: História Geral
-- Tema: Iluminismo e Independência dos EUA
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 25.1 - Independência dos EUA e Guerra de Secessão: Fundamentos
 
 ## Roteiro / transcrição
 
-Hoje a gente conecta ideias e prática. O Iluminismo, no século dezoito, submeteu reis, igrejas e tradições ao tribunal da razão. E a primeira grande aplicação política dessas ideias foi a Independência dos Estados Unidos, em 1776.
+Imagine um país que nasce afirmando que todos os homens foram criados iguais, mas mantém milhões de pessoas escravizadas por quase noventa anos. Essa tensão atravessa a independência dos Estados Unidos, em mil setecentos e setenta e seis, e a Guerra de Secessão, entre mil oitocentos e sessenta e um e mil oitocentos e sessenta e cinco.
 
-Os valores iluministas são racionalismo, liberdade, tolerância religiosa, igualdade perante a lei e crença no progresso. O símbolo é a Enciclopédia, de Diderot e D'Alembert, que queria reunir todo o conhecimento humano contra a ignorância e a superstição.
+Na independência, colonos romperam com a Inglaterra em nome de direitos naturais e de governo por consentimento. Na Guerra de Secessão, estados do Sul tentaram separar-se da União para preservar a escravidão, e o governo federal venceu, mantendo o país unido e abolindo a escravidão.
 
-Os quatro nomes que a prova cobra: Locke, direitos naturais à vida, liberdade e propriedade, e governo por consentimento, com direito de resistência. Montesquieu, separação dos três poderes. Voltaire, tolerância e liberdade de expressão. Rousseau, soberania popular e vontade geral.
+As Treze Colônias inglesas não eram iguais entre si. As do norte desenvolveram pequenas propriedades, comércio e manufaturas, com trabalho predominantemente livre. As do sul organizaram grandes plantações de tabaco, arroz e algodão, sustentadas pelo trabalho de africanos escravizados.
 
-E na economia, Adam Smith critica o mercantilismo e defende o livre mercado. Alguns reis tentaram usar as ideias sem perder o poder: é o despotismo esclarecido, como o Marquês de Pombal em Portugal, que expulsou os jesuítas e afetou diretamente o Brasil.
+Essa diferença entre um norte de trabalho livre e um sul escravista, presente desde o período colonial, é a raiz estrutural do conflito do século dezenove. Guarde esse contraste, porque ele reaparece em todas as partes do tópico.
 
-Do outro lado do Atlântico, as Treze Colônias tinham autogoverno e prosperidade. A crise começa depois da Guerra dos Sete Anos: a Inglaterra venceu a França, ficou endividada e passou a taxar as colônias. Lei do Açúcar, Lei do Selo, Lei do Chá.
+Durante boa parte do século dezoito, a Inglaterra exerceu controle frouxo sobre as colônias, no período chamado de negligência salutar. As assembleias coloniais decidiam assuntos locais e o comércio prosperava, apesar das leis mercantilistas.
 
-Os colonos respondem com o lema famoso: sem representação, não há tributação. O problema não era só o valor do imposto, era pagar imposto decidido por um Parlamento onde eles não tinham representantes. Isso é Locke na prática.
+O quadro mudou após a Guerra dos Sete Anos, vencida pela Inglaterra contra a França, mas que deixou Londres com uma dívida enorme. Para pagar essa dívida, o Parlamento inglês aprovou impostos sobre as colônias, como a Lei do Açúcar, a Lei do Selo, as Leis Townshend e a Lei do Chá.
 
-Em 1773, a Festa do Chá de Boston: colonos jogam o chá inglês ao mar. Londres responde com as Leis Intoleráveis, fechando o porto e restringindo o autogoverno. As colônias se unem nos Congressos Continentais e a guerra começa em 1775.
+A reação colonial apoiou-se em ideias do Iluminismo. De John Locke, os colonos tomaram a noção de direitos naturais à vida, à liberdade e à propriedade, e a ideia de que o governo só é legítimo pelo consentimento dos governados.
 
-Em 4 de julho de 1776, a Declaração de Independência, redigida por Jefferson, proclama direitos inalienáveis e governo por consentimento. É quase Locke literal, aplicado a um país que está nascendo.
+Daí o lema sem representação, não há tributação. Os colonos recusavam impostos decididos pelo Parlamento inglês, no qual não tinham representantes. O ponto central era político, e não apenas o valor dos impostos.
 
-A guerra só é vencida com ajuda decisiva da França, rival da Inglaterra, com dinheiro, armas e frota. Em 1783, pelo Tratado de Paris, Londres reconhece a independência. E em 1787, a Constituição cria a república federalista, com separação de poderes.
+Em mil setecentos e setenta e três, na Festa do Chá de Boston, colonos lançaram ao mar o chá de navios ingleses, contra o monopólio da Companhia das Índias Orientais. Londres respondeu com as Leis Intoleráveis, que puniram Boston e restringiram o autogoverno colonial.
 
-Mas atenção aos limites, que a prova adora: a igualdade proclamada não incluía mulheres, indígenas nem africanos escravizados. A escravidão foi mantida e protegida, e o voto era restrito a homens brancos proprietários, em geral.
+Em quatro de julho de mil setecentos e setenta e seis, o Congresso Continental aprovou o documento de independência redigido principalmente por Thomas Jefferson. O texto afirmava direitos inalienáveis e o direito de abolir governos que os violassem.
 
-Ou seja, princípios universais com prática excludente. Washington e Jefferson, líderes da independência, eram fazendeiros escravistas. Queriam liberdade política e comercial sem transformar a estrutura social da colônia.
+A guerra durou até mil setecentos e oitenta e três, com ajuda decisiva da França, rival da Inglaterra, que forneceu dinheiro, armas, frota e tropas. Pelo Tratado de Paris, a Inglaterra reconheceu a independência dos Estados Unidos.
 
-As repercussões foram mundiais: inspirou a Revolução Francesa, a Inconfidência Mineira aqui no Brasil e, depois, as independências da América Latina. O pacto colonial mercantilista estava condenado.
+Em mil setecentos e oitenta e sete, a Constituição organizou o país como república federalista, com separação de poderes entre presidente, Congresso e Suprema Corte. Em mil setecentos e noventa e um, as dez primeiras emendas garantiram liberdades como expressão e religião.
 
-Um personagem decisivo foi Thomas Paine, com o panfleto Senso Comum, em 1776. Ele traduziu a filosofia iluminista para a linguagem comum e atacou a própria ideia de monarquia hereditária. Vendeu centenas de milhares de cópias nas colônias.
+Os limites desse nascimento são essenciais. A escravidão foi mantida e protegida, mulheres não votavam e o voto masculino era restrito, em geral, a proprietários brancos. A igualdade proclamada convivia com exclusões profundas.
 
-Isso mostra o papel da imprensa: jornais, panfletos e assembleias formaram uma esfera pública discutindo direitos e impostos. Primeiro os colonos se convenceram de que eram um povo com direitos, depois pegaram em armas.
+No século dezenove, o norte industrializou-se com trabalho assalariado, cidades e ferrovias. O sul permaneceu agrário e exportador de algodão, dependente do trabalho escravizado. A disputa decisiva era a expansão da escravidão para os novos territórios do oeste.
 
-E repare na sequência da crise: Guerra dos Sete Anos, impostos, protestos, Festa do Chá, Leis Intoleráveis, congressos continentais, guerra e só então a Declaração. A independência não foi o plano inicial; foi o resultado de uma escalada.
+Em mil oitocentos e sessenta, a vitória de Abraham Lincoln, contrário a essa expansão, levou estados sulistas a se separarem e formarem os Estados Confederados da América. Em abril do ano seguinte, o ataque ao Forte Sumter deu início à guerra.
 
-No começo, os colonos pediam apenas os direitos de ingleses: representação e fim dos impostos abusivos. Foi a intransigência de Londres que transformou uma disputa fiscal numa revolução política completa.
+Em mil oitocentos e sessenta e três, a Proclamação de Emancipação libertou os escravizados nos estados rebeldes e deu à guerra um objetivo abolicionista. No mesmo ano, a vitória da União em Gettysburg marcou a virada militar do conflito.
 
-Outra comparação que cai em prova: nos Estados Unidos, a independência manteve a unidade das treze colônias numa federação. Na América Espanhola, décadas depois, o território se fragmentou em vários países. E no Brasil, a independência foi conduzida pelo próprio príncipe herdeiro português.
+Em mil oitocentos e sessenta e cinco, o general confederado Robert Lee rendeu-se em Appomattox, Lincoln foi assassinado dias depois e a décima terceira emenda aboliu a escravidão em todo o país, ao custo de mais de seiscentos mil mortos.
 
-Três caminhos diferentes saindo do mesmo sistema colonial em crise. Quem compara os três modelos costuma resolver as questões mais difíceis de História da América no ENEM.
+Vale observar o papel das ideias iluministas nesse processo, sem exagerar nem diminuir sua importância. Os colonos não romperam com a Inglaterra apenas por leitura de livros: havia interesses comerciais, impostos e disputas por terras e cargos. Mas a linguagem dos direitos naturais deu forma universal a uma reivindicação particular, e essa linguagem escapou ao controle de seus autores. Nas décadas seguintes, mulheres, pessoas escravizadas e povos indígenas usariam as mesmas palavras de liberdade e igualdade para contestar a própria exclusão, como veremos na parte avançada deste tópico.
 
-Para fechar, o mapa de reflexos: direitos naturais e resistência, Locke; separação de poderes, Montesquieu; soberania popular, Rousseau; tolerância, Voltaire. Declaração em 1776, reconhecimento em 1783, Constituição em 1787.
+Também é importante perceber a diferença entre independência política e transformação social. A ruptura de 1776 mudou quem governava e em nome de quais princípios, mas preservou a propriedade escravista, a hierarquia de gênero e a expansão sobre terras indígenas. Por isso, historiadores debatem se o episódio deve ser chamado de revolução: houve mudança profunda de regime e de ideias, sem uma redistribuição ampla de poder e riqueza dentro da sociedade colonial que se tornava país.
 
-E fica a lição maior da aula: ideias têm consequências. Direitos naturais, contrato social e separação de poderes saíram dos livros de filosofia e viraram constituição, república e linguagem política do mundo inteiro.
-
-E a pegadinha final: independência dos Estados Unidos não aboliu a escravidão nem criou democracia ampla. Criou a primeira república moderna baseada em constituição escrita, com todas as contradições do seu tempo.
+Para fechar, guarde a sequência central. Mil setecentos e setenta e seis marca a independência, mil setecentos e oitenta e sete a Constituição, mil oitocentos e sessenta e um o início da Guerra de Secessão e mil oitocentos e sessenta e cinco a abolição. Quem domina essas datas e o contraste entre norte e sul situa qualquer documento do período.

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O lema recusava impostos decididos sem representantes coloniais, aplicando a ideia lockeana de governo por consentimento.",
+      "id": "int-1",
+      "options": [
+        "Os colonos recusavam qualquer imposto, inclusive os locais",
+        "Os colonos recusavam impostos decididos sem sua representação",
+        "Os colonos queriam eleger o rei da Inglaterra",
+        "Os colonos pediam impostos maiores sobre o chá"
+      ],
+      "prompt": "O que expressava o lema sem representação, não há tributação?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "documento de 1776 que rompeu com a Inglaterra",
+          "term": "Declaração de Independência"
+        },
+        {
+          "meaning": "república federalista com separação de poderes, de 1787",
+          "term": "Constituição dos EUA"
+        },
+        {
+          "meaning": "medida de 1863 que libertou escravizados nos estados rebeldes",
+          "term": "Proclamação de Emancipação"
+        },
+        {
+          "meaning": "emenda de 1865 que aboliu a escravidão no país",
+          "term": "13ª Emenda"
+        },
+        {
+          "meaning": "estados sulistas separados da União em 1860 e 1861",
+          "term": "Estados Confederados"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A escravidão foi mantida e protegida após 1776, sendo abolida apenas em 1865.",
+          "isTrue": false,
+          "text": "A independência dos EUA aboliu a escravidão em 1776."
+        },
+        {
+          "explanation": "A França forneceu dinheiro, armas, frota e tropas aos colonos contra a Inglaterra.",
+          "isTrue": true,
+          "text": "A França ajudou decisivamente os colonos na guerra de independência."
+        },
+        {
+          "explanation": "O objetivo inicial declarado de Lincoln era preservar a União; a emancipação veio em 1863.",
+          "isTrue": false,
+          "text": "Lincoln iniciou a guerra, em 1861, já com o objetivo declarado de abolir a escravidão."
+        },
+        {
+          "explanation": "A disputa sobre levar a escravidão aos novos territórios opôs norte e sul até a secessão.",
+          "isTrue": true,
+          "text": "A expansão da escravidão para o oeste foi a disputa central antes da Guerra de Secessão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

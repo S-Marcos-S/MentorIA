@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Petição de Direito, de 1628, foi apresentada pelo Parlamento a Carlos I contra impostos sem consentimento e prisões arbitrárias.",
+      "id": "int-1",
+      "options": [
+        "O Bill of Rights, aceito por Guilherme e Maria",
+        "A Petição de Direito, apresentada a Carlos I",
+        "Os Atos de Navegação de Cromwell",
+        "A restauração de Carlos II"
+      ],
+      "prompt": "Qual documento, de 1628, protestou contra impostos sem consentimento do Parlamento?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "monarca absoluto por vontade de Deus, sem prestar contas",
+          "term": "Direito divino"
+        },
+        {
+          "meaning": "burgueses puritanos que lutaram pelo Parlamento na Guerra Civil",
+          "term": "Cabeças redondas"
+        },
+        {
+          "meaning": "medidas de Cromwell que reservaram o comércio a navios ingleses",
+          "term": "Atos de Navegação"
+        },
+        {
+          "meaning": "volta de Carlos II ao trono em 1660",
+          "term": "Restauração"
+        },
+        {
+          "meaning": "documento de 1689 que submeteu o rei ao Parlamento",
+          "term": "Bill of Rights"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os cavaleiros defendiam o rei; os cabeças redondas lutavam pelo Parlamento.",
+          "isTrue": false,
+          "text": "Na Guerra Civil, os cavaleiros eram os burgueses puritanos do Parlamento."
+        },
+        {
+          "explanation": "Carlos I foi julgado e decapitado em 1649, ao fim da Guerra Civil.",
+          "isTrue": true,
+          "text": "Carlos I foi executado em 1649, após a vitória do Parlamento."
+        },
+        {
+          "explanation": "Quem tentou restaurar o catolicismo foi Jaime II, décadas depois, na crise que levou à Gloriosa.",
+          "isTrue": false,
+          "text": "Cromwell tentou restaurar o catolicismo na Inglaterra."
+        },
+        {
+          "explanation": "Guilherme e Maria assumiram aceitando o Bill of Rights, que limitou o poder real.",
+          "isTrue": true,
+          "text": "Após 1688, o rei passou a reinar submetido ao Parlamento."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

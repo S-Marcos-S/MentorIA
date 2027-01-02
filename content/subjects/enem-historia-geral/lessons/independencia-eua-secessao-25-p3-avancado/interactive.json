@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os documentos secessionistas colocam a defesa da escravidão no centro; tarifas e direitos dos estados eram tensões subordinadas.",
+      "id": "int-1",
+      "options": [
+        "Apenas tarifas alfandegárias",
+        "A defesa e a expansão da escravidão",
+        "O desejo sulista de abolir a escravidão",
+        "A invasão inglesa dos estados do sul"
+      ],
+      "prompt": "Segundo os documentos dos próprios secessionistas, qual foi a causa central da separação?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "exigência de direitos políticos das mulheres, em 1848",
+          "term": "Seneca Falls"
+        },
+        {
+          "meaning": "remoção forçada de indígenas para abrir espaço a plantações",
+          "term": "Trilha das Lágrimas"
+        },
+        {
+          "meaning": "segregação racial legal até a década de 1960",
+          "term": "Leis Jim Crow"
+        },
+        {
+          "meaning": "narrativa que minimiza a escravidão nas causas da guerra",
+          "term": "Causa Perdida"
+        },
+        {
+          "meaning": "reorganização do sul e cidadania dos libertos após 1865",
+          "term": "Reconstrução"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A segregação Jim Crow vigorou até o movimento dos direitos civis, na década de 1960.",
+          "isTrue": false,
+          "text": "A abolição de 1865 encerrou a desigualdade racial nos Estados Unidos."
+        },
+        {
+          "explanation": "Fugas em massa e lideranças como Frederick Douglass pressionaram pela emancipação.",
+          "isTrue": true,
+          "text": "Pessoas escravizadas atuaram politicamente durante a guerra civil."
+        },
+        {
+          "explanation": "Os documentos de secessão centram-se na defesa da escravidão.",
+          "isTrue": false,
+          "text": "Os secessionistas declararam separar-se apenas por causa de tarifas."
+        },
+        {
+          "explanation": "Confederados fundaram colônias no interior paulista, origem da cidade de Americana.",
+          "isTrue": true,
+          "text": "Após 1865, confederados emigraram para o Brasil, onde a escravidão ainda era legal."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

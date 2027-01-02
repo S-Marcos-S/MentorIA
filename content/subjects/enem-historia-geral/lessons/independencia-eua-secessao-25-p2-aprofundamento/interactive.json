@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Cada estado tinha igual representação no Senado, logo o equilíbrio entre livres e escravistas decidia o controle do Congresso.",
+      "id": "int-1",
+      "options": [
+        "Porque os territórios eram todos desabitados",
+        "Porque a Inglaterra exigia essa decisão",
+        "Porque o equilíbrio entre estados livres e escravistas decidia o Senado",
+        "Porque o sul controlava a marinha do país"
+      ],
+      "prompt": "Por que a entrada de cada novo estado gerava tanta disputa?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "missão de ocupar o continente até o Pacífico",
+          "term": "Destino Manifesto"
+        },
+        {
+          "meaning": "rejeição a novas colonizações europeias nas Américas, em 1823",
+          "term": "Doutrina Monroe"
+        },
+        {
+          "meaning": "acordo de 1820 pelo equilíbrio no Senado",
+          "term": "Compromisso do Missouri"
+        },
+        {
+          "meaning": "bloqueio e estrangulamento econômico da Confederação",
+          "term": "Plano Anaconda"
+        },
+        {
+          "meaning": "rendição de Lee em abril de 1865",
+          "term": "Appomattox"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Lincoln opunha-se à expansão da escravidão; a emancipação veio em 1863, durante a guerra.",
+          "isTrue": false,
+          "text": "Lincoln foi eleito em 1860 defendendo a abolição imediata da escravidão em todo o país."
+        },
+        {
+          "explanation": "Ela valia para os estados rebeldes; a abolição completa veio com a 13ª Emenda, em 1865.",
+          "isTrue": false,
+          "text": "A Proclamação de Emancipação libertou todos os escravizados do país em 1863."
+        },
+        {
+          "explanation": "A doutrina reservava as Américas à influência dos Estados Unidos.",
+          "isTrue": true,
+          "text": "A Doutrina Monroe servia também para proteger a área de influência norte-americana."
+        },
+        {
+          "explanation": "A expansão foi acompanhada de expulsão e extermínio de povos indígenas.",
+          "isTrue": true,
+          "text": "A expansão para o oeste envolveu violência contra povos indígenas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

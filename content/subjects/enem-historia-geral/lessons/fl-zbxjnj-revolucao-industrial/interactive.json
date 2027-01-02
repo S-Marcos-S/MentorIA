@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A primeira fase, na Inglaterra do século XVIII, combinou têxtil de algodão, carvão e vapor; eletricidade, petróleo e linha de montagem são posteriores.",
+      "id": "int-1",
+      "options": [
+        "A produção artesanal doméstica, sem uso de máquinas",
+        "A mecanização da indústria têxtil e a máquina a vapor, a partir da Inglaterra",
+        "A eletricidade e o petróleo como fontes principais de energia",
+        "A linha de montagem de automóveis nas fábricas"
+      ],
+      "prompt": "O que caracteriza a Revolução Industrial em sua primeira fase?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "privatização das terras comunais que expulsou camponeses e liberou mão de obra",
+          "term": "Cercamentos"
+        },
+        {
+          "meaning": "concentração de máquinas e trabalhadores sob disciplina do relógio",
+          "term": "Sistema fabril"
+        },
+        {
+          "meaning": "classe que vende a força de trabalho por salário",
+          "term": "Proletariado"
+        },
+        {
+          "meaning": "não intervenção do Estado na economia",
+          "term": "Laissez-faire"
+        },
+        {
+          "meaning": "produção comandada por máquinas movidas a vapor",
+          "term": "Maquinofatura"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O pioneirismo combinou cercamentos, capital, carvão e ferro, colônias e Estado burguês.",
+          "isTrue": false,
+          "text": "A Inglaterra foi pioneira por um único motivo: a abundância de carvão."
+        },
+        {
+          "explanation": "A privatização das terras comunais empurrou famílias para as cidades industriais.",
+          "isTrue": true,
+          "text": "Os cercamentos expulsaram camponeses e ajudaram a formar a mão de obra fabril."
+        },
+        {
+          "explanation": "No curto prazo piorou, com jornadas longas e cidades insalubres.",
+          "isTrue": false,
+          "text": "A vida dos trabalhadores melhorou de imediato com as fábricas."
+        },
+        {
+          "explanation": "A segunda fase, no século XIX, trocou as bases técnicas da produção.",
+          "isTrue": true,
+          "text": "Eletricidade e petróleo marcam a segunda fase da industrialização."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

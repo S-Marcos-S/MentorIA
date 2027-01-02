@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Hill leu o processo como revolução burguesa e destacou os radicais derrotados.",
+      "id": "int-1",
+      "options": [
+        "Revolução burguesa com radicais derrotados",
+        "Golpe católico contra o Parlamento",
+        "Revolução socialista dos Cavadores",
+        "Simples troca de dinastia"
+      ],
+      "prompt": "Como Christopher Hill interpretou as Revoluções Inglesas?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "crise política e religiosa sem projeto burguês unificado",
+          "term": "Revisionistas"
+        },
+        {
+          "meaning": "Inglaterra, Escócia e Irlanda sob a mesma Coroa",
+          "term": "Três reinos"
+        },
+        {
+          "meaning": "guerra irlandesa da Gloriosa, em 1690",
+          "term": "Batalha do Boyne"
+        },
+        {
+          "meaning": "crédito público com garantia parlamentar desde 1694",
+          "term": "Banco da Inglaterra"
+        },
+        {
+          "meaning": "atribuir democracia plena ao arranjo de 1689",
+          "term": "Anacronismo"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Em 1689 o rei foi mantido e limitado; em 1789 a monarquia francesa caiu.",
+          "isTrue": false,
+          "text": "Em 1689, como em 1789, a monarquia foi derrubada."
+        },
+        {
+          "explanation": "Mulheres, católicos, ateus e pobres sem propriedade ficaram fora.",
+          "isTrue": false,
+          "text": "O arranjo de 1689 incluiu todos os habitantes nos direitos políticos."
+        },
+        {
+          "explanation": "A revolta escocesa forçou a convocação do Parlamento inglês em 1640.",
+          "isTrue": true,
+          "text": "A Escócia teve papel causal na abertura da crise inglesa."
+        },
+        {
+          "explanation": "Colonistas invocaram consentimento contra impostos sem representação.",
+          "isTrue": true,
+          "text": "A linguagem do consentimento ligou 1689 à crise colonial americana."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
