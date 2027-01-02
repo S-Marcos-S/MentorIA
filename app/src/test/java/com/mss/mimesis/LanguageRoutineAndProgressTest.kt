@@ -279,6 +279,7 @@ class LanguageRoutineAndProgressTest {
             lessons = mapOf(
                 "l1" to LessonProgress(
                     lessonId = "l1",
+                    subjectId = "enem-matematica",
                     manuallyCompleted = true,
                     completedAtMillis = completedAt,
                 ),
