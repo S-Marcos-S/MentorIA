@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Doenças europeias encontraram populações sem imunidade prévia e causaram epidemias devastadoras.",
+      "id": "int-1",
+      "options": [
+        "Guerras entre povos americanos",
+        "Mudança do clima",
+        "Epidemias de doenças europeias sem imunidade prévia",
+        "Falta de agricultura na América"
+      ],
+      "prompt": "Uma região americana perde a maior parte da população em um século após o contato, com epidemias recorrentes. Qual foi o principal vetor dessa queda?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "transferência de espécies e doenças entre hemisférios",
+          "term": "Troca colombiana"
+        },
+        {
+          "meaning": "deportação forçada de africanos escravizados",
+          "term": "Tráfico atlântico"
+        },
+        {
+          "meaning": "denunciou as atrocidades da conquista",
+          "term": "Las Casas"
+        },
+        {
+          "meaning": "sistema global articulado pelo Atlântico",
+          "term": "Economia-mundo"
+        },
+        {
+          "meaning": "crítica à narrativa centrada na Europa",
+          "term": "Eurocentrismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os custos recaíram sobre americanos e africanos, enquanto a Europa acumulava riqueza.",
+          "isTrue": false,
+          "text": "A troca colombiana beneficiou todos os povos por igual."
+        },
+        {
+          "explanation": "Varíola, sarampo e gripe foram o principal vetor de mortalidade.",
+          "isTrue": true,
+          "text": "As doenças foram decisivas na queda da população indígena."
+        },
+        {
+          "explanation": "Houve guerras, fugas, rebeliões e preservação cultural permanentes.",
+          "isTrue": false,
+          "text": "Os indígenas aceitaram passivamente a dominação."
+        },
+        {
+          "explanation": "Las Casas denunciou massacres já no século XVI.",
+          "isTrue": false,
+          "text": "Ninguém na época contestou a violência da conquista."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

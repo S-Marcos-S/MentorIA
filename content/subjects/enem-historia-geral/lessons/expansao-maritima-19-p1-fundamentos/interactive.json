@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Comprar especiarias direto nas Índias eliminava intermediários e aumentava o lucro.",
+      "id": "int-1",
+      "options": [
+        "Fugir das guerras europeias",
+        "Comprar especiarias na fonte, sem intermediários",
+        "Encontrar terras para plantar trigo",
+        "Escapar dos impostos da Igreja"
+      ],
+      "prompt": "Um mercador reclama que a pimenta encarece a cada intermediário entre a Índia e a Europa. Qual era a solução buscada pelas frotas ibéricas?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "embarcação leve que navegava contra o vento",
+          "term": "Caravela"
+        },
+        {
+          "meaning": "instrumento que indica o norte",
+          "term": "Bússola"
+        },
+        {
+          "meaning": "media a altura dos astros para estimar a latitude",
+          "term": "Astrolábio"
+        },
+        {
+          "meaning": "mapas detalhados das costas e dos portos",
+          "term": "Portulanos"
+        },
+        {
+          "meaning": "cidade africana conquistada em 1415",
+          "term": "Ceuta"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Portugal navegava desde 1415; a queda da cidade, em 1453, apenas reforçou o processo.",
+          "isTrue": false,
+          "text": "A expansão portuguesa começou por causa da queda de Constantinopla."
+        },
+        {
+          "explanation": "Centralização, posição atlântica, burguesia e tradição náutica se combinaram.",
+          "isTrue": true,
+          "text": "O pioneirismo português resultou de vários fatores combinados."
+        },
+        {
+          "explanation": "Havia financiamento da Coroa, interesse mercantil e cálculo de lucro.",
+          "isTrue": false,
+          "text": "As viagens foram obra apenas do espírito aventureiro dos marinheiros."
+        },
+        {
+          "explanation": "Bússola e astronomia circularam entre China, mundo islâmico e Europa.",
+          "isTrue": false,
+          "text": "Toda a tecnologia náutica foi inventada pelos europeus sozinhos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

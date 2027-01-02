@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Trabalho em rodízio para o Estado, com sustento dos depósitos, é a mit'a inca.",
+      "id": "int-1",
+      "options": [
+        "Tributo asteca em mantas",
+        "Mit'a inca",
+        "Calendário maia",
+        "Guerra florida"
+      ],
+      "prompt": "Famílias são convocadas por alguns meses para construir estradas e terraços, recebendo comida dos depósitos do Estado. Que obrigação é essa?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "calendário ritual de 260 dias",
+          "term": "Tzolkin"
+        },
+        {
+          "meaning": "tributo em trabalho em rodízio",
+          "term": "Mit'a"
+        },
+        {
+          "meaning": "cordões com nós para registrar números",
+          "term": "Quipus"
+        },
+        {
+          "meaning": "combates para capturar prisioneiros",
+          "term": "Guerras floridas"
+        },
+        {
+          "meaning": "mensageiros corredores incas",
+          "term": "Chasquis"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A escrita hieroglífica completa é maia; incas registravam números nos quipus.",
+          "isTrue": false,
+          "text": "Os incas escreviam com hieróglifos como os maias."
+        },
+        {
+          "explanation": "O sangue das vítimas, na crença mexica, alimentava o Sol e mantinha o mundo.",
+          "isTrue": true,
+          "text": "Para os astecas, o sacrifício mantinha o Sol em movimento."
+        },
+        {
+          "explanation": "Astecas cobravam produtos e serviços; incas, trabalho. Não havia moeda cunhada.",
+          "isTrue": false,
+          "text": "Astecas e incas cobravam impostos em moedas de ouro."
+        },
+        {
+          "explanation": "Observação do céu, zero e escrita mostram conhecimento sistemático maia.",
+          "isTrue": true,
+          "text": "Os maias desenvolveram astronomia e matemática avançadas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

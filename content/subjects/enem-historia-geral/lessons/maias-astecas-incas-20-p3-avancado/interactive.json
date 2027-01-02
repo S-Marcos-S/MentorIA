@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "Aliados indígenas, doenças, divisões internas e armas europeias atuaram juntos.",
+      "id": "int-1",
+      "options": [
+        "Apenas armas de fogo",
+        "Apenas coragem espanhola",
+        "Apenas terremotos",
+        "Aliados, doenças, divisões e armas"
+      ],
+      "prompt": "Qual conjunto explica melhor a queda rápida dos impérios asteca e inca?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "tomou Tenochtitlán com aliados em 1521",
+          "term": "Cortés"
+        },
+        {
+          "meaning": "capturou Atahualpa em Cajamarca",
+          "term": "Pizarro"
+        },
+        {
+          "meaning": "defendeu os indígenas em Valladolid",
+          "term": "Las Casas"
+        },
+        {
+          "meaning": "doença que devastou populações sem imunidade",
+          "term": "Varíola"
+        },
+        {
+          "meaning": "povo aliado dos espanhóis contra os mexicas",
+          "term": "Tlaxcaltecas"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O exército do cerco era majoritariamente indígena, com tlaxcaltecas e outros aliados.",
+          "isTrue": false,
+          "text": "Algumas centenas de espanhóis venceram sozinhos, sem aliados indígenas."
+        },
+        {
+          "explanation": "A varíola matou multidões e lideranças antes e durante o cerco de Tenochtitlán.",
+          "isTrue": true,
+          "text": "A varíola foi decisiva na queda de Tenochtitlán."
+        },
+        {
+          "explanation": "Descendentes e línguas maias, quéchuas, aimarás e nahuas seguem vivos.",
+          "isTrue": false,
+          "text": "Maias, quéchuas e nahuas desapareceram por completo."
+        },
+        {
+          "explanation": "Sem império único, a dominação das cidades maias estendeu-se até 1697.",
+          "isTrue": true,
+          "text": "A conquista das terras maias durou mais de um século."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

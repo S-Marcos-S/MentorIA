@@ -1,44 +1,37 @@
-# Aula em Voz — Absolutismo, Mercantilismo e Expansão Marítima
-
-- Matéria: História Geral
-- Tema: Absolutismo, Mercantilismo e Expansão Marítima
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 18.1 - Absolutismo e Mercantilismo - Fundamentos
 
 ## Roteiro / transcrição
 
-Hoje a gente vai montar uma engrenagem com três peças: absolutismo, mercantilismo e expansão marítima. Se você entender como uma peça move a outra, metade da Idade Moderna fica fácil. Começando pela política: o absolutismo é o rei concentrando todos os poderes do Estado, sem parlamento para limitar.
+Imagine um comerciante europeu por volta do ano mil e duzentos, atravessando poucos quilômetros de estrada. A cada ponte, feudo ou cidade, ele pagava um pedágio diferente, usava outra moeda e obedecia a outro senhor, com leis próprias. Não existia um país unificado: o poder estava espalhado entre reis fracos, nobres, bispos e cidades.
 
-E não era só força bruta, tinha justificativa teórica. O direito divino dos reis dizia que o monarca governava por vontade de Deus. Bossuet defendia isso, e Hobbes, no Leviatã, argumentava que só um soberano forte evitava a guerra de todos contra todos.
+Três séculos depois, esse mesmo comerciante encontraria outro cenário: um rei com exército permanente, funcionários cobrando impostos em todo o território, uma moeda oficial e leis válidas para o reino inteiro. Entre essas duas cenas está a formação dos Estados nacionais modernos e, com eles, o absolutismo e o mercantilismo.
 
-O símbolo máximo é Luís XIV, o Rei Sol da França, com a frase famosa: o Estado sou eu. Ele governava de Versalhes, com a nobreza presa à corte, gastando fortuna em cerimônia. Só que exército permanente, guerra e luxo custam caro. Quem pagava a conta?
+O ponto de partida é a crise do feudalismo. A partir do século quatorze, guerras, peste e revoltas camponesas enfraqueceram os senhores feudais, enquanto as cidades e o comércio voltavam a crescer. Nesse vazio de poder, os reis retomaram autoridade, criando impostos permanentes, burocracias de funcionários e exércitos pagos pelo Estado.
 
-Aí entra a segunda peça, o mercantilismo: a política econômica do Estado absolutista. A ideia era acumular ouro e prata, o metalismo, exportar mais do que importar, taxar produto estrangeiro e proteger as manufaturas do reino. Tudo com intervenção pesada do Estado.
+Portugal, após a Revolução de Avis, no fim do século quatorze, é considerado o primeiro Estado nacional centralizado da Europa. França, Inglaterra e Espanha seguiram caminho semelhante nos séculos quinze e dezesseis, unificando territórios e submetendo a nobreza.
 
-E cada país fez do seu jeito. A Espanha apostou na prata da América. A França de Colbert incentivou manufaturas. A Inglaterra protegeu o comércio e a navegação, com os Atos de Navegação de 1651. Nada de livre mercado: era monopólio e controle.
+A burguesia apoiou esse processo por interesse próprio. Leis, moeda, pesos e impostos unificados facilitavam o comércio, e um rei forte protegia estradas, portos e mercadores. Em troca, os burgueses emprestavam dinheiro à Coroa e pagavam os impostos que financiavam exército e burocracia.
 
-Para conseguir metal precioso e produtos valiosos, faltava a terceira peça: a expansão marítima. Portugal, primeiro Estado centralizado da Europa depois da Revolução de Avis, contornou a África e chegou à Índia com Vasco da Gama, em 1498.
+Era uma aliança de conveniência. O rei ganhava recursos para subjugar a nobreza. A burguesia ganhava ordem e proteção para lucrar, ainda sem participar do governo. Essa parceria explica boa parte da centralização política da Idade Moderna.
 
-E a Espanha, com Colombo em 1492, chegou à América. Dois anos depois, o Tratado de Tordesilhas dividiu o mundo entre os dois reinos ibéricos. Caravela, bússola, astrolábio e mapas melhores tornaram isso possível, junto com o financiamento dos reis e da burguesia.
+O resultado foi o absolutismo, forma de governo em que o rei concentra os poderes de fazer leis, governar, julgar e comandar o exército, sem uma constituição que o limite. Absolutismo não significa controle total da vida das pessoas, pois faltavam funcionários e estradas para alcançar cada aldeia. Significa que nenhuma instituição tinha o direito de limitar o soberano.
 
-O elo entre metrópole e colônia era o pacto colonial: a colônia só vendia para a metrópole e só comprava dela. O Brasil vendia açúcar e ouro barato e comprava manufatura cara de Portugal. A riqueza era transferida para o centro do império.
+Um poder assim precisava de justificativa. A mais antiga foi o direito divino dos reis, defendido por Jacques Bossuet, bispo francês do século dezessete. Para ele, o rei recebe a autoridade diretamente de Deus e só responde diante dele. Desobedecer ao rei seria, portanto, pecado.
 
-Esse sistema ligou o planeta inteiro: prata de Potosí, açúcar brasileiro, africanos escravizados levados para as plantações, especiarias da Ásia. É a acumulação primitiva de capital na Europa, mas também a devastação dos povos indígenas e o tráfico transatlântico.
+Outra justificativa, bem diferente, veio de Thomas Hobbes, no livro O Leviatã, de mil seiscentos e cinquenta e um. Para Hobbes, sem um poder comum, os homens viveriam em guerra de todos contra todos. Para escapar desse medo, eles entregariam sua liberdade a um soberano forte, em troca de segurança e ordem.
 
-E o sistema tinha contradições. Tanta prata espanhola entrou na Europa que gerou inflação. A burguesia enriqueceu com o comércio protegido, mas queria liberdade econômica e voz política. E as elites coloniais passaram a odiar o monopólio da metrópole.
+Note a diferença entre os dois pensadores. Em Bossuet, o poder desce de Deus. Em Hobbes, ele nasce de um acordo entre os homens. O resultado, porém, é o mesmo: um soberano sem limites. Antes deles, Jean Bodin já definia a soberania como poder perpétuo e indivisível do Estado.
 
-Um contraste importante para a prova: na Inglaterra, a Revolução Gloriosa de 1688 limitou o rei e fortaleceu o Parlamento. Na França, o absolutismo foi até o limite e só caiu em 1789. Dois caminhos bem diferentes saindo do mesmo sistema.
+Na economia, o Estado absolutista praticou o mercantilismo. Não era uma teoria única e organizada, mas um conjunto de práticas adotadas entre os séculos quinze e dezoito para enriquecer o reino e financiar exércitos, burocracia e guerras.
 
-Pegadinha clássica: mercantilismo não é capitalismo liberal, é o oposto, com Estado intervindo em tudo. E outra: o rei absolutista não fazia literalmente tudo sozinho; ele negociava com nobres, clero e burguesia, de quem dependia para cobrar impostos.
+O primeiro princípio era o metalismo: a riqueza de um país era medida pela quantidade de ouro e prata acumulados. O segundo era a balança comercial favorável: exportar mais do que importar, para o saldo entrar em metais preciosos.
 
-Também não explique a expansão marítima por um motivo só. Especiarias pesaram, mas também pesaram a centralização dos Estados, o desejo de expandir a fé cristã e a tecnologia náutica. A prova adora cobrar esse conjunto de causas.
+O terceiro princípio era o protecionismo alfandegário: taxar produtos estrangeiros para proteger a produção nacional. O quarto era o incentivo às manufaturas, fabricando em casa o que antes se comprava fora.
 
-Resumindo a engrenagem: o rei forte precisava de dinheiro, o mercantilismo organizava a economia para gerar esse dinheiro, e as navegações buscavam riqueza e colônias pelo mundo. Política, economia e oceanos, tudo conectado.
+O quinto princípio era o pacto colonial. A colônia só podia vender seus produtos para a metrópole e só comprar dela. Assim, a metrópole garantia matéria-prima barata, mercado cativo para seus manufaturados e o monopólio do comércio colonial. É essa lógica que explica a colonização da América, inclusive a do Brasil.
 
-E quando essa engrenagem começou a ranger, no século XVIII, surgiram o liberalismo, o Iluminismo e as independências na América. Mas isso é assunto das próximas aulas. Por hoje, guarde o circuito: poder, ouro e navios.
+Para a prova, alguns cuidados importam. Mercantilismo não é capitalismo liberal: são opostos. O mercantilismo defende intervenção do Estado, monopólios e protecionismo. O liberalismo, que surge como crítica a ele, defende livre comércio e mínima intervenção.
 
-Um exemplo que amarra tudo é a prata de Potosí: saía dos Andes, cruzava o Atlântico nas frotas espanholas, chegava a Sevilha e logo pagava banqueiros e tecidos estrangeiros. A Espanha tinha o tesouro, mas não tinha produção própria, e a riqueza vazava para quem manufaturava e comerciava.
+Também não confunda absolutismo com ditadura moderna. O rei absolutista tinha poder enorme no papel, mas limitado na prática pela distância, pelos costumes e pela falta de funcionários. E a burguesia, no início, foi aliada do rei, não inimiga.
 
-Enquanto isso, Inglaterra e Holanda, sem minas na América, enriqueceram navegando, comerciando e produzindo. Não por acaso, foram elas que lideraram a transição para o capitalismo industrial no século seguinte. Acumular metal, sozinho, não desenvolve economia nenhuma.
-
-Se cair um texto de Bossuet, é direito divino. Se cair proibição de manufatura na colônia, é pacto colonial. Se cair Tordesilhas, é a divisão ibérica do mundo. Com esses três reflexos, você resolve a maioria das questões do tema.
+Por fim, guarde as teorias. Texto que atribui o poder do rei a Deus indica Bossuet e o direito divino. Texto que fala em contrato e medo da guerra de todos contra todos indica Hobbes. Com esses fundamentos, os casos da França, da Inglaterra e das colônias ficam muito mais fáceis de entender.

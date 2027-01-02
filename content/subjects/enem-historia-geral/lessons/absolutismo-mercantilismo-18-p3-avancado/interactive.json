@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A divisão em ordens com privilégios de nascimento e injustiça tributária é marca do Antigo Regime.",
+      "id": "int-1",
+      "options": [
+        "Igualdade civil plena",
+        "Sociedade de ordens do Antigo Regime",
+        "Monarquia parlamentar inglesa",
+        "Livre comércio mercantilista"
+      ],
+      "prompt": "Na França de 1789, clero e nobreza eram privilegiados e o Terceiro Estado pagava a maior parte dos impostos. Essa situação expressa:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "livre comércio e governo limitado",
+          "term": "Liberalismo"
+        },
+        {
+          "meaning": "reformas modernizadoras sem limitar o rei",
+          "term": "Despotismo ilustrado"
+        },
+        {
+          "meaning": "poder emana do povo, segundo Rousseau",
+          "term": "Soberania popular"
+        },
+        {
+          "meaning": "proposta de Montesquieu contra a concentração",
+          "term": "Separação dos poderes"
+        },
+        {
+          "meaning": "absolutismo, privilégios e mercantilismo",
+          "term": "Antigo Regime"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Crise fiscal, privilégios, fome e interesses burgueses e coloniais somaram-se às ideias.",
+          "isTrue": false,
+          "text": "A crise do absolutismo se explica apenas pelas ideias iluministas."
+        },
+        {
+          "explanation": "Em A riqueza das nações, defendeu produção e comércio livres como fonte de riqueza.",
+          "isTrue": true,
+          "text": "Adam Smith criticou monopólios e protecionismo mercantilistas."
+        },
+        {
+          "explanation": "O voto era restrito a proprietários; a igualdade era civil, não política plena.",
+          "isTrue": false,
+          "text": "O liberalismo do século XVIII já garantia voto a mulheres e pobres."
+        },
+        {
+          "explanation": "Ele modernizava a administração preservando o poder absoluto.",
+          "isTrue": false,
+          "text": "O despotismo ilustrado limitou o rei por uma constituição."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

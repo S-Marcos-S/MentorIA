@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Dias contornou a África em 1488, provando que o Índico era alcançável por mar.",
+      "id": "int-1",
+      "options": [
+        "Bartolomeu Dias, contornando a África",
+        "Colombo, cruzando o Atlântico",
+        "Cabral, chegando ao Brasil",
+        "Magalhães, voltando ao mundo"
+      ],
+      "prompt": "Em 1488, um navegador provou que era possível alcançar o oceano Índico por mar. Quem foi e por qual caminho?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "chegou à Índia em 1498 pela rota do Cabo",
+          "term": "Vasco da Gama"
+        },
+        {
+          "meaning": "chegou ao Caribe em 1492 pelo ocidente",
+          "term": "Colombo"
+        },
+        {
+          "meaning": "dividiu as terras a descobrir em 1494",
+          "term": "Tordesilhas"
+        },
+        {
+          "meaning": "chegou ao Brasil em 1500",
+          "term": "Cabral"
+        },
+        {
+          "meaning": "descreveu a terra e os tupiniquins ao rei",
+          "term": "Caminha"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Colombo buscava as Índias pelo ocidente e subestimava a distância até a Ásia.",
+          "isTrue": false,
+          "text": "Colombo sabia que encontraria um continente novo."
+        },
+        {
+          "explanation": "A linha ficou a 370 léguas a oeste de Cabo Verde.",
+          "isTrue": true,
+          "text": "Tordesilhas dividiu as terras entre Portugal e Espanha."
+        },
+        {
+          "explanation": "Franceses, ingleses e holandeses contestaram o monopólio ibérico.",
+          "isTrue": false,
+          "text": "As outras potências europeias aceitaram a divisão de Tordesilhas."
+        },
+        {
+          "explanation": "A América era habitada havia milênios por povos diversos.",
+          "isTrue": false,
+          "text": "A América estava vazia quando os europeus chegaram."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

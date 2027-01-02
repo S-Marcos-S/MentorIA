@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Versalhes atraía a alta nobreza para junto do rei e a tornava dependente de favores, reduzindo seu poder regional.",
+      "id": "int-1",
+      "options": [
+        "Fortalecer a autonomia das províncias",
+        "Enfraquecer a nobreza, afastando-a de suas bases de poder",
+        "Abolir a monarquia francesa",
+        "Entregar o governo ao Parlamento"
+      ],
+      "prompt": "Ao transferir a corte para Versalhes e distribuir pensões e cargos aos nobres que ali viviam, Luís XIV buscava:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "mercantilismo industrial francês de Colbert",
+          "term": "Colbertismo"
+        },
+        {
+          "meaning": "reserva do transporte marítimo a navios ingleses",
+          "term": "Atos de Navegação"
+        },
+        {
+          "meaning": "documento de 1689 que limitou o rei inglês",
+          "term": "Bill of Rights"
+        },
+        {
+          "meaning": "funcionários reais nas províncias francesas",
+          "term": "Intendentes"
+        },
+        {
+          "meaning": "deposição de Jaime II em 1688",
+          "term": "Revolução Gloriosa"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela consolidou uma elite de proprietários no Parlamento, sem participação popular ampla.",
+          "isTrue": false,
+          "text": "A Revolução Gloriosa instaurou o voto universal na Inglaterra."
+        },
+        {
+          "explanation": "Reservar o transporte a navios ingleses ou de origem prejudicava a marinha mercante holandesa.",
+          "isTrue": true,
+          "text": "Os Atos de Navegação atingiam sobretudo os transportadores holandeses."
+        },
+        {
+          "explanation": "Espelhos, tapeçarias e sedas financiados pelo Estado marcam o colbertismo.",
+          "isTrue": true,
+          "text": "Colbert incentivou manufaturas francesas de artigos de luxo."
+        },
+        {
+          "explanation": "O pacto colonial as subordinava como fornecedoras baratas e mercado cativo.",
+          "isTrue": false,
+          "text": "As colônias eram parceiras livres de comércio das metrópoles."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

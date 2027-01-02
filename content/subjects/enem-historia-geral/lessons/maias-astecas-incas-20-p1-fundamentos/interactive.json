@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Cidades-Estado independentes, com reis próprios, são a marca política dos maias.",
+      "id": "int-1",
+      "options": [
+        "Astecas",
+        "Incas",
+        "Maias",
+        "Tríplice Aliança"
+      ],
+      "prompt": "Um texto descreve cidades com reis próprios que comerciam e guerreiam entre si, sem formar um império único. De qual povo se trata?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cidades-Estado e escrita hieroglífica",
+          "term": "Maias"
+        },
+        {
+          "meaning": "chinampas e império tributário",
+          "term": "Astecas"
+        },
+        {
+          "meaning": "terraços andinos e redistribuição",
+          "term": "Incas"
+        },
+        {
+          "meaning": "capital asteca no lago Texcoco",
+          "term": "Tenochtitlán"
+        },
+        {
+          "meaning": "capital inca nos Andes",
+          "term": "Cusco"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os maias nunca se unificaram num império; eram cidades-Estado independentes.",
+          "isTrue": false,
+          "text": "Os maias formaram um império único com capital em Tikal."
+        },
+        {
+          "explanation": "Os povos dominados mantinham chefes locais e pagavam tributos a Tenochtitlán.",
+          "isTrue": true,
+          "text": "No império asteca, povos vencidos pagavam tributos mantendo governantes locais."
+        },
+        {
+          "explanation": "A batata é andina e sustentava os incas; milho era a base mesoamericana.",
+          "isTrue": false,
+          "text": "A batata era a base alimentar dos astecas no lago Texcoco."
+        },
+        {
+          "explanation": "O Estado inca contava a população, organizava o trabalho e redistribuía estoques.",
+          "isTrue": true,
+          "text": "O Estado inca intervinha na vida local e redistribuía recursos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

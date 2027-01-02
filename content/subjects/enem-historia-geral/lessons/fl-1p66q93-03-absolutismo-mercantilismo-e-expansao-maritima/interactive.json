@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Moeda, leis e impostos unificados sob um rei forte marcam a formação dos Estados nacionais modernos.",
+      "id": "int-1",
+      "options": [
+        "Fragmentação feudal",
+        "Formação do Estado nacional centralizado",
+        "Servidão coletiva",
+        "Economia de subsistência"
+      ],
+      "prompt": "Um comerciante passa a usar uma só moeda, pagar impostos a um só rei e comerciar sob leis válidas em todo o reino. Esse processo corresponde a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "poder do rei vem de Deus, segundo Bossuet",
+          "term": "Direito divino"
+        },
+        {
+          "meaning": "riqueza medida por ouro e prata acumulados",
+          "term": "Metalismo"
+        },
+        {
+          "meaning": "exportar mais do que importar",
+          "term": "Balança favorável"
+        },
+        {
+          "meaning": "taxar produtos estrangeiros",
+          "term": "Protecionismo"
+        },
+        {
+          "meaning": "colônia só comercia com a metrópole",
+          "term": "Pacto colonial"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "São opostos: intervenção e monopólios contra livre comércio e mínima intervenção.",
+          "isTrue": false,
+          "text": "Mercantilismo e liberalismo defendem a mesma política econômica."
+        },
+        {
+          "explanation": "Leis, moeda e impostos unificados e proteção ao comércio interessavam à burguesia.",
+          "isTrue": true,
+          "text": "A burguesia apoiou a centralização monárquica nos séculos XV a XVII."
+        },
+        {
+          "explanation": "Faltavam funcionários e meios; o poder era enorme em teoria e limitado na prática.",
+          "isTrue": false,
+          "text": "O rei absolutista controlava cada detalhe da vida de todos os súditos."
+        },
+        {
+          "explanation": "Em O Leviatã, os homens entregam a liberdade para escapar da guerra de todos contra todos.",
+          "isTrue": true,
+          "text": "Para Hobbes, o soberano forte nasce de um contrato em troca de segurança."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
