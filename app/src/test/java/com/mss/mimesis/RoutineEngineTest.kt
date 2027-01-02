@@ -3,6 +3,7 @@ package com.mss.mimesis
 import com.mss.mimesis.data.model.LessonItem
 import com.mss.mimesis.data.model.RoutineMode
 import com.mss.mimesis.data.model.SubjectItem
+import com.mss.mimesis.data.model.TopicStudyMode
 import com.mss.mimesis.data.model.UserProgress
 import com.mss.mimesis.data.routine.RoutineEngine
 import org.junit.Assert.assertEquals
@@ -133,5 +134,49 @@ class RoutineEngineTest {
             day.entries.any { it.subjectId == "soc" }
         }
         assertTrue(matDays >= socDays)
+    }
+
+    @Test
+    fun `review topic counts questions only and shrinks the load`() {
+        val subjects = listOf(subject("mat", 30))
+        val progress = UserProgress()
+        val topics = RoutineEngine.topicsOf(subjects.first(), progress)
+        assertEquals(10, topics.size)
+        assertTrue(topics.all { it.reviewMinutes < it.studyMinutes })
+
+        val allStudy = RoutineEngine.loadsForSelection(
+            subjects,
+            RoutineEngine.selectLessons(
+                subjects, RoutineMode.FULL, emptyMap(), progress,
+            ),
+        )
+        val reviewModes = topics.associate {
+            "mat|${it.key}" to TopicStudyMode.REVIEW
+        }
+        val allReview = RoutineEngine.loadsForSelection(
+            subjects,
+            RoutineEngine.selectLessons(
+                subjects, RoutineMode.FULL, emptyMap(), progress,
+                reviewModes,
+            ),
+            reviewModes,
+        )
+        assertTrue(allReview.first().minutes < allStudy.first().minutes)
+        assertEquals(30, allReview.first().reviewLessonIds.size)
+        // Unmarked topics stay STUDY by default.
+        val oneReview = mapOf(
+            "mat|${topics.first().key}" to TopicStudyMode.REVIEW,
+        )
+        val mixed = RoutineEngine.loadsForSelection(
+            subjects,
+            RoutineEngine.selectLessons(
+                subjects, RoutineMode.FULL, emptyMap(), progress,
+                oneReview,
+            ),
+            oneReview,
+        )
+        assertEquals(3, mixed.first().reviewLessonIds.size)
+        assertTrue(mixed.first().minutes < allStudy.first().minutes)
+        assertTrue(mixed.first().minutes > allReview.first().minutes)
     }
 }

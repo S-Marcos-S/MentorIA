@@ -1,5 +1,4 @@
-# Novidades da versão 0.1.99
+# Novidades da versão 0.1.100
 
-- **Rotina de inglês**: escolha os dias da semana, edite o tempo de cada dia, defina um nível alvo opcional (A2 a C1) com previsão de chegada e veja na tela de hoje a aula do dia junto com a revisão de palavras dentro do seu tempo.
-- **Progresso corrigido e mapa anual**: abrir o aplicativo não conta mais como dia estudado — concluir pelo menos uma aula marca o dia; o mapa mensal agora navega por todos os meses do ano diferenciando estudo parcial (cor suave) e meta do dia cumprida (cor forte com concluído).
-- **Lembretes no seu horário**: receba um aviso tranquilo no horário escolhido para estudar, sem cobranças e sem notificar caso você já tenha estudado naquele dia.
+- **Criação da rotina em etapas**: objetivo em tela própria e, na tela de matérias, toque numa matéria para ver os temas dela ali dentro.
+- **Aprender ou Revisar**: cada tema vem marcado Aprender; troque para Revisar o que você já sabe — entra só com as questões, com menos tempo no cálculo da rotina. A carga mínima, a porcentagem e a grade se ajustam na hora, e dá para mudar depois em "Editar temas".

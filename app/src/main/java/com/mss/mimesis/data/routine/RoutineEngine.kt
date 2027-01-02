@@ -6,6 +6,7 @@ import com.mss.mimesis.data.model.RoutineMode
 import com.mss.mimesis.data.model.RoutinePlan
 import com.mss.mimesis.data.model.RoutineStatus
 import com.mss.mimesis.data.model.SubjectItem
+import com.mss.mimesis.data.model.TopicStudyMode
 import com.mss.mimesis.data.model.UserProgress
 import java.time.LocalDate
 import kotlin.math.ceil
@@ -52,7 +53,10 @@ object RoutineEngine {
         val subject: SubjectItem,
         /** Remaining selected lessons, pedagogical order. */
         val lessons: List<LessonItem>,
+        /** Effective minutes: review topics count questions only. */
         val minutes: Int,
+        /** Lessons whose topic is marked REVIEW (questions only). */
+        val reviewLessonIds: Set<String> = emptySet(),
     )
 
     enum class CapacityBand(val label: String) {
@@ -100,6 +104,8 @@ object RoutineEngine {
         val subjectName: String,
         val lessons: List<LessonItem>,
         val minutes: Int,
+        /** Lessons in this block that are questions-only review. */
+        val reviewLessonIds: Set<String> = emptySet(),
     )
 
     data class TodayPlan(
@@ -114,6 +120,73 @@ object RoutineEngine {
         val totalMinutes: Int,
         val plannedLessons: Int,
     )
+
+    // ---- topics: study vs review (prior knowledge) -------------------------
+
+    /** Cronograma topic key of a lesson (fallback: the lesson itself). */
+    fun topicKey(lesson: LessonItem): String =
+        lesson.curriculumTopicId ?: lesson.id
+
+    fun topicTitle(lesson: LessonItem): String =
+        lesson.curriculumTopicTitle ?: lesson.title
+            .replace(Regex("""^\d+(\.\d+)?\s*[-–—:]\s*"""), "").trim()
+
+    fun topicModeOf(
+        topicModes: Map<String, TopicStudyMode>,
+        lesson: LessonItem,
+    ): TopicStudyMode =
+        topicModes["${lesson.subjectId}|${topicKey(lesson)}"]
+            ?: TopicStudyMode.STUDY
+
+    /**
+     * Effective minutes of one lesson in the plan. STUDY = full lesson.
+     * REVIEW = questions only: ~1.5 min per question, capped at 60% of
+     * the full lesson so marking prior knowledge always shrinks the load.
+     */
+    fun lessonMinutes(lesson: LessonItem, mode: TopicStudyMode): Int {
+        val full = lesson.durationMinutes.coerceAtLeast(1)
+        if (mode == TopicStudyMode.STUDY) return full
+        val questions = if (lesson.questionCount > 0) {
+            ceil(lesson.questionCount * 1.5).toInt()
+        } else {
+            ceil(full * 0.35).toInt()
+        }
+        val cap = ceil(full * 0.6).toInt().coerceAtLeast(5)
+        return questions.coerceIn(5, cap)
+    }
+
+    data class TopicGroup(
+        val subjectId: String,
+        val key: String,
+        val title: String,
+        val lessons: List<LessonItem>,
+        val studyMinutes: Int,
+        val reviewMinutes: Int,
+    )
+
+    /** Remaining topics of a subject, pedagogical order (setup/edit UI). */
+    fun topicsOf(
+        subject: SubjectItem,
+        progress: UserProgress,
+    ): List<TopicGroup> {
+        val skipped = progress.skippedLessonIds.toSet()
+        val remaining = subject.lessons.sortedBy { it.order }
+            .filter { !isDone(progress, it.id) && it.id !in skipped }
+        return remaining.groupBy { topicKey(it) }.values.map { lessons ->
+            TopicGroup(
+                subjectId = subject.id,
+                key = topicKey(lessons.first()),
+                title = topicTitle(lessons.first()),
+                lessons = lessons,
+                studyMinutes = lessons.sumOf {
+                    lessonMinutes(it, TopicStudyMode.STUDY)
+                },
+                reviewMinutes = lessons.sumOf {
+                    lessonMinutes(it, TopicStudyMode.REVIEW)
+                },
+            )
+        }
+    }
 
     // ---- content selection -------------------------------------------------
 
@@ -131,6 +204,7 @@ object RoutineEngine {
         mode: RoutineMode,
         weights: Map<String, Int>,
         progress: UserProgress,
+        topicModes: Map<String, TopicStudyMode> = emptyMap(),
     ): Map<String, List<LessonItem>> {
         val skipped = progress.skippedLessonIds.toSet()
         return subjects.associate { subject ->
@@ -139,7 +213,7 @@ object RoutineEngine {
                 .filter { !isDone(progress, it.id) && it.id !in skipped }
             val selected = when (mode) {
                 RoutineMode.FULL -> remaining
-                RoutineMode.FOCUS -> focusCut(remaining, weights)
+                RoutineMode.FOCUS -> focusCut(remaining, weights, topicModes)
             }
             subject.id to selected
         }
@@ -148,9 +222,12 @@ object RoutineEngine {
     private fun focusCut(
         remaining: List<LessonItem>,
         weights: Map<String, Int>,
+        topicModes: Map<String, TopicStudyMode> = emptyMap(),
     ): List<LessonItem> {
         if (remaining.size <= 2) return remaining
-        val totalMinutes = remaining.sumOf { it.durationMinutes.coerceAtLeast(1) }
+        val totalMinutes = remaining.sumOf {
+            lessonMinutes(it, topicModeOf(topicModes, it))
+        }
         val target = (totalMinutes * FOCUS_FRACTION).roundToInt().coerceAtLeast(1)
         // Group by cronograma topic (fallback: the lesson itself) so the
         // cut keeps coherent sets instead of slicing a topic in half.
@@ -167,7 +244,9 @@ object RoutineEngine {
         for ((_, lessons) in rankedTopics) {
             if (minutes >= target && chosen.isNotEmpty()) break
             lessons.forEach { chosen.add(it.id) }
-            minutes += lessons.sumOf { it.durationMinutes.coerceAtLeast(1) }
+            minutes += lessons.sumOf {
+                lessonMinutes(it, topicModeOf(topicModes, it))
+            }
         }
         // Back to pedagogical order: prerequisites stay before dependents.
         return remaining.filter { it.id in chosen }
@@ -189,23 +268,33 @@ object RoutineEngine {
                     (snapshot.isEmpty() || it.id in snapshot) &&
                         !isDone(progress, it.id) && it.id !in skipped
                 }
-            SubjectLoad(
-                subject = subject,
-                lessons = lessons,
-                minutes = lessons.sumOf { it.durationMinutes.coerceAtLeast(1) },
-            )
+            loadOf(subject, lessons, plan.topicModes)
         }
     }
 
     fun loadsForSelection(
         subjects: List<SubjectItem>,
         selection: Map<String, List<LessonItem>>,
+        topicModes: Map<String, TopicStudyMode> = emptyMap(),
     ): List<SubjectLoad> = subjects.map { subject ->
-        val lessons = selection[subject.id].orEmpty()
-        SubjectLoad(
+        loadOf(subject, selection[subject.id].orEmpty(), topicModes)
+    }
+
+    private fun loadOf(
+        subject: SubjectItem,
+        lessons: List<LessonItem>,
+        topicModes: Map<String, TopicStudyMode>,
+    ): SubjectLoad {
+        val reviewIds = lessons
+            .filter { topicModeOf(topicModes, it) == TopicStudyMode.REVIEW }
+            .map { it.id }.toSet()
+        return SubjectLoad(
             subject = subject,
             lessons = lessons,
-            minutes = lessons.sumOf { it.durationMinutes.coerceAtLeast(1) },
+            minutes = lessons.sumOf {
+                lessonMinutes(it, topicModeOf(topicModes, it))
+            },
+            reviewLessonIds = reviewIds,
         )
     }
 
@@ -501,7 +590,14 @@ object RoutineEngine {
             val picked = mutableListOf<LessonItem>()
             var used = 0
             for (lesson in load.lessons) {
-                val cost = lesson.durationMinutes.coerceAtLeast(1)
+                val cost = lessonMinutes(
+                    lesson,
+                    if (lesson.id in load.reviewLessonIds) {
+                        TopicStudyMode.REVIEW
+                    } else {
+                        TopicStudyMode.STUDY
+                    },
+                )
                 if (picked.isNotEmpty() && used + cost > budget) break
                 picked.add(lesson)
                 used += cost
@@ -512,6 +608,8 @@ object RoutineEngine {
                 subjectName = entry.subjectName,
                 lessons = picked,
                 minutes = used,
+                reviewLessonIds = picked.map { it.id }
+                    .filter { it in load.reviewLessonIds }.toSet(),
             )
         }
         return TodayPlan(

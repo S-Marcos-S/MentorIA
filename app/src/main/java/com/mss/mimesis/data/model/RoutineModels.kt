@@ -30,6 +30,15 @@ enum class RoutineStatus { ACTIVE, PAUSED, COMPLETED, ARCHIVED }
 @Serializable
 enum class ExamDateKind { OFFICIAL, ESTIMATED, MANUAL, NONE }
 
+/**
+ * What the student already knows about one cronograma topic (Marcos,
+ * 2027-01-02): STUDY = full lessons; REVIEW = prior knowledge, so the
+ * topic enters the plan only with its questions and a smaller time
+ * estimate. Unmarked topics are STUDY by default.
+ */
+@Serializable
+enum class TopicStudyMode { STUDY, REVIEW }
+
 @Serializable
 data class RoutinePlan(
     val id: String,
@@ -60,6 +69,13 @@ data class RoutinePlan(
     val pinnedSubjectDays: Map<String, List<Int>> = emptyMap(),
     /** Student-chosen subject order inside each weekday (ISO day -> ids). */
     val subjectOrderByDay: Map<String, List<String>> = emptyMap(),
+    /**
+     * Per-topic prior knowledge: "subjectId|topicKey" -> mode. Only
+     * REVIEW entries need storing (absent = STUDY), but explicit STUDY
+     * is accepted. Editable after creation; sync merges whole plans by
+     * id/updatedAt and never erases completions.
+     */
+    val topicModes: Map<String, TopicStudyMode> = emptyMap(),
     /** Language routines: optional target CEFR level ("A2", "B1", …). */
     val targetCefr: String? = null,
     val createdAtMillis: Long = 0L,
@@ -72,6 +88,9 @@ data class RoutinePlan(
         if (weekday in weekdays) minutesByWeekday[weekday.toString()] ?: 60 else 0
 
     val weeklyMinutes: Int get() = weekdays.sumOf { minutesOn(it) }
+
+    fun topicMode(subjectId: String, topicKey: String): TopicStudyMode =
+        topicModes["$subjectId|$topicKey"] ?: TopicStudyMode.STUDY
 }
 
 /**
