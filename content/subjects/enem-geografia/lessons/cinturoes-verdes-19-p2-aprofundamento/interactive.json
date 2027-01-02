@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Perímetros irrigados com água do rio perene explicam a fruticultura em pleno semiárido.",
+      "id": "int-1",
+      "options": [
+        "a chuva abundante e regular do semiárido",
+        "a proibição de exportar frutas",
+        "a irrigação com água de rio perene em perímetros planejados",
+        "o cultivo apenas de subsistência sem tecnologia"
+      ],
+      "prompt": "Em pleno semiárido, municípios exportam uvas e mangas com colheitas programadas. O que explica esse quadro?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "água gota a gota junto à raiz, maior economia",
+          "term": "Gotejamento"
+        },
+        {
+          "meaning": "estrutura giratória que irriga área circular",
+          "term": "Pivô central"
+        },
+        {
+          "meaning": "área pública planejada com canais e lotes",
+          "term": "Perímetro irrigado"
+        },
+        {
+          "meaning": "autorização pública para captar água",
+          "term": "Outorga"
+        },
+        {
+          "meaning": "cultivo dependente apenas da chuva",
+          "term": "Sequeiro"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O gotejamento aplica água com precisão junto à raiz.",
+          "isTrue": true,
+          "text": "O gotejamento é mais econômico que a irrigação por sulcos."
+        },
+        {
+          "explanation": "Barragens, canais, pesquisa e crédito públicos foram decisivos.",
+          "isTrue": false,
+          "text": "A fruticultura do São Francisco nasceu sem participação do Estado."
+        },
+        {
+          "explanation": "Sol e pouca chuva, com água controlada, permitem programar a frutificação.",
+          "isTrue": true,
+          "text": "O clima semiárido pode ser vantagem para a fruticultura irrigada."
+        },
+        {
+          "explanation": "São ilhas irrigadas em meio ao sequeiro vulnerável à seca.",
+          "isTrue": false,
+          "text": "Todo o sertão nordestino é hoje irrigado e exportador."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

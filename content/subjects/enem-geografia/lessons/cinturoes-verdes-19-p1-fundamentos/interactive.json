@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Produtos perecíveis de colheita diária, produzidos no entorno para abastecer a metrópole, definem o cinturão verde.",
+      "id": "int-1",
+      "options": [
+        "uma monocultura de soja para exportação no interior",
+        "um cinturão verde de hortifrutigranjeiros no entorno da metrópole",
+        "uma área de pecuária extensiva em grandes pastagens",
+        "uma reserva florestal sem produção agrícola"
+      ],
+      "prompt": "Municípios vizinhos a uma metrópole produzem alface, tomate, flores e leite vendidos diariamente na capital. Esse quadro ilustra:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "faixa agrícola periurbana de produtos perecíveis",
+          "term": "Cinturão verde"
+        },
+        {
+          "meaning": "hortaliças, frutas, flores, ovos e leite",
+          "term": "Hortifrutigranjeiros"
+        },
+        {
+          "meaning": "central que concentra e distribui a produção",
+          "term": "Ceasa"
+        },
+        {
+          "meaning": "muito trabalho e capital em pouca terra",
+          "term": "Uso intensivo"
+        },
+        {
+          "meaning": "avanço da cidade sobre a área agrícola",
+          "term": "Pressão urbana"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A perecibilidade exige transporte curto até o mercado consumidor.",
+          "isTrue": true,
+          "text": "Hortaliças e leite tendem a ser produzidos perto das grandes cidades."
+        },
+        {
+          "explanation": "Predominam pequenas e médias propriedades, com trabalho familiar.",
+          "isTrue": false,
+          "text": "O cinturão verde é dominado por latifúndios de monocultura de exportação."
+        },
+        {
+          "explanation": "Grãos armazenáveis suportam longas distâncias sem perder qualidade.",
+          "isTrue": true,
+          "text": "Soja e milho podem ser produzidos longe dos centros consumidores."
+        },
+        {
+          "explanation": "A valorização imobiliária empurra a produção para mais longe.",
+          "isTrue": false,
+          "text": "A expansão urbana fortalece a permanência das hortas no mesmo lugar."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

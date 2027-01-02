@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Roça que muda de lugar, com cinzas fertilizando o solo e pousio longo, é a agricultura itinerante.",
+      "id": "int-1",
+      "options": [
+        "a plantation",
+        "a agricultura comercial mecanizada",
+        "a agricultura itinerante, ou de coivara",
+        "a jardinagem asiática"
+      ],
+      "prompt": "Uma família derruba e queima um trecho de mata, planta por poucos anos e depois muda de lugar, deixando a área em descanso por muito tempo. Esse sistema é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "roça de coivara com pousio longo e densidade baixa",
+          "term": "Agricultura itinerante"
+        },
+        {
+          "meaning": "produção voltada ao consumo da família, com policultura",
+          "term": "Subsistência"
+        },
+        {
+          "meaning": "latifúndio, monocultura tropical e exportação",
+          "term": "Plantation"
+        },
+        {
+          "meaning": "descanso da terra para a mata recuperar a fertilidade",
+          "term": "Pousio"
+        },
+        {
+          "meaning": "vários alimentos cultivados no mesmo lote",
+          "term": "Policultura"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "São as quatro marcas que precisam aparecer juntas.",
+          "isTrue": true,
+          "text": "A plantation combina latifúndio, monocultura, exportação e muita mão de obra."
+        },
+        {
+          "explanation": "O excedente pode ser vendido localmente; o destino principal é o consumo da família.",
+          "isTrue": false,
+          "text": "Na agricultura de subsistência, nada pode ser vendido."
+        },
+        {
+          "explanation": "A maior parte da área fica em pousio enquanto só uma fração é cultivada.",
+          "isTrue": true,
+          "text": "A agricultura itinerante exige muita terra por pessoa."
+        },
+        {
+          "explanation": "Sem monocultura de exportação e muita mão de obra, o conceito não se fecha.",
+          "isTrue": false,
+          "text": "Toda fazenda grande é uma plantation."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

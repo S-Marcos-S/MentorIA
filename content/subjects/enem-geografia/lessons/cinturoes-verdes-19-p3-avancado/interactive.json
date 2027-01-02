@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Evaporação intensa sem drenagem concentra os sais da água de irrigação no solo.",
+      "id": "int-1",
+      "options": [
+        "salinização por irrigação sem drenagem adequada",
+        "arenização de solos frágeis expostos ao vento",
+        "compactação do solo por máquinas pesadas",
+        "eutrofização de um reservatório próximo"
+      ],
+      "prompt": "Lotes irrigados do semiárido foram abandonados com crostas esbranquiçadas no solo. O processo é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "acúmulo de sais no solo irrigado sem drenagem",
+          "term": "Salinização"
+        },
+        {
+          "meaning": "excesso de nutrientes e algas na água",
+          "term": "Eutrofização"
+        },
+        {
+          "meaning": "retirada de água sem devolução integral ao rio",
+          "term": "Uso consuntivo"
+        },
+        {
+          "meaning": "espaço de negociação dos usuários da bacia",
+          "term": "Comitê de bacia"
+        },
+        {
+          "meaning": "fertilizante misturado à água do gotejamento",
+          "term": "Fertirrigação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A água evapora e os sais permanecem, acumulando-se no solo.",
+          "isTrue": true,
+          "text": "Irrigar sem drenagem em clima seco pode salinizar o solo."
+        },
+        {
+          "explanation": "A água é bem público, de usos múltiplos, com gestão por bacia.",
+          "isTrue": false,
+          "text": "A lei brasileira permite uso ilimitado da água pela irrigação."
+        },
+        {
+          "explanation": "Abastecimento humano e dessedentação de animais têm prioridade legal.",
+          "isTrue": true,
+          "text": "Em escassez, o abastecimento humano tem prioridade sobre a irrigação."
+        },
+        {
+          "explanation": "Sem drenagem, outorga e acordo entre usuários, o problema persiste.",
+          "isTrue": false,
+          "text": "Sensores e gotejamento, sozinhos, resolvem todos os conflitos pela água."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Objetos e hábitos urbanos chegam ao campo: é a urbanização do rural.",
+      "id": "int-1",
+      "options": [
+        "o desaparecimento completo da vida rural",
+        "a volta às técnicas agrícolas coloniais",
+        "a urbanização do campo, com difusão de objetos e valores urbanos",
+        "o isolamento do campo em relação às cidades"
+      ],
+      "prompt": "Em um povoado rural, as casas ganharam energia, internet e antena, os jovens estudam na cidade vizinha e a família compra no supermercado com cartão. Esse quadro ilustra:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "combinar agricultura com outra atividade econômica na família",
+          "term": "Pluriatividade"
+        },
+        {
+          "meaning": "ganhos vindos de serviços, comércio, aposentadoria ou trabalho urbano",
+          "term": "Renda não agrícola"
+        },
+        {
+          "meaning": "morar no campo e trabalhar na cidade, indo e voltando todo dia",
+          "term": "Migração pendular"
+        },
+        {
+          "meaning": "faixa de transição onde usos rurais e urbanos se misturam",
+          "term": "Espaço periurbano"
+        },
+        {
+          "meaning": "técnica, ciência e informação comandando a produção à distância",
+          "term": "Meio técnico-científico-informacional"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A pluriatividade combina lavoura com outras rendas para sustentar a família.",
+          "isTrue": true,
+          "text": "Uma família pluriativa pode plantar e, ao mesmo tempo, ter renda de serviços ou comércio."
+        },
+        {
+          "explanation": "Objetos urbanos no campo não apagam a ruralidade nem a subordinação.",
+          "isTrue": false,
+          "text": "Quando o campo recebe internet e asfalto, ele deixa de ser rural e de ser subordinado."
+        },
+        {
+          "explanation": "Contratos, crédito e redes comerciais comandam a produção de fora.",
+          "isTrue": true,
+          "text": "Contratos de integração são uma forma atual de comando da cidade sobre o campo."
+        },
+        {
+          "explanation": "Morar no rural não significa viver só da agricultura.",
+          "isTrue": false,
+          "text": "Toda família que mora no campo vive exclusivamente da agricultura."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

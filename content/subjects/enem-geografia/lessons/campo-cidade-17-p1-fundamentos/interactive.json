@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Preço, crédito e insumos vêm de fora: é a subordinação do campo à cidade.",
+      "id": "int-1",
+      "options": [
+        "a autonomia total do agricultor sobre preços e crédito",
+        "a subordinação do campo à cidade, que controla crédito, insumos e preços",
+        "o fim da produção de alimentos no campo",
+        "a igualdade de poder entre fazenda e indústria"
+      ],
+      "prompt": "Um agricultor compra adubo e máquina de empresas urbanas, financia a safra no banco e vende a colheita pelo preço fixado pelo comprador da cidade. Esse quadro ilustra:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "migração em massa da população rural para as cidades",
+          "term": "Êxodo rural"
+        },
+        {
+          "meaning": "mecanização e concentração de terras empurram o morador para fora",
+          "term": "Fatores de expulsão"
+        },
+        {
+          "meaning": "empregos, serviços e salários urbanos puxam o migrante",
+          "term": "Fatores de atração"
+        },
+        {
+          "meaning": "crescimento da proporção de população urbana",
+          "term": "Urbanização"
+        },
+        {
+          "meaning": "cidade controla crédito, tecnologia, preços e mercado do campo",
+          "term": "Subordinação do campo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Campo e cidade trocam produtos, mas o poder de decisão é desigual.",
+          "isTrue": true,
+          "text": "Campo e cidade são interdependentes, mas a relação entre eles é desigual."
+        },
+        {
+          "explanation": "A expulsão pela mecanização e pela perda de terras foi decisiva.",
+          "isTrue": false,
+          "text": "O êxodo rural ocorreu apenas porque as cidades atraíam trabalhadores."
+        },
+        {
+          "explanation": "Nos anos 1970 a população urbana superou a rural no Brasil.",
+          "isTrue": true,
+          "text": "O Brasil se tornou majoritariamente urbano na segunda metade do século XX."
+        },
+        {
+          "explanation": "Muitos migrantes foram para periferias, com moradia e emprego precários.",
+          "isTrue": false,
+          "text": "Quem migrou para a cidade encontrou, em geral, emprego formal e moradia adequada."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

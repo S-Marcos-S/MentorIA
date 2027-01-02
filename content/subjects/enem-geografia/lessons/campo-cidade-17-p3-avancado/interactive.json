@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Turismo, paisagem e cultura ao lado da lavoura marcam a multifuncionalidade do rural.",
+      "id": "int-1",
+      "options": [
+        "a multifuncionalidade do rural, que vai além da produção agrícola",
+        "o fim de qualquer atividade econômica no campo",
+        "a volta ao isolamento completo das comunidades rurais",
+        "a proibição de visitantes em áreas de lavoura"
+      ],
+      "prompt": "Um sítio familiar mantém a horta, recebe visitantes para trilhas e almoço caseiro e preserva uma mata ciliar visitada por escolas. Esse quadro ilustra:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "urbanos que se mudam para o campo em busca de qualidade de vida",
+          "term": "Neorruralismo"
+        },
+        {
+          "meaning": "venda direta do produtor ao consumidor, com poucos intermediários",
+          "term": "Circuito curto"
+        },
+        {
+          "meaning": "valorização do rural que encarece a terra e expulsa moradores antigos",
+          "term": "Gentrificação rural"
+        },
+        {
+          "meaning": "rural cumprindo funções de alimento, paisagem, turismo e patrimônio",
+          "term": "Multifuncionalidade"
+        },
+        {
+          "meaning": "gradiente de transição entre campo e cidade, sem fronteira rígida",
+          "term": "Continuum rural-urbano"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Rural é categoria territorial ampla; agrícola é uma atividade dentro dela.",
+          "isTrue": true,
+          "text": "Rural e agrícola não são sinônimos: há vida rural sem agricultura."
+        },
+        {
+          "explanation": "A valorização pode encarecer a terra e pressionar moradores antigos.",
+          "isTrue": false,
+          "text": "A valorização do campo beneficia automaticamente todas as famílias que vivem nele."
+        },
+        {
+          "explanation": "Feiras e cestas reduzem intermediários e aproximam produtor e consumidor.",
+          "isTrue": true,
+          "text": "Circuitos curtos podem aumentar a parte da renda que fica com o produtor."
+        },
+        {
+          "explanation": "O IBGE usa critério administrativo, definido por lei municipal.",
+          "isTrue": false,
+          "text": "O IBGE define área urbana apenas pela presença de agricultura ou de indústria."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

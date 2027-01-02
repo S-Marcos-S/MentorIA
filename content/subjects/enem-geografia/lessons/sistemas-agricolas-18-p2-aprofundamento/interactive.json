@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Arroz irrigado em terraços, com muito trabalho por hectare, é a jardinagem da Ásia das monções.",
+      "id": "int-1",
+      "options": [
+        "a agricultura itinerante",
+        "a jardinagem asiática, intensiva em trabalho",
+        "a pecuária extensiva",
+        "a plantation clássica"
+      ],
+      "prompt": "Famílias cultivam arroz em terraços inundados, em lotes pequenos, com trabalho manual intenso e alta colheita por hectare. Esse sistema é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "produção destinada ao mercado, com objetivo de lucro",
+          "term": "Agricultura comercial"
+        },
+        {
+          "meaning": "rizicultura irrigada em terraços, intensiva em trabalho",
+          "term": "Jardinagem"
+        },
+        {
+          "meaning": "muito trabalho ou capital por hectare, alta produtividade",
+          "term": "Sistema intensivo"
+        },
+        {
+          "meaning": "pouco capital por hectare; volume cresce ocupando terra",
+          "term": "Sistema extensivo"
+        },
+        {
+          "meaning": "produção obtida por hectare",
+          "term": "Produtividade"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Intensidade mede investimento por hectare, não tamanho da área.",
+          "isTrue": true,
+          "text": "Uma lavoura de soja de milhares de hectares pode ser intensiva em capital."
+        },
+        {
+          "explanation": "A pecuária solta em área imensa é extensiva justamente pelo baixo investimento por hectare.",
+          "isTrue": false,
+          "text": "Sistema extensivo é sinônimo de propriedade pequena."
+        },
+        {
+          "explanation": "Plantation exige ainda latifúndio, monocultura tropical e exportação.",
+          "isTrue": true,
+          "text": "Toda plantation é agricultura comercial, mas nem toda agricultura comercial é plantation."
+        },
+        {
+          "explanation": "Ela é intensiva em trabalho, com alta produtividade por hectare.",
+          "isTrue": false,
+          "text": "A jardinagem asiática é extensiva porque usa técnicas tradicionais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
