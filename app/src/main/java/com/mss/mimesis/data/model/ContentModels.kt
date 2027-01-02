@@ -443,10 +443,12 @@ data class DayActivity(
     /** Lessons marked completed that day (unmarking decrements its day). */
     val lessonsCompleted: Int = 0,
 ) {
-    /** Any recorded study at all that day. */
+    /**
+     * A day counts as studied only after completing at least one lesson;
+     * merely opening the app or peeking inside a lesson never marks the day.
+     */
     val studied: Boolean
-        get() = lessonsOpened > 0 || cardsReviewed > 0 || questionsAnswered > 0 ||
-            studySeconds > 0L || lessonsCompleted > 0
+        get() = lessonsCompleted > 0
 }
 
 @Serializable

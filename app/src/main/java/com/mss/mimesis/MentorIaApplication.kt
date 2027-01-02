@@ -7,6 +7,7 @@ import com.mss.mimesis.data.local.OfflineStorageManager
 import com.mss.mimesis.data.local.ProgressStore
 import com.mss.mimesis.data.remote.GitHubContentClient
 import com.mss.mimesis.data.repository.StudyRepository
+import com.mss.mimesis.data.routine.StudyReminderScheduler
 import com.mss.mimesis.data.update.AppUpdateManager
 import kotlinx.serialization.json.Json
 
@@ -41,5 +42,7 @@ class MentorIaApplication : Application() {
     override fun onCreate() {
         super.onCreate()
         container = AppContainer(this)
+        StudyReminderScheduler.ensureChannel(this)
+        StudyReminderScheduler.syncSchedule(this, container.progressStore.progress.value.routines)
     }
 }

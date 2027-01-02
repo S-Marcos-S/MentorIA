@@ -569,6 +569,7 @@ fun EnglishHomeScreen(
     onOpenNode: (Int, String) -> Unit,
     onOpenPlacement: () -> Unit,
     onOpenReview: () -> Unit = {},
+    onOpenRoutine: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val course = rememberEnglishCourse()
@@ -610,6 +611,11 @@ fun EnglishHomeScreen(
     val unlockedBandIds = course.bands.filter { band ->
         band.levels.any { number -> course.levels.any { it.number == number } }
     }.map { it.id }.toSet()
+    val activeEnglishRoutine = progress.routines.firstOrNull {
+        it.kind == com.mss.mimesis.data.model.RoutineKind.LANGUAGE &&
+            it.pathId == "ingles" &&
+            it.status != com.mss.mimesis.data.model.RoutineStatus.ARCHIVED
+    }
 
     LazyColumn(
         modifier = modifier
@@ -658,6 +664,51 @@ fun EnglishHomeScreen(
                     showDot = reviewToday > 0,
                     onClick = onOpenReview,
                 )
+            }
+        }
+        item(key = "english_routine") {
+            EditorialCard(
+                modifier = Modifier.fillMaxWidth(),
+                cornerRadius = 20.dp,
+                onClick = onOpenRoutine,
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = if (activeEnglishRoutine != null) {
+                                "Rotina de inglês · Hoje"
+                            } else {
+                                "Rotina de inglês"
+                            },
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onBackground,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                        Text(
+                            text = if (activeEnglishRoutine != null) {
+                                val target = activeEnglishRoutine.targetCefr?.let { " · meta $it" }.orEmpty()
+                                "${activeEnglishRoutine.weekdays.size} dias/semana$target · aula e revisão"
+                            } else {
+                                "Defina seus dias, tempo e nível alvo opcional"
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
+                    Text(
+                        text = "›",
+                        style = MaterialTheme.typography.headlineSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                }
             }
         }
         if (english.placementLevel < 0) {

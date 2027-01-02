@@ -119,6 +119,7 @@ fun RoutineScreen(
     onOpenLesson: (String, String) -> Unit,
     onOpenReview: () -> Unit,
     onOpenPractice: () -> Unit,
+    onOpenEnglishRoutine: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val manifest by viewModel.manifest.collectAsState()
@@ -167,7 +168,15 @@ fun RoutineScreen(
             viewModel = viewModel,
             onBack = onBack,
             onNew = { route = RoutineRoute.Setup },
-            onOpen = { route = RoutineRoute.Detail(it) },
+            onOpen = { id ->
+                val picked = progress.routines.firstOrNull { it.id == id }
+                if (picked?.kind == RoutineKind.LANGUAGE) {
+                    onOpenEnglishRoutine()
+                } else {
+                    route = RoutineRoute.Detail(id)
+                }
+            },
+            onOpenEnglishRoutine = onOpenEnglishRoutine,
             modifier = modifier,
         )
         RoutineRoute.Setup -> RoutineSetup(
@@ -181,6 +190,11 @@ fun RoutineScreen(
             val plan = progress.routines.firstOrNull { it.id == current.routineId }
             if (plan == null) {
                 LaunchedEffect(Unit) { route = RoutineRoute.Home }
+            } else if (plan.kind == RoutineKind.LANGUAGE) {
+                LaunchedEffect(plan.id) {
+                    route = RoutineRoute.Home
+                    onOpenEnglishRoutine()
+                }
             } else {
                 RoutineDetail(
                     viewModel = viewModel,
@@ -469,6 +483,7 @@ private fun RoutineHome(
     onBack: () -> Unit,
     onNew: () -> Unit,
     onOpen: (String) -> Unit,
+    onOpenEnglishRoutine: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val manifest by viewModel.manifest.collectAsState()
@@ -579,6 +594,14 @@ private fun RoutineHome(
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
+                    if (plan.kind == RoutineKind.LANGUAGE) {
+                        val targetLabel = plan.targetCefr?.let { "Meta $it · " } ?: ""
+                        Text(
+                            text = "${targetLabel}Aula do dia e revisão de palavras",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.primary,
+                        )
+                    }
                     if (capacity != null) {
                         Text(
                             text = buildString {
@@ -618,7 +641,29 @@ private fun RoutineHome(
                     modifier = Modifier.size(20.dp),
                 )
                 Spacer(modifier = Modifier.size(8.dp))
-                Text("Nova rotina")
+                Text(
+                    text = "Nova rotina",
+                    maxLines = 1,
+                    softWrap = false,
+                )
+            }
+        }
+        item(key = "english_routine") {
+            val hasEnglishRoutine = routines.any { it.kind == RoutineKind.LANGUAGE }
+            OutlinedButton(
+                onClick = onOpenEnglishRoutine,
+                modifier = Modifier.fillMaxWidth().height(50.dp),
+                shape = RoundedCornerShape(16.dp),
+            ) {
+                Text(
+                    text = if (hasEnglishRoutine) {
+                        "Abrir rotina de inglês"
+                    } else {
+                        "Criar rotina de inglês"
+                    },
+                    maxLines = 1,
+                    softWrap = false,
+                )
             }
         }
     }

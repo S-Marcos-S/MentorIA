@@ -18,21 +18,32 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.ChevronLeft
+import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.Remove
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.mss.mimesis.data.model.DayActivity
+import com.mss.mimesis.data.model.RoutineKind
+import com.mss.mimesis.data.model.RoutineStatus
 import com.mss.mimesis.data.model.UserProgress
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
 import java.time.DayOfWeek
@@ -48,24 +59,43 @@ import java.util.Locale
 /**
  * Study frequency (constância) shared by the Progress tab and the compact
  * "Sua semana" card on Home: week checkboxes, weekly goal, gentle streak,
- * and the current month as a heatmap. Everything derives from real recorded
- * activity ([UserProgress.activityDays]); lesson completions recorded before
- * daily activity existed are backfilled from their completion timestamps.
+ * and a navigable monthly calendar map covering all months of the year.
+ *
+ * A calendar day counts as studied ONLY when at least one lesson was completed
+ * (never from merely opening the app or opening a lesson). When a daily goal
+ * exists for that day, weak color marks partial study (< goal) and strong color
+ * + checkmark marks a fulfilled goal (>= goal).
  */
 
 private val DayKeyFormatter: DateTimeFormatter = DateTimeFormatter.ofPattern("yyyy-MM-dd")
 private val WeekLetters = listOf("S", "T", "Q", "Q", "S", "S", "D")
+private val WeekShortNames = listOf("Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom")
+
+enum class DayGoalStatus {
+    /** No lesson completed on this day. */
+    NONE,
+
+    /** Completed >= 1 lesson, but below the routine's daily goal. */
+    PARTIAL,
+
+    /** Fulfilled the day's goal (or completed >= 1 lesson with no higher routine goal). */
+    FULFILLED,
+}
 
 data class FrequencyDay(
     val date: LocalDate,
     val activity: DayActivity,
     /** Completed lessons that day, merging activity with completion dates. */
     val lessonsCompleted: Int,
+    /** True only when at least one lesson was completed on [date]. */
     val studied: Boolean,
     val isToday: Boolean,
     val isFuture: Boolean,
     /** Heatmap intensity 0 (none) to 4 (most). */
     val intensity: Int,
+    /** Goal status driving weak color (PARTIAL) vs strong color + check (FULFILLED). */
+    val goalStatus: DayGoalStatus = if (studied) DayGoalStatus.FULFILLED else DayGoalStatus.NONE,
+    val plannedLessons: Int = 0,
 )
 
 data class FrequencySummary(
@@ -78,45 +108,119 @@ data class FrequencySummary(
     /** Consecutive studied days up to today (or yesterday, gently). */
     val streakDays: Int,
     val monthName: String,
-    /** Month grid cells, Monday-first; null = blank padding cell. */
+    /** Current month grid cells, Monday-first; null = blank padding cell. */
     val monthCells: List<FrequencyDay?>,
 )
+
+private fun buildCompletionsByDay(
+    progress: UserProgress,
+    zone: ZoneId = ZoneId.systemDefault(),
+): Map<LocalDate, Int> = progress.lessons.values
+    .filter { it.manuallyCompleted && it.completedAtMillis > 0L }
+    .groupingBy {
+        Instant.ofEpochMilli(it.completedAtMillis).atZone(zone).toLocalDate()
+    }
+    .eachCount()
+
+private fun inferPlannedLessonsForDate(
+    progress: UserProgress,
+    date: LocalDate,
+    today: LocalDate,
+): Int {
+    val snapshot = progress.routineDayGoals[date.format(DayKeyFormatter)]
+    if (snapshot != null && snapshot.plannedLessons > 0) {
+        return snapshot.plannedLessons
+    }
+    // For today (before any screen stamps routineDayGoals), infer from active routines.
+    if (date == today) {
+        val weekday = date.dayOfWeek.value
+        val activeToday = progress.routines.filter {
+            it.status == RoutineStatus.ACTIVE && weekday in it.weekdays && it.minutesOn(weekday) > 0
+        }
+        if (activeToday.isNotEmpty()) {
+            val inferred = activeToday.sumOf { plan ->
+                val mins = plan.minutesOn(weekday)
+                if (plan.kind == RoutineKind.LANGUAGE) {
+                    ((mins * 0.75).toInt() / 20).coerceAtLeast(1)
+                } else {
+                    (mins / 25).coerceAtLeast(1)
+                }
+            }
+            if (inferred > 0) return inferred
+        }
+    }
+    return 0
+}
+
+private fun computeDay(
+    progress: UserProgress,
+    completionsByDay: Map<LocalDate, Int>,
+    date: LocalDate,
+    today: LocalDate,
+): FrequencyDay {
+    val activity = progress.activityDays[date.format(DayKeyFormatter)] ?: DayActivity()
+    val completed = maxOf(activity.lessonsCompleted, completionsByDay[date] ?: 0)
+    val studied = completed > 0
+    val planned = inferPlannedLessonsForDate(progress, date, today)
+    val goalStatus = when {
+        !studied -> DayGoalStatus.NONE
+        planned > 0 && completed < planned -> DayGoalStatus.PARTIAL
+        else -> DayGoalStatus.FULFILLED
+    }
+    val intensity = when (goalStatus) {
+        DayGoalStatus.NONE -> 0
+        DayGoalStatus.PARTIAL -> 1
+        DayGoalStatus.FULFILLED -> 4
+    }
+    return FrequencyDay(
+        date = date,
+        activity = activity,
+        lessonsCompleted = completed,
+        studied = studied,
+        isToday = date == today,
+        isFuture = date.isAfter(today),
+        intensity = intensity,
+        goalStatus = goalStatus,
+        plannedLessons = planned,
+    )
+}
+
+/**
+ * Computes the 7-column Monday-first calendar grid for any [yearMonth],
+ * enabling navigation across all 12 months of the year in the Progress map.
+ */
+fun computeMonthCells(
+    progress: UserProgress,
+    yearMonth: YearMonth,
+    today: LocalDate = LocalDate.now(),
+    zone: ZoneId = ZoneId.systemDefault(),
+): List<FrequencyDay?> {
+    val completionsByDay = buildCompletionsByDay(progress, zone)
+    val first = yearMonth.atDay(1)
+    val leadingBlanks = first.dayOfWeek.value - 1 // Monday-first grid
+    val monthDays = (1..yearMonth.lengthOfMonth()).map { dayOfMonth ->
+        computeDay(progress, completionsByDay, yearMonth.atDay(dayOfMonth), today)
+    }
+    val cells = List<FrequencyDay?>(leadingBlanks) { null } + monthDays
+    return cells + List<FrequencyDay?>((7 - cells.size % 7) % 7) { null }
+}
+
+fun formatMonthYearPtBr(yearMonth: YearMonth): String {
+    val ptBr = Locale("pt", "BR")
+    val monthTitle = yearMonth.month
+        .getDisplayName(TextStyle.FULL, ptBr)
+        .replaceFirstChar { it.titlecase(ptBr) }
+    return "$monthTitle ${yearMonth.year}"
+}
 
 fun computeFrequency(
     progress: UserProgress,
     today: LocalDate = LocalDate.now(),
 ): FrequencySummary {
     val zone = ZoneId.systemDefault()
-    val completionsByDay = progress.lessons.values
-        .filter { it.manuallyCompleted && it.completedAtMillis > 0L }
-        .groupingBy {
-            Instant.ofEpochMilli(it.completedAtMillis).atZone(zone).toLocalDate()
-        }
-        .eachCount()
+    val completionsByDay = buildCompletionsByDay(progress, zone)
 
-    fun day(date: LocalDate): FrequencyDay {
-        val activity = progress.activityDays[date.format(DayKeyFormatter)]
-            ?: DayActivity()
-        val completed = maxOf(activity.lessonsCompleted, completionsByDay[date] ?: 0)
-        val studied = activity.studied || completed > 0
-        val score = activity.studySeconds / 60 + completed * 10
-        val intensity = when {
-            !studied -> 0
-            score < 10 -> 1
-            score < 25 -> 2
-            score < 45 -> 3
-            else -> 4
-        }
-        return FrequencyDay(
-            date = date,
-            activity = activity,
-            lessonsCompleted = completed,
-            studied = studied,
-            isToday = date == today,
-            isFuture = date.isAfter(today),
-            intensity = intensity,
-        )
-    }
+    fun day(date: LocalDate): FrequencyDay = computeDay(progress, completionsByDay, date, today)
 
     val monday = today.with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY))
     val week = (0L..6L).map { day(monday.plusDays(it)) }
@@ -131,16 +235,8 @@ fun computeFrequency(
     }
 
     val month = YearMonth.from(today)
-    val first = month.atDay(1)
-    val leadingBlanks = first.dayOfWeek.value - 1 // Monday-first grid
-    val monthDays = (1..month.lengthOfMonth()).map { day(month.atDay(it)) }
-    val cells = List<FrequencyDay?>(leadingBlanks) { null } + monthDays
-    val paddedCells = cells + List<FrequencyDay?>(
-        (7 - cells.size % 7) % 7,
-    ) { null }
-    val monthName = today.month
-        .getDisplayName(TextStyle.FULL, Locale("pt", "BR"))
-        .replaceFirstChar { it.titlecase(Locale("pt", "BR")) }
+    val paddedCells = computeMonthCells(progress, month, today, zone)
+    val monthName = formatMonthYearPtBr(month)
 
     return FrequencySummary(
         week = week,
@@ -167,9 +263,9 @@ fun formatStudyDuration(totalSeconds: Long): String {
 }
 
 /**
- * The seven days of the week as checkboxes (Marcos's adjustment): studied =
- * filled square with a check in the middle, not studied = blank outlined
- * square; today gets a highlight ring and the "hoje" label underneath.
+ * Seven days of the week reflecting the three goal states from Stitch:
+ * FULFILLED = strong primary fill + check; PARTIAL = weak primary fill;
+ * NONE = neutral subtle surface. Today receives a primary focus ring.
  */
 @Composable
 fun WeekDayCheckboxes(
@@ -189,60 +285,52 @@ fun WeekDayCheckboxes(
                         .size(44.dp)
                         .then(
                             if (day.isToday) {
-                                Modifier.border(2.dp, primary, RoundedCornerShape(13.dp))
+                                Modifier.border(2.dp, primary, RoundedCornerShape(14.dp))
                             } else {
                                 Modifier
                             },
                         ),
                     contentAlignment = Alignment.Center,
                 ) {
+                    val cellBg = when (day.goalStatus) {
+                        DayGoalStatus.FULFILLED -> primary
+                        DayGoalStatus.PARTIAL -> primary.copy(alpha = 0.24f)
+                        DayGoalStatus.NONE -> extended.subtleSurface
+                    }
                     Box(
                         modifier = Modifier
                             .size(36.dp)
                             .clip(RoundedCornerShape(10.dp))
+                            .background(cellBg)
                             .then(
-                                if (day.studied) {
-                                    Modifier.background(primary)
-                                } else {
+                                if (day.goalStatus == DayGoalStatus.PARTIAL) {
                                     Modifier.border(
-                                        1.5.dp,
-                                        if (day.isFuture) {
-                                            extended.cardBorder
-                                        } else {
-                                            MaterialTheme.colorScheme.onSurfaceVariant
-                                                .copy(alpha = 0.55f)
-                                        },
+                                        1.dp,
+                                        primary.copy(alpha = 0.4f),
                                         RoundedCornerShape(10.dp),
                                     )
+                                } else {
+                                    Modifier
                                 },
                             ),
                         contentAlignment = Alignment.Center,
                     ) {
-                        if (day.studied) {
+                        if (day.goalStatus == DayGoalStatus.FULFILLED) {
                             Icon(
                                 imageVector = Icons.Rounded.Check,
-                                contentDescription = "Estudou",
+                                contentDescription = "Meta cumprida",
                                 tint = MaterialTheme.colorScheme.onPrimary,
-                                modifier = Modifier.size(22.dp),
+                                modifier = Modifier.size(20.dp),
                             )
                         }
                     }
                 }
-                Spacer(modifier = Modifier.height(4.dp))
+                Spacer(modifier = Modifier.height(5.dp))
                 Text(
-                    text = WeekLetters[index],
-                    style = MaterialTheme.typography.labelMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 1,
-                    softWrap = false,
-                )
-                // Reserved line so the card height never jumps; only today
-                // shows the label, in the accent color.
-                Text(
-                    text = if (day.isToday) "hoje" else " ",
+                    text = WeekShortNames[index],
                     style = MaterialTheme.typography.labelSmall,
-                    fontWeight = FontWeight.Bold,
-                    color = primary,
+                    fontWeight = if (day.isToday) FontWeight.Bold else FontWeight.Medium,
+                    color = if (day.isToday) primary else MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
                     softWrap = false,
                 )
@@ -271,21 +359,21 @@ private fun GoalProgressBar(studiedDays: Int, goalDays: Int) {
     )
 }
 
-/** "Esta semana" card at the top of the Progress tab. */
+/** "Sua semana" card at the top of the Progress tab (Stitch reference). */
 @Composable
 fun ThisWeekCard(
     summary: FrequencySummary,
     onEditGoal: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    EditorialCard(modifier = modifier.fillMaxWidth()) {
+    EditorialCard(modifier = modifier.fillMaxWidth(), cornerRadius = 20.dp) {
         Column(modifier = Modifier.fillMaxWidth().padding(18.dp)) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text(
-                    text = "Esta semana",
+                    text = "Sua semana",
                     style = MaterialTheme.typography.titleLarge,
                     color = MaterialTheme.colorScheme.onBackground,
                     maxLines = 1,
@@ -301,7 +389,8 @@ fun ThisWeekCard(
                     horizontalArrangement = Arrangement.spacedBy(4.dp),
                 ) {
                     Text(
-                        text = "Meta: ${summary.goalDays} dias/semana",
+                        text = "${summary.studiedThisWeek} " +
+                            if (summary.studiedThisWeek == 1) "dia concluído" else "dias concluídos",
                         style = MaterialTheme.typography.labelLarge,
                         color = MaterialTheme.colorScheme.primary,
                         maxLines = 1,
@@ -317,16 +406,35 @@ fun ThisWeekCard(
             }
             Spacer(modifier = Modifier.height(14.dp))
             WeekDayCheckboxes(summary.week)
-            Spacer(modifier = Modifier.height(10.dp))
+            Spacer(modifier = Modifier.height(12.dp))
             GoalProgressBar(summary.studiedThisWeek, summary.goalDays)
             Spacer(modifier = Modifier.height(8.dp))
-            Text(
-                text = "${summary.studiedThisWeek} de ${summary.goalDays} dias da meta",
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                maxLines = 1,
-                softWrap = false,
-            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    text = "Meta da semana: ${summary.studiedThisWeek} de ${summary.goalDays} dias",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    softWrap = false,
+                )
+                val pct = if (summary.goalDays > 0) {
+                    ((summary.studiedThisWeek * 100) / summary.goalDays).coerceIn(0, 100)
+                } else {
+                    0
+                }
+                Text(
+                    text = "$pct%",
+                    style = MaterialTheme.typography.labelLarge,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.primary,
+                    maxLines = 1,
+                    softWrap = false,
+                )
+            }
         }
     }
 }
@@ -337,7 +445,7 @@ fun WeekSummaryCard(
     summary: FrequencySummary,
     modifier: Modifier = Modifier,
 ) {
-    EditorialCard(modifier = modifier.fillMaxWidth()) {
+    EditorialCard(modifier = modifier.fillMaxWidth(), cornerRadius = 20.dp) {
         Column(modifier = Modifier.fillMaxWidth().padding(18.dp)) {
             Row(modifier = Modifier.fillMaxWidth()) {
                 SummaryColumn(
@@ -392,40 +500,93 @@ private fun SummaryColumn(value: String, label: String, modifier: Modifier = Mod
 }
 
 /**
- * Current month as a heatmap. The 7-column grid fills the card width
- * (Marcos's adjustment): every cell takes an equal weight and a square
- * aspect ratio, so squares grow with the card instead of clustering left.
+ * Navigable monthly calendar map across all 12 months of the year (Stitch
+ * reference): weak color = studied without fulfilling the day's goal, strong
+ * color + check = goal fulfilled, neutral = no study.
  */
 @Composable
 fun MonthHeatmapCard(
     summary: FrequencySummary,
     modifier: Modifier = Modifier,
+    progress: UserProgress? = null,
+    today: LocalDate = LocalDate.now(),
 ) {
     val extended = MentorIaThemeDefaults.extended
     val primary = MaterialTheme.colorScheme.primary
-    EditorialCard(modifier = modifier.fillMaxWidth()) {
+    val currentMonth = remember(today) { YearMonth.from(today) }
+    var displayedMonth by remember(currentMonth) { mutableStateOf(currentMonth) }
+
+    val minMonth = remember(progress, currentMonth) {
+        val earliestYear = progress?.activityDays?.keys
+            ?.mapNotNull { runCatching { LocalDate.parse(it, DayKeyFormatter).year }.getOrNull() }
+            ?.minOrNull()
+            ?.coerceAtMost(currentMonth.year)
+            ?: currentMonth.year
+        YearMonth.of(earliestYear, 1)
+    }
+    val maxMonth = remember(currentMonth) { YearMonth.of(currentMonth.year, 12) }
+
+    val cells = remember(progress, displayedMonth, summary.monthCells, today) {
+        if (progress != null) {
+            computeMonthCells(progress, displayedMonth, today)
+        } else {
+            summary.monthCells
+        }
+    }
+    val monthHeader = remember(displayedMonth, progress, summary.monthName) {
+        if (progress != null) formatMonthYearPtBr(displayedMonth) else summary.monthName
+    }
+    val canGoPrev = progress != null && displayedMonth.isAfter(minMonth)
+    val canGoNext = progress != null && displayedMonth.isBefore(maxMonth)
+
+    EditorialCard(modifier = modifier.fillMaxWidth(), cornerRadius = 20.dp) {
         Column(modifier = Modifier.fillMaxWidth().padding(18.dp)) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text(
-                    text = summary.monthName,
+                    text = monthHeader,
                     style = MaterialTheme.typography.titleLarge,
                     color = MaterialTheme.colorScheme.onBackground,
                     maxLines = 1,
                     softWrap = false,
                     modifier = Modifier.weight(1f),
                 )
-                Text(
-                    text = "menos → mais",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 1,
-                    softWrap = false,
-                )
+                if (progress != null) {
+                    IconButton(
+                        onClick = { displayedMonth = displayedMonth.minusMonths(1) },
+                        enabled = canGoPrev,
+                        modifier = Modifier.size(36.dp),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.ChevronLeft,
+                            contentDescription = "Mês anterior",
+                            tint = if (canGoPrev) {
+                                MaterialTheme.colorScheme.onBackground
+                            } else {
+                                MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.35f)
+                            },
+                        )
+                    }
+                    IconButton(
+                        onClick = { displayedMonth = displayedMonth.plusMonths(1) },
+                        enabled = canGoNext,
+                        modifier = Modifier.size(36.dp),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.ChevronRight,
+                            contentDescription = "Próximo mês",
+                            tint = if (canGoNext) {
+                                MaterialTheme.colorScheme.onBackground
+                            } else {
+                                MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.35f)
+                            },
+                        )
+                    }
+                }
             }
-            Spacer(modifier = Modifier.height(14.dp))
+            Spacer(modifier = Modifier.height(12.dp))
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
@@ -444,7 +605,7 @@ fun MonthHeatmapCard(
             }
             Spacer(modifier = Modifier.height(8.dp))
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                summary.monthCells.chunked(7).forEach { rowCells ->
+                cells.chunked(7).forEach { rowCells ->
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(6.dp),
@@ -457,43 +618,106 @@ fun MonthHeatmapCard(
                                         .aspectRatio(1f),
                                 )
                             } else {
-                                val fill = when (cell.intensity) {
-                                    0 -> extended.subtleSurface
-                                    1 -> primary.copy(alpha = 0.28f)
-                                    2 -> primary.copy(alpha = 0.5f)
-                                    3 -> primary.copy(alpha = 0.75f)
-                                    else -> primary
+                                val fill = when (cell.goalStatus) {
+                                    DayGoalStatus.FULFILLED -> primary
+                                    DayGoalStatus.PARTIAL -> primary.copy(alpha = 0.24f)
+                                    DayGoalStatus.NONE -> if (cell.isFuture) {
+                                        extended.subtleSurface.copy(alpha = 0.65f)
+                                    } else {
+                                        extended.subtleSurface
+                                    }
                                 }
                                 Box(
                                     modifier = Modifier
                                         .weight(1f)
                                         .aspectRatio(1f)
-                                        .clip(RoundedCornerShape(8.dp))
-                                        .background(
-                                            if (cell.isFuture) {
-                                                fill.copy(alpha = 0.45f)
-                                            } else {
-                                                fill
-                                            },
-                                        )
+                                        .clip(RoundedCornerShape(10.dp))
+                                        .background(fill)
                                         .then(
-                                            if (cell.isToday) {
-                                                Modifier.border(
+                                            when {
+                                                cell.isToday -> Modifier.border(
                                                     2.dp,
                                                     primary,
-                                                    RoundedCornerShape(8.dp),
+                                                    RoundedCornerShape(10.dp),
                                                 )
-                                            } else {
-                                                Modifier
+                                                cell.goalStatus == DayGoalStatus.PARTIAL -> Modifier.border(
+                                                    1.dp,
+                                                    primary.copy(alpha = 0.35f),
+                                                    RoundedCornerShape(10.dp),
+                                                )
+                                                else -> Modifier
                                             },
                                         ),
-                                )
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    if (cell.goalStatus == DayGoalStatus.FULFILLED) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.Check,
+                                            contentDescription = "Meta cumprida",
+                                            tint = MaterialTheme.colorScheme.onPrimary,
+                                            modifier = Modifier.size(18.dp),
+                                        )
+                                    } else {
+                                        Text(
+                                            text = cell.date.dayOfMonth.toString(),
+                                            style = MaterialTheme.typography.labelMedium,
+                                            fontWeight = if (cell.goalStatus == DayGoalStatus.PARTIAL || cell.isToday) {
+                                                FontWeight.SemiBold
+                                            } else {
+                                                FontWeight.Normal
+                                            },
+                                            color = when {
+                                                cell.goalStatus == DayGoalStatus.PARTIAL ->
+                                                    MaterialTheme.colorScheme.onBackground
+                                                cell.isFuture ->
+                                                    MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.55f)
+                                                else -> MaterialTheme.colorScheme.onSurfaceVariant
+                                            },
+                                            maxLines = 1,
+                                            softWrap = false,
+                                        )
+                                    }
+                                }
                             }
                         }
                     }
                 }
             }
+            Spacer(modifier = Modifier.height(14.dp))
+            HorizontalDivider(color = extended.cardBorder)
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                MapLegendDot(color = primary, label = "Meta cumprida")
+                MapLegendDot(color = primary.copy(alpha = 0.28f), label = "Parcial")
+                MapLegendDot(color = extended.subtleSurface, label = "Sem estudo")
+            }
         }
+    }
+}
+
+@Composable
+private fun MapLegendDot(color: Color, label: String) {
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        Box(
+            modifier = Modifier
+                .size(10.dp)
+                .clip(CircleShape)
+                .background(color),
+        )
+        Text(
+            text = label,
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            maxLines = 1,
+            softWrap = false,
+        )
     }
 }
 
@@ -504,7 +728,7 @@ fun WeeklyGoalCard(
     onGoalChange: (Int) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    EditorialCard(modifier = modifier.fillMaxWidth()) {
+    EditorialCard(modifier = modifier.fillMaxWidth(), cornerRadius = 20.dp) {
         Column(modifier = Modifier.fillMaxWidth().padding(18.dp)) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -601,7 +825,11 @@ fun HomeWeekCard(
     onOpenProgress: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    EditorialCard(modifier = modifier.fillMaxWidth(), onClick = onOpenProgress) {
+    EditorialCard(
+        modifier = modifier.fillMaxWidth(),
+        cornerRadius = 20.dp,
+        onClick = onOpenProgress,
+    ) {
         Column(modifier = Modifier.fillMaxWidth().padding(18.dp)) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -625,7 +853,7 @@ fun HomeWeekCard(
             }
             Spacer(modifier = Modifier.height(14.dp))
             WeekDayCheckboxes(summary.week)
-            Spacer(modifier = Modifier.height(6.dp))
+            Spacer(modifier = Modifier.height(8.dp))
             Text(
                 text = "${summary.studiedThisWeek} de ${summary.goalDays} dias da meta",
                 style = MaterialTheme.typography.bodyMedium,

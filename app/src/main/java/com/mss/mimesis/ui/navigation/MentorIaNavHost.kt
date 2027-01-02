@@ -76,6 +76,7 @@ import com.mss.mimesis.ui.screens.english.EnglishMinigameScreen
 import com.mss.mimesis.ui.screens.english.EnglishPlacementScreen
 import com.mss.mimesis.ui.screens.english.EnglishPodcastScreen
 import com.mss.mimesis.ui.screens.english.EnglishReviewScreen
+import com.mss.mimesis.ui.screens.english.EnglishRoutineScreen
 import com.mss.mimesis.ui.screens.english.EnglishSceneChallengeScreen
 import com.mss.mimesis.ui.screens.english.EnglishVideoScreen
 import com.mss.mimesis.ui.viewmodel.LessonViewModel
@@ -356,6 +357,9 @@ fun MentorIaNavHost(
                                         onOpenReview = {
                                             pushInicio(InicioPage.EnglishReview)
                                         },
+                                        onOpenRoutine = {
+                                            pushInicio(InicioPage.EnglishRoutine)
+                                        },
                                         modifier = Modifier.statusBarsPadding(),
                                     )
                                     is InicioPage.EnglishBand -> EnglishBandScreen(
@@ -383,6 +387,22 @@ fun MentorIaNavHost(
                                         onBack = { popInicio() },
                                         modifier = Modifier.statusBarsPadding(),
                                     )
+                                    InicioPage.EnglishRoutine -> EnglishRoutineScreen(
+                                        viewModel = mainViewModel,
+                                        onBack = { popInicio() },
+                                        onOpenNode = { number, nodeId ->
+                                            navController.navigate(
+                                                Routes.englishNode(number, nodeId),
+                                            )
+                                        },
+                                        onOpenReview = {
+                                            pushInicio(InicioPage.EnglishReview)
+                                        },
+                                        onOpenTrail = {
+                                            pushInicio(InicioPage.EnglishHome)
+                                        },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
                                     InicioPage.Routine -> RoutineScreen(
                                         viewModel = mainViewModel,
                                         onBack = { popInicio() },
@@ -401,6 +421,9 @@ fun MentorIaNavHost(
                                             coroutineScope.launch {
                                                 pagerState.animateScrollToPage(1)
                                             }
+                                        },
+                                        onOpenEnglishRoutine = {
+                                            pushInicio(InicioPage.EnglishRoutine)
                                         },
                                         modifier = Modifier.statusBarsPadding(),
                                     )

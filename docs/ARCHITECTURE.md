@@ -92,6 +92,8 @@ app/src/main/java/com/mss/mimesis/
 - `android.permission.INTERNET` — sincronização do manifesto, download de aulas, reprodução de videoaulas do YouTube e verificação de atualizações no GitHub.
 - `android.permission.ACCESS_NETWORK_STATE` — detecção de conectividade para modo offline transparente e aviso na aba de vídeos.
 - `android.permission.REQUEST_INSTALL_PACKAGES` — instalação de atualizações do APK baixadas diretamente pelo aplicativo via `FileProvider`.
+- `android.permission.POST_NOTIFICATIONS` — lembretes tranquilos no horário escolhido da rotina de estudos (Android 13+).
+- `android.permission.RECEIVE_BOOT_COMPLETED` — reagendamento automático do próximo lembrete após reinicialização ou troca de fuso/horário do aparelho.
 
 ## Provas anteriores do ENEM
 
@@ -103,6 +105,8 @@ app/src/main/java/com/mss/mimesis/
 - Curso separado do ENEM: faixas (Iniciantes A1 → Avançado C1) de níveis numerados, progressão em ordem fixa com nós de aula/vídeo/minigame/desafio de escrita (ditado)/prova de fechamento/desafio/podcast (avançados), mapa de baixo para cima e bloco de imagem no desafio de nível.
 - Conteúdo NO SERVIDOR, como o restante do MentorIA: `content/english/course.json` e áudios em `content/english/audio/` (voz feminina oficial, 64 kbps mono; lento via velocidade de reprodução 0.55x), servidos pelo R2 primário com fallback GitHub Raw e cache no aparelho. Nada do conteúdo de inglês é embutido no APK.
 - Telas em `ui/screens/english/EnglishScreens.kt` (home com cards palavras dominadas/CEFR/revisão, faixa com todos os níveis, mapa, aula completa em etapas — palavras, explicação, prática guiada, diálogo/shadowing, autoavaliação 0–5 —, vídeo do nível com embed oficial do YouTube fora de paywall, prova de fechamento das 4 habilidades com resultado e recuperação por habilidade, resultado do nível, revisão SRS, minigame Ouça e escolha, ditado com player completo (-5s/+5s, velocidade, transcrição sob demanda, palavras erradas salvas como dificuldade de escrita e puxadas para a revisão SRS), desafio, nivelamento, podcast estrutural). Banco individual de vocabulário + SRS + resultados de prova em `UserProgress.english`; CEFR calculado por palavras dominadas com evidência objetiva, nunca inflado. Sem ofensiva/XP.
+- **Rotina semanal de idiomas (02/01/2027):** `data/routine/LanguageRoutineEngine.kt` e `ui/screens/english/EnglishRoutineScreens.kt` permitem configurar dias da semana, tempo editável por dia, horário do lembrete e nível alvo opcional (A2–C1) com previsão de chegada, além da tela de hoje (aula do dia + revisão SRS encaixada na carga do dia) usando o mesmo modelo `RoutinePlan` (`RoutineKind.LANGUAGE`) sincronizado via D1.
+- **Progresso e lembretes (02/01/2027):** `ui/components/FrequencyComponents.kt` só marca um dia como estudado quando há pelo menos uma aula concluída (`lessonsCompleted > 0`), exibindo um mapa mensal navegável por todos os meses do ano com estado parcial (cor fraca) e meta cumprida (cor forte + símbolo de concluído). `data/routine/StudyReminderScheduler.kt` agenda avisos tranquilos via `AlarmManager` no horário escolhido e suprime a notificação quando o aluno já estudou no dia.
 
 ## Conta e sincronização (28/12/2026)
 - Backend em `backend/auth-worker/` (Cloudflare Worker + D1 `mentoria-accounts`, URL `https://mentoria-auth.mentoria-app.workers.dev`): cadastro/login e-mail+senha, login Google (validação JWKS no servidor), sessões com refresh rotativo, sync de progresso por item com `updatedAt`, recuperação de senha e exclusão de conta no app e na página web `/delete-account`.

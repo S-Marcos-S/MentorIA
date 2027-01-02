@@ -8,6 +8,7 @@ import com.mss.mimesis.data.model.LessonProgress
 import com.mss.mimesis.data.model.StudyPathChoice
 import com.mss.mimesis.data.model.ThemeMode
 import com.mss.mimesis.data.model.UserProgress
+import com.mss.mimesis.data.routine.StudyReminderScheduler
 import android.util.Log
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -34,6 +35,7 @@ class ProgressStore(
     context: Context,
     private val json: Json,
 ) {
+    private val appContext: Context = context.applicationContext
     private val file: File = File(context.filesDir, "user_progress.json")
     private val updateMutex = Mutex()
     private val _progress = MutableStateFlow(loadSync())
@@ -183,24 +185,30 @@ class ProgressStore(
     // ---- Weekly routines ----
 
     /** Creates or replaces one routine plan (visitor-first, local). */
-    suspend fun saveRoutine(plan: com.mss.mimesis.data.model.RoutinePlan) = update { current ->
-        val stamped = plan.copy(updatedAtMillis = System.currentTimeMillis())
-        val next = if (current.routines.any { it.id == plan.id }) {
-            current.routines.map { if (it.id == plan.id) stamped else it }
-        } else {
-            current.routines + stamped
+    suspend fun saveRoutine(plan: com.mss.mimesis.data.model.RoutinePlan) {
+        update { current ->
+            val stamped = plan.copy(updatedAtMillis = System.currentTimeMillis())
+            val next = if (current.routines.any { it.id == plan.id }) {
+                current.routines.map { if (it.id == plan.id) stamped else it }
+            } else {
+                current.routines + stamped
+            }
+            current.copy(
+                routines = next,
+                routinesUpdatedAtMillis = System.currentTimeMillis(),
+            )
         }
-        current.copy(
-            routines = next,
-            routinesUpdatedAtMillis = System.currentTimeMillis(),
-        )
+        StudyReminderScheduler.syncSchedule(appContext, _progress.value.routines)
     }
 
-    suspend fun deleteRoutine(routineId: String) = update { current ->
-        current.copy(
-            routines = current.routines.filterNot { it.id == routineId },
-            routinesUpdatedAtMillis = System.currentTimeMillis(),
-        )
+    suspend fun deleteRoutine(routineId: String) {
+        update { current ->
+            current.copy(
+                routines = current.routines.filterNot { it.id == routineId },
+                routinesUpdatedAtMillis = System.currentTimeMillis(),
+            )
+        }
+        StudyReminderScheduler.syncSchedule(appContext, _progress.value.routines)
     }
 
     /**
@@ -364,18 +372,18 @@ class ProgressStore(
         result: com.mss.mimesis.data.model.EnglishExamResult,
         passed: Boolean,
     ) = update { current ->
-        current.copy(
+        val newlyCompleted = passed && result.nodeId !in current.english.completedNodeIds
+        val updated = current.copy(
             english = current.english.copy(
                 examResults = current.english.examResults + (result.nodeId to result),
-                completedNodeIds = if (
-                    passed && result.nodeId !in current.english.completedNodeIds
-                ) {
+                completedNodeIds = if (newlyCompleted) {
                     current.english.completedNodeIds + result.nodeId
                 } else {
                     current.english.completedNodeIds
                 },
             ),
         )
+        if (newlyCompleted) updated.withActivity(lessonsCompleted = 1) else updated
     }
 
     /** Stores the 0-5 self-assessment and schedules the first SRS review. */
@@ -518,16 +526,18 @@ class ProgressStore(
     suspend fun recordEnglishPodcastReport(
         report: com.mss.mimesis.data.model.EnglishPodcastReport,
     ) = update { current ->
-        current.copy(
+        val newlyCompleted = report.nodeId !in current.english.completedNodeIds
+        val updated = current.copy(
             english = current.english.copy(
                 podcastReports = current.english.podcastReports + (report.nodeId to report),
-                completedNodeIds = if (report.nodeId in current.english.completedNodeIds) {
-                    current.english.completedNodeIds
-                } else {
+                completedNodeIds = if (newlyCompleted) {
                     current.english.completedNodeIds + report.nodeId
+                } else {
+                    current.english.completedNodeIds
                 },
             ),
         )
+        if (newlyCompleted) updated.withActivity(lessonsCompleted = 1) else updated
     }
 
     /**
@@ -555,18 +565,20 @@ class ProgressStore(
                 nextReviewAtMillis = now + DAY_MILLIS,
             )
         }
-        current.copy(
+        val newlyCompleted = report.nodeId !in current.english.completedNodeIds
+        val updated = current.copy(
             english = current.english.copy(
                 words = words,
                 dictationReports = current.english.dictationReports +
                     (report.nodeId to report),
-                completedNodeIds = if (report.nodeId in current.english.completedNodeIds) {
-                    current.english.completedNodeIds
-                } else {
+                completedNodeIds = if (newlyCompleted) {
                     current.english.completedNodeIds + report.nodeId
+                } else {
+                    current.english.completedNodeIds
                 },
             ),
         )
+        if (newlyCompleted) updated.withActivity(lessonsCompleted = 1) else updated
     }
 
     suspend fun recordEnglishPlacement(level: Int, score: Int) = update { current ->

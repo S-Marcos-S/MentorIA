@@ -176,7 +176,7 @@ fun ProgressScreen(
             WeekSummaryCard(summary = frequency)
         }
         item(key = "frequency_heatmap") {
-            MonthHeatmapCard(summary = frequency)
+            MonthHeatmapCard(summary = frequency, progress = progress)
         }
         item(key = "frequency_goal") {
             WeeklyGoalCard(
