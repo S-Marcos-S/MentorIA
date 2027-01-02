@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A volta do mar afastava os navios da costa africana para aproveitar ventos e correntes favoráveis no Atlântico Sul.",
+      "id": "int-1",
+      "options": [
+        "Navegar colado à costa africana durante todo o trajeto",
+        "Atravessar o oceano Pacífico até a Ásia",
+        "Afastar-se no Atlântico Sul para aproveitar ventos e correntes",
+        "Seguir por rios do interior da África"
+      ],
+      "prompt": "O que era a volta do mar, usada na rota para a Índia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "monte avistado em 22 de abril de 1500",
+          "term": "Monte Pascoal"
+        },
+        {
+          "meaning": "primeiro nome dado pelos portugueses à terra",
+          "term": "Ilha de Vera Cruz"
+        },
+        {
+          "meaning": "escrivão da frota, autor da carta ao rei",
+          "term": "Pero Vaz de Caminha"
+        },
+        {
+          "meaning": "povo tupi contatado na região de Porto Seguro",
+          "term": "tupiniquins"
+        },
+        {
+          "meaning": "técnica de afastamento no Atlântico Sul rumo à Índia",
+          "term": "volta do mar"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A permanência foi de cerca de dez dias, sem povoamento; a colonização é posterior.",
+          "isTrue": false,
+          "text": "Cabral fundou vilas e iniciou a colonização do Brasil em 1500."
+        },
+        {
+          "explanation": "A carta é datada de 1º de maio de 1500 e foi endereçada a D. Manuel I.",
+          "isTrue": true,
+          "text": "A carta de Caminha foi escrita ao rei D. Manuel I."
+        },
+        {
+          "explanation": "O nome Brasil se impôs depois, ligado ao comércio do pau-brasil.",
+          "isTrue": false,
+          "text": "A terra foi chamada de Brasil já no dia do avistamento."
+        },
+        {
+          "explanation": "Uma nau voltou com a notícia e o restante da frota seguiu para o Oriente.",
+          "isTrue": true,
+          "text": "Após a tomada de posse, a frota de Cabral seguiu para a Índia."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

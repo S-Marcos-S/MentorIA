@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O pâncreas, atrás do estômago, é a principal glândula mista ou anfícrina: exócrino ao lançar suco digestivo por ducto e endócrino ao liberar insulina e glucagon no sangue. A hipófise é apenas endócrina e fica na base do encéfalo.",
+      "id": "int-1",
+      "options": [
+        "o fígado, glândula apenas endócrina.",
+        "a tireoide, glândula apenas exócrina.",
+        "o pâncreas, glândula mista ou anfícrina.",
+        "a hipófise, glândula mista ou anfícrina."
+      ],
+      "prompt": "Um órgão atrás do estômago lança suco digestivo no intestino por um ducto e, ao mesmo tempo, libera insulina e glucagon diretamente no sangue. Esse órgão e sua classificação são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "produção de leite nas glândulas mamárias",
+          "term": "Prolactina"
+        },
+        {
+          "meaning": "ação antidiurética, com reabsorção de água nos rins",
+          "term": "Vasopressina (ADH)"
+        },
+        {
+          "meaning": "ritmo de sono e vigília, liberada pela pineal",
+          "term": "Melatonina"
+        },
+        {
+          "meaning": "eleva a glicose induzindo o fígado a degradar glicogênio",
+          "term": "Glucagon"
+        },
+        {
+          "meaning": "diminui os níveis sanguíneos de cálcio e fosfato",
+          "term": "Calcitonina"
+        }
+      ],
+      "prompt": "Combine cada hormônio com sua função principal.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "ADH e ocitocina são fabricados no hipotálamo; a neuro-hipófise apenas os armazena e libera. Quem produz os próprios hormônios é a adeno-hipófise.",
+          "isTrue": false,
+          "text": "A neuro-hipófise produz ADH e ocitocina e os libera no sangue."
+        },
+        {
+          "explanation": "Estrogênio e progesterona sintéticos mantidos constantes no sangue inibem FSH e LH da adeno-hipófise; sem o pico de LH, não ocorre ovulação.",
+          "isTrue": true,
+          "text": "Anticoncepcionais hormonais impedem a ovulação ao inibir, por feedback negativo, a liberação de FSH e LH."
+        },
+        {
+          "explanation": "A glândula mamária é exócrina, pois lança o leite por ductos. A prolactina apenas estimula sua produção; a classificação depende do destino da secreção.",
+          "isTrue": false,
+          "text": "A glândula mamária é endócrina porque seu funcionamento depende da prolactina."
+        },
+        {
+          "explanation": "T3 e T4 aceleram o metabolismo celular; sua falta no hipotireoidismo produz lentidão metabólica e tendência a engordar, o oposto do hipertireoidismo.",
+          "isTrue": true,
+          "text": "No hipotireoidismo, a falta de T3 e T4 lentifica o metabolismo e favorece ganho de peso."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

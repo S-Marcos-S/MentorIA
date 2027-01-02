@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O deslocamento da linha para 370 léguas pode indicar interesse português por terras no Atlântico Sul.",
+      "id": "int-1",
+      "options": [
+        "A insistência em deslocar a linha de Tordesilhas para 370 léguas",
+        "A ausência de colonos a bordo da frota",
+        "A permanência de apenas cerca de dez dias na costa",
+        "O destino oficial da frota ser a Índia"
+      ],
+      "prompt": "Qual indício sustenta a tese da intencionalidade da chegada de Cabral?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "visão que coloca a Europa como centro da história",
+          "term": "eurocentrismo"
+        },
+        {
+          "meaning": "palavra usada na época para a chegada de 1500",
+          "term": "achamento"
+        },
+        {
+          "meaning": "espanhol que alcançou a costa nordestina em janeiro de 1500",
+          "term": "Pinzón"
+        },
+        {
+          "meaning": "julgar o passado com categorias que não existiam nele",
+          "term": "anacronismo"
+        },
+        {
+          "meaning": "debate sobre acaso ou plano na viagem de Cabral",
+          "term": "intencionalidade"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Há indícios dos dois lados e nenhuma prova documental definitiva de plano secreto.",
+          "isTrue": false,
+          "text": "Está provado documentalmente que Cabral tinha um plano secreto para o Brasil."
+        },
+        {
+          "explanation": "O território era habitado por milhões de indígenas de muitos povos e línguas.",
+          "isTrue": true,
+          "text": "Antes de 1500, o território já era habitado por milhões de indígenas."
+        },
+        {
+          "explanation": "A região estava do lado português de Tordesilhas e a posse duradoura foi portuguesa.",
+          "isTrue": false,
+          "text": "A chegada de Pinzón garantiu a posse espanhola da costa brasileira."
+        },
+        {
+          "explanation": "Cada termo expressa uma interpretação diferente do episódio.",
+          "isTrue": true,
+          "text": "Termos como encontro e invasão expressam interpretações diferentes de 1500."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

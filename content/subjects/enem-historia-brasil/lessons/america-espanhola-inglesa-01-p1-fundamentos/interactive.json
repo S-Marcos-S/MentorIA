@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Contextos diferentes dentro do mesmo mercantilismo: extração e controle de um lado, migração e autonomia do outro, com escravidão africana nas duas Américas.",
+      "id": "int-1",
+      "options": [
+        "As duas foram idênticas em governo, trabalho e religião",
+        "A espanhola se apoiou em prata e trabalho indígena compulsório; a inglesa, em migração europeia e autonomia local, com escravidão no sul",
+        "Nas colônias inglesas não houve escravidão nem violência contra indígenas",
+        "A Espanha não fundou cidades nem instituições na América"
+      ],
+      "prompt": "Qual afirmação compara corretamente as duas colonizações?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "direito de cobrar tributos e trabalho de uma comunidade indígena",
+          "term": "Encomienda"
+        },
+        {
+          "meaning": "turnos obrigatórios de trabalhadores indígenas nas minas",
+          "term": "Mita"
+        },
+        {
+          "meaning": "a colônia só podia comerciar com a metrópole",
+          "term": "Pacto colonial"
+        },
+        {
+          "meaning": "colônias inglesas da costa atlântica da América do Norte",
+          "term": "Treze Colônias"
+        },
+        {
+          "meaning": "fiscalização frouxa da Inglaterra sobre suas colônias",
+          "term": "Negligência salutar"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A prata abastecia a Espanha e circulava pelo mundo; o ouro teve peso menor.",
+          "isTrue": true,
+          "text": "O metal decisivo da América espanhola foi a prata, de Potosí e do México."
+        },
+        {
+          "explanation": "Houve escravidão, central nas plantações do sul e presente no comércio do norte.",
+          "isTrue": false,
+          "text": "Nas Treze Colônias não existiu escravidão africana."
+        },
+        {
+          "explanation": "Milhares de indígenas lutaram ao lado dos espanhóis contra seus próprios inimigos.",
+          "isTrue": true,
+          "text": "Aliados indígenas foram decisivos na conquista dos impérios mexica e inca."
+        },
+        {
+          "explanation": "Tenochtitlán caiu em 1521; Jamestown é de 1607, quase um século depois.",
+          "isTrue": false,
+          "text": "Jamestown foi fundada antes da queda de Tenochtitlán."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

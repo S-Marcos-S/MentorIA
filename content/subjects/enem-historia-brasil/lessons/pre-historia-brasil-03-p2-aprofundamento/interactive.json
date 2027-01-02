@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Conchas, restos de peixes e sepultamentos em montes construídos por séculos indicam moradia prolongada sustentada pela pesca.",
+      "id": "int-1",
+      "options": [
+        "Eram pescadores-coletores relativamente sedentários, com rituais funerários elaborados",
+        "Eram agricultores que exportavam açúcar pelo litoral",
+        "Eram colonos portugueses instalados em fortalezas",
+        "Eram mineradores em busca de ouro nas praias"
+      ],
+      "prompt": "O que os sambaquis revelam sobre os povos que os construíram?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "monte artificial de conchas, restos de alimentação e sepultamentos no litoral",
+          "term": "Sambaqui"
+        },
+        {
+          "meaning": "roça aberta com corte e queima da mata, usada por alguns anos e deixada em pousio",
+          "term": "Coivara"
+        },
+        {
+          "meaning": "solo escuro e fértil formado pela atividade humana prolongada na Amazônia",
+          "term": "Terra preta de índio"
+        },
+        {
+          "meaning": "sociedade com chefia hereditária, aldeias grandes e redes de troca, sem ser um Estado",
+          "term": "Cacicado"
+        },
+        {
+          "meaning": "amuleto de pedra verde produzido na região de Santarém e trocado a longas distâncias",
+          "term": "Muiraquitã"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os sambaquieiros mantiveram moradia prolongada sustentados pela pesca e pela coleta de moluscos.",
+          "isTrue": false,
+          "text": "O sedentarismo só é possível com agricultura."
+        },
+        {
+          "explanation": "Terra preta, tesos, geoglifos e aldeias do Xingu indicam ocupação densa e manejo do ambiente.",
+          "isTrue": false,
+          "text": "A Amazônia era uma floresta intocada e quase vazia antes de 1500."
+        },
+        {
+          "explanation": "Os marajoaras produziram urnas pintadas entre cerca de 400 e 1300 depois de Cristo.",
+          "isTrue": true,
+          "text": "A cerâmica marajoara é anterior à chegada dos europeus."
+        },
+        {
+          "explanation": "Havia pescadores sedentários, caçadores do cerrado, agricultores ceramistas e cacicados populosos.",
+          "isTrue": false,
+          "text": "Todos os povos indígenas de 1500 viviam da mesma forma."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

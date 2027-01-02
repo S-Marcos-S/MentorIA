@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Evidências genéticas e arqueológicas ligam os primeiros americanos a populações do nordeste da Ásia, com travessia pela região do atual estreito de Bering.",
+      "id": "int-1",
+      "options": [
+        "De populações da Ásia, que atravessaram a Beríngia durante a última glaciação",
+        "De populações europeias que cruzaram o Atlântico em caravelas",
+        "Surgiram no próprio continente americano, sem migrações",
+        "De povos africanos trazidos pelo comércio colonial"
+      ],
+      "prompt": "De onde vieram os primeiros habitantes das Américas?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "faixa de terra que ligava a Sibéria ao Alasca durante a última glaciação",
+          "term": "Beríngia"
+        },
+        {
+          "meaning": "crânio de mulher de cerca de 11,5 mil anos encontrado em Lagoa Santa (MG)",
+          "term": "Luzia"
+        },
+        {
+          "meaning": "região do Piauí com centenas de sítios e pinturas rupestres, estudada por Niède Guidon",
+          "term": "Serra da Capivara"
+        },
+        {
+          "meaning": "grandes animais da era glacial, como preguiças-gigantes e mastodontes",
+          "term": "Megafauna"
+        },
+        {
+          "meaning": "estudo do passado por meio de vestígios materiais, como ferramentas e sepultamentos",
+          "term": "Arqueologia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Havia ocupação humana havia mais de dez mil anos, como mostram Lagoa Santa e a Serra da Capivara.",
+          "isTrue": false,
+          "text": "O território brasileiro estava vazio até a chegada dos portugueses em 1500."
+        },
+        {
+          "explanation": "Significa apenas ausência de textos escritos; havia memória, rituais e organização social.",
+          "isTrue": false,
+          "text": "Pré-história significa ausência de história e de cultura."
+        },
+        {
+          "explanation": "Caçavam, pescavam e coletavam plantas, usando ferramentas de pedra e o fogo.",
+          "isTrue": true,
+          "text": "Os primeiros grupos do Brasil viviam da caça e da coleta."
+        },
+        {
+          "explanation": "Registram cenas de caça, dança e rituais daqueles grupos, ainda que exijam interpretação cuidadosa.",
+          "isTrue": true,
+          "text": "As pinturas rupestres da Serra da Capivara são fontes históricas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

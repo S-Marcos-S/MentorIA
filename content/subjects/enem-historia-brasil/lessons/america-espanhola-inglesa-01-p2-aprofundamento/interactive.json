@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os criollos tinham riqueza e terras, mas o topo do governo era reservado aos peninsulares.",
+      "id": "int-1",
+      "options": [
+        "Espanhóis nascidos na Europa que ocupavam os cargos mais altos",
+        "Descendentes de espanhóis nascidos na América, ricos, mas excluídos dos cargos mais altos",
+        "Indígenas obrigados a trabalhar nas minas em turnos",
+        "Africanos escravizados das plantações do Caribe"
+      ],
+      "prompt": "Quem eram os criollos na América espanhola?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "espanhóis nascidos na Europa, no topo do governo colonial",
+          "term": "Peninsulares"
+        },
+        {
+          "meaning": "descendentes de espanhóis nascidos na América, ricos e sem cargos altos",
+          "term": "Criollos"
+        },
+        {
+          "meaning": "câmara municipal dominada pela elite nascida na América",
+          "term": "Cabildo"
+        },
+        {
+          "meaning": "circuito entre colônias do norte, Caribe e África",
+          "term": "Comércio triangular"
+        },
+        {
+          "meaning": "aperto administrativo e fiscal da Espanha no século XVIII",
+          "term": "Reformas bourbônicas"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A mestiçagem foi intensa e os mestiços eram parte central das cidades coloniais.",
+          "isTrue": false,
+          "text": "A sociedade da América espanhola não conheceu mestiçagem."
+        },
+        {
+          "explanation": "A partir de meados do século XVII, a condição escravizada passou de mãe para filhos por lei.",
+          "isTrue": true,
+          "text": "Nas colônias do sul inglês, leis tornaram a escravidão africana hereditária."
+        },
+        {
+          "explanation": "Em 1780 e 1781, dezenas de milhares de indígenas se levantaram e foram reprimidos com violência.",
+          "isTrue": true,
+          "text": "A rebelião de Túpac Amaru II mobilizou indígenas contra impostos e abusos no Peru."
+        },
+        {
+          "explanation": "Endividada, a Inglaterra aumentou a cobrança, com leis como a do Selo e a do Chá.",
+          "isTrue": false,
+          "text": "Depois da Guerra dos Sete Anos, a Inglaterra reduziu os impostos das colônias."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

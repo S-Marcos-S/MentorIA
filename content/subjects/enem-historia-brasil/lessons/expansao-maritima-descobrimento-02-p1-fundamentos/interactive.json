@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "As especiarias passavam por muitos intermediários; a rota marítima direta permitiria a Portugal ficar com o lucro desse comércio.",
+      "id": "int-1",
+      "options": [
+        "Fundar colônias agrícolas no interior da África",
+        "Alcançar diretamente as especiarias do Oriente pelo mar",
+        "Fechar o comércio europeu com o Oriente",
+        "Substituir navios por caravanas terrestres"
+      ],
+      "prompt": "Qual era o principal objetivo econômico da expansão marítima portuguesa?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "divisão de terras entre Portugal e Espanha em 1494",
+          "term": "Tratado de Tordesilhas"
+        },
+        {
+          "meaning": "navio leve usado para explorar costas desconhecidas",
+          "term": "caravela"
+        },
+        {
+          "meaning": "produtos orientais de alto preço, como pimenta e cravo",
+          "term": "especiarias"
+        },
+        {
+          "meaning": "posto comercial fortificado instalado no litoral",
+          "term": "feitoria"
+        },
+        {
+          "meaning": "dinastia portuguesa aliada aos mercantis a partir de 1385",
+          "term": "Avis"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O comércio pelo Mediterrâneo continuou; a busca por rotas marítimas já existia antes de 1453.",
+          "isTrue": false,
+          "text": "A tomada de Constantinopla em 1453 fechou completamente o comércio europeu com o Oriente."
+        },
+        {
+          "explanation": "Colombo chegou à América em 1492, convencido de ter alcançado as Índias.",
+          "isTrue": false,
+          "text": "Colombo chegou à Índia navegando para o oeste em 1492."
+        },
+        {
+          "explanation": "O destino oficial da frota de 1500 era consolidar o comércio com a Índia aberto por Vasco da Gama.",
+          "isTrue": true,
+          "text": "A frota de Cabral tinha como destino oficial a Índia."
+        },
+        {
+          "explanation": "A linha de Tordesilhas ficou a 370 léguas a oeste de Cabo Verde.",
+          "isTrue": true,
+          "text": "O Tratado de Tordesilhas fixou a linha divisória a 370 léguas de Cabo Verde."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

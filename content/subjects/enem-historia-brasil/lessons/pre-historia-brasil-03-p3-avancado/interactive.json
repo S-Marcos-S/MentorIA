@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Genética e arqueologia sustentam a origem asiática, enquanto as datas extremas do Piauí permanecem em controvérsia.",
+      "id": "int-1",
+      "options": [
+        "A origem asiática é consenso; as datações mais antigas da Pedra Furada seguem debatidas",
+        "A origem asiática é apenas uma hipótese sem evidências",
+        "As datações de 48 mil anos da Pedra Furada são consenso encerrado",
+        "Nada se sabe sobre os primeiros habitantes"
+      ],
+      "prompt": "Qual afirmação separa corretamente consenso e debate no povoamento das Américas?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "modelo superado que atribuía os primeiros americanos aos caçadores Clovis, há cerca de 13 mil anos",
+          "term": "Clovis primeiro"
+        },
+        {
+          "meaning": "sítio chileno de cerca de 14,5 mil anos que ajudou a superar o modelo de chegada recente",
+          "term": "Monte Verde"
+        },
+        {
+          "meaning": "sítio da Serra da Capivara com datações muito antigas ainda debatidas",
+          "term": "Pedra Furada"
+        },
+        {
+          "meaning": "sociedade complexa com chefia hereditária, sem burocracia estatal nem escrita",
+          "term": "Cacicado"
+        },
+        {
+          "meaning": "solo fértil de origem humana que indica ocupação densa e manejo antigo da Amazônia",
+          "term": "Terra preta de índio"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Sítios como Monte Verde mostraram ocupação anterior e superaram o modelo de chegada recente.",
+          "isTrue": false,
+          "text": "O modelo Clovis primeiro continua sendo o consenso científico atual."
+        },
+        {
+          "explanation": "O DNA enfraqueceu a hipótese de uma origem separada para aqueles grupos antigos.",
+          "isTrue": true,
+          "text": "A genética indica ancestralidade ameríndia para os esqueletos de Lagoa Santa."
+        },
+        {
+          "explanation": "A morfologia craniana gerou hipóteses, mas a genética liga Lagoa Santa às populações ameríndias de origem asiática.",
+          "isTrue": false,
+          "text": "Luzia prova que os primeiros brasileiros vieram da África."
+        },
+        {
+          "explanation": "Cacicados, sambaquis monumentais e redes de troca mostram complexidade em arranjos diferentes.",
+          "isTrue": false,
+          "text": "Sociedades sem Estado e sem escrita eram necessariamente simples."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

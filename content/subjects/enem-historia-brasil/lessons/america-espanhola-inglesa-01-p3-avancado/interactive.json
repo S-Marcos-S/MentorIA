@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Existiram combinações diferentes de extração, migração, escravidão e autonomia, e não dois modelos puros.",
+      "id": "int-1",
+      "options": [
+        "Porque ele descreve com exatidão todas as regiões das duas Américas",
+        "Porque o sul inglês era plantation escravista e a América espanhola tinha cidades, universidades e comércio interno",
+        "Porque a Espanha nunca explorou prata nem trabalho indígena",
+        "Porque as Treze Colônias não tinham nenhuma relação com o mercantilismo"
+      ],
+      "prompt": "Por que historiadores atuais criticam o esquema povoamento contra exploração?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "imagem da Espanha como especialmente cruel, difundida por rivais europeus",
+          "term": "Lenda negra"
+        },
+        {
+          "meaning": "mito dos Estados Unidos como nação nascida livre e democrática para todos",
+          "term": "Excepcionalismo"
+        },
+        {
+          "meaning": "indígenas como agentes que resistiram, negociaram e se aliaram",
+          "term": "Agência indígena"
+        },
+        {
+          "meaning": "independência conquistada por escravizados que derrubaram a escravidão",
+          "term": "Haiti (1804)"
+        },
+        {
+          "meaning": "divisão da América espanhola em muitas repúblicas após a independência",
+          "term": "Fragmentação"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A escravidão foi mantida e a expansão sobre terras indígenas continuou.",
+          "isTrue": false,
+          "text": "A independência dos Estados Unidos, em 1776, aboliu a escravidão no país."
+        },
+        {
+          "explanation": "A revolução de São Domingos criou o Haiti independente em 1804.",
+          "isTrue": true,
+          "text": "O Haiti foi o único caso em que escravizados derrubaram a escravidão e fundaram um Estado."
+        },
+        {
+          "explanation": "O projeto de união fracassou diante de elites regionais rivais e da administração separada.",
+          "isTrue": false,
+          "text": "Bolívar conseguiu unir toda a América espanhola em um só país."
+        },
+        {
+          "explanation": "Escolhas feitas depois da independência ampliaram ou reduziram as marcas coloniais.",
+          "isTrue": false,
+          "text": "A herança colonial determina sozinha a riqueza ou a pobreza atual de um país."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
