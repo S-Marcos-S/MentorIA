@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O mito usa a celebração da miscigenação para negar racismo e hierarquia de cor.",
+      "id": "int-1",
+      "options": [
+        "o Brasil nunca teve escravidão",
+        "a mistura eliminou o racismo entre nós",
+        "as raças devem viver separadas",
+        "só a cultura europeia formou o Brasil"
+      ],
+      "prompt": "O mito da democracia racial afirma, em essência, que:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Freyre",
+          "miscigenação e casa-grande e senzala"
+        ],
+        [
+          "Darcy Ribeiro",
+          "povo novo e moinho de gastar gente"
+        ],
+        [
+          "DaMatta",
+          "pessoa, indivíduo e jeitinho"
+        ],
+        [
+          "Viveiros de Castro",
+          "perspectivismo ameríndio"
+        ],
+        [
+          "Florestan Fernandes",
+          "crítica ao mito da democracia racial"
+        ]
+      ],
+      "prompt": "Combine cada autor com sua ideia central.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Darcy, a mistura gerou igualdade social no Brasil.",
+          false,
+          "Gerou unidade cultural com divisão social e desigualdade profunda."
+        ],
+        [
+          "Em DaMatta, indivíduo é o sujeito abstrato da lei igual para todos.",
+          true,
+          "E pessoa é o sujeito concreto das relações e dos conhecidos."
+        ],
+        [
+          "No perspectivismo, animais são pessoas com ponto de vista próprio.",
+          true,
+          "Eles se veem humanos; o que muda é o corpo e a perspectiva."
+        ],
+        [
+          "Freyre denunciou o racismo estrutural brasileiro em sua obra.",
+          false,
+          "Sua obra foi criticada por atenuar a violência e alimentar o mito da democracia racial."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

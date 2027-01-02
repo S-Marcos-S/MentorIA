@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Relativismo é princípio metodológico: compreender em seus próprios termos antes de avaliar.",
+      "id": "int-1",
+      "options": [
+        "aceitar qualquer prática sem crítica",
+        "compreender a prática em seu contexto antes de julgar",
+        "ordenar culturas numa escada de progresso",
+        "tomar a Europa como régua universal"
+      ],
+      "prompt": "O relativismo cultural de Boas propõe, antes de tudo:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Boas",
+          "particularismo histórico e relativismo"
+        ],
+        [
+          "Malinowski",
+          "observação participante nas Trobriand"
+        ],
+        [
+          "Lévi-Strauss",
+          "estruturas universais do pensamento"
+        ],
+        [
+          "Kula",
+          "troca que cria alianças e prestígio"
+        ],
+        [
+          "Funcionalismo",
+          "instituições satisfazem necessidades"
+        ]
+      ],
+      "prompt": "Combine cada autor com sua ideia central.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Boas, raça, língua e cultura se correspondem perfeitamente.",
+          false,
+          "Boas separou os três domínios, contra o racismo científico."
+        ],
+        [
+          "A etnografia moderna nasce com o trabalho de campo prolongado.",
+          true,
+          "Malinowski funda o método ao viver nas Trobriand e participar da rotina."
+        ],
+        [
+          "Lévi-Strauss considerava o pensamento selvagem inferior e ilógico.",
+          false,
+          "Ele o defendeu como lógico e rigoroso, com outros materiais."
+        ],
+        [
+          "A proibição do incesto cria alianças entre grupos.",
+          true,
+          "Ao obrigar parceiros fora do grupo, ela funda a troca e a aliança."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

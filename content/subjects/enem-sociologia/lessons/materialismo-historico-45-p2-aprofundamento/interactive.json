@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Alienação é o estranhamento diante do produto, do processo, de si mesmo e dos outros.",
+      "id": "int-1",
+      "options": [
+        "Falta de normas sociais",
+        "Gosto exagerado por compras",
+        "Estranhamento diante do produto e do processo",
+        "Recusa a trabalhar em equipe"
+      ],
+      "prompt": "A alienação, em Marx, nomeia sobretudo qual fenômeno?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Valor de uso",
+          "utilidade concreta da mercadoria"
+        ],
+        [
+          "Valor de troca",
+          "proporção de troca expressa no preço"
+        ],
+        [
+          "Fetichismo",
+          "relações entre pessoas como relações entre coisas"
+        ],
+        [
+          "Ideologia",
+          "interesses particulares como universais"
+        ],
+        [
+          "Alienação",
+          "estranhamento de quem trabalha"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Fetichismo da mercadoria é apenas gostar de fazer compras.",
+          false,
+          "O conceito trata da aparência social do valor, não de um gosto pessoal."
+        ],
+        [
+          "Anomia é o conceito de Marx para o trabalho estranhado.",
+          false,
+          "Anomia é de Durkheim; o estranhamento do trabalho é a alienação de Marx."
+        ],
+        [
+          "O preço pode parecer propriedade natural da mercadoria.",
+          true,
+          "É o efeito central do fetichismo descrito por Marx."
+        ],
+        [
+          "Marx condena o trabalho em si, em qualquer forma.",
+          false,
+          "Ele condena o trabalho alienado; o trabalho criador realiza o ser humano."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

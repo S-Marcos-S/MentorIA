@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O esforço importa, mas seu rendimento depende das condições sociais de origem.",
+      "id": "int-1",
+      "options": [
+        "o esforço não tem nenhum valor",
+        "o esforço rende conforme o ponto de partida",
+        "todos partem das mesmas condições",
+        "a herança não influencia o resultado"
+      ],
+      "prompt": "A crítica sociológica à meritocracia afirma, sobretudo, que:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Igualdade formal",
+          "mesmos direitos perante a lei"
+        ],
+        [
+          "Equidade",
+          "tratar desiguais de modo desigual"
+        ],
+        [
+          "Ação afirmativa",
+          "reserva contra exclusão histórica"
+        ],
+        [
+          "Tributação progressiva",
+          "quem ganha mais contribui mais"
+        ],
+        [
+          "Véu de ignorância",
+          "decidir sem saber a própria posição"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Igualdade formal garante, sozinha, condições reais iguais.",
+          false,
+          "Direitos iguais no papel podem conviver com oportunidades desiguais."
+        ],
+        [
+          "Cotas são ações afirmativas voltadas a grupos historicamente excluídos.",
+          true,
+          "Reservam vagas para corrigir desvantagens de acesso."
+        ],
+        [
+          "Transferência de renda, sozinha, muda toda a estrutura social.",
+          false,
+          "Sem escola, saúde e emprego de qualidade, o efeito é limitado."
+        ],
+        [
+          "Para o funcionalismo clássico, recompensas desiguais atraem capacitados.",
+          true,
+          "É a tese de Davis e Moore sobre a função da estratificação."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

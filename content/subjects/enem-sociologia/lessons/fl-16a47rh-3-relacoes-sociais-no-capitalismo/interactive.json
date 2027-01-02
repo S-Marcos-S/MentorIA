@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O materialismo histórico parte da produção material e das relações de poder que ela cria.",
+      "id": "int-1",
+      "options": [
+        "O movimento autônomo das ideias",
+        "O modo de produzir a existência material",
+        "A vontade dos grandes governantes",
+        "A evolução biológica da espécie"
+      ],
+      "prompt": "O materialismo histórico explica a história, antes de tudo, por qual elemento?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Infraestrutura",
+          "forças produtivas e relações de produção"
+        ],
+        [
+          "Superestrutura",
+          "Estado, leis, religião e cultura"
+        ],
+        [
+          "Burguesia",
+          "proprietária dos meios de produção"
+        ],
+        [
+          "Proletariado",
+          "vende a força de trabalho por salário"
+        ],
+        [
+          "Modo de produção",
+          "combinação de forças e relações de uma época"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Marx, classe social se define apenas pela faixa de renda.",
+          false,
+          "O critério decisivo é a posição diante dos meios de produção."
+        ],
+        [
+          "A base econômica condiciona a superestrutura, sem determiná-la mecanicamente.",
+          true,
+          "Existe condicionamento e ação recíproca entre base e superestrutura."
+        ],
+        [
+          "No feudalismo, servos trabalhavam na terra controlada pelos senhores.",
+          true,
+          "Essa era a relação central de exploração do modo feudal."
+        ],
+        [
+          "O contrato de trabalho elimina a desigualdade entre patrão e empregado.",
+          false,
+          "A igualdade é formal; a desigualdade material permanece."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

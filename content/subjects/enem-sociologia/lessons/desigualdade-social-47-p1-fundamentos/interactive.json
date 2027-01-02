@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Desigualdade é diferença organizada em hierarquia estável, com acesso desigual entre grupos.",
+      "id": "int-1",
+      "options": [
+        "A existência de gostos distintos entre pessoas",
+        "A organização em hierarquia persistente de acesso a recursos e poder",
+        "A variação natural de altura entre indivíduos",
+        "A escolha de profissões diferentes na mesma cidade"
+      ],
+      "prompt": "O que transforma uma diferença em desigualdade social?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Castas",
+          "posição hereditária e fechada"
+        ],
+        [
+          "Estamentos",
+          "ordens com privilégios próprios"
+        ],
+        [
+          "Classes",
+          "posição econômica, mobilidade possível"
+        ],
+        [
+          "Status",
+          "honra e prestígio em Weber"
+        ],
+        [
+          "Mobilidade",
+          "mudança de posição na hierarquia"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Marx, classe se define pela faixa de renda mensal.",
+          false,
+          "O critério de Marx é a relação com os meios de produção, não a renda."
+        ],
+        [
+          "Mobilidade social pode existir sem que a desigualdade diminua.",
+          true,
+          "Pessoas podem subir de camada mantendo-se a distância entre topo e base."
+        ],
+        [
+          "Em Weber, classe, status e poder são a mesma dimensão.",
+          false,
+          "São dimensões distintas: mercado, honra social e decisões coletivas."
+        ],
+        [
+          "Pobreza e desigualdade são medidas idênticas.",
+          false,
+          "Pobreza é privação; desigualdade é a distância entre grupos."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

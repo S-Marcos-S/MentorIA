@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Mais-valia é o trabalho excedente não pago, apropriado pelo capitalista.",
+      "id": "int-1",
+      "options": [
+        "Trabalho excedente não pago",
+        "Preço alto de um produto raro",
+        "Imposto sobre o lucro",
+        "Juros bancários mensais"
+      ],
+      "prompt": "A mais-valia, em Marx, corresponde a qual elemento?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Trabalho necessário",
+          "repõe o valor do salário"
+        ],
+        [
+          "Trabalho excedente",
+          "produz valor além do salário"
+        ],
+        [
+          "Mais-valia absoluta",
+          "jornada mais longa ou intensa"
+        ],
+        [
+          "Mais-valia relativa",
+          "produtividade reduz o tempo necessário"
+        ],
+        [
+          "Classe para si",
+          "consciente e organizada"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Mais-valia é qualquer lucro obtido vendendo caro.",
+          false,
+          "Em Marx, ela é trabalho excedente não pago, criado na produção."
+        ],
+        [
+          "Produtividade maior com jornada igual gera mais-valia relativa.",
+          true,
+          "O trabalho necessário cai e o excedente cresce."
+        ],
+        [
+          "Salário maior elimina automaticamente a exploração.",
+          false,
+          "Enquanto houver excedente apropriado, há mais-valia."
+        ],
+        [
+          "Luta de classes inclui negociação e disputa por direitos.",
+          true,
+          "Ela não se reduz a episódios de violência."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

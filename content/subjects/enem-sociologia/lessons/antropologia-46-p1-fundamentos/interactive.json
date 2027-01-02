@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Para Tylor, cultura é o todo complexo adquirido em sociedade: conhecimentos, crenças, costumes e capacidades aprendidas.",
+      "id": "int-1",
+      "options": [
+        "herda geneticamente dos pais",
+        "adquire como membro da sociedade",
+        "recebe apenas na escola formal",
+        "produz somente com tecnologia industrial"
+      ],
+      "prompt": "Na definição de Tylor, cultura é, sobretudo, aquilo que o ser humano:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Evolucionismo cultural",
+          "escada única de estágios de progresso"
+        ],
+        [
+          "Etnocentrismo",
+          "julgar o outro pela própria régua"
+        ],
+        [
+          "Alteridade",
+          "reconhecer o outro em sua diferença"
+        ],
+        [
+          "Antropólogo de gabinete",
+          "estuda sem ir a campo, por relatos"
+        ],
+        [
+          "Eurocentrismo",
+          "Europa como centro e medida universal"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Morgan, a humanidade passaria por selvageria, barbárie e civilização.",
+          true,
+          "É o esquema unilinear clássico do evolucionismo cultural."
+        ],
+        [
+          "Cultura, para a antropologia, é sinônimo de erudição das elites.",
+          false,
+          "Todo grupo humano tem cultura: ela é o modo de vida aprendido e compartilhado."
+        ],
+        [
+          "O etnocentrismo pode virar política de Estado, como proibir línguas indígenas.",
+          true,
+          "Catequeses forçadas e proibições linguísticas são exemplos históricos disso."
+        ],
+        [
+          "Evolucionismo cultural e evolução biológica de Darwin são a mesma teoria.",
+          false,
+          "São teorias distintas; a cultural hierarquizava povos e foi abandonada."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

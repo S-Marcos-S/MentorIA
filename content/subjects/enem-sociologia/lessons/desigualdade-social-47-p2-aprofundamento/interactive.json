@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O Gini vai de zero a um; quanto maior, mais concentrada é a renda.",
+      "id": "int-1",
+      "options": [
+        "Distribuição de renda mais igualitária",
+        "Renda mais concentrada, maior desigualdade",
+        "População total maior no país",
+        "Salário mínimo mais elevado"
+      ],
+      "prompt": "No índice de Gini, um valor mais alto indica o quê?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Gini",
+          "medida da concentração de renda"
+        ],
+        [
+          "Racismo estrutural",
+          "desvantagem reproduzida por instituições"
+        ],
+        [
+          "Teto de vidro",
+          "barreira invisível à direção feminina"
+        ],
+        [
+          "Segregação urbana",
+          "separação espacial com serviços desiguais"
+        ],
+        [
+          "Capital cultural",
+          "repertório valorizado pela escola"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A abolição de 1888 garantiu terra e escola às pessoas libertadas.",
+          false,
+          "A liberdade jurídica não veio com integração material."
+        ],
+        [
+          "A riqueza acumulada tende a ser mais concentrada que a renda mensal.",
+          true,
+          "Patrimônio se acumula e se herda entre gerações."
+        ],
+        [
+          "A miscigenação eliminou o racismo no Brasil.",
+          false,
+          "É o mito da democracia racial, desmentido pelos dados."
+        ],
+        [
+          "Classe, raça, gênero e território podem se reforçar mutuamente.",
+          true,
+          "É a leitura da interseccionalidade e da desigualdade cumulativa."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
