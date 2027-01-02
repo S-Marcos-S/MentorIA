@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "É infraestrutura e financiamento chineses em vários continentes, desde 2013.",
+      "id": "int-1",
+      "options": [
+        "uma aliança militar",
+        "infraestrutura e financiamento em vários continentes",
+        "a reconstrução das estradas medievais",
+        "um bloco comercial só europeu"
+      ],
+      "prompt": "O que é a Nova Rota da Seda?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "iniciativa chinesa de infraestrutura global, de 2013",
+          "term": "Cinturão e Rota"
+        },
+        {
+          "meaning": "vender primários e importar manufaturados",
+          "term": "Reprimarização"
+        },
+        {
+          "meaning": "rota vital do petróleo importado pela China",
+          "term": "Estreito de Malaca"
+        },
+        {
+          "meaning": "minerais críticos processados sobretudo na China",
+          "term": "Terras raras"
+        },
+        {
+          "meaning": "banco de infraestrutura fundado em 2016",
+          "term": "AIIB"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É iniciativa de infraestrutura e financiamento, com efeitos geopolíticos.",
+          "isTrue": false,
+          "text": "A Nova Rota da Seda é uma aliança militar liderada pela China."
+        },
+        {
+          "explanation": "A China ocupa essa posição desde 2009.",
+          "isTrue": true,
+          "text": "A China é o maior parceiro comercial do Brasil."
+        },
+        {
+          "explanation": "Segue em segundo lugar no PIB nominal, atrás dos Estados Unidos.",
+          "isTrue": false,
+          "text": "A China já é a maior economia do mundo em valores correntes."
+        },
+        {
+          "explanation": "Soja, minério e petróleo dominam as vendas brasileiras à China.",
+          "isTrue": true,
+          "text": "A pauta exportadora brasileira para a China concentra-se em commodities."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Mercado amplo convive com partido único e Estado forte em setores estratégicos.",
+      "id": "int-1",
+      "options": [
+        "capitalismo liberal com democracia multipartidária",
+        "mercado amplo sob controle político do partido único",
+        "economia planificada sem empresas privadas",
+        "isolamento total do comércio mundial"
+      ],
+      "prompt": "O que define o socialismo de mercado chinês?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "economia planificada e comunas populares",
+          "term": "Era Mao"
+        },
+        {
+          "meaning": "reformas de mercado a partir de 1978",
+          "term": "Deng Xiaoping"
+        },
+        {
+          "meaning": "áreas litorâneas de incentivo ao capital externo",
+          "term": "ZEEs"
+        },
+        {
+          "meaning": "modernizar agricultura, indústria, defesa e ciência",
+          "term": "Quatro Modernizações"
+        },
+        {
+          "meaning": "acesso estável aos mercados mundiais em 2001",
+          "term": "OMC"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A abertura foi econômica; o partido único permaneceu no poder.",
+          "isTrue": false,
+          "text": "As reformas de Deng implantaram democracia multipartidária na China."
+        },
+        {
+          "explanation": "Shenzhen, Zhuhai, Shantou e Xiamen ficam no litoral sul.",
+          "isTrue": true,
+          "text": "As primeiras ZEEs foram criadas no litoral, perto de Hong Kong e Taiwan."
+        },
+        {
+          "explanation": "Empresas privadas e comércio exterior passaram a funcionar por lógica de mercado.",
+          "isTrue": false,
+          "text": "A economia chinesa atual segue planificada como na era Mao."
+        },
+        {
+          "explanation": "Infraestrutura, educação e escala de mercado também pesaram no crescimento.",
+          "isTrue": false,
+          "text": "O crescimento chinês se explica apenas pela mão de obra barata."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

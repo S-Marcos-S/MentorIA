@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "EUA e China competem com economias profundamente interligadas, diferente dos blocos da Guerra Fria.",
+      "id": "int-1",
+      "options": [
+        "rivalidade combinada com interdependência econômica profunda",
+        "blocos econômicos totalmente separados",
+        "ausência de disputa tecnológica",
+        "aliança militar entre os dois países"
+      ],
+      "prompt": "O que distingue a rivalidade EUA–China da Guerra Fria?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ordem com vários centros de poder desiguais",
+          "term": "Multipolaridade"
+        },
+        {
+          "meaning": "busca gradual de alternativas ao dólar",
+          "term": "Desdolarização"
+        },
+        {
+          "meaning": "minerais críticos para eletrônicos e veículos elétricos",
+          "term": "Terras raras"
+        },
+        {
+          "meaning": "restrições à venda de chips avançados",
+          "term": "Controles de exportação"
+        },
+        {
+          "meaning": "limite legal do endividamento federal dos EUA",
+          "term": "Teto da dívida"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Há pagamentos em moedas locais, mas nenhuma moeda do bloco cumpre o papel global do dólar.",
+          "isTrue": false,
+          "text": "Os BRICS já criaram uma moeda comum que substituiu o dólar."
+        },
+        {
+          "explanation": "A parcela do dólar nas reservas cai de forma gradual, mantendo liderança folgada.",
+          "isTrue": true,
+          "text": "A participação do dólar nas reservas mundiais vem caindo lentamente."
+        },
+        {
+          "explanation": "Vários polos desiguais podem significar mais competição, não igualdade.",
+          "isTrue": false,
+          "text": "Multipolaridade significa igualdade total entre os países."
+        },
+        {
+          "explanation": "A política externa brasileira combina China, EUA e multilateralismo buscando autonomia.",
+          "isTrue": true,
+          "text": "O Brasil busca autonomia combinando laços com China, EUA e fóruns multilaterais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O dólar é a principal moeda de reserva e de comércio, o que viabiliza sanções financeiras.",
+      "id": "int-1",
+      "options": [
+        "o maior exército em número de soldados",
+        "a posse de colônias em vários continentes",
+        "o dólar como moeda central das reservas e dos pagamentos",
+        "o controle da Organização das Nações Unidas"
+      ],
+      "prompt": "Qual instrumento permite aos EUA impor custos econômicos sem ação militar?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "capacidade de operar militarmente longe do território",
+          "term": "Projeção de poder"
+        },
+        {
+          "meaning": "acordo de 1944 que centrou as finanças no dólar",
+          "term": "Bretton Woods"
+        },
+        {
+          "meaning": "aliança de defesa coletiva fundada em 1949",
+          "term": "OTAN"
+        },
+        {
+          "meaning": "atração por cultura, valores e oportunidades",
+          "term": "Soft power"
+        },
+        {
+          "meaning": "restrição de acesso ao sistema de pagamentos em dólar",
+          "term": "Sanções financeiras"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A conversibilidade em ouro acabou em 1971.",
+          "isTrue": false,
+          "text": "O dólar atual é lastreado em ouro guardado pelo governo dos EUA."
+        },
+        {
+          "explanation": "A OTAN é uma aliança da Europa e da América do Norte.",
+          "isTrue": true,
+          "text": "A OTAN reúne países da Europa e da América do Norte em defesa coletiva."
+        },
+        {
+          "explanation": "Soft power envolve cultura, valores e políticas percebidas como legítimas, também da sociedade.",
+          "isTrue": false,
+          "text": "Soft power é apenas propaganda produzida pelo governo."
+        },
+        {
+          "explanation": "Mais da metade das reservas declaradas está em dólar, segundo o FMI.",
+          "isTrue": true,
+          "text": "O dólar soma mais da metade das reservas cambiais declaradas no mundo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

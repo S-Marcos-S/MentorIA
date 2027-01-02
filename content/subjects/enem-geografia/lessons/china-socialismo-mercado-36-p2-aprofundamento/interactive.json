@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O hukou condiciona escola, saúde e moradia subsidiada no destino urbano.",
+      "id": "int-1",
+      "options": [
+        "a proibição de migrar dentro do país",
+        "a falta de empregos nas cidades",
+        "o registro de residência que limita direitos dos migrantes",
+        "a ausência de transporte entre campo e cidade"
+      ],
+      "prompt": "O que dificulta a vida dos mingong nas cidades chinesas?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "trabalhadores migrantes rurais nas cidades",
+          "term": "Mingong"
+        },
+        {
+          "meaning": "registro de residência que limita direitos urbanos",
+          "term": "Hukou"
+        },
+        {
+          "meaning": "meta de reduzir desigualdades de renda",
+          "term": "Prosperidade comum"
+        },
+        {
+          "meaning": "limitação de nascimentos até 2015",
+          "term": "Filho único"
+        },
+        {
+          "meaning": "região urbana de Guangzhou e Shenzhen",
+          "term": "Delta do rio das Pérolas"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A pobreza extrema caiu, mas campo-cidade e litoral-interior seguem desiguais.",
+          "isTrue": false,
+          "text": "O crescimento chinês eliminou a desigualdade de renda."
+        },
+        {
+          "explanation": "Liderança em emissões e em investimento renovável coexistem.",
+          "isTrue": true,
+          "text": "A China é a maior emissora de carbono e a maior investidora em energia renovável."
+        },
+        {
+          "explanation": "Baterias, carros elétricos e telecomunicações são setores centrais hoje.",
+          "isTrue": false,
+          "text": "A indústria chinesa produz apenas bens baratos de baixa tecnologia."
+        },
+        {
+          "explanation": "A parcela urbana passou de menos de 20% a cerca de dois terços.",
+          "isTrue": true,
+          "text": "A urbanização chinesa foi uma das mais rápidas da história."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Migração, drogas e energia fazem crises internas transbordarem fronteiras.",
+      "id": "int-1",
+      "options": [
+        "apenas rivalidades esportivas",
+        "migração, narcotráfico e energia cruzam fronteiras",
+        "somente disputas de idioma",
+        "exclusivamente turismo"
+      ],
+      "prompt": "Por que crises internas viram temas continentais?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "resposta brasileira aos venezuelanos em Roraima",
+          "term": "Operação Acolhida"
+        },
+        {
+          "meaning": "selva entre Colômbia e Panamá na rota migratória",
+          "term": "Darién"
+        },
+        {
+          "meaning": "região administrada pela Guiana e reivindicada pela Venezuela",
+          "term": "Essequibo"
+        },
+        {
+          "meaning": "opioide sintético ligado a overdoses nos EUA",
+          "term": "Fentanil"
+        },
+        {
+          "meaning": "restrições econômicas vigentes contra Cuba desde 1962",
+          "term": "Embargo"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Petróleo, gestão, sanções e política se combinam, com leituras atribuídas.",
+          "isTrue": false,
+          "text": "A crise venezuelana tem uma única causa aceita por todos."
+        },
+        {
+          "explanation": "Instituições frágeis, gangues e intervenções também explicam a crise.",
+          "isTrue": false,
+          "text": "A crise do Haiti se explica apenas pelo terremoto de 2010."
+        },
+        {
+          "explanation": "Produção, rotas, lavagem e consumo estão em países diferentes.",
+          "isTrue": true,
+          "text": "O narcotráfico conecta vários países numa mesma cadeia."
+        },
+        {
+          "explanation": "A maioria foi para países da América Latina e do Caribe.",
+          "isTrue": false,
+          "text": "Quase todos os venezuelanos emigrados foram para a Europa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

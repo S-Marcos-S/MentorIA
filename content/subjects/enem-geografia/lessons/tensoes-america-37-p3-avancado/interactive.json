@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Integrar-se para ganhar peso sem perder soberania é o desafio regional.",
+      "id": "int-1",
+      "options": [
+        "escolher um lado exclusivo",
+        "isolar-se do mundo",
+        "integrar-se sem perder soberania, entre EUA e China",
+        "apenas vender commodities"
+      ],
+      "prompt": "Qual é o desafio central da América Latina hoje?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "bloco criado pelo Tratado de Assunção, em 1991",
+          "term": "Mercosul"
+        },
+        {
+          "meaning": "foro regional sem Estados Unidos e Canadá",
+          "term": "CELAC"
+        },
+        {
+          "meaning": "organização de cooperação dos países amazônicos",
+          "term": "OTCA"
+        },
+        {
+          "meaning": "diversificar parceiros sem lado exclusivo",
+          "term": "Não alinhamento ativo"
+        },
+        {
+          "meaning": "porto peruano financiado pela China",
+          "term": "Chancay"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É união aduaneira imperfeita, com exceções e sem moeda comum.",
+          "isTrue": false,
+          "text": "O Mercosul já tem moeda comum, como a União Europeia."
+        },
+        {
+          "explanation": "Ela está suspensa do bloco desde 2016.",
+          "isTrue": false,
+          "text": "A Venezuela é membro pleno e ativo do Mercosul."
+        },
+        {
+          "explanation": "Nove países a compartilham, cada um soberano em sua porção.",
+          "isTrue": false,
+          "text": "A Amazônia pertence a um único país."
+        },
+        {
+          "explanation": "Governos buscam investimento chinês e mercado estadunidense ao mesmo tempo.",
+          "isTrue": true,
+          "text": "A estratégia predominante na região é diversificar parceiros."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

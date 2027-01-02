@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A superpotência combina economia, tecnologia, defesa, diplomacia e cultura com alcance mundial.",
+      "id": "int-1",
+      "options": [
+        "apenas o maior exército do planeta",
+        "a combinação de economia, tecnologia, defesa e cultura com alcance mundial",
+        "a maior população entre todos os países",
+        "o controle direto de outros governos"
+      ],
+      "prompt": "O que define os Estados Unidos como superpotência?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "capacidade de influenciar outros Estados e temas globais",
+          "term": "Potência"
+        },
+        {
+          "meaning": "potência com alcance mundial em vários pilares ao mesmo tempo",
+          "term": "Superpotência"
+        },
+        {
+          "meaning": "período após 1991 sem rival de mesmo porte dos EUA",
+          "term": "Momento unipolar"
+        },
+        {
+          "meaning": "medida que compara o que o dinheiro compra dentro de cada país",
+          "term": "Paridade de poder de compra"
+        },
+        {
+          "meaning": "normas e plataformas que outros países seguem para produzir e vender",
+          "term": "Padrões tecnológicos"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Em população, os EUA ficam atrás de Índia e China.",
+          "isTrue": false,
+          "text": "Os Estados Unidos têm a maior população do mundo."
+        },
+        {
+          "explanation": "O PIB nominal estadunidense é o maior, perto de um quarto do total mundial.",
+          "isTrue": true,
+          "text": "Os EUA têm o maior PIB nominal do planeta."
+        },
+        {
+          "explanation": "Pela paridade de poder de compra, a China aparece à frente.",
+          "isTrue": false,
+          "text": "Em qualquer medida, a economia dos EUA é maior que a chinesa."
+        },
+        {
+          "explanation": "O xisto tornou o país o maior produtor mundial de petróleo.",
+          "isTrue": true,
+          "text": "A exploração de xisto fez dos EUA o maior produtor de petróleo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

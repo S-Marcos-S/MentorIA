@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Soberania e não intervenção chocam com a esfera de influência da potência continental.",
+      "id": "int-1",
+      "options": [
+        "soberania dos vizinhos × esfera de influência dos Estados Unidos",
+        "um único conflito religioso",
+        "apenas disputas comerciais menores",
+        "somente rivalidades esportivas"
+      ],
+      "prompt": "Qual é a tensão estrutural das Américas?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "governar o próprio território sem interferência",
+          "term": "Soberania"
+        },
+        {
+          "meaning": "não intervir nos assuntos internos de outro Estado",
+          "term": "Não intervenção"
+        },
+        {
+          "meaning": "região vital que uma potência quer livre de rivais",
+          "term": "Esfera de influência"
+        },
+        {
+          "meaning": "restrições econômicas para pressionar um governo",
+          "term": "Sanções"
+        },
+        {
+          "meaning": "advertência de 1823 contra recolonização europeia",
+          "term": "Doutrina Monroe"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela mirava a recolonização europeia; o uso intervencionista veio depois.",
+          "isTrue": false,
+          "text": "A Doutrina Monroe já era, em 1823, um plano de ocupação da América Latina."
+        },
+        {
+          "explanation": "Embargo é restrição econômica; bloqueio clássico é cerco militar.",
+          "isTrue": false,
+          "text": "Embargo e bloqueio naval são a mesma coisa."
+        },
+        {
+          "explanation": "A região inclui México, América Central e Caribe.",
+          "isTrue": false,
+          "text": "América Latina é sinônimo de América do Sul."
+        },
+        {
+          "explanation": "Sua Carta consagra a não intervenção entre os países do continente.",
+          "isTrue": true,
+          "text": "A OEA reúne os países americanos e registra o princípio da não intervenção."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
