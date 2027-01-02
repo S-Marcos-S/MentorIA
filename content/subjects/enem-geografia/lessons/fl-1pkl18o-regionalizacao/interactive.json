@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Norte e Sul globais nomeiam desenvolvimento e poder, não hemisférios.",
+      "id": "int-1",
+      "options": [
+        "porque o critério é socioeconômico: renda, industrialização e qualidade de vida",
+        "porque ela fica acima da linha do Equador",
+        "porque pertence ao continente europeu",
+        "porque foi colônia de um país do norte, e isso decide o grupo"
+      ],
+      "prompt": "Por que a Austrália é classificada no Norte Global, embora fique no hemisfério sul?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "recortar o espaço em regiões segundo um critério",
+          "term": "Regionalizar"
+        },
+        {
+          "meaning": "países ricos e industrializados, em qualquer hemisfério",
+          "term": "Norte Global"
+        },
+        {
+          "meaning": "países em desenvolvimento, mesmo acima do Equador",
+          "term": "Sul Global"
+        },
+        {
+          "meaning": "posição intermediária entre centro e periferia",
+          "term": "Semiperiferia"
+        },
+        {
+          "meaning": "traçado da divisão Norte-Sul por desenvolvimento",
+          "term": "Linha de Brandt"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O Segundo Mundo acabou com a União Soviética, em 1991.",
+          "isTrue": false,
+          "text": "Primeiro, Segundo e Terceiro Mundo são a classificação mais atual do mundo."
+        },
+        {
+          "explanation": "Continentes localizam; dentro deles convivem realidades opostas.",
+          "isTrue": false,
+          "text": "Continente é um critério forte para explicar riqueza e poder."
+        },
+        {
+          "explanation": "Brasil é latino-americano, emergente e sul-americano ao mesmo tempo.",
+          "isTrue": true,
+          "text": "O mesmo país pode mudar de grupo conforme o critério de regionalização."
+        },
+        {
+          "explanation": "Não é só renda: envolve tecnologia, finanças e cadeias de produção.",
+          "isTrue": true,
+          "text": "Centro-periferia descreve uma relação de comando e dependência."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

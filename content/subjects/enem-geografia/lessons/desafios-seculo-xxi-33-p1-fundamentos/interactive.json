@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A ONU combina igualdade formal entre Estados com o privilégio dos cinco permanentes.",
+      "id": "int-1",
+      "options": [
+        "igualdade formal entre países × poder desigual dos membros permanentes",
+        "um único conflito religioso mundial",
+        "apenas disputas comerciais menores",
+        "somente rivalidades esportivas entre nações"
+      ],
+      "prompt": "Qual é a tensão estrutural da ONU?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "todos os membros votam; em regra recomenda",
+          "term": "Assembleia Geral"
+        },
+        {
+          "meaning": "15 membros; pode obrigar e impor sanções",
+          "term": "Conselho de Segurança"
+        },
+        {
+          "meaning": "um permanente barra sozinho uma resolução",
+          "term": "Veto"
+        },
+        {
+          "meaning": "coordena a resposta a epidemias",
+          "term": "OMS"
+        },
+        {
+          "meaning": "protege refugiados e deslocados",
+          "term": "ACNUR"
+        }
+      ],
+      "prompt": "Combine cada órgão ou agência com sua função.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela não tem exército próprio nem cobra impostos; depende dos Estados membros.",
+          "isTrue": false,
+          "text": "A ONU funciona como um governo mundial acima dos países."
+        },
+        {
+          "explanation": "Só os cinco membros permanentes possuem esse poder.",
+          "isTrue": false,
+          "text": "Todos os quinze membros do Conselho de Segurança têm poder de veto."
+        },
+        {
+          "explanation": "São metas voluntárias acompanhadas por relatórios, sem sanção automática.",
+          "isTrue": false,
+          "text": "Quem não cumpre os ODS sofre punição automática da ONU."
+        },
+        {
+          "explanation": "A missão no Haiti teve comando militar brasileiro entre 2004 e 2017.",
+          "isTrue": true,
+          "text": "O Brasil já comandou o componente militar de uma missão de paz da ONU."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

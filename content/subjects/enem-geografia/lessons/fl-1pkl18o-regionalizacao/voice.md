@@ -1,54 +1,43 @@
-# Aula em Voz — Regionalização
-
-- Matéria: Geografia
-- Tema: Regionalização
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 34.1 - Geopolítica: Regionalização Mundial - Fundamentos
 
 ## Roteiro / transcrição
 
-Três mapas do Brasil, três divisões diferentes, e os três estão certos. Regionalizar é dividir o espaço segundo um critério, e o critério certo depende da pergunta. Essa é a ideia que organiza a aula inteira.
+Num mapa de sala de aula, a Austrália aparece embaixo, no sul do planeta, mas é um país rico. A Índia fica acima da linha do Equador, mas costuma ser agrupada com os países em desenvolvimento. Isso acontece porque, em geopolítica, Norte e Sul não nomeiam hemisférios.
 
-Região é uma porção do espaço recortada por características ou relações comuns. O critério pode ser natural, econômico, social, cultural ou administrativo. Nenhum recorte é neutro: ele destaca algumas coisas e esconde outras.
+Norte e Sul nomeiam posições de riqueza, tecnologia e poder. Regionalizar o mundo é recortar o espaço segundo um critério escolhido. Cada critério revela uma parte da realidade e esconde outra.
 
-A divisão oficial do IBGE é a político-administrativa: Norte, Nordeste, Centro-Oeste, Sudeste e Sul. Ela respeita os limites dos estados, nenhum estado fica cortado, o que facilita censo, eleição e política pública.
+Por isso existem vários mapas do mundo ao mesmo tempo. Há mapas por continentes, por renda, por cultura e por blocos econômicos. Nenhum deles é o mapa definitivo. Cada um responde a uma pergunta diferente, feita por quem desenha o mapa e por quem o lê depois, em sala de aula, num jornal ou numa prova.
 
-O preço é juntar áreas muito diferentes na mesma região, como litoral úmido e semiárido no Nordeste, ou floresta densa e Cerrado no Norte. Para administrar funciona; para explicar economia, nem sempre.
+Regionalizar é dividir o espaço em regiões, conjuntos de lugares que compartilham características segundo um critério. Os critérios podem ser naturais, econômicos, sociais, culturais ou políticos. Os critérios naturais agrupam por clima, relevo e vegetação. Os econômicos usam renda, industrialização e comércio. Os sociais usam indicadores como o índice de desenvolvimento humano, a escolaridade e a saúde.
 
-A divisão geoeconômica, de Pedro Pinchas Geiger, em mil novecentos e sessenta e sete, tem três blocos: Amazônia, Centro-Sul e Nordeste. O critério é histórico-econômico, o nível e a formação do desenvolvimento de cada área.
+Os critérios culturais consideram língua, religião e história compartilhada. Os políticos consideram alianças e posição nas disputas de poder. Um mesmo país muda de grupo conforme o critério escolhido.
 
-E ela corta estados: norte de Minas se aproxima do Nordeste, sul de Mato Grosso entra no Centro-Sul, oeste do Maranhão vai para a Amazônia. Se o mapa corta Minas, Mato Grosso e Maranhão, é geoeconômica.
+A regionalização mais conhecida é a dos continentes: América, Europa, África, Ásia, Oceania e Antártida. Ela parece natural, mas também é uma construção histórica, como mostra a separação entre Europa e Ásia.
 
-Os quatro Brasis, de Milton Santos e Maria Laura Silveira, usam outro critério: a difusão desigual do meio técnico-científico-informacional, onde há mais técnica, ciência, informação, redes e fluxos.
+Continente é um critério útil para localizar lugares. Mas é um critério fraco para explicar riqueza e poder. Dentro da Ásia convivem Japão e Afeganistão, realidades muito diferentes.
 
-São Amazônia, de redes raras; Nordeste, de povoamento antigo e modernização seletiva; Centro-Oeste com Tocantins, de ocupação recente do agronegócio; e Região Concentrada, Sul e Sudeste juntos, com a maior densidade de tudo.
+É aí que entra a divisão Norte e Sul, consolidada a partir dos anos mil novecentos e oitenta. Ela separa os países ricos e industrializados dos países em desenvolvimento, por critério socioeconômico.
 
-Repare nas assinaturas: Tocantins fora do Norte e Sul colado no Sudeste indicam quatro Brasis. E diferente da geoeconômica, essa proposta acompanha os limites estaduais, só reagrupa os estados.
+A linha desenhada pela comissão de Willy Brandt inclui Austrália e Nova Zelândia no Norte, embora estejam no hemisfério sul. E deixa Índia, México e Egito no Sul, embora fiquem acima do Equador.
 
-Tem ainda a Amazônia Legal, recorte de planejamento criado por lei, que inclui Mato Grosso e parte do Maranhão. Não é bioma nem é a região Norte. Confundir os três é pegadinha garantida.
+Antes, durante a Guerra Fria, falava-se em três mundos. O primeiro era capitalista e desenvolvido. O segundo era socialista, liderado pela União Soviética. O terceiro reunia os países pobres.
 
-Regionalização também é história de integração. O governo militar foi o principal responsável por integrar a Amazônia, com a doutrina de ocupar para não perder, abrindo estradas e grandes projetos.
+Com o fim da União Soviética, em mil novecentos e noventa e um, o segundo mundo desapareceu do mapa. A linguagem de Norte Global e Sul Global ocupou esse lugar nas análises atuais.
 
-Os nomes são Transamazônica, Zona Franca de Manaus e Projeto Grande Carajás. Ligaram a Amazônia aos mercados, atraíram migrantes e empresas, mas aceleraram desmatamento e conflitos com povos indígenas e tradicionais.
+Outra regionalização clássica é a de centro e periferia. Os países centrais concentram indústria de ponta, finanças e tecnologia. Os periféricos fornecem matérias-primas, alimentos e mão de obra barata. Entre os dois fica a semiperiferia, posição intermediária de países com indústria relevante, mas dependência tecnológica e desigualdade interna. Brasil e México aparecem nessa posição em muitas classificações.
 
-Para conhecer e controlar esse território, o RADAM, nos anos setenta, usou radar para mapear relevo, geologia, solos e vegetação sob nuvem e floresta. RADAM mapeia, guarde o verbo.
+O mecanismo dessa hierarquia é a divisão internacional do trabalho. Quem vende produtos de alto valor agregado acumula mais do que quem vende minério bruto ou grãos sem processamento.
 
-E o SIVAM, concebido nos anos noventa, vigia: radares e sensores monitoram espaço aéreo, desmatamento e ilícitos. SIVAM vigia. Trocar os dois verbos é o erro que a alternativa errada quer que você cometa.
+Norte e Sul e centro e periferia se parecem, mas não são sinônimos. A primeira é uma divisão em dois blocos. A segunda descreve uma relação de comando e dependência, com posição intermediária.
 
-A dinâmica regional aparece também na indústria: produzir em São Paulo ficou caro, por terra, salário e trânsito. Pela proximidade, muitas fábricas migraram para Curitiba, favorecendo o desenvolvimento da capital paranaense.
+Vale um exemplo concreto. Tome a China: pelo critério geográfico, é Ásia. Pelo econômico, é uma potência industrial decisiva. Pela linguagem de Norte e Sul, costuma ser situada no Sul Global, por sua renda por habitante ainda média.
 
-É a desconcentração industrial, reforçada pela guerra fiscal de incentivos entre estados. A produção se espalha, mas comando, inovação e finanças continuam concentrados. O mapa muda sem apagar a desigualdade.
+Nenhuma dessas respostas anula as outras. Cada recorte ilumina uma relação distinta. A pergunta que se faz ao mapa é que decide qual critério importa em cada situação de análise.
 
-Para a prova, diante de qualquer mapa, pergunte: quantas regiões, corta estado ou não, qual o critério? Cinco e respeita estado é oficial; três e corta é geoeconômica; Região Concentrada é quatro Brasis.
+Também é preciso separar desenvolvimento de simples crescimento econômico. Um país pode produzir muito e, ainda assim, ter indicadores sociais fracos, com pobreza ampla e serviços públicos precários. Por isso, classificações sérias combinam renda, desenvolvimento humano, estrutura produtiva e inserção no comércio mundial. Um único número raramente conta a história inteira de um país.
 
-Fechando: não existe mapa único certo do Brasil. Existe o recorte adequado à pergunta, administrar, explicar a economia ou medir técnica e informação. Quem pergunta pelo critério acerta a questão.
+Em questões com mapa, o caminho seguro é perguntar primeiro qual é o critério. As cores seguem fronteiras continentais, faixas de renda, línguas ou alianças políticas entre governos?
 
-Um exemplo ajuda: para distribuir vacina por estado, a divisão oficial resolve. Para estudar onde a indústria se concentra, a Região Concentrada explica mais. Para política de desenvolvimento da floresta, a Amazônia Legal é o recorte desenhado.
+Quem lê o critério antes dos grupos acerta mesmo sem conhecer todos os países desenhados. E percebe as armadilhas: hemisfério não é Norte Global, e continente não explica desenvolvimento. Guarde o mapa inicial: regionalizar é recortar por critério. Continentes localizam. Norte e Sul separam por desenvolvimento. Centro, semiperiferia e periferia descrevem relações de poder econômico.
 
-E cada recorte tem consequência prática, porque região que entra no mapa entra no orçamento. Criar uma região de planejamento é também decidir quem recebe recurso, obra e atenção do Estado.
-
-Por isso regionalização aparece em disputa política: estados e municípios reivindicam mudar de região, criar novas unidades ou entrar em programas de incentivo, sempre com argumento econômico e eleitoral por trás.
-
-Na hora da prova, não procure o mapa verdadeiro. Procure o critério declarado no texto, no título ou nas fronteiras desenhadas. O critério entrega a proposta, e a proposta entrega a alternativa.
-
-E lembre que critério econômico, natural ou administrativo produz mapas diferentes do mesmo país, sem que nenhum deles precise estar errado para os outros fazerem sentido.
+Na próxima aula, o foco passa às regionalizações econômicas e culturais, e ao lugar dos BRICS nesse desenho do mundo contemporâneo, com seus blocos, fóruns e disputas por influência entre potências antigas e emergentes.

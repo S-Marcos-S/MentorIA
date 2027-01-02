@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Leis e instituições próprias, com poder acima dos governos em várias áreas, definem a supranacionalidade europeia.",
+      "id": "int-1",
+      "options": [
+        "instituições supranacionais e leis próprias",
+        "apenas redução de tarifas entre vizinhos",
+        "uma aliança militar sem comércio",
+        "moeda única em todos os países do continente"
+      ],
+      "prompt": "O que torna a União Europeia a integração mais profunda do mundo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "tratado de 1992 que fundou a União Europeia",
+          "term": "Maastricht"
+        },
+        {
+          "meaning": "área sem controle de passaporte nas fronteiras internas",
+          "term": "Schengen"
+        },
+        {
+          "meaning": "saída do Reino Unido, concluída em 2020",
+          "term": "Brexit"
+        },
+        {
+          "meaning": "acordo de 2020 entre EUA, México e Canadá",
+          "term": "USMCA"
+        },
+        {
+          "meaning": "fábricas de montagem no norte do México",
+          "term": "Maquiladoras"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A zona do euro reúne 21 dos 27; Suécia e Dinamarca mantêm suas moedas.",
+          "isTrue": false,
+          "text": "Todos os 27 países da União Europeia usam o euro."
+        },
+        {
+          "explanation": "Schengen inclui países de fora da União, como Suíça e Noruega.",
+          "isTrue": true,
+          "text": "O Espaço Schengen inclui países que não fazem parte da União Europeia."
+        },
+        {
+          "explanation": "Mercadorias circulam; trabalhadores, não. A fronteira é fortemente vigiada.",
+          "isTrue": false,
+          "text": "O USMCA garante livre circulação de trabalhadores mexicanos para os Estados Unidos."
+        },
+        {
+          "explanation": "O referendo foi em 2016 e a saída se concluiu em 2020.",
+          "isTrue": false,
+          "text": "O Reino Unido continua membro pleno da União Europeia."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A TEC existe desde 1995, mas com exceções: é uma união aduaneira imperfeita, não um mercado comum.",
+      "id": "int-1",
+      "options": [
+        "união aduaneira imperfeita, com TEC e exceções",
+        "mercado comum pleno, com livre circulação total",
+        "união monetária, com moeda única",
+        "apenas um acordo cultural, sem comércio"
+      ],
+      "prompt": "Qual é o grau de integração real do Mercosul?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "tarifa igual cobrada de quem é de fora do bloco",
+          "term": "TEC"
+        },
+        {
+          "meaning": "tratado que criou o Mercosul em 1991",
+          "term": "Tratado de Assunção"
+        },
+        {
+          "meaning": "país com acordo comercial, mas sem adotar a TEC",
+          "term": "Estado associado"
+        },
+        {
+          "meaning": "regra que afasta quem rompe a ordem democrática",
+          "term": "Cláusula democrática"
+        },
+        {
+          "meaning": "fundo que financia projetos nos sócios menores",
+          "term": "FOCEM"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O nome anuncia um objetivo; o estágio real é o de união aduaneira imperfeita.",
+          "isTrue": false,
+          "text": "Por se chamar Mercado Comum do Sul, o Mercosul já é um mercado comum pleno."
+        },
+        {
+          "explanation": "Ela está suspensa desde 2016, também pela cláusula democrática desde 2017.",
+          "isTrue": false,
+          "text": "A Venezuela participa normalmente das decisões do Mercosul."
+        },
+        {
+          "explanation": "Associados têm acordos comerciais, mas não adotam a TEC nem votam.",
+          "isTrue": true,
+          "text": "Chile e Peru são associados e não adotam a Tarifa Externa Comum."
+        },
+        {
+          "explanation": "As decisões são por consenso entre governos, sem órgão supranacional.",
+          "isTrue": false,
+          "text": "O Parlasul aprova leis que valem automaticamente em todos os países do bloco."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

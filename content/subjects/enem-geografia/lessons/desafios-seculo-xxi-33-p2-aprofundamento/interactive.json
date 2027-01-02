@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "OMC regula comércio, FMI socorre crises com condições e Banco Mundial financia desenvolvimento.",
+      "id": "int-1",
+      "options": [
+        "OMC comércio, FMI crise de pagamentos, Banco Mundial desenvolvimento",
+        "as três fazem exatamente a mesma função",
+        "as três autorizam missões de paz",
+        "as três definem metas climáticas obrigatórias"
+      ],
+      "prompt": "Qual é a divisão de trabalho entre OMC, FMI e Banco Mundial?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "regras do comércio e disputas entre membros",
+          "term": "OMC"
+        },
+        {
+          "meaning": "empréstimo em crise, com exigências de ajuste",
+          "term": "FMI"
+        },
+        {
+          "meaning": "projetos de desenvolvimento de longo prazo",
+          "term": "Banco Mundial"
+        },
+        {
+          "meaning": "cúpulas das maiores economias, por consenso",
+          "term": "G20"
+        },
+        {
+          "meaning": "voto conforme a contribuição de capital",
+          "term": "Cotas"
+        }
+      ],
+      "prompt": "Combine cada instituição ou mecanismo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A OMC é independente, criada em 1995 a partir do GATT.",
+          "isTrue": false,
+          "text": "A OMC é uma agência especializada da ONU, como a OMS."
+        },
+        {
+          "explanation": "O voto segue as cotas de capital; os Estados Unidos pesam mais.",
+          "isTrue": false,
+          "text": "No FMI, vale um país, um voto, igual à Assembleia Geral."
+        },
+        {
+          "explanation": "É um fórum de cúpulas; suas decisões são compromissos políticos.",
+          "isTrue": false,
+          "text": "O G20 pode impor suas decisões como lei aos países membros."
+        },
+        {
+          "explanation": "O país venceu a disputa sobre subsídios ao algodão no mecanismo da OMC.",
+          "isTrue": true,
+          "text": "O Brasil já venceu uma disputa comercial contra os Estados Unidos na OMC."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

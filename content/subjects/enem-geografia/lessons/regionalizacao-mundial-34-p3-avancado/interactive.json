@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Uma só cor pode esconder diferenças enormes entre e dentro dos países.",
+      "id": "int-1",
+      "options": [
+        "blocos reúnem países muito diferentes e escondem desigualdades internas",
+        "mapas usam cores demais e confundem o leitor",
+        "regiões deveriam ter sempre o mesmo tamanho",
+        "países pequenos não deveriam aparecer nos mapas"
+      ],
+      "prompt": "Qual é a crítica da homogeneidade falsa às regionalizações?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "Europa como centro e medida da história",
+          "term": "Eurocentrismo"
+        },
+        {
+          "meaning": "Oriente retratado como exótico e atrasado",
+          "term": "Orientalismo"
+        },
+        {
+          "meaning": "vários centros de poder desiguais",
+          "term": "Multipolaridade"
+        },
+        {
+          "meaning": "projeção que amplia as terras do norte",
+          "term": "Mercator"
+        },
+        {
+          "meaning": "lítio, cobre e terras raras estratégicos",
+          "term": "Minerais críticos"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os polos têm pesos muito diferentes entre si.",
+          "isTrue": false,
+          "text": "Multipolaridade significa igualdade de poder entre as potências."
+        },
+        {
+          "explanation": "Ela amplia o norte e encolhe África e América do Sul.",
+          "isTrue": false,
+          "text": "A projeção de Mercator preserva as áreas reais dos continentes."
+        },
+        {
+          "explanation": "A posição muda conforme o tema do recorte.",
+          "isTrue": true,
+          "text": "Um país periférico em indústria pode ser central em minerais críticos."
+        },
+        {
+          "explanation": "Norte-Sul, blocos e áreas culturais coexistem com os novos recortes.",
+          "isTrue": false,
+          "text": "Novas regionalizações apagam completamente as antigas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

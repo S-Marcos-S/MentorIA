@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A APEC é um fórum de cooperação com decisões voluntárias, sem tarifa comum obrigatória.",
+      "id": "int-1",
+      "options": [
+        "um fórum de cooperação, sem tarifas obrigatórias",
+        "uma união aduaneira do Pacífico",
+        "uma união monetária asiática",
+        "um bloco militar contra a China"
+      ],
+      "prompt": "O que é a APEC, criada em 1989?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "maior acordo comercial do mundo, com a China e a ASEAN",
+          "term": "RCEP"
+        },
+        {
+          "meaning": "acordo transpacífico exigente, sem os Estados Unidos",
+          "term": "CPTPP"
+        },
+        {
+          "meaning": "zona de livre comércio continental africana",
+          "term": "ZLECAf"
+        },
+        {
+          "meaning": "limite de quantidade para importações",
+          "term": "Cota"
+        },
+        {
+          "meaning": "exigências sanitárias e técnicas que filtram importações",
+          "term": "Barreira não tarifária"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A Índia negociou, mas ficou de fora temendo a concorrência chinesa.",
+          "isTrue": false,
+          "text": "A Índia é membro pleno da RCEP desde a assinatura."
+        },
+        {
+          "explanation": "BRICS é fórum de articulação, sem tarifa comum nem livre comércio interno.",
+          "isTrue": false,
+          "text": "Os BRICS formam um bloco comercial com livre comércio entre os membros."
+        },
+        {
+          "explanation": "Tarifas recentes de EUA e exigências europeias mostram barreiras também nas potências.",
+          "isTrue": true,
+          "text": "O protecionismo atual também é praticado por países ricos."
+        },
+        {
+          "explanation": "A maior parte do comércio africano é com o exterior; a ZLECAf tenta mudar isso.",
+          "isTrue": false,
+          "text": "Os países africanos já comerciam sobretudo entre si."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

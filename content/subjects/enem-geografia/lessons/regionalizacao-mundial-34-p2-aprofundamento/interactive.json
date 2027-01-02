@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "BRICS é fórum de cooperação; bloco econômico exige regras comerciais comuns.",
+      "id": "int-1",
+      "options": [
+        "porque não têm livre comércio, tarifa externa comum nem moeda única entre os membros",
+        "porque seus membros ficam em continentes diferentes",
+        "porque foram criados por um economista de banco",
+        "porque incluem países de renda muito diferente"
+      ],
+      "prompt": "Por que os BRICS não são considerados um bloco econômico?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "livre comércio interno mais tarifa externa comum",
+          "term": "União aduaneira"
+        },
+        {
+          "meaning": "livre circulação também de pessoas e capitais",
+          "term": "Mercado comum"
+        },
+        {
+          "meaning": "fórum de cooperação do Sul Global",
+          "term": "BRICS"
+        },
+        {
+          "meaning": "recorte por língua, religião e história",
+          "term": "Área cultural"
+        },
+        {
+          "meaning": "trajetória e peso, não sinônimo de rico",
+          "term": "Emergente"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É união aduaneira incompleta, apesar do nome.",
+          "isTrue": false,
+          "text": "O Mercosul já funciona como mercado comum pleno."
+        },
+        {
+          "explanation": "A zona do euro reúne apenas parte dos membros.",
+          "isTrue": false,
+          "text": "Todos os países da União Europeia usam o euro."
+        },
+        {
+          "explanation": "O'Neill cunhou a sigla em 2001; a primeira cúpula foi em 2009.",
+          "isTrue": true,
+          "text": "A sigla BRIC foi criada antes de o grupo existir como fórum."
+        },
+        {
+          "explanation": "Língua e religião raramente coincidem com fronteiras de Estado.",
+          "isTrue": false,
+          "text": "Áreas culturais são homogêneas e sem minorias internas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
