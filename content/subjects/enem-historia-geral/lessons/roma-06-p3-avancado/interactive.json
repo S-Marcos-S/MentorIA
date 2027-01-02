@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Augusto manteve Senado e cônsules, mas concentrou exército e províncias-chave.",
+      "id": "int-1",
+      "options": [
+        "principado de Augusto",
+        "monarquia etrusca",
+        "república dos Graco",
+        "tetrarquia de Diocleciano"
+      ],
+      "prompt": "Regime em que as instituições republicanas continuam existindo, mas um só homem comanda exércitos e províncias decisivas. Esse regime é o:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "Augusto recebe o título imperial",
+          "term": "27 a.C."
+        },
+        {
+          "meaning": "cidadania para quase todos os homens livres",
+          "term": "Caracala (212)"
+        },
+        {
+          "meaning": "tolerância ao cristianismo",
+          "term": "Édito de Milão (313)"
+        },
+        {
+          "meaning": "divisão Ocidente e Oriente",
+          "term": "395"
+        },
+        {
+          "meaning": "fim do imperador ocidental",
+          "term": "476"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele manteve as formas republicanas e acumulou poderes com títulos tradicionais.",
+          "isTrue": false,
+          "text": "Augusto se coroou rei e aboliu o Senado em 27 a.C."
+        },
+        {
+          "explanation": "Trigo e espetáculos buscavam tranquilidade política da plebe urbana.",
+          "isTrue": true,
+          "text": "Pão e circo era uma política de controle social."
+        },
+        {
+          "explanation": "O Oriente, bizantino, durou até 1453.",
+          "isTrue": true,
+          "text": "O Império Romano do Oriente sobreviveu ao Ocidente."
+        },
+        {
+          "explanation": "A queda combinou crise interna, economia, fronteiras e entrada germânica.",
+          "isTrue": false,
+          "text": "O Ocidente caiu apenas por causa do cristianismo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

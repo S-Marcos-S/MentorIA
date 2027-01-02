@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Davi fez de Jerusalém a capital política e religiosa do reino.",
+      "id": "int-1",
+      "options": [
+        "Samaria",
+        "Tiro",
+        "Jerusalém",
+        "Babilônia"
+      ],
+      "prompt": "A cidade tomada por Davi e transformada em capital do reino unificado foi:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "primeiro rei, chefe guerreiro",
+          "term": "Saul"
+        },
+        {
+          "meaning": "unificador, capital em Jerusalém",
+          "term": "Davi"
+        },
+        {
+          "meaning": "constrói o Primeiro Templo",
+          "term": "Salomão"
+        },
+        {
+          "meaning": "capital do Reino de Israel, ao norte",
+          "term": "Samaria"
+        },
+        {
+          "meaning": "rei babilônico que destrói Jerusalém",
+          "term": "Nabucodonosor II"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Israel, ao norte, caiu diante da Assíria em 722 a.C.",
+          "isTrue": false,
+          "text": "O Reino de Judá, ao norte, foi destruído pela Assíria."
+        },
+        {
+          "explanation": "Sem Templo, Torá, sábado e sinagoga sustentaram a identidade.",
+          "isTrue": true,
+          "text": "O exílio fortaleceu práticas como a leitura da Torá e o sábado."
+        },
+        {
+          "explanation": "Muitos permaneceram na Mesopotâmia e formaram comunidades.",
+          "isTrue": false,
+          "text": "Todos os judeus voltaram do exílio quando Ciro autorizou o retorno."
+        },
+        {
+          "explanation": "Tito destruiu Jerusalém e o Segundo Templo em 70 d.C.",
+          "isTrue": true,
+          "text": "O Segundo Templo foi destruído pelos romanos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

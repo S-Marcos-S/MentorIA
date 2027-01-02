@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O concreto permitiu abóbadas e cúpulas em escala monumental.",
+      "id": "int-1",
+      "options": [
+        "a ordem dórica grega",
+        "o retrato realista",
+        "o concreto romano",
+        "a comédia de Aristófanes"
+      ],
+      "prompt": "Qual inovação romana tornou possíveis a cúpula do Panteão e anfiteatros gigantescos?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "tragédia ligada a Dionísio",
+          "term": "Ésquilo e Sófocles"
+        },
+        {
+          "meaning": "comédia que critica a política",
+          "term": "Aristófanes"
+        },
+        {
+          "meaning": "comédias gregas em latim",
+          "term": "Plauto e Terêncio"
+        },
+        {
+          "meaning": "normas romanas por escrito",
+          "term": "Doze Tábuas"
+        },
+        {
+          "meaning": "compilação de Justiniano",
+          "term": "Corpus Juris Civilis"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve adaptação e invenção própria, como concreto e anfiteatro.",
+          "isTrue": false,
+          "text": "Os romanos apenas copiaram a cultura grega sem criar nada."
+        },
+        {
+          "explanation": "Combates na arena são espetáculo romano, não teatro grego.",
+          "isTrue": true,
+          "text": "Gladiadores lutavam no anfiteatro, não no teatro grego clássico."
+        },
+        {
+          "explanation": "Respondia a demandas reais e sustentava a legitimidade dos governantes.",
+          "isTrue": false,
+          "text": "Pão e circo era somente enganação sem efeito prático."
+        },
+        {
+          "explanation": "Línguas e cultos locais sobreviveram sob o império.",
+          "isTrue": true,
+          "text": "A romanização foi desigual e conviveu com tradições locais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

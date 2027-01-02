@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A aliança é o pacto entre Deus e o povo, com promessas e obrigações.",
+      "id": "int-1",
+      "options": [
+        "código de Hamurabi",
+        "aliança com Deus",
+        "tratado com o Egito",
+        "assembleia das tribos"
+      ],
+      "prompt": "Promessa de terra e descendência em troca de obediência à lei e adoração exclusiva. Esse pacto é a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "primeiro patriarca, vindo de Ur",
+          "term": "Abraão"
+        },
+        {
+          "meaning": "também chamado de Israel",
+          "term": "Jacó"
+        },
+        {
+          "meaning": "conduz a saída do Egito",
+          "term": "Moisés"
+        },
+        {
+          "meaning": "recebe a Lei, segundo a tradição",
+          "term": "Monte Sinai"
+        },
+        {
+          "meaning": "cinco primeiros livros da Bíblia Hebraica",
+          "term": "Torá"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A afirmação do Deus único foi gradual e disputada.",
+          "isTrue": false,
+          "text": "Os hebreus foram monoteístas plenos desde o início, sem conflitos internos."
+        },
+        {
+          "explanation": "A lei liga adoração e conduta moral e social.",
+          "isTrue": true,
+          "text": "O monoteísmo hebraico tinha uma dimensão ética."
+        },
+        {
+          "explanation": "Judeu deriva de Judá, reino do sul posterior.",
+          "isTrue": false,
+          "text": "O nome judeus já era usado na época de Abraão."
+        },
+        {
+          "explanation": "A memória da servidão fundamenta deveres com os fracos.",
+          "isTrue": true,
+          "text": "O Êxodo virou memória fundadora da identidade hebraica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

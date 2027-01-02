@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Helenismo é mistura de cultura grega com tradições orientais.",
+      "id": "int-1",
+      "options": [
+        "mistura da cultura grega com tradições do Oriente",
+        "isolamento total das cidades gregas",
+        "fim imediato da língua grega no Egito",
+        "retorno das pólis independentes clássicas"
+      ],
+      "prompt": "O helenismo, após as conquistas de Alexandre, caracterizou-se por:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "geometria sistematizada",
+          "term": "Euclides"
+        },
+        {
+          "meaning": "circunferência da Terra",
+          "term": "Eratóstenes"
+        },
+        {
+          "meaning": "grego comum do Oriente",
+          "term": "Koiné"
+        },
+        {
+          "meaning": "traduções do grego ao árabe",
+          "term": "Bagdá"
+        },
+        {
+          "meaning": "reapropriação dos clássicos",
+          "term": "Renascimento"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve perdas, seleções e traduções em cadeia por muitos séculos.",
+          "isTrue": false,
+          "text": "O legado clássico chegou ao presente intacto e sem mediações."
+        },
+        {
+          "explanation": "Biblioteca e Museu eram instituições da Alexandria ptolomaica.",
+          "isTrue": true,
+          "text": "A ciência helenística teve financiamento de monarquias."
+        },
+        {
+          "explanation": "Tradutores e pensadores árabes tiveram papel decisivo na transmissão.",
+          "isTrue": false,
+          "text": "Somente monges europeus preservaram os textos antigos."
+        },
+        {
+          "explanation": "O grego comum circulava em governo, comércio e cultura.",
+          "isTrue": true,
+          "text": "O koiné foi língua franca do mundo helenístico."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os plebeus eram a maioria livre, mas estavam fora dos altos cargos no início da República.",
+      "id": "int-1",
+      "options": [
+        "patrícios",
+        "plebeus",
+        "escravizados",
+        "etruscos"
+      ],
+      "prompt": "Agricultores, artesãos e comerciantes livres, maioria da população, mas sem acesso inicial aos altos cargos de Roma. Esse grupo era o dos:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "data tradicional da fundação",
+          "term": "753 a.C."
+        },
+        {
+          "meaning": "expulsão do último rei",
+          "term": "509 a.C."
+        },
+        {
+          "meaning": "dois magistrados anuais no governo",
+          "term": "Cônsules"
+        },
+        {
+          "meaning": "magistrado plebeu com veto",
+          "term": "Tribuno da plebe"
+        },
+        {
+          "meaning": "primeiras leis escritas",
+          "term": "Doze Tábuas"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É mito de origem; a cidade surgiu gradualmente de aldeias do Lácio.",
+          "isTrue": false,
+          "text": "Rômulo e Remo são personagens comprovados pela arqueologia."
+        },
+        {
+          "explanation": "O Senado aristocrático dominava e o voto era desigual por riqueza.",
+          "isTrue": false,
+          "text": "A República romana era uma democracia plena, com igualdade política."
+        },
+        {
+          "explanation": "Era cargo legal de emergência, por no máximo seis meses.",
+          "isTrue": true,
+          "text": "Na República, o ditador era um cargo temporário."
+        },
+        {
+          "explanation": "O veto permitia bloquear decisões prejudiciais à plebe.",
+          "isTrue": true,
+          "text": "Os tribunos da plebe podiam vetar decisões dos magistrados."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

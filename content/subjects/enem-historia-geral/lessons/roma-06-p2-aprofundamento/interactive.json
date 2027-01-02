@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Cartago, cidade fenícia do norte da África, disputava rotas e territórios do Mediterrâneo ocidental.",
+      "id": "int-1",
+      "options": [
+        "Atenas",
+        "Esparta",
+        "Cartago",
+        "Alexandria"
+      ],
+      "prompt": "As guerras púnicas opuseram Roma a qual potência naval e comercial?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "general cartaginês dos Alpes",
+          "term": "Aníbal"
+        },
+        {
+          "meaning": "vitória romana que decidiu a segunda guerra púnica",
+          "term": "Zama"
+        },
+        {
+          "meaning": "grande propriedade escravista",
+          "term": "Latifúndio"
+        },
+        {
+          "meaning": "tribunos da reforma agrária",
+          "term": "Irmãos Graco"
+        },
+        {
+          "meaning": "rio cruzado por César em 49 a.C.",
+          "term": "Rubicão"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele venceu batalhas na Itália, mas perdeu a guerra para Cipião em Zama.",
+          "isTrue": false,
+          "text": "Aníbal conquistou Roma e venceu as guerras púnicas."
+        },
+        {
+          "explanation": "Latifúndios escravistas e terras concentradas arruinaram o pequeno agricultor.",
+          "isTrue": true,
+          "text": "As conquistas agravaram a desigualdade social romana."
+        },
+        {
+          "explanation": "A lealdade migrou para o general que pagava soldo e prometia terras.",
+          "isTrue": true,
+          "text": "Após Mário, os soldados ficaram mais leais aos generais."
+        },
+        {
+          "explanation": "O assassinato abriu novas guerras civis e levou ao poder de Otávio.",
+          "isTrue": false,
+          "text": "A morte de César restaurou a República por séculos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

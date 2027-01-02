@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "As três religiões partilham a matriz hebraica ligada a Abraão.",
+      "id": "int-1",
+      "options": [
+        "judaísmo, cristianismo e islamismo",
+        "hinduísmo, budismo e xintoísmo",
+        "zoroastrismo, maniqueísmo e mitraísmo",
+        "religiões egípcia, grega e romana"
+      ],
+      "prompt": "As chamadas religiões abraâmicas são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "menção egípcia a Israel, c. 1208 a.C.",
+          "term": "Estela de Merneptah"
+        },
+        {
+          "meaning": "referência à casa de Davi",
+          "term": "Estela de Tel Dan"
+        },
+        {
+          "meaning": "Javé ao lado de Aserá",
+          "term": "Kuntillet Ajrud"
+        },
+        {
+          "meaning": "textos achados em Qumran",
+          "term": "Manuscritos do Mar Morto"
+        },
+        {
+          "meaning": "coleção editada ao longo de séculos",
+          "term": "Bíblia Hebraica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "São coleções compostas e editadas ao longo de séculos.",
+          "isTrue": false,
+          "text": "A Bíblia Hebraica foi escrita de uma só vez, logo após os fatos narrados."
+        },
+        {
+          "explanation": "Inscrições e escavações testam e complementam a tradição.",
+          "isTrue": true,
+          "text": "A arqueologia pode confirmar, ajustar ou limitar leituras da tradição."
+        },
+        {
+          "explanation": "A prática antiga era variada; o monoteísmo se consolidou em processo.",
+          "isTrue": false,
+          "text": "As inscrições de Kuntillet Ajrud provam monoteísmo pleno desde o início."
+        },
+        {
+          "explanation": "Ele nasceu dentro do judaísmo do século I.",
+          "isTrue": true,
+          "text": "O cristianismo herdou escrituras e ideias do judaísmo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

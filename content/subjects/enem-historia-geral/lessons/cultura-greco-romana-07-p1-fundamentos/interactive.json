@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Perguntas que desmontam certezas e revelam contradições definem a maiêutica socrática.",
+      "id": "int-1",
+      "options": [
+        "a retórica dos tribunais",
+        "a maiêutica de Sócrates",
+        "o mundo das Ideias",
+        "a lógica de Aristóteles"
+      ],
+      "prompt": "Um pensador interroga o interlocutor até as respostas se contradizerem e ambos reconhecerem a própria ignorância. Esse procedimento é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "origem de tudo na água",
+          "term": "Tales de Mileto"
+        },
+        {
+          "meaning": "tudo flui, conflito de opostos",
+          "term": "Heráclito"
+        },
+        {
+          "meaning": "matéria feita de átomos",
+          "term": "Demócrito"
+        },
+        {
+          "meaning": "Academia e mundo das Ideias",
+          "term": "Platão"
+        },
+        {
+          "meaning": "Liceu, lógica e classificação",
+          "term": "Aristóteles"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O mito organizava valores e identidade; a filosofia trouxe outro tipo de explicação.",
+          "isTrue": false,
+          "text": "O mito grego era apenas ignorância sem função social."
+        },
+        {
+          "explanation": "Mulheres, estrangeiros e escravizados ficavam fora da cidadania.",
+          "isTrue": true,
+          "text": "A democracia ateniense excluía a maioria da população da cidadania."
+        },
+        {
+          "explanation": "A Academia é de Platão; o Liceu, de Aristóteles.",
+          "isTrue": false,
+          "text": "Aristóteles fundou a Academia em Atenas."
+        },
+        {
+          "explanation": "Alfabeto fenício e saberes orientais foram incorporados e debatidos.",
+          "isTrue": true,
+          "text": "Os gregos absorveram elementos de egípcios, fenícios e persas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
