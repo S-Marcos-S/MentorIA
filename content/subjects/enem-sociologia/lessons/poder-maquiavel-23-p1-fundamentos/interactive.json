@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Virtù é capacidade política eficaz, não virtude moral.",
+      "id": "int-1",
+      "options": [
+        "bondade moral e pureza de intenções",
+        "capacidade política de prever, decidir e adaptar-se",
+        "riqueza acumulada pelo governante",
+        "obediência religiosa do príncipe"
+      ],
+      "prompt": "Em Maquiavel, virtù significa:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Virtù",
+          "capacidade de agir no momento certo"
+        ],
+        [
+          "Fortuna",
+          "acaso e conjuntura fora de controle"
+        ],
+        [
+          "Ocasião",
+          "oportunidade oferecida pelas circunstâncias"
+        ],
+        [
+          "Verdade efetiva",
+          "política como ela realmente funciona"
+        ],
+        [
+          "Principado",
+          "Estado governado por um príncipe"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A fortuna, para Maquiavel, é a riqueza do governante.",
+          false,
+          "Fortuna é acaso e conjuntura, não dinheiro."
+        ],
+        [
+          "O preparo em tempos calmos reduz os danos da crise, como diques diante da cheia.",
+          true,
+          "É a imagem do capítulo XXV de O Príncipe."
+        ],
+        [
+          "Poder recebido só da fortuna tende a cair quando a sorte muda.",
+          true,
+          "É a lição do caso de César Bórgia."
+        ],
+        [
+          "A frase literal sobre os fins justificarem os meios aparece em O Príncipe.",
+          false,
+          "A fórmula exata não está na obra; é síntese posterior."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

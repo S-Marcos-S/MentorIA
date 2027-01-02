@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Realismo político não é cheque em branco para abusos.",
+      "id": "int-1",
+      "options": [
+        "defesa de qualquer ilegalidade",
+        "análise do poder por interesses, forças e efeitos reais",
+        "elogio da tirania como ideal",
+        "rejeição de instituições e leis"
+      ],
+      "prompt": "No senso comum, maquiavélico significa manipulação. Em sentido técnico, o realismo de Maquiavel é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Razão de Estado",
+          "preservação do Estado como justificativa excepcional"
+        ],
+        [
+          "Ética da responsabilidade",
+          "julgar a ação pelos efeitos previsíveis"
+        ],
+        [
+          "Imagem pública",
+          "reputação diante dos cidadãos e da mídia"
+        ],
+        [
+          "Limites institucionais",
+          "leis, direitos, eleições e controles"
+        ],
+        [
+          "Príncipe moderno",
+          "partido organizador da vontade coletiva em Gramsci"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Invocar Maquiavel justifica ilegalidades nas democracias atuais.",
+          false,
+          "Destruir instituições e gerar ódio é má política até no critério dele."
+        ],
+        [
+          "O termo razão de Estado foi difundido depois de Maquiavel.",
+          true,
+          "Autores como Botero o difundiram no fim do século XVI."
+        ],
+        [
+          "Maquiavel é um contratualista como Hobbes e Rousseau.",
+          false,
+          "Ele não parte de pacto social nem de estado de natureza."
+        ],
+        [
+          "Prevenção e instituições são a forma atual dos diques contra a fortuna.",
+          true,
+          "Preparo antes da crise é virtù contemporânea."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

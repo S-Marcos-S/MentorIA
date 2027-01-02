@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O Estado reivindica o monopólio do uso legítimo da violência física num território.",
+      "id": "int-1",
+      "options": [
+        "A eliminação completa da violência na sociedade",
+        "O controle de todas as empresas privadas do país",
+        "O monopólio do uso legítimo da violência física num território",
+        "A obediência religiosa de todos os habitantes"
+      ],
+      "prompt": "Para Weber, o Estado reivindica, com sucesso:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Território",
+          "área delimitada da autoridade estatal"
+        ],
+        [
+          "Monopólio",
+          "só o Estado autoriza a força física"
+        ],
+        [
+          "Burocracia",
+          "cargos, regras escritas e impessoalidade"
+        ],
+        [
+          "Patrimonialismo",
+          "confusão entre bens públicos e pessoais"
+        ],
+        [
+          "Governo",
+          "quem ocupa o comando por um período"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "O monopólio estatal significa que a violência desaparece da sociedade.",
+          false,
+          "O Estado concentra e legitima a força; crimes e conflitos continuam existindo."
+        ],
+        [
+          "Na burocracia, a autoridade pertence ao cargo, não à pessoa.",
+          true,
+          "Ao deixar a função, o ocupante perde a autoridade que era do cargo."
+        ],
+        [
+          "Qualquer grupo armado que controla um bairro é um Estado legítimo.",
+          false,
+          "Sem autorização e legitimidade reconhecida, há desafio ao monopólio estatal."
+        ],
+        [
+          "Estado e governo são exatamente a mesma coisa.",
+          false,
+          "O Estado é permanente; o governo comanda por um período."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

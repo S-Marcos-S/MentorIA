@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Carisma é o dom excepcional reconhecido pelo grupo, ligado a uma missão.",
+      "id": "int-1",
+      "options": [
+        "Simpatia e boa comunicação",
+        "Qualidade extraordinária atribuída ao líder pelos seguidores",
+        "Cargo obtido por herança familiar",
+        "Autoridade prevista num regulamento escrito"
+      ],
+      "prompt": "O que é carisma para Weber?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Carisma",
+          "dom extraordinário atribuído ao líder"
+        ],
+        [
+          "Reconhecimento",
+          "aceitação do dom pelos seguidores"
+        ],
+        [
+          "Missão",
+          "tarefa excepcional que rompe costumes"
+        ],
+        [
+          "Comunidade emocional",
+          "discípulos unidos por devoção pessoal"
+        ],
+        [
+          "Prova contínua",
+          "resultados que confirmam o dom"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "O carisma se mantém mesmo sem nenhum reconhecimento dos seguidores.",
+          false,
+          "Sem reconhecimento do grupo, a dominação carismática se desfaz."
+        ],
+        [
+          "Rotinização transforma o carisma em tradição ou em regras impessoais.",
+          true,
+          "É o caminho para a autoridade extraordinária durar no cotidiano."
+        ],
+        [
+          "Líder carismático só pode existir em contextos religiosos antigos.",
+          false,
+          "Pode ser político, militar ou revolucionário, inclusive atual."
+        ],
+        [
+          "Fracassos repetidos podem corroer a obediência ao líder carismático.",
+          true,
+          "O carisma precisa ser provado continuamente perante os seguidores."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

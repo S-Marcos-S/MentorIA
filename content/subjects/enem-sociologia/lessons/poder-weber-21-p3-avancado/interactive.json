@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Ação social tem sentido subjetivo e se orienta pelo comportamento de outros.",
+      "id": "int-1",
+      "options": [
+        "Conduta com sentido subjetivo, orientada pelo comportamento de outros",
+        "Qualquer comportamento realizado diante de muitas pessoas",
+        "Reflexo do corpo sem significado para quem age",
+        "Conduta que sempre produz lucro para o agente"
+      ],
+      "prompt": "O que é ação social para Weber?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Racional a fins",
+          "cálculo de meios e consequências"
+        ],
+        [
+          "Racional a valores",
+          "crença consciente num dever"
+        ],
+        [
+          "Tradicional",
+          "costume arraigado e hábito"
+        ],
+        [
+          "Afetiva",
+          "emoção do momento"
+        ],
+        [
+          "Racionalização",
+          "expansão do cálculo e das regras"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Toda conduta em grupo é ação social.",
+          false,
+          "É preciso sentido subjetivo orientado ao comportamento de outros."
+        ],
+        [
+          "Ação racional a valores é uma forma de irracionalidade.",
+          false,
+          "Ela segue conscientemente um valor, ainda que ignore consequências."
+        ],
+        [
+          "Para Weber, só a economia explica a sociedade.",
+          false,
+          "Valores, crenças e ideias também movem condutas e instituições."
+        ],
+        [
+          "Compreender uma ação não significa concordar com seus motivos.",
+          true,
+          "O pesquisador reconstrói o sentido sem aprovar o agente."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

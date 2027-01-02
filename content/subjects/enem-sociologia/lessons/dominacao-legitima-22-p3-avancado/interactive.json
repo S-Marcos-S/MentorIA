@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A obediência se dirige à regra e à função, não à pessoa que a ocupa.",
+      "id": "int-1",
+      "options": [
+        "À pessoa do senhor e à sua linhagem",
+        "Aos dons extraordinários de um líder",
+        "Às normas impessoais e ao cargo definido por elas",
+        "Ao costume transmitido pelos antepassados"
+      ],
+      "prompt": "Na dominação racional-legal, obedece-se principalmente a quê?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Norma impessoal",
+          "regra válida para casos semelhantes"
+        ],
+        [
+          "Cargo",
+          "função com competências e limites"
+        ],
+        [
+          "Burocracia",
+          "administração por regras e hierarquia"
+        ],
+        [
+          "Impessoalidade",
+          "casos iguais tratados de modo igual"
+        ],
+        [
+          "Racionalização",
+          "expansão do cálculo e das regras formais"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Em Weber, burocracia é apenas papelada e ineficiência.",
+          false,
+          "É um modelo racional de administração, com previsibilidade e impessoalidade."
+        ],
+        [
+          "O funcionário burocrático é dono do cargo e pode transmiti-lo aos filhos.",
+          false,
+          "Há separação entre o cargo e a pessoa que o ocupa temporariamente."
+        ],
+        [
+          "Os três tipos de dominação aparecem misturados nos casos reais.",
+          true,
+          "São tipos ideais; a análise busca o fundamento predominante."
+        ],
+        [
+          "Obedecer a um presidente eleito é sempre dominação carismática.",
+          false,
+          "Se a base é o cargo e a lei, o fundamento é racional-legal."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

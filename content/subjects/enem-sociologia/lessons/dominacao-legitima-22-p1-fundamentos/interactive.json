@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Legitimidade é a crença dos dominados na validade do mando, e não apenas medo ou força.",
+      "id": "int-1",
+      "options": [
+        "O uso constante da força física",
+        "A crença de quem obedece de que a autoridade tem o direito de mandar",
+        "A riqueza pessoal do governante",
+        "A ausência de qualquer ordem escrita"
+      ],
+      "prompt": "O que torna uma dominação legítima para Weber?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Poder",
+          "impor a vontade mesmo contra resistência"
+        ],
+        [
+          "Dominação",
+          "probabilidade de obediência a uma ordem"
+        ],
+        [
+          "Legitimidade",
+          "crença no direito de mandar"
+        ],
+        [
+          "Tipo ideal",
+          "modelo puro para comparar com a realidade"
+        ],
+        [
+          "Dominação tradicional",
+          "obediência fundada no costume antigo"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Na dominação tradicional, obedece-se a uma norma impessoal, e não a uma pessoa.",
+          false,
+          "A obediência é devida à pessoa do senhor, como o rei ou o patriarca."
+        ],
+        [
+          "Patrimonialismo trata cargos e recursos públicos como bens do senhor.",
+          true,
+          "É a confusão entre patrimônio pessoal e administração, típica desse tipo."
+        ],
+        [
+          "Havendo eleições e leis escritas, elementos tradicionais desaparecem por completo.",
+          false,
+          "Coronelismo e clientelismo mostram misturas dentro de instituições modernas."
+        ],
+        [
+          "O senhor tradicional pode violar qualquer costume sem risco para sua autoridade.",
+          false,
+          "Sua legitimidade depende de respeitar os costumes que o sustentam."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

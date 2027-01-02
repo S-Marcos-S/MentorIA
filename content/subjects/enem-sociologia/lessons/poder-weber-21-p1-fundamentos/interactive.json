@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Dominação é obediência sustentada pela crença na legitimidade da ordem.",
+      "id": "int-1",
+      "options": [
+        "Impor a vontade mesmo contra resistência, sem obediência regular",
+        "Obediência a uma ordem reconhecida como legítima por quem obedece",
+        "Popularidade de um líder diante dos meios de comunicação",
+        "Cargo herdado dentro de uma família governante antiga"
+      ],
+      "prompt": "O que é dominação para Weber?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Dominação tradicional",
+          "obediência fundada no costume antigo"
+        ],
+        [
+          "Dominação carismática",
+          "devoção a qualidades extraordinárias do líder"
+        ],
+        [
+          "Dominação racional-legal",
+          "obediência a normas impessoais e ao cargo"
+        ],
+        [
+          "Legitimidade",
+          "crença na validade da ordem"
+        ],
+        [
+          "Tipo ideal",
+          "modelo analítico para comparar com a realidade"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Todo ato de força é dominação no sentido weberiano.",
+          false,
+          "Força ocasional é poder; dominação exige obediência com crença na legitimidade."
+        ],
+        [
+          "Na dominação racional-legal, obedece-se à norma e ao cargo, não à pessoa.",
+          true,
+          "A autoridade pertence à função definida por regras impessoais."
+        ],
+        [
+          "Os três tipos de dominação aparecem puros e separados na vida real.",
+          false,
+          "São tipos ideais; os casos reais misturam tradição, carisma e legalidade."
+        ],
+        [
+          "Legitimidade significa que o regime é justo aos olhos do pesquisador.",
+          false,
+          "Legitimidade é a crença dos dominados na validade da ordem."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

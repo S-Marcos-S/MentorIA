@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Há critério próprio: conservar o Estado e o bem comum.",
+      "id": "int-1",
+      "options": [
+        "ausência de qualquer critério para agir",
+        "política com critérios próprios, sem subordinação à moral tradicional",
+        "governo sem leis nem instituições",
+        "separação total entre governante e povo"
+      ],
+      "prompt": "Autonomia da política significa:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Ética privada",
+          "deveres morais da pessoa comum"
+        ],
+        [
+          "Necessidade",
+          "situação extrema que pode impor dureza"
+        ],
+        [
+          "Leão",
+          "força para afugentar os lobos"
+        ],
+        [
+          "Raposa",
+          "astúcia para reconhecer armadilhas"
+        ],
+        [
+          "Ódio",
+          "sentimento que o príncipe deve evitar"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Maquiavel defende a crueldade gratuita como valor em si.",
+          false,
+          "A dureza só é admitida por necessidade e com efeito limitado."
+        ],
+        [
+          "Ser temido é considerado mais seguro que ser amado, desde que sem ódio.",
+          true,
+          "É a tese do capítulo XVII."
+        ],
+        [
+          "Parecer virtuoso não tem importância política para Maquiavel.",
+          false,
+          "A maioria julga pelo que vê; a aparência importa."
+        ],
+        [
+          "Nos Discursos, Maquiavel elogia a república e a participação dos cidadãos.",
+          true,
+          "Ele também defende leis e bem comum."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
