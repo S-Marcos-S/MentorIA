@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Estocolmo inaugurou a diplomacia ambiental e levou à criação do PNUMA.",
+      "id": "int-1",
+      "options": [
+        "criar metas obrigatórias de corte de carbono para todos os países",
+        "ser a primeira grande conferência ambiental da ONU e originar o PNUMA",
+        "aprovar o Acordo de Paris",
+        "extinguir a Convenção do Clima"
+      ],
+      "prompt": "A Conferência de Estocolmo, em 1972, é lembrada sobretudo por:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "primeira grande conferência ambiental",
+          "term": "Estocolmo 1972"
+        },
+        {
+          "meaning": "órgão ambiental da ONU",
+          "term": "PNUMA"
+        },
+        {
+          "meaning": "definiu desenvolvimento sustentável",
+          "term": "Relatório Brundtland"
+        },
+        {
+          "meaning": "plano de ação da Rio-92",
+          "term": "Agenda 21"
+        },
+        {
+          "meaning": "base das COPs do clima",
+          "term": "Convenção do Clima"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As duas convenções são resultados centrais da Cúpula da Terra de 1992.",
+          "isTrue": true,
+          "text": "Na Rio-92 foram abertas para assinatura as convenções do clima e da biodiversidade."
+        },
+        {
+          "explanation": "Houve tensão Norte-Sul: o Sul temia que regras ambientais freassem sua industrialização.",
+          "isTrue": false,
+          "text": "Em Estocolmo, os países pobres aceitaram sem resistência limites ao seu crescimento."
+        },
+        {
+          "explanation": "É a definição clássica de Nosso Futuro Comum, de 1987.",
+          "isTrue": true,
+          "text": "Desenvolvimento sustentável, em Brundtland, atende ao presente sem comprometer as gerações futuras."
+        },
+        {
+          "explanation": "É um plano de ação amplo, sem metas vinculantes de emissão.",
+          "isTrue": false,
+          "text": "A Agenda 21 é um tratado com metas obrigatórias de emissão para cada país."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

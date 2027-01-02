@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A tundra é a formação baixa do extremo norte, marcada pelo permafrost.",
+      "id": "int-1",
+      "options": [
+        "taiga",
+        "tundra",
+        "pradaria",
+        "floresta temperada"
+      ],
+      "prompt": "Uma paisagem sem árvores, com musgos sobre solo congelado em profundidade, é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "musgos sobre permafrost",
+          "term": "Tundra"
+        },
+        {
+          "meaning": "coníferas de folha em agulha",
+          "term": "Taiga"
+        },
+        {
+          "meaning": "folhas caem no outono",
+          "term": "Floresta temperada"
+        },
+        {
+          "meaning": "gramíneas e solo negro fértil",
+          "term": "Estepe"
+        },
+        {
+          "meaning": "verão seco, inverno chuvoso",
+          "term": "Mediterrânea"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A floresta boreal atravessa o norte da América, da Europa e da Ásia.",
+          "isTrue": true,
+          "text": "A taiga é o maior bioma terrestre em extensão contínua."
+        },
+        {
+          "explanation": "A água vem do degelo retido pelo permafrost, e a precipitação é baixa.",
+          "isTrue": false,
+          "text": "A tundra tem brejos de verão porque recebe chuvas tropicais."
+        },
+        {
+          "explanation": "A estepe tem chuva para gramíneas contínuas; o deserto é árido.",
+          "isTrue": false,
+          "text": "Estepe e deserto são a mesma formação."
+        },
+        {
+          "explanation": "O inverno mediterrâneo é ameno e chuvoso; o verão é quente e seco.",
+          "isTrue": true,
+          "text": "Na vegetação mediterrânea, a seca ocorre no verão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

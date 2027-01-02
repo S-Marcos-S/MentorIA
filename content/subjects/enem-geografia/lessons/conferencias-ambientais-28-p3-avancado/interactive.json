@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Paris universalizou as metas por meio das NDCs nacionais.",
+      "id": "int-1",
+      "options": [
+        "excluir os países pobres das metas",
+        "cada país apresentar sua própria meta, a NDC, revisada a cada cinco anos",
+        "impor metas iguais a todos os países",
+        "acabar com as conferências do clima"
+      ],
+      "prompt": "A grande mudança de método do Acordo de Paris em relação a Kyoto foi:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "meta nacional de cada país",
+          "term": "NDC"
+        },
+        {
+          "meaning": "esforço de limite de aquecimento",
+          "term": "1,5 °C"
+        },
+        {
+          "meaning": "reduzir emissões",
+          "term": "Mitigação"
+        },
+        {
+          "meaning": "preparar-se para impactos",
+          "term": "Adaptação"
+        },
+        {
+          "meaning": "impactos que já não se evitam",
+          "term": "Perdas e danos"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "E pede esforço para limitar a 1,5 °C sobre níveis pré-industriais.",
+          "isTrue": true,
+          "text": "O Acordo de Paris busca manter o aquecimento bem abaixo de 2 °C."
+        },
+        {
+          "explanation": "Todos os países apresentam NDCs; a diferenciação é mais flexível.",
+          "isTrue": false,
+          "text": "Em Paris, só os países desenvolvidos apresentam metas."
+        },
+        {
+          "explanation": "O ciclo quinquenal é o motor de ambição crescente do acordo.",
+          "isTrue": true,
+          "text": "O balanço global e a revisão das NDCs seguem ciclo de cinco anos."
+        },
+        {
+          "explanation": "Financiamento é um dos temas centrais, com metas coletivas próprias.",
+          "isTrue": false,
+          "text": "Financiamento climático não faz parte das negociações das COPs."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A pecuária extensiva lidera, seguida por soja nas bordas, madeira, mineração e grilagem.",
+      "id": "int-1",
+      "options": [
+        "indústria pesada",
+        "pecuária extensiva",
+        "expansão de grandes cidades",
+        "turismo de massa"
+      ],
+      "prompt": "Qual é o vetor dominante do desmatamento na Amazônia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fronteira agropecuária na Amazônia",
+          "term": "Arco do desmatamento"
+        },
+        {
+          "meaning": "degradação da terra no semiárido",
+          "term": "Desertificação"
+        },
+        {
+          "meaning": "formação de areais no Pampa",
+          "term": "Arenização"
+        },
+        {
+          "meaning": "vegetação partida em manchas isoladas",
+          "term": "Fragmentação"
+        },
+        {
+          "meaning": "sedimentos acumulados nos rios",
+          "term": "Assoreamento"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É degradação da terra por uso inadequado em clima semiárido.",
+          "isTrue": false,
+          "text": "Desertificação é o avanço natural de um deserto sobre a Caatinga."
+        },
+        {
+          "explanation": "As cabeceiras do planalto precisam de proteção, pois alimentam as cheias.",
+          "isTrue": false,
+          "text": "Proteger só a planície do Pantanal basta para conservá-lo."
+        },
+        {
+          "explanation": "Dados de satélite mostram menor supressão dentro dessas áreas.",
+          "isTrue": true,
+          "text": "Terras indígenas funcionam como barreiras contra o desmatamento."
+        },
+        {
+          "explanation": "Ele reúne alta biodiversidade, endemismo e nascentes de grandes bacias.",
+          "isTrue": false,
+          "text": "O Cerrado importa pouco porque sua vegetação é baixa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

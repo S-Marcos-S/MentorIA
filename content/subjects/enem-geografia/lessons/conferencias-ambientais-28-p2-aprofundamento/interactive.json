@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Kyoto impôs metas vinculantes aos industrializados do Anexo I.",
+      "id": "int-1",
+      "options": [
+        "todos os países, em partes iguais",
+        "apenas os países em desenvolvimento",
+        "os países desenvolvidos listados no Anexo I",
+        "somente os países produtores de petróleo"
+      ],
+      "prompt": "No Protocolo de Kyoto, as metas obrigatórias de redução recaíram sobre:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "metas vinculantes do Anexo I",
+          "term": "Kyoto 1997"
+        },
+        {
+          "meaning": "projetos limpos em países em desenvolvimento",
+          "term": "MDL"
+        },
+        {
+          "meaning": "tonelada evitada negociável",
+          "term": "Crédito de carbono"
+        },
+        {
+          "meaning": "acordo político não vinculante",
+          "term": "Copenhague 2009"
+        },
+        {
+          "meaning": "financiamento climático de Cancún",
+          "term": "Fundo Verde"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os EUA assinaram, mas nunca ratificaram o protocolo.",
+          "isTrue": false,
+          "text": "Os Estados Unidos ratificaram Kyoto e cumpriram sua meta."
+        },
+        {
+          "explanation": "A vigência só veio em 2005, após ratificações suficientes, incluindo a da Rússia.",
+          "isTrue": false,
+          "text": "Kyoto entrou em vigor logo em 1997."
+        },
+        {
+          "explanation": "Eram países em desenvolvimento, fora do Anexo I.",
+          "isTrue": true,
+          "text": "China e Índia não tinham metas obrigatórias em Kyoto."
+        },
+        {
+          "explanation": "A COP15 terminou com um acordo político não vinculante.",
+          "isTrue": false,
+          "text": "Copenhague produziu um tratado vinculante que substituiu Kyoto."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

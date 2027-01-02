@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A savana é a formação tropical de seca sazonal marcada e estrato herbáceo dominante.",
+      "id": "int-1",
+      "options": [
+        "tundra",
+        "savana",
+        "taiga",
+        "floresta temperada"
+      ],
+      "prompt": "Temperatura alta o ano todo e estação seca longa, com gramíneas e árvores espaçadas, indicam:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "chuva escassa e amplitude térmica alta",
+          "term": "Deserto"
+        },
+        {
+          "meaning": "estação seca e fogo periódico",
+          "term": "Savana"
+        },
+        {
+          "meaning": "estratos e maior biodiversidade",
+          "term": "Floresta tropical"
+        },
+        {
+          "meaning": "raízes aéreas em estuários",
+          "term": "Manguezal"
+        },
+        {
+          "meaning": "degradação de terras secas",
+          "term": "Desertificação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Existem desertos frios, como o Gobi e o deserto polar antártico.",
+          "isTrue": false,
+          "text": "Todo deserto é necessariamente quente."
+        },
+        {
+          "explanation": "Os nutrientes estão na biomassa e circulam depressa pela serapilheira.",
+          "isTrue": true,
+          "text": "O solo da floresta tropical úmida costuma ser pobre em nutrientes."
+        },
+        {
+          "explanation": "Cerrado brasileiro e norte da Austrália também são savanas.",
+          "isTrue": false,
+          "text": "Savana é uma paisagem exclusivamente africana."
+        },
+        {
+          "explanation": "É a degradação de terras secas, em geral ligada ao mau uso humano.",
+          "isTrue": false,
+          "text": "Desertificação é apenas o avanço natural das dunas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

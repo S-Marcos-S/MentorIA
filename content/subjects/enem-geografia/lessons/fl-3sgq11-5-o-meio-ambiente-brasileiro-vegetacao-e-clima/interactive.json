@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa e Pantanal.",
+      "id": "int-1",
+      "options": [
+        "quatro",
+        "seis",
+        "oito",
+        "doze"
+      ],
+      "prompt": "Quantos biomas terrestres o IBGE reconhece no Brasil?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "maior bioma, floresta equatorial",
+          "term": "Amazônia"
+        },
+        {
+          "meaning": "savana do Brasil central",
+          "term": "Cerrado"
+        },
+        {
+          "meaning": "mata seca do semiárido",
+          "term": "Caatinga"
+        },
+        {
+          "meaning": "campos subtropicais do Sul",
+          "term": "Pampa"
+        },
+        {
+          "meaning": "planície que alaga e seca",
+          "term": "Pantanal"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É semiárida, com chuvas irregulares e vida rica e adaptada à seca.",
+          "isTrue": false,
+          "text": "A Caatinga é um deserto sem vida."
+        },
+        {
+          "explanation": "Ela só ocorre no território brasileiro, no sertão nordestino.",
+          "isTrue": true,
+          "text": "A Caatinga é o único bioma exclusivamente brasileiro."
+        },
+        {
+          "explanation": "É o menor dos seis; o maior é a Amazônia.",
+          "isTrue": false,
+          "text": "O Pantanal é o maior bioma do país."
+        },
+        {
+          "explanation": "A riqueza está na reciclagem de nutrientes dentro da própria floresta.",
+          "isTrue": true,
+          "text": "Os solos sob a floresta amazônica são em geral pobres."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

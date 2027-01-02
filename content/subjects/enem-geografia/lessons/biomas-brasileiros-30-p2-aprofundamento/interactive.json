@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "É a Caatinga, do sertão nordestino, com rios temporários e vegetação espinhosa.",
+      "id": "int-1",
+      "options": [
+        "Cerrado",
+        "Caatinga",
+        "Pampa",
+        "Pantanal"
+      ],
+      "prompt": "Qual bioma tem clima semiárido, com chuvas escassas e irregulares?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "planta adaptada à secura",
+          "term": "Xerófila"
+        },
+        {
+          "meaning": "queda das folhas na seca",
+          "term": "Caducifolia"
+        },
+        {
+          "meaning": "umidade levada da Amazônia",
+          "term": "Rios voadores"
+        },
+        {
+          "meaning": "nascentes nos planaltos do Cerrado",
+          "term": "Berço das águas"
+        },
+        {
+          "meaning": "transição com carnaúba e babaçu",
+          "term": "Mata dos cocais"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "No Cerrado chove bastante no verão; na Caatinga a chuva é escassa e irregular.",
+          "isTrue": false,
+          "text": "Cerrado e Caatinga têm o mesmo regime de chuvas."
+        },
+        {
+          "explanation": "As cheias da planície vêm das cabeceiras situadas no Cerrado ao redor.",
+          "isTrue": true,
+          "text": "O Pantanal depende das águas que descem dos planaltos do Cerrado."
+        },
+        {
+          "explanation": "A floresta úmida não evoluiu com queimadas frequentes; o fogo ali é destrutivo.",
+          "isTrue": false,
+          "text": "O fogo frequente faz parte natural da floresta amazônica."
+        },
+        {
+          "explanation": "Ambos reúnem espécies únicas sob forte ameaça de destruição.",
+          "isTrue": true,
+          "text": "Mata Atlântica e Cerrado são hotspots mundiais de biodiversidade."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

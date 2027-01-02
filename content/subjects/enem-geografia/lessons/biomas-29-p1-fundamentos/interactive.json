@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Temperatura e disponibilidade de água, com sua sazonalidade, selecionam as formas de vida de cada região.",
+      "id": "int-1",
+      "options": [
+        "latitude política e densidade populacional",
+        "temperatura e água disponível",
+        "altitude das capitais e fuso horário",
+        "tipo de rocha e idade das cidades"
+      ],
+      "prompt": "Os dois fatores climáticos que mais decidem a distribuição dos biomas são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "grande conjunto de vida em escala regional",
+          "term": "Bioma"
+        },
+        {
+          "meaning": "distribuição da chuva ao longo do ano",
+          "term": "Sazonalidade"
+        },
+        {
+          "meaning": "faixa de transição entre biomas",
+          "term": "Ecótono"
+        },
+        {
+          "meaning": "solo congelado em profundidade",
+          "term": "Permafrost"
+        },
+        {
+          "meaning": "formas parecidas em climas parecidos",
+          "term": "Convergência"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ecossistema pode ter qualquer escala; bioma é uma grande formação regional.",
+          "isTrue": false,
+          "text": "Bioma e ecossistema são sinônimos perfeitos."
+        },
+        {
+          "explanation": "A temperatura cai com a altitude e a vegetação muda em andares.",
+          "isTrue": true,
+          "text": "A altitude pode fazer uma montanha tropical ter campos frios no topo."
+        },
+        {
+          "explanation": "Deserto é definido pela escassez de água e também ocorre em regiões frias.",
+          "isTrue": false,
+          "text": "Todo deserto é necessariamente quente."
+        },
+        {
+          "explanation": "A chuva lava o solo e os nutrientes ficam guardados na biomassa.",
+          "isTrue": true,
+          "text": "O solo sob floresta tropical úmida costuma ser pobre em nutrientes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

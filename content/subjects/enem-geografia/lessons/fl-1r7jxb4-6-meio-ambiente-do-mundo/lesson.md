@@ -1,46 +1,75 @@
-# 07 - Meio Ambiente do Mundo
+# 28.1 - Conferências Ambientais - Fundamentos
+
 
 ## 1. Intuição e Cenário Real
 
-Do Equador aos polos, a paisagem muda numa sequência que parece desenhada: floresta equatorial densa, savana de gramíneas e árvores espaçadas, deserto de areia e pedra, vegetação mediterrânea de verão seco, floresta temperada que perde as folhas, estepe e pradaria de campos, taiga de coníferas e, no extremo norte, tundra sem árvores sobre solo congelado. Essa sequência não é acaso: ela segue a latitude, a circulação geral da atmosfera e a disponibilidade de água.
+Imagine um rio que nasce num país, atravessa outro e deságua num terceiro, carregando a poluição das fábricas dos três. Ou imagine o ar: os gases lançados por usinas e carros de um continente aquecem o planeta inteiro, inclusive ilhas que quase nada emitem. Problemas assim não respeitam fronteiras, e nenhum governo, sozinho, consegue resolvê-los. É dessa constatação que nascem as **conferências internacionais sobre o meio ambiente**: encontros em que os países negociam regras comuns para problemas comuns.
 
-Esta aula organiza os **climas e as vegetações do mundo** como pares que se explicam mutuamente. A regra de leitura é simples: temperatura define quanto a planta pode crescer; água define quanto ela de fato cresce; e a estação em que a chuva cai define a adaptação. Quem lê climograma por esses três critérios identifica qualquer bioma, do Saara à Sibéria, sem decorar o mapa inteiro. O Brasil entra como comparação constante: Cerrado é savana, caatinga não é estepe e a Amazônia é a maior floresta equatorial do planeta.
+A frase central desta aula é a seguinte: **entre 1972 e 1992, o mundo criou a diplomacia ambiental — primeiro reconheceu o problema em Estocolmo, depois definiu o desenvolvimento sustentável e, na Rio-92, montou as instituições e convenções que organizam o tema até hoje**. Quem guarda essa linha do tempo entende de onde vieram a Agenda 21, as COPs do clima e a tensão permanente entre países ricos e pobres.
+
+![Diagrama da aula](images/conferencias-ambientais-28-p1.svg)
+
+O contexto ajuda. Depois da Segunda Guerra Mundial, a industrialização acelerou, as cidades cresceram e episódios de poluição do ar e da água viraram manchete nos países ricos. Ao mesmo tempo, os países pobres, recém-saídos da colonização, queriam industrializar-se a qualquer custo. O meio ambiente entrou na agenda internacional no meio dessa disputa: proteger sem travar o desenvolvimento de quem ainda não se desenvolveu.
+
 
 ## 2. Fundamentos Básicos
 
-Os grandes **climas do mundo** podem ser agrupados por faixa térmica e regime de chuvas. Nas baixas latitudes ficam o **equatorial**, quente e úmido o ano todo, com chuvas regulares e abundantes; o **tropical**, quente, com estação chuvosa e estação seca bem definidas, como no Brasil, na Índia e no México em suas áreas tropicais; o **tropical de monções**, no sul e sudeste da Ásia, onde ventos sazonais invertem a direção entre verão e inverno e concentram chuvas torrenciais no verão; e o **desértico**, de precipitação escassíssima, em geral abaixo de 250 milímetros anuais, com grande amplitude térmica diária. Deserto quente, como o Saara, na África, recebe a pouca precipitação em forma de chuva rara e irregular; deserto frio, como a Antártida e partes da Ásia central, recebe neve e é deserto pela falta de precipitação, não pelo calor. A América do Sul tem o Atacama, no Chile, um dos desertos mais secos do planeta, associado à corrente fria de Humboldt e à barreira dos Andes.
+A primeira grande conferência foi a **Conferência das Nações Unidas sobre o Ambiente Humano**, em **Estocolmo, na Suécia, em 1972**, com representantes de 113 países. No mesmo ano, o Clube de Roma publicou *Os Limites do Crescimento*, relatório que alertava para o esgotamento de recursos se o crescimento seguisse sem freios. Estocolmo aprovou uma declaração de princípios que reconhecia o direito a um ambiente de qualidade e recomendou a criação de um órgão ambiental na ONU: nasceu o **PNUMA**, Programa das Nações Unidas para o Meio Ambiente, com sede em Nairóbi, no Quênia.
 
-Nas latitudes médias ficam o **subtropical**, entre cerca de 25 e 40 graus de latitude, com verões quentes, invernos amenos a frios e geadas ocasionais, como no sul do Brasil; o **mediterrâneo**, de verão quente e seco e inverno chuvoso, regime invertido em relação ao tropical, típico do entorno do mar Mediterrâneo, da Califórnia e de partes do Chile e da Austrália; e os **temperados**, entre trópicos e círculos polares, subdivididos em oceânico, de chuvas bem distribuídas e pequena amplitude térmica, continental, de grande amplitude entre verão e inverno no interior dos continentes, e o próprio mediterrâneo em algumas classificações. Nas altas latitudes ficam o **subpolar** ou frio continental, de inverno longo e rigoroso, verão curto e influência de massas polares, e o **polar**, de temperaturas abaixo de zero na maior parte do ano, ventos fortes, baixa precipitação e baixa evaporação. Subtropical é faixa de latitude, e não de altitude, correção de um cartão legado que trocava os dois termos.
+Estocolmo também expôs a **tensão Norte-Sul**, que atravessa todas as conferências seguintes. Os países desenvolvidos, já industrializados e poluindo havia um século, pediam controle da poluição e do crescimento populacional. Os países em desenvolvimento responderam que a pobreza também degradava, que precisavam crescer e que regras ambientais não podiam virar um freio disfarçado à sua industrialização. O Brasil da ditadura militar foi um dos porta-vozes dessa resistência, defendendo ocupar a Amazônia e crescer primeiro para cuidar depois.
+
+Entre Estocolmo e a conferência seguinte veio a ponte conceitual. Em **1987**, a Comissão Mundial sobre Meio Ambiente e Desenvolvimento, presidida pela norueguesa Gro Harlem Brundtland, publicou *Nosso Futuro Comum*, o **Relatório Brundtland**. Ali ficou consagrada a definição clássica: **desenvolvimento sustentável é aquele que atende às necessidades do presente sem comprometer a capacidade das gerações futuras de atender às suas**. A fórmula tentava reconciliar os dois lados: nem crescimento zero, nem crescimento a qualquer custo.
+
 
 ## 3. Aprofundamento Técnico e Mecanismos
 
-![Diagrama dos climas e vegetações do mundo por latitude](images/meio-ambiente-mundo.webp)
+Vinte anos depois de Estocolmo, o Rio de Janeiro sediou, em junho de **1992**, a **Conferência das Nações Unidas sobre Meio Ambiente e Desenvolvimento**, conhecida como **Rio-92, Eco-92 ou Cúpula da Terra**. Reuniu delegações de 178 países, mais de cem chefes de Estado e de governo e, em paralelo, o **Fórum Global**, encontro de ONGs e movimentos sociais que consagrou a sociedade civil como ator da política ambiental. Foi o maior evento diplomático já realizado até então e colocou o Brasil no centro do debate, já em regime democrático e com a Amazônia como vitrine e como pressão.
 
-A **floresta tropical e equatorial**, na Amazônia, na bacia do Congo e no sudeste asiático, é densa, alta, heterogênea e organizada em estratos: árvores emergentes, dossel contínuo, sub-bosque sombreado e estrato herbáceo. Folhas largas captam luz e chuva abundante; o solo, porém, é pobre e lixiviado, e a fertilidade está na biomassa e na reciclagem, como na Amazônia. A **savana**, sob clima tropical sazonal na África, na Austrália e na América do Sul, onde o Cerrado é sua versão brasileira, combina gramíneas com árvores e arbustos espaçados, adaptados à estação seca e ao fogo. Corrija o cartão legado: solos de savana não são em geral muito férteis; tendem a ser pobres e ácidos, como os latossolos do Cerrado, e sua ocupação agrícola moderna depende de correção.
+Os resultados formam um pacote que o ENEM cobra em conjunto. A **Agenda 21** é um plano de ação amplo para o século XXI, com recomendações sobre energia, água, florestas, cidades, pobreza e consumo — orienta, mas não impõe metas obrigatórias. A **Declaração do Rio** reuniu 27 princípios, entre eles o das **responsabilidades comuns, porém diferenciadas**: todos devem proteger o ambiente, mas quem mais degradou historicamente e tem mais recursos assume parcela maior do esforço. Houve ainda a declaração de princípios sobre florestas, sem força de tratado, sinal da resistência de países florestais como o Brasil a regras externas sobre suas matas.
 
-A **vegetação mediterrânea** é arbustiva e arbórea de folhas pequenas, duras e perenes, adaptadas ao verão seco, como oliveiras, pinheiros e arbustos aromáticos. As **florestas temperadas**, decíduas ou caducifólias, perdem as folhas no outono e inverno para economizar água e energia, e foram em grande parte devastadas pela ocupação antiga da Europa, do leste dos Estados Unidos e do leste da China; não permanecem intactas, como negava corretamente um cartão original. Os campos temperados dividem-se em **pradarias**, planícies de gramíneas mais úmidas, como nos Estados Unidos, nos pampas argentinos e no sul do Brasil, e **estepes**, campos mais secos de vegetação rasteira em climas continentais secos, como na Ásia central e no leste europeu. Aqui entra uma correção central: na caatinga brasileira não encontramos estepes. A caatinga é vegetação xerófila do semiárido tropical, com cactos, arbustos espinhosos e árvores que perdem folhas na seca; estepe é campo temperado seco de latitudes médias. Confundir os dois apaga clima, latitude e adaptação de uma só vez.
+O passo institucional mais duradouro foi a abertura para assinatura de duas convenções. A **Convenção-Quadro das Nações Unidas sobre Mudança do Clima** criou o regime do clima, com reuniões periódicas dos países signatários, as **COPs**, Conferências das Partes, que a partir de 1995 passariam a negociar metas e acordos como Kyoto e Paris. A **Convenção sobre Diversidade Biológica** tratou da conservação das espécies e ecossistemas e da repartição dos benefícios do uso de recursos genéticos, tema sensível para países megadiversos como o Brasil.
 
-Nas altas latitudes, a **taiga** ou floresta boreal, sob clima subpolar no Canadá, na Escandinávia e na Sibéria, é a maior floresta contínua do planeta: coníferas de folhas em agulha, aciculifoliadas, e copas cônicas que escoam a neve, em vegetação relativamente homogênea. Mais ao norte, a **tundra**, nas bordas do Ártico, não tem árvores: musgos, líquens, gramíneas e arbustos baixos crescem no curto verão sobre o **permafrost**, solo permanentemente congelado cuja camada superficial degela por poucos meses. Há plantas na zona polar, portanto, mas de porte rasteiro e ciclo curtíssimo. A vegetação desértica, por fim, é **xerófila**: cactos e suculentas armazenam água, raízes se espalham ou aprofundam, folhas viram espinhos e muitos animais têm hábitos noturnos; solos desérticos são rasos e pobres em matéria orgânica, embora possam guardar sais.
+Depois da Rio-92, o ciclo de grandes cúpulas continuou. Em **2002**, a Cúpula Mundial sobre Desenvolvimento Sustentável, em **Joanesburgo**, a Rio+10, tentou tirar a Agenda 21 do papel, com resultados modestos. Em **2012**, a **Rio+20** voltou ao Rio de Janeiro, renovou o compromisso com o desenvolvimento sustentável, discutiu economia verde e lançou o processo que geraria, em 2015, os **Objetivos de Desenvolvimento Sustentável**, os ODS. Repare no padrão: cada cúpula revisa a anterior, amplia a agenda e esbarra na mesma pergunta — quem paga a conta da transição?
 
-A distribuição desses conjuntos segue mecanismos conhecidos. Perto do Equador, ar quente e úmido sobe e chove: floresta equatorial. Em torno de 30 graus de latitude, ar seco desce em zonas de alta pressão subtropical: desertos como Saara, Arábia e Austrália central. O Brasil escapa dessa faixa desértica em grande parte graças à umidade amazônica transportada pelos ventos. As **monções** nascem do aquecimento diferencial entre continente e oceano: no verão asiático, o continente quente atrai ar úmido do oceano e chove torrencialmente; no inverno, o fluxo se inverte e seca. Correntes marítimas frias ressecam costas, como no Atacama e na Namíbia, e a altitude imita a latitude: subir uma montanha tropical reproduz, em poucos quilômetros, a sequência de vegetações que iria do Equador aos polos.
+Vale notar a diferença entre os tipos de documento que essas conferências produzem, porque a prova explora justamente esse vocabulário. Uma **declaração** expressa princípios e intenções políticas, sem criar obrigações jurídicas diretas. Um **plano de ação**, como a Agenda 21, organiza recomendações e prioridades para governos e sociedade. Já uma **convenção** é um tratado: quem ratifica assume compromissos formais e participa das reuniões que detalham sua aplicação, como acontece nas COPs do clima. Protocolos e acordos posteriores, a exemplo de Kyoto e Paris, nascem dentro de uma convenção já existente e traduzem seus objetivos gerais em metas e regras mais concretas. Guardar essa hierarquia evita confundir o peso de cada texto citado num enunciado e ajuda a perceber por que alguns resultados são celebrados como avanço político, mas criticados por falta de força obrigatória na prática cotidiana dos países signatários.
+
+[[interactive:int-1]]
+
 
 ## 4. Como o ENEM Cobra e Pegadinhas
 
-O ENEM cobra o mundo por climograma, mapa e descrição de vegetação. Chuva o ano todo e calor constante pedem equatorial. Estação seca marcada e gramíneas com árvores espaçadas pedem savana. Verão seco e inverno chuvoso pedem mediterrâneo, o regime invertido que mais derruba candidato. Folha caduca e quatro estações pedem floresta temperada. Conífera e inverno longo pedem taiga. Musgo, líquen, permafrost e ausência de árvores pedem tundra. Precipitação mínima e amplitude diária enorme pedem deserto, lembrando que a Antártida também é deserto.
+A pegadinha mais comum troca datas e documentos. Agenda 21 é da Rio-92, não de Estocolmo; o PNUMA nasce de Estocolmo, não da Rio-92; desenvolvimento sustentável, na definição clássica, é Brundtland, 1987, ainda que tenha sido popularizado na Rio-92. Outra armadilha trata a Agenda 21 como tratado com metas obrigatórias de emissão: ela é plano de ação e recomendação, sem sanção para quem descumpre.
 
-As pegadinhas clássicas são dizer que na caatinga há estepes; afirmar que solos de savana e de floresta tropical são ricos; chamar o clima tropical de duas estações chamadas inverno e verão, quando o que se alterna é estação chuvosa e seca; trocar latitude por altitude na faixa subtropical; dizer que na zona polar não existem plantas; imaginar que a América do Sul não tem deserto, esquecendo o Atacama; e supor que florestas temperadas permanecem intactas, quando foram das mais devastadas. Também cai a confusão entre taiga, com árvores coníferas, e tundra, sem árvores.
+Também cai a leitura política das conferências. Enunciados que descrevem países pobres resistindo a limites ambientais em nome do direito ao desenvolvimento remetem à tensão Norte-Sul, presente desde 1972. E questões sobre a Rio-92 costumam valorizar dois pontos: a entrada da sociedade civil, com o Fórum Global, e a criação das convenções do clima e da biodiversidade, que estruturam negociações até hoje. Se aparecerem COPs no enunciado, lembre que elas descendem da Convenção do Clima assinada no Rio.
+
+[[interactive:int-2]]
+
 
 ## 5. Exemplo Resolvido Passo a Passo
 
-Considere o enunciado: um climograma mostra temperaturas médias negativas por oito meses, verão curto com médias próximas de dez graus, precipitação anual baixa e vegetação de musgos e líquens sem árvores, sobre solo congelado em profundidade. A questão pede o clima e a vegetação.
+Considere o enunciado: numa conferência, países industrializados propõem limites iguais de poluição para todos; países em desenvolvimento respondem que poluem menos historicamente, têm menos recursos e precisam crescer para combater a pobreza. Qual princípio, consagrado na Rio-92, sustenta a posição do segundo grupo?
 
-Passo um: leia a temperatura. Inverno longo e rigoroso com verão curto e frio indica altas latitudes, clima polar ou subpolar extremo. Passo dois: leia a vegetação. Ausência de árvores com musgos e líquens exclui a taiga, que é floresta de coníferas, e aponta a tundra. Passo três: confirme pelo solo. Permafrost com degelo superficial de verão é a assinatura da tundra ártica. A resposta liga clima polar, tundra e permafrost, diferenciando-a da taiga vizinha, mais ao sul.
+Passo um: identifique o conflito — igualdade formal de limites contra desigualdade histórica e de capacidade. Passo dois: relacione com o conteúdo da aula: a Declaração do Rio reconheceu responsabilidades comuns, porém diferenciadas. Passo três: descarte alternativas como soberania absoluta, que negaria qualquer regra comum, ou crescimento zero, proposta que o Sul justamente rejeitava. Passo quatro: conclua que o princípio das responsabilidades comuns, porém diferenciadas, resume a posição: todos agem, mas ricos agem mais e apoiam os demais.
+
+
+[[interactive:int-3]]
+
 
 ## Pontos-chave
 
-- Equatorial é quente e chuvoso o ano todo; tropical alterna estação chuvosa e seca; monções concentram chuva de verão na Ásia.
-- Deserto define-se por precipitação mínima, quente como o Saara ou frio como a Antártida; a América do Sul tem o Atacama.
-- Mediterrâneo tem verão quente e seco e inverno chuvoso; temperado oceânico chove bem distribuído e o continental tem grande amplitude.
-- Floresta tropical é densa e estratificada sobre solo pobre; savana, como o Cerrado, tem gramíneas e árvores espaçadas.
-- Caatinga não é estepe: estepe é campo temperado seco; pradaria é campo mais úmido.
-- Taiga é floresta boreal de coníferas; tundra não tem árvores e cresce sobre permafrost no curto verão polar.
+- **Estocolmo 1972**: primeira grande conferência ambiental da ONU; originou o PNUMA.
+- **Tensão Norte-Sul**: ricos pediam controle; pobres temiam freio ao desenvolvimento.
+- **Brundtland 1987**: definição clássica de desenvolvimento sustentável.
+- **Rio-92**: Cúpula da Terra, 178 países e Fórum Global da sociedade civil.
+- **Agenda 21**: plano de ação amplo, sem metas obrigatórias.
+- **Convenções da Rio-92**: clima, base das COPs, e diversidade biológica.
+- **Responsabilidades diferenciadas**: todos agem, quem mais degradou e pode mais faz mais.
+
+## Fontes
+
+- ONU. Declaração da Conferência das Nações Unidas sobre o Ambiente Humano. Estocolmo, 1972.
+- Comissão Mundial sobre Meio Ambiente e Desenvolvimento. Nosso Futuro Comum. Rio de Janeiro: Fundação Getulio Vargas, 1991.
+- ONU. Agenda 21 e Declaração do Rio sobre Meio Ambiente e Desenvolvimento. Rio de Janeiro, 1992.
+- MMA. Conferências internacionais sobre meio ambiente. Brasília: Ministério do Meio Ambiente e Mudança do Clima.
+- PNUMA. História do Programa das Nações Unidas para o Meio Ambiente. Nairóbi: PNUMA.
+- INEP. Matriz de Referência do ENEM: Ciências Humanas e suas Tecnologias. Ministério da Educação.
