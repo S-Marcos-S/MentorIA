@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Padronização, volume e preço de bolsa definem a commodity; o produtor é tomador de preço.",
+      "id": "int-1",
+      "options": [
+        "commodity",
+        "hortaliça de feira",
+        "cultura de subsistência",
+        "fibra artesanal"
+      ],
+      "prompt": "Soja padronizada, preço definido em bolsa internacional e produtor sem poder de fixar o valor. O produto é uma:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "produto padronizado com preço de bolsa",
+          "term": "Commodity"
+        },
+        {
+          "meaning": "frente de expansão da produção",
+          "term": "Fronteira agrícola"
+        },
+        {
+          "meaning": "MA, TO, PI e oeste da BA no Cerrado",
+          "term": "MATOPIBA"
+        },
+        {
+          "meaning": "calcário corrigindo solo ácido",
+          "term": "Calagem"
+        },
+        {
+          "meaning": "satélite e sensores dosando insumos",
+          "term": "Agricultura de precisão"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É a frente de expansão da agropecuária sobre novas áreas.",
+          "isTrue": false,
+          "text": "Fronteira agrícola é a fronteira entre países vizinhos."
+        },
+        {
+          "explanation": "Pesquisa pública foi decisiva para a ocupação produtiva do Cerrado.",
+          "isTrue": true,
+          "text": "A Embrapa ajudou a adaptar a soja ao clima tropical e a corrigir solos do Cerrado."
+        },
+        {
+          "explanation": "Ele é tomador de preço formado em bolsas internacionais.",
+          "isTrue": false,
+          "text": "O produtor de soja define sozinho o preço mundial do grão."
+        },
+        {
+          "explanation": "O milho safrinha aproveita o calendário agrícola anual.",
+          "isTrue": true,
+          "text": "Safrinha é a segunda safra no mesmo ano, após a soja."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

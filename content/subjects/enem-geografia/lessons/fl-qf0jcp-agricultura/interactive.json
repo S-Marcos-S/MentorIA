@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Direção e trabalho da família, diversidade e mercado local são marcas da agricultura familiar.",
+      "id": "int-1",
+      "options": [
+        "agricultura familiar",
+        "plantation colonial",
+        "pecuária extensiva empresarial",
+        "jardinagem asiática"
+      ],
+      "prompt": "Uma família dirige a propriedade, trabalha nela, diversifica cultivos e vende feijão e hortaliças na feira. Esse quadro corresponde a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cadeia antes, dentro e depois da porteira",
+          "term": "Agronegócio"
+        },
+        {
+          "meaning": "família dirige e fornece o trabalho",
+          "term": "Agricultura familiar"
+        },
+        {
+          "meaning": "poucos com a maior parte da terra",
+          "term": "Concentração fundiária"
+        },
+        {
+          "meaning": "latifúndio monocultor exportador",
+          "term": "Plantation"
+        },
+        {
+          "meaning": "crédito favorecido ao pequeno produtor",
+          "term": "Pronaf"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Cerca de 77% dos estabelecimentos e cerca de 23% da área, pelo Censo de 2017.",
+          "isTrue": true,
+          "text": "A agricultura familiar reúne a maioria dos estabelecimentos, mas minoria da área."
+        },
+        {
+          "explanation": "É a cadeia completa, dos insumos à comercialização.",
+          "isTrue": false,
+          "text": "Agronegócio é apenas a fazenda onde se planta."
+        },
+        {
+          "explanation": "Intensivo mede capital e técnica por área; uma horta pode ser intensiva.",
+          "isTrue": false,
+          "text": "Agricultura intensiva é sempre grande propriedade."
+        },
+        {
+          "explanation": "Vende em feiras, para laticínios, exportadoras e merenda escolar.",
+          "isTrue": true,
+          "text": "A agricultura familiar também vende produção e se integra a cadeias empresariais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

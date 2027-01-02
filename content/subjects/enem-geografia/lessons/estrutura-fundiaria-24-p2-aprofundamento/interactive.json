@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A competência para desapropriar para reforma agrária é da União, executada pelo INCRA.",
+      "id": "int-1",
+      "options": [
+        "o município onde fica a fazenda",
+        "a União, por meio do INCRA",
+        "o governo do estado",
+        "o sindicato rural local"
+      ],
+      "prompt": "Uma fazenda extensa e improdutiva descumpre a função social e é indicada para reforma agrária. Quem pode desapropriá-la para esse fim?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "lei de 1964 que definiu a reforma agrária",
+          "term": "Estatuto da Terra"
+        },
+        {
+          "meaning": "autarquia federal que executa a política fundiária",
+          "term": "INCRA"
+        },
+        {
+          "meaning": "movimento fundado em 1984, em Cascavel",
+          "term": "MST"
+        },
+        {
+          "meaning": "ocupação provisória como forma de pressão",
+          "term": "Acampamento"
+        },
+        {
+          "meaning": "destinação definitiva de lotes a famílias",
+          "term": "Assentamento"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A Constituição protege a pequena e a média propriedade única e a propriedade produtiva.",
+          "isTrue": false,
+          "text": "Qualquer fazenda pode ser desapropriada para reforma agrária, inclusive a pequena propriedade única."
+        },
+        {
+          "explanation": "A terra é paga em títulos da dívida agrária; benfeitorias úteis e necessárias, em dinheiro.",
+          "isTrue": true,
+          "text": "Na desapropriação para reforma agrária, a terra é indenizada em títulos da dívida agrária."
+        },
+        {
+          "explanation": "O Estatuto definiu conceitos, mas a modernização conservadora manteve a concentração.",
+          "isTrue": false,
+          "text": "O Estatuto da Terra, de 1964, redistribuiu amplamente a terra no Brasil."
+        },
+        {
+          "explanation": "Sem crédito, assistência técnica e infraestrutura, muitas famílias não conseguem permanecer.",
+          "isTrue": true,
+          "text": "A reforma agrária exige apoio posterior à entrega do lote, como crédito e assistência técnica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

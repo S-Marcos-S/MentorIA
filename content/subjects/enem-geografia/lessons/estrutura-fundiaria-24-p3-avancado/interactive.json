@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Apropriar-se de terra pública com documentos irregulares é grilagem, que reforça a concentração.",
+      "id": "int-1",
+      "options": [
+        "usucapião rural",
+        "reforma agrária",
+        "grilagem de terra pública",
+        "crédito fundiário"
+      ],
+      "prompt": "Uma empresa cerca floresta pública sem destinação, derruba a mata, forma pasto e apresenta documentos de origem duvidosa para reivindicar a área. O processo descrito é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "apropriação ilegal com documentos falsificados",
+          "term": "Grilagem"
+        },
+        {
+          "meaning": "trabalha a terra sem título formal",
+          "term": "Posseiro"
+        },
+        {
+          "meaning": "registro ambiental que não comprova propriedade",
+          "term": "CAR"
+        },
+        {
+          "meaning": "avanço de lavouras e pastos sobre áreas novas",
+          "term": "Fronteira agropecuária"
+        },
+        {
+          "meaning": "retirada sem indenização por trabalho escravo",
+          "term": "Expropriação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O CAR é registro ambiental preenchido pelo interessado, sem valor de título fundiário.",
+          "isTrue": false,
+          "text": "O Cadastro Ambiental Rural comprova que a pessoa é proprietária da terra cadastrada."
+        },
+        {
+          "explanation": "O posseiro vive da terra sem título; o grileiro frauda papéis para tomar a terra.",
+          "isTrue": true,
+          "text": "Posseiro e grileiro são atores diferentes: um trabalha sem título, o outro frauda documentos."
+        },
+        {
+          "explanation": "Os conflitos se relacionam à concentração de terras e à valorização da fronteira agrícola.",
+          "isTrue": false,
+          "text": "Os conflitos no campo têm apenas causas pessoais e locais, sem relação com a estrutura fundiária."
+        },
+        {
+          "explanation": "Na expropriação do artigo 243 não há indenização; na desapropriação comum, há.",
+          "isTrue": true,
+          "text": "Terra com exploração de trabalho escravo pode ser expropriada sem indenização."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

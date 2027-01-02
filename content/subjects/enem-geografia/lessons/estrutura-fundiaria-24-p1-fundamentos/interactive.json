@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A Lei de Terras, de 1850, exigiu compra para obter terra pública e protegeu a concentração existente.",
+      "id": "int-1",
+      "options": [
+        "a Lei de Terras, de 1850",
+        "o Estatuto da Terra, de 1964",
+        "a Constituição de 1988",
+        "a Lei nº 8.629, de 1993"
+      ],
+      "prompt": "No Brasil do século XIX, uma norma determinou que as terras públicas só poderiam ser adquiridas por compra, dificultando o acesso de trabalhadores pobres à propriedade. Essa norma é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "grande propriedade, por dimensão ou exploração deficiente",
+          "term": "Latifúndio"
+        },
+        {
+          "meaning": "propriedade pequena demais para sustentar uma família",
+          "term": "Minifúndio"
+        },
+        {
+          "meaning": "medida de referência em hectares, variável por município",
+          "term": "Módulo fiscal"
+        },
+        {
+          "meaning": "concessões de grandes terras pela Coroa portuguesa",
+          "term": "Sesmarias"
+        },
+        {
+          "meaning": "dever de atender a requisitos econômicos, ambientais e trabalhistas",
+          "term": "Função social"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É a comparação entre número de estabelecimentos e área que revela a concentração.",
+          "isTrue": true,
+          "text": "Cerca de metade dos estabelecimentos rurais ocupa apenas uma fração mínima da área total."
+        },
+        {
+          "explanation": "O latifúndio por exploração é justamente a terra extensa e improdutiva ou mal aproveitada.",
+          "isTrue": false,
+          "text": "Todo latifúndio é uma fazenda moderna e altamente produtiva."
+        },
+        {
+          "explanation": "Os quatro requisitos do artigo 186 precisam estar presentes simultaneamente.",
+          "isTrue": false,
+          "text": "Uma fazenda que produz muito cumpre a função social mesmo degradando o ambiente."
+        },
+        {
+          "explanation": "O módulo fiscal varia conforme o município e o tipo de exploração predominante.",
+          "isTrue": true,
+          "text": "O tamanho do módulo fiscal muda de um município para outro."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

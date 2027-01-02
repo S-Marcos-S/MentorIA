@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Matriz é a repartição percentual das cargas entre os modais; no Brasil, o rodoviário concentra mais da metade.",
+      "id": "int-1",
+      "options": [
+        "a soma da extensão de estradas e trilhos",
+        "a distribuição percentual das cargas entre os modais",
+        "o preço médio do litro do diesel",
+        "a lista dos maiores portos do país"
+      ],
+      "prompt": "O que é a matriz de transportes e qual modal domina a brasileira?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "flexível, porta a porta, caro em longas distâncias",
+          "term": "Rodoviário"
+        },
+        {
+          "meaning": "grandes volumes de minério e grãos por trilhos",
+          "term": "Ferroviário"
+        },
+        {
+          "meaning": "maior capacidade e menor velocidade",
+          "term": "Aquaviário"
+        },
+        {
+          "meaning": "o mais rápido e o mais caro por tonelada",
+          "term": "Aéreo"
+        },
+        {
+          "meaning": "fluxo contínuo por tubulações",
+          "term": "Dutoviário"
+        }
+      ],
+      "prompt": "Combine cada modal com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O domínio do caminhão vem da história e da flexibilidade, não do custo em viagens longas.",
+          "isTrue": false,
+          "text": "O rodoviário domina a matriz brasileira por ser o mais barato em longas distâncias."
+        },
+        {
+          "explanation": "A virada rodoviarista ocorreu no governo JK, com montadoras e Brasília.",
+          "isTrue": true,
+          "text": "O rodoviarismo ganhou força nos anos 1950."
+        },
+        {
+          "explanation": "Reequilibrar é combinar modais, mantendo o caminhão nas pontas do sistema.",
+          "isTrue": false,
+          "text": "Reequilibrar a matriz significa eliminar os caminhões."
+        },
+        {
+          "explanation": "Fretes altos entram no preço final e reduzem a competitividade.",
+          "isTrue": true,
+          "text": "A matriz desequilibrada ajuda a compor o custo Brasil logístico."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

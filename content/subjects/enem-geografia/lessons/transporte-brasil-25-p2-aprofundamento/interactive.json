@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Cabotagem liga portos do mesmo país; longo curso é o comércio entre países.",
+      "id": "int-1",
+      "options": [
+        "navegação entre países diferentes",
+        "transporte por rios de planalto",
+        "navegação entre portos do mesmo país",
+        "carga levada por tubulações"
+      ],
+      "prompt": "O que é cabotagem?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "distância entre os trilhos",
+          "term": "Bitola"
+        },
+        {
+          "meaning": "elevador de água para embarcações",
+          "term": "Eclusa"
+        },
+        {
+          "meaning": "portos que encurtam a exportação do Centro-Oeste",
+          "term": "Arco Norte"
+        },
+        {
+          "meaning": "combinação de modais numa mesma viagem",
+          "term": "Intermodalidade"
+        },
+        {
+          "meaning": "ponto onde a carga espera e o custo sobe",
+          "term": "Gargalo logístico"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Corredeiras, barragens e seca limitam a navegação interior.",
+          "isTrue": false,
+          "text": "Todo rio caudaloso brasileiro é navegável em toda a extensão."
+        },
+        {
+          "explanation": "A incompatibilidade força transbordo e fragmenta a rede ferroviária.",
+          "isTrue": true,
+          "text": "Bitolas diferentes dificultam a integração das ferrovias."
+        },
+        {
+          "explanation": "A vantagem é encurtar a rota de exportação da produção do Centro-Oeste.",
+          "isTrue": false,
+          "text": "O Arco Norte é importante por produzir a maior parte da soja."
+        },
+        {
+          "explanation": "O programa de 2022 busca ampliar navios e participação da cabotagem.",
+          "isTrue": true,
+          "text": "O BR do Mar estimula a navegação costeira entre portos brasileiros."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

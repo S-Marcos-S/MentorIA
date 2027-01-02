@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Mobilidade é acesso das pessoas às oportunidades, não apenas circulação de veículos.",
+      "id": "int-1",
+      "options": [
+        "facilidade de deslocamento e acesso às oportunidades",
+        "velocidade média dos carros nas avenidas",
+        "número de veículos por habitante",
+        "extensão das vias pavimentadas"
+      ],
+      "prompt": "O que é mobilidade urbana?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "moradia popular distante dos empregos",
+          "term": "Periferização"
+        },
+        {
+          "meaning": "vaivém diário entre casa e trabalho",
+          "term": "Movimento pendular"
+        },
+        {
+          "meaning": "ônibus em corredor exclusivo",
+          "term": "BRT"
+        },
+        {
+          "meaning": "caminhada e bicicleta",
+          "term": "Modos ativos"
+        },
+        {
+          "meaning": "alcançar destinos em tempo e custo aceitáveis",
+          "term": "Acessibilidade"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A lei de 2012 prioriza modos ativos e transporte coletivo.",
+          "isTrue": false,
+          "text": "A Política Nacional de Mobilidade Urbana prioriza o automóvel individual."
+        },
+        {
+          "explanation": "Novas pistas induzem viagens e o congestionamento tende a voltar.",
+          "isTrue": true,
+          "text": "Alargar avenidas pode atrair mais carros e recompor o congestionamento."
+        },
+        {
+          "explanation": "Mobilidade inclui pedestres, ciclistas e usuários do coletivo.",
+          "isTrue": false,
+          "text": "Mobilidade urbana é sinônimo de trânsito de carros."
+        },
+        {
+          "explanation": "Passagem cara limita acesso a emprego, estudo e saúde.",
+          "isTrue": true,
+          "text": "Tarifas altas podem excluir os mais pobres das oportunidades da cidade."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

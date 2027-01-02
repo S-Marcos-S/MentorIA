@@ -1,52 +1,47 @@
-# Aula em Voz — Agricultura
-
-- Matéria: Geografia
-- Tema: Agricultura
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 23.1 - Agropecuária e Agronegócio no Brasil - Fundamentos
 
 ## Roteiro / transcrição
 
-Agricultura não se classifica só pelo produto. A pergunta certa é: quem produz, com que capital e técnica, em que tamanho de propriedade e para qual mercado? É essa combinação que separa plantation, jardinagem, cultivo itinerante e agricultura moderna.
+Imagine duas paisagens rurais brasileiras. Na primeira, uma família cultiva feijão, mandioca, milho e hortaliças numa área pequena, cria galinhas e vende o excedente na feira da cidade vizinha.
 
-O plantation é o modelo clássico da América Latina e da África: latifúndio, monocultura tropical, como cana, café e banana, e produção para exportação. Os problemas são esgotamento do solo pela monocultura e vulnerabilidade ao mercado externo.
+Na segunda paisagem, colheitadeiras enormes percorrem uma lavoura de soja que se perde no horizonte. Caminhões levam os grãos para um porto, de onde seguirão para outro continente.
 
-Do outro lado está a jardinagem asiática: área pequena, trabalho manual, terraceamento e rizicultura, o arroz em campo inundado. E esse arroz emite metano, gás de efeito estufa. Nos Andes, a versão tradicional de altitude tem batata, milho e quinoa.
+As duas paisagens são agropecuária, mas obedecem a lógicas bem diferentes. Agropecuária é o conjunto da agricultura, o cultivo de plantas, com a pecuária, a criação de animais.
 
-E o cultivo itinerante derruba e queima a floresta, planta por pouco tempo e deixa a área em pousio. Com pouca gente e recuperação longa, funciona; com ciclo curto, vira desmatamento. Contexto muda o julgamento.
+Ela produz alimentos, fibras como o algodão, energia como o etanol e matérias-primas para a indústria. No Brasil, ocupa posição central na economia, nas exportações e também nos conflitos por terra.
 
-Duas técnicas que a prova mistura: associação de culturas é plantar junto, no mesmo espaço e tempo, como milho com feijão, o famoso mijão. Rotação é alternar no tempo, uma cultura depois da outra, para repor nutrientes e quebrar pragas.
+O campo brasileiro combina dois modelos principais. De um lado, a agricultura familiar, centrada no trabalho da família e no abastecimento do mercado interno. Do outro, o agronegócio, cadeia empresarial voltada em grande parte a commodities e à exportação.
 
-Commodity é outra palavra-chave: produto padronizado, baixo valor agregado, alta demanda externa e preço cotado em bolsa. Soja, café, açúcar e suco de laranja são exemplos brasileiros. O produtor não define o preço; o mercado mundial define.
+Agronegócio não é só a fazenda. É a cadeia inteira: antes da porteira, sementes, fertilizantes, máquinas e crédito; dentro da porteira, o cultivo e a criação; depois da porteira, transporte, armazenamento, indústria e comércio.
 
-Intensiva e extensiva falam de capital e técnica por área. Intensiva: muito capital, mecanização, mão de obra qualificada e alta produtividade, típica do Centro-Sul. Extensiva: pouco capital, técnica rudimentar e baixa produtividade.
+Quando se diz que o agronegócio pesa muito na economia e nas exportações, fala-se dessa cadeia completa, que inclui indústria e serviços ligados ao campo, e não apenas de quem planta.
 
-Cuidado: intensiva não é sinônimo de fazenda grande. Uma horta familiar pode ser intensiva em trabalho, e um latifúndio de pecuária pode ser extensivo. O café do Vale do Paraíba no século dezenove, por exemplo, era extensivo.
+A agricultura familiar é definida em lei no Brasil, desde dois mil e seis. Nela, a família dirige o estabelecimento, fornece a maior parte do trabalho, obtém dali a renda principal e ocupa área limitada.
 
-A Revolução Verde, dos anos setenta no Brasil, trouxe mecanização, fertilizantes, agrotóxicos, sementes melhoradas e depois transgênicos. Produção disparou e o Cerrado virou fronteira agrícola, com calagem corrigindo a acidez do solo.
+Não é sinônimo de atraso. Há agricultores familiares com irrigação, cooperativa e agroindústria própria, assim como há grandes propriedades pouco produtivas. O critério é quem trabalha e dirige, não o nível de tecnologia.
 
-Mas a conta veio junto: endividamento de pequenos, êxodo rural, contaminação e concentração de terra. O ENEM cobra esse balanço, nem celebração nem condenação simples. Modernizar e excluir aconteceram ao mesmo tempo.
+Os números do Censo Agropecuário de dois mil e dezessete mostram a assimetria. A agricultura familiar reúne cerca de setenta e sete por cento dos estabelecimentos, mas ocupa apenas cerca de vinte e três por cento da área.
 
-Sobre solo e declive: área plana é preferível, porque erode menos. Mas encosta pode ser cultivada, sim, com técnica. O erro é o cultivo linear morro abaixo, que acelera a enxurrada e a erosão, como no café do Vale do Paraíba.
+São muitos estabelecimentos em pouca terra, enquanto poucos estabelecimentos empresariais concentram a maior parte da área. Essa concentração fundiária é marca histórica, desde as sesmarias coloniais e o plantation monocultor exportador.
 
-O correto é terraceamento, que cria patamares, cultivo em curvas de nível, acompanhando a altitude, e plantio direto, semeando sobre os restos do cultivo anterior, sem revolver o solo. Cobertura é proteção.
+No trabalho, a família usa sobretudo a própria mão de obra; a empresa emprega assalariados, poucos por hectare por causa da mecanização. Na produção, a família diversifica; a empresa tende à monocultura em larga escala.
 
-No mapa brasileiro, redistribuição espacial do cultivo não é reforma agrária: é a fronteira agrícola avançando desde os anos setenta. O MATOPIBA, Maranhão, Tocantins, Piauí e oeste da Bahia, é a fronteira recente de soja e algodão.
+No destino, a produção familiar abastece feiras e a mesa brasileira com feijão, mandioca, leite e hortaliças. A empresarial mira a indústria e o mercado externo com soja, milho, café, açúcar e carnes.
 
-Café hoje é liderado por Sul de Minas e Espírito Santo; São Paulo declinou com geadas e terras caras. E café é cultura permanente: uma geada forte pode destruir a lavoura inteira e falir o produtor.
+Mas não são mundos isolados. Famílias vendem leite para laticínios e café para exportadoras, e cooperativas do Sul reúnem milhares de famílias competitivas. O agronegócio também produz alimento consumido no país.
 
-A fruticultura irrigada do médio São Francisco, em Petrolina e Juazeiro, exporta uva e manga com sol, irrigação e tecnologia. E os complexos agroindustriais juntam campo e indústria: cana e laranja no Oeste Paulista, soja e milho virando ração no Mato Grosso e no Paraná.
+O Estado atua dos dois lados. O Pronaf oferece crédito favorecido ao pequeno produtor, e a alimentação escolar reserva parcela das compras à agricultura familiar. Para o setor empresarial, pesam crédito em volume, pesquisa e logística.
 
-Nas carnes, guarde o trio: Mato Grosso do Sul em bovinos, Paraná em aves e Santa Catarina em suínos. É o tipo de associação direta que a prova coloca em alternativa para testar mapa mental.
+Também separe tamanho de produtividade. Agricultura intensiva aplica muito capital e técnica por área; extensiva aplica pouco e rende pouco por hectare. Uma horta irrigada pode ser intensiva, e um latifúndio mal manejado, extensivo.
 
-E onde há terra concentrada, há conflito. No Bico do Papagaio, entre Tocantins, Maranhão e Pará, posseiros sem documento enfrentam grileiros com documento forjado. Quem perde a terra muitas vezes se junta a movimentos como o MST.
+Onde a terra é muito concentrada e há trabalhadores sem terra, surgem disputas e violência no campo. A reforma agrária, redistribuição de terras improdutivas, é a resposta clássica debatida no país.
 
-Fechando: diante de qualquer questão agrária, pergunte quem produz, com que técnica, em que escala e para quem. Plantation exporta e vulnerabiliza, jardinagem trabalha manual e emite metano, fronteira avança e conflita. Com isso, as alternativas se organizam.
+Um exemplo regional ajuda a fixar o quadro. No Sul, pequenas propriedades produzem leite, suínos, aves e uva, muitas ligadas a cooperativas. No Nordeste, milhões de famílias cultivam feijão, milho e mandioca enfrentando a seca.
 
-Vale separar também agricultura familiar de agricultura patronal. A familiar usa trabalho da própria família, produz muito do alimento do mercado interno e costuma diversificar cultivos, o que dá segurança alimentar e renda local.
+No Centro-Oeste e no MATOPIBA, grandes lavouras de soja, milho e algodão dominam a paisagem. O mesmo país abriga agriculturas muito diferentes, e toda frase sobre o campo precisa dizer de qual modelo fala.
 
-Já o agronegócio patronal concentra terra, capital e tecnologia voltados a commodities e exportação. Os dois coexistem no Brasil, mas disputam terra, crédito e água, e essa disputa aparece nas questões de estrutura fundiária.
+Também vale lembrar que a agricultura familiar emprega a maior parte das pessoas ocupadas no campo. Ela fixa população no interior, movimenta o comércio das pequenas cidades e mantém saberes e sementes locais.
 
-Outro cuidado é com a palavra produtividade. Ela mede produção por área ou por trabalhador, e sobe com técnica e capital. Produzir muito no total, ocupando área imensa com pouca técnica, continua sendo modelo extensivo.
+Repare também no papel das cooperativas e das feiras livres. A cooperativa compra insumos em conjunto, beneficia a produção e negocia preços melhores para as famílias associadas, enquanto a feira aproxima quem produz de quem consome, encurtando o caminho do alimento e mantendo a renda circulando no próprio município e na região. Esses arranjos mostram que fortalecer a agricultura familiar não é apenas política social: é também estratégia de abastecimento, de emprego e de ocupação equilibrada do território brasileiro.
 
-Então o roteiro de leitura fica assim: identifique o sistema, o destino da produção, a técnica e a consequência ambiental ou social. Quatro perguntas curtas que desmontam quase toda alternativa montada por troca de termos.
+Guarde o contraste: família, diversidade e mesa brasileira de um lado; cadeia empresarial, escala e mercado externo do outro, sobre uma terra historicamente concentrada. É essa base que explica commodities, fronteira agrícola e impactos socioambientais.

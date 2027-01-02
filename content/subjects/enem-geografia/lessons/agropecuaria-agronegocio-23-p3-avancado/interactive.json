@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Produzir commodity não garante acesso: renda e oferta local decidem a segurança alimentar.",
+      "id": "int-1",
+      "options": [
+        "insegurança alimentar apesar da produção recorde",
+        "segurança alimentar plena",
+        "fim da agricultura familiar",
+        "ausência de mercado de alimentos"
+      ],
+      "prompt": "Safra recorde de soja, exportações em alta e famílias reduzindo refeições por falta de renda. O quadro revela:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "acesso regular a comida de qualidade",
+          "term": "Segurança alimentar"
+        },
+        {
+          "meaning": "povo define suas políticas de alimento",
+          "term": "Soberania alimentar"
+        },
+        {
+          "meaning": "parcela da propriedade com vegetação nativa",
+          "term": "Reserva Legal"
+        },
+        {
+          "meaning": "terra tomada com documento forjado",
+          "term": "Grilagem"
+        },
+        {
+          "meaning": "diversidade e menor insumo externo",
+          "term": "Agroecologia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Segurança alimentar exige acesso, renda e oferta diversificada.",
+          "isTrue": false,
+          "text": "Safra recorde elimina automaticamente a fome."
+        },
+        {
+          "explanation": "É uma das fontes de gases de efeito estufa do campo.",
+          "isTrue": true,
+          "text": "A pecuária bovina emite metano na digestão dos animais."
+        },
+        {
+          "explanation": "Reserva é parcela da propriedade; preservação permanente protege rios, nascentes e encostas.",
+          "isTrue": false,
+          "text": "Reserva Legal e Área de Preservação Permanente são a mesma coisa."
+        },
+        {
+          "explanation": "Sem revolver e com restos culturais, o solo fica protegido.",
+          "isTrue": true,
+          "text": "Plantio direto reduz erosão ao manter cobertura sobre o solo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
