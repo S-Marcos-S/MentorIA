@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Comparar extensões exige áreas proporcionais; a equivalente preserva áreas e deforma formas.",
+      "id": "int-1",
+      "options": [
+        "equivalente, que preserva as proporções entre áreas",
+        "conforme, que preserva ângulos e formas locais",
+        "afilática qualquer, sem critério de uso",
+        "que não deforma nada, pois mapas planos podem ser perfeitos"
+      ],
+      "prompt": "Uma professora quer comparar a extensão real dos continentes. A projeção mais adequada é a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "preserva ângulos e formas locais",
+          "term": "Conforme"
+        },
+        {
+          "meaning": "preserva proporções entre áreas",
+          "term": "Equivalente"
+        },
+        {
+          "meaning": "preserva distâncias em certas direções",
+          "term": "Equidistante"
+        },
+        {
+          "meaning": "compromisso sem preservar tudo",
+          "term": "Afilática"
+        },
+        {
+          "meaning": "plano tangente ao globo num ponto",
+          "term": "Azimutal"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A esfera não se abre no plano sem esticar, comprimir ou rasgar.",
+          "isTrue": false,
+          "text": "Existe um mapa-múndi plano sem nenhuma deformação."
+        },
+        {
+          "explanation": "O contato com o globo é a zona mais fiel da projeção.",
+          "isTrue": true,
+          "text": "Perto da linha ou ponto de contato, a deformação tende a ser menor."
+        },
+        {
+          "explanation": "A escala varia; vale com exatidão só em certos pontos ou linhas.",
+          "isTrue": false,
+          "text": "A escala de um mapa-múndi vale igual em todos os lugares."
+        },
+        {
+          "explanation": "Centro e orientação são escolhas de quem produz o mapa.",
+          "isTrue": true,
+          "text": "O norte no topo é uma convenção, não uma obrigação geométrica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

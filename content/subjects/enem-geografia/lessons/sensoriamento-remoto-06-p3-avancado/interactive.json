@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A imagem revela a clareira; coordenadas vêm do GNSS e o cruzamento, do SIG.",
+      "id": "int-1",
+      "options": [
+        "do GPS, que fotografou a floresta",
+        "do SIG, que captou a luz refletida",
+        "do sensoriamento remoto, que gerou a imagem",
+        "da projeção cartográfica, que mediu a área"
+      ],
+      "prompt": "Um alerta mostra uma nova clareira na floresta a partir de imagens orbitais repetidas no tempo. Esse produto vem:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fornece coordenadas por trilateração",
+          "term": "GNSS/GPS"
+        },
+        {
+          "meaning": "gera imagens e medidas da superfície",
+          "term": "Sensoriamento remoto"
+        },
+        {
+          "meaning": "sobrepõe e analisa camadas de dados",
+          "term": "SIG"
+        },
+        {
+          "meaning": "mede a taxa anual de desmatamento",
+          "term": "PRODES"
+        },
+        {
+          "meaning": "emite alertas rápidos de alteração florestal",
+          "term": "DETER"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O receptor apenas recebe sinais e calcula coordenadas; não fotografa.",
+          "isTrue": false,
+          "text": "O GPS fotografa a superfície e gera imagens do território."
+        },
+        {
+          "explanation": "DETER alerta rápido; PRODES consolida a taxa anual de corte raso.",
+          "isTrue": true,
+          "text": "Alerta do DETER e taxa do PRODES são produtos diferentes."
+        },
+        {
+          "explanation": "O SIG cruza camadas vetoriais e matriciais para apoiar decisões.",
+          "isTrue": true,
+          "text": "O SIG serve para sobrepor e analisar camadas de dados espaciais."
+        },
+        {
+          "explanation": "A imagem mostra a mudança; causas exigem contexto social e histórico.",
+          "isTrue": false,
+          "text": "A imagem de satélite, sozinha, explica as causas do desmatamento."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

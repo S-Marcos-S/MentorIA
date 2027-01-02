@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "3 cm × 100.000 = 300.000 cm, ou seja, 3 km em linha reta.",
+      "id": "int-1",
+      "options": [
+        "3 km",
+        "300 m",
+        "30 km",
+        "300 km"
+      ],
+      "prompt": "Num mapa de escala 1:100.000, dois pontos distam 3 cm no papel. A distância real em linha reta é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "quadro que traduz cores, linhas e símbolos do mapa",
+          "term": "Legenda"
+        },
+        {
+          "meaning": "razão entre medida no mapa e medida no terreno",
+          "term": "Escala numérica"
+        },
+        {
+          "meaning": "barra graduada desenhada no próprio mapa",
+          "term": "Escala gráfica"
+        },
+        {
+          "meaning": "indicação das direções pela seta do norte",
+          "term": "Orientação"
+        },
+        {
+          "meaning": "origem e data dos dados representados",
+          "term": "Fonte"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Escala grande tem denominador pequeno, área pequena e muito detalhe.",
+          "isTrue": false,
+          "text": "Escala grande representa área vasta com pouco detalhe."
+        },
+        {
+          "explanation": "A barra muda junto com o desenho, mantendo a proporção com o terreno.",
+          "isTrue": true,
+          "text": "A barra da escala gráfica continua correta se o mapa for ampliado."
+        },
+        {
+          "explanation": "Norte no topo é convenção; é preciso conferir a seta de orientação.",
+          "isTrue": false,
+          "text": "O topo do mapa é sempre o norte, por lei natural."
+        },
+        {
+          "explanation": "Só a legenda de cada mapa define o sentido de cores e símbolos.",
+          "isTrue": true,
+          "text": "A mesma cor pode ter significados diferentes em mapas diferentes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

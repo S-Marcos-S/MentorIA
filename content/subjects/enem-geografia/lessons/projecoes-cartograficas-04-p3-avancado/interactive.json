@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Arcos e meridianos convergentes são a rede típica da projeção cônica.",
+      "id": "int-1",
+      "options": [
+        "cilíndrica normal",
+        "cônica",
+        "azimutal polar",
+        "policônica de Mercator"
+      ],
+      "prompt": "Um mapa com paralelos em arcos concêntricos e meridianos convergindo para o norte é uma projeção:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "grade de retas perpendiculares",
+          "term": "Cilíndrica"
+        },
+        {
+          "meaning": "arcos e meridianos convergentes",
+          "term": "Cônica"
+        },
+        {
+          "meaning": "círculos concêntricos em torno do polo",
+          "term": "Azimutal polar"
+        },
+        {
+          "meaning": "cilíndrica transversa em fusos de seis graus",
+          "term": "UTM"
+        },
+        {
+          "meaning": "mapas gerais oficiais do Brasil",
+          "term": "Policônica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Há cilíndricas conformes, como Mercator, e equivalentes, como Peters.",
+          "isTrue": false,
+          "text": "Toda projeção cilíndrica é conforme."
+        },
+        {
+          "explanation": "A menor deformação fica perto do paralelo padrão de contato.",
+          "isTrue": true,
+          "text": "A cônica é adequada a países de médias latitudes alongados leste-oeste."
+        },
+        {
+          "explanation": "Círculos concêntricos e meridianos irradiando do Polo Norte.",
+          "isTrue": true,
+          "text": "No emblema da ONU, a projeção é azimutal polar."
+        },
+        {
+          "explanation": "O centro, ponto de contato, é a zona mais fiel; as bordas deformam mais.",
+          "isTrue": false,
+          "text": "A azimutal deforma menos nas bordas que no centro."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

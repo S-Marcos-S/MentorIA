@@ -1,0 +1,182 @@
+[
+  {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "Pixel menor representa terreno menor por ponto, ou seja, maior detalhe espacial.",
+    "id": "q-1",
+    "options": [
+      "menor detalhe espacial",
+      "maior detalhe espacial",
+      "revisita mais curta",
+      "mais bandas espectrais",
+      "maior cobertura por cena"
+    ],
+    "question": "Uma imagem com pixel de 10 metros, comparada a outra de 30 metros da mesma área, apresenta:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Revisita é a resolução temporal da imagem.",
+    "id": "q-2",
+    "options": [
+      "espacial",
+      "espectral",
+      "temporal",
+      "radiométrica",
+      "pancromática"
+    ],
+    "question": "O intervalo de tempo para um satélite imagear novamente a mesma área corresponde à resolução:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "media",
+    "explanation": "A vegetação reflete muito infravermelho próximo, exibido como vermelho na falsa cor.",
+    "id": "q-3",
+    "options": [
+      "azul intensa",
+      "preta como a água",
+      "branca como nuvem",
+      "vermelha intensa",
+      "amarela como solo seco"
+    ],
+    "question": "Em uma composição de falsa cor que exibe o infravermelho próximo no canal vermelho, a vegetação sadia aparece:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "media",
+    "explanation": "NDVI alto resulta de forte reflexão no infravermelho próximo pela vegetação sadia.",
+    "id": "q-4",
+    "options": [
+      "água profunda",
+      "solo exposto seco",
+      "área urbana densa",
+      "nuvem sobre a cena",
+      "vegetação densa e sadia"
+    ],
+    "question": "Valores altos de NDVI indicam, em geral:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "media",
+    "explanation": "Fenômeno rápido pede frequência; radar atravessa as nuvens da enchente.",
+    "id": "q-5",
+    "options": [
+      "revisita curta e, se preciso, radar SAR",
+      "pixel de 2 metros uma única vez",
+      "apenas bandas do visível",
+      "satélite geoestacionário de detalhe",
+      "imagem termal de arquivo antigo"
+    ],
+    "question": "Acompanhar a evolução de uma enchente extensa, com imagens frequentes mesmo sob nuvens, pede sobretudo:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "media",
+    "explanation": "Dois elevado a doze resulta em 4.096 níveis radiométricos.",
+    "id": "q-6",
+    "options": [
+      "256 níveis",
+      "4.096 níveis",
+      "12 níveis",
+      "1.024 níveis",
+      "16.384 níveis"
+    ],
+    "question": "Um sensor de 12 bits distingue, por pixel, quantos níveis de energia?",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "media",
+    "explanation": "Detalhe fino implica faixa estreita e, portanto, revisita mais demorada.",
+    "id": "q-7",
+    "options": [
+      "é um sensor de radar lento",
+      "fica em órbita geoestacionária",
+      "observa uma faixa estreita a cada passagem",
+      "só funciona em dias nublados",
+      "registra apenas uma banda por mês"
+    ],
+    "question": "A câmera WPM do CBERS-4A, de 2 metros, revisita a mesma área em cerca de 31 dias porque:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "Número e largura das bandas definem a resolução espectral.",
+    "id": "q-8",
+    "options": [
+      "temporal",
+      "espacial",
+      "radiométrica",
+      "espectral",
+      "orbital"
+    ],
+    "question": "Separar materiais parecidos usando muitas bandas estreitas do espectro é capacidade ligada à resolução:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "dificil",
+    "explanation": "Superfície lisa reflete o sinal para longe do sensor, gerando eco fraco.",
+    "id": "q-9",
+    "options": [
+      "absorve toda a luz visível",
+      "emite calor em excesso",
+      "reflete o infravermelho próximo",
+      "tem NDVI muito alto",
+      "devolve pouco do sinal de micro-ondas ao sensor"
+    ],
+    "question": "Numa imagem de radar SAR, uma superfície de água calma tende a aparecer escura porque:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "Detalhe urbano fino exige pixel pequeno, como 2 metros ou drone.",
+    "id": "q-10",
+    "options": [
+      "pixel de 2 metros ou levantamento por drone",
+      "pixel de 64 metros e revisita de 5 dias",
+      "arquivo histórico de 30 metros",
+      "satélite meteorológico geoestacionário",
+      "radar de larga cobertura continental"
+    ],
+    "question": "Para um cadastro municipal que precisa distinguir telhados e ruas estreitas, a imagem mais adequada é a de:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "media",
+    "explanation": "A tarefa define a resolução prioritária; frequência pode valer mais que detalhe.",
+    "id": "q-11",
+    "options": [
+      "detalhe nunca importa",
+      "fenômenos rápidos e áreas extensas podem exigir frequência e cobertura",
+      "pixel pequeno apaga a vegetação",
+      "toda imagem tem o mesmo pixel",
+      "revisita não existe em satélites"
+    ],
+    "question": "A afirmação de que a melhor imagem é sempre a de maior detalhe espacial é incorreta porque:",
+    "topic": "Sensoriamento Remoto"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "media",
+    "explanation": "O NDVI repetido no tempo revela crescimento, seca e perda de vegetação.",
+    "id": "q-12",
+    "options": [
+      "a altitude das nuvens",
+      "o fuso horário das cenas",
+      "o ciclo e o vigor da vegetação e das lavouras",
+      "a profundidade dos rios",
+      "a temperatura do núcleo terrestre"
+    ],
+    "question": "Séries de NDVI ao longo do ano permitem acompanhar, sobretudo:",
+    "topic": "Sensoriamento Remoto"
+  }
+]

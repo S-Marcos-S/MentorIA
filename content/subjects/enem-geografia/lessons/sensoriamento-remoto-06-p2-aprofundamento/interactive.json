@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Pixel menor representa menos terreno por ponto e mostra mais detalhe.",
+      "id": "int-1",
+      "options": [
+        "a de 30 metros, por cobrir mais área",
+        "a de 10 metros, por ter pixel menor",
+        "ambas têm o mesmo detalhe",
+        "a de 30 metros, por ter número maior"
+      ],
+      "prompt": "Entre uma imagem de 10 metros e outra de 30 metros da mesma área, qual mostra mais detalhe?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "tamanho do terreno em cada pixel",
+          "term": "Resolução espacial"
+        },
+        {
+          "meaning": "número e largura das bandas registradas",
+          "term": "Resolução espectral"
+        },
+        {
+          "meaning": "intervalo de revisita sobre a mesma área",
+          "term": "Resolução temporal"
+        },
+        {
+          "meaning": "níveis de energia distinguidos, em bits",
+          "term": "Resolução radiométrica"
+        },
+        {
+          "meaning": "índice de vigor da vegetação",
+          "term": "NDVI"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Pixel de 30 metros mistura mais elementos; o de 10 metros detalha mais.",
+          "isTrue": false,
+          "text": "Imagem de 30 metros é mais detalhada que imagem de 10 metros."
+        },
+        {
+          "explanation": "Na falsa cor, o infravermelho próximo exibido como vermelho realça a vegetação.",
+          "isTrue": true,
+          "text": "Floresta vermelha numa imagem pode ser efeito da falsa cor."
+        },
+        {
+          "explanation": "Detalhe fino usa faixa estreita e costuma revisitar com menos frequência.",
+          "isTrue": true,
+          "text": "Maior detalhe espacial costuma custar revisita mais demorada."
+        },
+        {
+          "explanation": "NDVI alto indica vegetação densa e sadia, não solo exposto.",
+          "isTrue": false,
+          "text": "NDVI alto indica solo exposto e seco."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

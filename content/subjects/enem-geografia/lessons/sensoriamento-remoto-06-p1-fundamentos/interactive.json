@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Sem contato direto, registrando energia refletida ou emitida, é sensoriamento remoto.",
+      "id": "int-1",
+      "options": [
+        "sensoriamento remoto",
+        "posicionamento por GPS",
+        "projeção cartográfica",
+        "levantamento topográfico em campo"
+      ],
+      "prompt": "Um satélite registra a energia refletida por uma floresta e gera uma imagem dela sem tocar no terreno. Essa técnica é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "registra energia natural, sem emitir sinal próprio",
+          "term": "Sensor passivo"
+        },
+        {
+          "meaning": "emite energia e mede o retorno, como o radar",
+          "term": "Sensor ativo"
+        },
+        {
+          "meaning": "padrão de reflexão de um material nas bandas",
+          "term": "Assinatura espectral"
+        },
+        {
+          "meaning": "fração da energia solar refletida pela superfície",
+          "term": "Albedo"
+        },
+        {
+          "meaning": "suporte que carrega o sensor, como o satélite",
+          "term": "Plataforma"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Sensores ópticos passivos dependem do Sol e enxergam mal sob nuvens densas.",
+          "isTrue": false,
+          "text": "Sensor óptico passivo enxerga através de nuvens densas e à noite."
+        },
+        {
+          "explanation": "O radar emite micro-ondas e registra o eco, sem depender de luz solar.",
+          "isTrue": true,
+          "text": "O radar funciona à noite e atravessa nuvens."
+        },
+        {
+          "explanation": "O GOES é geoestacionário e vigia sempre a mesma face da Terra.",
+          "isTrue": true,
+          "text": "Satélites GOES acompanham o tempo atmosférico de forma contínua."
+        },
+        {
+          "explanation": "Sensoriamento remoto gera imagens; GPS gera coordenadas de posição.",
+          "isTrue": false,
+          "text": "Sensoriamento remoto e GPS são a mesma tecnologia."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

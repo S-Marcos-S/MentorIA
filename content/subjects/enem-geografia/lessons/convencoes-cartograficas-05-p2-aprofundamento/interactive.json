@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Com equidistância fixa, curvas próximas significam grande mudança de altitude em pouco trecho horizontal.",
+      "id": "int-1",
+      "options": [
+        "encosta íngreme, de alta declividade",
+        "terreno plano e sem desnível",
+        "área de inundação permanente",
+        "depressão abaixo do nível do mar"
+      ],
+      "prompt": "Numa carta topográfica, curvas de nível muito próximas umas das outras indicam:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "linha que une pontos de mesma altitude",
+          "term": "Curva de nível"
+        },
+        {
+          "meaning": "diferença vertical constante entre curvas vizinhas",
+          "term": "Equidistância"
+        },
+        {
+          "meaning": "curva de traço grosso e numerada com a altitude",
+          "term": "Curva mestra"
+        },
+        {
+          "meaning": "corte vertical do relevo ao longo de uma linha",
+          "term": "Perfil topográfico"
+        },
+        {
+          "meaning": "desnível dividido pela distância horizontal",
+          "term": "Declividade"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Em regra não se cruzam; um ponto não tem duas altitudes ao mesmo tempo.",
+          "isTrue": false,
+          "text": "Curvas de nível se cruzam com frequência em qualquer terreno."
+        },
+        {
+          "explanation": "Curvas concêntricas com cotas subindo para dentro marcam uma elevação.",
+          "isTrue": true,
+          "text": "Valores crescentes para o centro das curvas fechadas indicam morro."
+        },
+        {
+          "explanation": "O vértice do V aponta para montante, para as maiores altitudes.",
+          "isTrue": false,
+          "text": "O V das curvas num vale aponta para as menores altitudes."
+        },
+        {
+          "explanation": "A escala vertical maior amplia visualmente as inclinações do relevo.",
+          "isTrue": true,
+          "text": "Perfil com exagero vertical mostra encostas mais inclinadas que o real."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

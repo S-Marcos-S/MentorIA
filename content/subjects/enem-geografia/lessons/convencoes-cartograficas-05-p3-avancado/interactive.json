@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Taxas são valores relativos e pedem cores graduadas por área, o coroplético.",
+      "id": "int-1",
+      "options": [
+        "mapa coroplético, com tons graduados por área",
+        "símbolos proporcionais com o total de alfabetizados",
+        "anamorfose pela área territorial real",
+        "mapa de fluxos com setas entre estados"
+      ],
+      "prompt": "Para mostrar a taxa de alfabetização por estado, o modo de representação mais adequado é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "áreas com tons graduados conforme classes de valores relativos",
+          "term": "Mapa coroplético"
+        },
+        {
+          "meaning": "figuras cujo tamanho cresce com a quantidade absoluta",
+          "term": "Símbolos proporcionais"
+        },
+        {
+          "meaning": "linhas que unem pontos de mesmo valor de fenômeno contínuo",
+          "term": "Isolinhas"
+        },
+        {
+          "meaning": "setas de direção e volume de deslocamentos",
+          "term": "Mapa de fluxo"
+        },
+        {
+          "meaning": "área desenhada proporcional à variável, não ao território",
+          "term": "Anamorfose"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A área desenhada segue a variável população, não o território real.",
+          "isTrue": true,
+          "text": "Numa anamorfose populacional, a Rússia aparece reduzida por ter população relativamente pequena para sua área."
+        },
+        {
+          "explanation": "Totais absolutos pedem símbolos proporcionais; coroplético pede taxas.",
+          "isTrue": false,
+          "text": "Mapa coroplético é o ideal para quantidades absolutas de casos."
+        },
+        {
+          "explanation": "Isolinhas ligam pontos de igual valor; isotermas, de temperatura.",
+          "isTrue": true,
+          "text": "Isotermas unem pontos de mesma temperatura."
+        },
+        {
+          "explanation": "Classes da legenda variam entre mapas; é preciso conferir cada uma.",
+          "isTrue": false,
+          "text": "Tons iguais em dois mapas diferentes representam sempre os mesmos valores."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

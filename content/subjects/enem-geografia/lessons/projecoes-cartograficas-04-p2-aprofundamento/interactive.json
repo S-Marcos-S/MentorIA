@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Áreas polares ampliadas e formas locais preservadas indicam Mercator, conforme.",
+      "id": "int-1",
+      "options": [
+        "Peters, equivalente",
+        "Mercator, conforme",
+        "azimutal polar",
+        "cônica de médias latitudes"
+      ],
+      "prompt": "Num mapa-múndi, a Groenlândia parece quase do tamanho da África e os contornos são reconhecíveis. Essa projeção é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "conforme, ângulos e rumos preservados",
+          "term": "Mercator"
+        },
+        {
+          "meaning": "equivalente, áreas proporcionais",
+          "term": "Peters"
+        },
+        {
+          "meaning": "linha de rumo constante",
+          "term": "Loxodromia"
+        },
+        {
+          "meaning": "afilática de compromisso dos atlas",
+          "term": "Robinson"
+        },
+        {
+          "meaning": "variante conforme dos mapas digitais",
+          "term": "Web Mercator"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Mercator preserva ângulos e formas; as áreas polares são ampliadas.",
+          "isTrue": false,
+          "text": "Mercator preserva as proporções entre áreas dos continentes."
+        },
+        {
+          "explanation": "É cilíndrica equivalente: áreas fiéis, formas alongadas ou achatadas.",
+          "isTrue": true,
+          "text": "Peters preserva áreas, mas deforma as formas dos continentes."
+        },
+        {
+          "explanation": "É consequência do mecanismo conforme e do espaçamento dos paralelos.",
+          "isTrue": false,
+          "text": "A ampliação da Groenlândia em Mercator é um erro de desenho."
+        },
+        {
+          "explanation": "Cada um deforma uma propriedade e expressa escolhas de centro e orientação.",
+          "isTrue": true,
+          "text": "Nenhum dos dois mapas é neutro ou perfeito."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
