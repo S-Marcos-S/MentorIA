@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Paz Armada combinava ausência de guerra geral entre as potências com corrida armamentista, alianças e rivalidades acumuladas.",
+      "id": "int-1",
+      "options": [
+        "Foi um período de desarmamento geral na Europa",
+        "Foi um período sem guerra geral entre as potências, mas com preparo intenso para a guerra",
+        "Foi a unificação política dos países europeus",
+        "Foi o fim das disputas coloniais e nacionalistas"
+      ],
+      "prompt": "Qual é a definição correta de Paz Armada?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "bloco de Alemanha, Áustria-Hungria e Itália, desde 1882",
+          "term": "Tríplice Aliança"
+        },
+        {
+          "meaning": "bloco de França, Reino Unido e Rússia, consolidado até 1907",
+          "term": "Tríplice Entente"
+        },
+        {
+          "meaning": "desejo francês de recuperar a Alsácia-Lorena perdida em 1871",
+          "term": "Revanchismo"
+        },
+        {
+          "meaning": "disputa por colônias, mercados e matérias-primas entre potências",
+          "term": "Imperialismo"
+        },
+        {
+          "meaning": "competição pela ampliação de exércitos e marinhas",
+          "term": "Corrida armamentista"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve guerras coloniais e regionais, como a dos Bôeres e as Balcânicas; a paz valia entre as grandes potências europeias.",
+          "isTrue": false,
+          "text": "Durante a Paz Armada, não houve nenhum conflito armado no mundo."
+        },
+        {
+          "explanation": "A Itália declarou neutralidade em 1914 e entrou na guerra em 1915 ao lado da Entente.",
+          "isTrue": false,
+          "text": "A Itália lutou ao lado da Alemanha durante toda a Primeira Guerra Mundial."
+        },
+        {
+          "explanation": "A referência comum vai da unificação alemã, em 1871, ao início da Primeira Guerra Mundial, em 1914.",
+          "isTrue": true,
+          "text": "A Paz Armada é situada, em geral, entre 1871 e 1914."
+        },
+        {
+          "explanation": "As alianças dissuadiam, mas também amarravam os aliados, ajudando a generalizar a crise de 1914.",
+          "isTrue": true,
+          "text": "O sistema de alianças ajudou a transformar um conflito regional em guerra geral."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

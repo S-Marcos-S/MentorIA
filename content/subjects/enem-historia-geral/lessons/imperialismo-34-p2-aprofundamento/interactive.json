@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O Estado Livre do Congo pertenceu pessoalmente a Leopoldo II entre 1885 e 1908.",
+      "id": "int-1",
+      "options": [
+        "O Egito",
+        "O Congo",
+        "A Etiópia",
+        "A Libéria"
+      ],
+      "prompt": "Qual território africano foi propriedade pessoal do rei Leopoldo II, com trabalho forçado na borracha?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rota marítima para a Índia protegida pela ocupação do Egito",
+          "term": "Canal de Suez"
+        },
+        {
+          "meaning": "vitória etíope sobre a Itália em 1896",
+          "term": "Ádua"
+        },
+        {
+          "meaning": "levante chinês contra estrangeiros reprimido em 1900",
+          "term": "Boxers"
+        },
+        {
+          "meaning": "modernização japonesa iniciada em 1868",
+          "term": "Era Meiji"
+        },
+        {
+          "meaning": "política norte-americana de intervenção na América Latina",
+          "term": "Big Stick"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A China foi dominada por tratados desiguais e zonas de influência de várias potências, com o imperador mantido.",
+          "isTrue": false,
+          "text": "A China tornou-se colônia formal de uma única potência europeia."
+        },
+        {
+          "explanation": "A vitória sobre a Rússia consolidou o Japão como potência imperialista no Pacífico.",
+          "isTrue": true,
+          "text": "O Japão venceu a Rússia em 1905 e anexou a Coreia em 1910."
+        },
+        {
+          "explanation": "Em Ádua, em 1896, os etíopes derrotaram os italianos e preservaram a independência.",
+          "isTrue": false,
+          "text": "A Etiópia foi colonizada pela Itália após Ádua."
+        },
+        {
+          "explanation": "A Guerra Hispano-Americana transferiu esses territórios ao domínio norte-americano.",
+          "isTrue": true,
+          "text": "Os Estados Unidos tomaram Porto Rico e as Filipinas da Espanha em 1898."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

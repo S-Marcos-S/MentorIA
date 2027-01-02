@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A decisão entre estado livre ou escravista alterava o equilíbrio no Senado e o futuro da escravidão.",
+      "id": "int-1",
+      "options": [
+        "Porque os territórios queriam voltar à Europa",
+        "Porque era preciso decidir se seriam estados livres ou escravistas, afetando o equilíbrio de poder",
+        "Porque a Constituição limitava o país a treze estados",
+        "Porque o México votava no Congresso norte-americano"
+      ],
+      "prompt": "Por que cada novo território incorporado gerava uma crise política nacional?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "crença numa missão providencial de ocupar o continente",
+          "term": "Destino Manifesto"
+        },
+        {
+          "meaning": "advertência de 1823 contra novas colonizações europeias nas Américas",
+          "term": "Doutrina Monroe"
+        },
+        {
+          "meaning": "remoção forçada dos cherokees com alta mortalidade",
+          "term": "Trilha das Lágrimas"
+        },
+        {
+          "meaning": "acordo de 1820 que preservou o equilíbrio entre estados livres e escravistas",
+          "term": "Compromisso do Missouri"
+        },
+        {
+          "meaning": "separação dos estados sulistas da União a partir de 1860",
+          "term": "Secessão"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O programa republicano era impedir a expansão da escravidão para os territórios.",
+          "isTrue": false,
+          "text": "Lincoln foi eleito em 1860 com programa de abolição imediata da escravidão no Sul."
+        },
+        {
+          "explanation": "Jefferson comprou o território da França napoleônica, dobrando a área do país.",
+          "isTrue": true,
+          "text": "A Luisiana foi comprada da França em 1803."
+        },
+        {
+          "explanation": "Era uma ideologia difusa, expressa em jornais, discursos e imagens.",
+          "isTrue": false,
+          "text": "O Destino Manifesto era um tratado assinado com o México."
+        },
+        {
+          "explanation": "A vitória nortista manteve a unidade e a Décima Terceira Emenda aboliu a escravidão.",
+          "isTrue": true,
+          "text": "A Guerra de Secessão terminou com vitória da União e abolição da escravidão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

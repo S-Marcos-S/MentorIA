@@ -1,50 +1,43 @@
-# Aula em Voz — Século XIX
-
-- Matéria: História Geral
-- Tema: Século XIX
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 33.1 - EUA no Século XIX: Fundamentos
 
 ## Roteiro / transcrição
 
-O século dezenove é uma queda de braço: reis tentando restaurar o mundo de antes de 1789, e liberais, nacionalistas e operários empurrando para o futuro. E esse congelamento era impossível, porque a Revolução Francesa já tinha mostrado que povos podiam derrubar reis, e Napoleão tinha espalhado códigos, carreiras abertas ao talento e nacionalismo por onde passou.
+Em mil e oitocentos, os Estados Unidos eram uma república jovem, concentrada na costa atlântica, com cerca de cinco milhões de habitantes. Em mil e novecentos, ocupavam o território entre os oceanos Atlântico e Pacífico e tinham mais de setenta e seis milhões de habitantes.
 
-O Congresso de Viena, em 1815, redesenhou a Europa com legitimidade, restauração e equilíbrio de forças. A Santa Aliança deveria reprimir qualquer nova revolução. Por isso cada revolta liberal era lida pelos governos restaurados como ameaça continental, e a repressão de um país interessava diretamente às monarquias vizinhas, que se apoiavam mutuamente.
+Esse crescimento não foi pacífico. Ele se fez por compras de terras, guerras contra o México e contra povos indígenas, remoção forçada de comunidades nativas e uma guerra civil que matou centenas de milhares de pessoas.
 
-Mas o liberalismo defendia constituição e igualdade jurídica, e o nacionalismo dizia que um povo com língua e cultura comuns merecia seu próprio Estado. Na prática, ser liberal em 1820 podia significar prisão ou exílio, e sociedades secretas como os carbonários italianos organizavam conspirações em rede por vários estados europeus ao mesmo tempo.
+A ideia central desta parte é que a expansão territorial e a escravidão avançaram juntas. Foi a disputa sobre o futuro da escravidão nos novos territórios que rompeu o país ao meio.
 
-Em 1830, Paris derrubou o rei absolutista Carlos décimo e colocou Luís Filipe, o rei burguês. Em 1848, a Primavera dos Povos espalhou revoltas por quase toda a Europa. Luís Filipe governava para a alta burguesia financeira, com voto censitário restrito a poucos milhares de eleitores, e a caricatura da época o desenhava com cabeça em forma de pera.
+Em mil oitocentos e três, o presidente Thomas Jefferson comprou da França o imenso território da Luisiana, dobrando a área do país. Em mil oitocentos e dezenove, um tratado com a Espanha incorporou a Flórida.
 
-Na França de 1848 nasceu a Segunda República, com voto universal masculino. O medo do socialismo elegeu Luís Bonaparte, que virou o imperador Napoleão terceiro. A fome de 1846 e 1847, com a praga da batata e colheitas ruins, preparou o terreno para 1848, mostrando como crise econômica e crise política se combinam nas grandes ondas revolucionárias.
+Em mil oitocentos e quarenta e cinco, os Estados Unidos anexaram o Texas, separado do México anos antes com forte participação de colonos norte-americanos. Logo depois, a guerra contra o México, entre mil oitocentos e quarenta e seis e mil oitocentos e quarenta e oito, entregou aos Estados Unidos a Califórnia e todo o atual sudoeste do país.
 
-Nas Américas, o Haiti fez a independência mais radical: escravizados venceram a França e aboliram a escravidão em 1804, inspirando até a Conjuração Baiana. Luís Bonaparte foi eleito com votos camponeses que lembravam do tio Napoleão, e o golpe de 1851 foi aprovado em plebiscito, lição duradoura sobre como democracias podem votar contra si mesmas.
+Duas ideias deram linguagem política a esse movimento. A Doutrina Monroe, de mil oitocentos e vinte e três, afirmava que as Américas estavam fechadas a novas colonizações europeias e que intervenções europeias seriam vistas como ameaça.
 
-Na América espanhola, os criollos tinham riqueza, mas não cargos de topo. Com a Espanha invadida por Napoleão, Bolívar e San Martín lideraram as independências. No Haiti, a vitória dos escravizados aterrorizou elites escravistas de todo o continente, que passaram a tratar qualquer revolta negra como ameaça existencial ao sistema colonial e escravista.
+O Destino Manifesto, expressão difundida a partir de mil oitocentos e quarenta e cinco, sustentava que os norte-americanos teriam uma missão providencial de ocupar o continente de costa a costa. Na prática, essa crença legitimou a tomada de terras indígenas e mexicanas.
 
-O sonho de Bolívar de unir a América espanhola fracassou. Caudilhos, distâncias e interesses regionais fragmentaram o continente em muitas repúblicas. Bolívar chegou a dizer que tinha arado o mar, frustrado com guerras civis e caudilhos, e morreu em 1830 vendo a Grande Colômbia se desfazer em Venezuela, Colômbia e Equador.
+A expansão atingiu duramente os povos indígenas. Tratados eram assinados e depois rompidos quando as terras nativas interessavam a colonos ou mineradores.
 
-Os Estados Unidos marcharam para o Oeste sob o Destino Manifesto, removendo povos indígenas e recebendo milhões de imigrantes europeus.
+A Lei de Remoção dos Índios, de mil oitocentos e trinta, autorizou transferir comunidades do leste para o outro lado do rio Mississippi. A remoção dos cherokees ficou conhecida como Trilha das Lágrimas, pela mortalidade durante a marcha forçada.
 
-Norte industrial e Sul escravista entraram em choque na Guerra de Secessão, de 1861 a 1865. A União venceu, a escravidão acabou e o país se manteve unido.
+Enquanto o mapa se expandia, formavam-se dois modelos sociais distintos. No Norte, predominavam cidades comerciais, manufaturas e depois fábricas, com trabalho assalariado e crescente imigração europeia.
 
-Na Itália, Cavour fez a diplomacia pelo Piemonte e Garibaldi fez a guerra popular no sul. O Reino da Itália nasceu em 1861, e Roma só entrou em 1870.
+No Sul, grandes plantações de algodão eram trabalhadas por pessoas escravizadas. O descaroçador de algodão tornou essa cultura muito lucrativa e aumentou a demanda por mão de obra escravizada. Em mil oitocentos e sessenta, havia cerca de quatro milhões de pessoas escravizadas no país.
 
-Na Alemanha, Bismarck unificou o país pela Prússia, com três guerras e a política do ferro e sangue. O Império Alemão foi proclamado em Versalhes, em 1871.
+O Norte industrial defendia tarifas protecionistas para suas fábricas. O Sul exportador de algodão preferia tarifas baixas. Mas a divergência decisiva era outra: cada novo território precisava decidir se entraria na União como estado escravista ou estado livre.
 
-Com a indústria veio a questão social: socialismo utópico, Marx e Engels, anarquistas sem Estado e a resposta católica da Rerum Novarum.
+Como o Senado dava representação igual a cada estado, o equilíbrio entre estados livres e escravistas era questão de poder nacional. Daí os compromissos sucessivos, como o Compromisso do Missouri, de mil oitocentos e vinte, e o Compromisso de mil oitocentos e cinquenta.
 
-E em 1871, a Comuna de Paris governou por setenta e dois dias com controle operário das fábricas, até ser esmagada. Para a prova, guarde as comparações entre essas ideologias.
+Em mil oitocentos e cinquenta e quatro, surgiu o Partido Republicano, reunindo adversários da expansão da escravidão para os territórios. O programa de mil oitocentos e sessenta não propunha abolir a escravidão onde ela existia, e sim impedir sua expansão.
 
-O século dezenove também encurtou o mundo: ferrovias, telégrafo e navios a vapor ligaram mercados e baratearam viagens. Milhões de europeus emigraram para Estados Unidos, Argentina e Brasil, fugindo de crises e falta de terra.
+Mesmo assim, os líderes sulistas viram a vitória de Abraham Lincoln como ameaça ao seu modelo social. A Carolina do Sul separou-se da União em dezembro de mil oitocentos e sessenta, seguida por outros estados escravistas, que formaram os Estados Confederados da América.
 
-Essa imigração é peça do capitalismo mundial. No Brasil, imigrantes substituíram em parte o trabalho escravizado nas fazendas de café, e a prova cobra isso em gráficos e relatos de viagem.
+Em abril de mil oitocentos e sessenta e um, o ataque ao Forte Sumter deu início à Guerra de Secessão. A União tinha mais população, indústria, ferrovias e marinha. A Confederação lutava para preservar a escravidão e a autonomia dos estados.
 
-Nas ideias, nasceu o positivismo de Comte, com ordem e progresso, que influenciaria republicanos e militares brasileiros. Ciência virou também programa político.
+A guerra durou até mil oitocentos e sessenta e cinco, causou mais de seiscentas mil mortes de soldados e terminou com a vitória da União, a manutenção da unidade territorial e a abolição da escravidão, formalizada pela Décima Terceira Emenda.
 
-E nasceu o darwinismo social, que torceu Darwin para justificar racismo e imperialismo. O mesmo século dos micróbios produziu teorias raciais com pretensão científica.
+Vale notar também o peso da imigração europeia nesse crescimento. Milhões de irlandeses, alemães e outros europeus chegaram ao longo do século, fugindo de fome, guerras e falta de terra, e forneceram trabalhadores para fábricas, ferrovias e fazendas, sobretudo no Norte e no Meio-Oeste.
 
-Para organizar o século, use três fios: restauração contra liberalismo, nacionalismo criando países novos e questão social gerando socialismos rivais. Quase toda questão cai num desses fios.
+Ao mesmo tempo, a economia do algodão ligava o Sul escravista aos mercados mundiais. O algodão norte-americano abastecia as fábricas têxteis britânicas, de modo que a escravidão não era um resíduo isolado, e sim parte central do capitalismo atlântico da época.
 
-Compare Itália e Alemanha: nas duas, um Estado forte do norte conduziu a unificação por cima. Na Itália, Piemonte com Cavour e Garibaldi; na Alemanha, Prússia com Bismarck e três guerras.
-
-E compare as Américas: Estados Unidos expandiram e aboliram a escravidão vencendo uma guerra civil; a América espanhola fragmentou-se sob caudilhos; o Haiti aboliu a escravidão já na independência.
+Guarde a síntese desta parte. Os Estados Unidos tornaram-se um país continental por compras, guerras e remoção indígena, legitimados pelo Destino Manifesto, mas a expansão aprofundou a divisão entre Norte e Sul até a ruptura da Guerra de Secessão.

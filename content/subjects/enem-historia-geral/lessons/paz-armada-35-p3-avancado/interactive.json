@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Rivalidades, armas e alianças tornaram a guerra provável, mas as decisões da crise de julho influenciaram seu início.",
+      "id": "int-1",
+      "options": [
+        "A guerra era inevitável em todos os detalhes desde 1871",
+        "A Paz Armada tornou a guerra provável, sem eliminar margens de decisão em 1914",
+        "Sarajevo não teve relação com as rivalidades anteriores",
+        "O pacifismo havia desarmado as potências europeias"
+      ],
+      "prompt": "Qual é a relação mais consistente entre Paz Armada e a guerra de 1914?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reuniões de 1899 e 1907 sobre arbitragem e regras da guerra",
+          "term": "Conferências de Haia"
+        },
+        {
+          "meaning": "promessa alemã de apoio quase incondicional à Áustria-Hungria",
+          "term": "Cheque em branco"
+        },
+        {
+          "meaning": "aplicação distorcida da seleção natural às nações",
+          "term": "Darwinismo social"
+        },
+        {
+          "meaning": "fatores de longo prazo, como imperialismo e alianças",
+          "term": "Explicação estrutural"
+        },
+        {
+          "meaning": "decisões de curto prazo, como ultimatos e mobilizações",
+          "term": "Explicação conjuntural"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Crises anteriores foram contidas por negociação, e havia pacifismo e comércio intenso disputando alternativas.",
+          "isTrue": false,
+          "text": "A guerra de 1914 era inevitável em todos os detalhes desde 1871."
+        },
+        {
+          "explanation": "Sem alianças, rivalidades balcânicas e planos de mobilização, o atentado não produziria guerra mundial.",
+          "isTrue": false,
+          "text": "Sarajevo foi um acidente sem relação com as décadas anteriores."
+        },
+        {
+          "explanation": "Haia criou arbitragem e regras de guerra, mas não reduziu os arsenais das grandes potências.",
+          "isTrue": true,
+          "text": "As Conferências de Haia não resultaram em desarmamento das potências."
+        },
+        {
+          "explanation": "Houve entusiasmo patriótico, mas também medo, oposição socialista e tentativas de mediação.",
+          "isTrue": true,
+          "text": "A sociedade europeia de 1914 não era unânime a favor da guerra."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Berlim estabeleceu regras como a ocupação efetiva, sem participação de representantes africanos.",
+      "id": "int-1",
+      "options": [
+        "A Conferência de Berlim",
+        "O Congresso de Viena",
+        "A Conferência de Bandung",
+        "O Tratado de Tordesilhas"
+      ],
+      "prompt": "Qual conferência, reunida entre 1884 e 1885 sem representantes africanos, definiu regras para a ocupação europeia da África?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "expansão das potências industriais entre cerca de 1870 e 1914",
+          "term": "Imperialismo"
+        },
+        {
+          "meaning": "justificativa ideológica que apresentava a conquista como progresso",
+          "term": "Missão civilizatória"
+        },
+        {
+          "meaning": "distorção racista da evolução usada para hierarquizar povos",
+          "term": "Darwinismo social"
+        },
+        {
+          "meaning": "dominação com governante local mantido sob tutela estrangeira",
+          "term": "Protetorado"
+        },
+        {
+          "meaning": "área de predomínio de uma potência sem anexação formal",
+          "term": "Zona de influência"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Esse é o colonialismo dos séculos XVI a XVIII; o imperialismo ligou-se à indústria e voltou-se sobretudo a África e Ásia.",
+          "isTrue": false,
+          "text": "O imperialismo do século XIX era mercantilista e voltado sobretudo às Américas."
+        },
+        {
+          "explanation": "A Etiópia venceu a Itália em Ádua, em 1896, e a Libéria fora fundada por negros libertos vindos dos Estados Unidos.",
+          "isTrue": true,
+          "text": "Etiópia e Libéria mantiveram independência formal durante a partilha da África."
+        },
+        {
+          "explanation": "Ela foi a justificativa ideológica; os motores centrais eram matérias-primas, mercados, capital excedente e prestígio.",
+          "isTrue": false,
+          "text": "A missão civilizatória era a motivação econômica central da expansão imperialista."
+        },
+        {
+          "explanation": "O Japão Meiji expandiu-se pelo Pacífico, e os Estados Unidos intervieram nas Américas e tomaram territórios da Espanha em 1898.",
+          "isTrue": true,
+          "text": "Japão e Estados Unidos também atuaram como potências imperialistas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

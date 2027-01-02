@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Bismarck ligou a Alemanha a Áustria-Hungria, Rússia e Itália para impedir que a França encontrasse aliados para uma revanche.",
+      "id": "int-1",
+      "options": [
+        "Isolar a França e evitar uma guerra de revanche",
+        "Conquistar colônias na África a qualquer custo",
+        "Formar uma frota maior que a britânica",
+        "Unificar politicamente toda a Europa"
+      ],
+      "prompt": "Qual era o objetivo central da diplomacia de Bismarck após 1871?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "política alemã de busca de colônias, prestígio e projeção mundial",
+          "term": "Weltpolitik"
+        },
+        {
+          "meaning": "acordo de 1904 entre Reino Unido e França sobre disputas coloniais",
+          "term": "Entente Cordiale"
+        },
+        {
+          "meaning": "encouraçado britânico de 1906 que reiniciou a corrida naval",
+          "term": "HMS Dreadnought"
+        },
+        {
+          "meaning": "plano alemão de derrotar a França pela Bélgica antes de enfrentar a Rússia",
+          "term": "Plano Schlieffen"
+        },
+        {
+          "meaning": "medidas defensivas lidas como ameaça pelos vizinhos, gerando reações equivalentes",
+          "term": "Dilema de segurança"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Após 1890, a política alemã mudou, a França saiu do isolamento e a rivalidade naval com o Reino Unido se intensificou.",
+          "isTrue": false,
+          "text": "O sistema de Bismarck permaneceu intacto até 1914."
+        },
+        {
+          "explanation": "Os acordos de 1904 e 1907 criaram alinhamento político, sem o mesmo compromisso formal de guerra da Tríplice Aliança.",
+          "isTrue": false,
+          "text": "A Entente era uma aliança militar automática idêntica à Tríplice Aliança."
+        },
+        {
+          "explanation": "As leis navais programaram uma grande frota alemã, vista por Londres como ameaça ao domínio marítimo britânico.",
+          "isTrue": true,
+          "text": "A corrida naval aproximou o Reino Unido de França e Rússia."
+        },
+        {
+          "explanation": "Prazos rígidos de mobilização estreitavam as opções de negociação dos governos numa crise.",
+          "isTrue": true,
+          "text": "Os planos de guerra reduziram a margem de manobra diplomática em 1914."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

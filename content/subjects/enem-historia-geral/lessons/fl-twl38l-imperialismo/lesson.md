@@ -1,46 +1,79 @@
-# 10 - Imperialismo
+# 34.1 - Imperialismo: Fundamentos
 
 ## 1. Intuição e Cenário Real
 
-Imagine um mapa-múndi em 1914 pintado com as cores de poucos impérios: o rosa britânico espalhado por todos os continentes, o azul francês no norte e no oeste da África, e quase nenhuma terra fora do controle de europeus, norte-americanos ou japoneses. Essa é a intuição do **imperialismo**: entre 1870 e 1914, as potências industriais repartiram África e Ásia em velocidade inédita, chamando de civilização o que era, na prática, conquista, trabalho forçado e saque de recursos.
-Para o ENEM, imperialismo não é sinônimo genérico de dominação. É um fenômeno datado, ligado à **Segunda Revolução Industrial**, ao capital financeiro e à concorrência entre Estados nacionais recém-unificados. Entender suas motivações econômicas, suas justificativas racistas e as resistências dos povos dominados é essencial para compreender as duas guerras mundiais, a descolonização do século XX e desigualdades que persistem.
+Imagine um mapa-múndi de 1914 pintado com as cores de poucos impérios: o domínio britânico espalhado por todos os continentes, o francês cobrindo grande parte do norte e do oeste da África, e quase nenhuma terra fora do controle de europeus, norte-americanos ou japoneses. Essa imagem resume o **imperialismo**: entre cerca de 1870 e 1914, as potências industriais repartiram a África, a Ásia e a Oceania em velocidade inédita, apresentando como missão de civilização um processo de conquista, trabalho forçado e transferência de riquezas.
+
+Para o ENEM, imperialismo não é sinônimo genérico de dominação. É um fenômeno datado, ligado à **Segunda Revolução Industrial**, ao capital financeiro e à concorrência entre Estados nacionais. Compreender suas motivações econômicas, suas justificativas racistas, suas formas de dominação e as resistências dos povos atingidos é essencial para entender a Primeira Guerra Mundial, a descolonização do século XX e desigualdades que persistem no mundo atual.
 
 ## 2. Fundamentos Básicos
 
-É preciso distinguir **colonialismo** e **imperialismo**. O colonialismo dos séculos XVI a XVIII, de Espanha e Portugal, era mercantilista: buscava metais preciosos, especiarias e produtos tropicais sobretudo nas Américas, com monopólio comercial da metrópole. O imperialismo do século XIX, também chamado de **neocolonialismo**, nasceu da indústria do aço, da eletricidade, da química e do petróleo: as fábricas produziam mais do que os mercados internos consumiam e precisavam de **matérias-primas** baratas, como borracha, cobre, algodão e minérios, de **mercados consumidores** cativos e de áreas para investir o **capital excedente** em ferrovias, portos e minas.
-As motivações eram também políticas e sociais. Colônias davam prestígio e bases militares a impérios em rivalidade, como o britânico vitoriano, e absorviam parte da **população excedente** europeia, milhões de emigrantes pobres. A Alemanha e a Itália, unificadas tardiamente, exigiam seu lugar ao sol colonial. Formas de dominação variaram: colônias de ocupação direta, **protetorados**, zonas de influência e dominação econômica sem anexação formal, como na China e na América Latina sob hegemonia britânica e depois norte-americana.
-Para legitimar a violência, criou-se uma ideologia: a **missão civilizatória**, segundo a qual europeus levariam progresso, religião cristã e ciência a povos supostamente atrasados. O **darwinismo social** torceu a teoria da evolução para afirmar uma hierarquia racial, resumida no poema do **fardo do homem branco**, de Kipling. Geógrafos, missionários e exploradores mapearam territórios e abriram caminho a exércitos e companhias concessionárias. Na prática, a civilização anunciada significou impostos em dinheiro que forçavam o trabalho assalariado, plantações obrigatórias, mutilações no Congo de Leopoldo II e massacres de resistentes.
+É preciso distinguir **colonialismo** e **imperialismo**. O colonialismo dos séculos XVI a XVIII, protagonizado por Espanha e Portugal, era mercantilista: buscava metais preciosos, especiarias e produtos tropicais sobretudo nas Américas, sob monopólio comercial da metrópole. O imperialismo do século XIX, também chamado de **neocolonialismo**, nasceu da indústria do aço, da eletricidade, da química e do petróleo. As fábricas produziam mais do que os mercados internos absorviam e demandavam **matérias-primas** baratas, como borracha, cobre, algodão e minérios, **mercados consumidores** cativos para os produtos industrializados e áreas onde investir o **capital excedente** em ferrovias, portos, minas e plantações.
+
+As motivações também eram políticas e sociais. Colônias conferiam prestígio e bases militares a impérios em rivalidade, e territórios ultramarinos absorviam parte da **população excedente** europeia, formada por milhões de emigrantes pobres. Alemanha e Itália, unificadas tardiamente, exigiam seu lugar na partilha colonial. As formas de dominação variaram: colônias de administração direta, **protetorados** em que um governante local era mantido sob tutela, **zonas de influência** reconhecidas entre potências e dominação econômica sem anexação formal, como ocorreu na China e em grande parte da América Latina.
+
+Para legitimar a violência, construiu-se uma ideologia. A **missão civilizatória** afirmava que os europeus levariam progresso, religião cristã e ciência a povos supostamente atrasados. O **darwinismo social** distorceu a teoria da evolução para sustentar uma hierarquia entre raças, ideia resumida no poema sobre o **fardo do homem branco**, de Rudyard Kipling. Exploradores, geógrafos e missionários mapearam territórios e abriram caminho para exércitos e companhias concessionárias. Na prática, a civilização anunciada significou impostos em dinheiro que forçavam o trabalho assalariado, cultivos obrigatórios, punições corporais e massacres de resistentes.
+
+[[interactive:int-1]]
 
 ## 3. Aprofundamento Técnico e Mecanismos
 
-![Diagrama das motivações, justificativas e casos do imperialismo](images/imperialismo.webp)
+A **Conferência de Berlim**, reunida entre 1884 e 1885, estabeleceu regras para a ocupação europeia da África, como a exigência de ocupação efetiva e a livre navegação nos rios Congo e Níger. Nenhum representante africano participou, e as fronteiras desenhadas em gabinetes europeus ignoraram etnias, línguas e rotas comerciais. Em poucas décadas, quase todo o continente foi ocupado: a França no norte e no oeste, a Inglaterra do Egito à África do Sul, a Bélgica no Congo, e Alemanha, Itália, Portugal e Espanha em suas respectivas áreas. Apenas a **Etiópia**, que derrotou a Itália em Ádua em 1896, e a **Libéria**, fundada por negros libertos vindos dos Estados Unidos, mantiveram independência formal.
 
-A **Conferência de Berlim** (1884-1885) regulamentou a partilha da África entre europeus, sem nenhum representante africano, desenhando fronteiras retas que ignoraram etnias, línguas e rotas comerciais. Em poucas décadas, quase todo o continente foi ocupado: França no norte e oeste, Inglaterra do Egito à África do Sul, Bélgica no Congo, Alemanha, Itália e Portugal em suas fatias. Apenas **Etiópia**, que derrotou a Itália em Ádua em 1896, e **Libéria**, fundada por negros libertos vindos dos Estados Unidos, mantiveram independência formal. A resistência foi constante, da guerra dos zulus aos levantes hererós, reprimidos com genocídio na atual Namíbia.
-Na Ásia, a Inglaterra dominou a **Índia**, destruindo manufaturas têxteis locais e transformando o subcontinente em fornecedor de algodão e mercado para tecidos britânicos; a França tomou a Indochina, a Holanda consolidou a Indonésia e a Rússia avançou pela Sibéria e Ásia Central. A **China**, império milenar, foi forçada a abrir portos após as **Guerras do Ópio** (1839-1842 e 1856-1860): viciada pelo ópio vendido pelos britânicos, perdeu Hong Kong, pagou indenizações e viu potências dividirem zonas de influência, enquanto rebeliões como a dos **boxers**, em 1900, eram esmagadas por coalizões estrangeiras. O imperador permanecia no trono, mas a soberania era uma ficção.
-O **Japão** seguiu caminho inverso. Forçado a abrir-se pelos navios norte-americanos em 1853, o país reagiu com a **Era Meiji**, a partir de 1868: fim do xogunato feudal, industrialização acelerada, exército moderno, educação obrigatória e Constituição. Em poucas décadas, o Japão venceu a China em 1895 e a Rússia em 1905, anexou Coreia e Taiwan e tornou-se a primeira potência imperialista não europeia do Pacífico, provando que a modernização podia servir também à conquista.
-Os **Estados Unidos**, após expandirem-se pelo continente e vencerem a Espanha em 1898, tomando Cuba, Porto Rico e Filipinas, formularam em 1904 o **Big Stick**, o grande porrete do presidente Theodore Roosevelt: os EUA se arrogavam o direito de intervir policialmente na América Latina para garantir ordem e pagamento de dívidas a credores europeus. Era o imperialismo sem colônias formais, por intervenções militares, controle alfandegário e apoio a ditaduras locais, padrão que marcaria o Caribe e a América Central por um século.
-A corrida imperialista alimentou a rivalidade que explodiu em 1914: crises no Marrocos entre França e Alemanha, disputa naval anglo-alemã e nacionalismos nos Bálcãs. Ao mesmo tempo, escolas, imprensa e serviço militar coloniais formaram elites locais que, décadas depois, liderariam as independências. O imperialismo, portanto, contém a semente de sua própria contestação.
+Na Ásia, a Inglaterra dominou a **Índia**, enfraquecendo manufaturas têxteis locais e convertendo o subcontinente em fornecedor de algodão e mercado para tecidos britânicos. A França ocupou a Indochina, os Países Baixos consolidaram o domínio sobre a Indonésia e a Rússia avançou pela Sibéria e pela Ásia Central. A **China** foi forçada a abrir portos após as **Guerras do Ópio**, perdeu Hong Kong para os britânicos e viu as potências dividirem zonas de influência em seu território, embora o imperador permanecesse no trono. O **Japão**, ao contrário, modernizou-se na **Era Meiji**, a partir de 1868, e tornou-se ele próprio uma potência imperialista no Pacífico.
 
-A dominação imperialista também foi cultural e cotidiana. Escolas coloniais ensinavam a língua e a história da metrópole a uma minoria de africanos e asiáticos, formando funcionários subalternos e, ao mesmo tempo, leitores de ideias de liberdade e autodeterminação. Missionários combateram religiões locais, médicos combateram epidemias que ameaçavam tropas e plantações, e antropólogos catalogaram povos como objetos de estudo. Essa ambiguidade importa: o imperialismo não foi só exército e mina, foi também produção de hierarquias de saber que colocavam o europeu como medida do humano, legado discutido hoje em debates sobre museus, restituição de obras saqueadas e currículos escolares.
+![Diagrama da aula 34.1 - Imperialismo: Fundamentos](images/imperialismo-fundamentos.svg)
 
-Economicamente, o imperialismo integrou o mundo de forma desigual. Ferrovias coloniais ligavam minas e plantações a portos, não cidades entre si; monoculturas de borracha, cacau, algodão e chá tornaram economias inteiras dependentes de preços decididos em Londres ou Paris. Quando a demanda caía, fome e desemprego atingiam quem nunca vira a metrópole. Essa estrutura, chamada de **economia de enclave**, ajuda a explicar por que muitas independências do século XX herdaram fronteiras arbitrárias, elites formadas na metrópole e dependência de poucos produtos de exportação, temas frequentes em questões interdisciplinares com Geografia.
+Nas Américas, os **Estados Unidos** venceram a Espanha em 1898 e tomaram Porto Rico e as Filipinas, mantendo Cuba sob tutela. Em 1904, o presidente Theodore Roosevelt formulou a política do **Big Stick**, pela qual Washington se atribuía o direito de intervir na América Latina como polícia regional. Era uma dominação exercida por intervenções militares, controle alfandegário e apoio a governos alinhados, sem anexações formais em larga escala.
 
-Um caso que amarra os fios é o **Canal de Suez**, aberto em 1869 e controlado por capitais britânicos e franceses: encurtou a rota para a Índia e transformou o Egito em peça estratégica, ocupado pela Inglaterra em 1882 sob pretexto de proteger investimentos e ordem interna. Rotas, estreitos e canais valiam tanto quanto minas, porque quem controlava a passagem controlava o comércio mundial. Da mesma forma, a disputa por ferrovias, como a linha de Bagdá projetada pela Alemanha em direção ao Golfo Pérsico, era lida em Londres como ameaça direta ao império indiano. Infraestrutura, finanças e estratégia militar eram, portanto, faces do mesmo processo imperialista, e não capítulos separados da história econômica e política do período.
+A corrida imperialista alimentou as rivalidades que explodiram em 1914: crises entre França e Alemanha em torno do Marrocos, a disputa naval anglo-alemã e os nacionalismos nos Bálcãs. Ao mesmo tempo, a dominação nunca foi aceita passivamente. Zulus, hererós, etíopes, indianos, chineses e muitos outros povos resistiram por vias armadas, religiosas e políticas. Escolas e administrações coloniais formaram elites locais que, décadas depois, liderariam os movimentos de independência. O imperialismo, portanto, carregava também os elementos de sua contestação futura.
+
+Vale observar o papel das companhias concessionárias e dos bancos nesse processo. Empresas privadas recebiam do Estado o direito de administrar territórios, cobrar impostos e manter forças armadas próprias, como ocorreu no Congo e em áreas da África austral e oriental. Bancos europeus emprestavam a governos endividados do Egito, da China e da América Latina e, em caso de atraso, pressionavam por controle alfandegário e intervenção. Estado e capital privado, portanto, não atuavam separados: a bandeira protegia o investimento, e o investimento justificava a bandeira. Essa articulação entre governo, finanças e empresas é uma marca distintiva do imperialismo em relação ao colonialismo mercantilista.
+
+[[interactive:int-2]]
 
 ## 4. Como o ENEM Cobra e Pegadinhas
 
-O ENEM cobra o imperialismo com mapas da partilha da África, charges de época, textos de Kipling e de líderes anticoloniais, e comparações com o colonialismo ibérico. Também relaciona darwinismo social e racismo científico a políticas de Estado e à eugenia, e pergunta por resistências, não só por conquistas europeias.
-Pegadinhas frequentes: confundir imperialismo com colonialismo do século XVI; dizer que a Conferência de Berlim ouviu os povos africanos; tratar missão civilizatória como motivação sincera, e não como justificativa ideológica de interesses econômicos; afirmar que a Libéria foi simplesmente comprada pelos Estados Unidos, quando foi fundada por libertos norte-americanos com apoio de sociedade colonizadora; e esquecer Japão e Estados Unidos entre as potências imperialistas, como se só a Europa tivesse participado.
+O ENEM costuma cobrar o imperialismo por meio de mapas da partilha da África, charges de época, textos de Kipling e de líderes anticoloniais, além de comparações com o colonialismo ibérico. Também relaciona o darwinismo social ao racismo científico e pergunta pelas resistências, e não apenas pelas conquistas europeias. Questões interdisciplinares ligam o tema à economia de exportação de matérias-primas e às fronteiras atuais do continente africano.
+
+Algumas pegadinhas se repetem. A primeira é confundir imperialismo com o colonialismo do século XVI, que era mercantilista e voltado sobretudo às Américas. A segunda é afirmar que a Conferência de Berlim ouviu os povos africanos ou repartiu o continente de modo equitativo: ela definiu regras entre europeus. A terceira é tratar a missão civilizatória como motivação sincera, e não como justificativa ideológica de interesses econômicos e políticos. A quarta é esquecer Japão e Estados Unidos entre as potências imperialistas, como se apenas a Europa tivesse participado do processo.
+
+Outra cobrança frequente é a leitura de mapas em sequência: comparar a África de 1880, majoritariamente governada por autoridades africanas, com a de 1914, quase toda repartida, permite medir a velocidade da partilha e identificar quais potências dominavam cada região. Nesse tipo de questão, preste atenção à legenda e às exceções, Etiópia e Libéria, e desconfie de alternativas que tratem o continente como vazio antes da chegada europeia, pois existiam reinos, impérios e redes comerciais africanas consolidadas.
+
+[[interactive:int-3]]
 
 ## 5. Exemplo Resolvido Passo a Passo
 
-Considere um enunciado com uma charge de 1890 mostrando europeus repartindo um bolo em forma de África, com a legenda sobre levar civilização aos nativos, e a pergunta sobre o que a imagem revela.
-Passo um: identifique a cena, a partilha do continente entre potências após Berlim, sem africanos à mesa. Passo dois: relacione a legenda civilizatória com a justificativa ideológica do darwinismo social. Passo três: nomeie o fenômeno, imperialismo ligado à busca de matérias-primas, mercados e prestígio. Passo quatro: elimine alternativas que falem de colonialismo mercantilista ibérico, de acordo entre povos africanos ou de missão apenas religiosa sem interesses econômicos. A resposta correta combina partilha imperialista e justificativa racista.
+Considere um enunciado com uma charge de 1890 que mostra governantes europeus repartindo um bolo em forma de África, acompanhada de uma legenda sobre levar civilização aos habitantes do continente, e que pergunta o que a imagem revela. As alternativas tratam de colonialismo mercantilista ibérico, de acordo entre povos africanos, de partilha imperialista justificada por ideologia racista, de missão apenas religiosa e de unificação europeia pacífica.
+
+Passo um: identifique a cena. Europeus em torno de um mapa da África remetem à partilha posterior à Conferência de Berlim, sem africanos à mesa. Passo dois: interprete a legenda. Falar em civilizar os habitantes expressa a missão civilizatória, sustentada pelo darwinismo social. Passo três: nomeie o fenômeno e suas motivações: imperialismo ligado a matérias-primas, mercados, capital excedente e prestígio. Passo quatro: elimine as demais alternativas, pois não há mercantilismo ibérico, acordo africano, religião isolada nem unificação pacífica. A resposta correta combina partilha imperialista e justificativa racista.
 
 ## Pontos-chave
 
-- Imperialismo (1870-1914): Segunda Revolução Industrial, mercados, matérias-primas e capital excedente.
-- Missão civilizatória e darwinismo social justificaram racismo e violência colonial.
-- Berlim (1884-1885) partilhou a África sem africanos; Etiópia e Libéria escaparam à ocupação formal.
-- China foi submetida pelo ópio e por zonas de influência; Japão Meiji virou potência imperialista.
-- Big Stick norte-americano e rivalidades coloniais prepararam a Primeira Guerra Mundial.
+- O **imperialismo**, entre cerca de 1870 e 1914, ligou-se à Segunda Revolução Industrial e à concorrência entre potências.
+
+- Diferencia-se do **colonialismo** mercantilista dos séculos XVI a XVIII, voltado sobretudo às Américas.
+
+- Motivações centrais: matérias-primas, mercados consumidores, investimento do capital excedente, prestígio e bases estratégicas.
+
+- A **missão civilizatória** e o **darwinismo social** justificaram ideologicamente a dominação e o racismo.
+
+- A **Conferência de Berlim**, de 1884 a 1885, definiu regras da partilha da África sem participação africana.
+
+- Etiópia e Libéria mantiveram independência formal; os demais territórios africanos foram ocupados.
+
+- China sofreu dominação por zonas de influência, enquanto o Japão Meiji tornou-se potência imperialista.
+
+- O **Big Stick** expressou o imperialismo norte-americano por intervenções, sem grandes anexações formais.
+
+## Fontes
+
+- HOBSBAWM, Eric. A era dos impérios: 1875-1914. Rio de Janeiro: Paz e Terra.
+
+- FERRO, Marc. História das colonizações: das conquistas às independências. São Paulo: Companhia das Letras.
+
+- SAID, Edward. Cultura e imperialismo. São Paulo: Companhia das Letras.
+
+- KI-ZERBO, Joseph. História da África Negra. Lisboa: Europa-América.
+
+- INEP. Matriz de Referência do ENEM: Ciências Humanas e suas Tecnologias. Ministério da Educação.

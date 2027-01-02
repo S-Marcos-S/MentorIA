@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O filme de água é a tensão superficial, sustentada pela coesão entre moléculas de água. A subida por tubos finos é a capilaridade, que combina coesão entre moléculas de água e adesão à parede do tubo.",
+      "id": "int-1",
+      "options": [
+        "adesão apenas; coesão apenas.",
+        "alto calor específico; tensão superficial.",
+        "tensão superficial ligada à coesão; capilaridade ligada a coesão e adesão.",
+        "capilaridade ligada à adesão apenas; tensão superficial ligada ao calor latente.",
+        "hidrólise; síntese por desidratação."
+      ],
+      "prompt": "Um pequeno organismo permanece sobre o filme de água de um lago sem afundar, e a água sobe por tubos finos nas plantas. Os fenômenos se explicam, respectivamente, por:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "triglicerídeos de reserva energética, glicerol com ácidos graxos",
+          "term": "Glicerídios"
+        },
+        {
+          "meaning": "anfipáticos, cabeça polar e caudas apolares na bicamada da membrana",
+          "term": "Fosfolipídios"
+        },
+        {
+          "meaning": "quatro anéis de carbono, como colesterol e hormônios",
+          "term": "Esteroides"
+        },
+        {
+          "meaning": "impermeabilizam folhas, penas e o canal auditivo",
+          "term": "Ceras"
+        },
+        {
+          "meaning": "pigmentos ligados à formação da vitamina A",
+          "term": "Carotenoides"
+        }
+      ],
+      "prompt": "Combine cada tipo de lipídio com sua característica ou função.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É a relação central do tema: LDL em excesso forma placas de aterosclerose e HDL faz o transporte reverso do colesterol.",
+          "isTrue": true,
+          "text": "O LDL deposita colesterol em excesso na parede dos vasos, enquanto o HDL recolhe parte desse excesso e o leva ao fígado."
+        },
+        {
+          "explanation": "Ômega-3 e ômega-6 são poli-insaturados essenciais, com ligações duplas. Saturada é a gordura de cadeias só com ligações simples.",
+          "isTrue": false,
+          "text": "Ômega-3 e ômega-6 são gorduras saturadas, pois suas cadeias têm apenas ligações simples."
+        },
+        {
+          "explanation": "A vitamina C auxilia a síntese de colágeno e sua falta causa escorbuto; a D regula o metabolismo do cálcio e sua falta prejudica os ossos em crescimento.",
+          "isTrue": true,
+          "text": "A carência de vitamina C causa escorbuto e a de vitamina D pode causar raquitismo na criança."
+        },
+        {
+          "explanation": "O monômero é o nucleotídeo, com fosfato, pentose e base. Pares A-T têm duas ligações de hidrogênio e pares C-G têm três.",
+          "isTrue": false,
+          "text": "O monômero do DNA é a base nitrogenada, e pares A-T têm três ligações de hidrogênio."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

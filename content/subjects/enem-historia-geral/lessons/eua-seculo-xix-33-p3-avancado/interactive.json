@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Porto Rico, Guam e Filipinas passaram ao domínio norte-americano e Cuba ficou tutelada.",
+      "id": "int-1",
+      "options": [
+        "O retorno ao isolamento continental",
+        "A entrada no imperialismo ultramarino, com possessões no Caribe e no Pacífico",
+        "A perda de Porto Rico para a Espanha",
+        "A abolição das grandes corporações"
+      ],
+      "prompt": "O que a guerra de 1898 representou para os Estados Unidos?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "riqueza ostensiva, corporações e conflitos sociais no fim do século XIX",
+          "term": "Era Dourada"
+        },
+        {
+          "meaning": "combinações empresariais que controlavam setores e preços",
+          "term": "Trustes"
+        },
+        {
+          "meaning": "movimento de agricultores endividados contra ferrovias e bancos",
+          "term": "Populismo"
+        },
+        {
+          "meaning": "tutela norte-americana sobre Cuba, com direito de intervenção",
+          "term": "Emenda Platt"
+        },
+        {
+          "meaning": "ideia de Mahan sobre marinha forte e bases no exterior",
+          "term": "Poder marítimo"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Cuba tornou-se independente sob tutela da Emenda Platt.",
+          "isTrue": false,
+          "text": "Cuba foi anexada como estado norte-americano em 1898."
+        },
+        {
+          "explanation": "A causa permanece disputada; o episódio serviu de pretexto político.",
+          "isTrue": false,
+          "text": "A causa da explosão do Maine foi conclusivamente provada contra a Espanha."
+        },
+        {
+          "explanation": "A lei de 1882 institucionalizou a discriminação contra chineses.",
+          "isTrue": true,
+          "text": "A Lei de Exclusão Chinesa proibiu a imigração chinesa por décadas."
+        },
+        {
+          "explanation": "Em Pullman e em 1877, tropas federais protegeram ferrovias e propriedade.",
+          "isTrue": true,
+          "text": "Greves da Era Dourada costumavam ser reprimidas com apoio federal às empresas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

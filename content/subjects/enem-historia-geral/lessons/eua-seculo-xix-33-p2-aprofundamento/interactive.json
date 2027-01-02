@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A emancipação atingiu a base de trabalho confederada e reforçou a União militar e diplomaticamente.",
+      "id": "int-1",
+      "options": [
+        "Porque entregou armas à Confederação",
+        "Porque enfraqueceu o Sul, atraiu soldados negros e dificultou apoio europeu à Confederação",
+        "Porque encerrou a guerra em 1863",
+        "Porque aboliu a escravidão na Europa"
+      ],
+      "prompt": "Por que a Proclamação de Emancipação também foi uma medida estratégica de guerra?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reorganização do Sul e integração dos libertos entre 1865 e 1877",
+          "term": "Reconstrução"
+        },
+        {
+          "meaning": "segregação racial imposta por leis estaduais sulistas",
+          "term": "Leis Jim Crow"
+        },
+        {
+          "meaning": "cultivo em terra alheia pago com parte da colheita e dívidas",
+          "term": "Meação"
+        },
+        {
+          "meaning": "lei de lotes no Oeste para colonos que cultivassem por cinco anos",
+          "term": "Homestead Act"
+        },
+        {
+          "meaning": "fórmula que legitimou a segregação em 1896",
+          "term": "Separados, mas iguais"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela alcançava os estados rebeldes; a abolição geral veio com a Décima Terceira Emenda.",
+          "isTrue": false,
+          "text": "A Proclamação de Emancipação aboliu a escravidão em todo o país de uma só vez."
+        },
+        {
+          "explanation": "Libertos votaram e ocuparam assembleias, prefeituras e cadeiras no Congresso.",
+          "isTrue": true,
+          "text": "Homens negros foram eleitos para cargos durante a Reconstrução."
+        },
+        {
+          "explanation": "Ela contradizia a igualdade e o voto garantidos pelas emendas.",
+          "isTrue": false,
+          "text": "A segregação Jim Crow cumpria as emendas da Reconstrução."
+        },
+        {
+          "explanation": "A linha ligou a costa leste à Califórnia naquele ano.",
+          "isTrue": true,
+          "text": "A ferrovia transcontinental foi concluída em 1869."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

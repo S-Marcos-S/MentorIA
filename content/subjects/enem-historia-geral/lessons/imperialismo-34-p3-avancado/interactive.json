@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Lênin associou imperialismo a monopólios, capital financeiro e partilha do mundo.",
+      "id": "int-1",
+      "options": [
+        "John Hobson",
+        "Vladimir Lênin",
+        "Rudyard Kipling",
+        "Edward Said"
+      ],
+      "prompt": "Quem definiu o imperialismo como fase superior do capitalismo, em 1916?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "crítica econômica ao imperialismo publicada em 1902",
+          "term": "Hobson"
+        },
+        {
+          "meaning": "extração voltada a portos, com dependência de poucos produtos",
+          "term": "Economia de enclave"
+        },
+        {
+          "meaning": "representações do Oriente como atrasado e tutelável",
+          "term": "Orientalismo"
+        },
+        {
+          "meaning": "hierarquia racial com aparência de ciência",
+          "term": "Racismo científico"
+        },
+        {
+          "meaning": "colônias repartidas sob tutela após a Primeira Guerra",
+          "term": "Mandatos"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Lênin criticava o imperialismo como fase do capitalismo marcada por monopólios e guerras entre potências.",
+          "isTrue": false,
+          "text": "Lênin defendia o imperialismo como progresso necessário."
+        },
+        {
+          "explanation": "Retornos variaram; prestígio, estratégia e rivalidade também motivaram ocupações pouco lucrativas.",
+          "isTrue": false,
+          "text": "Toda colônia foi igualmente lucrativa para sua metrópole."
+        },
+        {
+          "explanation": "Crises no Marrocos e corrida naval elevaram a tensão, junto a alianças e nacionalismos.",
+          "isTrue": true,
+          "text": "Rivalidades coloniais contribuíram para a Primeira Guerra Mundial."
+        },
+        {
+          "explanation": "Elas ligavam minas e plantações a portos e movimentavam tropas, servindo à extração.",
+          "isTrue": false,
+          "text": "Ferrovias coloniais ligavam sobretudo cidades entre si para o mercado interno."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
