@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Reter imóvel esperando valorização futura é a marca da especulação imobiliária.",
+      "id": "int-1",
+      "options": [
+        "especulação imobiliária",
+        "gentrificação",
+        "movimento pendular",
+        "revitalização com permanência"
+      ],
+      "prompt": "Um investidor mantém um prédio vazio no centro, aguardando que os preços subam para vender. Isso é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "preço do terreno sobe com metrô e parque",
+          "term": "Valorização do solo"
+        },
+        {
+          "meaning": "comprar e reter esperando lucro futuro",
+          "term": "Especulação imobiliária"
+        },
+        {
+          "meaning": "bairro popular troca de população",
+          "term": "Gentrificação"
+        },
+        {
+          "meaning": "sair pelo aluguel que ficou caro",
+          "term": "Expulsão indireta"
+        },
+        {
+          "meaning": "melhorar sem expulsar quem mora",
+          "term": "Revitalização protegida"
+        }
+      ],
+      "prompt": "Combine cada processo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Gentrificação exige substituição social; melhoria com permanência popular é revitalização sem gentrificação.",
+          "isTrue": false,
+          "text": "Toda revitalização de bairro é gentrificação."
+        },
+        {
+          "explanation": "Proprietários capturam a valorização; inquilinos pobres podem ser expulsos pelo aluguel em alta.",
+          "isTrue": true,
+          "text": "Uma obra pública pode valorizar imóveis e prejudicar inquilinos pobres do entorno."
+        },
+        {
+          "explanation": "Especular é reter esperando valorização; construir para vender é atividade imobiliária comum.",
+          "isTrue": false,
+          "text": "Especulação imobiliária é simplesmente construir casas para vender."
+        },
+        {
+          "explanation": "Lotes vazios bem localizados empurram a moradia para longe e encarecem redes e transporte.",
+          "isTrue": true,
+          "text": "Imóveis vazios retidos no centro aumentam o custo coletivo da cidade."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

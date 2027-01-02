@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O bônus é a janela de dependência baixa, com adultos predominando sobre jovens e idosos.",
+      "id": "int-1",
+      "options": [
+        "janela temporária de dependência baixa, com adultos predominando",
+        "crescimento garantido da renda do país",
+        "período de natalidade máxima da população",
+        "aumento permanente do número de jovens"
+      ],
+      "prompt": "O bônus demográfico é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "parcela de idosos em aumento",
+          "term": "Envelhecimento"
+        },
+        {
+          "meaning": "filhos por mulher em queda",
+          "term": "Fecundidade"
+        },
+        {
+          "meaning": "dependência baixa e temporária",
+          "term": "Bônus demográfico"
+        },
+        {
+          "meaning": "menos ativos por aposentado",
+          "term": "Pressão previdenciária"
+        },
+        {
+          "meaning": "cerca de 2,1 filhos por mulher",
+          "term": "Nível de reposição"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Sem empregos, educação e poupança, a janela se fecha sem enriquecer o país.",
+          "isTrue": false,
+          "text": "O bônus demográfico garante crescimento econômico automático."
+        },
+        {
+          "explanation": "Fecundidade em queda estreita a base e vida longa alarga o topo da pirâmide.",
+          "isTrue": true,
+          "text": "Envelhecimento combina fecundidade em queda e expectativa de vida maior."
+        },
+        {
+          "explanation": "Os adultos do bônus serão os idosos seguintes, e a dependência volta a subir.",
+          "isTrue": false,
+          "text": "O bônus demográfico é uma condição permanente da população."
+        },
+        {
+          "explanation": "Menos ativos por aposentado pressionam o financiamento das aposentadorias.",
+          "isTrue": true,
+          "text": "O envelhecimento pressiona previdência e serviços de saúde."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

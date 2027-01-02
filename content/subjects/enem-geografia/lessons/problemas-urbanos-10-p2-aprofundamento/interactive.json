@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Superfícies que retêm calor e pouca vegetação aquecem a área construída em relação ao entorno verde.",
+      "id": "int-1",
+      "options": [
+        "ilha de calor urbana",
+        "inversão térmica rural",
+        "efeito estufa local do parque",
+        "brisa marítima noturna"
+      ],
+      "prompt": "Um centro asfaltado registra temperatura bem maior que um parque arborizado próximo. O fenômeno é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "grupos separados com acesso desigual à cidade",
+          "term": "Segregação socioespacial"
+        },
+        {
+          "meaning": "valorização que desloca moradores antigos",
+          "term": "Gentrificação"
+        },
+        {
+          "meaning": "rio transborda para a várzea",
+          "term": "Inundação"
+        },
+        {
+          "meaning": "água acumula por drenagem insuficiente",
+          "term": "Alagamento"
+        },
+        {
+          "meaning": "parque ou água que resfria o entorno",
+          "term": "Ilha de frescor"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Condomínios fechados separam grupos, ainda que por escolha de quem tem renda.",
+          "isTrue": true,
+          "text": "Autossegregação de ricos também é forma de segregação."
+        },
+        {
+          "explanation": "Impermeabilização, drenagem e ocupação da várzea decidem o impacto.",
+          "isTrue": false,
+          "text": "Enchente urbana se explica apenas pela quantidade de chuva."
+        },
+        {
+          "explanation": "Prevenção inclui escola, emprego, equipamentos e presença estatal ampla.",
+          "isTrue": false,
+          "text": "Violência urbana se resolve somente com mais policiamento."
+        },
+        {
+          "explanation": "Escoamento mais rápido eleva o pico onde o canal volta a ser estreito ou ocupado.",
+          "isTrue": true,
+          "text": "Canalizar um córrego pode transferir a cheia para jusante."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

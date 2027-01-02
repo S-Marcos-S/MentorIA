@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A sequência do Estatuto é uso compulsório, IPTU progressivo e, persistindo, desapropriação-sanção.",
+      "id": "int-1",
+      "options": [
+        "IPTU progressivo no tempo",
+        "isenção permanente de impostos",
+        "doação automática ao vizinho",
+        "proibição de qualquer uso futuro"
+      ],
+      "prompt": "Terreno vazio em área servida, notificado para uso compulsório e sem cumprimento, pode sofrer em seguida:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "lei municipal de ordenação territorial",
+          "term": "Plano diretor"
+        },
+        {
+          "meaning": "área para habitação de baixa renda",
+          "term": "ZEIS"
+        },
+        {
+          "meaning": "aquisição após cinco anos de posse para moradia",
+          "term": "Usucapião urbana"
+        },
+        {
+          "meaning": "construir mais pagando contrapartida",
+          "term": "Outorga onerosa"
+        },
+        {
+          "meaning": "preferência pública de compra de imóvel",
+          "term": "Preempção"
+        }
+      ],
+      "prompt": "Combine cada instrumento com sua função.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela condiciona o uso do imóvel ao plano diretor e ao interesse coletivo.",
+          "isTrue": false,
+          "text": "Função social elimina o direito de propriedade urbana."
+        },
+        {
+          "explanation": "Audiências e debates fazem parte da gestão democrática da cidade.",
+          "isTrue": true,
+          "text": "Plano diretor deve contar com participação popular."
+        },
+        {
+          "explanation": "Sem localização e transporte, reproduzem periferização e deslocamentos longos.",
+          "isTrue": false,
+          "text": "Casas novas longe do emprego resolvem sozinhas o problema habitacional."
+        },
+        {
+          "explanation": "Vegetação e solo permeável retêm água e resfriam o entorno.",
+          "isTrue": true,
+          "text": "Parques lineares podem reduzir enchente e calor ao mesmo tempo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

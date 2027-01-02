@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Populoso indica total grande; povoado indica densidade alta. O Brasil tem total enorme e densidade média baixa.",
+      "id": "int-1",
+      "options": [
+        "povoado, porque tem muitos habitantes",
+        "populoso, mas pouco povoado em média",
+        "superpovoado em todo o território",
+        "pouco populoso e muito povoado"
+      ],
+      "prompt": "Com cerca de 203 milhões de habitantes e densidade média em torno de 24 hab/km², o Brasil é um país:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "total de habitantes de um lugar",
+          "term": "População absoluta"
+        },
+        {
+          "meaning": "habitantes por quilômetro quadrado",
+          "term": "Densidade demográfica"
+        },
+        {
+          "meaning": "lugar com total grande de habitantes",
+          "term": "Populoso"
+        },
+        {
+          "meaning": "lugar com densidade alta",
+          "term": "Povoado"
+        },
+        {
+          "meaning": "área favorável à ocupação humana",
+          "term": "Ecúmene"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Total e densidade medem coisas diferentes; um lugar pode ter total grande e densidade baixa.",
+          "isTrue": false,
+          "text": "Um país populoso é, necessariamente, um país povoado."
+        },
+        {
+          "explanation": "A média mistura regiões muito densas, como o Sudeste, a áreas quase vazias, como partes da Amazônia.",
+          "isTrue": true,
+          "text": "A densidade média brasileira esconde contrastes internos enormes."
+        },
+        {
+          "explanation": "Superpovoamento depende da relação entre população, recursos e serviços, e não só da densidade.",
+          "isTrue": false,
+          "text": "Toda área de densidade alta é uma área superpovoada."
+        },
+        {
+          "explanation": "Tecnologia, transporte e investimento podem abrir frentes de ocupação, como ocorreu no Cerrado.",
+          "isTrue": true,
+          "text": "Áreas de anecumene podem passar a ser ocupadas com tecnologia e investimento."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

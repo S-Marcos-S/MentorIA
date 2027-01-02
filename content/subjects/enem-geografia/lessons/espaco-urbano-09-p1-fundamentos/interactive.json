@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Sítio é o terreno físico de instalação; a posição em relação a rotas e regiões seria a situação.",
+      "id": "int-1",
+      "options": [
+        "situação urbana",
+        "sítio urbano",
+        "subcentro",
+        "periferização"
+      ],
+      "prompt": "Uma cidade instalada numa colina junto a um rio tem, nesse terreno de instalação, o seu:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "terreno físico onde a cidade se instalou",
+          "term": "Sítio urbano"
+        },
+        {
+          "meaning": "posição em relação a rotas e regiões",
+          "term": "Situação urbana"
+        },
+        {
+          "meaning": "crescimento precário pelas bordas",
+          "term": "Periferização"
+        },
+        {
+          "meaning": "vai e volta diário moradia-emprego",
+          "term": "Movimento pendular"
+        },
+        {
+          "meaning": "separação social no espaço urbano",
+          "term": "Segregação socioespacial"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Periferia envolve afastamento, precariedade e baixa renda; condomínio de luxo afastado é autossegregação.",
+          "isTrue": false,
+          "text": "Toda área distante do centro é periferia popular."
+        },
+        {
+          "explanation": "Acessibilidade e fluxo de pessoas elevam o valor do solo nas áreas centrais e bem servidas.",
+          "isTrue": true,
+          "text": "O solo tende a ser mais caro onde há mais acessibilidade e infraestrutura."
+        },
+        {
+          "explanation": "Situação é a posição relativa; sítio é o local físico de instalação da cidade.",
+          "isTrue": false,
+          "text": "Situação urbana é o relevo onde a cidade foi construída."
+        },
+        {
+          "explanation": "Acesso a serviços e segurança da moradia contam mais que a simples distância no mapa.",
+          "isTrue": true,
+          "text": "Pode haver segregação mesmo em ocupação precária próxima ao centro."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

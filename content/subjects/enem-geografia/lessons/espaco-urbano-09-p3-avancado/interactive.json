@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Plano diretor é a lei estratégica municipal; o zoneamento detalha usos e parâmetros por zona.",
+      "id": "int-1",
+      "options": [
+        "zoneamento detalhado por lote",
+        "plano diretor, lei estratégica do município",
+        "Estatuto da Cidade, lei federal",
+        "código de obras do prédio"
+      ],
+      "prompt": "A lei municipal que define diretrizes de desenvolvimento para todo o município é o:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "lei federal da política urbana, de 2001",
+          "term": "Estatuto da Cidade"
+        },
+        {
+          "meaning": "diretrizes estratégicas do município",
+          "term": "Plano diretor"
+        },
+        {
+          "meaning": "regras de uso e ocupação por zona",
+          "term": "Zoneamento"
+        },
+        {
+          "meaning": "área reservada à moradia popular",
+          "term": "ZEIS"
+        },
+        {
+          "meaning": "imposto crescente sobre imóvel ocioso",
+          "term": "IPTU progressivo"
+        }
+      ],
+      "prompt": "Combine cada instrumento com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele é lei federal de 2001; os municípios elaboram seus planos diretores a partir dele.",
+          "isTrue": false,
+          "text": "O Estatuto da Cidade é uma lei municipal de zoneamento."
+        },
+        {
+          "explanation": "Solo servido não pode ficar retido só esperando valorização, sob pena de imposto progressivo.",
+          "isTrue": true,
+          "text": "Imóvel vazio em área servida pode sofrer uso compulsório e IPTU progressivo."
+        },
+        {
+          "explanation": "Regras podem excluir pobres de bairros nobres; planejamento é processo político disputado.",
+          "isTrue": false,
+          "text": "Zoneamento é ferramenta neutra que sempre reduz a segregação."
+        },
+        {
+          "explanation": "Adensamento junto ao transporte e usos mistos encurtam viagens e reduzem o espraiamento.",
+          "isTrue": true,
+          "text": "Cidade compacta aproxima moradia, trabalho e serviços do transporte coletivo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

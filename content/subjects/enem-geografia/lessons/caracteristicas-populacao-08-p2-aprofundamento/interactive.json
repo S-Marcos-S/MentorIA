@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Base larga indica muitos nascimentos e jovens; topo estreito indica poucos idosos e vida mais curta.",
+      "id": "int-1",
+      "options": [
+        "fecundidade baixa e muitos idosos",
+        "população envelhecida e vida longa",
+        "natalidade alta e expectativa de vida baixa",
+        "migração intensa de trabalhadores"
+      ],
+      "prompt": "Uma pirâmide de base muito larga e topo estreito indica:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "crianças e nível de nascimentos",
+          "term": "Base"
+        },
+        {
+          "meaning": "adultos em idade ativa",
+          "term": "Corpo"
+        },
+        {
+          "meaning": "idosos e longevidade",
+          "term": "Topo"
+        },
+        {
+          "meaning": "filhos por mulher em média",
+          "term": "Fecundidade"
+        },
+        {
+          "meaning": "jovens e idosos frente aos adultos",
+          "term": "Razão de dependência"
+        }
+      ],
+      "prompt": "Combine cada elemento da pirâmide com o que ele revela.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A base mostra proporção de crianças, não o tamanho total da população.",
+          "isTrue": false,
+          "text": "Base larga significa que o país tem população total grande."
+        },
+        {
+          "explanation": "Topo largo resulta de vida longa e de mais pessoas chegando à velhice.",
+          "isTrue": true,
+          "text": "Topo largo indica expectativa de vida alta e envelhecimento."
+        },
+        {
+          "explanation": "A causa principal é a queda da fecundidade: nascem menos crianças por família.",
+          "isTrue": false,
+          "text": "A base brasileira estreitou porque a mortalidade infantil aumentou."
+        },
+        {
+          "explanation": "Os homens morrem mais cedo, e as mulheres predominam nas barras mais altas.",
+          "isTrue": true,
+          "text": "Nas idades avançadas, predominam as mulheres na pirâmide."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

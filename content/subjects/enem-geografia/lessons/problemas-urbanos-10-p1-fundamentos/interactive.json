@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Saneamento básico reúne água potável, esgoto coletado e tratado, resíduos sólidos e drenagem urbana.",
+      "id": "int-1",
+      "options": [
+        "incompleto, pois saneamento inclui esgoto tratado, resíduos e drenagem",
+        "completo, pois água encanada é o único serviço exigido",
+        "completo, desde que haja pavimentação nas ruas",
+        "incompleto apenas por falta de iluminação pública"
+      ],
+      "prompt": "Um bairro tem água encanada, mas esgoto lançado no córrego, lixo sem coleta e ruas que alagam. O saneamento desse bairro está:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "moradia sem regularização e serviços incompletos",
+          "term": "Favela"
+        },
+        {
+          "meaning": "cômodos alugados com banheiros compartilhados",
+          "term": "Cortiço"
+        },
+        {
+          "meaning": "ida e volta diária casa-trabalho",
+          "term": "Movimento pendular"
+        },
+        {
+          "meaning": "terreno sem uso com infraestrutura ao redor",
+          "term": "Vazio urbano"
+        },
+        {
+          "meaning": "casa erguida aos poucos pela família",
+          "term": "Autoconstrução"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Inclui precariedade, coabitação e ônus excessivo com aluguel.",
+          "isTrue": false,
+          "text": "Déficit habitacional conta apenas quem não tem nenhuma casa."
+        },
+        {
+          "explanation": "Sem tratamento, a carga poluidora apenas muda de lugar.",
+          "isTrue": true,
+          "text": "Coletar esgoto sem tratar mantém a poluição do rio."
+        },
+        {
+          "explanation": "É o efeito da periferização sobre a mobilidade de quem tem baixa renda.",
+          "isTrue": true,
+          "text": "Moradia barata longe do emprego aumenta tempo e custo de deslocamento."
+        },
+        {
+          "explanation": "A retenção especulativa reduz oferta bem localizada e encarece o acesso à terra.",
+          "isTrue": false,
+          "text": "Terreno vazio em área servida não tem relação com o preço da moradia."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
