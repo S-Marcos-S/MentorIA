@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A Revolução dos Cravos, em 1974, derrubou a ditadura e abriu caminho às independências de 1975.",
+      "id": "int-1",
+      "options": [
+        "A Revolução dos Cravos, em 1974",
+        "A Conferência de Bandung, em 1955",
+        "A independência de Gana, em 1957",
+        "Os Acordos de Évian, em 1962"
+      ],
+      "prompt": "Qual episódio permitiu a independência das colônias portuguesas da África?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "segregação racial legal na África do Sul",
+          "term": "Apartheid"
+        },
+        {
+          "meaning": "dominação econômica sem ocupação formal",
+          "term": "Neocolonialismo"
+        },
+        {
+          "meaning": "movimento de libertação de Moçambique",
+          "term": "FRELIMO"
+        },
+        {
+          "meaning": "líder do PAIGC na Guiné-Bissau e Cabo Verde",
+          "term": "Amílcar Cabral"
+        },
+        {
+          "meaning": "limites herdados do período colonial",
+          "term": "Fronteiras artificiais"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Portugal só reconheceu as independências em 1974 e 1975, após guerras coloniais.",
+          "isTrue": false,
+          "text": "Portugal concedeu as independências africanas em 1960, como outras metrópoles."
+        },
+        {
+          "explanation": "O desgaste das guerras coloniais foi causa central da queda da ditadura.",
+          "isTrue": true,
+          "text": "As guerras coloniais contribuíram para a Revolução dos Cravos."
+        },
+        {
+          "explanation": "O apartheid foi instituído em 1948 e acabou no início dos anos 1990.",
+          "isTrue": false,
+          "text": "O apartheid terminou com a independência sul-africana de 1910."
+        },
+        {
+          "explanation": "Mandela foi libertado em 1990 e eleito após as eleições multirraciais de 1994.",
+          "isTrue": true,
+          "text": "As primeiras eleições multirraciais sul-africanas ocorreram em 1994."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

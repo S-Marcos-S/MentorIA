@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Os Estados Unidos entraram na Primeira Guerra em 1917, após ataques de submarinos alemães e o Telegrama Zimmermann.",
+      "id": "int-1",
+      "options": [
+        "Em 1917, após ataques de submarinos alemães e o Telegrama Zimmermann",
+        "Em 1914, no início do conflito",
+        "Em 1919, após o Tratado de Versalhes",
+        "Em 1915, ao lado da Alemanha"
+      ],
+      "prompt": "Quando e por que os Estados Unidos entraram na Primeira Guerra Mundial?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "programa de paz de Wilson com autodeterminação dos povos e liga de nações",
+          "term": "Catorze Pontos"
+        },
+        {
+          "meaning": "segregação racial legal vigente sobretudo no Sul do país",
+          "term": "Leis Jim Crow"
+        },
+        {
+          "meaning": "quebra da Bolsa de Nova York que detonou a Grande Depressão",
+          "term": "Crise de 1929"
+        },
+        {
+          "meaning": "intervenção estatal de Roosevelt para recuperar o capitalismo",
+          "term": "New Deal"
+        },
+        {
+          "meaning": "ataque japonês de 1941 que levou o país à Segunda Guerra",
+          "term": "Pearl Harbor"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O New Deal manteve a propriedade privada e buscava recuperar e regular o capitalismo.",
+          "isTrue": false,
+          "text": "O New Deal aboliu a propriedade privada e implantou o socialismo."
+        },
+        {
+          "explanation": "Superprodução, crédito fácil, concentração de renda e especulação prepararam a crise.",
+          "isTrue": true,
+          "text": "A Crise de 1929 teve causas anteriores à quebra da Bolsa."
+        },
+        {
+          "explanation": "A entrada formal ocorreu após Pearl Harbor, em dezembro de 1941.",
+          "isTrue": false,
+          "text": "Os Estados Unidos entraram na Segunda Guerra Mundial em 1939."
+        },
+        {
+          "explanation": "Território intacto, indústria fortalecida, dólar hegemônico e bomba atômica marcaram a posição do país.",
+          "isTrue": true,
+          "text": "Em 1945, os Estados Unidos emergiram como superpotência."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

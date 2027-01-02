@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A Trilha Ho Chi Minh atravessava Laos e Camboja e era reparada e desviada após os bombardeios, mantendo o fluxo de suprimentos.",
+      "id": "int-1",
+      "options": [
+        "Um tratado que proibia bombardeios americanos",
+        "Uma ferrovia construída pelos Estados Unidos",
+        "Uma rede de rotas por Laos e Camboja que abastecia as forças do Sul",
+        "Um porto controlado pela França até 1975"
+      ],
+      "prompt": "O que era a Trilha Ho Chi Minh?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "herbicida usado para destruir florestas e plantações, com efeitos duradouros à saúde",
+          "term": "agente laranja"
+        },
+        {
+          "meaning": "massacre de civis por soldados americanos em 1968, divulgado em 1969",
+          "term": "My Lai"
+        },
+        {
+          "meaning": "documentos internos divulgados em 1971 que expuseram dúvidas oficiais sobre a guerra",
+          "term": "Papéis do Pentágono"
+        },
+        {
+          "meaning": "transferência do combate ao exército do Sul com retirada das tropas americanas",
+          "term": "vietnamização"
+        },
+        {
+          "meaning": "êxodo de sul-vietnamitas que fugiram pelo mar após 1975",
+          "term": "boat people"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As forças atacantes sofreram perdas pesadas e não mantiveram as cidades; o efeito decisivo foi político.",
+          "isTrue": false,
+          "text": "A Ofensiva do Tet terminou com a ocupação permanente de Saigon pelo Norte em 1968."
+        },
+        {
+          "explanation": "Bombardeios e operações terrestres atingiram também Laos e Camboja.",
+          "isTrue": true,
+          "text": "A guerra se expandiu para além do território vietnamita."
+        },
+        {
+          "explanation": "O problema central foi converter poder de fogo em um governo do Sul viável e legítimo.",
+          "isTrue": false,
+          "text": "Os Estados Unidos fracassaram porque empregaram poucos recursos militares no Vietnã."
+        },
+        {
+          "explanation": "A cobertura televisiva diária e os protestos ligaram a frente de batalha à política interna americana.",
+          "isTrue": true,
+          "text": "A mídia e os protestos influenciaram o rumo da intervenção americana."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

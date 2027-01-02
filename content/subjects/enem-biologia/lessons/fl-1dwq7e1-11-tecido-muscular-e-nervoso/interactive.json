@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Ausência de estriações, núcleo único central e contração involuntária e lenta em órgão visceral caracterizam o músculo liso, cujos filamentos de actina e miosina se dispõem de modo irregular.",
+      "id": "int-1",
+      "options": [
+        "estriado esquelético, ligado ao esqueleto e de contração voluntária.",
+        "liso, típico de órgãos viscerais e com filamentos em arranjo irregular.",
+        "estriado cardíaco, principal tecido do coração e com discos intercalares.",
+        "estriado esquelético, multinucleado e de contração rápida.",
+        "liso, mas de contração voluntária e rápida, como o do esqueleto."
+      ],
+      "prompt": "Uma amostra de músculo sem estriações, com células uninucleadas e contração involuntária e lenta, retirada da parede do intestino, corresponde ao tecido muscular:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "liga-se ao cálcio e permite expor os sítios da actina",
+          "term": "Troponina"
+        },
+        {
+          "meaning": "marcapasso natural que gera o ritmo cardíaco",
+          "term": "Nó sinoatrial"
+        },
+        {
+          "meaning": "nutrição dos neurônios e barreira hematoencefálica",
+          "term": "Astrócito"
+        },
+        {
+          "meaning": "forma a bainha de mielina no sistema nervoso central",
+          "term": "Oligodendrócito"
+        },
+        {
+          "meaning": "defesa do tecido nervoso, com fagocitose",
+          "term": "Micróglia"
+        }
+      ],
+      "prompt": "Combine cada estrutura com sua função principal.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Na medula é o inverso do cérebro: cinzenta central, em forma de borboleta, e branca periférica; no cérebro, a cinzenta é externa e a branca, interna.",
+          "isTrue": true,
+          "text": "Na medula espinhal, a substância cinzenta fica no centro e a branca, na periferia."
+        },
+        {
+          "explanation": "Relaxar consome ATP: é preciso bombear o cálcio de volta ao retículo sarcoplasmático e desligar as cabeças de miosina da actina.",
+          "isTrue": false,
+          "text": "O relaxamento muscular não consome ATP, pois basta o cálcio sair da fibra."
+        },
+        {
+          "explanation": "O músculo esquelético depende do comando do neurônio motor; já o ritmo cardíaco nasce no nó sinoatrial, e o sistema nervoso apenas modula sua frequência.",
+          "isTrue": true,
+          "text": "Uma toxina que bloqueia a liberação de neurotransmissores na junção neuromuscular impede a contração voluntária, sem parar diretamente o ritmo gerado no nó sinoatrial."
+        },
+        {
+          "explanation": "A fosfocreatina regenera ATP rapidamente, mas por pouco tempo, em esforços curtos e intensos; a resistência prolongada depende sobretudo da respiração celular.",
+          "isTrue": false,
+          "text": "A fosfocreatina é a principal fonte de ATP em exercícios prolongados de resistência."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

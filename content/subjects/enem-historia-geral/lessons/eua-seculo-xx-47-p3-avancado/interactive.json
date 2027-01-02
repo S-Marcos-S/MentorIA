@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Inflação alta, crescimento baixo e desemprego elevado marcaram a economia norte-americana nos anos 1970.",
+      "id": "int-1",
+      "options": [
+        "Inflação alta, crescimento baixo e desemprego elevado",
+        "Deflação com pleno emprego e crescimento acelerado",
+        "Queda de preços e eliminação da pobreza",
+        "Superávit comercial e fim da inflação"
+      ],
+      "prompt": "O que foi a estagflação dos anos 1970?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cortes de impostos, desregulamentação e redução da intervenção estatal",
+          "term": "Neoliberalismo"
+        },
+        {
+          "meaning": "programa de defesa antimísseis dos anos 1980",
+          "term": "Guerra nas Estrelas"
+        },
+        {
+          "meaning": "reestruturação econômica tentada por Gorbachev",
+          "term": "Perestroika"
+        },
+        {
+          "meaning": "abertura política e de informação na União Soviética",
+          "term": "Glasnost"
+        },
+        {
+          "meaning": "acordo de livre comércio com Canadá e México, de 1994",
+          "term": "NAFTA"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele cortou impostos e gastos sociais, mas aumentou fortemente os gastos militares.",
+          "isTrue": false,
+          "text": "Reagan reduziu a presença do Estado em todas as áreas."
+        },
+        {
+          "explanation": "Ela se dissolveu em 1991 após crise interna, reformas e movimentos de independência.",
+          "isTrue": false,
+          "text": "A União Soviética caiu derrotada em guerra direta contra os Estados Unidos."
+        },
+        {
+          "explanation": "Ela envolve também acordos comerciais, decisões políticas e estratégias de empresas e governos.",
+          "isTrue": false,
+          "text": "A globalização é um fenômeno apenas tecnológico."
+        },
+        {
+          "explanation": "Após 1991, o país ficou como única superpotência militar e maior economia do mundo.",
+          "isTrue": true,
+          "text": "Nos anos 1990, os Estados Unidos exerceram hegemonia na ordem posterior à Guerra Fria."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

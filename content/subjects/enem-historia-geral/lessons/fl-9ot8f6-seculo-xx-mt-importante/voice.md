@@ -1,44 +1,43 @@
-# Aula em Voz — Século XX: Conflitos e Geopolítica
-
-- Matéria: História Geral
-- Tema: Século XX — Conflitos e Geopolítica
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 47.1 - EUA no Século XX - Fundamentos
 
 ## Roteiro / transcrição
 
-O historiador Eric Hobsbawm chamou o período de 1914 a 1991 de breve século XX. Começa com a Primeira Guerra Mundial e termina com o fim da União Soviética. A chave é enxergar a cadeia: cada grande crise preparou a seguinte.
+Imagine um país que, em mil e novecentos, ainda era visto por muitos europeus como uma potência regional das Américas e que, em mil novecentos e quarenta e cinco, terminou uma guerra mundial como a maior economia do planeta.
 
-A Primeira Guerra nasceu de imperialismo, nacionalismo, corrida armamentista e alianças rígidas: Tríplice Aliança de um lado, Tríplice Entente do outro. O estopim foi o assassinato do arquiduque Francisco Ferdinando em Sarajevo, em 1914.
+Entre esses dois pontos, os Estados Unidos entraram em duas guerras mundiais, viveram prosperidade e consumo de massa, quebraram na maior crise econômica do capitalismo até então e mudaram a relação entre Estado e mercado.
 
-A guerra que todos esperavam curta virou guerra de trincheiras, com milhões de mortos por avanços de metros. Os Estados Unidos entraram em 1917, depois dos ataques de submarinos alemães e do Telegrama Zimmermann. A Rússia saiu em 1918, consumida pela revolução.
+No início do século vinte, o país já era uma potência industrial em crescimento. A linha de montagem de automóveis barateava bens de consumo e criava um mercado interno enorme, enquanto a influência norte-americana se expandia pela América Latina e pelo Pacífico.
 
-A Revolução Russa teve duas etapas: Fevereiro derrubou o czar e instalou um governo provisório; Outubro levou os bolcheviques de Lênin ao poder, com as Teses de Abril prometendo paz, terra e poder aos sovietes. Os mencheviques queriam transição gradual; os bolcheviques, tomada imediata.
+Internamente, porém, havia desigualdades profundas. No Sul, as Leis Jim Crow impunham segregação racial legal, as mulheres só conquistaram o voto em todo o país em mil novecentos e vinte e a proteção social aos trabalhadores era muito limitada.
 
-O Tratado de Versalhes, em 1919, impôs à Alemanha culpa pela guerra, perda de territórios e indenizações pesadas. Essa paz punitiva alimentou o revanchismo que os nazistas explorariam depois.
+Na Primeira Guerra Mundial, os Estados Unidos começaram neutros, mas vendiam armas, alimentos e crédito aos países da Entente. Em mil novecentos e dezessete, após ataques de submarinos alemães e a divulgação do Telegrama Zimmermann, o país entrou na guerra ao lado dos Aliados.
 
-Nos anos 1920, os Estados Unidos viveram euforia a crédito e especulação na Bolsa, produzindo mais do que o mercado consumia. Em 1929 a Bolsa quebrou, bancos faliram, o desemprego explodiu e a Grande Depressão se espalhou pelo mundo.
+O presidente Woodrow Wilson apresentou os Catorze Pontos, programa de paz com autodeterminação dos povos e uma liga de nações. Mesmo assim, o Senado recusou a entrada do país na Liga das Nações, e os anos seguintes foram de relativo isolamento político.
 
-A resposta americana foi o New Deal de Roosevelt: obras públicas, regulação bancária e seguridade social. Era intervenção do Estado para salvar o capitalismo, não socialismo, e essa diferença cai muito em prova.
+Nos anos mil novecentos e vinte, a economia cresceu com consumo de massa financiado a crédito. Automóveis, eletrodomésticos, rádio e cinema difundiram o estilo de vida americano baseado no consumo, enquanto a especulação crescia na Bolsa de Nova York.
 
-Na Europa, a crise desmontou democracias e fortaleceu o nazifascismo: ultranacionalismo, partido único, culto ao líder e anticomunismo. Mussolini chegou ao poder em 1922. Hitler não tomou o poder por golpe: o golpe de 1923 fracassou, e ele foi nomeado chanceler em 1933 após crescer nas eleições.
+Em outubro de mil novecentos e vinte e nove, a quebra da Bolsa detonou a Grande Depressão. As causas combinavam superprodução, consumo sustentado a crédito, concentração de renda e especulação financeira sem lastro produtivo.
 
-O nazismo acrescentava o racismo de Estado. As Leis de Nuremberg tiraram a cidadania dos judeus e a doutrina do espaço vital justificava invadir o leste. A Guerra Civil Espanhola, denunciada por Picasso em Guernica, foi o ensaio geral do conflito que viria.
+Bancos faliram em cadeia, empresas fecharam e o desemprego atingiu cerca de um quarto da força de trabalho no início dos anos mil novecentos e trinta. A crise se espalhou pelo mundo e atingiu inclusive o Brasil, dependente da exportação de café.
 
-França e Reino Unido tentaram o apaziguamento e, em Munique, em 1938, entregaram os Sudetos a Hitler. Cada concessão era lida como fraqueza. Com o pacto de não agressão com a URSS, Hitler invadiu a Polônia em 1939 e começou a Segunda Guerra Mundial.
+A resposta veio com Franklin Roosevelt, presidente a partir de mil novecentos e trinta e três, e seu programa conhecido como New Deal. O governo passou a financiar obras públicas, regular bancos e a Bolsa, apoiar preços agrícolas e criar mecanismos de seguridade social.
 
-O Eixo avançou com a guerra-relâmpago, mas a virada veio com Stalingrado, a entrada americana após Pearl Harbor e o Dia D. O Holocausto exterminou cerca de seis milhões de judeus. A guerra terminou em 1945, com as bombas atômicas sobre o Japão.
+É importante guardar o objetivo desse programa. O New Deal buscava recuperar e reformar o capitalismo, e não substituí-lo por socialismo, pois manteve a propriedade privada e as empresas funcionando sob novas regras.
 
-Do pós-guerra nasceu a ordem bipolar: Estados Unidos e URSS disputando influência sem confronto direto, com OTAN, Pacto de Varsóvia, corrida espacial e guerras por procuração. Dentro dos Estados Unidos, o macartismo perseguia supostos comunistas.
+Na Segunda Guerra Mundial, os Estados Unidos começaram fora do conflito, fornecendo material bélico aos aliados. Em sete de dezembro de mil novecentos e quarenta e um, o ataque japonês a Pearl Harbor levou o país a entrar formalmente na guerra.
 
-Ao mesmo tempo, Ásia e África se descolonizavam. A Índia de Gandhi ficou independente em 1947 e Bandung, em 1955, defendeu o não alinhamento. O apartheid sul-africano e as Leis Jim Crow americanas mostram o racismo institucional que os movimentos de direitos civis enfrentaram.
+A indústria se converteu para a produção militar em escala gigantesca, mulheres ingressaram em massa no mercado de trabalho e o país lutou na Europa contra a Alemanha nazista e no Pacífico contra o Japão.
 
-Na América Latina, a Política da Boa Vizinhança aproximou os Estados Unidos da região e, na Guerra Fria, Washington apoiou ditaduras anticomunistas. O salazarismo português caiu em 1974, liberando Angola e Moçambique.
+Em mil novecentos e quarenta e cinco, os bombardeios atômicos sobre Hiroshima e Nagasaki precederam a rendição japonesa e revelaram uma nova era militar, baseada em armas de destruição em massa.
 
-O fechamento do século veio com a crise soviética: glasnost e perestroika de Gorbachev, queda do Muro de Berlim em 1989 e dissolução da URSS em 1991. Aí começa o mundo dos blocos econômicos regionais e da globalização.
+Ao fim da guerra, a posição norte-americana era singular. O território continental estava intacto, a indústria estava fortalecida e o dólar se tornara a moeda de referência internacional, conforme os acordos de Bretton Woods, de mil novecentos e quarenta e quatro.
 
-Repare também no papel das ideias: liberalismo, socialismo e nazifascismo disputaram o século como projetos rivais de sociedade. Entender o que cada um prometia, e a quem excluía, explica alianças que parecem estranhas, como o pacto entre Hitler e Stálin em 1939.
+A Europa estava devastada e a única outra grande potência era a União Soviética. Começava, assim, a disputa bipolar da Guerra Fria, que organiza a história da segunda metade do século vinte.
 
-E repare na tecnologia: trincheiras com metralhadoras, bombardeios de cidades, armas nucleares, televisão mostrando a guerra do Vietnã e satélites espionando o planeta. O século XX acelerou a capacidade de destruir e também a de registrar e denunciar essa destruição, das fotografias dos campos de concentração às transmissões ao vivo dos protestos.
+Para a prova, separe os marcos principais. Entrada na Primeira Guerra em mil novecentos e dezessete, prosperidade frágil dos anos vinte, quebra de mil novecentos e vinte e nove, New Deal a partir de mil novecentos e trinta e três e superpotência em mil novecentos e quarenta e cinco.
 
-Para a prova, guarde as conexões e fuja das pegadinhas: Hitler não chegou por golpe, a Primeira Guerra não foi um raio em céu azul e o New Deal não era socialismo. Quem liga as causas, compara os projetos e lê as fontes com atenção acerta o século inteiro, da trincheira de 1914 à queda do Muro em 1989.
+Guarde também as pegadinhas. O New Deal não foi socialismo, a crise não foi apenas um problema da Bolsa e a hegemonia americana não existia completa em mil e novecentos. Ela foi construída ao longo da primeira metade do século, entre guerras, crise e intervenção estatal.
+
+Também vale lembrar o papel da cultura de massa nessa ascensão. O cinema de Hollywood, o jazz, o rádio e depois a televisão espalharam imagens do modo de vida americano para outros países, muito antes de a hegemonia política estar completa.
+
+Ao mesmo tempo, a sociedade americana seguia marcada por conflitos sobre raça, imigração, proibição de bebidas alcoólicas e direitos das mulheres. A história dos Estados Unidos no século vinte não é uma linha reta de progresso, e sim uma sequência de avanços, crises e disputas internas que acompanharam o crescimento do poder do país no mundo.

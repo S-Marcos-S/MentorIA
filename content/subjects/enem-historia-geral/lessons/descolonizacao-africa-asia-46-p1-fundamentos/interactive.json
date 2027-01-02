@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Ásia nos anos 1940, África com auge em 1960 e colônias portuguesas em 1975.",
+      "id": "int-1",
+      "options": [
+        "África em 1947, Ásia em 1960, Portugal em 1955",
+        "Índia em 1947, ano da África em 1960, Angola em 1975",
+        "Angola em 1960, Índia em 1975, Gana em 1947",
+        "Gana em 1947, Índia em 1960, Argélia em 1975"
+      ],
+      "prompt": "Qual sequência resume as ondas da descolonização?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "país que domina um território externo",
+          "term": "Metrópole"
+        },
+        {
+          "meaning": "território dominado por uma metrópole",
+          "term": "Colônia"
+        },
+        {
+          "meaning": "direito de cada povo decidir seu governo",
+          "term": "Autodeterminação"
+        },
+        {
+          "meaning": "ocupação europeia da África e da Ásia no século XIX",
+          "term": "Imperialismo"
+        },
+        {
+          "meaning": "conquista da independência das colônias após 1945",
+          "term": "Descolonização"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A conferência repartiu a África entre europeus, sem africanos presentes.",
+          "isTrue": true,
+          "text": "A Conferência de Berlim reuniu europeus para repartir a África."
+        },
+        {
+          "explanation": "Houve negociações e também guerras, como na Argélia.",
+          "isTrue": false,
+          "text": "Todas as independências foram pacíficas e negociadas."
+        },
+        {
+          "explanation": "Dezessete países africanos se tornaram independentes naquele ano.",
+          "isTrue": true,
+          "text": "1960 é chamado de ano da África."
+        },
+        {
+          "explanation": "A independência política não eliminou de imediato a dependência econômica.",
+          "isTrue": false,
+          "text": "A independência eliminou imediatamente a dependência econômica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

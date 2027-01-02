@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os Acordos de Genebra, de julho de 1954, encerraram o domínio francês e dividiram provisoriamente o Vietnã pelo paralelo 17.",
+      "id": "int-1",
+      "options": [
+        "A criação da OTAN e do Pacto de Varsóvia",
+        "Os Acordos de Genebra, após a derrota francesa em Dien Bien Phu",
+        "A Conferência de Bandung, em 1955",
+        "Os Acordos de Paris, em 1973"
+      ],
+      "prompt": "O que dividiu provisoriamente o Vietnã em Norte e Sul, em 1954?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "frente liderada por Ho Chi Minh que lutou contra o domínio francês",
+          "term": "Viet Minh"
+        },
+        {
+          "meaning": "guerrilheiros do Sul ligados à Frente Nacional de Libertação",
+          "term": "vietcongues"
+        },
+        {
+          "meaning": "crença de que a queda de um país asiático arrastaria os vizinhos ao comunismo",
+          "term": "teoria do dominó"
+        },
+        {
+          "meaning": "derrota francesa de maio de 1954 que levou à negociação de Genebra",
+          "term": "Dien Bien Phu"
+        },
+        {
+          "meaning": "ataques de janeiro de 1968 que abalaram o apoio americano à guerra",
+          "term": "Ofensiva do Tet"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A divisão de 1954 era provisória e previa eleições de reunificação em 1956, que não foram realizadas.",
+          "isTrue": false,
+          "text": "Os Acordos de Genebra dividiram o Vietnã de forma definitiva, sem previsão de reunificação."
+        },
+        {
+          "explanation": "As tropas americanas saíram após os Acordos de Paris, em 1973, e Saigon caiu em 1975.",
+          "isTrue": true,
+          "text": "Os Estados Unidos retiraram suas tropas de combate antes da queda de Saigon."
+        },
+        {
+          "explanation": "A guerra começou como luta contra o colonialismo francês, antes da escalada americana.",
+          "isTrue": true,
+          "text": "O conflito vietnamita teve origem na resistência ao domínio colonial francês."
+        },
+        {
+          "explanation": "A ofensiva foi contida militarmente, mas seu impacto político nos Estados Unidos foi enorme.",
+          "isTrue": false,
+          "text": "A Ofensiva do Tet foi uma vitória militar completa do Norte que tomou Saigon em 1968."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

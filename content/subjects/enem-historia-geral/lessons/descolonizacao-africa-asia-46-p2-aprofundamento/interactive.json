@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Dien Bien Phu, em 1954, derrotou os franceses e encerrou a Indochina colonial.",
+      "id": "int-1",
+      "options": [
+        "A Marcha do Sal, em 1930",
+        "A independência de Gana, em 1957",
+        "A batalha de Dien Bien Phu, em 1954",
+        "Os Acordos de Évian, em 1962"
+      ],
+      "prompt": "Qual episódio encerrou o domínio francês na Indochina?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "resistência não violenta de Gandhi",
+          "term": "Satyagraha"
+        },
+        {
+          "meaning": "unidade e solidariedade entre povos africanos",
+          "term": "Pan-africanismo"
+        },
+        {
+          "meaning": "movimento argelino de libertação nacional",
+          "term": "FLN"
+        },
+        {
+          "meaning": "países fora dos blocos da Guerra Fria",
+          "term": "Terceiro Mundo"
+        },
+        {
+          "meaning": "divisão da Índia britânica em 1947",
+          "term": "Partilha"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Gandhi pregava desobediência civil sem violência.",
+          "isTrue": false,
+          "text": "Gandhi liderou uma guerrilha armada contra os britânicos."
+        },
+        {
+          "explanation": "A partilha criou Índia e Paquistão e provocou migrações e massacres.",
+          "isTrue": true,
+          "text": "A independência indiana veio acompanhada da partilha do território."
+        },
+        {
+          "explanation": "Bandung foi uma conferência política, sem pacto de defesa.",
+          "isTrue": false,
+          "text": "Bandung criou uma aliança militar afro-asiática."
+        },
+        {
+          "explanation": "A independência argelina foi reconhecida pelos Acordos de Évian.",
+          "isTrue": true,
+          "text": "A Argélia se tornou independente da França em 1962."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

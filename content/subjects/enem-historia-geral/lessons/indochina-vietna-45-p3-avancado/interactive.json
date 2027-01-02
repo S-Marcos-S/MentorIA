@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "China e União Soviética disputavam influência, e em 1979 a China atacou o Vietnã, mostrando rivalidades dentro do campo socialista.",
+      "id": "int-1",
+      "options": [
+        "A fissura sino-soviética e a guerra entre China e Vietnã em 1979",
+        "A criação da OTAN em 1949",
+        "A Conferência de Bandung em 1955",
+        "A queda do Muro de Berlim em 1989"
+      ],
+      "prompt": "Qual fato mostra que o bloco socialista não era monolítico?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "relutância americana diante de intervenções militares prolongadas após a guerra",
+          "term": "síndrome do Vietnã"
+        },
+        {
+          "meaning": "programa vietnamita de renovação econômica com reformas de mercado a partir de 1986",
+          "term": "Doi Moi"
+        },
+        {
+          "meaning": "lei de 1973 que buscou limitar guerras presidenciais sem autorização do Congresso",
+          "term": "War Powers Resolution"
+        },
+        {
+          "meaning": "regime cambojano de 1975 a 1979 responsável por mortes em massa",
+          "term": "Khmer Vermelho"
+        },
+        {
+          "meaning": "rivalidade entre China e União Soviética que afetou o apoio a Hanói",
+          "term": "fissura sino-soviética"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A expansão regional não foi automática, e nacionalismos locais limitaram a previsão.",
+          "isTrue": false,
+          "text": "A teoria do dominó se confirmou por completo após a queda de Saigon."
+        },
+        {
+          "explanation": "O Doi Moi combinou reformas de mercado com a permanência do Partido Comunista no governo.",
+          "isTrue": true,
+          "text": "O Vietnã adotou reformas de mercado sem abandonar o governo do Partido Comunista."
+        },
+        {
+          "explanation": "As estimativas variam amplamente conforme fonte e método de contagem.",
+          "isTrue": false,
+          "text": "O número de mortos vietnamitas na guerra é conhecido com exatidão e consenso."
+        },
+        {
+          "explanation": "Relações diplomáticas plenas foram restabelecidas em 1995, vinte anos após o fim da guerra.",
+          "isTrue": true,
+          "text": "Vietnã e Estados Unidos restabeleceram relações diplomáticas plenas em 1995."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

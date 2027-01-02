@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A contenção buscava impedir a expansão do comunismo por ajuda econômica, alianças e intervenções, sem guerra direta com a União Soviética.",
+      "id": "int-1",
+      "options": [
+        "Impedir a expansão do comunismo sem guerra direta com a União Soviética",
+        "Invadir a União Soviética para derrubar seu governo",
+        "Fechar o comércio com a Europa Ocidental",
+        "Apoiar a expansão soviética na Ásia"
+      ],
+      "prompt": "O que era a política de contenção na Guerra Fria?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ajuda econômica à reconstrução da Europa Ocidental a partir de 1947",
+          "term": "Plano Marshall"
+        },
+        {
+          "meaning": "perseguição a supostos comunistas no início dos anos 1950",
+          "term": "Macartismo"
+        },
+        {
+          "meaning": "primeiro satélite artificial, lançado pela União Soviética em 1957",
+          "term": "Sputnik"
+        },
+        {
+          "meaning": "confronto de 1962 por mísseis soviéticos em Cuba",
+          "term": "Crise dos Mísseis"
+        },
+        {
+          "meaning": "liderança da resistência não violenta pelos direitos civis",
+          "term": "Martin Luther King Jr."
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O confronto foi indireto, com alianças, propaganda e guerras em terceiros países.",
+          "isTrue": false,
+          "text": "Estados Unidos e União Soviética lutaram diretamente em guerra aberta."
+        },
+        {
+          "explanation": "Ele também servia para reconstruir mercados e conter o comunismo na Europa.",
+          "isTrue": false,
+          "text": "O Plano Marshall foi ajuda apenas humanitária, sem interesse político."
+        },
+        {
+          "explanation": "As leis de 1964 e 1965 resultaram de anos de mobilização e pressão popular.",
+          "isTrue": true,
+          "text": "Os direitos civis foram conquistados com forte mobilização do movimento negro."
+        },
+        {
+          "explanation": "As tropas saíram até 1973 e Saigon caiu em 1975, com unificação sob o Norte.",
+          "isTrue": true,
+          "text": "A Guerra do Vietnã terminou em derrota da intervenção norte-americana."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
