@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Os Sete Povos das Missões, no atual Rio Grande do Sul, eram:",
+      "options": [
+        "vilas portuguesas de bandeirantes",
+        "missões jesuíticas espanholas com guaranis",
+        "currais de gado do São Francisco",
+        "fortes de defesa das minas de Cuiabá"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eram reduções espanholas a leste do rio Uruguai, em parte para conter o avanço português."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada região com sua frente de expansão.",
+      "pairs": [
+        {
+          "term": "Amazônia",
+          "meaning": "drogas do sertão e missões fluviais"
+        },
+        {
+          "term": "Centro-Oeste",
+          "meaning": "ouro de Cuiabá e Goiás e monções"
+        },
+        {
+          "term": "Sertão nordestino",
+          "meaning": "pecuária e currais do São Francisco"
+        },
+        {
+          "term": "Rio da Prata",
+          "meaning": "Colônia do Sacramento e contrabando"
+        },
+        {
+          "term": "Guairá e Tape",
+          "meaning": "missões destruídas por bandeirantes"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As monções eram bandeiras de apresamento de indígenas.",
+          "isTrue": false,
+          "explanation": "Eram expedições fluviais de abastecimento das minas de Cuiabá, no século XVIII."
+        },
+        {
+          "text": "O Estado do Maranhão era administrado separadamente do Estado do Brasil.",
+          "isTrue": true,
+          "explanation": "Criado em 1621, ligava-se diretamente a Lisboa."
+        },
+        {
+          "text": "A Colônia do Sacramento ficava no atual território brasileiro.",
+          "isTrue": false,
+          "explanation": "Ficava no atual Uruguai, em frente a Buenos Aires."
+        },
+        {
+          "text": "Guaranis armados derrotaram bandeirantes em Mbororé, em 1641.",
+          "isTrue": true,
+          "explanation": "A vitória freou o apresamento paulista no sul."
+        }
+      ]
+    }
+  ]
+}

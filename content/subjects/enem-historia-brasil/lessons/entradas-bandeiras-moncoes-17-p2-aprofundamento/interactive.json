@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "As missões do Guairá foram destruídas entre 1628 e 1632 por bandeiras de Raposo Tavares e Manuel Preto.",
+      "id": "int-1",
+      "options": [
+        "Foram fundadas por bandeirantes paulistas",
+        "Abasteciam Cuiabá por via fluvial",
+        "Foram destruídas por bandeiras de apresamento",
+        "Eram centros de mineração de ouro"
+      ],
+      "prompt": "O que aconteceu com as missões jesuíticas do Guairá?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "liderou a destruição do Guairá e a Bandeira dos Limites",
+          "term": "Raposo Tavares"
+        },
+        {
+          "meaning": "buscou esmeraldas e encontrou turmalinas em 1674",
+          "term": "Fernão Dias Pais"
+        },
+        {
+          "meaning": "encontrou ouro e fundou o arraial de Cuiabá",
+          "term": "Pascoal Moreira Cabral"
+        },
+        {
+          "meaning": "localizou ouro em Goiás em 1725",
+          "term": "Bartolomeu Bueno da Silva"
+        },
+        {
+          "meaning": "trecho por terra onde canoas e cargas eram carregadas",
+          "term": "Varadouro"
+        }
+      ],
+      "prompt": "Combine cada nome ou termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A Bandeira dos Limites ligou São Paulo a Belém entre 1648 e 1651, pelos rios do Prata e do Amazonas.",
+          "isTrue": true,
+          "text": "A Bandeira dos Limites chegou de São Paulo a Belém do Pará."
+        },
+        {
+          "explanation": "Fernão Dias encontrou turmalinas, que julgou esmeraldas, e morreu no retorno em 1681.",
+          "isTrue": false,
+          "text": "Fernão Dias encontrou grandes jazidas de esmeraldas."
+        },
+        {
+          "explanation": "O declínio combinou despovoamento, resistência, defesa das missões e novos incentivos à prospecção.",
+          "isTrue": true,
+          "text": "O apresamento declinou por vários fatores combinados."
+        },
+        {
+          "explanation": "As monções eram empresas comerciais de abastecimento, organizadas por comerciantes e autoridades.",
+          "isTrue": false,
+          "text": "As monções tinham como função capturar indígenas nas missões."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

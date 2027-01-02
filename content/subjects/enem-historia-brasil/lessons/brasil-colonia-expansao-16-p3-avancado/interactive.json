@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "No Tratado de Madri, de 1750, a troca prevista para o sul era:",
+      "options": [
+        "Portugal entregava os Sete Povos e recebia Sacramento",
+        "Portugal entregava Sacramento e recebia os Sete Povos",
+        "a Espanha entregava Buenos Aires a Portugal",
+        "os guaranis recebiam Sacramento"
+      ],
+      "answerIndex": 1,
+      "explanation": "Portugal cedia o enclave do Prata e recebia as missões a leste do Uruguai."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada tratado com seu efeito.",
+      "pairs": [
+        {
+          "term": "Utrecht, 1715",
+          "meaning": "Sacramento devolvida a Portugal"
+        },
+        {
+          "term": "Madri, 1750",
+          "meaning": "uti possidetis e fronteiras naturais"
+        },
+        {
+          "term": "El Pardo, 1761",
+          "meaning": "anulação do Tratado de Madri"
+        },
+        {
+          "term": "Santo Ildefonso, 1777",
+          "meaning": "Sacramento e Sete Povos com a Espanha"
+        },
+        {
+          "term": "Badajoz, 1801",
+          "meaning": "Sete Povos retomados por Portugal"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Na Guerra Guaranítica, Portugal e Espanha lutaram um contra o outro.",
+          "isTrue": false,
+          "explanation": "Lutaram juntos contra os guaranis que recusavam a remoção."
+        },
+        {
+          "text": "El Pardo, de 1761, anulou o Tratado de Madri.",
+          "isTrue": true,
+          "explanation": "A execução de Madri foi desfeita e a disputa pelo sul continuou."
+        },
+        {
+          "text": "O mapa de 1750 já era exatamente o mapa definitivo do Brasil.",
+          "isTrue": false,
+          "explanation": "Houve anulações, ajustes e demarcações incompletas por mais de um século."
+        },
+        {
+          "text": "Sepé Tiaraju liderou a resistência guarani e morreu em 1756.",
+          "isTrue": true,
+          "explanation": "Morreu dias antes da derrota guarani em Caiboaté."
+        }
+      ]
+    }
+  ]
+}

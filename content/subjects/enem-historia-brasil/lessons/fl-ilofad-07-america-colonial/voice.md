@@ -1,46 +1,47 @@
-# Aula em Voz — América e Brasil Colonial
-
-- Matéria: História do Brasil
-- Tema: América e Brasil Colonial
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 16.1 - Brasil Colônia: Expansão Territorial: Fundamentos
 
 ## Roteiro / transcrição
 
-A colonização da América foi um empreendimento do mercantilismo europeu: montar na colônia uma estrutura para transferir riqueza à metrópole. Esse desenho explica o açúcar, a escravidão, a administração e até as revoltas do Brasil Colonial.
+O mapa atual do Brasil não nasceu de um desenho feito na Europa. Ele resultou de uma ocupação que avançou pelo interior do continente e só depois foi reconhecida nos tratados assinados entre Portugal e Espanha.
 
-O ponto de partida jurídico foi a partilha entre Portugal e Espanha, com a Bula Inter Coetera e o Tratado de Tordesilhas, em 1494. Mas a terra já era habitada por milhões de indígenas, com línguas e organizações próprias. Conquista é a palavra certa, não descobrimento vazio.
+Pelo Tratado de Tordesilhas, de mil quatrocentos e noventa e quatro, as terras a descobrir foram divididas por um meridiano no Atlântico. O leste caberia a Portugal, e o oeste, à Espanha. Respeitada essa linha, a América portuguesa seria bem mais estreita.
 
-Nos primeiros trinta anos, Portugal extraiu pau-brasil por escambo: os indígenas cortavam e transportavam a madeira em troca de mercadorias europeias. A presença de franceses interessados na madeira forçou a ocupação efetiva do território.
+No começo, a colônia era litorânea. O pau-brasil era extraído por escambo com os indígenas, e depois o açúcar fixou engenhos, vilas e portos no litoral do Nordeste, perto dos rios e dos navios.
 
-Em 1534 vieram as capitanias hereditárias, faixas entregues a donatários que bancavam a colonização e distribuíam sesmarias. A maioria fracassou, e em 1549 o Governo-Geral centralizou a administração, com Salvador como capital.
+O interior, chamado de sertão pelos colonos, não estava vazio. Povos indígenas viviam ali havia séculos, com aldeias, roças e caminhos próprios. Expandir significava disputar territórios já habitados e defendidos.
 
-A economia obedecia ao pacto colonial: a colônia só comerciava com a metrópole, vendendo produtos primários e comprando manufaturados caros. O ciclo do açúcar, no litoral do Nordeste, reunia latifúndio, monocultura e trabalho escravizado nos engenhos.
+Entre mil quinhentos e oitenta e mil seiscentos e quarenta, Portugal e Espanha ficaram sob a mesma Coroa, no período da União Ibérica. Com um só rei, a linha de Tordesilhas perdeu força prática.
 
-Os holandeses financiavam e distribuíam esse açúcar na Europa. Quando Portugal caiu sob domínio espanhol, na União Ibérica, o comércio com a Holanda foi proibido e os holandeses invadiram Pernambuco, ocupando o Nordeste de 1630 a 1654, até a expulsão pela Insurreição Pernambucana.
+Nesse intervalo, expedições partidas de São Paulo avançaram para o sul e para o oeste, atacando missões jesuíticas espanholas e capturando indígenas. Quando Portugal recuperou a independência, parte do interior já estava percorrida.
 
-A mão de obra começou indígena e passou a ser majoritariamente africana: resistência e doenças entre os indígenas, proteção parcial dos jesuítas e o lucro do tráfico pesaram nessa transição. Milhões de africanos foram trazidos nos navios tumbeiros e vendidos nos portos coloniais.
+Convém separar entradas e bandeiras. As entradas eram expedições oficiais, organizadas ou autorizadas pela Coroa. As bandeiras eram particulares, financiadas por colonos, sobretudo paulistas.
 
-A escravidão era violência permanente, mas também resistência permanente: fugas, quilombos como Palmares, revoltas e negociações. Na escravidão de ganho, o escravizado trabalhava nas ruas, entregava parte do ganho ao senhor e às vezes juntava para comprar a alforria.
+São Vicente era pobre diante do Nordeste açucareiro. Sem engenhos tão lucrativos, seus moradores buscaram no sertão a mão de obra indígena e os metais que o litoral não oferecia.
 
-A Igreja era braço do Estado pelo padroado. Os jesuítas aldeavam e catequizavam indígenas, entrando em conflito com colonos que queriam escravizá-los. A lei de 1570 proibiu a escravização indígena em regra, mas a exceção da guerra justa abria brecha para capturas.
+As bandeiras de apresamento capturavam indígenas para vendê-los como escravizados. As de prospecção procuravam ouro e pedras preciosas. As de sertanismo de contrato eram pagas para destruir quilombos e combater resistências.
 
-A pecuária avançou pelo interior seguindo os rios e abastecia o mercado interno. As bandeiras paulistas, em busca de indígenas e metais, expandiram o território muito além de Tordesilhas, expansão reconhecida no Tratado de Madri, em 1750.
+Mas a interiorização não foi obra só das bandeiras. A pecuária empurrou currais pelo sertão nordestino e pelo vale do rio São Francisco, fornecendo carne, couro e animais de tração aos engenhos.
 
-No fim do século dezessete, o ouro de Minas Gerais deslocou o eixo econômico para o Sudeste, urbanizou o interior e apertou o controle da Coroa, com o quinto e a derrama. Daí nasceram tensões como a Inconfidência Mineira, em 1789, e a Conjuração Baiana, em 1798, popular e abolicionista.
+Na Amazônia, a coleta das chamadas drogas do sertão, como cacau, cravo e canela, levou colonos e missionários pelos rios, a partir de Belém, fundada em mil seiscentos e dezesseis.
 
-Na América Espanhola, o modelo era outro: vice-reinados centralizados e prata de Potosí com trabalho indígena compulsório, como a mita. Comparar os dois modelos sem confundir as instituições é habilidade clássica de prova.
+No fim do século dezessete, a descoberta de ouro em Minas Gerais atraiu multidões para o interior e deslocou o eixo econômico da colônia, que depois alcançaria Goiás e Mato Grosso.
 
-Em 1808, fugindo de Napoleão, a família real veio para o Rio de Janeiro. A abertura dos portos rompeu o pacto colonial, surgiram banco, imprensa e instituições, e em 1815 o Brasil virou Reino Unido a Portugal.
+O reconhecimento desse avanço veio com o Tratado de Madri, de mil setecentos e cinquenta. Portugal e Espanha abandonaram a linha de Tordesilhas e adotaram o princípio do uti possidetis.
 
-Quando D. João sexto voltou a Portugal, em 1821, deixou D. Pedro como regente e abriu caminho para a Independência. O período colonial se encerrava, mas suas estruturas, latifúndio e escravidão, continuariam por décadas.
+Por esse princípio, cada Coroa ficaria com as terras que efetivamente ocupava. Como os luso-brasileiros já estavam no Centro-Oeste, em grande parte da Amazônia e em áreas do sul, o contorno ficou próximo ao do Brasil atual.
 
-A sociedade colonial era hierárquica e miscigenada: senhores de engenho e funcionários portugueses no topo, comerciantes e artesãos no meio e, na base, a massa escravizada e indígena. Essa pirâmide, com cor e origem definindo direitos, deixou marcas profundas no Brasil.
+A ordem dos fatores importa: primeiro veio a ocupação econômica e militar, depois o papel assinado na Europa. O tratado reconheceu um fato consumado, e não criou o território do nada.
 
-E a cultura que nasceu desse encontro forçado também é tema de prova: línguas indígenas em nomes de lugares e comidas, religiões africanas preservadas sob repressão, técnicas agrícolas e alimentares dos três continentes misturadas na vida cotidiana da colônia.
+Também importa o custo humano. A expansão se fez com apresamento, escravização de indígenas e destruição de aldeias, missões e quilombos. A imagem heroica do bandeirante não resiste ao exame dos documentos.
 
-Para a prova, guarde a estrutura: pacto colonial, latifúndio, monocultura, escravidão e resistência. E não confunda as invasões: franceses na Guanabara e no Maranhão, holandeses em Pernambuco.
+Para a prova, associe cada frente ao seu motor: açúcar no litoral, gado no sertão, drogas do sertão na Amazônia e ouro no interior. E lembre que a União Ibérica retirou o obstáculo jurídico no momento decisivo.
 
-Outro ponto que sempre aparece é a comparação com a América Espanhola: lá, prata e trabalho indígena compulsório; aqui, açúcar e escravidão africana em larga escala. Os dois modelos eram mercantilistas, mas com instituições e ritmos bem diferentes.
+Com esses marcos, o tema se organiza: a linha de Tordesilhas, a brecha da União Ibérica, as frentes de ocupação e, por fim, o reconhecimento pelo uti possidetis em mil setecentos e cinquenta.
 
-E a pegadinha dos jesuítas: nem heróis dos indígenas nem simples aliados dos colonos. Eles protegiam contra a escravização e, ao mesmo tempo, impunham religião e cultura europeias. Essa ambiguidade é exatamente o que a questão quer testar.
+Os caminhos também fizeram parte da expansão. Rotas de gado, estradas para as minas e trilhas de expedição viraram vias permanentes de comércio e fiscalização, com pousos, vendas e capelas ao longo do percurso.
+
+Onde passava um caminho, com o tempo surgia uma vila. A expansão foi uma rede de rotas costurando litoral e interior, e não apenas uma linha avançando sobre o mapa.
+
+E atenção às palavras da época: sertão era o interior desconhecido pelos colonos, e não um vazio. Apresamento era o nome suave dado à captura de pessoas para escravização. Ler a fonte é perceber o olhar de quem a escreveu.
+
+Fechando o raciocínio: diante de qualquer questão sobre a formação do território, pergunte primeiro qual atividade econômica ocupou aquela região, depois quem foram os agentes dessa ocupação e, por fim, qual tratado reconheceu o resultado. Essa ordem de perguntas resolve a maioria dos itens do tema, porque ela reproduz a ordem real do processo histórico: a economia empurrou a fronteira, as pessoas a ocuparam com violência e resistência, e a diplomacia registrou no papel aquilo que já existia no terreno, quase sempre com décadas de atraso em relação aos fatos.

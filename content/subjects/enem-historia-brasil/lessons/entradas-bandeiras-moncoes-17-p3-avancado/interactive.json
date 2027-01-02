@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Uti possidetis é o princípio da posse efetiva, adotado no Tratado de Madri, de 1750.",
+      "id": "int-1",
+      "options": [
+        "A linha imaginária de Tordesilhas",
+        "O princípio da posse efetiva do território",
+        "A proibição da escravização indígena",
+        "A troca de Sacramento pelos Sete Povos"
+      ],
+      "prompt": "O que significa uti possidetis no Tratado de Madri?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "acordo de 1750 que adotou o uti possidetis",
+          "term": "Tratado de Madri"
+        },
+        {
+          "meaning": "resistência guarani à troca dos Sete Povos, 1754-1756",
+          "term": "Guerra Guaranítica"
+        },
+        {
+          "meaning": "obra de Brecheret inaugurada em 1953 que celebra os bandeirantes",
+          "term": "Monumento às Bandeiras"
+        },
+        {
+          "meaning": "acordo de 1761 que anulou o Tratado de Madri",
+          "term": "Tratado de El Pardo"
+        },
+        {
+          "meaning": "resistência, fuga, alianças e negociação dos povos indígenas",
+          "term": "Agência indígena"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A imagem heroica foi construída nos séculos XIX e XX, como no monumento de 1953.",
+          "isTrue": true,
+          "text": "O bandeirante herói é uma construção de memória posterior aos fatos."
+        },
+        {
+          "explanation": "Os guaranis resistiram à remoção, e houve a Guerra Guaranítica, de 1754 a 1756.",
+          "isTrue": false,
+          "text": "Os guaranis aceitaram pacificamente deixar os Sete Povos."
+        },
+        {
+          "explanation": "Missões amazônicas, pecuária e ações oficiais também expandiram o território.",
+          "isTrue": true,
+          "text": "A expansão territorial não foi obra apenas dos bandeirantes."
+        },
+        {
+          "explanation": "Madri reconheceu uma ocupação construída ao longo de dois séculos de expedições e povoamento.",
+          "isTrue": false,
+          "text": "O Tratado de Madri criou o território brasileiro do nada."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

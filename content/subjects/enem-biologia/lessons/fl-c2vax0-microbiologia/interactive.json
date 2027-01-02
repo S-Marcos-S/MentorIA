@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "No RNA negativo, o genoma tem sentido invertido e exige a replicase trazida no capsídeo para gerar a cópia complementar legível. No RNA positivo, o genoma já é traduzido diretamente como mensageiro.",
+      "id": "int-1",
+      "options": [
+        "RNA positivo, pois seu genoma já funciona como RNA mensageiro.",
+        "RNA negativo, pois seu genoma invertido não pode ser traduzido diretamente.",
+        "Retrovírus, pois converte RNA em DNA pela transcriptase reversa.",
+        "Vírus de DNA, pois usa a replicase para formar o provírus."
+      ],
+      "prompt": "Um vírus de RNA de fita simples precisa trazer no capsídeo a enzima replicase para produzir um RNA complementar antes de sintetizar proteínas. Esse vírus é de que tipo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "camada externa que aumenta a adesão e dificulta a fagocitose",
+          "term": "Cápsula"
+        },
+        {
+          "meaning": "peptidoglicano que mantém a forma e auxilia o equilíbrio osmótico",
+          "term": "Parede celular"
+        },
+        {
+          "meaning": "DNA circular de genes acessórios, ligado à resistência a antibióticos",
+          "term": "Plasmídeo"
+        },
+        {
+          "meaning": "transferência de plasmídeo por ponte citoplasmática entre células",
+          "term": "Conjugação"
+        },
+        {
+          "meaning": "DNA bacteriano transportado de uma célula a outra por um vírus",
+          "term": "Transdução"
+        }
+      ],
+      "prompt": "Combine cada estrutura ou processo bacteriano com a descrição correspondente.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Quem fixa nitrogênio é o Rhizobium; as micorrizas ampliam a absorção de água e sais minerais e recebem glicose da planta.",
+          "isTrue": false,
+          "text": "As micorrizas fixam o nitrogênio atmosférico, convertendo-o em amônia."
+        },
+        {
+          "explanation": "Fungos são heterotróficos, têm parede de quitina e reserva de glicogênio, características que os aproximam dos animais.",
+          "isTrue": true,
+          "text": "Os fungos estão evolutivamente mais próximos dos animais do que das plantas."
+        },
+        {
+          "explanation": "O hospedeiro definitivo abriga a forma sexuada; a forma assexuada fica no hospedeiro intermediário.",
+          "isTrue": false,
+          "text": "O hospedeiro definitivo abriga a forma assexuada de reprodução do parasita."
+        },
+        {
+          "explanation": "Sem mitocôndrias, as bactérias abrigam as enzimas respiratórias na membrana celular.",
+          "isTrue": true,
+          "text": "A cadeia transportadora de elétrons das bactérias ocorre na membrana celular."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

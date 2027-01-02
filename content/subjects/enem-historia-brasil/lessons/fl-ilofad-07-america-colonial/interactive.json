@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Durante a União Ibérica, de 1580 a 1640, a expansão para o interior foi favorecida porque:",
+      "options": [
+        "Portugal anexou a Espanha e suas colônias",
+        "a mesma Coroa governava os dois impérios e Tordesilhas perdeu força prática",
+        "a Espanha pagou as bandeiras paulistas",
+        "o ouro de Minas já era explorado em larga escala"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com um só rei, a fiscalização do limite entre as Américas portuguesa e espanhola enfraqueceu."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada frente de expansão com seu motor econômico.",
+      "pairs": [
+        {
+          "term": "Sertão e São Francisco",
+          "meaning": "pecuária extensiva e currais"
+        },
+        {
+          "term": "Amazônia",
+          "meaning": "coleta das drogas do sertão"
+        },
+        {
+          "term": "Minas, Goiás e Mato Grosso",
+          "meaning": "mineração de ouro"
+        },
+        {
+          "term": "Litoral do Nordeste",
+          "meaning": "economia açucareira dos engenhos"
+        },
+        {
+          "term": "Interior paulista e sul",
+          "meaning": "bandeiras de apresamento e prospecção"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As bandeiras eram expedições oficiais financiadas pela Coroa.",
+          "isTrue": false,
+          "explanation": "Eram particulares, sobretudo paulistas; as oficiais eram as entradas."
+        },
+        {
+          "text": "O Tratado de Madri reconheceu, pelo uti possidetis, uma ocupação anterior do interior.",
+          "isTrue": true,
+          "explanation": "Cada Coroa ficaria com as terras que efetivamente ocupava."
+        },
+        {
+          "text": "O interior do continente estava vazio quando os colonos avançaram.",
+          "isTrue": false,
+          "explanation": "Povos indígenas ocupavam e defendiam essas terras havia séculos."
+        },
+        {
+          "text": "A pecuária ajudou a interiorizar a colônia pelo sertão e pelo São Francisco.",
+          "isTrue": true,
+          "explanation": "Currais avançaram em busca de pastagens extensas, fundando fazendas e vilas."
+        }
+      ]
+    }
+  ]
+}

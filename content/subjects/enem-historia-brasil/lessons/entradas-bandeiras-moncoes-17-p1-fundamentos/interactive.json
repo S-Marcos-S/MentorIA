@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Bandeiras eram expedições particulares, financiadas por colonos e associadas sobretudo a São Paulo; entradas eram oficiais.",
+      "id": "int-1",
+      "options": [
+        "Eram expedições oficiais da Coroa portuguesa",
+        "Eram expedições particulares, sobretudo de paulistas",
+        "Eram expedições fluviais de abastecimento de Cuiabá",
+        "Eram missões jesuíticas de catequese indígena"
+      ],
+      "prompt": "O que caracterizava as bandeiras?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "expedições oficiais da Coroa e de autoridades coloniais",
+          "term": "Entradas"
+        },
+        {
+          "meaning": "expedições particulares, sobretudo paulistas",
+          "term": "Bandeiras"
+        },
+        {
+          "meaning": "expedições fluviais de comércio e abastecimento das minas",
+          "term": "Monções"
+        },
+        {
+          "meaning": "captura de indígenas para escravização",
+          "term": "Apresamento"
+        },
+        {
+          "meaning": "busca de ouro, prata e pedras preciosas",
+          "term": "Prospecção"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As bandeiras ultrapassaram a linha de 1494 e ocuparam áreas que pelo tratado seriam espanholas.",
+          "isTrue": true,
+          "text": "As bandeiras avançaram além da linha do Tratado de Tordesilhas."
+        },
+        {
+          "explanation": "As monções eram fluviais, em canoas pelos rios, ligando São Paulo a Cuiabá.",
+          "isTrue": false,
+          "text": "As monções eram expedições terrestres pelo sertão."
+        },
+        {
+          "explanation": "As missões reuniam milhares de indígenas e eram alvo das bandeiras de apresamento.",
+          "isTrue": true,
+          "text": "As missões jesuíticas foram alvo das bandeiras de apresamento."
+        },
+        {
+          "explanation": "A expansão territorial foi em grande parte consequência da captura de indígenas e da busca de riquezas.",
+          "isTrue": false,
+          "text": "O objetivo principal das bandeiras era fundar cidades no interior."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
