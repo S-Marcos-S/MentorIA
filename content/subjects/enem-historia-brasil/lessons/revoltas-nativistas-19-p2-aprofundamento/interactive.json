@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os colonos queriam ampliar o acesso à mão de obra indígena, combatido pelos jesuítas dos aldeamentos.",
+      "id": "int-1",
+      "options": [
+        "Porque os jesuítas comandavam a Companhia de Comércio",
+        "Porque os jesuítas se opunham à escravização de indígenas",
+        "Porque os jesuítas defendiam a independência do Maranhão",
+        "Porque os jesuítas cobravam o quinto do ouro"
+      ],
+      "prompt": "Por que os revoltosos de Beckman expulsaram os jesuítas de São Luís?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "empresa monopolista criada em 1682, alvo da revolta de 1684",
+          "term": "Companhia de Comércio do Maranhão"
+        },
+        {
+          "meaning": "episódio de 1709 em que paulistas rendidos teriam sido mortos pelos emboabas",
+          "term": "Capão da Traição"
+        },
+        {
+          "meaning": "forma como os senhores de engenho de Olinda se apresentavam após a expulsão dos holandeses",
+          "term": "Nobreza da terra"
+        },
+        {
+          "meaning": "lotes de exploração do ouro disputados por paulistas e forasteiros",
+          "term": "Datas minerais"
+        },
+        {
+          "meaning": "símbolo da autonomia municipal de Recife, destruído pelos olindenses em 1710",
+          "term": "Pelourinho"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os líderes foram executados em 1685, mas a Companhia monopolista acabou extinta.",
+          "isTrue": true,
+          "text": "A Coroa extinguiu a Companhia de Comércio após a Revolta de Beckman."
+        },
+        {
+          "explanation": "Eram forasteiros, portugueses e colonos de outras capitanias, disputando o ouro por conta própria.",
+          "isTrue": false,
+          "text": "Os emboabas eram um exército oficial enviado por Portugal."
+        },
+        {
+          "explanation": "Após a guerra, a Coroa confirmou a autonomia recifense e Recife virou sede da capitania.",
+          "isTrue": true,
+          "text": "Recife se tornou sede administrativa de Pernambuco em 1712."
+        },
+        {
+          "explanation": "Mascates eram os comerciantes de Recife, apelidados pejorativamente pela aristocracia rural.",
+          "isTrue": false,
+          "text": "Os mascates eram os senhores de engenho de Olinda."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

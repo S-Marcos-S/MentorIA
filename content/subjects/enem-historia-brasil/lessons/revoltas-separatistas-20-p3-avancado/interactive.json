@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A imagem consagrada de Tiradentes, barbudo e de túnica, deve ser entendida como:",
+      "options": [
+        "retrato fiel produzido na época da execução",
+        "construção de memória do fim do século XIX, ligada à República",
+        "documento oficial da Coroa portuguesa de 1789",
+        "prova do programa abolicionista dos inconfidentes"
+      ],
+      "answerIndex": 1,
+      "explanation": "Não restaram retratos confiáveis da época; a figura de mártir serviu à memória republicana posterior a 1889."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada data com seu acontecimento.",
+      "pairs": [
+        {
+          "term": "1792",
+          "meaning": "execução de Tiradentes"
+        },
+        {
+          "term": "1799",
+          "meaning": "execução dos líderes baianos"
+        },
+        {
+          "term": "1804",
+          "meaning": "independência do Haiti"
+        },
+        {
+          "term": "1890",
+          "meaning": "criação do feriado de 21 de abril"
+        },
+        {
+          "term": "2023",
+          "meaning": "líderes baianos no Livro dos Heróis e Heroínas da Pátria"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os autos da devassa são fontes neutras e desinteressadas.",
+          "isTrue": false,
+          "explanation": "Foram produzidos pela repressão, com réus presos e delatores interessados."
+        },
+        {
+          "text": "A independência de 1822 realizou o projeto igualitário baiano.",
+          "isTrue": false,
+          "explanation": "Manteve monarquia e escravidão, sem realizar nenhum dos três projetos anteriores."
+        },
+        {
+          "text": "Os projetos separatistas eram regionais, sem Brasil unido como horizonte.",
+          "isTrue": true,
+          "explanation": "Falava-se em Minas, Bahia e Pernambuco, sem identidade nacional consolidada."
+        },
+        {
+          "text": "Liberdade política das elites implicava liberdade dos escravizados.",
+          "isTrue": false,
+          "explanation": "Projetos de elite defendiam república e livre comércio mantendo a escravidão."
+        }
+      ]
+    }
+  ]
+}

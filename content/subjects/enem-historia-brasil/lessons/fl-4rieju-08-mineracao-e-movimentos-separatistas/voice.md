@@ -1,48 +1,45 @@
-# Aula em Voz — Mineração e Movimentos Separatistas
-
-- Matéria: História do Brasil
-- Tema: Mineração e Movimentos Separatistas
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 20.1 - Revoltas Separatistas: Fundamentos
 
 ## Roteiro / transcrição
 
-O ciclo do ouro é a virada do Brasil colonial. No fim do século dezessete, bandeirantes encontram ouro em Minas Gerais, e em poucas décadas o centro da colônia sai do Nordeste açucareiro e vai para o interior. Cidades nascem, a população explode e Portugal passa a vigiar tudo.
+As revoltas separatistas do fim do século dezoito nasceram na parte mais rica da colônia, e não nas regiões esquecidas. Foi o ouro que criou cidades, elites endividadas e letrados, e foi a cobrança sobre esse ouro que transformou insatisfação em conspiração.
 
-E vigiar significa cobrar. O imposto principal era o quinto: vinte por cento de todo o ouro extraído ia para a Coroa. Como o contrabando do ouro em pó era enorme, criaram as Casas de Fundição, onde o ouro virava barra marcada. Circular com ouro em pó virou crime.
+No fim do século dezessete, bandeirantes paulistas encontraram ouro em Minas Gerais. Depois vieram jazidas em Goiás e Mato Grosso, e diamantes no Arraial do Tijuco. O eixo econômico saiu do Nordeste açucareiro e foi para o Centro-Sul.
 
-Antes disso já houve conflito. Na Guerra dos Emboabas, de 1707 a 1709, paulistas disputaram as minas com os forasteiros. E em 1720, a Revolta de Vila Rica, de Filipe dos Santos, protestou justamente contra as Casas de Fundição. Eram revoltas nativistas: contra medidas específicas, sem querer separar de Portugal.
+A ocupação avançou para o interior, vilas urbanas nasceram nas minas e, em mil setecentos e sessenta e três, a capital foi transferida para o Rio de Janeiro, porto de escoamento do metal e ponto de controle fiscal da Coroa.
 
-A sociedade que nasceu ali era diferente: urbana, com comerciantes, artesãos, padres, artistas. Mas atenção: a base de tudo era a escravidão. A maioria da população de Minas era negra e mestiça, e foi o trabalho escravizado que extraiu o ouro e os diamantes do Tijuco.
+A máquina fiscal era pesada. O quinto retirava vinte por cento de todo o ouro extraído. Desde mil setecentos e cinquenta, exigia-se uma cota anual de cem arrobas, mesmo quando a produção já caía.
 
-E para onde ia esse ouro? Quase todo para a Europa. Portugal comprava manufaturados da Inglaterra, e o ouro brasileiro acabava financiando a industrialização inglesa. Dentro da colônia, o abastecimento das minas integrou regiões: gado do Sul, alimentos do sertão, tropeiros pelos caminhos do ouro.
+Se a cota não fosse atingida, a Coroa poderia decretar a derrama: a cobrança forçada de todos os impostos atrasados de uma só vez. Para proprietários endividados, essa ameaça significava ruína imediata.
 
-O problema veio na segunda metade do século: o ouro de rio foi acabando, a produção caiu, mas a Coroa manteve a exigência de cem arrobas anuais de quinto. Se não atingisse a cota, vinha a derrama, a cobrança forçada de todos os atrasados de uma só vez.
+As Casas de Fundição derretiam o ouro em barras, retiravam o quinto e marcavam o metal com o timbre real. A ideia era combater o contrabando do ouro em pó, cuja circulação era proibida.
 
-É aí que surge a Inconfidência Mineira, em 1789. Proprietários endividados, militares e poetas como Tomás Antônio Gonzaga planejaram proclamar uma república em Minas no dia da derrama. Ideias iluministas e o exemplo dos Estados Unidos inspiravam o grupo.
+A sociedade das minas era urbana e diversificada. Havia potentados, comerciantes, artesãos e padres, e uma imensa base de pessoas escravizadas e libertas, de maioria negra e mestiça. Dessa sociedade nasceu o barroco mineiro, com artistas como Aleijadinho e Mestre Ataíde.
 
-Mas com um limite importante: era um movimento de elite. Não previa o fim da escravidão, e o povo era visto com desconfiança. Denunciados por Joaquim Silvério dos Reis, os conjurados foram presos antes de agir. Tiradentes, o de menor posição social, foi enforcado em 1792.
+Mas nem toda revolta era separatista. A Guerra dos Emboabas disputou a posse das minas entre paulistas e forasteiros. A Revolta de Vila Rica, em mil setecentos e vinte, protestou contra as Casas de Fundição. Eram revoltas nativistas, sem projeto de separação.
 
-Quase dez anos depois, a Conjuração Baiana, de 1798, foi bem diferente. Em Salvador, alfaiates, soldados e negros livres e escravizados defenderam independência, república, fim da escravidão e igualdade. Influência direta da Revolução Francesa e da revolta do Haiti.
+O salto separatista veio com a crise. As jazidas se esgotavam, a cota continuava sendo exigida e a derrama ameaçava a elite mineira, enquanto ideias iluministas e o exemplo dos Estados Unidos circulavam entre os letrados.
 
-Essa comparação é a favorita das provas: Minas, elite e manutenção da escravidão; Bahia, base popular e abolicionismo. Os dois movimentos foram reprimidos, mas revelam projetos de país completamente distintos já no século dezoito.
+Em mil setecentos e oitenta e nove, proprietários, militares, padres e intelectuais planejaram a Inconfidência Mineira: uma república em Minas Gerais, com liberdade de comércio, mas sem abolir a escravidão. Era um projeto de elite.
 
-Outro ponto que cai muito é a cultura. O barroco mineiro, de Aleijadinho e Mestre Ataíde, mostra artistas negros e pardos produzindo a arte das igrejas de uma sociedade escravista. É a contradição da época resumida numa imagem.
+O plano foi denunciado por Joaquim Silvério dos Reis, em troca do perdão de suas dívidas. Os conjurados foram presos, a maioria foi degredada e Tiradentes foi enforcado e esquartejado em mil setecentos e noventa e dois.
 
-E a capital mudou por causa do ouro: em 1763, saiu de Salvador para o Rio de Janeiro, perto das minas e do porto de escoamento. O mapa político da colônia foi redesenhado pela mineração.
+Nove anos depois, Salvador apresentou outro projeto. Na Conjuração Baiana, de mil setecentos e noventa e oito, alfaiates, soldados, negros livres e escravizados defenderam independência, república, fim da escravidão e igualdade entre as pessoas.
 
-Pegadinha clássica: dizer que o ouro enriqueceu o Brasil. A riqueza escoou, pagou importações e não gerou indústria na colônia. Quando as jazidas esgotaram, sobraram cidades empobrecidas e uma elite endividada e revoltada.
+As influências também eram outras: a Revolução Francesa e a revolta de escravizados no Haiti. Boletins manuscritos espalharam essas ideias pela cidade, até a conspiração ser descoberta e reprimida, com quatro líderes populares executados.
 
-Outra pegadinha é confundir revolta nativista com movimento separatista. Emboabas e Vila Rica contestavam medidas pontuais. Inconfidência e Conjuração Baiana queriam romper com Portugal. Essa diferença de objetivo é o coração da questão.
+Repare no contraste que organiza o tema. Em Minas, quem conspirava vivia da escravidão e não propôs aboli-la. Na Bahia, quem conspirava sofria a escravidão e a discriminação, e colocou a igualdade no centro do programa.
 
-Resumindo o mecanismo: o ouro interiorizou e urbanizou a colônia, o fisco apertou, a produção caiu e a cobrança não caiu junto. Crise econômica virou crise política, e nasceram os primeiros projetos de separação.
+Nenhum dos dois movimentos pretendia a independência de todo o Brasil, porque ainda não havia uma identidade nacional consolidada. Falava-se em Minas e na Bahia. E nenhum dos dois chegou a tomar o poder.
 
-E esses projetos já mostravam a disputa que atravessaria o Brasil: independência para manter privilégios ou independência para mudar a sociedade. Guardar isso ajuda a entender tudo o que vem depois, de 1822 em diante.
+Guarde a sequência: ouro e fiscalização criam a crise; a derrama ameaça a elite mineira em mil setecentos e oitenta e nove; a igualdade mobiliza o povo baiano em mil setecentos e noventa e oito.
 
-Para fechar, a linha do tempo essencial: descobertas no fim do século dezessete, Emboabas, Vila Rica em 1720, diamantes no Tijuco, capital no Rio em 1763, Inconfidência em 1789 e Conjuração Baiana em 1798.
+Por isso, diante de qualquer texto de época, pergunte quem fala e o que pede. Se pede república sem tocar na escravidão, é Minas. Se pede igualdade e fim da escravidão, é a Bahia. Essa pergunta simples resolve a maior parte das questões do tema.
 
-Com essa sequência e a comparação entre os dois movimentos separatistas, você resolve a maior parte das questões do tema. O resto é interpretar o texto ou a imagem que a prova apresentar.
+Repare ainda no destino do ouro. Grande parte do metal pagava manufaturados ingleses importados por Portugal, no contexto do Tratado de Methuen. O ouro brasileiro financiou a industrialização da Inglaterra, sem gerar indústria na colônia que o produzia.
 
-Vale lembrar também o papel do contrabando nessa história. Ouro em pó escondido em santos ocos, os famosos santos do pau oco, mostra como a fiscalização era burlada e como a Coroa respondia apertando ainda mais o controle sobre as vilas.
+Isso ajuda a entender o ressentimento mineiro. A região que sustentava as finanças do império via a riqueza sair, as jazidas secarem e a cobrança continuar igual. A crise não era só econômica: era uma crise de legitimidade do domínio português.
 
-E esse aperto constante ajuda a explicar por que até quem lucrava com o sistema, como os grandes proprietários mineiros, passou a conspirar contra ele. Quando o imposto ameaça o patrimônio da elite, a lealdade à metrópole racha.
+Também vale guardar os nomes dos dois desfechos. Em Minas, a delação de Silvério dos Reis e a execução de Tiradentes em mil setecentos e noventa e dois. Na Bahia, os boletins de agosto de mil setecentos e noventa e oito e a execução de quatro líderes populares no ano seguinte.
+
+Com esses marcos, o tema fica organizado: primeiro a riqueza do ouro, depois a fiscalização, em seguida a crise, e por fim dois projetos de separação com bases sociais opostas. É essa oposição que as questões mais exploram.

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A derrama, cuja ameaça precipitou a Inconfidência Mineira, era:",
+      "options": [
+        "a abolição da escravidão nas lavras de Minas Gerais",
+        "a cobrança forçada de todos os impostos atrasados, quando a cota de 100 arrobas não era atingida",
+        "a transferência da capital de volta para Salvador",
+        "a proibição definitiva da mineração na colônia"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com a queda da produção, a cota anual do quinto não era cumprida e a Coroa podia cobrar todos os atrasados de uma só vez."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada data com seu acontecimento.",
+      "pairs": [
+        {
+          "term": "1720",
+          "meaning": "Revolta de Vila Rica contra as Casas de Fundição"
+        },
+        {
+          "term": "1763",
+          "meaning": "capital transferida para o Rio de Janeiro"
+        },
+        {
+          "term": "1789",
+          "meaning": "Inconfidência Mineira"
+        },
+        {
+          "term": "1792",
+          "meaning": "execução de Tiradentes"
+        },
+        {
+          "term": "1798",
+          "meaning": "Conjuração Baiana"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Inconfidência Mineira defendia o fim imediato da escravidão.",
+          "isTrue": false,
+          "explanation": "Era um projeto de elite proprietária: república em Minas sem abolir a escravidão."
+        },
+        {
+          "text": "A Conjuração Baiana defendeu independência, república, fim da escravidão e igualdade.",
+          "isTrue": true,
+          "explanation": "Sua base popular, de artesãos, soldados e negros, colocou abolição e igualdade no programa."
+        },
+        {
+          "text": "A Guerra dos Emboabas foi um movimento separatista.",
+          "isTrue": false,
+          "explanation": "Foi uma disputa pela posse das minas, revolta nativista sem projeto de separação de Portugal."
+        },
+        {
+          "text": "Os projetos de 1789 e 1798 eram regionais, mineiro e baiano.",
+          "isTrue": true,
+          "explanation": "Ainda não havia identidade nacional consolidada nem plano de Brasil unido."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Cianobactérias são procariontes unicelulares autótrofas fotossintetizantes do reino Monera e colonizam ambientes estéreis. Protozoários, algas verdes e fungos são eucariontes, com núcleo delimitado por membrana.",
+      "id": "int-1",
+      "options": [
+        "Às cianobactérias, procariontes autótrofas do reino Monera.",
+        "Aos protozoários, eucariontes heterótrofos do reino Protista.",
+        "Às algas verdes, eucariontes pluricelulares do reino Plantae.",
+        "Aos fungos unicelulares, eucariontes heterótrofos do reino Fungi."
+      ],
+      "prompt": "Um organismo unicelular, sem núcleo delimitado por membrana, capaz de fotossíntese e de colonizar ambientes estéreis pertence a que grupo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "estruturas associadas à motilidade da bactéria",
+          "term": "Flagelos"
+        },
+        {
+          "meaning": "estruturas curtas e finas de adesão e troca de material genético",
+          "term": "Fímbrias"
+        },
+        {
+          "meaning": "estrutura externa à parede, ligada à virulência e à dificuldade de fagocitose",
+          "term": "Cápsula"
+        },
+        {
+          "meaning": "moléculas extracromossômicas de DNA que conferem vantagens",
+          "term": "Plasmídeos"
+        },
+        {
+          "meaning": "região do citoplasma onde se localiza o DNA circular",
+          "term": "Nucleoide"
+        }
+      ],
+      "prompt": "Combine cada estrutura bacteriana com a função correspondente.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Nem todas as bactérias apresentam cápsula; quando presente, ela fica externamente à parede e está ligada à virulência.",
+          "isTrue": false,
+          "text": "Todas as bactérias apresentam cápsula bacteriana."
+        },
+        {
+          "explanation": "Sífilis e gonorreia são bacterioses, combatidas com antibióticos, e não doenças causadas por vírus.",
+          "isTrue": true,
+          "text": "Sífilis e gonorreia são doenças bacterianas, e não virais."
+        },
+        {
+          "explanation": "A leptospirose é a bacteriose transmitida pela urina do rato, sobretudo em enchentes.",
+          "isTrue": true,
+          "text": "A leptospirose pode ser transmitida pela urina do rato."
+        },
+        {
+          "explanation": "Absorver fragmentos livres é a transformação; na transdução, o DNA é transferido de uma bactéria para outra por um vírus.",
+          "isTrue": false,
+          "text": "Na transdução, o DNA bacteriano é absorvido em fragmentos livres do meio."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

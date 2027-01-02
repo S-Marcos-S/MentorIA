@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os participantes não se viam como parte de um mesmo movimento nacional; o conceito organiza o estudo, mas não deve projetar ideias posteriores.",
+      "id": "int-1",
+      "options": [
+        "Porque os revoltosos usavam esse nome para si mesmos",
+        "Porque é um rótulo posterior que pode gerar anacronismo",
+        "Porque todos os revoltosos nasceram em Portugal",
+        "Porque os movimentos defendiam uma nação brasileira"
+      ],
+      "prompt": "Por que o termo nativista exige cuidado historiográfico?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "tentativa paulista de aclamar um rei local em 1641, recusada pelo próprio Amador Bueno",
+          "term": "Aclamação de Amador Bueno"
+        },
+        {
+          "meaning": "levante no Rio de Janeiro, em 1660, contra impostos e a proibição da aguardente local",
+          "term": "Revolta da Cachaça"
+        },
+        {
+          "meaning": "governador que fingiu aceitar as exigências de Vila Rica e depois reprimiu o levante",
+          "term": "Conde de Assumar"
+        },
+        {
+          "meaning": "erro de atribuir a uma época ideias e identidades de outra, como consciência nacional no século XVII",
+          "term": "Anacronismo"
+        },
+        {
+          "meaning": "castigo público e violento destinado a servir de advertência, como o esquartejamento de Filipe dos Santos",
+          "term": "Punição exemplar"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O caso mostra que a oposição simples entre nascidos na terra e reinóis não explica todos os episódios.",
+          "isTrue": true,
+          "text": "Filipe dos Santos era português de nascimento."
+        },
+        {
+          "explanation": "Eles pediram o fim das Casas de Fundição garantindo pagamento anual ao rei, sem propor separação.",
+          "isTrue": false,
+          "text": "Os revoltosos de Vila Rica propuseram a independência das Minas."
+        },
+        {
+          "explanation": "A reorganização administrativa reforçou o controle direto da Coroa sobre a região do ouro.",
+          "isTrue": true,
+          "text": "A capitania de Minas Gerais foi separada da de São Paulo em 1720."
+        },
+        {
+          "explanation": "A Conjuração Baiana, de 1798, defendia independência, república e abolição da escravidão.",
+          "isTrue": false,
+          "text": "A Conjuração Baiana manteve a escravidão como as revoltas nativistas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "As revoltas nativistas contestavam monopólios, impostos ou disputas locais, mantendo a lealdade ao rei e a escravidão.",
+      "id": "int-1",
+      "options": [
+        "Ela propunha separar o Brasil de Portugal",
+        "Ela contestava medidas específicas sem romper com a Coroa",
+        "Ela defendia a abolição da escravidão",
+        "Ela era orientada pelo Iluminismo"
+      ],
+      "prompt": "O que caracteriza uma revolta nativista no Brasil colonial?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "nascidos na terra, em oposição aos reinóis",
+          "term": "Mazombos"
+        },
+        {
+          "meaning": "nascidos em Portugal, que ocupavam cargos e posições no comércio",
+          "term": "Reinóis"
+        },
+        {
+          "meaning": "arranjo pelo qual a colônia fornecia produtos à metrópole e comprava por meio dela",
+          "term": "Pacto colonial"
+        },
+        {
+          "meaning": "apelido pejorativo dos comerciantes de Recife",
+          "term": "Mascates"
+        },
+        {
+          "meaning": "forasteiros que disputaram as jazidas de ouro com os paulistas",
+          "term": "Emboabas"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Beckman eclodiu em São Luís, em 1684, contra o monopólio da Companhia de Comércio.",
+          "isTrue": true,
+          "text": "A Revolta de Beckman ocorreu no Maranhão, em 1684."
+        },
+        {
+          "explanation": "Nenhuma delas propôs a separação; contestavam medidas específicas dentro do Império português.",
+          "isTrue": false,
+          "text": "As revoltas nativistas defendiam a independência do Brasil."
+        },
+        {
+          "explanation": "Senhores de engenho de Olinda enfrentaram comerciantes de Recife entre 1710 e 1711.",
+          "isTrue": true,
+          "text": "A Guerra dos Mascates opôs Olinda e Recife, em Pernambuco."
+        },
+        {
+          "explanation": "Vila Rica contestou as Casas de Fundição e o controle fiscal, sem questionar a escravidão.",
+          "isTrue": false,
+          "text": "A Revolta de Vila Rica aboliu a escravidão nas Minas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

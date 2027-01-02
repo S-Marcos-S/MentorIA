@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O medo do haitianismo ajuda a explicar:",
+      "options": [
+        "o apoio das elites à abolição imediata da escravidão",
+        "o silêncio mineiro sobre a abolição e a rapidez da repressão na Bahia",
+        "o fim dos impostos coloniais no Brasil",
+        "a transferência da capital para Salvador"
+      ],
+      "answerIndex": 1,
+      "explanation": "O exemplo do Haiti inspirava os de baixo e assustava os proprietários, limitando projetos de elite e acelerando a repressão."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada data com seu acontecimento.",
+      "pairs": [
+        {
+          "term": "1789",
+          "meaning": "conspiração de elite em Minas Gerais"
+        },
+        {
+          "term": "12 de agosto de 1798",
+          "meaning": "boletins afixados em Salvador"
+        },
+        {
+          "term": "1799",
+          "meaning": "execução de quatro líderes baianos"
+        },
+        {
+          "term": "6 de março de 1817",
+          "meaning": "revoltosos tomam Recife"
+        },
+        {
+          "term": "1817",
+          "meaning": "separação de Alagoas como punição a Pernambuco"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Muitos inconfidentes eram devedores da Fazenda Real.",
+          "isTrue": true,
+          "explanation": "A conspiração também respondia a interesses materiais de uma elite endividada."
+        },
+        {
+          "text": "A Revolução Pernambucana aboliu a escravidão em 1817.",
+          "isTrue": false,
+          "explanation": "Proclamou república e liberdades de imprensa e religião, mas manteve a escravidão."
+        },
+        {
+          "text": "A repressão puniu com mais rigor os réus populares negros e pardos.",
+          "isTrue": true,
+          "explanation": "Na Bahia os executados foram líderes populares; em Minas, os ricos foram degredados."
+        },
+        {
+          "text": "Minas, Bahia e Pernambuco seguiam um plano nacional coordenado.",
+          "isTrue": false,
+          "explanation": "Eram projetos regionais distintos, unidos pela crise do sistema colonial."
+        }
+      ]
+    }
+  ]
+}
