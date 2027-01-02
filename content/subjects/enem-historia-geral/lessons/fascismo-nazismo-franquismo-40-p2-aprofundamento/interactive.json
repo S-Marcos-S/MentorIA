@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "As corporações subordinavam patrões e trabalhadores ao Estado; sindicatos independentes foram extintos e as greves, proibidas.",
+      "id": "int-1",
+      "options": [
+        "reunir patrões e trabalhadores em corporações do Estado, proibindo greves e sindicatos livres",
+        "fortalecer sindicatos independentes contra o Estado",
+        "abolir a propriedade privada das fábricas",
+        "instituir eleições livres nas empresas"
+      ],
+      "prompt": "O corporativismo fascista italiano consistia em:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "normas de 1935 que retiraram a cidadania dos judeus alemães",
+          "term": "Leis de Nuremberg"
+        },
+        {
+          "meaning": "polícia secreta do Estado nazista que vigiava e prendia opositores",
+          "term": "Gestapo"
+        },
+        {
+          "meaning": "anexação da Áustria pela Alemanha em 1938",
+          "term": "Anschluss"
+        },
+        {
+          "meaning": "cidade basca bombardeada por aviões alemães em 1937",
+          "term": "Guernica"
+        },
+        {
+          "meaning": "organização que enquadrava crianças e adolescentes alemães",
+          "term": "Juventude Hitlerista"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Empresas privadas continuaram atuando e lucraram com o rearmamento, subordinadas aos objetivos do regime.",
+          "isTrue": false,
+          "text": "O nazismo aboliu a propriedade privada e instaurou uma economia socialista."
+        },
+        {
+          "explanation": "As Leis de Nuremberg são de 1935 e a Noite dos Cristais ocorreu em 1938.",
+          "isTrue": true,
+          "text": "A perseguição legal aos judeus na Alemanha começou antes da Segunda Guerra Mundial."
+        },
+        {
+          "explanation": "Franco recebeu apoio alemão e italiano na guerra civil, mas manteve a Espanha fora do conflito mundial.",
+          "isTrue": false,
+          "text": "A Espanha franquista lutou na Segunda Guerra Mundial como aliada formal do Eixo."
+        },
+        {
+          "explanation": "Após Etiópia, Renânia, Áustria e Sudetes, a invasão da Polônia desencadeou a guerra em setembro de 1939.",
+          "isTrue": true,
+          "text": "A invasão da Polônia em 1939 deu início à Segunda Guerra Mundial."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

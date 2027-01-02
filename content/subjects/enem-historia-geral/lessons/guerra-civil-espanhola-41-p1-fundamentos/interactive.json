@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Frente Popular, de republicanos de esquerda, socialistas e comunistas, venceu em fevereiro de 1936.",
+      "id": "int-1",
+      "options": [
+        "A Falange Espanhola",
+        "A Frente Popular",
+        "O Pacto de Varsóvia",
+        "As Brigadas Internacionais"
+      ],
+      "prompt": "Qual aliança venceu as eleições espanholas de fevereiro de 1936?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "regime proclamado em 1931 após a saída do rei",
+          "term": "Segunda República"
+        },
+        {
+          "meaning": "aliança vencedora das eleições de fevereiro de 1936",
+          "term": "Frente Popular"
+        },
+        {
+          "meaning": "movimento fascista espanhol fundado em 1933",
+          "term": "Falange"
+        },
+        {
+          "meaning": "defensores do governo da República durante a guerra",
+          "term": "Republicanos"
+        },
+        {
+          "meaning": "militares rebeldes e aliados que seguiram Franco",
+          "term": "Nacionalistas"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O levante fracassou nessas cidades, e por isso virou guerra prolongada.",
+          "isTrue": false,
+          "text": "O levante de julho de 1936 tomou Madri e Barcelona de imediato."
+        },
+        {
+          "explanation": "O voto das mulheres foi uma das novidades da Constituição de 1931.",
+          "isTrue": true,
+          "text": "A Constituição republicana de 1931 estabeleceu o voto feminino."
+        },
+        {
+          "explanation": "Ambos reuniam grupos diversos, com divergências importantes.",
+          "isTrue": false,
+          "text": "Os dois campos da guerra eram internamente homogêneos."
+        },
+        {
+          "explanation": "Ele foi reconhecido como chefe do governo nacionalista naquele mês.",
+          "isTrue": true,
+          "text": "Franco tornou-se chefe dos nacionalistas em outubro de 1936."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

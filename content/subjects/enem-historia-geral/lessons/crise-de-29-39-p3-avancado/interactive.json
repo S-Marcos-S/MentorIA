@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O New Deal combinou obras públicas, regulação financeira e reformas sociais a partir de 1933.",
+      "id": "int-1",
+      "options": [
+        "A nacionalização completa da indústria",
+        "Obras públicas, regulação financeira e reformas sociais",
+        "O retorno à intervenção mínima do Estado",
+        "O fim do mercado de ações"
+      ],
+      "prompt": "O que caracterizou o New Deal de Roosevelt?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "seguro federal de depósitos bancários criado em 1933",
+          "term": "FDIC"
+        },
+        {
+          "meaning": "lei de 1935 que criou aposentadoria e seguro-desemprego",
+          "term": "Seguridade Social"
+        },
+        {
+          "meaning": "defesa do gasto público para sustentar emprego em recessões",
+          "term": "Keynesianismo"
+        },
+        {
+          "meaning": "destruição de estoques para sustentar o preço do café",
+          "term": "Queima do café"
+        },
+        {
+          "meaning": "produção interna de bens antes importados",
+          "term": "Substituição de importações"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O desemprego seguiu alto nos anos 1930 e a recuperação plena veio com a guerra.",
+          "isTrue": false,
+          "text": "O New Deal eliminou o desemprego em poucos anos."
+        },
+        {
+          "explanation": "A Teoria Geral de Keynes foi publicada em 1936, após o início do New Deal.",
+          "isTrue": true,
+          "text": "A obra mais famosa de Keynes é posterior ao início do New Deal."
+        },
+        {
+          "explanation": "Destruir estoques reduzia a oferta para tentar sustentar o preço do café.",
+          "isTrue": true,
+          "text": "A queima do café buscava sustentar preços reduzindo a oferta."
+        },
+        {
+          "explanation": "É capitalismo com regulação e proteção social amplas, não ausência de mercado.",
+          "isTrue": false,
+          "text": "O Estado de bem-estar social significa o fim do mercado."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

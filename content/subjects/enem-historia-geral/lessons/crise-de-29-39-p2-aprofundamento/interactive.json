@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A tarifa Smoot-Hawley elevou impostos de importação e provocou respostas protecionistas.",
+      "id": "int-1",
+      "options": [
+        "Ampliar empréstimos à Europa",
+        "Criar uma moeda única mundial",
+        "Elevar fortemente as tarifas sobre importações",
+        "Reduzir o desemprego europeu"
+      ],
+      "prompt": "Qual foi o efeito imediato da tarifa Smoot-Hawley, de 1930?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sistema de moeda com valor fixo em ouro",
+          "term": "Padrão-ouro"
+        },
+        {
+          "meaning": "defesa do mercado interno com tarifas altas",
+          "term": "Protecionismo"
+        },
+        {
+          "meaning": "dívidas reais mais pesadas quando preços caem",
+          "term": "Deflação de dívidas"
+        },
+        {
+          "meaning": "seca e tempestades de poeira nas planícies dos Estados Unidos",
+          "term": "Dust Bowl"
+        },
+        {
+          "meaning": "corte de empréstimos norte-americanos ao exterior",
+          "term": "Retração do crédito"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As tarifas encolheram o comércio mundial e agravaram a depressão.",
+          "isTrue": false,
+          "text": "O protecionismo dos anos 1930 resolveu a crise ao proteger cada país."
+        },
+        {
+          "explanation": "Defender reservas de ouro impedia expandir moeda e crédito contra o desemprego.",
+          "isTrue": true,
+          "text": "O padrão-ouro limitou políticas de estímulo durante a depressão."
+        },
+        {
+          "explanation": "A crise ampliou o apoio nazista, mas somou-se a causas políticas e ideológicas anteriores.",
+          "isTrue": false,
+          "text": "A depressão foi a causa única da ascensão do nazismo."
+        },
+        {
+          "explanation": "Preços de café, açúcar, cobre e estanho despencaram com a queda da demanda mundial.",
+          "isTrue": true,
+          "text": "Exportadores latino-americanos foram duramente atingidos pela depressão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

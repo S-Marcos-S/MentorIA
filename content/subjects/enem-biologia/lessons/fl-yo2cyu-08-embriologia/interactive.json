@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Muito vitelo ocupando quase todo o ovo caracteriza o ovo telolécito, ou megalécito. Como os sulcos de clivagem não atravessam a massa de vitelo, a segmentação é meroblástica, parcial, e discoidal, restrita ao blastodisco. Holoblástica seria a divisão total do zigoto, típica de ovos com pouco ou intermediário vitelo.",
+      "id": "int-1",
+      "options": [
+        "isolécito e holoblástica igual.",
+        "heterolécito e holoblástica desigual.",
+        "telolécito e meroblástica discoidal.",
+        "centrolécito e meroblástica superficial.",
+        "telolécito e holoblástica desigual."
+      ],
+      "prompt": "Um ovo de galinha tem uma grande massa de vitelo e o embrião se forma apenas num pequeno disco de células sobre essa massa. Esse ovo e sua segmentação são, respectivamente:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "envolve e mobiliza o vitelo para nutrir o embrião",
+          "term": "Saco vitelínico"
+        },
+        {
+          "meaning": "forma a bolsa com líquido que protege contra choques e dessecação",
+          "term": "Âmnio"
+        },
+        {
+          "meaning": "envolve o embrião e os anexos, em contato com a casca",
+          "term": "Cório"
+        },
+        {
+          "meaning": "abriga as excretas nitrogenadas e faz trocas gasosas com o cório",
+          "term": "Alantoide"
+        },
+        {
+          "meaning": "realiza trocas entre mãe e embrião nos mamíferos placentários",
+          "term": "Placenta"
+        }
+      ],
+      "prompt": "Combine cada anexo embrionário com sua função principal.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "São os destinos clássicos dos folhetos: ectoderme para sistema nervoso e epiderme; mesoderme para notocorda, somitos, músculos e ossos; endoderme para o revestimento do tubo digestório e do sistema respiratório.",
+          "isTrue": true,
+          "text": "A ectoderme origina o sistema nervoso e a epiderme, e a mesoderme origina a notocorda e os somitos."
+        },
+        {
+          "explanation": "O hCG é produzido pelo cório e mantém o corpo lúteo ativo. Quem penetra na mucosa uterina durante a nidação é o sinciciotrofoblasto, derivado do trofoblasto.",
+          "isTrue": false,
+          "text": "Quem produz o hCG no início da gravidez é o corpo lúteo, e seu papel é penetrar no endométrio durante a nidação."
+        },
+        {
+          "explanation": "A dilatação do colo e da vagina permite a passagem do bebê, e as contrações rítmicas da musculatura uterina empurram o feto para fora do útero.",
+          "isTrue": true,
+          "text": "No parto humano, o colo do útero e a vagina dilatam, enquanto a musculatura uterina contrai ritmicamente."
+        },
+        {
+          "explanation": "É o contrário: o saco vitelínico envolve e mobiliza o vitelo para a nutrição, e o alantoide abriga as excretas nitrogenadas, além de participar das trocas gasosas junto com o cório.",
+          "isTrue": false,
+          "text": "O alantoide nutre o embrião mobilizando o vitelo, e o saco vitelínico abriga as excretas nitrogenadas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

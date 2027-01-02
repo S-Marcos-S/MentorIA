@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O último comunicado nacionalista, de 1º de abril de 1939, anunciou a vitória total.",
+      "id": "int-1",
+      "options": [
+        "17 de julho de 1936",
+        "26 de abril de 1937",
+        "1º de abril de 1939",
+        "20 de novembro de 1975"
+      ],
+      "prompt": "Em que data foi anunciado o fim da Guerra Civil Espanhola?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fuga de republicanos para a França no início de 1939",
+          "term": "Retirada"
+        },
+        {
+          "meaning": "ditadura de Franco, de 1939 até sua morte em 1975",
+          "term": "Franquismo"
+        },
+        {
+          "meaning": "encontro de Franco com Hitler em 1940, sem aliança militar",
+          "term": "Hendaye"
+        },
+        {
+          "meaning": "voluntários espanhóis que lutaram ao lado da Alemanha",
+          "term": "Divisão Azul"
+        },
+        {
+          "meaning": "passagem da ditadura à democracia após 1975",
+          "term": "Transição espanhola"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela foi não beligerante, embora colaborasse com a Alemanha.",
+          "isTrue": false,
+          "text": "A Espanha declarou guerra aos Aliados ao lado do Eixo."
+        },
+        {
+          "explanation": "O regime durou de 1939 até novembro de 1975.",
+          "isTrue": true,
+          "text": "A ditadura franquista terminou com a morte de Franco, em 1975."
+        },
+        {
+          "explanation": "Franco exigiu rendição incondicional, e venceu em 1939.",
+          "isTrue": false,
+          "text": "A guerra civil terminou com um acordo negociado entre os lados."
+        },
+        {
+          "explanation": "O painel voltou em 1981, após a morte de Franco.",
+          "isTrue": true,
+          "text": "Guernica retornou à Espanha apenas no período democrático."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

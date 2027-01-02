@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Arendt tratou o totalitarismo como regime que pretende controlar inclusive pensamento e vida privada, com ideologia e terror.",
+      "id": "int-1",
+      "options": [
+        "buscar controlar todas as esferas da vida por ideologia oficial e terror",
+        "limitar o poder do Estado por constituições rígidas",
+        "tolerar oposição organizada e imprensa livre",
+        "separar completamente política e vida social"
+      ],
+      "prompt": "Para Hannah Arendt, o totalitarismo se caracteriza por:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "processos que responsabilizaram líderes nazistas por crimes de guerra e contra a humanidade",
+          "term": "Julgamentos de Nuremberg"
+        },
+        {
+          "meaning": "passagem negociada da ditadura à democracia entre 1975 e 1978",
+          "term": "Transição espanhola"
+        },
+        {
+          "meaning": "movimento brasileiro dos anos 1930 inspirado em símbolos do fascismo europeu",
+          "term": "Ação Integralista Brasileira"
+        },
+        {
+          "meaning": "historiador que destacou nacionalismo, violência e colaboração das elites no fascismo",
+          "term": "Robert Paxton"
+        },
+        {
+          "meaning": "contexto que valorizou o anticomunismo de Franco para o bloco ocidental",
+          "term": "Guerra Fria"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Fascismo refere-se a características específicas, como ultranacionalismo, culto ao líder e promessa de renascimento nacional.",
+          "isTrue": false,
+          "text": "Todo regime autoritário pode ser chamado de fascista sem exame do caso concreto."
+        },
+        {
+          "explanation": "Franco afastou símbolos do Eixo, firmou acordos com os Estados Unidos em 1953 e a Espanha ingressou na ONU em 1955.",
+          "isTrue": true,
+          "text": "O franquismo se adaptou após 1945 e foi aceito no bloco ocidental durante a Guerra Fria."
+        },
+        {
+          "explanation": "A transição foi negociada, sem julgamentos amplos, o que alimenta debates sobre memória até hoje.",
+          "isTrue": false,
+          "text": "A transição espanhola foi uma revolução que julgou todos os responsáveis pela repressão."
+        },
+        {
+          "explanation": "O extermínio resultou de decisões de Estado executadas por instituições e pessoas em toda a Europa ocupada.",
+          "isTrue": true,
+          "text": "O Holocausto envolveu Estado, burocracia e colaboradores em vários países."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A crise econômica destruiu empregos e poupanças e enfraqueceu a democracia de Weimar, ampliando o voto nazista até a nomeação de Hitler em 1933.",
+      "id": "int-1",
+      "options": [
+        "A Crise de 1929, com desemprego e perda de confiança na República de Weimar",
+        "A vitória alemã na Primeira Guerra Mundial",
+        "O apoio da União Soviética a Hitler",
+        "A Marcha sobre Roma, em 1922"
+      ],
+      "prompt": "Qual fator foi decisivo para o crescimento eleitoral do Partido Nazista na Alemanha?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "pressão fascista em 1922 que levou o rei a convidar Mussolini a governar",
+          "term": "Marcha sobre Roma"
+        },
+        {
+          "meaning": "democracia alemã associada à humilhação do Tratado de Versalhes",
+          "term": "República de Weimar"
+        },
+        {
+          "meaning": "título de Mussolini como condutor do regime fascista italiano",
+          "term": "Duce"
+        },
+        {
+          "meaning": "título adotado por Hitler ao acumular os cargos de chanceler e presidente",
+          "term": "Führer"
+        },
+        {
+          "meaning": "partido único do regime franquista na Espanha",
+          "term": "Falange"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Eles compartilharam mecanismos de controle, mas diferiram em ideologia: Estado na Itália, raça na Alemanha e tradição católica na Espanha.",
+          "isTrue": false,
+          "text": "Fascismo, nazismo e franquismo foram regimes idênticos."
+        },
+        {
+          "explanation": "Hitler foi nomeado chanceler em janeiro de 1933, com apoio de setores conservadores, e depois destruiu a democracia por dentro.",
+          "isTrue": true,
+          "text": "Hitler foi nomeado chanceler em 1933 por vias formais."
+        },
+        {
+          "explanation": "Franco governou até sua morte, em 1975, décadas após o fim dos regimes de Mussolini e Hitler.",
+          "isTrue": false,
+          "text": "O franquismo terminou em 1945, com a derrota do Eixo."
+        },
+        {
+          "explanation": "Proprietários, militares e classes médias viam nesses movimentos uma barreira contra socialistas e sindicatos.",
+          "isTrue": true,
+          "text": "O medo do comunismo ajudou a ascensão dos três regimes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

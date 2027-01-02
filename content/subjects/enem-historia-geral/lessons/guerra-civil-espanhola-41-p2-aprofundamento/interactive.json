@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A Alemanha nazista e a Itália fascista apoiaram Franco com aviões, tropas e armas.",
+      "id": "int-1",
+      "options": [
+        "Reino Unido e França",
+        "União Soviética e México",
+        "Alemanha e Itália",
+        "Estados Unidos e Canadá"
+      ],
+      "prompt": "Quais países deram o principal apoio militar aos nacionalistas de Franco?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "embargo de armas proposto por Reino Unido e França",
+          "term": "Não intervenção"
+        },
+        {
+          "meaning": "unidade aérea alemã enviada em apoio a Franco",
+          "term": "Legião Condor"
+        },
+        {
+          "meaning": "voluntários estrangeiros em defesa da República",
+          "term": "Brigadas Internacionais"
+        },
+        {
+          "meaning": "reservas espanholas enviadas para pagar armas soviéticas",
+          "term": "Ouro de Moscou"
+        },
+        {
+          "meaning": "cidade basca bombardeada em abril de 1937",
+          "term": "Guernica"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Eles lideraram a não intervenção, que prejudicou a República.",
+          "isTrue": false,
+          "text": "Reino Unido e França enviaram tropas em defesa da República."
+        },
+        {
+          "explanation": "Os voluntários estrangeiros defenderam a República contra Franco.",
+          "isTrue": true,
+          "text": "As Brigadas Internacionais lutaram ao lado da República."
+        },
+        {
+          "explanation": "O bombardeio foi em 1937, durante a Guerra Civil Espanhola.",
+          "isTrue": false,
+          "text": "Guernica foi bombardeada durante a Segunda Guerra Mundial."
+        },
+        {
+          "explanation": "A derrota no Ebro deixou a República sem meios de se recuperar.",
+          "isTrue": true,
+          "text": "A batalha do Ebro, em 1938, esgotou as reservas republicanas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

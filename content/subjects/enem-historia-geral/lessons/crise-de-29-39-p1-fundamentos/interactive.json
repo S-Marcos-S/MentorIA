@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A especulação com ações compradas a margem formou a bolha que estourou em outubro de 1929.",
+      "id": "int-1",
+      "options": [
+        "A proibição da venda a prazo pelo governo",
+        "A especulação com ações compradas com dinheiro emprestado",
+        "A escassez de produtos nas lojas norte-americanas",
+        "O aumento dos salários acima da produção"
+      ],
+      "prompt": "Qual prática do mercado de ações agravou a quebra da Bolsa em 1929?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "oferta maior que a capacidade de consumo",
+          "term": "Superprodução"
+        },
+        {
+          "meaning": "compra de ações esperando revenda rápida com lucro",
+          "term": "Especulação"
+        },
+        {
+          "meaning": "saques em massa que levam bancos a fechar",
+          "term": "Corrida bancária"
+        },
+        {
+          "meaning": "queda generalizada dos preços",
+          "term": "Deflação"
+        },
+        {
+          "meaning": "defesa de intervenção mínima do Estado na economia",
+          "term": "Liberalismo econômico"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Superprodução, crédito e especulação já fragilizavam a economia antes da quebra.",
+          "isTrue": false,
+          "text": "A quebra da Bolsa foi a única causa da Crise de 29."
+        },
+        {
+          "explanation": "A quebra ocorreu em outubro de 1929, com a Quinta-Feira Negra e a Terça-Feira Negra.",
+          "isTrue": true,
+          "text": "A quebra da Bolsa de Nova York ocorreu em outubro de 1929."
+        },
+        {
+          "explanation": "A depressão se espalhou pela Europa, América Latina e outras regiões.",
+          "isTrue": true,
+          "text": "A Grande Depressão atingiu vários países, não só os Estados Unidos."
+        },
+        {
+          "explanation": "Roosevelt assumiu em 1933; em 1929 o presidente era Herbert Hoover.",
+          "isTrue": false,
+          "text": "Franklin Roosevelt era o presidente dos Estados Unidos em 1929."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
