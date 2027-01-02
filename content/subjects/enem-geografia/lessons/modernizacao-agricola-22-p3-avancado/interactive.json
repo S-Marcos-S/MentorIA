@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "Produtividade em alta convive com desmatamento, concentração e conflitos no mesmo modelo.",
+      "id": "int-1",
+      "options": [
+        "a produção cresceu sem nenhum custo social ou ambiental",
+        "o Cerrado foi preservado pela expansão dos grãos",
+        "a concentração de terras desapareceu com a mecanização",
+        "ganhos de produtividade convivem com custos sociais e ambientais"
+      ],
+      "prompt": "Dados mostram produção de grãos em forte alta e, no mesmo período, grande perda de vegetação do Cerrado e saída de milhões de pessoas do campo. A leitura adequada é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "avanço das lavouras sobre áreas antes pouco ocupadas pelo mercado",
+          "term": "Fronteira agrícola"
+        },
+        {
+          "meaning": "apropriação ilegal de terras públicas com documentos falsificados",
+          "term": "Grilagem"
+        },
+        {
+          "meaning": "enriquecimento da água com nutrientes, com morte de peixes",
+          "term": "Eutrofização"
+        },
+        {
+          "meaning": "perda da camada fértil do solo levada por água e vento",
+          "term": "Erosão"
+        },
+        {
+          "meaning": "produção de alimentos com conservação e sem pacote químico",
+          "term": "Agroecologia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A pecuária extensiva é o vetor predominante; a soja atua também de forma indireta.",
+          "isTrue": false,
+          "text": "Na Amazônia, a soja é a única responsável pelo desmatamento."
+        },
+        {
+          "explanation": "Defensivos combatem pragas e doenças; fertilizantes nutrem as plantas.",
+          "isTrue": false,
+          "text": "Agrotóxicos e fertilizantes são a mesma coisa."
+        },
+        {
+          "explanation": "Ela produz alimentos importantes ocupando área bem menor que a empresarial.",
+          "isTrue": true,
+          "text": "A agricultura familiar responde por parcela importante dos alimentos, em área menor."
+        },
+        {
+          "explanation": "A agroecologia usa conhecimento científico com princípios de conservação.",
+          "isTrue": true,
+          "text": "Agroecologia combina técnica moderna com conservação de solo, água e biodiversidade."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

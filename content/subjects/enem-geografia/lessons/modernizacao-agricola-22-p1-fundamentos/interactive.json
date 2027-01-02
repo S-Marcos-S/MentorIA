@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O crédito rural subsidiado, criado em 1965, financiou máquinas e insumos sobretudo para quem tinha garantias.",
+      "id": "int-1",
+      "options": [
+        "a distribuição gratuita de terras aos pequenos agricultores",
+        "o crédito rural subsidiado, acessado principalmente por grandes e médios produtores",
+        "a proibição do uso de máquinas no campo",
+        "o fim das exportações agrícolas"
+      ],
+      "prompt": "Nos anos 1970, uma grande fazenda comprou tratores e adubos com empréstimo de juros baixos oferecido pelo Estado, enquanto o vizinho pequeno não conseguiu financiamento. Esse quadro ilustra:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "pacote de sementes, adubos, defensivos, irrigação e máquinas",
+          "term": "Revolução Verde"
+        },
+        {
+          "meaning": "muda a técnica, conserva a concentração de terras",
+          "term": "Modernização conservadora"
+        },
+        {
+          "meaning": "financiamento estatal de juros subsidiados, desde 1965",
+          "term": "Crédito rural"
+        },
+        {
+          "meaning": "pesquisa pública criada em 1973, adaptou a soja ao Cerrado",
+          "term": "Embrapa"
+        },
+        {
+          "meaning": "trabalhador temporário, sem vínculo estável",
+          "term": "Boia-fria"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A modernização elevou a produtividade mantendo a concentração fundiária.",
+          "isTrue": true,
+          "text": "A modernização conservadora aumentou a produção sem redistribuir a terra."
+        },
+        {
+          "explanation": "O acesso foi seletivo, concentrado em quem tinha garantias e terra.",
+          "isTrue": false,
+          "text": "O crédito rural subsidiado chegou igualmente a todos os agricultores."
+        },
+        {
+          "explanation": "Semente, adubo, água e defensivos funcionavam como pacote.",
+          "isTrue": true,
+          "text": "Na Revolução Verde, a semente melhorada exigia um conjunto de insumos comprados."
+        },
+        {
+          "explanation": "A mecanização expulsou trabalhadores e alimentou o êxodo rural.",
+          "isTrue": false,
+          "text": "A mecanização aumentou o emprego permanente nas fazendas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

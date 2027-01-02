@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Quem produz de forma ecológica é sobretudo a agricultura familiar, que precisa de apoio financeiro e técnico.",
+      "id": "int-1",
+      "options": [
+        "subsidiar os cultivos de base familiar",
+        "favorecer as práticas de fertilização química",
+        "restringir o emprego de maquinário moderno",
+        "regulamentar o uso de sementes selecionadas"
+      ],
+      "prompt": "A demanda por alimentos saudáveis cresce, mas produtores orgânicos seguem marginalizados. A intervenção capaz de reduzir essa marginalização é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sistema regulado sem insumos sintéticos nem transgênicos",
+          "term": "Produção orgânica"
+        },
+        {
+          "meaning": "projeto ecológico, social e cultural de sistema alimentar",
+          "term": "Agroecologia"
+        },
+        {
+          "meaning": "inimigos naturais contra pragas da lavoura",
+          "term": "Controle biológico"
+        },
+        {
+          "meaning": "venda próxima, com poucos intermediários",
+          "term": "Circuito curto"
+        },
+        {
+          "meaning": "alternar cultivos na mesma área ao longo do tempo",
+          "term": "Rotação de culturas"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Orgânico é regra de produção; agroecologia é projeto mais amplo de sistema.",
+          "isTrue": false,
+          "text": "Orgânico e agroecológico são exatamente a mesma coisa."
+        },
+        {
+          "explanation": "É preciso cumprir regras e certificação, ou cadastro para venda direta familiar.",
+          "isTrue": false,
+          "text": "Todo alimento sem agrotóxico pode ser vendido como orgânico."
+        },
+        {
+          "explanation": "Família pode produzir de forma convencional e empresa grande pode produzir orgânico.",
+          "isTrue": true,
+          "text": "Agricultura familiar e produção orgânica são classificações diferentes."
+        },
+        {
+          "explanation": "Mão de obra, perdas, certificação e logística elevam o preço final.",
+          "isTrue": true,
+          "text": "Produtos orgânicos costumam custar mais que os convencionais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

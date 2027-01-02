@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A Embrapa adaptou o pacote ao trópico, corrigindo o Cerrado e selecionando soja para dias curtos.",
+      "id": "int-1",
+      "options": [
+        "distribuir terras a pequenos agricultores",
+        "proibir o uso de fertilizantes químicos",
+        "adaptar o pacote tecnológico às condições tropicais brasileiras",
+        "substituir máquinas por trabalho manual"
+      ],
+      "prompt": "O papel central da Embrapa, criada nos anos 1970, na modernização agrícola foi:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "financiamento subsidiado criado em 1965, de acesso desigual",
+          "term": "Crédito rural"
+        },
+        {
+          "meaning": "empresa pública de pesquisa agropecuária instalada em 1973",
+          "term": "Embrapa"
+        },
+        {
+          "meaning": "avanço da produção comercial sobre novas áreas",
+          "term": "Fronteira agrícola"
+        },
+        {
+          "meaning": "diarista temporário, sem vínculo estável, contratado por safra",
+          "term": "Boia-fria"
+        },
+        {
+          "meaning": "técnica modernizada sem redistribuição da terra",
+          "term": "Modernização conservadora"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os solos do Cerrado eram ácidos e pobres; calcário e fósforo os tornaram produtivos.",
+          "isTrue": false,
+          "text": "O Cerrado já era naturalmente fértil e dispensou correção do solo."
+        },
+        {
+          "explanation": "Médios e grandes proprietários capturaram a maior parte dos recursos.",
+          "isTrue": true,
+          "text": "O crédito rural subsidiado beneficiou sobretudo quem já tinha terra e garantias."
+        },
+        {
+          "explanation": "A mecanização expulsou trabalhadores, além da atração das cidades.",
+          "isTrue": false,
+          "text": "O êxodo rural ocorreu apenas porque as cidades atraíam migrantes."
+        },
+        {
+          "explanation": "O conceito inclui insumos, produção, processamento e distribuição.",
+          "isTrue": true,
+          "text": "Agronegócio abrange o antes, o durante e o depois da porteira."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

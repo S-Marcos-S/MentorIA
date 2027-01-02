@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "No contrato de integração, a empresa fornece insumos, define a tecnologia e compra a produção.",
+      "id": "int-1",
+      "options": [
+        "a independência total do produtor integrado",
+        "a reforma agrária nas áreas de avicultura",
+        "a integração agroindustrial, com subordinação do produtor à empresa",
+        "o fim da participação da indústria no campo"
+      ],
+      "prompt": "Um criador de frangos recebe pintinhos, ração e medicamentos de uma empresa, segue suas normas técnicas e entrega as aves para abate por preço de contrato. Essa relação é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cadeia de insumos, produção, processamento e venda de um produto",
+          "term": "Complexo agroindustrial"
+        },
+        {
+          "meaning": "sementes, máquinas, crédito e assistência técnica",
+          "term": "Antes da porteira"
+        },
+        {
+          "meaning": "transporte, armazenagem, indústria e comercialização",
+          "term": "Depois da porteira"
+        },
+        {
+          "meaning": "produto primário padronizado, preço definido no mercado mundial",
+          "term": "Commodity"
+        },
+        {
+          "meaning": "empresa fornece insumos e compra a produção do agricultor",
+          "term": "Contrato de integração"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O agronegócio abrange a cadeia inteira, incluindo indústria, bancos e comércio.",
+          "isTrue": true,
+          "text": "Agronegócio inclui indústrias de insumos, transporte e comercialização, não só a fazenda."
+        },
+        {
+          "explanation": "Quem decide tecnologia, prazos e preço é a empresa integradora.",
+          "isTrue": false,
+          "text": "No contrato de integração, o produtor decide livremente o que produzir e por quanto vender."
+        },
+        {
+          "explanation": "Commodities são matérias-primas padronizadas negociadas internacionalmente.",
+          "isTrue": true,
+          "text": "Soja e milho são commodities com preços definidos no mercado internacional."
+        },
+        {
+          "explanation": "O complexo integra campo e cidade, que fornece insumos e processa a produção.",
+          "isTrue": false,
+          "text": "O complexo agroindustrial separa completamente o campo da cidade."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

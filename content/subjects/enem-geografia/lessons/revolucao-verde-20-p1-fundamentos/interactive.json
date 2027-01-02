@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "As pesquisas de trigo de Borlaug começaram no México, em programa com a Fundação Rockefeller.",
+      "id": "int-1",
+      "options": [
+        "no Brasil, com a criação da Embrapa",
+        "no México, com pesquisas de trigo apoiadas pela Fundação Rockefeller",
+        "nas Filipinas, com o arroz IR8",
+        "na Índia, após o Nobel da Paz"
+      ],
+      "prompt": "As pesquisas que deram origem à Revolução Verde, nos anos 1940, foram realizadas:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "conjunto de sementes, insumos, água e máquinas adotado em bloco",
+          "term": "Pacote tecnológico"
+        },
+        {
+          "meaning": "planta baixa que sustenta espigas pesadas sem tombar",
+          "term": "Trigo semi-anão"
+        },
+        {
+          "meaning": "quantidade colhida por unidade de área",
+          "term": "Produtividade"
+        },
+        {
+          "meaning": "variedade de arroz de alto rendimento criada nas Filipinas",
+          "term": "Arroz IR8"
+        },
+        {
+          "meaning": "agrônomo ligado ao trigo mexicano e ao Nobel da Paz de 1970",
+          "term": "Norman Borlaug"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O verde remete às plantas; o modelo dependia de insumos químicos e máquinas.",
+          "isTrue": false,
+          "text": "Revolução Verde é o nome da agricultura orgânica, sem insumos químicos."
+        },
+        {
+          "explanation": "A semente só rende com fertilizante, água e controle de pragas.",
+          "isTrue": true,
+          "text": "A semente de alto rendimento precisava dos demais itens do pacote para render bem."
+        },
+        {
+          "explanation": "As sementes eram melhoradas por cruzamento; a transgenia veio décadas depois.",
+          "isTrue": false,
+          "text": "As sementes da Revolução Verde já eram transgênicas nos anos 1960."
+        },
+        {
+          "explanation": "O traço definidor é colher muito mais por hectare.",
+          "isTrue": true,
+          "text": "O pacote elevou sobretudo a produtividade por área cultivada."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
