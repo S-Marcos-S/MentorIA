@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Muda a bacia oceânica, não a natureza do fenômeno.",
+      "id": "int-1",
+      "options": [
+        "fenômenos diferentes, um de vento e outro de chuva",
+        "nomes regionais do mesmo ciclone tropical intenso",
+        "ciclones extratropicais de latitudes médias",
+        "tornados de grande escala sobre o oceano"
+      ],
+      "prompt": "Furacão e tufão são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ciclone tropical intenso do Atlântico Norte",
+          "term": "Furacão"
+        },
+        {
+          "meaning": "ciclone tropical intenso do Pacífico Noroeste",
+          "term": "Tufão"
+        },
+        {
+          "meaning": "contraste entre massas de ar quente e frio",
+          "term": "Ciclone extratropical"
+        },
+        {
+          "meaning": "giro estreito e breve sob tempestade",
+          "term": "Tornado"
+        },
+        {
+          "meaning": "centro calmo do furacão",
+          "term": "Olho"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O Catarina atingiu Santa Catarina em 2004.",
+          "isTrue": false,
+          "text": "O Brasil nunca registrou um furacão."
+        },
+        {
+          "explanation": "Nascem do contraste de massas de ar nas latitudes médias.",
+          "isTrue": true,
+          "text": "Ciclones no Sul do Brasil são, em geral, extratropicais ou subtropicais."
+        },
+        {
+          "explanation": "Furacão cobre centenas de quilômetros; tornado é local e breve.",
+          "isTrue": false,
+          "text": "Tornado e furacão têm a mesma escala de tamanho."
+        },
+        {
+          "explanation": "É o efeito da rotação terrestre sobre o escoamento.",
+          "isTrue": true,
+          "text": "No hemisfério sul, o giro ciclônico é horário."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

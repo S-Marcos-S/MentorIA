@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Alísios são o ramo de superfície da célula de Hadley, úmidos e rumo ao Equador.",
+      "id": "int-1",
+      "options": [
+        "do Equador para os trópicos, secos",
+        "dos trópicos para o Equador, recolhendo umidade",
+        "dos polos para os trópicos, gelados",
+        "de oeste para leste nas latitudes médias"
+      ],
+      "prompt": "Os ventos alísios sopram, em superfície:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ventos de superfície rumo ao Equador",
+          "term": "Alísios"
+        },
+        {
+          "meaning": "ventos secos de altitude rumo aos trópicos",
+          "term": "Contra-alísios"
+        },
+        {
+          "meaning": "faixa de convergência e chuvas",
+          "term": "ZCIT"
+        },
+        {
+          "meaning": "desvio dos ventos pela rotação terrestre",
+          "term": "Efeito Coriolis"
+        },
+        {
+          "meaning": "circuito de circulação tropical",
+          "term": "Célula de Hadley"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Eles voltam do Equador aos trópicos após perder umidade.",
+          "isTrue": true,
+          "text": "Os contra-alísios sopram em altitude e são secos."
+        },
+        {
+          "explanation": "O efeito Coriolis gera alísios de nordeste e de sudeste.",
+          "isTrue": false,
+          "text": "Os alísios sopram em linha reta, sem desvio."
+        },
+        {
+          "explanation": "Ela se desloca ao longo do ano acompanhando o Sol.",
+          "isTrue": false,
+          "text": "A ZCIT permanece fixa sobre o Equador o ano inteiro."
+        },
+        {
+          "explanation": "Ar que desce inibe nuvens, como no Saara.",
+          "isTrue": true,
+          "text": "Desertos subtropicais ligam-se ao ar descendente de alta pressão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

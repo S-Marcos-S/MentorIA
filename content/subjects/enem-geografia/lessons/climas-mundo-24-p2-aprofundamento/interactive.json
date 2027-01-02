@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "No equatorial chove o ano todo e a amplitude térmica anual é pequena.",
+      "id": "int-1",
+      "options": [
+        "inverno seco prolongado e savana aberta",
+        "verão seco e inverno chuvoso",
+        "chuva abundante em todos os meses e pequena amplitude térmica anual",
+        "quatro estações bem definidas e geadas frequentes"
+      ],
+      "prompt": "A marca do clima equatorial é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "chuva constante e floresta densa",
+          "term": "Equatorial Af"
+        },
+        {
+          "meaning": "verão chuvoso e inverno seco",
+          "term": "Tropical Aw"
+        },
+        {
+          "meaning": "verão seco e inverno chuvoso",
+          "term": "Mediterrâneo Csa"
+        },
+        {
+          "meaning": "chuva distribuída e verão quente",
+          "term": "Subtropical Cfa"
+        },
+        {
+          "meaning": "seca curta e chuvas de monção intensas",
+          "term": "Monção Am"
+        }
+      ],
+      "prompt": "Combine cada clima com sua assinatura de chuvas.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A seca de verão é justamente o traço definidor do mediterrâneo.",
+          "isTrue": true,
+          "text": "No clima mediterrâneo, os meses mais quentes são os mais secos."
+        },
+        {
+          "explanation": "Monção alterna ventos úmidos de verão e secos de inverno, com chuva concentrada.",
+          "isTrue": false,
+          "text": "O clima de monção tem chuva igualmente distribuída em todos os meses."
+        },
+        {
+          "explanation": "Frentes e massas oceânicas distribuem a precipitação ao longo do ano.",
+          "isTrue": true,
+          "text": "No subtropical úmido, chove em todas as estações."
+        },
+        {
+          "explanation": "Savanas têm estação seca marcada; floresta densa contínua é do equatorial.",
+          "isTrue": false,
+          "text": "A vegetação típica do clima tropical de savana é a floresta densa e sempre verde."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

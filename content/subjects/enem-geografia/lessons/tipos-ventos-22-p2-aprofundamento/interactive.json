@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Continente quente atrai o ar mais fresco do oceano.",
+      "id": "int-1",
+      "options": [
+        "o mar aquece mais rápido que a terra",
+        "a terra aquece mais rápido e forma baixa pressão junto à costa",
+        "o efeito Coriolis inverte ao meio-dia",
+        "a ZCIT se desloca para o litoral"
+      ],
+      "prompt": "A brisa marítima sopra durante o dia porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "de dia, do mar para a terra",
+          "term": "Brisa marítima"
+        },
+        {
+          "meaning": "à noite, da terra para o mar",
+          "term": "Brisa terrestre"
+        },
+        {
+          "meaning": "ventos úmidos e chuvas na Ásia",
+          "term": "Monção de verão"
+        },
+        {
+          "meaning": "ventos secos e estiagem na Ásia",
+          "term": "Monção de inverno"
+        },
+        {
+          "meaning": "barreira que intensifica as chuvas de monção",
+          "term": "Himalaia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ventos úmidos do oceano atingem o continente aquecido.",
+          "isTrue": true,
+          "text": "A monção de verão asiática é a estação chuvosa."
+        },
+        {
+          "explanation": "Ela ocorre à noite, da terra para o mar.",
+          "isTrue": false,
+          "text": "A brisa terrestre sopra durante a tarde."
+        },
+        {
+          "explanation": "É a inversão sazonal dos ventos; a chuva é uma fase.",
+          "isTrue": false,
+          "text": "Monção é sinônimo de qualquer chuva intensa."
+        },
+        {
+          "explanation": "Esse contraste de ritmo gera brisas e monções.",
+          "isTrue": true,
+          "text": "A água aquece e esfria mais devagar que a terra."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

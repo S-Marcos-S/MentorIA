@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O grupo B é definido pelo balanço hídrico; há desertos quentes e frios.",
+      "id": "int-1",
+      "options": [
+        "a evaporação potencial supera a precipitação, seja o clima quente ou frio",
+        "as temperaturas são sempre elevadas o ano todo",
+        "a chuva se concentra no inverno",
+        "o mês mais quente fica abaixo de dez graus"
+      ],
+      "prompt": "Um clima pertence ao grupo B de Köppen quando:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "deserto quente de baixas latitudes",
+          "term": "BWh"
+        },
+        {
+          "meaning": "semiárido quente, como o sertão nordestino",
+          "term": "BSh"
+        },
+        {
+          "meaning": "inverno rigoroso e verão definido",
+          "term": "Grupo D"
+        },
+        {
+          "meaning": "tundra, com mês mais quente entre zero e dez graus",
+          "term": "ET"
+        },
+        {
+          "meaning": "gelo permanente, sem mês acima de zero",
+          "term": "EF"
+        }
+      ],
+      "prompt": "Combine cada código com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O Atacama e desertos de altitude mostram que aridez independe do calor.",
+          "isTrue": false,
+          "text": "Todo deserto é quente durante o ano inteiro."
+        },
+        {
+          "explanation": "Ar frio comporta pouca umidade; o interior antártico precipita muito pouco.",
+          "isTrue": true,
+          "text": "Regiões polares podem precipitar tão pouco quanto desertos."
+        },
+        {
+          "explanation": "A altitude impõe frio mesmo sob o Equador, como nos Andes equatoriais.",
+          "isTrue": true,
+          "text": "Uma cidade alta nos Andes, perto do Equador, pode ter clima frio de montanha."
+        },
+        {
+          "explanation": "O semiárido recebe chuva irregular e sustenta caatinga e agricultura de risco.",
+          "isTrue": false,
+          "text": "Semiárido e desértico são a mesma coisa, sem diferença prática."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

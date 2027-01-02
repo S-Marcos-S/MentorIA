@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O ar frio, mais denso, entra por baixo e ergue o ar quente e úmido.",
+      "id": "int-1",
+      "options": [
+        "o ar quente empurra o ar frio para cima",
+        "o solo aquecido gera a faixa de nuvens",
+        "o ar frio, mais denso, ergue o ar quente e úmido",
+        "a serra bloqueia o vento vindo do oceano"
+      ],
+      "prompt": "Na chuva frontal, o ar quente sobe porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "encontro de massas de ar diferentes",
+          "term": "Frente"
+        },
+        {
+          "meaning": "vertente chuvosa voltada ao vento",
+          "term": "Barlavento"
+        },
+        {
+          "meaning": "vertente seca oposta ao vento",
+          "term": "Sotavento"
+        },
+        {
+          "meaning": "chuva causada pelo relevo",
+          "term": "Orográfica"
+        },
+        {
+          "meaning": "massa fria que avança no inverno",
+          "term": "Polar atlântica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O ar frio entra por baixo e ergue o ar quente e úmido.",
+          "isTrue": true,
+          "text": "Na frente fria, o ar frio ergue o ar quente."
+        },
+        {
+          "explanation": "Quem chove é o barlavento; o sotavento recebe ar seco descendente.",
+          "isTrue": false,
+          "text": "A encosta mais chuvosa de uma serra é o sotavento."
+        },
+        {
+          "explanation": "Faixas frontais são extensas e podem durar muitas horas.",
+          "isTrue": true,
+          "text": "A chuva frontal tende a abranger área maior que a convectiva."
+        },
+        {
+          "explanation": "A sombra reduz a chuva, mas outros mecanismos podem precipitar ali.",
+          "isTrue": false,
+          "text": "A sotavento, a precipitação é sempre igual a zero."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

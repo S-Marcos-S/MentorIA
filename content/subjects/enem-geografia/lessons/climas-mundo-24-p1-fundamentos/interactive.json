@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Clima é o padrão de longo prazo; tempo é o estado momentâneo da atmosfera.",
+      "id": "int-1",
+      "options": [
+        "o estado da atmosfera numa tarde específica",
+        "o padrão médio das condições atmosféricas ao longo de décadas",
+        "a previsão feita para o fim de semana",
+        "a temperatura registrada num único dia"
+      ],
+      "prompt": "Clima, em oposição a tempo, é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "mês mais frio a partir de dezoito graus",
+          "term": "Grupo A"
+        },
+        {
+          "meaning": "evaporação supera a precipitação",
+          "term": "Grupo B"
+        },
+        {
+          "meaning": "inverno ameno e verão morno ou quente",
+          "term": "Grupo C"
+        },
+        {
+          "meaning": "inverno rigoroso e verão definido",
+          "term": "Grupo D"
+        },
+        {
+          "meaning": "mês mais quente abaixo de dez graus",
+          "term": "Grupo E"
+        }
+      ],
+      "prompt": "Combine cada grupo de Köppen com seu critério.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A segunda letra descreve o regime de precipitação ao longo do ano.",
+          "isTrue": true,
+          "text": "Em Aw, a letra w indica inverno seco."
+        },
+        {
+          "explanation": "Altitude reduz a temperatura e pode gerar clima frio mesmo perto do Equador.",
+          "isTrue": false,
+          "text": "Perto do Equador, o clima é sempre quente, em qualquer altitude."
+        },
+        {
+          "explanation": "No hemisfério sul, os meses quentes ficam no início e no fim do ano.",
+          "isTrue": true,
+          "text": "Num climograma do hemisfério sul, o verão aparece nas pontas do gráfico."
+        },
+        {
+          "explanation": "O grupo B é definido pelo balanço entre chuva e evaporação, não só pelo calor.",
+          "isTrue": false,
+          "text": "Todo clima seco é necessariamente quente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

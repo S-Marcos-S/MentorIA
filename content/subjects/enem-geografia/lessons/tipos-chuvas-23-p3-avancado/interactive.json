@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O continente aquecido atrai ventos úmidos vindos do oceano Índico.",
+      "id": "int-1",
+      "options": [
+        "ventos secos sopram do continente para o mar",
+        "ventos úmidos sopram do oceano para o continente quente",
+        "uma frente fria atravessa a Índia todos os dias",
+        "o relevo impede qualquer chuva sobre a Índia"
+      ],
+      "prompt": "Na monção de verão asiática:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "inversão sazonal dos ventos",
+          "term": "Monção"
+        },
+        {
+          "meaning": "estação úmida asiática",
+          "term": "Monção de verão"
+        },
+        {
+          "meaning": "estação seca asiática",
+          "term": "Monção de inverno"
+        },
+        {
+          "meaning": "geram ácido sulfúrico na atmosfera",
+          "term": "Óxidos de enxofre"
+        },
+        {
+          "meaning": "geram ácido nítrico na atmosfera",
+          "term": "Óxidos de nitrogênio"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O conceito é a troca sazonal da direção dos ventos.",
+          "isTrue": true,
+          "text": "Monção é a inversão sazonal da direção dos ventos."
+        },
+        {
+          "explanation": "Ele explica só a acidez natural fraca; o agravamento vem de óxidos poluentes.",
+          "isTrue": false,
+          "text": "O dióxido de carbono é o principal causador da chuva ácida grave."
+        },
+        {
+          "explanation": "Os poluentes viajam centenas de quilômetros com os ventos.",
+          "isTrue": true,
+          "text": "A chuva ácida pode atingir regiões longe da fonte emissora."
+        },
+        {
+          "explanation": "Ela classifica a química da água, não o empurrão que ergue o ar.",
+          "isTrue": false,
+          "text": "Chuva ácida é um mecanismo de ascensão do ar, como a orográfica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O aquecimento torna o ar menos denso e o faz subir em colunas.",
+      "id": "int-1",
+      "options": [
+        "o ar frio e pesado sobe acima do ar quente",
+        "o ar aquecido junto ao solo, menos denso, sobe em colunas",
+        "o vapor se condensa porque o ar esquenta em altitude",
+        "a nuvem se forma sem nenhuma umidade no ar"
+      ],
+      "prompt": "Na chuva convectiva, o ar sobe porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "pancada por aquecimento da superfície",
+          "term": "Chuva convectiva"
+        },
+        {
+          "meaning": "nuvem vertical dos temporais",
+          "term": "Cumulonimbo"
+        },
+        {
+          "meaning": "resfriamento do ar que sobe e se expande",
+          "term": "Resfriamento adiabático"
+        },
+        {
+          "meaning": "vapor em relação ao máximo possível",
+          "term": "Umidade relativa"
+        },
+        {
+          "meaning": "partículas em torno das quais condensa o vapor",
+          "term": "Núcleos de condensação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O tipo depende do motivo que faz o ar úmido subir.",
+          "isTrue": true,
+          "text": "O tipo de chuva se define pela causa da ascensão do ar."
+        },
+        {
+          "explanation": "Frentes e relevo também podem gerar chuva muito intensa.",
+          "isTrue": false,
+          "text": "Toda chuva forte é necessariamente convectiva."
+        },
+        {
+          "explanation": "Calor e umidade combinados alimentam as colunas ascendentes.",
+          "isTrue": true,
+          "text": "A convecção de chuva exige calor e umidade ao mesmo tempo."
+        },
+        {
+          "explanation": "O ar esfria ao subir e se expandir, e então condensa.",
+          "isTrue": false,
+          "text": "O vapor condensa porque o ar esquenta em altitude."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
