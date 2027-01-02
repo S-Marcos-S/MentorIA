@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O atentado foi o estopim; as causas profundas eram o imperialismo, o nacionalismo, a corrida armamentista e o sistema de alianças.",
+      "id": "int-1",
+      "options": [
+        "Foi a causa única e suficiente da guerra",
+        "Foi o estopim de tensões acumuladas havia décadas",
+        "Encerrou a rivalidade entre França e Alemanha",
+        "Levou a Itália a entrar ao lado da Alemanha"
+      ],
+      "prompt": "Qual é o papel correto do atentado de Sarajevo na eclosão da Primeira Guerra Mundial?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "bloco formado por Alemanha, Áustria-Hungria e Itália em 1882",
+          "term": "Tríplice Aliança"
+        },
+        {
+          "meaning": "bloco formado por França, Reino Unido e Rússia até 1907",
+          "term": "Tríplice Entente"
+        },
+        {
+          "meaning": "desejo francês de recuperar a Alsácia-Lorena perdida em 1871",
+          "term": "Revanchismo"
+        },
+        {
+          "meaning": "disputa por colônias, mercados e matérias-primas entre potências",
+          "term": "Imperialismo"
+        },
+        {
+          "meaning": "acordo que encerrou os combates em 11 de novembro de 1918",
+          "term": "Armistício"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A Itália, embora ligada à Tríplice Aliança, entrou na guerra em 1915 ao lado da Entente, atraída por promessas territoriais.",
+          "isTrue": false,
+          "text": "A Itália lutou ao lado da Alemanha durante toda a guerra."
+        },
+        {
+          "explanation": "Após o fracasso das ofensivas rápidas de 1914, a frente ocidental se estabilizou em trincheiras por anos.",
+          "isTrue": true,
+          "text": "A guerra de trincheiras caracterizou a frente ocidental entre 1915 e 1917."
+        },
+        {
+          "explanation": "Os combates terminaram com o armistício de novembro de 1918; o Tratado de Versalhes só foi assinado em junho de 1919.",
+          "isTrue": false,
+          "text": "O Tratado de Versalhes foi assinado em 1918 e encerrou os combates."
+        },
+        {
+          "explanation": "As alianças fizeram um conflito entre Áustria-Hungria e Sérvia arrastar as grandes potências europeias.",
+          "isTrue": true,
+          "text": "O sistema de alianças ajudou a transformar um conflito regional em guerra geral."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

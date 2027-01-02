@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A delegação alemã recebeu o texto pronto e assinou sob ameaça de retomada da guerra.",
+      "id": "int-1",
+      "options": [
+        "Porque foi assinado em território francês",
+        "Porque a Alemanha não participou das negociações e assinou sob pressão",
+        "Porque os Estados Unidos escreveram todo o texto",
+        "Porque a Liga das Nações aprovou o texto antes"
+      ],
+      "prompt": "Por que muitos alemães chamaram o Tratado de Versalhes de paz imposta?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "acordo que suspende os combates sem encerrar oficialmente a guerra",
+          "term": "Armistício"
+        },
+        {
+          "meaning": "indenizações pagas pelo país derrotado pelos danos da guerra",
+          "term": "Reparações"
+        },
+        {
+          "meaning": "faixa que dava à Polônia acesso ao mar Báltico",
+          "term": "Corredor polonês"
+        },
+        {
+          "meaning": "região alemã proibida de receber tropas e fortificações",
+          "term": "Renânia desmilitarizada"
+        },
+        {
+          "meaning": "cláusula que atribuiu à Alemanha a responsabilidade pela guerra",
+          "term": "Artigo 231"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os combates pararam com o armistício de novembro de 1918; o tratado é de junho de 1919.",
+          "isTrue": false,
+          "text": "Os combates da Primeira Guerra pararam com a assinatura do Tratado de Versalhes."
+        },
+        {
+          "explanation": "A assinatura ocorreu no Salão dos Espelhos do Palácio de Versalhes.",
+          "isTrue": true,
+          "text": "O Tratado de Versalhes foi assinado em 28 de junho de 1919."
+        },
+        {
+          "explanation": "O Senado norte-americano recusou ratificar o tratado e o país nunca entrou na Liga.",
+          "isTrue": false,
+          "text": "Os Estados Unidos foram membros fundadores atuantes da Liga das Nações."
+        },
+        {
+          "explanation": "As colônias foram transferidas como mandatos a países vencedores.",
+          "isTrue": true,
+          "text": "A Alemanha perdeu todas as suas colônias pelo tratado."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

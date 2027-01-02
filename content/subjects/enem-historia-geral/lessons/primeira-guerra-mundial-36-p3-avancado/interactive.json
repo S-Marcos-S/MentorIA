@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "O artigo 231 atribuía à Alemanha e a seus aliados a responsabilidade pelas perdas, servindo de base jurídica às reparações.",
+      "id": "int-1",
+      "options": [
+        "A criação do exército europeu permanente",
+        "A devolução das colônias alemãs",
+        "A entrada da Alemanha na Liga das Nações em 1919",
+        "A responsabilidade alemã pelas perdas, base das reparações"
+      ],
+      "prompt": "O que estabelecia o artigo 231 do Tratado de Versalhes?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "programa de paz de Wilson com autodeterminação e Liga das Nações",
+          "term": "Quatorze Pontos"
+        },
+        {
+          "meaning": "organização de segurança coletiva com sede em Genebra",
+          "term": "Liga das Nações"
+        },
+        {
+          "meaning": "faixa alemã junto à França que deveria permanecer sem tropas",
+          "term": "Renânia desmilitarizada"
+        },
+        {
+          "meaning": "territórios coloniais alemães e otomanos administrados pelos vencedores",
+          "term": "Mandatos"
+        },
+        {
+          "meaning": "princípio de que cada povo deveria decidir seu próprio Estado",
+          "term": "Autodeterminação dos povos"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O Senado norte-americano rejeitou o tratado, e os Estados Unidos nunca integraram a Liga das Nações.",
+          "isTrue": false,
+          "text": "Os Estados Unidos foram membros ativos da Liga das Nações desde 1920."
+        },
+        {
+          "explanation": "Alemão, austro-húngaro, otomano e russo desapareceram, redesenhando o mapa da Europa e do Oriente Médio.",
+          "isTrue": true,
+          "text": "Quatro impérios desapareceram como resultado da guerra."
+        },
+        {
+          "explanation": "Os termos foram impostos pelos vencedores; a delegação alemã não participou das negociações em igualdade.",
+          "isTrue": false,
+          "text": "O Tratado de Versalhes foi negociado em igualdade entre Alemanha e Aliados."
+        },
+        {
+          "explanation": "Historiadores debatem o peso de Versalhes entre outros fatores, como a Crise de 1929 e as escolhas políticas dos anos 1930.",
+          "isTrue": true,
+          "text": "A relação entre Versalhes e a Segunda Guerra Mundial é objeto de debate historiográfico."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

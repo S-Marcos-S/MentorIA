@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Stálin defendia consolidar primeiro a URSS, fortalecendo economia e defesas.",
+      "id": "int-1",
+      "options": [
+        "A revolução permanente",
+        "O socialismo num só país",
+        "O retorno à monarquia",
+        "A democracia parlamentar liberal"
+      ],
+      "prompt": "Qual tese Stálin defendeu na disputa pela sucessão de Lênin?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "metas estatais de produção a partir de 1928",
+          "term": "Planos quinquenais"
+        },
+        {
+          "meaning": "camponeses obrigados a entrar em fazendas coletivas",
+          "term": "Coletivização"
+        },
+        {
+          "meaning": "camponeses classificados como ricos e perseguidos",
+          "term": "Kulaks"
+        },
+        {
+          "meaning": "sistema de campos de trabalho forçado",
+          "term": "Gulag"
+        },
+        {
+          "meaning": "expurgos de 1937 e 1938 com execuções em massa",
+          "term": "Grande Terror"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "São de Stálin, a partir de 1928; a política de Lênin em 1921 foi a NEP.",
+          "isTrue": false,
+          "text": "Os planos quinquenais foram criados por Lênin em 1921."
+        },
+        {
+          "explanation": "Ele perdeu a sucessão, foi exilado em 1929 e assassinado em 1940.",
+          "isTrue": true,
+          "text": "Trótski foi derrotado, exilado e morto no México em 1940."
+        },
+        {
+          "explanation": "A produção agrícola caiu e houve fome em 1932 e 1933.",
+          "isTrue": false,
+          "text": "A coletivização aumentou de imediato a produção de alimentos."
+        },
+        {
+          "explanation": "A indústria pesada cresceu muito, com custo humano imenso.",
+          "isTrue": true,
+          "text": "A URSS se industrializou rapidamente nos anos 1930."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

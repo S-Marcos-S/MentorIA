@@ -1,44 +1,81 @@
-# 11 - Primeira Guerra Mundial e Revolução Russa
+# 38.1 - Revolução Russa: Fundamentos
 
 ## 1. Intuição e Cenário Real
 
-Em 1914, milhões de jovens europeus partiram para a guerra convencidos de que voltariam antes do Natal. Quatro anos depois, cerca de dez milhões de soldados estavam mortos, quatro impérios haviam desmoronado e um deles, o russo, dera lugar ao primeiro Estado socialista da história. A intuição desta aula é dupla: a **Primeira Guerra Mundial** foi o suicídio da Europa imperialista, e a **Revolução Russa** de 1917 foi sua filha mais radical.
-No cenário real, um soldado francês vivia meses numa trincheira enlameada, a poucos metros do inimigo, sob artilharia e gases tóxicos. Um operário de Petrogrado, capital russa, fazia fila por pão enquanto o czar mandava milhões de camponeses mal armados para o front. Guerra total e revolução se alimentaram: foi o desastre militar que derrubou o czarismo, e foi a saída russa da guerra que redesenhou o conflito.
+Imagine Petrogrado, capital do Império Russo, no inverno de 1917. Nas filas do pão, mulheres de operários esperam por horas em temperaturas abaixo de zero. Nas fábricas, greves se multiplicam. Nas frentes da Primeira Guerra Mundial, soldados mal alimentados e mal armados desertam em massa. Em poucos meses, esse império imenso derrubaria primeiro o czar, depois o governo que o substituiu, e abriria caminho para o primeiro Estado governado por um partido que se dizia socialista. Esse processo é a **Revolução Russa** de 1917.
+
+A revolução teve duas fases principais no mesmo ano. Em fevereiro, protestos populares e a recusa de soldados em reprimir a multidão forçaram a abdicação do czar **Nicolau II** e a formação de um **Governo Provisório**. Em outubro, os **bolcheviques**, liderados por **Vladimir Lênin**, tomaram o poder apoiados nos **sovietes**, conselhos de operários, soldados e camponeses. As datas seguem o calendário juliano, então usado na Rússia; no calendário ocidental, fevereiro corresponde a março, e outubro, a novembro.
 
 ## 2. Fundamentos Básicos
 
-As causas profundas combinam quatro fatores. O **imperialismo** opunha potências na disputa por colônias e mercados. O **nacionalismo** exaltava cada nação contra as vizinhas: revanchismo francês pela Alsácia-Lorena, pan-germanismo e pan-eslavismo nos Bálcãs. O **militarismo** e a corrida armamentista, sobretudo naval entre Inglaterra e Alemanha, encheram a Europa de exércitos e planos de mobilização automática. E o sistema de **alianças** dividiu o continente em dois blocos: a **Tríplice Aliança** (1882), de Alemanha, Áustria-Hungria e Itália, e a **Tríplice Entente** (1907), de França, Inglaterra e Rússia, formada em contestação ao expansionismo alemão.
-O estopim foi o assassinato do arquiduque **Francisco Ferdinando**, herdeiro austro-húngaro, e de sua esposa em **Sarajevo**, em 28 de junho de 1914, por um nacionalista sérvio. A Áustria-Hungria declarou guerra à Sérvia, a Rússia mobilizou-se em defesa dos eslavos, a Alemanha declarou guerra à Rússia e à França e invadiu a Bélgica neutra, trazendo a Inglaterra ao conflito. Em semanas, um atentado balcânico virou guerra mundial, estendida às colônias africanas e asiáticas e aos oceanos, com submarinos alemães afundando navios mercantes.
-A guerra teve fases. Em 1914, a **guerra de movimento** viu o avanço alemão ser detido no Marne. De 1915 a 1917, a frente ocidental cristalizou-se na **guerra de trincheiras**: linhas fortificadas separadas pela **terra de ninguém**, onde metralhadoras, arame farpado, canhões de longo alcance, tanques, aviões e **armas químicas** como o gás mostarda tornavam qualquer ofensiva um massacre, como em Verdun e no Somme. As armas químicas causaram sofrimento imenso, mas não foram a principal causa de mortes, papel da artilharia e das metralhadoras. A vida nas trincheiras era de lama, ratos, frio e doenças, e mulheres substituíram homens nas fábricas de munição.
+No início do século XX, a Rússia era um império autocrático: o czar concentrava o poder, sem Constituição efetiva nem parlamento com autoridade real até 1905. A maioria da população era camponesa, vivia em aldeias pobres e trabalhava terras insuficientes, enquanto uma minoria de nobres e proprietários detinha grandes extensões. Ao mesmo tempo, a industrialização avançava em cidades como Petrogrado e Moscou, criando uma classe operária concentrada em grandes fábricas, com jornadas longas, salários baixos e proibição de sindicatos livres.
+
+As tensões explodiram antes de 1917. Em 1905, após a derrota na Guerra Russo-Japonesa, manifestantes pacíficos que levavam uma petição ao czar foram baleados em São Petersburgo, no episódio conhecido como **Domingo Sangrento**. Greves, revoltas camponesas e motins militares se espalharam, e surgiram os primeiros sovietes. O czar prometeu um parlamento, a Duma, mas limitou seus poderes e reprimiu a oposição. A reforma foi insuficiente para resolver os problemas de terra, liberdade política e condições de trabalho.
+
+Dentro do movimento socialista, o Partido Operário Social-Democrata Russo se dividiu em duas correntes. Os **bolcheviques**, de Lênin, defendiam um partido disciplinado de revolucionários profissionais e a tomada do poder para construir o socialismo. Os **mencheviques**, associados a Julius Martov, defendiam um partido mais amplo e uma transição gradual, com alianças com setores liberais antes de qualquer etapa socialista. Existiam ainda os socialistas-revolucionários, fortes entre os camponeses, e partidos liberais que queriam uma monarquia constitucional ou uma república parlamentar.
+
+A Primeira Guerra Mundial, iniciada em 1914, levou o regime ao colapso. A Rússia sofreu derrotas pesadas, perdeu milhões de soldados entre mortos, feridos e prisioneiros, e viu o transporte e o abastecimento das cidades entrarem em crise. A inflação corroeu salários, faltou pão na capital e a corte czarista, influenciada por figuras como Rasputin, perdeu credibilidade até entre elites conservadoras. A guerra não criou sozinha a revolução, mas tornou insustentável um regime que já era contestado.
+
+[[interactive:int-1]]
 
 ## 3. Aprofundamento Técnico e Mecanismos
 
-![Linha do tempo da Primeira Guerra Mundial e da Revolução Russa](images/primeira-guerra-revolucao-russa.webp)
+Em fevereiro de 1917, greves e manifestações por pão cresceram em Petrogrado. Quando tropas enviadas para reprimir os protestos se recusaram a atirar e se juntaram à multidão, o czar perdeu o controle da capital. Nicolau II abdicou, encerrando mais de trezentos anos da dinastia Romanov. Formou-se o Governo Provisório, composto sobretudo por liberais e socialistas moderados, que prometeu liberdades civis e eleições para uma Assembleia Constituinte.
 
-O ano de **1917** foi a virada. Os **Estados Unidos**, após ataques submarinos a seus navios e o telegrama Zimmermann, entraram ao lado da Entente com tropas e crédito decisivos. O **Brasil**, único país sul-americano combatente, declarou guerra à Alemanha em outubro de 1917 depois do afundamento de navios mercantes brasileiros, com apoio popular, enviando uma divisão naval e aviadores. A Itália, aliás, já trocara de lado em 1915, abandonando a Tríplice Aliança. Esgotada, a Alemanha pediu armistício em novembro de 1918, e o Kaiser abdicou.
-O **Tratado de Versalhes** (1919) impôs à Alemanha a cláusula de culpa pela guerra, reparações pesadas, perda de territórios e colônias, limitação do exército e desmilitarização da Renânia. Novos países nasceram dos impérios desfeitos, como Polônia, Tchecoslováquia e Iugoslávia, e criou-se a **Liga das Nações**, sem força para impedir novos conflitos. O mapa do Oriente Médio foi repartido em mandatos britânicos e franceses. A humilhação alemã e a frustração italiana com os ganhos de guerra alimentariam fascismo e nazismo.
-Na Rússia czarista, a maioria camponesa vivia na miséria, operários enfrentavam baixos salários, jornadas longas e trabalho infantil e feminino, e sindicatos eram reprimidos. Em 1905, o **Domingo Sangrento**, massacre de manifestantes pacíficos, e a derrota para o Japão ensaiaram a revolução e criaram os primeiros **sovietes**, conselhos de operários. O Partido Operário Social-Democrata dividiu-se entre **bolcheviques**, de **Lênin**, defensores da tomada revolucionária do poder, e **mencheviques**, de **Martov**, que pregavam caminho gradual e alianças com liberais. A guerra, com derrotas, fome e inflação, destruiu a autoridade do czar **Nicolau II**.
-Em fevereiro de 1917, greves por pão em Petrogrado e a adesão de soldados derrubaram o czar. Formou-se um duplo poder: o **Governo Provisório**, de liberais e socialistas moderados, que manteve a Rússia na guerra e adiou a reforma agrária, e os sovietes, que exigiam paz e terra. Lênin, voltando do exílio, lançou as Teses de Abril: todo o poder aos sovietes. Em outubro de 1917, os bolcheviques, com **Trótski** organizando a insurreição e comandando depois o **Exército Vermelho**, tomaram o Palácio de Inverno. O novo governo decretou paz, distribuição de terras e controle operário, assinou o **Tratado de Brest-Litovski** (1918) cedendo territórios à Alemanha para sair da guerra e renomeou o partido como comunista.
-Seguiu-se a **Guerra Civil** (1918-1921): o Exército Vermelho bolchevique contra o **Exército Branco**, de oficiais czaristas, burguesia e potências estrangeiras interventoras. Venceram os vermelhos, ao custo de milhões de mortos e de um comunismo de guerra que requisitava grãos e estatizava tudo. Para estabilizar economia e sociedade, Lênin lançou em 1921 a **Nova Política Econômica**, a **NEP**: um passo atrás para dar dois à frente, permitindo pequeno comércio e iniciativa privada sob controle do Estado. Em dezembro de **1922**, e não 1921, fundou-se a **URSS**, União das Repúblicas Socialistas Soviéticas. Com a morte de Lênin em 1924, **Stálin** venceu Trótski na disputa pelo poder e conduziu a industrialização acelerada e o terror dos anos seguintes.
+Ao lado do governo, porém, os sovietes reuniam operários e soldados e tinham força real nas ruas, nas fábricas e nos quartéis. Essa coexistência ficou conhecida como **duplo poder**: o Governo Provisório tinha autoridade formal, mas dependia da tolerância dos sovietes para governar. O impasse central era a guerra. O governo decidiu continuar lutando ao lado dos aliados, enquanto soldados e operários exigiam paz imediata, pão e distribuição de terras aos camponeses. Cada mês de espera desgastava o governo.
 
-A guerra também transformou a vida civil de forma irreversível. Estados passaram a controlar produção, preços, racionamento e propaganda em escala inédita, inaugurando a **guerra total**, em que a retaguarda inteira vira alvo e recurso militar. Mulheres entraram em massa nas fábricas e nos serviços, e em vários países conquistaram o voto logo após o conflito, como na Inglaterra e na Alemanha. Soldados coloniais africanos e asiáticos lutaram pelos impérios que os dominavam e voltaram exigindo direitos. A gripe espanhola de 1918, espalhada pelos deslocamentos de tropas, matou dezenas de milhões e fechou a década como catástrofe sanitária global.
+Lênin, que estava exilado, retornou à Rússia em abril de 1917 e apresentou as **Teses de Abril**: nenhum apoio ao Governo Provisório, todo o poder aos sovietes, fim da guerra, confisco das grandes propriedades e nacionalização dos bancos. A proposta era radical para a época e dividiu até os bolcheviques, mas deu ao partido uma linha nítida. Com o lema **paz, terra e pão**, os bolcheviques ganharam apoio crescente nos sovietes durante o segundo semestre, enquanto tentativas de golpe e crises derrubavam ministros do governo.
 
-Na Rússia, o caminho entre outubro de 1917 e a URSS de 1922 foi de violência extrema. O **comunismo de guerra** requisitou grãos à força, gerando revoltas camponesas e fome em 1921. A repressão da Tcheka, polícia política bolchevique, atingiu não só brancos, mas também socialistas rivais e marinheiros de Kronstadt que haviam apoiado a revolução. A NEP aliviou a economia, mas o partido único já estava consolidado. Compreender essa tensão entre promessa emancipadora de 1917 e autoritarismo crescente é essencial para não cair nem na propaganda soviética nem na caricatura anticomunista que as questões costumam oferecer como distratores.
+![Diagrama da aula 38.1 - Revolução Russa: Fundamentos](images/revolucao-russa-fundamentos.svg)
+
+Na noite de 24 para 25 de outubro de 1917, forças ligadas ao soviete de Petrogrado ocuparam pontes, estações, correios e telégrafos, e tomaram o Palácio de Inverno, sede do Governo Provisório, com resistência limitada na capital. O Congresso dos Sovietes aprovou a transferência do poder e os primeiros decretos: o Decreto sobre a Paz, que propunha negociações para encerrar a guerra, e o Decreto sobre a Terra, que aboliu a grande propriedade fundiária e entregou as terras a comitês camponeses. Lênin passou a chefiar o Conselho dos Comissários do Povo, o novo governo.
+
+Tomar a capital não significava controlar o país inteiro. Em março de 1918, o governo bolchevique assinou o **Tratado de Brest-Litovski** com a Alemanha, retirando a Rússia da guerra ao custo de ceder vastos territórios no oeste do antigo império. Foi uma decisão pragmática e impopular, defendida por Lênin como necessária para preservar o novo regime. Nos anos seguintes, esse regime enfrentaria uma guerra civil, tema da próxima parte desta aula.
+
+[[interactive:int-2]]
 
 ## 4. Como o ENEM Cobra e Pegadinhas
 
-O ENEM cobra a Primeira Guerra por causas estruturais contra estopim, tecnologia e guerra total, propaganda, participação brasileira e consequências de Versalhes. Da Revolução Russa, cobra fevereiro contra outubro, bolcheviques contra mencheviques, e a relação entre guerra, fome e queda do czar, com cartazes, fotografias e textos de Lênin.
-Pegadinhas frequentes: dizer que Sarajevo foi a causa única da guerra; colocar a Itália lutando pela Aliança até o fim; afirmar que armas químicas foram a principal causa de mortes; confundir Governo Provisório com bolcheviques; datar a fundação da URSS em 1921 ou em 1917, quando é dezembro de 1922; e tratar a NEP como retorno pleno ao capitalismo, quando foi recuo tático controlado pelo Estado.
+O ENEM costuma cobrar a Revolução Russa ligada às causas estruturais do czarismo, ao impacto da Primeira Guerra Mundial, à diferença entre fevereiro e outubro de 1917 e às demandas resumidas em paz, terra e pão. Cartazes de propaganda, fotografias de sovietes e textos de Lênin ou de observadores da época são fontes frequentes. Também é comum relacionar 1917 à formação posterior da URSS e à divisão do mundo no século XX entre capitalismo e socialismo.
+
+Algumas pegadinhas se repetem. A primeira é dizer que os bolcheviques derrubaram o czar: quem caiu em fevereiro foi Nicolau II, e os bolcheviques tomaram o poder em outubro, contra o Governo Provisório. A segunda é afirmar que a URSS nasceu em 1917: a União Soviética só foi fundada em dezembro de 1922, depois da guerra civil. A terceira é tratar fevereiro e outubro como um único golpe, ignorando os meses de duplo poder entre eles. A quarta é confundir os calendários: outubro no calendário juliano russo corresponde a novembro no ocidental.
+
+[[interactive:int-3]]
 
 ## 5. Exemplo Resolvido Passo a Passo
 
-Considere um enunciado com um cartaz de 1917 em que operários e soldados exigem paz, terra e pão, e a pergunta sobre a qual momento da Revolução Russa ele se refere.
-Passo um: identifique as demandas, fim da guerra e reforma agrária, que o Governo Provisório adiava. Passo dois: relacione com o lema bolchevique e com os sovietes. Passo três: situe em outubro de 1917, tomada do poder por Lênin e Trótski. Passo quatro: elimine alternativas como fevereiro de 1917, que derrubou o czar mas manteve a guerra, ou a NEP de 1921, política econômica posterior. A resposta correta aponta a Revolução de Outubro.
+Leia o enunciado modelo: um texto afirma que, em 1917, soldados e operários russos exigiam o fim da guerra, a distribuição de terras e o abastecimento das cidades, e que um partido transformou essas demandas em lema e tomou o poder em outubro, apoiado nos sovietes. Pergunta-se qual era esse partido. As alternativas falam em: a) mencheviques; b) bolcheviques; c) cadetes liberais; d) monarquistas; e) socialistas-revolucionários de direita.
+
+Passo um: identifique as pistas. Outubro de 1917, sovietes e o lema paz, terra e pão apontam para o partido de Lênin. Passo dois: confira cada alternativa. Os mencheviques defendiam transição gradual e participaram do Governo Provisório; os cadetes eram liberais desse mesmo governo. Passo três: elimine quem estava do lado derrubado. Monarquistas queriam restaurar o czar, e não tomar o poder em nome dos sovietes. Resposta: alternativa **b**.
+
+Observe o método: pistas do texto, cronologia e posição de cada grupo em 1917. Guarde a frase-síntese desta parte: a crise do czarismo, agravada pela Primeira Guerra Mundial, derrubou Nicolau II em fevereiro de 1917; meses de duplo poder desgastaram o Governo Provisório, e os bolcheviques tomaram o poder em outubro com o lema paz, terra e pão.
 
 ## Pontos-chave
 
-- Causas: imperialismo, nacionalismo, militarismo e alianças; estopim em Sarajevo, 1914.
-- Trincheiras, gases e metralhadoras fizeram da guerra um massacre industrial de 1914 a 1918.
-- 1917: EUA e Brasil entram; Rússia sai após revolução; Versalhes pune a Alemanha em 1919.
-- Fevereiro derrubou o czar; Outubro levou bolcheviques de Lênin ao poder com paz e terra.
-- Guerra Civil, NEP em 1921 e fundação da URSS em dezembro de 1922; Stálin sucede Lênin.
+- A **Revolução Russa** de 1917 teve duas fases: fevereiro derrubou o czar, e outubro levou os bolcheviques ao poder.
+
+- O czarismo combinava autocracia, maioria camponesa pobre e operariado urbano em crescimento, com repressão às oposições.
+
+- O **Domingo Sangrento**, em 1905, e o surgimento dos sovietes anteciparam a crise do regime.
+
+- **Bolcheviques**, de Lênin, defendiam a tomada revolucionária do poder; **mencheviques**, de Martov, uma transição gradual.
+
+- A Primeira Guerra Mundial desorganizou abastecimento, transporte e exército, tornando o regime insustentável.
+
+- O **duplo poder** opôs Governo Provisório e sovietes entre fevereiro e outubro de 1917.
+
+- As **Teses de Abril** e o lema paz, terra e pão deram aos bolcheviques uma linha nítida e apoio crescente.
+
+- O **Tratado de Brest-Litovski**, em 1918, retirou a Rússia da guerra com grandes perdas territoriais.
+
+## Fontes
+
+- FIGES, Orlando. A tragédia de um povo: a Revolução Russa, 1891-1924. Rio de Janeiro: Record.
+
+- FITZPATRICK, Sheila. A Revolução Russa. São Paulo: Todavia.
+
+- REIS FILHO, Daniel Aarão. A Revolução Russa, 1917-1921. São Paulo: Brasiliense.
+
+- HOBSBAWM, Eric. Era dos extremos: o breve século XX. São Paulo: Companhia das Letras.
+
+- INEP. Matriz de Referência do ENEM: Ciências Humanas e suas Tecnologias. Ministério da Educação.

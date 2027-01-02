@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A guerra total mobilizou economia, indústria, propaganda e população civil, e não apenas os exércitos em combate.",
+      "id": "int-1",
+      "options": [
+        "Os combates ocorreram em todos os continentes ao mesmo tempo",
+        "Todos os países do mundo participaram da guerra",
+        "Sociedades inteiras foram mobilizadas para o esforço de guerra",
+        "As batalhas duravam o ano inteiro sem interrupção"
+      ],
+      "prompt": "O que significa dizer que a Primeira Guerra Mundial foi uma guerra total?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "arma química usada pela primeira vez em larga escala em 1915",
+          "term": "Gás tóxico"
+        },
+        {
+          "meaning": "veículo blindado criado para atravessar trincheiras e arame farpado",
+          "term": "Tanque"
+        },
+        {
+          "meaning": "acordo de 1918 pelo qual a Rússia saiu da guerra cedendo territórios",
+          "term": "Brest-Litovsk"
+        },
+        {
+          "meaning": "força naval brasileira enviada ao Atlântico em 1918",
+          "term": "Divisão Naval em Operações de Guerra"
+        },
+        {
+          "meaning": "comunicação oficial para mobilizar a população e demonizar o inimigo",
+          "term": "Propaganda de guerra"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os Estados Unidos declararam guerra à Alemanha em abril de 1917, após a guerra submarina irrestrita e o Telegrama Zimmermann.",
+          "isTrue": false,
+          "text": "Os Estados Unidos participaram da guerra desde 1914."
+        },
+        {
+          "explanation": "Com os homens no front, mulheres ocuparam postos em fábricas, transportes, escritórios e hospitais em vários países.",
+          "isTrue": true,
+          "text": "A guerra ampliou a presença das mulheres no trabalho fora de casa."
+        },
+        {
+          "explanation": "A participação brasileira foi principalmente naval e de apoio, com a Divisão Naval em Operações de Guerra e uma missão médica.",
+          "isTrue": false,
+          "text": "O Brasil enviou grandes exércitos terrestres para as trincheiras da França."
+        },
+        {
+          "explanation": "O cansaço com a guerra alimentou motins, greves e, na Rússia, as revoluções de 1917.",
+          "isTrue": true,
+          "text": "O desgaste da guerra gerou protestos e crises internas nos países combatentes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

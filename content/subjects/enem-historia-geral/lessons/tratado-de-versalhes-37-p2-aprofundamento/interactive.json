@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "França e Bélgica ocuparam a região industrial para cobrar reparações atrasadas.",
+      "id": "int-1",
+      "options": [
+        "A invasão alemã da Polônia",
+        "Atrasos alemães nas entregas de reparação em mercadorias",
+        "A entrada da Alemanha na Liga das Nações",
+        "A assinatura dos Acordos de Locarno"
+      ],
+      "prompt": "O que desencadeou diretamente a ocupação do Ruhr em 1923?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "perda acelerada do valor da moeda, com preços subindo várias vezes ao dia",
+          "term": "Hiperinflação"
+        },
+        {
+          "meaning": "greve geral convocada pelo governo alemão contra a ocupação do Ruhr",
+          "term": "Resistência passiva"
+        },
+        {
+          "meaning": "reorganização dos pagamentos alemães em 1924, com empréstimos norte-americanos",
+          "term": "Plano Dawes"
+        },
+        {
+          "meaning": "princípio de que cada povo deveria formar seu próprio Estado",
+          "term": "Autodeterminação dos povos"
+        },
+        {
+          "meaning": "mito de que o exército alemão foi traído por civis, e não derrotado",
+          "term": "Punhalada nas costas"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os pagamentos foram renegociados, reduzidos e interrompidos no início dos anos 1930.",
+          "isTrue": false,
+          "text": "A Alemanha pagou integralmente os 132 bilhões de marcos-ouro."
+        },
+        {
+          "explanation": "Ocupação do Ruhr, resistência passiva e emissão de moeda também foram decisivas.",
+          "isTrue": false,
+          "text": "A hiperinflação de 1923 teve as reparações como causa única."
+        },
+        {
+          "explanation": "Ela dependia da vontade e dos recursos dos países membros.",
+          "isTrue": true,
+          "text": "A Liga das Nações não tinha exército próprio."
+        },
+        {
+          "explanation": "Locarno tratou das fronteiras ocidentais; as orientais seguiram contestadas.",
+          "isTrue": false,
+          "text": "Os Acordos de Locarno reconheceram todas as fronteiras alemãs."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

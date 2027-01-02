@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "OGM é o termo amplo para material genético alterado por engenharia genética, o que inclui retirar um gene. Transgênico é só o caso em que o organismo recebeu gene de outra espécie, o que não aconteceu aqui.",
+      "id": "int-1",
+      "options": [
+        "transgênica, porque todo OGM é transgênico.",
+        "um OGM, mas não transgênica.",
+        "transgênica, porque perdeu um gene.",
+        "nem OGM nem transgênica.",
+        "um OGM apenas se o gene retirado for de outra espécie."
+      ],
+      "prompt": "Uma planta teve um gene indesejado retirado por engenharia genética, sem receber DNA de nenhuma outra espécie. Essa planta é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "corta o DNA em sequências específicas, gerando extremidades adesivas",
+          "term": "Enzima de restrição"
+        },
+        {
+          "meaning": "sela as emendas entre fragmentos de DNA encaixados",
+          "term": "DNA ligase"
+        },
+        {
+          "meaning": "vetor circular bacteriano que carrega o gene de interesse",
+          "term": "Plasmídeo"
+        },
+        {
+          "meaning": "incorporação do plasmídeo pela bactéria a partir do meio",
+          "term": "Transformação"
+        },
+        {
+          "meaning": "converte RNA em DNA, gerando cDNA ou preparando o RT-PCR",
+          "term": "Transcriptase reversa"
+        }
+      ],
+      "prompt": "Combine cada ferramenta ou etapa com sua função.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "São as três etapas de cada ciclo, nessa ordem e com essas funções: abrir as fitas, ligar os primers que delimitam o trecho e sintetizar as fitas novas com a enzima termoestável.",
+          "isTrue": true,
+          "text": "No PCR, o aquecimento a cerca de 95 °C separa as fitas, a hibridização dos primers ocorre a cerca de 65 °C e a polimerase Taq constrói as novas fitas a cerca de 73 °C."
+        },
+        {
+          "explanation": "O PCR amplifica DNA. No RT-PCR, a transcriptase reversa converte primeiro o RNA viral em DNA, e só então esse DNA entra nos ciclos de amplificação.",
+          "isTrue": false,
+          "text": "Para detectar um vírus de RNA por RT-PCR, basta amplificar o RNA diretamente nos ciclos do PCR, sem etapa prévia."
+        },
+        {
+          "explanation": "Bactérias não fazem splicing. É preciso partir do RNA mensageiro maduro, já sem íntrons, e usar a transcriptase reversa para obter o cDNA que será inserido no plasmídeo.",
+          "isTrue": false,
+          "text": "Um gene eucariótico com íntrons pode ser inserido diretamente no plasmídeo bacteriano, porque a bactéria remove os íntrons no splicing."
+        },
+        {
+          "explanation": "O mecanismo combina os três componentes: descendentes que não atingem a fase adulta, machos transgênicos competindo pelas fêmeas e larvas transgênicas competindo por recursos.",
+          "isTrue": true,
+          "text": "Machos transgênicos de Aedes aegypti reduzem a população porque seus descendentes não chegam à fase adulta e há competição entre machos e entre larvas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

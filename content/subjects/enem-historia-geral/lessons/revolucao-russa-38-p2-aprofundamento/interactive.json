@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O Exército Vermelho derrotou os brancos e os interventores estrangeiros.",
+      "id": "int-1",
+      "options": [
+        "Os Exércitos Brancos",
+        "O Exército Vermelho",
+        "A Tcheka",
+        "Os marinheiros de Kronstadt"
+      ],
+      "prompt": "Qual força, organizada por Trótski, venceu a Guerra Civil Russa?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "polícia política criada em dezembro de 1917",
+          "term": "Tcheka"
+        },
+        {
+          "meaning": "requisições forçadas e proibição do comércio privado",
+          "term": "Comunismo de guerra"
+        },
+        {
+          "meaning": "revolta de marinheiros em 1921 por sovietes livres",
+          "term": "Kronstadt"
+        },
+        {
+          "meaning": "imposto fixo e pequeno comércio permitido a partir de 1921",
+          "term": "NEP"
+        },
+        {
+          "meaning": "federação soviética fundada em dezembro de 1922",
+          "term": "URSS"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Foi um recuo controlado, com bancos e grande indústria nas mãos do Estado.",
+          "isTrue": false,
+          "text": "A NEP foi um retorno definitivo e completo ao capitalismo."
+        },
+        {
+          "explanation": "A federação foi formalizada após a guerra civil, em 1922.",
+          "isTrue": true,
+          "text": "A URSS foi fundada em dezembro de 1922."
+        },
+        {
+          "explanation": "Era uma coalizão heterogênea, unida sobretudo contra os bolcheviques.",
+          "isTrue": false,
+          "text": "Todos os brancos queriam restaurar o czar."
+        },
+        {
+          "explanation": "Sua morte abriu a disputa pela sucessão no partido.",
+          "isTrue": true,
+          "text": "Lênin morreu em janeiro de 1924."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

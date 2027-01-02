@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Entre 1933 e 1936, a Alemanha rompeu cláusulas políticas e militares sem reação armada aliada.",
+      "id": "int-1",
+      "options": [
+        "Locarno, Dawes e Young",
+        "Saída da Liga, serviço militar obrigatório e reocupação da Renânia",
+        "Entrada na Liga, Munique e Anschluss",
+        "Hiperinflação, Ruhr e reparações"
+      ],
+      "prompt": "Qual sequência mostra violações sucessivas do tratado por Hitler?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "política de concessões a Hitler para tentar evitar uma nova guerra",
+          "term": "Apaziguamento"
+        },
+        {
+          "meaning": "acordo de 1938 que entregou os Sudetos tchecoslovacos à Alemanha",
+          "term": "Acordo de Munique"
+        },
+        {
+          "meaning": "anexação da Áustria pela Alemanha em 1938",
+          "term": "Anschluss"
+        },
+        {
+          "meaning": "reação conjunta dos membros da Liga contra um país agressor",
+          "term": "Segurança coletiva"
+        },
+        {
+          "meaning": "crise econômica mundial iniciada em 1929 que atingiu duramente a Alemanha",
+          "term": "Grande Depressão"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Depressão, escolhas políticas e ideologia nazista também foram decisivas.",
+          "isTrue": false,
+          "text": "Versalhes causou sozinho e inevitavelmente a Segunda Guerra Mundial."
+        },
+        {
+          "explanation": "Não houve reação militar, o que encorajou novas violações.",
+          "isTrue": false,
+          "text": "França e Reino Unido reagiram militarmente à reocupação da Renânia em 1936."
+        },
+        {
+          "explanation": "As sanções parciais não impediram a conquista de 1935.",
+          "isTrue": false,
+          "text": "A Liga das Nações conseguiu deter a invasão italiana da Etiópia."
+        },
+        {
+          "explanation": "Ele considerou as reparações inviáveis e politicamente desastrosas.",
+          "isTrue": true,
+          "text": "Keynes foi um crítico das reparações impostas à Alemanha."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
