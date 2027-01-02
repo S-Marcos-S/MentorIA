@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O movimento de 11 de novembro de 1955, liderado pelo general Lott, teve como objetivo central:",
+      "options": [
+        "impedir a posse de JK e Jango",
+        "garantir a posse dos eleitos em 1955",
+        "depor Café Filho para instalar uma ditadura",
+        "anular as eleições presidenciais de 1955"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lott depôs Carlos Luz, que substituía Café Filho, para assegurar a posse de JK e Jango, eleitos em outubro de 1955."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Café Filho",
+          "meaning": "vice que assumiu a Presidência após a morte de Vargas, em 1954"
+        },
+        {
+          "term": "Plano de Metas",
+          "meaning": "programa de JK com 30 metas setoriais e Brasília como meta-síntese"
+        },
+        {
+          "term": "50 anos em 5",
+          "meaning": "lema do governo JK para o crescimento acelerado em um mandato"
+        },
+        {
+          "term": "candangos",
+          "meaning": "trabalhadores que construíram Brasília no Planalto Central"
+        },
+        {
+          "term": "meta-síntese",
+          "meaning": "a construção de Brasília, meta principal do Plano de Metas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Brasília foi inaugurada em 21 de abril de 1960, ainda no governo JK.",
+          "isTrue": true,
+          "explanation": "A inauguração ocorreu dentro do mandato de JK, que terminou em janeiro de 1961."
+        },
+        {
+          "text": "Café Filho foi eleito presidente nas eleições de 1950.",
+          "isTrue": false,
+          "explanation": "Café Filho era vice de Vargas e assumiu após a morte do presidente, em 1954."
+        },
+        {
+          "text": "JK e Jango foram eleitos pela aliança entre PSD e PTB.",
+          "isTrue": true,
+          "explanation": "A chapa PSD e PTB venceu as eleições de outubro de 1955."
+        },
+        {
+          "text": "O Plano de Metas rejeitava a entrada de capital estrangeiro no país.",
+          "isTrue": false,
+          "explanation": "O plano atraiu capital estrangeiro, sobretudo para a indústria automobilística."
+        }
+      ]
+    }
+  ]
+}

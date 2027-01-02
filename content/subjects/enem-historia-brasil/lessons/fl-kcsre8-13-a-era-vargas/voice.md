@@ -1,48 +1,47 @@
-# Aula em Voz — A Era Vargas
-
-- Matéria: História do Brasil
-- Tema: A Era Vargas
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 37.1 - Era Vargas: Estado Novo: Fundamentos
 
 ## Roteiro / transcrição
 
-A Era Vargas são os quinze anos seguidos em que Getúlio Vargas governou o Brasil, de 1930 a 1945. Não foi um governo só: foram três regimes diferentes com a mesma pessoa no comando. Governo Provisório, Governo Constitucional e a ditadura do Estado Novo.
+Em dez de novembro de mil novecentos e trinta e sete, Getúlio Vargas anunciou pelo rádio uma nova Constituição, fechou o Congresso Nacional e extinguiu os partidos políticos. Começava o Estado Novo, a ditadura que governou o Brasil até outubro de mil novecentos e quarenta e cinco.
 
-Ele chegou ao poder com a Revolução de 1930, que derrubou Washington Luís e impediu a posse de Júlio Prestes. No Governo Provisório, Vargas fechou o Congresso, governou por decretos e nomeou interventores para os estados, quebrando o poder das oligarquias estaduais.
+Esse regime foi a terceira e última fase da Era Vargas, os quinze anos em que Vargas permaneceu no poder, de mil novecentos e trinta a mil novecentos e quarenta e cinco, depois do Governo Provisório e do Governo Constitucional.
 
-Ao mesmo tempo, ele criou os ministérios do Trabalho e da Educação e Saúde e enfrentou a crise do café comprando e queimando estoques para segurar o preço. Era o Estado intervindo na economia como nunca antes tinha acontecido no Brasil.
+A ideia central do tema é uma combinação que parece contraditória. O mesmo regime que censurava jornais, perseguia opositores e proibia greves também consolidou direitos trabalhistas e construiu a imagem de Vargas como pai dos pobres.
 
-São Paulo reagiu em 1932 com a Revolução Constitucionalista, pedindo uma nova Constituição e eleições. O movimento foi derrotado nas armas, mas acelerou a Constituinte. E o Código Eleitoral daquele ano trouxe voto secreto, Justiça Eleitoral e voto feminino.
+Direitos sociais avançaram enquanto os direitos políticos eram suprimidos. Essa tensão entre repressão e concessão de direitos é a chave para interpretar as questões sobre o período.
 
-Com um detalhe importante: o voto das mulheres era facultativo, e os analfabetos continuaram sem votar. A Constituição de 1934 foi promulgada, democrática, e manteve Vargas no poder por eleição indireta da Assembleia. Nada de voto popular direto nessa fase.
+O golpe de trinta e sete teve um pretexto e um contexto. O pretexto foi o Plano Cohen, um documento forjado que descrevia uma suposta conspiração comunista para tomar o poder.
 
-Nos anos 1930, o mundo estava polarizado, e o Brasil também. De um lado, a Ação Integralista, de Plínio Salgado, autoritária e inspirada no fascismo. Do outro, a Aliança Nacional Libertadora, frente de esquerda ligada a Luís Carlos Prestes.
+O contexto era a radicalização dos anos trinta. De um lado, a Aliança Nacional Libertadora, frente de esquerda ligada a Luís Carlos Prestes, posta na ilegalidade em trinta e cinco, seguida pelos levantes da Intentona Comunista.
 
-Vargas colocou a Aliança na ilegalidade, e em novembro de 1935 houve levantes militares em Natal, Recife e Rio: a Intentona Comunista. Foi derrotada rápido, mas serviu para justificar prisões em massa e o endurecimento do regime.
+Do outro lado, a Ação Integralista Brasileira, de Plínio Salgado, movimento autoritário de inspiração fascista. Com eleições previstas para trinta e oito e sem poder se reeleger, Vargas usou o medo do comunismo para permanecer no poder.
 
-Em 1937, com eleições se aproximando e sem poder se candidatar, Vargas divulgou o Plano Cohen, um documento forjado sobre uma suposta conspiração comunista. Com esse pretexto, deu o golpe do Estado Novo: fechou o Congresso e extinguiu os partidos.
+A Constituição imposta em trinta e sete ficou conhecida como Polaca, pela semelhança com a Constituição autoritária da Polônia. Ela concentrava poderes no presidente e previa um plebiscito que nunca foi realizado.
 
-A Constituição de 1937 foi outorgada, imposta de cima, e ganhou o apelido de Polaca. Censura prévia pelo Departamento de Imprensa e Propaganda, o DIP, e repressão pelo DOPS. E, ao mesmo tempo, a imagem de Vargas como pai dos pobres era divulgada por todo o país.
+Os governadores foram substituídos por interventores nomeados pelo governo federal. Uma cerimônia queimou as bandeiras dos estados, simbolizando o fim das autonomias regionais e a unidade nacional sob o poder central.
 
-Essa é a ambiguidade central: direitos reais para os trabalhadores, como jornada de oito horas, férias e salário mínimo, reunidos na CLT em 1943. Mas com sindicato controlado pelo Estado e greve proibida. Direito concedido de cima, em troca de apoio e obediência.
+O regime funcionou com três engrenagens. A primeira foi o controle da informação e a repressão. O Departamento de Imprensa e Propaganda, o DIP, exercia censura prévia e produzia a propaganda oficial.
 
-Na economia, o nacionalismo: Companhia Siderúrgica Nacional e Vale do Rio Doce, estatais de base para industrializar o país. O Brasil de 1945 era bem diferente do Brasil agrário de 1930, mesmo sem democracia plena no caminho.
+O Departamento de Ordem Política e Social, o DOPS, vigiava e perseguia opositores, sobretudo comunistas e sindicalistas independentes. Nem os integralistas escaparam: depois de um levante armado em trinta e oito, foram reprimidos.
 
-A Segunda Guerra expôs a contradição: a Força Expedicionária Brasileira lutava contra o fascismo na Itália, enquanto o Brasil vivia sob ditadura. Com o fim da guerra, a pressão pela redemocratização ficou insustentável.
+A segunda engrenagem foi o trabalhismo: direitos para os trabalhadores urbanos combinados ao controle dos sindicatos pelo Estado. O salário mínimo veio em quarenta, a Justiça do Trabalho em quarenta e um.
 
-Vargas tentou se sustentar com o queremismo, movimento de trabalhadores que pedia uma Constituinte com ele no poder. Mas em outubro de 1945 os militares o depuseram sem derramamento de sangue, no chamado golpe branco.
+Em primeiro de maio de quarenta e três, a Consolidação das Leis do Trabalho, a CLT, reuniu direitos como jornada de oito horas, férias remuneradas e carteira de trabalho. Mas os sindicatos eram tutelados e as greves, proibidas.
 
-Para a prova, guarde as três fases e as duas constituições: 1934 promulgada e democrática, 1937 outorgada e autoritária. E lembre que o Plano Cohen era forjado, um pretexto, não uma conspiração de verdade.
+A terceira engrenagem foi o nacionalismo econômico. O Estado criou empresas de base, como a Companhia Siderúrgica Nacional, em Volta Redonda, e a Companhia Vale do Rio Doce, e passou a conduzir a industrialização.
 
-E a chave interpretativa é a ambiguidade: trabalhismo com controle, voto feminino sem analfabetos, industrialização com ditadura. O ENEM adora justamente esse Vargas que concede e controla ao mesmo tempo.
+Na Segunda Guerra Mundial, depois do torpedeamento de navios brasileiros por submarinos alemães, o Brasil anunciou a guerra ao Eixo em quarenta e dois e enviou a Força Expedicionária Brasileira para lutar na Itália.
 
-Quem enxerga o populismo como troca — benefícios para as massas urbanas em troca de apoio ao líder — entende a Era Vargas e também muito do que veio depois dela na política brasileira.
+Isso expôs uma contradição: combater o fascismo na Europa mantendo uma ditadura em casa. A oposição cresceu, trabalhadores organizaram o movimento queremista em defesa de Vargas, mas a pressão pela redemocratização aumentou.
 
-Um exemplo ajuda a fixar: a carteira de trabalho assinada, as férias pagas e o salário mínimo mudaram a vida concreta do operário urbano. Não eram promessas vagas. Eram direitos que ele passou a associar diretamente à figura de Vargas, e não a um partido ou ao Congresso.
+Em vinte e nove de outubro de quarenta e cinco, os chefes militares depuseram Vargas, no episódio conhecido como golpe branco. Terminava a Era Vargas, e o país caminhava para as eleições de dezembro daquele ano.
 
-Por isso o queremismo de 1945 não era só manipulação: havia gratidão real de parte dos trabalhadores. O populismo funciona justamente porque entrega alguma coisa concreta, ao mesmo tempo em que concentra o poder nas mãos do líder que entrega.
+Para a prova, o método é situar a data, identificar quem produziu a fonte e ligar o episódio à engrenagem certa: propaganda, trabalhismo, nacionalismo ou guerra. Um cartaz de quarenta e três sobre a carteira de trabalho fala do trabalhismo e da imagem de pai dos pobres.
 
-E repare no contraste com a República Velha: antes, o coronel mandava no município e o café mandava na economia. Com Vargas, o governo federal passou a mandar nos estados, nos sindicatos e na indústria nascente. É uma troca de centro de poder.
+Antes do golpe, a Constituição de mil novecentos e trinta e quatro garantia liberdades e previa eleições para mil novecentos e trinta e oito. A campanha da sucessão já estava nas ruas quando o golpe interrompeu o processo.
 
-Então o resumo de bolso é este: centralização política, direitos trabalhistas tutelados, industrialização nacionalista e propaganda de massa. Quatro peças que, juntas, explicam por que Vargas continua tão presente no imaginário político do Brasil até hoje.
+O Estado Novo, portanto, não nasceu de uma eleição nem de uma assembleia constituinte. Nasceu da interrupção de um calendário eleitoral, justificada pelo anticomunismo, num cenário de avanço dos regimes autoritários na Europa.
+
+Também vale lembrar quem ficou de fora dos direitos. A legislação trabalhista alcançou sobretudo os trabalhadores urbanos, enquanto os trabalhadores do campo, maioria da população, permaneceram sem essa proteção.
+
+E a imagem de pai dos pobres não surgiu sozinha: ela foi construída pela propaganda oficial, que apresentava cada direito como uma dádiva pessoal do presidente, e não como resultado da luta dos trabalhadores.

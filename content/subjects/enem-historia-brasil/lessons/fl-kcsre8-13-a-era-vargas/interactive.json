@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Plano Cohen, divulgado em 1937, era:",
+      "options": [
+        "um plano comunista autêntico descoberto pela polícia",
+        "um documento forjado usado como pretexto para o golpe do Estado Novo",
+        "o programa de governo da Aliança Nacional Libertadora",
+        "a Constituição promulgada pela Assembleia Constituinte"
+      ],
+      "answerIndex": 1,
+      "explanation": "O documento foi forjado e serviu para justificar o fechamento do Congresso e a ditadura."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada episódio ou órgão com sua marca.",
+      "pairs": [
+        {
+          "term": "Constituição Polaca",
+          "meaning": "carta outorgada de 1937, com poderes concentrados"
+        },
+        {
+          "term": "DIP",
+          "meaning": "censura prévia e propaganda oficial do regime"
+        },
+        {
+          "term": "CLT",
+          "meaning": "consolidação dos direitos trabalhistas em 1943"
+        },
+        {
+          "term": "FEB",
+          "meaning": "força brasileira que lutou na Itália contra o fascismo"
+        },
+        {
+          "term": "Queremismo",
+          "meaning": "movimento de trabalhadores pela permanência de Vargas em 1945"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Constituição de 1937 foi promulgada por uma Assembleia Constituinte.",
+          "isTrue": false,
+          "explanation": "Ela foi outorgada por Vargas, sem constituinte, e o plebiscito previsto nunca ocorreu."
+        },
+        {
+          "text": "Os sindicatos do Estado Novo eram livres e as greves, permitidas.",
+          "isTrue": false,
+          "explanation": "Os sindicatos eram tutelados pelo Estado e as greves eram proibidas."
+        },
+        {
+          "text": "A CLT alcançou sobretudo os trabalhadores urbanos, deixando o campo de fora.",
+          "isTrue": true,
+          "explanation": "Os trabalhadores rurais ficaram fora da proteção consolidada em 1943."
+        },
+        {
+          "text": "Vargas foi deposto pelos militares em outubro de 1945.",
+          "isTrue": true,
+          "explanation": "Góis Monteiro e Dutra o depuseram em 29 de outubro, no golpe branco."
+        }
+      ]
+    }
+  ]
+}

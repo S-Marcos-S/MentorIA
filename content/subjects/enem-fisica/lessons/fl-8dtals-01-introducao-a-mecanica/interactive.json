@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um relatório registra posição, velocidade e aceleração de um carro ao longo de uma avenida, sem mencionar nenhuma força. Esse trabalho pertence a qual subdivisão da Mecânica?",
+      "options": [
+        "Dinâmica, pois estuda o movimento e suas causas",
+        "Cinemática, pois descreve o movimento sem considerar as causas",
+        "Estática, pois trata de forças que se equilibram",
+        "Hidrostática, pois trata de fluidos em repouso"
+      ],
+      "answerIndex": 1,
+      "explanation": "Descrever o movimento sem considerar as causas é a tarefa da Cinemática. A Dinâmica entraria se o relatório relacionasse a mudança do movimento às forças."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada subdivisão da Mecânica com a sua pergunta-guia.",
+      "pairs": [
+        {
+          "term": "Cinemática",
+          "meaning": "como o corpo se move, sem considerar as causas"
+        },
+        {
+          "term": "Dinâmica",
+          "meaning": "por que o movimento muda, sob ação de forças"
+        },
+        {
+          "term": "Estática",
+          "meaning": "quando as forças sobre o sistema se equilibram"
+        },
+        {
+          "term": "Hidrostática",
+          "meaning": "como se comportam os fluidos em repouso"
+        },
+        {
+          "term": "Pressão",
+          "meaning": "força perpendicular dividida pela área"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Um corpo em movimento retilíneo com velocidade constante está em equilíbrio, com força resultante nula.",
+          "isTrue": true,
+          "explanation": "Velocidade constante significa aceleração nula e, portanto, força resultante nula, mesmo com forças atuando e se equilibrando."
+        },
+        {
+          "text": "A Hidrostática só pode ser aplicada à água, por causa do significado do nome.",
+          "isTrue": false,
+          "explanation": "Apesar do nome significar estática da água, o termo designa a estática dos fluidos em geral."
+        },
+        {
+          "text": "Pressão e força são a mesma grandeza, medidas em newtons.",
+          "isTrue": false,
+          "explanation": "Pressão é força por área, $p = \\dfrac{F}{A}$, medida em pascal; força é medida em newtons."
+        },
+        {
+          "text": "Um carro em curva com rapidez constante tem aceleração diferente de zero.",
+          "isTrue": true,
+          "explanation": "A direção da velocidade muda na curva, o que exige aceleração e força resultante para o centro."
+        }
+      ]
+    }
+  ]
+}

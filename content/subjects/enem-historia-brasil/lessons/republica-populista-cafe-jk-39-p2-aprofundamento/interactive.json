@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O tripé do desenvolvimento, no governo JK, combinava:",
+      "options": [
+        "Estado, empresas privadas nacionais e capital estrangeiro",
+        "apenas empresas estatais em todos os setores",
+        "bancos estrangeiros, FMI e governo dos Estados Unidos",
+        "sindicatos, partidos e Forças Armadas"
+      ],
+      "answerIndex": 0,
+      "explanation": "O Plano de Metas combinou investimento estatal, capital privado nacional e capital estrangeiro."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "SUDENE",
+          "meaning": "órgão criado em 1959 para desenvolver o Nordeste, idealizado por Celso Furtado"
+        },
+        {
+          "term": "GEIA",
+          "meaning": "grupo executivo que organizou a instalação da indústria automobilística"
+        },
+        {
+          "term": "pontos de estrangulamento",
+          "meaning": "setores cuja falta travava o crescimento, como energia e transportes"
+        },
+        {
+          "term": "Jacareacanga",
+          "meaning": "revolta de oficiais da Aeronáutica contra JK, em 1956"
+        },
+        {
+          "term": "anos dourados",
+          "meaning": "imagem de otimismo e modernidade associada ao governo JK"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Em 1959, JK rompeu as negociações com o FMI.",
+          "isTrue": true,
+          "explanation": "O governo recusou as exigências de contenção do Fundo e rompeu as negociações naquele ano."
+        },
+        {
+          "text": "A SUDENE foi criada apenas para distribuir alimentos durante as secas.",
+          "isTrue": false,
+          "explanation": "A SUDENE buscava industrializar e reorganizar a economia nordestina, atacando causas estruturais."
+        },
+        {
+          "text": "A Revolta de Aragarças, em 1959, foi um levante contra o governo JK.",
+          "isTrue": true,
+          "explanation": "Oficiais rebeldes tentaram derrubar o governo e depois receberam anistia."
+        },
+        {
+          "text": "O desenvolvimentismo de JK estatizou todas as montadoras de automóveis.",
+          "isTrue": false,
+          "explanation": "As montadoras eram estrangeiras e privadas, atraídas por incentivos do Estado."
+        }
+      ]
+    }
+  ]
+}

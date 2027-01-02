@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O DASP, criado em 1938, tinha como função principal:",
+      "options": [
+        "reprimir opositores políticos do regime",
+        "censurar jornais, rádio e cinema",
+        "racionalizar o funcionalismo público, com concursos e carreiras",
+        "organizar as eleições presidenciais"
+      ],
+      "answerIndex": 2,
+      "explanation": "O DASP era órgão de administração; repressão cabia ao DOPS e censura, ao DIP."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada episódio ou órgão com sua marca.",
+      "pairs": [
+        {
+          "term": "Imposto sindical",
+          "meaning": "contribuição obrigatória que financiava a estrutura sindical tutelada"
+        },
+        {
+          "term": "Nacionalização do ensino",
+          "meaning": "fechamento de escolas de imigrantes e imposição do português"
+        },
+        {
+          "term": "Marcha para o Oeste",
+          "meaning": "colonização e integração do interior ao Estado nacional"
+        },
+        {
+          "term": "Hora do Brasil",
+          "meaning": "programa oficial obrigatório nas emissoras de rádio"
+        },
+        {
+          "term": "Manifesto dos Mineiros",
+          "meaning": "pedido de redemocratização lançado em 1943"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O imposto sindical era uma contribuição voluntária dos trabalhadores.",
+          "isTrue": false,
+          "explanation": "Era obrigatório, descontado de todos os trabalhadores da categoria."
+        },
+        {
+          "text": "O Brasil anunciou a guerra ao Eixo logo no início do conflito mundial.",
+          "isTrue": false,
+          "explanation": "Houve barganha; o rompimento foi em janeiro de 1942 e a guerra, em agosto, após os torpedeamentos."
+        },
+        {
+          "text": "PSD, PTB e UDN se organizaram ainda sob o Estado Novo, na abertura de 1945.",
+          "isTrue": true,
+          "explanation": "Os partidos nasceram na reorganização permitida por Vargas antes de sua queda."
+        },
+        {
+          "text": "A Marcha para o Oeste não afetou terras indígenas.",
+          "isTrue": false,
+          "explanation": "A ocupação do interior avançou sobre territórios indígenas, com consequências duradouras."
+        }
+      ]
+    }
+  ]
+}

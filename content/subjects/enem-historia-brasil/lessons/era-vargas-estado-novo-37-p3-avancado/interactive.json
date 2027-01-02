@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O conceito de cidadania regulada descreve:",
+      "options": [
+        "direitos sociais universais para toda a população",
+        "direitos sociais apenas para ocupações reconhecidas e regulamentadas pelo Estado",
+        "o voto obrigatório para todos os adultos",
+        "a igualdade racial garantida pela Constituição de 1937"
+      ],
+      "answerIndex": 1,
+      "explanation": "Wanderley Guilherme dos Santos marca a exclusão de rurais, domésticas e informais da proteção social."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada episódio ou órgão com sua marca.",
+      "pairs": [
+        {
+          "term": "Populismo",
+          "meaning": "relação direta entre líder e massas, na leitura de Weffort"
+        },
+        {
+          "term": "Trabalhismo",
+          "meaning": "trabalhadores como atores que negociam direitos, em Angela de Castro Gomes"
+        },
+        {
+          "term": "Estado de compromisso",
+          "meaning": "Vargas arbitrando entre grupos, em Boris Fausto"
+        },
+        {
+          "term": "Tribunal de Segurança Nacional",
+          "meaning": "julgamento de crimes políticos no aparato repressivo"
+        },
+        {
+          "term": "Democracia racial",
+          "meaning": "exaltação oficial da miscigenação como identidade nacional"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Estado Novo teve um partido único de massas, como os fascismos europeus.",
+          "isTrue": false,
+          "explanation": "Todos os partidos foram extintos, inclusive o integralista."
+        },
+        {
+          "text": "A queda de Vargas em 1945 apagou a CLT e a estrutura sindical corporativa.",
+          "isTrue": false,
+          "explanation": "Ambas sobreviveram à redemocratização e marcaram décadas seguintes."
+        },
+        {
+          "text": "Cartazes do DIP retratam fielmente as condições de vida da maioria.",
+          "isTrue": false,
+          "explanation": "Eles mostram o projeto de imagem do regime, não a realidade social."
+        },
+        {
+          "text": "A leitura do trabalhismo enfatiza a ação e a negociação dos trabalhadores.",
+          "isTrue": true,
+          "explanation": "Angela de Castro Gomes recusa a ideia de trabalhadores apenas passivos."
+        }
+      ]
+    }
+  ]
+}

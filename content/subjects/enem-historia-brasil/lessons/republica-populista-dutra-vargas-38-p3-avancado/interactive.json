@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Na interpretação clássica de Weffort e Ianni, o populismo é descrito principalmente como:",
+      "options": [
+        "democracia direta sem partidos",
+        "pacto em que o líder incorpora as massas urbanas sob tutela",
+        "governo dos sindicatos sobre o Estado",
+        "aliança entre camponeses e oligarquias"
+      ],
+      "answerIndex": 1,
+      "explanation": "No modelo clássico, o líder distribui benefícios e incorpora os trabalhadores de forma controlada, com o sindicato oficial como transmissão."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu sentido.",
+      "pairs": [
+        [
+          "Cidadania regulada",
+          "direitos sociais ligados ao emprego formal urbano reconhecido pelo Estado"
+        ],
+        [
+          "Nacional-desenvolvimentismo",
+          "projeto de indústria de base com capital nacional e Estado forte"
+        ],
+        [
+          "Projeto liberal-associado",
+          "projeto de abertura ao capital estrangeiro e menor intervenção estatal"
+        ],
+        [
+          "Crise de sucessão permanente",
+          "disputa pelo poder que continuava após o resultado das eleições"
+        ],
+        [
+          "Carta-testamento",
+          "fonte construída por Vargas para disputar a memória de seu governo"
+        ]
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Pesquisas recentes mostram trabalhadores com autonomia diante do governo Vargas.",
+          true,
+          "Greves como a dos 300 mil e a cobrança da legislação social indicam negociação e autonomia."
+        ],
+        [
+          "A carta-testamento é um relato neutro e factual da crise de 1954.",
+          false,
+          "É uma peça de comunicação de Vargas ao povo, construída para produzir efeitos políticos."
+        ],
+        [
+          "O governo Dutra foi puramente liberal, sem intervenção na economia.",
+          false,
+          "Dutra controlou importações a partir de 1947 e lançou o Plano SALTE."
+        ],
+        [
+          "O golpe de 1964 já estava inevitavelmente dado na crise de 1954.",
+          false,
+          "Entre 1954 e 1964 houve uma década de eleições e novas crises, sem desfecho predeterminado."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A crítica historiográfica ao conceito de populismo aplicado ao período de 1946 a 1964 sustenta que o termo:",
+      "options": [
+        "descreve perfeitamente todos os governos do período",
+        "pode apagar o papel real de partidos, sindicatos e Congresso",
+        "só se aplica a governos militares",
+        "significa o mesmo que ditadura"
+      ],
+      "answerIndex": 1,
+      "explanation": "Críticos observam que instituições e trabalhadores organizados tiveram papel real, não apenas manipulação por líderes."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "modernização conservadora",
+          "meaning": "mudança econômica e urbana sem alterar estruturas como a concentração de terras"
+        },
+        {
+          "term": "cidades-satélite",
+          "meaning": "núcleos para onde muitos candangos foram afastados após a inauguração de Brasília"
+        },
+        {
+          "term": "legitimidade pelo desempenho",
+          "meaning": "apoio político sustentado pela entrega de resultados visíveis, como obras e crescimento"
+        },
+        {
+          "term": "República de 1946",
+          "meaning": "nome alternativo do período, que destaca eleições e instituições democráticas"
+        },
+        {
+          "term": "interiorização",
+          "meaning": "projeto de ocupar o interior do território, simbolizado por Brasília e pelas rodovias"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "JK governou fechando o Congresso e os partidos políticos.",
+          "isTrue": false,
+          "explanation": "JK dependeu da aliança PSD e PTB e manteve eleições e imprensa livre durante o mandato."
+        },
+        {
+          "text": "Muitos candangos foram afastados do Plano Piloto para cidades-satélite.",
+          "isTrue": true,
+          "explanation": "Após a inauguração, trabalhadores pobres foram removidos para núcleos distantes, como Taguatinga."
+        },
+        {
+          "text": "Café Filho governou em continuidade plena com o projeto getulista.",
+          "isTrue": false,
+          "explanation": "Café Filho era adversário do getulismo e montou um governo de perfil conservador."
+        },
+        {
+          "text": "JK foi cassado e exilado após o golpe de 1964.",
+          "isTrue": true,
+          "explanation": "A ditadura cassou seus direitos políticos em 1964, e JK viveu anos no exílio."
+        }
+      ]
+    }
+  ]
+}

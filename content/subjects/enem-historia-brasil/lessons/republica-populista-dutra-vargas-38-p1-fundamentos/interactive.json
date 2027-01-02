@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Constituição de 1946 restabeleceu a democracia, mas manteve um limite importante à participação popular:",
+      "options": [
+        "o voto apenas para militares",
+        "a exclusão dos analfabetos do direito ao voto",
+        "a eleição indireta para presidente",
+        "a proibição de partidos políticos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Havia eleições diretas e partidos livres, mas os analfabetos, cerca de metade dos adultos, continuavam sem votar."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        [
+          "PSD",
+          "partido ligado à máquina do Estado e às oligarquias estaduais"
+        ],
+        [
+          "PTB",
+          "partido voltado aos trabalhadores urbanos e ao legado de Vargas"
+        ],
+        [
+          "UDN",
+          "partido de oposição a Vargas, de perfil liberal e conservador"
+        ],
+        [
+          "Plano SALTE",
+          "plano de Dutra para saúde, alimentação, transporte e energia"
+        ],
+        [
+          "Petrobras",
+          "empresa estatal do petróleo criada em 1953, no governo Vargas"
+        ]
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "O PCB foi posto na ilegalidade em 1947, durante o governo Dutra.",
+          true,
+          "Legalizado em 1945, o partido perdeu o registro em 1947 e os mandatos no ano seguinte."
+        ],
+        [
+          "A Petrobras foi criada no governo Dutra.",
+          false,
+          "A Petrobras é de outubro de 1953, do segundo governo Vargas."
+        ],
+        [
+          "Vargas voltou à Presidência eleito pelo voto direto, em 1950.",
+          true,
+          "Ele venceu a eleição de 1950 pelo PTB e tomou posse em janeiro de 1951."
+        ],
+        [
+          "Em agosto de 1954, Vargas renunciou e partiu para o exílio.",
+          false,
+          "Pressionado a renunciar, Vargas suicidou-se em 24 de agosto de 1954 e deixou a carta-testamento."
+        ]
+      ]
+    }
+  ]
+}
