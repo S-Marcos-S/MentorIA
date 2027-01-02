@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual foi o efeito da Carta Régia de 1701 sobre a pecuária colonial?",
+      "options": [
+        "Proibiu a criação de gado em toda a colônia",
+        "Afastou os currais do litoral, empurrando a pecuária para os sertões do interior",
+        "Transformou os vaqueiros em funcionários da Coroa",
+        "Reservou o sertão para o cultivo de cana-de-açúcar"
+      ],
+      "answerIndex": 1,
+      "explanation": "Para proteger os canaviais, a norma proibiu currais a menos de dez léguas da costa, acelerando a interiorização."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Quinhão",
+          "meaning": "parte das crias do rebanho paga ao vaqueiro pelo seu trabalho"
+        },
+        {
+          "term": "Casa da Torre",
+          "meaning": "imensa propriedade de criação de gado da família Garcia d'Ávila, na Bahia"
+        },
+        {
+          "term": "Junta do Tabaco",
+          "meaning": "órgão criado em 1674 para regular e tributar a produção e o comércio do fumo"
+        },
+        {
+          "term": "Companhia Geral do Grão-Pará e Maranhão",
+          "meaning": "companhia monopolista criada em 1755, ligada à expansão do algodão maranhense"
+        },
+        {
+          "term": "Rio dos currais",
+          "meaning": "nome dado ao rio São Francisco pela multiplicação de fazendas de gado em suas margens"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A expansão dos currais ocupou terras vazias, sem conflito com povos indígenas.",
+          "isTrue": false,
+          "explanation": "A pecuária avançou sobre territórios indígenas, com violência, guerras e aldeamentos."
+        },
+        {
+          "text": "O vaqueiro podia, com o quinhão, formar o próprio rebanho ao longo do tempo.",
+          "isTrue": true,
+          "explanation": "Receber parte das crias abria um caminho de mobilidade raro na sociedade escravista."
+        },
+        {
+          "text": "O algodão já era grande produto de exportação no século XVI.",
+          "isTrue": false,
+          "explanation": "Seu grande momento exportador é a segunda metade do século XVIII, com a demanda inglesa."
+        },
+        {
+          "text": "A coleta das drogas do sertão dependia do conhecimento indígena da floresta e dos rios.",
+          "isTrue": true,
+          "explanation": "Indígenas conheciam as plantas e as rotas, e colonos e missionários disputavam essa mão de obra."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

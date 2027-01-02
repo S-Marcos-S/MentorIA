@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O caldo da cana fermenta e perde qualidade, o que impunha moagem imediata e contínua na safra.",
+      "id": "int-1",
+      "options": [
+        "Porque a cana cortada estragava rápido e precisava ser moída logo",
+        "Porque os escravizados preferiam trabalhar no período noturno",
+        "Porque a Coroa proibia a moagem durante o dia",
+        "Porque o açúcar só cristalizava durante a madrugada"
+      ],
+      "prompt": "Na safra, por que a moenda do engenho trabalhava dia e noite?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cilindros que esmagavam a cana e extraíam o caldo",
+          "term": "moenda"
+        },
+        {
+          "meaning": "local onde o açúcar escorria e secava em formas de barro",
+          "term": "casa de purgar"
+        },
+        {
+          "meaning": "trabalhador especializado que julgava o ponto do cozimento",
+          "term": "mestre do açúcar"
+        },
+        {
+          "meaning": "plantava cana e a entregava para moer no engenho alheio",
+          "term": "lavrador de cana"
+        },
+        {
+          "meaning": "comunidade formada por pessoas que fugiram da escravidão",
+          "term": "quilombo"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A força motriz diferenciava os dois tipos de engenho e seu valor.",
+          "isTrue": true,
+          "text": "Engenho real era movido por água e engenho de trapiche, por tração animal."
+        },
+        {
+          "explanation": "Fugas, sabotagens, preservação cultural e quilombos mostram resistência constante.",
+          "isTrue": false,
+          "text": "Os escravizados aceitavam passivamente a escravidão, sem formas de resistência."
+        },
+        {
+          "explanation": "Palmares só foi destruído em 1694, e Zumbi foi morto em 1695.",
+          "isTrue": true,
+          "text": "O Quilombo dos Palmares resistiu por décadas na Serra da Barriga."
+        },
+        {
+          "explanation": "Ele dependia de pecuária, roças de alimentos, lenha, bois e crédito vindos de fora.",
+          "isTrue": false,
+          "text": "O engenho produzia tudo o que consumia, sem depender de atividades externas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Diáspora africana é o deslocamento forçado de milhões de africanos, sobretudo pelo tráfico transatlântico de escravizados.",
+      "id": "int-1",
+      "options": [
+        "A migração voluntária de europeus para a África",
+        "A dispersão forçada de milhões de africanos pelo mundo",
+        "O comércio de especiarias entre Ásia e Europa",
+        "A colonização do interior africano no século XIX"
+      ],
+      "prompt": "O que foi a diáspora africana?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "comércio forçado de africanos escravizados pelo Atlântico",
+          "term": "Tráfico negreiro"
+        },
+        {
+          "meaning": "dispersão forçada de africanos pelo mundo",
+          "term": "Diáspora africana"
+        },
+        {
+          "meaning": "povos vindos sobretudo da África centro-ocidental",
+          "term": "Bantos"
+        },
+        {
+          "meaning": "navios negreiros, marcados pela alta mortalidade",
+          "term": "Tumbeiros"
+        },
+        {
+          "meaning": "lei de 1850 que proibiu de fato o tráfico",
+          "term": "Lei Eusébio de Queirós"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Cerca de 4,8 milhões de africanos desembarcaram no Brasil, o maior contingente americano.",
+          "isTrue": true,
+          "text": "O Brasil foi o maior destino do tráfico de africanos escravizados nas Américas."
+        },
+        {
+          "explanation": "Eram muitos povos, com línguas e culturas diversas, da África centro-ocidental e ocidental.",
+          "isTrue": false,
+          "text": "Os africanos trazidos ao Brasil pertenciam a um único povo e falavam a mesma língua."
+        },
+        {
+          "explanation": "A Lei Eusébio de Queirós encerrou o tráfico; a Lei Áurea aboliu a escravidão décadas depois.",
+          "isTrue": true,
+          "text": "O tráfico foi proibido de fato em 1850, e a escravidão terminou em 1888."
+        },
+        {
+          "explanation": "A viagem durava semanas ou mais de um mês, com superlotação, doenças e alta mortalidade.",
+          "isTrue": false,
+          "text": "A travessia nos navios negreiros era curta e com boas condições para os cativos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

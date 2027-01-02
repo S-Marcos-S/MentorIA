@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que o tabaco baiano era chamado de moeda de troca no período colonial?",
+      "options": [
+        "Porque era cunhado em moedas pela Casa da Moeda de Salvador",
+        "Porque o fumo de rolo era levado à costa africana e usado para adquirir pessoas escravizadas",
+        "Porque substituía o ouro no pagamento de impostos à Coroa",
+        "Porque só podia ser vendido em troca de açúcar"
+      ],
+      "answerIndex": 1,
+      "explanation": "O fumo de qualidade inferior, enrolado em rolos, era embarcado para a África e servia para comprar cativos destinados ao trabalho colonial."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada atividade com sua característica.",
+      "pairs": [
+        {
+          "term": "Pecuária",
+          "meaning": "fornecia força motriz, carne e couro e ocupou os sertões do interior"
+        },
+        {
+          "term": "Tabaco",
+          "meaning": "cultivado no Recôncavo Baiano e usado como moeda de troca no tráfico"
+        },
+        {
+          "term": "Algodão",
+          "meaning": "vestia a população pobre e virou grande exportação do Maranhão no século XVIII"
+        },
+        {
+          "term": "Mandioca",
+          "meaning": "planta indígena cuja farinha era a base da alimentação colonial"
+        },
+        {
+          "term": "Drogas do sertão",
+          "meaning": "produtos da floresta amazônica coletados com trabalho indígena e exportados"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Atividade complementar era sempre pequena e sem importância para a colônia.",
+          "isTrue": false,
+          "explanation": "A pecuária ocupou o interior, o tabaco sustentava o tráfico e a farinha sustentava a população."
+        },
+        {
+          "text": "Grande parte das atividades complementares abastecia o mercado interno da colônia.",
+          "isTrue": true,
+          "explanation": "Carne, farinha, couro e tecidos rústicos circulavam sobretudo dentro da colônia."
+        },
+        {
+          "text": "Nas atividades complementares só existia trabalho escravizado africano.",
+          "isTrue": false,
+          "explanation": "Havia vaqueiros livres, pequenos lavradores, famílias camponesas e trabalho indígena na Amazônia."
+        },
+        {
+          "text": "O algodão ganhou força exportadora na segunda metade do século XVIII.",
+          "isTrue": true,
+          "explanation": "A demanda da indústria têxtil inglesa valorizou o algodão do Maranhão e do Nordeste."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

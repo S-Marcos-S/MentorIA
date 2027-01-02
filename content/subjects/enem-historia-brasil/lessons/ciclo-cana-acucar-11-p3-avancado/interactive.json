@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Os holandeses eram parceiros do negócio açucareiro até a União Ibérica restringir esse comércio.",
+      "id": "int-1",
+      "options": [
+        "Financiavam engenhos, transportavam e refinavam o açúcar na Europa",
+        "Proibiam o cultivo de cana nas colônias portuguesas",
+        "Compriam apenas pau-brasil dos indígenas do litoral",
+        "Administravam as capitanias em nome da Coroa espanhola"
+      ],
+      "prompt": "Antes de invadir o Nordeste, qual era o papel dos holandeses no açúcar brasileiro?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "período em que Portugal e Espanha tiveram o mesmo rei, de 1580 a 1640",
+          "term": "União Ibérica"
+        },
+        {
+          "meaning": "empresa holandesa criada em 1621 para conquistar territórios e monopolizar o comércio atlântico",
+          "term": "Companhia das Índias Ocidentais"
+        },
+        {
+          "meaning": "governador do Brasil holandês entre 1637 e 1644",
+          "term": "Maurício de Nassau"
+        },
+        {
+          "meaning": "guerra de resistência luso-brasileira iniciada em 1645 contra os holandeses",
+          "term": "Insurreição Pernambucana"
+        },
+        {
+          "meaning": "ilhas do Caribe cuja produção de açúcar passou a concorrer com a brasileira",
+          "term": "Antilhas"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A escravidão e o tráfico foram mantidos e intensificados, pois o objetivo era lucrar com o açúcar.",
+          "isTrue": false,
+          "text": "Sob o governo de Nassau, a escravidão foi abolida no Nordeste ocupado."
+        },
+        {
+          "explanation": "Os colonos queriam expulsar os holandeses e voltar à condição de súditos de Portugal.",
+          "isTrue": true,
+          "text": "A Insurreição Pernambucana lutava para restaurar o domínio português, não pela independência do Brasil."
+        },
+        {
+          "explanation": "Houve crise relativa, mas o açúcar continuou sendo produzido e exportado no século XVIII.",
+          "isTrue": false,
+          "text": "Depois de 1654, a produção de açúcar no Nordeste acabou por completo."
+        },
+        {
+          "explanation": "A maior oferta caribenha reduziu lucros e competitividade do açúcar brasileiro.",
+          "isTrue": true,
+          "text": "A concorrência do açúcar das Antilhas derrubou os preços na segunda metade do século XVII."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

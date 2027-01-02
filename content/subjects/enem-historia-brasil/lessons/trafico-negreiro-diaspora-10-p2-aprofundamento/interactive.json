@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Predominou o circuito direto do Atlântico Sul, com produtos brasileiros trocados por cativos na África.",
+      "id": "int-1",
+      "options": [
+        "um circuito direto entre o Brasil e a África, pelo Atlântico Sul",
+        "um comércio apenas entre a Europa e a Ásia",
+        "uma rota terrestre pelo interior da América do Sul",
+        "um intercâmbio de trabalhadores livres entre portos"
+      ],
+      "prompt": "No caso luso-brasileiro, o tráfico se organizou principalmente como:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "postos no litoral africano onde cativos aguardavam o embarque",
+          "term": "Feitorias"
+        },
+        {
+          "meaning": "circuito direto de tráfico entre o Brasil e a África",
+          "term": "Atlântico Sul"
+        },
+        {
+          "meaning": "principal ponto de desembarque de africanos no Rio de Janeiro",
+          "term": "Cais do Valongo"
+        },
+        {
+          "meaning": "esquema que ligava Europa, África e América em três rotas",
+          "term": "Comércio triangular"
+        },
+        {
+          "meaning": "africanos muçulmanos que protagonizaram revolta na Bahia em 1835",
+          "term": "Malês"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Aguardente e tabaco brasileiros funcionavam como moeda de troca no tráfico do Atlântico Sul.",
+          "isTrue": true,
+          "text": "Produtos brasileiros, como aguardente e tabaco, eram trocados por cativos na África."
+        },
+        {
+          "explanation": "Havia participação de chefes e comerciantes africanos, estimulados pela demanda americana.",
+          "isTrue": false,
+          "text": "Apenas europeus capturavam africanos no interior do continente, sem intermediários."
+        },
+        {
+          "explanation": "O ouro mineiro aumentou a demanda e valorizou o porto do Rio de Janeiro.",
+          "isTrue": true,
+          "text": "No século XVIII, o Rio de Janeiro cresceu como porto negreiro por causa da mineração em Minas Gerais."
+        },
+        {
+          "explanation": "Línguas, religiões e festas africanas foram preservadas e recriadas no Brasil.",
+          "isTrue": false,
+          "text": "Após a chegada ao Brasil, as culturas africanas desapareceram por completo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

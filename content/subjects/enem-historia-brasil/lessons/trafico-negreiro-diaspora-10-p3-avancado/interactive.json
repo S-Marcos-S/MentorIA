@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A lei de 1850 encerrou o tráfico; a escravidão continuou legal até 1888.",
+      "id": "int-1",
+      "options": [
+        "abolir a escravidão em todo o Brasil",
+        "proibir de fato o tráfico transatlântico de africanos",
+        "libertar os filhos de escravizadas",
+        "conceder terras aos libertos"
+      ],
+      "prompt": "A Lei Eusébio de Queirós, de 1850, teve como efeito principal:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "proibição do tráfico em 1831, amplamente descumprida",
+          "term": "Lei Feijó"
+        },
+        {
+          "meaning": "lei britânica de 1845 que autorizava apreender navios negreiros",
+          "term": "Bill Aberdeen"
+        },
+        {
+          "meaning": "lei de 1850 que encerrou de fato o tráfico",
+          "term": "Lei Eusébio de Queirós"
+        },
+        {
+          "meaning": "venda de escravizados entre regiões do Brasil após 1850",
+          "term": "Tráfico interno"
+        },
+        {
+          "meaning": "formação de novas identidades e culturas afro-brasileiras",
+          "term": "Crioulização"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A lei foi descumprida e o tráfico clandestino continuou intenso até 1850.",
+          "isTrue": false,
+          "text": "A Lei Feijó, de 1831, encerrou imediatamente os desembarques de africanos."
+        },
+        {
+          "explanation": "Sem importações, os cafeicultores compraram cativos de outras regiões, no tráfico interno.",
+          "isTrue": true,
+          "text": "Depois de 1850, cresceu a venda de escravizados para as regiões cafeeiras do Sudeste."
+        },
+        {
+          "explanation": "O Valongo é lugar de memória da diáspora africana no Rio de Janeiro.",
+          "isTrue": true,
+          "text": "O Cais do Valongo foi reconhecido como patrimônio mundial pela UNESCO em 2017."
+        },
+        {
+          "explanation": "A escravidão só foi abolida em 1888, pela Lei Áurea.",
+          "isTrue": false,
+          "text": "A abolição da escravidão ocorreu no mesmo ano do fim do tráfico, em 1850."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

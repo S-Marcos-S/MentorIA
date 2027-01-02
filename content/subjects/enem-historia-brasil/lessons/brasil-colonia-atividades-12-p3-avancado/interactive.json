@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que a circulação de charque, muares e farinha entre regiões coloniais revela?",
+      "options": [
+        "Que a colônia não tinha nenhum comércio interno",
+        "A formação de um mercado interno que integrava regiões, sem eliminar escravidão e subordinação externa",
+        "A independência econômica completa em relação a Portugal",
+        "O fim do trabalho escravizado no século XVIII"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tropeiros e feiras articulavam o território, mas o tráfico e as exportações seguiam amarrados ao Atlântico."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Tropeiro",
+          "meaning": "condutor de tropas de mulas e comerciante itinerante que ligava regiões da colônia"
+        },
+        {
+          "term": "Feira de Sorocaba",
+          "meaning": "grande centro de venda de muares vindos do Sul para Minas e outras regiões"
+        },
+        {
+          "term": "Charque",
+          "meaning": "carne salgada e seca, produzida no Sul e no Ceará e consumida em larga escala"
+        },
+        {
+          "term": "Alvará de 1785",
+          "meaning": "norma que proibiu manufaturas na colônia, atingindo os tecidos de algodão"
+        },
+        {
+          "term": "Renascimento agrícola",
+          "meaning": "expansão de algodão, tabaco e açúcar no fim do século XVIII, com o declínio do ouro"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O mercado interno colonial era livre da escravidão.",
+          "isTrue": false,
+          "explanation": "Algodão, currais e roças empregavam escravizados, e o comércio interno se ligava ao tráfico."
+        },
+        {
+          "text": "A mineração impulsionou o abastecimento interno, pois as vilas mineiras não produziam o próprio alimento.",
+          "isTrue": true,
+          "explanation": "Fazendas de várias regiões passaram a produzir para Minas, Goiás e Mato Grosso."
+        },
+        {
+          "text": "O mercado interno tornou a colônia economicamente independente de Portugal.",
+          "isTrue": false,
+          "explanation": "Tráfico, crédito e grandes exportações continuaram subordinados à metrópole e ao Atlântico."
+        },
+        {
+          "text": "No fim do século XVIII, antigas atividades complementares viraram eixos regionais de exportação.",
+          "isTrue": true,
+          "explanation": "Algodão maranhense e tabaco baiano ganharam grande peso com a demanda europeia."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

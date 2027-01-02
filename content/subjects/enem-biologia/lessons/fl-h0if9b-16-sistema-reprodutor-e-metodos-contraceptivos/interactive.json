@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A vesícula seminal fica atrás da bexiga e produz o líquido seminal; a próstata fica sob a bexiga e produz o líquido prostático, cerca de um terço do sêmen. O epidídimo armazena espermatozoides e os testículos produzem testosterona.",
+      "id": "int-1",
+      "options": [
+        "próstata, localizada atrás da bexiga, produtora do líquido seminal.",
+        "epidídimo, localizado sob a bexiga, produtor do líquido prostático.",
+        "vesícula seminal, localizada atrás da bexiga, produtora do líquido seminal.",
+        "testículo, localizado atrás da bexiga, produtor do líquido prostático."
+      ],
+      "prompt": "Um órgão do sistema reprodutor masculino fica atrás da bexiga e produz um líquido que neutraliza a acidez da urina e da vagina e protege os espermatozoides. Esse órgão é a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "impede a ovulação no uso diário regular",
+          "term": "Pílula diária"
+        },
+        {
+          "meaning": "retarda a ovulação com alta dose hormonal após relação desprotegida",
+          "term": "Pílula do dia seguinte"
+        },
+        {
+          "meaning": "método de barreira que também protege contra ISTs",
+          "term": "Camisinha"
+        },
+        {
+          "meaning": "método mecânico intrauterino, de cobre ou hormonal",
+          "term": "DIU"
+        },
+        {
+          "meaning": "método definitivo por bloqueio dos ductos deferentes",
+          "term": "Vasectomia"
+        }
+      ],
+      "prompt": "Combine cada método contraceptivo com o seu mecanismo ou classificação.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A menstruação é a descamação do endométrio quando o óvulo não é fecundado; com fecundação e implantação, ela não ocorre naquele ciclo.",
+          "isTrue": false,
+          "text": "A menstruação ocorre quando o óvulo é fecundado."
+        },
+        {
+          "explanation": "Quem se enche de sangue e promove a ereção é o tecido cavernoso; o tecido esponjoso protege a uretra.",
+          "isTrue": false,
+          "text": "O tecido esponjoso do pênis enche-se de sangue e promove a ereção."
+        },
+        {
+          "explanation": "A laqueadura corta ou bloqueia as tubas uterinas; o bloqueio dos ductos deferentes é a vasectomia.",
+          "isTrue": true,
+          "text": "A laqueadura consiste no corte ou bloqueio das tubas uterinas."
+        },
+        {
+          "explanation": "Métodos hormonais, mecânicos, naturais e definitivos não protegem contra ISTs; quem protege é a camisinha, método de barreira.",
+          "isTrue": false,
+          "text": "O DIU e a pílula diária protegem contra infecções sexualmente transmissíveis."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

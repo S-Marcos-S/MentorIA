@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A plantation combinava grande propriedade, um só produto de exportação e mão de obra escravizada.",
+      "id": "int-1",
+      "options": [
+        "Pequena propriedade, policultura, mercado interno e trabalho livre",
+        "Latifúndio, monocultura, exportação e trabalho escravizado",
+        "Feitoria, escambo, mineração e trabalho assalariado",
+        "Capitania, sesmaria, dízimo e governo-geral"
+      ],
+      "prompt": "Quais são os quatro pilares do sistema de plantation açucareiro?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "latifúndio de monocultura de exportação com trabalho escravizado",
+          "term": "plantation"
+        },
+        {
+          "meaning": "concessão de terras que formou grandes propriedades na colônia",
+          "term": "sesmaria"
+        },
+        {
+          "meaning": "solo argiloso e fértil da Zona da Mata, ideal para a cana",
+          "term": "massapê"
+        },
+        {
+          "meaning": "regras que obrigavam a colônia a comerciar sobretudo com a metrópole",
+          "term": "pacto colonial"
+        },
+        {
+          "meaning": "fábrica de açúcar e toda a propriedade ao redor dela",
+          "term": "engenho"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O modelo das ilhas atlânticas foi transplantado para os engenhos brasileiros.",
+          "isTrue": true,
+          "text": "Portugal já produzia açúcar com mão de obra africana escravizada na Madeira e em São Tomé."
+        },
+        {
+          "explanation": "A explicação combina epidemias, resistência indígena, pressão jesuítica e um tráfico africano já organizado e lucrativo.",
+          "isTrue": false,
+          "text": "A escravidão africana substituiu a indígena porque os indígenas não se adaptavam ao trabalho."
+        },
+        {
+          "explanation": "Solo de massapê, clima tropical e proximidade da Europa favoreceram o Nordeste.",
+          "isTrue": true,
+          "text": "Pernambuco e a Bahia foram os grandes centros açucareiros do Brasil colonial."
+        },
+        {
+          "explanation": "Grande parte ia para comerciantes, financiadores e refinadores europeus, além dos impostos da Coroa.",
+          "isTrue": false,
+          "text": "Todo o lucro do açúcar ficava nas mãos dos senhores de engenho no Brasil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
