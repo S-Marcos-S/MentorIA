@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A escravidão romana baseava-se em conquista e condição jurídica, não na cor da pele.",
+      "id": "int-1",
+      "options": [
+        "era proibida no campo",
+        "atingia só criminosos",
+        "não tinha base racial",
+        "durava poucos anos"
+      ],
+      "prompt": "Em relação à escravidão moderna das Américas, a escravidão romana diferia porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "poupança de fato do escravizado",
+          "term": "Peculium"
+        },
+        {
+          "meaning": "libertação pelo senhor",
+          "term": "Manumissão"
+        },
+        {
+          "meaning": "grande propriedade escravista",
+          "term": "Latifúndio"
+        },
+        {
+          "meaning": "abastecimento de trigo da capital",
+          "term": "Annona"
+        },
+        {
+          "meaning": "prédios populares apertados",
+          "term": "Insulae"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Minas, latifúndios e castigos mostram violência estrutural.",
+          "isTrue": false,
+          "text": "Sem base racial, a escravidão romana era suave e sem violência."
+        },
+        {
+          "explanation": "O liberto virava cidadão, com deveres para com o patrono.",
+          "isTrue": true,
+          "text": "A manumissão transformava o ex-escravizado em cidadão."
+        },
+        {
+          "explanation": "O povo pressionava por alimento e participava dos jogos.",
+          "isTrue": false,
+          "text": "Pão e circo prova que o povo urbano era passivo e enganado."
+        },
+        {
+          "explanation": "Fugas e a revolta de Espártaco mostram resistência constante.",
+          "isTrue": true,
+          "text": "Escravizados resistiam de várias formas, inclusive com revoltas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

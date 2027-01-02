@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A pólis era a unidade política básica do mundo grego.",
+      "id": "int-1",
+      "options": [
+        "acrópole",
+        "pólis",
+        "ágora",
+        "colônia"
+      ],
+      "prompt": "Cidade-Estado autônoma, com leis, exército e cultos próprios. Esse conceito é a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "mar, comércio e democracia",
+          "term": "Atenas"
+        },
+        {
+          "meaning": "sociedade militarizada",
+          "term": "Esparta"
+        },
+        {
+          "meaning": "servos da terra em Esparta",
+          "term": "Hilotas"
+        },
+        {
+          "meaning": "estrangeiros residentes sem voto",
+          "term": "Metecos"
+        },
+        {
+          "meaning": "praça pública de debate e comércio",
+          "term": "Ágora"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Havia centenas de póleis autônomas.",
+          "isTrue": false,
+          "text": "A Grécia antiga era um Estado unificado."
+        },
+        {
+          "explanation": "Helenos compartilhavam cultura sem governo comum.",
+          "isTrue": true,
+          "text": "A unidade grega era cultural, de língua e religião."
+        },
+        {
+          "explanation": "Mulheres, metecos e escravizados ficavam fora.",
+          "isTrue": false,
+          "text": "Em Atenas, todos os habitantes votavam."
+        },
+        {
+          "explanation": "Eles cultivavam a terra dos cidadãos-soldados.",
+          "isTrue": true,
+          "text": "Esparta dependia do trabalho dos hilotas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

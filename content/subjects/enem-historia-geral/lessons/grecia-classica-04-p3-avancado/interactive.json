@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Filipe II venceu a coalizão grega em Queroneia.",
+      "id": "int-1",
+      "options": [
+        "Salamina",
+        "Maratona",
+        "Queroneia",
+        "Plateia"
+      ],
+      "prompt": "Batalha de 338 a.C. que impôs a hegemonia macedônica sobre a Grécia:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "falange e hegemonia macedônica",
+          "term": "Filipe II"
+        },
+        {
+          "meaning": "conquistas até o Indo",
+          "term": "Alexandre"
+        },
+        {
+          "meaning": "generais que dividiram o império",
+          "term": "Diádocos"
+        },
+        {
+          "meaning": "grego comum do helenismo",
+          "term": "Coiné"
+        },
+        {
+          "meaning": "dinastia do Egito helenístico",
+          "term": "Ptolomeus"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve massacres, destruições e escravizações.",
+          "isTrue": false,
+          "text": "Alexandre difundiu cultura sem violência."
+        },
+        {
+          "explanation": "Foi adaptação, não cópia pura.",
+          "isTrue": true,
+          "text": "O helenismo misturou cultura grega e tradições locais."
+        },
+        {
+          "explanation": "Os diádocos o dividiram em reinos.",
+          "isTrue": false,
+          "text": "O império de Alexandre permaneceu unido após sua morte."
+        },
+        {
+          "explanation": "Arte, filosofia e educação gregas foram adotadas.",
+          "isTrue": true,
+          "text": "Roma absorveu muito da cultura grega."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

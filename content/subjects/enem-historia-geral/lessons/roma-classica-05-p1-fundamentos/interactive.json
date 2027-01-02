@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Clientes recebiam proteção do patrono e retribuíam com apoio e serviços.",
+      "id": "int-1",
+      "options": [
+        "escravidão por dívidas",
+        "clientela",
+        "secessão da plebe",
+        "cidadania plena"
+      ],
+      "prompt": "Proteção jurídica e ajuda em troca de apoio nas votações e serviços. Essa relação é a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "famílias antigas, terra e cargos",
+          "term": "Patrícios"
+        },
+        {
+          "meaning": "maioria livre e cidadã",
+          "term": "Plebeus"
+        },
+        {
+          "meaning": "chefe da casa e do patrimônio",
+          "term": "Pater familias"
+        },
+        {
+          "meaning": "magistrado plebeu com veto",
+          "term": "Tribuno da plebe"
+        },
+        {
+          "meaning": "normas escritas e públicas",
+          "term": "Doze Tábuas"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Havia plebeus ricos e patrícios empobrecidos; origem e fortuna diferiam.",
+          "isTrue": false,
+          "text": "Todo plebeu era pobre e todo patrício era rico."
+        },
+        {
+          "explanation": "Mulheres não votavam e escravizados ficavam fora da cidadania.",
+          "isTrue": true,
+          "text": "Cidadania romana não significava igualdade de direitos."
+        },
+        {
+          "explanation": "As normas públicas limitaram abusos, mantendo privilégios.",
+          "isTrue": false,
+          "text": "A Lei das Doze Tábuas criou igualdade completa entre as ordens."
+        },
+        {
+          "explanation": "A retirada e a recusa militar forçaram a criação do tribunato.",
+          "isTrue": true,
+          "text": "A secessão da plebe foi pressão eficaz por direitos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

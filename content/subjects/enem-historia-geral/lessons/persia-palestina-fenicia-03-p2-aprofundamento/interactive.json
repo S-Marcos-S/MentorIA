@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Dario I dividiu o império em satrapias, cada uma sob um sátrapa.",
+      "id": "int-1",
+      "options": [
+        "pólis",
+        "satrapias",
+        "feitorias",
+        "pentápoles"
+      ],
+      "prompt": "Províncias do Império Persa governadas por representantes do rei, encarregados de tributos e ordem. São as:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "funda o império e toma a Babilônia",
+          "term": "Ciro"
+        },
+        {
+          "meaning": "conquista o Egito",
+          "term": "Cambises"
+        },
+        {
+          "meaning": "organiza satrapias e a Estrada Real",
+          "term": "Dario I"
+        },
+        {
+          "meaning": "deus do bem e da luz",
+          "term": "Ahura Mazda"
+        },
+        {
+          "meaning": "livro sagrado zoroastrista",
+          "term": "Avesta"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A regra era manter cultos locais em troca de tributos e fidelidade.",
+          "isTrue": false,
+          "text": "Os persas impunham o zoroastrismo a todos os povos dominados."
+        },
+        {
+          "explanation": "Após 539 a.C., exilados puderam voltar e reconstruir o templo.",
+          "isTrue": true,
+          "text": "Ciro permitiu o retorno dos hebreus exilados na Babilônia."
+        },
+        {
+          "explanation": "O fundador foi Ciro; Dario foi o grande organizador.",
+          "isTrue": false,
+          "text": "Dario I foi o fundador do Império Aquemênida."
+        },
+        {
+          "explanation": "Ahura Mazda e Angra Mainyu disputam o mundo, e cada pessoa escolhe seu lado.",
+          "isTrue": true,
+          "text": "O zoroastrismo opõe bem e mal em um dualismo ético."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

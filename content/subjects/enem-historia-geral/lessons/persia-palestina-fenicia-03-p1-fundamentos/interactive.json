@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A púrpura vinha do molusco múrex e tingia tecidos de reis e elites.",
+      "id": "int-1",
+      "options": [
+        "púrpura",
+        "mirra",
+        "seda",
+        "âmbar"
+      ],
+      "prompt": "Tintura caríssima extraída de um molusco marinho e símbolo de poder no mundo antigo. Esse produto fenício é a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "comércio de papiro com o Egito",
+          "term": "Biblos"
+        },
+        {
+          "meaning": "potência naval, funda Cartago",
+          "term": "Tiro"
+        },
+        {
+          "meaning": "colônia no norte da África",
+          "term": "Cartago"
+        },
+        {
+          "meaning": "22 sinais consonantais",
+          "term": "Alfabeto"
+        },
+        {
+          "meaning": "poder sobre as rotas do mar",
+          "term": "Talassocracia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Eram cidades-Estado independentes, às vezes rivais.",
+          "isTrue": false,
+          "text": "A Fenícia era um império unificado com uma única capital."
+        },
+        {
+          "explanation": "A adaptação grega somou sinais vocálicos aos 22 sinais consonantais.",
+          "isTrue": true,
+          "text": "Os gregos acrescentaram vogais ao alfabeto fenício."
+        },
+        {
+          "explanation": "Egípcios e mesopotâmicos escreviam havia milênios; o legado fenício é o alfabeto.",
+          "isTrue": false,
+          "text": "Os fenícios inventaram a escrita no mundo antigo."
+        },
+        {
+          "explanation": "Eram nós de uma rede de portos, rotas e mercadorias.",
+          "isTrue": true,
+          "text": "As colônias fenícias tinham função sobretudo comercial."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

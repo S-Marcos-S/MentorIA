@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Ritos e sacrifícios mantinham a boa relação com os deuses.",
+      "id": "int-1",
+      "options": [
+        "paz com os deuses",
+        "conversão dos povos",
+        "fim dos sacrifícios",
+        "separação do Estado"
+      ],
+      "prompt": "Sacrifícios, festas e votos buscavam garantir, na religião romana, a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "deuses da casa e da despensa",
+          "term": "Lares e penates"
+        },
+        {
+          "meaning": "honras religiosas ao imperador",
+          "term": "Culto imperial"
+        },
+        {
+          "meaning": "pregador entre não judeus",
+          "term": "Paulo de Tarso"
+        },
+        {
+          "meaning": "liberdade de culto em 313",
+          "term": "Édito de Milão"
+        },
+        {
+          "meaning": "oficialização em 380",
+          "term": "Teodósio"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele legalizou e favoreceu; Teodósio oficializou em 380.",
+          "isTrue": false,
+          "text": "Constantino tornou o cristianismo religião oficial em 313."
+        },
+        {
+          "explanation": "Houve episódios graves e longos intervalos de tolerância prática.",
+          "isTrue": true,
+          "text": "As perseguições aos cristãos foram intermitentes."
+        },
+        {
+          "explanation": "Eram cemitérios subterrâneos, não moradia escondida.",
+          "isTrue": false,
+          "text": "Cristãos viveram escondidos nas catacumbas por três séculos."
+        },
+        {
+          "explanation": "O Oriente continuou por quase mil anos após 476.",
+          "isTrue": true,
+          "text": "Em 476 caiu apenas o Império Romano do Ocidente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

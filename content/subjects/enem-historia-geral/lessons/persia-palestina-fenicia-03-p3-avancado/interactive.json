@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os filisteus, vindos do mundo egeu, deram nome à Palestina.",
+      "id": "int-1",
+      "options": [
+        "fenícios",
+        "filisteus",
+        "arameus",
+        "persas"
+      ],
+      "prompt": "Gaza, Ascalão, Asdode, Ecrom e Gate formavam a pentápole de qual povo do litoral sul da Palestina?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "vitória ateniense em 490 a.C.",
+          "term": "Maratona"
+        },
+        {
+          "meaning": "morte de Leônidas em 480 a.C.",
+          "term": "Termópilas"
+        },
+        {
+          "meaning": "vitória naval grega em 480 a.C.",
+          "term": "Salamina"
+        },
+        {
+          "meaning": "vitória terrestre grega em 479 a.C.",
+          "term": "Plateia"
+        },
+        {
+          "meaning": "rebelião das cidades gregas da Ásia Menor",
+          "term": "Revolta jônica"
+        }
+      ],
+      "prompt": "Combine cada batalha ou episódio com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele durou mais cerca de 150 anos, até Alexandre.",
+          "isTrue": false,
+          "text": "O Império Persa acabou logo após a derrota em Salamina."
+        },
+        {
+          "explanation": "As cidades fenícias, súditas da Pérsia, forneciam navios e marinheiros.",
+          "isTrue": true,
+          "text": "Navios fenícios compunham parte importante da frota persa contra os gregos."
+        },
+        {
+          "explanation": "Povos, fronteiras e organizações eram diferentes dos de hoje.",
+          "isTrue": false,
+          "text": "A Palestina antiga correspondia exatamente a um Estado atual."
+        },
+        {
+          "explanation": "Ele escrevia do lado grego, com interesses e imagens próprias.",
+          "isTrue": true,
+          "text": "Heródoto é uma fonte grega que exige leitura crítica sobre os persas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

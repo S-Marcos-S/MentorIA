@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A Eclésia era a assembleia dos cidadãos de Atenas.",
+      "id": "int-1",
+      "options": [
+        "gerúsia",
+        "ágora",
+        "Eclésia",
+        "acrópole"
+      ],
+      "prompt": "Assembleia em que os cidadãos atenienses votavam leis, guerra e paz:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fim da escravidão por dívidas",
+          "term": "Sólon"
+        },
+        {
+          "meaning": "tribos territoriais e democracia",
+          "term": "Clístenes"
+        },
+        {
+          "meaning": "vitória naval sobre persas",
+          "term": "Salamina"
+        },
+        {
+          "meaning": "aliança dominada por Atenas",
+          "term": "Liga de Delos"
+        },
+        {
+          "meaning": "historiador da Guerra do Peloponeso",
+          "term": "Tucídides"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Mulheres, metecos e escravizados ficavam fora.",
+          "isTrue": false,
+          "text": "A democracia ateniense tinha voto universal."
+        },
+        {
+          "explanation": "Aliados eram punidos ao tentar sair.",
+          "isTrue": true,
+          "text": "A Liga de Delos virou instrumento de poder ateniense."
+        },
+        {
+          "explanation": "As póleis seguiram divididas e exaustas.",
+          "isTrue": false,
+          "text": "Esparta unificou a Grécia após 404 a.C."
+        },
+        {
+          "explanation": "Trabalho compulsório em vários setores.",
+          "isTrue": true,
+          "text": "A escravidão sustentava parte da economia grega."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
