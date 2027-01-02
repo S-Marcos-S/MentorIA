@@ -1,50 +1,53 @@
 {
-  "center": "Fuso Horário",
   "branches": [
-    {
-      "title": "Rotação e fusos",
-      "points": [
-        "360 graus em 24 horas: 15 graus por hora",
-        "24 fusos a partir de Greenwich, o UTC",
-        "Leste adianta, oeste atrasa",
-        "Brasil: UTC-2, -3, -4 e -5"
+    [
+      "Rotação",
+      [
+        "Oeste para leste",
+        "Cerca de 24 horas",
+        "Dias e noites"
       ]
-    },
-    {
-      "title": "Orientação pelo Sol",
-      "points": [
-        "Nasce no leste, põe-se no oeste",
-        "Sombra: manhã oeste, tarde leste",
-        "Setentrional é norte; meridional é sul",
-        "Zênite: Sol a pino, raio perpendicular"
+    ],
+    [
+      "Modelo ideal",
+      [
+        "360 graus divididos por 24",
+        "15 graus por hora",
+        "24 fusos"
       ]
-    },
-    {
-      "title": "Estações e duração do dia",
-      "points": [
-        "Solstícios: dia mais longo e mais curto",
-        "Equinócios: dia igual à noite",
-        "Macapá: cerca de 12 horas sempre",
-        "São Paulo varia com a estação"
+    ],
+    [
+      "Greenwich",
+      [
+        "Longitude zero",
+        "Referência do UTC",
+        "Convenção de 1884"
       ]
-    },
-    {
-      "title": "Projeções",
-      "points": [
-        "Cilíndrica: baixas latitudes",
-        "Cônica: médias; azimutal: polos",
-        "Mercator conforme deforma áreas",
-        "Peters equivalente deforma formas"
+    ],
+    [
+      "Sinal",
+      [
+        "Leste adianta",
+        "Oeste atrasa",
+        "Brasília em UTC-3"
       ]
-    },
-    {
-      "title": "Antípoda e horário de verão",
-      "points": [
-        "Inverte o hemisfério da latitude",
-        "180 menos a longitude, inverte o sentido",
-        "Horário de verão adiantava 1 hora",
-        "Extinto no Brasil em 2019"
+    ],
+    [
+      "Fuso prático",
+      [
+        "Fronteiras por lei",
+        "Não parte cidades",
+        "Deslocamentos fracionados"
       ]
-    }
-  ]
+    ],
+    [
+      "Longitude manda",
+      [
+        "Latitude não altera",
+        "Mesmo meridiano, mesma hora",
+        "1 grau vale 4 minutos"
+      ]
+    ]
+  ],
+  "center": "02.1 - Fusos Horários - Fundamentos"
 }

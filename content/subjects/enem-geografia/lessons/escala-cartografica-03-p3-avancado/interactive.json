@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Denominador menor significa escala maior: 1/10.000 supera 1/100.000.",
+      "id": "int-1",
+      "options": [
+        "1:10.000",
+        "1:100.000",
+        "são iguais",
+        "depende do título"
+      ],
+      "prompt": "Entre 1:10.000 e 1:100.000, qual é a maior escala?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "denominador pequeno, muito detalhe",
+          "term": "Grande escala"
+        },
+        {
+          "meaning": "denominador grande, visão de conjunto",
+          "term": "Pequena escala"
+        },
+        {
+          "meaning": "seleção e simplificação do desenho",
+          "term": "Generalização"
+        },
+        {
+          "meaning": "relevo, hidrografia e vias da região",
+          "term": "Carta topográfica"
+        },
+        {
+          "meaning": "quadras, lotes e ruas do bairro",
+          "term": "Planta urbana"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A escala é fração: denominador maior significa escala menor.",
+          "isTrue": false,
+          "text": "Quanto maior o denominador, maior é a escala do mapa."
+        },
+        {
+          "explanation": "Pequena escala mostra área maior com menos detalhe.",
+          "isTrue": true,
+          "text": "Mapa de país, em pequena escala, mostra pouco detalhe das cidades."
+        },
+        {
+          "explanation": "A omissão pode ser generalização, e não inexistência no terreno.",
+          "isTrue": false,
+          "text": "Se uma estrada não aparece no mapa do país, ela não existe."
+        },
+        {
+          "explanation": "Distâncias dobram e áreas desenhadas ficam quatro vezes maiores.",
+          "isTrue": true,
+          "text": "Ao dobrar a escala, a área desenhada da mesma feição quadruplica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A razão 1:50.000 indica que 1 cm no mapa vale 50.000 cm, ou 500 m, no terreno.",
+      "id": "int-1",
+      "options": [
+        "50.000 km",
+        "500 m",
+        "50 km",
+        "5 m"
+      ],
+      "prompt": "Num mapa de escala 1:50.000, quanto vale 1 centímetro medido no papel?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "proporção escrita como razão ou fração",
+          "term": "Escala numérica"
+        },
+        {
+          "meaning": "barra graduada desenhada no mapa",
+          "term": "Escala gráfica"
+        },
+        {
+          "meaning": "equivalência escrita em frase",
+          "term": "Escala verbal"
+        },
+        {
+          "meaning": "indica quantas vezes o real foi reduzido",
+          "term": "Denominador"
+        },
+        {
+          "meaning": "abrangência local, regional ou global do fenômeno",
+          "term": "Escala geográfica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A barra muda de tamanho junto com o desenho, e a leitura continua válida.",
+          "isTrue": true,
+          "text": "A escala gráfica continua válida se o mapa for ampliado numa cópia."
+        },
+        {
+          "explanation": "O denominador está na mesma unidade do mapa: 100.000 cm valem 1 km.",
+          "isTrue": false,
+          "text": "Em 1:100.000, cada centímetro do mapa vale 100.000 quilômetros."
+        },
+        {
+          "explanation": "Na ampliada o desenho é maior que o objeto, como em 10:1.",
+          "isTrue": true,
+          "text": "Escala ampliada mostra o objeto maior do que ele é na realidade."
+        },
+        {
+          "explanation": "O primeiro número é a medida no mapa; o segundo, a medida no terreno.",
+          "isTrue": false,
+          "text": "Na razão da escala, o primeiro número representa a medida real."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

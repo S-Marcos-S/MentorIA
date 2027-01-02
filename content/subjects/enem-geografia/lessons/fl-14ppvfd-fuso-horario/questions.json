@@ -1,170 +1,182 @@
 [
   {
+    "answerIndex": 0,
+    "difficulty": "facil",
+    "explanation": "A rotação faz cada longitude passar pelo lado iluminado em momentos diferentes, gerando a diferença de horas.",
     "id": "q-1",
-    "topic": "Rotação e fusos",
-    "question": "Um lugar situado 45 graus a leste de Greenwich está em qual fuso e com que relação de horário?",
     "options": [
-      "UTC+3, três horas adiantado em relação a Greenwich.",
-      "UTC-3, três horas atrasado em relação a Greenwich.",
-      "UTC+3, três horas atrasado em relação a Greenwich.",
-      "UTC+45, quarenta e cinco horas adiantado.",
-      "UTC-15, quinze horas atrasado em relação a Greenwich."
+      "Da rotação da Terra em torno do próprio eixo",
+      "Da translação em torno do Sol",
+      "Da inclinação do eixo terrestre",
+      "Do movimento das marés oceânicas",
+      "Da órbita da Lua em torno da Terra"
     ],
-    "answerIndex": 0,
-    "explanation": "Cada 15 graus valem uma hora: 45 dividido por 15 é igual a 3. A leste, a hora é adiantada, logo UTC+3."
+    "question": "A diferença de horas entre lugares da Terra decorre principalmente de qual movimento?",
+    "topic": "Fusos Horários"
   },
   {
+    "answerIndex": 1,
+    "difficulty": "facil",
+    "explanation": "360 graus divididos por 24 horas resultam em 15 graus por hora.",
     "id": "q-2",
-    "topic": "Fusos do Brasil",
-    "question": "Quando são 15 horas em Brasília, que horas são em Rio Branco, no Acre?",
     "options": [
-      "17 horas, pois o Acre está duas horas à frente.",
-      "13 horas, pois o Acre está no UTC-5, duas horas atrás de Brasília.",
-      "14 horas, pois a diferença é de apenas uma hora.",
-      "15 horas, pois todo o Brasil usa o mesmo fuso.",
-      "12 horas, pois o Acre está três horas atrás."
+      "24 graus",
+      "15 graus",
+      "30 graus",
+      "12 graus",
+      "45 graus"
     ],
-    "answerIndex": 1,
-    "explanation": "Brasília é UTC-3 e o Acre é UTC-5: diferença de duas horas a menos no Acre."
+    "question": "Cada fuso horário ideal corresponde a quantos graus de longitude?",
+    "topic": "Fusos Horários"
   },
   {
+    "answerIndex": 2,
+    "difficulty": "facil",
+    "explanation": "Greenwich, longitude zero, adotado em 1884, é a referência do UTC.",
     "id": "q-3",
-    "topic": "Orientação",
-    "question": "Ao amanhecer, a sombra de um prédio projeta-se para oeste. Isso ocorre porque o Sol nasce aproximadamente no:",
     "options": [
-      "Oeste, e a sombra acompanha o Sol.",
-      "Norte, por causa da inclinação do eixo.",
-      "Leste, e a sombra fica do lado oposto ao Sol.",
-      "Sul, por causa da translação terrestre.",
-      "Zênite, com raios perpendiculares à superfície."
+      "Tordesilhas",
+      "Paris",
+      "Greenwich",
+      "Brasília",
+      "Tóquio"
     ],
-    "answerIndex": 2,
-    "explanation": "A sombra aponta para o lado contrário ao Sol: Sol no leste de manhã, sombra para oeste."
+    "question": "O meridiano de referência para a contagem dos fusos horários é o de:",
+    "topic": "Fusos Horários"
   },
   {
+    "answerIndex": 3,
+    "difficulty": "facil",
+    "explanation": "O leste vê o Sol nascer antes, por isso está adiantado.",
     "id": "q-4",
-    "topic": "Duração do dia",
-    "question": "Macapá, cortada pelo Equador, e São Paulo, nos trópicos, são comparadas em dezembro. A afirmação correta é:",
     "options": [
-      "Macapá tem o dia mais longo, pois recebe Sol a pino o ano todo.",
-      "Os dias são iguais, pois ambas estão no mesmo fuso.",
-      "São Paulo tem o dia mais curto, pois dezembro é inverno no sul.",
-      "São Paulo tem o dia mais longo, pois dezembro é verão no hemisfério sul.",
-      "Macapá tem noite de 18 horas por estar no Equador."
+      "atrasada",
+      "igual",
+      "variável conforme a latitude",
+      "adiantada",
+      "definida pelo hemisfério sul"
     ],
-    "answerIndex": 3,
-    "explanation": "No Equador o dia dura cerca de 12 horas sempre; em dezembro, verão austral, São Paulo passa disso."
+    "question": "Em relação a Greenwich, os lugares situados a leste têm a hora:",
+    "topic": "Fusos Horários"
   },
   {
+    "answerIndex": 4,
+    "difficulty": "facil",
+    "explanation": "Brasília está três horas atrás do UTC: 12 menos 3 resulta em 9 horas.",
     "id": "q-5",
-    "topic": "Solstícios",
-    "question": "O solstício de junho corresponde, simultaneamente, a:",
     "options": [
-      "Verão nos dois hemisférios, com dias longos em ambos.",
-      "Inverno nos dois hemisférios, com dias curtos em ambos.",
-      "Equinócio, com dia e noite iguais em todo o planeta.",
-      "Dia mais longo no sul e mais curto no norte.",
-      "Verão e dia mais longo no hemisfério norte; inverno e dia mais curto no sul."
+      "15 horas",
+      "12 horas",
+      "3 horas",
+      "0 hora",
+      "9 horas"
     ],
-    "answerIndex": 4,
-    "explanation": "Os solstícios são opostos entre os hemisférios por causa da inclinação do eixo."
+    "question": "Se em Greenwich são 12 horas, que horas são em Brasília, em UTC-3?",
+    "topic": "Fusos Horários"
   },
   {
-    "id": "q-6",
-    "topic": "Projeções",
-    "question": "Um mapa que preserva as áreas reais dos continentes, mas deforma seus contornos, é uma projeção:",
-    "options": [
-      "Equivalente, como a de Peters.",
-      "Conforme, como a de Mercator.",
-      "Azimutal polar, sem nenhuma deformação.",
-      "Cilíndrica de Mercator, ideal para áreas.",
-      "Equidistante, que preserva todas as distâncias."
-    ],
     "answerIndex": 0,
-    "explanation": "Equivalente preserva áreas e deforma formas; conforme faz o inverso."
+    "difficulty": "medio",
+    "explanation": "15 graus valem uma hora; logo, um grau vale 4 minutos.",
+    "id": "q-6",
+    "options": [
+      "4 minutos",
+      "1 minuto",
+      "15 minutos",
+      "60 minutos",
+      "24 minutos"
+    ],
+    "question": "Um grau de longitude corresponde a quanto tempo de rotação?",
+    "topic": "Fusos Horários"
   },
   {
+    "answerIndex": 1,
+    "difficulty": "medio",
+    "explanation": "A hora depende da longitude; sobre o mesmo meridiano, ela é a mesma.",
     "id": "q-7",
-    "topic": "Projeções",
-    "question": "A projeção de Mercator tornou-se clássica na navegação porque:",
     "options": [
-      "Preserva as áreas de todos os continentes.",
-      "Mantém ângulos e rumos constantes, com paralelos e meridianos perpendiculares.",
-      "Elimina qualquer deformação nas regiões polares.",
-      "Representa os polos como pontos centrais do mapa.",
-      "Mostra a África maior que a Groenlândia."
+      "12 horas de diferença",
+      "a mesma hora",
+      "diferença conforme a estação",
+      "horas opostas",
+      "diferença de 6 horas"
     ],
-    "answerIndex": 1,
-    "explanation": "Mercator é conforme: ângulos fiéis para traçar rotas, ao custo de inflar áreas polares."
+    "question": "Dois lugares sobre o mesmo meridiano, um no hemisfério norte e outro no sul, têm em princípio:",
+    "topic": "Fusos Horários"
   },
   {
+    "answerIndex": 2,
+    "difficulty": "medio",
+    "explanation": "As fronteiras reais acompanham países, estados e municípios, para não partir territórios.",
     "id": "q-8",
-    "topic": "Antípoda",
-    "question": "A antípoda de um ponto a 20 graus sul e 60 graus oeste é:",
     "options": [
-      "20 graus norte e 60 graus leste.",
-      "20 graus sul e 120 graus leste.",
-      "20 graus norte e 120 graus leste.",
-      "70 graus norte e 120 graus oeste.",
-      "20 graus norte e 120 graus oeste."
+      "segue sempre meridianos retos",
+      "ignora a rotação da Terra",
+      "ajusta as fronteiras por lei ao território",
+      "vale apenas no hemisfério sul",
+      "muda a cada estação do ano"
     ],
-    "answerIndex": 2,
-    "explanation": "Inverte-se a latitude para norte e faz-se 180 menos 60, igual a 120, invertendo o sentido para leste."
+    "question": "O fuso prático ou civil difere do fuso teórico porque:",
+    "topic": "Fusos Horários"
   },
   {
-    "id": "q-9",
-    "topic": "Horário de verão",
-    "question": "Sobre o antigo horário de verão brasileiro, extinto em 2019, é correto afirmar que ele:",
-    "options": [
-      "Atrasava o relógio em uma hora no inverno.",
-      "Mudava o fuso oficial de Brasília para UTC-2 o ano todo.",
-      "Era aplicado apenas nos estados do Norte.",
-      "Adiantava o relógio em uma hora para aproveitar a luz do fim do dia.",
-      "Reduzia a duração real do dia em uma hora."
-    ],
     "answerIndex": 3,
-    "explanation": "Adiantava-se o relógio: 5 horas viravam 6, deslocando atividades para o período de luz."
+    "difficulty": "medio",
+    "explanation": "Alguns países adotam meia hora ou 45 minutos de deslocamento por decisão legal.",
+    "id": "q-9",
+    "options": [
+      "o modelo de 15 graus está errado",
+      "a Índia não gira com a Terra",
+      "o UTC não vale na Ásia",
+      "fusos são escolhas legais, nem sempre em horas inteiras",
+      "a longitude indiana é zero"
+    ],
+    "question": "A Índia adota UTC+5h30. Esse deslocamento fracionado mostra que:",
+    "topic": "Fusos Horários"
   },
   {
-    "id": "q-10",
-    "topic": "Conta de voo",
-    "question": "Um voo sai de Brasília, UTC-3, às 20 horas, rumo a Lima, UTC-5, e dura 5 horas. A chegada, no horário local, é às:",
-    "options": [
-      "1 hora do dia seguinte.",
-      "3 horas do dia seguinte.",
-      "21 horas do mesmo dia.",
-      "18 horas do mesmo dia.",
-      "23 horas do mesmo dia."
-    ],
     "answerIndex": 4,
-    "explanation": "Lima está duas horas atrás: 20 menos 2 é igual a 18; somando 5 horas de voo, chega-se às 23 horas."
+    "difficulty": "medio",
+    "explanation": "60 dividido por 15 resulta em 4; a leste, UTC+4.",
+    "id": "q-10",
+    "options": [
+      "UTC-4",
+      "UTC+2",
+      "UTC+6",
+      "UTC-2",
+      "UTC+4"
+    ],
+    "question": "Uma cidade a 60 graus leste está em qual fuso ideal?",
+    "topic": "Fusos Horários"
   },
   {
+    "answerIndex": 0,
+    "difficulty": "dificil",
+    "explanation": "Transporte e comunicação rápidos exigiram coordenação horária em escala ampla.",
     "id": "q-11",
-    "topic": "Vocabulário",
-    "question": "Num texto de prova, a expressão América setentrional refere-se à porção:",
     "options": [
-      "Sul do continente.",
-      "Norte do continente.",
-      "Leste do continente.",
-      "Oeste do continente.",
-      "Central e equatorial do continente."
+      "ferrovias e telégrafo, que exigiam horários sem ambiguidade",
+      "viagens marítimas a vela",
+      "calendários agrícolas locais",
+      "observações de eclipses",
+      "rotas de caravanas no deserto"
     ],
-    "answerIndex": 1,
-    "explanation": "Setentrional é sinônimo de norte; meridional, de sul."
+    "question": "A padronização dos fusos no século XIX foi impulsionada principalmente por:",
+    "topic": "Fusos Horários"
   },
   {
+    "answerIndex": 1,
+    "difficulty": "dificil",
+    "explanation": "O zero é convenção; as diferenças entre lugares dependem só das longitudes relativas.",
     "id": "q-12",
-    "topic": "Estações",
-    "question": "As estações do ano são causadas principalmente:",
     "options": [
-      "Pela maior proximidade da Terra ao Sol no verão.",
-      "Pela rotação diária de oeste para leste.",
-      "Pela inclinação do eixo terrestre combinada com a translação.",
-      "Pela variação dos fusos horários ao longo do ano.",
-      "Pelo movimento das marés e das correntes oceânicas."
+      "Todas desapareceriam",
+      "Permaneceriam as mesmas",
+      "Dobravam de valor",
+      "Passariam a depender da latitude",
+      "Inverteriam o sinal"
     ],
-    "answerIndex": 2,
-    "explanation": "É a inclinação do eixo que faz cada hemisfério receber radiação desigual ao longo da órbita."
+    "question": "Se o meridiano inicial fosse outro, e não Greenwich, o que aconteceria com as diferenças de hora entre lugares?",
+    "topic": "Fusos Horários"
   }
 ]

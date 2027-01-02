@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "De manhã o Sol está a leste e projeta a sombra para o lado oposto, o oeste.",
+      "id": "int-1",
+      "options": [
+        "leste",
+        "oeste",
+        "norte",
+        "sul"
+      ],
+      "prompt": "Pela manhã, a sombra de um poste se projeta para qual direção aproximada?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "setentrional ou boreal",
+          "term": "Norte"
+        },
+        {
+          "meaning": "meridional ou austral",
+          "term": "Sul"
+        },
+        {
+          "meaning": "oriente ou nascente",
+          "term": "Leste"
+        },
+        {
+          "meaning": "ocidente ou poente",
+          "term": "Oeste"
+        },
+        {
+          "meaning": "entre o norte e o leste",
+          "term": "Nordeste"
+        }
+      ],
+      "prompt": "Combine cada direção com seu sinônimo ou posição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O vento recebe o nome do ponto de onde sopra, deslocando-se para o sudoeste.",
+          "isTrue": false,
+          "text": "Vento de nordeste sopra em direção ao nordeste."
+        },
+        {
+          "explanation": "A agulha segue o campo magnético e indica o norte magnético.",
+          "isTrue": true,
+          "text": "A bússola aponta para o norte magnético, próximo do geográfico."
+        },
+        {
+          "explanation": "Norte para cima é convenção; a referência é a seta de orientação do mapa.",
+          "isTrue": false,
+          "text": "O topo de qualquer mapa é sempre o norte."
+        },
+        {
+          "explanation": "A relação se inverte: B fica no sentido oposto, a sudoeste de A.",
+          "isTrue": true,
+          "text": "Se A está a nordeste de B, B está a sudoeste de A."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

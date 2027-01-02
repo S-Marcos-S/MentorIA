@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A leste a hora adianta: 12 mais 3 resulta em 15 horas.",
+      "id": "int-1",
+      "options": [
+        "15 horas",
+        "9 horas",
+        "12 horas",
+        "3 horas"
+      ],
+      "prompt": "Se em Greenwich são 12 horas, que horas são numa cidade em UTC+3, a leste?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "giro da Terra em torno do próprio eixo",
+          "term": "Rotação"
+        },
+        {
+          "meaning": "distância angular ao meridiano de referência",
+          "term": "Longitude"
+        },
+        {
+          "meaning": "longitude zero, referência do UTC",
+          "term": "Meridiano de Greenwich"
+        },
+        {
+          "meaning": "faixa geométrica de 15 graus",
+          "term": "Fuso teórico"
+        },
+        {
+          "meaning": "fronteiras ajustadas por lei ao território",
+          "term": "Fuso prático"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "360 graus divididos por 24 horas resultam em 15 graus por hora.",
+          "isTrue": true,
+          "text": "Cada fuso ideal tem 15 graus de longitude."
+        },
+        {
+          "explanation": "Quem vê o Sol antes é o leste; o oeste está atrasado.",
+          "isTrue": false,
+          "text": "Lugares a oeste estão adiantados em relação a Greenwich."
+        },
+        {
+          "explanation": "O fuso depende da longitude, não da latitude.",
+          "isTrue": false,
+          "text": "A latitude de um lugar altera o seu fuso horário."
+        },
+        {
+          "explanation": "Seu relógio marca três horas a menos que o UTC.",
+          "isTrue": true,
+          "text": "Brasília está em UTC-3."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

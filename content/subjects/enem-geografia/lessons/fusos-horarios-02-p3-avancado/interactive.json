@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O Acre está duas horas atrás de Brasília: 21 menos 2 resulta em 19 horas.",
+      "id": "int-1",
+      "options": [
+        "19 horas",
+        "23 horas",
+        "21 horas",
+        "18 horas"
+      ],
+      "prompt": "Um jogo começa às 21 horas de Brasília, UTC-3. Que horas são em Rio Branco, UTC-5?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ilhas oceânicas, como Fernando de Noronha",
+          "term": "UTC-2"
+        },
+        {
+          "meaning": "horário de Brasília, maior parte do país",
+          "term": "UTC-3"
+        },
+        {
+          "meaning": "MT, MS, RO, RR e maior parte do Amazonas",
+          "term": "UTC-4"
+        },
+        {
+          "meaning": "Acre e extremo oeste do Amazonas",
+          "term": "UTC-5"
+        },
+        {
+          "meaning": "gera e difunde a hora legal brasileira",
+          "term": "Observatório Nacional"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Noronha está em UTC-2 e Brasília em UTC-3.",
+          "isTrue": true,
+          "text": "Fernando de Noronha está uma hora à frente de Brasília."
+        },
+        {
+          "explanation": "São quatro fusos, de UTC-2 a UTC-5.",
+          "isTrue": false,
+          "text": "O Brasil tem três fusos oficiais atualmente."
+        },
+        {
+          "explanation": "Desde então as diferenças internas são constantes.",
+          "isTrue": true,
+          "text": "O horário de verão brasileiro foi extinto em 2019."
+        },
+        {
+          "explanation": "Quem está adiantado é o leste; o Acre comemora por último.",
+          "isTrue": false,
+          "text": "Na virada do ano, o Acre comemora antes de Brasília."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

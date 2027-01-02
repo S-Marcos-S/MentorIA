@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Em 1:250.000 cada centímetro vale 2,5 km; 6 × 2,5 = 15 km.",
+      "id": "int-1",
+      "options": [
+        "1,5 km",
+        "25 km",
+        "15 km",
+        "150 km"
+      ],
+      "prompt": "Duas cidades distam 6 cm num mapa de escala 1:250.000. A distância real é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "distância real a partir da medida do mapa",
+          "term": "D = d × N"
+        },
+        {
+          "meaning": "medida no papel a partir da distância real",
+          "term": "d = D/N"
+        },
+        {
+          "meaning": "denominador a partir das duas medidas",
+          "term": "N = D/d"
+        },
+        {
+          "meaning": "área real a partir da área do desenho",
+          "term": "Área × N²"
+        },
+        {
+          "meaning": "cem mil centímetros",
+          "term": "1 quilômetro"
+        }
+      ],
+      "prompt": "Combine cada relação com seu uso.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os dois lados são reduzidos, por isso a área usa o denominador ao quadrado.",
+          "isTrue": false,
+          "text": "Para calcular área real, basta multiplicar a área do mapa pelo denominador uma vez."
+        },
+        {
+          "explanation": "Converter os lados primeiro faz o quadrado entrar na conta naturalmente.",
+          "isTrue": true,
+          "text": "Converter os lados e multiplicar depois é um caminho seguro para áreas."
+        },
+        {
+          "explanation": "A proporção converte a linha medida; trajeto curvo pede medição seguindo as curvas.",
+          "isTrue": true,
+          "text": "Numa estrada sinuosa, o comprimento deve seguir as curvas antes da escala."
+        },
+        {
+          "explanation": "Sem alinhar as unidades, a divisão mistura centímetros com quilômetros.",
+          "isTrue": false,
+          "text": "As medidas do mapa e do terreno podem entrar na conta em unidades diferentes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Latitude mede a distância ao Equador e varia de zero a noventa graus, norte ou sul.",
+      "id": "int-1",
+      "options": [
+        "longitude, de zero a cento e oitenta graus",
+        "altitude, em metros acima do mar",
+        "latitude, de zero a noventa graus",
+        "azimute, a partir do norte"
+      ],
+      "prompt": "A distância em graus de um ponto ao Equador é a sua:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "distância em graus ao Equador, norte ou sul",
+          "term": "Latitude"
+        },
+        {
+          "meaning": "distância em graus a Greenwich, leste ou oeste",
+          "term": "Longitude"
+        },
+        {
+          "meaning": "latitude zero, divide os hemisférios norte e sul",
+          "term": "Equador"
+        },
+        {
+          "meaning": "longitude zero, referência adotada por convenção",
+          "term": "Greenwich"
+        },
+        {
+          "meaning": "quinze graus de longitude equivalem a esse intervalo",
+          "term": "Uma hora"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A latitude máxima é noventa graus, nos polos; acima disso não existe.",
+          "isTrue": false,
+          "text": "Uma cidade pode ter latitude de cento e vinte graus sul."
+        },
+        {
+          "explanation": "Todo o território brasileiro está a oeste de Greenwich, no hemisfério ocidental.",
+          "isTrue": true,
+          "text": "As longitudes brasileiras são todas oeste."
+        },
+        {
+          "explanation": "A inclinação dos raios depende da latitude; a longitude se liga ao horário.",
+          "isTrue": false,
+          "text": "É a longitude que define diretamente as zonas térmicas."
+        },
+        {
+          "explanation": "A ordem fixa é latitude primeiro e longitude depois, com hemisfério ou sinal.",
+          "isTrue": true,
+          "text": "Numa coordenada, escreve-se primeiro a latitude e depois a longitude."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

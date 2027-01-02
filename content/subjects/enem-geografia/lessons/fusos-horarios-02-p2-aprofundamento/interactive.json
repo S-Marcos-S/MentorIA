@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Diferença de 12 horas: 20 mais 12 resulta em 32, ou seja, 8 horas do dia seguinte.",
+      "id": "int-1",
+      "options": [
+        "8 horas do dia seguinte",
+        "8 horas do mesmo dia",
+        "32 horas",
+        "12 horas do mesmo dia"
+      ],
+      "prompt": "Em Brasília, UTC-3, são 20 horas. Que horas são em Tóquio, UTC+9, no mesmo instante?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "perto de 180 graus, onde a data muda um dia",
+          "term": "Linha internacional de data"
+        },
+        {
+          "meaning": "adianta o relógio em uma hora em parte do ano",
+          "term": "Horário de verão"
+        },
+        {
+          "meaning": "sempre se soma, em qualquer sentido",
+          "term": "Tempo de voo"
+        },
+        {
+          "meaning": "corresponde a 4 minutos de tempo",
+          "term": "Um grau de longitude"
+        },
+        {
+          "meaning": "resultado acima de 24 avança a data",
+          "term": "Virada do dia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O tempo de viagem sempre se soma; o ajuste de fuso é que subtrai.",
+          "isTrue": false,
+          "text": "Viajando para oeste, subtrai-se a duração do voo."
+        },
+        {
+          "explanation": "Para oeste, a data do calendário avança um dia.",
+          "isTrue": true,
+          "text": "Cruzar a linha de data para oeste avança um dia."
+        },
+        {
+          "explanation": "Foi extinto em 2019.",
+          "isTrue": false,
+          "text": "O Brasil ainda adota horário de verão."
+        },
+        {
+          "explanation": "45 graus formam 3 horas e 5 graus formam 20 minutos.",
+          "isTrue": true,
+          "text": "50 graus de longitude valem 3 horas e 20 minutos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

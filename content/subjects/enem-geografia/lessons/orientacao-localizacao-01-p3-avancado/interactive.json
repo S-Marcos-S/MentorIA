@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Paralelos são círculos paralelos ao Equador e diminuem em direção aos polos.",
+      "id": "int-1",
+      "options": [
+        "círculos paralelos ao Equador, menores perto dos polos",
+        "semicírculos de polo a polo, todos iguais",
+        "linhas que se encontram no Equador",
+        "faixas de quinze graus de longitude"
+      ],
+      "prompt": "Paralelos são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "maior paralelo, latitude zero, círculo máximo",
+          "term": "Equador"
+        },
+        {
+          "meaning": "limite da incidência vertical dos raios solares",
+          "term": "Trópicos"
+        },
+        {
+          "meaning": "limite do dia e da noite de vinte e quatro horas",
+          "term": "Círculos polares"
+        },
+        {
+          "meaning": "meridiano oposto a Greenwich, a cento e oitenta graus",
+          "term": "Antimeridiano"
+        },
+        {
+          "meaning": "modelo da forma da Terra ao qual as coordenadas se amarram",
+          "term": "Datum"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Meridianos convergem e se encontram nos polos; paralelos é que nunca se cruzam.",
+          "isTrue": false,
+          "text": "Meridianos são paralelos entre si e nunca se encontram."
+        },
+        {
+          "explanation": "O grau de longitude encolhe com a latitude; o de latitude é quase constante.",
+          "isTrue": true,
+          "text": "Um grau de longitude vale menos quilômetros perto dos polos que no Equador."
+        },
+        {
+          "explanation": "Só o Equador é círculo máximo; os demais paralelos são círculos menores.",
+          "isTrue": false,
+          "text": "Todos os paralelos têm o mesmo comprimento do Equador."
+        },
+        {
+          "explanation": "Cruzar a linha de data para oeste adianta um dia no calendário.",
+          "isTrue": true,
+          "text": "Ao cruzar a linha internacional de data para oeste, ganha-se um dia no calendário."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
