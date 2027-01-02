@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A variedade interna resulta da combinação de latitude mais alta, altitude das serras e transição tropical no norte paranaense.",
+      "id": "int-1",
+      "options": [
+        "o Sul é fisicamente homogêneo e frio o ano inteiro",
+        "latitude, altitude e relevo produzem paisagens variadas dentro do Sul",
+        "o clima sulista é equatorial superúmido",
+        "a região fica inteira dentro da faixa intertropical"
+      ],
+      "prompt": "Neve ocasional nas serras, geada no planalto e calor no norte do Paraná, na mesma região, indicam sobretudo que:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "planaltos do interior ligados à Bacia do Paraná",
+          "term": "Planalto Meridional"
+        },
+        {
+          "meaning": "escarpas entre planalto e litoral, com cânions",
+          "term": "Serra Geral"
+        },
+        {
+          "meaning": "campos ondulados do sul gaúcho",
+          "term": "Pampa"
+        },
+        {
+          "meaning": "floresta dos planaltos frios, com pinheiro-do-paraná",
+          "term": "Mata de Araucárias"
+        },
+        {
+          "meaning": "verões quentes, invernos frios e chuvas distribuídas",
+          "term": "Subtropical úmido"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Médias escondem extremos: frentes estacionárias e El Niño causam enchentes, e estiagens ocorrem em outros anos.",
+          "isTrue": false,
+          "text": "Chuvas bem distribuídas impedem enchentes e estiagens no Sul."
+        },
+        {
+          "explanation": "É a única região majoritariamente fora da faixa intertropical, com transição tropical no norte do Paraná.",
+          "isTrue": true,
+          "text": "A maior parte do Sul fica ao sul do Trópico de Capricórnio."
+        },
+        {
+          "explanation": "O Pampa é formado por campos com gramíneas e árvores esparsas; araucárias ocupam planaltos frios.",
+          "isTrue": false,
+          "text": "O Pampa é uma floresta densa de araucárias."
+        },
+        {
+          "explanation": "A usina binacional aproveita o potencial hidrelétrico do rio Paraná.",
+          "isTrue": true,
+          "text": "Itaipu fica no rio Paraná, na fronteira com o Paraguai."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

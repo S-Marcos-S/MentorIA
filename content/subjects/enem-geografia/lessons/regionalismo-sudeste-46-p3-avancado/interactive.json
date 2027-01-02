@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O café gerou capital, ferrovias, portos, imigração e mercado consumidor, base da indústria nascente.",
+      "id": "int-1",
+      "options": [
+        "a cafeicultura, que gerou capital, ferrovias e mercado consumidor",
+        "a descoberta de petróleo no século XIX",
+        "a transferência da capital para Belo Horizonte",
+        "a proibição de indústrias nas outras regiões"
+      ],
+      "prompt": "Qual atividade criou as condições históricas para a industrialização inicial de São Paulo e do Rio de Janeiro?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "política de produzir no país o que antes era importado",
+          "term": "Substituição de importações"
+        },
+        {
+          "meaning": "disputa entre estados por empresas via isenções fiscais",
+          "term": "Guerra fiscal"
+        },
+        {
+          "meaning": "perda de participação relativa da indústria sudestina",
+          "term": "Desconcentração relativa"
+        },
+        {
+          "meaning": "polo automobilístico e metalúrgico da Grande São Paulo",
+          "term": "ABC Paulista"
+        },
+        {
+          "meaning": "reservas de petróleo sob a camada de sal no oceano",
+          "term": "Pré-sal"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A participação caiu em percentual, mas a região segue com mais da metade do PIB nacional.",
+          "isTrue": false,
+          "text": "A desconcentração fez o Sudeste perder a liderança econômica do país."
+        },
+        {
+          "explanation": "O terciário é o maior setor em emprego e renda, com comando financeiro em São Paulo.",
+          "isTrue": true,
+          "text": "Os serviços superam a indústria em emprego e renda no Sudeste atual."
+        },
+        {
+          "explanation": "Capital do café, ferrovias, imigração, mercado e ação do Estado atuaram combinados.",
+          "isTrue": false,
+          "text": "A indústria sudestina se explica apenas pela presença de ferro e energia."
+        },
+        {
+          "explanation": "Mariana, em 2015, e Brumadinho, em 2019, contaminaram os rios Doce e Paraopeba.",
+          "isTrue": true,
+          "text": "Rompimentos de barragens de mineração atingiram rios de Minas Gerais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

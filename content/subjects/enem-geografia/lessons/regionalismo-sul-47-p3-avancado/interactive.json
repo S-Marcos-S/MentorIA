@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A cadeia liga produtor familiar, empresa integradora, frigorífico e porto exportador.",
+      "id": "int-1",
+      "options": [
+        "agricultura de subsistência isolada",
+        "integração agroindustrial entre campo, indústria e exportação",
+        "extrativismo vegetal tradicional",
+        "indústria sem ligação com o campo"
+      ],
+      "prompt": "Frango de pequena propriedade, frigorífico exportador e porto catarinense formam um exemplo de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "organizam insumos, armazenagem e exportação de grãos",
+          "term": "Cooperativas"
+        },
+        {
+          "meaning": "transforma produtos do campo, como carnes e grãos",
+          "term": "Agroindústria"
+        },
+        {
+          "meaning": "porto paranaense de escoamento de grãos",
+          "term": "Paranaguá"
+        },
+        {
+          "meaning": "bloco que integra o Sul a Argentina, Paraguai e Uruguai",
+          "term": "Mercosul"
+        },
+        {
+          "meaning": "avanço de areais em áreas do Pampa gaúcho",
+          "term": "Arenização"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Estrutura fundiária, cooperativas, indústria, infraestrutura e políticas públicas também contam.",
+          "isTrue": false,
+          "text": "A prosperidade sulista se explica apenas pelo clima temperado."
+        },
+        {
+          "explanation": "Ocupação de várzeas, impermeabilização e drenagem insuficiente agravam os danos.",
+          "isTrue": false,
+          "text": "Enchentes dependem só do volume de chuva."
+        },
+        {
+          "explanation": "Fica atrás apenas do Sudeste, com indústria e agropecuária fortes.",
+          "isTrue": true,
+          "text": "O Sul é a segunda maior economia regional do Brasil."
+        },
+        {
+          "explanation": "Dependem das integradoras para insumos, preço e escoamento da produção.",
+          "isTrue": false,
+          "text": "Pequenos produtores integrados são totalmente independentes das empresas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

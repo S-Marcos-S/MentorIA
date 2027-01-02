@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Cerca de 84,8 milhões de habitantes, 41,8% do país, viviam no Sudeste no Censo de 2022.",
+      "id": "int-1",
+      "options": [
+        "cerca de 30% da população brasileira",
+        "cerca de 55% da população brasileira",
+        "cerca de 42% da população brasileira",
+        "cerca de 20% da população brasileira"
+      ],
+      "prompt": "No Censo de 2022, o Sudeste concentrava aproximadamente:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fusão física das manchas urbanas de municípios vizinhos",
+          "term": "Conurbação"
+        },
+        {
+          "meaning": "deslocamento diário de ida e volta entre moradia e trabalho",
+          "term": "Migração pendular"
+        },
+        {
+          "meaning": "expulsão da população pobre para as bordas da metrópole",
+          "term": "Periferização"
+        },
+        {
+          "meaning": "eixo Rio–São Paulo integrado por fluxos intensos",
+          "term": "Megalópole em formação"
+        },
+        {
+          "meaning": "desaceleração das capitais e crescimento das cidades médias",
+          "term": "Desmetropolização relativa"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Minas tem mais habitantes, mas território muito maior; o Rio de Janeiro é bem mais denso.",
+          "isTrue": false,
+          "text": "Minas Gerais é o estado mais denso do Sudeste por ser o segundo mais populoso do país."
+        },
+        {
+          "explanation": "Entre as duas metrópoles há trechos menos urbanizados; a integração é por fluxos.",
+          "isTrue": false,
+          "text": "A megalópole Rio–São Paulo é uma mancha urbana totalmente contínua."
+        },
+        {
+          "explanation": "A industrialização atraiu milhões de migrantes, sobretudo nordestinos e mineiros, no século XX.",
+          "isTrue": true,
+          "text": "As migrações internas foram decisivas para o crescimento das metrópoles sudestinas."
+        },
+        {
+          "explanation": "Mais de nove em cada dez moradores do Sudeste vivem em áreas urbanas.",
+          "isTrue": true,
+          "text": "A taxa de urbanização do Sudeste supera a média nacional."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

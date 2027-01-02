@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Crescimento vegetativo é natalidade menos mortalidade: 16 menos 6 igual a 10 por mil, ou 1% ao ano.",
+      "id": "int-1",
+      "options": [
+        "22 por mil",
+        "6 por mil",
+        "10 por mil",
+        "16 por mil"
+      ],
+      "prompt": "Natalidade de 16 por mil e mortalidade de 6 por mil geram crescimento vegetativo de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "nascimentos menos óbitos",
+          "term": "Crescimento vegetativo"
+        },
+        {
+          "meaning": "entradas menos saídas de migrantes",
+          "term": "Saldo migratório"
+        },
+        {
+          "meaning": "vegetativo mais saldo migratório",
+          "term": "Crescimento total"
+        },
+        {
+          "meaning": "contagem completa da população",
+          "term": "Censo demográfico"
+        },
+        {
+          "meaning": "cálculo anual entre censos",
+          "term": "Estimativa populacional"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O crescimento vegetativo considera apenas nascimentos e óbitos.",
+          "isTrue": false,
+          "text": "Crescimento vegetativo inclui o saldo migratório."
+        },
+        {
+          "explanation": "Perder moradores por migração pode superar o excedente de nascimentos.",
+          "isTrue": true,
+          "text": "Um município pode encolher mesmo com mais nascimentos que óbitos."
+        },
+        {
+          "explanation": "A inércia demográfica mantém o crescimento por décadas após a queda da fecundidade.",
+          "isTrue": false,
+          "text": "Fecundidade abaixo da reposição faz a população cair no ano seguinte."
+        },
+        {
+          "explanation": "Taxa positiva pequena ainda indica população aumentando.",
+          "isTrue": true,
+          "text": "Crescer 0,52% ao ano é desacelerar, não encolher."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

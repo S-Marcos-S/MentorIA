@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Na fase dois a mortalidade cai primeiro e a natalidade permanece alta, gerando crescimento acelerado.",
+      "id": "int-1",
+      "options": [
+        "natalidade e mortalidade altas e estáveis",
+        "mortalidade em queda com natalidade ainda alta",
+        "natalidade em queda com mortalidade alta",
+        "ambas as taxas baixas e população em declínio"
+      ],
+      "prompt": "A explosão demográfica corresponde à fase da transição em que há:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "população geométrica contra alimentos aritméticos",
+          "term": "Malthus"
+        },
+        {
+          "meaning": "controle da natalidade para desenvolver",
+          "term": "Neomalthusianos"
+        },
+        {
+          "meaning": "reformas sociais contra a pobreza",
+          "term": "Reformistas"
+        },
+        {
+          "meaning": "muitos trabalhadores por dependente",
+          "term": "Bônus demográfico"
+        },
+        {
+          "meaning": "base, corpo e topo por idade e sexo",
+          "term": "Pirâmide etária"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Projeções dependem de hipóteses e cenários, revisados periodicamente.",
+          "isTrue": false,
+          "text": "A projeção da ONU é uma certeza sobre o ano de 2100."
+        },
+        {
+          "explanation": "A Índia superou a China em 2023, enquanto a China encolhe e envelhece.",
+          "isTrue": true,
+          "text": "A Índia é hoje o país mais populoso do mundo."
+        },
+        {
+          "explanation": "O bônus é a janela de muitos adultos por dependente; a explosão é crescimento acelerado.",
+          "isTrue": false,
+          "text": "Bônus demográfico e explosão demográfica são o mesmo fenômeno."
+        },
+        {
+          "explanation": "O pico projetado fica em torno de 10,3 bilhões nos anos 2080.",
+          "isTrue": true,
+          "text": "A população mundial deve parar de crescer ainda neste século."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

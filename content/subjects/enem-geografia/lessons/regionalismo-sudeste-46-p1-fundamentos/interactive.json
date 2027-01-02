@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Serra do Mar é a escarpa junto ao litoral; a Mantiqueira fica mais ao interior e o Espinhaço atravessa Minas Gerais.",
+      "id": "int-1",
+      "options": [
+        "Serra da Mantiqueira",
+        "Serra do Mar",
+        "Serra do Espinhaço",
+        "Serra da Canastra"
+      ],
+      "prompt": "Qual serra forma a escarpa íngreme que separa a estreita planície costeira do interior elevado do Sudeste?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "escarpa íngreme junto ao litoral sudestino",
+          "term": "Serra do Mar"
+        },
+        {
+          "meaning": "relevo ondulado de topos arredondados do Planalto Atlântico",
+          "term": "Mares de morros"
+        },
+        {
+          "meaning": "clima fresco das áreas elevadas das serras e planaltos",
+          "term": "Tropical de altitude"
+        },
+        {
+          "meaning": "chuva gerada pela subida do ar úmido numa escarpa",
+          "term": "Chuva orográfica"
+        },
+        {
+          "meaning": "vegetação adaptada à seca no norte de Minas Gerais",
+          "term": "Caatinga"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Há também Cerrado no interior e Caatinga no norte mineiro, além de manguezais e restingas no litoral.",
+          "isTrue": false,
+          "text": "A vegetação original de todo o Sudeste era exclusivamente Mata Atlântica."
+        },
+        {
+          "explanation": "Rios que nascem em áreas elevadas têm corredeiras e quedas aproveitáveis para gerar energia.",
+          "isTrue": true,
+          "text": "Os rios de planalto do Sudeste têm grande potencial hidrelétrico."
+        },
+        {
+          "explanation": "As planícies sudestinas são estreitas e costeiras; predominam planaltos e serras.",
+          "isTrue": false,
+          "text": "O relevo do Sudeste é dominado por extensas planícies."
+        },
+        {
+          "explanation": "O semiárido ocorre no norte de Minas Gerais, com chuvas escassas e irregulares.",
+          "isTrue": true,
+          "text": "Parte do Sudeste apresenta clima semiárido."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

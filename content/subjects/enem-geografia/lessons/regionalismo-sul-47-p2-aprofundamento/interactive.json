@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Nenhum grupo isolado explica o Sul; a ocupação ocorreu em camadas ao longo de séculos.",
+      "id": "int-1",
+      "options": [
+        "apenas a imigração europeia do século XIX",
+        "camadas sucessivas: indígenas, missões, açorianos, africanos, imigrantes e migrantes internos",
+        "somente a chegada de açorianos ao litoral",
+        "ocupação recente, sem presença indígena anterior"
+      ],
+      "prompt": "A formação da população sulista se explica melhor por:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "chegaram a partir de 1824 ao Vale dos Sinos",
+          "term": "Alemães"
+        },
+        {
+          "meaning": "a partir de 1875, Serra Gaúcha e sul catarinense",
+          "term": "Italianos"
+        },
+        {
+          "meaning": "povoaram o litoral catarinense e gaúcho no século XVIII",
+          "term": "Açorianos"
+        },
+        {
+          "meaning": "produção de charque com trabalho escravizado, em Pelotas",
+          "term": "Charqueadas"
+        },
+        {
+          "meaning": "conflito por terra entre Paraná e Santa Catarina, 1912-1916",
+          "term": "Contestado"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Áreas coloniais têm pequena propriedade, mas o Pampa e o norte paranaense concentram grandes propriedades.",
+          "isTrue": false,
+          "text": "A pequena propriedade predomina em toda a Região Sul, sem latifúndios."
+        },
+        {
+          "explanation": "Houve política oficial de povoamento e seleção racial explícita no período.",
+          "isTrue": true,
+          "text": "A imigração europeia foi incentivada pelo Estado, com ideias de branqueamento."
+        },
+        {
+          "explanation": "Africanos escravizados trabalharam em estâncias, charqueadas, lavouras e cidades sulistas.",
+          "isTrue": false,
+          "text": "O Sul não teve presença africana relevante."
+        },
+        {
+          "explanation": "Londrina, Maringá, Joinville e Caxias do Sul são exemplos de polos médios dinâmicos.",
+          "isTrue": true,
+          "text": "Cidades médias numerosas são uma marca da rede urbana sulista."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Populoso é total grande de habitantes; povoado é densidade alta. O Brasil combina total enorme com densidade média baixa.",
+      "id": "int-1",
+      "options": [
+        "povoado e pouco populoso",
+        "populoso e pouco povoado",
+        "nem populoso nem povoado",
+        "povoado porque o território é grande"
+      ],
+      "prompt": "O Brasil tem cerca de 203 milhões de habitantes e densidade média em torno de 24 hab/km². Ele é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "nascidos vivos por mil habitantes",
+          "term": "Natalidade"
+        },
+        {
+          "meaning": "óbitos por mil habitantes",
+          "term": "Mortalidade"
+        },
+        {
+          "meaning": "filhos por mulher",
+          "term": "Fecundidade"
+        },
+        {
+          "meaning": "óbitos de menores de um ano por mil nascidos vivos",
+          "term": "Mortalidade infantil"
+        },
+        {
+          "meaning": "anos médios de vida de um recém-nascido",
+          "term": "Esperança de vida"
+        }
+      ],
+      "prompt": "Combine cada indicador com sua definição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Populoso é total de habitantes; povoado é densidade. São conceitos diferentes.",
+          "isTrue": false,
+          "text": "Um lugar populoso é, necessariamente, um lugar povoado."
+        },
+        {
+          "explanation": "O denominador da mortalidade infantil são os nascidos vivos do período.",
+          "isTrue": true,
+          "text": "A mortalidade infantil é calculada por mil nascidos vivos."
+        },
+        {
+          "explanation": "Populações envelhecidas têm mortalidade geral maior mesmo com boa saúde.",
+          "isTrue": false,
+          "text": "Mortalidade geral alta prova, sozinha, más condições de vida."
+        },
+        {
+          "explanation": "Urbanização, escolaridade, trabalho feminino e contraceptivos atuam juntos.",
+          "isTrue": true,
+          "text": "A queda da fecundidade resulta de vários fatores combinados."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
