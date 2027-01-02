@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Classe em si é a posição objetiva; classe para si exige reconhecimento de interesses comuns e organização.",
+      "id": "int-1",
+      "options": [
+        "A renda média de cada grupo",
+        "O prestígio das profissões exercidas",
+        "O reconhecimento de interesses comuns e a organização coletiva",
+        "A escolaridade formal dos trabalhadores"
+      ],
+      "prompt": "O que transforma uma classe em si em classe para si?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Ideologia",
+          "ideias dominantes apresentadas como universais"
+        ],
+        [
+          "Alienação",
+          "estranhamento diante do produto e do processo"
+        ],
+        [
+          "Infraestrutura",
+          "base material: forças e relações de produção"
+        ],
+        [
+          "Superestrutura",
+          "Estado, direito, religião e cultura"
+        ],
+        [
+          "Fetichismo",
+          "relações entre pessoas aparecem como coisas"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Consciência de classe surge automaticamente da pobreza.",
+          false,
+          "Ela se constrói com experiência, debate e organização; não é automática."
+        ],
+        [
+          "Ideologia, em Marx, é qualquer opinião pessoal sobre política.",
+          false,
+          "É a visão que expressa interesses da classe dominante como universais."
+        ],
+        [
+          "Alienação envolve não se reconhecer no produto do próprio trabalho.",
+          true,
+          "O produto volta-se contra o trabalhador como mercadoria alheia."
+        ],
+        [
+          "A superestrutura apenas copia a economia, sem autonomia alguma.",
+          false,
+          "Há autonomia relativa e influência recíproca entre base e superestrutura."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

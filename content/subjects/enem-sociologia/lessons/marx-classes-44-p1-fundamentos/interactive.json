@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Em Marx, o critério é a posição nas relações de produção, sobretudo a propriedade dos meios de produção.",
+      "id": "int-1",
+      "options": [
+        "A faixa de renda mensal da família",
+        "A relação com os meios de produção",
+        "O nível de escolaridade alcançado",
+        "O prestígio da profissão exercida"
+      ],
+      "prompt": "Para Marx, o que define a classe social de uma pessoa?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Burguesia",
+          "possui os meios de produção"
+        ],
+        [
+          "Proletariado",
+          "vende a força de trabalho"
+        ],
+        [
+          "Mais-valia",
+          "valor produzido além do salário"
+        ],
+        [
+          "Salário",
+          "preço da força de trabalho"
+        ],
+        [
+          "Pequena burguesia",
+          "possui meios modestos e trabalha neles"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Um assalariado de salário alto é burguês, na leitura de Marx.",
+          false,
+          "Sem propriedade dos meios de produção, ele continua vendendo força de trabalho."
+        ],
+        [
+          "A mais-valia é o valor produzido além do que o salário paga.",
+          true,
+          "Esse excedente é apropriado pelo capitalista e vira lucro."
+        ],
+        [
+          "Proletariado é sinônimo de pessoas pobres ou desempregadas.",
+          false,
+          "É quem vende força de trabalho, esteja empregado ou não."
+        ],
+        [
+          "Ter casa e carro próprios torna alguém burguês para Marx.",
+          false,
+          "O que conta é a propriedade dos meios de produção, não bens pessoais."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

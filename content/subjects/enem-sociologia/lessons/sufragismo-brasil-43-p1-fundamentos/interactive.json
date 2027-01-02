@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Cidadania política é o direito de participar do governo, votando e podendo ser eleita.",
+      "id": "int-1",
+      "options": [
+        "Apenas pelo direito de frequentar escolas públicas",
+        "Pelo direito de votar e ser votada, participando das decisões do Estado",
+        "Somente pela liberdade de escolher uma profissão",
+        "Exclusivamente pelo direito de herdar bens da família"
+      ],
+      "prompt": "O que significa dizer que o movimento sufragista lutava por cidadania política?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Sufrágio",
+          "direito de votar e ser votado"
+        ],
+        [
+          "Sufragismo",
+          "movimento pelo voto das mulheres"
+        ],
+        [
+          "Patriarcado",
+          "dominação masculina sobre a vida pública e familiar"
+        ],
+        [
+          "FBPF",
+          "Federação fundada em 1922"
+        ],
+        [
+          "Esfera pública",
+          "espaço das decisões coletivas e do Estado"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A Constituição de 1891 proibia expressamente, com todas as letras, o voto das mulheres.",
+          false,
+          "O texto falava em cidadãos sem mencionar as mulheres, e essa ambiguidade servia para mantê-las fora das urnas."
+        ],
+        [
+          "Bertha Lutz fundou a Federação Brasileira pelo Progresso Feminino em 1922.",
+          true,
+          "A FBPF, criada em 1922, tornou-se a principal organização sufragista da década."
+        ],
+        [
+          "O movimento sufragista brasileiro teve uma única líder e nenhuma outra participante relevante.",
+          false,
+          "Houve pioneiras como Nísia Floresta e Leolinda Daltro e muitas militantes em várias correntes."
+        ],
+        [
+          "Na Primeira República, analfabetos também estavam excluídos do voto.",
+          true,
+          "O eleitorado era pequeno: além das mulheres, analfabetos não podiam se alistar."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

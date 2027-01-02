@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Separação define tarefas de cada gênero; hierarquia faz o trabalho masculino valer mais.",
+      "id": "int-1",
+      "options": [
+        "Apenas a diferença de força física entre os sexos",
+        "Somente a escolha individual de profissões",
+        "Separação das tarefas por gênero e maior valor do trabalho masculino",
+        "A igualdade completa de salários e cargos"
+      ],
+      "prompt": "Quais são os dois princípios da divisão sexual do trabalho em Hirata e Kergoat?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Dupla jornada",
+          "emprego somado a casa e cuidado"
+        ],
+        [
+          "Teto de vidro",
+          "barreira invisível aos cargos altos"
+        ],
+        [
+          "Segregação ocupacional",
+          "concentração por gênero nas profissões"
+        ],
+        [
+          "Feminicídio",
+          "assassinato por razões de gênero"
+        ],
+        [
+          "Interseccionalidade",
+          "gênero, raça e classe articulados"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "O trabalho de cuidado não remunerado não tem importância econômica.",
+          false,
+          "Ele sustenta a vida e a economia, embora seja invisível nas contas usuais."
+        ],
+        [
+          "A Lei Maria da Penha reconhece violência psicológica e patrimonial.",
+          true,
+          "A lei prevê cinco formas: física, psicológica, sexual, patrimonial e moral."
+        ],
+        [
+          "Mulheres dedicam, em média, cerca do dobro de horas ao cuidado que os homens.",
+          true,
+          "Os dados do IBGE mostram essa diferença persistente de tempo."
+        ],
+        [
+          "Violência doméstica é assunto privado, sem relação com desigualdade de gênero.",
+          false,
+          "A violência expressa dominação e controle ligados à hierarquia de gênero."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Lei estadual nº 660, de 1927, regulou as eleições potiguares sem distinção de sexo.",
+      "id": "int-1",
+      "options": [
+        "Porque elegeu uma governadora em 1920",
+        "Porque sua lei estadual de 1927 permitiu o alistamento de eleitoras",
+        "Porque aboliu o voto masculino em 1927",
+        "Porque sediou o Congresso Nacional em 1932"
+      ],
+      "prompt": "Por que o Rio Grande do Norte é citado como pioneiro no voto feminino brasileiro?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Celina Guimarães Vianna",
+          "primeira eleitora alistada, em Mossoró"
+        ],
+        [
+          "Alzira Soriano",
+          "primeira prefeita eleita, em Lajes"
+        ],
+        [
+          "Código Eleitoral de 1932",
+          "reconheceu o voto sem distinção de sexo"
+        ],
+        [
+          "Carlota Pereira de Queirós",
+          "primeira deputada federal eleita"
+        ],
+        [
+          "Voto facultativo",
+          "mulheres podiam se isentar da obrigação eleitoral"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "O Código Eleitoral de 1932 reconheceu o voto feminino em todo o país.",
+          true,
+          "O Decreto nº 21.076, de 24 de fevereiro de 1932, definiu eleitor sem distinção de sexo."
+        ],
+        [
+          "Em 1932, todas as mulheres adultas, inclusive analfabetas, passaram a votar.",
+          false,
+          "Só votavam alfabetizadas maiores de 21 anos; analfabetos seguiram excluídos por décadas."
+        ],
+        [
+          "A Constituição de 1934 manteve o voto feminino e reduziu a idade mínima para 18 anos.",
+          true,
+          "A Carta de 1934 confirmou o sufrágio feminino e baixou a idade eleitoral."
+        ],
+        [
+          "Depois de 1934, o voto era obrigatório para todas as mulheres, sem exceção.",
+          false,
+          "Era obrigatório apenas para mulheres com função pública remunerada; para as demais, facultativo."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

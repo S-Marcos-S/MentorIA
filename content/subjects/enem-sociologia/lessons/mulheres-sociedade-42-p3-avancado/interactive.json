@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O voto feminino foi reconhecido no Código Eleitoral de 1932, após décadas de mobilização.",
+      "id": "int-1",
+      "options": [
+        "1932, no Código Eleitoral",
+        "1827, junto com a abertura das escolas",
+        "1988, apenas na Constituição atual",
+        "1962, com o Estatuto da Mulher Casada"
+      ],
+      "prompt": "Em que ano o voto feminino foi reconhecido no Brasil?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "1932",
+          "voto feminino"
+        ],
+        [
+          "1962",
+          "Estatuto da Mulher Casada"
+        ],
+        [
+          "1988",
+          "igualdade na Constituição"
+        ],
+        [
+          "2006",
+          "Lei Maria da Penha"
+        ],
+        [
+          "2015",
+          "Lei do Feminicídio"
+        ]
+      ],
+      "prompt": "Combine cada ano com sua conquista.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A igualdade prevista na lei garante, sozinha, igualdade nas condições reais de vida.",
+          false,
+          "Igualdade formal e material são distintas; a segunda segue incompleta."
+        ],
+        [
+          "Mulheres são maioria do eleitorado, mas minoria nos cargos eletivos.",
+          true,
+          "A sub-representação política é um desafio persistente no Brasil."
+        ],
+        [
+          "As conquistas das mulheres foram concessões espontâneas dos governantes.",
+          false,
+          "Foram resultado de mobilização organizada ao longo de décadas."
+        ],
+        [
+          "O feminismo negro articula racismo e sexismo na análise da desigualdade.",
+          true,
+          "Autoras como Lélia Gonzalez colocam raça e gênero no centro do debate."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

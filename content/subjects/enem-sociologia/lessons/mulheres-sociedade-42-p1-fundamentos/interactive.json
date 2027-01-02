@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Gênero nomeia os significados sociais atribuídos ao sexo; sexo nomeia a dimensão biológica.",
+      "id": "int-1",
+      "options": [
+        "Gênero é a característica biológica e sexo é o papel aprendido",
+        "Sexo é a dimensão biológica; gênero é a construção social do ser homem ou mulher",
+        "Sexo e gênero são sinônimos perfeitos na Sociologia",
+        "Gênero diz respeito apenas à orientação sexual da pessoa"
+      ],
+      "prompt": "Qual é a distinção sociológica entre sexo e gênero?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Papel social",
+          "expectativas ligadas a uma posição"
+        ],
+        [
+          "Socialização",
+          "aprendizado de normas e papéis"
+        ],
+        [
+          "Estereótipo",
+          "imagem simplificada e rígida"
+        ],
+        [
+          "Patriarcado",
+          "dominação masculina histórica"
+        ],
+        [
+          "Naturalização",
+          "tratar construção social como natureza"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Beauvoir, a feminilidade é definida apenas pela biologia.",
+          false,
+          "Beauvoir sustenta o contrário: torna-se mulher pela educação e pela cultura."
+        ],
+        [
+          "Papéis de gênero variam entre culturas e épocas históricas.",
+          true,
+          "A variação mostra que são construções sociais, não destinos naturais."
+        ],
+        [
+          "A esfera privada foi historicamente atribuída às mulheres.",
+          true,
+          "O espaço doméstico foi definido como lugar natural feminino no patriarcado."
+        ],
+        [
+          "Estereótipos de gênero ampliam as escolhas de homens e mulheres.",
+          false,
+          "Estereótipos limitam escolhas ao prescrever comportamentos rígidos."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

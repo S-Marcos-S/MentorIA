@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O meio decisivo é a plataforma com dados e rede de clientes; o entregador depende da venda da força de trabalho.",
+      "id": "int-1",
+      "options": [
+        "A motocicleta própria do entregador",
+        "A plataforma, os dados e a rede de clientes da empresa",
+        "O celular usado para receber pedidos",
+        "A mochila térmica de entregas"
+      ],
+      "prompt": "No trabalho por aplicativo, qual é o meio de produção decisivo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Uberização",
+          "trabalho por plataforma sem vínculo empregatício"
+        ],
+        [
+          "Precarização",
+          "deterioração de condições e garantias"
+        ],
+        [
+          "Frações de classe",
+          "subdivisões com interesses nem sempre coincidentes"
+        ],
+        [
+          "Camadas médias",
+          "posições intermediárias e ambíguas"
+        ],
+        [
+          "Acumulação",
+          "reinvestimento do excedente para expandir o capital"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A existência de classe média prova que não há classes sociais.",
+          false,
+          "Marx já reconhecia camadas intermediárias entre os polos fundamentais."
+        ],
+        [
+          "Possuir moto e celular torna o entregador burguês.",
+          false,
+          "Ele não controla a plataforma nem comanda trabalho alheio."
+        ],
+        [
+          "Frações da burguesia podem disputar políticas públicas entre si.",
+          true,
+          "Financeiros, industriais e agro têm interesses nem sempre coincidentes."
+        ],
+        [
+          "Mobilidade individual elimina a estrutura de classes.",
+          false,
+          "Pessoas podem subir sem que a distribuição de propriedade mude."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

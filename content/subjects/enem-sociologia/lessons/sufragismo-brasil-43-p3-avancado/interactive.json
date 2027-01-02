@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Sub-representação é a presença nos cargos muito abaixo do peso do grupo na população e no eleitorado.",
+      "id": "int-1",
+      "options": [
+        "sufrágio universal",
+        "sub-representação política",
+        "voto facultativo",
+        "representação proporcional"
+      ],
+      "prompt": "Mulheres são maioria do eleitorado, mas minoria nos cargos eletivos. Esse contraste é chamado de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Sub-representação",
+          "minoria nos cargos apesar da maioria no eleitorado"
+        ],
+        [
+          "Cota de candidaturas",
+          "mínimo de 30% de cada sexo nas listas"
+        ],
+        [
+          "Representação descritiva",
+          "presença física de mulheres nos cargos"
+        ],
+        [
+          "Representação substantiva",
+          "defesa efetiva de pautas das mulheres"
+        ],
+        [
+          "Violência política de gênero",
+          "ataques a mulheres por disputarem ou exercerem mandato"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Analfabetos só conquistaram o direito de votar no Brasil em 1985.",
+          true,
+          "A Emenda Constitucional nº 25, de 1985, estendeu o voto aos analfabetos, de forma facultativa."
+        ],
+        [
+          "A cota brasileira reserva 30% das cadeiras do Congresso para mulheres.",
+          false,
+          "A cota é de candidaturas, não de cadeiras; eleitas seguem bem abaixo de 30%."
+        ],
+        [
+          "Candidaturas fictícias, sem campanha real, foram usadas para burlar a cota de gênero.",
+          true,
+          "As chamadas candidaturas laranja descumpriam o espírito da lei e passaram a ser punidas."
+        ],
+        [
+          "A violência política de gênero tornou-se crime no Brasil em 2021.",
+          true,
+          "A Lei nº 14.192, de 2021, tipificou a violência política contra a mulher."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
