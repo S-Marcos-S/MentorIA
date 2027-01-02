@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Os rins, em forma de grão de feijão e situados nas fossas lombares, purificam o sangue e têm o néfron como unidade funcional. A bexiga apenas armazena a urina, os ureteres conduzem a urina dos rins à bexiga e a uretra a conduz da bexiga para fora do corpo.",
+      "id": "int-1",
+      "options": [
+        "a bexiga urinária, que armazena temporariamente a urina.",
+        "o ureter, que conduz a urina até a bexiga.",
+        "o rim, que purifica o sangue e forma a urina.",
+        "a uretra, que transporta a urina para fora do corpo."
+      ],
+      "prompt": "Um órgão do sistema urinário tem formato de grão de feijão, fica nas fossas lombares e tem como unidade funcional o néfron. Esse órgão é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "hormônio do hipotálamo que torna os túbulos mais permeáveis à água",
+          "term": "ADH"
+        },
+        {
+          "meaning": "hormônio das suprarrenais que aumenta a reabsorção de sais minerais",
+          "term": "Aldosterona"
+        },
+        {
+          "meaning": "líquido recolhido pela cápsula de Bowman, com glicose e aminoácidos",
+          "term": "Urina primária"
+        },
+        {
+          "meaning": "infecção ou inflamação da bexiga",
+          "term": "Cistite"
+        },
+        {
+          "meaning": "depósitos sólidos conhecidos como pedra nos rins",
+          "term": "Cálculos renais"
+        }
+      ],
+      "prompt": "Combine cada termo com o seu significado ou função.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O álcool inibe o ADH; com menos ADH, os túbulos ficam menos permeáveis, menos água é reabsorvida e o volume de urina aumenta.",
+          "isTrue": false,
+          "text": "As bebidas alcoólicas estimulam a produção do hormônio antidiurético."
+        },
+        {
+          "explanation": "O que passa é parte do plasma, com água e substâncias pequenas; células sanguíneas e proteínas grandes ficam retidas nos capilares do glomérulo.",
+          "isTrue": false,
+          "text": "Na filtração glomerular, o sangue inteiro passa para a cápsula de Bowman."
+        },
+        {
+          "explanation": "O caminho de entrada de bactérias como a Escherichia coli é mais curto na mulher, o que facilita infecções como a cistite.",
+          "isTrue": true,
+          "text": "A uretra feminina, por ser menor que a masculina, facilita a ocorrência de infecções urinárias."
+        },
+        {
+          "explanation": "É a maior parte da água da urina primária que é reabsorvida e volta ao sangue, junto com glicose, aminoácidos e parte dos sais.",
+          "isTrue": false,
+          "text": "Na reabsorção tubular, apenas uma pequena parte da água da urina primária é reabsorvida."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

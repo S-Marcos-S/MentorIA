@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A lei declarou livres os nascidos de ventre escravizado a partir de 1871, sob tutela dos senhores.",
+      "id": "int-1",
+      "options": [
+        "Filhos de mulheres escravizadas nascidos a partir dela seriam livres",
+        "Todas as pessoas escravizadas seriam libertadas de imediato",
+        "O tráfico de africanos voltaria a ser permitido",
+        "Escravizados com sessenta anos seriam libertados"
+      ],
+      "prompt": "O que a Lei do Ventre Livre, de 1871, determinou?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "acesso a terras públicas apenas por compra, em 1850",
+          "term": "Lei de Terras"
+        },
+        {
+          "meaning": "liberdade para filhos de escravizadas nascidos desde 1871",
+          "term": "Ventre Livre"
+        },
+        {
+          "meaning": "liberdade para escravizados com sessenta anos ou mais, em 1885",
+          "term": "Sexagenários"
+        },
+        {
+          "meaning": "extinção da escravidão em 13 de maio de 1888",
+          "term": "Lei Áurea"
+        },
+        {
+          "meaning": "advogado negro que libertou centenas na Justiça",
+          "term": "Luís Gama"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Resultou de resistência negra, abolicionismo, crise do sistema e pressão internacional.",
+          "isTrue": false,
+          "text": "A abolição foi um presente da princesa Isabel, sem participação dos escravizados."
+        },
+        {
+          "explanation": "A lei tinha dois artigos e nenhuma política de integração.",
+          "isTrue": true,
+          "text": "A Lei Áurea não previu terra, educação ou reparação aos libertos."
+        },
+        {
+          "explanation": "A abolição brasileira, em 1888, foi a última do continente americano.",
+          "isTrue": true,
+          "text": "O Brasil foi o último país das Américas a abolir a escravidão legal."
+        },
+        {
+          "explanation": "Enfrentaram pobreza, moradia precária e preconceito, sem políticas de integração.",
+          "isTrue": false,
+          "text": "Após 1888, os libertos foram integrados com apoio do Estado."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

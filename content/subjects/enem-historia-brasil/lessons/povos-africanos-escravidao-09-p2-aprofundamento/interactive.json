@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "No ganho, a pessoa escravizada entregava quantia combinada e ficava com o excedente.",
+      "id": "int-1",
+      "options": [
+        "Trabalhar nas ruas e entregar ao senhor uma quantia combinada",
+        "Receber salário integral como trabalhador livre",
+        "Trabalhar somente dentro da casa do senhor",
+        "Pagar a liberdade em parcelas nas minas"
+      ],
+      "prompt": "O que era o trabalho de ganho nas cidades?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "libertação concedida, comprada ou conquistada na Justiça",
+          "term": "Alforria"
+        },
+        {
+          "meaning": "pagamento da liberdade em parcelas",
+          "term": "Coartação"
+        },
+        {
+          "meaning": "comunidade organizada de fugitivos da escravidão",
+          "term": "Quilombo"
+        },
+        {
+          "meaning": "religião de matriz africana recriada no Brasil",
+          "term": "Candomblé"
+        },
+        {
+          "meaning": "africanos muçulmanos da revolta de 1835",
+          "term": "Malês"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Era uma possibilidade real, mas restrita a uma minoria e dependente dos senhores.",
+          "isTrue": false,
+          "text": "A alforria alcançava a maioria das pessoas escravizadas."
+        },
+        {
+          "explanation": "Palmares tinha produção, comércio, organização política e defesa militar.",
+          "isTrue": true,
+          "text": "Palmares era um conjunto de povoações com agricultura, chefias e defesa."
+        },
+        {
+          "explanation": "Ela foi recriada no Brasil, com mistura e invenção a partir de memórias africanas.",
+          "isTrue": false,
+          "text": "A cultura afro-brasileira é uma cópia fiel das culturas africanas."
+        },
+        {
+          "explanation": "A resistência ia do cotidiano às fugas, quilombos e revoltas abertas.",
+          "isTrue": true,
+          "text": "Negociar condições e preservar religiões também eram formas de resistência."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

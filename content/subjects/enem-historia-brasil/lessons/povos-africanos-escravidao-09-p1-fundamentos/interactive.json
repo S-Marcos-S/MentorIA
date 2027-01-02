@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os bantos vinham sobretudo da África centro-ocidental, regiões dos atuais Angola e Congo, e formaram o maior contingente.",
+      "id": "int-1",
+      "options": [
+        "Povos muçulmanos da África ocidental alfabetizados em árabe",
+        "Povos de línguas bantas vindos sobretudo da África centro-ocidental",
+        "Povos indígenas escravizados no início da colonização",
+        "Comerciantes portugueses instalados na costa africana"
+      ],
+      "prompt": "Quem eram os bantos trazidos ao Brasil?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "povos vindos sobretudo da África centro-ocidental",
+          "term": "Bantos"
+        },
+        {
+          "meaning": "africanos muçulmanos, muitos alfabetizados em árabe",
+          "term": "Malês"
+        },
+        {
+          "meaning": "alojamento precário das pessoas escravizadas",
+          "term": "Senzala"
+        },
+        {
+          "meaning": "moradia do senhor de engenho e de sua família",
+          "term": "Casa-grande"
+        },
+        {
+          "meaning": "lei de 1888 que aboliu a escravidão",
+          "term": "Lei Áurea"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Vinham de regiões diferentes, com destaque para bantos e povos da África ocidental.",
+          "isTrue": true,
+          "text": "Os africanos trazidos ao Brasil pertenciam a povos diversos, com línguas e culturas próprias."
+        },
+        {
+          "explanation": "A condição era hereditária pela mãe: nasciam escravizados.",
+          "isTrue": false,
+          "text": "Filhos de mulheres escravizadas nasciam livres no Brasil colonial."
+        },
+        {
+          "explanation": "A escravidão sustentou praticamente todos os setores da economia brasileira.",
+          "isTrue": true,
+          "text": "O trabalho escravizado existiu em engenhos, minas, fazendas de café, cidades e casas de senhores."
+        },
+        {
+          "explanation": "O tráfico foi proibido de fato em 1850; a escravidão só acabou em 1888.",
+          "isTrue": false,
+          "text": "O tráfico de africanos e a escravidão terminaram no mesmo ano, em 1850."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

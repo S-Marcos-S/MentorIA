@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Coroa retomou diversas capitanias ao longo do tempo, como a Bahia, sede do governo-geral.",
+      "id": "int-1",
+      "options": [
+        "Capitanias governadas por reis indígenas aliados",
+        "Capitanias retomadas ou compradas pela Coroa e administradas por governadores nomeados pelo rei",
+        "Capitanias vendidas livremente pelos donatários",
+        "Capitanias localizadas apenas na África e na Ásia"
+      ],
+      "prompt": "O que eram as capitanias reais, ou da Coroa?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "regras mercantilistas que ligavam a colônia à metrópole",
+          "term": "pacto colonial"
+        },
+        {
+          "meaning": "capitania administrada diretamente pela Coroa",
+          "term": "capitania real"
+        },
+        {
+          "meaning": "reformas centralizadoras do século XVIII, com extinção dos donatários em 1759",
+          "term": "reformas pombalinas"
+        },
+        {
+          "meaning": "lei que manteve o acesso à terra mediado pela compra",
+          "term": "Lei de Terras de 1850"
+        },
+        {
+          "meaning": "acordo de 1750 que reconheceu em parte a ocupação efetiva do interior",
+          "term": "Tratado de Madri"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As faixas eram um projeto no papel; a ocupação real era litorânea e descontínua.",
+          "isTrue": false,
+          "text": "O mapa das capitanias retratava fielmente o controle português sobre o interior em 1534."
+        },
+        {
+          "explanation": "A extinção ocorreu junto com a expulsão dos jesuítas, no mesmo ano.",
+          "isTrue": true,
+          "text": "O regime dos donatários foi extinto de forma geral em 1759, nas reformas pombalinas."
+        },
+        {
+          "explanation": "Há relação de longa duração, mas com séculos de leis e escolhas políticas no caminho.",
+          "isTrue": false,
+          "text": "A concentração fundiária atual decorre de forma direta e inevitável das sesmarias, sem mediações."
+        },
+        {
+          "explanation": "A transferência ocorreu já no período do vice-reinado e das reformas pombalinas.",
+          "isTrue": true,
+          "text": "A capital foi transferida de Salvador para o Rio de Janeiro em 1763."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

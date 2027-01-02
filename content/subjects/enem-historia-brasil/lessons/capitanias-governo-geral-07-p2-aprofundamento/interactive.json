@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Pau-brasil, especiarias, quinto e dízimo ficavam com a Coroa, mesmo com a delegação aos donatários.",
+      "id": "int-1",
+      "options": [
+        "Que a Coroa abriu mão da soberania sobre o Brasil",
+        "Que delegar poderes não significava abrir mão do lucro nem da soberania",
+        "Que os donatários controlavam o comércio do pau-brasil",
+        "Que não havia impostos na colônia"
+      ],
+      "prompt": "O que a reserva de monopólios pela Coroa revela sobre as capitanias?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "proprietários de terras e de escravizados que controlavam as câmaras",
+          "term": "homens bons"
+        },
+        {
+          "meaning": "imposto de um quinto sobre metais preciosos, devido ao rei",
+          "term": "quinto"
+        },
+        {
+          "meaning": "regime em que o rei administrava assuntos da Igreja e recebia suas rendas",
+          "term": "padroado"
+        },
+        {
+          "meaning": "povoado jesuítico onde indígenas eram catequizados e disciplinados",
+          "term": "aldeamento"
+        },
+        {
+          "meaning": "guerra autorizada contra indígenas hostis, brecha para o cativeiro",
+          "term": "guerra justa"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A vitória consolidou a autoridade do governo-geral e a fundação do Rio de Janeiro.",
+          "isTrue": true,
+          "text": "Mem de Sá comandou a expulsão dos franceses da Baía de Guanabara em 1567."
+        },
+        {
+          "explanation": "Só os homens bons, elite proprietária, participavam do governo local.",
+          "isTrue": false,
+          "text": "As câmaras municipais representavam democraticamente toda a população da vila."
+        },
+        {
+          "explanation": "Proteção e imposição cultural caminhavam juntas nos aldeamentos.",
+          "isTrue": true,
+          "text": "Os aldeamentos jesuíticos protegiam indígenas dos colonos e ao mesmo tempo impunham catequese e disciplina europeia."
+        },
+        {
+          "explanation": "Foi reorganização administrativa, reunificada em 1578, dentro da mesma colônia.",
+          "isTrue": false,
+          "text": "A divisão do Brasil em dois governos, em 1572, tornou o sul independente de Portugal."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que os jesuítas vieram ao Brasil junto com o governador-geral em 1549?",
+      "options": [
+        "Porque a evangelização fazia parte do projeto de colonização da Coroa, pelo padroado",
+        "Porque fugiam da expulsão decretada por Pombal",
+        "Porque queriam fundar engenhos de açúcar na Bahia",
+        "Porque acompanhavam os holandeses expulsos de Pernambuco"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pelo padroado, a Coroa financiava a catequese e controlava a Igreja, ligando religião e posse do território."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua característica.",
+      "pairs": [
+        {
+          "term": "Companhia de Jesus",
+          "meaning": "ordem fundada em 1534, no contexto da Contrarreforma"
+        },
+        {
+          "term": "Aldeamento",
+          "meaning": "aldeia planejada para catequese, trabalho e ensino de ofícios"
+        },
+        {
+          "term": "Língua geral",
+          "meaning": "língua baseada no tupi, usada na catequese e difundida pela colônia"
+        },
+        {
+          "term": "Padroado",
+          "meaning": "financiamento da evangelização pela Coroa, com controle de nomeações e dízimos"
+        },
+        {
+          "term": "Expulsão de 1759",
+          "meaning": "decisão de Pombal que retirou os jesuítas dos domínios portugueses"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os jesuítas chegaram ao Brasil apenas no século XVIII.",
+          "isTrue": false,
+          "explanation": "A chegada foi em 1549, com Tomé de Sousa e Manuel da Nóbrega."
+        },
+        {
+          "text": "Anchieta usou teatro e música como recursos de catequese.",
+          "isTrue": true,
+          "explanation": "Ele também aprendeu o tupi e escreveu a gramática da língua da costa."
+        },
+        {
+          "text": "A lei de 1570 acabou de vez com a escravização indígena.",
+          "isTrue": false,
+          "explanation": "As exceções, como a guerra justa, mantiveram as capturas na prática."
+        },
+        {
+          "text": "Os Sete Povos das Missões eram ligados à América espanhola.",
+          "isTrue": true,
+          "explanation": "Eram missões guaranis organizadas por jesuítas espanhóis, não portugueses."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

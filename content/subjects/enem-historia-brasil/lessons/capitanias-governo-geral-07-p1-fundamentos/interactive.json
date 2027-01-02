@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A carta de doação permitia transmitir a posse aos herdeiros, mas não vender a terra, que continuava da Coroa.",
+      "id": "int-1",
+      "options": [
+        "Porque o donatário podia vender a terra a quem quisesse",
+        "Porque a posse podia ser transmitida aos herdeiros do donatário",
+        "Porque pertenciam a famílias indígenas do litoral",
+        "Porque eram governadas por reis hereditários independentes"
+      ],
+      "prompt": "Por que as capitanias eram chamadas de hereditárias?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "documento que concedia a posse da capitania ao donatário",
+          "term": "carta de doação"
+        },
+        {
+          "meaning": "documento que fixava direitos, deveres e tributos do donatário",
+          "term": "foral"
+        },
+        {
+          "meaning": "concessão de terras a colonos dentro da capitania",
+          "term": "sesmaria"
+        },
+        {
+          "meaning": "pequeno posto fortificado de comércio do pau-brasil",
+          "term": "feitoria"
+        },
+        {
+          "meaning": "administração central da Coroa criada em 1548",
+          "term": "governo-geral"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ambas desenvolveram engenhos de açúcar e atraíram colonos.",
+          "isTrue": true,
+          "text": "Pernambuco e São Vicente foram as capitanias que prosperaram nas primeiras décadas."
+        },
+        {
+          "explanation": "As capitanias continuaram existindo, subordinadas ao governador-geral.",
+          "isTrue": false,
+          "text": "O governo-geral extinguiu as capitanias hereditárias em 1549."
+        },
+        {
+          "explanation": "Salvador foi sede do governo-geral e capital até 1763.",
+          "isTrue": true,
+          "text": "Tomé de Sousa fundou Salvador em 1549, primeira capital do Brasil."
+        },
+        {
+          "explanation": "Por cerca de três décadas predominou a extração do pau-brasil com ocupação mínima.",
+          "isTrue": false,
+          "text": "Portugal povoou intensamente o Brasil desde o ano de 1500."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

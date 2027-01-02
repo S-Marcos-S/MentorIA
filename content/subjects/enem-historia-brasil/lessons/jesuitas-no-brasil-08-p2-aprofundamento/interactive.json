@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que os bandeirantes atacavam as reduções guaranis?",
+      "options": [
+        "Porque nelas havia muitos indígenas reunidos, que podiam ser capturados e vendidos",
+        "Porque queriam proteger os guaranis dos jesuítas",
+        "Porque cumpriam o Tratado de Madri de 1750",
+        "Porque buscavam fundar colégios no interior"
+      ],
+      "answerIndex": 0,
+      "explanation": "As missões concentravam população indígena, alvo do apresamento para o trabalho escravizado."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua característica.",
+      "pairs": [
+        {
+          "term": "Guairá",
+          "meaning": "região de reduções destruídas por bandeirantes a partir de 1628"
+        },
+        {
+          "term": "Mbororé",
+          "meaning": "vitória guarani sobre paulistas em 1641"
+        },
+        {
+          "term": "Antônio Vieira",
+          "meaning": "defendeu indígenas no Maranhão e foi expulso em 1661"
+        },
+        {
+          "term": "Ratio Studiorum",
+          "meaning": "plano de estudos dos colégios jesuítas, de 1599"
+        },
+        {
+          "term": "Cabildo",
+          "meaning": "conselho de indígenas nas reduções guaranis"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os jesuítas eram contra toda forma de escravidão, sem exceção.",
+          "isTrue": false,
+          "explanation": "A Companhia usou trabalho africano escravizado em fazendas e engenhos."
+        },
+        {
+          "text": "Guaranis das reduções usaram armas de fogo contra bandeirantes.",
+          "isTrue": true,
+          "explanation": "A Coroa espanhola autorizou o armamento, decisivo em Mbororé, em 1641."
+        },
+        {
+          "text": "Os colégios jesuítas atendiam igualmente mulheres e escravizados.",
+          "isTrue": false,
+          "explanation": "O ensino formal formava sobretudo a elite colonial masculina."
+        },
+        {
+          "text": "A Revolta de Beckman expulsou jesuítas do Maranhão em 1684.",
+          "isTrue": true,
+          "explanation": "A expulsão foi temporária, em meio a queixas contra monopólio e controle dos indígenas."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}
