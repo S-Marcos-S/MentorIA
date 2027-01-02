@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O desembarque na Normandia, em 6 de junho de 1944, abriu a frente ocidental contra a Alemanha.",
+      "id": "int-1",
+      "options": [
+        "Encerrou a guerra no Pacífico",
+        "Abriu a frente ocidental na França ocupada",
+        "Provocou a queda de Mussolini",
+        "Levou à criação da ONU"
+      ],
+      "prompt": "Qual foi o papel do Dia D, em junho de 1944?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "desembarque aliado na Normandia em 6 de junho de 1944",
+          "term": "Dia D"
+        },
+        {
+          "meaning": "ofensiva soviética que destruiu forças alemãs na Bielorrússia em 1944",
+          "term": "Operação Bagration"
+        },
+        {
+          "meaning": "força brasileira que lutou na Itália a partir de 1944",
+          "term": "FEB"
+        },
+        {
+          "meaning": "conferência de fevereiro de 1945 sobre o fim da guerra",
+          "term": "Yalta"
+        },
+        {
+          "meaning": "cidade japonesa atingida pela primeira bomba atômica",
+          "term": "Hiroshima"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Maio encerrou a guerra na Europa; o Pacífico seguiu até setembro de 1945.",
+          "isTrue": false,
+          "text": "A Segunda Guerra Mundial terminou em maio de 1945 em todas as frentes."
+        },
+        {
+          "explanation": "A FEB lutou na Itália, incluindo Monte Castelo, em fevereiro de 1945.",
+          "isTrue": true,
+          "text": "Soldados brasileiros combateram na Itália na fase final da guerra."
+        },
+        {
+          "explanation": "O maior desgaste alemão ocorreu no Leste, e as duas frentes atuaram juntas.",
+          "isTrue": true,
+          "text": "A queda da Alemanha resultou da pressão combinada do oeste e do leste."
+        },
+        {
+          "explanation": "Historiadores debatem o peso combinado das bombas, da entrada soviética e do bloqueio.",
+          "isTrue": false,
+          "text": "As bombas atômicas foram o único fator da rendição japonesa, sem debate."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

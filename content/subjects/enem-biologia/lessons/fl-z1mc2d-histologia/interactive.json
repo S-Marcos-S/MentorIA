@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Células justapostas, pouca matriz e ausência de vasos próprios caracterizam o tecido epitelial, que recebe nutrientes por difusão do conjuntivo vizinho. O conjuntivo, ao contrário, tem células separadas por matriz abundante e costuma ser vascularizado.",
+      "id": "int-1",
+      "options": [
+        "conjuntivo frouxo, rico em matriz e vascularizado.",
+        "muscular liso, fusiforme e de contração involuntária.",
+        "epitelial, avascular e nutrido por difusão a partir do conjuntivo vizinho.",
+        "conjuntivo denso, com predomínio de fibras colágenas.",
+        "nervoso, formado por neurônios e células da glia."
+      ],
+      "prompt": "Uma amostra mostra células justapostas, com pouca matriz entre elas e nenhum vaso sanguíneo próprio, revestindo uma superfície do corpo. Esse tecido é o:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "produz a matriz extracelular e as fibras",
+          "term": "Fibroblasto"
+        },
+        {
+          "meaning": "fagocita e apresenta antígenos",
+          "term": "Macrófago"
+        },
+        {
+          "meaning": "libera histamina e heparina nos tecidos",
+          "term": "Mastócito"
+        },
+        {
+          "meaning": "produz anticorpos",
+          "term": "Plasmócito"
+        },
+        {
+          "meaning": "reserva energia numa única gota de gordura",
+          "term": "Adipócito unilocular"
+        }
+      ],
+      "prompt": "Combine cada célula do tecido conjuntivo com sua função principal.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É a divisão clássica da glia: oligodendrócito no central, célula de Schwann no periférico; astrócitos nutrem e a micróglia defende por fagocitose.",
+          "isTrue": true,
+          "text": "Oligodendrócitos formam a bainha de mielina no sistema nervoso central, e células de Schwann, no periférico."
+        },
+        {
+          "explanation": "Relaxar consome ATP: é preciso desligar a actina da miosina e bombear o cálcio de volta ao retículo sarcoplasmático.",
+          "isTrue": false,
+          "text": "No relaxamento muscular não há gasto de ATP, pois basta o cálcio sair da fibra."
+        },
+        {
+          "explanation": "A cartilagem não tem vasos próprios, o que torna sua recuperação lenta; o osso tem vasos e nervos nos canais de Havers.",
+          "isTrue": true,
+          "text": "A cartilagem é avascular e nutrida por difusão, enquanto o tecido ósseo é vascularizado."
+        },
+        {
+          "explanation": "Quem tem ducto e ação local é a glândula exócrina; a endócrina não tem ducto e lança hormônios diretamente no sangue.",
+          "isTrue": false,
+          "text": "Glândulas endócrinas possuem ducto e lançam a secreção numa cavidade do corpo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

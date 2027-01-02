@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "As cláusulas secretas dividiam a Europa Oriental, o que permitiu a partilha da Polônia entre Alemanha e União Soviética.",
+      "id": "int-1",
+      "options": [
+        "Uma aliança para invadir a Inglaterra",
+        "A divisão secreta da Europa Oriental em esferas de influência",
+        "A entrada dos Estados Unidos na guerra",
+        "O fim das reparações de Versalhes"
+      ],
+      "prompt": "O que o Pacto Molotov-Ribbentrop, de 1939, estabelecia além da não agressão entre Alemanha e URSS?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "concessões das democracias a Hitler para evitar a guerra, como em Munique",
+          "term": "apaziguamento"
+        },
+        {
+          "meaning": "guerra-relâmpago com tanques, infantaria motorizada e aviação",
+          "term": "Blitzkrieg"
+        },
+        {
+          "meaning": "ideia nazista de conquistar territórios no leste europeu",
+          "term": "espaço vital"
+        },
+        {
+          "meaning": "invasão alemã da União Soviética em 1941",
+          "term": "Operação Barbarossa"
+        },
+        {
+          "meaning": "base americana atacada pelo Japão em dezembro de 1941",
+          "term": "Pearl Harbor"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O pacto de 1939 foi rompido pela invasão alemã de 1941, e a URSS passou ao campo aliado.",
+          "isTrue": false,
+          "text": "A União Soviética lutou ao lado da Alemanha durante toda a Segunda Guerra Mundial."
+        },
+        {
+          "explanation": "Sem domínio aéreo, Hitler adiou e abandonou o plano de invadir a ilha britânica.",
+          "isTrue": true,
+          "text": "A Batalha da Inglaterra impediu a invasão alemã da Grã-Bretanha em 1940."
+        },
+        {
+          "explanation": "Os Estados Unidos só entraram em dezembro de 1941, após o ataque a Pearl Harbor.",
+          "isTrue": false,
+          "text": "Os Estados Unidos entraram na guerra logo após a invasão da Polônia, em 1939."
+        },
+        {
+          "explanation": "Submarinos alemães torpedearam navios brasileiros no Atlântico em agosto de 1942.",
+          "isTrue": true,
+          "text": "O Brasil declarou guerra ao Eixo em 1942, após ataques a navios brasileiros."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

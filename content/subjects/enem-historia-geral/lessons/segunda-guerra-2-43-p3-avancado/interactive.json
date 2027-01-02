@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A ONU foi criada em 1945 para evitar um novo conflito mundial, com Conselho de Segurança e veto das grandes potências.",
+      "id": "int-1",
+      "options": [
+        "Organizar a aliança militar ocidental",
+        "Julgar os líderes nazistas",
+        "Evitar um novo conflito mundial e manter a paz",
+        "Financiar a reconstrução da Europa"
+      ],
+      "prompt": "Qual foi o objetivo central da criação da ONU em 1945?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "tribunal que julgou líderes nazistas entre 1945 e 1946",
+          "term": "Nuremberg"
+        },
+        {
+          "meaning": "disputa entre bloco capitalista e bloco socialista após 1945",
+          "term": "Guerra Fria"
+        },
+        {
+          "meaning": "ajuda norte-americana à reconstrução da Europa Ocidental",
+          "term": "Plano Marshall"
+        },
+        {
+          "meaning": "independências de países da Ásia e da África após a guerra",
+          "term": "Descolonização"
+        },
+        {
+          "meaning": "documento de direitos aprovado pela ONU em 1948",
+          "term": "Declaração Universal"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O veto e a Guerra Fria limitaram a ONU, e guerras regionais continuaram.",
+          "isTrue": false,
+          "text": "A criação da ONU acabou com todas as guerras no mundo."
+        },
+        {
+          "explanation": "A Europa saiu dividida e dependente das duas superpotências.",
+          "isTrue": true,
+          "text": "A Europa saiu da guerra dividida entre áreas capitalista e socialista."
+        },
+        {
+          "explanation": "Ela resultou de lutas dos colonizados e do enfraquecimento europeu.",
+          "isTrue": false,
+          "text": "A descolonização foi apenas uma concessão generosa das metrópoles."
+        },
+        {
+          "explanation": "O tribunal fixou categorias jurídicas e responsabilização individual duradouras.",
+          "isTrue": true,
+          "text": "Nuremberg influenciou o direito internacional até hoje."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

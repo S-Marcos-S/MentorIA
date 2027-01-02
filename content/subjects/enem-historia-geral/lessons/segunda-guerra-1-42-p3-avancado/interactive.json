@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A estabilização dos anos 1920 mostra que condições favoráveis não bastam; decisões dos anos 1930 foram decisivas.",
+      "id": "int-1",
+      "options": [
+        "Porque o tratado foi anulado em 1920",
+        "Porque houve estabilização nos anos 1920 e a guerra dependeu de escolhas posteriores",
+        "Porque a Alemanha não ressentiu o tratado",
+        "Porque a crise de 1929 não afetou a Europa"
+      ],
+      "prompt": "Por que historiadores rejeitam a ideia de guerra inevitável desde Versalhes?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "concessões para evitar a guerra, com efeitos de encorajar Hitler",
+          "term": "apaziguamento"
+        },
+        {
+          "meaning": "mobilização de sociedade e economia inteiras, com civis como alvo",
+          "term": "guerra total"
+        },
+        {
+          "meaning": "seleção social do que lembrar sobre o passado",
+          "term": "disputa de memória"
+        },
+        {
+          "meaning": "exame de autoria, finalidade, contexto e omissões",
+          "term": "crítica de fonte"
+        },
+        {
+          "meaning": "fatores e decisões que efetivamente produzem um desfecho",
+          "term": "causa suficiente"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As duas proposições coexistem: colaboração inicial e, depois, guerra de extermínio nazista contra a URSS.",
+          "isTrue": false,
+          "text": "O pacto de 1939 torna impossível reconhecer o peso soviético contra a Alemanha após 1941."
+        },
+        {
+          "explanation": "Produzidas para persuadir, elas mostram triunfos e omitem crimes e derrotas.",
+          "isTrue": true,
+          "text": "Fotografias oficiais de propaganda devem ser lidas com crítica de autoria e finalidade."
+        },
+        {
+          "explanation": "Impérios mobilizaram colônias da África e da Ásia, e a guerra do Pacífico envolveu toda a Ásia Oriental.",
+          "isTrue": false,
+          "text": "A guerra de 1939 a 1942 foi apenas um duelo entre países europeus."
+        },
+        {
+          "explanation": "Divergências de método pedem margens e ordens de grandeza, sem apagar evidências estabelecidas.",
+          "isTrue": false,
+          "text": "Estimativas divergentes de vítimas autorizam negar os crimes documentados."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

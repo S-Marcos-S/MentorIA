@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Glasnost é a abertura política e de expressão; a reestruturação econômica é a perestroika.",
+      "id": "int-1",
+      "options": [
+        "Abertura política e liberdade de expressão",
+        "Reestruturação da economia soviética",
+        "Invasão do Afeganistão em 1979",
+        "Aliança militar do bloco oriental"
+      ],
+      "prompt": "O que foi a glasnost, reforma lançada por Gorbachev a partir de 1985?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "guerra que desgastou a União Soviética entre 1979 e 1989",
+          "term": "Afeganistão"
+        },
+        {
+          "meaning": "reestruturação econômica proposta por Gorbachev",
+          "term": "Perestroika"
+        },
+        {
+          "meaning": "acidente nuclear de 1986 que expôs a crise do sistema",
+          "term": "Chernobyl"
+        },
+        {
+          "meaning": "abertura do Muro de Berlim, em novembro de 1989",
+          "term": "Queda do Muro"
+        },
+        {
+          "meaning": "dissolução da União Soviética, em dezembro de 1991",
+          "term": "Fim da URSS"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A queda do Muro foi o símbolo; a dissolução soviética ocorreu em dezembro de 1991.",
+          "isTrue": false,
+          "text": "A Guerra Fria terminou oficialmente em 1989."
+        },
+        {
+          "explanation": "Glasnost é abertura política; perestroika é reestruturação econômica.",
+          "isTrue": false,
+          "text": "Perestroika significa abertura política e de imprensa."
+        },
+        {
+          "explanation": "O projeto era reformar o socialismo; a dissolução escapou ao seu controle.",
+          "isTrue": true,
+          "text": "Gorbachev pretendia reformar o sistema soviético, não dissolvê-lo de imediato."
+        },
+        {
+          "explanation": "A aliança ocidental continuou e incorporou países do antigo bloco oriental.",
+          "isTrue": true,
+          "text": "A OTAN continuou existindo depois de 1991."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os comboios do Atlântico abasteciam a Grã-Bretanha; fechá-los significaria fome e falta de material de guerra.",
+      "id": "int-1",
+      "options": [
+        "Controlava as minas de carvão polonesas",
+        "Mantinha abertas as rotas de alimentos, petróleo e armas",
+        "Decidia a fronteira franco-alemã",
+        "Protegia as ilhas do Pacífico"
+      ],
+      "prompt": "Por que a Batalha do Atlântico era decisiva para a Grã-Bretanha?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "produzir, transportar e abastecer exércitos a grandes distâncias",
+          "term": "logística"
+        },
+        {
+          "meaning": "envio americano de armas e materiais aos Aliados",
+          "term": "Empréstimo e Arrendamento"
+        },
+        {
+          "meaning": "governo francês colaboracionista após 1940",
+          "term": "Vichy"
+        },
+        {
+          "meaning": "conferência de 1942 que coordenou o extermínio dos judeus",
+          "term": "Wannsee"
+        },
+        {
+          "meaning": "batalha de 1942 que freou a expansão japonesa",
+          "term": "Midway"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Fuzilamentos em massa no leste já ocorriam desde 1941; Wannsee coordenou a etapa continental em 1942.",
+          "isTrue": false,
+          "text": "A Conferência de Wannsee ocorreu antes de qualquer assassinato em massa de judeus."
+        },
+        {
+          "explanation": "Estados Unidos e URSS produziram e repuseram equipamentos em ritmo maior que a Alemanha e seus aliados.",
+          "isTrue": true,
+          "text": "A produção industrial aliada superou a do Eixo a partir de 1942."
+        },
+        {
+          "explanation": "A FEB só entrou em combate na Itália a partir de 1944.",
+          "isTrue": false,
+          "text": "A Força Expedicionária Brasileira combateu na Itália em 1942."
+        },
+        {
+          "explanation": "Os torpedeamentos de agosto de 1942 levaram o Brasil a declarar guerra ao Eixo.",
+          "isTrue": true,
+          "text": "Submarinos alemães atacaram navios brasileiros em 1942."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

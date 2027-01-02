@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A crise de 1962 terminou com retirada dos mísseis, compromisso de não invasão e retirada reservada dos mísseis da Turquia.",
+      "id": "int-1",
+      "options": [
+        "Com a invasão norte-americana de Cuba",
+        "Com a vitória militar soviética no Caribe",
+        "Com um acordo negociado entre as superpotências",
+        "Com a reunificação da Alemanha"
+      ],
+      "prompt": "Como terminou a crise dos mísseis de Cuba, em outubro de 1962?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "guerra que manteve a península coreana dividida após 1953",
+          "term": "Guerra da Coreia"
+        },
+        {
+          "meaning": "proposta de competir sem guerra mundial, após a morte de Stálin",
+          "term": "Coexistência pacífica"
+        },
+        {
+          "meaning": "barreira erguida em 1961 para impedir fugas do Leste alemão",
+          "term": "Muro de Berlim"
+        },
+        {
+          "meaning": "disputa por feitos no espaço como propaganda dos blocos",
+          "term": "Corrida espacial"
+        },
+        {
+          "meaning": "fase de acordos e redução de tensões nos anos 1970",
+          "term": "Distensão"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O armistício de 1953 manteve a divisão em torno do paralelo 38.",
+          "isTrue": false,
+          "text": "A Guerra da Coreia terminou com a reunificação do país."
+        },
+        {
+          "explanation": "O governo da Alemanha Oriental ergueu o muro para impedir fugas para o Oeste.",
+          "isTrue": true,
+          "text": "O Muro de Berlim foi construído pelo lado oriental."
+        },
+        {
+          "explanation": "Houve negociação, com concessões dos dois lados.",
+          "isTrue": false,
+          "text": "A crise dos mísseis terminou em vitória total de um dos lados."
+        },
+        {
+          "explanation": "As tropas norte-americanas se retiraram em 1973 e Saigon caiu em 1975.",
+          "isTrue": true,
+          "text": "Os Estados Unidos se retiraram do Vietnã antes da queda de Saigon."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

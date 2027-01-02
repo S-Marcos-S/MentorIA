@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Doutrina Truman, de 1947, adotou a contenção da expansão comunista.",
+      "id": "int-1",
+      "options": [
+        "Reconstruir a Europa com ajuda financeira",
+        "Conter a expansão da influência comunista",
+        "Criar uma aliança militar ocidental",
+        "Dividir a Alemanha em dois Estados"
+      ],
+      "prompt": "Qual era o objetivo central da Doutrina Truman, anunciada em 1947?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "concentração do poder mundial em dois blocos rivais",
+          "term": "Bipolaridade"
+        },
+        {
+          "meaning": "expressão de Churchill para a divisão da Europa",
+          "term": "Cortina de Ferro"
+        },
+        {
+          "meaning": "programa norte-americano de reconstrução da Europa Ocidental",
+          "term": "Plano Marshall"
+        },
+        {
+          "meaning": "aliança militar ocidental criada em 1949",
+          "term": "OTAN"
+        },
+        {
+          "meaning": "aliança militar oriental criada em 1955",
+          "term": "Pacto de Varsóvia"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A rivalidade foi indireta entre as superpotências, com crises e conflitos em outros lugares.",
+          "isTrue": true,
+          "text": "Estados Unidos e União Soviética nunca travaram guerra direta entre si."
+        },
+        {
+          "explanation": "Houve muitos conflitos armados com apoio ou participação dos blocos.",
+          "isTrue": false,
+          "text": "Não houve nenhuma guerra no mundo durante a Guerra Fria."
+        },
+        {
+          "explanation": "A OTAN reuniu países ocidentais; a aliança oriental era o Pacto de Varsóvia.",
+          "isTrue": true,
+          "text": "A OTAN foi a aliança militar do bloco ocidental."
+        },
+        {
+          "explanation": "Era uma expressão política de 1946; o Muro de Berlim só surgiu em 1961.",
+          "isTrue": false,
+          "text": "A Cortina de Ferro era um muro construído em 1946."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

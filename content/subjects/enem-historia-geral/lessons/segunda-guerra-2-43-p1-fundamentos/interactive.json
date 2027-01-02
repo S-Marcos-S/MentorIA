@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A rendição do Sexto Exército alemão em fevereiro de 1943 transferiu a iniciativa na frente oriental aos soviéticos.",
+      "id": "int-1",
+      "options": [
+        "A Alemanha perdeu um exército inteiro e a iniciativa na frente oriental",
+        "A Alemanha assinou a rendição final da guerra",
+        "A União Soviética saiu da guerra",
+        "Os Estados Unidos entraram na guerra naquele mês"
+      ],
+      "prompt": "Qual foi o significado da Batalha de Stalingrado?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rendição do Sexto Exército alemão em fevereiro de 1943",
+          "term": "Stalingrado"
+        },
+        {
+          "meaning": "maior choque de tanques, vencido pelos soviéticos em julho de 1943",
+          "term": "Kursk"
+        },
+        {
+          "meaning": "líder fascista deposto após o desembarque aliado na Sicília",
+          "term": "Mussolini"
+        },
+        {
+          "meaning": "ajuda norte-americana em equipamentos a soviéticos e britânicos",
+          "term": "Lend-Lease"
+        },
+        {
+          "meaning": "reunião de Roosevelt, Churchill e Stalin em novembro de 1943",
+          "term": "Conferência de Teerã"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A batalha inverteu a tendência, mas a rendição alemã só ocorreu em maio de 1945.",
+          "isTrue": false,
+          "text": "A guerra na Europa terminou logo após Stalingrado."
+        },
+        {
+          "explanation": "O armistício dividiu o país e o norte foi ocupado pelos alemães até 1945.",
+          "isTrue": false,
+          "text": "Após o armistício de 1943, a Itália ficou totalmente em paz."
+        },
+        {
+          "explanation": "A virada combinou soviéticos, norte-americanos, britânicos e resistências locais.",
+          "isTrue": true,
+          "text": "A virada de 1943 resultou do esforço combinado de vários Aliados."
+        },
+        {
+          "explanation": "Em Teerã, os três líderes combinaram a segunda frente na França em 1944.",
+          "isTrue": true,
+          "text": "A Conferência de Teerã preparou a abertura da segunda frente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
