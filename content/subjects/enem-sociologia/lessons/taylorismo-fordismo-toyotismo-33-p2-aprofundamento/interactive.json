@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O fordismo combina linha de montagem em esteira, padronização e produção em massa para consumo em massa.",
+      "id": "int-1",
+      "options": [
+        "Produção sob demanda com estoque mínimo",
+        "Cronometragem de gestos sem esteira",
+        "Linha de montagem, padronização e produção em massa",
+        "Trabalho artesanal em corporações de ofício"
+      ],
+      "prompt": "O que define o fordismo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Linha de montagem",
+          "esteira que leva o produto ao operário fixo em seu posto"
+        ],
+        [
+          "Padronização",
+          "produtos e peças iguais, feitos em grande quantidade"
+        ],
+        [
+          "Produção em massa",
+          "fabricação de enormes volumes de um mesmo modelo"
+        ],
+        [
+          "Consumo de massa",
+          "compra generalizada de bens padronizados e baratos"
+        ],
+        [
+          "Peças intercambiáveis",
+          "componentes idênticos que se encaixam em qualquer unidade"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Na linha de montagem, é o operário que se desloca de carro em carro.",
+          false,
+          "O produto se move pela esteira; o operário fica fixo em seu posto repetindo uma operação."
+        ],
+        [
+          "O salário de cinco dólares por dia, de 1914, buscava reduzir a rotatividade e ampliar o mercado consumidor.",
+          true,
+          "Pagar mais segurava os operários e transformava trabalhadores em compradores de automóveis."
+        ],
+        [
+          "O fordismo se caracteriza pela variedade de modelos feita sob encomenda.",
+          false,
+          "A marca do fordismo é o modelo único padronizado, produzido em massa e estocado."
+        ],
+        [
+          "Grandes estoques fazem parte da lógica fordista de manter a linha sempre funcionando.",
+          true,
+          "Produzir sem parar exigia estoques de peças e de produtos acabados."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

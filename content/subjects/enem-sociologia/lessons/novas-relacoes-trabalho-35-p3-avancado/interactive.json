@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "É o trabalho fora da empresa, com tecnologias digitais, regulado pela CLT.",
+      "id": "int-1",
+      "options": [
+        "Qualquer trabalho informal em casa",
+        "Trabalho apenas por aplicativo de entrega",
+        "Trabalho fora das dependências do empregador, com tecnologias digitais",
+        "Emprego sem direitos trabalhistas"
+      ],
+      "prompt": "O que é teletrabalho?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Teletrabalho",
+          "fora da empresa, com tecnologias digitais e regra na CLT"
+        ],
+        [
+          "Trabalho híbrido",
+          "combinação de dias presenciais e remotos"
+        ],
+        [
+          "Direito à desconexão",
+          "não ser cobrado fora da jornada"
+        ],
+        [
+          "Controle digital",
+          "metas, registros e monitoramento de tela"
+        ],
+        [
+          "Intensificação",
+          "mais ritmo e tarefas no mesmo tempo"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Empregado em home office mantém férias e décimo terceiro.",
+          true,
+          "Com vínculo de emprego, os direitos continuam valendo em casa."
+        ],
+        [
+          "Sem chefe por perto, o controle sobre o trabalho desaparece.",
+          false,
+          "Metas e monitoramento digital podem tornar o controle ainda mais detalhado."
+        ],
+        [
+          "As condições do trabalho remoto são iguais para todos.",
+          false,
+          "Espaço, internet, equipamentos e cuidado dividem as experiências."
+        ],
+        [
+          "A tecnologia, sozinha, decide se haverá autonomia ou precarização.",
+          false,
+          "Leis, negociação coletiva e organização dos trabalhadores influenciam o resultado."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

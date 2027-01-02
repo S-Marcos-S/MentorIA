@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Durkheim pergunta pela coesão; Marx, por quem domina a produção e fica com o valor.",
+      "id": "int-1",
+      "options": [
+        "Os dois fazem exatamente a mesma pergunta",
+        "Durkheim pergunta pela coesão social; Marx, por quem domina a produção",
+        "Marx pergunta pelas normas; Durkheim, pela mais-valia",
+        "Nenhum dos dois trata do trabalho"
+      ],
+      "prompt": "Qual contraste resume as perguntas de Durkheim e de Marx sobre o trabalho?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Anomia",
+          "normas fracas ou ausentes, em Durkheim"
+        ],
+        [
+          "Alienação",
+          "estranhamento e perda de controle, em Marx"
+        ],
+        [
+          "Solidariedade orgânica",
+          "coesão pela interdependência de funções"
+        ],
+        [
+          "Mais-valia",
+          "valor produzido além do salário"
+        ],
+        [
+          "Conflito de classes",
+          "motor da história, em Marx"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Durkheim, o conflito é sintoma de anomia e ameaça à coesão.",
+          true,
+          "Conflito indica falha das normas reguladoras da divisão do trabalho."
+        ],
+        [
+          "Marx propõe apenas regulamentar melhor os contratos de trabalho.",
+          false,
+          "A proposta marxista é transformar o modo de produção."
+        ],
+        [
+          "Uma sociedade pode ter normas fortes e, ainda assim, trabalho alienado.",
+          true,
+          "Alienação depende da propriedade e do controle, não só das regras."
+        ],
+        [
+          "Solidariedade orgânica é um conceito de Marx.",
+          false,
+          "É conceito de Durkheim; Marx fala em alienação e mais-valia."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

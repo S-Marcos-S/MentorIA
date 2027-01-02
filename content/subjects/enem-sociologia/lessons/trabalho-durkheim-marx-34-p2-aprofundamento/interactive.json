@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O trabalhador vende a força de trabalho; o valor produzido além do salário é a mais-valia.",
+      "id": "int-1",
+      "options": [
+        "As máquinas da fábrica",
+        "A própria força de trabalho, em troca de salário",
+        "O produto final já vendido",
+        "O lucro da empresa"
+      ],
+      "prompt": "O que o trabalhador vende ao capitalista, segundo Marx?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Força de trabalho",
+          "capacidade de trabalhar vendida como mercadoria"
+        ],
+        [
+          "Mais-valia",
+          "valor produzido além do salário, apropriado pelo capitalista"
+        ],
+        [
+          "Alienação",
+          "estranhamento diante do produto e do processo"
+        ],
+        [
+          "Operário parcial",
+          "preso a uma operação repetitiva, sem visão do conjunto"
+        ],
+        [
+          "Meios de produção",
+          "terras, fábricas e máquinas"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Marx, o trabalho é sempre ruim e deve ser abolido.",
+          false,
+          "O trabalho humaniza; o problema é sua forma alienada no capitalismo."
+        ],
+        [
+          "A mais-valia é a parte do valor produzida e não paga ao trabalhador.",
+          true,
+          "É dela que vem o lucro do capitalista, segundo Marx."
+        ],
+        [
+          "Alienação é apenas um sentimento de tédio no emprego.",
+          false,
+          "É condição objetiva, ligada à separação dos meios de produção."
+        ],
+        [
+          "O fetichismo da mercadoria esconde o trabalho humano contido nos produtos.",
+          true,
+          "Preços parecem propriedades das coisas, e não resultado de relações sociais."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O taylorismo é a administração científica do trabalho criada por Frederick Taylor, com estudo de tempos e movimentos.",
+      "id": "int-1",
+      "options": [
+        "A linha de montagem em esteira de Henry Ford",
+        "A administração científica do trabalho de Frederick Taylor",
+        "A produção sob demanda da Toyota",
+        "O trabalho artesanal das corporações de ofício"
+      ],
+      "prompt": "O que é o taylorismo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Administração científica",
+          "organizar o trabalho com estudo sistemático de tempos e movimentos"
+        ],
+        [
+          "Tempo-padrão",
+          "tempo definido pela gerência para executar uma tarefa"
+        ],
+        [
+          "Fragmentação",
+          "divisão do trabalho em operações simples e repetidas"
+        ],
+        [
+          "Gerência",
+          "quem planeja, cronometra e controla o processo"
+        ],
+        [
+          "Salário por desempenho",
+          "pagamento ligado ao cumprimento das metas"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "No taylorismo, o operário participa do planejamento do processo produtivo.",
+          false,
+          "O planejamento fica com a gerência; ao operário cabe executar a tarefa prescrita."
+        ],
+        [
+          "O estudo de tempos e movimentos busca eliminar gestos considerados inúteis.",
+          true,
+          "Cronometrar cada movimento serve para definir o modo mais rápido de executar a tarefa."
+        ],
+        [
+          "A fragmentação das tarefas aumenta a qualificação exigida de cada operário.",
+          false,
+          "Tarefas simples e repetidas exigem pouca qualificação e facilitam a substituição do trabalhador."
+        ],
+        [
+          "Taylor defendia seleção e treinamento dos trabalhadores para cada função.",
+          true,
+          "Escolher a pessoa adequada e treiná-la no método prescrito era um dos princípios de Taylor."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

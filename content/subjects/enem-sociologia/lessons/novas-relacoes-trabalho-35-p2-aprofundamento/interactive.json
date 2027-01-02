@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Plataformas intermediam serviços sem vínculo, pagando por tarefa e controlando regras e preços.",
+      "id": "int-1",
+      "options": [
+        "Trabalho mediado por plataformas, pago por tarefa e sem vínculo empregatício",
+        "Emprego estável em linha de montagem",
+        "Trabalho voluntário organizado por aplicativo",
+        "Propriedade coletiva das empresas de tecnologia"
+      ],
+      "prompt": "O que é uberização?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Uberização",
+          "plataforma, pagamento por tarefa e sem vínculo"
+        ],
+        [
+          "Pejotização",
+          "contratação do trabalhador como pessoa jurídica"
+        ],
+        [
+          "Controle algorítmico",
+          "tarefas, preços e avaliações automatizados"
+        ],
+        [
+          "Subordinação",
+          "trabalho sob ordens e controle de outro"
+        ],
+        [
+          "Gig economy",
+          "economia de bicos e tarefas curtas por aplicativo"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Nas plataformas, os tempos de espera costumam ficar por conta do trabalhador.",
+          true,
+          "A remuneração por tarefa não paga espera nem deslocamentos."
+        ],
+        [
+          "A ausência de chefe visível elimina qualquer forma de controle.",
+          false,
+          "O controle algorítmico define preços, tarefas, avaliações e punições."
+        ],
+        [
+          "Todo profissional PJ vive necessariamente uma fraude trabalhista.",
+          false,
+          "Há autonomia real quando existem vários clientes e liberdade de horários e preços."
+        ],
+        [
+          "A terceirização envolve tomadora, prestadora e trabalhador.",
+          true,
+          "É uma relação triangular, distinta da pejotização."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

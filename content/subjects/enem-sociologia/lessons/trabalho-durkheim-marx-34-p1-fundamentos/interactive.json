@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Para Durkheim, a divisão do trabalho cria dependência mútua e coesão social.",
+      "id": "int-1",
+      "options": [
+        "Apenas aumentar a produção de mercadorias",
+        "Criar laços de dependência mútua que sustentam a coesão social",
+        "Tornar todas as pessoas idênticas",
+        "Eliminar as normas da sociedade"
+      ],
+      "prompt": "Qual é, para Durkheim, a função central da divisão do trabalho social?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Solidariedade mecânica",
+          "vínculo pela semelhança, em sociedades simples"
+        ],
+        [
+          "Solidariedade orgânica",
+          "vínculo pela interdependência entre funções diferentes"
+        ],
+        [
+          "Consciência coletiva",
+          "crenças e sentimentos comuns ao grupo"
+        ],
+        [
+          "Anomia",
+          "enfraquecimento das normas reguladoras"
+        ],
+        [
+          "Direito repressivo",
+          "punição a quem viola as crenças comuns"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Na solidariedade mecânica, a coesão nasce da semelhança entre os membros.",
+          true,
+          "Sociedades simples unem pessoas parecidas, com consciência coletiva forte."
+        ],
+        [
+          "Solidariedade orgânica é o nome do vínculo criado pelas máquinas das fábricas.",
+          false,
+          "Orgânica refere-se à interdependência entre funções diferentes, como órgãos de um corpo."
+        ],
+        [
+          "A anomia surge quando a especialização avança sem normas capazes de regulá-la.",
+          true,
+          "Regras fracas geram conflitos e desorientação na divisão do trabalho."
+        ],
+        [
+          "Para Durkheim, o conflito entre classes é o motor da história.",
+          false,
+          "Essa é a tese de Marx; para Durkheim, conflito indica falha das normas."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

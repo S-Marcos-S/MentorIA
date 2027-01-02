@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "É a reorganização da produção e dos contratos em direção a formas flexíveis, após a crise do fordismo.",
+      "id": "int-1",
+      "options": [
+        "O retorno ao trabalho artesanal",
+        "A reorganização flexível da produção a partir da crise dos anos 1970",
+        "A eliminação das máquinas das fábricas",
+        "A estatização de todas as empresas"
+      ],
+      "prompt": "O que é a reestruturação produtiva?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Taylorismo",
+          "cronometragem das tarefas e separação entre planejamento e execução"
+        ],
+        [
+          "Fordismo",
+          "linha de montagem e produção em massa padronizada"
+        ],
+        [
+          "Toyotismo",
+          "produção flexível em lotes variados, conforme a demanda"
+        ],
+        [
+          "Just in time",
+          "o necessário, no momento certo, com estoque mínimo"
+        ],
+        [
+          "Acumulação flexível",
+          "regime flexível de produtos, mercados e contratos em Harvey"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "No toyotismo, produz-se conforme a demanda, com estoque mínimo.",
+          true,
+          "O just in time sincroniza produção e pedidos, reduzindo estoques."
+        ],
+        [
+          "A flexibilização transfere parte do risco da demanda para o trabalhador.",
+          true,
+          "Contratos curtos e renda variável fazem o trabalhador absorver a oscilação."
+        ],
+        [
+          "O emprego industrial estável alcançou todos os trabalhadores brasileiros.",
+          false,
+          "A informalidade sempre atingiu grande parte da população do país."
+        ],
+        [
+          "O fordismo se caracterizava por lotes pequenos e produtos muito variados.",
+          false,
+          "O fordismo produzia em massa bens padronizados, com estoques altos."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

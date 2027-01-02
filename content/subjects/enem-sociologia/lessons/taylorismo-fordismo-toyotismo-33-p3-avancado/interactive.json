@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "O toyotismo produz sob demanda, com estoque mínimo, lotes variados e trabalhador polivalente.",
+      "id": "int-1",
+      "options": [
+        "Produção em massa de modelo único com grandes estoques",
+        "Cronometragem de gestos com tarefa única",
+        "Trabalho artesanal sem divisão de tarefas",
+        "Produção sob demanda, estoque mínimo e polivalência"
+      ],
+      "prompt": "O que define o toyotismo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Just in time",
+          "produzir e entregar só o necessário, no momento necessário"
+        ],
+        [
+          "Kanban",
+          "cartões ou sinais que comandam produção e reposição de peças"
+        ],
+        [
+          "Kaizen",
+          "melhoria contínua feita com participação dos trabalhadores"
+        ],
+        [
+          "Polivalência",
+          "capacidade de operar várias máquinas e cumprir várias tarefas"
+        ],
+        [
+          "Terceirização",
+          "transferência de etapas da produção para outras empresas"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "No toyotismo, grandes estoques garantem que a linha nunca pare.",
+          false,
+          "Estoque grande é marca fordista; o toyotismo busca estoque mínimo, com just in time."
+        ],
+        [
+          "O trabalhador polivalente opera várias máquinas e participa do controle de qualidade.",
+          true,
+          "Polivalência e qualidade em todas as etapas distinguem o modelo japonês."
+        ],
+        [
+          "Flexibilidade produtiva significa, automaticamente, trabalho melhor e mais seguro.",
+          false,
+          "A flexibilidade pode vir com terceirização, pressão por metas e precarização dos contratos."
+        ],
+        [
+          "O kanban funciona como sinal visual que autoriza produzir ou repor peças.",
+          true,
+          "Sem o cartão, nada é produzido: o fluxo é puxado pela demanda da etapa seguinte."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
