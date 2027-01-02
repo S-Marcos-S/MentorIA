@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual grupo defendia autonomia estadual para controlar impostos de exportação e imigração?",
+      "options": [
+        "Os cafeicultores republicanos paulistas",
+        "Os bispos católicos da Questão Religiosa",
+        "Os oficiais da Marinha revoltados em 1893",
+        "Os fazendeiros escravistas indenizados em 1888"
+      ],
+      "answerIndex": 0,
+      "explanation": "Republicanos paulistas, desde a Convenção de Itu, queriam autonomia provincial, consagrada no federalismo de 1891."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Questão Militar",
+          "meaning": "conflito entre oficiais punidos e o governo imperial no fim da monarquia"
+        },
+        {
+          "term": "Manifesto Republicano",
+          "meaning": "documento de 1870 que organizou a propaganda republicana civil"
+        },
+        {
+          "term": "federalismo",
+          "meaning": "autonomia ampla dos estados, com impostos e forças próprias"
+        },
+        {
+          "term": "jacobinos",
+          "meaning": "setores urbanos nacionalistas que apoiavam Floriano"
+        },
+        {
+          "term": "Grande Naturalização",
+          "meaning": "concessão de cidadania brasileira a estrangeiros residentes"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os fundadores da República tinham um programa único e consensual.",
+          "isTrue": false,
+          "explanation": "Militares positivistas, republicanos civis e elites regionais divergiam sobre o rumo do regime."
+        },
+        {
+          "text": "A Constituição de 1891 excluiu analfabetos do voto.",
+          "isTrue": true,
+          "explanation": "Votavam apenas homens alfabetizados maiores de 21 anos, com voto aberto."
+        },
+        {
+          "text": "O Encilhamento não tinha nenhum projeto econômico por trás.",
+          "isTrue": false,
+          "explanation": "Havia um projeto de crédito e industrialização cujos efeitos especulativos escaparam ao controle."
+        },
+        {
+          "text": "A permanência de Floriano no cargo foi contestada com base na Constituição.",
+          "isTrue": true,
+          "explanation": "Oposicionistas invocavam a regra da nova eleição em caso de vacância nos dois primeiros anos."
+        }
+      ]
+    }
+  ]
+}

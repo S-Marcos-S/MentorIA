@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual combinação melhor descreve a República Oligárquica?",
+      "options": [
+        "voto secreto universal e indústria pesada",
+        "oligarquias estaduais, eleições controladas e economia do café",
+        "presidentes militares e economia da mineração",
+        "partido único e reforma agrária"
+      ],
+      "answerIndex": 1,
+      "explanation": "O regime combinava domínio das elites agrárias estaduais, voto restrito e aberto e dependência do café."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        [
+          "Coronelismo",
+          "domínio político local dos grandes proprietários rurais"
+        ],
+        [
+          "Voto de cabresto",
+          "voto dos dependentes controlado pelo coronel"
+        ],
+        [
+          "Política dos governadores",
+          "troca de apoio federal às oligarquias por bancadas aliadas"
+        ],
+        [
+          "Café com leite",
+          "revezamento de São Paulo e Minas Gerais na presidência"
+        ],
+        [
+          "Degola",
+          "anulação de diplomas de deputados oposicionistas"
+        ]
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A República Oligárquica vai de 1894 a 1930.",
+          true,
+          "Começa com Prudente de Morais e termina com a deposição de Washington Luís."
+        ],
+        [
+          "O voto na Primeira República era secreto e incluía as mulheres.",
+          false,
+          "O voto era aberto e restrito a homens alfabetizados; o secreto veio em 1932."
+        ],
+        [
+          "A Constituição de 1891 deu autonomia aos estados.",
+          true,
+          "O federalismo fortaleceu as oligarquias estaduais."
+        ],
+        [
+          "O café era um produto secundário das exportações brasileiras.",
+          false,
+          "O café era o principal produto exportado e a maior fonte de divisas."
+        ]
+      ]
+    }
+  ]
+}

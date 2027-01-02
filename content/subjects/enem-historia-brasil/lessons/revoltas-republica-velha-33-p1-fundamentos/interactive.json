@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual revolta reuniu sertanejos em torno de Antônio Conselheiro no arraial de Belo Monte?",
+      "options": [
+        "Guerra do Contestado",
+        "Revolta da Vacina",
+        "Guerra de Canudos",
+        "Revolta da Chibata"
+      ],
+      "answerIndex": 2,
+      "explanation": "Belo Monte, no sertão da Bahia, foi a comunidade de Antônio Conselheiro destruída em 1897."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "coronelismo",
+          "meaning": "poder dos chefes locais que controlavam votos e municípios"
+        },
+        {
+          "term": "messiânico",
+          "meaning": "movimento organizado pela crença num líder religioso salvador"
+        },
+        {
+          "term": "bota-abaixo",
+          "meaning": "demolições da reforma urbana de Pereira Passos no Rio"
+        },
+        {
+          "term": "Brazil Railway Company",
+          "meaning": "empresa estrangeira da ferrovia ligada ao Contestado"
+        },
+        {
+          "term": "Almirante Negro",
+          "meaning": "apelido dado pela imprensa a João Cândido"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Guerra do Contestado ocorreu no sertão da Bahia.",
+          "isTrue": false,
+          "explanation": "O Contestado ocorreu entre Paraná e Santa Catarina; na Bahia foi Canudos."
+        },
+        {
+          "text": "A Revolta da Vacina ocorreu no Rio de Janeiro em 1904.",
+          "isTrue": true,
+          "explanation": "Entre 10 e 16 de novembro de 1904, contra a vacinação obrigatória e as demolições."
+        },
+        {
+          "text": "A anistia prometida aos marinheiros em 1910 foi plenamente cumprida.",
+          "isTrue": false,
+          "explanation": "Após entregar os navios, muitos marinheiros foram expulsos, presos ou mortos."
+        },
+        {
+          "text": "Canudos e Contestado foram revoltas rurais com liderança religiosa.",
+          "isTrue": true,
+          "explanation": "Antônio Conselheiro em Canudos e o monge José Maria no Contestado."
+        }
+      ]
+    }
+  ]
+}

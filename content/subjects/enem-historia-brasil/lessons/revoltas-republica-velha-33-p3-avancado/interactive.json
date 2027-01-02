@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Como a historiografia atual tende a explicar Canudos e o Contestado?",
+      "options": [
+        "Apenas pelo fanatismo religioso dos sertanejos",
+        "Combinando religiosidade com terra, exclusão e repressão estatal",
+        "Como conspirações estrangeiras comprovadas",
+        "Como movimentos de oficiais militares"
+      ],
+      "answerIndex": 1,
+      "explanation": "A revisão social mantém o papel da religião e soma causas como terra, impostos e expulsão de posseiros."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com seu sentido.",
+      "pairs": [
+        {
+          "term": "cidadania limitada",
+          "meaning": "direitos formais com voto negado à maioria analfabeta"
+        },
+        {
+          "term": "modernização conservadora",
+          "meaning": "mudanças econômicas e urbanas que preservam hierarquias sociais"
+        },
+        {
+          "term": "construção do inimigo",
+          "meaning": "rótulos oficiais que justificavam a violência contra revoltosos"
+        },
+        {
+          "term": "revisão historiográfica",
+          "meaning": "releitura posterior baseada em arquivos e novas perguntas"
+        },
+        {
+          "term": "memória em disputa",
+          "meaning": "construção posterior e seletiva de quem é lembrado como herói"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Um jornal de 1897 que chama Canudos de reduto monarquista é uma fonte neutra.",
+          "isTrue": false,
+          "explanation": "Ele expressa a propaganda oficial contemporânea ao conflito e deve ser lido criticamente."
+        },
+        {
+          "text": "Euclides da Cunha denunciou o massacre e usou categorias raciais do seu tempo.",
+          "isTrue": true,
+          "explanation": "Essa ambiguidade de Os Sertões é frequentemente cobrada em interpretação."
+        },
+        {
+          "text": "A historiografia atual nega qualquer papel da religião em Canudos e no Contestado.",
+          "isTrue": false,
+          "explanation": "Ela reconhece a religiosidade e a combina com causas sociais."
+        },
+        {
+          "text": "João Cândido foi reconhecido oficialmente como herói logo após 1910.",
+          "isTrue": false,
+          "explanation": "A anistia póstuma só veio em 2008, quase um século depois."
+        }
+      ]
+    }
+  ]
+}

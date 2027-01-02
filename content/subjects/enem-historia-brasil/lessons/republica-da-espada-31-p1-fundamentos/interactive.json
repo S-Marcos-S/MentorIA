@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que o período de 1889 a 1894 é chamado de República da Espada?",
+      "options": [
+        "Porque o Brasil venceu uma guerra externa nesse período",
+        "Porque os dois primeiros presidentes foram marechais do Exército",
+        "Porque a bandeira nacional trazia uma espada desenhada",
+        "Porque o Congresso foi fechado durante os cinco anos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Deodoro da Fonseca e Floriano Peixoto, ambos marechais, governaram os cinco primeiros anos da República."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Encilhamento",
+          "meaning": "especulação e inflação geradas pela emissão e pelo crédito de Rui Barbosa"
+        },
+        {
+          "term": "Constituição de 1891",
+          "meaning": "primeira Constituição republicana, federativa e presidencialista"
+        },
+        {
+          "term": "Governo Provisório",
+          "meaning": "fase de 1889 a 1891, com Deodoro governando por decretos"
+        },
+        {
+          "term": "Revolta da Armada",
+          "meaning": "rebelião da Marinha contra Floriano, em 1893 e 1894"
+        },
+        {
+          "term": "Revolução Federalista",
+          "meaning": "guerra civil no Rio Grande do Sul entre maragatos e pica-paus"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Deodoro foi eleito presidente pelo voto direto do povo em 1891.",
+          "isTrue": false,
+          "explanation": "Deodoro foi eleito indiretamente pelo Congresso, na regra de transição da Constituição de 1891."
+        },
+        {
+          "text": "A Constituição de 1891 separou a Igreja do Estado.",
+          "isTrue": true,
+          "explanation": "O catolicismo deixou de ser religião oficial e o casamento civil foi instituído."
+        },
+        {
+          "text": "O voto em 1891 era universal e secreto.",
+          "isTrue": false,
+          "explanation": "Votavam só homens alfabetizados maiores de 21 anos, e o voto era aberto."
+        },
+        {
+          "text": "Prudente de Morais foi o primeiro presidente civil, em 1894.",
+          "isTrue": true,
+          "explanation": "Sua posse, em 15 de novembro de 1894, encerrou a República da Espada."
+        }
+      ]
+    }
+  ]
+}

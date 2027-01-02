@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A frase de Aristides Lobo sobre o povo bestializado é usada pela historiografia para indicar que:",
+      "options": [
+        "o povo derrubou a monarquia em revolução popular",
+        "a fundação da República ocorreu sem participação popular efetiva",
+        "Aristides Lobo defendia a restauração da monarquia",
+        "não houve Proclamação da República em 1889"
+      ],
+      "answerIndex": 1,
+      "explanation": "Republicano histórico, Aristides Lobo lamentou a ausência do povo em uma fundação conduzida por militares e elites civis."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "bestializados",
+          "meaning": "expressão de Aristides Lobo para o povo que assistiu à Proclamação sem participar"
+        },
+        {
+          "term": "jacobinismo",
+          "meaning": "apoio popular nacionalista e antilusitano a Floriano Peixoto"
+        },
+        {
+          "term": "cidadania restrita",
+          "meaning": "voto limitado a homens alfabetizados, aberto e sem participação feminina"
+        },
+        {
+          "term": "formação das almas",
+          "meaning": "criação de símbolos e imaginário para legitimar o regime republicano"
+        },
+        {
+          "term": "consolidação conservadora",
+          "meaning": "estabilização da República sob as oligarquias, sem ampliar a cidadania"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A República democratizou imediatamente o Brasil em 1889.",
+          "isTrue": false,
+          "explanation": "O voto seguiu restrito a homens alfabetizados e aberto, sem participação da maioria."
+        },
+        {
+          "text": "O positivismo foi um projeto político de modernização de cima para baixo.",
+          "isTrue": true,
+          "explanation": "Ordem e Progresso expressava a ideia de reformar o país por uma vanguarda esclarecida."
+        },
+        {
+          "text": "Floriano governou sem nenhum apoio popular ou oligárquico.",
+          "isTrue": false,
+          "explanation": "Jacobinos urbanos e oligarquias antideodoristas sustentaram Floriano, apesar do governo autoritário."
+        },
+        {
+          "text": "A exclusão de analfabetos e mulheres do voto foi escolha dos constituintes de 1891.",
+          "isTrue": true,
+          "explanation": "As elites desenharam um eleitorado pequeno e controlável, temendo a participação popular."
+        }
+      ]
+    }
+  ]
+}

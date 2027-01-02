@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Musgo, uma briófita, e samambaia, uma pteridófita, são criptógamas sem flores e sementes. Só a pteridófita é vascular e tem órgãos verdadeiros; a briófita é avascular e tem estruturas falsas.",
+      "id": "int-1",
+      "options": [
+        "O musgo é vascular e tem raízes verdadeiras; a samambaia é avascular.",
+        "Ambos são fanerógamas, pois produzem esporos por meiose.",
+        "A samambaia é vascular, com raízes, caules e folhas verdadeiras; o musgo é avascular, com rizoides, cauloides e filoides.",
+        "Ambos produzem sementes, mas apenas a samambaia forma frutos."
+      ],
+      "prompt": "Um musgo e uma samambaia não produzem flores nem sementes, mas só um deles tem vasos condutores e órgãos verdadeiros. Qual afirmação está correta?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "converte energia luminosa em química, na fotossíntese",
+          "term": "Clorênquima"
+        },
+        {
+          "meaning": "conduz nutrientes orgânicos das folhas para caule e raiz",
+          "term": "Floema"
+        },
+        {
+          "meaning": "estruturas de trocas gasosas na periderme",
+          "term": "Lenticelas"
+        },
+        {
+          "meaning": "meristemas secundários do crescimento em espessura",
+          "term": "Câmbio e felogênio"
+        },
+        {
+          "meaning": "caule subterrâneo das samambaias",
+          "term": "Rizoma"
+        }
+      ],
+      "prompt": "Combine cada estrutura ou tecido com a função correspondente.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Pseudofrutos não se formam a partir do ovário; esse é o critério que os separa do fruto verdadeiro.",
+          "isTrue": true,
+          "text": "O fruto verdadeiro deriva do ovário, e maçã, morango e caju são pseudofrutos."
+        },
+        {
+          "explanation": "O aumento do etileno ocasiona o amadurecimento; quem retarda o envelhecimento são as citocininas.",
+          "isTrue": false,
+          "text": "O aumento da concentração de etileno retarda o amadurecimento dos frutos."
+        },
+        {
+          "explanation": "São os verticilos de reprodução: androceu masculino, de estames, e gineceu feminino, de carpelos.",
+          "isTrue": true,
+          "text": "O androceu é o conjunto de estames e o gineceu, o conjunto de carpelos."
+        },
+        {
+          "explanation": "Gimnospermas não apresentam frutos; a semente fica exposta, fora de fruto, nos cones ou estróbilos.",
+          "isTrue": false,
+          "text": "Gimnospermas apresentam frutos que protegem a semente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

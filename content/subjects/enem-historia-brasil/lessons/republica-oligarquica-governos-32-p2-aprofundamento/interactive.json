@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que o funding loan e o Convênio de Taubaté têm em comum?",
+      "options": [
+        "ambos ampliaram o voto para as mulheres",
+        "ambos mostram o Estado a serviço de credores e cafeicultores",
+        "ambos proibiram a exportação de café",
+        "ambos foram obras do governo Vargas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Um impôs austeridade para pagar credores; o outro usou dinheiro público para proteger os cafeicultores."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada governo com seu fato marcante.",
+      "pairs": [
+        [
+          "Prudente de Morais",
+          "destruição de Canudos em 1897"
+        ],
+        [
+          "Campos Sales",
+          "funding loan e política dos governadores"
+        ],
+        [
+          "Rodrigues Alves",
+          "Revolta da Vacina e Tratado de Petrópolis"
+        ],
+        [
+          "Hermes da Fonseca",
+          "Revolta da Chibata e política das salvações"
+        ],
+        [
+          "Venceslau Brás",
+          "Primeira Guerra Mundial e greve de 1917"
+        ]
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "O Convênio de Taubaté foi assinado em 1906 por SP, MG e RJ.",
+          true,
+          "Os três estados se comprometeram a comprar os excedentes de café."
+        ],
+        [
+          "A Revolta da Vacina ocorreu no governo Hermes da Fonseca.",
+          false,
+          "Foi em 1904, no governo Rodrigues Alves."
+        ],
+        [
+          "O Acre foi incorporado pelo Tratado de Petrópolis, em 1903.",
+          true,
+          "O acordo foi negociado pelo barão do Rio Branco."
+        ],
+        [
+          "O funding loan dispensou o Brasil de qualquer exigência econômica.",
+          false,
+          "Exigiu austeridade: queima de papel-moeda, impostos e cortes."
+        ]
+      ]
+    }
+  ]
+}

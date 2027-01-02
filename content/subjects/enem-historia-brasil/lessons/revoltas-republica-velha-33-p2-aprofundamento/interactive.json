@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual empresa estrangeira, ligada à ferrovia e à expulsão de posseiros, atuou na região do Contestado?",
+      "options": [
+        "Brazil Railway Company",
+        "Companhia das Letras",
+        "Lloyd Brasileiro",
+        "Estrada de Ferro Central do Brasil"
+      ],
+      "answerIndex": 0,
+      "explanation": "A Brazil Railway Company, de Percival Farquhar, recebeu concessões de terras ao longo da ferrovia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "vilas santas",
+          "meaning": "comunidades religiosas dos caboclos do Contestado"
+        },
+        {
+          "term": "Irani",
+          "meaning": "combate de 1912 em que morreu o monge José Maria"
+        },
+        {
+          "term": "brigadas sanitárias",
+          "meaning": "equipes que entravam nas casas cariocas nas campanhas de Oswaldo Cruz"
+        },
+        {
+          "term": "Ilha das Cobras",
+          "meaning": "local onde presos da Revolta da Chibata morreram em cela superlotada"
+        },
+        {
+          "term": "terra sem título",
+          "meaning": "posse antiga sem documento, tratada como invasão pelas empresas e pelo Estado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "José Maria liderou o Contestado até o acordo de limites de 1916.",
+          "isTrue": false,
+          "explanation": "José Maria morreu em Irani, em 1912; outros chefes, como Adeodato, seguiram a luta."
+        },
+        {
+          "text": "João Cândido era um oficial de alta patente da Marinha.",
+          "isTrue": false,
+          "explanation": "Ele era marinheiro, um praça; Almirante Negro foi apelido da imprensa."
+        },
+        {
+          "text": "Após 1904, a vacinação voluntária avançou no Rio de Janeiro.",
+          "isTrue": true,
+          "explanation": "Suspensa a obrigatoriedade, campanhas voluntárias ganharam adesão e controlaram a varíola."
+        },
+        {
+          "text": "A pauta dos marinheiros de 1910 foi apresentada por escrito ao governo.",
+          "isTrue": true,
+          "explanation": "Eles exigiram fim dos castigos, melhores soldos e alimentação e anistia."
+        }
+      ]
+    }
+  ]
+}

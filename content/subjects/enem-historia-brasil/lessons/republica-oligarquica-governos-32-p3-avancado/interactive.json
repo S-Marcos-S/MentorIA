@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual combinação melhor explica a queda da República Oligárquica?",
+      "options": [
+        "só a crise de 1929, sem fatores políticos",
+        "crise do café, ruptura do café com leite e contestação acumulada",
+        "uma revolução socialista liderada por operários",
+        "a renúncia voluntária de Washington Luís"
+      ],
+      "answerIndex": 1,
+      "explanation": "A queda combinou colapso econômico, racha entre oligarquias e pressão de tenentes, operários e setores urbanos."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel na crise final.",
+      "pairs": [
+        [
+          "Washington Luís",
+          "rompeu o revezamento ao indicar Júlio Prestes"
+        ],
+        [
+          "Júlio Prestes",
+          "venceu a eleição de 1930 e não tomou posse"
+        ],
+        [
+          "Aliança Liberal",
+          "coalizão de MG, RS e PB por Vargas e João Pessoa"
+        ],
+        [
+          "João Pessoa",
+          "assassinado em julho de 1930, estopim do levante"
+        ],
+        [
+          "Getúlio Vargas",
+          "assumiu o governo provisório em 3 de novembro de 1930"
+        ]
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Júlio Prestes governou o Brasil após vencer a eleição de 1930.",
+          false,
+          "Ele foi impedido de tomar posse pelo levante de outubro."
+        ],
+        [
+          "O voto secreto foi instituído ainda na República Oligárquica.",
+          false,
+          "Veio com o Código Eleitoral de 1932, já no governo Vargas."
+        ],
+        [
+          "A Aliança Liberal defendia voto secreto e Justiça Eleitoral.",
+          true,
+          "Era parte central do programa oposicionista de 1930."
+        ],
+        [
+          "O movimento de 1930 foi conduzido por oligarquias dissidentes e militares.",
+          true,
+          "Não foi uma revolução popular, segundo a historiografia clássica."
+        ]
+      ]
+    }
+  ]
+}
