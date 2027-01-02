@@ -166,6 +166,40 @@ class LanguageRoutineAndProgressTest {
         val snapshot = LanguageRoutineEngine.dayGoalSnapshot(plan, todayPlan)
         assertNotNull(snapshot)
         assertEquals(todayPlan.plannedLessons, snapshot!!.plannedLessons)
+
+        // Home routine block numbers: remaining today + pending review.
+        assertEquals(todayPlan.plannedLessons, todayPlan.remainingLessonsToday)
+        assertEquals(15, todayPlan.remainingReviewWordsToday)
+    }
+
+    @Test
+    fun `completion forecast uses target level or falls back to trail end`() {
+        val today = LocalDate.of(2027, 1, 4)
+        val withTarget = LanguageRoutineEngine.buildPlan(
+            existing = null,
+            weekdays = listOf(1, 2, 3, 4, 5),
+            minutesByWeekday = (1..5).associateWith { 40 },
+            startTimeMinutes = 19 * 60,
+            notify = true,
+            targetCefr = "B1",
+            nowMillis = 1_700_000_000_000L,
+        )
+        val targetText = LanguageRoutineEngine.completionForecastText(
+            course = sampleCourse(),
+            plan = withTarget,
+            progress = UserProgress(),
+            today = today,
+        )
+        assertTrue(targetText!!.contains("B1"))
+
+        val noTarget = withTarget.copy(targetCefr = null)
+        val trailText = LanguageRoutineEngine.completionForecastText(
+            course = sampleCourse(),
+            plan = noTarget,
+            progress = UserProgress(),
+            today = today,
+        )
+        assertTrue(trailText!!.contains("termina a trilha"))
     }
 
     // ---- Progress day rule & navigable monthly map -------------------------
