@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Sem vencer a Grã-Bretanha no mar após Trafalgar, Napoleão tentou asfixiar sua economia fechando portos europeus.",
+      "id": "int-1",
+      "options": [
+        "Porque a França já dominava os oceanos",
+        "Para abrir os portos ao livre comércio britânico",
+        "Para asfixiar economicamente a Grã-Bretanha, invencível no mar",
+        "Para restaurar o Sacro Império Romano-Germânico"
+      ],
+      "prompt": "Por que Napoleão decretou o Bloqueio Continental em 1806?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "vitória terrestre sobre Áustria e Rússia em 1805",
+          "term": "Austerlitz"
+        },
+        {
+          "meaning": "derrota naval francesa diante da Grã-Bretanha em 1805",
+          "term": "Trafalgar"
+        },
+        {
+          "meaning": "proibição do comércio europeu com a Grã-Bretanha",
+          "term": "Bloqueio Continental"
+        },
+        {
+          "meaning": "conflito de guerrilhas após a ocupação da Espanha",
+          "term": "Guerra Peninsular"
+        },
+        {
+          "meaning": "independência proclamada em 1804 após derrotar a expedição francesa",
+          "term": "Haiti"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Em Trafalgar, em 1805, a Grã-Bretanha venceu e confirmou o domínio dos mares.",
+          "isTrue": false,
+          "text": "Napoleão derrotou a Grã-Bretanha no mar e preparou sua invasão."
+        },
+        {
+          "explanation": "A invasão de Portugal levou à transferência da corte e à abertura dos portos em 1808.",
+          "isTrue": true,
+          "text": "O Bloqueio Continental afetou diretamente a história do Brasil."
+        },
+        {
+          "explanation": "O bloqueio foi furado pelo contrabando e prejudicou também aliados da França.",
+          "isTrue": false,
+          "text": "O Bloqueio Continental destruiu a economia britânica sem custos para os aliados franceses."
+        },
+        {
+          "explanation": "Reformas jurídicas conviviam com impostos, recrutamento e subordinação a Paris.",
+          "isTrue": true,
+          "text": "Os Estados satélites receberam reformas e, ao mesmo tempo, sofreram dominação francesa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

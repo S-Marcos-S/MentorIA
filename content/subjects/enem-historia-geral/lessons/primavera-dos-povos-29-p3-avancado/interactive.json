@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A entrada dos trabalhadores urbanos com demandas sociais próprias distingue 1848 das ondas anteriores.",
+      "id": "int-1",
+      "options": [
+        "A entrada dos trabalhadores urbanos com demandas sociais próprias",
+        "A ausência completa de participação popular nas ruas",
+        "A unificação imediata da Itália e da Alemanha",
+        "O apoio dos exércitos tradicionais aos revolucionários"
+      ],
+      "prompt": "Qual foi a principal novidade de 1848 em comparação com as ondas de 1820 e 1830?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "mudança de quem governa e com quais limites: constituição e parlamento",
+          "term": "Revolução política"
+        },
+        {
+          "meaning": "mudança das condições de vida, de trabalho e da propriedade",
+          "term": "Revolução social"
+        },
+        {
+          "meaning": "governante acima dos partidos que usa o voto para legitimar poder concentrado",
+          "term": "Bonapartismo"
+        },
+        {
+          "meaning": "organização fundada em 1864 que reuniu trabalhadores de vários países",
+          "term": "Associação Internacional dos Trabalhadores"
+        },
+        {
+          "meaning": "unificações conduzidas por Estados fortes, e não por assembleias populares",
+          "term": "Unidade por cima"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Sufrágio, fim da servidão, nacionalismo e organização operária mostram mudanças duradouras.",
+          "isTrue": false,
+          "text": "Como foi derrotada, a Primavera dos Povos não deixou nenhuma mudança na Europa."
+        },
+        {
+          "explanation": "Divisão interna, ajuda entre governos e recuperação econômica também pesaram.",
+          "isTrue": false,
+          "text": "A repressão dos exércitos, sozinha, explica todo o fracasso de 1848."
+        },
+        {
+          "explanation": "Mulheres participaram das lutas, mas ficaram fora do voto e tiveram associações fechadas.",
+          "isTrue": true,
+          "text": "O sufrágio universal adotado em 1848 na França era apenas masculino."
+        },
+        {
+          "explanation": "Ele libertou povos de impérios e também alimentou disputas entre nações vizinhas.",
+          "isTrue": true,
+          "text": "O nacionalismo fortalecido em 1848 teve efeitos libertadores e conflituosos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A onda de 1848 combinou oposição ao autoritarismo de 1815, nacionalismo, demandas sociais e crise econômica.",
+      "id": "int-1",
+      "options": [
+        "Uma guerra entre França e Prússia pelo controle da Europa",
+        "A onda de revoluções europeias de 1848 contra a ordem autoritária restaurada em 1815",
+        "A restauração das monarquias decidida no Congresso de Viena",
+        "A unificação imediata da Itália e da Alemanha por assembleias populares"
+      ],
+      "prompt": "O que foi a Primavera dos Povos?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reorganização da Europa em 1815, com restauração das dinastias",
+          "term": "Congresso de Viena"
+        },
+        {
+          "meaning": "aliança de Rússia, Áustria e Prússia contra movimentos liberais e nacionais",
+          "term": "Santa Aliança"
+        },
+        {
+          "meaning": "defesa de constituições, parlamentos eleitos e liberdade de imprensa",
+          "term": "Liberalismo"
+        },
+        {
+          "meaning": "ideia de que um povo com cultura comum deve ter um único Estado",
+          "term": "Nacionalismo"
+        },
+        {
+          "meaning": "condições precárias e demandas dos trabalhadores urbanos industrializados",
+          "term": "Questão social"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Quase todos os movimentos foram derrotados até 1849, embora tenham deixado legados.",
+          "isTrue": false,
+          "text": "As revoluções de 1848 venceram e democratizaram a Europa de imediato."
+        },
+        {
+          "explanation": "Más colheitas e crise industrial empobreceram campo e cidade antes da explosão.",
+          "isTrue": true,
+          "text": "A crise econômica de 1846 e 1847 ajudou a transformar descontentamento em revolta de massa."
+        },
+        {
+          "explanation": "Operários, camponeses, estudantes e artesãos também estiveram nas ruas.",
+          "isTrue": false,
+          "text": "Apenas a burguesia participou das revoluções de 1848."
+        },
+        {
+          "explanation": "Luís Filipe abdicou em fevereiro de 1848 e a Segunda República adotou o sufrágio universal masculino.",
+          "isTrue": true,
+          "text": "A queda de Luís Filipe na França ajudou a espalhar a onda revolucionária pela Europa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

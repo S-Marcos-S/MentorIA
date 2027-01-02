@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Napoleão manteve igualdade jurídica e propriedade burguesa, mas concentrou poder e censurou a oposição.",
+      "id": "int-1",
+      "options": [
+        "Porque restaurou todos os privilégios do Antigo Regime",
+        "Porque manteve conquistas jurídicas da Revolução sob governo autoritário",
+        "Porque implantou eleições livres e voto universal",
+        "Porque aboliu a propriedade privada na França"
+      ],
+      "prompt": "Por que o regime napoleônico não pode ser descrito apenas como volta ao passado?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "golpe de 1799 que derrubou o Diretório",
+          "term": "18 de Brumário"
+        },
+        {
+          "meaning": "acordo de 1801 com o papa, sem devolução de terras ao clero",
+          "term": "Concordata"
+        },
+        {
+          "meaning": "código único de leis civis promulgado em 1804",
+          "term": "Código Napoleônico"
+        },
+        {
+          "meaning": "representantes do poder central nos departamentos",
+          "term": "Prefeitos"
+        },
+        {
+          "meaning": "consultas controladas usadas para legitimar o governo",
+          "term": "Plebiscitos"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele manteve igualdade jurídica, propriedade burguesa e o fim dos privilégios de nascimento.",
+          "isTrue": false,
+          "text": "Napoleão restaurou os privilégios da nobreza e do clero ao chegar ao poder."
+        },
+        {
+          "explanation": "O Código subordinou a mulher casada à autoridade do marido e restringiu seus direitos civis.",
+          "isTrue": true,
+          "text": "O Código Civil de 1804 manteve a mulher casada subordinada ao marido."
+        },
+        {
+          "explanation": "Os plebiscitos eram controlados pelo governo e aprovavam decisões já tomadas.",
+          "isTrue": false,
+          "text": "Os plebiscitos napoleônicos equivaliam a eleições livres e competitivas."
+        },
+        {
+          "explanation": "O acordo pacificou a relação com a Igreja sem devolver terras nem privilégios ao clero.",
+          "isTrue": true,
+          "text": "A Concordata de 1801 não devolveu as terras confiscadas à Igreja."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

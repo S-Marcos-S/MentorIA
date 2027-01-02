@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A Declaração é obra da Assembleia Nacional Constituinte, em agosto de 1789, antes de girondinos e jacobinos disputarem a Convenção.",
+      "id": "int-1",
+      "options": [
+        "A Assembleia Nacional Constituinte",
+        "A Convenção Nacional jacobina",
+        "O Diretório de cinco membros",
+        "O Congresso de Viena"
+      ],
+      "prompt": "Qual assembleia aprovou a Declaração dos Direitos do Homem e do Cidadão, em agosto de 1789?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "absolutismo e sociedade de ordens privilegiadas",
+          "term": "Antigo Regime"
+        },
+        {
+          "meaning": "burgueses, camponeses e trabalhadores, cerca de noventa e oito por cento da população",
+          "term": "Terceiro Estado"
+        },
+        {
+          "meaning": "trabalhadores pobres de Paris aliados aos jacobinos",
+          "term": "Sans-culottes"
+        },
+        {
+          "meaning": "repressão jacobina entre 1793 e 1794, com medidas sociais",
+          "term": "Terror"
+        },
+        {
+          "meaning": "golpe de Napoleão em 1799 que encerrou o Diretório",
+          "term": "18 Brumário"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Eram as três ordens da sociedade francesa do Antigo Regime.",
+          "isTrue": true,
+          "text": "Os Estados Gerais representavam clero, nobreza e Terceiro Estado."
+        },
+        {
+          "explanation": "O voto seguiu censitário e as mulheres ficaram fora da cidadania política.",
+          "isTrue": false,
+          "text": "A Declaração de 1789 garantiu voto a mulheres e pobres."
+        },
+        {
+          "explanation": "Ele consolidou igualdade jurídica e propriedade, com autoritarismo.",
+          "isTrue": false,
+          "text": "Napoleão restaurou os privilégios feudais e o dízimo."
+        },
+        {
+          "explanation": "Portugal descumpriu o bloqueio, foi invadido em 1807 e a corte partiu para o Brasil.",
+          "isTrue": true,
+          "text": "O Bloqueio Continental relacionou-se à transferência da corte portuguesa para o Brasil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

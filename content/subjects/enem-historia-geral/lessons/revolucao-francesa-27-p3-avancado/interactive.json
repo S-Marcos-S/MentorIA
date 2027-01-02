@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Olympe de Gouges cobrou coerência da igualdade de 1789 e foi executada em 1793.",
+      "id": "int-1",
+      "options": [
+        "Olympe de Gouges",
+        "Maria Antonieta",
+        "Toussaint Louverture",
+        "Maximilien Robespierre"
+      ],
+      "prompt": "Quem escreveu, em 1791, a Declaração dos Direitos da Mulher e da Cidadã?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "defendeu direitos das mulheres em 1791",
+          "term": "Olympe de Gouges"
+        },
+        {
+          "meaning": "colônia açucareira que virou o Haiti",
+          "term": "São Domingos"
+        },
+        {
+          "meaning": "movimento popular de 1798 por república e igualdade",
+          "term": "Conjuração Baiana"
+        },
+        {
+          "meaning": "Áustria, Prússia e Rússia contra liberalismo e nacionalismo",
+          "term": "Santa Aliança"
+        },
+        {
+          "meaning": "mobilização cidadã que alimentou o nacionalismo",
+          "term": "Levée en masse"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A revolta de São Domingos, desde 1791, forçou a Convenção a abolir a escravidão colonial.",
+          "isTrue": false,
+          "text": "A abolição de 1794 foi concessão espontânea, sem pressão das colônias."
+        },
+        {
+          "explanation": "A obra de Delacroix retrata a revolução de 1830.",
+          "isTrue": false,
+          "text": "A Liberdade Guiando o Povo retrata a queda da Bastilha."
+        },
+        {
+          "explanation": "A primeira foi de elites letradas; a segunda, popular, com soldados e alfaiates.",
+          "isTrue": false,
+          "text": "Inconfidência Mineira e Conjuração Baiana tiveram a mesma base social."
+        },
+        {
+          "explanation": "Constituições, códigos e direitos permaneceram como repertório do século XIX.",
+          "isTrue": false,
+          "text": "Viena apagou por completo o legado de 1789."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

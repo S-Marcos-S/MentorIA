@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Distância, terra arrasada, falta de suprimentos, resistência russa e inverno destruíram o exército na retirada.",
+      "id": "int-1",
+      "options": [
+        "Apenas o inverno, sem outros fatores",
+        "Distância, falta de suprimentos, terra arrasada e resistência russa",
+        "A traição da Santa Aliança durante a campanha",
+        "A derrota anterior em Waterloo, no mesmo ano"
+      ],
+      "prompt": "Por que a campanha da Rússia, em 1812, foi tão desastrosa para a França?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "primeiro exílio de Napoleão, em 1814",
+          "term": "Ilha de Elba"
+        },
+        {
+          "meaning": "derrota definitiva diante de britânicos e prussianos em 1815",
+          "term": "Waterloo"
+        },
+        {
+          "meaning": "princípio de restaurar dinastias consideradas legítimas",
+          "term": "Legitimidade"
+        },
+        {
+          "meaning": "pacto de Rússia, Prússia e Áustria contra liberais e nacionalistas",
+          "term": "Santa Aliança"
+        },
+        {
+          "meaning": "exílio definitivo no Atlântico Sul, até a morte em 1821",
+          "term": "Santa Helena"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Códigos, igualdade jurídica e ideias de nação continuaram a circular após 1815.",
+          "isTrue": false,
+          "text": "O Congresso de Viena apagou por completo as transformações anteriores a 1815."
+        },
+        {
+          "explanation": "A Grã-Bretanha manteve posição distinta e divergiu de intervenções da Santa Aliança.",
+          "isTrue": true,
+          "text": "A Grã-Bretanha não aderiu à Santa Aliança da mesma forma que Rússia, Prússia e Áustria."
+        },
+        {
+          "explanation": "Elba foi o exílio de 1814; Santa Helena foi o exílio definitivo após Waterloo.",
+          "isTrue": false,
+          "text": "Napoleão morreu exilado na ilha de Elba, em 1821."
+        },
+        {
+          "explanation": "A crise da monarquia espanhola abriu espaço para juntas e independências na América.",
+          "isTrue": true,
+          "text": "A invasão da Espanha, em 1808, afetou o destino das colônias hispano-americanas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

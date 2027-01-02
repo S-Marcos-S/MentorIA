@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Os operários se levantaram contra o fechamento das Oficinas Nacionais e foram reprimidos pelo governo da Segunda República.",
+      "id": "int-1",
+      "options": [
+        "Uma revolta contra a monarquia de Luís Filipe, ainda no poder",
+        "A vitória operária que instalou um governo socialista na França",
+        "A revolta operária reprimida pelo próprio governo republicano nascido em fevereiro de 1848",
+        "Um levante de camponeses contra o Parlamento de Frankfurt"
+      ],
+      "prompt": "O que foram as Jornadas de Junho de 1848, em Paris?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "assembleia que tentou unificar a Alemanha com uma constituição e fracassou",
+          "term": "Parlamento de Frankfurt"
+        },
+        {
+          "meaning": "empregos em obras públicas criados pela Segunda República francesa",
+          "term": "Oficinas Nacionais"
+        },
+        {
+          "meaning": "presidente eleito em 1848 que deu golpe em 1851 e virou Napoleão III",
+          "term": "Luís Napoleão"
+        },
+        {
+          "meaning": "regime proclamado em Roma em 1849 e derrubado por tropas francesas",
+          "term": "República Romana"
+        },
+        {
+          "meaning": "revolta liberal em Pernambuco, entre 1848 e 1850, em diálogo com o clima europeu",
+          "term": "Revolução Praieira"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele foi eleito presidente em dezembro de 1848 e só deu o golpe em 1851.",
+          "isTrue": false,
+          "text": "Luís Napoleão chegou ao poder na França apenas por um golpe, sem eleição."
+        },
+        {
+          "explanation": "Frederico Guilherme IV recusou a coroa oferecida pela assembleia eleita.",
+          "isTrue": true,
+          "text": "O rei da Prússia recusou a coroa de imperador oferecida pelo Parlamento de Frankfurt."
+        },
+        {
+          "explanation": "Nacionalismos colidiram entre si, e a corte usou uns contra os outros.",
+          "isTrue": false,
+          "text": "Todos os povos do Império Austríaco lutaram unidos contra Viena em 1848."
+        },
+        {
+          "explanation": "Tropas francesas enviadas por Luís Napoleão venceram a República Romana.",
+          "isTrue": true,
+          "text": "A República Romana de 1849 foi derrubada por tropas francesas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

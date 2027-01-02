@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A Constituição Civil do Clero subordinou padres ao Estado e exigiu juramento; quem recusou virou refratário.",
+      "id": "int-1",
+      "options": [
+        "A Constituição Civil do Clero",
+        "A Lei do Máximo",
+        "A Concordata com a Igreja",
+        "O Código Civil"
+      ],
+      "prompt": "A divisão entre padres juramentados e refratários resultou de qual medida de 1790?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fuga frustrada de Luís XVI em 1791",
+          "term": "Varennes"
+        },
+        {
+          "meaning": "assembleia que proclamou a República em 1792",
+          "term": "Convenção Nacional"
+        },
+        {
+          "meaning": "tabelamento jacobino de preços e salários",
+          "term": "Lei do Máximo"
+        },
+        {
+          "meaning": "recrutamento em massa para a guerra",
+          "term": "Levée en masse"
+        },
+        {
+          "meaning": "queda de Robespierre em julho de 1794",
+          "term": "9 Termidor"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela foi suspensa em nome da guerra e nunca entrou em vigor.",
+          "isTrue": false,
+          "text": "A Constituição de 1793 vigorou durante todo o Terror."
+        },
+        {
+          "explanation": "Defendiam propriedade e revolução contida, temendo o protagonismo popular.",
+          "isTrue": true,
+          "text": "Girondinos eram republicanos moderados, não monarquistas."
+        },
+        {
+          "explanation": "Era censitário, instável e dependente de generais.",
+          "isTrue": false,
+          "text": "O Diretório foi um regime estável e de voto universal."
+        },
+        {
+          "explanation": "Lei dos Suspeitos e Lei do Máximo coexistiram no governo jacobino.",
+          "isTrue": true,
+          "text": "O Terror combinou repressão com medidas sociais como o tabelamento de preços."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

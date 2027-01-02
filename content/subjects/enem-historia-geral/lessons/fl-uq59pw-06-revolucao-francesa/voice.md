@@ -1,52 +1,41 @@
-# Aula em Voz — Revolução Francesa e Século XVIII
-
-- Matéria: História Geral
-- Tema: Revolução Francesa e Século XVIII
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 27.1 - Revolução Francesa: Fundamentos
 
 ## Roteiro / transcrição
 
-A Revolução Francesa começa em 1789 e muda a linguagem da política para sempre. A intuição é simples: uma sociedade em que clero e nobreza tinham privilégios e o Terceiro Estado pagava a conta não se sustentava mais. Guarde também que a França era o país mais populoso da Europa, então qualquer crise de abastecimento em Paris virava crise política nacional em poucos dias de filas e boatos.
+Imagine um país em que quem trabalha na terra paga imposto ao rei, dízimo à Igreja e obrigações ao senhor, enquanto os mais ricos são dispensados de tributos pelo nascimento. Era a França do Antigo Regime no fim do século dezoito.
 
-E o Terceiro Estado era quase todo mundo: burgueses, camponeses e trabalhadores. A burguesia tinha dinheiro, mas não poder político. Os camponeses pagavam impostos, dízimo e obrigações aos senhores. E repare que o Terceiro Estado não era um bloco único: burgueses queriam cargos e liberdade econômica, camponeses queriam o fim das obrigações senhoriais e operários queriam pão barato e trabalho.
+A monarquia era absolutista, a sociedade era dividida em ordens privilegiadas e o Estado estava endividado por guerras e pelos gastos da corte. A Revolução Francesa, iniciada em mil setecentos e oitenta e nove, rompeu essa ordem em nome da razão e da igualdade perante a lei.
 
-O Iluminismo deu as ideias: Montesquieu separou os poderes, Voltaire criticou a intolerância e Rousseau falou em soberania popular. Faltava só a crise para acender o pavio. Essas ideias circulavam em panfletos, salões e cafés, lidos em voz alta para quem não sabia ler, o que explica a velocidade com que a linguagem dos direitos se espalhou pelas cidades francesas.
+A sociedade dividia-se em três Estados: o clero, a nobreza e o Terceiro Estado. Este último reunia burgueses, camponeses, artesãos e trabalhadores urbanos, cerca de noventa e oito por cento da população, e sustentava o reino com impostos.
 
-A crise veio das finanças. O rei Luís dezesseis, endividado por guerras, convocou os Estados Gerais. O Terceiro Estado exigiu votar por cabeça, virou Assembleia Nacional e jurou fazer uma Constituição. O juramento da quadra de tênis, em junho, mostrou que os deputados do Terceiro Estado não aceitariam mais ser tratados como súditos pedindo favores, e sim como representantes da nação inteira.
+Dentro do Terceiro Estado, os interesses diferiam. A burguesia tinha poder econômico sem poder político proporcional, os camponeses sofriam com tributos senhoriais e dízimo, e os trabalhadores urbanos temiam o desemprego, a fome e a alta do preço do pão.
 
-Em catorze de julho de 1789, Paris tomou a Bastilha, símbolo do absolutismo. Em agosto, caíram os privilégios e nasceu a Declaração dos Direitos do Homem e do Cidadão. A Bastilha tinha poucos prisioneiros, mas seu valor era simbólico e militar: guardava pólvora, e sua queda provou que o rei já não controlava a capital nem o próprio exército.
+O Iluminismo forneceu a linguagem da crítica. Montesquieu defendeu a separação dos poderes, Voltaire atacou a intolerância religiosa e Rousseau formulou a soberania popular e a vontade geral, ideias que circulavam em livros, panfletos e salões.
 
-Detalhe de prova: a Declaração foi da Assembleia Nacional Constituinte, não dos girondinos. Ela afirmou liberdade e igualdade perante a lei, mas protegeu a propriedade e excluiu mulheres e pobres do voto. Mesmo assim, a Declaração foi revolucionária para a época, porque trocou privilégio de nascimento por direitos universais, ainda que sua aplicação prática levasse séculos de lutas para se ampliar.
+A crise financeira acendeu o pavio. Guerras caras esvaziaram o tesouro, os privilegiados recusaram pagar mais impostos e Luís dezesseis convocou os Estados Gerais em mil setecentos e oitenta e nove, assembleia que não se reunia desde mil seiscentos e catorze.
 
-A monarquia constitucional tentou limitar o rei, mas Luís dezesseis tentou fugir, a guerra com Áustria e Prússia radicalizou Paris e, em 1792, proclamou-se a República. A fuga para Varennes, em 1791, destruiu a confiança no rei, pois ficou claro que Luís dezesseis buscava apoio estrangeiro contra a própria Constituição que jurara defender diante da Assembleia.
+O Terceiro Estado exigiu votação por cabeça, e não por ordem, proclamou-se Assembleia Nacional e jurou não se dissolver antes de dar uma Constituição à França. Em catorze de julho, a multidão parisiense tomou a Bastilha, prisão símbolo do absolutismo.
 
-Na Convenção, girondinos e jacobinos disputaram o rumo. Girondinos, da alta burguesia, queriam conter a revolução. Jacobinos, com os sans-culottes, queriam medidas sociais e punir os inimigos. Por isso a guerra de 1792 não foi detalhe externo: invasores austríacos e prussianos ameaçando Paris transformaram suspeita de traição em combustível para a radicalização e para a queda da monarquia.
+No campo, o chamado Grande Medo levou camponeses a atacar castelos e queimar registros de obrigações feudais. Em agosto, a Assembleia aboliu privilégios e aprovou o texto dos direitos do homem e do cidadão, com liberdade e igualdade perante a lei.
 
-Sob Robespierre veio o Terror, com milhares de execuções, inclusive a do rei em 1793. Ao mesmo tempo, aboliu-se a escravidão nas colônias francesas, em 1794.
+Esse texto foi obra da Assembleia Nacional Constituinte, e não de um partido posterior. Ele afirmou a soberania da nação e protegeu a propriedade, mas não garantiu voto a mulheres e pobres, limite que as lutas seguintes contestariam.
 
-O Terror cansou até os revolucionários. Na Reação Termidoriana, Robespierre caiu, e o Diretório, de cinco diretores, governou com instabilidade e dependência do Exército.
+A primeira fase tentou uma monarquia constitucional. A Constituição de mil setecentos e noventa e um limitou o rei, mas o voto censitário excluiu os mais pobres, e a reorganização do clero pelo Estado dividiu os franceses entre apoiadores e refratários.
 
-Aí entra Napoleão. No golpe do dezoito Brumário, em 1799, ele encerra o Diretório e, no Consulado, estabiliza a França com Banco da França, franco e Código Civil.
+Luís dezesseis tentou fugir, foi detido em Varennes e perdeu a confiança dos revolucionários. A guerra contra Áustria e Prússia radicalizou Paris, a monarquia caiu em agosto de mil setecentos e noventa e dois e proclamou-se a República.
 
-O Código garantiu igualdade jurídica e propriedade, mas subordinou as mulheres e proibiu sindicatos. Napoleão consolidou a revolução burguesa, só que com autoritarismo.
+Na Convenção Nacional, girondinos e jacobinos disputaram o poder. Os girondinos defendiam propriedade e revolução contida, enquanto os jacobinos, apoiados pelos sans-culottes, defenderam medidas sociais, controle de preços e punição severa aos inimigos da República.
 
-Imperador a partir de 1804, ele expandiu o império, perdeu no mar em Trafalgar e decretou o Bloqueio Continental contra a Inglaterra, em 1806.
+Luís dezesseis foi executado em janeiro de mil setecentos e noventa e três. Sob Robespierre e o Comitê de Salvação Pública, o Terror prendeu e executou milhares de suspeitos, ao mesmo tempo em que se aboliu a escravidão nas colônias francesas.
 
-O Bloqueio levou à invasão de Portugal e à vinda da corte portuguesa para o Brasil. Depois, a campanha da Rússia, em 1812, destruiu o exército napoleônico no frio e na terra arrasada.
+O excesso do Terror gerou a Reação Termidoriana, que derrubou Robespierre em julho de mil setecentos e noventa e quatro. Seguiu-se o Diretório, executivo de cinco diretores, marcado por instabilidade, corrupção e dependência do Exército.
 
-Napoleão abdicou, voltou por Cem Dias e perdeu em Waterloo, em 1815. O Congresso de Viena tentou restaurar reis e fronteiras, mas as ideias de 1789 já tinham cruzado o Atlântico.
+Em nove de novembro de mil setecentos e noventa e nove, o golpe do dezoito Brumário encerrou o Diretório e abriu o Consulado de Napoleão Bonaparte. Ele estabilizou a França sem restaurar os privilégios do Antigo Regime.
 
-Para fechar: guarde a sequência. Antigo Regime, 1789, Convenção e Terror, Diretório, Napoleão e Viena. E lembre que igualdade jurídica não significou igualdade social nem voto para todos.
+O Código Civil de mil oitocentos e quatro garantiu igualdade jurídica e propriedade privada, mas subordinou mulheres aos maridos e proibiu organizações operárias. Imperador, Napoleão expandiu o império e decretou o Bloqueio Continental contra a Inglaterra.
 
-Um ponto que a prova adora é quem ficou de fora em 1789. Olympe de Gouges escreveu a Declaração dos Direitos da Mulher e foi guilhotinada em 1793. A igualdade proclamada valia, na prática, só para homens proprietários.
+O Bloqueio levou à invasão de Portugal e à transferência da corte portuguesa para o Brasil. Depois, a campanha da Rússia destruiu o exército napoleônico, e a derrota em Waterloo encerrou os Cem Dias, em mil oitocentos e quinze.
 
-E nas colônias, escravizados de São Domingos se revoltaram em 1791 e forçaram a abolição de 1794. Quando Napoleão tentou restaurar a escravidão, nasceu o Haiti independente, em 1804.
+O Congresso de Viena tentou restaurar reis e fronteiras, mas não apagou as ideias de mil setecentos e oitenta e nove. Para fixar, guarde a sequência: Antigo Regime, ruptura de mil setecentos e oitenta e nove, República e Terror, Diretório, Napoleão e Viena, sempre distinguindo igualdade jurídica de igualdade social completa.
 
-A Revolução também inventou a política de massa: clubes, jornais, festas cívicas e exército de cidadãos. Defender a pátria virou nacionalismo armado, exportado depois pelas tropas de Napoleão.
-
-Repare no paradoxo: a burguesia que fez a revolução passou a temer o povo mobilizado e o Terror. Daí a oscilação do século dezenove entre liberalismo econômico e autoritarismo político.
-
-Para não confundir as fases, use âncoras: 1789 é a ruptura, 1793 é o Terror, 1794 é Termidor, 1799 é Brumário e 1815 é Waterloo e Viena. Com essas cinco datas, qualquer questão se organiza.
-
-E guarde a diferença entre girondinos e jacobinos pelo aliado de cada um: girondinos com a alta burguesia comercial, jacobinos com sans-culottes e medidas sociais como a Lei do Máximo.
+Vale guardar também três âncoras de data para organizar qualquer questão: mil setecentos e oitenta e nove é a ruptura com os privilégios, mil setecentos e noventa e três e noventa e quatro formam o Terror, e mil setecentos e noventa e nove é o golpe de Napoleão. Com essas âncoras, e lembrando que igualdade perante a lei não significou igualdade social nem voto para todos, o panorama inteiro se ordena sem confusão entre as fases.
