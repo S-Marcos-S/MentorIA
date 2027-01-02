@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A empresa em rede descentraliza unidades e coordena produção, fornecedores e clientes por fluxos de informação.",
+      "id": "int-1",
+      "options": [
+        "Concentra todos os trabalhadores numa única fábrica",
+        "Elimina qualquer forma de gestão e coordenação",
+        "Coordena unidades descentralizadas por fluxos de informação",
+        "Produz apenas para o mercado do próprio bairro"
+      ],
+      "prompt": "O que caracteriza a empresa em rede, em Castells?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Trabalhador autoprogramável",
+          "redefine tarefas e aprende continuamente"
+        ],
+        [
+          "Trabalhador genérico",
+          "executa tarefas substituíveis, com pouca autonomia"
+        ],
+        [
+          "Tempo atemporal",
+          "compressão das sequências pela instantaneidade"
+        ],
+        [
+          "Espaço de fluxos",
+          "organização por conexões, sem proximidade física"
+        ],
+        [
+          "Virtualidade real",
+          "cultura em que o virtual faz parte da experiência real"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Flexibilidade no trabalho significa sempre mais liberdade para o trabalhador.",
+          false,
+          "Pode significar autonomia, mas também insegurança, metas e disponibilidade permanente."
+        ],
+        [
+          "No tempo atemporal, mercados e mensagens funcionam sem pausa, comprimindo sequências.",
+          true,
+          "A instantaneidade desorganiza a ordem tradicional de antes e depois."
+        ],
+        [
+          "O poder nas redes pertence apenas aos governos nacionais.",
+          false,
+          "Empresas, plataformas, mídia e movimentos também exercem poder programando e conectando redes."
+        ],
+        [
+          "Trabalhadores genéricos tendem a ser mais facilmente substituídos ou desconectados.",
+          true,
+          "Sem qualificação distintiva, sua posição nas redes é frágil e descartável."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

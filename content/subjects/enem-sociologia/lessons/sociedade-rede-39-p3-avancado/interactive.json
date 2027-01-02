@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A exclusão digital envolve acesso, qualidade da conexão, equipamentos e habilidades de uso.",
+      "id": "int-1",
+      "options": [
+        "Apenas a falta de interesse pessoal por tecnologia",
+        "Falta de acesso, de qualidade de conexão e de habilidades de uso",
+        "Somente a ausência de redes sociais no celular",
+        "A proibição legal do uso da internet no país"
+      ],
+      "prompt": "O que caracteriza a exclusão digital?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Seletividade das redes",
+          "conectar nós valorizados e desconectar os demais"
+        ],
+        [
+          "Letramento digital",
+          "capacidade de usar, avaliar e produzir informação nas redes"
+        ],
+        [
+          "Acesso precário",
+          "conexão instável, cara ou restrita ao celular"
+        ],
+        [
+          "Inclusão digital",
+          "acesso com qualidade, equipamento e habilidades"
+        ],
+        [
+          "Cidadania digital",
+          "exercício de direitos e serviços por meios digitais"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Ter um celular conectado garante inclusão digital plena.",
+          false,
+          "Qualidade da conexão, equipamento adequado e habilidades também contam."
+        ],
+        [
+          "A exclusão digital reproduz desigualdades de renda, escolaridade e região.",
+          true,
+          "Quem já é excluído socialmente tende a ser também excluído das redes."
+        ],
+        [
+          "Para Castells, as redes incluem automaticamente toda a humanidade.",
+          false,
+          "As redes são seletivas: afetam todos, mas não incluem todos."
+        ],
+        [
+          "Serviços públicos só por aplicativo podem excluir quem não tem conexão ou habilidades.",
+          true,
+          "A digitalização sem inclusão transforma um direito em barreira de acesso."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Amor líquido é a fragilidade dos laços: mantidos enquanto satisfazem e desfeitos sem grande custo.",
+      "id": "int-1",
+      "options": [
+        "O fim de qualquer desejo de vínculo",
+        "Namoros que acontecem apenas pela internet",
+        "A fragilidade dos vínculos afetivos, fáceis de desfazer",
+        "A volta do casamento arranjado"
+      ],
+      "prompt": "O que Bauman chama de amor líquido?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Amor líquido",
+          "vínculos frágeis e descartáveis"
+        ],
+        [
+          "Conexão",
+          "contato leve e reversível"
+        ],
+        [
+          "Relacionamento de bolso",
+          "vínculo guardado para uso conveniente"
+        ],
+        [
+          "Sociedade de consumidores",
+          "identidade montada pelo consumo"
+        ],
+        [
+          "Obsolescência",
+          "bens envelhecem rápido para serem trocados"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Bauman, as pessoas deixaram de desejar vínculos afetivos.",
+          false,
+          "Desejam laços, mas temem o compromisso que os acompanha."
+        ],
+        [
+          "Na sociedade de consumidores, a identidade se monta em boa parte pelo que se consome.",
+          true,
+          "Comprar, vestir e exibir passam a dizer quem a pessoa é."
+        ],
+        [
+          "Comodificação do eu é quando a pessoa se apresenta como mercadoria em perfis e vitrines.",
+          true,
+          "O sujeito compete pela atenção como um produto à venda."
+        ],
+        [
+          "Bauman propõe restaurar os casamentos sólidos do passado como solução.",
+          false,
+          "Ele também reconhecia a rigidez e a opressão da fase sólida."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Para Castells, a informação e seu processamento são a fonte central de produtividade e poder.",
+      "id": "int-1",
+      "options": [
+        "A posse de terras férteis para a agricultura",
+        "O processamento de informação e conhecimento",
+        "A quantidade de operários nas fábricas",
+        "O controle das rotas marítimas comerciais"
+      ],
+      "prompt": "No informacionalismo, o que se torna a principal fonte de produtividade?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Rede",
+          "conjunto de nós interconectados"
+        ],
+        [
+          "Nó",
+          "ponto de conexão dentro da rede"
+        ],
+        [
+          "Fluxo",
+          "circulação de informação, capital ou imagens"
+        ],
+        [
+          "Informacionalismo",
+          "modo de desenvolvimento centrado na informação"
+        ],
+        [
+          "Morfologia social",
+          "forma de organização da sociedade"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Sociedade em rede é sinônimo de pessoas usando redes sociais.",
+          false,
+          "É a organização social em redes de produção, poder e cultura, não só o uso de aplicativos."
+        ],
+        [
+          "Uma rede pode integrar novos nós, desde que compartilhem seus códigos de comunicação.",
+          true,
+          "Redes são estruturas abertas, mas exigem códigos comuns para conectar novos nós."
+        ],
+        [
+          "Para Castells, a tecnologia determina sozinha os rumos da sociedade.",
+          false,
+          "Ele recusa o determinismo tecnológico: sociedade e tecnologia se moldam mutuamente."
+        ],
+        [
+          "Estar fora das redes dominantes pode significar exclusão de oportunidades.",
+          true,
+          "A ausência da rede é, para Castells, uma fonte decisiva de exclusão."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

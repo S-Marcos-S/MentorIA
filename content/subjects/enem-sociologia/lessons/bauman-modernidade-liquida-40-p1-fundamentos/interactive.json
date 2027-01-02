@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Líquidos não conservam a forma: instituições, empregos e vínculos ficaram provisórios e fluidos.",
+      "id": "int-1",
+      "options": [
+        "O avanço da tecnologia digital nas cidades",
+        "A fluidez e a provisoriedade das estruturas sociais",
+        "O fim definitivo da modernidade",
+        "A volta das tradições antigas"
+      ],
+      "prompt": "O que a metáfora da modernidade líquida descreve, para Bauman?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Modernidade sólida",
+          "instituições duradouras e previsíveis"
+        ],
+        [
+          "Modernidade líquida",
+          "estruturas fluidas e provisórias"
+        ],
+        [
+          "Derretimento dos sólidos",
+          "tradições e instituições perdem a firmeza"
+        ],
+        [
+          "Individualização",
+          "responsabilidades coletivas viram tarefas pessoais"
+        ],
+        [
+          "Medo líquido",
+          "vulnerabilidade difusa sem ameaça imediata"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Bauman, a modernidade líquida é uma era posterior e já assentada, depois da modernidade.",
+          false,
+          "É a mesma modernidade, em fase líquida; nada nela assenta."
+        ],
+        [
+          "Na fase sólida, tradições eram desfeitas e substituídas por estruturas também firmes.",
+          true,
+          "Fábrica, Estado e carreira longa ocupavam o lugar do costume herdado."
+        ],
+        [
+          "Individualização significa apenas que as pessoas ficaram mais egoístas.",
+          false,
+          "É a transferência social de responsabilidades coletivas para cada indivíduo."
+        ],
+        [
+          "O capital se move com rapidez, enquanto trabalhadores ficam atados ao lugar.",
+          true,
+          "Essa assimetria entre capital leve e trabalho preso é central em Bauman."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Segregação socioespacial é a separação de grupos no espaço, com acesso desigual a serviços.",
+      "id": "int-1",
+      "options": [
+        "A diferença de gosto entre bairros vizinhos",
+        "O crescimento da população rural nas metrópoles",
+        "A separação de grupos no espaço, com acesso desigual a serviços",
+        "A proibição de morar em áreas centrais"
+      ],
+      "prompt": "O que é segregação socioespacial?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Gentrificação",
+          "valorização que expulsa moradores originais"
+        ],
+        [
+          "Periferização",
+          "pobres empurrados para áreas distantes"
+        ],
+        [
+          "Autossegregação",
+          "elites isoladas em enclaves fortificados"
+        ],
+        [
+          "Direito à cidade",
+          "participar da produção do espaço urbano"
+        ],
+        [
+          "Mobilidade urbana",
+          "deslocar-se com tempo e custo razoáveis"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A gentrificação beneficia igualmente os moradores originais do bairro.",
+          false,
+          "A valorização eleva preços e tende a expulsar quem tem menor renda."
+        ],
+        [
+          "O Estatuto da Cidade, de 2001, prevê a função social da propriedade urbana.",
+          true,
+          "É um dos princípios centrais da lei federal de política urbana."
+        ],
+        [
+          "A atitude blasé é vivida da mesma forma por todos os moradores da cidade.",
+          false,
+          "Ela pesa diferente conforme a posição social de quem a experimenta."
+        ],
+        [
+          "Para Lefebvre, o direito à cidade inclui participar das decisões sobre o espaço urbano.",
+          true,
+          "A cidade é obra coletiva de quem a habita, não só mercadoria."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A base psicológica da vida metropolitana é o bombardeio de impressões rápidas e mutáveis.",
+      "id": "int-1",
+      "options": [
+        "A repetição lenta das mesmas rotinas",
+        "A intensificação dos estímulos nervosos",
+        "O controle da comunidade sobre cada um",
+        "A ausência de desconhecidos nas ruas"
+      ],
+      "prompt": "Para Simmel, o que caracteriza psicologicamente a vida na metrópole?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Metrópole",
+          "grande cidade moderna, centro de circulação intensa"
+        ],
+        [
+          "Estímulos nervosos",
+          "impressões rápidas e mutáveis em excesso"
+        ],
+        [
+          "Economia monetária",
+          "trocas mediadas pelo dinheiro e pelo preço"
+        ],
+        [
+          "Anonimato",
+          "circular entre desconhecidos sem vigilância"
+        ],
+        [
+          "Atitude blasé",
+          "indiferença e reserva diante dos estímulos"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Simmel, o metropolitano reage mais com o intelecto do que com o sentimento.",
+          true,
+          "O intelecto é o órgão de defesa diante do ritmo e dos estímulos da metrópole."
+        ],
+        [
+          "O anonimato urbano só produz sofrimento, sem nenhum efeito libertador.",
+          false,
+          "Simmel também vê no anonimato liberdade e espaço para a individualidade."
+        ],
+        [
+          "A atitude blasé é um defeito moral dos moradores das grandes cidades.",
+          false,
+          "É uma adaptação psicológica ao excesso de estímulos, não uma falha de caráter."
+        ],
+        [
+          "Na cidade pequena predominam ritmo lento e relações pessoais e emocionais.",
+          true,
+          "Esse é o contraste de fundo que Simmel faz com a vida metropolitana."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

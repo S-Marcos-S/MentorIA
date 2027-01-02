@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Retrotopia é buscar segurança num passado idealizado quando o futuro parece ameaçador.",
+      "id": "int-1",
+      "options": [
+        "Saudade pessoal da infância",
+        "Busca de segurança num passado idealizado",
+        "Medo de tecnologia nova",
+        "Desejo de vínculos afetivos frouxos"
+      ],
+      "prompt": "O que Bauman chama de retrotopia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Medo líquido",
+          "vulnerabilidade difusa sem inimigo único"
+        ],
+        [
+          "Vigilância líquida",
+          "monitoramento disperso por plataformas e usuários"
+        ],
+        [
+          "Vidas desperdiçadas",
+          "pessoas tratadas como excedentes descartáveis"
+        ],
+        [
+          "Retrotopia",
+          "segurança buscada num passado idealizado"
+        ],
+        [
+          "Crítica metodológica",
+          "metáfora forte, pouca pesquisa empírica"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para os mais pobres, a instabilidade do trabalho é uma novidade da era líquida.",
+          false,
+          "Trabalho informal e insegurança sempre marcaram quem nunca teve solidez."
+        ],
+        [
+          "A vigilância líquida dispensa um vigia central: plataformas e usuários também monitoram.",
+          true,
+          "O controle é disperso e a exposição vira até fonte de visibilidade."
+        ],
+        [
+          "Bauman propunha restaurar a sociedade sólida do passado.",
+          false,
+          "Ele registrava custos dos dois arranjos, sem propor retorno."
+        ],
+        [
+          "Usar Bauman na redação exige ligar o conceito a um mecanismo concreto do tema.",
+          true,
+          "Sem mecanismo e consequência, a citação vira apenas enfeite."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A essência da atitude blasé é o embotamento do poder de discriminar e reagir.",
+      "id": "int-1",
+      "options": [
+        "O embotamento da capacidade de reagir e distinguir",
+        "A preguiça de quem mora na capital",
+        "A revolta contra a vida urbana",
+        "A busca por emoções cada vez mais fortes"
+      ],
+      "prompt": "Qual é a essência da atitude blasé em Simmel?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Atitude blasé",
+          "indiferença diante de pessoas e coisas"
+        ],
+        [
+          "Reserva",
+          "distância protetora diante dos outros"
+        ],
+        [
+          "Anonimato",
+          "circular entre desconhecidos"
+        ],
+        [
+          "Excentricidade",
+          "tentativa de se destacar na multidão"
+        ],
+        [
+          "Círculos sociais",
+          "grupos dos quais participamos"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "A economia do dinheiro é uma das fontes da atitude blasé.",
+          true,
+          "O nivelamento de tudo pelo preço apaga as diferenças de qualidade."
+        ],
+        [
+          "A reserva significa que o metropolitano não tem vínculo social algum.",
+          false,
+          "Ele mantém vínculos intensos, mas seletivos, entre contatos funcionais."
+        ],
+        [
+          "A atitude blasé é um defeito de caráter de algumas pessoas.",
+          false,
+          "É uma postura produzida pela organização da própria metrópole."
+        ],
+        [
+          "A moda combina imitação de um grupo e diferenciação dos demais.",
+          true,
+          "Pertencer e se destacar são os dois impulsos simultâneos da moda em Simmel."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
