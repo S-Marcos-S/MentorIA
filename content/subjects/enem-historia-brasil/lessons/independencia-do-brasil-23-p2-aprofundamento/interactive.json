@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O 2 de julho de 1823, na Bahia, marca:",
+      "options": [
+        "a proclamação da República baiana",
+        "a entrada das tropas brasileiras em Salvador, encerrando a guerra de independência na província",
+        "a abolição da escravidão na Bahia",
+        "a assinatura do tratado de reconhecimento com Portugal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Após meses de cerco e batalhas, as tropas brasileiras entraram em Salvador em 2 de julho de 1823, consolidando a adesão da Bahia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada personagem com seu papel.",
+      "pairs": [
+        {
+          "term": "Maria Quitéria",
+          "meaning": "alistou-se disfarçada de homem na Bahia"
+        },
+        {
+          "term": "Joana Angélica",
+          "meaning": "morta defendendo o Convento da Lapa"
+        },
+        {
+          "term": "Lord Cochrane",
+          "meaning": "comandou a esquadra imperial"
+        },
+        {
+          "term": "Pierre Labatut",
+          "meaning": "comandou o Exército Pacificador na Bahia"
+        },
+        {
+          "term": "Leopoldina",
+          "meaning": "presidiu o Conselho de Estado da ruptura"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A guerra na Bahia começou apenas depois do 7 de setembro de 1822.",
+          "isTrue": false,
+          "explanation": "Os combates começaram em fevereiro de 1822, com a posse de Madeira de Melo no comando das armas."
+        },
+        {
+          "text": "Escravizados lutaram nos dois lados do conflito de independência.",
+          "isTrue": true,
+          "explanation": "Muitos foram recrutados à força ou em troca de promessas de alforria, e a escravidão foi mantida."
+        },
+        {
+          "text": "O reconhecimento português foi um gesto gratuito de Dom João VI.",
+          "isTrue": false,
+          "explanation": "Houve indenização de 2 milhões de libras, empréstimo inglês e mediação britânica interessada."
+        },
+        {
+          "text": "A Batalha do Jenipapo ocorreu no Piauí, em 1823.",
+          "isTrue": true,
+          "explanation": "Forças populares enfrentaram as tropas do major Fidié perto de Campo Maior, em 13 de março de 1823."
+        }
+      ]
+    }
+  ]
+}

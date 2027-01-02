@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "As euglenófitas são algas unicelulares que apresentam flagelos e são geralmente de água doce. Feófitas e rodófitas são pluricelulares, e os ciliados são protozoários heterótrofos, não algas fotossintetizantes.",
+      "id": "int-1",
+      "options": [
+        "Às feófitas, algas pardas pluricelulares geralmente de água salgada.",
+        "Às euglenófitas, algas unicelulares com flagelos geralmente de água doce.",
+        "Às rodófitas, algas vermelhas pluricelulares fonte de ágar-ágar.",
+        "Aos protozoários ciliados, heterótrofos que capturam alimento com cílios."
+      ],
+      "prompt": "Uma amostra de água doce mostra um organismo unicelular eucarionte, com flagelo e capaz de fotossíntese. A que grupo de algas ele pertence e onde esse grupo vive geralmente?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rizópodes que se movem e se alimentam por pseudópodes, como a ameba",
+          "term": "Sarcodíneos"
+        },
+        {
+          "meaning": "mastigóforos que se locomovem por flagelos, como o Trypanosoma cruzi",
+          "term": "Flagelados"
+        },
+        {
+          "meaning": "cílios usados na locomoção e na captura de alimentos",
+          "term": "Ciliados"
+        },
+        {
+          "meaning": "sem organela locomotora, com fases assexuada e sexuada no ciclo",
+          "term": "Esporozoários"
+        },
+        {
+          "meaning": "forma desidratada e resistente assumida em condições desfavoráveis",
+          "term": "Cisto"
+        }
+      ],
+      "prompt": "Combine cada grupo de protozoários com a estrutura ou característica correspondente.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Todos os protistas são eucariontes, com núcleo delimitado por membrana; procariontes são as bactérias e arqueias.",
+          "isTrue": false,
+          "text": "Todos os protistas são procariontes."
+        },
+        {
+          "explanation": "A proliferação das pirrófitas produz a maré vermelha, e suas neurotoxinas podem ocasionar a morte de animais marinhos.",
+          "isTrue": true,
+          "text": "A maré vermelha, causada pelo aumento de pirrófitas, pode matar animais marinhos pela liberação de neurotoxinas."
+        },
+        {
+          "explanation": "É o contrário: a fase assexuada ocorre no ser humano e a fase sexuada ocorre no mosquito-prego.",
+          "isTrue": false,
+          "text": "Nos esporozoários da malária, a fase sexuada ocorre no ser humano e a assexuada, no mosquito."
+        },
+        {
+          "explanation": "As clorófitas não são somente unicelulares; o grupo reúne formas unicelulares e pluricelulares.",
+          "isTrue": true,
+          "text": "As clorófitas, algas verdes, podem ser unicelulares ou pluricelulares."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,51 +1,72 @@
-# 04 - O Processo de Independência
+# 23.1 - Independência do Brasil: Fundamentos
 
 ## 1. Intuição e Cenário Real
 
-Imagine um país que se torna independente sem deixar de ser governado pela mesma família real, sem abolir a escravidão e sem mudar quem manda nas fazendas e nas cidades. Essa é a intuição central da **Independência do Brasil**, proclamada em 7 de setembro de 1822: uma ruptura política conduzida pela própria elite colonial e pelo príncipe herdeiro português, **Dom Pedro**, que separou o Brasil de Portugal preservando a monarquia, a escravidão e o poder dos grandes proprietários. Entender esse caráter conservador é a chave para entender quase tudo o que veio depois no século XIX brasileiro.
+![Esquema do processo de independência, de 1808 ao reconhecimento de 1825](images/independencia-fundamentos.svg)
 
-O cenário real ajuda a perceber o processo. Em 1808, fugindo das tropas de Napoleão, a corte portuguesa se instalou no Rio de Janeiro, e a colônia passou a ser, na prática, a sede do império. Comércio, instituições e uma elite local acostumaram-se a decidir a partir do Brasil. Quando, em 1820, Portugal tentou reverter essa situação e rebaixar o Brasil outra vez à condição de colônia, a elite brasileira e o príncipe regente preferiram romper. A independência, portanto, não foi um raio em céu azul: foi o desfecho de um processo de quase quinze anos, entre 1808 e 1822, com guerras regionais que só terminaram em 1823 e reconhecimento internacional negociado até 1825.
+A intuição central da **Independência do Brasil** é um paradoxo: o país se separou de Portugal em 1822, mas continuou governado por um príncipe da mesma dinastia, manteve a escravidão e manteve os grandes proprietários no poder. Foi uma ruptura política com forte continuidade social, conduzida pela elite colonial em aliança com Dom Pedro, e não por uma revolução popular. Guardar esse caráter conservador ajuda a responder à maioria das questões sobre o tema.
+
+O cenário real mostra que o 7 de setembro foi o desfecho de um processo longo. Em 1808, fugindo das tropas de Napoleão, a corte portuguesa se instalou no Rio de Janeiro e a colônia virou, na prática, a sede do império. Comércio, instituições e elite local se acostumaram a decidir a partir do Brasil. Quando Portugal tentou reverter essa situação, em 1820, romper pareceu mais vantajoso do que obedecer. E a separação ainda exigiu guerra nas províncias, até 1823, e negociação diplomática, até o reconhecimento português em 1825.
 
 ## 2. Fundamentos Básicos
 
-O ponto de partida é o **Período Joanino**, de 1808 a 1821, quando **Dom João VI** governou a partir do Rio de Janeiro. Logo na chegada, a **Abertura dos Portos**, em 1808, permitiu ao Brasil comerciar diretamente com outras nações, sobretudo a Inglaterra, rompendo o **pacto colonial**, o monopólio comercial da metrópole. Foram criados o **Banco do Brasil**, a Imprensa Régia, bibliotecas, jardins botânicos e academias militares. Em 1815, o Brasil foi elevado a **Reino Unido de Portugal, Brasil e Algarves**, deixando formalmente de ser colônia. A presença da corte também intensificou a escravidão urbana no Rio e aumentou impostos e recrutamentos, gerando descontentamento nas províncias.
+O ponto de partida é o **Período Joanino**, de 1808 a 1821, quando Dom João VI governou a partir do Rio de Janeiro. Logo na chegada, ainda em Salvador, a **Abertura dos Portos**, em 28 de janeiro de 1808, permitiu o comércio direto com outras nações, sobretudo a Inglaterra, rompendo o **pacto colonial**, o monopólio comercial de Portugal. Em 1810, tratados com a Inglaterra deram tarifa preferencial de 15% aos produtos britânicos. Foram criados o Banco do Brasil, a Imprensa Régia, academias e tribunais: o Brasil ganhou um aparelho de Estado próprio.
 
-A crise veio de Portugal. Com o fim das Guerras Napoleônicas, os portugueses exigiram o retorno do rei e uma Constituição. A **Revolução Liberal do Porto**, em 1820, instalou as **Cortes**, uma assembleia constituinte que pretendia reorganizar o império e, na prática, **recolonizar** o Brasil: subordinar as províncias brasileiras diretamente a Lisboa, esvaziar o Rio de Janeiro e fazer voltar o monopólio comercial. Dom João VI retornou a Portugal em 1821, deixando o filho Dom Pedro como príncipe regente. As elites brasileiras, que haviam lucrado com a abertura comercial e com a proximidade do poder, viram seus interesses ameaçados.
+Em 1815, o Brasil foi elevado a **Reino Unido** de Portugal, Brasil e Algarves, deixando formalmente de ser colônia. A elite brasileira passou a tratar a autonomia como um direito adquirido. Nem todos estavam satisfeitos, porém: em 1817, a **Revolução Pernambucana** proclamou uma república em Pernambuco e resistiu por mais de dois meses, mostrando que existiam projetos alternativos, republicanos e federalistas, antes de 1822.
 
-Dois projetos disputavam o futuro. O grupo de **José Bonifácio de Andrada e Silva** defendia uma monarquia centralizada e forte, capaz de manter a unidade territorial e a ordem escravista. O grupo mais liberal, ligado a **Gonçalves Ledo** e à maçonaria, defendia maior autonomia das províncias e uma monarquia constitucional com limites ao poder do príncipe. Ambos concordavam no essencial: romper com as Cortes portuguesas sem abrir espaço para transformações sociais profundas. A experiência do Haiti, onde escravizados haviam derrotado os colonizadores, e as revoltas populares nas províncias serviam de advertência permanente contra qualquer radicalização.
+A crise veio de Portugal. Em 1820, a **Revolução Liberal do Porto** exigiu o retorno do rei e uma Constituição, instalando as **Cortes**. Suas medidas ameaçavam **recolonizar** o Brasil: esvaziar o Rio de Janeiro, subordinar as províncias diretamente a Lisboa e restaurar o monopólio comercial. Dom João VI voltou a Portugal em 1821 e deixou o filho, Dom Pedro, como regente. As Cortes ordenaram também o retorno do príncipe, e a tensão chegou ao limite.
+
+Vale detalhar o peso econômico dessas mudanças. Com os portos abertos, açúcar, algodão e café passaram a sair diretamente para a Inglaterra e outros mercados, sem passar por Lisboa, e manufaturados britânicos inundaram as lojas do Rio e das capitais provinciais. Os comerciantes portugueses, que viviam do monopólio, perderam renda e prestígio, enquanto fazendeiros e comerciantes brasileiros ganharam autonomia e passaram a defender os ganhos de 1808 como irreversíveis. É esse interesse material, somado às instituições criadas no Rio, que explica por que a tentativa das Cortes de voltar ao regime colonial foi recebida como ameaça concreta, e não como debate abstrato sobre soberania.
+
+[[interactive:int-1]]
 
 ## 3. Aprofundamento Técnico e Mecanismos
 
-![Linha do tempo do processo de independência, de 1808 a 1825](images/processo-de-independencia.webp)
+Em 9 de janeiro de 1822, o **Dia do Fico**, Dom Pedro desobedeceu às Cortes e declarou que permaneceria no Brasil, atendendo a pedidos das elites locais. Seguiu-se uma sequência de atos de soberania: o Conselho de Procuradores, o título de Defensor Perpétuo, a convocação de uma Assembleia Constituinte brasileira, em junho, e a ordem de que tropas portuguesas só desembarcassem com autorização. Cada passo esvaziava a autoridade de Lisboa sem ainda proclamar a separação.
 
-O mecanismo da ruptura foi uma sequência de atos políticos ao longo de 1822. Em 9 de janeiro, diante de milhares de assinaturas pedindo sua permanência, Dom Pedro declarou o **Dia do Fico**: ficaria no Brasil, desobedecendo às Cortes que ordenavam seu retorno. Em fevereiro, convocou um Conselho de Procuradores das províncias. Em maio, recebeu o título de **Defensor Perpétuo do Brasil**. Em junho, convocou uma Assembleia Constituinte brasileira, o que, na prática, já significava separação. As Cortes reagiram declarando ilegais esses atos e enviando tropas. Em viagem a São Paulo para garantir o apoio paulista, Dom Pedro recebeu as novas ordens de Lisboa e, às margens do riacho do Ipiranga, em 7 de setembro de 1822, proclamou a independência, episódio conhecido como **Grito do Ipiranga**. Em dezembro, foi coroado imperador como **Dom Pedro I**.
+O articulador político desse caminho foi **José Bonifácio**, defensor de uma monarquia forte e centralizada, capaz de manter a unidade territorial e a ordem escravista, evitando uma revolução social. Em 7 de setembro de 1822, às margens do riacho do Ipiranga, em São Paulo, Dom Pedro proclamou a independência, episódio conhecido como **Grito do Ipiranga**. Em outubro foi aclamado imperador e, em dezembro, coroado Dom Pedro I.
 
-A proclamação, porém, não garantiu o país inteiro. Províncias do Norte e do Nordeste, como Bahia, Maranhão, Pará e Piauí, tinham juntas ligadas a Lisboa e tropas portuguesas em seu território. Seguiu-se uma **guerra de independência**, entre 1822 e 1823, com participação decisiva de populações locais, inclusive negros livres e escravizados que lutaram esperando liberdade. Na Bahia, as batalhas terminaram com a entrada das tropas brasileiras em Salvador em **2 de julho de 1823**, data celebrada como a independência baiana. No Maranhão e no Pará, a adesão foi obtida com a atuação da esquadra comandada pelo almirante inglês **Lord Cochrane**, contratado pelo governo imperial. A unidade territorial, portanto, foi construída também pela força.
+A proclamação não bastou. Províncias como Bahia, Maranhão, Pará e Piauí tinham juntas ligadas a Lisboa e tropas portuguesas, e a adesão ao novo império só foi obtida com combates, entre 1822 e 1823. Na Bahia, a guerra terminou com a entrada das tropas brasileiras em Salvador, em **2 de julho de 1823**. O almirante inglês **Lord Cochrane**, contratado para comandar a esquadra brasileira, forçou a adesão de províncias do Norte. A unidade territorial, portanto, foi construída também pela força.
 
-O reconhecimento externo foi outro mecanismo importante. A **Inglaterra**, principal parceira comercial, pressionou Portugal a reconhecer a independência, mas cobrou preço: a renovação dos tratados comerciais privilegiados e o compromisso de pôr fim ao tráfico de escravizados. Os **Estados Unidos** reconheceram o Brasil em 1824, no espírito da Doutrina Monroe. Portugal só reconheceu a separação em **1825**, pelo Tratado do Rio de Janeiro, mediante o pagamento de uma indenização de 2 milhões de libras, financiada por empréstimo inglês. O Brasil nasceu independente, mas endividado e comercialmente subordinado à Inglaterra.
+[[interactive:int-2]]
 
-O caráter conservador do processo aparece também no que não mudou. A escravidão foi mantida e até se expandiu com a economia cafeeira nascente. O latifúndio permaneceu intacto. A participação política continuou restrita aos proprietários. Ao mesmo tempo, a independência criou um Estado próprio, com Constituição, parlamento, diplomacia e exército, e manteve a unidade de um território imenso, algo raro na América espanhola, que se fragmentou em vários países. Essa combinação de ruptura política e continuidade social é a marca do processo brasileiro.
+O reconhecimento externo veio em etapas. Os Estados Unidos reconheceram o Brasil em 1824, no contexto da Doutrina Monroe. Portugal só reconheceu em 1825, pelo Tratado do Rio de Janeiro, mediante indenização de 2 milhões de libras, paga com empréstimo inglês e sob mediação da Inglaterra, que em troca obteve tratados comerciais privilegiados e o compromisso brasileiro de pôr fim ao tráfico de escravizados, compromisso adiado na prática por décadas.
 
-Houve ainda um antecedente republicano importante: a **Revolução Pernambucana**, em 1817, quando proprietários, militares e religiosos de Pernambuco proclamaram uma república, aboliram impostos e resistiram por mais de dois meses, até serem esmagados com violência. O episódio mostra que existiam projetos alternativos, republicanos e mais participativos, mas foram derrotados. Em 1822, venceu o projeto monárquico e centralizador de Bonifácio e Dom Pedro.
+Outro mecanismo importante foi o da imprensa e da opinião pública. Jornais como a Gazeta do Rio de Janeiro e, depois, periódicos liberais de 1821 e 1822, circularam ideias de Constituição, direitos e soberania, formando um público político nas cidades. Panfletos e representações das câmaras municipais pedindo a permanência de Dom Pedro mostram que a ruptura foi também disputada no papel, com linguagem liberal usada por uma elite que, ao mesmo tempo, defendia escravidão e propriedade. Essa combinação de discurso liberal e prática conservadora é uma marca do processo e aparece com frequência nas fontes cobradas em prova.
 
 ## 4. Como o ENEM Cobra e Pegadinhas
 
-O ENEM cobra a independência como processo, não como data isolada. Os temas recorrentes são o Período Joanino e a Abertura dos Portos, a Revolução do Porto e a ameaça de recolonização, o caráter conservador da ruptura, as guerras provinciais de 1822 e 1823 e o papel da Inglaterra no reconhecimento.
+O ENEM cobra sobretudo interpretação: caráter conservador, comparação com a América espanhola, papel da Inglaterra e participação popular nas guerras provinciais. A comparação é clássica: enquanto a América espanhola se fragmentou em várias repúblicas após guerras longas, o Brasil manteve a unidade territorial sob uma monarquia, porque a corte já estava no Rio desde 1808 e houve acordo entre elite e príncipe.
 
-As pegadinhas clássicas são quatro. Primeira: tratar o 7 de setembro como ato súbito e popular; foi o desfecho de um processo conduzido pela elite e pelo príncipe, e a adesão das províncias exigiu guerra até 1823. Segunda: afirmar que a independência aboliu a escravidão ou democratizou o país; ela preservou escravidão, latifúndio e voto restrito. Terceira: confundir a Abertura dos Portos com independência; em 1808 rompeu-se o monopólio comercial, mas o Brasil continuava parte do império português. Quarta: imaginar Portugal aceitando a separação de imediato; o reconhecimento só veio em 1825, com indenização paga com dinheiro emprestado da Inglaterra.
+Pegadinha frequente: tratar a Abertura dos Portos, de 1808, como a independência. Em 1808 rompeu-se o monopólio comercial, mas o Brasil continuava parte do império português; a separação política ocorreu em 1822 e o reconhecimento português, em 1825. Outra pegadinha é imaginar uma independência pacífica e instantânea: houve guerra em várias províncias e o processo só se completou anos depois do Grito do Ipiranga.
 
-Também é comum a prova contrastar o Brasil com a América espanhola: lá, repúblicas fragmentadas após guerras longas; aqui, monarquia unificada sob um príncipe português. A explicação está na presença da corte no Rio desde 1808 e no acordo entre elite local e Dom Pedro.
+[[interactive:int-3]]
+
+Também cai a ideia de que a independência libertou os escravizados ou democratizou o país. A escravidão foi mantida e até se expandiu com o café, o latifúndio permaneceu e a participação política ficou restrita aos proprietários. Mudou o Estado, não a hierarquia social. Por fim, atenção a quem conduziu o processo: a elite colonial, em aliança com Dom Pedro, para evitar tanto a recolonização pretendida pelas Cortes quanto uma revolução de caráter popular.
 
 ## 5. Exemplo Resolvido Passo a Passo
 
-Considere um enunciado típico: um texto afirma que, em 1822, o Brasil se separou de Portugal, mas manteve a monarquia, a escravidão e o poder dos grandes proprietários, e pergunta como os historiadores caracterizam esse processo.
+Questão-modelo: um texto afirma que, em 1822, o Brasil se tornou independente sem abolir a escravidão, sem proclamar a república e sem afastar a elite proprietária do poder. A característica do processo destacada é o seu caráter conservador.
 
-Passo um: identifique os elementos de ruptura: fim do domínio das Cortes, Estado próprio, imperador coroado. Passo dois: identifique as continuidades: mesma dinastia, escravidão mantida, elite proprietária no poder. Passo três: relacione com os agentes: príncipe português e elite colonial conduziram a separação para evitar tanto a recolonização quanto uma revolução social. Passo quatro: elimine distratores: não foi uma revolução popular, pois o povo foi mantido afastado; não foi uma simples troca de bandeira sem efeitos, pois criou-se um Estado independente; não foi imposição inglesa, embora a Inglaterra tenha pressionado pelo reconhecimento. A resposta correta é a que fala em **independência conservadora**, ruptura política com continuidade social.
+Passo 1: identifique o que mudou e o que permaneceu. Mudou a soberania: o Brasil deixou de obedecer a Lisboa. Permaneceu a monarquia da mesma dinastia, a escravidão e o poder dos proprietários.
+
+Passo 2: relacione com os agentes. Quem conduziu a ruptura foi a elite colonial aliada ao príncipe, interessada em preservar a ordem social, e não movimentos populares ou republicanos, como o de Pernambuco em 1817, que foi reprimido.
+
+Passo 3: elimine as alternativas que falam em democratização, abolição ou república em 1822, pois nenhuma delas ocorreu. A resposta é o caráter conservador: ruptura política com continuidade social.
 
 ## Pontos-chave
 
-- O Período Joanino, de 1808 a 1821, com a Abertura dos Portos e a elevação a Reino Unido, tornou a recolonização inaceitável para a elite brasileira.
-- A Revolução Liberal do Porto, em 1820, e as Cortes ameaçaram rebaixar o Brasil a colônia, precipitando a ruptura conduzida por Dom Pedro e José Bonifácio.
-- Dia do Fico, Constituinte brasileira e Grito do Ipiranga, em 1822, foram etapas de um processo, não um ato isolado.
-- A adesão das províncias exigiu guerra até 1823, como na Bahia, em 2 de julho, e o reconhecimento português só veio em 1825, com indenização.
-- A independência foi conservadora: criou um Estado monárquico unificado, mas manteve escravidão, latifúndio e participação política restrita.
+- 1808: corte no Rio, Abertura dos Portos e fim do pacto colonial; 1815: Reino Unido.
+- 1820: Revolução do Porto e ameaça de recolonização pelas Cortes.
+- 1822: Dia do Fico, atos de soberania e Grito do Ipiranga em 7 de setembro.
+- 1822 a 1823: guerras provinciais; Bahia adere em 2 de julho de 1823.
+- 1824: reconhecimento dos Estados Unidos; 1825: Portugal reconhece mediante indenização.
+- Caráter conservador: monarquia, escravidão e elite proprietária foram mantidas.
+
+## Fontes
+
+- FAUSTO, Boris. História do Brasil. São Paulo: Editora da Universidade de São Paulo.
+- COSTA, Emília Viotti da. Da monarquia à república: momentos decisivos. São Paulo: Editora Unesp.
+- PIMENTA, João Paulo Garrido. A independência do Brasil. São Paulo: Contexto.
+- Arquivo Nacional. Documentos sobre o processo de independência do Brasil.
+- Biblioteca Nacional. Acervo sobre o Período Joanino e a independência.

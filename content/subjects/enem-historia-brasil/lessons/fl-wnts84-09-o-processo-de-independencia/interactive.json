@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A ameaça de recolonização, em 1820 a 1822, consistia em:",
+      "options": [
+        "abolir a escravidão e proclamar a república no Brasil",
+        "rebaixar o Brasil a colônia, subordinando as províncias a Lisboa e restaurando o monopólio comercial",
+        "transferir a corte portuguesa para Salvador",
+        "entregar o Brasil ao domínio da Inglaterra"
+      ],
+      "answerIndex": 1,
+      "explanation": "As Cortes queriam esvaziar o Rio de Janeiro, subordinar as províncias a Lisboa e restaurar o monopólio, revertendo a autonomia conquistada desde 1808."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada data com seu acontecimento.",
+      "pairs": [
+        {
+          "term": "1808",
+          "meaning": "Abertura dos Portos e chegada da corte"
+        },
+        {
+          "term": "1815",
+          "meaning": "elevação do Brasil a Reino Unido"
+        },
+        {
+          "term": "1820",
+          "meaning": "Revolução Liberal do Porto"
+        },
+        {
+          "term": "9 de janeiro de 1822",
+          "meaning": "Dia do Fico"
+        },
+        {
+          "term": "1825",
+          "meaning": "reconhecimento português da independência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Abertura dos Portos, em 1808, foi a própria independência do Brasil.",
+          "isTrue": false,
+          "explanation": "Em 1808 rompeu-se o monopólio comercial, mas o Brasil seguia parte do império português; a separação política ocorreu em 1822."
+        },
+        {
+          "text": "A independência manteve a monarquia, a escravidão e o poder da elite proprietária.",
+          "isTrue": true,
+          "explanation": "Por isso ela é chamada de conservadora: ruptura política com continuidade social."
+        },
+        {
+          "text": "Todas as províncias aderiram pacificamente em setembro de 1822.",
+          "isTrue": false,
+          "explanation": "Bahia, Maranhão, Pará e Piauí só aderiram após combates, entre 1822 e 1823."
+        },
+        {
+          "text": "Portugal reconheceu a independência em 1825, mediante indenização paga com empréstimo inglês.",
+          "isTrue": true,
+          "explanation": "O Tratado do Rio de Janeiro fixou indenização de 2 milhões de libras, sob mediação da Inglaterra."
+        }
+      ]
+    }
+  ]
+}

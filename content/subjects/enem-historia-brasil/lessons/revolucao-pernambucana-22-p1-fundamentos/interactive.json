@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Em 1817, os revolucionários tomaram Recife, proclamaram a república e governaram por cerca de 74 dias.",
+      "id": "int-1",
+      "options": [
+        "Ela defendeu a monarquia portuguesa",
+        "Ela saiu da conspiração, tomou o poder e governou por cerca de 74 dias",
+        "Ela ocorreu depois da Proclamação da República",
+        "Ela aboliu a escravidão em todo o Brasil"
+      ],
+      "prompt": "O que distingue a Revolução Pernambucana de outros movimentos coloniais de contestação?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "portugueses nascidos na Europa, que ocupavam cargos e posições no comércio",
+          "term": "Reinóis"
+        },
+        {
+          "meaning": "nascidos na terra, em oposição aos reinóis",
+          "term": "Mazombos"
+        },
+        {
+          "meaning": "governo de cinco membros instalado pelos revolucionários em 1817",
+          "term": "Governo Provisório"
+        },
+        {
+          "meaning": "nome dado ao movimento pela participação expressiva de religiosos",
+          "term": "Revolução dos Padres"
+        },
+        {
+          "meaning": "apelido do capitão José de Barros Lima",
+          "term": "Leão Coroado"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O movimento eclodiu em 6 de março de 1817, no período joanino, antes da Independência.",
+          "isTrue": true,
+          "text": "A Revolução Pernambucana ocorreu em 1817, durante o governo de D. João VI."
+        },
+        {
+          "explanation": "A escravidão foi mantida, pois o governo dependia de senhores de engenho e proprietários.",
+          "isTrue": false,
+          "text": "O Governo Provisório de 1817 aboliu a escravidão em Pernambuco."
+        },
+        {
+          "explanation": "Os tributos para custear a Corte e as campanhas militares pesavam sobre a capitania.",
+          "isTrue": true,
+          "text": "Impostos criados por D. João VI estavam entre as causas da revolta."
+        },
+        {
+          "explanation": "Após cerca de 74 dias, tropas da Bahia e do Rio retomaram Recife e executaram líderes.",
+          "isTrue": false,
+          "text": "A revolução venceu a Coroa e Pernambuco permaneceu independente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

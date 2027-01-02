@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A composição do Governo Provisório de 1817 indica que a direção do movimento estava com:",
+      "options": [
+        "trabalhadores escravizados",
+        "elites locais: comércio, militares, magistratura, agricultura e clero",
+        "funcionários enviados pelo Rio de Janeiro",
+        "comerciantes dos Estados Unidos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Os cinco membros representavam setores da elite local, sem representantes dos escravizados ou dos pobres livres."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Areópago de Itambé",
+          "meaning": "sociedade secreta que difundia leituras liberais e republicanas"
+        },
+        {
+          "term": "Seminário de Olinda",
+          "meaning": "espaço de formação de padres ilustrados ligados ao movimento"
+        },
+        {
+          "term": "Lei Orgânica",
+          "meaning": "constituição provisória apresentada em 29 de março de 1817"
+        },
+        {
+          "term": "Cruz Cabugá",
+          "meaning": "emissário enviado aos Estados Unidos em busca de apoio"
+        },
+        {
+          "term": "Padre Miguelinho",
+          "meaning": "religioso executado em Recife após a derrota de 1817"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os Estados Unidos reconheceram a república pernambucana em 1817.",
+          "isTrue": false,
+          "explanation": "A missão de Cruz Cabugá fracassou: não houve reconhecimento nem envio de armas."
+        },
+        {
+          "text": "Houve governos revolucionários na Paraíba e no Rio Grande do Norte.",
+          "isTrue": true,
+          "explanation": "O movimento se expandiu regionalmente, embora sem consolidar território e defesa."
+        },
+        {
+          "text": "A Lei Orgânica de 1817 aboliu a escravidão.",
+          "isTrue": false,
+          "explanation": "Ela previa liberdades e separação de poderes, mas a escravidão foi mantida."
+        },
+        {
+          "text": "A repressão de 1817 foi comandada pelo governo de D. João VI.",
+          "isTrue": true,
+          "explanation": "Forças da Bahia e do Rio, a serviço de D. João VI, retomaram Recife em maio de 1817."
+        }
+      ]
+    }
+  ]
+}

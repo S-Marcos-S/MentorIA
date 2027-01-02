@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Como a Constituição de 1824 entrou em vigor?",
+      "options": [
+        "Foi votada pela Assembleia Constituinte",
+        "Foi outorgada por D. Pedro I após dissolver a Constituinte",
+        "Foi aprovada em plebiscito popular",
+        "Foi imposta pelo governo português"
+      ],
+      "answerIndex": 1,
+      "explanation": "Após a Noite da Agonia, em 1823, D. Pedro I dissolveu a Constituinte e outorgou a Constituição em 25 de março de 1824."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Noite da Agonia",
+          "meaning": "dissolução da Assembleia Constituinte em 12 de novembro de 1823"
+        },
+        {
+          "term": "Poder Moderador",
+          "meaning": "poder exclusivo do imperador, acima dos demais poderes"
+        },
+        {
+          "term": "voto censitário",
+          "meaning": "voto restrito a homens livres com renda mínima comprovada"
+        },
+        {
+          "term": "padroado",
+          "meaning": "controle do imperador sobre nomeações e assuntos da Igreja"
+        },
+        {
+          "term": "outorgar",
+          "meaning": "impor uma Constituição de cima para baixo, sem votação"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Constituição de 1824 criou quatro poderes, incluindo o Moderador.",
+          "isTrue": true,
+          "explanation": "Além de Executivo, Legislativo e Judiciário, havia o Poder Moderador, exclusivo do imperador."
+        },
+        {
+          "text": "Portugal reconheceu a independência do Brasil em 1822, sem custos.",
+          "isTrue": false,
+          "explanation": "O reconhecimento veio em 1825, mediante indenização de 2 milhões de libras financiada por empréstimos ingleses."
+        },
+        {
+          "text": "Escravizados e mulheres podiam votar nas eleições do Império.",
+          "isTrue": false,
+          "explanation": "O voto era indireto, censitário e restrito a homens livres com renda."
+        },
+        {
+          "text": "A escravidão foi mantida após a independência.",
+          "isTrue": true,
+          "explanation": "A independência preservou a estrutura social escravista herdada do período colonial."
+        }
+      ]
+    }
+  ]
+}

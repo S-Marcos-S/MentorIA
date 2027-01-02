@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O quadro Independência ou Morte, de Pedro Américo, pintado em 1888, deve ser lido principalmente como:",
+      "options": [
+        "registro fotográfico fiel da cena do Ipiranga",
+        "construção de uma memória oficial e heroica da independência",
+        "prova de que a independência foi democrática",
+        "documento produzido pelas Cortes portuguesas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pintada mais de sessenta anos depois, a obra informa mais sobre a memória que o Império queria construir do que sobre a cena real de 1822."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada interpretação com sua marca.",
+      "pairs": [
+        {
+          "term": "Caráter conservador",
+          "meaning": "monarquia e escravidão mantidas"
+        },
+        {
+          "term": "Federalismo pernambucano",
+          "meaning": "projeto republicano derrotado"
+        },
+        {
+          "term": "Construção do Estado nacional",
+          "meaning": "unidade feita ao longo do século XIX"
+        },
+        {
+          "term": "Medo do Haiti",
+          "meaning": "proprietários temiam revolta escravizada"
+        },
+        {
+          "term": "Memória oficial",
+          "meaning": "7 de setembro centrado em Dom Pedro"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A unidade territorial brasileira já estava garantida em setembro de 1822.",
+          "isTrue": false,
+          "explanation": "Ela foi disputada em guerras provinciais, na Confederação do Equador e na perda da Cisplatina."
+        },
+        {
+          "text": "A Constituição de 1824 instituiu voto universal e igualdade jurídica.",
+          "isTrue": false,
+          "explanation": "Ela criou o Poder Moderador e o voto censitário e indireto; escravizados e mulheres ficavam de fora."
+        },
+        {
+          "text": "A escravidão se expandiu após a independência, com o avanço do café.",
+          "isTrue": true,
+          "explanation": "O tráfico cresceu nas décadas seguintes e a abolição só ocorreu em 1888."
+        },
+        {
+          "text": "A identidade nacional brasileira já estava pronta e unificada em 1822.",
+          "isTrue": false,
+          "explanation": "Ela foi construída ao longo do século XIX, por instituições, literatura e historiografia oficial."
+        }
+      ]
+    }
+  ]
+}

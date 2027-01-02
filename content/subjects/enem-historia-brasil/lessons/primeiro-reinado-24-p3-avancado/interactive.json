@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que aconteceu imediatamente após a abdicação de D. Pedro I, em 7 de abril de 1831?",
+      "options": [
+        "Começou o Segundo Reinado de D. Pedro II",
+        "O Brasil entrou no Período Regencial, pois o herdeiro tinha cinco anos",
+        "Foi proclamada a República",
+        "A escravidão foi abolida"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com o herdeiro menor de idade, regentes governaram em seu nome até a maioridade, em 1840."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Noite das Garrafadas",
+          "meaning": "confrontos entre brasileiros e portugueses no Rio, em março de 1831"
+        },
+        {
+          "term": "Líbero Badaró",
+          "meaning": "jornalista de oposição assassinado em São Paulo, em 1830"
+        },
+        {
+          "term": "ministério dos brasileiros",
+          "meaning": "gabinete ligado à oposição, demitido por D. Pedro I em 5 de abril de 1831"
+        },
+        {
+          "term": "Ato Adicional",
+          "meaning": "reforma liberal de 1834 que criou assembleias provinciais"
+        },
+        {
+          "term": "abdicação",
+          "meaning": "renúncia formal ao trono em favor do filho herdeiro"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A abdicação de 1831 aboliu a escravidão e ampliou o voto.",
+          "isTrue": false,
+          "explanation": "Monarquia, escravidão e voto censitário foram preservados após o 7 de Abril."
+        },
+        {
+          "text": "D. Pedro I renunciou ao trono em favor do filho e partiu para a Europa.",
+          "isTrue": true,
+          "explanation": "Ele abdicou em 7 de abril de 1831 e embarcou no mesmo dia, morrendo em Portugal em 1834."
+        },
+        {
+          "text": "O Ato Adicional de 1834 substituiu a Constituição de 1824 por uma carta republicana.",
+          "isTrue": false,
+          "explanation": "Ele reformou a Constituição, criando assembleias provinciais, sem substituí-la."
+        },
+        {
+          "text": "A Constituição de 1824 vigorou, com reformas, até 1889.",
+          "isTrue": true,
+          "explanation": "Foi a Constituição mais duradoura do país, válida durante todo o Império."
+        }
+      ]
+    }
+  ]
+}

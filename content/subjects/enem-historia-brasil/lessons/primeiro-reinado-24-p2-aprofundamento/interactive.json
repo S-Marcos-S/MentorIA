@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual foi o resultado da Guerra da Cisplatina, encerrada em 1828?",
+      "options": [
+        "A anexação do Uruguai pelo Brasil",
+        "A independência do Uruguai, sem vencedor entre Brasil e Províncias Unidas",
+        "A vitória brasileira sobre a Argentina",
+        "A entrega da Cisplatina a Portugal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pela Convenção Preliminar de Paz de 1828, a Cisplatina tornou-se um país independente, o Uruguai."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Confederação do Equador",
+          "meaning": "revolta republicana e federalista no Nordeste, em 1824"
+        },
+        {
+          "term": "Frei Caneca",
+          "meaning": "liderança pernambucana fuzilada em janeiro de 1825"
+        },
+        {
+          "term": "Trinta e Três Orientais",
+          "meaning": "grupo de Lavalleja que proclamou a separação da Cisplatina"
+        },
+        {
+          "term": "D. Miguel",
+          "meaning": "irmão de D. Pedro I que usurpou o trono português em 1828"
+        },
+        {
+          "term": "Províncias Unidas",
+          "meaning": "atual Argentina, adversária do Brasil na Guerra da Cisplatina"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Confederação do Equador tinha como pauta central a abolição da escravidão.",
+          "isTrue": false,
+          "explanation": "O núcleo do movimento era liberal, republicano e federalista, contra a centralização imperial."
+        },
+        {
+          "text": "O Parlamento brasileiro só se reuniu pela primeira vez em 1826.",
+          "isTrue": true,
+          "explanation": "A primeira legislatura reuniu-se em 1826, dando tribuna permanente à oposição liberal."
+        },
+        {
+          "text": "A morte de D. João VI, em 1826, colocou D. Pedro I na sucessão do trono português.",
+          "isTrue": true,
+          "explanation": "Ele reinou brevemente como D. Pedro IV e abdicou em favor da filha, Maria da Glória."
+        },
+        {
+          "text": "O Banco do Brasil foi criado em 1829 para financiar a guerra no Sul.",
+          "isTrue": false,
+          "explanation": "O banco, criado no período joanino, entrou em liquidação em 1829, no auge da crise."
+        }
+      ]
+    }
+  ]
+}
