@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O petróleo se gera e se preserva em bacias sedimentares, onde a matéria orgânica foi soterrada.",
+      "id": "int-1",
+      "options": [
+        "escudos cristalinos antigos",
+        "bacias sedimentares",
+        "dobramentos modernos",
+        "plataformas vulcânicas"
+      ],
+      "prompt": "Os combustíveis fósseis são encontrados predominantemente em:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rica em matéria orgânica",
+          "term": "Rocha geradora"
+        },
+        {
+          "meaning": "porosa, armazena o óleo",
+          "term": "Rocha reservatório"
+        },
+        {
+          "meaning": "impermeável, impede a fuga",
+          "term": "Rocha selante"
+        },
+        {
+          "meaning": "estrutura que concentra o óleo",
+          "term": "Armadilha geológica"
+        },
+        {
+          "meaning": "reservatórios abaixo do sal",
+          "term": "Pré-sal"
+        }
+      ],
+      "prompt": "Combine cada termo com sua função no sistema petrolífero.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A matéria-prima dominante é de organismos microscópicos, como algas e plâncton.",
+          "isTrue": false,
+          "text": "O petróleo se formou principalmente de dinossauros soterrados."
+        },
+        {
+          "explanation": "O nome indica a posição dos reservatórios, abaixo da camada de sal.",
+          "isTrue": true,
+          "text": "Pré-sal é a posição dos reservatórios sob a camada de sal, não uma camada de óleo."
+        },
+        {
+          "explanation": "Na matriz energética comandam os fósseis; a hidrelétrica comanda a elétrica.",
+          "isTrue": false,
+          "text": "A matriz energética brasileira é comandada pelas hidrelétricas."
+        },
+        {
+          "explanation": "A formação leva milhões de anos, escala muito mais lenta que o consumo.",
+          "isTrue": true,
+          "text": "O petróleo é não renovável em escala humana, embora continue se formando na natureza."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

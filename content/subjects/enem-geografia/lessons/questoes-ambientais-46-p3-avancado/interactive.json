@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Licença Prévia avalia localização e viabilidade; depois vêm Instalação e Operação.",
+      "id": "int-1",
+      "options": [
+        "Licença de Operação",
+        "Licença Prévia",
+        "Licença de Instalação",
+        "Cadastro Ambiental Rural"
+      ],
+      "prompt": "Licença que aprova a localização e a viabilidade de um empreendimento, antes da construção:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "quem polui deve reparar o dano",
+          "term": "Poluidor-pagador"
+        },
+        {
+          "meaning": "estudo e relatório de impacto",
+          "term": "EIA/RIMA"
+        },
+        {
+          "meaning": "vegetação nativa na propriedade rural",
+          "term": "Reserva Legal"
+        },
+        {
+          "meaning": "distribuição desigual de danos",
+          "term": "Justiça ambiental"
+        },
+        {
+          "meaning": "define normas e padrões ambientais",
+          "term": "CONAMA"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele avalia impactos antes da obra, impõe condicionantes e prevê participação pública.",
+          "isTrue": false,
+          "text": "Licenciamento ambiental é apenas um carimbo burocrático sem função preventiva."
+        },
+        {
+          "explanation": "São de proteção integral, com uso muito restrito.",
+          "isTrue": false,
+          "text": "Parques nacionais são áreas de uso livre para qualquer atividade."
+        },
+        {
+          "explanation": "O conceito foca a distribuição desigual de impactos e de poder de decisão.",
+          "isTrue": true,
+          "text": "Justiça ambiental trata de quem sofre o dano e quem decide, não só do dano total."
+        },
+        {
+          "explanation": "Efetividade depende de fiscalização, orçamento e implementação.",
+          "isTrue": false,
+          "text": "Existir uma lei ambiental garante que o problema esteja resolvido."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

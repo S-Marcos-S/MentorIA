@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Recurso estratégico combina essencialidade, escassez relativa e oferta concentrada.",
+      "id": "int-1",
+      "options": [
+        "abundante em todo o planeta",
+        "essencial, escasso e concentrado",
+        "usado só em produtos de luxo",
+        "sempre renovável"
+      ],
+      "prompt": "O que torna um recurso natural estratégico para um país?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rota vulnerável do petróleo do Golfo Pérsico",
+          "term": "Estreito de Ormuz"
+        },
+        {
+          "meaning": "Bolívia, Argentina e Chile",
+          "term": "Triângulo do lítio"
+        },
+        {
+          "meaning": "água embutida nos produtos",
+          "term": "Água virtual"
+        },
+        {
+          "meaning": "rio acima, controla barragens",
+          "term": "Montante"
+        },
+        {
+          "meaning": "abundância sem desenvolvimento",
+          "term": "Maldição dos recursos"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Segurança alimentar inclui acesso econômico, uso e estabilidade.",
+          "isTrue": false,
+          "text": "Segurança alimentar depende apenas de produzir comida em grande quantidade."
+        },
+        {
+          "explanation": "Importar alimentos é importar a água usada na produção deles.",
+          "isTrue": true,
+          "text": "Países áridos podem economizar água importando alimentos."
+        },
+        {
+          "explanation": "A disputa se desloca para minerais críticos e tecnologia.",
+          "isTrue": false,
+          "text": "Energia renovável elimina as disputas geopolíticas por recursos."
+        },
+        {
+          "explanation": "Quem controla a oferta de recurso escasso ganha poder de barganha.",
+          "isTrue": true,
+          "text": "Dependência externa de recurso crítico gera vulnerabilidade."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

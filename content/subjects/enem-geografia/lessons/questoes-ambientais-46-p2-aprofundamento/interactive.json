@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Excesso de nutrientes multiplica algas e a decomposição consome o oxigênio: eutrofização.",
+      "id": "int-1",
+      "options": [
+        "assoreamento",
+        "eutrofização",
+        "inversão térmica",
+        "impermeabilização"
+      ],
+      "prompt": "Reservatório verde, com algas em excesso e peixes mortos por falta de oxigênio. O processo é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "líquido escuro da decomposição do lixo",
+          "term": "Chorume"
+        },
+        {
+          "meaning": "resíduo sem aproveitamento viável",
+          "term": "Rejeito"
+        },
+        {
+          "meaning": "centro urbano mais quente que o entorno",
+          "term": "Ilha de calor"
+        },
+        {
+          "meaning": "fabricante recolhe o produto usado",
+          "term": "Logística reversa"
+        },
+        {
+          "meaning": "poluentes presos perto do solo",
+          "term": "Inversão térmica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O lixão não tem controle; o aterro sanitário impermeabiliza a base e trata chorume e gases.",
+          "isTrue": false,
+          "text": "Lixão e aterro sanitário oferecem o mesmo nível de proteção ambiental."
+        },
+        {
+          "explanation": "Ela nasce do excesso de nitrogênio e fósforo vindos de esgoto e fertilizantes.",
+          "isTrue": false,
+          "text": "A eutrofização é causada pela falta de nutrientes na água."
+        },
+        {
+          "explanation": "Impermeabilização, ocupação de várzeas e lixo nas galerias agravam as enchentes.",
+          "isTrue": false,
+          "text": "Enchentes urbanas dependem só da quantidade de chuva."
+        },
+        {
+          "explanation": "Resíduo pode ser reaproveitado; rejeito é só o que vai para disposição final.",
+          "isTrue": false,
+          "text": "Resíduo e rejeito são sinônimos perfeitos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

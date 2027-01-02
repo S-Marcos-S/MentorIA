@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O Ártico é oceano cercado por Estados soberanos; a Antártida não tem soberania reconhecida.",
+      "id": "int-1",
+      "options": [
+        "o Ártico é um continente sem dono",
+        "o Ártico é cercado por Estados soberanos",
+        "a Antártida tem oito países donos",
+        "ambos proíbem qualquer navegação"
+      ],
+      "prompt": "O que diferencia juridicamente o Ártico da Antártida?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rota ártica ao longo da costa russa",
+          "term": "Rota do Nordeste"
+        },
+        {
+          "meaning": "degelo expõe novos fósseis",
+          "term": "Paradoxo do Ártico"
+        },
+        {
+          "meaning": "fronteira petrolífera da costa norte",
+          "term": "Margem Equatorial"
+        },
+        {
+          "meaning": "apropriação ilegal de terras públicas",
+          "term": "Grilagem"
+        },
+        {
+          "meaning": "regras contra produtos de floresta destruída",
+          "term": "Desmatamento importado"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Faltam portos, socorro, seguros e previsibilidade; a rota é sazonal.",
+          "isTrue": false,
+          "text": "Com o degelo, as rotas árticas já equivalem em uso ao canal de Suez."
+        },
+        {
+          "explanation": "A China investe em rotas e mineração sem ser Estado ártico.",
+          "isTrue": true,
+          "text": "Potências sem costa ártica disputam influência na região polar."
+        },
+        {
+          "explanation": "Sem tecnologia e governança, repete-se a maldição dos recursos.",
+          "isTrue": false,
+          "text": "Ter minerais críticos garante, por si só, desenvolvimento ao Brasil."
+        },
+        {
+          "explanation": "Cooperação sob regras nacionais é compatível com soberania.",
+          "isTrue": true,
+          "text": "Aceitar financiamento para preservar a Amazônia não significa ceder território."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

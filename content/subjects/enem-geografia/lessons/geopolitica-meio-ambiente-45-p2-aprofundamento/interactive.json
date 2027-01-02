@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Kyoto impunha metas só a desenvolvidos; Paris pede metas de todos.",
+      "id": "int-1",
+      "options": [
+        "Kyoto pedia metas de todos",
+        "Paris impõe multa a quem descumpre",
+        "Kyoto impunha metas só a desenvolvidos",
+        "Paris exclui países pobres"
+      ],
+      "prompt": "Qual é a diferença central entre Kyoto e o Acordo de Paris?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "primeira grande conferência ambiental da ONU",
+          "term": "Estocolmo 1972"
+        },
+        {
+          "meaning": "metas climáticas de cada país",
+          "term": "NDCs"
+        },
+        {
+          "meaning": "reduzir as causas do aquecimento",
+          "term": "Mitigação"
+        },
+        {
+          "meaning": "reduzir danos já em curso",
+          "term": "Adaptação"
+        },
+        {
+          "meaning": "compensação por impactos inevitáveis",
+          "term": "Perdas e danos"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Em Paris, todos apresentam metas, com expectativas e apoios diferentes.",
+          "isTrue": false,
+          "text": "Responsabilidades diferenciadas significam isenção total para países em desenvolvimento."
+        },
+        {
+          "explanation": "COP é a reunião anual das partes da Convenção do Clima.",
+          "isTrue": true,
+          "text": "As COPs são reuniões anuais dos países da Convenção do Clima."
+        },
+        {
+          "explanation": "É um objetivo político ancorado na ciência, ainda não garantido pelas metas atuais.",
+          "isTrue": false,
+          "text": "O limite de 1,5 grau já está garantido pelas metas atuais dos países."
+        },
+        {
+          "explanation": "Plantar e proteger florestas absorve carbono, atacando a causa do problema.",
+          "isTrue": true,
+          "text": "Proteger florestas para absorver carbono é medida de mitigação."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

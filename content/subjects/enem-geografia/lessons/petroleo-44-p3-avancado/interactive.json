@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "A transição é a substituição gradual dos fósseis por fontes renováveis e de baixo carbono.",
+      "id": "int-1",
+      "options": [
+        "o fim imediato de todo o petróleo",
+        "a troca de gasolina por diesel",
+        "a nacionalização das reservas mundiais",
+        "a substituição gradual dos fósseis por fontes de baixo carbono"
+      ],
+      "prompt": "Transição energética é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "poluição local, afeta a saúde próxima",
+          "term": "Material particulado"
+        },
+        {
+          "meaning": "efeito global e cumulativo",
+          "term": "Gás carbônico"
+        },
+        {
+          "meaning": "queima de gás associado nos campos",
+          "term": "Flaring"
+        },
+        {
+          "meaning": "investimento que pode perder valor",
+          "term": "Ativo encalhado"
+        },
+        {
+          "meaning": "eletrólise com energia renovável",
+          "term": "Hidrogênio verde"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O benefício climático depende de a eletricidade vir de fontes limpas.",
+          "isTrue": false,
+          "text": "Um carro elétrico tem emissão zero em qualquer matriz elétrica."
+        },
+        {
+          "explanation": "Alagamentos, sucata, ruído e mineração de insumos também são impactos.",
+          "isTrue": false,
+          "text": "Fontes renováveis não causam nenhum impacto ambiental."
+        },
+        {
+          "explanation": "O processo é gradual, com setores de difícil substituição.",
+          "isTrue": true,
+          "text": "A transição energética não significa o fim imediato do petróleo."
+        },
+        {
+          "explanation": "A matriz elétrica é renovável, mas os transportes ainda dependem de derivados.",
+          "isTrue": true,
+          "text": "Matriz elétrica limpa não significa matriz energética limpa no Brasil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

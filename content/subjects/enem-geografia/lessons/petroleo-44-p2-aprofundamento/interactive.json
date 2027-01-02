@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A OPEP reúne países exportadores que coordenam cotas de produção para influenciar os preços.",
+      "id": "int-1",
+      "options": [
+        "uma empresa multinacional de petróleo",
+        "um órgão da ONU para o meio ambiente",
+        "uma organização de países exportadores que coordena a produção",
+        "um acordo de livre comércio entre importadores"
+      ],
+      "prompt": "A OPEP é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "volume conhecido e extraível",
+          "term": "Reserva"
+        },
+        {
+          "meaning": "volume retirado por dia",
+          "term": "Produção"
+        },
+        {
+          "meaning": "limites combinados de oferta",
+          "term": "Cotas da OPEP"
+        },
+        {
+          "meaning": "gargalo do Golfo Pérsico",
+          "term": "Estreito de Ormuz"
+        },
+        {
+          "meaning": "compensação pela exploração",
+          "term": "Royalties"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O Brasil é grande produtor, mas não integra a organização.",
+          "isTrue": false,
+          "text": "O Brasil é membro da OPEP e segue suas cotas de produção."
+        },
+        {
+          "explanation": "O embargo e os cortes de produção quadruplicaram o preço do barril.",
+          "isTrue": true,
+          "text": "O choque de 1973 elevou fortemente o preço internacional do petróleo."
+        },
+        {
+          "explanation": "O país exporta cru, mas ainda importa derivados como diesel e gasolina.",
+          "isTrue": false,
+          "text": "Como exporta petróleo cru, o Brasil não importa nenhum derivado."
+        },
+        {
+          "explanation": "Guerras, embargos, câmbio e expectativas também movem os preços.",
+          "isTrue": true,
+          "text": "O preço do barril depende de fatores políticos, e não só da escassez natural."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

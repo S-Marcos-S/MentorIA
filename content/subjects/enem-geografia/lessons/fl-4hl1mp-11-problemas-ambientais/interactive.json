@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Corte raso é a remoção completa da vegetação para outro uso do solo, como a pastagem.",
+      "id": "int-1",
+      "options": [
+        "degradação florestal",
+        "desmatamento por corte raso",
+        "queimada controlada",
+        "assoreamento de rio"
+      ],
+      "prompt": "Remoção completa da vegetação nativa para formar pastagem. Isso é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ação humana sobre o ambiente",
+          "term": "Ação antrópica"
+        },
+        {
+          "meaning": "falsificação de títulos de terra",
+          "term": "Grilagem"
+        },
+        {
+          "meaning": "fronteira de grãos no Cerrado",
+          "term": "Matopiba"
+        },
+        {
+          "meaning": "sedimentos enchendo o leito do rio",
+          "term": "Assoreamento"
+        },
+        {
+          "meaning": "alertas rápidos por satélite",
+          "term": "DETER"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É possível desmatar sem fogo e queimar pasto já aberto; são processos ligados, mas distintos.",
+          "isTrue": false,
+          "text": "Queimada e desmatamento são exatamente a mesma coisa."
+        },
+        {
+          "explanation": "Incêndios naturais são raros na floresta úmida; a ignição é predominantemente humana.",
+          "isTrue": true,
+          "text": "Na Amazônia úmida, o fogo quase sempre começa por ação humana."
+        },
+        {
+          "explanation": "Fogo frequente e fora de época degrada o Cerrado e suas nascentes.",
+          "isTrue": false,
+          "text": "O Cerrado pode queimar com qualquer frequência sem sofrer dano."
+        },
+        {
+          "explanation": "Rodovias facilitam escoamento e ocupação, atraindo pecuária, madeira e grilagem.",
+          "isTrue": true,
+          "text": "Estradas podem impulsionar o desmatamento ao valorizar as terras ao redor."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
