@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A divisão consolidou-se com a vitória comunista e a retirada nacionalista para a ilha.",
+      "id": "int-1",
+      "options": [
+        "a cessão de Taiwan ao Japão",
+        "a devolução de Hong Kong",
+        "a guerra civil chinesa encerrada em 1949",
+        "a criação da ASEAN"
+      ],
+      "prompt": "A divisão entre China continental e Taiwan remonta a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reivindicação chinesa no Mar do Sul",
+          "term": "Linha dos nove traços"
+        },
+        {
+          "meaning": "faixa vigiada entre as Coreias",
+          "term": "Zona desmilitarizada"
+        },
+        {
+          "meaning": "separa áreas da Caxemira administradas",
+          "term": "Linha de Controle"
+        },
+        {
+          "meaning": "direitos de exploração até 200 milhas",
+          "term": "Zona econômica exclusiva"
+        },
+        {
+          "meaning": "suspendeu a Guerra da Coreia em 1953",
+          "term": "Armistício"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O tribunal tratou de direitos marítimos, não da soberania de cada ilha.",
+          "isTrue": false,
+          "text": "A decisão de Haia de 2016 entregou as ilhas disputadas às Filipinas."
+        },
+        {
+          "explanation": "A China rejeitou a decisão e não participou do processo.",
+          "isTrue": true,
+          "text": "Pequim rejeitou a decisão arbitral de 2016."
+        },
+        {
+          "explanation": "O discurso recente trata o Sul como Estado hostil separado.",
+          "isTrue": false,
+          "text": "A Coreia do Norte defende hoje a reunificação negociada imediata."
+        },
+        {
+          "explanation": "Índia, Paquistão e China controlam porções da região.",
+          "isTrue": true,
+          "text": "Três países com armas nucleares fazem fronteira na Caxemira."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

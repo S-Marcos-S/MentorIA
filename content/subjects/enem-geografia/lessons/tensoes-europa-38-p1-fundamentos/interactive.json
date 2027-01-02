@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A garantia do artigo 5º era vista como proteção diante da memória da tutela soviética.",
+      "id": "int-1",
+      "options": [
+        "Acesso ao mercado comum europeu",
+        "Proteção contra um eventual retorno do domínio russo",
+        "Moeda única e livre circulação",
+        "Neutralidade militar permanente"
+      ],
+      "prompt": "O que os países do leste europeu buscavam ao aderir à OTAN nos anos 1990 e 2000?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "defesa de um lado lida como ameaça pelo outro",
+          "term": "Dilema de segurança"
+        },
+        {
+          "meaning": "veto de uma potência sobre alianças dos vizinhos",
+          "term": "Esfera de influência"
+        },
+        {
+          "meaning": "ataque a um membro é ataque a todos",
+          "term": "Artigo 5º"
+        },
+        {
+          "meaning": "escolha livre das próprias alianças",
+          "term": "Soberania"
+        },
+        {
+          "meaning": "gás ligando Europa e Rússia com pressão mútua",
+          "term": "Interdependência energética"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A UE é bloco político-econômico de 27 países; a OTAN, aliança militar de 32.",
+          "isTrue": false,
+          "text": "União Europeia e OTAN são a mesma organização."
+        },
+        {
+          "explanation": "Bucareste prometeu adesão futura sem data; a Ucrânia não é membro.",
+          "isTrue": false,
+          "text": "A Ucrânia integrou a OTAN em 2008."
+        },
+        {
+          "explanation": "Os bálticos aderiram à OTAN e à UE em 2004.",
+          "isTrue": true,
+          "text": "Estônia, Letônia e Lituânia foram repúblicas soviéticas e hoje estão na OTAN."
+        },
+        {
+          "explanation": "Disputas Rússia-Ucrânia interromperam o trânsito em pleno inverno.",
+          "isTrue": true,
+          "text": "O gás russo já foi cortado em disputas que afetaram a Europa em 2006 e 2009."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

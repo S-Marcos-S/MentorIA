@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Ambos apoiam rearmamento; divergem sobre o pilar da defesa europeia.",
+      "id": "int-1",
+      "options": [
+        "Se a Rússia é uma ameaça",
+        "Quem deve garantir a defesa europeia",
+        "Se a UE deve existir",
+        "Se refugiados têm direitos"
+      ],
+      "prompt": "Qual é o ponto de divergência entre autonomia estratégica e vínculo atlântico?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "custo do ataque maior que o ganho",
+          "term": "Dissuasão"
+        },
+        {
+          "meaning": "pressão abaixo da guerra aberta",
+          "term": "Guerra híbrida"
+        },
+        {
+          "meaning": "entrada de novos membros na UE",
+          "term": "Alargamento"
+        },
+        {
+          "meaning": "livre circulação europeia",
+          "term": "Espaço Schengen"
+        },
+        {
+          "meaning": "combates parados sem acordo final",
+          "term": "Cessar-fogo congelado"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Há coordenação e compras conjuntas, mas as forças são nacionais e a defesa coletiva é da OTAN.",
+          "isTrue": false,
+          "text": "A União Europeia possui um exército único."
+        },
+        {
+          "explanation": "Dados da OTAN mostram a meta atingida ou superada pela maioria.",
+          "isTrue": true,
+          "text": "A maioria dos aliados europeus alcançou a meta de 2% do PIB em defesa."
+        },
+        {
+          "explanation": "É um enclave entre Polônia e Lituânia, no mar Báltico.",
+          "isTrue": false,
+          "text": "Kaliningrado é território contínuo com o restante da Rússia."
+        },
+        {
+          "explanation": "São hipóteses de analistas, não desfechos certos.",
+          "isTrue": false,
+          "text": "Cenários de cessar-fogo congelado são previsões garantidas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

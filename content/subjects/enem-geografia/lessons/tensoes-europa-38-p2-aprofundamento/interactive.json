@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Anexação da Crimeia e guerra no Donbas abriram o conflito oito anos antes.",
+      "id": "int-1",
+      "options": [
+        "Porque a OTAN invadiu a Rússia em 2014",
+        "Porque Crimeia e Donbas já estavam em conflito desde 2014",
+        "Porque a Ucrânia aderiu à UE em 2014",
+        "Porque as sanções começaram em 1991"
+      ],
+      "prompt": "Por que se afirma que a guerra não começou em 2022?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sanções financeiras contra a Rússia",
+          "term": "Reservas congeladas"
+        },
+        {
+          "meaning": "apoio militar à Ucrânia",
+          "term": "Envio de munições"
+        },
+        {
+          "meaning": "ruptura da dependência do gás russo",
+          "term": "Compra de GNL"
+        },
+        {
+          "meaning": "limitar receita de exportação de Moscou",
+          "term": "Teto ao petróleo russo"
+        },
+        {
+          "meaning": "acolhimento de refugiados ucranianos na UE",
+          "term": "Proteção temporária"
+        }
+      ],
+      "prompt": "Combine cada medida com sua frente da resposta ocidental.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Países membros enviam armas, mas a aliança não está em combate e a Ucrânia não é membro.",
+          "isTrue": false,
+          "text": "A OTAN combate diretamente a Rússia na Ucrânia."
+        },
+        {
+          "explanation": "Moscou redirecionou vendas para China, Índia e outros compradores.",
+          "isTrue": false,
+          "text": "A Rússia parou de vender energia após as sanções."
+        },
+        {
+          "explanation": "Finlândia em 2023 e Suécia em 2024, após décadas fora de alianças.",
+          "isTrue": true,
+          "text": "Finlândia e Suécia aderiram à OTAN depois da invasão de 2022."
+        },
+        {
+          "explanation": "Grãos e óleo de girassol do mar Negro ficaram retidos, pressionando preços.",
+          "isTrue": true,
+          "text": "O bloqueio de portos ucranianos afetou preços mundiais de alimentos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

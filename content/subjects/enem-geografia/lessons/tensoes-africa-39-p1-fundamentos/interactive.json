@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os conflitos nascem da combinação de herança colonial, Estado frágil, recursos disputados e atores externos.",
+      "id": "int-1",
+      "options": [
+        "apenas o ódio étnico ancestral",
+        "a combinação de herança colonial, fragilidade estatal, recursos e potências externas",
+        "somente a falta de recursos naturais",
+        "exclusivamente guerras entre exércitos vizinhos"
+      ],
+      "prompt": "O que melhor explica as tensões geopolíticas africanas atuais?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fronteiras desenhadas sem ouvir os povos",
+          "term": "Partilha colonial"
+        },
+        {
+          "meaning": "governo ausente no interior do país",
+          "term": "Fragilidade estatal"
+        },
+        {
+          "meaning": "riqueza mineral que financia conflito",
+          "term": "Maldição dos recursos"
+        },
+        {
+          "meaning": "faixa semiárida ao sul do Saara",
+          "term": "Sahel"
+        },
+        {
+          "meaning": "disputa por minérios, bases e influência",
+          "term": "Interferência externa"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "São 54 países e regiões muito distintas entre si.",
+          "isTrue": false,
+          "text": "A África é um bloco único e homogêneo."
+        },
+        {
+          "explanation": "Predominam guerras civis, insurgências e milícias.",
+          "isTrue": true,
+          "text": "A maioria dos conflitos africanos atuais ocorre dentro dos países."
+        },
+        {
+          "explanation": "Sem instituições fortes, a riqueza pode financiar corrupção e guerra.",
+          "isTrue": false,
+          "text": "Ter muitos minérios garante desenvolvimento automático."
+        },
+        {
+          "explanation": "A seca pressiona pastores e agricultores que disputam terra e água.",
+          "isTrue": true,
+          "text": "O clima influencia conflitos no Sahel."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

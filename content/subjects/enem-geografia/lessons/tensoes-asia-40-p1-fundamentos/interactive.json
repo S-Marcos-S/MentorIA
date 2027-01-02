@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os focos combinam soberania, território, rotas marítimas e alianças.",
+      "id": "int-1",
+      "options": [
+        "um único conflito religioso",
+        "disputas distintas ligadas por soberania, rotas e alianças",
+        "apenas rivalidades esportivas",
+        "somente disputas comerciais menores"
+      ],
+      "prompt": "Como devem ser entendidas as tensões atuais na Ásia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "direito de governar o próprio território",
+          "term": "Soberania"
+        },
+        {
+          "meaning": "situação vigente mantida pelo custo da guerra",
+          "term": "Status quo"
+        },
+        {
+          "meaning": "desencorajar ataques pela ameaça de resposta",
+          "term": "Dissuasão"
+        },
+        {
+          "meaning": "pressão abaixo do limiar de guerra aberta",
+          "term": "Zona cinzenta"
+        },
+        {
+          "meaning": "suspende combates sem resolver as causas",
+          "term": "Armistício"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve armistício em 1953, sem tratado de paz posterior.",
+          "isTrue": false,
+          "text": "A Guerra da Coreia terminou com um tratado de paz em 1953."
+        },
+        {
+          "explanation": "Poucos Estados mantêm relações formais com a ilha.",
+          "isTrue": false,
+          "text": "A maioria dos países reconhece Taiwan como país independente."
+        },
+        {
+          "explanation": "Território, rios, nacionalismo e segurança também pesam na disputa.",
+          "isTrue": false,
+          "text": "A disputa da Caxemira é apenas religiosa."
+        },
+        {
+          "explanation": "O custo econômico contém, mas não elimina disputas de soberania.",
+          "isTrue": true,
+          "text": "A interdependência comercial eleva o custo da guerra sem eliminar seu risco."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

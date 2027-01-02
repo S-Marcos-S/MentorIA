@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Exército e paramilitares governavam juntos após 2021 e romperam disputando o comando do país.",
+      "id": "int-1",
+      "options": [
+        "Sudão e Sudão do Sul pelo petróleo",
+        "grupos jihadistas contra a União Africana",
+        "exército de Burhan contra Forças de Apoio Rápido de Hemedti",
+        "França contra as juntas do Sahel"
+      ],
+      "prompt": "A guerra do Sudão, desde 2023, opõe principalmente:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "grupo jihadista ligado à Al-Qaeda no Sahel",
+          "term": "JNIM"
+        },
+        {
+          "meaning": "bloco de Mali, Burkina Faso e Níger",
+          "term": "Aliança do Sahel"
+        },
+        {
+          "meaning": "rebeldes que tomaram Goma e Bukavu",
+          "term": "M23"
+        },
+        {
+          "meaning": "insurgência jihadista da Somália",
+          "term": "Al-Shabaab"
+        },
+        {
+          "meaning": "paramilitares sudaneses de Hemedti",
+          "term": "Forças de Apoio Rápido"
+        }
+      ],
+      "prompt": "Combine cada ator com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A Rússia substituiu a França como parceira das juntas.",
+          "isTrue": false,
+          "text": "Com a saída da França, acabou a presença externa no Sahel."
+        },
+        {
+          "explanation": "Milhões fugiram para países vizinhos como Chade e Egito.",
+          "isTrue": true,
+          "text": "A guerra do Sudão gerou uma das maiores crises de deslocamento do mundo."
+        },
+        {
+          "explanation": "O M23 atua no leste do Congo, nos Kivus.",
+          "isTrue": false,
+          "text": "O M23 é um grupo armado do norte da Nigéria."
+        },
+        {
+          "explanation": "Ele controla áreas rurais e cobra impostos da população.",
+          "isTrue": true,
+          "text": "O Al-Shabaab funciona como autoridade paralela em partes da Somália."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

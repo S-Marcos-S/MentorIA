@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Ela suspende juntas e autoriza missões, embora dependa de tropas e financiamento externos.",
+      "id": "int-1",
+      "options": [
+        "reagir a golpes e crimes graves, com poder limitado",
+        "governar diretamente os 55 países",
+        "manter exército continental permanente",
+        "impedir todo comércio externo"
+      ],
+      "prompt": "O princípio da não indiferença permite à União Africana:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "plano continental de integração e paz",
+          "term": "Agenda 2063"
+        },
+        {
+          "meaning": "ferrovia de minérios até porto angolano",
+          "term": "Corredor do Lobito"
+        },
+        {
+          "meaning": "negociar boas condições com potências",
+          "term": "Barganha"
+        },
+        {
+          "meaning": "refinar minério no próprio país",
+          "term": "Processamento local"
+        },
+        {
+          "meaning": "assento permanente conquistado em 2023",
+          "term": "G20"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela depende de tropas e financiamento dos membros e parceiros.",
+          "isTrue": false,
+          "text": "A União Africana possui exército próprio e orçamento ilimitado."
+        },
+        {
+          "explanation": "O acordo de 2018 busca ampliar trocas entre africanos.",
+          "isTrue": true,
+          "text": "O livre-comércio continental pretende elevar o comércio intra-africano."
+        },
+        {
+          "explanation": "Sem processamento e instituições, exporta-se minério bruto.",
+          "isTrue": false,
+          "text": "Ter lítio ou cobalto garante poder e riqueza automaticamente."
+        },
+        {
+          "explanation": "Concorrência entre parceiros pode melhorar preços e exigências.",
+          "isTrue": true,
+          "text": "Governos africanos podem usar a disputa entre potências a seu favor."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

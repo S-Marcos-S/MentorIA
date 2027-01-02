@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A concentração está nos chips mais avançados, fabricados sobretudo em Taiwan.",
+      "id": "int-1",
+      "options": [
+        "a fabricação dos chips mais avançados",
+        "a exportação mundial de petróleo",
+        "o controle do estreito de Malaca",
+        "as maiores reservas de ferro do planeta"
+      ],
+      "prompt": "Taiwan é central na economia mundial por concentrar:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "passagem vital para o petróleo asiático",
+          "term": "Estreito de Malaca"
+        },
+        {
+          "meaning": "competição por semicondutores",
+          "term": "Guerra dos chips"
+        },
+        {
+          "meaning": "diversificar fornecedores",
+          "term": "Redução de riscos"
+        },
+        {
+          "meaning": "possibilidade estudada, não previsão",
+          "term": "Cenário"
+        },
+        {
+          "meaning": "regras negociadas entre muitos países",
+          "term": "Multilateralismo"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A concentração está nos mais avançados; tipos simples são feitos em vários países.",
+          "isTrue": false,
+          "text": "Taiwan fabrica todos os chips do mundo."
+        },
+        {
+          "explanation": "Cenários servem para planejar respostas diante de possibilidades.",
+          "isTrue": false,
+          "text": "Um cenário de bloqueio significa que ele certamente ocorrerá."
+        },
+        {
+          "explanation": "Os dois seguem entre os maiores parceiros comerciais um do outro.",
+          "isTrue": true,
+          "text": "Estados Unidos e China mantêm comércio intenso apesar da rivalidade."
+        },
+        {
+          "explanation": "A diplomacia brasileira reconhece o governo de Pequim.",
+          "isTrue": false,
+          "text": "O Brasil reconhece Taiwan como país independente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
