@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O Brasil fica no interior da Placa Sul-Americana, longe das bordas convergentes ativas.",
+      "id": "int-1",
+      "options": [
+        "fica sobre uma borda convergente ativa",
+        "fica no interior estável da Placa Sul-Americana",
+        "é atravessado por uma cordilheira jovem",
+        "sofre vulcanismo ativo contínuo"
+      ],
+      "prompt": "O Brasil não possui dobramentos modernos porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "escudo ao norte da planície amazônica",
+          "term": "Escudo das Guianas"
+        },
+        {
+          "meaning": "grande bacia interior com carvão e basaltos",
+          "term": "Bacia do Paraná"
+        },
+        {
+          "meaning": "cinturão pré-cambriano do Nordeste",
+          "term": "Província Borborema"
+        },
+        {
+          "meaning": "colisões neoproterozoicas que soldaram blocos",
+          "term": "Ciclo Brasiliano"
+        },
+        {
+          "meaning": "bacia de margem com reservatórios do pré-sal",
+          "term": "Bacia de Santos"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Bacias recobrem cerca de 64 por cento; escudos, cerca de 36 por cento.",
+          "isTrue": false,
+          "text": "Escudos cristalinos ocupam a maior parte do território brasileiro."
+        },
+        {
+          "explanation": "Há cinturões dobrados pré-cambrianos desgastados, como os ligados à Mantiqueira.",
+          "isTrue": true,
+          "text": "O Brasil possui dobramentos antigos, embora não tenha modernos."
+        },
+        {
+          "explanation": "Serra do Mar é serra antiga e desgastada, não cordilheira jovem ativa.",
+          "isTrue": false,
+          "text": "A Serra do Mar é um dobramento moderno equivalente aos Andes."
+        },
+        {
+          "explanation": "Pré-sal está em reservatórios sedimentares sob camada de sal.",
+          "isTrue": true,
+          "text": "O pré-sal fica em bacias sedimentares da margem atlântica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

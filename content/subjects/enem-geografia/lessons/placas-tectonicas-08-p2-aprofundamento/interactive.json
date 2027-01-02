@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Fossa, cordilheira e vulcões alinhados marcam subducção de placa oceânica sob continental.",
+      "id": "int-1",
+      "options": [
+        "convergente, com subducção da placa oceânica",
+        "divergente, com abertura de rifte continental",
+        "transformante, com deslizamento lateral puro",
+        "divergente, com formação de dorsal oceânica"
+      ],
+      "prompt": "Uma costa com fossa oceânica, cordilheira jovem e vulcões alinhados indica limite:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "placa densa mergulha sob outra",
+          "term": "Subducção"
+        },
+        {
+          "meaning": "cadeia submarina de crosta nova",
+          "term": "Dorsal"
+        },
+        {
+          "meaning": "vale de continente se partindo",
+          "term": "Rifte"
+        },
+        {
+          "meaning": "deslizamento lateral entre blocos",
+          "term": "Transformante"
+        },
+        {
+          "meaning": "formação de cordilheiras por compressão",
+          "term": "Orogênese"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Na colisão continental falta subducção geradora de magma, e o vulcanismo é escasso.",
+          "isTrue": false,
+          "text": "O Himalaia é uma cordilheira de vulcões ativos formados por subducção."
+        },
+        {
+          "explanation": "A crosta oceânica, mais densa, é a que mergulha na convergência com continente.",
+          "isTrue": true,
+          "text": "Na convergência oceânica e continental, quem subduz é a placa oceânica."
+        },
+        {
+          "explanation": "Dorsais marcam afastamento e nascimento de crosta, não colisão.",
+          "isTrue": false,
+          "text": "A dorsal meso-oceânica resulta do choque entre duas placas."
+        },
+        {
+          "explanation": "O deslizamento lateral acumula tensão e libera terremotos rasos.",
+          "isTrue": true,
+          "text": "A falha de San Andreas gera terremotos sem criar crosta nova."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Carvão mineral é a marca das florestas pantanosas do Carbonífero, no Paleozoico.",
+      "id": "int-1",
+      "options": [
+        "Pré-Cambriano",
+        "Mesozoico",
+        "Paleozoico",
+        "Cenozoico"
+      ],
+      "prompt": "Uma camada de carvão com fósseis de plantas primitivas aponta, em geral, para qual era?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "escudos cristalinos e primeira vida",
+          "term": "Pré-Cambriano"
+        },
+        {
+          "meaning": "Pangeia e carvão mineral",
+          "term": "Paleozoico"
+        },
+        {
+          "meaning": "dinossauros e abertura do Atlântico",
+          "term": "Mesozoico"
+        },
+        {
+          "meaning": "mamíferos e dobramentos modernos",
+          "term": "Cenozoico"
+        },
+        {
+          "meaning": "supercontinente do fim do Paleozoico",
+          "term": "Pangeia"
+        }
+      ],
+      "prompt": "Combine cada era com seu evento marcante.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Entre a extinção dos dinossauros e nossa espécie há mais de 65 milhões de anos.",
+          "isTrue": false,
+          "text": "O ser humano conviveu com os dinossauros."
+        },
+        {
+          "explanation": "Ele ocupa cerca de 88% dos 4,54 bilhões de anos da Terra.",
+          "isTrue": true,
+          "text": "O Pré-Cambriano é, de longe, o intervalo mais longo da escala."
+        },
+        {
+          "explanation": "Petróleo vem de microrganismos soterrados em bacias sedimentares.",
+          "isTrue": false,
+          "text": "O petróleo se formou a partir de dinossauros mortos."
+        },
+        {
+          "explanation": "São dobramentos modernos, cenozoicos e ainda em elevação.",
+          "isTrue": true,
+          "text": "Os Andes são montanhas jovens na escala geológica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

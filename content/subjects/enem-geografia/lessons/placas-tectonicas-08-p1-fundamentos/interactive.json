@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O Brasil fica no interior da placa Sul-Americana, longe dos limites ativos, o que explica a baixa sismicidade.",
+      "id": "int-1",
+      "options": [
+        "está no interior da placa Sul-Americana, longe dos limites ativos",
+        "está sobre um limite convergente muito ativo",
+        "não pertence a nenhuma placa tectônica",
+        "fica sobre uma dorsal meso-oceânica"
+      ],
+      "prompt": "O Brasil tem poucos terremotos fortes e nenhum vulcão ativo porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "supercontinente proposto por Wegener",
+          "term": "Pangeia"
+        },
+        {
+          "meaning": "camada rígida externa da Terra",
+          "term": "Litosfera"
+        },
+        {
+          "meaning": "manto quente que flui devagar",
+          "term": "Astenosfera"
+        },
+        {
+          "meaning": "placas se aproximam e colidem",
+          "term": "Convergente"
+        },
+        {
+          "meaning": "placas se afastam, nasce crosta",
+          "term": "Divergente"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Quem se move é a placa inteira de litosfera, incluindo o fundo oceânico.",
+          "isTrue": false,
+          "text": "Os continentes flutuam sobre o oceano como barcos à deriva."
+        },
+        {
+          "explanation": "Wegener reuniu evidências, mas não explicou a força do movimento.",
+          "isTrue": true,
+          "text": "Wegener não conseguiu explicar o motor da deriva continental."
+        },
+        {
+          "explanation": "A placa Sul-Americana se estende até a dorsal no meio do Atlântico.",
+          "isTrue": true,
+          "text": "O limite de uma placa pode ficar no meio do oceano, longe da costa."
+        },
+        {
+          "explanation": "As placas se movem poucos centímetros por ano.",
+          "isTrue": false,
+          "text": "As placas tectônicas se deslocam vários metros por ano."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

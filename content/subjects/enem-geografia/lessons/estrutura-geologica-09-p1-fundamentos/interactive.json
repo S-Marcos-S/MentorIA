@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Granitos e gnaisses pré-cambrianos, relevo desgastado e metais indicam escudo cristalino.",
+      "id": "int-1",
+      "options": [
+        "escudo cristalino antigo e estável",
+        "bacia sedimentar com camadas recentes",
+        "dobramento moderno em borda de placa",
+        "planície de inundação atual"
+      ],
+      "prompt": "Um terreno de granitos e gnaisses pré-cambrianos, com planaltos desgastados e jazidas de ferro, corresponde a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "terreno antigo e estável de rochas cristalinas",
+          "term": "Escudo cristalino"
+        },
+        {
+          "meaning": "depressão preenchida por camadas de sedimentos",
+          "term": "Bacia sedimentar"
+        },
+        {
+          "meaning": "cadeia montanhosa jovem de borda de placa",
+          "term": "Dobramento moderno"
+        },
+        {
+          "meaning": "porção antiga e estável da crosta continental",
+          "term": "Cráton"
+        },
+        {
+          "meaning": "cinturão dobrado pré-cambriano já desgastado",
+          "term": "Dobramento antigo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Escudos são antigos, rígidos e estáveis, com relevo desgastado.",
+          "isTrue": false,
+          "text": "Escudos cristalinos são montanhas jovens e instáveis."
+        },
+        {
+          "explanation": "Camadas sedimentares preservam fósseis e matéria orgânica soterrada.",
+          "isTrue": true,
+          "text": "Fósseis e combustíveis fósseis se associam a bacias sedimentares."
+        },
+        {
+          "explanation": "Dobramentos modernos ficam em bordas convergentes ativas de placas.",
+          "isTrue": true,
+          "text": "Andes e Himalaia são dobramentos modernos."
+        },
+        {
+          "explanation": "Planalto descreve a superfície; escudo e bacia descrevem o substrato.",
+          "isTrue": false,
+          "text": "Todo planalto está sobre escudo cristalino."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Sem geradora, reservatório, selo e armadilha, não se forma jazida de petróleo.",
+      "id": "int-1",
+      "options": [
+        "toda bacia sedimentar produz petróleo",
+        "granito pré-cambriano gera petróleo em volume",
+        "geradora, reservatório, selo e armadilha precisam coexistir",
+        "sal impede qualquer acumulação de óleo"
+      ],
+      "prompt": "Sobre jazidas de petróleo em bacias sedimentares, é correto afirmar que:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rocha rica em matéria orgânica que gera óleo e gás",
+          "term": "Rocha geradora"
+        },
+        {
+          "meaning": "rocha porosa que armazena petróleo e gás",
+          "term": "Rocha reservatório"
+        },
+        {
+          "meaning": "camada pouco permeável que impede a fuga de fluidos",
+          "term": "Rocha selante"
+        },
+        {
+          "meaning": "rebaixamento lento da superfície do terreno",
+          "term": "Subsidência"
+        },
+        {
+          "meaning": "província de ferro na borda do Cráton do São Francisco",
+          "term": "Quadrilátero Ferrífero"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Abalos fracos em falhas antigas e outros riscos continuam existindo.",
+          "isTrue": false,
+          "text": "Estabilidade tectônica elimina todo risco geológico no Brasil."
+        },
+        {
+          "explanation": "Guarani e Alter do Chão dependem de sedimentos porosos.",
+          "isTrue": true,
+          "text": "Grandes aquíferos porosos se associam a bacias sedimentares."
+        },
+        {
+          "explanation": "Nos escudos, a água subterrânea depende sobretudo de fraturas.",
+          "isTrue": false,
+          "text": "Escudos cristalinos guardam os maiores aquíferos porosos do país."
+        },
+        {
+          "explanation": "Encosta, rocha alterada, chuva e ocupação se combinam no deslizamento.",
+          "isTrue": true,
+          "text": "Deslizamentos resultam de vários fatores combinados, não só da chuva."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

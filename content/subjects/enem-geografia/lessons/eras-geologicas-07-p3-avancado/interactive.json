@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Ondas S só viajam em sólidos; o sumiço delas prova o núcleo externo líquido.",
+      "id": "int-1",
+      "options": [
+        "o núcleo externo é líquido",
+        "o manto é gasoso",
+        "a crosta é metálica",
+        "o núcleo interno é oco"
+      ],
+      "prompt": "Se as ondas S desaparecem ao atingir certa profundidade, conclui-se que ali começa uma camada:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fronteira entre crosta e manto",
+          "term": "Moho"
+        },
+        {
+          "meaning": "fronteira entre manto e núcleo",
+          "term": "Gutenberg"
+        },
+        {
+          "meaning": "fronteira entre os núcleos externo e interno",
+          "term": "Lehmann"
+        },
+        {
+          "meaning": "camadas de baixo são mais antigas",
+          "term": "Superposição"
+        },
+        {
+          "meaning": "tempo para metade dos átomos se desintegrar",
+          "term": "Meia-vida"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Seu alcance termina em dezenas de milhares de anos.",
+          "isTrue": false,
+          "text": "O carbono-14 data bem ossos de dinossauros de milhões de anos."
+        },
+        {
+          "explanation": "Fósseis se preservam sobretudo em rochas sedimentares.",
+          "isTrue": true,
+          "text": "Fósseis são raros em rochas magmáticas."
+        },
+        {
+          "explanation": "Elas desaparecem porque o núcleo externo é líquido.",
+          "isTrue": false,
+          "text": "As ondas S atravessam o núcleo externo sem dificuldade."
+        },
+        {
+          "explanation": "Camadas vulcânicas acima e abaixo delimitam a idade do fóssil.",
+          "isTrue": true,
+          "text": "Datam-se camadas vulcânicas vizinhas para delimitar a idade de um fóssil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

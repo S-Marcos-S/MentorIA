@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Nos Andes a placa oceânica de Nazca mergulha sob a Sul-Americana, com fossa, cordilheira e vulcões.",
+      "id": "int-1",
+      "options": [
+        "subducção da placa de Nazca sob a Sul-Americana",
+        "colisão entre dois continentes sem vulcanismo",
+        "afastamento com abertura de um rifte",
+        "deslizamento lateral ao longo de uma falha"
+      ],
+      "prompt": "A cordilheira dos Andes resulta, principalmente, da:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "placa oceânica que gera os Andes",
+          "term": "Nazca"
+        },
+        {
+          "meaning": "arquipélago de arco vulcânico",
+          "term": "Japão"
+        },
+        {
+          "meaning": "sismo de magnitude acima de oito",
+          "term": "Megaterremoto"
+        },
+        {
+          "meaning": "dano esperado conforme o preparo",
+          "term": "Vulnerabilidade"
+        },
+        {
+          "meaning": "aviso segundos antes do tremor forte",
+          "term": "Alerta precoce"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Andes têm subducção oceânica com vulcões; o Himalaia é colisão continental.",
+          "isTrue": false,
+          "text": "Andes e Himalaia se formaram pelo mesmo tipo de limite, com vulcanismo igual."
+        },
+        {
+          "explanation": "Normas, alerta e moradia influenciam o dano tanto quanto a energia do sismo.",
+          "isTrue": true,
+          "text": "Dois terremotos de mesma magnitude podem causar desastres muito diferentes."
+        },
+        {
+          "explanation": "O arquipélago é um arco de ilhas construído pelo magma da subducção.",
+          "isTrue": true,
+          "text": "As ilhas do Japão são produto do vulcanismo ligado à subducção."
+        },
+        {
+          "explanation": "A cordilheira levou dezenas de milhões de anos para se erguer.",
+          "isTrue": false,
+          "text": "Os Andes surgiram de um único terremoto gigantesco no passado recente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

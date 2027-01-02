@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Ferro líquido em movimento é o núcleo externo, gerador do campo magnético.",
+      "id": "int-1",
+      "options": [
+        "núcleo interno sólido",
+        "núcleo externo líquido",
+        "manto superior rígido",
+        "crosta oceânica basáltica"
+      ],
+      "prompt": "Uma camada de ferro e níquel líquidos em movimento, geradora do campo magnético, é o:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fina, sólida, continental ou oceânica",
+          "term": "Crosta"
+        },
+        {
+          "meaning": "espesso, silicatos de ferro e magnésio",
+          "term": "Manto"
+        },
+        {
+          "meaning": "ferro líquido que gera o campo magnético",
+          "term": "Núcleo externo"
+        },
+        {
+          "meaning": "esfera central sólida sob pressão extrema",
+          "term": "Núcleo interno"
+        },
+        {
+          "meaning": "casca rígida fragmentada em placas",
+          "term": "Litosfera"
+        }
+      ],
+      "prompt": "Combine cada camada com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O manto é majoritariamente sólido e se deforma lentamente; magma é fusão parcial localizada.",
+          "isTrue": false,
+          "text": "O manto é um oceano de lava líquida sob os continentes."
+        },
+        {
+          "explanation": "A litosfera reúne a crosta e o topo rígido do manto.",
+          "isTrue": true,
+          "text": "A litosfera inclui a crosta e parte superior do manto."
+        },
+        {
+          "explanation": "Ele é sólido porque a pressão extrema impede a fusão do metal.",
+          "isTrue": false,
+          "text": "O núcleo interno é líquido por ser o lugar mais quente do planeta."
+        },
+        {
+          "explanation": "O movimento do ferro líquido do núcleo externo gera o campo magnético.",
+          "isTrue": true,
+          "text": "O campo magnético nasce do movimento do núcleo externo líquido."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
