@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A vontade geral mira o interesse comum, não a soma de interesses privados.",
+      "id": "int-1",
+      "options": [
+        "A orientação do corpo político ao interesse comum",
+        "A soma dos interesses privados",
+        "A vontade do governante",
+        "A opinião de um grupo privilegiado"
+      ],
+      "prompt": "A vontade geral, em Rousseau, é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Homem natural",
+          "livre, igual e piedoso"
+        ],
+        [
+          "Propriedade",
+          "origem da desigualdade em Rousseau"
+        ],
+        [
+          "Vontade de todos",
+          "soma das vontades particulares"
+        ],
+        [
+          "Soberania popular",
+          "poder inalienável e indivisível do povo"
+        ],
+        [
+          "Liberdade civil",
+          "obedecer às leis que o povo se deu"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Rousseau propõe voltar ao estado de natureza.",
+          false,
+          "Ele busca um contrato legítimo dentro da sociedade."
+        ],
+        [
+          "Vontade geral e vontade de todos são a mesma coisa.",
+          false,
+          "Uma mira o bem comum; a outra soma interesses particulares."
+        ],
+        [
+          "Em Rousseau, o governo é agente do povo soberano.",
+          true,
+          "O soberano é o povo; o governo executa as leis."
+        ],
+        [
+          "Hobbes, Locke e Rousseau fundam o poder num acordo entre iguais.",
+          true,
+          "Esse é o ponto comum do contratualismo."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

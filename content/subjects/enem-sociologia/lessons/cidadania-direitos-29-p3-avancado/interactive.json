@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "Cidadania ativa combina voto, participação, organização coletiva e fiscalização.",
+      "id": "int-1",
+      "options": [
+        "Votar e aguardar as decisões dos governantes",
+        "Receber benefícios sem participar da vida pública",
+        "Evitar qualquer contato com instituições",
+        "Votar, participar de conselhos, organizar-se e fiscalizar"
+      ],
+      "prompt": "O que caracteriza a cidadania ativa?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Plebiscito",
+          "consulta à população antes da decisão"
+        ],
+        [
+          "Referendo",
+          "consulta à população depois da lei aprovada"
+        ],
+        [
+          "Iniciativa popular",
+          "projeto de lei apresentado com assinaturas do eleitorado"
+        ],
+        [
+          "Conselho gestor",
+          "instância com governo e sociedade acompanhando políticas"
+        ],
+        [
+          "Controle social",
+          "fiscalização da sociedade sobre o poder público"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Democracia se resume ao ato de votar nas eleições.",
+          false,
+          "Há conselhos, iniciativa popular, protestos pacíficos e fiscalização cotidiana."
+        ],
+        [
+          "Movimento social e partido político são a mesma coisa.",
+          false,
+          "O movimento luta por uma causa; o partido disputa eleições para ocupar o Estado."
+        ],
+        [
+          "Protesto pacífico é exercício de liberdades constitucionais.",
+          true,
+          "Expressão, reunião e associação são protegidas pelo artigo 5º."
+        ],
+        [
+          "Direitos foram, em geral, concessões espontâneas de governantes.",
+          false,
+          "Conquistas como voto feminino e SUS nasceram de mobilizações coletivas."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

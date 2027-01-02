@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A proposta socialista central é a propriedade social dos meios de produção, contra a concentração privada.",
+      "id": "int-1",
+      "options": [
+        "A concentração das fábricas nas mãos de poucos proprietários",
+        "O fim de qualquer organização econômica coletiva",
+        "A propriedade social dos meios de produção",
+        "A volta dos privilégios da nobreza e do clero"
+      ],
+      "prompt": "Qual é a proposta central do socialismo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Mais-valia",
+          "parte do valor produzido pelo trabalhador apropriada pelo capitalista"
+        ],
+        [
+          "Luta de classes",
+          "conflito entre burguesia e proletariado pela riqueza produzida"
+        ],
+        [
+          "Socialismo utópico",
+          "propostas de comunidades ideais, sem análise das leis do capitalismo"
+        ],
+        [
+          "Economia planificada",
+          "produção definida por planos do Estado, e não pelo mercado"
+        ],
+        [
+          "Ditadura do proletariado",
+          "fase de transição em que os trabalhadores controlam o Estado"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Para Marx, socialismo e comunismo são exatamente a mesma fase.",
+          false,
+          "O socialismo é a transição; o comunismo seria a sociedade sem classes e sem Estado."
+        ],
+        [
+          "A Revolução Russa de 1917 levou os bolcheviques ao poder.",
+          true,
+          "Lênin e os bolcheviques tomaram o poder em outubro de 1917."
+        ],
+        [
+          "Na economia planificada soviética, preços e produção eram definidos sobretudo pelo mercado.",
+          false,
+          "Eram definidos por planos estatais, como os planos quinquenais."
+        ],
+        [
+          "Social-democracia e socialismo soviético são modelos idênticos.",
+          false,
+          "A social-democracia mantém mercado e democracia parlamentar, com forte proteção social."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

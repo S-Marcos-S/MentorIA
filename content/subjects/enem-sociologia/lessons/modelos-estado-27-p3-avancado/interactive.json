@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O fascismo combina nacionalismo extremo, culto ao líder, partido único e repressão às oposições.",
+      "id": "int-1",
+      "options": [
+        "Nacionalismo extremo, culto ao líder e partido único",
+        "Propriedade social das fábricas e fim das classes",
+        "Poder do rei justificado pelo direito divino",
+        "Separação de poderes e eleições livres regulares"
+      ],
+      "prompt": "Qual conjunto de traços define o fascismo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Marcha sobre Roma",
+          "mobilização fascista de 1922 que levou Mussolini ao governo"
+        ],
+        [
+          "Corporativismo",
+          "organização de patrões e trabalhadores em corporações controladas pelo Estado"
+        ],
+        [
+          "Duce",
+          "título de Mussolini como chefe supremo do regime fascista"
+        ],
+        [
+          "Totalitarismo",
+          "pretensão de controlar todos os aspectos da vida social e política"
+        ],
+        [
+          "Camisas-negras",
+          "milícias paramilitares fascistas que atacavam opositores"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "O fascismo defendia a propriedade social dos meios de produção.",
+          false,
+          "Ele manteve a propriedade privada, subordinando-a aos objetivos do Estado e da nação."
+        ],
+        [
+          "Mussolini chegou ao governo após a Marcha sobre Roma, em 1922.",
+          true,
+          "O rei Vítor Emanuel III o convidou a formar o governo após a mobilização."
+        ],
+        [
+          "Fascismo e absolutismo são o mesmo regime com nomes diferentes.",
+          false,
+          "O absolutismo é monárquico e estamental; o fascismo é de massas, nacionalista e do século XX."
+        ],
+        [
+          "O regime fascista reprimia sindicatos independentes e partidos de oposição.",
+          true,
+          "A oposição foi proibida, censurada e perseguida pela polícia política."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

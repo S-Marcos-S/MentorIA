@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A Constituição de 1988 é chamada de Cidadã por reunir direitos civis, políticos e sociais.",
+      "id": "int-1",
+      "options": [
+        "A Constituição de 1824, do Império",
+        "A Constituição de 1937, do Estado Novo",
+        "A Constituição de 1988, da redemocratização",
+        "A Constituição de 1967, do regime militar"
+      ],
+      "prompt": "Qual Constituição brasileira é conhecida como Constituição Cidadã?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Artigo 5º",
+          "direitos individuais e coletivos"
+        ],
+        [
+          "Artigo 6º",
+          "direitos sociais como educação e saúde"
+        ],
+        [
+          "Artigo 14",
+          "voto direto, secreto e de igual valor"
+        ],
+        [
+          "Habeas corpus",
+          "garantia da liberdade de locomoção"
+        ],
+        [
+          "Cidadania regulada",
+          "direitos sociais amarrados ao emprego registrado"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Deveres fazem parte da cidadania, ao lado dos direitos.",
+          true,
+          "Cumprir leis, pagar impostos e respeitar o outro são deveres do cidadão."
+        ],
+        [
+          "Direitos humanos e direitos de cidadania são exatamente a mesma coisa.",
+          false,
+          "Direitos humanos são universais; os de cidadania ligam-se a uma comunidade política."
+        ],
+        [
+          "No Brasil, os direitos sociais trabalhistas vieram antes da plena consolidação civil e política.",
+          true,
+          "É a ordem peculiar descrita por José Murilo de Carvalho."
+        ],
+        [
+          "A liberdade de expressão protege também a prática de racismo.",
+          false,
+          "Racismo é crime inafiançável e imprescritível; nenhum direito é absoluto."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Vida, liberdade e propriedade são direitos naturais anteriores ao Estado.",
+      "id": "int-1",
+      "options": [
+        "São concedidos pelo rei",
+        "Nascem com o governo",
+        "Existem antes do Estado e devem ser protegidos por ele",
+        "Valem apenas para nobres"
+      ],
+      "prompt": "Para Locke, os direitos à vida, à liberdade e à propriedade:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Lei natural",
+          "ninguém deve prejudicar vida, liberdade ou bens alheios"
+        ],
+        [
+          "Propriedade",
+          "trabalho misturado à natureza"
+        ],
+        [
+          "Consentimento",
+          "aceitação de formar a comunidade política"
+        ],
+        [
+          "Governo limitado",
+          "poder exercido dentro das leis e da finalidade combinada"
+        ],
+        [
+          "Resistência",
+          "destituição do governo que se torna tirânico"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Em Locke, o estado de natureza é guerra de todos contra todos.",
+          false,
+          "Essa descrição é de Hobbes; em Locke há lei natural e direitos."
+        ],
+        [
+          "A propriedade, para Locke, é anterior ao Estado.",
+          true,
+          "Ela nasce do trabalho e o governo deve protegê-la."
+        ],
+        [
+          "O consentimento autoriza um poder absoluto em Locke.",
+          false,
+          "O governo é limitado pela finalidade de proteger direitos."
+        ],
+        [
+          "A tirania quebra a confiança e pode gerar resistência legítima.",
+          true,
+          "É o fundamento do direito de resistência lockeano."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

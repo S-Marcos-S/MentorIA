@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O Estado nasce de um acordo entre indivíduos livres, não de direito divino.",
+      "id": "int-1",
+      "options": [
+        "O direito divino dos reis",
+        "Um acordo entre indivíduos que autorizam um poder comum",
+        "A força natural dos mais fortes",
+        "A tradição religiosa"
+      ],
+      "prompt": "Para o contratualismo, o poder político se fundamenta em:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Estado de natureza",
+          "hipótese da vida sem governo"
+        ],
+        [
+          "Guerra de todos contra todos",
+          "insegurança permanente em Hobbes"
+        ],
+        [
+          "Pacto social",
+          "renúncia de direitos em troca de paz"
+        ],
+        [
+          "Leviatã",
+          "Estado forte que impõe a ordem"
+        ],
+        [
+          "Igualdade natural",
+          "ninguém domina os outros de forma definitiva"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Hobbes funda o poder dos reis no direito divino.",
+          false,
+          "Ele funda o poder num acordo entre indivíduos."
+        ],
+        [
+          "Em Hobbes, a igualdade natural ajuda a gerar o conflito.",
+          true,
+          "Forças parecidas alimentam competição e desconfiança."
+        ],
+        [
+          "Guerra, para Hobbes, exige luta a cada instante.",
+          false,
+          "Basta a disposição conhecida para lutar, sem garantia de paz."
+        ],
+        [
+          "No pacto hobbesiano, troca-se liberdade natural por segurança.",
+          true,
+          "Essa é a troca central da teoria de Hobbes."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

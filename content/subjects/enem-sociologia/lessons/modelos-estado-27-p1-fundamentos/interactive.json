@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "No absolutismo, o monarca concentra os poderes e governa sem parlamento que o limite de forma regular.",
+      "id": "int-1",
+      "options": [
+        "O governo dividido entre rei, parlamento e juízes independentes",
+        "A concentração dos poderes de Estado nas mãos do monarca",
+        "O governo exercido diretamente pelo povo em assembleia",
+        "A ausência de qualquer autoridade central no território"
+      ],
+      "prompt": "O que caracteriza o absolutismo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Direito divino",
+          "o rei governa por vontade de Deus e só a Ele presta contas"
+        ],
+        [
+          "Soberania",
+          "poder supremo e indivisível sobre o território, em Jean Bodin"
+        ],
+        [
+          "Estado de natureza",
+          "situação de insegurança sem autoridade comum, em Hobbes"
+        ],
+        [
+          "Mercantilismo",
+          "política econômica de acumular metais e proteger o comércio nacional"
+        ],
+        [
+          "Antigo Regime",
+          "ordem política e social europeia anterior às revoluções liberais"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "No absolutismo, o rei podia tudo, sem nenhum limite prático ou costumeiro.",
+          false,
+          "Privilégios, costumes, leis fundamentais e dificuldades de arrecadação limitavam o rei na prática."
+        ],
+        [
+          "A burguesia apoiou reis absolutos em troca de ordem e proteção ao comércio.",
+          true,
+          "Moeda estável, estradas seguras e fim das guerras entre senhores interessavam aos comerciantes."
+        ],
+        [
+          "Versalhes ajudou Luís XIV a vigiar e enfraquecer a alta nobreza.",
+          true,
+          "Na corte, os nobres disputavam honras e ficavam longe de suas terras e exércitos."
+        ],
+        [
+          "Hobbes justificava o poder do soberano pelo direito divino dos reis.",
+          false,
+          "Hobbes fundamentava o soberano no contrato: trocar liberdade por segurança."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

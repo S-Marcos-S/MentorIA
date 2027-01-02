@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Cidadania reúne direitos civis, políticos e sociais, com deveres e igualdade de status.",
+      "id": "int-1",
+      "options": [
+        "Apenas o ato de votar nas eleições",
+        "A condição de membro de uma comunidade política, com direitos e deveres",
+        "Ter um documento de identidade válido",
+        "Pagar impostos em dia"
+      ],
+      "prompt": "O que é cidadania, em Sociologia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Direitos civis",
+          "liberdades individuais e igualdade perante a lei"
+        ],
+        [
+          "Direitos políticos",
+          "votar, ser votado e participar do poder"
+        ],
+        [
+          "Direitos sociais",
+          "educação, saúde, trabalho e previdência"
+        ],
+        [
+          "Cidadania plena",
+          "exercício efetivo dos três conjuntos de direitos"
+        ],
+        [
+          "Marshall",
+          "sociólogo que classificou os três direitos"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Cidadania se resume a votar nas eleições.",
+          false,
+          "Votar é apenas um dos direitos políticos; há também direitos civis e sociais."
+        ],
+        [
+          "Na Inglaterra de Marshall, os direitos civis vieram antes dos políticos e dos sociais.",
+          true,
+          "Civis no século XVIII, políticos no XIX e sociais no XX."
+        ],
+        [
+          "Direito previsto em lei é sempre direito vivido por todos.",
+          false,
+          "Entre a norma e a realidade há a efetivação; sem ela, a cidadania é incompleta."
+        ],
+        [
+          "Direitos resultam de lutas históricas, e não de favores.",
+          true,
+          "Revoluções e movimentos sociais ampliaram quem conta como cidadão."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
