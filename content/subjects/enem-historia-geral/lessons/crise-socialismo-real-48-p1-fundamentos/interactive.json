@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Na economia planificada, o Estado centralizava as decisões de produção e preços, sem a concorrência de mercado do capitalismo.",
+      "id": "int-1",
+      "options": [
+        "Concorrência livre entre empresas privadas",
+        "O Estado definia produção, quantidades e preços por planos plurianuais",
+        "Ausência de qualquer intervenção do Estado",
+        "Preços formados apenas pela oferta e pela procura"
+      ],
+      "prompt": "O que caracteriza a economia planificada dos países do bloco socialista?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reestruturação econômica e administrativa lançada por Gorbachev",
+          "term": "perestroika"
+        },
+        {
+          "meaning": "abertura política e transparência, com liberdade de imprensa",
+          "term": "glasnost"
+        },
+        {
+          "meaning": "divisão do mundo entre bloco capitalista e bloco socialista",
+          "term": "ordem bipolar"
+        },
+        {
+          "meaning": "aliança militar dos países socialistas liderada pela URSS",
+          "term": "Pacto de Varsóvia"
+        },
+        {
+          "meaning": "regimes históricos de partido único e economia planificada",
+          "term": "socialismo real"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O objetivo declarado era modernizar e preservar o sistema, embora o resultado tenha sido o seu fim.",
+          "isTrue": false,
+          "text": "Gorbachev lançou as reformas com o objetivo declarado de acabar com o socialismo."
+        },
+        {
+          "explanation": "Não houve confronto militar direto entre as superpotências; a dissolução resultou sobretudo de crises internas.",
+          "isTrue": false,
+          "text": "A URSS foi derrotada numa guerra direta contra os Estados Unidos."
+        },
+        {
+          "explanation": "São marcos distintos: 1989, queda do Muro; 1990, reunificação alemã; 1991, dissolução soviética.",
+          "isTrue": true,
+          "text": "O Muro de Berlim caiu em 1989 e a URSS foi dissolvida em 1991."
+        },
+        {
+          "explanation": "Crescimento lento, baixa produtividade e falta de bens de consumo caracterizaram a crise.",
+          "isTrue": true,
+          "text": "A estagnação econômica e a escassez marcaram a URSS a partir dos anos 1970."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

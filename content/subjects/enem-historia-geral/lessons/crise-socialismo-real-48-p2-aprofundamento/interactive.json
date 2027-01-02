@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Sem a garantia da força soviética, cada regime passou a depender de sua legitimidade interna.",
+      "id": "int-1",
+      "options": [
+        "Enviar tropas para reprimir protestos",
+        "Abandonar a intervenção militar nos países aliados",
+        "Fechar as fronteiras do bloco socialista",
+        "Proibir eleições nos países aliados"
+      ],
+      "prompt": "Qual decisão de Gorbachev foi decisiva para a queda dos regimes do Leste Europeu em 1989?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sindicato independente polonês liderado por Lech Walesa",
+          "term": "Solidariedade"
+        },
+        {
+          "meaning": "queda pacífica do regime socialista na Tchecoslováquia",
+          "term": "Revolução de Veludo"
+        },
+        {
+          "meaning": "onda de quedas dos regimes socialistas do Leste Europeu em 1989",
+          "term": "Outono das Nações"
+        },
+        {
+          "meaning": "acordo de 1991 que criou a CEI e registrou o fim da URSS",
+          "term": "Acordo de Belovezha"
+        },
+        {
+          "meaning": "acidente nuclear de 1986 que evidenciou os custos do segredo oficial",
+          "term": "Chernobyl"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O Muro caiu em 9 de novembro de 1989; a reunificação foi concluída em 3 de outubro de 1990.",
+          "isTrue": false,
+          "text": "A reunificação alemã ocorreu no mesmo dia da queda do Muro de Berlim."
+        },
+        {
+          "explanation": "A Romênia teve transição violenta, com deposição e execução de Ceaușescu.",
+          "isTrue": false,
+          "text": "Todas as transições do Leste Europeu em 1989 foram pacíficas."
+        },
+        {
+          "explanation": "Iéltsin e a mobilização popular fizeram os golpistas recuar em três dias.",
+          "isTrue": true,
+          "text": "O golpe de agosto de 1991 fracassou diante da resistência popular em Moscou."
+        },
+        {
+          "explanation": "A Rússia também herdou o arsenal nuclear da antiga URSS.",
+          "isTrue": true,
+          "text": "A Rússia herdou a cadeira soviética no Conselho de Segurança da ONU."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

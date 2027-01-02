@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Causas internas criaram a crise, pressões externas a agravaram e as reformas aceleraram o desfecho.",
+      "id": "int-1",
+      "options": [
+        "Apenas a pressão militar norte-americana",
+        "Apenas erros pessoais de Gorbachev",
+        "Combinação de crise interna, pressões externas e efeitos das reformas",
+        "Derrota militar soviética para os EUA em 1991"
+      ],
+      "prompt": "Qual interpretação explica melhor a crise do socialismo real?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "predominância dos Estados Unidos como única superpotência após 1991",
+          "term": "momento unipolar"
+        },
+        {
+          "meaning": "programa norte-americano de defesa antimísseis anunciado nos anos 1980",
+          "term": "Iniciativa de Defesa Estratégica"
+        },
+        {
+          "meaning": "passagem dos países do antigo bloco para a economia de mercado",
+          "term": "transição pós-socialista"
+        },
+        {
+          "meaning": "abertura econômica chinesa a partir de 1978 com controle político mantido",
+          "term": "reformas de Deng Xiaoping"
+        },
+        {
+          "meaning": "divisão do mundo entre os blocos capitalista e socialista",
+          "term": "ordem bipolar"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "China, Cuba, Coreia do Norte, Vietnã e Laos mantiveram governos de partido comunista.",
+          "isTrue": false,
+          "text": "O fim da URSS significou o fim de todos os regimes de partido comunista."
+        },
+        {
+          "explanation": "Vários países tiveram recessão, desemprego e queda do padrão de vida nos anos 1990.",
+          "isTrue": false,
+          "text": "A transição para o mercado trouxe prosperidade imediata a todos os países do antigo bloco."
+        },
+        {
+          "explanation": "É o contraste central com a URSS, que abriu a política sem reorganizar a economia.",
+          "isTrue": true,
+          "text": "A China reformou a economia mantendo o controle político do partido."
+        },
+        {
+          "explanation": "A OTAN depois se expandiu para países do antigo bloco socialista.",
+          "isTrue": true,
+          "text": "O Pacto de Varsóvia foi dissolvido em 1991, enquanto a OTAN permaneceu."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

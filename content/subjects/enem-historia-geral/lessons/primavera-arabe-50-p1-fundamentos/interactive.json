@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O estopim foi o gesto de Mohamed Bouazizi em Sidi Bouzid, na Tunísia, em dezembro de 2010.",
+      "id": "int-1",
+      "options": [
+        "Na Tunísia, em dezembro de 2010",
+        "No Egito, em janeiro de 2011",
+        "Na Síria, em março de 2011",
+        "Na Líbia, em outubro de 2011"
+      ],
+      "prompt": "Onde e quando começaram os protestos da Primavera Árabe?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "vendedor ambulante tunisiano cujo gesto detonou os protestos em 2010",
+          "term": "Mohamed Bouazizi"
+        },
+        {
+          "meaning": "presidente da Tunísia que fugiu do país em janeiro de 2011",
+          "term": "Ben Ali"
+        },
+        {
+          "meaning": "praça do Cairo ocupada por multidões durante os protestos egípcios",
+          "term": "Praça Tahrir"
+        },
+        {
+          "meaning": "presidente do Egito desde 1981 que renunciou em fevereiro de 2011",
+          "term": "Hosni Mubarak"
+        },
+        {
+          "meaning": "governo com participação restrita, censura, oposição perseguida e repressão",
+          "term": "Autoritarismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Começaram na Tunísia, em dezembro de 2010; o Egito veio em janeiro de 2011.",
+          "isTrue": false,
+          "text": "Os protestos começaram no Egito e depois chegaram à Tunísia."
+        },
+        {
+          "explanation": "As causas combinavam insatisfação econômica e social com bloqueio político.",
+          "isTrue": true,
+          "text": "Desemprego jovem e corrupção estavam entre as causas da onda."
+        },
+        {
+          "explanation": "Elas aceleraram a comunicação, mas as causas eram anteriores às plataformas digitais.",
+          "isTrue": false,
+          "text": "As redes sociais criaram sozinhas todas as causas dos protestos."
+        },
+        {
+          "explanation": "Apenas alguns governantes caíram; outros responderam com reformas ou repressão.",
+          "isTrue": true,
+          "text": "Nem todos os governos atingidos caíram em 2011."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

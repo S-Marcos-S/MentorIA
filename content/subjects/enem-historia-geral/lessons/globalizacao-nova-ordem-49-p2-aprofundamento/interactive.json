@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O receituário de 1989 combinava ajuste fiscal, abertura e privatizações.",
+      "id": "int-1",
+      "options": [
+        "Estatizações e fechamento comercial",
+        "Disciplina fiscal, abertura comercial e privatizações",
+        "Moeda única e exército comum",
+        "Reforma agrária e protecionismo"
+      ],
+      "prompt": "Qual conjunto resume o Consenso de Washington?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "menor Estado, abertura e privatizações",
+          "term": "Neoliberalismo"
+        },
+        {
+          "meaning": "produção dividida entre países",
+          "term": "Cadeia global de valor"
+        },
+        {
+          "meaning": "peso crescente das finanças",
+          "term": "Financeirização"
+        },
+        {
+          "meaning": "tarifa externa comum",
+          "term": "União aduaneira"
+        },
+        {
+          "meaning": "formação de blocos entre vizinhos",
+          "term": "Regionalização"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Quem tem moeda comum é parte da União Europeia, com o euro.",
+          "isTrue": false,
+          "text": "O Mercosul possui moeda única em circulação."
+        },
+        {
+          "explanation": "México, Ásia e Rússia mostraram o contágio financeiro.",
+          "isTrue": true,
+          "text": "Crises financeiras podem se espalhar entre regiões."
+        },
+        {
+          "explanation": "O plano estabilizou a moeda brasileira em 1994.",
+          "isTrue": true,
+          "text": "O Plano Real é de 1994."
+        },
+        {
+          "explanation": "O Brexit mostrou que países podem deixar um bloco.",
+          "isTrue": false,
+          "text": "Blocos econômicos eliminam a soberania dos membros."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

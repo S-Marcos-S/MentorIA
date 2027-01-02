@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Novos centros econômicos e instituições próprias indicam distribuição de poder.",
+      "id": "int-1",
+      "options": [
+        "A criação do Pacto de Varsóvia",
+        "A ascensão da China e a articulação dos BRICS",
+        "A queda do Muro de Berlim",
+        "A fundação da ONU em 1945"
+      ],
+      "prompt": "Qual fato melhor ilustra a multipolaridade em construção?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "vários centros de poder",
+          "term": "Multipolaridade"
+        },
+        {
+          "meaning": "agir sem consenso internacional",
+          "term": "Unilateralismo"
+        },
+        {
+          "meaning": "decisões negociadas entre países",
+          "term": "Multilateralismo"
+        },
+        {
+          "meaning": "empréstimos imobiliários de alto risco",
+          "term": "Subprime"
+        },
+        {
+          "meaning": "infraestrutura financiada pela China",
+          "term": "Nova Rota da Seda"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É um fórum de coordenação política e econômica.",
+          "isTrue": false,
+          "text": "O BRICS é uma aliança militar."
+        },
+        {
+          "explanation": "Os empréstimos subprime originaram a crise.",
+          "isTrue": true,
+          "text": "A crise de 2008 começou no mercado imobiliário dos Estados Unidos."
+        },
+        {
+          "explanation": "A entrada aprofundou sua integração ao comércio mundial.",
+          "isTrue": true,
+          "text": "A China entrou na OMC em 2001."
+        },
+        {
+          "explanation": "É uma transição marcada também por rivalidades.",
+          "isTrue": false,
+          "text": "Multipolaridade significa ordem estável e sem conflitos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

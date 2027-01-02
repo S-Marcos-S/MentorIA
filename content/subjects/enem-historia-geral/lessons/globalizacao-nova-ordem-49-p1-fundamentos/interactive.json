@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Muro em 1989, Alemanha reunificada em 1990 e URSS dissolvida em 1991.",
+      "id": "int-1",
+      "options": [
+        "Fim da URSS, queda do Muro, reunificação alemã",
+        "Queda do Muro de Berlim, reunificação alemã, fim da URSS",
+        "Reunificação alemã, fim da URSS, queda do Muro",
+        "Criação da OTAN, queda do Muro, Guerra do Golfo"
+      ],
+      "prompt": "Qual sequência marca o fim da ordem bipolar?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "dois polos rivais: EUA e URSS",
+          "term": "Bipolaridade"
+        },
+        {
+          "meaning": "um único polo dominante",
+          "term": "Unipolaridade"
+        },
+        {
+          "meaning": "reestruturação da economia soviética",
+          "term": "Perestroika"
+        },
+        {
+          "meaning": "abertura política soviética",
+          "term": "Glasnost"
+        },
+        {
+          "meaning": "intensificação das ligações mundiais",
+          "term": "Globalização"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A queda ocorreu em 9 de novembro de 1989.",
+          "isTrue": true,
+          "text": "O Muro de Berlim caiu em 1989."
+        },
+        {
+          "explanation": "A dissolução ocorreu em dezembro de 1991.",
+          "isTrue": false,
+          "text": "A União Soviética foi dissolvida em 1985."
+        },
+        {
+          "explanation": "Os EUA ficaram como única superpotência global.",
+          "isTrue": true,
+          "text": "Nos anos 1990 predominou a unipolaridade norte-americana."
+        },
+        {
+          "explanation": "Ligações mundiais são antigas; houve aceleração no fim do século XX.",
+          "isTrue": false,
+          "text": "A globalização começou do zero em 1991."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

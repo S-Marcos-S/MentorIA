@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A ONU autorizou proteção a civis na Líbia, e a OTAN executou bombardeios a partir de março de 2011.",
+      "id": "int-1",
+      "options": [
+        "Na Líbia, contra o regime de Kadafi",
+        "Na Tunísia, contra Ben Ali",
+        "No Egito, durante a Praça Tahrir",
+        "Em Marrocos, contra a monarquia"
+      ],
+      "prompt": "Em qual país a OTAN bombardeou forças do regime em 2011?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "governante líbio morto em outubro de 2011 após guerra civil",
+          "term": "Kadafi"
+        },
+        {
+          "meaning": "cidade síria onde começaram os protestos de 2011",
+          "term": "Deraa"
+        },
+        {
+          "meaning": "governante do Iêmen que deixou o cargo em 2012 por acordo",
+          "term": "Saleh"
+        },
+        {
+          "meaning": "monarquia onde a repressão contou com apoio de vizinhos do Golfo",
+          "term": "Bahrein"
+        },
+        {
+          "meaning": "partido islamista tunisiano com votação expressiva após 2011",
+          "term": "Ennahda"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Kadafi foi capturado e morto em 2011, após meses de guerra civil na Líbia.",
+          "isTrue": false,
+          "text": "Kadafi renunciou e fugiu como Ben Ali."
+        },
+        {
+          "explanation": "A repressão transformou os protestos sírios em guerra civil prolongada.",
+          "isTrue": false,
+          "text": "A Síria viveu uma transição rápida e pacífica em 2011."
+        },
+        {
+          "explanation": "As duas monarquias responderam com reformas limitadas e concessões.",
+          "isTrue": true,
+          "text": "Marrocos e Jordânia mantiveram seus reis no poder."
+        },
+        {
+          "explanation": "Irmandade Muçulmana e Ennahda colheram votos expressivos nas primeiras eleições livres.",
+          "isTrue": true,
+          "text": "Grupos islamistas venceram eleições após algumas quedas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

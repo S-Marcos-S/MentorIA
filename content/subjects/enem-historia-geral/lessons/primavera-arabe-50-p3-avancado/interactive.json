@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Após depor Morsi, os militares restringiram oposições e imprensa e voltaram ao comando do Egito.",
+      "id": "int-1",
+      "options": [
+        "Recomposição do poder militar e restrição a oposições",
+        "Consolidação de eleições livres sem interrupção",
+        "Retorno de Mubarak por voto popular",
+        "Abolição das Forças Armadas egípcias"
+      ],
+      "prompt": "O que caracteriza a contrarrevolução egípcia após 2013?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "presidente egípcio eleito em 2012 e deposto em 2013",
+          "term": "Morsi"
+        },
+        {
+          "meaning": "presidente tunisiano que concentrou poderes a partir de 2021",
+          "term": "Kais Saied"
+        },
+        {
+          "meaning": "grupo jihadista que tomou territórios a partir de 2014",
+          "term": "Estado Islâmico"
+        },
+        {
+          "meaning": "facilitação brasileira a pessoas afetadas pelo conflito sírio desde 2013",
+          "term": "Visto humanitário"
+        },
+        {
+          "meaning": "termo alternativo ao nome primavera usado por estudiosos",
+          "term": "Levantes árabes"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve guerras civis, contrarrevolução egípcia e retrocesso tunisiano após 2011.",
+          "isTrue": false,
+          "text": "A Primavera Árabe democratizou toda a região de forma definitiva."
+        },
+        {
+          "explanation": "O regime sírio durou mais de treze anos depois do início dos protestos.",
+          "isTrue": true,
+          "text": "Assad caiu em dezembro de 2024, anos após os protestos de Deraa."
+        },
+        {
+          "explanation": "Ele emergiu de guerras e colapsos estatais posteriores aos protestos.",
+          "isTrue": false,
+          "text": "O Estado Islâmico nasceu das pautas das praças de 2011."
+        },
+        {
+          "explanation": "Consulados brasileiros facilitaram a chegada de pessoas afetadas pelo conflito sírio.",
+          "isTrue": true,
+          "text": "O Brasil concedeu vistos humanitários a sírios desde 2013."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

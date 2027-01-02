@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A artéria pulmonar leva sangue venoso aos pulmões e as veias pulmonares trazem sangue arterial ao átrio esquerdo; artéria e veia se definem pela direção em relação ao coração, não pelo tipo de sangue.",
+      "id": "int-1",
+      "options": [
+        "arterial e venoso, pois artérias sempre levam sangue arterial.",
+        "venoso e arterial, pois os vasos se definem pela direção em relação ao coração.",
+        "ambos venosos, pois vêm do lado direito do coração.",
+        "ambos arteriais, pois passaram pelos pulmões.",
+        "venoso e venoso, pois as veias sempre trazem sangue venoso."
+      ],
+      "prompt": "O sangue que sai do ventrículo direito pela artéria pulmonar e o que retorna ao átrio esquerdo pelas veias pulmonares são, respectivamente:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "aumenta aquaporinas e a reabsorção de água no néfron",
+          "term": "ADH (vasopressina)"
+        },
+        {
+          "meaning": "produção de leite nas glândulas mamárias",
+          "term": "Prolactina"
+        },
+        {
+          "meaning": "ejeção do leite e contrações uterinas do parto",
+          "term": "Ocitocina"
+        },
+        {
+          "meaning": "diminui a glicose do sangue, favorecendo glicogênese",
+          "term": "Insulina"
+        },
+        {
+          "meaning": "aumenta a reabsorção renal de sódio e a pressão arterial",
+          "term": "Aldosterona"
+        }
+      ],
+      "prompt": "Combine cada hormônio com sua função principal.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O LH em pico libera o ovócito II e transforma o folículo em corpo lúteo, que produz progesterona e prepara o endométrio.",
+          "isTrue": true,
+          "text": "O pico de LH provoca a ovulação e a formação do corpo lúteo, produtor de progesterona."
+        },
+        {
+          "explanation": "A vasectomia corta o ducto deferente; os espermatozoides são produzidos nos túbulos seminíferos e amadurecem e ficam armazenados no epidídimo.",
+          "isTrue": false,
+          "text": "A vasectomia interrompe o epidídimo, onde os espermatozoides são produzidos."
+        },
+        {
+          "explanation": "Estrogênio e progesterona constantes inibem a adeno-hipófise; sem amadurecimento folicular pleno e sem pico de LH, não há ovulação.",
+          "isTrue": true,
+          "text": "Anticoncepcionais hormonais impedem a ovulação ao inibir FSH e LH por feedback negativo."
+        },
+        {
+          "explanation": "Os ovócitos são formados na vida intrauterina e liberados até a menopausa; a gametogênese masculina começa na puberdade e continua por toda a vida.",
+          "isTrue": false,
+          "text": "A gametogênese feminina começa na puberdade, como a masculina, e continua por toda a vida."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

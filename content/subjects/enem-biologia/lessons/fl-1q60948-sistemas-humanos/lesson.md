@@ -1,33 +1,64 @@
-# Sistemas Humanos
+# 36 - Sistemas Humanos
 
-- Matéria/grupo: Vestibular · Ciências da Natureza
-- Tema: Sistemas Humanos
-- Duração estimada: 10 min
-- Flashcards cobertos: 48
-- Gerada em: 2026-12-10
+## 1. Intuição e Cenário Real
 
-Nesta aula de Sistemas Humanos, você revisa os fatos centrais do tópico um a um, no formato pergunta e resposta.
+Correr para pegar um ônibus, digerir o almoço, sentir sede, urinar, ouvir um chamado e reproduzir-se são ações que nenhum órgão realiza sozinho. Os **sistemas humanos** trabalham de forma integrada para manter o equilíbrio interno, a **homeostase**: o **digestório** absorve nutrientes, o **respiratório** capta oxigênio, o **cardiovascular** transporta substâncias pelo sangue, o **urinário** filtra o sangue e regula água e sais, o **nervoso** e o **endócrino** comandam os demais e o **reprodutor** garante a continuidade da espécie.
 
-- **Qual a função do estrôgeno no ciclo menstural** — O estrôgeno gera aumento no tamanho do endométrio Essa fase ficará conhecida como FASE PLORIFERATIV
-- **Qual a função da prostata e das glandulas bulbouretrais** — Prostata = Produz líquido que neutraliza a acidez da vagina (líquido alcalino, de pH elevado0 Glândulas Bulbouretrais = Líquido que lubrifica a ureta e a glande do pênis
-- **Porque tomar isotônicos sem necessidade pode fazer mal** — Por conta do excesso de sais contidos nessas bebidas, pode favorecer a formação de PEDRA NOS RINS
-- **Qual a diferença entre a adeno hipófise e a neuro hipófise** — Neurohipófise = Origem nervosa e ARMAZENA os hormônios do hipotálamo Adenohipófise = Origem epitelial e PRODUZ hormônios
-- **Quais substâncias estarão presentes no filtrado glomerular? E na urina** — Glicose, aminoácidos, NH3, ureia, ácido úrico (NÃO VAI TER PROTEÍNAS) Essa será a solução do glomérulo, que será filtrada nos tubulos até formar a urina A urina vai ter basicamente ureia, ácido úrico, amonia, e sais minerais
+Três perguntas organizam o estudo. Como digestório, respiratório, cardiovascular e urinário cooperam para abastecer as células e remover resíduos? Como nervoso e endócrino controlam esse conjunto, com impulsos rápidos e hormônios duradouros, usando retroalimentação? E como o reprodutor é comandado por hormônios? Quem enxerga essas conexões resolve as questões do ENEM, que apresentam uma situação do cotidiano e cobram a consequência fisiológica.
 
-- **O que é feedback + e feedback -** — Feedback positivo = Estímula a produção de um hormônio (por exemplo, ao reduzir o cálcio no sangue, haverá um feedback positivo para a produção do paratormônio) Feedback negativo = Inibe a produção de um hormônio
-- **O que é a bronquite? E a asma** — • Bronquite = Inflamação dos brônquios • Asma = Contração dos brônquios
-- **Quais são os órgãos que compõem o ouvido externo, médio e interno** — Ouvido Externo = Orelha e meato acústico (buraco do ouvido) Ouvido Médio = Timpano (separa ouvido externo do médio) e ossículos do ouvido (martelo, bigorna, etc.) Ouvido interno = Cóclea (audição) e Canais Semicirculares (equilíbrio)
-- **Qual a função do sistema autonomo parassimpático e simpático? Qual neurotransmissor media os impulsos em cada um deles** — Simpático = Mediado pela ADRENALINA, e é o responsável pelas mudanças fisiológicas causados pela "Luta ou Fuga" [Dilatação das pupilas, redução do peristaltismo, aceleração dos bat cardíacos, etc.] Parasimpático = Mediado pela ACETILCOLINA, e é o responsável pelo "RELAXAR", ou seja, vai contrair as pupilas, reduzir o batimento cardíaco, etc.
-- **Qual a função da eritopoetina** — Aumentar a produção de hemácias
+## 2. Fundamentos Básicos
 
-O tópico tem 48 cartões no total; os demais fatos seguem o mesmo padrão dos itens acima e aparecem nas questões desta aula.
+Na digestão, cada trecho tem ambiente químico próprio. No **estômago**, o ácido clorídrico ativa o **pepsinogênio**, convertendo-o em **pepsina**, enzima que quebra proteínas em peptídeos em meio ácido. O **quimo**, massa ácida que sai do estômago, chega ao **duodeno**, onde as enzimas atuam em meio básico: o **bicarbonato de sódio** do suco pancreático neutraliza a acidez. O **suco pancreático** traz amilase, tripsina, quimotripsina, lipase e nucleases; o **suco entérico**, produzido pelo intestino, traz maltase, sacarase, lactase, peptidases e outras enzimas que completam a digestão. Hormônios digestórios coordenam o processo: a **gastrina** estimula ácido e pepsinogênio no estômago; a **secretina**, do duodeno, estimula o suco pancreático; a **colecistocinina** atua sobre a vesícula biliar; e a **enterogastrona** modula movimentos e secreção gástrica. No **intestino delgado**, as vilosidades e microvilosidades absorvem os nutrientes; já o **intestino grosso**, sem microvilosidades, absorve principalmente **água e sais minerais** e forma as fezes.
 
-Revise os itens acima até responder cada um sem olhar a resposta.
+Na respiração, o ar entra porque a pressão dentro da caixa torácica cai: na **inspiração**, o **diafragma contrai** e desce, o volume torácico aumenta e a pressão diminui, de modo que o ar flui da maior para a menor pressão. A **bronquite** é inflamação dos brônquios; a **asma**, inflamação e estreitamento dos brônquios, dificultando a passagem do ar.
+
+A **circulação humana** é dupla e completa. O sangue venoso, pobre em oxigênio, chega ao **átrio direito** pelas veias cavas, passa ao **ventrículo direito** e é bombeado pela **artéria pulmonar** aos pulmões. Oxigenado, retorna pelas **veias pulmonares** ao **átrio esquerdo**, desce ao **ventrículo esquerdo** e sai pela **artéria aorta** para todo o corpo. A artéria pulmonar transporta sangue venoso e a veia pulmonar, sangue arterial, pois artéria e veia se definem pela direção em relação ao coração. Nos rins, o sangue é filtrado no **glomérulo**: o **filtrado glomerular** contém água, glicose, aminoácidos, ureia, ácido úrico e sais, mas **não contém proteínas** nem células, que são grandes demais para atravessar o filtro. Ao longo dos túbulos do néfron, glicose e aminoácidos são reabsorvidos, e a **urina** final contém basicamente ureia, ácido úrico, amônia e sais minerais.
+
+[[interactive:int-1]]
+
+![Diagrama dos sistemas humanos mostrando a integração entre digestório, respiratório, cardiovascular e urinário no abastecimento das células, o comando do sistema nervoso e do endócrino com retroalimentação, e o sistema reprodutor comandado por hormônios](images/sistemas-humanos.svg)
+
+## 3. Aprofundamento Técnico e Mecanismos
+
+O comando do corpo combina dois sistemas. O **sistema nervoso** age rápido, por impulsos; o **endócrino**, mais devagar e por mais tempo, por **hormônios** lançados no sangue. No encéfalo, o **córtex cerebral**, parte externa, é **massa cinzenta**, rica em corpos neuronais; a parte interna é **massa branca**, rica em axônios mielinizados. Na **medula espinhal** é o inverso: massa cinzenta no centro e branca na periferia. O **tronco encefálico** reúne mesencéfalo, ponte e **bulbo**, controlador dos movimentos cardiorrespiratórios; o líquido cefalorraquidiano é produzido pelos plexos coroides, não pelo mesencéfalo. O **tálamo** redireciona estímulos sensoriais, e o **hipotálamo** regula temperatura, sede e fome e produz hormônios. Nos sentidos, o ouvido externo reúne orelha e meato acústico; o médio, tímpano e ossículos, martelo, bigorna e estribo; e o interno, a **cóclea**, da audição, e os **canais semicirculares**, do equilíbrio.
+
+O sistema nervoso **autônomo** controla funções involuntárias em duas divisões opostas. A divisão **simpática**, da luta ou fuga, dilata as pupilas, acelera os batimentos e reduz o peristaltismo; seu neurotransmissor pós-ganglionar predominante é a **noradrenalina**, enquanto a **adrenalina** é liberada sobretudo pela medula das supra-renais. A divisão **parassimpática**, do repouso e da digestão, contrai as pupilas, reduz os batimentos e estimula a digestão, mediada pela **acetilcolina**.
+
+No eixo hormonal, a **hipófise** tem duas partes. A **adeno-hipófise**, de origem epitelial, **produz** prolactina, GH, TSH, ACTH, FSH e LH. A **neuro-hipófise**, de origem nervosa, **armazena e libera** hormônios produzidos no hipotálamo: o **ADH**, ou vasopressina, e a **ocitocina**. O ADH aumenta as **aquaporinas** no néfron, elevando a reabsorção de água, reduzindo o volume de urina e ajudando a manter a pressão arterial; o álcool inibe sua liberação, e por isso aumenta a diurese. A **prolactina** produz o leite; a **ocitocina** promove sua ejeção e as contrações uterinas do parto. O controle hormonal usa **retroalimentação**: no **feedback negativo**, o efeito do hormônio inibe sua própria produção, mantendo o equilíbrio; no **feedback positivo**, o efeito amplifica a resposta, como nas contrações do parto estimuladas pela ocitocina. A queda do cálcio sanguíneo, por exemplo, estimula a liberação do **paratormônio** das paratireoides, que retira cálcio dos ossos; em sentido oposto, a **calcitonina** da tireoide favorece a deposição de cálcio no osso. A tireoide também produz T3 e T4: em excesso, no **hipertireoidismo**, aceleram o metabolismo e favorecem perda de peso; em falta, no **hipotireoidismo**, reduzem o metabolismo e favorecem ganho de peso, quadros que podem acompanhar o **bócio**, aumento da glândula.
+
+As **supra-renais** têm córtex e medula. O córtex produz **aldosterona**, que aumenta a reabsorção renal de sódio e, com ela, o volume sanguíneo e a pressão arterial; **cortisol**, que reduz a resposta imunológica e inflamatória, sobe no estresse e promove a **gliconeogênese**; e androgênios. A medula libera adrenalina. Em hipotensão, o rim libera **renina**, que leva à angiotensina e estimula a aldosterona, elevando a pressão; já o **peptídeo natriurético atrial**, do coração sob pressão alta, aumenta a eliminação de sódio e reduz a pressão. O rim ainda produz **eritropoetina**, que estimula hemácias. No pâncreas, as células **beta** produzem **insulina**, hipoglicemiante, que favorece a glicogênese e a lipogênese; as células **alfa** produzem **glucagon**, hiperglicemiante, que estimula a glicogenólise. Excesso de sais sem necessidade, como no uso indiscriminado de isotônicos, sobrecarrega os rins e pode favorecer cálculos renais.
+
+[[interactive:int-2]]
+
+## 4. Como o ENEM Cobra e Pegadinhas
+
+No sistema reprodutor, o ENEM cobra o comando hormonal. No ciclo menstrual, o **FSH** amadurece o folículo, que produz **estrogênio**, responsável pelo crescimento do endométrio na fase proliferativa. O pico de **LH** provoca a **ovulação**, liberando o **ovócito II**, parado em metáfase II e que só completa a meiose se houver fecundação, e forma o **corpo lúteo**, que produz **progesterona** em maior quantidade após a ovulação, preparando o endométrio para a nidação. Sem fecundação, o corpo lúteo degenera, estrogênio e progesterona caem e o endométrio descama na menstruação. Com fecundação, o **hCG** mantém o corpo lúteo nos primeiros meses, até a placenta assumir a produção hormonal. **Anticoncepcionais hormonais** mantêm estrogênio e progesterona constantes, exercendo feedback negativo sobre a adeno-hipófise, inibindo FSH e LH e impedindo a ovulação. No homem, as células de **Leydig**, estimuladas pelo LH, produzem testosterona, e as de **Sertoli** nutrem os espermatozoides em formação. Eles amadurecem no **epidídimo**, seguem pelo **ducto deferente**, alvo da **vasectomia**, e recebem secreções da **vesícula seminal**, que os nutre, da **próstata**, de líquido alcalino que neutraliza a acidez vaginal, e das **glândulas bulbouretrais**, que lubrificam uretra e glande. A gametogênese feminina começa na vida intrauterina, com os ovócitos formados antes do nascimento e liberados ao longo da vida reprodutiva até a menopausa; a masculina começa na puberdade e continua por toda a vida.
+
+As pegadinhas mais frequentes são trocas de pares: prolactina produz leite e ocitocina ejeta; insulina baixa a glicose e glucagon eleva; calcitonina deposita cálcio no osso e paratormônio retira; adeno-hipófise produz e neuro-hipófise armazena; massa cinzenta é externa no cérebro e central na medula; cóclea ouve e canais semicirculares equilibram. Outra armadilha é atribuir proteínas ao filtrado glomerular ou glicose à urina normal: glicose no filtrado é reabsorvida, e proteína não atravessa o filtro. E células-tronco de tecidos adultos, como as da base do epitélio que renovam a pele, são em geral multipotentes, não pluripotentes como as embrionárias.
+
+[[interactive:int-3]]
+
+## 5. Exemplo Resolvido Passo a Passo
+
+Considere uma pessoa que bebeu álcool, urinou muito, ficou com sede e, ao mesmo tempo, uma questão pergunta o que acontece com o ADH e com a urina. Primeiro, identifique o hormônio: o ADH, produzido no hipotálamo e liberado pela neuro-hipófise, aumenta as aquaporinas do néfron e a reabsorção de água. Segundo, aplique o efeito do álcool: ele inibe a liberação de ADH. Terceiro, deduza a consequência renal: com menos aquaporinas, menos água retorna ao sangue e mais água sai na urina, que fica volumosa e diluída. Quarto, conecte ao restante do corpo: a perda de água reduz o volume sanguíneo, pode baixar a pressão e desperta sede, mecanismo que repõe o líquido. A alternativa correta combina inibição do ADH, menor reabsorção de água e urina abundante e diluída. As erradas costumam inverter o sentido, afirmando que o álcool estimula o ADH ou que a urina fica concentrada, explorando quem decorou o nome antidiurético sem ligar a inibição do hormônio ao aumento da diurese.
 
 ## Pontos-chave
 
-- Qual a função do estrôgeno no ciclo menstural: O estrôgeno gera aumento no tamanho do endométrio Essa fase ficará conhecida como FASE PLORIFERATIV
-- Qual a função da prostata e das glandulas bulbouretrais: Prostata = Produz líquido que neutraliza a acidez da vagina (líquido alcalino, de pH elevado0 Glândulas Bulbouretrais = Líquido que lubrifica a ureta e a glande do pênis
-- Porque tomar isotônicos sem necessidade pode fazer mal: Por conta do excesso de sais contidos nessas bebidas, pode favorecer a formação de PEDRA NOS RINS
-- Qual a diferença entre a adeno hipófise e a neuro hipófise: Neurohipófise = Origem nervosa e ARMAZENA os hormônios do hipotálamo Adenohipófise = Origem epitelial e PRODUZ hormônios
-- Quais substâncias estarão presentes no filtrado glomerular? E na urina: Glicose, aminoácidos, NH3, ureia, ácido úrico (NÃO VAI TER PROTEÍNAS) Essa será a solução do glomérulo, que será filtrada nos tubulos até formar a urina A urina vai ter
+- Digestão: pepsina age em meio ácido no estômago; bicarbonato pancreático neutraliza o quimo no duodeno; intestino delgado absorve nutrientes e o grosso, água e sais, sem microvilosidades.
+- Inspiração: diafragma contrai e desce, volume torácico aumenta, pressão cai e o ar entra; bronquite é inflamação e asma, estreitamento dos brônquios.
+- Circulação: veias cavas, átrio e ventrículo direitos, artéria pulmonar, pulmões, veias pulmonares, átrio e ventrículo esquerdos e aorta; artéria pulmonar leva sangue venoso.
+- Filtrado glomerular tem glicose, aminoácidos, ureia e sais, sem proteínas; urina final tem ureia, ácido úrico, amônia e sais; ADH aumenta aquaporinas e reabsorção de água.
+- Massa cinzenta é externa no cérebro e central na medula espinhal; bulbo controla movimentos cardiorrespiratórios; cóclea é audição e canais semicirculares, equilíbrio.
+- Simpático é luta ou fuga, com noradrenalina e adrenalina da medula adrenal; parassimpático é repouso e digestão, com acetilcolina.
+- Adeno-hipófise produz prolactina, GH, TSH, ACTH, FSH e LH; neuro-hipófise armazena e libera ADH e ocitocina do hipotálamo; feedback negativo mantém o equilíbrio.
+- Insulina das células beta baixa a glicose; glucagon das células alfa eleva; aldosterona e renina elevam pressão, peptídeo natriurético atrial reduz; eritropoetina estimula hemácias.
+- FSH amadurece o folículo, pico de LH ovula e forma o corpo lúteo produtor de progesterona; anticoncepcional inibe FSH e LH por feedback negativo; vasectomia corta o ducto deferente.
+
+## Fontes
+
+- BRASIL. Ministério da Educação. **Base Nacional Comum Curricular**. Brasília: MEC, 2018.
+- BRASIL. Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira. **Matriz de Referência do ENEM: Ciências da Natureza e suas Tecnologias**. Brasília: INEP.
+- AMABIS, José Mariano; MARTHO, Gilberto Rodrigues. **Fundamentos da Biologia Moderna**. São Paulo: Moderna.
+- LOPES, Sônia; ROSSO, Sergio. **Bio**. São Paulo: Saraiva.
+- SILVERTHORN, Dee Unglaub. **Fisiologia Humana: uma abordagem integrada**. Porto Alegre: Artmed.
+- TORTORA, Gerard J.; DERRICKSON, Bryan. **Princípios de Anatomia e Fisiologia**. Rio de Janeiro: Guanabara Koogan.
