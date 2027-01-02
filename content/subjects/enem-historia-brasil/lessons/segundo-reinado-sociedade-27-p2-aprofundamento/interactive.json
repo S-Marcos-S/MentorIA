@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual episódio de 1861 deu início à crise que se tornaria a Questão Christie?",
+      "options": [
+        "A Batalha de Caseros",
+        "O naufrágio do navio britânico Prince of Wales",
+        "A aprovação da Lei de Terras",
+        "A revolta dos colonos de Ibicaba"
+      ],
+      "answerIndex": 1,
+      "explanation": "O naufrágio do Prince of Wales no litoral gaúcho, em 1861, gerou o pedido de indenização que abriu a crise."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "sistema de parceria",
+          "meaning": "imigrante endividado dividia os lucros da colheita com o fazendeiro"
+        },
+        {
+          "term": "sistema de colonato",
+          "meaning": "salário fixo, pagamento pela colheita e roça de subsistência"
+        },
+        {
+          "term": "Lei de Terras",
+          "meaning": "regra de 1850: terra devoluta só mediante compra"
+        },
+        {
+          "term": "tráfico interno",
+          "meaning": "venda de escravizados de regiões em decadência para o Sudeste cafeeiro"
+        },
+        {
+          "term": "William Christie",
+          "meaning": "embaixador britânico que deu nome à crise de 1862 a 1865"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Questão Christie terminou com uma guerra entre Brasil e Inglaterra.",
+          "isTrue": false,
+          "explanation": "Houve captura de navios e rompimento diplomático, mas não guerra; as relações foram reatadas em 1865."
+        },
+        {
+          "text": "No sistema de parceria, muitos imigrantes ficavam presos a dívidas com o fazendeiro.",
+          "isTrue": true,
+          "explanation": "Viagem e sustento eram cobrados do colono, e a dívida raramente era quitada, como mostrou a revolta de Ibicaba."
+        },
+        {
+          "text": "A Lei de Terras facilitou o acesso de libertos e pobres à propriedade rural.",
+          "isTrue": false,
+          "explanation": "Ao exigir compra, a lei barrou quem não tinha dinheiro e protegeu os grandes proprietários."
+        },
+        {
+          "text": "A imigração subvencionada pagava as passagens dos europeus com recursos públicos.",
+          "isTrue": true,
+          "explanation": "Sobretudo o governo paulista financiou passagens para atrair trabalhadores para o café."
+        }
+      ]
+    }
+  ]
+}

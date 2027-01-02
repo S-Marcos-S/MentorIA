@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual é a ordem correta das leis abolicionistas do Segundo Reinado?",
+      "options": [
+        "Lei Áurea, Ventre Livre, Sexagenários",
+        "Ventre Livre, Sexagenários, Lei Áurea",
+        "Sexagenários, Lei Áurea, Ventre Livre",
+        "Ventre Livre, Lei Áurea, Sexagenários"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ventre Livre em 1871, Sexagenários em 1885 e Lei Áurea em 1888 formam a sequência da abolição gradual."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "ingênuos",
+          "meaning": "crianças nascidas livres pela Lei do Ventre Livre, sob tutela dos senhores"
+        },
+        {
+          "term": "Manifesto Republicano",
+          "meaning": "documento de 1870 em defesa da república contra a monarquia"
+        },
+        {
+          "term": "Questão Religiosa",
+          "meaning": "conflito entre governo imperial e bispos católicos nos anos 1870"
+        },
+        {
+          "term": "Questão Militar",
+          "meaning": "tensões entre oficiais do Exército e o governo nos anos 1880"
+        },
+        {
+          "term": "gradualismo",
+          "meaning": "estratégia de extinguir a escravidão por etapas legais"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Lei Áurea distribuiu terras e indenizações aos libertos.",
+          "isTrue": false,
+          "explanation": "A lei de 1888 extinguiu a escravidão sem prever terras, indenização ou políticas de inserção."
+        },
+        {
+          "text": "Fugas em massa de escravizados pressionaram pela abolição nos anos 1880.",
+          "isTrue": true,
+          "explanation": "A resistência dos escravizados, somada à campanha abolicionista, tornou a escravidão insustentável."
+        },
+        {
+          "text": "A Proclamação da República, em 1889, resultou de uma eleição nacional.",
+          "isTrue": false,
+          "explanation": "Foi um golpe militar liderado por oficiais do Exército, sem participação eleitoral da população."
+        },
+        {
+          "text": "O Ceará extinguiu a escravidão em seu território antes da Lei Áurea.",
+          "isTrue": true,
+          "explanation": "A província do Ceará aboliu a escravidão em 1884, quatro anos antes da lei nacional."
+        }
+      ]
+    }
+  ]
+}

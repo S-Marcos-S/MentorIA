@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual lei, aprovada em 1850, reprimiu de forma eficaz o tráfico transatlântico de africanos escravizados para o Brasil?",
+      "options": [
+        "Lei do Ventre Livre",
+        "Lei Eusébio de Queirós",
+        "Lei Áurea",
+        "Tarifa Alves Branco"
+      ],
+      "answerIndex": 1,
+      "explanation": "A Lei Eusébio de Queirós, de 1850, proibiu e reprimiu o tráfico; a escravidão interna continuou."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Tarifa Alves Branco",
+          "meaning": "elevação dos impostos de importação em 1844, atingindo produtos ingleses"
+        },
+        {
+          "term": "Bill Aberdeen",
+          "meaning": "lei britânica de 1845 contra os navios negreiros no Atlântico"
+        },
+        {
+          "term": "Caseros",
+          "meaning": "batalha de 1852 que derrubou Rosas na Argentina"
+        },
+        {
+          "term": "Questão Christie",
+          "meaning": "crise diplomática com a Inglaterra entre 1862 e 1865"
+        },
+        {
+          "term": "barões do café",
+          "meaning": "elite de grandes fazendeiros cafeicultores do Império"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Lei Eusébio de Queirós aboliu a escravidão no Brasil em 1850.",
+          "isTrue": false,
+          "explanation": "Ela encerrou o tráfico transatlântico; a escravidão só foi abolida em 1888."
+        },
+        {
+          "text": "O café foi o principal produto de exportação do Segundo Reinado.",
+          "isTrue": true,
+          "explanation": "O café do Sudeste liderou as exportações brasileiras durante a maior parte do período."
+        },
+        {
+          "text": "A política externa imperial concentrou-se nas relações com a França e a Espanha.",
+          "isTrue": false,
+          "explanation": "Os eixos centrais eram a Inglaterra e os países da Bacia do Prata."
+        },
+        {
+          "text": "Em Caseros, em 1852, uma aliança com o Brasil derrotou Rosas.",
+          "isTrue": true,
+          "explanation": "A vitória em Caseros encerrou o governo de Juan Manuel de Rosas na Argentina."
+        }
+      ]
+    }
+  ]
+}

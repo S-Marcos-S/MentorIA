@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Lei Interpretativa do Ato Adicional, de 1840, é associada ao Regresso porque:",
+      "options": [
+        "ampliou os poderes das assembleias provinciais até a federação",
+        "retirou das assembleias o controle sobre polícia e cargos judiciais, devolvendo-o ao governo central",
+        "aboliu a escravidão e o voto censitário",
+        "restaurou Dom Pedro I como imperador"
+      ],
+      "answerIndex": 1,
+      "explanation": "A Lei Interpretativa esvaziou a descentralização de 1834 e recentralizou polícia e magistratura, marco jurídico do Regresso conservador."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada instituição ou grupo com sua marca.",
+      "pairs": [
+        {
+          "term": "Guarda Nacional",
+          "meaning": "ordem local comandada por proprietários, criada em 1831"
+        },
+        {
+          "term": "IHGB",
+          "meaning": "história oficial da nação, fundado em 1838"
+        },
+        {
+          "term": "Saquaremas",
+          "meaning": "conservadores ligados ao Regresso e à centralização"
+        },
+        {
+          "term": "Luzias",
+          "meaning": "liberais associados às reformas e à maioridade antecipada"
+        },
+        {
+          "term": "Lei de 1831",
+          "meaning": "proibição do tráfico de escravizados, amplamente descumprida"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A unidade territorial brasileira já estava garantida desde a Independência, em 1822.",
+          "isTrue": false,
+          "explanation": "A unidade foi construída ao longo do século, e as revoltas regenciais mostraram como ela era frágil nos anos 1830."
+        },
+        {
+          "text": "A lei de 1831 proibiu o tráfico de escravizados, mas o contrabando continuou em larga escala.",
+          "isTrue": true,
+          "explanation": "A proibição foi descumprida por pressão dos fazendeiros; o tráfico só foi encerrado de fato em 1850."
+        },
+        {
+          "text": "O Regresso foi apenas repressão militar, sem construção institucional.",
+          "isTrue": false,
+          "explanation": "Ele também criou instituições como o Colégio Pedro II, o Arquivo Público e o IHGB, voltadas à construção do Estado e da nação."
+        },
+        {
+          "text": "Progressistas e regressistas deram origem aos partidos Liberal e Conservador do Segundo Reinado.",
+          "isTrue": true,
+          "explanation": "As alas formadas na Regência se consolidaram como os dois partidos que se alternaram no poder até 1889."
+        }
+      ]
+    }
+  ]
+}

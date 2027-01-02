@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O cogumelo é a estrutura reprodutiva; a maior parte do micélio de hifas fica escondida no substrato. Fungos são heterótrofos por absorção, sem fotossíntese, e sua parede celular é de quitina.",
+      "id": "int-1",
+      "options": [
+        "É o fungo inteiro, que faz fotossíntese como as plantas e tem parede de celulose.",
+        "É o corpo de frutificação do micélio; o fungo é heterótrofo por absorção, com parede de quitina.",
+        "É uma colônia de bactérias que decompõe a matéria orgânica do solo.",
+        "É a raiz do fungo, que absorve água e sais minerais como as plantas vasculares."
+      ],
+      "prompt": "Um cogumelo de chapéu aparece no gramado após a chuva. O que ele representa no corpo do fungo e como esse fungo se alimenta?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fusão dos citoplasmas de dois micélios próximos",
+          "term": "Plasmogamia"
+        },
+        {
+          "meaning": "fusão dos núcleos haploides, formando células diploides",
+          "term": "Cariogamia"
+        },
+        {
+          "meaning": "células de algas envolvidas por fragmentos de hifas, reprodução dos líquens",
+          "term": "Sorédios"
+        },
+        {
+          "meaning": "associação que penetra as células das raízes das plantas",
+          "term": "Endomicorrizas"
+        },
+        {
+          "meaning": "estruturas dos ascomicetos onde se formam os ascósporos",
+          "term": "Ascos"
+        }
+      ],
+      "prompt": "Combine cada estrutura ou processo com a descrição correspondente.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Na esporulação, esporos assexuados geram um novo micélio geneticamente igual ao original, sem fusão de núcleos.",
+          "isTrue": true,
+          "text": "A esporulação é uma forma de reprodução assexuada dos fungos."
+        },
+        {
+          "explanation": "Na classificação tradicional, a Candida albicans é um deuteromiceto, fungo imperfeito de reprodução somente assexuada.",
+          "isTrue": false,
+          "text": "A Candida albicans é um exemplo de basidiomiceto."
+        },
+        {
+          "explanation": "É o fluxo do mutualismo dos líquens: água e proteção do fungo, matéria orgânica da fotossíntese da alga.",
+          "isTrue": true,
+          "text": "Nos líquens, as hifas fornecem água às algas e recebem matéria orgânica em retorno."
+        },
+        {
+          "explanation": "Quem penetra as células é a endomicorriza; a ectomicorriza envolve a raiz por fora.",
+          "isTrue": false,
+          "text": "As ectomicorrizas penetram o interior das células das raízes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

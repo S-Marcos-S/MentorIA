@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Ato Adicional de 1834 teve como efeito principal:",
+      "options": [
+        "abolir a monarquia e proclamar a república",
+        "descentralizar o poder, criando as Assembleias Legislativas Provinciais",
+        "restaurar Dom Pedro I no trono brasileiro",
+        "extinguir a escravidão em todo o Império"
+      ],
+      "answerIndex": 1,
+      "explanation": "O Ato Adicional criou assembleias provinciais com poder de legislar e cobrar impostos e instituiu a regência una, descentralizando o Império."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada revolta com sua marca.",
+      "pairs": [
+        {
+          "term": "Revolta dos Malês",
+          "meaning": "africanos escravizados e libertos em Salvador, em 1835"
+        },
+        {
+          "term": "Cabanagem",
+          "meaning": "população pobre do Grão-Pará que tomou Belém, de 1835 a 1840"
+        },
+        {
+          "term": "Sabinada",
+          "meaning": "camadas médias urbanas da Bahia e república provisória, de 1837 a 1838"
+        },
+        {
+          "term": "Balaiada",
+          "meaning": "vaqueiros, artesãos e escravizados no Maranhão, de 1838 a 1841"
+        },
+        {
+          "term": "Guerra dos Farrapos",
+          "meaning": "estancieiros gaúchos e repúblicas separatistas, de 1835 a 1845"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Dom Pedro II assumiu o trono em 1831, logo após a abdicação do pai.",
+          "isTrue": false,
+          "explanation": "Ele tinha cinco anos; o país foi governado por regentes até o Golpe da Maioridade, em 1840."
+        },
+        {
+          "text": "A Guarda Nacional, criada em 1831, reforçava o poder dos proprietários locais.",
+          "isTrue": true,
+          "explanation": "Seus batalhões eram comandados por proprietários e serviam para manter a ordem e reprimir revoltas."
+        },
+        {
+          "text": "Todas as revoltas regenciais defendiam a proclamação imediata da república no Brasil inteiro.",
+          "isTrue": false,
+          "explanation": "As pautas variavam: liberdade dos escravizados, autonomia provincial, fim de abusos locais ou repúblicas regionais."
+        },
+        {
+          "text": "O Regresso conservador recentralizou o poder a partir de 1837.",
+          "isTrue": true,
+          "explanation": "Sob Araújo Lima, o Regresso culminou na Lei Interpretativa do Ato Adicional, em 1840, esvaziando as assembleias provinciais."
+        }
+      ]
+    }
+  ]
+}

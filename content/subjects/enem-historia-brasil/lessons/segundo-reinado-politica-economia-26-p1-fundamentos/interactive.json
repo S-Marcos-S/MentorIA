@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que caracteriza o parlamentarismo às avessas?",
+      "options": [
+        "O Parlamento escolhe o primeiro-ministro",
+        "O imperador escolhe o chefe de governo, que busca maioria na Câmara",
+        "O povo elege diretamente o gabinete",
+        "Não existe Câmara dos Deputados"
+      ],
+      "answerIndex": 1,
+      "explanation": "Criado em 1847, o sistema invertia a lógica britânica: o imperador nomeava o presidente do Conselho de Ministros."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Golpe da Maioridade",
+          "meaning": "antecipação da maioridade de D. Pedro II em 1840"
+        },
+        {
+          "term": "Poder Moderador",
+          "meaning": "poder do imperador de nomear gabinetes e dissolver a Câmara"
+        },
+        {
+          "term": "Saquaremas",
+          "meaning": "apelido dos conservadores"
+        },
+        {
+          "term": "Luzias",
+          "meaning": "apelido dos liberais"
+        },
+        {
+          "term": "Tarifa Alves Branco",
+          "meaning": "aumento dos impostos de importação em 1844"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "D. Pedro II assumiu o trono com 14 anos, em 1840.",
+          "isTrue": true,
+          "explanation": "O Golpe da Maioridade antecipou sua maioridade em 23 de julho de 1840."
+        },
+        {
+          "text": "Liberais e conservadores representavam principalmente trabalhadores pobres.",
+          "isTrue": false,
+          "explanation": "Ambos os partidos eram formados sobretudo por elites agrárias e escravistas."
+        },
+        {
+          "text": "O café era o principal produto de exportação do Império.",
+          "isTrue": true,
+          "explanation": "A cafeicultura do Vale do Paraíba sustentava exportações e finanças públicas."
+        },
+        {
+          "text": "O voto no 2º Reinado era universal e direto desde 1840.",
+          "isTrue": false,
+          "explanation": "O voto era censitário e indireto durante boa parte do período."
+        }
+      ]
+    }
+  ]
+}

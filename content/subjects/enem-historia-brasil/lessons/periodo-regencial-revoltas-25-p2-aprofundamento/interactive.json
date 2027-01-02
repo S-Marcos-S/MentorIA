@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A diferença mais importante entre a Cabanagem e a Guerra dos Farrapos está em:",
+      "options": [
+        "a duração: a Cabanagem durou dez anos e os Farrapos, poucos meses",
+        "a base social: população pobre ribeirinha no Pará e estancieiros proprietários no sul",
+        "a região: ambas ocorreram no Rio Grande do Sul",
+        "o desfecho: as duas terminaram com anistia negociada"
+      ],
+      "answerIndex": 1,
+      "explanation": "A Cabanagem mobilizou índios, negros e caboclos pobres do Grão-Pará; os Farrapos foram liderados por estancieiros gaúchos e terminaram em acordo, ao contrário do massacre cabano."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada liderança ou marca com sua revolta.",
+      "pairs": [
+        {
+          "term": "Francisco Sabino",
+          "meaning": "Sabinada, na Bahia"
+        },
+        {
+          "term": "Cosme Bento",
+          "meaning": "Balaiada, no Maranhão"
+        },
+        {
+          "term": "Bento Gonçalves",
+          "meaning": "Guerra dos Farrapos, no Rio Grande do Sul"
+        },
+        {
+          "term": "Africanos muçulmanos",
+          "meaning": "Revolta dos Malês, em Salvador"
+        },
+        {
+          "term": "Tomada de Belém",
+          "meaning": "Cabanagem, no Grão-Pará"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Sabinada proclamou uma república definitiva, separando a Bahia para sempre do Império.",
+          "isTrue": false,
+          "explanation": "A república sabina era provisória: valeria só até a maioridade de Dom Pedro II."
+        },
+        {
+          "text": "Os farrapos mantiveram a escravidão nas repúblicas que proclamaram.",
+          "isTrue": true,
+          "explanation": "A República Rio-Grandense não aboliu a escravidão; o movimento era de proprietários e preservou a ordem escravista."
+        },
+        {
+          "text": "A Balaiada foi reprimida por forças comandadas por Luís Alves de Lima e Silva, o futuro Caxias.",
+          "isTrue": true,
+          "explanation": "Caxias comandou a pacificação do Maranhão e depois também atuou no encerramento da Guerra dos Farrapos."
+        },
+        {
+          "text": "A Revolta dos Malês contou com apoio dos grandes fazendeiros baianos.",
+          "isTrue": false,
+          "explanation": "Foi um levante de africanos escravizados e libertos, reprimido pelas autoridades e pelas elites locais."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual foi o efeito combinado das leis de 1850?",
+      "options": [
+        "Aboliram a escravidão e distribuíram terras",
+        "Fecharam o tráfico atlântico e o acesso fácil à terra",
+        "Criaram o voto universal",
+        "Encerraram a produção de café"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eusébio de Queirós proibiu o tráfico atlântico e a Lei de Terras exigiu compra das terras devolutas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Conciliação",
+          "meaning": "acordos entre liberais e conservadores a partir de 1853"
+        },
+        {
+          "term": "Lei Eusébio de Queirós",
+          "meaning": "proibição do tráfico atlântico em 1850"
+        },
+        {
+          "term": "Lei de Terras",
+          "meaning": "terras devolutas só por compra"
+        },
+        {
+          "term": "Era Mauá",
+          "meaning": "surto de bancos, ferrovias e indústrias"
+        },
+        {
+          "term": "Colonato",
+          "meaning": "trabalho imigrante por pagamento e área própria"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Lei Eusébio de Queirós aboliu a escravidão em 1850.",
+          "isTrue": false,
+          "explanation": "Ela proibiu o tráfico atlântico; a escravidão interna durou até 1888."
+        },
+        {
+          "text": "A Lei de Terras facilitou a compra de terra por imigrantes pobres.",
+          "isTrue": false,
+          "explanation": "A exigência de compra dificultou o acesso de quem não tinha recursos."
+        },
+        {
+          "text": "A primeira ferrovia brasileira foi inaugurada em 1854.",
+          "isTrue": true,
+          "explanation": "A linha de Mauá ligou o Rio de Janeiro à raiz da Serra de Petrópolis."
+        },
+        {
+          "text": "O café avançou para o Oeste Paulista com ferrovias e imigração.",
+          "isTrue": true,
+          "explanation": "Terras roxas, trilhos até Santos e imigrantes marcaram a nova fronteira cafeeira."
+        }
+      ]
+    }
+  ]
+}

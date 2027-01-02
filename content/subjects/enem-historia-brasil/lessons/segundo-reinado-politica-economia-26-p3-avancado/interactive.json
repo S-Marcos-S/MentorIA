@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual foi o efeito da Lei Saraiva, de 1881?",
+      "options": [
+        "Voto universal para todos os adultos",
+        "Voto direto com exclusão dos analfabetos e eleitorado mínimo",
+        "Voto feminino e secreto",
+        "Fim do Poder Moderador"
+      ],
+      "answerIndex": 1,
+      "explanation": "A reforma instituiu o voto direto, mas proibiu analfabetos, maioria da população, de votar."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Questão militar",
+          "meaning": "oficiais críticos da monarquia após a guerra"
+        },
+        {
+          "term": "Questão religiosa",
+          "meaning": "conflito entre padroado e bispos"
+        },
+        {
+          "term": "Lei Saraiva",
+          "meaning": "voto direto sem analfabetos em 1881"
+        },
+        {
+          "term": "Federalismo",
+          "meaning": "autonomia provincial defendida em São Paulo"
+        },
+        {
+          "term": "Lei Áurea",
+          "meaning": "abolição sem indenização em 1888"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Lei Saraiva ampliou o eleitorado para a maioria da população.",
+          "isTrue": false,
+          "explanation": "Ela excluiu analfabetos e o eleitorado caiu para uma parcela mínima."
+        },
+        {
+          "text": "A abolição de 1888 indenizou os proprietários de escravizados.",
+          "isTrue": false,
+          "explanation": "A Lei Áurea não previu indenização, o que afastou fazendeiros da monarquia."
+        },
+        {
+          "text": "Cafeicultores paulistas defenderam federalismo e República.",
+          "isTrue": true,
+          "explanation": "Eles contestavam a centralização e queriam autonomia e receitas do café."
+        },
+        {
+          "text": "A monarquia caiu após desgaste de várias bases de apoio.",
+          "isTrue": true,
+          "explanation": "Igreja, Exército, fazendeiros e republicanos já haviam se afastado do regime."
+        }
+      ]
+    }
+  ]
+}

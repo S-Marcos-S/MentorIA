@@ -1,50 +1,47 @@
-# Aula em Voz — Primeiro Reinado e Período Regencial
-
-- Matéria: História do Brasil
-- Tema: Primeiro Reinado e Período Regencial
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 25.1 - Período Regencial e as Revoltas Regenciais: Fundamentos
 
 ## Roteiro / transcrição
 
-O Primeiro Reinado começa com um choque: a Assembleia Constituinte de 1823 quer limitar o poder de Dom Pedro Primeiro, e ele simplesmente dissolve a assembleia na Noite da Agonia, prende e exila deputados, e em 1824 outorga a própria Constituição.
+Em sete de abril de mil oitocentos e trinta e um, Dom Pedro Primeiro abdicou do trono brasileiro em favor do filho, que tinha apenas cinco anos de idade. Começava o Período Regencial, o intervalo em que o país foi governado por regentes.
 
-E essa Constituição cria a marca do Império brasileiro: além de Executivo, Legislativo e Judiciário, existe o Poder Moderador, exercido pelo imperador acima de todos, podendo dissolver a Câmara e nomear senadores vitalícios. Some a isso voto censitário, indireto e religião católica oficial.
+A ideia central do tema é que, sem um imperador adulto para arbitrar os conflitos, todas as disputas acumuladas vieram à tona de uma só vez. Centralização, autonomia das províncias, escravidão e participação popular entraram em choque aberto.
 
-O Nordeste reagiu rápido. Em 1824, a Confederação do Equador defendeu uma república federativa e foi esmagada, com Frei Caneca executado. Era o conflito entre centralismo imperial e autonomia provincial aparecendo logo no início do país.
+O Primeiro Reinado tinha terminado desgastado. Autoritarismo, derrota na Guerra da Cisplatina com a perda do atual Uruguai, crise econômica e pressão inglesa contra o tráfico de escravizados enfraqueceram Dom Pedro Primeiro.
 
-Para piorar, a Guerra da Cisplatina, de 1825 a 1828, terminou com a perda do território que virou o Uruguai, dívida externa maior e impostos mais altos. O imperador ainda era acusado de favorecer portugueses, e o antilusitanismo crescia nas ruas.
+Nas ruas do Rio de Janeiro crescia também a hostilidade aos portugueses que ocupavam cargos e controlavam o comércio. Essa tensão explodiu na Noite das Garrafadas, em março de mil oitocentos e trinta e um, pouco antes da abdicação.
 
-Em março de 1831, a Noite das Garrafadas opôs brasileiros e portugueses no Rio de Janeiro. Sem apoio político, Dom Pedro Primeiro abdicou em 7 de abril de 1831, deixando o trono para o filho de cinco anos, o futuro Dom Pedro Segundo.
+Três correntes disputaram os primeiros anos da Regência. Os restauradores queriam a volta de Dom Pedro Primeiro, os liberais moderados defendiam reformas graduais e os liberais exaltados queriam federalismo e mudanças profundas.
 
-Começa então o Período Regencial. Primeiro regências trinas, com três regentes, disputadas por restauradores, liberais moderados e liberais exaltados. Em 1834, o Ato Adicional descentraliza o país: cria assembleias provinciais e a regência una, de um só regente eleito.
+Os liberais moderados, ligados ao padre Feijó e ao jornalista Evaristo da Veiga, controlaram os primeiros governos. A organização inicial foi a regência trina, com três regentes governando ao mesmo tempo.
 
-O primeiro regente uno foi o padre Feijó, liberal moderado, que renunciou em 1837 diante das revoltas e da oposição. Veio Araújo Lima, conservador, e o chamado Regresso: recentralização do poder, coroada pela Lei Interpretativa de 1840, que esvaziou as assembleias provinciais.
+Em mil oitocentos e trinta e um foi criada a Guarda Nacional, força local comandada por proprietários. Ela servia para manter a ordem nas localidades e reprimir revoltas populares e de escravizados.
 
-Mas o coração do período são as revoltas. A dos Malês, em Salvador, em 1835, foi um levante de africanos escravizados e libertos, muitos muçulmanos. A Cabanagem, no Pará, mobilizou índios, negros e caboclos pobres, tomou Belém e foi massacrada.
+O passo decisivo das reformas liberais foi o Ato Adicional de mil oitocentos e trinta e quatro. Ele criou as Assembleias Legislativas Provinciais, com poder de legislar e cobrar impostos, descentralizando o Império.
 
-A Sabinada, na Bahia, foi de camadas médias urbanas e proclamou uma república provisória até a maioridade do príncipe. A Balaiada, no Maranhão, juntou vaqueiros, artesãos e escravizados, com liderança negra de Cosme Bento. Cada revolta tem lugar, base social e projeto próprios.
+O Ato Adicional também substituiu a regência trina pela regência una, com um único regente eleito. Os regentes unos foram o padre Feijó, de mil oitocentos e trinta e cinco a trinta e sete, e depois Araújo Lima, até mil oitocentos e quarenta.
 
-E no Sul, a Guerra dos Farrapos, de 1835 a 1845, foi liderada por estancieiros gaúchos contra impostos e centralismo. Proclamou a República Rio-Grandense e, em Santa Catarina, a República Juliana. É a revolta mais longa e a mais separatista do período.
+Foi nesse ambiente que explodiram as revoltas regenciais, cada uma com base social e pauta próprias. Em Salvador, em mil oitocentos e trinta e cinco, africanos escravizados e libertos, muitos muçulmanos, protagonizaram a Revolta dos Malês.
 
-Repare no padrão: a descentralização regencial abriu espaço para a contestação, e a sociedade escravista respondeu com repressão extrema, sobretudo contra os movimentos populares e negros. A Regência é tudo, menos um período de calmaria.
+No Grão-Pará, a Cabanagem mobilizou índios, negros e caboclos pobres, que chegaram a tomar Belém. A repressão foi violenta e custou a vida de grande parte da população da província.
 
-Diante de tanta instabilidade, liberais e conservadores fizeram um arranjo: o Golpe da Maioridade, em 1840, declarou Dom Pedro Segundo maior de idade aos quatorze anos. Um imperador adolescente como símbolo de unidade e ordem para conter as revoltas.
+No sul, a Guerra dos Farrapos teve outra natureza: estancieiros gaúchos contra impostos e contra o centralismo imperial. Eles proclamaram a República Rio-Grandense e lutaram por dez anos, de mil oitocentos e trinta e cinco a quarenta e cinco.
 
-Pegadinha clássica: chamar a Constituição de 1824 de democrática. Voto por renda, indireto, senadores vitalícios nomeados pelo imperador e Poder Moderador acima dos demais poderes. É uma monarquia constitucional bem autoritária.
+A Sabinada, na Bahia, reuniu camadas médias urbanas e proclamou uma república provisória, válida só até a maioridade de Dom Pedro Segundo. Já a Balaiada, no Maranhão, juntou vaqueiros, artesãos e escravizados contra abusos das elites locais.
 
-Outra pegadinha é misturar as revoltas regenciais. Para fixar: Malês, Salvador e africanos; Cabanagem, Pará e caboclos; Sabinada, Bahia urbana; Balaiada, Maranhão popular; Farrapos, Sul estancieiro. Lugar mais base social resolve a questão.
+Diante de tanta instabilidade, as elites mudaram de rumo. Com a renúncia de Feijó, em mil oitocentos e trinta e sete, Araújo Lima liderou o Regresso conservador, a recentralização do poder em nome da ordem.
 
-E a abdicação de 1831 não tem causa única: autoritarismo, derrota na Cisplatina, crise econômica, pressão inglesa contra o tráfico e antilusitanismo se somaram até o imperador ficar isolado.
+Em mil oitocentos e quarenta, a Lei Interpretativa esvaziou os poderes das assembleias provinciais. Logo depois, o Golpe da Maioridade antecipou a maioridade de Dom Pedro Segundo, aos quatorze anos, e encerrou a Regência.
 
-Também vale guardar o mecanismo institucional: Ato Adicional descentraliza em 1834, Regresso recentraliza a partir de 1837, e o Golpe da Maioridade fecha o ciclo em 1840, restaurando o Poder Moderador em plenitude.
+Pegadinha clássica: tratar todas as revoltas como separatistas ou republicanas. Os malês lutavam contra a escravidão, os cabanos contra a miséria e os abusos locais, e só Farrapos e Sabinada proclamaram repúblicas.
 
-Resumindo a lógica das duas décadas: o Brasil disputou quanto poder o imperador teria, quanta autonomia as províncias teriam e se o povo participaria da política. A resposta das elites foi centralização e repressão.
+Outra pegadinha é supor que o Ato Adicional fortaleceu o imperador. Ele fez o contrário: descentralizou o poder para as províncias, e foi justamente esse movimento que o Regresso tentou reverter anos depois.
 
-Com isso, você entra no Segundo Reinado entendendo o arranjo que o sustenta: um imperador como árbitro acima dos partidos, elites provinciais acomodadas e a escravidão preservada como base da economia do café.
+Resumindo o mecanismo: abdicação, reformas descentralizadoras, revoltas nas províncias e, por fim, recentralização. O desfecho preservou a monarquia, o latifúndio e a escravidão, agora sob um imperador adolescente.
 
-Para fechar, a sequência essencial: Constituinte dissolvida em 1823, Constituição em 1824, abdicação em 1831, Ato Adicional em 1834, revoltas regenciais e Maioridade em 1840. É o esqueleto de qualquer questão do tema.
+Guardar a sequência ajuda muito: mil oitocentos e trinta e um, abdicação; mil oitocentos e trinta e quatro, Ato Adicional; mil oitocentos e trinta e cinco, Malês, Cabanagem e Farrapos; mil oitocentos e quarenta, Golpe da Maioridade.
 
-Um último cuidado: a Guarda Nacional, criada em 1831, mostra quem mandava na ordem local. Eram os proprietários que comandavam os batalhões nas suas cidades, reprimindo revoltas e vigiando a população escravizada.
+Vale notar o que unia movimentos tão diferentes. Quase todos nasceram de conflitos locais agravados pela disputa entre facções provinciais pelo controle das assembleias, dos cargos e das rendas ampliadas pelo Ato Adicional.
 
-Ou seja, mesmo no período mais descentralizado do Império, o poder continuava nas mãos de quem tinha terra e escravizados. A Regência ampliou a disputa política, mas não democratizou a sociedade brasileira.
+A descentralização deu às elites regionais instrumentos novos de poder, mas expôs a fragilidade do governo central para arbitrar essas disputas. E a população pobre e escravizada aproveitou as brechas para apresentar suas próprias pautas.
+
+É por isso que a Regência é descrita como um laboratório político. Nela se testaram, ao mesmo tempo, a descentralização, a participação popular e os limites que as elites estavam dispostas a aceitar. E repare no padrão de fundo: as elites aceitaram reformas enquanto elas pareciam controláveis, mas recuaram quando a população pobre e escravizada entrou em cena. O medo das revoltas empurrou o Império de volta à centralização.
