@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "Por unidade de energia, o carvão é o fóssil que mais emite gás carbônico, seguido do petróleo e depois do gás natural.",
+      "id": "int-1",
+      "options": [
+        "gás natural",
+        "petróleo",
+        "urânio em operação",
+        "carvão mineral"
+      ],
+      "prompt": "Entre os combustíveis fósseis, o que mais emite gás carbônico por unidade de energia é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "organização de países exportadores que coordena produção e preços",
+          "term": "OPEP"
+        },
+        {
+          "meaning": "embargo e alta brusca do preço do petróleo em 1973",
+          "term": "Primeiro choque do petróleo"
+        },
+        {
+          "meaning": "chuva com ácidos formados por gases da queima de fósseis",
+          "term": "Chuva ácida"
+        },
+        {
+          "meaning": "capacidade de um país garantir seu abastecimento de energia",
+          "term": "Segurança energética"
+        },
+        {
+          "meaning": "compensação paga a estados e municípios pela exploração de petróleo",
+          "term": "Royalties"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A queima de fósseis é a principal fonte humana de gás carbônico, gás de efeito estufa ligado ao aquecimento global.",
+          "isTrue": true,
+          "text": "A queima de combustíveis fósseis é a principal causa humana do aquecimento global."
+        },
+        {
+          "explanation": "A OPEP reúne países exportadores e busca coordenar produção e preços, sem controlar todo o mercado mundial.",
+          "isTrue": false,
+          "text": "A OPEP é uma empresa que produz todo o petróleo do mundo."
+        },
+        {
+          "explanation": "Vazamentos de metano, gás de efeito estufa potente, reduzem a vantagem do gás natural sobre outros fósseis.",
+          "isTrue": true,
+          "text": "Vazamentos de metano diminuem a vantagem climática do gás natural."
+        },
+        {
+          "explanation": "A matriz elétrica brasileira é majoritariamente renovável, mas os transportes ainda dependem fortemente de derivados de petróleo.",
+          "isTrue": false,
+          "text": "Como a eletricidade brasileira é renovável, o país não depende de petróleo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

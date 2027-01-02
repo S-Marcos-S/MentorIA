@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Transição é mudança gradual da composição da matriz, não desligamento imediato dos fósseis.",
+      "id": "int-1",
+      "options": [
+        "a troca gradual de fósseis por fontes de baixa emissão",
+        "o desligamento imediato de todas as usinas fósseis",
+        "a substituição de hidrelétricas por termelétricas",
+        "o aumento do consumo de petróleo e carvão"
+      ],
+      "prompt": "Transição energética é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "eletrólise da água com fonte renovável",
+          "term": "Hidrogênio verde"
+        },
+        {
+          "meaning": "calor do interior da Terra",
+          "term": "Geotérmica"
+        },
+        {
+          "meaning": "marés, ondas e correntes",
+          "term": "Oceânica"
+        },
+        {
+          "meaning": "lítio, níquel e terras raras",
+          "term": "Minerais críticos"
+        },
+        {
+          "meaning": "quem paga e quem é afetado",
+          "term": "Justiça energética"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A eletricidade é renovável, mas transportes ainda dependem de petróleo e diesel.",
+          "isTrue": false,
+          "text": "O Brasil já não usa combustíveis fósseis porque sua eletricidade é majoritariamente renovável."
+        },
+        {
+          "explanation": "Ele guarda energia produzida por outra fonte e só é verde com eletricidade renovável.",
+          "isTrue": true,
+          "text": "Hidrogênio verde é vetor de energia, não fonte primária."
+        },
+        {
+          "explanation": "Geotérmica rende mais em bordas de placas; oceânica segue cara e pouco difundida.",
+          "isTrue": true,
+          "text": "Nem toda fonte renovável tem o mesmo potencial em qualquer território."
+        },
+        {
+          "explanation": "Projetos renováveis podem ocupar terra e gerar conflitos, exigindo participação local.",
+          "isTrue": false,
+          "text": "Projetos de energia renovável nunca geram conflitos com comunidades locais."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O painel fotovoltaico converte luz em eletricidade; aquecer água é função do coletor solar térmico.",
+      "id": "int-1",
+      "options": [
+        "aquece a água do banho diretamente",
+        "gira uma turbina com vapor de água",
+        "transforma luz do Sol em eletricidade",
+        "queima biomassa para gerar calor"
+      ],
+      "prompt": "O painel solar fotovoltaico:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "converte luz em eletricidade",
+          "term": "Painel fotovoltaico"
+        },
+        {
+          "meaning": "aquece água com calor do Sol",
+          "term": "Coletor térmico"
+        },
+        {
+          "meaning": "torre com pás giradas pelo vento",
+          "term": "Aerogerador"
+        },
+        {
+          "meaning": "produção que varia com o tempo",
+          "term": "Intermitência"
+        },
+        {
+          "meaning": "telhado gera e injeta excedente na rede",
+          "term": "Geração distribuída"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "À noite a produção solar é zero e o consumo residencial costuma estar alto.",
+          "isTrue": false,
+          "text": "Uma usina solar produz no mesmo ritmo durante as vinte e quatro horas do dia."
+        },
+        {
+          "explanation": "Ventos nordestinos mais fortes na seca ajudam quando os reservatórios estão baixos.",
+          "isTrue": true,
+          "text": "Vento e água podem se complementar ao longo do ano no Brasil."
+        },
+        {
+          "explanation": "Há ocupação de terra, ruído, efeitos sobre aves e possíveis conflitos locais.",
+          "isTrue": true,
+          "text": "Parques eólicos podem gerar impactos e conflitos no lugar onde são instalados."
+        },
+        {
+          "explanation": "Instalar mais painéis iguais não resolve a ausência de sol à noite; é preciso combinar fontes ou guardar energia.",
+          "isTrue": false,
+          "text": "Basta dobrar o número de painéis para atender o pico de consumo das dezenove horas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

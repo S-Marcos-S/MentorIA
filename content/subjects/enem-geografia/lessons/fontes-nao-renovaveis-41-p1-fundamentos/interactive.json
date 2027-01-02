@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O petróleo ocupa os poros da rocha reservatório, como água numa esponja, retido por uma camada impermeável.",
+      "id": "int-1",
+      "options": [
+        "um lago líquido sob a terra",
+        "óleo preso nos poros de uma rocha, sob uma camada selante",
+        "uma caverna cheia de óleo puro",
+        "um rio subterrâneo de combustível"
+      ],
+      "prompt": "Numa jazida, o petróleo se encontra como:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rocha rica em matéria orgânica, onde o óleo se forma",
+          "term": "Rocha geradora"
+        },
+        {
+          "meaning": "rocha porosa que armazena óleo e gás nos poros",
+          "term": "Rocha reservatório"
+        },
+        {
+          "meaning": "camada impermeável que impede a fuga do óleo",
+          "term": "Rocha selante"
+        },
+        {
+          "meaning": "reservatórios abaixo da camada de sal, em águas profundas",
+          "term": "Pré-sal"
+        },
+        {
+          "meaning": "separação do petróleo bruto em gasolina, diesel e outros derivados",
+          "term": "Refino"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O gás natural é fóssil e seu estoque também se esgota com o uso.",
+          "isTrue": false,
+          "text": "O gás natural é uma fonte renovável porque é gasoso."
+        },
+        {
+          "explanation": "A formação levou milhões de anos; o consumo atual é muito mais rápido que qualquer reposição natural.",
+          "isTrue": true,
+          "text": "Petróleo e gás são não renováveis porque se formam em escala geológica."
+        },
+        {
+          "explanation": "O nome indica posição: reservatórios situados abaixo de uma espessa camada de sal.",
+          "isTrue": true,
+          "text": "No pré-sal, o óleo fica abaixo de uma camada de sal."
+        },
+        {
+          "explanation": "Além de combustíveis, o petróleo fornece matéria-prima para plásticos, asfalto, lubrificantes e outros produtos.",
+          "isTrue": false,
+          "text": "Do petróleo só se aproveitam combustíveis para veículos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

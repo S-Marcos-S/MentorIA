@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Quanto maior a carbonificação, maior o teor de carbono e o poder calorífico: turfa, linhito, hulha e antracito, nessa ordem.",
+      "id": "int-1",
+      "options": [
+        "antracito, hulha, linhito e turfa",
+        "hulha, turfa, antracito e linhito",
+        "turfa, linhito, hulha e antracito",
+        "linhito, antracito, turfa e hulha"
+      ],
+      "prompt": "A ordem crescente de carbonificação e de poder calorífico é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "estágio inicial, com muita umidade e pouco carbono",
+          "term": "Turfa"
+        },
+        {
+          "meaning": "carvão de alto teor de carbono e maior poder calorífico",
+          "term": "Antracito"
+        },
+        {
+          "meaning": "quebra do núcleo do urânio-235 liberando calor",
+          "term": "Fissão nuclear"
+        },
+        {
+          "meaning": "aumento da proporção de urânio-235 no combustível",
+          "term": "Enriquecimento"
+        },
+        {
+          "meaning": "resíduos radioativos que exigem isolamento prolongado",
+          "term": "Rejeitos nucleares"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A usina nuclear gera calor por fissão e move turbinas com vapor; não há queima de combustível fóssil no reator.",
+          "isTrue": false,
+          "text": "A usina nuclear produz eletricidade queimando urânio como carvão."
+        },
+        {
+          "explanation": "Na operação, a geração nuclear praticamente não emite gás carbônico; seus problemas são rejeitos, custo e risco de acidente.",
+          "isTrue": true,
+          "text": "Ao gerar eletricidade, a usina nuclear quase não emite gás carbônico."
+        },
+        {
+          "explanation": "O carvão mineral brasileiro concentra-se no Sul, sobretudo Rio Grande do Sul e Santa Catarina, e tem qualidade inferior ao importado.",
+          "isTrue": true,
+          "text": "As principais reservas brasileiras de carvão ficam na região Sul."
+        },
+        {
+          "explanation": "Carvão vegetal vem da madeira de árvores atuais; carvão mineral é fóssil, formado há milhões de anos.",
+          "isTrue": false,
+          "text": "Carvão mineral e carvão vegetal são o mesmo produto."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

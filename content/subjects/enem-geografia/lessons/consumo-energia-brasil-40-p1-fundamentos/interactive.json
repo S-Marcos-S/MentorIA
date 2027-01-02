@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A matriz energética soma todas as fontes usadas no país; a parte só da eletricidade é a matriz elétrica.",
+      "id": "int-1",
+      "options": [
+        "apenas as fontes que geram eletricidade",
+        "todas as fontes de energia usadas, em transporte, calor e eletricidade",
+        "somente os combustíveis fósseis importados",
+        "apenas as fontes renováveis disponíveis no território"
+      ],
+      "prompt": "A matriz energética de um país reúne:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "maior fatia isolada da matriz energética brasileira",
+          "term": "Petróleo e derivados"
+        },
+        {
+          "meaning": "etanol e bagaço, segunda maior fatia do total",
+          "term": "Biomassa da cana"
+        },
+        {
+          "meaning": "energia da água dos rios, voltada à eletricidade",
+          "term": "Hidráulica"
+        },
+        {
+          "meaning": "fóssil usado em indústria, termelétricas e residências",
+          "term": "Gás natural"
+        },
+        {
+          "meaning": "fonte tradicional, ainda relevante no consumo total",
+          "term": "Lenha e carvão vegetal"
+        }
+      ],
+      "prompt": "Combine cada fonte com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Segundo o Balanço Energético Nacional, as renováveis ficam perto de metade da oferta interna de energia.",
+          "isTrue": true,
+          "text": "Quase metade da energia usada no Brasil vem de fontes renováveis."
+        },
+        {
+          "explanation": "A maior fatia isolada é a do petróleo e seus derivados; a hidráulica lidera apenas na eletricidade.",
+          "isTrue": false,
+          "text": "A maior fonte isolada da matriz energética brasileira é a hidrelétrica."
+        },
+        {
+          "explanation": "Etanol e bagaço compõem a biomassa da cana, fonte renovável de grande peso no Brasil.",
+          "isTrue": true,
+          "text": "O etanol de cana faz parte das fontes renováveis da matriz."
+        },
+        {
+          "explanation": "O urânio é finito; baixa emissão não torna a fonte renovável.",
+          "isTrue": false,
+          "text": "Energia nuclear é classificada como renovável porque emite pouco carbono."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

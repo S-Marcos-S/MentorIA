@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A hidráulica responde por mais da metade da oferta interna de eletricidade do país.",
+      "id": "int-1",
+      "options": [
+        "termelétrica a gás natural",
+        "hidrelétrica",
+        "eólica",
+        "solar fotovoltaica"
+      ],
+      "prompt": "A fonte que gera mais da metade da eletricidade brasileira é a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rede nacional que interliga usinas e regiões do país",
+          "term": "SIN"
+        },
+        {
+          "meaning": "eletricidade produzida no local de consumo, como telhados solares",
+          "term": "Geração distribuída"
+        },
+        {
+          "meaning": "variação da geração conforme sol e vento disponíveis",
+          "term": "Intermitência"
+        },
+        {
+          "meaning": "operador que coordena a geração e a transmissão no sistema",
+          "term": "ONS"
+        },
+        {
+          "meaning": "hidrelétrica com reservatório pequeno ou inexistente",
+          "term": "Usina a fio d'água"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Hidráulica, eólica, solar e biomassa somam perto de nove décimos da oferta elétrica.",
+          "isTrue": true,
+          "text": "A eletricidade brasileira é majoritariamente renovável."
+        },
+        {
+          "explanation": "Eles se concentram no Nordeste, onde os ventos alísios são fortes e regulares.",
+          "isTrue": false,
+          "text": "Os maiores parques eólicos do Brasil ficam no Sudeste industrial."
+        },
+        {
+          "explanation": "O consumidor gera a própria energia e injeta o excedente na rede local.",
+          "isTrue": true,
+          "text": "Painéis solares em telhados fazem parte da geração distribuída."
+        },
+        {
+          "explanation": "Em secas, o sistema aciona térmicas para compensar a menor geração hidrelétrica.",
+          "isTrue": true,
+          "text": "Termelétricas a gás funcionam como reserva quando falta água nos reservatórios."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A matriz elétrica cobre só a geração de eletricidade; a energética inclui também transportes, indústria e residências.",
+      "id": "int-1",
+      "options": [
+        "todas as fontes usadas no país, incluindo combustíveis",
+        "apenas as fontes que geram eletricidade",
+        "somente as fontes renováveis de um país",
+        "as fontes importadas pelo setor elétrico"
+      ],
+      "prompt": "A matriz elétrica de um país reúne:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "queda d'água gira turbina e gerador",
+          "term": "Hidrelétrica"
+        },
+        {
+          "meaning": "estoque de água que alaga áreas",
+          "term": "Reservatório"
+        },
+        {
+          "meaning": "usina com pouco estoque, produz menos na seca",
+          "term": "Fio d'água"
+        },
+        {
+          "meaning": "matéria orgânica usada como energia",
+          "term": "Biomassa"
+        },
+        {
+          "meaning": "combustível feito da fermentação da cana",
+          "term": "Etanol"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Renovável indica reposição rápida; impactos como alagamento e fumaça podem existir.",
+          "isTrue": false,
+          "text": "Fonte renovável é aquela que não causa nenhum impacto ambiental."
+        },
+        {
+          "explanation": "A matriz elétrica brasileira é majoritariamente renovável, mas os transportes ainda usam muitos derivados de petróleo.",
+          "isTrue": true,
+          "text": "O Brasil é mais renovável na eletricidade do que no conjunto de toda a energia que consome."
+        },
+        {
+          "explanation": "Sem reservatório grande, a usina a fio d'água produz bem menos quando o rio baixa.",
+          "isTrue": true,
+          "text": "Usina a fio d'água tende a gerar menos energia na estação seca."
+        },
+        {
+          "explanation": "O saldo depende do manejo: derrubar floresta para plantar eleva as emissões do processo.",
+          "isTrue": false,
+          "text": "A biomassa é sempre neutra em carbono, qualquer que seja o manejo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

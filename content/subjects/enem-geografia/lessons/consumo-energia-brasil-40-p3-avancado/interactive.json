@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O conceito combina continuidade do abastecimento, estabilidade e custo previsível, com fontes diversificadas.",
+      "id": "int-1",
+      "options": [
+        "produzir todo o petróleo que consome, sem importar nada",
+        "suprir a demanda de energia de forma contínua, estável e a custo previsível",
+        "gerar eletricidade apenas com fontes renováveis",
+        "manter os reservatórios sempre cheios, custe o que custar"
+      ],
+      "prompt": "Segurança energética significa, para um país:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sinal mensal na conta de luz conforme o custo de geração",
+          "term": "Bandeira tarifária"
+        },
+        {
+          "meaning": "petróleo sob camada de sal no fundo do oceano Atlântico",
+          "term": "Pré-sal"
+        },
+        {
+          "meaning": "combustível produzido com eletricidade de fontes renováveis",
+          "term": "Hidrogênio verde"
+        },
+        {
+          "meaning": "fazer o mesmo serviço gastando menos energia",
+          "term": "Eficiência energética"
+        },
+        {
+          "meaning": "parques de aerogeradores instalados no mar",
+          "term": "Eólica offshore"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A capacidade de refino não acompanha a demanda interna de derivados.",
+          "isTrue": true,
+          "text": "O Brasil produz muito petróleo, mas importa parte dos derivados que consome, como o diesel."
+        },
+        {
+          "explanation": "A vermelha sinaliza geração cara, com termelétricas acionadas e reservatórios baixos.",
+          "isTrue": false,
+          "text": "Bandeira vermelha na conta de luz indica reservatórios cheios e geração barata."
+        },
+        {
+          "explanation": "Se uma fonte falha, como a água na seca, outras sustentam o abastecimento.",
+          "isTrue": true,
+          "text": "Diversificar fontes reduz o risco de falta de energia."
+        },
+        {
+          "explanation": "A eletricidade brasileira é majoritariamente renovável, ao contrário dos combustíveis fósseis.",
+          "isTrue": true,
+          "text": "Eletrificar o transporte tende a tornar o consumo mais renovável no Brasil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
