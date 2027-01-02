@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Indústrias eletrointensivas de base dependem de energia farta e barata para produzir.",
+      "id": "int-1",
+      "options": [
+        "energia barata e abundante, como uma grande hidrelétrica",
+        "universidades de engenharia aeroespacial",
+        "mão de obra de costureiras experientes",
+        "bairros residenciais de alto padrão"
+      ],
+      "prompt": "Uma fábrica de alumínio, grande consumidora de eletricidade, tende a se instalar perto de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "empresas de alta tecnologia junto a universidades",
+          "term": "Tecnopolo"
+        },
+        {
+          "meaning": "isenções disputando a instalação de fábricas",
+          "term": "Guerra fiscal"
+        },
+        {
+          "meaning": "fábricas saindo das metrópoles para o interior",
+          "term": "Desconcentração"
+        },
+        {
+          "meaning": "fornecedores e serviços próximos reduzindo custos",
+          "term": "Aglomeração"
+        },
+        {
+          "meaning": "presa a matéria-prima, energia e portos",
+          "term": "Indústria de base"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Tecnopolo exige alta tecnologia ligada a universidades e centros de pesquisa.",
+          "isTrue": false,
+          "text": "Qualquer distrito industrial é um tecnopolo."
+        },
+        {
+          "explanation": "São indústrias leves, intensivas em mão de obra e relativamente móveis.",
+          "isTrue": true,
+          "text": "Confecções tendem a migrar em busca de mão de obra mais barata."
+        },
+        {
+          "explanation": "As fábricas se espalham, mas sedes, pesquisa e decisões tendem a ficar nos grandes centros.",
+          "isTrue": false,
+          "text": "Desconcentração significa o fim da indústria e do comando nas metrópoles."
+        },
+        {
+          "explanation": "Reúnem universidades, centros de pesquisa e empresas de tecnologia e aeronáutica.",
+          "isTrue": true,
+          "text": "São José dos Campos e Campinas são exemplos brasileiros de tecnopolos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

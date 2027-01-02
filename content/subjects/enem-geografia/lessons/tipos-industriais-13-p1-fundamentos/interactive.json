@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Robôs são máquinas usadas para produzir outros bens, marca típica dos bens de capital.",
+      "id": "int-1",
+      "options": [
+        "bens de capital",
+        "bens de consumo duráveis",
+        "bens de consumo não duráveis",
+        "indústria extrativa"
+      ],
+      "prompt": "Uma fábrica produz robôs que serão instalados em linhas de montagem de outras empresas. Essa fábrica é uma indústria de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "siderurgia que produz aço",
+          "term": "Indústria de base"
+        },
+        {
+          "meaning": "fábrica de tornos e turbinas",
+          "term": "Bens de capital"
+        },
+        {
+          "meaning": "autopeças para montadoras",
+          "term": "Bens intermediários"
+        },
+        {
+          "meaning": "geladeiras e automóveis",
+          "term": "Consumo durável"
+        },
+        {
+          "meaning": "alimentos e roupas",
+          "term": "Consumo não durável"
+        }
+      ],
+      "prompt": "Combine cada tipo de indústria com seu exemplo.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Durável é a vida útil para a família; capital é o uso para produzir outros bens.",
+          "isTrue": false,
+          "text": "Um carro de passeio é bem de capital porque dura muitos anos."
+        },
+        {
+          "explanation": "Ele é incorporado ao produto final, o automóvel, sem chegar sozinho ao consumidor.",
+          "isTrue": true,
+          "text": "O pneu vendido a uma montadora é um bem intermediário."
+        },
+        {
+          "explanation": "A extrativa retira o recurso da natureza; a de base transforma a matéria-prima em insumo.",
+          "isTrue": false,
+          "text": "Indústria de base e indústria extrativa são a mesma coisa."
+        },
+        {
+          "explanation": "Quem fabrica os próprios bens de capital depende menos de importações para crescer.",
+          "isTrue": true,
+          "text": "Produzir máquinas no país aumenta a autonomia tecnológica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

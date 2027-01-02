@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Equipamento físico e representação digital integrados definem o sistema ciberfísico.",
+      "id": "int-1",
+      "options": [
+        "a manufatura artesanal doméstica",
+        "um sistema ciberfísico da indústria 4.0",
+        "a linha de montagem movida só por vapor",
+        "a produção sem uso de informação"
+      ],
+      "prompt": "Sensores em máquinas enviam dados a um sistema que prevê falhas e ajusta a produção em tempo real. Esse arranjo exemplifica:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sensores conectados gerando dados",
+          "term": "Internet das coisas"
+        },
+        {
+          "meaning": "produção retorna ao país de origem",
+          "term": "Reshoring"
+        },
+        {
+          "meaning": "plataforma controla e trabalhador assume riscos",
+          "term": "Uberização"
+        },
+        {
+          "meaning": "réplica virtual alimentada por dados reais",
+          "term": "Gêmeo digital"
+        },
+        {
+          "meaning": "postos intermediários de rotina encolhem",
+          "term": "Polarização"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O salto está na integração em tempo real entre sensores, dados, decisão e produção.",
+          "isTrue": false,
+          "text": "A indústria 4.0 é apenas o uso de computadores, igual ao da terceira revolução."
+        },
+        {
+          "explanation": "Tarefas de rotina são mais expostas que as que exigem julgamento e cuidado.",
+          "isTrue": true,
+          "text": "A automação atinge sobretudo tarefas repetitivas e previsíveis, inclusive administrativas."
+        },
+        {
+          "explanation": "Algoritmos controlam preços, distribuição de tarefas e avaliações.",
+          "isTrue": false,
+          "text": "Trabalho por aplicativo garante autonomia plena, sem controle da empresa."
+        },
+        {
+          "explanation": "Sensores economizam materiais, mas data centers e eletrônicos têm custos ambientais.",
+          "isTrue": true,
+          "text": "Inovação digital pode reduzir desperdícios e, ao mesmo tempo, elevar consumo de energia."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

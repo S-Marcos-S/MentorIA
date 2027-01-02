@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Valorização que expulsa moradores antigos para a periferia é gentrificação.",
+      "id": "int-1",
+      "options": [
+        "desmetropolização nacional",
+        "gentrificação com expulsão de moradores antigos",
+        "conurbação entre municípios vizinhos",
+        "migração pendular diária"
+      ],
+      "prompt": "Um bairro popular perto do centro recebe metrô e novos comércios; os aluguéis dobram e famílias antigas se mudam para loteamentos distantes. O processo descrito é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "polo regional intermediário",
+          "term": "Cidade média"
+        },
+        {
+          "meaning": "atividades saem da metrópole",
+          "term": "Desconcentração"
+        },
+        {
+          "meaning": "acessos desiguais na cidade",
+          "term": "Segregação socioespacial"
+        },
+        {
+          "meaning": "ricos em condomínios fechados",
+          "term": "Autossegregação"
+        },
+        {
+          "meaning": "valorização expulsa moradores",
+          "term": "Gentrificação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Municípios de porte intermediário lideraram o crescimento recente.",
+          "isTrue": true,
+          "text": "Cidades médias foram das que mais cresceram entre 2010 e 2022."
+        },
+        {
+          "explanation": "Elas crescem mais devagar, mas mantêm finanças e serviços raros.",
+          "isTrue": false,
+          "text": "As metrópoles perderam todo o comando econômico do país."
+        },
+        {
+          "explanation": "Proximidade física não garante acesso igual a serviços e oportunidades.",
+          "isTrue": false,
+          "text": "Favela ao lado de bairro rico significa integração social completa."
+        },
+        {
+          "explanation": "Sem transporte e serviços, a moradia distante reproduz a periferização.",
+          "isTrue": false,
+          "text": "Casas populares longe do emprego resolvem sozinhas a segregação."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

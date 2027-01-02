@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Automação programável e comunicação em rede são a base informacional da terceira revolução.",
+      "id": "int-1",
+      "options": [
+        "o vapor alimentado por carvão",
+        "a força animal e a roda d'água",
+        "a microeletrônica e a informática",
+        "a produção artesanal doméstica"
+      ],
+      "prompt": "Robôs de soldagem, máquinas programáveis e redes que ligam a fábrica a fornecedores distantes em tempo real indicam, como base da produção:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "insumos chegam no momento do uso",
+          "term": "Just in time"
+        },
+        {
+          "meaning": "pesquisa e alta tecnologia concentradas",
+          "term": "Tecnopolo"
+        },
+        {
+          "meaning": "produção flexível conforme a demanda",
+          "term": "Toyotismo"
+        },
+        {
+          "meaning": "industrialização exportadora na Ásia",
+          "term": "Tigres Asiáticos"
+        },
+        {
+          "meaning": "indústria perde peso no emprego",
+          "term": "Desindustrialização"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Redes de comunicação coordenam projeto, componentes e montagem em países diferentes.",
+          "isTrue": true,
+          "text": "Na terceira revolução, a informação passa a comandar etapas produtivas dispersas pelo planeta."
+        },
+        {
+          "explanation": "Ela depende de automação programável e de informação rápida sobre a demanda.",
+          "isTrue": false,
+          "text": "Produção flexível significa voltar ao artesanato sem máquinas."
+        },
+        {
+          "explanation": "Produção comum se espalha, mas pesquisa e decisão ficam em poucos lugares equipados.",
+          "isTrue": true,
+          "text": "A dispersão de fábricas convive com a concentração de comando e inovação em tecnopolos."
+        },
+        {
+          "explanation": "Muitos países entraram nas redes só como montadores ou fornecedores de matérias-primas.",
+          "isTrue": false,
+          "text": "A globalização produtiva distribuiu riqueza e tecnologia de forma igual entre os países."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

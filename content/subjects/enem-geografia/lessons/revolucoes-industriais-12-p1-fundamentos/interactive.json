@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Trabalhadores reunidos, máquina a vapor e disciplina do relógio definem o sistema fabril da primeira revolução.",
+      "id": "int-1",
+      "options": [
+        "a produção artesanal doméstica",
+        "o sistema fabril da Primeira Revolução Industrial",
+        "a produção flexível sob encomenda",
+        "a manufatura sem máquinas nem divisão de tarefas"
+      ],
+      "prompt": "Uma tecelagem inglesa de 1820 reúne centenas de operários em um galpão, com teares movidos a vapor alimentado por carvão e jornada controlada pelo relógio. Esse arranjo caracteriza:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "potência do carvão para teares e locomotivas",
+          "term": "Máquina a vapor"
+        },
+        {
+          "meaning": "camponeses expulsos rumo às cidades",
+          "term": "Cercamentos"
+        },
+        {
+          "meaning": "esteira e produção em massa",
+          "term": "Fordismo"
+        },
+        {
+          "meaning": "dominação por matérias-primas e mercados",
+          "term": "Imperialismo"
+        },
+        {
+          "meaning": "vende força de trabalho por salário",
+          "term": "Proletariado"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Essas fontes e materiais ganharam força a partir da segunda metade do século XIX.",
+          "isTrue": true,
+          "text": "Eletricidade, petróleo e aço são marcas da Segunda Revolução Industrial."
+        },
+        {
+          "explanation": "No início predominaram jornadas longas, salários baixos e moradia precária.",
+          "isTrue": false,
+          "text": "A industrialização melhorou de imediato a moradia e a jornada dos operários."
+        },
+        {
+          "explanation": "O carvão era pesado e caro de transportar, o que prendia a fábrica à energia.",
+          "isTrue": true,
+          "text": "As primeiras fábricas tendiam a ficar perto de minas de carvão, rios e portos."
+        },
+        {
+          "explanation": "A difusão foi desigual e estruturou relações entre centro e periferia.",
+          "isTrue": false,
+          "text": "Todos os países se industrializaram ao mesmo tempo e no mesmo ritmo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

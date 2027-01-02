@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A mecanização expulsa do campo e a indústria atrai para a metrópole: é o êxodo rural.",
+      "id": "int-1",
+      "options": [
+        "apenas crescimento vegetativo da população urbana",
+        "retorno em massa da população à zona rural",
+        "êxodo rural e atração industrial das metrópoles",
+        "diminuição da taxa de urbanização do país"
+      ],
+      "prompt": "Tratores substituem trabalhadores numa fazenda do interior, enquanto uma montadora contrata operários no ABC paulista e a família migra para a periferia de São Paulo. Esse movimento combina:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "parcela urbana da população aumenta",
+          "term": "Urbanização"
+        },
+        {
+          "meaning": "saída em massa do campo",
+          "term": "Êxodo rural"
+        },
+        {
+          "meaning": "concentração nas grandes cidades",
+          "term": "Metropolização"
+        },
+        {
+          "meaning": "mais de dez milhões de habitantes",
+          "term": "Megacidade"
+        },
+        {
+          "meaning": "manchas urbanas vizinhas se encontram",
+          "term": "Conurbação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A virada ocorreu nesse intervalo, com a industrialização e o êxodo rural.",
+          "isTrue": true,
+          "text": "A população urbana brasileira superou a rural entre os censos de 1960 e 1970."
+        },
+        {
+          "explanation": "Urbanização é mudança de proporção; crescimento urbano é aumento absoluto de moradores.",
+          "isTrue": false,
+          "text": "Urbanização e crescimento urbano são exatamente o mesmo processo."
+        },
+        {
+          "explanation": "Tratores e colheitadeiras reduziram a necessidade de mão de obra rural.",
+          "isTrue": true,
+          "text": "A mecanização da agricultura foi um fator de expulsão de trabalhadores do campo."
+        },
+        {
+          "explanation": "O Brasil se urbanizou com favelização, periferias precárias e serviços insuficientes.",
+          "isTrue": false,
+          "text": "Taxa de urbanização alta garante moradia e saneamento adequados para todos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
