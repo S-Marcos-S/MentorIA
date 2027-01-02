@@ -85,14 +85,6 @@ object LanguageRoutineEngine {
     ) {
         val isGoalMetToday: Boolean
             get() = isStudyDay && !isPaused && plannedLessons > 0 && completedToday >= plannedLessons
-
-        /** Lessons/activities of today's load still left to do. */
-        val remainingLessonsToday: Int
-            get() = (plannedLessons - completedToday).coerceAtLeast(0)
-
-        /** Word reviews still pending today (due SRS words). */
-        val remainingReviewWordsToday: Int
-            get() = dueReviewWords.coerceAtLeast(0)
     }
 
     /**
@@ -276,42 +268,6 @@ object LanguageRoutineEngine {
             createdAtMillis = existing?.createdAtMillis?.takeIf { it > 0L } ?: nowMillis,
             updatedAtMillis = nowMillis,
         )
-    }
-
-    /**
-     * Completion expectation shown on the English home routine block: the
-     * target-level arrival forecast when a CEFR target is set, otherwise an
-     * estimate of when the remaining course trail ends at the current pace.
-     */
-    fun completionForecastText(
-        course: EnglishCourse,
-        plan: RoutinePlan,
-        progress: UserProgress,
-        today: LocalDate = LocalDate.now(),
-    ): String? {
-        estimateTargetArrival(plan.targetCefr, plan.weeklyMinutes, progress.english, today)
-            ?.let { return it.summaryText }
-        if (plan.weeklyMinutes <= 0) return null
-        val remainingNodes = course.levels.sumOf { level ->
-            level.visibleNodes().count { it.id !in progress.english.completedNodeIds }
-        }
-        if (remainingNodes <= 0) return "Trilha de inglês concluída"
-        val lessonsPerWeek = ((plan.weeklyMinutes * (1.0 - SRS_TIME_SHARE)) / MINUTES_PER_LESSON)
-            .coerceAtLeast(0.5)
-        val weeksNeeded = ceil(remainingNodes / lessonsPerWeek)
-            .toLong()
-            .coerceIn(1L, MAX_FORECAST_WEEKS)
-        val estimatedDate = today.plusWeeks(weeksNeeded)
-        val ptBr = Locale("pt", "BR")
-        val monthLower = estimatedDate.month
-            .getDisplayName(TextStyle.FULL, ptBr)
-            .lowercase(ptBr)
-        val label = if (estimatedDate.year == today.year) {
-            monthLower
-        } else {
-            "$monthLower de ${estimatedDate.year}"
-        }
-        return "Nesse ritmo você termina a trilha em $label"
     }
 
     /** Daily goal snapshot for the Progress monthly map. */

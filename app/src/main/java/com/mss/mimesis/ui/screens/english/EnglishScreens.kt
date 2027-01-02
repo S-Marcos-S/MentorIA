@@ -139,7 +139,6 @@ import com.mss.mimesis.data.model.objectiveMasteredWordCount
 import com.mss.mimesis.data.model.parseNotedEnglishWords
 import com.mss.mimesis.data.model.validScenes
 import com.mss.mimesis.data.model.visibleNodes
-import com.mss.mimesis.data.routine.LanguageRoutineEngine
 import com.mss.mimesis.ui.components.EditorialCard
 import com.mss.mimesis.ui.screens.GlassBarBottomPadding
 import com.mss.mimesis.ui.theme.MentorIaThemeDefaults
@@ -617,19 +616,6 @@ fun EnglishHomeScreen(
             it.pathId == "ingles" &&
             it.status != com.mss.mimesis.data.model.RoutineStatus.ARCHIVED
     }
-    // Routine summary for the home block: what is left today, pending word
-    // review and the completion expectation. Recomputed on resume so it
-    // reflects lessons/reviews finished since the screen was last seen.
-    val routineToday = remember(progress, course, resumeTick) {
-        activeEnglishRoutine?.let { plan ->
-            LanguageRoutineEngine.todayPlan(course, plan, progress)
-        }
-    }
-    val routineForecast = remember(progress, course, resumeTick) {
-        activeEnglishRoutine?.let { plan ->
-            LanguageRoutineEngine.completionForecastText(course, plan, progress)
-        }
-    }
 
     LazyColumn(
         modifier = modifier
@@ -705,52 +691,17 @@ fun EnglishHomeScreen(
                             overflow = TextOverflow.Ellipsis,
                         )
                         Text(
-                            text = when {
-                                activeEnglishRoutine == null ->
-                                    "Defina seus dias, tempo e nível alvo opcional"
-                                routineToday == null || routineToday.isPaused ->
-                                    "Rotina pausada · toque para ver"
-                                !routineToday.isStudyDay ->
-                                    "Hoje é dia livre na sua rotina"
-                                routineToday.remainingLessonsToday == 0 &&
-                                    routineToday.remainingReviewWordsToday == 0 ->
-                                    "Meta de hoje cumprida"
-                                else -> {
-                                    val parts = mutableListOf<String>()
-                                    if (routineToday.remainingLessonsToday > 0) {
-                                        val n = routineToday.remainingLessonsToday
-                                        parts += if (n == 1) {
-                                            "falta 1 aula hoje"
-                                        } else {
-                                            "faltam $n aulas hoje"
-                                        }
-                                    }
-                                    if (routineToday.remainingReviewWordsToday > 0) {
-                                        val n = routineToday.remainingReviewWordsToday
-                                        parts += if (n == 1) {
-                                            "1 palavra pra revisar"
-                                        } else {
-                                            "$n palavras pra revisar"
-                                        }
-                                    }
-                                    parts.joinToString(" · ")
-                                        .replaceFirstChar { it.uppercase() }
-                                }
+                            text = if (activeEnglishRoutine != null) {
+                                val target = activeEnglishRoutine.targetCefr?.let { " · meta $it" }.orEmpty()
+                                "${activeEnglishRoutine.weekdays.size} dias/semana$target · aula e revisão"
+                            } else {
+                                "Defina seus dias, tempo e nível alvo opcional"
                             },
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
-                        if (activeEnglishRoutine != null && routineForecast != null) {
-                            Text(
-                                text = routineForecast,
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
-                            )
-                        }
                     }
                     Text(
                         text = "›",

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A agricultura irrigada lidera as retiradas no Brasil e no mundo.",
+      "id": "int-1",
+      "options": [
+        "o abastecimento doméstico",
+        "a irrigação agrícola",
+        "a navegação",
+        "a pesca"
+      ],
+      "prompt": "O maior uso consuntivo de água é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "lançamento identificável, como um cano de esgoto",
+          "term": "Fonte pontual"
+        },
+        {
+          "meaning": "poluição espalhada, carregada pela chuva",
+          "term": "Fonte difusa"
+        },
+        {
+          "meaning": "nutrientes em excesso, algas e queda do oxigênio",
+          "term": "Eutrofização"
+        },
+        {
+          "meaning": "sedimentos deixam o leito raso e agravam cheias",
+          "term": "Assoreamento"
+        },
+        {
+          "meaning": "autorização para captar água ou lançar efluentes",
+          "term": "Outorga"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Demanda, perdas, poluição e gestão pesam tanto quanto o clima.",
+          "isTrue": false,
+          "text": "Crise hídrica é sempre e só falta de chuva."
+        },
+        {
+          "explanation": "É a prioridade estabelecida pela Lei das Águas.",
+          "isTrue": true,
+          "text": "Na escassez, a lei prioriza consumo humano e dessedentação de animais."
+        },
+        {
+          "explanation": "A decomposição das algas consome o oxigênio e os peixes morrem.",
+          "isTrue": false,
+          "text": "Mais algas na represa significam oxigênio alto de forma permanente."
+        },
+        {
+          "explanation": "A Lei 9.433/1997 organiza a gestão por bacia, com comitês.",
+          "isTrue": true,
+          "text": "A bacia hidrográfica é a unidade de gestão da água no Brasil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

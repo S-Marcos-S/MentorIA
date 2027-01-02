@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os rios trazem sais, a água evapora e os sais ficam concentrados.",
+      "id": "int-1",
+      "options": [
+        "o mar entra nele pelas marés",
+        "a evaporação concentra os sais",
+        "a chuva é salgada",
+        "o fundo é feito de sal"
+      ],
+      "prompt": "Um lago sem rio de saída tende a ficar salgado porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rocha que guarda água nos poros e fraturas",
+          "term": "Aquífero"
+        },
+        {
+          "meaning": "topo da zona saturada no aquífero livre",
+          "term": "Lençol freático"
+        },
+        {
+          "meaning": "entrada de água nova, nas áreas de afloramento",
+          "term": "Recarga"
+        },
+        {
+          "meaning": "sob camada pouco permeável, protegido e sob pressão",
+          "term": "Aquífero confinado"
+        },
+        {
+          "meaning": "água subterrânea que sustenta o rio na estiagem",
+          "term": "Fluxo de base"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A água ocupa poros e fraturas da rocha, como numa esponja.",
+          "isTrue": false,
+          "text": "O aquífero é um lago oco escondido debaixo da terra."
+        },
+        {
+          "explanation": "É nas faixas de afloramento que ele recarrega e fica vulnerável.",
+          "isTrue": true,
+          "text": "O Guarani é livre nas áreas de afloramento e confinado sob o basalto na maior parte da área."
+        },
+        {
+          "explanation": "Em aquíferos confinados, a água pode ter milhares de anos.",
+          "isTrue": false,
+          "text": "Água subterrânea profunda se renova em poucos dias."
+        },
+        {
+          "explanation": "O rebaixamento do nível corta a saída natural da água.",
+          "isTrue": true,
+          "text": "Bombear acima da recarga pode secar nascentes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

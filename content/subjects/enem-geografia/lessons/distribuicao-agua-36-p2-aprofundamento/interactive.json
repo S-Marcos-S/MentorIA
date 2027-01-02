@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A agricultura concentra cerca de setenta por cento das retiradas mundiais de água doce.",
+      "id": "int-1",
+      "options": [
+        "o uso doméstico nas cidades",
+        "a agricultura, sobretudo a irrigação",
+        "a navegação nos grandes rios",
+        "o lazer em praias e piscinas"
+      ],
+      "prompt": "O setor que mais retira água doce no mundo é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "oferta renovável insuficiente para a demanda",
+          "term": "Escassez física"
+        },
+        {
+          "meaning": "água existe, mas faltam rede e tratamento",
+          "term": "Escassez econômica"
+        },
+        {
+          "meaning": "demanda perto ou acima da oferta útil",
+          "term": "Estresse hídrico"
+        },
+        {
+          "meaning": "água embutida nos produtos comercializados",
+          "term": "Água virtual"
+        },
+        {
+          "meaning": "água direta e indireta de um bem ou serviço",
+          "term": "Pegada hídrica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A agricultura concentra cerca de setenta por cento das retiradas.",
+          "isTrue": false,
+          "text": "O consumo doméstico é o maior uso de água doce do mundo."
+        },
+        {
+          "explanation": "Sem rede e tratamento, a água existente não chega às pessoas.",
+          "isTrue": true,
+          "text": "Pode haver escassez mesmo em região de chuvas abundantes."
+        },
+        {
+          "explanation": "É a água usada na produção do bem, não água transportada em tanque.",
+          "isTrue": false,
+          "text": "Água virtual é água levada de navio de um país a outro."
+        },
+        {
+          "explanation": "O volume fica, mas o uso seguro desaparece sem tratamento caro.",
+          "isTrue": true,
+          "text": "Poluir um rio reduz a oferta útil de água da bacia."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Degradação empobrece o ecossistema sem remover toda a vegetação.",
+      "id": "int-1",
+      "options": [
+        "a remoção total da vegetação nativa",
+        "a divisão da mata em fragmentos",
+        "a perda de qualidade sem remoção total",
+        "o plantio de espécies nativas"
+      ],
+      "prompt": "Degradação ambiental é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "remoção com conversão do solo",
+          "term": "Desmatamento"
+        },
+        {
+          "meaning": "margens quentes e secas",
+          "term": "Efeito de borda"
+        },
+        {
+          "meaning": "ocupação ilegal de terra pública",
+          "term": "Grilagem"
+        },
+        {
+          "meaning": "umidade amazônica levada pelo vento",
+          "term": "Rios voadores"
+        },
+        {
+          "meaning": "espécie de fora que prejudica nativas",
+          "term": "Exótica invasora"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Perda e fragmentação de habitat lideram as causas atuais.",
+          "isTrue": true,
+          "text": "A perda de habitat é a principal causa atual de extinção."
+        },
+        {
+          "explanation": "Degradada, a floresta perde espécies e carbono mesmo de pé.",
+          "isTrue": false,
+          "text": "Floresta degradada mantém toda a sua biodiversidade."
+        },
+        {
+          "explanation": "Monocultura exótica não recompõe a diversidade da mata nativa.",
+          "isTrue": false,
+          "text": "Plantar eucalipto recompõe a biodiversidade removida."
+        },
+        {
+          "explanation": "Menos evapotranspiração enfraquece os rios voadores.",
+          "isTrue": true,
+          "text": "Desmatar a Amazônia pode reduzir chuvas em outras regiões."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Cerca de 97,5% da água é salgada; a doce é cerca de 2,5% do total.",
+      "id": "int-1",
+      "options": [
+        "cerca de metade de toda a água",
+        "cerca de dois e meio por cento do total",
+        "quase toda a água dos oceanos",
+        "apenas a água dos rios e lagos"
+      ],
+      "prompt": "A água doce representa, do total do planeta:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cerca de 97,5% do total, nos oceanos",
+          "term": "Água salgada"
+        },
+        {
+          "meaning": "cerca de 69% da água doce",
+          "term": "Geleiras e calotas"
+        },
+        {
+          "meaning": "rocha porosa com água nos poros",
+          "term": "Aquífero"
+        },
+        {
+          "meaning": "área que drena para um rio principal",
+          "term": "Bacia hidrográfica"
+        },
+        {
+          "meaning": "onde a chuva infiltra e alimenta o aquífero",
+          "term": "Área de recarga"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A maior parte está em geleiras e no subsolo; rios são fração pequena.",
+          "isTrue": false,
+          "text": "A maior parte da água doce está em rios e lagos."
+        },
+        {
+          "explanation": "A água ocupa poros ou fendas da rocha, como numa esponja.",
+          "isTrue": true,
+          "text": "Num aquífero, a água fica sobretudo nos poros ou fendas da rocha."
+        },
+        {
+          "explanation": "A disponibilidade concentra-se na Amazônia, longe das áreas mais populosas.",
+          "isTrue": false,
+          "text": "Como o Brasil tem muita água doce, nenhuma cidade brasileira pode sofrer escassez."
+        },
+        {
+          "explanation": "Ele fica sob Brasil, Argentina, Paraguai e Uruguai.",
+          "isTrue": true,
+          "text": "O Sistema Aquífero Guarani ultrapassa as fronteiras do Brasil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

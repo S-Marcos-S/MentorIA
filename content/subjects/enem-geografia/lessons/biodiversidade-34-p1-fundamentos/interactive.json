@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os três níveis são diversidade genética, de espécies e de ecossistemas.",
+      "id": "int-1",
+      "options": [
+        "apenas o número de animais de grande porte",
+        "genes, espécies e ecossistemas",
+        "somente as plantas de uma floresta",
+        "a quantidade de áreas protegidas do país"
+      ],
+      "prompt": "A biodiversidade é estudada em três níveis, que são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "só ocorre em determinada área",
+          "term": "Espécie endêmica"
+        },
+        {
+          "meaning": "alimentos, água e madeira",
+          "term": "Serviço de provisão"
+        },
+        {
+          "meaning": "polinização e regulação do clima",
+          "term": "Serviço de regulação"
+        },
+        {
+          "meaning": "endemismo alto e perda intensa",
+          "term": "Hotspot"
+        },
+        {
+          "meaning": "concentra muitas espécies do planeta",
+          "term": "País megadiverso"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Hotspot exige também perda de 70% ou mais da vegetação original.",
+          "isTrue": false,
+          "text": "Todo lugar com muita biodiversidade é um hotspot."
+        },
+        {
+          "explanation": "Mata Atlântica e Cerrado cumprem os dois critérios do conceito.",
+          "isTrue": true,
+          "text": "Os hotspots brasileiros são Mata Atlântica e Cerrado."
+        },
+        {
+          "explanation": "A perda proporcional amazônica ainda não atinge o limiar do conceito.",
+          "isTrue": true,
+          "text": "A Amazônia não é classificada como hotspot."
+        },
+        {
+          "explanation": "Sem habitat e sem população em outro lugar, a espécie desaparece.",
+          "isTrue": true,
+          "text": "Se o habitat de uma espécie endêmica some, ela pode desaparecer para sempre."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Regime é o ritmo anual da vazão, conforme a alimentação por chuva ou degelo.",
+      "id": "int-1",
+      "options": [
+        "a direção do curso até a foz",
+        "a variação da vazão ao longo do ano",
+        "a largura do leito na foz",
+        "a quantidade de afluentes da bacia"
+      ],
+      "prompt": "O regime fluvial de um rio é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "área drenada por um rio e seus afluentes",
+          "term": "Bacia hidrográfica"
+        },
+        {
+          "meaning": "corre o ano inteiro, mesmo na estiagem",
+          "term": "Rio perene"
+        },
+        {
+          "meaning": "desníveis, quedas e potencial hidrelétrico",
+          "term": "Rio de planalto"
+        },
+        {
+          "meaning": "correnteza lenta, navegação e várzeas",
+          "term": "Rio de planície"
+        },
+        {
+          "meaning": "sedimentos depositados e canais múltiplos",
+          "term": "Foz em delta"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Sem montanhas nevadas relevantes, a chuva alimenta os rios.",
+          "isTrue": true,
+          "text": "No Brasil predomina o regime fluvial pluvial."
+        },
+        {
+          "explanation": "Quem tem desnível e queda é o rio de planalto.",
+          "isTrue": false,
+          "text": "Rio de planície é o melhor para gerar energia hidrelétrica."
+        },
+        {
+          "explanation": "Ela ocupa cerca de 45% do território e reúne a maior disponibilidade.",
+          "isTrue": true,
+          "text": "A Região Amazônica concentra a maior parte da água superficial do Brasil."
+        },
+        {
+          "explanation": "Ele seca na estiagem; quem corre sempre é o perene.",
+          "isTrue": false,
+          "text": "Rio intermitente corre o ano inteiro."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

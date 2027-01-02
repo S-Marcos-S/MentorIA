@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Quem está rio acima altera vazão e qualidade para quem vive rio abaixo.",
+      "id": "int-1",
+      "options": [
+        "rios não cruzam fronteiras",
+        "a água partilhada é sempre salgada",
+        "decisões a montante afetam os países a jusante",
+        "tratados de água são proibidos"
+      ],
+      "prompt": "Bacias transfronteiriças geram tensão porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "trecho rio acima da bacia",
+          "term": "Montante"
+        },
+        {
+          "meaning": "trecho rio abaixo da bacia",
+          "term": "Jusante"
+        },
+        {
+          "meaning": "membranas sob pressão retêm os sais",
+          "term": "Osmose reversa"
+        },
+        {
+          "meaning": "esgoto tratado reaproveitado",
+          "term": "Reuso de água"
+        },
+        {
+          "meaning": "autorização para usar água de rio ou aquífero",
+          "term": "Outorga"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Energia, custo, salmoura e distância limitam seu alcance.",
+          "isTrue": false,
+          "text": "A dessalinização resolve, sozinha e barato, a escassez de qualquer região."
+        },
+        {
+          "explanation": "O tratado do Indo resistiu até a períodos de guerra.",
+          "isTrue": true,
+          "text": "Acordos de partilha de rios podem resistir a crises políticas graves."
+        },
+        {
+          "explanation": "Saneamento, perdas e secas regionais geram risco concreto.",
+          "isTrue": false,
+          "text": "O Brasil está livre de risco hídrico por ter muita água doce."
+        },
+        {
+          "explanation": "É a prioridade definida pela Lei das Águas brasileira.",
+          "isTrue": true,
+          "text": "Em escassez, o consumo humano tem prioridade sobre outros usos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

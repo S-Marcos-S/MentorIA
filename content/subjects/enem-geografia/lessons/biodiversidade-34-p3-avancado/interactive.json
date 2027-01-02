@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Parque nacional é proteção integral: visitação e pesquisa, sem extração.",
+      "id": "int-1",
+      "options": [
+        "proteção integral",
+        "uso sustentável extrativista",
+        "propriedade privada comum",
+        "área urbana consolidada"
+      ],
+      "prompt": "Um parque nacional pertence ao grupo de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "uso indireto apenas",
+          "term": "Proteção integral"
+        },
+        {
+          "meaning": "comunidades coletoras protegidas",
+          "term": "RESEX"
+        },
+        {
+          "meaning": "margem de rio e nascente",
+          "term": "APP"
+        },
+        {
+          "meaning": "parcela nativa do imóvel",
+          "term": "Reserva legal"
+        },
+        {
+          "meaning": "liga fragmentos florestais",
+          "term": "Corredor ecológico"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "APA é uso sustentável, com presença humana regulada.",
+          "isTrue": false,
+          "text": "Em uma APA é proibida qualquer presença humana."
+        },
+        {
+          "explanation": "RPPN é criada por iniciativa do proprietário em terra privada.",
+          "isTrue": true,
+          "text": "A RPPN nasce da vontade do dono da terra."
+        },
+        {
+          "explanation": "APP protege lugares sensíveis; reserva legal é parcela do imóvel.",
+          "isTrue": false,
+          "text": "APP e reserva legal são exatamente a mesma coisa."
+        },
+        {
+          "explanation": "Corredores permitem deslocamento e fluxo gênico entre fragmentos.",
+          "isTrue": true,
+          "text": "Corredores ecológicos ajudam espécies de fragmentos isolados."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
