@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Montar componentes alheios é participar pela etapa de menor valor agregado.",
+      "id": "int-1",
+      "options": [
+        "participante pela etapa de menor valor, sem comandar a cadeia",
+        "líder global da cadeia de valor",
+        "autárquica, sem dependência externa",
+        "equivalente à do país das patentes"
+      ],
+      "prompt": "Um país monta celulares com chips e projeto estrangeiros e exporta os aparelhos. Sua posição na cadeia é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "etapas da produção distribuídas entre países",
+          "term": "Cadeia global de valor"
+        },
+        {
+          "meaning": "valor alto em projeto e marca, baixo na montagem",
+          "term": "Curva do sorriso"
+        },
+        {
+          "meaning": "pauta exportadora mais concentrada em produtos básicos",
+          "term": "Reprimarização"
+        },
+        {
+          "meaning": "perda de peso da indústria antes de renda alta",
+          "term": "Desindustrialização precoce"
+        },
+        {
+          "meaning": "trazer etapas produtivas para países próximos ou aliados",
+          "term": "Nearshoring"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Comando se mede por patentes, marcas e etapas de maior valor.",
+          "isTrue": false,
+          "text": "Exportar muito produto básico prova comando tecnológico."
+        },
+        {
+          "explanation": "É o exemplo clássico de mudança de posição na DIT.",
+          "isTrue": true,
+          "text": "A Coreia do Sul subiu de posição combinando educação, pesquisa e indústria própria."
+        },
+        {
+          "explanation": "Significa perda relativa de participação e densidade tecnológica.",
+          "isTrue": false,
+          "text": "Desindustrialização significa que não resta nenhuma fábrica no país."
+        },
+        {
+          "explanation": "Projeto, patentes, marca e distribuição concentram o maior valor.",
+          "isTrue": false,
+          "text": "Na curva do sorriso, a montagem é a etapa mais lucrativa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

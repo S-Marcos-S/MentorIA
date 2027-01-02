@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O Plano Marshall reconstruiu a Europa Ocidental e serviu à contenção do comunismo.",
+      "id": "int-1",
+      "options": [
+        "ajudar financeiramente a União Soviética",
+        "financiar a descolonização da África",
+        "reconstruir a Europa Ocidental e conter o comunismo",
+        "criar uma moeda única para toda a Europa"
+      ],
+      "prompt": "Qual era o objetivo combinado do Plano Marshall?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ajuda dos EUA à Europa Ocidental, 1948-1952",
+          "term": "Plano Marshall"
+        },
+        {
+          "meaning": "coordenação econômica do bloco socialista",
+          "term": "Comecon"
+        },
+        {
+          "meaning": "aliança militar ocidental liderada pelos EUA",
+          "term": "OTAN"
+        },
+        {
+          "meaning": "conferência afro-asiática pelo não alinhamento",
+          "term": "Bandung"
+        },
+        {
+          "meaning": "política norte-americana de conter o comunismo",
+          "term": "Doutrina Truman"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A URSS recusou o plano e impediu a participação dos países do Leste.",
+          "isTrue": false,
+          "text": "A União Soviética e seus aliados receberam recursos do Plano Marshall."
+        },
+        {
+          "explanation": "As independências resultaram de lutas nacionalistas e do enfraquecimento das metrópoles.",
+          "isTrue": false,
+          "text": "A descolonização foi um presente concedido sem pressão pelas metrópoles europeias."
+        },
+        {
+          "explanation": "Bandung defendeu autodeterminação e não alinhamento automático aos blocos.",
+          "isTrue": true,
+          "text": "Em Bandung, países afro-asiáticos defenderam não se alinhar automaticamente aos blocos."
+        },
+        {
+          "explanation": "Angola e Moçambique só se tornaram independentes em 1975.",
+          "isTrue": false,
+          "text": "Angola e Moçambique conquistaram a independência de Portugal em 1960."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

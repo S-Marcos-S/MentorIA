@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Potsdam confirmou as quatro zonas de ocupação e as medidas sobre a Alemanha derrotada.",
+      "id": "int-1",
+      "options": [
+        "Bretton Woods, em 1944",
+        "Potsdam, em 1945",
+        "São Francisco, em 1945",
+        "Yalta, em fevereiro de 1945"
+      ],
+      "prompt": "Qual encontro confirmou a ocupação da Alemanha em quatro zonas, com desmilitarização e desnazificação?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "estabilidade cambial e empréstimos de curto prazo",
+          "term": "FMI"
+        },
+        {
+          "meaning": "financiamento da reconstrução e do desenvolvimento",
+          "term": "Banco Mundial"
+        },
+        {
+          "meaning": "redução de tarifas e barreiras ao comércio",
+          "term": "GATT"
+        },
+        {
+          "meaning": "órgão da ONU que pode autorizar sanções e força",
+          "term": "Conselho de Segurança"
+        },
+        {
+          "meaning": "voto que bloqueia resolução, restrito aos cinco permanentes",
+          "term": "Veto"
+        }
+      ],
+      "prompt": "Combine cada instituição ou mecanismo com sua função.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Bretton Woods ocorreu em julho de 1944, antes do fim da guerra.",
+          "isTrue": false,
+          "text": "O acordo de Bretton Woods foi assinado depois do fim da Segunda Guerra Mundial."
+        },
+        {
+          "explanation": "Em 1945 havia quatro zonas de ocupação; os dois Estados surgiram em 1949.",
+          "isTrue": false,
+          "text": "Em 1945 a Alemanha já estava dividida em dois Estados independentes."
+        },
+        {
+          "explanation": "O veto dos cinco permanentes pode bloquear resoluções do Conselho de Segurança.",
+          "isTrue": true,
+          "text": "Um único membro permanente pode bloquear uma resolução do Conselho de Segurança."
+        },
+        {
+          "explanation": "A URSS não aderiu ao FMI nem ao Banco Mundial.",
+          "isTrue": false,
+          "text": "A União Soviética aderiu ao FMI e ao Banco Mundial logo após Bretton Woods."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

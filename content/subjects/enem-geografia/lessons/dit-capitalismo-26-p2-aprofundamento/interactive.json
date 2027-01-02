@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Fragmentação produtiva com comando e valor concentrados no centro define a nova DIT.",
+      "id": "int-1",
+      "options": [
+        "nova DIT, comandada por transnacionais",
+        "DIT clássica do século XIX",
+        "pacto colonial mercantilista",
+        "economia de guildas"
+      ],
+      "prompt": "Uma empresa projeta nos Estados Unidos, monta na Ásia e remete lucros e royalties à sede. O arranjo é típico de qual DIT?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fusão de empresas sob um só comando",
+          "term": "Trust"
+        },
+        {
+          "meaning": "acordo para fixar preços e mercados",
+          "term": "Cartel"
+        },
+        {
+          "meaning": "fusão de capital bancário e industrial",
+          "term": "Capital financeiro"
+        },
+        {
+          "meaning": "partilha colonial e exportação de capitais",
+          "term": "Imperialismo"
+        },
+        {
+          "meaning": "fábricas na periferia, comando no centro",
+          "term": "Nova DIT"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Produção local não significa domínio de projeto, patentes e finanças.",
+          "isTrue": false,
+          "text": "Ter fábrica de transnacional iguala um país ao centro tecnológico."
+        },
+        {
+          "explanation": "É a definição clássica dessa fase do capitalismo.",
+          "isTrue": true,
+          "text": "O capitalismo financeiro nasce da fusão entre bancos e indústria."
+        },
+        {
+          "explanation": "Isso é toyotismo; fordismo é massa, padronização e grande estoque.",
+          "isTrue": false,
+          "text": "Fordismo é produção flexível com estoque mínimo."
+        },
+        {
+          "explanation": "A mudança é justamente a industrialização de parte da periferia.",
+          "isTrue": true,
+          "text": "Na nova DIT, países periféricos também exportam manufaturas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

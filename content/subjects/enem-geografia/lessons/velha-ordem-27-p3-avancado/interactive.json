@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A dissuasão nuclear tornava irracional iniciar uma guerra direta entre os polos.",
+      "id": "int-1",
+      "options": [
+        "a dissuasão nuclear, pelo medo da retaliação",
+        "a confiança plena entre os dois governos",
+        "a proibição de armas feita pela ONU",
+        "a ausência de arsenais nos dois blocos"
+      ],
+      "prompt": "O que impedia o choque militar direto entre Estados Unidos e União Soviética?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "aliança militar ocidental liderada pelos EUA",
+          "term": "OTAN"
+        },
+        {
+          "meaning": "aliança militar do Leste europeu liderada pela URSS",
+          "term": "Pacto de Varsóvia"
+        },
+        {
+          "meaning": "conflitos periféricos lutados por aliados dos polos",
+          "term": "Guerras por procuração"
+        },
+        {
+          "meaning": "divisão entre China e URSS nos anos 1960",
+          "term": "Ruptura sino-soviética"
+        },
+        {
+          "meaning": "reformas de Gorbachev na União Soviética",
+          "term": "Perestroika e glasnost"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A Guerra Fria foi fria entre os polos, mas houve guerras quentes na periferia.",
+          "isTrue": false,
+          "text": "Durante a Guerra Fria não ocorreram guerras em nenhum continente."
+        },
+        {
+          "explanation": "Não alinhados e a ruptura sino-soviética mostram limites da bipolaridade.",
+          "isTrue": false,
+          "text": "Todos os países obedeciam automaticamente a um dos dois blocos."
+        },
+        {
+          "explanation": "O colapso resultou de crise econômica e política interna, sem batalha direta.",
+          "isTrue": true,
+          "text": "A URSS se dissolveu em 1991 sem ter perdido uma guerra direta contra os Estados Unidos."
+        },
+        {
+          "explanation": "Os marcos do fim são a queda do Muro, em 1989, e a dissolução da URSS, em 1991.",
+          "isTrue": false,
+          "text": "A Velha Ordem terminou com a Crise dos Mísseis de Cuba, em 1962."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

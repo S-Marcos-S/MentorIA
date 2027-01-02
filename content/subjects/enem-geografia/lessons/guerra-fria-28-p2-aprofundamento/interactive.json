@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Com estradas e ferrovias fechadas, o abastecimento foi feito por aviões durante quase um ano.",
+      "id": "int-1",
+      "options": [
+        "por um túnel sob a cidade",
+        "por uma ponte aérea de aviões",
+        "por navios pelo rio Reno",
+        "por acordo com a URSS desde o início"
+      ],
+      "prompt": "Durante o bloqueio de Berlim, em 1948, como os ocidentais abasteceram Berlim Ocidental?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "primeiro satélite artificial, soviético",
+          "term": "Sputnik 1 (1957)"
+        },
+        {
+          "meaning": "primeiros astronautas na Lua, norte-americanos",
+          "term": "Apollo 11 (1969)"
+        },
+        {
+          "meaning": "países asiáticos e africanos recusam alinhamento",
+          "term": "Bandung (1955)"
+        },
+        {
+          "meaning": "mísseis soviéticos na ilha, acordo entre superpotências",
+          "term": "Crise de Cuba (1962)"
+        },
+        {
+          "meaning": "revide nuclear garantido freia a guerra direta",
+          "term": "Destruição mútua assegurada"
+        }
+      ],
+      "prompt": "Combine cada episódio com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Terminou em 1953 mantendo a divisão entre Norte e Sul.",
+          "isTrue": false,
+          "text": "A Guerra da Coreia terminou com a unificação da península."
+        },
+        {
+          "explanation": "O voo de Yuri Gagarin foi em 1961, pela URSS.",
+          "isTrue": true,
+          "text": "Gagarin, primeiro humano no espaço, era soviético."
+        },
+        {
+          "explanation": "A expressão indicava países não alinhados, muitos recém-descolonizados.",
+          "isTrue": true,
+          "text": "Terceiro Mundo nasceu como posição fora dos dois blocos."
+        },
+        {
+          "explanation": "Foi a instalação de mísseis em Cuba, resolvida por negociação.",
+          "isTrue": false,
+          "text": "A crise de 1962 foi uma invasão soviética aos Estados Unidos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

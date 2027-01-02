@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A exclusividade comercial com a metrópole define o pacto colonial da fase comercial.",
+      "id": "int-1",
+      "options": [
+        "pacto colonial",
+        "livre concorrência",
+        "DIT clássica sem colônias",
+        "trabalho assalariado fabril"
+      ],
+      "prompt": "Uma colônia é proibida de vender açúcar a outros países e só pode comprar manufaturas da metrópole. Qual mecanismo é esse?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "lucro da circulação e das colônias",
+          "term": "Capitalismo comercial"
+        },
+        {
+          "meaning": "acumular metais e proteger o comércio",
+          "term": "Mercantilismo"
+        },
+        {
+          "meaning": "colônia só comercia com a metrópole",
+          "term": "Pacto colonial"
+        },
+        {
+          "meaning": "fábrica, vapor e trabalho assalariado",
+          "term": "Capitalismo industrial"
+        },
+        {
+          "meaning": "manufaturas do centro por primários da periferia",
+          "term": "DIT clássica"
+        }
+      ],
+      "prompt": "Combine cada conceito com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Guildas eram associações artesanais pré-industriais.",
+          "isTrue": false,
+          "text": "Guildas eram sindicatos de operários fabris."
+        },
+        {
+          "explanation": "O Brasil independente seguiu exportando café e importando manufaturas.",
+          "isTrue": false,
+          "text": "A independência do Brasil encerrou sua posição periférica na DIT."
+        },
+        {
+          "explanation": "É a marca da periferia diante do centro industrial.",
+          "isTrue": true,
+          "text": "Na DIT clássica, a periferia exporta sobretudo produtos primários."
+        },
+        {
+          "explanation": "Ludistas quebravam máquinas que destruíam empregos artesanais.",
+          "isTrue": false,
+          "text": "O ludismo defendia a instalação acelerada de máquinas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

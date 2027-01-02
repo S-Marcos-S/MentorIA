@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "SALT fazia parte da distensão: limitar a corrida armamentista por negociação.",
+      "id": "int-1",
+      "options": [
+        "criar uma aliança militar única",
+        "limitar armas estratégicas dos dois lados",
+        "dividir a Alemanha outra vez",
+        "encerrar a OTAN"
+      ],
+      "prompt": "Os tratados SALT, dos anos 1970, entre EUA e URSS, tinham como objetivo:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reestruturação da economia soviética",
+          "term": "Perestroika"
+        },
+        {
+          "meaning": "transparência e afrouxamento da censura",
+          "term": "Glasnost"
+        },
+        {
+          "meaning": "9 de novembro de 1989, símbolo do colapso oriental",
+          "term": "Queda do Muro"
+        },
+        {
+          "meaning": "concluída em 3 de outubro de 1990",
+          "term": "Reunificação alemã"
+        },
+        {
+          "meaning": "dezembro de 1991, quinze repúblicas independentes",
+          "term": "Fim da URSS"
+        }
+      ],
+      "prompt": "Combine cada termo com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele queria reformar e modernizar o sistema; o processo escapou ao controle.",
+          "isTrue": false,
+          "text": "Gorbachev pretendia destruir o socialismo desde o início."
+        },
+        {
+          "explanation": "A OTAN permaneceu e se expandiu para o antigo bloco oriental.",
+          "isTrue": false,
+          "text": "A OTAN foi dissolvida junto com o Pacto de Varsóvia."
+        },
+        {
+          "explanation": "A queda do Muro, em 1989, é o símbolo; 1991 encerra a bipolaridade.",
+          "isTrue": true,
+          "text": "O fim formal da Guerra Fria é a dissolução da URSS, em 1991."
+        },
+        {
+          "explanation": "Surgiram novos conflitos regionais e disputas por energia e tecnologia.",
+          "isTrue": false,
+          "text": "O fim da bipolaridade trouxe paz geral ao mundo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

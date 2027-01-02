@@ -1,42 +1,45 @@
-# Aula em Voz — Capitalismo e Processo de Industrialização
-
-- Matéria: Geografia
-- Tema: Capitalismo e Processo de Industrialização
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 26.1 - DIT e Fases do Capitalismo - Fundamentos
 
 ## Roteiro / transcrição
 
-Capitalismo e industrialização explicam por que um celular reúne minérios, projeto e montagem de vários países. Cada fase reorganiza trabalho, cidades e poder entre países. Quem projeta, quem monta, quem vende e quem fica com o lucro raramente estão no mesmo país nessa cadeia global.
+Imagine o Brasil de mil oitocentos e noventa. Navios partem de Santos carregados de café e voltam da Europa trazendo tecidos, trilhos e máquinas. O país vende um produto do campo, de preço instável, e compra bens fabricados com tecnologia que ele não domina.
 
-A primeira fase é o capitalismo comercial: acumulação pelo lucro do comércio, com a expansão marítima europeia explorando América Latina, África e Ásia. Metais, açúcar e escravizados saíam das colônias, e o capital acumulado financiava, depois, as primeiras fábricas europeias.
+Essa troca desigual resulta de séculos de formação do capitalismo e da repartição de tarefas produtivas entre os países. Essa repartição é a Divisão Internacional do Trabalho, a DIT. Em cada fase do capitalismo, muda quem acumula, como se produz e qual papel cada país ocupa nessa divisão.
 
-Antes da fábrica, a maioria trabalhava no campo e, nas cidades, os artesãos se organizavam nas guildas, as corporações de ofício. Guilda controlava quem podia exercer o ofício, quanto cobrar e como aprender, tudo o que a fábrica viria a romper.
+O capitalismo se baseia na propriedade privada dos meios de produção, no trabalho assalariado e na busca do lucro. Ele se formou na Europa entre os séculos quinze e dezoito, com o crescimento das cidades e do comércio de longa distância.
 
-A primeira Revolução Industrial, na Inglaterra, é têxtil, a carvão e vapor. Urbaniza a população e impõe jornadas longas e salários baixos. Cidade industrial nasce colada à fábrica, com moradia operária precária, fumaça e rio poluído como paisagem.
+A primeira fase é o capitalismo comercial, dominante entre os séculos dezesseis e dezoito. O lucro vinha sobretudo da circulação de mercadorias: comprar barato num lugar e vender caro em outro, com Estados absolutistas protegendo esse comércio.
 
-Contra as máquinas que destruíam empregos artesanais, surge o movimento ludista, quebrando teares. É o conflito original entre tecnologia e trabalho. Quebrar a máquina era protestar contra o desemprego, não contra a tecnologia em abstrato, distinção que a prova explora.
+Os Estados praticavam o mercantilismo: acumular metais preciosos, exportar mais do que importar e proteger a produção nacional com tarifas. A expansão marítima europeia ligou América, África e Ásia a esse circuito de trocas desiguais.
 
-A segunda revolução espalha a indústria para Estados Unidos, Alemanha e Japão: petróleo e eletricidade, motor a combustão no lugar do vapor. Aço, química, eletricidade e motor a combustão criam a grande empresa, o banco e a disputa mundial por mercados.
+A peça que amarrava o sistema era o pacto colonial. A colônia só podia comerciar com a sua metrópole, vendendo produtos primários a preços baixos e comprando manufaturas a preços altos. No Brasil, açúcar e ouro cumpriam esse papel, com trabalho escravizado.
 
-Surgem os sindicatos e conquistas como salários maiores e menos horas. Mas a competição por matérias-primas e mercados gera o imperialismo do século dezenove. Direito trabalhista não foi presente: foi conquista de greves, sindicatos e partidos operários ao longo de décadas.
+Esse processo reuniu o dinheiro e a mão de obra livre que a indústria exigiria depois. É a acumulação primitiva de capital, feita também com violência, cercamentos de terras na Europa e exploração colonial nas Américas.
 
-No século vinte, o fordismo organiza a fábrica: linha de montagem, trabalho repetitivo e padronizado, produção em massa para consumo em massa. Esteira rolante fixa o ritmo do corpo do operário, que repete um gesto só durante toda a jornada de trabalho.
+Antes da fábrica, a produção urbana era artesanal, organizada nas guildas, que controlavam ofícios, preços e aprendizagem. Com o tempo, comerciantes reuniram trabalhadores em manufaturas, oficinas maiores ainda movidas pela força humana, animal ou da água.
 
-Com o keynesianismo, Estado ativo pelo emprego e pelos direitos, o modelo cresce por décadas, até entrar em crise no fim dos anos sessenta. Salário que compra o produto fabricado fecha o círculo do consumo de massa que sustenta o modelo fordista.
+A virada ocorreu com a primeira Revolução Industrial, na Inglaterra, na segunda metade do século dezoito. A indústria têxtil foi a pioneira, com máquinas movidas primeiro pela água e depois pelo vapor, alimentado por carvão.
 
-A resposta é o toyotismo: produção flexível conforme a demanda, just in time, estoque mínimo e trabalhador multifuncional. Estoque é dinheiro parado, e o toyotismo trata estoque como desperdício a ser eliminado do processo produtivo.
+Nasce então o capitalismo industrial. O lucro passa a vir principalmente da produção em fábrica, com máquinas, divisão do trabalho dentro da empresa e operários que vendem sua força de trabalho por um salário.
 
-É a terceira revolução, da informática, da robótica, da biotecnologia e da nanotecnologia, combinada ao neoliberalismo e ao Estado mínimo do Consenso de Washington. Informática e robótica permitem produzir variedade em pequena escala, o oposto da padronização fordista clássica.
+As jornadas eram longas, os salários baixos e a moradia precária nas cidades industriais. A população se deslocou do campo para a cidade, e a indústria passou a crescer mais rápido que a agricultura.
 
-Os lugares dessa fase são os tecnopolos, como o Vale do Silício e a Rodovia cento e vinte e oito, concentrando universidade, empresa e inovação. Tecnopolo junta universidade forte, capital de risco e mão de obra qualificada num mesmo território inovador.
+A reação inicial dos trabalhadores incluiu o movimento ludista, que quebrava máquinas têxteis destruidoras de empregos. Depois vieram sindicatos e partidos operários, conquistando limites de jornada e direitos ao longo do século dezenove.
 
-No Brasil, a industrialização foi tardia e desigual. Antes, economia em arquipélago, ilhas exportadoras isoladas, como a do charque no Sul. Ilhas exportadoras pouco se falavam entre si, e o mercado interno brasileiro era fraco e fragmentado.
+No plano das ideias, a burguesia industrial defendia o liberalismo econômico: livre concorrência e pouca intervenção do Estado. Era a doutrina oposta ao protecionismo mercantilista da fase comercial.
 
-A Tarifa Alves Branco, no século dezenove, taxou importados para proteger a produção nacional. No século vinte, as fases se sucedem. Taxar importado encarece o produto estrangeiro e abre espaço para a manufatura nacional nascer protegida.
+Com a industrialização de poucos países, desenhou-se a DIT clássica. De um lado, o centro industrial, exportando manufaturas e máquinas. Do outro, a periferia, fornecendo café, algodão, cobre e açúcar, e comprando produtos industriais.
 
-Fase nacionalista com Vargas, de estatais e direitos trabalhistas. Fase nacional-desenvolvimentista, de mil novecentos e cinquenta e seis a oitenta e cinco, com JK atraindo transnacionais, sobretudo automobilísticas. Vargas cria siderurgia, petróleo estatal e direitos trabalhistas, colocando o Estado no centro da industrialização.
+A independência política da América Latina não rompeu esse papel econômico. O Brasil livre continuou exportando café e importando manufaturas, agora sobretudo da Inglaterra, e dependendo de empréstimos externos para ferrovias e portos.
 
-E a fase neoliberal, de mil novecentos e noventa até hoje: abertura, privatizações e concorrência global, com concentração industrial persistente no Sudeste. Plano de Metas promete cinquenta anos em cinco e traz montadoras que mudam para sempre a matriz de transportes do país.
+Essa divisão era desigual. Produtos primários têm preços instáveis e tendem a valer relativamente menos diante das manufaturas. Quem fabrica concentra tecnologia e empregos qualificados; quem só fornece matéria-prima fica exposto a crises externas.
 
-Para a prova, reconheça a fase pela tecnologia e pelo estoque: massa e estoque grande é fordismo; pedido, estoque mínimo e multifunção é toyotismo. Estoque, variedade e papel do trabalhador: três critérios que classificam qualquer fábrica descrita no enunciado. Esse é o resumo que amarra a aula inteira e que vale reler na véspera da prova, com calma e atenção aos detalhes que mais se repetem nas questões.
+Para classificar qualquer caso, observe três coisas: o que o país exporta, o que ele importa e de onde vêm o capital e a tecnologia. Pauta primária com importação de manufaturas indica periferia na DIT clássica.
+
+Repare como cada fase tem uma forma típica de ganhar dinheiro. Na fase comercial, o comerciante lucra na diferença de preço entre comprar e vender, protegido por monopólios concedidos pelo Estado. Na fase industrial, o empresário lucra organizando a produção com máquinas e trabalhadores assalariados, vendendo em grande escala para mercados cada vez maiores e mais distantes.
+
+Também muda a paisagem. O capitalismo comercial ergue portos, feitorias e cidades ligadas ao comércio marítimo, enquanto o interior colonial produz para exportação. O capitalismo industrial ergue fábricas, chaminés, bairros operários e ferrovias, concentrando população e riqueza em cidades industriais que passam a comandar o território ao redor.
+
+Um exemplo ajuda a fixar a DIT clássica. Se um país vende café em grão e compra tecido, máquina e trilho, ele entrega um produto de baixo valor por unidade e recebe bens com tecnologia incorporada. Para comprar a mesma máquina, precisa vender cada vez mais sacas de café quando o preço do grão cai no mercado mundial.
+
+Guarde o mapa inicial. No capitalismo comercial, acumula-se pelo comércio e pela colônia. No industrial, pela fábrica e pelo salário. E a DIT clássica reparte manufaturas para o centro e produtos primários para a periferia.
