@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Fósseis guardam muita energia em pouco volume, o que facilita estoque e transporte.",
+      "id": "int-1",
+      "options": [
+        "a reposição rápida pela natureza",
+        "a ausência total de emissões",
+        "a alta densidade energética e a disponibilidade controlável",
+        "o baixo uso de área em qualquer lugar"
+      ],
+      "prompt": "A força dos combustíveis fósseis está sobretudo em:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "restos aquáticos soterrados em bacias sedimentares",
+          "term": "Petróleo"
+        },
+        {
+          "meaning": "florestas de pântano que ganharam carbono",
+          "term": "Carvão mineral"
+        },
+        {
+          "meaning": "fóssil menos emissor, com vazamentos de metano",
+          "term": "Gás natural"
+        },
+        {
+          "meaning": "baixa emissão, urânio finito e resíduo duradouro",
+          "term": "Nuclear"
+        },
+        {
+          "meaning": "geração que varia com hora, estação e clima",
+          "term": "Intermitência"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele emite menos que os outros fósseis, mas segue não renovável e emissor.",
+          "isTrue": false,
+          "text": "O gás natural é uma fonte renovável e sem emissões."
+        },
+        {
+          "explanation": "O urânio é mineral finito; baixa emissão não é o mesmo que renovável.",
+          "isTrue": true,
+          "text": "A energia nuclear emite pouco ao operar, mas não é renovável."
+        },
+        {
+          "explanation": "Solar e eólica variam com luz e vento e pedem rede e armazenamento.",
+          "isTrue": true,
+          "text": "A intermitência é um limite central da solar e da eólica."
+        },
+        {
+          "explanation": "Alagamento, monocultura e mineração de materiais são impactos reais.",
+          "isTrue": false,
+          "text": "Fontes renováveis não causam nenhum impacto no território."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

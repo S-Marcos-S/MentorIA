@@ -1,48 +1,45 @@
-# Aula em Voz — Estrutura Terrestre - Hidrosfera
-
-- Matéria: Geografia
-- Tema: Estrutura Terrestre - Hidrosfera
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 38.1 - Bacias Hidrográficas do Brasil - Fundamentos
 
 ## Roteiro / transcrição
 
-A hidrosfera é o conjunto de todas as águas do planeta em movimento: oceanos, rios, lagos, geleiras, água subterrânea e vapor na atmosfera. O ponto de partida é o ciclo hidrológico, movido pela energia do Sol e pela gravidade.
+Quando chove sobre uma serra, a água desce pelas encostas, junta-se em filetes, forma córregos e acaba alimentando um rio maior. Se a chuva cai do outro lado da serra, o destino é outro rio, porque o relevo separa os caminhos da água.
 
-Nesse ciclo, a água evapora dos oceanos e transpira das plantas. O vapor sobe, esfria, condensa e forma nuvens. Depois vem a precipitação, e a água que cai pode escoar pela superfície ou infiltrar no solo e recarregar os aquíferos.
+Uma bacia hidrográfica é a área de terra cujas águas escoam para um mesmo rio principal e seus afluentes. Tudo o que acontece nas suas terras, como chuva, desmatamento, esgoto e irrigação, tende a se refletir no rio que drena essa área.
 
-E aqui vai a primeira armadilha: dizer que a água nunca acaba. A quantidade total se mantém, mas noventa e sete vírgula cinco por cento é água salgada. Da água doce, a maior parte está no gelo, e só uma fração mínima corre em rios e lagos.
+Os limites de uma bacia são os divisores de água: as partes mais altas do relevo, como serras, chapadas e planaltos. Eles separam a chuva que escorre para um lado da chuva que escorre para o outro lado da elevação.
 
-Ou seja, água limpa, no lugar certo e na hora certa, pode faltar. O Brasil tem muita água doce, mas mal distribuída: a Amazônia concentra vazão enorme, enquanto o semiárido nordestino convive com rios intermitentes, que secam na estação seca.
+Dentro da bacia, a nascente é onde o rio começa, em geral numa área elevada e úmida. A foz é onde ele termina, desaguando no mar, num lago ou em outro rio, depois de atravessar terras de diferentes altitudes.
 
-Falando em água subterrânea, aquífero não é um lago escondido debaixo da terra. A água ocupa os poros e as fraturas da rocha. O Sistema Aquífero Guarani é compartilhado por Brasil, Paraguai, Uruguai e Argentina.
+Os rios que deságuam no rio principal são os afluentes. Os que alimentam os afluentes são os subafluentes. Juntos, eles formam a rede de drenagem, um desenho ramificado que recolhe a água de toda a bacia.
 
-E a recarga do Guarani acontece principalmente nas áreas de afloramento, onde a rocha aparece na superfície. Se essa área recebe esgoto sem tratamento ou indústria poluente, a contaminação desce e atinge a água que abastece cidades inteiras.
+Montante é o trecho rio acima, em direção à nascente. Jusante é o trecho rio abaixo, em direção à foz. Quem polui a montante prejudica quem capta água a jusante, pois a correnteza desce sempre no mesmo sentido.
 
-Na superfície, quem organiza a água é a bacia hidrográfica, a área drenada por um rio e seus afluentes. A bacia Amazônica é a maior em vazão. A do Paraná concentra população e hidrelétricas, como Itaipu, binacional com o Paraguai.
+O leito é o canal por onde a água corre. Ao lado dele fica a planície de inundação, também chamada de várzea, uma área baixa que se alaga nas cheias e recebe sedimentos trazidos pelo rio durante as enchentes.
 
-A bacia do São Francisco atravessa o semiárido e sustenta irrigação e energia. A do Tocantins-Araguaia é a maior inteiramente brasileira. E a do Paraguai forma o Pantanal, aquela planície que inunda e renova a vida todo ano.
+Bacias menores dentro de uma bacia maior são sub-bacias e microbacias. Elas são muito usadas no planejamento local, na recuperação de nascentes e no trabalho com agricultores de uma mesma comunidade rural.
 
-O relevo decide o uso do rio. Rio de planalto, com queda e corredeira, favorece hidrelétrica. Rio de planície, com pouca declividade, favorece navegação. Trocar esses dois é pegadinha clássica de prova.
+Bacia hidrográfica e região hidrográfica não são a mesma coisa. A bacia é um conceito natural, definido pelo relevo. A região hidrográfica é uma unidade de planejamento criada pelo poder público para gerir as águas.
 
-As hidrelétricas respondem pela maior parcela da eletricidade brasileira, mas não são impacto zero: inundam áreas, alteram o regime do rio, afetam peixes migradores e deslocam comunidades ribeirinhas.
+Para essa gestão, o Brasil foi dividido em doze regiões hidrográficas, definidas em dois mil e três. Elas podem reunir uma bacia grande ou agrupar bacias vizinhas, e não seguem os limites dos estados nem dos municípios.
 
-Já as hidrovias transportam grandes volumes com custo baixo por tonelada. A do Madeira escoa soja de Porto Velho até o Amazonas. A Paraguai-Paraná leva minérios e soja a partir de Corumbá. A Tietê-Paraná liga o interior paulista ao rio Paraná.
+O comportamento de um rio ao longo do ano é o seu regime fluvial. No Brasil, quase todos os rios têm regime pluvial: enchem na estação chuvosa e baixam na estação seca, porque dependem diretamente das chuvas.
 
-No oceano, as correntes marítimas transportam calor e nutrientes. A corrente do Brasil desce quente pela nossa costa. A de Humboldt, fria, junto ao Peru, sustenta pescarias ricas. E o El Niño, aquecimento anormal do Pacífico, muda as chuvas no Brasil inteiro.
+Rios perenes mantêm água durante todo o ano, como o Amazonas e o Paraná. Rios intermitentes secam na estação seca, situação comum no sertão nordestino. Rios efêmeros só correm logo depois de chuvas fortes e passageiras.
 
-No direito do mar, grave dois números. Mar territorial: doze milhas náuticas, com soberania plena. Zona Econômica Exclusiva: duzentas milhas, com direito de explorar pesca, petróleo e minerais. Confundir os dois derruba muita gente.
+Nas bacias exorreicas, os rios chegam ao mar, como ocorre com a quase totalidade das bacias brasileiras. Nas endorreicas, a água termina em lagos ou depressões internas, sem saída para o oceano, caso típico de regiões áridas.
 
-E para fechar, os três processos de poluição que a prova adora misturar. Eutrofização é excesso de nutrientes que faz alga proliferar e rouba o oxigênio da água. Maré negra é petróleo derramado no mar.
+O relevo define o uso mais provável de cada rio. Rios de planalto têm desníveis e quedas, o que favorece a geração hidrelétrica. Rios de planície correm devagar e favorecem a navegação, a pesca e o transporte de cargas.
 
-Maré vermelha é proliferação de algas, algumas tóxicas, fenômeno natural intensificado pelo esgoto e pelo fertilizante que chegam ao mar. Petróleo não causa maré vermelha, causa maré negra.
+Entre os grandes divisores brasileiros estão a chapada dos Parecis, que separa a Amazônia da bacia Platina, e os planaltos de Goiás e Minas, que separam as bacias do Tocantins-Araguaia, do São Francisco e do Paraná.
 
-Outro cuidado é com o assoreamento. Quando a mata ciliar é retirada, a chuva carrega solo para dentro do rio, o leito fica raso, a navegação piora e as enchentes atingem áreas que antes não inundavam com tanta frequência.
+O Brasil tem muita água doce, mas ela é mal distribuída. A maior parte está na Amazônia, onde vive pouca gente, enquanto o Semiárido nordestino e regiões populosas enfrentam escassez em determinados períodos do ano.
 
-A mata ciliar funciona como filtro e como esponja: segura a margem, reduz a erosão, ajuda a água a infiltrar e protege nascentes. Sem vegetação, o escoamento superficial aumenta e a recarga do lençol diminui.
+Um erro comum é tratar a bacia como divisão administrativa. Os limites são naturais, dados pelo relevo, e uma mesma bacia costuma atravessar vários estados e até países, como acontece com a Amazônica e com a Platina.
 
-Isso explica por que proteger nascente não é só cercar o olho d'água. É preciso cuidar da bacia inteira, do uso do solo nas cabeceiras ao tratamento do esgoto nas cidades que ficam rio abaixo.
+Também não se deve confundir rio perene com rio caudaloso. Perene indica presença de água o ano todo, mesmo que pouca. Caudaloso indica grande volume. Um rio do sertão pode correr forte nas chuvas e ser intermitente.
 
-E vale lembrar a navegação de cabotagem, que é o transporte marítimo entre portos do mesmo país. O Brasil tem costa enorme e usa pouco essa alternativa, concentrando carga pesada nas rodovias.
+Nem toda foz fica no mar. Rios podem desaguar em outros rios, como o Negro no Amazonas, em lagos ou em áreas de inundação. O destino final depende do relevo e da rede de drenagem de cada lugar.
 
-Resumindo a lógica da hidrosfera: o ciclo renova a água, mas em ritmo próprio. Quem explora acima da recarga, polui a nascente ou ocupa a várzea transforma abundância em escassez. É essa relação entre natureza e sociedade que o ENEM cobra.
+Resumindo: a bacia hidrográfica é desenhada pelo relevo e ligada pela água que escoa. Entender divisores, montante, jusante e regime dos rios é o ponto de partida para estudar as grandes bacias brasileiras.
+
+A vegetação da bacia funciona como uma esponja reguladora. Solo coberto infiltra mais água, alimenta nascentes e suaviza cheias e estiagens. Solo descoberto e compactado faz o contrário: escoa rápido nas chuvas e deixa o rio fraco nos períodos secos.

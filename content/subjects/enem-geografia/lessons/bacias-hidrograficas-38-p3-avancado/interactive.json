@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "É a prioridade expressa da Lei nº 9.433/1997.",
+      "id": "int-1",
+      "options": [
+        "a irrigação de culturas de exportação",
+        "o consumo humano e a dessedentação de animais",
+        "a geração hidrelétrica",
+        "a navegação comercial"
+      ],
+      "prompt": "Em situação de escassez, a Lei das Águas estabelece prioridade para:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "autorização pública para usar a água",
+          "term": "Outorga"
+        },
+        {
+          "meaning": "pagamento pelo uso que financia a bacia",
+          "term": "Cobrança"
+        },
+        {
+          "meaning": "colegiado participativo de decisão",
+          "term": "Comitê de bacia"
+        },
+        {
+          "meaning": "nutrientes em excesso, algas e falta de oxigênio",
+          "term": "Eutrofização"
+        },
+        {
+          "meaning": "acúmulo de sedimentos no leito do rio",
+          "term": "Assoreamento"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A água continua pública; paga-se pelo direito de uso concedido na outorga.",
+          "isTrue": false,
+          "text": "Cobrar pelo uso da água significa privatizar o recurso."
+        },
+        {
+          "explanation": "Segue-se o abastecimento urbano e depois a indústria.",
+          "isTrue": true,
+          "text": "A irrigação é o maior uso consuntivo da água no Brasil."
+        },
+        {
+          "explanation": "Impermeabilização, ocupação de várzeas e assoreamento agravam o escoamento.",
+          "isTrue": false,
+          "text": "Enchentes urbanas dependem apenas do volume de chuva."
+        },
+        {
+          "explanation": "Reservatórios alteram vazão, pesca e transporte de sedimentos.",
+          "isTrue": true,
+          "text": "Hidrelétrica é uso não consuntivo, mas não tem impacto zero."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

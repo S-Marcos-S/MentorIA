@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A matriz elétrica cobre só a geração de eletricidade; a energética inclui também transportes, indústria e residências.",
+      "id": "int-1",
+      "options": [
+        "todas as fontes usadas no país, incluindo combustíveis",
+        "apenas as fontes que geram eletricidade",
+        "somente as fontes renováveis de um país",
+        "as fontes importadas pelo setor elétrico"
+      ],
+      "prompt": "A matriz elétrica de um país reúne:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "vem da natureza, antes da transformação",
+          "term": "Fonte primária"
+        },
+        {
+          "meaning": "nasce do processamento, como a gasolina",
+          "term": "Fonte secundária"
+        },
+        {
+          "meaning": "petróleo, carvão e gás natural",
+          "term": "Combustíveis fósseis"
+        },
+        {
+          "meaning": "todas as fontes usadas por um país",
+          "term": "Matriz energética"
+        },
+        {
+          "meaning": "só as fontes que geram eletricidade",
+          "term": "Matriz elétrica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os fósseis somam cerca de quatro quintos da energia mundial.",
+          "isTrue": false,
+          "text": "A matriz energética mundial já é majoritariamente renovável."
+        },
+        {
+          "explanation": "A eletricidade é produzida a partir de fontes primárias diversas.",
+          "isTrue": true,
+          "text": "A eletricidade é uma fonte secundária de energia."
+        },
+        {
+          "explanation": "O urânio é um mineral finito, sem origem em restos de seres vivos.",
+          "isTrue": true,
+          "text": "O urânio não é um combustível fóssil."
+        },
+        {
+          "explanation": "Os transportes ainda queimam muita gasolina e diesel.",
+          "isTrue": false,
+          "text": "Como a eletricidade brasileira é renovável, o Brasil quase não usa petróleo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

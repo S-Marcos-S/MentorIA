@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Importar alimentos traz água embutida e poupa os estoques locais escassos.",
+      "id": "int-1",
+      "options": [
+        "importar alimentos, trazendo água embutida",
+        "exportar toda a produção agrícola",
+        "proibir o consumo de carne no país",
+        "captar água do mar sem tratamento"
+      ],
+      "prompt": "Um país árido que importa grande parte dos alimentos está, na prática, a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "pouca água disponível no território",
+          "term": "Escassez física"
+        },
+        {
+          "meaning": "água existe, mas falta estrutura",
+          "term": "Escassez econômica"
+        },
+        {
+          "meaning": "autorização para captar água",
+          "term": "Outorga"
+        },
+        {
+          "meaning": "efluente tratado reaproveitado",
+          "term": "Reuso"
+        },
+        {
+          "meaning": "bacia dividida entre países",
+          "term": "Bacia transfronteiriça"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Exportar soja, carne e café transfere água embutida para os países compradores.",
+          "isTrue": true,
+          "text": "O Brasil é exportador líquido de água virtual."
+        },
+        {
+          "explanation": "Na escassez econômica, o problema é falta de investimento e gestão, não ausência de água.",
+          "isTrue": false,
+          "text": "Escassez econômica significa que não existe água no território."
+        },
+        {
+          "explanation": "Barragens e retiradas a montante reduzem a vazão disponível para quem está a jusante.",
+          "isTrue": true,
+          "text": "Obras a montante podem gerar conflito com países a jusante na mesma bacia."
+        },
+        {
+          "explanation": "A Lei das Águas trata a água como bem público, limitado e com valor econômico.",
+          "isTrue": false,
+          "text": "Pela lei brasileira, a água é um bem privado de quem possui a terra da nascente."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

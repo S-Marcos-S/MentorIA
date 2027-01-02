@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A evapotranspiração soma a evaporação das superfícies com a transpiração das plantas.",
+      "id": "int-1",
+      "options": [
+        "a queda da chuva sobre a floresta",
+        "a evaporação do solo somada à transpiração das plantas",
+        "a entrada da água nos poros do solo",
+        "o retorno da água dos rios ao oceano"
+      ],
+      "prompt": "Evapotranspiração é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "vapor esfria e forma as nuvens",
+          "term": "Condensação"
+        },
+        {
+          "meaning": "água da chuva entra nos poros do solo",
+          "term": "Infiltração"
+        },
+        {
+          "meaning": "água corre sobre o terreno até os rios",
+          "term": "Escoamento superficial"
+        },
+        {
+          "meaning": "rocha porosa que guarda água subterrânea",
+          "term": "Aquífero"
+        },
+        {
+          "meaning": "área que drena para um rio principal",
+          "term": "Bacia hidrográfica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A maior parte da água doce está em geleiras e no subsolo; rios e lagos são uma fração mínima.",
+          "isTrue": false,
+          "text": "A maior parte da água doce do planeta está nos rios e lagos."
+        },
+        {
+          "explanation": "Asfalto e concreto impedem a infiltração, elevando o escoamento superficial e o risco de enchente.",
+          "isTrue": true,
+          "text": "A impermeabilização urbana tende a aumentar enchentes."
+        },
+        {
+          "explanation": "O ciclo é movido pela energia solar, que levanta a água, e pela gravidade, que a faz descer.",
+          "isTrue": true,
+          "text": "Sol e gravidade são os dois motores do ciclo hidrológico."
+        },
+        {
+          "explanation": "Se a retirada supera a recarga por muito tempo, o nível do aquífero cai.",
+          "isTrue": true,
+          "text": "Um aquífero pode baixar de nível se for explorado acima da sua recarga."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

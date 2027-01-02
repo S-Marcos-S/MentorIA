@@ -68,7 +68,6 @@ import com.mss.mimesis.data.model.RoutineMode
 import com.mss.mimesis.data.model.RoutinePlan
 import com.mss.mimesis.data.model.RoutineStatus
 import com.mss.mimesis.data.model.SubjectItem
-import com.mss.mimesis.data.model.TopicStudyMode
 import com.mss.mimesis.data.model.displayTitle
 import com.mss.mimesis.data.routine.RoutineEngine
 import com.mss.mimesis.ui.components.EditorialCard
@@ -111,7 +110,6 @@ private sealed interface RoutineRoute {
     data class Detail(val routineId: String) : RoutineRoute
     data class EditGrid(val routineId: String) : RoutineRoute
     data class EditAvailability(val routineId: String) : RoutineRoute
-    data class EditTopics(val routineId: String) : RoutineRoute
 }
 
 @Composable
@@ -161,8 +159,6 @@ fun RoutineScreen(
             is RoutineRoute.EditGrid -> RoutineRoute.Detail(current.routineId)
             is RoutineRoute.EditAvailability ->
                 RoutineRoute.Detail(current.routineId)
-            is RoutineRoute.EditTopics ->
-                RoutineRoute.Detail(current.routineId)
             else -> RoutineRoute.Home
         }
     }
@@ -209,9 +205,6 @@ fun RoutineScreen(
                     onEditAvailability = {
                         route = RoutineRoute.EditAvailability(plan.id)
                     },
-                    onEditTopics = {
-                        route = RoutineRoute.EditTopics(plan.id)
-                    },
                     onOpenLesson = onOpenLesson,
                     onOpenReview = onOpenReview,
                     onOpenPractice = onOpenPractice,
@@ -241,19 +234,6 @@ fun RoutineScreen(
                     viewModel = viewModel,
                     plan = plan,
                     weights = weights,
-                    onBack = { route = RoutineRoute.Detail(plan.id) },
-                    modifier = modifier,
-                )
-            }
-        }
-        is RoutineRoute.EditTopics -> {
-            val plan = progress.routines.firstOrNull { it.id == current.routineId }
-            if (plan == null) {
-                LaunchedEffect(Unit) { route = RoutineRoute.Home }
-            } else {
-                RoutineEditTopics(
-                    viewModel = viewModel,
-                    plan = plan,
                     onBack = { route = RoutineRoute.Detail(plan.id) },
                     modifier = modifier,
                 )
@@ -739,21 +719,12 @@ private fun RoutineSetup(
     // Once the student edits minutes by hand, stop auto-filling the
     // minimum; toggling days/mode keeps recalculating the percentage.
     var minutesEditedByHand by remember { mutableStateOf(false) }
-    // Prior knowledge per topic; absent = Estudar (default).
-    var topicModes by remember {
-        mutableStateOf<Map<String, TopicStudyMode>>(emptyMap())
-    }
-    var expandedSubjectIds by remember { mutableStateOf<Set<String>>(emptySet()) }
 
-    val selection = remember(
-        chosenSubjects, mode, weights, progress.lessons, topicModes,
-    ) {
-        RoutineEngine.selectLessons(
-            chosenSubjects, mode, weights, progress, topicModes,
-        )
+    val selection = remember(chosenSubjects, mode, weights, progress.lessons) {
+        RoutineEngine.selectLessons(chosenSubjects, mode, weights, progress)
     }
-    val loads = remember(chosenSubjects, selection, topicModes) {
-        RoutineEngine.loadsForSelection(chosenSubjects, selection, topicModes)
+    val loads = remember(chosenSubjects, selection) {
+        RoutineEngine.loadsForSelection(chosenSubjects, selection)
     }
     val effectiveExamDate = if (noDate) null else examDate
     val capacity = RoutineEngine.capacity(
@@ -766,7 +737,7 @@ private fun RoutineSetup(
     // Entering the combined screen (and changing mode/days before any
     // manual edit) pre-fills the minimum daily load to reach 100%.
     LaunchedEffect(step, mode, weekdays, effectiveExamDate, loads) {
-        if (step == 2 && !minutesEditedByHand) {
+        if (step == 1 && !minutesEditedByHand) {
             val minimum = capacity.minimumMinutesPerDay
             if (minimum != null && minimum > 0) {
                 minutesByWeekday = (1..7).associate {
@@ -795,11 +766,10 @@ private fun RoutineSetup(
             RoutineHeader(
                 title = when (step) {
                     0 -> "Qual é o objetivo?"
-                    1 -> "Matérias e temas"
-                    2 -> "Seu tempo"
+                    1 -> "Seu tempo"
                     else -> "Sua semana"
                 },
-                subtitle = "Passo ${step + 1} de 4",
+                subtitle = "Passo ${step + 1} de 3",
                 onBack = { if (step > 0) step-- else onBack() },
             )
         }
@@ -842,6 +812,71 @@ private fun RoutineSetup(
                                     contentDescription = null,
                                     tint = MaterialTheme.colorScheme.primary,
                                 )
+                            }
+                        }
+                    }
+                }
+                item(key = "subjects_title") {
+                    Text(
+                        text = "Matérias do objetivo",
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.onBackground,
+                    )
+                }
+                items(subjects, key = { it.id }) { subject ->
+                    val selected = subject.id in selectedSubjectIds
+                    EditorialCard(
+                        modifier = Modifier.fillMaxWidth(),
+                        cornerRadius = 16.dp,
+                        onClick = {
+                            selectedSubjectIds = if (selected) {
+                                selectedSubjectIds - subject.id
+                            } else {
+                                selectedSubjectIds + subject.id
+                            }
+                        },
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth()
+                                .padding(horizontal = 16.dp, vertical = 12.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Text(
+                                text = subject.name,
+                                style = MaterialTheme.typography.bodyLarge,
+                                color = MaterialTheme.colorScheme.onBackground,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier.weight(1f),
+                            )
+                            Text(
+                                text = "${subject.lessons.size} aulas",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                            Spacer(modifier = Modifier.size(10.dp))
+                            Box(
+                                modifier = Modifier
+                                    .size(26.dp)
+                                    .clip(RoundedCornerShape(8.dp))
+                                    .background(
+                                        if (selected) {
+                                            MaterialTheme.colorScheme.primary
+                                        } else {
+                                            MentorIaThemeDefaults.extended
+                                                .subtleSurface
+                                        },
+                                    ),
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                if (selected) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.Check,
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.onPrimary,
+                                        modifier = Modifier.size(16.dp),
+                                    )
+                                }
                             }
                         }
                     }
@@ -919,7 +954,8 @@ private fun RoutineSetup(
                 item(key = "next0") {
                     Button(
                         onClick = { step = 1 },
-                        enabled = noDate || examDate != null,
+                        enabled = chosenSubjects.isNotEmpty() &&
+                            (noDate || examDate != null),
                         modifier = Modifier.fillMaxWidth().height(52.dp),
                         shape = RoundedCornerShape(16.dp),
                     ) { Text("Continuar") }
@@ -927,157 +963,6 @@ private fun RoutineSetup(
             }
 
             1 -> {
-                item(key = "subjects_title") {
-                    Text(
-                        text = "Quais matérias você vai estudar?",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = MaterialTheme.colorScheme.onBackground,
-                    )
-                }
-                item(key = "subjects_intro") {
-                    Text(
-                        text = "Toque numa matéria para ver os temas. " +
-                            "Tudo vem marcado Aprender; troque para " +
-                            "Revisar o que você já sabe — revisa só " +
-                            "com questões, com menos tempo.",
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-                subjects.forEach { subject ->
-                    val selected = subject.id in selectedSubjectIds
-                    val expanded = subject.id in expandedSubjectIds
-                    item(key = "subject_${subject.id}") {
-                    EditorialCard(
-                        modifier = Modifier.fillMaxWidth(),
-                        cornerRadius = 16.dp,
-                        onClick = {
-                            expandedSubjectIds = if (expanded) {
-                                expandedSubjectIds - subject.id
-                            } else {
-                                expandedSubjectIds + subject.id
-                            }
-                        },
-                    ) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth()
-                                .padding(horizontal = 16.dp, vertical = 12.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            Text(
-                                text = subject.name,
-                                style = MaterialTheme.typography.bodyLarge,
-                                color = MaterialTheme.colorScheme.onBackground,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
-                                modifier = Modifier.weight(1f),
-                            )
-                            Text(
-                                text = "${subject.lessons.size} aulas",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                            Spacer(modifier = Modifier.size(10.dp))
-                            Text(
-                                text = if (expanded) "▾" else "▸",
-                                style = MaterialTheme.typography.titleMedium,
-                                color = MaterialTheme
-                                    .colorScheme.onSurfaceVariant,
-                            )
-                            Spacer(modifier = Modifier.size(10.dp))
-                            Box(
-                                modifier = Modifier
-                                    .size(26.dp)
-                                    .clip(RoundedCornerShape(8.dp))
-                                    .clickable {
-                                        selectedSubjectIds = if (selected) {
-                                            selectedSubjectIds - subject.id
-                                        } else {
-                                            selectedSubjectIds + subject.id
-                                        }
-                                    }
-                                    .background(
-                                        if (selected) {
-                                            MaterialTheme.colorScheme.primary
-                                        } else {
-                                            MentorIaThemeDefaults.extended
-                                                .subtleSurface
-                                        },
-                                    ),
-                                contentAlignment = Alignment.Center,
-                            ) {
-                                if (selected) {
-                                    Icon(
-                                        imageVector = Icons.Rounded.Check,
-                                        contentDescription = null,
-                                        tint = MaterialTheme.colorScheme.onPrimary,
-                                        modifier = Modifier.size(16.dp),
-                                    )
-                                }
-                            }
-                        }
-                    }
-                    }
-                if (expanded && selected) {
-                    val topics = RoutineEngine.topicsOf(subject, progress)
-                    if (topics.isNotEmpty()) {
-                        item(key = "topic_subject_${subject.id}") {
-                            TopicSubjectHeader(
-                                subject = subject,
-                                reviewCount = topics.count { topic ->
-                                    topicModes[
-                                        "${subject.id}|${topic.key}"
-                                    ] == TopicStudyMode.REVIEW
-                                },
-                                totalCount = topics.size,
-                                onAllStudy = {
-                                    topicModes = topicModes.filterKeys {
-                                        !it.startsWith("${subject.id}|")
-                                    }
-                                },
-                                onAllReview = {
-                                    topicModes = topicModes + topics.associate {
-                                        "${subject.id}|${it.key}" to
-                                            TopicStudyMode.REVIEW
-                                    }
-                                },
-                            )
-                        }
-                        items(
-                            topics,
-                            key = { "topic_${subject.id}_${it.key}" },
-                        ) { topic ->
-                            TopicModeRow(
-                                topic = topic,
-                                mode = topicModes[
-                                    "${subject.id}|${topic.key}"
-                                ] ?: TopicStudyMode.STUDY,
-                                onMode = { picked ->
-                                    val key = "${subject.id}|${topic.key}"
-                                    topicModes = if (
-                                        picked == TopicStudyMode.REVIEW
-                                    ) {
-                                        topicModes + (key to picked)
-                                    } else {
-                                        topicModes - key
-                                    }
-                                },
-                            )
-                        }
-                    }
-                }
-                }
-                item(key = "next_subjects") {
-                    Button(
-                        onClick = { step = 2 },
-                        enabled = chosenSubjects.isNotEmpty(),
-                        modifier = Modifier.fillMaxWidth().height(52.dp),
-                        shape = RoundedCornerShape(16.dp),
-                    ) { Text("Continuar") }
-                }
-            }
-
-            2 -> {
                 item(key = "capacity") {
                     CapacityCard(capacity = capacity, mode = mode)
                 }
@@ -1250,7 +1135,7 @@ private fun RoutineSetup(
                 }
                 item(key = "next1") {
                     Button(
-                        onClick = { step = 3 },
+                        onClick = { step = 2 },
                         enabled = weekdays.isNotEmpty(),
                         modifier = Modifier.fillMaxWidth().height(52.dp),
                         shape = RoundedCornerShape(16.dp),
@@ -1293,12 +1178,6 @@ private fun RoutineSetup(
                                 minutesByWeekday = minutesByWeekday,
                                 startTimeMinutes = startTimeMinutes,
                                 notify = notify,
-                                topicModes = topicModes.filter { (key, mode) ->
-                                    mode == TopicStudyMode.REVIEW &&
-                                        chosenSubjects.any {
-                                            key.startsWith("${it.id}|")
-                                        }
-                                },
                                 createdAtMillis = System.currentTimeMillis(),
                                 updatedAtMillis = System.currentTimeMillis(),
                             )
@@ -1439,7 +1318,6 @@ private fun RoutineDetail(
     onBack: () -> Unit,
     onEditGrid: () -> Unit,
     onEditAvailability: () -> Unit,
-    onEditTopics: () -> Unit = {},
     onOpenLesson: (String, String) -> Unit,
     onOpenReview: () -> Unit,
     onOpenPractice: () -> Unit,
@@ -1605,8 +1483,6 @@ private fun RoutineDetail(
                             }
                             block.lessons.forEach { lesson ->
                                 val subject = subjectById[block.subjectId]
-                                val isReview =
-                                    lesson.id in block.reviewLessonIds
                                 Row(
                                     modifier = Modifier
                                         .fillMaxWidth()
@@ -1636,13 +1512,8 @@ private fun RoutineDetail(
                                     )
                                     Spacer(modifier = Modifier.size(10.dp))
                                     Text(
-                                        text = if (isReview) {
-                                            "Questões · " +
-                                                RoutineEngine.topicTitle(lesson)
-                                        } else {
-                                            subject?.displayTitle(lesson)
-                                                ?: lesson.title
-                                        },
+                                        text = subject?.displayTitle(lesson)
+                                            ?: lesson.title,
                                         style = MaterialTheme
                                             .typography.bodyMedium,
                                         color = MaterialTheme
@@ -1653,14 +1524,7 @@ private fun RoutineDetail(
                                     )
                                     Text(
                                         text = formatMinutes(
-                                            RoutineEngine.lessonMinutes(
-                                                lesson,
-                                                if (isReview) {
-                                                    TopicStudyMode.REVIEW
-                                                } else {
-                                                    TopicStudyMode.STUDY
-                                                },
-                                            ),
+                                            lesson.durationMinutes,
                                         ),
                                         style = MaterialTheme
                                             .typography.bodySmall,
@@ -1726,11 +1590,6 @@ private fun RoutineDetail(
                     modifier = Modifier.fillMaxWidth().height(50.dp),
                     shape = RoundedCornerShape(16.dp),
                 ) { Text("Editar dias, tempo e modo") }
-                OutlinedButton(
-                    onClick = onEditTopics,
-                    modifier = Modifier.fillMaxWidth().height(50.dp),
-                    shape = RoundedCornerShape(16.dp),
-                ) { Text("Editar temas: aprender ou revisar") }
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -1818,7 +1677,6 @@ private fun RoutineDetail(
                 val subjects = plan.subjectIds.mapNotNull { subjectById[it] }
                 val selection = RoutineEngine.selectLessons(
                     subjects, RoutineMode.FOCUS, weights, progress,
-                    plan.topicModes,
                 )
                 viewModel.saveRoutine(
                     plan.copy(
@@ -2263,13 +2121,9 @@ private fun RoutineEditAvailability(
         }
     }
     val selection = remember(subjects, mode, weights, progress.lessons) {
-        RoutineEngine.selectLessons(
-            subjects, mode, weights, progress, plan.topicModes,
-        )
+        RoutineEngine.selectLessons(subjects, mode, weights, progress)
     }
-    val loads = RoutineEngine.loadsForSelection(
-        subjects, selection, plan.topicModes,
-    )
+    val loads = RoutineEngine.loadsForSelection(subjects, selection)
     val capacity = RoutineEngine.capacity(
         loads = loads,
         weekdays = weekdays,
@@ -2536,202 +2390,5 @@ private fun RoutineEditAvailability(
             },
             text = { TimePicker(state = state) },
         )
-    }
-}
-
-
-@Composable
-private fun TopicSubjectHeader(
-    subject: SubjectItem,
-    reviewCount: Int,
-    totalCount: Int,
-    onAllStudy: () -> Unit,
-    onAllReview: () -> Unit,
-) {
-    Column(
-        modifier = Modifier.fillMaxWidth().padding(top = 10.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp),
-    ) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(
-                text = subject.name,
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onBackground,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-                modifier = Modifier.weight(1f),
-            )
-            if (reviewCount > 0) {
-                Text(
-                    text = "$reviewCount de $totalCount para revisar",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.primary,
-                )
-            }
-        }
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            SingleLinePill(
-                label = "Tudo aprender",
-                selected = reviewCount == 0,
-                onClick = onAllStudy,
-            )
-            SingleLinePill(
-                label = "Tudo revisar",
-                selected = reviewCount == totalCount && totalCount > 0,
-                onClick = onAllReview,
-            )
-        }
-    }
-}
-
-@Composable
-private fun TopicModeRow(
-    topic: RoutineEngine.TopicGroup,
-    mode: TopicStudyMode,
-    onMode: (TopicStudyMode) -> Unit,
-) {
-    EditorialCard(modifier = Modifier.fillMaxWidth(), cornerRadius = 16.dp) {
-        Column(
-            modifier = Modifier.fillMaxWidth()
-                .padding(horizontal = 16.dp, vertical = 12.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            Text(
-                text = topic.title,
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onBackground,
-            )
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                SingleLinePill(
-                    label = "Aprender · ${formatMinutes(topic.studyMinutes)}",
-                    selected = mode == TopicStudyMode.STUDY,
-                    onClick = { onMode(TopicStudyMode.STUDY) },
-                )
-                SingleLinePill(
-                    label = "Revisar · ${formatMinutes(topic.reviewMinutes)}",
-                    selected = mode == TopicStudyMode.REVIEW,
-                    onClick = { onMode(TopicStudyMode.REVIEW) },
-                )
-            }
-        }
-    }
-}
-
-/**
- * Edit prior knowledge after creation: same Estudar/Revisar choice per
- * topic; saving recalculates load, percentage and grid from the plan.
- */
-@Composable
-private fun RoutineEditTopics(
-    viewModel: MainViewModel,
-    plan: RoutinePlan,
-    onBack: () -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    val manifest by viewModel.manifest.collectAsState()
-    val progress by viewModel.progress.collectAsState()
-    var topicModes by remember(plan.id) {
-        mutableStateOf(plan.topicModes)
-    }
-    val subjects = remember(manifest, plan) {
-        plan.subjectIds.mapNotNull { id ->
-            manifest.subjects.firstOrNull { it.id == id }
-        }
-    }
-
-    LazyColumn(
-        modifier = modifier
-            .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background),
-        contentPadding = PaddingValues(
-            start = 20.dp, end = 20.dp, top = 12.dp,
-            bottom = GlassBarBottomPadding,
-        ),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
-    ) {
-        item(key = "header") {
-            RoutineHeader(
-                title = "Aprender ou revisar",
-                subtitle = plan.title,
-                onBack = onBack,
-            )
-        }
-        item(key = "intro") {
-            Text(
-                text = "Revisar entra só com as questões do tema, " +
-                    "com menos tempo no plano.",
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-        subjects.forEach { subject ->
-            val topics = RoutineEngine.topicsOf(subject, progress)
-            if (topics.isNotEmpty()) {
-                item(key = "edit_topic_subject_${subject.id}") {
-                    TopicSubjectHeader(
-                        subject = subject,
-                        reviewCount = topics.count { topic ->
-                            topicModes["${subject.id}|${topic.key}"] ==
-                                TopicStudyMode.REVIEW
-                        },
-                        totalCount = topics.size,
-                        onAllStudy = {
-                            topicModes = topicModes.filterKeys {
-                                !it.startsWith("${subject.id}|")
-                            }
-                        },
-                        onAllReview = {
-                            topicModes = topicModes + topics.associate {
-                                "${subject.id}|${it.key}" to
-                                    TopicStudyMode.REVIEW
-                            }
-                        },
-                    )
-                }
-                items(
-                    topics,
-                    key = { "edit_topic_${subject.id}_${it.key}" },
-                ) { topic ->
-                    TopicModeRow(
-                        topic = topic,
-                        mode = topicModes["${subject.id}|${topic.key}"]
-                            ?: TopicStudyMode.STUDY,
-                        onMode = { picked ->
-                            val key = "${subject.id}|${topic.key}"
-                            topicModes = if (
-                                picked == TopicStudyMode.REVIEW
-                            ) {
-                                topicModes + (key to picked)
-                            } else {
-                                topicModes - key
-                            }
-                        },
-                    )
-                }
-            }
-        }
-        item(key = "save_topics") {
-            Button(
-                onClick = {
-                    viewModel.saveRoutine(
-                        plan.copy(
-                            topicModes = topicModes.filterValues {
-                                it == TopicStudyMode.REVIEW
-                            },
-                        ),
-                    )
-                    onBack()
-                },
-                modifier = Modifier.fillMaxWidth().height(52.dp),
-                shape = RoundedCornerShape(16.dp),
-            ) { Text("Salvar") }
-        }
     }
 }

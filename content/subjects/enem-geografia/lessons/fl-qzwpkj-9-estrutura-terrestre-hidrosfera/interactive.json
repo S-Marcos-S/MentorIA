@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Divisores de água separam a chuva que escorre para bacias vizinhas; limites políticos não definem a bacia.",
+      "id": "int-1",
+      "options": [
+        "as fronteiras entre estados e municípios",
+        "os divisores de água, partes altas do relevo",
+        "o curso do rio principal apenas",
+        "as áreas de floresta preservada"
+      ],
+      "prompt": "Os limites de uma bacia hidrográfica são definidos por:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "parte alta do relevo que separa bacias",
+          "term": "Divisor de água"
+        },
+        {
+          "meaning": "rio que deságua no rio principal",
+          "term": "Afluente"
+        },
+        {
+          "meaning": "trecho rio acima, rumo à nascente",
+          "term": "Montante"
+        },
+        {
+          "meaning": "trecho rio abaixo, rumo à foz",
+          "term": "Jusante"
+        },
+        {
+          "meaning": "rio que seca na estação seca",
+          "term": "Intermitente"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Rios podem desaguar em outros rios, lagos ou áreas de inundação.",
+          "isTrue": false,
+          "text": "Toda foz de rio fica no mar."
+        },
+        {
+          "explanation": "A vazão acompanha as chuvas, sem grandes cadeias nevadas de degelo.",
+          "isTrue": true,
+          "text": "A maioria dos rios brasileiros tem regime pluvial."
+        },
+        {
+          "explanation": "Perene indica água o ano todo, mesmo que pouca; volume é caudal.",
+          "isTrue": false,
+          "text": "Rio perene é necessariamente um rio de grande volume."
+        },
+        {
+          "explanation": "Os limites são naturais; Amazônica e Platina são exemplos transfronteiriços.",
+          "isTrue": true,
+          "text": "Uma bacia pode atravessar vários estados e países."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

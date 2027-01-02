@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Descarbonizar combina rede renovável, eletrificação dos usos e eficiência, sem deixar setores de fora.",
+      "id": "int-1",
+      "options": [
+        "apenas trocar a fonte da eletricidade",
+        "descarbonizar eletricidade, transporte, indústria e edifícios",
+        "proibir todo consumo de energia",
+        "substituir renováveis por gás natural"
+      ],
+      "prompt": "A transição energética completa envolve:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reduzir emissões de gases de efeito estufa",
+          "term": "Descarbonização"
+        },
+        {
+          "meaning": "trocar motores fósseis por equipamentos elétricos",
+          "term": "Eletrificação"
+        },
+        {
+          "meaning": "fazer o mesmo serviço consumindo menos",
+          "term": "Eficiência"
+        },
+        {
+          "meaning": "vetor produzido com eletricidade renovável",
+          "term": "Hidrogênio verde"
+        },
+        {
+          "meaning": "lítio, cobalto, níquel e terras raras",
+          "term": "Minerais críticos"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele precisa ser produzido gastando energia de outra fonte.",
+          "isTrue": false,
+          "text": "O hidrogênio é uma fonte primária gratuita de energia."
+        },
+        {
+          "explanation": "Se a eletricidade vem de carvão, a emissão apenas muda de lugar.",
+          "isTrue": true,
+          "text": "Carro elétrico só descarboniza com eletricidade de baixa emissão."
+        },
+        {
+          "explanation": "Sem queda dos fósseis, as emissões totais podem seguir estáveis ou subir.",
+          "isTrue": false,
+          "text": "Recorde de geração renovável garante queda das emissões."
+        },
+        {
+          "explanation": "Emprego, renda e acesso fazem parte da transição justa.",
+          "isTrue": true,
+          "text": "A transição também é um tema social, e não só técnico."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

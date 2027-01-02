@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A pegada cinza mede a água necessária para diluir os poluentes gerados até o padrão aceito.",
+      "id": "int-1",
+      "options": [
+        "a chuva guardada no solo",
+        "a água captada de rios e aquíferos",
+        "o volume para diluir a poluição gerada",
+        "a água que sai da torneira de casa"
+      ],
+      "prompt": "A pegada hídrica cinza corresponde a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "água embutida em um produto",
+          "term": "Água virtual"
+        },
+        {
+          "meaning": "chuva retida no solo e usada pelas plantas",
+          "term": "Pegada verde"
+        },
+        {
+          "meaning": "água de rios e aquíferos consumida",
+          "term": "Pegada azul"
+        },
+        {
+          "meaning": "água da torneira, no uso doméstico",
+          "term": "Uso direto"
+        },
+        {
+          "meaning": "água embutida nos bens consumidos",
+          "term": "Uso indireto"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O uso indireto, embutido nos bens, compõe a maior parte da pegada de uma pessoa.",
+          "isTrue": false,
+          "text": "A maior parte da pegada hídrica de uma pessoa vem do banho e da descarga."
+        },
+        {
+          "explanation": "A maior parcela é água verde: chuva no pasto e na lavoura da ração.",
+          "isTrue": true,
+          "text": "Na pegada da carne bovina, predomina a água da chuva aproveitada no pasto e na ração."
+        },
+        {
+          "explanation": "Alimentos de origem animal acumulam a água da ração ao longo da vida do animal.",
+          "isTrue": true,
+          "text": "Trocar parte da carne por alimentos vegetais tende a reduzir a pegada hídrica da dieta."
+        },
+        {
+          "explanation": "A pegada cinza trata da diluição de poluentes, não de água reciclada.",
+          "isTrue": false,
+          "text": "Pegada cinza é o nome dado à água de reuso das estações de tratamento."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

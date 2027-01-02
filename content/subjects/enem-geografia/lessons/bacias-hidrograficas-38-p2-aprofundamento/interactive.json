@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Nasce e deságua dentro do território nacional; Amazônica e Platina são transfronteiriças.",
+      "id": "int-1",
+      "options": [
+        "Amazônica",
+        "do Paraná",
+        "Tocantins-Araguaia",
+        "do São Francisco"
+      ],
+      "prompt": "A maior bacia hidrográfica inteiramente brasileira é a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "maior bacia do mundo, navegação intensa",
+          "term": "Amazônica"
+        },
+        {
+          "meaning": "planáltica, Itaipu e maior aproveitamento hidrelétrico",
+          "term": "Paraná"
+        },
+        {
+          "meaning": "abriga a planície do Pantanal",
+          "term": "Paraguai"
+        },
+        {
+          "meaning": "nasce em Minas e atravessa o Semiárido",
+          "term": "São Francisco"
+        },
+        {
+          "meaning": "Tucuruí e ilha do Bananal",
+          "term": "Tocantins-Araguaia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As três seguem rumo ao rio da Prata, na Argentina.",
+          "isTrue": true,
+          "text": "A bacia Platina é formada por Paraná, Paraguai e Uruguai."
+        },
+        {
+          "explanation": "Nasce na serra da Canastra, em Minas Gerais, e depois atravessa o Semiárido.",
+          "isTrue": false,
+          "text": "O rio São Francisco nasce no Semiárido nordestino."
+        },
+        {
+          "explanation": "O potencial é imenso, mas o aproveitamento histórico maior é o da bacia do Paraná.",
+          "isTrue": false,
+          "text": "A bacia Amazônica é a mais aproveitada para hidreletricidade no Brasil."
+        },
+        {
+          "explanation": "Tamanho pequeno não significa pouca importância social.",
+          "isTrue": true,
+          "text": "Bacias atlânticas menores abastecem capitais e metrópoles densas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
