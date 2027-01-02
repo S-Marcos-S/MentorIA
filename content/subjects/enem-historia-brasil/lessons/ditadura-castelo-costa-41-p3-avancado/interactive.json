@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A expressão legalidade autoritária, aplicada ao regime de 1964 a 1969, significa que:",
+      "options": [
+        "o regime respeitava integralmente a Constituição de 1946",
+        "havia leis e eleições, mas atos de exceção ficavam acima da Constituição",
+        "o Congresso controlava os atos do presidente",
+        "não existiam leis nem instituições no período"
+      ],
+      "answerIndex": 1,
+      "explanation": "O regime manteve formas jurídicas e eleitorais, subordinadas a atos institucionais e leis de segurança."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Segurança nacional",
+          "meaning": "doutrina que tratava o opositor interno como inimigo do Estado"
+        },
+        {
+          "term": "Exceção permanente",
+          "meaning": "situação criada pelo AI-5, sem prazo e sem controle judicial dos atos do governo"
+        },
+        {
+          "term": "Decreto-lei",
+          "meaning": "norma com força de lei editada pelo presidente, prevista na Constituição de 1967"
+        },
+        {
+          "term": "Comissão Nacional da Verdade",
+          "meaning": "órgão que investigou violações de direitos humanos do período ditatorial"
+        },
+        {
+          "term": "Subversão",
+          "meaning": "rótulo oficial aplicado a opositores de diferentes tipos para justificar a repressão"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A existência de eleições para o Congresso tornava o regime democrático.",
+          "isTrue": false,
+          "explanation": "Eleições controladas, com cassações e partidos impostos, não configuram democracia."
+        },
+        {
+          "text": "A luta armada foi a causa do golpe de 1964.",
+          "isTrue": false,
+          "explanation": "As organizações armadas ganharam força sobretudo depois do AI-5, com o fechamento dos canais legais."
+        },
+        {
+          "text": "O AI-5 excluiu da apreciação judicial os atos praticados com base nele.",
+          "isTrue": true,
+          "explanation": "Nenhum tribunal podia rever as decisões tomadas sob o ato, até sua revogação."
+        },
+        {
+          "text": "A Emenda Constitucional nº 1, de 1969, restaurou a democracia no país.",
+          "isTrue": false,
+          "explanation": "Editada pela junta militar, ela endureceu ainda mais o texto constitucional de 1967."
+        }
+      ]
+    }
+  ]
+}

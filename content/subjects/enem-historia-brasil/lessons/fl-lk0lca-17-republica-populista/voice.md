@@ -1,48 +1,43 @@
-# Aula em Voz — República Populista
-
-- Matéria: História do Brasil
-- Tema: República Populista
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 40.1 - República Populista: Jânio Quadros e João Goulart: Fundamentos
 
 ## Roteiro / transcrição
 
-A República Populista vai de 1945 a 1964, da queda de Vargas ao golpe militar. Foi a primeira experiência democrática brasileira com participação popular ampliada: presidentes eleitos pelo voto direto, partidos disputando eleições e multidões urbanas pesando na política.
+Em mil novecentos e sessenta, o Brasil elegeu um presidente prometendo varrer a corrupção com uma vassoura e, na mesma eleição, escolheu como vice um político do campo oposto, ligado aos sindicatos. Sete meses depois da posse, o presidente renunciou de surpresa e o país quase entrou em guerra civil.
 
-O nome populista vem do estilo herdado de Vargas: o presidente falando direto às massas, prometendo desenvolvimento e bem-estar. A Constituição de 1946 restabeleceu as liberdades democráticas, mas os analfabetos continuaram sem votar e o Partido Comunista foi cassado em 1947.
+Três anos depois, esse vice foi derrubado por um golpe que encerrou a democracia e abriu vinte e um anos de ditadura militar. Essa é a história de Jânio Quadros e João Goulart, o Jango, entre sessenta e um e sessenta e quatro, o capítulo final da República Populista.
 
-Três partidos dominavam: o PSD, governista e de base rural; a UDN, liberal e oposicionista, forte na classe média; e o PTB, ligado aos sindicatos e ao trabalhismo. Entender esse trio ajuda a entender quase todas as crises do período.
+O cenário herdado era o do fim do governo Juscelino Kubitschek: crescimento acelerado e Brasília inaugurada, mas também inflação crescente, dívida externa e custo de vida em alta. Na eleição de sessenta, presidente e vice eram votados separadamente.
 
-O primeiro presidente foi Dutra, general apoiado por Vargas, que alinhou o Brasil aos Estados Unidos na Guerra Fria e lançou o Plano SALTE, de saúde, alimentação, transporte e energia, com resultados bem modestos na prática.
+Jânio Quadros, apoiado pela União Democrática Nacional, venceu com discurso moralista contra a corrupção. Para vice, venceu João Goulart, do Partido Trabalhista Brasileiro, herdeiro político de Getúlio Vargas e ex-ministro do Trabalho. O eleitorado montou uma chapa dividida.
 
-Em 1950, Vargas voltou eleito pelo voto popular, com programa nacionalista. Criou a Petrobras em 1953, com a campanha "O petróleo é nosso", e o Banco Nacional de Desenvolvimento Econômico. A oposição da UDN, liderada por Carlos Lacerda, era feroz.
+No governo, Jânio combinou austeridade econômica, com contenção de gastos e combate à inflação, e medidas moralistas que ficaram famosas, como a proibição das rinhas de galo e do uso de biquíni em concursos de miss.
 
-Em agosto de 1954, o atentado contra Lacerda na Rua Toneleros matou o major Rubens Vaz e foi ligado à guarda de Vargas. Sob pressão para renunciar, Vargas se suicidou e deixou a famosa carta-testamento. O suicídio comoveu o país e adiou o golpe que se preparava.
+Ao mesmo tempo, adotou a Política Externa Independente: buscou relações com países de todos os blocos, reaproximou o Brasil de nações socialistas e condecorou Ernesto Che Guevara, líder da Revolução Cubana, com a Ordem do Cruzeiro do Sul.
 
-Depois veio Juscelino Kubitschek, com o lema "cinquenta anos em cinco" e o Plano de Metas: energia, transporte, indústria de base e a construção de Brasília, inaugurada em 1960. Foram os anos dourados, com bossa nova e o título mundial de 1958.
+A condecoração irritou conservadores e militares, que já desconfiavam de um presidente que governava por bilhetes e sem negociar com o Congresso. Jânio perdia apoio dos dois lados ao mesmo tempo.
 
-Mas crescimento teve custo: dívida externa maior, inflação subindo e desigualdades crescendo, porque o desenvolvimento se concentrou no Centro-Sul e o campo ficou para trás. Muita gente migrou para as cidades em busca de trabalho e moradia.
+Em vinte e cinco de agosto de sessenta e um, após sete meses, Jânio renunciou, alegando pressões de forças ocultas. A interpretação mais aceita é que ele esperava ser reconduzido com poderes ampliados, nos braços do povo. O Congresso, porém, aceitou a renúncia.
 
-Jânio Quadros venceu em 1960 com discurso moralista e o símbolo da vassoura para varrer a corrupção. No governo, condecorou Che Guevara, irritou conservadores e, sem base no Congresso, renunciou depois de só sete meses, em agosto de 1961.
+Abriu-se a crise da posse: os ministros militares vetaram a posse do vice Jango, acusando-o de ligação com o comunismo, enquanto ele estava em viagem oficial à China.
 
-A renúncia abriu uma crise enorme: os ministros militares tentaram impedir a posse do vice João Goulart, o Jango. A Campanha da Legalidade, de Leonel Brizola, mobilizou o país, e a saída foi o parlamentarismo, com Jango assumindo com poderes reduzidos.
+No Rio Grande do Sul, o governador Leonel Brizola liderou a Campanha da Legalidade, mobilizando população, rádios e parte das Forças Armadas em defesa da Constituição e da posse do vice-presidente.
 
-Em 1963, um plebiscito restaurou o presidencialismo por ampla maioria. Jango apresentou as reformas de base: reforma agrária, reforma urbana, voto para analfabetos, nacionalização de refinarias. Para os conservadores, era o caminho do comunismo; para os movimentos sociais, era justiça atrasada.
+Para evitar um confronto armado, o Congresso aprovou uma emenda que instituiu o parlamentarismo. Jango tomou posse em setembro de sessenta e um, mas com poderes reduzidos, cabendo o governo a um primeiro-ministro.
 
-O comício de 13 de março de 1964 e a revolta dos marinheiros precipitaram o desfecho. Militares, empresários, latifundiários e classe média mobilizada depuseram Jango entre o fim de março e o começo de abril de 1964.
+O parlamentarismo durou pouco. Com três gabinetes em dezesseis meses e forte pressão popular, o plebiscito de janeiro de sessenta e três decidiu, por ampla maioria, pela volta do presidencialismo, e Jango recuperou os plenos poderes.
 
-Por isso muitos historiadores chamam de golpe civil-militar: não foi só quartel. Houve apoio civil decisivo, inclusive das Marchas da Família com Deus pela Liberdade, e simpatia dos Estados Unidos no contexto da Guerra Fria.
+Com eles, passou a defender as reformas de base: reforma agrária, reforma urbana, reforma tributária, voto para analfabetos e soldados e nacionalização de refinarias de petróleo, entre outras mudanças estruturais.
 
-Para a prova, separe bem: Jânio renunciou, Jango foi deposto. Petrobras é de Vargas, em 1953, não de JK. E o período era democracia, ainda que imperfeita, com analfabetos fora do voto.
+As reformas eram pedidas por sindicatos, estudantes e ligas camponesas, e combatidas por latifundiários, empresários, parte da imprensa e da Igreja e pela oposição de Carlos Lacerda, governador da Guanabara.
 
-A chave do período é a tensão entre desenvolvimento, democracia e medo do comunismo. Cada presidente tentou equilibrar essas três forças, e o equilíbrio foi ficando cada vez mais difícil até quebrar em 1964.
+Em treze de março de sessenta e quatro, Jango discursou no Comício da Central do Brasil, no Rio de Janeiro, diante de uma multidão, anunciando decretos de reforma. Seis dias depois, a Marcha da Família com Deus pela Liberdade reuniu centenas de milhares de pessoas em São Paulo contra o governo.
 
-Quem guarda a sequência Dutra, Vargas, JK, Jânio e Jango, com uma marca de cada governo, resolve a maioria das questões: alinhamento, nacionalismo, metas, vassoura e reformas de base.
+Em trinta e um de março de sessenta e quatro, tropas de Minas Gerais marcharam em direção ao Rio de Janeiro. Sem oferecer resistência armada, Jango deixou o poder e partiu para o exílio no Uruguai.
 
-Um detalhe que ajuda muito: o rádio e a televisão mudaram a política. O presidente passou a falar direto com milhões de pessoas, sem depender só dos chefes locais. É por isso que o carisma e o slogan, como a vassoura de Jânio, pesavam tanto nas eleições.
+O golpe teve apoio de setores civis organizados, empresários, latifundiários, parte da classe média e da imprensa, além das Forças Armadas. Por essa combinação, muitos historiadores o chamam de golpe civil-militar.
 
-E as ruas também entraram no jogo: sindicatos, estudantes, ligas camponesas e, do outro lado, as Marchas da Família. A democracia populista era barulhenta, com comício para todo lado, bem diferente do silêncio controlado da República Velha.
+Guarde a sequência: eleição dividida, renúncia de Jânio, Legalidade, parlamentarismo, plebiscito, reformas de base, comício, marcha e golpe. E não confunda os dois: Jânio é o da vassoura, que renunciou; Jango é o das reformas, derrubado em sessenta e quatro.
 
-Outro ponto de prova é a Guerra Fria como pano de fundo. Qualquer reforma social podia ser rotulada de comunista, e o alinhamento com os Estados Unidos era cobrado dos governos. Jango caiu também porque foi apresentado como ameaça comunista, mesmo sendo um fazendeiro gaúcho do PTB.
+Vale fixar também o papel dos partidos. A União Democrática Nacional fazia oposição sistemática ao trabalhismo, o Partido Social Democrático ocupava o centro governista e o Partido Trabalhista Brasileiro ligava o governo aos sindicatos urbanos. Sem maioria estável no Congresso, nenhum dos dois presidentes conseguiu aprovar seu programa com tranquilidade.
 
-Fechando: democracia jovem, desenvolvimento acelerado e polarização crescente. Quando as reformas de base entraram na pauta, o sistema não aguentou a pressão, e a saída autoritária de 1964 interrompeu essa experiência por vinte e um anos.
+Para a prova, o método é situar a data, identificar o ator e relacionar o episódio com a Guerra Fria. Um cartaz de sessenta e um sobre legalidade fala da posse de Jango; uma foto de março de sessenta e quatro fala da polarização final entre comício e marcha.

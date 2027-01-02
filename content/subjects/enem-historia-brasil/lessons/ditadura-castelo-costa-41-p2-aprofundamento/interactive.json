@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A diferença entre castelistas e linha dura, nos primeiros anos da ditadura, era que:",
+      "options": [
+        "os castelistas defendiam eleições diretas imediatas",
+        "a linha dura defendia a anistia aos opositores",
+        "os castelistas buscavam institucionalizar o regime, e a linha dura, endurecer a repressão",
+        "ambos os grupos defendiam o pluripartidarismo"
+      ],
+      "answerIndex": 2,
+      "explanation": "Os dois grupos sustentavam o regime; divergiam sobre o grau de institucionalização e de repressão."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Arrocho salarial",
+          "meaning": "contenção dos reajustes abaixo da inflação, reduzindo o salário real"
+        },
+        {
+          "term": "Frente Ampla",
+          "meaning": "aliança de Lacerda, JK e Jango pela redemocratização, proibida em 1968"
+        },
+        {
+          "term": "IPM",
+          "meaning": "inquérito policial militar usado para investigar e prender opositores"
+        },
+        {
+          "term": "Correção monetária",
+          "meaning": "atualização de valores pela inflação, criada no governo Castelo Branco"
+        },
+        {
+          "term": "Linha dura",
+          "meaning": "grupo militar favorável à repressão intensa e à permanência no poder"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O AI-5 tinha prazo de vigência de dois anos.",
+          "isTrue": false,
+          "explanation": "O ato não fixou prazo e só foi revogado com efeitos a partir de 1979."
+        },
+        {
+          "text": "A Frente Ampla reunia Lacerda, Juscelino Kubitschek e João Goulart.",
+          "isTrue": true,
+          "explanation": "A aliança oposicionista foi formada em 1966 e proibida pelo governo em 1968."
+        },
+        {
+          "text": "O PAEG aumentou o salário real dos trabalhadores entre 1964 e 1967.",
+          "isTrue": false,
+          "explanation": "A política salarial do PAEG comprimiu os reajustes, gerando o arrocho salarial."
+        },
+        {
+          "text": "A Câmara negou autorização para processar Márcio Moreira Alves em dezembro de 1968.",
+          "isTrue": true,
+          "explanation": "A negativa, em 12 de dezembro, foi o estopim imediato do AI-5, editado no dia seguinte."
+        }
+      ]
+    }
+  ]
+}

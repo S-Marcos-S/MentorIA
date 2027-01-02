@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O AI-2, editado em outubro de 1965, teve como efeito central:",
+      "options": [
+        "restaurar as eleições diretas para presidente",
+        "extinguir os partidos políticos e abrir caminho ao bipartidarismo",
+        "conceder anistia aos opositores do regime",
+        "fechar o Congresso por tempo indeterminado"
+      ],
+      "answerIndex": 1,
+      "explanation": "Após vitórias da oposição nas eleições estaduais de 1965, o AI-2 extinguiu os partidos e tornou indireta a eleição presidencial; ARENA e MDB surgiram em seguida."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "AI-1",
+          "meaning": "ato de abril de 1964 que permitiu cassações e suspensão de direitos políticos"
+        },
+        {
+          "term": "PAEG",
+          "meaning": "programa econômico do governo Castelo Branco para combater a inflação"
+        },
+        {
+          "term": "ARENA",
+          "meaning": "partido de apoio ao governo durante o bipartidarismo"
+        },
+        {
+          "term": "MDB",
+          "meaning": "partido de oposição consentida durante o bipartidarismo"
+        },
+        {
+          "term": "AI-5",
+          "meaning": "ato de dezembro de 1968 que fechou o Congresso e suspendeu o habeas corpus político"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O AI-5 foi editado no governo Costa e Silva, em dezembro de 1968.",
+          "isTrue": true,
+          "explanation": "O ato é de 13 de dezembro de 1968, já no governo Costa e Silva, após o ano de protestos."
+        },
+        {
+          "text": "A ditadura militar começou apenas com o AI-5, em 1968.",
+          "isTrue": false,
+          "explanation": "O regime começou em 1964, com cassações e repressão desde o AI-1; o AI-5 radicalizou o fechamento."
+        },
+        {
+          "text": "O FGTS foi criado durante o governo Castelo Branco.",
+          "isTrue": true,
+          "explanation": "O fundo foi criado em 1966, substituindo a estabilidade no emprego."
+        },
+        {
+          "text": "Pedro Aleixo assumiu a Presidência quando Costa e Silva adoeceu, em 1969.",
+          "isTrue": false,
+          "explanation": "A junta militar impediu a posse do vice civil Pedro Aleixo e governou até a escolha de Médici."
+        }
+      ]
+    }
+  ]
+}

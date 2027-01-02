@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Jânio Quadros deixou a Presidência em agosto de 1961 porque:",
+      "options": [
+        "foi deposto por um golpe militar",
+        "renunciou, e o Congresso aceitou a renúncia",
+        "sofreu impeachment por corrupção",
+        "completou o mandato"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ele renunciou após sete meses, na expectativa, segundo a leitura predominante, de voltar com mais poderes."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada episódio com sua marca.",
+      "pairs": [
+        {
+          "term": "Vassoura",
+          "meaning": "símbolo moralista da campanha de Jânio em 1960"
+        },
+        {
+          "term": "Política Externa Independente",
+          "meaning": "relações com todos os blocos na Guerra Fria"
+        },
+        {
+          "term": "Campanha da Legalidade",
+          "meaning": "defesa da posse de Jango liderada por Brizola"
+        },
+        {
+          "term": "Plebiscito de 1963",
+          "meaning": "volta do presidencialismo por ampla maioria"
+        },
+        {
+          "term": "Marcha da Família",
+          "meaning": "mobilização conservadora contra Jango em março de 1964"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "João Goulart foi eleito presidente na eleição de 1960.",
+          "isTrue": false,
+          "explanation": "Ele foi eleito vice e assumiu após a renúncia de Jânio, primeiro sob parlamentarismo."
+        },
+        {
+          "text": "A Campanha da Legalidade defendeu a posse constitucional de Jango.",
+          "isTrue": true,
+          "explanation": "Brizola mobilizou população, rádios e parte das Forças Armadas contra o veto militar."
+        },
+        {
+          "text": "As reformas de base foram aprovadas integralmente pelo Congresso.",
+          "isTrue": false,
+          "explanation": "O Congresso bloqueou a maior parte das reformas; só decretos pontuais saíram em março de 1964."
+        },
+        {
+          "text": "O golpe de 1964 teve apoio civil organizado, além da ação militar.",
+          "isTrue": true,
+          "explanation": "Empresários, latifundiários e setores da classe média apoiaram a deposição de Jango."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A crítica ao conceito de populismo sustenta, sobretudo, que:",
+      "options": [
+        "trabalhadores eram massa manipulada sem projeto próprio",
+        "trabalhadores eram atores políticos que negociavam e pressionavam",
+        "não houve eleições entre 1945 e 1964",
+        "Jango era um revolucionário comunista"
+      ],
+      "answerIndex": 1,
+      "explanation": "A revisão historiográfica destaca a autonomia relativa de sindicatos, eleitores e movimentos sociais."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada interpretação com sua marca.",
+      "pairs": [
+        {
+          "term": "Weffort e Ianni",
+          "meaning": "populismo como mobilização sob tutela do Estado"
+        },
+        {
+          "term": "Jorge Ferreira",
+          "meaning": "crítica ao populismo e defesa do trabalhismo"
+        },
+        {
+          "term": "Dreifuss",
+          "meaning": "IPES e IBAD preparando o terreno civil do golpe"
+        },
+        {
+          "term": "Radicalização",
+          "meaning": "abandono da negociação e encolhimento do centro"
+        },
+        {
+          "term": "Golpe civil-militar",
+          "meaning": "apoio civil organizado além da ação militar"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A historiografia atual comprova que Jango fecharia o Congresso para implantar o comunismo.",
+          "isTrue": false,
+          "explanation": "Essa era a tese da propaganda opositora; o consenso vê Jango como reformista legalista."
+        },
+        {
+          "text": "Revolução era a palavra usada pelos vencedores para justificar 1964.",
+          "isTrue": true,
+          "explanation": "O vocabulário de salvamento da democracia denunciava a fonte golpista."
+        },
+        {
+          "text": "O golpe era inevitável desde a renúncia de Jânio.",
+          "isTrue": false,
+          "explanation": "Legalidade e plebiscito mostram saídas democráticas reais no processo."
+        },
+        {
+          "text": "Documentos mostram apoio americano ao golpe, com execução brasileira.",
+          "isTrue": true,
+          "explanation": "Financiamento, pressão e Brother Sam não apagam os atores brasileiros da deposição."
+        }
+      ]
+    }
+  ]
+}

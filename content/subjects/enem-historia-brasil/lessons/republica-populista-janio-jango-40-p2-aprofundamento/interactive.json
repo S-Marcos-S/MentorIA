@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A renúncia de Jânio, em agosto de 1961, é lida predominantemente como:",
+      "options": [
+        "deposição por golpe militar",
+        "manobra para voltar com mais poderes, que fracassou",
+        "impeachment aprovado pelo Congresso",
+        "fim natural do mandato"
+      ],
+      "answerIndex": 1,
+      "explanation": "O Congresso aceitou a renúncia em minutos e a aposta de retorno virou crise sucessória."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada mecanismo com sua marca.",
+      "pairs": [
+        {
+          "term": "Instrução 204",
+          "meaning": "unificação do câmbio e desvalorização em 1961"
+        },
+        {
+          "term": "Emenda Constitucional nº 4",
+          "meaning": "criação do parlamentarismo em 1961"
+        },
+        {
+          "term": "Lei de remessa de lucros",
+          "meaning": "limite ao envio de lucros ao exterior em 1962"
+        },
+        {
+          "term": "Plano Trienal",
+          "meaning": "tentativa de Celso Furtado de estabilizar e reformar"
+        },
+        {
+          "term": "Operação Brother Sam",
+          "meaning": "apoio logístico americano preparado e não usado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O décimo terceiro salário foi criado pela ditadura militar.",
+          "isTrue": false,
+          "explanation": "Ele foi instituído em 1962, durante o governo João Goulart."
+        },
+        {
+          "text": "IPES e IBAD faziam propaganda anticomunista contra o governo Jango.",
+          "isTrue": true,
+          "explanation": "Institutos empresariais financiaram oposição, propaganda e candidatos conservadores."
+        },
+        {
+          "text": "Os Estados Unidos invadiram o Brasil para depor Jango.",
+          "isTrue": false,
+          "explanation": "Houve apoio e preparação logística, mas a execução do golpe foi brasileira."
+        },
+        {
+          "text": "O Estatuto do Trabalhador Rural estendeu direitos ao campo em 1963.",
+          "isTrue": true,
+          "explanation": "A lei levou proteção trabalhista aos trabalhadores rurais."
+        }
+      ]
+    }
+  ]
+}

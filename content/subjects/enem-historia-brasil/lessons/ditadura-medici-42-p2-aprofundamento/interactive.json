@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O DOI-CODI, institucionalizado em 1970, tinha a função de:",
+      "options": [
+        "financiar obras de infraestrutura",
+        "prender e interrogar opositores, com uso sistemático de tortura",
+        "organizar eleições municipais",
+        "censurar apenas filmes estrangeiros"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ele integrava o sistema de repressão sob comando do Exército, a partir da Operação Bandeirantes."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "SNI",
+          "meaning": "serviço de informações que vigiava a sociedade"
+        },
+        {
+          "term": "Arrocho salarial",
+          "meaning": "reajustes abaixo da inflação, reduzindo o salário real"
+        },
+        {
+          "term": "Guerrilha do Araguaia",
+          "meaning": "guerrilha rural do PCdoB exterminada em sigilo"
+        },
+        {
+          "term": "Programa de Integração Nacional",
+          "meaning": "estradas e colonização para ocupar a Amazônia"
+        },
+        {
+          "term": "Tratado de Itaipu",
+          "meaning": "acordo de 1973 com o Paraguai para a hidrelétrica"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A derrota da luta armada encerrou a repressão no governo Médici.",
+          "isTrue": false,
+          "explanation": "A perseguição continuou contra opositores desarmados, jornalistas e sindicalistas."
+        },
+        {
+          "text": "A colonização oficial da Transamazônica foi um sucesso social.",
+          "isTrue": false,
+          "explanation": "Ela fracassou em grande parte, com abandono, doenças e conflitos com indígenas e posseiros."
+        },
+        {
+          "text": "O milagre combinou crescimento com concentração de renda.",
+          "isTrue": true,
+          "explanation": "Salários contidos e crédito externo sustentaram crescimento desigual."
+        },
+        {
+          "text": "Médici aproximou-se politicamente dos Estados Unidos de Nixon.",
+          "isTrue": true,
+          "explanation": "Houve visita a Washington em 1971 e alinhamento anticomunista, com divergências comerciais."
+        }
+      ]
+    }
+  ]
+}

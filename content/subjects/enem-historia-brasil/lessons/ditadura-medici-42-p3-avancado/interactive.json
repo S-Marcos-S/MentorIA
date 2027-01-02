@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Comissão Nacional da Verdade reconheceu, para todo o regime militar:",
+      "options": [
+        "nenhum desaparecido político",
+        "434 mortos e desaparecidos políticos",
+        "apenas prisões sem tortura",
+        "a localização de todos os corpos do Araguaia"
+      ],
+      "answerIndex": 1,
+      "explanation": "O relatório de 2014 documentou mortos, desaparecidos, presos e torturados entre 1964 e 1985."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Lei da Anistia",
+          "meaning": "libertou perseguidos e foi lida como perdão a agentes da repressão"
+        },
+        {
+          "term": "Mobral",
+          "meaning": "campanha de alfabetização de adultos do regime"
+        },
+        {
+          "term": "Receitas de bolo",
+          "meaning": "preenchimento de espaços de textos censurados nos jornais"
+        },
+        {
+          "term": "Educação moral e cívica",
+          "meaning": "disciplina obrigatória de valores patrióticos criada em 1969"
+        },
+        {
+          "term": "Anacronismo",
+          "meaning": "atribuir a um governo fatos de outro período, como Herzog em 1975 a Médici"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Brasil julgou criminalmente os torturadores da ditadura.",
+          "isTrue": false,
+          "explanation": "Não houve julgamentos, ao contrário de países vizinhos; a anistia foi interpretada como perdão amplo."
+        },
+        {
+          "text": "Crescimento do PIB no milagre significou melhoria geral de vida.",
+          "isTrue": false,
+          "explanation": "Salário real caiu, renda se concentrou e a mortalidade infantil seguiu alta."
+        },
+        {
+          "text": "A propaganda oficial deve ser lida como peça de persuasão.",
+          "isTrue": true,
+          "explanation": "Ela selecionava o que mostrar e ocultava violência e custos das políticas do regime."
+        },
+        {
+          "text": "Vladimir Herzog morreu durante o governo Médici.",
+          "isTrue": false,
+          "explanation": "Ele morreu em 1975, já no governo Geisel."
+        }
+      ]
+    }
+  ]
+}

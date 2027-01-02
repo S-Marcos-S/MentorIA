@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Médici chegou à Presidência em 1969 porque:",
+      "options": [
+        "venceu a eleição direta",
+        "foi escolhido indiretamente após a junta militar impedir o vice civil Pedro Aleixo",
+        "era presidente do Senado",
+        "foi indicado pelo MDB"
+      ],
+      "answerIndex": 1,
+      "explanation": "A junta governou por dois meses e organizou a escolha de Médici, homologada pelo Congresso."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Anos de chumbo",
+          "meaning": "fase mais repressiva, com AI-5, censura e tortura"
+        },
+        {
+          "term": "Milagre brasileiro",
+          "meaning": "crescimento acelerado com arrocho e concentração de renda"
+        },
+        {
+          "term": "DOI-CODI",
+          "meaning": "centros de repressão ligados ao Exército"
+        },
+        {
+          "term": "Brasil, ame-o ou deixe-o",
+          "meaning": "lema da propaganda ufanista do regime"
+        },
+        {
+          "term": "Choque do petróleo",
+          "meaning": "alta de preços de 1973 que expôs os limites do milagre"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O AI-5 foi editado por Médici em 1969.",
+          "isTrue": false,
+          "explanation": "O AI-5 é de dezembro de 1968, no governo Costa e Silva; Médici governou com ele em vigor."
+        },
+        {
+          "text": "O milagre brasileiro combinou crescimento com concentração de renda.",
+          "isTrue": true,
+          "explanation": "Salários contidos e crédito externo sustentaram o crescimento desigual."
+        },
+        {
+          "text": "A abertura lenta e gradual começou no governo Médici.",
+          "isTrue": false,
+          "explanation": "A distensão foi anunciada por Geisel a partir de 1974."
+        },
+        {
+          "text": "A Copa de 1970 foi usada pela propaganda do regime.",
+          "isTrue": true,
+          "explanation": "O tricampeonato reforçou a imagem ufanista de país unido e vitorioso."
+        }
+      ]
+    }
+  ]
+}
