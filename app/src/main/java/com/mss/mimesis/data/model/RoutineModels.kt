@@ -86,3 +86,5 @@ data class RoutineDayGoal(
     val plannedMinutes: Int = 0,
     val routineId: String = "",
 )
+
+// Routine core shipped in v0.1.98.
