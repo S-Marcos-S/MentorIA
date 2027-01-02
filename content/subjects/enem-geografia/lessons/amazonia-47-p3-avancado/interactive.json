@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O fundo paga por resultados de redução do desmatamento, medidos por satélite.",
+      "id": "int-1",
+      "options": [
+        "pagamento internacional por redução do desmatamento",
+        "compra da floresta por países estrangeiros",
+        "financiamento da pecuária extensiva",
+        "subsídio ao garimpo legalizado"
+      ],
+      "prompt": "O Fundo Amazônia funciona, essencialmente, como:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cooperação dos oito países da bacia",
+          "term": "OTCA"
+        },
+        {
+          "meaning": "risco de savanização da floresta",
+          "term": "Ponto de não retorno"
+        },
+        {
+          "meaning": "renda da floresta em pé",
+          "term": "Bioeconomia"
+        },
+        {
+          "meaning": "créditos por emissões evitadas",
+          "term": "REDD+"
+        },
+        {
+          "meaning": "alertas rápidos de derrubada",
+          "term": "DETER"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Financiamento e cooperação coexistem com decisão nacional, como no Fundo Amazônia.",
+          "isTrue": false,
+          "text": "Aceitar financiamento externo para conservar a floresta significa perder a soberania sobre ela."
+        },
+        {
+          "explanation": "Sem fiscalização em campo e punição, o alerta apenas registra a derrubada.",
+          "isTrue": true,
+          "text": "Monitoramento por satélite, sozinho, não é suficiente para zerar o desmatamento."
+        },
+        {
+          "explanation": "O risco é de savanização regional, sobretudo no sul e leste mais desmatados.",
+          "isTrue": false,
+          "text": "O ponto de não retorno transformaria toda a Amazônia em deserto de uma só vez."
+        },
+        {
+          "explanation": "Exigências europeias de rastreabilidade podem fechar mercados a quem desmata.",
+          "isTrue": true,
+          "text": "Desmatar pode custar ao agronegócio brasileiro o acesso a mercados externos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

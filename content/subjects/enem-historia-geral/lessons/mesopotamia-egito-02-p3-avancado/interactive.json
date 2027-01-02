@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A base 60 mesopotâmica sobrevive na hora de 60 minutos e no círculo de 360 graus.",
+      "id": "int-1",
+      "options": [
+        "hora de 60 minutos e círculo de 360 graus",
+        "sistema decimal de medidas",
+        "alfabeto de 26 letras",
+        "calendário de 12 meses iguais"
+      ],
+      "prompt": "Qual herança mesopotâmica continua no relógio e na geometria atuais?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "permitiu decifrar os hieróglifos em 1822",
+          "term": "Pedra de Roseta"
+        },
+        {
+          "meaning": "contagem mesopotâmica que gerou a hora atual",
+          "term": "Base 60"
+        },
+        {
+          "meaning": "tese de poder central nascido da irrigação",
+          "term": "Despotismo hidráulico"
+        },
+        {
+          "meaning": "narrativa mesopotâmica aparentada a relatos bíblicos",
+          "term": "Mito do dilúvio"
+        },
+        {
+          "meaning": "julgar o passado com valores de hoje",
+          "term": "Anacronismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A astronomia servia ao calendário agrícola e aos rituais, com registros longos de observação.",
+          "isTrue": true,
+          "text": "Calendários antigos nasceram de observação do céu ligada à agricultura e ao culto."
+        },
+        {
+          "explanation": "Semelhança não prova transmissão; é preciso mostrar contato e caminho.",
+          "isTrue": false,
+          "text": "Se dois povos têm mitos parecidos, um copiou do outro com certeza."
+        },
+        {
+          "explanation": "Grande parte das fontes vem de templos, palácios e tumbas da elite.",
+          "isTrue": true,
+          "text": "Sabemos mais da elite antiga do que da vida dos camponeses."
+        },
+        {
+          "explanation": "O alfabeto foi obra de povos vizinhos, como os fenícios, a partir de contatos regionais.",
+          "isTrue": false,
+          "text": "O alfabeto foi inventado pelos faraós para os hieróglifos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

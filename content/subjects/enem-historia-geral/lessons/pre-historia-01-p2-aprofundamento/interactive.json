@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O excedente do Neolítico permitiu guardar, trocar e liberar pessoas para outras tarefas.",
+      "id": "int-1",
+      "options": [
+        "ao excedente agrícola",
+        "à escrita cuneiforme",
+        "ao ferro fundido",
+        "às navegações oceânicas"
+      ],
+      "prompt": "Armazenar grãos, sustentar artesãos e trocar produtos com vizinhos tornou-se possível graças:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cultivo de plantas domesticadas",
+          "term": "Agricultura"
+        },
+        {
+          "meaning": "seleção de plantas e animais úteis",
+          "term": "Domesticação"
+        },
+        {
+          "meaning": "aldeias permanentes",
+          "term": "Sedentarização"
+        },
+        {
+          "meaning": "produção além do consumo imediato",
+          "term": "Excedente"
+        },
+        {
+          "meaning": "machados e enxadas do Neolítico",
+          "term": "Pedra polida"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve centros independentes: Crescente Fértil, China, Américas e África.",
+          "isTrue": false,
+          "text": "A agricultura surgiu num único lugar e se espalhou pronta pelo mundo."
+        },
+        {
+          "explanation": "Comida armazenada sustentava artesãos e mais crianças.",
+          "isTrue": true,
+          "text": "O excedente permitiu divisão do trabalho e crescimento populacional."
+        },
+        {
+          "explanation": "Cidades e Estado surgem depois, com mais excedente e população.",
+          "isTrue": false,
+          "text": "Aldeias neolíticas já eram cidades com Estado e escrita."
+        },
+        {
+          "explanation": "Propriedade e herança geraram diferenças entre famílias.",
+          "isTrue": true,
+          "text": "A agricultura trouxe também desigualdade e conflitos por terra."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

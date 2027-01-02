@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A pena variava conforme a posição social da vítima e do agressor.",
+      "id": "int-1",
+      "options": [
+        "todos recebiam a mesma pena",
+        "só havia multas em prata",
+        "a pena dependia da classe social envolvida",
+        "as leis valiam apenas para sacerdotes"
+      ],
+      "prompt": "No Código de Hamurabi, o mesmo ferimento podia gerar penas diferentes porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "primeiro império mesopotâmico, com Sargão",
+          "term": "Acádios"
+        },
+        {
+          "meaning": "rei babilônico do código de leis em pedra",
+          "term": "Hamurabi"
+        },
+        {
+          "meaning": "rei egípcio tido como deus vivo",
+          "term": "Faraó"
+        },
+        {
+          "meaning": "pena proporcional ao dano, olho por olho",
+          "term": "Lei de talião"
+        },
+        {
+          "meaning": "preservação do corpo para a outra vida",
+          "term": "Mumificação"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Códigos anteriores, como o de Ur-Nammu, já existiam séculos antes.",
+          "isTrue": false,
+          "text": "O Código de Hamurabi foi o primeiro conjunto de leis escritas da história."
+        },
+        {
+          "explanation": "O faraó era apresentado como deus vivo e intermediário com os deuses.",
+          "isTrue": true,
+          "text": "No Egito, religião e poder do faraó eram inseparáveis."
+        },
+        {
+          "explanation": "A reforma de Aquenáton foi breve e revertida após sua morte.",
+          "isTrue": false,
+          "text": "O culto ao deus Aton tornou o Egito monoteísta para sempre."
+        },
+        {
+          "explanation": "Assírios ficaram conhecidos pela máquina de guerra e pelo terror contra rebeldes.",
+          "isTrue": true,
+          "text": "O Império Assírio se expandiu com exército forte e deportações."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

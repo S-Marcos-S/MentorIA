@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Por ser abundante, o ferro custava menos que o bronze e alcançou mais gente.",
+      "id": "int-1",
+      "options": [
+        "baratear ferramentas e armas",
+        "criar a escrita cuneiforme",
+        "iniciar a agricultura",
+        "extinguir o comércio a distância"
+      ],
+      "prompt": "A difusão do ferro, metal abundante, teve como efeito importante:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "liga de cobre e estanho",
+          "term": "Bronze"
+        },
+        {
+          "meaning": "metal abundante, difusão tardia",
+          "term": "Ferro"
+        },
+        {
+          "meaning": "crânio antigo de Lagoa Santa",
+          "term": "Luzia"
+        },
+        {
+          "meaning": "elevação de conchas e sepultamentos",
+          "term": "Sambaqui"
+        },
+        {
+          "meaning": "leitura das camadas do solo",
+          "term": "Estratigrafia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "No Brasil pré-cabralino não houve fundição; datas variam por região.",
+          "isTrue": false,
+          "text": "A sequência cobre, bronze e ferro ocorreu igual em todo o mundo."
+        },
+        {
+          "explanation": "Mineiros e ferreiros não produziam o próprio alimento.",
+          "isTrue": true,
+          "text": "A metalurgia pressupunha excedente agrícola para sustentar especialistas."
+        },
+        {
+          "explanation": "Eram comunidades pescadoras do litoral, com sepultamentos e adornos.",
+          "isTrue": false,
+          "text": "Sambaquis eram aldeias agrícolas de trigo e cevada."
+        },
+        {
+          "explanation": "A escrita surge em tempos distintos em cada lugar.",
+          "isTrue": true,
+          "text": "A Pré-História termina em datas diferentes conforme a região."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

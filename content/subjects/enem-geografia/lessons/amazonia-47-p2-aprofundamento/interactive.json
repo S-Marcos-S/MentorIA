@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A rodovia abre acesso, valoriza a terra e atrai madeireiros, grileiros e pecuaristas.",
+      "id": "int-1",
+      "options": [
+        "aumentar a chuva na floresta",
+        "proteger as terras indígenas",
+        "abrir acesso e baratear a exploração da mata",
+        "impedir a grilagem de terras"
+      ],
+      "prompt": "Por que a abertura de uma rodovia costuma acelerar o desmatamento ao seu redor?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "endividamento do seringueiro",
+          "term": "Aviamento"
+        },
+        {
+          "meaning": "clareiras ao longo da rodovia",
+          "term": "Espinha de peixe"
+        },
+        {
+          "meaning": "apropriação ilegal de terra pública",
+          "term": "Grilagem"
+        },
+        {
+          "meaning": "bordas sul e leste do bioma",
+          "term": "Arco do desmatamento"
+        },
+        {
+          "meaning": "alerta rápido do INPE",
+          "term": "DETER"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O motor dominante é a pecuária extensiva ligada à grilagem e à especulação.",
+          "isTrue": false,
+          "text": "O desmatamento amazônico é causado principalmente pela agricultura familiar de subsistência."
+        },
+        {
+          "explanation": "Dados de satélite mostram derrubada muito menor dentro dessas terras.",
+          "isTrue": true,
+          "text": "Terras indígenas estão entre as áreas mais bem conservadas da Amazônia."
+        },
+        {
+          "explanation": "Há ocupação indígena milenar e milhões de habitantes, incluindo grandes cidades.",
+          "isTrue": false,
+          "text": "A Amazônia era um vazio demográfico antes das rodovias dos anos 1970."
+        },
+        {
+          "explanation": "Pode-se desmatar sem fogo e queimar pasto já aberto sem derrubar mata nova.",
+          "isTrue": true,
+          "text": "Queimada e desmatamento são fenômenos relacionados, mas não idênticos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

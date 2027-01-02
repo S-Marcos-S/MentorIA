@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Mesopotâmia significa terra entre rios: o Tigre e o Eufrates.",
+      "id": "int-1",
+      "options": [
+        "Nilo e Jordão",
+        "Tigre e Eufrates",
+        "Eufrates e Nilo",
+        "Tigre e Jordão"
+      ],
+      "prompt": "A Mesopotâmia se formou entre quais rios?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cunhas gravadas em tábuas de argila",
+          "term": "Escrita cuneiforme"
+        },
+        {
+          "meaning": "sinais desenhados em pedra e papiro",
+          "term": "Hieróglifos"
+        },
+        {
+          "meaning": "cidade com governo próprio",
+          "term": "Cidade-Estado"
+        },
+        {
+          "meaning": "templo em degraus da Mesopotâmia",
+          "term": "Zigurate"
+        },
+        {
+          "meaning": "especialista que escrevia e arquivava",
+          "term": "Escriba"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As cheias mesopotâmicas eram irregulares e podiam destruir plantações e casas.",
+          "isTrue": false,
+          "text": "As cheias do Tigre e do Eufrates eram regulares como as do Nilo."
+        },
+        {
+          "explanation": "Os primeiros registros tratam de grãos, animais, impostos e entregas.",
+          "isTrue": true,
+          "text": "A escrita surgiu ligada a contas e administração."
+        },
+        {
+          "explanation": "O Egito antigo ficava no nordeste da África, ao longo do Nilo.",
+          "isTrue": false,
+          "text": "O Egito antigo ficava na Ásia, entre o Tigre e o Eufrates."
+        },
+        {
+          "explanation": "Uruk, Ur e Lagash governavam a si mesmas e disputavam água e terra.",
+          "isTrue": true,
+          "text": "As primeiras cidades sumérias eram politicamente independentes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

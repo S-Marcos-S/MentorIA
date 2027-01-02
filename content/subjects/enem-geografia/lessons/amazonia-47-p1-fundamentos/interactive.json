@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Amazônia Legal é recorte político de planejamento, com nove estados e áreas de outros biomas.",
+      "id": "int-1",
+      "options": [
+        "o bioma definido pelo IBGE",
+        "a Amazônia Legal",
+        "a bacia hidrográfica",
+        "a floresta de terra firme"
+      ],
+      "prompt": "Recorte criado por lei, com nove estados e áreas de Cerrado e Pantanal, para fins de planejamento. Isso é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "recorte político de nove estados",
+          "term": "Amazônia Legal"
+        },
+        {
+          "meaning": "muitos sedimentos andinos",
+          "term": "Águas brancas"
+        },
+        {
+          "meaning": "ácido, escuro, pobre em sedimentos",
+          "term": "Rio Negro"
+        },
+        {
+          "meaning": "floresta que nunca inunda",
+          "term": "Terra firme"
+        },
+        {
+          "meaning": "vapor reciclado pela floresta",
+          "term": "Rios voadores"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Em terra firme o solo é pobre; a riqueza está na biomassa e na ciclagem.",
+          "isTrue": false,
+          "text": "Sob a floresta amazônica, os solos de terra firme são naturalmente muito férteis."
+        },
+        {
+          "explanation": "São fluxos de vapor transportados pelo vento, desviados pelos Andes.",
+          "isTrue": true,
+          "text": "Rios voadores são fluxos de vapor d'água, não rios líquidos no céu."
+        },
+        {
+          "explanation": "As nascentes do Amazonas ficam nos Andes, no Peru.",
+          "isTrue": false,
+          "text": "O rio Amazonas nasce em território brasileiro, no estado do Amazonas."
+        },
+        {
+          "explanation": "A transpiração das árvores recicla a umidade que alimenta chuvas distantes.",
+          "isTrue": true,
+          "text": "Desmatar a Amazônia pode reduzir chuvas no Centro-Sul do Brasil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Pedra lascada, nomadismo e caça-coleta definem o Paleolítico, a Idade da Pedra Lascada.",
+      "id": "int-1",
+      "options": [
+        "Neolítico",
+        "Paleolítico",
+        "Idade do Bronze",
+        "Período da escrita"
+      ],
+      "prompt": "Grupo nômade, instrumentos de pedra lascada, caça e coleta, pinturas em caverna. Esse conjunto corresponde ao:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "bipedismo, cérebro, ferramentas e linguagem",
+          "term": "Hominização"
+        },
+        {
+          "meaning": "pedra lascada, caça, pesca e coleta",
+          "term": "Paleolítico"
+        },
+        {
+          "meaning": "deslocamentos sem moradia fixa",
+          "term": "Nomadismo"
+        },
+        {
+          "meaning": "pinturas e gravuras em rocha",
+          "term": "Arte rupestre"
+        },
+        {
+          "meaning": "datação de materiais orgânicos antigos",
+          "term": "Carbono-14"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Tinham linguagem, arte e regras sociais; faltava apenas a escrita.",
+          "isTrue": false,
+          "text": "Pré-História significa que aqueles povos não tinham história nem cultura."
+        },
+        {
+          "explanation": "Australopitecos, neandertais e Homo sapiens são exemplos de coexistência.",
+          "isTrue": true,
+          "text": "Várias espécies de hominídeos conviveram ao longo da evolução."
+        },
+        {
+          "explanation": "No Paleolítico lascava-se a pedra; o polimento marca o Neolítico.",
+          "isTrue": false,
+          "text": "A pedra polida é a técnica típica do Paleolítico."
+        },
+        {
+          "explanation": "Além de aquecer e proteger, o fogo facilitava a digestão e a sociabilidade.",
+          "isTrue": true,
+          "text": "O fogo servia também para cozinhar e reunir o grupo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
