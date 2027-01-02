@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O confronto é indireto: cada potência arma e financia seu aliado local.",
+      "id": "int-1",
+      "options": [
+        "guerra direta entre duas potências",
+        "rivais apoiando lados opostos em outro país",
+        "conflito apenas com armas econômicas",
+        "guerra sem participação de civis"
+      ],
+      "prompt": "O que caracteriza uma guerra por procuração?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "potência xiita de língua persa",
+          "term": "Irã"
+        },
+        {
+          "meaning": "controlam Sanaa e o norte do Iêmen",
+          "term": "Houthis"
+        },
+        {
+          "meaning": "saída do petróleo do Golfo Pérsico",
+          "term": "Estreito de Ormuz"
+        },
+        {
+          "meaning": "entrada do mar Vermelho, rota de Suez",
+          "term": "Bab el-Mandeb"
+        },
+        {
+          "meaning": "Estado fraco atrai milícias e intervenções",
+          "term": "Vácuo de poder"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Petróleo, fronteiras, autoritarismo e intervenções também pesam.",
+          "isTrue": false,
+          "text": "A religião explica sozinha os conflitos do Oriente Médio."
+        },
+        {
+          "explanation": "O Irã é persa e de maioria xiita.",
+          "isTrue": false,
+          "text": "O Irã é um país árabe de maioria sunita."
+        },
+        {
+          "explanation": "O país fica junto a Bab el-Mandeb, rota do canal de Suez.",
+          "isTrue": true,
+          "text": "Crises no Iêmen podem encarecer o comércio entre Ásia e Europa."
+        },
+        {
+          "explanation": "É a lógica da guerra por procuração.",
+          "isTrue": true,
+          "text": "Potências rivais podem se enfrentar sem guerra direta entre si."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

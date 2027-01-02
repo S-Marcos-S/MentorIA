@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Prevenção atua nas causas sociais e políticas da radicalização, antes da violência.",
+      "id": "int-1",
+      "options": [
+        "atuar nas causas da radicalização antes da violência",
+        "punir comunidades inteiras",
+        "fechar todas as fronteiras",
+        "suspender eleições"
+      ],
+      "prompt": "O que significa prevenir o terrorismo, além de reprimi-lo?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "preconceito contra muçulmanos",
+          "term": "Islamofobia"
+        },
+        {
+          "meaning": "rejeição a estrangeiros",
+          "term": "Xenofobia"
+        },
+        {
+          "meaning": "coleta ampla de dados de comunicações",
+          "term": "Vigilância em massa"
+        },
+        {
+          "meaning": "direito a defesa e julgamento justo",
+          "term": "Devido processo"
+        },
+        {
+          "meaning": "saída e reintegração de ex-membros",
+          "term": "Desradicalização"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Refugiados fogem de guerra e perseguição; tratá-los como ameaça é preconceito.",
+          "isTrue": false,
+          "text": "Refugiados são, em geral, uma ameaça terrorista aos países que os recebem."
+        },
+        {
+          "explanation": "A estratégia combina prevenção, combate, capacitação e respeito a direitos.",
+          "isTrue": true,
+          "text": "A ONU defende combinar combate ao terrorismo com direitos humanos."
+        },
+        {
+          "explanation": "Perfilamento gera discriminação e desperdiça recursos com inocentes.",
+          "isTrue": false,
+          "text": "Suspeitar de pessoas pela religião é a forma mais eficaz de prevenir atentados."
+        },
+        {
+          "explanation": "Educação midiática ajuda a reconhecer propaganda e recrutamento online.",
+          "isTrue": true,
+          "text": "Reconhecer propaganda extremista faz parte da prevenção contemporânea."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

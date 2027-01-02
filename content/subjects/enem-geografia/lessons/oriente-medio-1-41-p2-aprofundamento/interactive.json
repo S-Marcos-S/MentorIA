@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Em 1967 Israel ocupou Cisjordânia, Gaza, Jerusalém Oriental, Golã e Sinai.",
+      "id": "int-1",
+      "options": [
+        "a criação do Estado palestino",
+        "a paz com o Egito",
+        "a ocupação de Cisjordânia, Gaza, Golã e Sinai",
+        "a fundação do Hamas"
+      ],
+      "prompt": "Qual foi o principal resultado territorial da Guerra dos Seis Dias, em 1967?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "terra por paz, após a guerra de 1967",
+          "term": "Resolução 242"
+        },
+        {
+          "meaning": "ataque egípcio-sírio e choque do petróleo, em 1973",
+          "term": "Guerra do Yom Kippur"
+        },
+        {
+          "meaning": "Egito reconhece Israel e recupera o Sinai, em 1979",
+          "term": "Paz Egito-Israel"
+        },
+        {
+          "meaning": "levante palestino iniciado em 1987",
+          "term": "Primeira Intifada"
+        },
+        {
+          "meaning": "reconhecimento mútuo e Autoridade Palestina, em 1993",
+          "term": "Acordos de Oslo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Oslo criou a Autoridade Palestina, com autogoverno limitado, e adiou as questões finais.",
+          "isTrue": false,
+          "text": "Os Acordos de Oslo criaram um Estado palestino soberano e com fronteiras definidas."
+        },
+        {
+          "explanation": "A fórmula combina retirada dos territórios ocupados com fronteiras seguras.",
+          "isTrue": true,
+          "text": "A Resolução 242 consagrou o princípio da terra por paz."
+        },
+        {
+          "explanation": "O Hamas surgiu em 1987, durante a Primeira Intifada, como rival da OLP.",
+          "isTrue": false,
+          "text": "O Hamas foi fundado em 1964, junto com a OLP."
+        },
+        {
+          "explanation": "Israel devolveu o Sinai em troca de paz e reconhecimento egípcio.",
+          "isTrue": true,
+          "text": "O Egito foi o primeiro país árabe a assinar paz com Israel."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

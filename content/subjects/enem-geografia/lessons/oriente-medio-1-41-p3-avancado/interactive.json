@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Desde 2007, o Hamas governa Gaza e a Autoridade Palestina, a Cisjordânia.",
+      "id": "int-1",
+      "options": [
+        "um governo único palestino",
+        "Hamas em Gaza e Autoridade Palestina na Cisjordânia",
+        "administração da ONU",
+        "governo conjunto com a Jordânia"
+      ],
+      "prompt": "Como está dividido o governo palestino desde 2007?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "normalização de Israel com países árabes em 2020",
+          "term": "Acordos de Abraão"
+        },
+        {
+          "meaning": "movimento libanês apoiado pelo Irã",
+          "term": "Hezbollah"
+        },
+        {
+          "meaning": "grupo do Iêmen que atacou navios no mar Vermelho",
+          "term": "Houthis"
+        },
+        {
+          "meaning": "principal aliado militar de Israel",
+          "term": "Estados Unidos"
+        },
+        {
+          "meaning": "mediadores com canais para o Hamas",
+          "term": "Catar e Egito"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A normalização foi com Emirados, Bahrein e Marrocos, sem acordo palestino.",
+          "isTrue": false,
+          "text": "Os Acordos de Abraão resolveram a questão palestina."
+        },
+        {
+          "explanation": "Gaza é governada pelo Hamas e a Cisjordânia, pela Autoridade Palestina.",
+          "isTrue": true,
+          "text": "Os palestinos vivem divididos entre dois governos rivais desde 2007."
+        },
+        {
+          "explanation": "A maioria dos países mantém embaixadas em Tel Aviv e não reconhece Jerusalém como capital israelense.",
+          "isTrue": false,
+          "text": "Todos os países transferiram suas embaixadas para Jerusalém após 2018."
+        },
+        {
+          "explanation": "Os ataques forçaram rotas mais longas entre Ásia e Europa, elevando custos.",
+          "isTrue": true,
+          "text": "O conflito afetou o comércio mundial por meio da rota do mar Vermelho."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

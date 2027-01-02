@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O traço central é o fim político alcançado pelo medo gerado além das vítimas.",
+      "id": "int-1",
+      "options": [
+        "qualquer crime violento comum",
+        "violência com fim político para gerar medo",
+        "guerra entre exércitos regulares",
+        "protesto pacífico contra o governo"
+      ],
+      "prompt": "O que define o terrorismo como estratégia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "quer separar território e criar Estado",
+          "term": "Separatista"
+        },
+        {
+          "meaning": "violência do próprio governo contra civis",
+          "term": "De Estado"
+        },
+        {
+          "meaning": "racismo e supremacismo como motivação",
+          "term": "Extrema-direita"
+        },
+        {
+          "meaning": "leitura extremista de uma fé",
+          "term": "Religioso"
+        },
+        {
+          "meaning": "projeto político de esquerda ou direita",
+          "term": "Ideológico"
+        }
+      ],
+      "prompt": "Combine cada tipologia com sua motivação.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve terrorismo anarquista, separatista, ideológico, de Estado e de extrema-direita.",
+          "isTrue": false,
+          "text": "Terrorismo sempre teve motivação religiosa."
+        },
+        {
+          "explanation": "O medo e a repercussão sobre a sociedade são o efeito buscado.",
+          "isTrue": true,
+          "text": "O alvo imediato funciona como meio para pressionar governo e sociedade."
+        },
+        {
+          "explanation": "Guerrilha mira sobretudo forças militares; terrorismo, civis e o medo.",
+          "isTrue": false,
+          "text": "Guerrilha e terrorismo são exatamente a mesma coisa."
+        },
+        {
+          "explanation": "A divergência sobre libertação nacional e terrorismo de Estado travou o conceito único.",
+          "isTrue": true,
+          "text": "Não existe uma definição universal de terrorismo aceita por todos os países."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

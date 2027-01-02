@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Rússia interveio em 2015 e o Irã apoiou Assad com aliados armados.",
+      "id": "int-1",
+      "options": [
+        "Arábia Saudita e Israel",
+        "Rússia e Irã",
+        "Estados Unidos e Turquia",
+        "França e Alemanha"
+      ],
+      "prompt": "Quem apoiou o governo de Assad na guerra civil síria?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "guerra civil desde 2011, Assad caiu em 2024",
+          "term": "Síria"
+        },
+        {
+          "meaning": "invasão de 2003 e insurgência",
+          "term": "Iraque"
+        },
+        {
+          "meaning": "houthis em Sanaa, coalizão saudita",
+          "term": "Iêmen"
+        },
+        {
+          "meaning": "califado territorial em 2014",
+          "term": "Estado Islâmico"
+        },
+        {
+          "meaning": "identidade religiosa como instrumento político",
+          "term": "Sectarização"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Alguns governos caíram rápido; Síria e Iêmen viraram guerras longas.",
+          "isTrue": false,
+          "text": "A Primavera Árabe teve o mesmo desfecho em todos os países."
+        },
+        {
+          "explanation": "A alegação de 2003 não se confirmou nas buscas posteriores.",
+          "isTrue": false,
+          "text": "As armas de destruição em massa alegadas no Iraque foram encontradas."
+        },
+        {
+          "explanation": "Apoio que evita a derrota sem resolver o conflito arrasta os combates.",
+          "isTrue": true,
+          "text": "Intervenções externas podem prolongar guerras civis."
+        },
+        {
+          "explanation": "Controlou território, mas nunca teve reconhecimento internacional.",
+          "isTrue": false,
+          "text": "O Estado Islâmico foi reconhecido como Estado pela ONU."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

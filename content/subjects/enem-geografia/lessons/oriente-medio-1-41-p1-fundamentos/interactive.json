@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O sionismo político propôs um Estado nacional judeu, em resposta ao antissemitismo europeu.",
+      "id": "int-1",
+      "options": [
+        "um reino árabe unificado",
+        "um Estado nacional para os judeus",
+        "a permanência do Império Otomano",
+        "o controle europeu permanente da Palestina"
+      ],
+      "prompt": "O que defendia o sionismo político organizado a partir de 1897?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "apoio britânico a um lar nacional judeu, em 1917",
+          "term": "Declaração Balfour"
+        },
+        {
+          "meaning": "divisão secreta da região entre britânicos e franceses",
+          "term": "Sykes-Picot"
+        },
+        {
+          "meaning": "administração britânica da Palestina até 1948",
+          "term": "Mandato Britânico"
+        },
+        {
+          "meaning": "plano de partilha aprovado pela ONU em 1947",
+          "term": "Resolução 181"
+        },
+        {
+          "meaning": "catástrofe e êxodo palestino de 1948",
+          "term": "Nakba"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A Palestina tinha maioria árabe, com cidades, agricultura e vida política própria.",
+          "isTrue": false,
+          "text": "Antes de 1948, a Palestina era uma terra vazia, sem população organizada."
+        },
+        {
+          "explanation": "A resolução recomendou dois Estados; só Israel foi proclamado em 1948.",
+          "isTrue": false,
+          "text": "A ONU criou, em 1947, os dois Estados previstos no plano de partilha."
+        },
+        {
+          "explanation": "Hussein-McMahon, Sykes-Picot e Balfour apontavam em direções distintas.",
+          "isTrue": true,
+          "text": "A Grã-Bretanha fez promessas difíceis de conciliar durante a Primeira Guerra Mundial."
+        },
+        {
+          "explanation": "Cerca de 700 mil palestinos fugiram ou foram expulsos e viraram refugiados.",
+          "isTrue": true,
+          "text": "A guerra de 1948 produziu uma grande população palestina refugiada."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

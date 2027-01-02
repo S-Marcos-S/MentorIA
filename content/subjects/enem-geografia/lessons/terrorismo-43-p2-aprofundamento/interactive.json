@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A rede transnacional espalha células, dinheiro e recrutamento por vários países.",
+      "id": "int-1",
+      "options": [
+        "controlar um exército regular",
+        "governar uma capital",
+        "atuar com células e financiamento em vários países",
+        "vencer eleições nacionais"
+      ],
+      "prompt": "O que caracteriza uma rede terrorista transnacional?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "atentados de 2001 contra EUA",
+          "term": "11 de setembro"
+        },
+        {
+          "meaning": "ataques preventivos defendidos pelos EUA",
+          "term": "Doutrina Bush"
+        },
+        {
+          "meaning": "território ocupado no Iraque e na Síria",
+          "term": "Califado do EI"
+        },
+        {
+          "meaning": "age sozinho, inspirado por propaganda",
+          "term": "Lobo solitário"
+        },
+        {
+          "meaning": "faixa ao sul do Saara com Estados frágeis",
+          "term": "Sahel"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As alegadas armas de destruição em massa iraquianas não foram encontradas.",
+          "isTrue": false,
+          "text": "A invasão do Iraque em 2003 confirmou grandes estoques de armas de destruição em massa."
+        },
+        {
+          "explanation": "O EI perdeu o território, mas redes e afiliados seguiram atuando, inclusive na África.",
+          "isTrue": true,
+          "text": "A derrota territorial do Estado Islâmico em 2019 não encerrou suas redes."
+        },
+        {
+          "explanation": "A Al-Qaeda organizou os atentados; o EI surgiu depois, a partir do Iraque ocupado.",
+          "isTrue": false,
+          "text": "O Estado Islâmico foi o autor dos atentados de 11 de setembro de 2001."
+        },
+        {
+          "explanation": "Revistas, listas de passageiros e portas de cabine reforçadas datam desse período.",
+          "isTrue": true,
+          "text": "A segurança em aeroportos foi endurecida em todo o mundo após 2001."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O petróleo do Golfo Pérsico depende desse estreito entre Irã e Omã.",
+      "id": "int-1",
+      "options": [
+        "concentra a produção de grãos",
+        "cerca de um quinto do petróleo mundial passa por ali",
+        "é um canal artificial europeu",
+        "liga dois oceanos sem navios"
+      ],
+      "prompt": "Por que Ormuz é um ponto crítico global?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "saída do petróleo do Golfo Pérsico",
+          "term": "Ormuz"
+        },
+        {
+          "meaning": "entrada do mar Vermelho junto ao Iêmen",
+          "term": "Bab el-Mandeb"
+        },
+        {
+          "meaning": "cruzou fronteira fugindo de violência",
+          "term": "Refugiado"
+        },
+        {
+          "meaning": "negociar com várias potências ao mesmo tempo",
+          "term": "Multialinhamento"
+        },
+        {
+          "meaning": "coordena produção de exportadores de petróleo",
+          "term": "OPEP"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Fluxos por Ormuz e mar Vermelho seguem decisivos no presente.",
+          "isTrue": false,
+          "text": "A transição energética já tornou o Oriente Médio irrelevante."
+        },
+        {
+          "explanation": "Turquia, Líbano e Jordânia acolheram a maior parte.",
+          "isTrue": true,
+          "text": "A maioria dos refugiados sírios ficou em países vizinhos."
+        },
+        {
+          "explanation": "O risco esperado também entra no preço.",
+          "isTrue": false,
+          "text": "Preços de energia só reagem quando falta petróleo de fato."
+        },
+        {
+          "explanation": "O contorno alonga distância, tempo e custo.",
+          "isTrue": false,
+          "text": "Desviar navios pela África encurta a rota Ásia-Europa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
