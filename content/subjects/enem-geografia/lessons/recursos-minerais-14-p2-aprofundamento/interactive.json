@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Estrada de Ferro Carajás leva o minério a Ponta da Madeira e Itaqui, em São Luís.",
+      "id": "int-1",
+      "options": [
+        "pelo porto de Tubarão, no Espírito Santo",
+        "pelos portos de São Luís, no Maranhão",
+        "pelo porto de Santos, em São Paulo",
+        "por Belém, na foz do Amazonas"
+      ],
+      "prompt": "O minério de ferro de Carajás sai do país principalmente:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "província mineira antiga, do ouro colonial ao ferro",
+          "term": "Quadrilátero Ferrífero"
+        },
+        {
+          "meaning": "província amazônica de ferro de alto teor e cobre",
+          "term": "Serra dos Carajás"
+        },
+        {
+          "meaning": "antiga produtora de manganês do Amapá, esgotada",
+          "term": "Serra do Navio"
+        },
+        {
+          "meaning": "ferro e manganês perto de Corumbá, via hidrovia do Paraguai",
+          "term": "Maciço do Urucum"
+        },
+        {
+          "meaning": "concentração paraense de bauxita para alumínio",
+          "term": "Vale do Trombetas"
+        }
+      ],
+      "prompt": "Combine cada área com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A província mineira tem dupla saída: indústria interna e exportação.",
+          "isTrue": true,
+          "text": "O Quadrilátero Ferrífero abastece siderúrgicas do Sudeste e exporta por Tubarão."
+        },
+        {
+          "explanation": "Carajás fica no sudeste do Pará, em área amazônica.",
+          "isTrue": false,
+          "text": "Carajás fica em Minas Gerais, perto de Belo Horizonte."
+        },
+        {
+          "explanation": "Suas jazidas de manganês se esgotaram no século XX.",
+          "isTrue": false,
+          "text": "A Serra do Navio segue como grande produtora atual de manganês."
+        },
+        {
+          "explanation": "Minério pesado e barato por tonelada exige logística eficiente.",
+          "isTrue": true,
+          "text": "Ferrovia, porto e energia decidem a viabilidade de uma mina de ferro."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Na planície a deposição de sedimentos supera o desgaste, com rios lentos e cheias periódicas.",
+      "id": "int-1",
+      "options": [
+        "a sedimentação supera a erosão, com deposição de sedimentos e cheias",
+        "a erosão supera a sedimentação, com vales profundos e escarpas",
+        "o terreno está rebaixado entre dois planaltos vizinhos",
+        "a altitude ultrapassa dois mil metros em cordilheira jovem"
+      ],
+      "prompt": "Uma área baixa e plana, com rio sinuoso que transborda na estação chuvosa e deposita sedimentos, é uma planície porque nela:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "superfície elevada onde a erosão predomina",
+          "term": "Planalto"
+        },
+        {
+          "meaning": "superfície baixa onde a sedimentação predomina",
+          "term": "Planície"
+        },
+        {
+          "meaning": "área rebaixada em relação ao entorno",
+          "term": "Depressão"
+        },
+        {
+          "meaning": "topo plano e elevado com bordas íngremes",
+          "term": "Chapada"
+        },
+        {
+          "meaning": "faixa ao longo do rio sujeita a cheias",
+          "term": "Várzea"
+        }
+      ],
+      "prompt": "Combine cada forma com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As depressões brasileiras são relativas: rebaixadas ao entorno, mas acima do nível do mar.",
+          "isTrue": false,
+          "text": "Toda depressão fica abaixo do nível do mar."
+        },
+        {
+          "explanation": "Sem dobramentos modernos, as elevações são planaltos e serras antigas e desgastadas.",
+          "isTrue": true,
+          "text": "O Brasil não possui cadeias de montanhas jovens como os Andes."
+        },
+        {
+          "explanation": "O Pantanal e a várzea amazônica são planícies úmidas e ecologicamente centrais.",
+          "isTrue": false,
+          "text": "Planície é sempre uma área seca e sem importância."
+        },
+        {
+          "explanation": "O Pico da Neblina, com cerca de 2.995 metros, é o ponto culminante do país.",
+          "isTrue": true,
+          "text": "O Pico da Neblina é o ponto mais alto do Brasil."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

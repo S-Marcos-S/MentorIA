@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Ross combinou processo, estrutura geológica e imagens de radar do Projeto Radambrasil.",
+      "id": "int-1",
+      "options": [
+        "apenas a altitude, com corte em 200 metros",
+        "processo, estrutura geológica e imagens de radar do Radambrasil",
+        "somente o clima de cada região do país",
+        "a vegetação original de cada unidade de relevo"
+      ],
+      "prompt": "A classificação de Jurandyr Ross se diferencia das anteriores porque combina:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "critério altimétrico, planície abaixo de 200 metros",
+          "term": "Aroldo de Azevedo"
+        },
+        {
+          "meaning": "critério do processo, erosão contra sedimentação",
+          "term": "Aziz Ab'Saber"
+        },
+        {
+          "meaning": "vinte e oito unidades com depressões próprias",
+          "term": "Jurandyr Ross"
+        },
+        {
+          "meaning": "mapeamento por radar de todo o território",
+          "term": "Projeto Radambrasil"
+        },
+        {
+          "meaning": "base geológica que sustenta o relevo",
+          "term": "Morfoestrutura"
+        }
+      ],
+      "prompt": "Combine cada nome com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "As depressões como categoria própria são a novidade de Ross.",
+          "isTrue": false,
+          "text": "Aroldo de Azevedo já classificava as depressões como categoria própria."
+        },
+        {
+          "explanation": "No critério do processo, terra firme baixa e erodida é planalto; planície é a várzea.",
+          "isTrue": true,
+          "text": "Para Ab'Saber e Ross, grande parte da Amazônia não é planície."
+        },
+        {
+          "explanation": "As imagens de radar do Radambrasil fundamentaram o trabalho de Ross.",
+          "isTrue": false,
+          "text": "Ab'Saber baseou sua classificação em imagens de radar."
+        },
+        {
+          "explanation": "São onze planaltos, onze depressões e seis planícies.",
+          "isTrue": true,
+          "text": "Ross dividiu o relevo brasileiro em vinte e oito unidades."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

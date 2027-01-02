@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Vale em V e cachoeiras indicam rio de alta energia escavando verticalmente no alto curso.",
+      "id": "int-1",
+      "options": [
+        "rio lento em planície",
+        "abrasão marinha",
+        "rio em alto curso com erosão vertical",
+        "vento sobre areia solta"
+      ],
+      "prompt": "Um vale estreito em V com cachoeiras indica, sobretudo:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "curva de rio lento com erosão na margem externa",
+          "term": "Meandro"
+        },
+        {
+          "meaning": "escarpa costeira em recuo pelo ataque das ondas",
+          "term": "Falésia"
+        },
+        {
+          "meaning": "retirada de partículas finas pelo vento",
+          "term": "Deflação"
+        },
+        {
+          "meaning": "acúmulo de areia que migra com o vento",
+          "term": "Duna"
+        },
+        {
+          "meaning": "transporte de areia ao longo da costa",
+          "term": "Deriva litorânea"
+        }
+      ],
+      "prompt": "Combine cada forma ou processo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Dunas também ocorrem em praias e litorais úmidos com areia abundante.",
+          "isTrue": false,
+          "text": "Dunas só existem em desertos."
+        },
+        {
+          "explanation": "A falésia nasce da retirada de material e do recuo da costa.",
+          "isTrue": false,
+          "text": "A falésia é uma forma de deposição marinha."
+        },
+        {
+          "explanation": "A água rápida ataca a margem externa e deposita na interna.",
+          "isTrue": true,
+          "text": "No meandro, erosão e deposição ocorrem em margens opostas."
+        },
+        {
+          "explanation": "A carga retida deixa de alimentar o baixo curso e o litoral.",
+          "isTrue": true,
+          "text": "Barragens podem fazer praias a jusante recuarem."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

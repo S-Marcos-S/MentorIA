@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Combustíveis fósseis se formam em bacias sedimentares, a partir de matéria orgânica enterrada.",
+      "id": "int-1",
+      "options": [
+        "um escudo cristalino pré-cambriano",
+        "um dobramento moderno cenozoico",
+        "uma bacia sedimentar costeira",
+        "uma depressão absoluta oceânica"
+      ],
+      "prompt": "O petróleo do pré-sal, explorado nas bacias de Campos e de Santos, encontra-se em:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "bloco pré-cambriano de rochas magmáticas e metamórficas",
+          "term": "Escudo cristalino"
+        },
+        {
+          "meaning": "área preenchida por camadas de sedimentos ao longo de milhões de anos",
+          "term": "Bacia sedimentar"
+        },
+        {
+          "meaning": "rocha porosa que armazena água subterrânea aproveitável",
+          "term": "Aquífero"
+        },
+        {
+          "meaning": "relevo assimétrico de borda de bacia, com uma encosta íngreme e outra suave",
+          "term": "Cuesta"
+        },
+        {
+          "meaning": "cadeia montanhosa jovem erguida por choque de placas",
+          "term": "Dobramento moderno"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Existem dobramentos antigos pré-cambrianos, hoje desgastados nos escudos.",
+          "isTrue": false,
+          "text": "O Brasil não possui nenhum tipo de dobramento."
+        },
+        {
+          "explanation": "Ferro, ouro e manganês se concentram nos escudos cristalinos antigos.",
+          "isTrue": true,
+          "text": "Minérios metálicos são típicos dos escudos cristalinos."
+        },
+        {
+          "explanation": "Bacias soerguidas e erodidas formam planaltos e chapadas elevados.",
+          "isTrue": false,
+          "text": "Toda bacia sedimentar é uma área baixa e plana."
+        },
+        {
+          "explanation": "O Guarani está nos arenitos porosos da Bacia do Paraná.",
+          "isTrue": true,
+          "text": "O Aquífero Guarani se encontra em rochas de uma bacia sedimentar."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A Lei nº 14.066/2020 proibiu construir ou altear barragens de mineração a montante.",
+      "id": "int-1",
+      "options": [
+        "a jusante, sobre terreno firme",
+        "de linha de centro, com material compactado",
+        "a montante, sobre o próprio rejeito",
+        "em concreto, sem rejeito armazenado"
+      ],
+      "prompt": "O método de barragem proibido pela lei de 2020 é o alteamento:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rocha removida sem valor para alcançar o minério",
+          "term": "Estéril"
+        },
+        {
+          "meaning": "material que sobra depois do beneficiamento",
+          "term": "Rejeito"
+        },
+        {
+          "meaning": "rejeito saturado que perde resistência e escoa como líquido",
+          "term": "Liquefação"
+        },
+        {
+          "meaning": "lado rio abaixo, caminho potencial da lama",
+          "term": "Jusante"
+        },
+        {
+          "meaning": "compensação financeira paga aos municípios produtores",
+          "term": "CFEM"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Fundão, em 2015, e Córrego do Feijão, em 2019, ficam no Quadrilátero Ferrífero.",
+          "isTrue": true,
+          "text": "Mariana e Brumadinho envolveram barragens de rejeitos em Minas Gerais."
+        },
+        {
+          "explanation": "Diferem em escala, legalidade, fiscalização e mecanismos de impacto.",
+          "isTrue": false,
+          "text": "Garimpo ilegal e mineração industrial licenciada têm escala e controle idênticos."
+        },
+        {
+          "explanation": "Reduz o risco de onda de lama, mas pilhas geram poeira e ocupam área.",
+          "isTrue": false,
+          "text": "Rejeito a seco elimina todos os impactos da mineração."
+        },
+        {
+          "explanation": "Emprego e arrecadação oscilam com a commodity e com a vida da jazida.",
+          "isTrue": true,
+          "text": "Municípios dependentes de uma mina sofrem com a queda do preço do minério."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

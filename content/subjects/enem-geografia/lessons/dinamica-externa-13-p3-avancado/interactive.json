@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A deposição acontece quando o agente perde energia e abandona a carga transportada.",
+      "id": "int-1",
+      "options": [
+        "quando a energia do agente aumenta",
+        "quando a energia do agente diminui",
+        "apenas durante terremotos",
+        "somente em climas frios"
+      ],
+      "prompt": "A sedimentação ocorre, em geral:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "terra nova na foz quando o suprimento vence a remoção",
+          "term": "Delta"
+        },
+        {
+          "meaning": "cordão arenoso que pode fechar lagoas costeiras",
+          "term": "Restinga"
+        },
+        {
+          "meaning": "depósito em cone ao pé de uma encosta",
+          "term": "Leque aluvial"
+        },
+        {
+          "meaning": "superfície onde a sedimentação supera a erosão",
+          "term": "Planície"
+        },
+        {
+          "meaning": "área rebaixada pela erosão entre planaltos",
+          "term": "Depressão"
+        }
+      ],
+      "prompt": "Combine cada forma com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Sem suprimento maior que a remoção, a foz tende a estuário.",
+          "isTrue": false,
+          "text": "Todo rio forma um delta em sua foz."
+        },
+        {
+          "explanation": "São relativas: rebaixadas em relação ao entorno, acima do nível do mar.",
+          "isTrue": false,
+          "text": "As depressões brasileiras de Ross ficam abaixo do nível do mar."
+        },
+        {
+          "explanation": "O critério de Ross é o processo dominante, não só a altitude.",
+          "isTrue": true,
+          "text": "Planície é onde a sedimentação supera a erosão."
+        },
+        {
+          "explanation": "A praia é um estoque de areia em trânsito, sensível ao suprimento.",
+          "isTrue": true,
+          "text": "Barragens podem estreitar praias próximas à foz."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Sem transporte, a alteração da rocha no lugar é intemperismo, etapa anterior à erosão.",
+      "id": "int-1",
+      "options": [
+        "erosão fluvial",
+        "intemperismo",
+        "sedimentação",
+        "tectonismo"
+      ],
+      "prompt": "Uma rocha se desagrega e se decompõe permanecendo no mesmo local. O processo é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "fratura pela variação diária de temperatura",
+          "term": "Termoclastia"
+        },
+        {
+          "meaning": "quebra pela água que congela nas fendas",
+          "term": "Crioclastia"
+        },
+        {
+          "meaning": "feldspato transformado em argila pela água",
+          "term": "Hidrólise"
+        },
+        {
+          "meaning": "dissolução do calcário com cavernas e dolinas",
+          "term": "Relevo cárstico"
+        },
+        {
+          "meaning": "manto de alteração sobre a rocha sã",
+          "term": "Regolito"
+        }
+      ],
+      "prompt": "Combine cada processo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "No intemperismo o material fica no lugar; transportar é função da erosão.",
+          "isTrue": false,
+          "text": "Intemperismo e erosão são o mesmo processo de transporte de material."
+        },
+        {
+          "explanation": "O físico apenas fragmenta, mantendo a composição química original.",
+          "isTrue": true,
+          "text": "O intemperismo físico não muda a composição química da rocha."
+        },
+        {
+          "explanation": "Sem água, as reações químicas são lentas, mesmo com calor forte.",
+          "isTrue": false,
+          "text": "Em desertos quentes, o intemperismo químico é o mais intenso."
+        },
+        {
+          "explanation": "Raízes, líquens, microrganismos e animais escavadores também alteram a rocha.",
+          "isTrue": true,
+          "text": "Seres vivos participam do intemperismo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

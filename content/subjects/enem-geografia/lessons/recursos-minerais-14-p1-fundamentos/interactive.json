@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Terrenos cristalinos antigos de rochas magmáticas e metamórficas concentram ferro, manganês, ouro e nióbio.",
+      "id": "int-1",
+      "options": [
+        "nas bacias sedimentares costeiras",
+        "nos escudos cristalinos antigos",
+        "nos dobramentos modernos andinos",
+        "nas planícies de inundação recentes"
+      ],
+      "prompt": "Os minérios metálicos brasileiros concentram-se sobretudo:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "minério do alumínio formado por intemperismo tropical",
+          "term": "Bauxita"
+        },
+        {
+          "meaning": "minério de ferro de alto teor",
+          "term": "Hematita"
+        },
+        {
+          "meaning": "parte conhecida da jazida extraível com lucro e técnica atual",
+          "term": "Reserva"
+        },
+        {
+          "meaning": "processo que eleva a concentração do metal no minério",
+          "term": "Beneficiamento"
+        },
+        {
+          "meaning": "metal que aumenta resistência e dureza do aço",
+          "term": "Manganês"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Combustíveis fósseis derivam de restos orgânicos soterrados por sedimentos.",
+          "isTrue": true,
+          "text": "Petróleo e carvão mineral formam-se em bacias sedimentares."
+        },
+        {
+          "explanation": "Bauxita é o minério; o metal é o alumínio, obtido após alumina e fundição.",
+          "isTrue": false,
+          "text": "Bauxita é o metal usado diretamente em latas e janelas."
+        },
+        {
+          "explanation": "Reserva é estoque viável conhecido; produção é o fluxo extraído no período.",
+          "isTrue": false,
+          "text": "Reserva mineral e produção anual significam a mesma coisa."
+        },
+        {
+          "explanation": "O país lidera a produção de nióbio para aços especiais.",
+          "isTrue": true,
+          "text": "O Brasil responde pela maior parte da produção mundial de nióbio."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
