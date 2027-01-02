@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Florestas úmidas do Carbonífero, na Era Paleozoica, soterradas sob pressão originaram o carvão.",
+      "id": "int-1",
+      "options": [
+        "restos de dinossauros mesozoicos",
+        "florestas paleozoicas soterradas em áreas úmidas",
+        "geleiras do Quaternário",
+        "conchas do Holoceno"
+      ],
+      "prompt": "O carvão mineral do Sul do Brasil formou-se a partir de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "era da vida antiga e do carvão mineral",
+          "term": "Paleozoica"
+        },
+        {
+          "meaning": "era dos dinossauros",
+          "term": "Mesozoica"
+        },
+        {
+          "meaning": "era da expansão dos mamíferos",
+          "term": "Cenozoica"
+        },
+        {
+          "meaning": "vestígio de atividade, como pegada",
+          "term": "Icnofóssil"
+        },
+        {
+          "meaning": "fóssil usado para datar camadas",
+          "term": "Fóssil-guia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A maior extinção encerrou a Paleozoica; a dos dinossauros encerrou a Mesozoica.",
+          "isTrue": false,
+          "text": "A extinção dos dinossauros foi a maior da história da Terra."
+        },
+        {
+          "explanation": "As aves descendem de dinossauros e sobreviveram à extinção de 66 milhões de anos atrás.",
+          "isTrue": true,
+          "text": "As aves são dinossauros que sobreviveram."
+        },
+        {
+          "explanation": "A fossilização é rara e o registro da vida passada é parcial.",
+          "isTrue": false,
+          "text": "Todo ser vivo do passado se transformou em fóssil."
+        },
+        {
+          "explanation": "Soterramento rápido e partes duras favorecem a preservação em rochas sedimentares.",
+          "isTrue": true,
+          "text": "Fósseis aparecem sobretudo em rochas sedimentares."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

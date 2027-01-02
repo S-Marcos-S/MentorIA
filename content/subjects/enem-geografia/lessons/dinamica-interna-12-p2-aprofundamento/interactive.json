@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Distensão continental gera rifte com falhas normais.",
+      "id": "int-1",
+      "options": [
+        "um vale de rifte, com falhas normais e bloco rebaixado em graben",
+        "um dobramento moderno formado por colisão continental",
+        "uma fossa oceânica de zona de subducção",
+        "um planalto antigo sem nenhuma deformação"
+      ],
+      "prompt": "Um vale alongado e rebaixado, limitado por escarpas e com lagos compridos, em região que se estira, corresponde a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "dobra em arco, voltada para cima",
+          "term": "Anticlinal"
+        },
+        {
+          "meaning": "dobra em calha, voltada para baixo",
+          "term": "Sinclinal"
+        },
+        {
+          "meaning": "bloco soerguido entre falhas",
+          "term": "Horst"
+        },
+        {
+          "meaning": "bloco rebaixado entre falhas",
+          "term": "Graben"
+        },
+        {
+          "meaning": "movimento vertical amplo e lento",
+          "term": "Epirogênese"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Só há falha quando existe deslocamento entre os blocos.",
+          "isTrue": false,
+          "text": "Toda fratura na rocha é uma falha geológica."
+        },
+        {
+          "explanation": "A colisão entre as placas Indiana e Euro-Asiática continua.",
+          "isTrue": true,
+          "text": "O Himalaia é um dobramento moderno ainda em crescimento."
+        },
+        {
+          "explanation": "São estruturas antigas e desgastadas, no interior da placa.",
+          "isTrue": false,
+          "text": "As serras brasileiras são cordilheiras jovens como os Andes."
+        },
+        {
+          "explanation": "O bloco desce quando a crosta se estira, como nos riftes.",
+          "isTrue": true,
+          "text": "Falhas normais predominam em áreas de distensão da crosta."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

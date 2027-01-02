@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Subducção é o mergulho da placa mais densa em limite convergente.",
+      "id": "int-1",
+      "options": [
+        "um limite convergente com subducção",
+        "um limite divergente com dorsal oceânica",
+        "um limite transformante com deslizamento lateral",
+        "um interior de placa totalmente estável"
+      ],
+      "prompt": "Uma placa oceânica densa mergulha sob um continente, formando fossa, vulcões e cordilheira. Esse quadro corresponde a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "casca rígida fragmentada em placas",
+          "term": "Litosfera"
+        },
+        {
+          "meaning": "camada plástica do manto superior",
+          "term": "Astenosfera"
+        },
+        {
+          "meaning": "crosta continental granítica e leve",
+          "term": "Sial"
+        },
+        {
+          "meaning": "crosta oceânica basáltica e densa",
+          "term": "Sima"
+        },
+        {
+          "meaning": "mergulho de uma placa sob outra",
+          "term": "Subducção"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O manto é predominantemente sólido; magma é só a porção fundida.",
+          "isTrue": false,
+          "text": "O manto terrestre é um oceano de magma líquido."
+        },
+        {
+          "explanation": "Por isso não há vulcões ativos nem dobramentos modernos no país.",
+          "isTrue": true,
+          "text": "O Brasil fica no interior da Placa Sul-Americana, longe das bordas ativas."
+        },
+        {
+          "explanation": "Uma placa pode reunir continente e parte do oceano.",
+          "isTrue": false,
+          "text": "Placa tectônica e continente são exatamente a mesma coisa."
+        },
+        {
+          "explanation": "O afastamento das placas permite a subida e solidificação de material do manto.",
+          "isTrue": true,
+          "text": "Nas dorsais meso-oceânicas forma-se crosta oceânica nova."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

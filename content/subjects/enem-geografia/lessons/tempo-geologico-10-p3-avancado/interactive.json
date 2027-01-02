@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Um réptil de água doce não atravessaria o Atlântico: as margens já foram terra contínua.",
+      "id": "int-1",
+      "options": [
+        "Brasil e África já estiveram unidos em terra contínua",
+        "o animal atravessava oceanos salgados",
+        "fósseis iguais surgem por acaso",
+        "o Atlântico sempre teve a largura atual"
+      ],
+      "prompt": "Fósseis de Mesosaurus no Brasil e na África indicam que:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "supercontinente do fim da Paleozoica",
+          "term": "Pangeia"
+        },
+        {
+          "meaning": "oceano único ao redor da Pangeia",
+          "term": "Pantalassa"
+        },
+        {
+          "meaning": "bloco sul da fragmentação",
+          "term": "Gondwana"
+        },
+        {
+          "meaning": "bloco norte da fragmentação",
+          "term": "Laurásia"
+        },
+        {
+          "meaning": "cadeia submarina que forma crosta nova",
+          "term": "Dorsal oceânica"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Quem se move são as placas litosféricas, carregando continentes e fundos oceânicos.",
+          "isTrue": false,
+          "text": "Os continentes flutuam sobre os oceanos como barcos."
+        },
+        {
+          "explanation": "O afastamento prossegue a centímetros por ano, medido por GPS.",
+          "isTrue": true,
+          "text": "América do Sul e África continuam se afastando."
+        },
+        {
+          "explanation": "Ela se formou no fim da Paleozoica e se fragmentou na Mesozoica.",
+          "isTrue": false,
+          "text": "A Pangeia existiu desde a origem da Terra."
+        },
+        {
+          "explanation": "A rejeição inicial deveu-se à falta de mecanismo convincente.",
+          "isTrue": true,
+          "text": "Wegener reuniu evidências, mas não explicou a força do movimento."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

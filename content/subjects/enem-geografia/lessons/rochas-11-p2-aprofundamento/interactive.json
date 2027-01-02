@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A ordem é intemperismo, transporte, deposição em camadas e só então litificação.",
+      "id": "int-1",
+      "options": [
+        "litificação, deposição, transporte e intemperismo",
+        "intemperismo, transporte, deposição e litificação",
+        "deposição, intemperismo, litificação e transporte",
+        "transporte, litificação, intemperismo e deposição"
+      ],
+      "prompt": "A sequência que transforma fragmentos de rocha antiga em arenito é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "desagrega e altera rochas na superfície",
+          "term": "Intemperismo"
+        },
+        {
+          "meaning": "compactação mais cimentação do sedimento",
+          "term": "Litificação"
+        },
+        {
+          "meaning": "grãos de areia cimentados em camadas",
+          "term": "Arenito"
+        },
+        {
+          "meaning": "florestas soterradas e transformadas",
+          "term": "Carvão mineral"
+        },
+        {
+          "meaning": "camada inferior é a mais antiga",
+          "term": "Superposição"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Areia solta é sedimento; arenito exige compactação e cimentação.",
+          "isTrue": false,
+          "text": "Areia de praia já é uma rocha sedimentar pronta."
+        },
+        {
+          "explanation": "Soterramento rápido em sedimentos preserva restos como fósseis.",
+          "isTrue": true,
+          "text": "Quase todo o registro fóssil está em rochas sedimentares."
+        },
+        {
+          "explanation": "Ele deriva sobretudo de matéria orgânica microscópica marinha soterrada.",
+          "isTrue": false,
+          "text": "O petróleo nasce principalmente de dinossauros soterrados em terra firme."
+        },
+        {
+          "explanation": "Arenitos porosos guardam água subterrânea como esponjas naturais.",
+          "isTrue": true,
+          "text": "Arenitos porosos podem funcionar como aquíferos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

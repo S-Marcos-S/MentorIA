@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Cristais grandes e visíveis indicam resfriamento lento em profundidade, típico de rocha intrusiva como o granito.",
+      "id": "int-1",
+      "options": [
+        "intrusiva, resfriada devagar em profundidade",
+        "extrusiva, resfriada depressa na superfície",
+        "sedimentar, formada por camadas de sedimentos",
+        "metamórfica, transformada sem fusão completa"
+      ],
+      "prompt": "Uma amostra com cristais bem visíveis de quartzo, feldspato e mica encaixados é uma rocha magmática:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "esfria devagar em profundidade, cristais visíveis",
+          "term": "Intrusiva"
+        },
+        {
+          "meaning": "esfria depressa na superfície, grão fino",
+          "term": "Extrusiva"
+        },
+        {
+          "meaning": "material fundido em profundidade",
+          "term": "Magma"
+        },
+        {
+          "meaning": "material fundido que alcançou a superfície",
+          "term": "Lava"
+        },
+        {
+          "meaning": "vidro natural de resfriamento brusquíssimo",
+          "term": "Obsidiana"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O granito é intrusivo e só aflora após longa erosão do material que o cobria.",
+          "isTrue": false,
+          "text": "O granito se forma na superfície durante uma erupção vulcânica."
+        },
+        {
+          "explanation": "O basalto esfriou depressa como lava, por isso seu grão é fino.",
+          "isTrue": true,
+          "text": "O basalto tem grão fino porque resfriou rapidamente na superfície."
+        },
+        {
+          "explanation": "Magma fica em profundidade; ao alcançar a superfície, chama-se lava.",
+          "isTrue": false,
+          "text": "Magma e lava são nomes idênticos para o mesmo local."
+        },
+        {
+          "explanation": "Textura fanerítica reúne cristais grandes, visíveis a olho nu.",
+          "isTrue": true,
+          "text": "Cristais grandes e visíveis caracterizam a textura fanerítica."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

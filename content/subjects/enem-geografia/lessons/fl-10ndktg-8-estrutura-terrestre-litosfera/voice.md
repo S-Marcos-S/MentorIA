@@ -1,44 +1,41 @@
-# Aula em Voz — 01 - Estrutura Terrestre — Litosfera e Geologia
-
-- Matéria: Geografia
-- Tema: Estrutura Terrestre — Litosfera e Geologia
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 12.1 - Dinâmica Interna do Relevo - Fundamentos
 
 ## Roteiro / transcrição
 
-A casca rígida do planeta está quebrada em grandes blocos que se deslocam alguns centímetros por ano, e é esse movimento lento que explica os Andes, os terremotos do Chile e a tranquilidade geológica do Brasil.
+Do lado chileno da América do Sul erguem-se os Andes, cordilheira alta e jovem, com vulcões ativos e terremotos frequentes. Do lado brasileiro, o relevo é mais baixo, antigo e desgastado, sem vulcões ativos. Essa diferença nasce da posição de cada território em relação às bordas das placas tectônicas.
 
-Então o ponto de partida é separar duas classificações: pela composição química, temos crosta, manto e núcleo. A crosta é fina e sólida, o manto tem cerca de dois mil e novecentos quilômetros e ocupa a maior parte do volume do planeta, e o núcleo é feito de ferro e níquel, o famoso Nife.
+A dinâmica interna do relevo reúne os processos movidos pelo calor interno da Terra, sobretudo o movimento das placas, que constroem, deformam e renovam a superfície. Em oposição, os agentes externos, como chuva, rios e vento, desgastam as formas ao longo do tempo.
 
-E aqui vai a primeira correção importante: o manto não é um oceano de magma. Ele é rocha predominantemente sólida, muito quente e capaz de fluir bem devagar. Magma é só a porção fundida dessa rocha, e quando ela extravasa na superfície, vira lava.
+O interior do planeta é conhecido principalmente pelas ondas sísmicas dos terremotos, que mudam de velocidade ao atravessar materiais diferentes. Pela composição química, distinguem-se crosta, manto e núcleo, três grandes camadas com espessuras e materiais bem distintos entre si.
 
-No núcleo, a divisão é entre a parte externa, líquida, cujo movimento gera o campo magnético da Terra, e a parte interna, sólida, porque a pressão extrema impede a fusão mesmo com temperaturas altíssimas.
+A crosta é a camada mais externa, fina e sólida. O manto, logo abaixo, tem cerca de dois mil e novecentos quilômetros de espessura e ocupa a maior parte do volume do planeta, formado por rochas ricas em ferro e magnésio.
 
-Na crosta, o contraste é entre continente e oceano. A crosta continental é mais espessa, granítica, rica em silício e alumínio: é o sial. A crosta oceânica é fina, basáltica, rica em silício e magnésio: é o sima.
+É importante não confundir manto com magma. O manto é predominantemente sólido, embora muito quente e capaz de fluir lentamente. Magma é apenas a porção fundida da rocha, e quando esse material extravasa na superfície passa a se chamar lava.
 
-Mas para explicar o movimento dos continentes, a divisão que importa é a mecânica. A litosfera é a casca rígida formada pela crosta mais o topo do manto, e é ela que está fragmentada nas placas tectônicas.
+No centro fica o núcleo, composto sobretudo por ferro e níquel. Sua parte externa é líquida e gera o campo magnético terrestre. A parte interna permanece sólida porque a pressão extrema impede a fusão, mesmo sob temperaturas altíssimas.
 
-Logo abaixo fica a astenosfera, parte plástica do manto superior, sobre a qual as placas deslizam impulsionadas pelas correntes de convecção: material quente sobe, material frio desce, num ciclo de milhões de anos.
+A crosta continental é mais espessa, menos densa e predominantemente granítica, rica em silício e alumínio, o chamado sial. Já a crosta oceânica é fina, basáltica e mais densa, rica em silício e magnésio, o chamado sima.
 
-Nas bordas das placas acontecem três coisas possíveis. No limite divergente, elas se afastam, o magma sobe e cria crosta nova nas dorsais oceânicas, como a dorsal mesoatlântica que separa a América do Sul da África.
+Essa diferença de densidade decide muita coisa. Quando uma placa oceânica encontra outra placa, ela tende a mergulhar sob a vizinha justamente por ser mais pesada. Guardar sial leve e sima denso ajuda a prever o comportamento nas colisões.
 
-No limite convergente, elas se chocam. Quando uma placa oceânica encontra uma continental, a oceânica mergulha sob a outra na subducção, formando fossas profundas, vulcões e cordilheiras, exatamente o que a placa de Nazca faz sob a Sul-Americana, erguendo os Andes.
+Para entender o movimento, importa também o comportamento mecânico das camadas. A litosfera é a casca rígida formada pela crosta e pela porção superior do manto. É essa casca que está fragmentada em placas tectônicas de tamanhos variados.
 
-E quando duas placas continentais colidem, nenhuma mergulha com facilidade, a crosta dobra e engrossa, e nascem os dobramentos modernos, como o Himalaia e os Alpes. Já no limite transformante, as placas deslizam lado a lado, acumulando tensão que se libera em terremotos.
+Logo abaixo da litosfera fica a astenosfera, parte mais plástica do manto superior, capaz de fluir lentamente. As placas rígidas se deslocam sobre ela a poucos centímetros por ano, ritmo capaz de abrir oceanos em dezenas de milhões de anos.
 
-Mudando para as rochas: as magmáticas nascem da solidificação do magma. Resfriamento lento em profundidade gera rocha intrusiva de cristais grandes, como o granito; resfriamento rápido na superfície gera rocha extrusiva, como o basalto.
+O calor interno mantém o manto em lenta circulação. Material quente e menos denso sobe, esfria perto da superfície e desce, formando correntes de convecção. Somadas ao peso das placas que mergulham, essas correntes arrastam os blocos litosféricos.
 
-As sedimentares nascem do acúmulo e da compactação de sedimentos, e é só nelas que aparecem fósseis e combustíveis fósseis, como petróleo e carvão. As metamórficas nascem da transformação de outras rochas sob calor e pressão: calcário vira mármore, granito vira gnaisse.
+A teoria que organiza esse quadro é a tectônica de placas, consolidada nos anos mil novecentos e sessenta. Ela retomou a deriva continental de Wegener, que já notara o encaixe entre América do Sul e África e fósseis semelhantes nos dois lados.
 
-E tudo se conecta no ciclo das rochas: qualquer rocha pode ser erodida e virar sedimento, ser enterrada e metamorfizada, ou fundir e resfriar como nova rocha magmática.
+Quase tudo acontece nas bordas das placas. No limite divergente, elas se afastam e material do manto sobe, formando crosta oceânica nova nas dorsais meso-oceânicas. A Dorsal Mesoatlântica, entre América do Sul e África, alarga o oceano Atlântico continuamente.
 
-No Brasil, os domínios rochosos são crátons e bacias sedimentares. Os escudos cristalinos, antigos e estáveis, concentram os minérios metálicos, como o ferro do Quadrilátero Ferrífero. As bacias sedimentares guardam petróleo, carvão e água subterrânea.
+No limite convergente, as placas colidem. A oceânica, mais densa, mergulha sob a outra na subducção, gerando fossas profundas, vulcões e terremotos. Se colidem dois blocos continentais, a crosta dobra e espessa, erguendo grandes cordilheiras jovens.
 
-Dobramento moderno, o Brasil não tem, porque o país está no interior da placa Sul-Americana, longe das bordas. Sem subducção e sem afastamento, não há vulcões ativos nem terremotos de grande magnitude.
+No limite transformante, as placas deslizam lado a lado, sem criar nem destruir crosta. A tensão acumulada nas rochas se libera de repente em terremotos, como acontece na Falha de San Andreas, na Califórnia, sem vulcanismo associado a esse movimento.
 
-Nos terremotos, vale fixar o par: hipocentro é o foco interno onde a ruptura começa, epicentro é o ponto da superfície logo acima dele. O sismógrafo registra o abalo, e a magnitude, medida em escalas como a Richter, indica a energia liberada.
+O Brasil ocupa a parte central da Placa Sul-Americana, longe das bordas ativas. A oeste, a placa de Nazca mergulha e ergue os Andes. A leste, a dorsal afasta a América do Sul da África, ano após ano.
 
-Na superfície, o intemperismo desagrega e decompõe a rocha no lugar, formando o solo, e a erosão transporta esse material com água, vento e gelo. Em cavernas calcárias, o gotejamento forma estalactites pendendo do teto e estalagmites crescendo do chão.
+Por estar no interior estável da placa, o Brasil não tem vulcões ativos nem cordilheiras jovens, e seus tremores tendem a ser menores. Seu relevo resulta de estruturas muito antigas, longamente desgastadas pelos agentes externos ao longo do tempo geológico.
 
-Resumindo os pontos-chave: sial granítico nos continentes, sima basáltico nos oceanos, manto rochoso e núcleo de ferro e níquel. Litosfera rígida sobre astenosfera plástica, três tipos de limite entre placas, três grupos de rochas ligados em ciclo, e um Brasil estável no centro da placa, sem dobramentos modernos.
+Para resolver questões desse tema, o método é localizar a feição em relação às bordas das placas, identificar o movimento envolvido e deduzir a consequência. Afastamento cria crosta, colisão gera fossa e cordilheira, deslizamento lateral produz terremoto. Posição, movimento e efeito formam a chave de leitura.
+
+Vale reforçar o contraste entre construir e desgastar. Os agentes internos elevam cordilheiras, abrem oceanos e renovam a crosta, enquanto chuva, rios e vento rebaixam as formas. O relevo de cada lugar registra o balanço entre essas duas forças ao longo do tempo geológico.

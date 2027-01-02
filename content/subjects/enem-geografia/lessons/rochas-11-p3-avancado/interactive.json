@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Mármore deriva de calcário recristalizado sem fusão completa.",
+      "id": "int-1",
+      "options": [
+        "granito resfriado na superfície",
+        "arenito cimentado em camadas",
+        "calcário transformado por calor e pressão",
+        "basalto deformado por rios"
+      ],
+      "prompt": "Uma bancada de mármore com veios sinuosos deriva, como protólito, de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "rocha original antes da transformação",
+          "term": "Protólito"
+        },
+        {
+          "meaning": "minerais alinhados em planos ou faixas",
+          "term": "Foliação"
+        },
+        {
+          "meaning": "deriva de arenito, muito duro e resistente",
+          "term": "Quartzito"
+        },
+        {
+          "meaning": "deriva de granito deformado e recristalizado",
+          "term": "Gnaisse"
+        },
+        {
+          "meaning": "transformação sem fusão completa",
+          "term": "Metamorfismo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Com fusão completa forma-se magma; metamorfismo ocorre no estado sólido.",
+          "isTrue": false,
+          "text": "Rocha metamórfica é uma rocha que derreteu e solidificou de novo."
+        },
+        {
+          "explanation": "Mármore e quartzito recristalizam sem alinhamento marcante.",
+          "isTrue": false,
+          "text": "Toda rocha metamórfica apresenta foliação bem marcada."
+        },
+        {
+          "explanation": "Qualquer grupo pode gerar sedimentos, sofrer metamorfismo ou fundir.",
+          "isTrue": true,
+          "text": "No ciclo das rochas, uma sedimentar pode virar metamórfica e depois magma."
+        },
+        {
+          "explanation": "Escudos expõem magmáticas e metamórficas antigas e resistentes.",
+          "isTrue": true,
+          "text": "Escudos cristalinos brasileiros são blocos antigos de rochas resistentes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

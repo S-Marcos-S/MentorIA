@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O Pré-Cambriano reúne Hadeano, Arqueano e Proterozoico e ocupa a maior parte da história da Terra.",
+      "id": "int-1",
+      "options": [
+        "uma era do éon Fanerozoico",
+        "o período mais recente da Cenozoica",
+        "o intervalo dos éons Hadeano, Arqueano e Proterozoico",
+        "uma época do Quaternário"
+      ],
+      "prompt": "O Pré-Cambriano corresponde a:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "maior divisão do tempo geológico",
+          "term": "Éon"
+        },
+        {
+          "meaning": "subdivisão do éon",
+          "term": "Era"
+        },
+        {
+          "meaning": "subdivisão da era",
+          "term": "Período"
+        },
+        {
+          "meaning": "subdivisão do período",
+          "term": "Época"
+        },
+        {
+          "meaning": "cada camada de rocha sedimentar",
+          "term": "Estrato"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Humanos surgiram dezenas de milhões de anos depois dessa extinção.",
+          "isTrue": false,
+          "text": "Seres humanos conviveram com os grandes dinossauros."
+        },
+        {
+          "explanation": "A cadeia atual é Fanerozoico, Cenozoica, Quaternário e Holoceno.",
+          "isTrue": true,
+          "text": "Vivemos na época Holoceno."
+        },
+        {
+          "explanation": "Ele reúne três éons e dura bilhões de anos.",
+          "isTrue": false,
+          "text": "O Pré-Cambriano é uma era curta e recente."
+        },
+        {
+          "explanation": "É o princípio da superposição dos estratos.",
+          "isTrue": true,
+          "text": "Camadas sedimentares mais profundas tendem a ser mais antigas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Magma fluido deixa os gases escaparem e escorre.",
+      "id": "int-1",
+      "options": [
+        "erupção efusiva, típica de magma basáltico pobre em sílica",
+        "erupção explosiva de magma viscoso rico em sílica",
+        "ausência total de gases no magma",
+        "vulcanismo de zona de colisão continental"
+      ],
+      "prompt": "Um vulcão com lava muito fluida, que escorre por longas distâncias sem grandes explosões, apresenta:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "ponto interno onde a ruptura começa",
+          "term": "Hipocentro"
+        },
+        {
+          "meaning": "ponto da superfície acima do foco",
+          "term": "Epicentro"
+        },
+        {
+          "meaning": "energia liberada no foco do sismo",
+          "term": "Magnitude"
+        },
+        {
+          "meaning": "ondas pelo deslocamento do fundo do mar",
+          "term": "Tsunami"
+        },
+        {
+          "meaning": "pluma do manto que forma ilhas vulcânicas",
+          "term": "Ponto quente"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Magnitude mede energia no foco; intensidade, efeitos por lugar.",
+          "isTrue": false,
+          "text": "Magnitude e intensidade sísmica são a mesma coisa."
+        },
+        {
+          "explanation": "Há sismicidade intraplaca, em geral de menor magnitude.",
+          "isTrue": false,
+          "text": "O Brasil está totalmente livre de tremores de terra."
+        },
+        {
+          "explanation": "São as zonas de subducção ao redor do Pacífico.",
+          "isTrue": true,
+          "text": "O Círculo de Fogo concentra grande parte dos vulcões ativos do planeta."
+        },
+        {
+          "explanation": "É preciso deslocamento brusco e vertical do fundo do mar.",
+          "isTrue": false,
+          "text": "Todo terremoto submarino gera tsunami."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
