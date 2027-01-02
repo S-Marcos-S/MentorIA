@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O Manifesto Republicano, de 1870, defendia sobretudo:",
+      "options": [
+        "a manutenção do Poder Moderador com eleições diretas",
+        "o fim da monarquia e a federação",
+        "a volta do tráfico de escravizados",
+        "a entrega do governo ao Exército"
+      ],
+      "answerIndex": 1,
+      "explanation": "O manifesto organizou a alternativa republicana e federalista, expressando camadas médias urbanas e fazendeiros paulistas insatisfeitos com a centralização."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada episódio com sua marca.",
+      "pairs": [
+        {
+          "term": "Questão religiosa",
+          "meaning": "prisão de bispos no conflito sobre a maçonaria, em 1874"
+        },
+        {
+          "term": "Questão militar",
+          "meaning": "punições a oficiais e fundação do Clube Militar, em 1887"
+        },
+        {
+          "term": "Lei Áurea",
+          "meaning": "abolição sem indenização, em 13 de maio de 1888"
+        },
+        {
+          "term": "Republicanos de 13 de maio",
+          "meaning": "fazendeiros que abandonaram a monarquia após a abolição"
+        },
+        {
+          "term": "15 de novembro de 1889",
+          "meaning": "golpe liderado por Deodoro que proclamou a República"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Proclamação da República resultou de uma revolução popular nacional.",
+          "isTrue": false,
+          "explanation": "Foi um golpe militar com apoio republicano civil e pouca participação popular, como registrou Aristides Lobo."
+        },
+        {
+          "text": "A Lei Áurea indenizou os proprietários e integrou os libertos com terras.",
+          "isTrue": false,
+          "explanation": "A abolição veio sem indenização aos senhores e sem políticas de integração dos libertos."
+        },
+        {
+          "text": "A Guerra do Paraguai fortaleceu politicamente o Exército brasileiro.",
+          "isTrue": true,
+          "explanation": "A guerra deu prestígio e identidade própria aos oficiais, decisivos na crise da monarquia."
+        },
+        {
+          "text": "Todos os fazendeiros foram republicanos desde o Manifesto de 1870.",
+          "isTrue": false,
+          "explanation": "Muitos só abandonaram a monarquia depois da abolição sem indenização, em 1888."
+        }
+      ]
+    }
+  ]
+}

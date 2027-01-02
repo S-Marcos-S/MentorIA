@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual tratado definiu os limites entre Brasil e Paraguai após a guerra?",
+      "options": [
+        "O tratado de paz de 1872, com os limites do rio Apa",
+        "O Tratado da Tríplice Aliança, de 1865",
+        "A arbitragem de Hayes, de 1878",
+        "O tratado argentino de 1876"
+      ],
+      "answerIndex": 0,
+      "explanation": "Brasil e Paraguai assinaram a paz em 1872; Hayes arbitrou o Chaco entre Paraguai e Argentina."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "arbitragem de Hayes",
+          "meaning": "decisão de 1878 que atribuiu ao Paraguai parte do Chaco"
+        },
+        {
+          "term": "Lei do Ventre Livre",
+          "meaning": "lei de 1871 que libertou filhos de escravizadas nascidos desde então"
+        },
+        {
+          "term": "Questão Militar",
+          "meaning": "conflitos entre oficiais e governo imperial nos anos 1880"
+        },
+        {
+          "term": "recrutamento a laço",
+          "meaning": "alamento forçado de homens pobres para o serviço militar"
+        },
+        {
+          "term": "Dia dos Heróis",
+          "meaning": "feriado paraguaio de 1º de março, data da morte de López"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Paraguai foi anexado pelo Brasil após a guerra.",
+          "isTrue": false,
+          "explanation": "Perdeu territórios e foi ocupado até 1876, mas manteve a independência."
+        },
+        {
+          "text": "A guerra, sozinha, aboliu a escravidão em 1870.",
+          "isTrue": false,
+          "explanation": "Ela acelerou o processo; a abolição ocorreu em 1888, com outros fatores."
+        },
+        {
+          "text": "O Brasil financiou a guerra com empréstimos externos e novos impostos.",
+          "isTrue": true,
+          "explanation": "O custo equivalia a vários anos de receita do Império."
+        },
+        {
+          "text": "Deodoro da Fonseca, marechal da guerra, proclamou a República em 1889.",
+          "isTrue": true,
+          "explanation": "A experiência da guerra fortaleceu o Exército como ator político."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual batalha, em maio de 1866, foi a maior batalha campal da guerra e quebrou a ofensiva paraguaia?",
+      "options": [
+        "Curupaiti",
+        "Riachuelo",
+        "Tuiuti",
+        "Acosta Ñu"
+      ],
+      "answerIndex": 2,
+      "explanation": "Em Tuiuti, em 24 de maio de 1866, os aliados resistiram ao ataque surpresa de López."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Curupaiti",
+          "meaning": "trincheiras onde o ataque frontal aliado fracassou em 1866"
+        },
+        {
+          "term": "Humaitá",
+          "meaning": "fortaleza que guardava o rio Paraguai e caiu em 1868"
+        },
+        {
+          "term": "marcha de flanco",
+          "meaning": "contorno terrestre das posições fortificadas adotado por Caxias"
+        },
+        {
+          "term": "Dezembrada",
+          "meaning": "campanha de dezembro de 1868 que destruiu o exército regular paraguaio"
+        },
+        {
+          "term": "Cerro Corá",
+          "meaning": "local da morte de López, em 1º de março de 1870"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A guerra terminou com a ocupação de Assunção, em janeiro de 1869.",
+          "isTrue": false,
+          "explanation": "A guerra durou mais de um ano, até a morte de López em Cerro Corá, em 1870."
+        },
+        {
+          "text": "Caxias assumiu o comando brasileiro no fim de 1866.",
+          "isTrue": true,
+          "explanation": "Ele reorganizou o exército e adotou o contorno pelo flanco."
+        },
+        {
+          "text": "As doenças causaram poucas baixas na campanha.",
+          "isTrue": false,
+          "explanation": "Cólera e outras doenças mataram mais que os combates em vários períodos."
+        },
+        {
+          "text": "Em Acosta Ñu, forças paraguaias incluíam muitos adolescentes e crianças.",
+          "isTrue": true,
+          "explanation": "Na fase final, o Paraguai já não repunha as perdas de soldados adultos."
+        }
+      ]
+    }
+  ]
+}

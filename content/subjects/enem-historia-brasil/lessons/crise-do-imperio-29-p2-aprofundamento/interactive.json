@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Pelo beneplácito, uma ordem vinda de Roma só valia no Brasil se:",
+      "options": [
+        "fosse aprovada pelo imperador",
+        "fosse votada pelas irmandades",
+        "tivesse apoio do Clube Militar",
+        "fosse publicada nos jornais republicanos"
+      ],
+      "answerIndex": 0,
+      "explanation": "O beneplácito era o mecanismo do padroado: sem aprovação imperial, a ordem papal não tinha validade, e foi isso que os bispos desafiaram."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome com seu papel na crise.",
+      "pairs": [
+        {
+          "term": "Dom Vital",
+          "meaning": "bispo preso em 1874 na questão religiosa"
+        },
+        {
+          "term": "Benjamin Constant",
+          "meaning": "professor positivista e líder republicano"
+        },
+        {
+          "term": "Sena Madureira",
+          "meaning": "oficial punido defendido por Deodoro"
+        },
+        {
+          "term": "Aristides Lobo",
+          "meaning": "autor do registro do povo bestializado"
+        },
+        {
+          "term": "Visconde de Ouro Preto",
+          "meaning": "chefe do último gabinete imperial"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Igreja Católica liderou o golpe de 15 de novembro de 1889.",
+          "isTrue": false,
+          "explanation": "A Igreja se afastou da monarquia e não a defendeu; o golpe foi conduzido por militares e republicanos civis."
+        },
+        {
+          "text": "O federalismo fortaleceu as oligarquias regionais na República.",
+          "isTrue": true,
+          "explanation": "A autonomia dos estados deu poder às elites locais, base do coronelismo e da política dos governadores."
+        },
+        {
+          "text": "A Lei Áurea distribuiu terras e escolas aos libertos.",
+          "isTrue": false,
+          "explanation": "A abolição veio sem indenização aos senhores e sem políticas de integração dos libertos."
+        },
+        {
+          "text": "Deodoro pretendia, a princípio, apenas derrubar o gabinete.",
+          "isTrue": true,
+          "explanation": "A mudança de regime foi decidida ao longo do dia, sob pressão dos republicanos civis."
+        }
+      ]
+    }
+  ]
+}

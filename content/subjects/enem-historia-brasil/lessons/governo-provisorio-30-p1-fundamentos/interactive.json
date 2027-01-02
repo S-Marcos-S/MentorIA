@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O que foi o Governo Provisório?",
+      "options": [
+        "O governo de Floriano Peixoto após a renúncia de Deodoro",
+        "A fase de transição de 1889 a 1891, com Deodoro governando por decretos até a Constituição",
+        "O gabinete imperial derrubado em 15 de novembro de 1889",
+        "O governo civil de Prudente de Morais a partir de 1894"
+      ],
+      "answerIndex": 1,
+      "explanation": "De novembro de 1889 a fevereiro de 1891, Deodoro chefiou o Governo Provisório, legislando por decretos até a Constituição de 1891."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Decreto nº 1",
+          "meaning": "proclamou a República Federativa e transformou províncias em estados"
+        },
+        {
+          "term": "Padroado",
+          "meaning": "direito do imperador de interferir em assuntos da Igreja, extinto em 1890"
+        },
+        {
+          "term": "Encilhamento",
+          "meaning": "especulação e inflação geradas pela emissão e pelo crédito de Rui Barbosa"
+        },
+        {
+          "term": "Grande naturalização",
+          "meaning": "estrangeiros residentes considerados cidadãos brasileiros em 1889"
+        },
+        {
+          "term": "Ordem e Progresso",
+          "meaning": "lema positivista adotado na bandeira republicana de 1889"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Deodoro foi eleito pelo voto direto do povo em 1889.",
+          "isTrue": false,
+          "explanation": "Deodoro assumiu pelo golpe de 15 de novembro e só foi eleito em 1891, indiretamente pelo Congresso."
+        },
+        {
+          "text": "A separação entre Igreja e Estado foi decretada em janeiro de 1890, antes da Constituição.",
+          "isTrue": true,
+          "explanation": "O Decreto nº 119-A, de 7 de janeiro de 1890, extinguiu o padroado e garantiu liberdade de culto."
+        },
+        {
+          "text": "O casamento civil foi instituído pelo Governo Provisório.",
+          "isTrue": true,
+          "explanation": "Em 24 de janeiro de 1890, o casamento civil tornou-se o válido perante o Estado."
+        },
+        {
+          "text": "O Governo Provisório durou até a renúncia de Deodoro, em novembro de 1891.",
+          "isTrue": false,
+          "explanation": "Ele terminou em fevereiro de 1891, com a Constituição e a posse do governo constitucional."
+        }
+      ]
+    }
+  ]
+}

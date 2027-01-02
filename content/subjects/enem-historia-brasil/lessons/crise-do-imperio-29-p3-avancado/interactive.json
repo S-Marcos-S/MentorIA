@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A Lei Saraiva, de 1881, é exemplo de modernização excludente porque:",
+      "options": [
+        "criou o voto direto, mas excluiu analfabetos e reduziu o eleitorado",
+        "instituiu o voto feminino e secreto",
+        "aboliu a escravidão nas cidades",
+        "entregou as eleições ao Exército"
+      ],
+      "answerIndex": 0,
+      "explanation": "Voto direto com barreira de renda e alfabetização: a forma modernizou, a cidadania encolheu."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada fonte ou ator com sua marca.",
+      "pairs": [
+        {
+          "term": "Aristides Lobo",
+          "meaning": "carta contemporânea sobre o povo bestializado"
+        },
+        {
+          "term": "Benedito Calixto",
+          "meaning": "pintura posterior de memória heroica"
+        },
+        {
+          "term": "Joaquim Nabuco",
+          "meaning": "abolicionista monarquista reformista"
+        },
+        {
+          "term": "Republicanos de 13 de maio",
+          "meaning": "fazendeiros ressentidos com a abolição sem indenização"
+        },
+        {
+          "term": "República da Espada",
+          "meaning": "governo dos marechais entre 1889 e 1894"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A pintura oficial da Proclamação é um registro fiel do dia 15 de novembro.",
+          "isTrue": false,
+          "explanation": "Ela foi produzida anos depois para construir memória heroica do novo regime."
+        },
+        {
+          "text": "Todo monarquista defendia a manutenção da escravidão.",
+          "isTrue": false,
+          "explanation": "Abolicionistas como Joaquim Nabuco defendiam reformas dentro da monarquia."
+        },
+        {
+          "text": "O Brasil aboliu a escravidão por último nas Américas.",
+          "isTrue": true,
+          "explanation": "A Lei Áurea, de 1888, veio décadas depois das abolições nas repúblicas vizinhas."
+        },
+        {
+          "text": "A República ampliou de imediato o voto a mulheres e analfabetos.",
+          "isTrue": false,
+          "explanation": "A Constituição de 1891 manteve a exclusão e o voto aberto."
+        }
+      ]
+    }
+  ]
+}

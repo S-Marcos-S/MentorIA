@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual episódio, em novembro de 1864, marcou o rompimento entre Paraguai e Brasil?",
+      "options": [
+        "A Batalha de Tuiuti",
+        "A captura do vapor Marquês de Olinda",
+        "A assinatura do Tratado da Tríplice Aliança",
+        "A rendição de Uruguaiana"
+      ],
+      "answerIndex": 1,
+      "explanation": "O vapor Marquês de Olinda foi capturado em 12 de novembro de 1864, antes da invasão de Mato Grosso."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Bacia do Prata",
+          "meaning": "região dos rios Paraná, Paraguai e Uruguai, disputada pelos quatro países"
+        },
+        {
+          "term": "blancos e colorados",
+          "meaning": "facções rivais da guerra civil uruguaia em 1864"
+        },
+        {
+          "term": "Tratado da Tríplice Aliança",
+          "meaning": "acordo de 1865 entre Brasil, Argentina e Uruguai contra López"
+        },
+        {
+          "term": "Voluntários da Pátria",
+          "meaning": "corpo criado em 1865 para reforçar o exército brasileiro"
+        },
+        {
+          "term": "Riachuelo",
+          "meaning": "batalha naval de 1865 que deu aos aliados o controle dos rios"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Tratado da Tríplice Aliança permitia que cada aliado negociasse a paz separadamente.",
+          "isTrue": false,
+          "explanation": "O tratado proibia paz separada e fixava a queda de López como objetivo."
+        },
+        {
+          "text": "A guerra começou após a intervenção brasileira no Uruguai, em 1864.",
+          "isTrue": true,
+          "explanation": "López reagiu à intervenção capturando o Marquês de Olinda e invadindo Mato Grosso."
+        },
+        {
+          "text": "A historiografia atual sustenta que a Inglaterra provocou a guerra.",
+          "isTrue": false,
+          "explanation": "Londres manteve neutralidade formal; empréstimos durante a guerra não equivalem a provocá-la."
+        },
+        {
+          "text": "Em Riachuelo, a esquadra brasileira destruiu grande parte da frota paraguaia.",
+          "isTrue": true,
+          "explanation": "Em 11 de junho de 1865, Barroso venceu no rio Paraná e isolou o Paraguai."
+        }
+      ]
+    }
+  ]
+}

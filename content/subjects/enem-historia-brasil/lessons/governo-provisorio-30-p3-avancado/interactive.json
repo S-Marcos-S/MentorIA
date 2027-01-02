@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A frase da época segundo a qual o povo assistiu à Proclamação bestializado indica, na interpretação historiográfica:",
+      "options": [
+        "um movimento popular monarquista organizado",
+        "a ausência de participação popular ampla e a surpresa diante do golpe",
+        "a votação nacional que aprovou a República",
+        "a participação decisiva dos trabalhadores na queda do Império"
+      ],
+      "answerIndex": 1,
+      "explanation": "A fonte indica atonia e falta de protagonismo popular, não uma defesa organizada da monarquia."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Adesismo",
+          "meaning": "migração de políticos e funcionários do Império para a República após o golpe"
+        },
+        {
+          "term": "Cidadania estreita",
+          "meaning": "voto restrito a homens alfabetizados, com analfabetos e mulheres excluídos"
+        },
+        {
+          "term": "Federalismo oligárquico",
+          "meaning": "autonomia estadual que fortaleceu as elites locais e o controle das eleições"
+        },
+        {
+          "term": "Laicização",
+          "meaning": "fim da religião oficial e do padroado, com liberdade de culto"
+        },
+        {
+          "term": "Ruptura e continuidade",
+          "meaning": "instituições novas combinadas com exclusões sociais preservadas"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O federalismo de 1891 eliminou o poder das oligarquias estaduais.",
+          "isTrue": false,
+          "explanation": "A autonomia fiscal e policial fortaleceu as elites regionais e o controle local das eleições."
+        },
+        {
+          "text": "A exigência de alfabetização para votar excluiu a maioria dos adultos do país.",
+          "isTrue": true,
+          "explanation": "Com escolarização precária, a regra funcionou como filtro social sobre o eleitorado."
+        },
+        {
+          "text": "A separação entre Igreja e Estado proibiu o catolicismo.",
+          "isTrue": false,
+          "explanation": "Ela extinguiu a religião oficial e o padroado e garantiu liberdade de culto."
+        },
+        {
+          "text": "O Encilhamento não tinha nenhuma razão econômica e foi apenas um erro pessoal.",
+          "isTrue": false,
+          "explanation": "Havia falta real de moeda e crédito; o desenho da política é que gerou especulação e crise."
+        }
+      ]
+    }
+  ]
+}

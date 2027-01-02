@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que o federalismo interessava tanto às elites regionais, como os cafeicultores paulistas?",
+      "options": [
+        "Porque mantinha os presidentes de província nomeados pelo imperador",
+        "Porque dava aos estados autonomia política, fiscal e policial, controlada pelas oligarquias locais",
+        "Porque eliminava os impostos de exportação do café",
+        "Porque transferia todo o poder para o Exército"
+      ],
+      "answerIndex": 1,
+      "explanation": "Com estados autônomos, as elites regionais elegeriam governadores, arrecadariam impostos e controlariam forças públicas locais."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Positivistas",
+          "meaning": "militares que queriam uma República forte, ordenada e tutelada pelo Executivo"
+        },
+        {
+          "term": "Federalismo",
+          "meaning": "autonomia dos estados, com governadores eleitos e impostos próprios"
+        },
+        {
+          "term": "Laicização",
+          "meaning": "separação entre Igreja e Estado, com fim da religião oficial"
+        },
+        {
+          "term": "Encilhamento",
+          "meaning": "bolha especulativa gerada por emissão de moeda e crédito fácil"
+        },
+        {
+          "term": "Código Penal de 1890",
+          "meaning": "lei do Governo Provisório que criminalizou capoeira e vadiagem"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A República ampliou o voto a analfabetos e mulheres em 1890.",
+          "isTrue": false,
+          "explanation": "O voto ficou restrito a homens alfabetizados maiores de 21 anos, e era aberto."
+        },
+        {
+          "text": "A separação entre Igreja e Estado proibiu o catolicismo no Brasil.",
+          "isTrue": false,
+          "explanation": "Ela extinguiu a religião oficial e o padroado e garantiu liberdade de culto."
+        },
+        {
+          "text": "O Encilhamento respondeu também a uma falta real de moeda e crédito após a abolição.",
+          "isTrue": true,
+          "explanation": "O trabalho assalariado exigia mais moeda em circulação, mas o desenho da política gerou especulação."
+        },
+        {
+          "text": "Na eleição indireta de 1891, Deodoro venceu Prudente de Morais por margem estreita.",
+          "isTrue": true,
+          "explanation": "A disputa apertada mostra que não havia consenso entre os republicanos."
+        }
+      ]
+    }
+  ]
+}

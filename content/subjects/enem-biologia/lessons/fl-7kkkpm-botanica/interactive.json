@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Briófitas têm gametófito dominante e são avasculares; pteridófitas têm esporófito dominante e vasos condutores. Nos dois grupos, esporos nascem da meiose e gametas, da mitose.",
+      "id": "int-1",
+      "options": [
+        "Nos dois, o esporófito é dominante e há vasos condutores; só o musgo depende da água.",
+        "No musgo domina o esporófito avascular; na samambaia domina o gametófito vascular, o protalo.",
+        "No musgo domina o gametófito e não há vasos; na samambaia domina o esporófito, com vasos condutores.",
+        "Nos dois, os gametas são produzidos por meiose e os esporos, por mitose."
+      ],
+      "prompt": "Um musgo e uma samambaia não produzem flores nem sementes e dependem da água para a fecundação, mas diferem na fase dominante e nos vasos. Qual afirmação está correta?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "meristema secundário que origina xilema para dentro e floema para fora",
+          "term": "Câmbio"
+        },
+        {
+          "meaning": "tecido morto de revestimento dos caules maduros",
+          "term": "Súber"
+        },
+        {
+          "meaning": "estruturas das bordas das folhas por onde sai a água líquida da gutação",
+          "term": "Hidatódios"
+        },
+        {
+          "meaning": "tecido de reserva de água, comum em plantas xerófitas",
+          "term": "Parênquima aquífero"
+        },
+        {
+          "meaning": "parênquima fotossintetizante, não tecido de sustentação",
+          "term": "Clorênquima"
+        }
+      ],
+      "prompt": "Combine cada tecido ou estrutura com a função correspondente.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Apesar do nome, a abscisão foliar é gerada pelo etileno; o ácido abscísico mantém a dormência e estimula o fechamento do ostíolo.",
+          "isTrue": true,
+          "text": "O ácido abscísico mantém a dormência das sementes e fecha os estômatos, mas não gera a abscisão foliar."
+        },
+        {
+          "explanation": "No metabolismo CAM a captação ocorre à noite; durante o dia os estômatos ficam fechados, reduzindo a perda de água.",
+          "isTrue": false,
+          "text": "Plantas com metabolismo CAM captam gás carbônico durante o dia, com os estômatos bem abertos."
+        },
+        {
+          "explanation": "O caule cresce com muita auxina e a raiz, com pouca; o mesmo acúmulo no lado sombreado alonga o caule e inibe a raiz.",
+          "isTrue": true,
+          "text": "No fototropismo, o caule curva para a luz e a raiz se afasta dela, por responderem de modo oposto à auxina acumulada no lado sombreado."
+        },
+        {
+          "explanation": "As pneumatóforas captam oxigênio; quem excreta o sal são as glândulas de sal das folhas.",
+          "isTrue": false,
+          "text": "As raízes pneumatóforas do manguezal servem para excretar o excesso de sal."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
