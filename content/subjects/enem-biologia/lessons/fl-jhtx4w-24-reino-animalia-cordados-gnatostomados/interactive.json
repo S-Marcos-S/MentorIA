@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Um vertebrado adulto sem cauda, de pele fina, úmida e muito vascularizada, cuja larva aquática respira por brânquias, pertence a qual grupo?",
+      "options": [
+        "réptil da ordem Squamata",
+        "anfíbio anuro",
+        "ave endotérmica",
+        "mamífero Metatheria"
+      ],
+      "answerIndex": 1,
+      "explanation": "Larva branquial, adulto sem cauda e pele úmida e vascularizada são marcas dos anuros, como sapos, rãs e pererecas. Répteis têm pele seca e respiração pulmonar."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada estrutura com a sua função.",
+      "pairs": [
+        {
+          "term": "Bexiga natatória",
+          "meaning": "regula a subida e a descida do peixe ósseo"
+        },
+        {
+          "term": "Fosseta loreal",
+          "meaning": "sensor térmico dos ofídios"
+        },
+        {
+          "term": "Órgão de Jacobson",
+          "meaning": "detecta odores nos ofídios"
+        },
+        {
+          "term": "Glândula uropigiana",
+          "meaning": "secreta óleo impermeabilizante das penas"
+        },
+        {
+          "term": "Marsúpio",
+          "meaning": "bolsa onde o filhote Metatheria termina o desenvolvimento"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Todos os mamíferos são vivíparos.",
+          "isTrue": false,
+          "explanation": "Os Prototheria, como ornitorrinco e equidna, são ovíparos, embora amamentem os filhotes."
+        },
+        {
+          "text": "Aves e mamíferos são endotérmicos, enquanto peixes, anfíbios e répteis são pecilotérmicos.",
+          "isTrue": true,
+          "explanation": "Aves e mamíferos produzem calor internamente; nos demais grupos a temperatura varia com o ambiente."
+        },
+        {
+          "text": "A respiração dos répteis é cutânea, pela pele úmida e vascularizada.",
+          "isTrue": false,
+          "explanation": "Répteis têm pele seca e respiração exclusivamente pulmonar; pele úmida vascularizada é característica dos anfíbios."
+        },
+        {
+          "text": "Girino é a larva dos anfíbios e alevino é a larva dos peixes.",
+          "isTrue": true,
+          "explanation": "O girino respira por brânquias na fase larval do anfíbio; o alevino é o estágio larval do peixe."
+        }
+      ]
+    }
+  ]
+}

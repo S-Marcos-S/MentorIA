@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "José Sarney chegou à Presidência em 1985 porque:",
+      "options": [
+        "venceu a eleição direta de 1984",
+        "era o vice de Tancredo Neves, eleito indiretamente, que morreu antes da posse",
+        "foi escolhido pelos militares após um golpe",
+        "era presidente do Senado Federal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tancredo foi eleito pelo Colégio Eleitoral e morreu em abril de 1985; o vice Sarney assumiu e governou até 1990."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Diretas Já",
+          "meaning": "campanha de 1984 pela eleição direta para presidente"
+        },
+        {
+          "term": "Constituição Cidadã",
+          "meaning": "Carta de 1988 que ampliou direitos individuais e sociais"
+        },
+        {
+          "term": "Plano Cruzado",
+          "meaning": "congelamento de preços e nova moeda em 1986"
+        },
+        {
+          "term": "Marajás",
+          "meaning": "funcionários de salários muito altos combatidos no discurso de Collor"
+        },
+        {
+          "term": "Caras-pintadas",
+          "meaning": "estudantes que pediram o impeachment de Collor em 1992"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A primeira eleição presidencial direta após a ditadura ocorreu em 1989.",
+          "isTrue": true,
+          "explanation": "Collor venceu Lula no segundo turno da eleição de 1989."
+        },
+        {
+          "text": "O Plano Cruzado confiscou as poupanças dos brasileiros.",
+          "isTrue": false,
+          "explanation": "O bloqueio de poupanças foi medida do Plano Collor, em 1990."
+        },
+        {
+          "text": "Collor renunciou durante o processo de impeachment.",
+          "isTrue": true,
+          "explanation": "Ele renunciou em dezembro de 1992 e mesmo assim perdeu os direitos políticos por oito anos."
+        },
+        {
+          "text": "A Constituição de 1988 foi promulgada no governo Collor.",
+          "isTrue": false,
+          "explanation": "Ela foi promulgada em outubro de 1988, durante o governo Sarney."
+        }
+      ]
+    }
+  ]
+}

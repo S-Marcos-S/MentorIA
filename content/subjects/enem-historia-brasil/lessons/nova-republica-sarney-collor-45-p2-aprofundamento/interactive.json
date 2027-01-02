@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O SUS, criado pela Constituição de 1988, representou:",
+      "options": [
+        "atendimento apenas para contribuintes da Previdência",
+        "saúde como direito de todos, com atendimento universal e gratuito",
+        "privatização dos hospitais públicos",
+        "congelamento de preços de remédios"
+      ],
+      "answerIndex": 1,
+      "explanation": "A Constituição de 1988 universalizou o direito à saúde, antes restrito principalmente a contribuintes."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Inflação inercial",
+          "meaning": "reajustes baseados na inflação passada que perpetuam a alta de preços"
+        },
+        {
+          "term": "Moratória de 1987",
+          "meaning": "suspensão do pagamento dos juros da dívida externa"
+        },
+        {
+          "term": "Centrão",
+          "meaning": "bloco suprapartidário decisivo em votações da Constituinte"
+        },
+        {
+          "term": "Abertura comercial",
+          "meaning": "redução de tarifas e de proibições de importação no governo Collor"
+        },
+        {
+          "term": "Ágio",
+          "meaning": "valor cobrado por fora do preço tabelado no congelamento"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O voto facultativo aos dezesseis anos foi garantido pela Constituição de 1988.",
+          "isTrue": true,
+          "explanation": "Jovens de 16 e 17 anos e analfabetos passaram a poder votar facultativamente."
+        },
+        {
+          "text": "A moratória da dívida externa foi anunciada pelo governo Collor.",
+          "isTrue": false,
+          "explanation": "Ela foi anunciada em 1987, durante o governo Sarney."
+        },
+        {
+          "text": "O Plano Verão criou o cruzado novo em 1989.",
+          "isTrue": true,
+          "explanation": "Foi o último plano de congelamento do governo Sarney."
+        },
+        {
+          "text": "A Vale do Rio Doce foi privatizada no governo Collor.",
+          "isTrue": false,
+          "explanation": "A venda da Vale ocorreu anos depois; com Collor, foi vendida a Usiminas, em 1991."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Após a renúncia de Collor, o Senado:",
+      "options": [
+        "arquivou o processo sem julgamento",
+        "concluiu o julgamento e o condenou à inabilitação por oito anos",
+        "elegeu Itamar Franco em votação direta",
+        "revogou a Constituição de 1988"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mesmo com a renúncia, o Senado julgou e aplicou a sanção política de inabilitação."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "PC Farias",
+          "meaning": "tesoureiro informal acusado de comandar o esquema de arrecadação ilegal"
+        },
+        {
+          "term": "CPI do PC",
+          "meaning": "comissão do Congresso que investigou as denúncias em 1992"
+        },
+        {
+          "term": "Inabilitação",
+          "meaning": "sanção política de oito anos sem ocupar função pública"
+        },
+        {
+          "term": "Caras-pintadas",
+          "meaning": "estudantes que protestaram pelo impeachment nas ruas"
+        },
+        {
+          "term": "Sucessão constitucional",
+          "meaning": "regra pela qual o vice assume em caso de vacância da Presidência"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A Câmara autorizou o impeachment de Collor por 441 votos a 38.",
+          "isTrue": true,
+          "explanation": "A votação aberta ocorreu em 29 de setembro de 1992."
+        },
+        {
+          "text": "A renúncia impediu qualquer condenação de Collor.",
+          "isTrue": false,
+          "explanation": "O Senado concluiu o julgamento e impôs a inabilitação por oito anos."
+        },
+        {
+          "text": "Itamar Franco foi eleito presidente em 1992.",
+          "isTrue": false,
+          "explanation": "Ele era o vice e completou o mandato por sucessão constitucional."
+        },
+        {
+          "text": "A absolvição criminal de 1994 pertence a esfera distinta da condenação política.",
+          "isTrue": true,
+          "explanation": "O Supremo julga crimes comuns; o Senado, crimes de responsabilidade."
+        }
+      ]
+    }
+  ]
+}

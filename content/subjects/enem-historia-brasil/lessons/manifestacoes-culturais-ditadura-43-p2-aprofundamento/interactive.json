@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Chico Buarque assinou canções como Julinho da Adelaide para:",
+      "options": [
+        "vender discos no exterior",
+        "escapar dos vetos que atingiam seu nome",
+        "homenagear um compositor do século XIX",
+        "participar da Jovem Guarda"
+      ],
+      "answerIndex": 1,
+      "explanation": "O pseudônimo aprovava letras que seriam barradas com o nome de Chico."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada obra com seu episódio.",
+      "pairs": [
+        {
+          "term": "Pra não dizer que não falei das flores",
+          "meaning": "hino de protesto de Vandré, proibido após 1968"
+        },
+        {
+          "term": "Apesar de você",
+          "meaning": "canção recolhida quando a censura percebeu a crítica"
+        },
+        {
+          "term": "Cálice",
+          "meaning": "trocadilho com cale-se, vetado em 1973"
+        },
+        {
+          "term": "Milagre dos peixes",
+          "meaning": "álbum gravado em parte só com vocalizes"
+        },
+        {
+          "term": "Calabar",
+          "meaning": "peça de alegoria histórica proibida nos anos 1970"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O Cinema Novo foi criado pela ditadura para fazer propaganda.",
+          "isTrue": false,
+          "explanation": "Ele nasceu no início dos anos 1960, antes do golpe, e foi atingido pela censura."
+        },
+        {
+          "text": "A peça Roda Viva foi invadida por um grupo de extrema direita em 1968.",
+          "isTrue": true,
+          "explanation": "O Comando de Caça aos Comunistas depredou o teatro e agrediu atores."
+        },
+        {
+          "text": "Ambientar uma peça em outro século garantia liberação pela censura.",
+          "isTrue": false,
+          "explanation": "Calabar, sobre o século XVII, foi proibida pela leitura alegórica do presente."
+        },
+        {
+          "text": "Jornais publicaram receitas no lugar de matérias vetadas.",
+          "isTrue": true,
+          "explanation": "Era uma forma silenciosa de denunciar o corte da censura prévia."
+        }
+      ]
+    }
+  ]
+}

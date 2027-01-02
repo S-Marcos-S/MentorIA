@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Dizer que a transição brasileira foi negociada significa que ela:",
+      "options": [
+        "resultou de uma revolução que depôs os militares em 1979",
+        "foi conduzida com pacto entre setores do regime e da oposição moderada, sem ruptura",
+        "foi imposta por intervenção estrangeira direta",
+        "terminou com o julgamento das juntas militares em 1985"
+      ],
+      "answerIndex": 1,
+      "explanation": "Os militares comandaram o ritmo da saída e a oposição moderada disputou a sucessão pelas regras do Colégio Eleitoral, como na Aliança Democrática."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Aliança Democrática",
+          "meaning": "coligação da oposição moderada com dissidentes do regime que elegeu Tancredo e Sarney em 1985"
+        },
+        {
+          "term": "ADPF 153",
+          "meaning": "julgamento do STF em 2010 que manteve a interpretação da anistia favorável a agentes do Estado"
+        },
+        {
+          "term": "Comissão Nacional da Verdade",
+          "meaning": "órgão instalado em 2012 que apurou violações de direitos humanos e relatou em 2014, sem poder de punir"
+        },
+        {
+          "term": "Constituição de 1988",
+          "meaning": "Constituição Cidadã que completou institucionalmente a redemocratização"
+        },
+        {
+          "term": "Eleição de 1989",
+          "meaning": "primeira eleição direta para presidente após a ditadura, vencida por Fernando Collor"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "José Sarney foi eleito presidente pelo voto direto do povo em 1985.",
+          "isTrue": false,
+          "explanation": "Sarney era vice de Tancredo na chapa eleita indiretamente e assumiu após a doença e a morte do titular."
+        },
+        {
+          "text": "A Comissão Nacional da Verdade tinha poder de condenar agentes da repressão.",
+          "isTrue": false,
+          "explanation": "A comissão investigava violações e fazia recomendações, sem poder de punição penal."
+        },
+        {
+          "text": "A primeira eleição direta para presidente após a ditadura ocorreu em 1989.",
+          "isTrue": true,
+          "explanation": "Depois da eleição indireta de 1985 e da Constituição de 1988, o voto direto presidencial voltou em 1989."
+        },
+        {
+          "text": "Na Argentina, diferentemente do Brasil, houve julgamento das juntas militares após a ditadura.",
+          "isTrue": true,
+          "explanation": "Após a derrota nas Malvinas, a transição argentina foi mais rápida e incluiu o julgamento das juntas."
+        }
+      ]
+    }
+  ]
+}

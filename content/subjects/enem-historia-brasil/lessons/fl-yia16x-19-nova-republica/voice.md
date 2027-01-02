@@ -1,48 +1,43 @@
-# Aula em Voz — Nova República
-
-- Matéria: História do Brasil
-- Tema: Nova República
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 45.1 - Nova República: Sarney e Collor: Fundamentos
 
 ## Roteiro / transcrição
 
-A Nova República começa em 1985, com o fim da ditadura militar e a volta de um civil à Presidência, e vai até os dias atuais. Foi uma transição negociada: sem ruptura revolucionária, mas com uma Constituição nova e ampliação de direitos.
+Em quinze de março de mil novecentos e oitenta e cinco, o Brasil encerrou vinte e um anos de ditadura militar com a posse de um presidente civil, José Sarney.
 
-Em 1984, milhões foram às ruas nas Diretas Já, pedindo eleição direta para presidente. A emenda foi derrotada no Congresso, e a escolha ficou com o Colégio Eleitoral. Tancredo Neves venceu, mas morreu antes da posse. Quem governou foi o vice, José Sarney.
+Ele não era o presidente eleito. Tancredo Neves, vencedor da eleição indireta de janeiro daquele ano, adoeceu na véspera da posse e morreu em vinte e um de abril, sem assumir o cargo.
 
-O marco do período é a Constituição de 1988, a Constituição Cidadã, promulgada em 5 de outubro. Ela criou o SUS, garantiu liberdades, reconheceu direitos indígenas e quilombolas e permitiu o voto facultativo de analfabetos e de jovens de 16 e 17 anos.
+Sarney, seu vice, governou até quinze de março de mil novecentos e noventa. A transição foi negociada: em mil novecentos e oitenta e quatro, a campanha das Diretas Já mobilizou milhões de pessoas pela eleição direta para presidente. Esse detalhe importa porque Sarney não tinha sido escolhido para governar: ele chegou ao cargo pela sucessão, e sua legitimidade foi debatida desde o primeiro dia, ainda que a transição negociada tenha evitado uma ruptura institucional no país.
 
-E teve participação popular de verdade na Constituinte, com movimentos sociais apresentando propostas. Por isso o apelido de cidadã. A primeira eleição presidencial direta depois de 1960 só aconteceu em 1989, vencida por Fernando Collor.
+A emenda que instituía essa eleição foi derrotada no Congresso, e a sucessão ocorreu pelo Colégio Eleitoral, formado por parlamentares e delegados dos estados.
 
-Economicamente, o começo foi duríssimo: inflação altíssima e planos que fracassavam um atrás do outro. Plano Cruzado em 1986, Bresser em 1987, Verão em 1989, todos no governo Sarney, a chamada década perdida.
+No governo Sarney, o país recuperou eleições diretas para presidente e para prefeitos das capitais, o voto dos analfabetos e a liberdade de organização partidária, inclusive de partidos antes proibidos.
 
-Collor lançou em 1990 um plano que confiscou temporariamente poupanças e depósitos bancários. A recessão e as denúncias de corrupção do esquema PC Farias levaram os caras-pintadas às ruas. Collor renunciou em 1992, durante o processo de impeachment, e perdeu os direitos políticos.
+Em mil novecentos e oitenta e seis, os brasileiros elegeram governadores, deputados e senadores. Esses parlamentares formaram a Assembleia Nacional Constituinte, instalada em fevereiro de mil novecentos e oitenta e sete. A abertura também devolveu liberdade de imprensa e de organização sindical, e os partidos voltaram a disputar eleições em todos os níveis, com governadores escolhidos pelo voto já desde mil novecentos e oitenta e dois.
 
-Assumiu Itamar Franco, e o ministro Fernando Henrique Cardoso coordenou o Plano Real, em 1994, que finalmente controlou a inflação. FHC foi eleito presidente, privatizou estatais, abriu a economia e conseguiu aprovar a reeleição em 1997.
+Depois de vinte meses de trabalho, com participação intensa de movimentos sociais, foi promulgada em cinco de outubro de mil novecentos e oitenta e oito a Constituição chamada de Cidadã.
 
-Em 2003 chegou Lula, ex-metalúrgico, que manteve a estabilidade e ampliou políticas sociais como o Bolsa Família, com valorização do salário mínimo e redução da pobreza. O escândalo do mensalão, em 2005, abalou o governo, mas ele foi reeleito.
+Ela restabeleceu liberdades, ampliou direitos sociais e previu eleição presidencial direta em dois turnos. Ao mesmo tempo, a economia seguia em crise, com inflação superior a duzentos por cento ao ano.
 
-Dilma Rousseff, primeira mulher presidenta, governou de 2011 a 2016. Enfrentou as Jornadas de Junho de 2013, protestos por transporte, saúde, educação e contra a corrupção, além de uma crise econômica e política profunda.
+Em fevereiro de mil novecentos e oitenta e seis, o Plano Cruzado trocou a moeda, congelou preços e salários e criou o gatilho salarial, um reajuste automático dos salários quando a inflação acumulada atingisse vinte por cento. Na economia, o governo herdou ainda uma dívida externa muito alta, cujos juros consumiam grande parte do que o país ganhava com exportações, o que limitava qualquer plano de estabilização.
 
-Dilma sofreu impeachment em 2016, acusada das chamadas pedaladas fiscais, num processo que até hoje é debatido: foi jurídico, político, ou os dois? Assumiu Michel Temer, que aprovou teto de gastos e reforma trabalhista.
+A população aderiu como fiscal dos preços nos supermercados, e o governo venceu as eleições daquele ano. Mas o congelamento gerou escassez de produtos, cobrança de ágio e desequilíbrio das contas públicas.
 
-Depois vieram Bolsonaro, de 2019 a 2022, com a pandemia de covid-19 marcando o mandato, e o retorno de Lula em 2023, após a eleição mais disputada do período. Alternância de poder, eleições regulares, instituições funcionando, mesmo sob crise.
+Vieram então o Plano Bresser, em mil novecentos e oitenta e sete, ano também da moratória da dívida externa, e o Plano Verão, em mil novecentos e oitenta e nove. Nenhum deles conteve os preços por muito tempo.
 
-Para a prova, separe os planos: Cruzado é Sarney, 1986; Collor é confisco, 1990; Real é Itamar e FHC, 1994, o que deu certo. E lembre: Tancredo não governou, quem governou foi Sarney.
+Em quinze de novembro de mil novecentos e oitenta e nove ocorreu a primeira eleição presidencial direta em vinte e nove anos. Fernando Collor venceu no segundo turno com o discurso de caçador de marajás, os funcionários públicos de salários muito altos. A campanha de mil novecentos e oitenta e nove foi a primeira com propaganda eleitoral gratuita na televisão em larga escala, e o desempenho nos debates e nos programas de tevê pesou muito no resultado final.
 
-Outro ponto clássico é a cidadania de 1988: SUS universal, voto de analfabetos, direitos sociais e combate ao racismo como crime inafiançável. O ENEM adora ligar um direito concreto de hoje à Constituição Cidadã.
+Collor tomou posse em quinze de março de mil novecentos e noventa prometendo modernizar o país, abrir a economia e reduzir o tamanho do Estado.
 
-E a transição negociada explica os limites: democracia reconstruída sem punição ampla dos agentes da ditadura, com a Lei da Anistia de 1979 como pano de fundo. Força e limite nasceram do mesmo pacto.
+No dia seguinte, anunciou o Plano Collor, cuja medida mais polêmica foi o bloqueio, por dezoito meses, de poupanças, contas correntes e aplicações acima de cinquenta mil cruzados novos.
 
-Resumo de bolso: Diretas Já derrotadas, Sarney e Constituição Cidadã, inflação vencida pelo Real, dois impeachments e alternância democrática. Essa é a espinha dorsal da Nova República.
+A inflação caiu nos primeiros meses, mas a retirada brusca de dinheiro da economia provocou recessão, falências e desemprego, e os preços voltaram a subir no ano seguinte. O bloqueio atingiu famílias que guardavam economias para a casa própria, para tratamentos de saúde e para a aposentadoria, o que explica a revolta popular que acompanhou a medida por anos.
 
-Quem domina essa linha do tempo e sabe explicar um direito de 1988 com exemplo concreto está pronto para a maioria das questões do ENEM sobre o Brasil contemporâneo.
+Em mil novecentos e noventa e dois, denúncias ligaram o presidente a um esquema de arrecadação ilegal operado por Paulo César Farias. Estudantes de rostos pintados foram às ruas pedir o impeachment.
 
-Vale sublinhar a diferença entre direito no papel e direito na prática. A Constituição promete saúde e educação para todos, mas a qualidade varia muito de cidade para cidade. O ENEM costuma cobrar exatamente esse contraste entre a norma de 1988 e a realidade social.
+A Câmara autorizou o processo, o Senado afastou Collor e ele renunciou em vinte e nove de dezembro de mil novecentos e noventa e dois, sendo mesmo assim condenado à perda dos direitos políticos por oito anos.
 
-E também a consolidação eleitoral: desde 1989, eleição presidencial regular, urna eletrônica nos anos 1990 e alternância de projetos. Mesmo com impeachment e crise, o calendário democrático foi mantido, o que não acontecia nos períodos anteriores.
+Para o exame, memorize a linha do tempo: Diretas Já em mil novecentos e oitenta e quatro, Sarney em mil novecentos e oitenta e cinco, Plano Cruzado em mil novecentos e oitenta e seis, Constituição em mil novecentos e oitenta e oito. Ao revisar, associe cada nome ao seu plano e ao seu ano, porque as questões costumam trocar autores e datas entre governos vizinhos para testar a atenção de quem estuda.
 
-Outro fio condutor é a inflação como personagem. Ela derrubou planos, presidentes e poupanças, até o Real. Quem entende por que congelar preço não resolve inflação entende boa parte da política brasileira dos anos 1980 e do começo dos 1990.
+Depois, eleição direta em mil novecentos e oitenta e nove, Plano Collor em mil novecentos e noventa e renúncia em mil novecentos e noventa e dois.
 
-Fechando o raciocínio: a Nova República é a democracia mais longa da história brasileira, nascida de negociação, sustentada pela Constituição Cidadã e testada por crises econômicas e políticas que ela, até aqui, conseguiu atravessar.
+Evite as trocas mais comuns: Sarney não foi eleito pelo voto direto, o confisco das poupanças não é do Plano Cruzado e Collor não completou o mandato nem foi deposto por militares.

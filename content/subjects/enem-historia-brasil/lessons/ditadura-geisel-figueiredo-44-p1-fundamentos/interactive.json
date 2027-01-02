@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A fórmula lenta, gradual e segura, associada ao governo Geisel, significava:",
+      "options": [
+        "a restauração imediata das eleições diretas para presidente",
+        "uma abertura política controlada pelo próprio regime, em etapas",
+        "a entrega do poder aos sindicatos e movimentos sociais",
+        "o endurecimento da repressão sem qualquer liberalização"
+      ],
+      "answerIndex": 1,
+      "explanation": "Geisel pretendia comandar a transição em etapas, sem ruptura e sem perder o controle sobre o ritmo das mudanças."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Distensão",
+          "meaning": "afrouxamento gradual do regime iniciado no governo Geisel, a partir de 1974"
+        },
+        {
+          "term": "Lei Falcão",
+          "meaning": "lei de 1976 que restringiu a propaganda eleitoral no rádio e na televisão"
+        },
+        {
+          "term": "Pacote de Abril",
+          "meaning": "medidas de 1977 que alteraram regras eleitorais e criaram os senadores biônicos"
+        },
+        {
+          "term": "Lei da Anistia",
+          "meaning": "lei de 1979, no governo Figueiredo, que permitiu a volta de exilados e libertou presos políticos"
+        },
+        {
+          "term": "Diretas Já",
+          "meaning": "campanha de 1983 e 1984 pela eleição direta para presidente, derrotada no Congresso"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O AI-5 foi revogado por emenda aprovada em 1978, com vigência a partir de 1979.",
+          "isTrue": true,
+          "explanation": "A Emenda Constitucional nº 11, de 1978, revogou os atos institucionais a partir de 1º de janeiro de 1979."
+        },
+        {
+          "text": "Tancredo Neves foi eleito presidente pelo voto direto do povo em 1985.",
+          "isTrue": false,
+          "explanation": "Tancredo foi escolhido pelo Colégio Eleitoral, de forma indireta; a primeira eleição direta após a ditadura foi em 1989."
+        },
+        {
+          "text": "A Lei da Anistia foi sancionada no governo Figueiredo, em 1979.",
+          "isTrue": true,
+          "explanation": "A lei é de agosto de 1979, já no governo Figueiredo, e permitiu o retorno de exilados."
+        },
+        {
+          "text": "Com a distensão de Geisel, a repressão aos opositores terminou em 1974.",
+          "isTrue": false,
+          "explanation": "A repressão continuou, como mostra a morte de Vladimir Herzog no DOI-CODI em 1975."
+        }
+      ]
+    }
+  ]
+}

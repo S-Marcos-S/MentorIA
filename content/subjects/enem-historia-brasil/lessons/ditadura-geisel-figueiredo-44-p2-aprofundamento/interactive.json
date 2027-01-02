@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A expressão sístole e diástole, usada para descrever o governo Geisel, indica:",
+      "options": [
+        "a alternância entre afrouxamento e contenção durante a distensão",
+        "a troca anual de ministros da área econômica",
+        "o revezamento entre partidos no governo",
+        "a oscilação da inflação entre meses de alta e de baixa"
+      ],
+      "answerIndex": 0,
+      "explanation": "Momentos de liberalização, a diástole, alternavam-se com medidas de controle, a sístole, como a Lei Falcão e o Pacote de Abril."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada nome ou termo com seu sentido.",
+      "pairs": [
+        {
+          "term": "Linha dura",
+          "meaning": "setor militar contrário à liberalização, forte nos órgãos de informação e repressão"
+        },
+        {
+          "term": "Sylvio Frota",
+          "meaning": "ministro do Exército demitido por Geisel em 1977, no enfrentamento com a linha dura"
+        },
+        {
+          "term": "Novo sindicalismo",
+          "meaning": "movimento dos metalúrgicos do ABC que, desde 1978, exigia reajustes e liberdade sindical"
+        },
+        {
+          "term": "Atentado do Riocentro",
+          "meaning": "explosão de bomba em 1981 que expôs grupos da repressão contrários à abertura"
+        },
+        {
+          "term": "Crimes conexos",
+          "meaning": "categoria da Lei da Anistia interpretada de modo a beneficiar também agentes do Estado"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A reforma partidária de 1979 também buscava fragmentar a oposição ao extinguir o MDB.",
+          "isTrue": true,
+          "explanation": "Ao acabar com o bipartidarismo, o governo forçou a oposição a se dividir em vários partidos, embora surgissem legendas reais como o PT."
+        },
+        {
+          "text": "A anistia de 1979 atendeu integralmente ao pedido de anistia ampla, geral e irrestrita.",
+          "isTrue": false,
+          "explanation": "A lei excluiu condenados por certos crimes e foi interpretada de modo a proteger agentes da repressão."
+        },
+        {
+          "text": "A crise econômica do início dos anos 1980 reduziu a legitimidade do regime militar.",
+          "isTrue": true,
+          "explanation": "Recessão, desemprego e inflação acima de 200 por cento ao ano alimentaram a oposição e as Diretas Já."
+        },
+        {
+          "text": "O regime militar atuou de forma homogênea e sem disputas internas durante a abertura.",
+          "isTrue": false,
+          "explanation": "Havia disputa entre o grupo da distensão e a linha dura, visível na demissão de Frota e no caso Riocentro."
+        }
+      ]
+    }
+  ]
+}

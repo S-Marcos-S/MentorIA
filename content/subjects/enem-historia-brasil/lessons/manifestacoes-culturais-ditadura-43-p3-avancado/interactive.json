@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "A leitura historiográfica mais precisa da cultura na ditadura sustenta que:",
+      "options": [
+        "toda arte era resistência heroica",
+        "toda arte era colaboração com o regime",
+        "resistência, negociação e fomento estatal coexistiram",
+        "a cultura parou entre 1964 e 1985"
+      ],
+      "answerIndex": 2,
+      "explanation": "Repressão, fomento e contestação caminharam juntos, em proporções variáveis."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada conceito com sua definição.",
+      "pairs": [
+        {
+          "term": "Censura moral",
+          "meaning": "veto a temas de costumes, como sexualidade e divórcio"
+        },
+        {
+          "term": "Autocensura",
+          "meaning": "corte feito pelo próprio autor antes do exame oficial"
+        },
+        {
+          "term": "Nacional-popular",
+          "meaning": "ideal de arte ligada às raízes populares e à conscientização"
+        },
+        {
+          "term": "Contracultura",
+          "meaning": "contestação de costumes e comportamento"
+        },
+        {
+          "term": "Integração nacional",
+          "meaning": "projeto de unir o país por redes de comunicação"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "O regime era contra a cultura em geral e não investia em comunicação.",
+          "isTrue": false,
+          "explanation": "Ele expandiu televisão, gravadoras e cinema em nome da integração nacional."
+        },
+        {
+          "text": "A Lei da Anistia acabou de imediato com toda a censura.",
+          "isTrue": false,
+          "explanation": "Mecanismos censórios sobreviveram em parte até a Constituição de 1988."
+        },
+        {
+          "text": "O Tropicalismo surgiu depois da abertura política.",
+          "isTrue": false,
+          "explanation": "Ele é de 1967 e 1968, anterior ao AI-5, e foi atingido por ele."
+        },
+        {
+          "text": "O silêncio de temas nos jornais também é fonte histórica.",
+          "isTrue": true,
+          "explanation": "Ausências indicam o alcance do medo, da censura e da autocensura."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "O AI-5, de dezembro de 1968, afetou a cultura porque:",
+      "options": [
+        "criou os festivais de música da televisão",
+        "endureceu a censura prévia sobre músicas, peças e filmes",
+        "financiou o Tropicalismo",
+        "acabou com a televisão em rede nacional"
+      ],
+      "answerIndex": 1,
+      "explanation": "O AI-5 deu instrumentos para endurecer a censura prévia e a repressão a artistas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada manifestação com sua marca.",
+      "pairs": [
+        {
+          "term": "Festivais de MPB",
+          "meaning": "canções competindo na televisão nos anos 1960"
+        },
+        {
+          "term": "Tropicalismo",
+          "meaning": "guitarra elétrica e tradição brasileira em 1967 e 1968"
+        },
+        {
+          "term": "Cinema Novo",
+          "meaning": "filmes críticos com poucos recursos, como os de Glauber Rocha"
+        },
+        {
+          "term": "O Pasquim",
+          "meaning": "jornal alternativo de humor fundado em 1969"
+        },
+        {
+          "term": "Pra frente, Brasil",
+          "meaning": "canção ufanista associada à Copa de 1970"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "A cultura brasileira simplesmente parou durante a ditadura.",
+          "isTrue": false,
+          "explanation": "Ela foi censurada, mas também se expandiu com televisão, gravadoras e cinema."
+        },
+        {
+          "text": "Caetano Veloso e Gilberto Gil viveram exilados em Londres após o AI-5.",
+          "isTrue": true,
+          "explanation": "Eles ficaram em Londres entre 1969 e 1972, após prisão e pressão do regime."
+        },
+        {
+          "text": "A Jovem Guarda era o principal movimento de canção de protesto político.",
+          "isTrue": false,
+          "explanation": "Era rock de comportamento juvenil, sem o protesto político da MPB dos festivais."
+        },
+        {
+          "text": "A Lei da Anistia, de 1979, permitiu o retorno de artistas exilados.",
+          "isTrue": true,
+          "explanation": "A anistia abriu caminho para a volta de exilados e a retomada da vida pública."
+        }
+      ]
+    }
+  ]
+}
