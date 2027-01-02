@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Direitos originários são anteriores ao Estado; a demarcação apenas os reconhece.",
+      "id": "int-1",
+      "options": [
+        "Direitos anteriores à criação do Estado brasileiro",
+        "Terras doadas pelo governo como favor",
+        "Permissões temporárias de uso do solo",
+        "Direitos criados apenas em 2023"
+      ],
+      "prompt": "O que são os direitos originários reconhecidos no artigo 231?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reconheceu o direito à diferença e os direitos originários",
+          "term": "Constituição de 1988"
+        },
+        {
+          "meaning": "processo que identifica e delimita uma terra indígena",
+          "term": "Demarcação"
+        },
+        {
+          "meaning": "tese rejeitada pelo STF em 2023",
+          "term": "Marco temporal"
+        },
+        {
+          "meaning": "consulta prévia, livre e informada aos povos afetados",
+          "term": "Convenção 169 da OIT"
+        },
+        {
+          "meaning": "ensino obrigatório de história e cultura indígena",
+          "term": "Lei 11.645/2008"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A demarcação reconhece um direito originário preexistente.",
+          "isTrue": true,
+          "text": "Demarcar uma terra indígena é reconhecer um direito anterior ao Estado."
+        },
+        {
+          "explanation": "São bens da União, inalienáveis, de posse permanente e usufruto exclusivo.",
+          "isTrue": false,
+          "text": "As terras indígenas podem ser vendidas livremente pelos povos a fazendeiros."
+        },
+        {
+          "explanation": "O STF rejeitou a tese; o Congresso aprovou a Lei 14.701 no mesmo ano.",
+          "isTrue": true,
+          "text": "Em 2023, o STF rejeitou o marco temporal e o Congresso aprovou lei sobre o tema."
+        },
+        {
+          "explanation": "Autores e universitários indígenas expressam, e não perdem, sua identidade.",
+          "isTrue": false,
+          "text": "Indígenas que publicam livros e estudam em universidade deixam de ser indígenas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

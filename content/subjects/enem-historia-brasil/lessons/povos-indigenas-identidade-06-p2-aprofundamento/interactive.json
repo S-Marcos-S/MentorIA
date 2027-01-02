@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O indianismo exaltava um passado idealizado enquanto indígenas reais perdiam terras.",
+      "id": "int-1",
+      "options": [
+        "Defendia os direitos dos indígenas do presente",
+        "Era um movimento criado pelos próprios povos indígenas",
+        "Exaltava um índio idealizado do passado, enquanto terras reais eram tomadas",
+        "Proibia romances sobre o período colonial"
+      ],
+      "prompt": "O que caracterizou o indianismo do século XIX?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reunião forçada de indígenas para impor religião e costumes cristãos",
+          "term": "Catequese em aldeamentos"
+        },
+        {
+          "meaning": "língua baseada no tupi antigo, proibida em 1757",
+          "term": "Língua geral"
+        },
+        {
+          "meaning": "capacidade indígena de resistir, negociar e fazer alianças",
+          "term": "Agência"
+        },
+        {
+          "meaning": "lei de 1850 que facilitou a tomada de terras indígenas",
+          "term": "Lei de Terras"
+        },
+        {
+          "meaning": "reafirmação pública de identidades antes reprimidas",
+          "term": "Retomada étnica"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Houve guerras, fugas, alianças e negociações desde o início da colonização.",
+          "isTrue": true,
+          "text": "Os povos indígenas resistiram à colonização de muitas formas."
+        },
+        {
+          "explanation": "A integração pressupunha que o indígena deixasse de ser indígena.",
+          "isTrue": false,
+          "text": "As políticas de integração do século XX queriam preservar para sempre a identidade indígena."
+        },
+        {
+          "explanation": "O Estatuto de 1973 classificava indígenas por graus de integração, sob tutela.",
+          "isTrue": true,
+          "text": "O Estatuto do Índio de 1973 mantinha a lógica da tutela do Estado."
+        },
+        {
+          "explanation": "A etnogênese recupera memórias e pertencimentos reprimidos pelo apagamento.",
+          "isTrue": false,
+          "text": "Povos que retomaram sua identidade a inventaram do nada."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

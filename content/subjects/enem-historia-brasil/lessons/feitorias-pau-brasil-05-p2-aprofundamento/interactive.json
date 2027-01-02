@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A França não reconhecia a partilha de Tordesilhas e comerciava pau-brasil sem pagar tributos a Portugal.",
+      "id": "int-1",
+      "options": [
+        "Porque Portugal autorizava o comércio francês",
+        "Porque os franceses pagavam impostos mais altos",
+        "Porque a França contestava o monopólio português e negociava direto com as aldeias",
+        "Porque não havia pau-brasil na costa brasileira"
+      ],
+      "prompt": "Por que navios franceses compravam pau-brasil na costa brasileira?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "parentesco criado por casamento que mobilizava trabalho indígena",
+          "term": "cunhadismo"
+        },
+        {
+          "meaning": "expedições de reconhecimento da costa e das riquezas",
+          "term": "exploradoras"
+        },
+        {
+          "meaning": "expedições militares de patrulha contra contrabandistas",
+          "term": "guarda-costas"
+        },
+        {
+          "meaning": "nome indígena dado aos portugueses",
+          "term": "peró"
+        },
+        {
+          "meaning": "nome indígena dado aos franceses",
+          "term": "mair"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Nas primeiras décadas, os franceses vinham sobretudo comerciar pau-brasil.",
+          "isTrue": false,
+          "text": "Desde 1500, os franceses tentavam fundar colônias agrícolas no Brasil."
+        },
+        {
+          "explanation": "Ferramentas de ferro, prestígio e alianças motivavam a participação indígena.",
+          "isTrue": true,
+          "text": "Indígenas tinham interesses próprios ao participar do escambo."
+        },
+        {
+          "explanation": "A costa imensa e as feitorias fracas impediam fiscalização completa.",
+          "isTrue": true,
+          "text": "As expedições guarda-costas não eliminaram o contrabando francês."
+        },
+        {
+          "explanation": "Ele foi enviado em 1530 e fundou São Vicente em 1532.",
+          "isTrue": false,
+          "text": "Martim Afonso de Sousa comandou a primeira expedição exploradora, em 1501."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

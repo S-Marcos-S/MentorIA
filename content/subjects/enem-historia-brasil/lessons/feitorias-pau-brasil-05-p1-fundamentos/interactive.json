@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O valor principal do pau-brasil estava no corante vermelho extraído da madeira, usado para tingir tecidos na Europa.",
+      "id": "int-1",
+      "options": [
+        "Na madeira para construir navios de guerra",
+        "No corante vermelho para tingir tecidos",
+        "Nas frutas comestíveis da árvore",
+        "Na resina usada como combustível"
+      ],
+      "prompt": "Qual era o principal valor do pau-brasil para os europeus?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "posto comercial fortificado no litoral",
+          "term": "feitoria"
+        },
+        {
+          "meaning": "troca direta de trabalho e madeira por mercadorias",
+          "term": "escambo"
+        },
+        {
+          "meaning": "direito exclusivo da Coroa de explorar a madeira",
+          "term": "monopólio"
+        },
+        {
+          "meaning": "contrato que passava a exploração a particulares",
+          "term": "arrendamento"
+        },
+        {
+          "meaning": "nome tupi do pau-brasil, ligado à cor vermelha",
+          "term": "ibirapitanga"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Nas três primeiras décadas predominou a extração do pau-brasil com ocupação mínima.",
+          "isTrue": false,
+          "text": "Portugal fundou vilas e plantações no Brasil logo a partir de 1500."
+        },
+        {
+          "explanation": "Eles localizavam, cortavam e transportavam as toras até a costa.",
+          "isTrue": true,
+          "text": "O corte e o transporte do pau-brasil eram feitos por indígenas."
+        },
+        {
+          "explanation": "A Coroa arrendava a exploração a particulares, como Fernão de Loronha.",
+          "isTrue": true,
+          "text": "Apesar do monopólio, a exploração prática do pau-brasil ficava com particulares."
+        },
+        {
+          "explanation": "Feitoria era um posto comercial costeiro, com poucos moradores.",
+          "isTrue": false,
+          "text": "A feitoria era uma cidade com população portuguesa numerosa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

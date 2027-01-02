@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 3,
+      "explanation": "O termo marca a ausência de povoamento sistemático, mas já havia monopólio, violência, escravização e epidemias.",
+      "id": "int-1",
+      "options": [
+        "Porque não houve nenhum contato com europeus",
+        "Porque os indígenas governavam as feitorias",
+        "Porque Portugal já tinha cidades em todo o litoral",
+        "Porque o impacto europeu existia antes da colonização formal"
+      ],
+      "prompt": "Por que o termo período pré-colonial deve ser usado com cautela?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "capacidade indígena de negociar e agir por interesses próprios",
+          "term": "agência indígena"
+        },
+        {
+          "meaning": "substância do cerne que gera o pigmento vermelho",
+          "term": "brasilina"
+        },
+        {
+          "meaning": "nome científico atual do pau-brasil",
+          "term": "Paubrasilia echinata"
+        },
+        {
+          "meaning": "ano da extinção do monopólio sobre a madeira",
+          "term": "1859"
+        },
+        {
+          "meaning": "ano em que o pau-brasil virou árvore nacional",
+          "term": "1978"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A extração continuou e o monopólio durou até 1859.",
+          "isTrue": false,
+          "text": "A exploração do pau-brasil terminou definitivamente em 1530."
+        },
+        {
+          "explanation": "Ela está ameaçada e protegida por lei, com populações remanescentes.",
+          "isTrue": false,
+          "text": "O pau-brasil é uma espécie extinta."
+        },
+        {
+          "explanation": "São representações europeias, com seleção, intenção e preconceitos.",
+          "isTrue": true,
+          "text": "Gravuras do século XVI sobre o corte da madeira devem ser lidas criticamente."
+        },
+        {
+          "explanation": "A madeira é a preferida para arcos de violino e instrumentos de corda.",
+          "isTrue": true,
+          "text": "O uso em arcos de instrumentos mantém pressão comercial sobre a espécie."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

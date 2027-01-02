@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "São centenas de povos diferentes, com línguas, histórias e modos de vida próprios.",
+      "id": "int-1",
+      "options": [
+        "Todos falam a mesma língua e têm a mesma cultura",
+        "Existem centenas de povos, com línguas e culturas próprias",
+        "Os povos indígenas desapareceram após a colonização",
+        "Identidade indígena é definida pela aparência física"
+      ],
+      "prompt": "Qual afirmação descreve melhor os povos indígenas do Brasil?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "povos originários do território, anteriores a 1500",
+          "term": "Povos indígenas"
+        },
+        {
+          "meaning": "termo genérico nascido do engano europeu sobre as Índias",
+          "term": "Índio"
+        },
+        {
+          "meaning": "um dos maiores troncos linguísticos, do litoral e da Amazônia",
+          "term": "Tupi"
+        },
+        {
+          "meaning": "tronco linguístico predominante no Brasil central e meridional",
+          "term": "Macro-Jê"
+        },
+        {
+          "meaning": "contou 391 etnias e 295 línguas indígenas",
+          "term": "Censo de 2022"
+        }
+      ],
+      "prompt": "Combine cada termo com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O Censo de 2022 identificou 391 etnias, povos ou grupos indígenas.",
+          "isTrue": true,
+          "text": "Existem centenas de povos indígenas diferentes no Brasil atual."
+        },
+        {
+          "explanation": "Identidade é pertencimento a um povo; tecnologia e vida urbana não a apagam.",
+          "isTrue": false,
+          "text": "Indígena que mora na cidade e usa celular deixa de ser indígena."
+        },
+        {
+          "explanation": "Mandioca, abacaxi, pipoca e nomes de lugares vêm de línguas indígenas.",
+          "isTrue": true,
+          "text": "O português brasileiro incorporou muitas palavras de origem indígena."
+        },
+        {
+          "explanation": "A língua é um elemento entre outros; há povos que a perderam por imposição e seguem indígenas.",
+          "isTrue": false,
+          "text": "Só é indígena quem fala fluentemente a língua ancestral do seu povo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

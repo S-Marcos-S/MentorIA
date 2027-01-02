@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A epiglote é a lâmina cartilaginosa que se fecha sobre a abertura da laringe durante a deglutição, desviando o alimento para o esôfago. A faringe é o canal comum por onde passam ar e alimento, a traqueia conduz o ar aos pulmões e a pleura visceral reveste o pulmão.",
+      "id": "int-1",
+      "options": [
+        "a faringe, canal comum aos sistemas respiratório e digestório.",
+        "a traqueia, tubo anelado que conduz o ar até os pulmões.",
+        "a epiglote, que protege a entrada da laringe.",
+        "a pleura visceral, fixa na superfície do pulmão."
+      ],
+      "prompt": "Durante a deglutição, uma lâmina cartilaginosa se fecha sobre a entrada da laringe, desviando o alimento para o esôfago e evitando o engasgo. Essa estrutura é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "troca gasosa nos alvéolos, por difusão, entre ar e sangue",
+          "term": "Hematose pulmonar"
+        },
+        {
+          "meaning": "nervo que controla o diafragma",
+          "term": "Nervo frênico"
+        },
+        {
+          "meaning": "região que controla o ritmo da respiração",
+          "term": "Bulbo"
+        },
+        {
+          "meaning": "folha da pleura fixa na caixa torácica",
+          "term": "Pleura parietal"
+        },
+        {
+          "meaning": "ramificações finais dos brônquios dentro do pulmão",
+          "term": "Bronquíolos terminais"
+        }
+      ],
+      "prompt": "Combine cada termo com o seu significado ou função.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Eliminar CO2 em excesso reduz a formação de ácido carbônico e de H+, de modo que o pH sanguíneo aumenta, e não diminui.",
+          "isTrue": false,
+          "text": "Na hiperventilação, a eliminação excessiva de CO2 faz o pH sanguíneo diminuir."
+        },
+        {
+          "explanation": "Inspiração e expiração são processos passivos do pulmão; quem se contrai e relaxa são o diafragma e os músculos intercostais, e a coesão das pleuras faz o pulmão acompanhar a caixa torácica.",
+          "isTrue": false,
+          "text": "A inspiração é um processo ativo do próprio pulmão, que se contrai para puxar o ar."
+        },
+        {
+          "explanation": "São três lobos à direita e dois à esquerda, acomodando o coração, que ocupa parte do lado esquerdo do tórax.",
+          "isTrue": true,
+          "text": "O pulmão direito apresenta três lobos e o pulmão esquerdo, dois lobos."
+        },
+        {
+          "explanation": "O ar expirado é pobre em oxigênio e rico em dióxido de carbono, mas ainda contém oxigênio: o corpo aproveita apenas parte do que entra a cada inspiração.",
+          "isTrue": false,
+          "text": "O ar expirado não contém oxigênio, pois todo o oxigênio inspirado é aproveitado."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

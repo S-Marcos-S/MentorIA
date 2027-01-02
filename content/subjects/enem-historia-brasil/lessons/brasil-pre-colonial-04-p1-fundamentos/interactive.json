@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que Portugal não colonizou o Brasil logo depois de 1500?",
+      "options": [
+        "Porque o lucro maior estava no comércio com a Índia e povoar custaria caro",
+        "Porque o Tratado de Tordesilhas proibia povoar a América",
+        "Porque os franceses já ocupavam todo o litoral em 1500",
+        "Porque não havia madeira de valor na costa"
+      ],
+      "answerIndex": 0,
+      "explanation": "A Coroa preferiu explorar o pau-brasil com poucos homens, mantendo o foco no comércio oriental de especiarias."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua característica.",
+      "pairs": [
+        {
+          "term": "Pau-brasil",
+          "meaning": "madeira da Mata Atlântica usada para corante vermelho na Europa"
+        },
+        {
+          "term": "Escambo",
+          "meaning": "troca de toras e trabalho indígena por objetos europeus, sem salário"
+        },
+        {
+          "term": "Feitoria",
+          "meaning": "entreposto fortificado no litoral para guardar a madeira"
+        },
+        {
+          "term": "Estanco",
+          "meaning": "monopólio da Coroa sobre a comercialização do pau-brasil"
+        },
+        {
+          "term": "Fernão de Loronha",
+          "meaning": "comerciante que arrendou a exploração da madeira em 1502"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Entre 1500 e 1530 já havia engenhos de açúcar e vilas portuguesas no Brasil.",
+          "isTrue": false,
+          "explanation": "Vilas e engenhos pertencem à fase posterior à expedição de 1530."
+        },
+        {
+          "text": "A feitoria era um entreposto comercial, e não uma vila de povoamento.",
+          "isTrue": true,
+          "explanation": "Tinha armazém e poucos homens, sem câmara nem lavoura organizada."
+        },
+        {
+          "text": "No escambo, os indígenas recebiam salário em dinheiro pelo trabalho.",
+          "isTrue": false,
+          "explanation": "Recebiam objetos como machados, facas e tecidos, sem uso de dinheiro."
+        },
+        {
+          "text": "A concorrência francesa ajudou a levar Portugal a colonizar a partir de 1530.",
+          "isTrue": true,
+          "explanation": "Somada à queda dos lucros do Oriente, a ameaça francesa pesou na decisão de ocupar."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

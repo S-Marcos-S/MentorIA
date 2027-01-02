@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Qual era a função dos línguas no sistema de exploração pré-colonial?",
+      "options": [
+        "Comandar as expedições guarda-costas contra os franceses",
+        "Traduzir e intermediar as negociações do escambo com as aldeias",
+        "Administrar as capitanias hereditárias em nome do rei",
+        "Ensinar latim nos colégios jesuíticos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Os línguas aprendiam as línguas indígenas e viabilizavam a comunicação nas trocas."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua característica.",
+      "pairs": [
+        {
+          "term": "Expedição exploradora",
+          "meaning": "viagem de reconhecimento para mapear e nomear o litoral"
+        },
+        {
+          "term": "Expedição guarda-costas",
+          "meaning": "patrulha defensiva contra navios estrangeiros e contrabando"
+        },
+        {
+          "term": "Cunhadismo",
+          "meaning": "aliança de parentesco que mobilizava trabalho para o escambo"
+        },
+        {
+          "term": "Cristóvão Jacques",
+          "meaning": "comandante das campanhas guarda-costas a partir de 1516"
+        },
+        {
+          "term": "São Vicente",
+          "meaning": "primeira vila portuguesa na América, fundada em 1532"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "Os indígenas participavam do escambo sem nenhum interesse próprio.",
+          "isTrue": false,
+          "explanation": "Buscavam ferramentas de ferro úteis para roças e guerras contra rivais."
+        },
+        {
+          "text": "A feitoria e a vila tinham a mesma função no período pré-colonial.",
+          "isTrue": false,
+          "explanation": "A feitoria era entreposto comercial; a vila, como São Vicente, tinha moradores e lavoura."
+        },
+        {
+          "text": "A colonização de 1530 teve um único motivo: a busca de ouro.",
+          "isTrue": false,
+          "explanation": "Pesaram também a queda dos lucros do Oriente e a ameaça francesa."
+        },
+        {
+          "text": "Cristóvão Jacques está ligado às expedições guarda-costas.",
+          "isTrue": true,
+          "explanation": "Suas campanhas a partir de 1516 vigiavam a costa contra estrangeiros."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

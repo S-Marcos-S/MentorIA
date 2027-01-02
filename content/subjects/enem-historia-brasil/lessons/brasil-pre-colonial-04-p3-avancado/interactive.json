@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "id": "int-1",
+      "type": "quick_question",
+      "prompt": "Por que historiadores questionam o termo período pré-colonial?",
+      "options": [
+        "Porque não houve nenhum contato europeu antes de 1530",
+        "Porque ele organiza a história pelo olhar português, como se nada existisse antes da colônia",
+        "Porque as capitanias foram criadas em 1500",
+        "Porque o pau-brasil só foi explorado depois de 1549"
+      ],
+      "answerIndex": 1,
+      "explanation": "O território era habitado por muitos povos, com história própria anterior a 1500."
+    },
+    {
+      "id": "int-2",
+      "type": "match_terms",
+      "prompt": "Combine cada termo com sua característica.",
+      "pairs": [
+        {
+          "term": "Carta de Doação",
+          "meaning": "conferia a posse e a transmissão hereditária da capitania"
+        },
+        {
+          "term": "Foral",
+          "meaning": "definia direitos e tributos do donatário"
+        },
+        {
+          "term": "Donatário",
+          "meaning": "particular que colonizava a capitania à própria custa"
+        },
+        {
+          "term": "Governo-Geral",
+          "meaning": "centralização administrativa criada em 1549, acima das capitanias"
+        },
+        {
+          "term": "Ibirapitanga",
+          "meaning": "nome tupi da madeira avermelhada do pau-brasil"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "type": "true_false",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "text": "As capitanias hereditárias pertencem ao período pré-colonial.",
+          "isTrue": false,
+          "explanation": "Elas são instrumento da colonização efetiva, a partir de 1534."
+        },
+        {
+          "text": "O Governo-Geral aboliu as capitanias imediatamente em 1549.",
+          "isTrue": false,
+          "explanation": "Foi criado acima delas, para coordenar e centralizar a administração."
+        },
+        {
+          "text": "Com a colonização, o pau-brasil deixou de ser explorado de imediato.",
+          "isTrue": false,
+          "explanation": "A madeira seguiu como monopólio da Coroa por séculos; as fases se sobrepõem."
+        },
+        {
+          "text": "A carta de Caminha foi escrita para o rei, com juízos de valor europeus.",
+          "isTrue": true,
+          "explanation": "É um documento oficial português, não um retrato neutro dos indígenas."
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}
