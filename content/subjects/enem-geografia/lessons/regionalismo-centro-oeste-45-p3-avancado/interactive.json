@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Soja, milho e carnes lideram a produção regional voltada em grande parte à exportação.",
+      "id": "int-1",
+      "options": [
+        "soja, milho e carnes",
+        "café, cacau e borracha",
+        "trigo, uva e maçã",
+        "cana, laranja e café apenas"
+      ],
+      "prompt": "Quais produtos lideram o agronegócio do Centro-Oeste?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "produto básico vendido no mercado mundial",
+          "term": "Commodity"
+        },
+        {
+          "meaning": "avanço da agropecuária sobre vegetação nativa",
+          "term": "Fronteira agrícola"
+        },
+        {
+          "meaning": "indústria que processa produtos do campo",
+          "term": "Agroindústria"
+        },
+        {
+          "meaning": "correção da acidez do solo com calcário",
+          "term": "Calagem"
+        },
+        {
+          "meaning": "distrito com maior renda por habitante do país",
+          "term": "Distrito Federal"
+        }
+      ],
+      "prompt": "Combine cada termo com sua definição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Grande parte da soja e das carnes é exportada, sobretudo para a Ásia.",
+          "isTrue": true,
+          "text": "O agronegócio regional é fortemente voltado à exportação."
+        },
+        {
+          "explanation": "O DF concentra serviços e administração pública, com o maior PIB per capita.",
+          "isTrue": false,
+          "text": "A economia do Distrito Federal é baseada na agricultura."
+        },
+        {
+          "explanation": "A expansão sobre o Cerrado gera desmatamento, queimadas e pressão sobre águas.",
+          "isTrue": true,
+          "text": "O avanço agrícola pressiona o Cerrado e seus recursos hídricos."
+        },
+        {
+          "explanation": "Frigoríficos, esmagadoras de soja e celulose processam a produção regional.",
+          "isTrue": true,
+          "text": "A agroindústria transforma parte da produção dentro da região."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

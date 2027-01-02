@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Cerca de 78,5% dos moradores do Norte viviam em áreas urbanas em 2022, concentrados nas capitais.",
+      "id": "int-1",
+      "options": [
+        "quase toda a população vive espalhada pela floresta",
+        "a maioria vive em pequenas aldeias ribeirinhas",
+        "mais de três quartos vivem em áreas urbanas, sobretudo nas capitais",
+        "a população se distribui de modo uniforme pelo território"
+      ],
+      "prompt": "Apesar da densidade média baixa, a população do Norte é, em sua maior parte:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reconhecimento oficial das terras tradicionais indígenas",
+          "term": "Demarcação"
+        },
+        {
+          "meaning": "vida organizada pelo ritmo das cheias e vazantes",
+          "term": "Ribeirinhos"
+        },
+        {
+          "meaning": "territórios de descendentes de africanos que resistiram à escravidão",
+          "term": "Quilombolas"
+        },
+        {
+          "meaning": "renda da coleta com a floresta em pé",
+          "term": "Extrativistas"
+        },
+        {
+          "meaning": "direito anterior à própria Constituição, reconhecido por ela",
+          "term": "Direito originário"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Manaus é o município com maior população indígena do Brasil; vida indígena também é urbana.",
+          "isTrue": false,
+          "text": "Indígenas vivem apenas em aldeias isoladas na floresta."
+        },
+        {
+          "explanation": "O Norte reúne cerca de 753 mil indígenas, perto de 44% do total nacional.",
+          "isTrue": true,
+          "text": "O Norte concentra a maior população indígena do país."
+        },
+        {
+          "explanation": "A média mistura capitais densas com interior rarefeito; a distribuição é muito desigual.",
+          "isTrue": false,
+          "text": "A densidade média de 4,5 hab/km² significa gente espalhada de modo uniforme."
+        },
+        {
+          "explanation": "Demarcadas e vigiadas por seus povos, essas terras funcionam como barreiras ao desmatamento.",
+          "isTrue": true,
+          "text": "Terras indígenas demarcadas tendem a manter a floresta em pé."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

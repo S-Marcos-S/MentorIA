@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Ventos alísios fortes e constantes, sobretudo no segundo semestre, quando os reservatórios do Sudeste estão baixos.",
+      "id": "int-1",
+      "options": [
+        "ventos alísios fortes e constantes, complementares às hidrelétricas",
+        "chuvas abundantes que movem as turbinas",
+        "proximidade das grandes hidrelétricas amazônicas",
+        "ausência de qualquer outro uso da terra"
+      ],
+      "prompt": "O Nordeste concentra mais de 90% da capacidade eólica do Brasil principalmente por causa de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "polo petroquímico baiano",
+          "term": "Camaçari"
+        },
+        {
+          "meaning": "complexo portuário e industrial pernambucano",
+          "term": "Suape"
+        },
+        {
+          "meaning": "fruticultura irrigada exportadora de uvas e mangas",
+          "term": "Petrolina-Juazeiro"
+        },
+        {
+          "meaning": "fronteira da soja no cerrado de MA, PI e BA",
+          "term": "MATOPIBA"
+        },
+        {
+          "meaning": "agência de desenvolvimento regional criada em 1959",
+          "term": "Sudene"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A participação no PIB, em torno de 14%, é bem menor que os cerca de 27% da população.",
+          "isTrue": false,
+          "text": "O Nordeste participa do PIB nacional na mesma proporção de sua população."
+        },
+        {
+          "explanation": "Ela depende de irrigação com água do São Francisco em clima seco e ensolarado.",
+          "isTrue": true,
+          "text": "A fruticultura de Petrolina e Juazeiro depende de irrigação, não de chuva abundante."
+        },
+        {
+          "explanation": "A soja ocupa o cerrado do oeste baiano e do MATOPIBA, não o núcleo semiárido.",
+          "isTrue": false,
+          "text": "A soja nordestina é cultivada principalmente no sertão semiárido."
+        },
+        {
+          "explanation": "Enclaves modernos convivem com pobreza extensa: é a modernização concentrada.",
+          "isTrue": true,
+          "text": "Crescimento de enclaves não elimina automaticamente a pobreza regional."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

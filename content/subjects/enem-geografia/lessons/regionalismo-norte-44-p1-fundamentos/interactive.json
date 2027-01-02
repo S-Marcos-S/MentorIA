@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A Amazônia Legal é recorte de planejamento: estados do Norte mais Mato Grosso e parte ocidental do Maranhão.",
+      "id": "int-1",
+      "options": [
+        "apenas os sete estados do Norte",
+        "os estados do Norte, Mato Grosso e parte do Maranhão",
+        "somente a área coberta pela floresta densa",
+        "os estados banhados pelo rio Amazonas"
+      ],
+      "prompt": "A Amazônia Legal, recorte de planejamento criado por lei, inclui:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sedimentos andinos e várzeas férteis",
+          "term": "Águas brancas"
+        },
+        {
+          "meaning": "água escura, ácida e pobre em nutrientes",
+          "term": "Águas pretas"
+        },
+        {
+          "meaning": "rios transparentes dos planaltos centrais",
+          "term": "Águas claras"
+        },
+        {
+          "meaning": "mata que nunca inunda",
+          "term": "Terra firme"
+        },
+        {
+          "meaning": "mata de trechos sempre alagados",
+          "term": "Igapó"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O clima equatorial é quente o ano todo, com pequena variação térmica entre os meses.",
+          "isTrue": false,
+          "text": "O clima equatorial tem inverno frio bem marcado."
+        },
+        {
+          "explanation": "Os nutrientes estão na vegetação e são reciclados rápido; o solo sob a mata é em geral pobre.",
+          "isTrue": true,
+          "text": "Sob a floresta densa, o solo é em geral pobre e a riqueza está na biomassa."
+        },
+        {
+          "explanation": "São fluxos de vapor de água na atmosfera, sustentados pela evapotranspiração da floresta.",
+          "isTrue": false,
+          "text": "Rios voadores são rios líquidos que correm sobre as copas das árvores."
+        },
+        {
+          "explanation": "O vapor segue para oeste, encontra os Andes e é desviado para o sul, alimentando chuvas distantes.",
+          "isTrue": true,
+          "text": "A umidade amazônica ajuda a formar chuvas no Centro-Oeste, no Sudeste e no Sul."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

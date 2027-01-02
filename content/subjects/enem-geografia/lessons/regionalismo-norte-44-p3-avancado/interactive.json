@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Os incentivos compensam distância e custos de transporte para atrair indústria a Manaus.",
+      "id": "int-1",
+      "options": [
+        "compensar a distância dos centros consumidores e atrair indústria para Manaus",
+        "eliminar qualquer imposto em toda a Região Norte",
+        "proibir a entrada de produtos de outras regiões",
+        "transformar Manaus em capital federal do país"
+      ],
+      "prompt": "Os incentivos fiscais da Zona Franca de Manaus foram criados para:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "faixa de derrubada nas bordas sul e leste da floresta",
+          "term": "Arco do desmatamento"
+        },
+        {
+          "meaning": "clareiras ao longo de rodovias e vicinais",
+          "term": "Espinha de peixe"
+        },
+        {
+          "meaning": "apropriação ilegal de terras públicas",
+          "term": "Grilagem"
+        },
+        {
+          "meaning": "sistema do INPE que mede a taxa anual de corte raso",
+          "term": "Prodes"
+        },
+        {
+          "meaning": "renda gerada com a biodiversidade e a floresta em pé",
+          "term": "Bioeconomia"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Pecuária extensiva, grilagem, madeira e especulação são os motores principais.",
+          "isTrue": false,
+          "text": "O desmatamento amazônico é obra apenas de pequenos agricultores pobres."
+        },
+        {
+          "explanation": "Há incentivos condicionados a produzir em Manaus, com regras e fiscalização da Suframa.",
+          "isTrue": false,
+          "text": "Na Zona Franca não existe nenhuma regra nem imposto para as empresas."
+        },
+        {
+          "explanation": "O padrão indica estradas como vetor de acesso à floresta.",
+          "isTrue": true,
+          "text": "Clareiras em espinha de peixe revelam desmatamento guiado por rodovias."
+        },
+        {
+          "explanation": "Açaí, cacau e castanha geram renda mantendo a floresta e seus serviços.",
+          "isTrue": true,
+          "text": "Extrativismo tradicional colhe sem derrubar a floresta."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

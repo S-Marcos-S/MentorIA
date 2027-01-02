@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O Centro-Oeste é a única região sem litoral, formada por Goiás, Mato Grosso, Mato Grosso do Sul e Distrito Federal.",
+      "id": "int-1",
+      "options": [
+        "Norte, por causa da Amazônia",
+        "Centro-Oeste, formada por GO, MT, MS e DF",
+        "Sul, por ser a menor região",
+        "Nordeste, por causa do semiárido"
+      ],
+      "prompt": "Qual é a única região brasileira não banhada pelo mar, e quais unidades a formam?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "savana de árvores retorcidas e raízes profundas",
+          "term": "Cerrado"
+        },
+        {
+          "meaning": "planície alagável de cheia e vazante",
+          "term": "Pantanal"
+        },
+        {
+          "meaning": "superfície elevada que separa bacias",
+          "term": "Planalto Central"
+        },
+        {
+          "meaning": "chuvas de verão e inverno seco",
+          "term": "Clima tropical semiúmido"
+        },
+        {
+          "meaning": "solo ácido corrigido com calcário",
+          "term": "Calagem"
+        }
+      ],
+      "prompt": "Combine cada termo com sua definição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A região faz fronteira com todas as outras, mas não tem costa.",
+          "isTrue": true,
+          "text": "O Centro-Oeste não possui litoral."
+        },
+        {
+          "explanation": "O Cerrado predomina; o Pantanal ocupa parte de MT e MS.",
+          "isTrue": false,
+          "text": "O Pantanal cobre a maior parte do Centro-Oeste."
+        },
+        {
+          "explanation": "As chuvas se concentram no verão e o inverno é seco.",
+          "isTrue": true,
+          "text": "No clima tropical semiúmido, o inverno é a estação seca."
+        },
+        {
+          "explanation": "O Planalto Central separa bacias que correm para direções distintas.",
+          "isTrue": true,
+          "text": "O Planalto Central funciona como divisor de águas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

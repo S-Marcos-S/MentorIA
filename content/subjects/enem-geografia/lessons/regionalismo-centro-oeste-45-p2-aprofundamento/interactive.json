@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Brasília foi inaugurada em 21 de abril de 1960, no governo de Juscelino Kubitschek.",
+      "id": "int-1",
+      "options": [
+        "1933, junto com Goiânia",
+        "1946, logo após a Constituição",
+        "1960, no governo de Juscelino Kubitschek",
+        "1977, com a criação de Mato Grosso do Sul"
+      ],
+      "prompt": "Em que ano Brasília foi inaugurada como capital do Brasil?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "trabalhadores migrantes que construíram Brasília",
+          "term": "Candangos"
+        },
+        {
+          "meaning": "política de Vargas para povoar o interior",
+          "term": "Marcha para o Oeste"
+        },
+        {
+          "meaning": "desenho urbanístico de Lúcio Costa",
+          "term": "Plano Piloto"
+        },
+        {
+          "meaning": "cidades goianas ao redor do Distrito Federal",
+          "term": "Entorno do DF"
+        },
+        {
+          "meaning": "avanço da agropecuária sobre novas áreas",
+          "term": "Frente agrícola"
+        }
+      ],
+      "prompt": "Combine cada termo com sua definição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A população se concentra nas capitais e no entorno de Brasília.",
+          "isTrue": false,
+          "text": "A população do Centro-Oeste se distribui de forma uniforme pelo território."
+        },
+        {
+          "explanation": "A Marcha para o Oeste, de Vargas, incentivou a ocupação do interior.",
+          "isTrue": true,
+          "text": "A interiorização foi incentivada pelo Estado desde os anos 1930."
+        },
+        {
+          "explanation": "Mato Grosso do Sul foi desmembrado de Mato Grosso no fim dos anos 1970.",
+          "isTrue": true,
+          "text": "Mato Grosso e Mato Grosso do Sul já formaram um único estado."
+        },
+        {
+          "explanation": "A região é majoritariamente urbana, como o restante do país.",
+          "isTrue": true,
+          "text": "A maior parte dos moradores do Centro-Oeste vive em cidades."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O Sertão é a maior sub-região, de clima semiárido, caatinga e rios intermitentes.",
+      "id": "int-1",
+      "options": [
+        "Zona da Mata",
+        "Sertão",
+        "Meio-Norte",
+        "Agreste"
+      ],
+      "prompt": "A sub-região nordestina mais extensa, de clima semiárido e vegetação de caatinga, é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "litoral úmido da cana e das capitais",
+          "term": "Zona da Mata"
+        },
+        {
+          "meaning": "transição de policultura na Borborema",
+          "term": "Agreste"
+        },
+        {
+          "meaning": "semiárido da caatinga e dos rios intermitentes",
+          "term": "Sertão"
+        },
+        {
+          "meaning": "transição para a Amazônia, Mata dos Cocais",
+          "term": "Meio-Norte"
+        },
+        {
+          "meaning": "rio perene que atravessa o semiárido",
+          "term": "São Francisco"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A Zona da Mata é úmida e o Meio-Norte é de transição; o semiárido concentra-se no Sertão e em parte do Agreste.",
+          "isTrue": false,
+          "text": "Todo o Nordeste tem clima semiárido."
+        },
+        {
+          "explanation": "Ele nasce em área úmida de Minas Gerais e mantém água o ano inteiro ao cruzar o sertão.",
+          "isTrue": true,
+          "text": "O rio São Francisco é perene mesmo atravessando o semiárido."
+        },
+        {
+          "explanation": "O Agreste é transição, mais úmido, de policultura em pequenas e médias propriedades.",
+          "isTrue": false,
+          "text": "O Agreste é o núcleo mais seco do Nordeste."
+        },
+        {
+          "explanation": "A Borborema retém a umidade dos ventos oceânicos no litoral e deixa o interior mais seco.",
+          "isTrue": true,
+          "text": "A sombra de chuva da Borborema ajuda a explicar a seca do sertão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Cerca de três quartos vivem em cidades; é a menor taxa regional, mas a região já é majoritariamente urbana.",
+      "id": "int-1",
+      "options": [
+        "majoritariamente rural, com menos de 40% em cidades",
+        "totalmente urbanizada, sem população rural",
+        "majoritariamente urbana, com cerca de três quartos em cidades",
+        "igualmente dividida entre campo e cidade"
+      ],
+      "prompt": "Sobre a urbanização do Nordeste, é correto afirmar que a região é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "seca, terra concentrada e falta de emprego na origem",
+          "term": "Fatores de repulsão"
+        },
+        {
+          "meaning": "emprego industrial no Sudeste",
+          "term": "Fatores de atração"
+        },
+        {
+          "meaning": "nordestinos que voltam aos estados de origem",
+          "term": "Migração de retorno"
+        },
+        {
+          "meaning": "nordestinos levados à Amazônia no ciclo da borracha",
+          "term": "Soldados da borracha"
+        },
+        {
+          "meaning": "polos do interior que retêm população",
+          "term": "Cidades médias"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O fluxo diminuiu e o retorno cresceu, mas o saldo regional continua negativo.",
+          "isTrue": false,
+          "text": "A migração nordestina acabou e o saldo se inverteu por completo."
+        },
+        {
+          "explanation": "Seca e concentração de terra empurravam; a industrialização do Sudeste atraía.",
+          "isTrue": true,
+          "text": "A migração se explica por repulsão e atração combinadas."
+        },
+        {
+          "explanation": "Ele tem a menor taxa de urbanização, mas cerca de três quartos dos habitantes vivem em cidades.",
+          "isTrue": false,
+          "text": "O Nordeste é majoritariamente rural."
+        },
+        {
+          "explanation": "Fecundidade abaixo da reposição e maior esperança de vida envelhecem a população.",
+          "isTrue": true,
+          "text": "A população nordestina está envelhecendo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
