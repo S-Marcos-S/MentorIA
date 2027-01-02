@@ -1,48 +1,45 @@
-# Aula em Voz — Estrutura Terrestre — Atmosfera
-
-- Matéria: Geografia
-- Tema: Estrutura Terrestre — Atmosfera
-- Formato: Aula em voz narrada (voz única)
-- Duração estimada: 6 minutos
+# 18.1 - Atmosfera - Fundamentos
 
 ## Roteiro / transcrição
 
-Você respira na camada mais agitada da atmosfera, onde nascem nuvens e tempestades. Acima, ozônio filtra ultravioleta, meteoros queimam e auroras acendem o céu polar. Hoje a gente sobe esse prédio andar por andar.
+Ao subir uma serra, o ar fica mais frio e respirar exige mais esforço. Num voo comercial, o avião atravessa as nuvens e estabiliza num céu azul-escuro, quase sem turbulência. À noite, um risco luminoso pode cruzar o céu e sumir em segundos. Esses momentos acontecem em andares distintos de um mesmo edifício gasoso. A atmosfera é a camada de gases mantida ao redor da Terra pela gravidade, e sua organização vertical explica o tempo, a proteção contra radiações e o destino de pequenos corpos vindos do espaço.
 
-Primeiro, a composição: o ar seco é cerca de setenta e oito por cento nitrogênio e vinte e um por cento oxigênio. Cartão antigo esquecia o nitrogênio, justamente o gás majoritário. Corrigido.
+No ar seco próximo à superfície, cerca de setenta e oito por cento é nitrogênio e cerca de vinte e um por cento é oxigênio. O restante reúne argônio e gases minoritários, entre eles o gás carbônico, o metano e o ozônio.
 
-A troposfera vai até uns doze quilômetros, concentra quase todo o vapor de água e todos os fenômenos meteorológicos. É a única camada que permite respiração normal, e nela a temperatura cai cerca de seis graus e meio a cada mil metros.
+O nitrogênio é pouco reativo e dilui o oxigênio. O oxigênio sustenta a respiração e a combustão. Já alguns gases minoritários, mesmo em frações pequenas, regulam a temperatura do planeta e filtram radiações importantes.
 
-Não dois graus, como dizia um cartão legado. Seis e meio. Acima fica a tropopausa, de altura variável, maior nos trópicos e menor nos polos.
+Dois componentes variáveis completam o quadro. O vapor de água pode ir de quase zero nos desertos até cerca de quatro por cento no ar quente e úmido dos trópicos, alimentando nuvens e chuvas.
 
-A estratosfera, até uns cinquenta quilômetros, tem pouco vapor, ar que se move na horizontal e a camada de ozônio, que absorve a radiação ultravioleta. Por isso a temperatura volta a subir com a altitude.
+Os aerossóis são partículas em suspensão, como poeira, sal marinho, fuligem e cinzas vulcânicas. Eles servem de núcleos para a formação de gotas e interferem na passagem da luz solar pela atmosfera.
 
-A mesosfera é a mais fria e é onde os meteoros se desintegram, as estrelas cadentes. Quem marca meteoro na estratosfera erra a questão.
+A massa do ar não se distribui por igual na vertical. A gravidade comprime as camadas inferiores, de modo que densidade e pressão diminuem rapidamente conforme a altitude aumenta. Esse contraste entre camadas vizinhas é justamente o que permite reconhecer cada fenômeno pelo lugar em que ele acontece.
 
-A termosfera tem partículas com energia altíssima, mas o ar é tão rarefeito que esse calor não se sente. É lá que acontecem as auroras e orbitam estações espaciais. A exosfera, de hidrogênio e hélio dispersos, é a transição para o espaço.
+Cerca de metade da massa atmosférica está nos primeiros cinco a seis quilômetros. É por isso que montanhas altas têm ar rarefeito e que cabines de avião precisam ser pressurizadas durante o voo.
 
-Agora os problemas. Efeito estufa é natural e essencial: vapor de água, gás carbônico, metano e óxido nitroso absorvem o infravermelho que a Terra emite e mantêm o planeta em torno de quinze graus.
+A divisão em camadas segue um critério preciso: como a temperatura varia quando se sobe. Na troposfera, ela cai com a altitude; na estratosfera, volta a subir; na mesosfera, cai outra vez.
 
-Correção importante: não é retenção direta da luz do Sol, é retenção do calor que a superfície devolve. O problema é o agravamento, com queima de fósseis, desmatamento e metano do gado ruminante.
+A troposfera vai da superfície até algo entre oito quilômetros nos polos e dezoito nos trópicos. Nela a temperatura diminui em média cerca de seis graus e meio a cada mil metros de subida.
 
-E buraco na camada de ozônio é outro fenômeno: CFC de refrigeração e aerossol destruía o ozônio da estratosfera. O Protocolo de Montreal, de mil novecentos e oitenta e sete, baniu os CFCs e a camada se recupera devagar.
+Essa camada concentra quase todo o vapor de água e a maior parte da massa do ar. Nela ocorrem nuvens, chuvas, ventos e frentes, e é a única em que a respiração normal é possível sem equipamentos.
 
-Chuva ácida vem de óxidos de enxofre e de nitrogênio da queima de fósseis, formando ácido sulfúrico e ácido nítrico. Ela acidifica água e solo, corrói metal e danifica vegetação.
+A estratosfera, até cerca de cinquenta quilômetros, é seca e estável. Nela fica a camada de ozônio, que absorve grande parte da radiação ultravioleta solar e, ao fazê-lo, aquece essa camada.
 
-Na cidade, ilha de calor é o centro mais quente que o entorno: concreto, asfalto, prédio alto, vidro espelhado, carro e pouco parque. O ar quente sobe e forma uma baixa pressão local.
+A mesosfera, até cerca de oitenta e cinco quilômetros, é a camada mais fria da atmosfera. Nela, a maioria dos meteoros se desintegra pelo atrito com o ar, produzindo as chamadas estrelas cadentes.
 
-Inversão térmica é o contrário do gradiente normal: ar frio preso junto ao solo, sob uma camada de ar quente, sem dispersar poluente. É temporária, típica de madrugada fria e estável de inverno.
+Na termosfera, as partículas têm energia altíssima, mas o ar é tão rarefeito que esse calor quase não se transmite. Nela ocorrem as auroras e orbitam estações espaciais e muitos satélites.
 
-Energia fecha a aula. Petróleo, carvão, gás natural e xisto são fósseis e finitos. Gás natural emite menos gás carbônico que carvão e petróleo, é mais leve que o ar, mas continua fóssil.
+A exosfera é a camada mais externa, com hidrogênio e hélio extremamente dispersos. Ela marca a transição gradual da atmosfera para o espaço, sem um limite superior bem definido.
 
-O etanol de cana, impulsionado pelo Proálcool, é renovável e emite menos poluente local, embora a produção use terra e água. Renovável não significa impacto zero.
+Duas funções gerais merecem destaque. A atmosfera funciona como escudo, absorvendo parte da radiação ultravioleta e desintegrando a maioria dos meteoros pequenos antes que atinjam a superfície.
 
-Crises do petróleo: mil novecentos e setenta e três, países árabes produtores sobem o preço do barril. Mil novecentos e setenta e nove, a revolução iraniana desorganiza a produção e vem o segundo choque.
+Ela também funciona como cobertor térmico. Vapor de água, gás carbônico e metano absorvem parte do calor emitido pela superfície e o reemitem em todas as direções, mantendo a temperatura média em torno de quinze graus.
 
-E a OPEP é a Organização dos Países Exportadores de Petróleo. Xisto brasileiro tem unidade da Petrobras em São Mateus do Sul, mas aquela história de segundo maior produtor mundial não se sustenta e merece cautela.
+Esse é o efeito estufa natural, indispensável à vida tal como a conhecemos. O problema, estudado adiante, é o seu agravamento pelo aumento das concentrações desses gases por ação humana.
 
-Detalhe do gás natural que a prova explora: ele é mais leve que o ar, então vaza e se dispersa para cima, e na origem é praticamente inodoro; o cheiro que sentimos em casa é adicionado por segurança. Mas vazamento em ambiente fechado ainda traz risco de incêndio e asfixia.
+As fronteiras entre camadas não são paredes. São faixas de transição cuja altura varia com latitude e estação, como a tropopausa, mais alta sobre os trópicos e mais baixa sobre os polos.
 
-E o petróleo nasce em bacias sedimentares porosas, onde o óleo fica preso entre grãos de rocha. Do refino saem gasolina, diesel, querosene e GLP. O xisto betuminoso, aquecido, também libera óleo, mas com custo ambiental alto.
+Um exemplo cotidiano ajuda a sentir a pressão do ar. Ao descer uma serra de carro, os ouvidos estalam porque a pressão externa aumenta e o corpo precisa igualar a pressão interna a ela.
 
-Resumo: cada camada tem uma função, cada poluente tem um endereço e cada fonte de energia tem um custo atmosférico. Quem separa efeito estufa, ozônio e chuva ácida, e lembra que ilha de calor e inversão térmica são fenômenos urbanos e temporários, já sai na frente na prova. Até a próxima aula!
+Outro sinal aparece na cozinha de altitude. Em cidades muito altas, a água ferve abaixo de cem graus, porque a pressão menor facilita a formação das bolhas de vapor dentro da panela.
+
+Em resumo, a atmosfera é sobretudo nitrogênio e oxigênio, concentra sua massa junto ao solo e se organiza em cinco camadas definidas pela temperatura, cada uma com fenômenos próprios e reconhecíveis.

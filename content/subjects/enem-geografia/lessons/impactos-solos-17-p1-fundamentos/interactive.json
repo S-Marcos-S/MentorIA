@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Sem cobertura, as gotas desmancham agregados, selam poros e a enxurrada remove a camada superficial.",
+      "id": "int-1",
+      "options": [
+        "a chuva dissolve a rocha mãe em poucos dias",
+        "o impacto das gotas e o escoamento removem a camada superficial",
+        "o vento das encostas carrega o horizonte profundo",
+        "a lixiviação empurra o solo para o córrego"
+      ],
+      "prompt": "Numa encosta desmatada, a erosão hídrica se acelera principalmente porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "remoção fina e uniforme da superfície pela enxurrada",
+          "term": "Erosão laminar"
+        },
+        {
+          "meaning": "incisão profunda que atinge o lençol freático",
+          "term": "Voçoroca"
+        },
+        {
+          "meaning": "lavagem vertical de nutrientes pela água infiltrada",
+          "term": "Lixiviação"
+        },
+        {
+          "meaning": "acúmulo de sedimentos em rios e reservatórios",
+          "term": "Assoreamento"
+        },
+        {
+          "meaning": "concentração de óxidos de ferro e alumínio no perfil",
+          "term": "Laterização"
+        }
+      ],
+      "prompt": "Combine cada processo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Nos trópicos úmidos a lixiviação lava o solo e a fertilidade fica na biomassa.",
+          "isTrue": false,
+          "text": "Floresta exuberante sempre indica solo naturalmente fértil."
+        },
+        {
+          "explanation": "A voçoroca resulta do escoamento concentrado da água da chuva.",
+          "isTrue": true,
+          "text": "A voçoroca é uma feição da erosão hídrica."
+        },
+        {
+          "explanation": "O escoamento rápido em encosta íngreme ganha energia e erode mais.",
+          "isTrue": false,
+          "text": "Encostas íngremes erodem menos porque a água desce depressa."
+        },
+        {
+          "explanation": "A cobertura amortece as gotas, as raízes seguram agregados e a infiltração aumenta.",
+          "isTrue": true,
+          "text": "A vegetação protege o solo contra a erosão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

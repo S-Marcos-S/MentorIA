@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Água em excesso sem drenagem evapora e deixa os sais acumulados na zona das raízes.",
+      "id": "int-1",
+      "options": [
+        "a lixiviação retirou todos os nutrientes do perfil",
+        "a erosão eólica soterrou as plantas com areia",
+        "a salinização acumulou sais e dificulta a absorção de água",
+        "a laterização endureceu o solo em crosta de ferro"
+      ],
+      "prompt": "Num perímetro irrigado do semiárido, manchas brancas surgem e as plantas murcham em solo úmido. O processo é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "acúmulo de sais por irrigação sem drenagem",
+          "term": "Salinização"
+        },
+        {
+          "meaning": "degradação persistente de terras secas",
+          "term": "Desertificação"
+        },
+        {
+          "meaning": "areais formados em clima úmido sobre solo frágil",
+          "term": "Arenização"
+        },
+        {
+          "meaning": "entrada de substâncias tóxicas no solo",
+          "term": "Contaminação"
+        },
+        {
+          "meaning": "excesso de sódio que destrói a estrutura do solo",
+          "term": "Sodificação"
+        }
+      ],
+      "prompt": "Combine cada processo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os areais gaúchos são arenização em clima úmido, sem déficit hídrico estrutural.",
+          "isTrue": false,
+          "text": "Os areais do sudoeste do Rio Grande do Sul são um caso de desertificação."
+        },
+        {
+          "explanation": "É o excesso de água mal drenada, sob evaporação intensa, que acumula os sais.",
+          "isTrue": false,
+          "text": "A salinização é causada pela falta de irrigação."
+        },
+        {
+          "explanation": "Metais pesados não se degradam e podem migrar para água e alimentos.",
+          "isTrue": true,
+          "text": "Metais pesados acumulados no solo podem alcançar a água subterrânea."
+        },
+        {
+          "explanation": "A definição oficial liga a degradação das terras secas ao clima e à ação humana.",
+          "isTrue": true,
+          "text": "A desertificação resulta de variações climáticas e de atividades humanas."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

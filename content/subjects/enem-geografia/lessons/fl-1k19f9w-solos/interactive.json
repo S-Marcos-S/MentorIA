@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Os cinco fatores são material de origem, clima, organismos, relevo e tempo.",
+      "id": "int-1",
+      "options": [
+        "apenas clima e relevo",
+        "material de origem, clima, organismos, relevo e tempo",
+        "somente a rocha e a chuva",
+        "latitude, longitude e altitude"
+      ],
+      "prompt": "A pedogênese depende de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "serapilheira em decomposição",
+          "term": "Horizonte O"
+        },
+        {
+          "meaning": "camada mineral fértil com húmus",
+          "term": "Horizonte A"
+        },
+        {
+          "meaning": "acumulação de argilas e óxidos",
+          "term": "Horizonte B"
+        },
+        {
+          "meaning": "material de origem alterado",
+          "term": "Horizonte C"
+        },
+        {
+          "meaning": "rocha sã consolidada",
+          "term": "Horizonte R"
+        }
+      ],
+      "prompt": "Combine cada horizonte com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A lixiviação remove substâncias dissolvidas; a erosão remove partículas.",
+          "isTrue": true,
+          "text": "Lixiviação e erosão são processos diferentes."
+        },
+        {
+          "explanation": "Solo antigo e profundo pode ter sido empobrecido pela lixiviação.",
+          "isTrue": false,
+          "text": "Solo profundo e bem desenvolvido é sempre fértil."
+        },
+        {
+          "explanation": "Em clima quente e úmido predominam as reações químicas de decomposição.",
+          "isTrue": true,
+          "text": "No Brasil tropical predomina o intemperismo químico."
+        },
+        {
+          "explanation": "Litificação forma rocha sedimentar; quem lava nutrientes é a lixiviação.",
+          "isTrue": false,
+          "text": "Litificação é a lavagem de nutrientes do solo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

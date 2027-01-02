@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A camada de ar quente acima impede a dispersão vertical.",
+      "id": "int-1",
+      "options": [
+        "ilha de calor",
+        "inversão térmica",
+        "chuva ácida",
+        "efeito estufa natural"
+      ],
+      "prompt": "Poluentes presos junto ao solo numa manhã fria e sem vento indicam:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "aprisiona poluentes na cidade",
+          "term": "Inversão térmica"
+        },
+        {
+          "meaning": "centro urbano mais quente",
+          "term": "Ilha de calor"
+        },
+        {
+          "meaning": "óxidos de enxofre e de nitrogênio",
+          "term": "Chuva ácida"
+        },
+        {
+          "meaning": "gás carbônico e metano em excesso",
+          "term": "Efeito estufa agravado"
+        },
+        {
+          "meaning": "ozônio junto ao solo sob luz solar",
+          "term": "Névoa fotoquímica"
+        }
+      ],
+      "prompt": "Combine cada problema com sua escala ou causa.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Os ácidos fortes vêm de óxidos de enxofre e de nitrogênio.",
+          "isTrue": false,
+          "text": "A chuva ácida é causada principalmente pelo gás carbônico."
+        },
+        {
+          "explanation": "O problema é o seu agravamento por emissões humanas.",
+          "isTrue": true,
+          "text": "O efeito estufa natural é essencial à vida."
+        },
+        {
+          "explanation": "Um aquece o centro; o outro aprisiona poluentes.",
+          "isTrue": false,
+          "text": "Ilha de calor e inversão térmica são o mesmo fenômeno."
+        },
+        {
+          "explanation": "É um estoque acumulativo de longa duração.",
+          "isTrue": true,
+          "text": "O gás carbônico permanece séculos no sistema climático."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

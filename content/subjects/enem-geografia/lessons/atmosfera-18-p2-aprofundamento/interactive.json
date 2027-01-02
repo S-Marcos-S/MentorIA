@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O ozônio converte a energia do ultravioleta em calor.",
+      "id": "int-1",
+      "options": [
+        "o vapor de água é abundante",
+        "o ozônio absorve ultravioleta",
+        "a superfície aquece essa camada",
+        "há muitas nuvens nela"
+      ],
+      "prompt": "A temperatura sobe com a altitude na estratosfera porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "camada do tempo, aquecida por baixo",
+          "term": "Troposfera"
+        },
+        {
+          "meaning": "seca, estável, com ozônio",
+          "term": "Estratosfera"
+        },
+        {
+          "meaning": "teto da troposfera",
+          "term": "Tropopausa"
+        },
+        {
+          "meaning": "liberam cloro destruidor de ozônio",
+          "term": "CFCs"
+        },
+        {
+          "meaning": "eliminou os CFCs",
+          "term": "Protocolo de Montreal"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele é causado sobretudo pelo cloro dos CFCs.",
+          "isTrue": false,
+          "text": "O buraco na camada de ozônio é causado pelo gás carbônico."
+        },
+        {
+          "explanation": "Na troposfera, ele irrita vias respiratórias.",
+          "isTrue": true,
+          "text": "O ozônio junto ao solo é um poluente."
+        },
+        {
+          "explanation": "Ela é seca; a umidade concentra-se na troposfera.",
+          "isTrue": false,
+          "text": "A estratosfera é a camada mais úmida da atmosfera."
+        },
+        {
+          "explanation": "Ele estabeleceu a eliminação progressiva dos CFCs.",
+          "isTrue": true,
+          "text": "O Protocolo de Montreal data de 1987."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

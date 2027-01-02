@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O latossolo é profundo e bem drenado, mas ácido e pobre em nutrientes.",
+      "id": "int-1",
+      "options": [
+        "raso, pedregoso e salino",
+        "argiloso fértil de origem basáltica",
+        "profundo, bem drenado, ácido e pobre",
+        "jovem e sem horizonte B"
+      ],
+      "prompt": "O latossolo do Cerrado é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "terra roxa de basalto, café",
+          "term": "Nitossolo"
+        },
+        {
+          "meaning": "argiloso fértil da Zona da Mata, cana",
+          "term": "Massapê"
+        },
+        {
+          "meaning": "raso e pedregoso do sertão",
+          "term": "Neossolo litólico"
+        },
+        {
+          "meaning": "argila aumenta do A para o B",
+          "term": "Argissolo"
+        },
+        {
+          "meaning": "sedimentos renovados pelas cheias",
+          "term": "Solo aluvial"
+        }
+      ],
+      "prompt": "Combine cada solo com sua assinatura.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A riqueza amazônica está na biomassa reciclada, não no latossolo pobre.",
+          "isTrue": true,
+          "text": "A floresta amazônica cresce sobre solo naturalmente pobre."
+        },
+        {
+          "explanation": "Massapê liga-se à cana; terra roxa basáltica, ao café.",
+          "isTrue": false,
+          "text": "O massapê sustentou historicamente o café paulista."
+        },
+        {
+          "explanation": "A pouca chuva limita a lixiviação e preserva sais no perfil raso.",
+          "isTrue": true,
+          "text": "O solo do sertão preserva sais pela pouca chuva."
+        },
+        {
+          "explanation": "O contraste textural facilita sulcos e voçorocas em encosta desmatada.",
+          "isTrue": false,
+          "text": "Argissolo em encosta desmatada resiste bem à erosão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

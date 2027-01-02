@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A palhada protege a superfície, o revolvimento mínimo preserva a estrutura e a infiltração aumenta.",
+      "id": "int-1",
+      "options": [
+        "revolve o solo profundamente a cada safra",
+        "semeia sobre a palhada, com cobertura permanente e rotação",
+        "dispensa qualquer cobertura entre as safras",
+        "exige aração morro abaixo para drenar a encosta"
+      ],
+      "prompt": "O plantio direto conserva o solo porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "linhas de plantio ao longo das cotas do relevo",
+          "term": "Curvas de nível"
+        },
+        {
+          "meaning": "patamares que dividem a encosta e interceptam a enxurrada",
+          "term": "Terraceamento"
+        },
+        {
+          "meaning": "alternância de espécies ao longo das safras",
+          "term": "Rotação de culturas"
+        },
+        {
+          "meaning": "leguminosas que fixam nitrogênio e cobrem o solo",
+          "term": "Adubação verde"
+        },
+        {
+          "meaning": "vegetação protegida das margens dos rios",
+          "term": "Mata ciliar"
+        }
+      ],
+      "prompt": "Combine cada prática com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Terraços disciplinam escoamento; salinização pede drenagem e irrigação econômica.",
+          "isTrue": false,
+          "text": "Terraceamento é a prática indicada para corrigir a salinização."
+        },
+        {
+          "explanation": "Sem cobertura e estrutura, o nutriente aplicado é lavado ou erodido.",
+          "isTrue": false,
+          "text": "Adubar mais compensa qualquer degradação do solo."
+        },
+        {
+          "explanation": "Sedimento e cheia nascem na bacia inteira, não só onde o sintoma aparece.",
+          "isTrue": true,
+          "text": "Assoreamento e enchentes devem ser analisados na escala da bacia."
+        },
+        {
+          "explanation": "Primeiro controla-se a água na cabeceira; depois revegetam-se as paredes.",
+          "isTrue": true,
+          "text": "Recuperar uma voçoroca exige disciplinar o escoamento antes de plantar."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O calcário eleva o pH, neutraliza o alumínio e repõe cálcio e magnésio.",
+      "id": "int-1",
+      "options": [
+        "eleva o pH e neutraliza o alumínio tóxico",
+        "fornece nitrogênio em grande quantidade",
+        "remove partículas do horizonte A",
+        "deposita sais na superfície"
+      ],
+      "prompt": "A calagem atua porque:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "areais em região chuvosa gaúcha",
+          "term": "Arenização"
+        },
+        {
+          "meaning": "degradação induzida de terras secas",
+          "term": "Desertificação"
+        },
+        {
+          "meaning": "expansão natural de desertos",
+          "term": "Desertização"
+        },
+        {
+          "meaning": "sais depositados por evaporação",
+          "term": "Salinização"
+        },
+        {
+          "meaning": "remoção de partículas pela enxurrada",
+          "term": "Erosão"
+        }
+      ],
+      "prompt": "Combine cada processo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Calagem corrige acidez; nitrogênio, fósforo e potássio pedem adubação.",
+          "isTrue": false,
+          "text": "Calagem substitui completamente a adubação."
+        },
+        {
+          "explanation": "Cobertura permanente reduz enxurrada, erosão e evaporação.",
+          "isTrue": true,
+          "text": "Plantio direto protege o solo contra a erosão."
+        },
+        {
+          "explanation": "Sem drenagem, mais água eleva o lençol e deposita mais sais.",
+          "isTrue": false,
+          "text": "Inundar mais, sem dreno, resolve a salinização."
+        },
+        {
+          "explanation": "A região é chuvosa; trata-se de arenização por perda de cobertura.",
+          "isTrue": true,
+          "text": "Areais gaúchos não são deserto."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

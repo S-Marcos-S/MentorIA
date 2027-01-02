@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O nitrogênio compõe cerca de 78% do ar seco.",
+      "id": "int-1",
+      "options": [
+        "o oxigênio",
+        "o nitrogênio",
+        "o gás carbônico",
+        "o argônio"
+      ],
+      "prompt": "O gás mais abundante do ar seco é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "nuvens, chuvas e ventos",
+          "term": "Troposfera"
+        },
+        {
+          "meaning": "camada de ozônio",
+          "term": "Estratosfera"
+        },
+        {
+          "meaning": "meteoros se desintegram",
+          "term": "Mesosfera"
+        },
+        {
+          "meaning": "auroras e estações espaciais",
+          "term": "Termosfera"
+        },
+        {
+          "meaning": "transição para o espaço",
+          "term": "Exosfera"
+        }
+      ],
+      "prompt": "Combine cada camada com seu fenômeno típico.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela alterna quedas e subidas entre as camadas.",
+          "isTrue": false,
+          "text": "A temperatura cai com a altitude em todas as camadas da atmosfera."
+        },
+        {
+          "explanation": "A gravidade comprime as camadas inferiores.",
+          "isTrue": true,
+          "text": "A maior parte da massa do ar está junto à superfície."
+        },
+        {
+          "explanation": "Cerca de 78% é nitrogênio; oxigênio é cerca de 21%.",
+          "isTrue": false,
+          "text": "O oxigênio compõe cerca de 78% do ar seco."
+        },
+        {
+          "explanation": "Nela estão quase todo o vapor de água e o tempo.",
+          "isTrue": true,
+          "text": "A troposfera é a camada dos fenômenos meteorológicos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}
