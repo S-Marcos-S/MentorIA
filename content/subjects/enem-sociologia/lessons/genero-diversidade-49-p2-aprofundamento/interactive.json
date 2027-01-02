@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A barreira invisível que limita a chegada aos cargos mais altos é o teto de vidro.",
+      "id": "int-1",
+      "options": [
+        "Patriarcado privado, por exclusão da vida pública",
+        "Teto de vidro, barreira à ascensão aos cargos altos",
+        "Dupla jornada, pelo acúmulo de tarefas em casa",
+        "Segregação ocupacional entre profissões diferentes"
+      ],
+      "prompt": "Uma empresa tem muitas funcionárias, mas quase nenhuma mulher em cargos de diretoria. Esse quadro se aproxima de qual conceito?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "estrutura de dominação masculina",
+          "term": "Patriarcado"
+        },
+        {
+          "meaning": "crença na superioridade do masculino",
+          "term": "Machismo"
+        },
+        {
+          "meaning": "há trabalho de homem e de mulher",
+          "term": "Separação"
+        },
+        {
+          "meaning": "o trabalho masculino vale mais",
+          "term": "Hierarquia"
+        },
+        {
+          "meaning": "emprego mais cuidado não pago",
+          "term": "Dupla jornada"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O reconhecimento ocorreu em 1932 e foi confirmado na Constituição de 1934.",
+          "isTrue": true,
+          "text": "O voto feminino foi reconhecido no Brasil em 1932."
+        },
+        {
+          "explanation": "Persistem dupla jornada, segregação ocupacional e diferença salarial.",
+          "isTrue": false,
+          "text": "A entrada das mulheres no mercado de trabalho encerrou a desigualdade de gênero."
+        },
+        {
+          "explanation": "É a Lei nº 11.340, de 2006, de mecanismos de proteção.",
+          "isTrue": true,
+          "text": "A Lei Maria da Penha trata da violência doméstica e familiar contra a mulher."
+        },
+        {
+          "explanation": "Um nomeia a estrutura; o outro, a crença e o comportamento que a legitimam.",
+          "isTrue": false,
+          "text": "Patriarcado e machismo são exatamente o mesmo conceito."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

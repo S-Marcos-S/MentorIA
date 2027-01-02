@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Nas reservas extrativistas, comunidades coletam borracha e castanha mantendo a floresta em pé.",
+      "id": "int-1",
+      "options": [
+        "expulsam comunidades da floresta",
+        "permitem viver da coleta sustentável mantendo a floresta em pé",
+        "autorizam desmatamento total da área",
+        "transformam a floresta em plantação de soja"
+      ],
+      "prompt": "Chico Mendes defendia as reservas extrativistas porque elas:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Decrescimento",
+          "redução planejada do consumo material"
+        ],
+        [
+          "Obsolescência programada",
+          "vida útil encurtada de propósito"
+        ],
+        [
+          "Greenwashing",
+          "parecer sustentável sem mudar a prática"
+        ],
+        [
+          "Desacoplamento",
+          "crescer reduzindo emissões e recursos"
+        ],
+        [
+          "Bem viver",
+          "harmonia entre comunidade e natureza"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Decrescimento significa recessão econômica desorganizada.",
+          false,
+          "É redução planejada e seletiva do consumo material, com redistribuição."
+        ],
+        [
+          "A Rio-92 produziu a Agenda 21 e a Convenção do Clima.",
+          true,
+          "A conferência de 1992 consagrou o desenvolvimento sustentável."
+        ],
+        [
+          "Consumo consciente individual dispensa regulação e mudança produtiva.",
+          false,
+          "A estrutura de produção e a regulação também precisam mudar."
+        ],
+        [
+          "O Acordo de Paris é de 2015 e prevê metas nacionais revisáveis.",
+          true,
+          "Quase todos os países se comprometeram a limitar o aquecimento."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

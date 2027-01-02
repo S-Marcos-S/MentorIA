@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Moradores negros e pobres protestaram contra um aterro tóxico em sua comunidade, marco da justiça ambiental.",
+      "id": "int-1",
+      "options": [
+        "Movimento por justiça ambiental",
+        "Movimento abolicionista",
+        "Movimento estudantil europeu",
+        "Movimento de preservação de parques"
+      ],
+      "prompt": "O protesto de Warren County, em 1982, tornou-se marco de qual movimento?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Racismo ambiental",
+          "danos destinados a grupos racializados"
+        ],
+        [
+          "Zona de sacrifício",
+          "território tratado como descartável"
+        ],
+        [
+          "Dimensão processual",
+          "participação nas decisões"
+        ],
+        [
+          "Justiça climática",
+          "responsabilidades desiguais pelo clima"
+        ],
+        [
+          "Vulnerabilidade",
+          "exposição com pouca proteção"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Racismo ambiental é apenas uma ofensa individual.",
+          false,
+          "O conceito nomeia padrão estrutural de destinação de danos a grupos racializados."
+        ],
+        [
+          "Compensação financeira, sozinha, realiza justiça ambiental.",
+          false,
+          "Também importam participação nas decisões e reconhecimento dos modos de vida."
+        ],
+        [
+          "Mariana e Brumadinho exemplificam lucros concentrados e riscos socializados.",
+          true,
+          "Os rompimentos de 2015 e 2019 expuseram esse padrão."
+        ],
+        [
+          "A mudança climática atinge todos exatamente por igual.",
+          false,
+          "Impactos recaem mais sobre quem tem menos infraestrutura e menos emitiu."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}

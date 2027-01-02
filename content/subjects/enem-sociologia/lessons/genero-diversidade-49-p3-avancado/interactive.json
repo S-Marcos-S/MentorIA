@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Gênero e raça se combinam produzindo desvantagem específica: interseccionalidade.",
+      "id": "int-1",
+      "options": [
+        "Etnocentrismo",
+        "Interseccionalidade",
+        "Alteridade",
+        "Relativismo cultural"
+      ],
+      "prompt": "Dados cruzados de rendimento por sexo e cor mostram mulheres negras na pior posição. Qual conceito nomeia esse cruzamento?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "voto e direitos civis e políticos",
+          "term": "Primeira onda"
+        },
+        {
+          "meaning": "corpo, trabalho e violência",
+          "term": "Segunda onda"
+        },
+        {
+          "meaning": "julgar outras culturas pela própria",
+          "term": "Etnocentrismo"
+        },
+        {
+          "meaning": "reconhecer o outro em sua diferença",
+          "term": "Alteridade"
+        },
+        {
+          "meaning": "cotas contra desvantagens históricas",
+          "term": "Ação afirmativa"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O conceito nasceu da análise de discriminações contra mulheres negras.",
+          "isTrue": true,
+          "text": "Crenshaw formulou a interseccionalidade em 1989."
+        },
+        {
+          "explanation": "Há correntes liberais, socialistas, negras, indígenas e outras, com debates internos.",
+          "isTrue": false,
+          "text": "O feminismo é um bloco único, sem correntes nem divergências."
+        },
+        {
+          "explanation": "A decisão equiparou a homotransfobia aos crimes de racismo.",
+          "isTrue": true,
+          "text": "A homotransfobia foi criminalizada pelo STF em 2019."
+        },
+        {
+          "explanation": "Um busca compreender cada cultura em seus termos; o outro julga pela própria cultura.",
+          "isTrue": false,
+          "text": "Relativismo cultural e etnocentrismo são a mesma posição."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

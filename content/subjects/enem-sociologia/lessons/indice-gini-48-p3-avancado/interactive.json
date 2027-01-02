@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Curvas de Lorenz diferentes podem gerar a mesma área e, portanto, o mesmo índice, sem que as sociedades sejam iguais.",
+      "id": "int-1",
+      "options": [
+        "Sociedades idênticas em tudo",
+        "Ausência de pobreza nos dois",
+        "Mesma concentração total medida, com distribuições possivelmente diferentes",
+        "Igualdade perfeita nos dois"
+      ],
+      "prompt": "Dois países com o mesmo índice de Gini apresentam necessariamente:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "medida decomponível entre grupos e dentro deles",
+          "term": "Índice de Theil"
+        },
+        {
+          "meaning": "comparação direta entre grupos extremos de renda",
+          "term": "Razão entre décimos"
+        },
+        {
+          "meaning": "desenvolvimento humano com desconto pela desigualdade",
+          "term": "IDH ajustado"
+        },
+        {
+          "meaning": "patrimônio acumulado em bens e ativos financeiros",
+          "term": "Riqueza"
+        },
+        {
+          "meaning": "concentração considerada para a população do planeta",
+          "term": "Desigualdade mundial"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Em geral, o patrimônio é ainda mais concentrado que a renda mensal.",
+          "isTrue": true,
+          "text": "A riqueza costuma ser mais concentrada que a renda."
+        },
+        {
+          "explanation": "Gini e pobreza podem se mover em ritmos diferentes; um não determina o outro.",
+          "isTrue": false,
+          "text": "Se o Gini cai, a pobreza cai sempre na mesma proporção."
+        },
+        {
+          "explanation": "O Theil permite separar a desigualdade entre grupos da desigualdade dentro deles.",
+          "isTrue": true,
+          "text": "O índice de Theil é decomponível entre e dentro de grupos."
+        },
+        {
+          "explanation": "Renda do trabalho, domiciliar e disponível são conceitos distintos e geram índices diferentes.",
+          "isTrue": false,
+          "text": "Comparar Gini de conceitos de renda diferentes não traz nenhum problema."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

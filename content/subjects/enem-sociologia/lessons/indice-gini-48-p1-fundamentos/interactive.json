@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Na escala do Gini, zero indica igualdade perfeita e um indica concentração máxima; 0,60 está mais perto do extremo concentrado.",
+      "id": "int-1",
+      "options": [
+        "Igualdade quase perfeita",
+        "Renda média muito alta",
+        "Concentração de renda elevada",
+        "Ausência de pobreza"
+      ],
+      "prompt": "Um país com índice de Gini de 0,60 apresenta, em geral:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "gráfico da população acumulada contra a renda acumulada",
+          "term": "Curva de Lorenz"
+        },
+        {
+          "meaning": "diagonal da repartição totalmente igual",
+          "term": "Linha de igualdade perfeita"
+        },
+        {
+          "meaning": "número de 0 a 1 que resume a concentração",
+          "term": "Índice de Gini"
+        },
+        {
+          "meaning": "renda do domicílio dividida pelos moradores",
+          "term": "Renda domiciliar per capita"
+        },
+        {
+          "meaning": "acúmulo desproporcional nas mãos de poucos",
+          "term": "Concentração de renda"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ordenando do mais pobre ao mais rico, a renda acumulada fica atrás da população acumulada.",
+          "isTrue": true,
+          "text": "A curva de Lorenz fica abaixo da diagonal quando há desigualdade."
+        },
+        {
+          "explanation": "Gini próximo de zero indica repartição igualitária, não concentrada.",
+          "isTrue": false,
+          "text": "Quanto mais perto de zero o Gini, maior a concentração de renda."
+        },
+        {
+          "explanation": "O índice mede a repartição, não o nível de renda nem a pobreza em si.",
+          "isTrue": true,
+          "text": "Um país pobre pode ter Gini baixo, se a renda for bem repartida."
+        },
+        {
+          "explanation": "A curva de Laffer trata de impostos; a base do Gini é a curva de Lorenz.",
+          "isTrue": false,
+          "text": "O índice de Gini é calculado a partir da curva de Laffer."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

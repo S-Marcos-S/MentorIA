@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "O IBGE registrou 0,506 em 2024, o menor valor da série da PNAD Contínua iniciada em 2012.",
+      "id": "int-1",
+      "options": [
+        "0,27, igual ao dos países nórdicos",
+        "0,506, o menor da série desde 2012",
+        "0,60, o maior já registrado",
+        "Zero, com igualdade perfeita"
+      ],
+      "prompt": "Segundo o IBGE, o índice de Gini brasileiro em 2024 foi de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "pesquisa domiciliar do IBGE que mede rendimentos",
+          "term": "PNAD Contínua"
+        },
+        {
+          "meaning": "cada fatia de 10% da população ordenada pela renda",
+          "term": "Décimo de renda"
+        },
+        {
+          "meaning": "pagamento direto do Estado às famílias, como o Bolsa Família",
+          "term": "Transferência de renda"
+        },
+        {
+          "meaning": "acúmulo desproporcional entre os mais ricos",
+          "term": "Concentração no topo"
+        },
+        {
+          "meaning": "indicador de desenvolvimento humano, de 0 a 1",
+          "term": "IDH"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O pico da série recente foi 0,545 em 2018, depois da crise econômica.",
+          "isTrue": true,
+          "text": "O Gini brasileiro atingiu 0,545 em 2018."
+        },
+        {
+          "explanation": "A queda de 2020 refletiu o auxílio emergencial, um efeito temporário sobre a base.",
+          "isTrue": false,
+          "text": "A queda do Gini em 2020 provou uma mudança estrutural definitiva."
+        },
+        {
+          "explanation": "No IDH, maior é melhor; no Gini, maior significa mais concentração.",
+          "isTrue": true,
+          "text": "IDH e Gini têm sentidos opostos: num, subir é bom; no outro, é sinal de concentração."
+        },
+        {
+          "explanation": "Pesquisas domiciliares captam mal as rendas mais altas e tendem a subestimar o topo.",
+          "isTrue": false,
+          "text": "A PNAD capta perfeitamente a renda do 1% mais rico."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

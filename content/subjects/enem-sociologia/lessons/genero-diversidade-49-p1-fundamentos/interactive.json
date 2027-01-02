@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Identidade diz respeito a quem a pessoa é; orientação, a por quem ela sente atração.",
+      "id": "int-1",
+      "options": [
+        "a mesma dimensão, pois uma define a outra",
+        "dimensões independentes: identidade mulher e orientação homossexual",
+        "ambas definidas pelos cromossomos",
+        "ambas fixadas pelo registro de nascimento"
+      ],
+      "prompt": "Uma pessoa se reconhece como mulher e sente atração por mulheres. Identidade de gênero e orientação sexual, nesse caso, são:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "características biológicas do corpo",
+          "term": "Sexo"
+        },
+        {
+          "meaning": "papéis e expectativas construídos socialmente",
+          "term": "Gênero"
+        },
+        {
+          "meaning": "aprendizado de normas e comportamentos",
+          "term": "Socialização"
+        },
+        {
+          "meaning": "tratar como natural o que é cultural",
+          "term": "Naturalização"
+        },
+        {
+          "meaning": "imagem simplificada e generalizante",
+          "term": "Estereótipo"
+        }
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É o sentido de 'não se nasce mulher: torna-se mulher', de 1949.",
+          "isTrue": true,
+          "text": "Para Beauvoir, a condição feminina é elaborada pela civilização."
+        },
+        {
+          "explanation": "Uma trata do reconhecimento de si; a outra, da atração afetiva ou sexual.",
+          "isTrue": false,
+          "text": "Identidade de gênero e orientação sexual são a mesma coisa."
+        },
+        {
+          "explanation": "O registro dela evidenciou a variação cultural do masculino e do feminino.",
+          "isTrue": true,
+          "text": "Mead encontrou papéis de gênero diferentes dos ocidentais na Nova Guiné."
+        },
+        {
+          "explanation": "O conceito aponta para aprendizado longo, normas e sanções sociais.",
+          "isTrue": false,
+          "text": "Construção social significa escolha livre e instantânea de cada pessoa."
+        }
+      ],
+      "type": "true_false"
+    }
+  ]
+}

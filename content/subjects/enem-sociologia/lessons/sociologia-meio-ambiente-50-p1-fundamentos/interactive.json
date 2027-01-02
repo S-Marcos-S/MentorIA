@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Antropoceno é o nome proposto para a época em que a ação humana passou a marcar o planeta em escala geológica.",
+      "id": "int-1",
+      "options": [
+        "O fim das estações do ano",
+        "A marca da ação humana no planeta em escala geológica",
+        "A extinção dos dinossauros",
+        "O surgimento das primeiras cidades"
+      ],
+      "prompt": "O antropoceno nomeia, sobretudo, qual fenômeno?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        [
+          "Antropoceno",
+          "marca humana em escala geológica"
+        ],
+        [
+          "Sociedade de risco",
+          "modernidade que produz os próprios perigos"
+        ],
+        [
+          "Externalidade",
+          "custo transferido a terceiros"
+        ],
+        [
+          "Capitaloceno",
+          "crítica ao modo de produção destrutivo"
+        ],
+        [
+          "Limites planetários",
+          "fronteiras de estabilidade do sistema Terra"
+        ]
+      ],
+      "prompt": "Combine cada termo com sua descrição.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        [
+          "Em 2024, os geólogos formalizaram o antropoceno como época oficial.",
+          false,
+          "Eles rejeitaram a formalização; o conceito segue usado nas ciências humanas e ambientais."
+        ],
+        [
+          "Na externalidade, o custo do dano fica fora do preço do produto.",
+          true,
+          "O custo é transferido a terceiros, como pescadores e o poder público."
+        ],
+        [
+          "Desenvolvimento sustentável significa parar todo crescimento econômico.",
+          false,
+          "A definição de Brundtland fala em atender ao presente sem comprometer as gerações futuras."
+        ],
+        [
+          "Para Beck, os riscos modernos são fabricados e de responsabilidade diluída.",
+          true,
+          "É a sociedade de risco, com sua irresponsabilidade organizada."
+        ]
+      ],
+      "type": "true_false"
+    }
+  ]
+}
