@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "A mortalidade massiva tornou trabalhadores escassos e valorizou a mão de obra sobrevivente.",
+      "id": "int-1",
+      "options": [
+        "Abundância de trabalhadores e salários menores",
+        "Fim imediato de todas as guerras",
+        "Escassez de mão de obra e salários mais altos",
+        "Crescimento rápido da população"
+      ],
+      "prompt": "Depois da Peste Negra, senhores passaram a disputar camponeses oferecendo melhores condições. Isso ocorreu por causa de:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "colheitas destruídas por chuvas entre 1315 e 1317",
+          "term": "Grande Fome"
+        },
+        {
+          "meaning": "pandemia que matou um terço ou mais dos europeus",
+          "term": "Peste Negra"
+        },
+        {
+          "meaning": "bactéria transmitida por pulgas de ratos",
+          "term": "Yersinia pestis"
+        },
+        {
+          "meaning": "lei inglesa que tentou congelar salários",
+          "term": "Estatuto dos Trabalhadores"
+        },
+        {
+          "meaning": "isolamento de navios e doentes nas cidades",
+          "term": "Quarentena"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A Europa já enfrentava limites agrícolas e a Grande Fome antes de 1347.",
+          "isTrue": false,
+          "text": "A peste atingiu uma Europa próspera, sem fome nem tensões anteriores."
+        },
+        {
+          "explanation": "Navios genoveses vindos do mar Negro levaram a doença a Messina em 1347.",
+          "isTrue": true,
+          "text": "A peste entrou na Europa pelo Mediterrâneo, vinda das rotas comerciais da Ásia."
+        },
+        {
+          "explanation": "Trabalhadores escassos passaram a negociar salários e liberdade.",
+          "isTrue": false,
+          "text": "Após a peste, a mão de obra ficou abundante e os salários caíram."
+        },
+        {
+          "explanation": "A dança macabra mostrava a morte conduzindo todos os grupos sociais.",
+          "isTrue": true,
+          "text": "A arte do período representou a morte atingindo papa, rei e camponês."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

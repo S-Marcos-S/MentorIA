@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Eduardo III era filho de Isabel, irmã do rei francês morto sem filhos homens.",
+      "id": "int-1",
+      "options": [
+        "Ele foi eleito pelos camponeses franceses",
+        "Ele reivindicava a coroa por parentesco materno e defendia a Gasconha",
+        "Ele era o papa de Avignon",
+        "Ele já governava Paris"
+      ],
+      "prompt": "Por que Eduardo III da Inglaterra reivindicou o trono da França?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "arqueiros ingleses vencem a cavalaria francesa em 1346",
+          "term": "Crécy"
+        },
+        {
+          "meaning": "rei francês capturado pelos ingleses em 1356",
+          "term": "Poitiers"
+        },
+        {
+          "meaning": "vitória de Henrique V em 1415",
+          "term": "Azincourt"
+        },
+        {
+          "meaning": "camponesa que ajudou a libertar Orléans em 1429",
+          "term": "Joana d'Arc"
+        },
+        {
+          "meaning": "revolta camponesa francesa de 1358",
+          "term": "Jacquerie"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Foram 116 anos, de 1337 a 1453, com longas tréguas.",
+          "isTrue": false,
+          "text": "A guerra durou exatamente cem anos de combates contínuos."
+        },
+        {
+          "explanation": "A França expulsou os ingleses, que mantiveram apenas Calais.",
+          "isTrue": true,
+          "text": "Apesar de vitórias inglesas em batalhas, a França venceu a guerra."
+        },
+        {
+          "explanation": "Joana era camponesa e atuou por poucos meses em campanhas decisivas.",
+          "isTrue": false,
+          "text": "Joana d'Arc era uma rainha francesa de carreira militar longa."
+        },
+        {
+          "explanation": "Impostos, servidão e abusos senhoriais estavam no centro das revoltas.",
+          "isTrue": true,
+          "text": "Jacquerie e revolta de 1381 atacaram senhores, impostos e servidão."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

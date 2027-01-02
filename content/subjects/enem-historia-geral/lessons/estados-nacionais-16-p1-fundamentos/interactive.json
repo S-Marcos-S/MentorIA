@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A crise do século XIV, com peste, fome, guerras e revoltas, enfraqueceu os senhores e abriu espaço para o rei.",
+      "id": "int-1",
+      "options": [
+        "O fortalecimento dos pedágios senhoriais",
+        "A crise feudal, com peste, guerras e revoltas",
+        "A eleição de reis pelos camponeses",
+        "O fim do comércio nas cidades"
+      ],
+      "prompt": "Qual conjunto de fatores enfraqueceu os senhores feudais e abriu caminho para a centralização?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "financia o rei e pede ordem e moeda única",
+          "term": "Burguesia"
+        },
+        {
+          "meaning": "concentra soberania sobre o território",
+          "term": "Rei"
+        },
+        {
+          "meaning": "funcionários que arrecadam e administram",
+          "term": "Burocracia"
+        },
+        {
+          "meaning": "tropas profissionais pagas pela coroa",
+          "term": "Exército permanente"
+        },
+        {
+          "meaning": "taxas senhoriais que travavam o comércio",
+          "term": "Pedágios"
+        }
+      ],
+      "prompt": "Combine cada termo com sua função no processo.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "O processo levou séculos e avançou de forma desigual entre os reinos.",
+          "isTrue": false,
+          "text": "Os Estados Nacionais surgiram de uma só vez, numa data única para toda a Europa."
+        },
+        {
+          "explanation": "Dinheiro e impostos burgueses sustentavam a coroa, que garantia ordem e mercado unificado.",
+          "isTrue": true,
+          "text": "Na aliança com o rei, a burguesia financiava a coroa em troca de proteção e unificação econômica."
+        },
+        {
+          "explanation": "Quem governava era o rei; a burguesia lucrava, mas não assumia o poder político.",
+          "isTrue": false,
+          "text": "Ao se aliar ao rei, a burguesia passou a governar o país."
+        },
+        {
+          "explanation": "Fisco, burocracia e exército permanente formavam a máquina do Estado em formação.",
+          "isTrue": true,
+          "text": "Imposto regular, burocracia e exército permanente fortaleceram a coroa contra os senhores."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

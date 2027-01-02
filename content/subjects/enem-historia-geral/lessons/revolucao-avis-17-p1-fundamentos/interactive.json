@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "O mestre de Avis reuniu o apoio urbano contra o partido castelhano de Beatriz e Leonor Teles.",
+      "id": "int-1",
+      "options": [
+        "D. João I de Castela",
+        "O conde Andeiro",
+        "D. João, mestre de Avis",
+        "D. Afonso Henriques"
+      ],
+      "prompt": "Um texto descreve mercadores e artesãos de Lisboa apoiando um príncipe contra a união do reino com Castela. Esse príncipe é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "vitória de 1385 sobre Castela",
+          "term": "Aljubarrota"
+        },
+        {
+          "meaning": "aclamaram D. João I rei",
+          "term": "Cortes de Coimbra"
+        },
+        {
+          "meaning": "filha de Fernando casada com o rei castelhano",
+          "term": "Beatriz"
+        },
+        {
+          "meaning": "condestável e comandante em Atoleiros",
+          "term": "Nuno Álvares Pereira"
+        },
+        {
+          "meaning": "aliança com a Inglaterra em 1386",
+          "term": "Tratado de Windsor"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A independência remonta a Afonso Henriques, em 1139; 1385 preservou o reino.",
+          "isTrue": false,
+          "text": "Portugal tornou-se independente apenas em 1385, após Aljubarrota."
+        },
+        {
+          "explanation": "Mercadores e povo das cidades sustentaram a resistência lisboeta.",
+          "isTrue": true,
+          "text": "A burguesia urbana apoiou o mestre de Avis contra a união com Castela."
+        },
+        {
+          "explanation": "Era filho ilegítimo de D. Pedro I, legitimado pela aclamação das Cortes.",
+          "isTrue": false,
+          "text": "D. João I era o herdeiro legítimo e direto de D. Fernando."
+        },
+        {
+          "explanation": "O apoio inglês integrou o exército português e depois virou aliança formal.",
+          "isTrue": true,
+          "text": "Arqueiros ingleses participaram da vitória portuguesa em Aljubarrota."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

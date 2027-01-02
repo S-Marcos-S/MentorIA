@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "Fatores políticos, econômicos e técnicos convergiram em Portugal antes dos vizinhos.",
+      "id": "int-1",
+      "options": [
+        "Só o ideal religioso de cruzada",
+        "Centralização, burguesia forte e experiência náutica",
+        "Maior população que a Espanha",
+        "Apoio financeiro de Castela"
+      ],
+      "prompt": "Qual conjunto melhor explica o pioneirismo português nas navegações?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "conquista de 1415 no norte da África",
+          "term": "Ceuta"
+        },
+        {
+          "meaning": "ultrapassado por Gil Eanes em 1434",
+          "term": "Cabo Bojador"
+        },
+        {
+          "meaning": "patrocinador das viagens africanas",
+          "term": "D. Henrique"
+        },
+        {
+          "meaning": "embarcação leve e manobrável",
+          "term": "Caravela"
+        },
+        {
+          "meaning": "peste, fome e escassez de metais",
+          "term": "Crise do século XIV"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A praça custou caro e o comércio de caravanas a contornou.",
+          "isTrue": false,
+          "text": "Ceuta gerou lucros enormes e imediatos para a coroa portuguesa."
+        },
+        {
+          "explanation": "Privilégios e peso nas Cortes recompensaram o apoio dado na crise.",
+          "isTrue": true,
+          "text": "A burguesia ganhou influência política após apoiar D. João I."
+        },
+        {
+          "explanation": "Ouro, especiarias, terras e prestígio atuaram junto com a religião.",
+          "isTrue": false,
+          "text": "A expansão teve um único motivo: expandir a fé cristã."
+        },
+        {
+          "explanation": "A monarquia se fortaleceu sem abolir a sociedade estamental.",
+          "isTrue": true,
+          "text": "Portugal era centralizado, mas nobreza e clero mantinham privilégios."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

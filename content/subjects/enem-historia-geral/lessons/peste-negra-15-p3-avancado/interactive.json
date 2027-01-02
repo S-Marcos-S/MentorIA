@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Impostos permanentes, exército pago e burocracia concentraram poder na monarquia.",
+      "id": "int-1",
+      "options": [
+        "Impostos permanentes, exército pago e burocracia régia",
+        "Aumento do poder fragmentado dos senhores",
+        "Fim da cobrança de impostos",
+        "Abolição das cidades comerciais"
+      ],
+      "prompt": "O que fortaleceu os reis no declínio feudal?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "pagamento em dinheiro substituindo trabalho servil",
+          "term": "Arrendamento"
+        },
+        {
+          "meaning": "papas rivais em Roma e Avignon",
+          "term": "Cisma do Ocidente"
+        },
+        {
+          "meaning": "reforço da servidão no Leste europeu",
+          "term": "Segunda servidão"
+        },
+        {
+          "meaning": "mercadores e banqueiros aliados dos reis",
+          "term": "Burguesia urbana"
+        },
+        {
+          "meaning": "explicar tudo por um único fator",
+          "term": "Monocausalidade"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Foi processo longo, com permanências atravessando a Idade Moderna.",
+          "isTrue": false,
+          "text": "O feudalismo acabou de um dia para outro em 1453."
+        },
+        {
+          "explanation": "No Leste houve reforço da servidão para exportar grãos.",
+          "isTrue": false,
+          "text": "A servidão desapareceu ao mesmo tempo em toda a Europa."
+        },
+        {
+          "explanation": "Impostos, exército e burocracia sustentaram a centralização régia.",
+          "isTrue": true,
+          "text": "A guerra longa ajudou reis a concentrar impostos e exército."
+        },
+        {
+          "explanation": "Wycliffe e Hus criticaram abusos clericais antes da Reforma.",
+          "isTrue": true,
+          "text": "Críticas ao clero já existiam nos séculos XIV e XV."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Cronista oficial de Avis, Lopes constrói a memória da dinastia vitoriosa.",
+      "id": "int-1",
+      "options": [
+        "Aceitar a narrativa como descrição neutra",
+        "Descartar a fonte por completo",
+        "Considerar autoria, contexto e intenção legitimadora",
+        "Comparar apenas com fontes castelhanas atuais"
+      ],
+      "prompt": "Ao ler Fernão Lopes exaltando o povo de Lisboa em 1383, o procedimento correto é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "mesmo rei em Portugal e Espanha desde 1580",
+          "term": "União Ibérica"
+        },
+        {
+          "meaning": "divisão atlântica negociada em 1494",
+          "term": "Tordesilhas"
+        },
+        {
+          "meaning": "direitos da coroa sobre a Igreja ultramarina",
+          "term": "Padroado"
+        },
+        {
+          "meaning": "projetar ideias de outra época sobre 1385",
+          "term": "Anacronismo"
+        },
+        {
+          "meaning": "filhos de D. João I e D. Filipa",
+          "term": "Ínclita Geração"
+        }
+      ],
+      "prompt": "Combine cada termo com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Quase dois séculos separam Aljubarrota da crise sucessória de 1580.",
+          "isTrue": true,
+          "text": "A dinastia de Avis durou de 1385 até a União Ibérica, em 1580."
+        },
+        {
+          "explanation": "O tráfico de escravizados começou ainda no século XV, na costa africana.",
+          "isTrue": false,
+          "text": "A expansão portuguesa não envolveu escravidão de africanos."
+        },
+        {
+          "explanation": "Portugal organizou-se antes; a unificação espanhola veio depois, com mais recursos.",
+          "isTrue": false,
+          "text": "A Espanha centralizou-se antes de Portugal e saiu na frente nas navegações."
+        },
+        {
+          "explanation": "Houve ruptura dinástica com fortes continuidades sociais.",
+          "isTrue": true,
+          "text": "Após 1385, estamentos e privilégios medievais continuaram existindo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Privilégios, foros e instituições antigas limitavam a aplicação das ordens reais.",
+      "id": "int-1",
+      "options": [
+        "A existência de cidadãos com voto universal",
+        "A ausência completa de impostos",
+        "Privilégios, foros e instituições antigas",
+        "O governo direto da burguesia"
+      ],
+      "prompt": "O que limitava, na prática, o alcance das ordens do rei nas províncias?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "poder do rei recebido de Deus",
+          "term": "Direito divino"
+        },
+        {
+          "meaning": "soberano forte contra a guerra de todos",
+          "term": "Hobbes"
+        },
+        {
+          "meaning": "corte que controlava a nobreza francesa",
+          "term": "Versalhes"
+        },
+        {
+          "meaning": "limitação do rei pelo Parlamento inglês",
+          "term": "Revolução Gloriosa"
+        },
+        {
+          "meaning": "acumular metais e favorecer manufaturas",
+          "term": "Mercantilismo"
+        }
+      ],
+      "prompt": "Combine cada termo com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Mesmo Luís XIV negociava com elites, vendia cargos e enfrentava resistências.",
+          "isTrue": false,
+          "text": "No absolutismo, o rei exercia poder literalmente sem nenhum limite prático."
+        },
+        {
+          "explanation": "A Inglaterra centralizou com Parlamento forte e limitou o rei em 1688-1689.",
+          "isTrue": true,
+          "text": "Nem toda centralização monárquica resultou em absolutismo."
+        },
+        {
+          "explanation": "Havia súditos e privilégios; cidadania moderna é fenômeno posterior.",
+          "isTrue": false,
+          "text": "Os habitantes dos reinos do século XVII já eram cidadãos com direitos iguais."
+        },
+        {
+          "explanation": "Retratos e sermões mostram o projeto de poder, que deve ser confrontado com as práticas.",
+          "isTrue": true,
+          "text": "Uma fonte oficial de corte deve ser lida como imagem que a coroa queria projetar."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
