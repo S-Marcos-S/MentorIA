@@ -324,6 +324,25 @@ class MainViewModel(
         viewModelScope.launch { container.progressStore.recordSimulado(record) }
     }
 
+    // ---- Weekly routines ----
+
+    fun saveRoutine(plan: com.mss.mimesis.data.model.RoutinePlan) {
+        viewModelScope.launch { container.progressStore.saveRoutine(plan) }
+    }
+
+    fun deleteRoutine(routineId: String) {
+        viewModelScope.launch { container.progressStore.deleteRoutine(routineId) }
+    }
+
+    fun recordRoutineDayGoal(
+        dayKey: String,
+        goal: com.mss.mimesis.data.model.RoutineDayGoal,
+    ) {
+        viewModelScope.launch {
+            container.progressStore.recordRoutineDayGoal(dayKey, goal)
+        }
+    }
+
     /** Weekly study goal in days (1-7), edited on the Progress tab. */
     fun setWeeklyGoalDays(days: Int) {
         viewModelScope.launch { container.progressStore.setWeeklyGoalDays(days) }

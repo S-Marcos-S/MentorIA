@@ -8,6 +8,7 @@ internal sealed interface InicioPage {
     data class EnglishBand(val bandId: String) : InicioPage
     data class EnglishLevel(val levelNumber: Int) : InicioPage
     data object EnglishReview : InicioPage
+    data object Routine : InicioPage
 }
 
 internal sealed interface PracticePage {

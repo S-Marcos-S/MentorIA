@@ -479,6 +479,12 @@ data class UserProgress(
     /** When the goal was last edited; drives last-write-wins goal sync. */
     val weeklyGoalUpdatedAtMillis: Long = 0L,
     val english: EnglishProgress = EnglishProgress(),
+    /** Weekly routines (exam plans and language routine); visitor-first. */
+    val routines: List<RoutinePlan> = emptyList(),
+    /** Per-day routine goal snapshots, keyed by "yyyy-MM-dd". */
+    val routineDayGoals: Map<String, RoutineDayGoal> = emptyMap(),
+    /** Last local change to [routines]/[routineDayGoals]; sync stamp. */
+    val routinesUpdatedAtMillis: Long = 0L,
 )
 
 /**

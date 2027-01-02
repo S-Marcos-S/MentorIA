@@ -180,6 +180,47 @@ class ProgressStore(
         update { it.withActivity(studySeconds = seconds) }
     }
 
+    // ---- Weekly routines ----
+
+    /** Creates or replaces one routine plan (visitor-first, local). */
+    suspend fun saveRoutine(plan: com.mss.mimesis.data.model.RoutinePlan) = update { current ->
+        val stamped = plan.copy(updatedAtMillis = System.currentTimeMillis())
+        val next = if (current.routines.any { it.id == plan.id }) {
+            current.routines.map { if (it.id == plan.id) stamped else it }
+        } else {
+            current.routines + stamped
+        }
+        current.copy(
+            routines = next,
+            routinesUpdatedAtMillis = System.currentTimeMillis(),
+        )
+    }
+
+    suspend fun deleteRoutine(routineId: String) = update { current ->
+        current.copy(
+            routines = current.routines.filterNot { it.id == routineId },
+            routinesUpdatedAtMillis = System.currentTimeMillis(),
+        )
+    }
+
+    /**
+     * Records today's routine goal snapshot once (first write of the day
+     * wins, so later edits never rewrite what the day was supposed to be).
+     */
+    suspend fun recordRoutineDayGoal(
+        dayKey: String,
+        goal: com.mss.mimesis.data.model.RoutineDayGoal,
+    ) = update { current ->
+        if (dayKey in current.routineDayGoals || goal.plannedLessons <= 0) {
+            current
+        } else {
+            current.copy(
+                routineDayGoals = current.routineDayGoals + (dayKey to goal),
+                routinesUpdatedAtMillis = System.currentTimeMillis(),
+            )
+        }
+    }
+
     /** Weekly goal in study days, 1-7; stamped for last-write-wins sync. */
     suspend fun setWeeklyGoalDays(days: Int) = update {
         it.copy(

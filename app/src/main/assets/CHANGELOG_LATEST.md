@@ -1,6 +1,4 @@
-# Novidades da versão 0.1.94
+# Novidades da versão 0.1.98
 
-- **Desafio de cenas no inglês**: cenas reais de séries e filmes em cada aula do Nível 0 — assista sem legenda, escreva o que entendeu e compare com a transcrição.
-- **Material sugerido**: ao final da aula, vídeos do conteúdo que você estudou, com glossário antes de assistir.
-- **Inglês A2 completo**: níveis 5 a 8 com todos os áudios.
-- **Janela de atualização**: quando houver versão nova, o Mimesis avisa com as novidades e o botão para atualizar.
+- **Rotina semanal**: escolha o objetivo e a data da prova, ajuste dias e tempo vendo na mesma tela a porcentagem do conteúdo que cabe, e receba a grade da semana com todas as matérias.
+- **Rotina**: tela de hoje com as aulas do dia, revisão e simulado; grade editável tocando na matéria; aviso quando o ritmo não fecha até a prova, sem mudar nada sem você confirmar.

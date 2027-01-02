@@ -75,6 +75,7 @@ fun ProgressScreen(
     viewModel: MainViewModel,
     onOpenReview: () -> Unit,
     onOpenOffline: () -> Unit,
+    onOpenRoutine: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val manifest by viewModel.manifest.collectAsState()
@@ -412,6 +413,12 @@ fun ProgressScreen(
 
         item(key = "shortcuts") {
             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                ShortcutRow(
+                    icon = Icons.Rounded.CheckCircleOutline,
+                    title = "Rotina",
+                    subtitle = "Seu plano semanal até a prova",
+                    onClick = onOpenRoutine,
+                )
                 ShortcutRow(
                     icon = Icons.Rounded.Style,
                     title = "Revisar",

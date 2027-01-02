@@ -11,6 +11,8 @@ import com.mss.mimesis.data.model.DayActivity
 import com.mss.mimesis.data.model.EnglishProgress
 import com.mss.mimesis.data.model.LessonProgress
 import com.mss.mimesis.data.model.SimuladoRecord
+import com.mss.mimesis.data.model.RoutineDayGoal
+import com.mss.mimesis.data.model.RoutinePlan
 import com.mss.mimesis.data.model.UserProgress
 import java.security.KeyStore
 import javax.crypto.Cipher
@@ -163,6 +165,18 @@ class AuthRepository(
             add(item("weeklyGoal", buildJsonObject {
                 put("days", local.weeklyGoalDays)
             }, local.weeklyGoalUpdatedAtMillis))
+            // Routines sync as one item with a real edit stamp; merging is
+            // per plan id by updatedAt, so a stale device never clobbers a
+            // newer plan and completions (separate items) are never erased.
+            add(item("routines", buildJsonObject {
+                put("plans", json.encodeToJsonElement(
+                    kotlinx.serialization.builtins.ListSerializer(
+                        RoutinePlan.serializer()), local.routines))
+                put("dayGoals", json.encodeToJsonElement(
+                    kotlinx.serialization.builtins.MapSerializer(
+                        serializer<String>(),
+                        RoutineDayGoal.serializer()), local.routineDayGoals))
+            }, local.routinesUpdatedAtMillis))
             if (local.onboardingCompleted) {
                 add(item("preferences", buildJsonObject {
                     put("themeMode", local.themeMode.name)
@@ -290,6 +304,60 @@ class AuthRepository(
                                     // stamp it so the next sync publishes it.
                                     activityUpdatedAtMillis =
                                         System.currentTimeMillis(),
+                                )
+                            }
+                        }
+                        key == "routines" -> {
+                            val obj = value.jsonObject
+                            val remotePlans = obj["plans"]?.let { element ->
+                                json.decodeFromJsonElement(
+                                    kotlinx.serialization.builtins
+                                        .ListSerializer(
+                                            RoutinePlan.serializer()),
+                                    element)
+                            } ?: emptyList()
+                            val remoteGoals = obj["dayGoals"]
+                                ?.let { element ->
+                                    json.decodeFromJsonElement(
+                                        kotlinx.serialization.builtins
+                                            .MapSerializer(
+                                                serializer<String>(),
+                                                RoutineDayGoal.serializer()),
+                                        element)
+                                } ?: emptyMap()
+                            val mergedPlans = (next.routines + remotePlans)
+                                .groupBy { it.id }
+                                .values
+                                .map { versions ->
+                                    versions.maxBy { it.updatedAtMillis }
+                                }
+                            val mergedGoals = (next.routineDayGoals.keys +
+                                remoteGoals.keys).associateWith { day ->
+                                val localGoal = next.routineDayGoals[day]
+                                val remoteGoal = remoteGoals[day]
+                                when {
+                                    localGoal == null -> remoteGoal!!
+                                    remoteGoal == null -> localGoal
+                                    else -> if (
+                                        localGoal.plannedLessons >=
+                                        remoteGoal.plannedLessons
+                                    ) {
+                                        localGoal
+                                    } else {
+                                        remoteGoal
+                                    }
+                                }
+                            }
+                            if (mergedPlans != next.routines ||
+                                mergedGoals != next.routineDayGoals
+                            ) {
+                                next = next.copy(
+                                    routines = mergedPlans,
+                                    routineDayGoals = mergedGoals,
+                                    routinesUpdatedAtMillis = maxOf(
+                                        next.routinesUpdatedAtMillis,
+                                        itemUpdatedAt,
+                                    ),
                                 )
                             }
                         }

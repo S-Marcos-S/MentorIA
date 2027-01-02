@@ -94,6 +94,7 @@ fun HubScreen(
     onOpenLesson: (subjectId: String, lessonId: String) -> Unit,
     onPersonalize: () -> Unit,
     onOpenProgress: () -> Unit = {},
+    onOpenRoutine: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val manifest by viewModel.manifest.collectAsState()
@@ -313,6 +314,50 @@ fun HubScreen(
                 summary = remember(progress) { computeFrequency(progress) },
                 onOpenProgress = onOpenProgress,
             )
+        }
+
+        item(key = "routine") {
+            val activeRoutine = progress.routines.firstOrNull {
+                it.status == com.mss.mimesis.data.model.RoutineStatus.ACTIVE
+            }
+            EditorialCard(
+                modifier = Modifier.fillMaxWidth(),
+                cornerRadius = 20.dp,
+                onClick = onOpenRoutine,
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(18.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = "Rotina",
+                            style = MaterialTheme.typography.titleLarge,
+                            color = MaterialTheme.colorScheme.onBackground,
+                            maxLines = 1,
+                            softWrap = false,
+                        )
+                        Spacer(modifier = Modifier.height(4.dp))
+                        Text(
+                            text = if (activeRoutine != null) {
+                                "${activeRoutine.title} · " +
+                                    "hoje e sua semana"
+                            } else {
+                                "Monte seu plano até a prova"
+                            },
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
+                    Text(
+                        text = "›",
+                        style = MaterialTheme.typography.headlineSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                }
+            }
         }
 
         if (hasChosenPaths) {

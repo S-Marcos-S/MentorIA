@@ -60,6 +60,7 @@ import com.mss.mimesis.ui.screens.PracticeScreen
 import com.mss.mimesis.ui.screens.ProfileScreen
 import com.mss.mimesis.ui.screens.ProgressScreen
 import com.mss.mimesis.ui.screens.ReviewScreen
+import com.mss.mimesis.ui.screens.RoutineScreen
 import com.mss.mimesis.ui.screens.SettingsScreen
 import com.mss.mimesis.ui.screens.SubjectDetailScreen
 import com.mss.mimesis.ui.screens.TrackScreen
@@ -316,6 +317,9 @@ fun MentorIaNavHost(
                                                 pagerState.animateScrollToPage(2)
                                             }
                                         },
+                                        onOpenRoutine = {
+                                            pushInicio(InicioPage.Routine)
+                                        },
                                         modifier = Modifier.statusBarsPadding(),
                                     )
                                     is InicioPage.Track -> TrackScreen(
@@ -377,6 +381,27 @@ fun MentorIaNavHost(
                                     InicioPage.EnglishReview -> EnglishReviewScreen(
                                         viewModel = mainViewModel,
                                         onBack = { popInicio() },
+                                        modifier = Modifier.statusBarsPadding(),
+                                    )
+                                    InicioPage.Routine -> RoutineScreen(
+                                        viewModel = mainViewModel,
+                                        onBack = { popInicio() },
+                                        onOpenLesson = { subjectId, lessonId ->
+                                            navController.navigate(
+                                                Routes.lesson(subjectId, lessonId),
+                                            )
+                                        },
+                                        onOpenReview = {
+                                            pushPractice(PracticePage.Review)
+                                            coroutineScope.launch {
+                                                pagerState.animateScrollToPage(1)
+                                            }
+                                        },
+                                        onOpenPractice = {
+                                            coroutineScope.launch {
+                                                pagerState.animateScrollToPage(1)
+                                            }
+                                        },
                                         modifier = Modifier.statusBarsPadding(),
                                     )
                                 }
@@ -447,6 +472,12 @@ fun MentorIaNavHost(
                                         viewModel = mainViewModel,
                                         onOpenReview = { pushProgress(ProgressPage.Review) },
                                         onOpenOffline = { pushProgress(ProgressPage.Offline) },
+                                        onOpenRoutine = {
+                                            pushInicio(InicioPage.Routine)
+                                            coroutineScope.launch {
+                                                pagerState.animateScrollToPage(0)
+                                            }
+                                        },
                                         modifier = Modifier.statusBarsPadding(),
                                     )
                                     ProgressPage.Review -> ReviewScreen(
