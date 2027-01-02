@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 1,
+      "explanation": "A nova ordem é a reorganização do poder após 1991, com predominância inicial dos Estados Unidos.",
+      "id": "int-1",
+      "options": [
+        "um governo secreto mundial",
+        "a reorganização do poder entre os países após o fim da Guerra Fria",
+        "a volta das colônias europeias",
+        "uma moeda única para todos os países"
+      ],
+      "prompt": "O que significa Nova Ordem Mundial em Geografia?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "dois polos rivais, EUA e URSS",
+          "term": "Bipolaridade"
+        },
+        {
+          "meaning": "uma única superpotência predominante",
+          "term": "Unipolaridade"
+        },
+        {
+          "meaning": "um polo militar e vários polos econômicos",
+          "term": "Unimultipolaridade"
+        },
+        {
+          "meaning": "reestruturação econômica de Gorbachev",
+          "term": "Perestroika"
+        },
+        {
+          "meaning": "divisão por riqueza e desenvolvimento",
+          "term": "Norte-Sul"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "A URSS se desfez por crise interna e reformas, sem batalha entre as superpotências.",
+          "isTrue": false,
+          "text": "A Guerra Fria terminou com uma guerra direta entre Estados Unidos e URSS."
+        },
+        {
+          "explanation": "O muro caiu em 1989; a URSS acabou em 1991.",
+          "isTrue": true,
+          "text": "A queda do Muro de Berlim ocorreu antes da dissolução da URSS."
+        },
+        {
+          "explanation": "Norte e Sul indicam riqueza e desenvolvimento; a Austrália é do Norte rico.",
+          "isTrue": false,
+          "text": "A divisão Norte-Sul segue exatamente a linha do Equador."
+        },
+        {
+          "explanation": "A aliança se expandiu para o Leste Europeu após 1991.",
+          "isTrue": false,
+          "text": "A OTAN foi dissolvida junto com o Pacto de Varsóvia."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

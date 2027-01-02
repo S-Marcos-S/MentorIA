@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "A CECA uniu as matérias-primas das armas entre antigos rivais.",
+      "id": "int-1",
+      "options": [
+        "amarrar carvão e aço para dificultar nova guerra",
+        "criar de imediato uma moeda única",
+        "abolir todos os governos nacionais",
+        "formar uma aliança militar contra a Ásia"
+      ],
+      "prompt": "Qual foi a lógica inicial da integração europeia em 1951?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "cria a União Europeia",
+          "term": "Tratado de Maastricht (1992)"
+        },
+        {
+          "meaning": "cria o Mercosul",
+          "term": "Tratado de Assunção (1991)"
+        },
+        {
+          "meaning": "livre comércio na América do Norte",
+          "term": "NAFTA (1994)"
+        },
+        {
+          "meaning": "fim do controle de passaportes internos",
+          "term": "Espaço Schengen (1995)"
+        },
+        {
+          "meaning": "substitui o NAFTA com regras novas",
+          "term": "USMCA (2020)"
+        }
+      ],
+      "prompt": "Combine cada marco com seu bloco.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Entrou em 2012 e foi suspensa em 2016.",
+          "isTrue": false,
+          "text": "A Venezuela é membro pleno ativo do Mercosul."
+        },
+        {
+          "explanation": "É zona de livre comércio, sem abertura para pessoas.",
+          "isTrue": false,
+          "text": "O USMCA permite livre circulação de trabalhadores."
+        },
+        {
+          "explanation": "Com prazo para adaptar suas regras às do bloco.",
+          "isTrue": true,
+          "text": "A Bolívia tornou-se membro pleno do Mercosul em 2024."
+        },
+        {
+          "explanation": "Os conjuntos se sobrepõem, mas não coincidem.",
+          "isTrue": false,
+          "text": "Schengen e União Europeia reúnem exatamente os mesmos países."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

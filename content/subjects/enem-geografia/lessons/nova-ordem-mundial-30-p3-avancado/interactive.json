@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Predominância persistente em alguns campos e contestada em outros define a transição.",
+      "id": "int-1",
+      "options": [
+        "predominância contestada, com regras antigas perdendo força",
+        "retorno exato da Guerra Fria",
+        "igualdade completa entre os países",
+        "fim de todas as instituições internacionais"
+      ],
+      "prompt": "O que caracteriza a ordem em transição?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "disputa por tecnologia sem blocos fechados",
+          "term": "Rivalidade EUA-China"
+        },
+        {
+          "meaning": "acordos flexíveis com vários polos",
+          "term": "Multialinhamento"
+        },
+        {
+          "meaning": "instituições e regras dos temas mundiais",
+          "term": "Governança global"
+        },
+        {
+          "meaning": "categoria política dos países em desenvolvimento",
+          "term": "Sul Global"
+        },
+        {
+          "meaning": "tarifas e proteção a setores estratégicos",
+          "term": "Protecionismo"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Há comércio intenso entre os dois e nenhum bloco ideológico fechado.",
+          "isTrue": false,
+          "text": "A rivalidade EUA-China reproduz exatamente a Guerra Fria."
+        },
+        {
+          "explanation": "O país segue líder militar e financeiro, com peso relativo menor.",
+          "isTrue": false,
+          "text": "A predominância norte-americana já terminou por completo."
+        },
+        {
+          "explanation": "É categoria política, não metade geográfica do planeta.",
+          "isTrue": false,
+          "text": "Sul Global reúne apenas países abaixo do Equador."
+        },
+        {
+          "explanation": "A reforma exige aprovação também dos cinco permanentes.",
+          "isTrue": true,
+          "text": "Reformar o Conselho de Segurança depende dos atuais membros permanentes."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

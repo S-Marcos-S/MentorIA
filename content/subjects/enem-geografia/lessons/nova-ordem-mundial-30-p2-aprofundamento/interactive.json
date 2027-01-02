@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 2,
+      "explanation": "Vários polos coexistem com pesos diferentes; os EUA seguem no topo militar.",
+      "id": "int-1",
+      "options": [
+        "todos os países têm o mesmo poder",
+        "um país manda sozinho no mundo",
+        "vários polos coexistem, com pesos desiguais",
+        "não existe mais poder entre países"
+      ],
+      "prompt": "O que é multipolaridade?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "segunda maior economia e maior exportadora",
+          "term": "China"
+        },
+        {
+          "meaning": "maior população e força em serviços de tecnologia",
+          "term": "Índia"
+        },
+        {
+          "meaning": "fórum de cooperação de emergentes com banco próprio",
+          "term": "BRICS"
+        },
+        {
+          "meaning": "fórum das maiores economias fortalecido em 2008",
+          "term": "G20"
+        },
+        {
+          "meaning": "mercado único sem exército único",
+          "term": "União Europeia"
+        }
+      ],
+      "prompt": "Combine cada ator com sua característica.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Não há livre-comércio nem tarifa comum entre os membros.",
+          "isTrue": false,
+          "text": "O BRICS é um bloco econômico com livre-comércio interno."
+        },
+        {
+          "explanation": "Os polos têm pesos muito diferentes entre si.",
+          "isTrue": false,
+          "text": "Multipolaridade significa igualdade de poder entre os países."
+        },
+        {
+          "explanation": "O G20 reúne também as grandes economias emergentes.",
+          "isTrue": true,
+          "text": "Após 2008, o G20 passou a coordenar respostas à crise além do G7."
+        },
+        {
+          "explanation": "A China combina mercado, estatais e planejamento estatal.",
+          "isTrue": false,
+          "text": "A China adotou liberalismo político e econômico completo."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

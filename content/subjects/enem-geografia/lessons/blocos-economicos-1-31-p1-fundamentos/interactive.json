@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Sem tarifa externa comum, o acordo está no primeiro degrau da integração.",
+      "id": "int-1",
+      "options": [
+        "zona de livre comércio",
+        "união aduaneira",
+        "mercado comum",
+        "união econômica e monetária"
+      ],
+      "prompt": "Dois países zeram tarifas entre si, mas cada um cobra tarifa própria de produtos asiáticos. Qual é a fase?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sem tarifa interna; tarifa externa própria",
+          "term": "Zona de livre comércio"
+        },
+        {
+          "meaning": "Tarifa Externa Comum para quem está fora",
+          "term": "União aduaneira"
+        },
+        {
+          "meaning": "pessoas, serviços e capitais circulam livremente",
+          "term": "Mercado comum"
+        },
+        {
+          "meaning": "políticas coordenadas e moeda única",
+          "term": "União econômica"
+        },
+        {
+          "meaning": "comprovam onde o produto foi fabricado",
+          "term": "Regras de origem"
+        }
+      ],
+      "prompt": "Combine cada fase com sua marca.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É união aduaneira incompleta, com TEC cheia de exceções.",
+          "isTrue": false,
+          "text": "O Mercosul já funciona como mercado comum pleno."
+        },
+        {
+          "explanation": "Livre circulação de pessoas só aparece no mercado comum.",
+          "isTrue": false,
+          "text": "Na zona de livre comércio, trabalhadores circulam livremente."
+        },
+        {
+          "explanation": "União aduaneira pressupõe livre comércio interno, e assim por diante.",
+          "isTrue": true,
+          "text": "Cada fase de integração inclui as conquistas da anterior."
+        },
+        {
+          "explanation": "Parte dos membros mantém moeda própria.",
+          "isTrue": false,
+          "text": "Todo membro da União Europeia usa o euro."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

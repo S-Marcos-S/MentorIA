@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Cada etapa vai para onde rende mais; o comando e a marca permanecem concentrados.",
+      "id": "int-1",
+      "options": [
+        "para aproveitar vantagens de cada lugar: salários, impostos, recursos e mercados",
+        "para pagar mais impostos em todos os países",
+        "porque a lei mundial obriga a fragmentar a produção",
+        "para eliminar qualquer lucro da empresa"
+      ],
+      "prompt": "Por que uma transnacional espalha etapas da produção por vários países?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "etapas da produção distribuídas entre países",
+          "term": "Cadeia global de valor"
+        },
+        {
+          "meaning": "produzir sob demanda, com estoques mínimos",
+          "term": "Just-in-time"
+        },
+        {
+          "meaning": "peso crescente das finanças sobre a economia real",
+          "term": "Financeirização"
+        },
+        {
+          "meaning": "saída de profissionais qualificados para países ricos",
+          "term": "Fuga de cérebros"
+        },
+        {
+          "meaning": "difusão mundial de hábitos e produtos semelhantes",
+          "term": "Homogeneização cultural"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Dinheiro circula com um clique; pessoas enfrentam vistos, muros e fiscalização.",
+          "isTrue": true,
+          "text": "O capital financeiro atravessa fronteiras com muito mais facilidade que trabalhadores pobres."
+        },
+        {
+          "explanation": "Projeto, marca, tecnologia e finanças concentram a maior parte do valor.",
+          "isTrue": false,
+          "text": "Na cadeia global, a montagem costuma ficar com a maior fatia do valor do produto."
+        },
+        {
+          "explanation": "Há homogeneização, mas também mistura, adaptação e resistência local.",
+          "isTrue": false,
+          "text": "A cultura global apaga por completo as culturas locais."
+        },
+        {
+          "explanation": "Bolsas e bancos interligados espalham o contágio, como em 2008.",
+          "isTrue": false,
+          "text": "Crises financeiras tendem a ficar restritas ao país onde começam."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

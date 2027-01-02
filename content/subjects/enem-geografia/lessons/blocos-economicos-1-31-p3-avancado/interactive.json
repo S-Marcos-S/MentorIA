@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "O fornecedor externo mais barato foi taxado, e a eficiência cai.",
+      "id": "int-1",
+      "options": [
+        "desvio de comércio",
+        "criação de comércio",
+        "união monetária",
+        "livre circulação de pessoas"
+      ],
+      "prompt": "Quando a TEC empurra a compra para um sócio menos eficiente, ocorre:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "sócio eficiente substitui produção cara",
+          "term": "Criação de comércio"
+        },
+        {
+          "meaning": "compra desviada para sócio menos eficiente",
+          "term": "Desvio de comércio"
+        },
+        {
+          "meaning": "transferem recursos a regiões mais pobres",
+          "term": "Fundos de compensação"
+        },
+        {
+          "meaning": "saída do Reino Unido da União Europeia",
+          "term": "Brexit"
+        },
+        {
+          "meaning": "tarifas e barreiras para proteger produtores internos",
+          "term": "Protecionismo"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu sentido.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ele nunca adotou o euro nem fez parte de Schengen.",
+          "isTrue": false,
+          "text": "O Reino Unido saiu do euro com o Brexit."
+        },
+        {
+          "explanation": "Há ganhadores e perdedores dentro de cada bloco.",
+          "isTrue": false,
+          "text": "Blocos beneficiam igualmente todos os setores."
+        },
+        {
+          "explanation": "O sistema multilateral tolera blocos sob condições.",
+          "isTrue": true,
+          "text": "A OMC admite acordos regionais como exceção."
+        },
+        {
+          "explanation": "Avançam juntas, ora complementares, ora em tensão.",
+          "isTrue": true,
+          "text": "Integração regional e globalização são processos simultâneos."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

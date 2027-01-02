@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Globalização é integração crescente, mas assimétrica: nem todos definem as regras nem colhem os mesmos frutos.",
+      "id": "int-1",
+      "options": [
+        "interdependência crescente entre lugares, com poder desigual de definir regras",
+        "fim completo das fronteiras e dos Estados nacionais",
+        "igualdade automática de renda entre todos os países",
+        "isolamento econômico de cada região do planeta"
+      ],
+      "prompt": "O que melhor define a globalização contemporânea?",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "espaço carregado de técnica, ciência e informação",
+          "term": "Meio técnico-científico-informacional"
+        },
+        {
+          "meaning": "distância igual vencida em tempo cada vez menor",
+          "term": "Compressão do espaço-tempo"
+        },
+        {
+          "meaning": "caixa padronizada que barateou o transporte mundial",
+          "term": "Contêiner"
+        },
+        {
+          "meaning": "abertura comercial, privatizações e Estado enxuto",
+          "term": "Neoliberalismo"
+        },
+        {
+          "meaning": "lugar que reúne universidade e empresas de tecnologia",
+          "term": "Tecnopolo"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "Ela tem fases antigas, desde a expansão marítima; a internet acelerou um processo longo.",
+          "isTrue": false,
+          "text": "A globalização começou apenas com a internet, nos anos 1990."
+        },
+        {
+          "explanation": "O geógrafo brasileiro nomeou assim o espaço atual, movido a ciência e informação.",
+          "isTrue": true,
+          "text": "O meio técnico-científico-informacional é um conceito de Milton Santos."
+        },
+        {
+          "explanation": "Governos assinam acordos, dão incentivos, constroem infraestrutura e também erguem barreiras.",
+          "isTrue": false,
+          "text": "Com a globalização, os Estados perderam qualquer papel na economia."
+        },
+        {
+          "explanation": "A rede é seletiva: conecta bem alguns lugares e deixa outros à margem.",
+          "isTrue": false,
+          "text": "A rede global alcança todos os lugares com a mesma intensidade."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}

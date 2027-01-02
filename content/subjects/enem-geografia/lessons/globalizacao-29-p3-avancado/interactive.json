@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "answerIndex": 0,
+      "explanation": "Fábula é a imagem vendida; perversidade é o que muitos vivem; possibilidade é a alternativa solidária.",
+      "id": "int-1",
+      "options": [
+        "a experiência de exclusão, desemprego e competição sem limites vivida por muitos",
+        "a propaganda de um mundo sem distâncias e bom para todos",
+        "o projeto de uma globalização solidária e justa",
+        "a simples existência de redes de comunicação"
+      ],
+      "prompt": "Para Milton Santos, a globalização como perversidade é:",
+      "type": "quick_question"
+    },
+    {
+      "id": "int-2",
+      "pairs": [
+        {
+          "meaning": "reversão parcial da integração, com barreiras e cadeias mais curtas",
+          "term": "Desglobalização"
+        },
+        {
+          "meaning": "tarifas e restrições para proteger a produção nacional",
+          "term": "Protecionismo"
+        },
+        {
+          "meaning": "transferir produção para países próximos do mercado final",
+          "term": "Nearshoring"
+        },
+        {
+          "meaning": "falta de acesso ou de qualidade de conexão e equipamentos",
+          "term": "Exclusão digital"
+        },
+        {
+          "meaning": "produzir em países aliados politicamente",
+          "term": "Friendshoring"
+        }
+      ],
+      "prompt": "Combine cada conceito com seu significado.",
+      "type": "match_terms"
+    },
+    {
+      "id": "int-3",
+      "prompt": "Verdadeiro ou falso?",
+      "statements": [
+        {
+          "explanation": "É reversão parcial e reorganização: tarifas sobem e cadeias encurtam, mas o comércio continua.",
+          "isTrue": false,
+          "text": "A desglobalização significa o fim completo do comércio entre países."
+        },
+        {
+          "explanation": "Regiões e grupos bem conectados convivem com bolsões de exclusão no mesmo território.",
+          "isTrue": true,
+          "text": "A desigualdade da globalização existe também dentro dos países."
+        },
+        {
+          "explanation": "Muitos defendem outra globalização, com regulação, direitos e solidariedade.",
+          "isTrue": false,
+          "text": "Movimentos de resistência pedem sempre o isolamento total dos países."
+        },
+        {
+          "explanation": "Semicondutores viraram recurso estratégico disputado por potências.",
+          "isTrue": true,
+          "text": "Disputas por chips e tecnologia fazem parte da geopolítica atual."
+        }
+      ],
+      "type": "true_false"
+    }
+  ],
+  "schemaVersion": 1
+}
